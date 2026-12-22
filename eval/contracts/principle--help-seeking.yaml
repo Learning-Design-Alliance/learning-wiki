@@ -1,0 +1,532 @@
+# Contract view of principles/help-seeking.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--help-seeking
+view: principle/help-seeking
+role: principle
+revision: ed38cae5db18de204b62e760d5811e07b04d09ec
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  help_available:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Conditional relationship
+      quote: When help is available during practice
+  help_endpoint:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - explanation
+    - answer
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: what help will be available, and does it end in the answer
+  goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - domain-skill
+    - help-seeking
+    - both
+    source:
+      anchor: Fitting the design to a situation
+      quote: is the goal the domain skill, or also becoming an independent learner who seeks help well?
+  prior_knowledge:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    source:
+      anchor: Fitting the design to a situation
+      quote: how much do these learners already know about the task?
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - mixed
+    source:
+      state: assumption
+      note: The page names classroom studies and several help sources, but does not define an instructional setting variable
+        with classroom and online delivery modes; this projection names those local setting values as an assumption.
+  help_source:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - tutor
+    - teacher
+    - peer
+    - ai
+    source:
+      anchor: Fitting the design to a situation
+      quote: Help comes from a generative AI chatbot
+  failing_without_help:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Fitting the design to a situation
+      quote: Watch for students who request no hint across a problem set while failing
+  help_request_pattern:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - bottom-out-quickly
+    - never-asks
+    - asks-and-uses
+    - unknown
+    source:
+      anchor: Observation, state and explanation
+      quote: Requests every hint to the last within seconds
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - skill-performance
+    - learning-time
+    source:
+      anchor: Evidence and qualifications
+      quote: domain learning did not differ
+  dose:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - unit-or-month
+    - unspecified
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Run feedback for a unit or a month
+constraints:
+  domain-instruction-required:
+    kind: normative
+    require:
+      slot: goal
+      in:
+      - domain-skill
+      - both
+    source:
+      anchor: Default design, while the dose is untested
+      quote: pair it with domain instruction rather than replacing any
+actions:
+  offer-graded-help:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: help_available
+        in:
+        - available
+      - slot: help_endpoint
+        in:
+        - explanation
+        - answer
+        - mixed
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Offer graded help on demand
+    next_observation: Record which hint level the learner reaches and whether the learner reads each level.
+  require-hint-reading:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - help_request_pattern
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the dose is untested
+        quote: require the learner to read each hint level before the next opens
+    guard:
+      all:
+      - slot: help_available
+        in:
+        - available
+      - slot: help_endpoint
+        in:
+        - explanation
+        - answer
+        - mixed
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Make the answer cost a moment
+    next_observation: Measure time per hint level and whether the learner can do the same step unaided next time.
+  feedback-on-help-seeking:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - help_request_pattern
+      - goal
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the dose is untested
+        quote: Give feedback on help-seeking errors during the first weeks
+    guard:
+      all:
+      - slot: help_available
+        in:
+        - available
+      - slot: goal
+        in:
+        - help-seeking
+        - both
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give feedback on help-seeking errors (asking too fast, skipping hint text, avoiding help when stuck) during practice
+    evidence:
+    - claim: metacognitive-feedback-improves-help-seeking-behavior
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - classroom
+    - claim: study2-comprehensive-support-reduces-hint-errors
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - classroom
+    - claim: help-seeking-transfer-after-extended-support
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    - claim: help-tutor-feedback-lasting-help-seeking-improvement
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - classroom
+    next_observation: Check hint reading, help-seeking errors and bottom-out requests after feedback is removed.
+  pair-feedback-with-domain-instruction:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: goal
+        in:
+        - domain-skill
+        - both
+      - slot: help_available
+        in:
+        - available
+    source:
+      anchor: Default design, while the dose is untested
+      quote: no domain gain was found, so pair it with domain instruction rather than replacing any
+    evidence:
+    - claim: help-seeking-feedback-no-domain-gain
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    - claim: help-tutor-no-domain-learning-gains
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    next_observation: Check domain performance separately from help-seeking behaviour.
+  offer-help-to-nonrequesters:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - failing_without_help
+      - help_request_pattern
+      when: after
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: Watch for students who request no hint across a problem set while failing
+    guard:
+      all:
+      - slot: failing_without_help
+        in:
+        - true
+      - slot: help_request_pattern
+        in:
+        - never-asks
+    source:
+      anchor: Fitting the design to a situation
+      quote: Offer help or a worked example to them rather than waiting for a request
+    evidence:
+    - claim: hint-avoidance-related-greater-wheel-spinning
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: failing_without_help
+        in:
+        - true
+    next_observation: Ask whether the learner knew about the help and how sure they were.
+  structure-ai-request:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: help_source
+        in:
+        - ai
+      - slot: help_available
+        in:
+        - available
+    source:
+      anchor: Fitting the design to a situation
+      quote: Prompt learners to state what they are stuck on and to judge the answer before using it
+    evidence:
+    - claim: genai-chatbot-increased-executive-help-seeking-reduced-metacognition
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: help_source
+        in:
+        - ai
+    - claim: ai-help-seeking-is-a-skill
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: help_source
+        in:
+        - ai
+    next_observation: Record what the learner stated they were stuck on and whether they judged the answer.
+  use-help-coach:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: help_source
+        in:
+        - ai
+      - slot: outcome
+        in:
+        - delayed-retention
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use a coach that structures the request
+    evidence:
+    - claim: helpcoach-greater-knowledge-retention-one-week
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    next_observation: Check retention one week later.
+exits:
+  help-seeking-improved:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Help-seeking behaviour improved; this is not a domain-learning or mastery claim.
+    records:
+    - help_request_pattern: asks-and-uses
+  continue-with-domain-instruction:
+    kind: continue
+    asserts_criterion: false
+    note: Continue domain instruction because help-seeking feedback alone did not produce a domain gain.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page proposes repeated observation and feedback but does not state a general stop rule or dose.
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the dose is untested
+      quote: 'Progression across sessions: feedback on, then off.'
+diagnoses:
+- observation: Requests every hint to the last within seconds
+  rivals:
+  - gaming
+  - answer-seeking
+  - hints unreadable
+  - genuinely lost
+  discriminating: Time per hint level, and whether the learner can do the same step unaided next time
+  source:
+    anchor: Observation, state and explanation
+    quote: Time per hint level, and whether the learner can do the same step unaided next time
+- observation: Never asks, keeps failing
+  rivals:
+  - help avoidance
+  - illusory confidence
+  - does not know help exists
+  discriminating: Ask whether they knew about the help and how sure they were; offer it directly once
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask whether they knew about the help and how sure they were; offer it directly once
+- observation: Asks often, succeeds with help, fails without it
+  rivals:
+  - help used to get through, not to learn
+  - task too far beyond current knowledge
+  discriminating: An unaided changed item after the help; a step down in difficulty
+  source:
+    anchor: Observation, state and explanation
+    quote: An unaided changed item after the help; a step down in difficulty
+- observation: Asks peers for answers, not explanations
+  rivals:
+  - performance goals
+  - time pressure
+  - peers as the only helpers
+  discriminating: Goal framing in the class; whether the teacher is seen as available
+  source:
+    anchor: Observation, state and explanation
+    quote: Goal framing in the class; whether the teacher is seen as available
+gaps:
+- 'The dose is untested: the page gives ''a unit or a month'' but no general dose rule.'
+- The page gives no threshold for deciding that help-seeking has improved.
+- The page gives no general stop rule for feedback, observation and rechecking.
+- The page says the relationship between help seeking and learning is largely associational.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: classroom geometry practice with available tutor help, a help-seeking goal, novice learners,
+    and delayed retention.'
+  values:
+    help_available: available
+    help_endpoint: explanation
+    goal: both
+    prior_knowledge: novice
+    setting: classroom
+    help_source: tutor
+    failing_without_help: false
+    help_request_pattern: asks-and-uses
+    outcome: delayed-retention
+    dose: unit-or-month
+  expect:
+    offer-graded-help: untested-default
+    require-hint-reading: untested-default
+    feedback-on-help-seeking: evidence-supported-in-scope
+    pair-feedback-with-domain-instruction: extrapolated
+    offer-help-to-nonrequesters: excluded
+    structure-ai-request: excluded
+    use-help-coach: excluded
+- id: domain-skill-brief
+  label: 'Invented opposing test brief: domain skill is the only goal, feedback is expected to raise domain learning, and
+    learners use a classroom tutor.'
+  values:
+    help_available: available
+    help_endpoint: answer
+    goal: domain-skill
+    prior_knowledge: intermediate
+    setting: classroom
+    help_source: tutor
+    failing_without_help: false
+    help_request_pattern: bottom-out-quickly
+    outcome: skill-performance
+    dose: unspecified
+  expect:
+    offer-graded-help: untested-default
+    require-hint-reading: untested-default
+    feedback-on-help-seeking: excluded
+    pair-feedback-with-domain-instruction: evidence-supported-in-scope
+    offer-help-to-nonrequesters: excluded
+    structure-ai-request: excluded
+    use-help-coach: excluded
+- id: withheld-brief
+  label: Invented test brief withholding help availability, the goal, prior knowledge, setting, help source, learner pattern
+    and outcome.
+  values: {}
+  expect:
+    offer-graded-help: elicit
+    require-hint-reading: elicit
+    feedback-on-help-seeking: elicit
+    pair-feedback-with-domain-instruction: elicit
+    offer-help-to-nonrequesters: elicit
+    structure-ai-request: elicit
+    use-help-coach: elicit
+- id: nonrequester-brief
+  label: 'Invented test brief: learners have help available, never ask while failing, and the designer is considering direct
+    help.'
+  values:
+    help_available: available
+    help_endpoint: explanation
+    goal: domain-skill
+    prior_knowledge: novice
+    setting: classroom
+    help_source: teacher
+    failing_without_help: true
+    help_request_pattern: never-asks
+    outcome: skill-performance
+    dose: unspecified
+  expect:
+    offer-help-to-nonrequesters: evidence-supported-in-scope
+    feedback-on-help-seeking: excluded
+    structure-ai-request: excluded
+    use-help-coach: excluded

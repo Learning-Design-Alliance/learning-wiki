@@ -1,0 +1,582 @@
+# Contract view of patterns/epistemic-games.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: epistemic-games
+view: pattern/epistemic-games
+role: operation
+revision: f5dc47874b899bbe108c4be9fb899508aa746225
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  practice_studied:
+    dimension: valued-goal
+    premise: constraint
+    field: valued_goal
+    local: true
+    domain:
+    - epistemography
+    - textbook-guess
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'what is known about how its members reason: an epistemography, interviews or observation of practitioners, or
+        only a textbook account'
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - advanced
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Record whether they are `novice` to the practice or `advanced` practitioners.
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - case-observed
+    - case-withheld
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Before play, give each learner a short realistic case from the practice
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - complex-skill
+    - concept
+    source:
+      anchor: Description and scope
+      quote: skill-performance` on a `complex-skill
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace-clinical`, or mixed with some
+        learners remote)
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    domain:
+    - days-weeks
+    - term-plus
+    - single-session
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: '`days-weeks` or `term-plus`'
+  outside_outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - skill-performance
+    - near-transfer
+    - far-transfer
+    - motivation-affect
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A task outside the game, at a stated horizon
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A task outside the game, at a stated horizon
+  outside_judgment:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - practice_criteria
+    - in_game_score
+    - not-stated
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: scored against criteria drawn from the practice
+  support:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - modelled-guided
+    - unguided
+    source:
+      anchor: Sequence and conditional policy
+      quote: Mentor characters (or a teacher or practitioner in that role) model one decision in the practice's terms before
+        learners make their own
+  final_audience:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - realistic-fictional-audience
+    - none
+    source:
+      anchor: Description and scope
+      quote: a final product for a realistic audience inside the fiction
+  progression_rule:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - stated
+    - untested
+    source:
+      anchor: Description and scope
+      quote: its doses, move-on rules and the response table are **untested design proposals**
+constraints:
+  outside_capability_check:
+    kind: normative
+    require:
+      slot: outside_judgment
+      in:
+      - practice_criteria
+    source:
+      anchor: Description and scope
+      quote: the capability must be checked outside the game
+  practice_basis:
+    kind: normative
+    require:
+      slot: practice_studied
+      in:
+      - epistemography
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: If no one has studied the practice, the game will simulate a guess at it.
+  complex_goal:
+    kind: normative
+    require:
+      slot: knowledge_type
+      in:
+      - complex-skill
+    source:
+      anchor: Fitting the design to a situation
+      quote: The goal is facts or a procedure, not judgement | Do not build an epistemic game
+actions:
+  study-practice:
+    status: untested
+    roles:
+    - evidential
+    - instructional
+    guard:
+      slot: practice_studied
+      in:
+      - textbook-guess
+    source:
+      anchor: Sequence and conditional policy
+      quote: Interview or observe practitioners making the decisions the game will simulate
+    next_observation: Record what practitioners look at first, what they ignore, how they decide an answer is good enough,
+      and which values settle trade-offs.
+  build-role-and-world:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: practice_studied
+        in:
+        - epistemography
+      - slot: knowledge_type
+        in:
+        - complex-skill
+    source:
+      anchor: Sequence and conditional policy
+      quote: Build a role and a world that demand those decisions, with the knowledge inside it.
+    evidence:
+    - claim: simulation-based-education-improves-outcomes
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - workplace-clinical
+    - claim: contextualized-teaching-facilitates-transfer
+      marker: +W
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: outside_outcome
+        in:
+        - near-transfer
+    next_observation: Record whether the world contains the facts learners need and whether its fidelity matches the decisions
+      and cues they must attend to.
+  open-in-fiction-brief:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: final_audience
+        in:
+        - realistic-fictional-audience
+      - slot: duration
+        in:
+        - days-weeks
+        - term-plus
+    source:
+      anchor: Sequence and conditional policy
+      quote: A directive from inside the world (a mayor's request, a client's tender, a mission briefing) frames the whole
+        unit
+    next_observation: Record the product due and who will judge it.
+  guided-action-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - support
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Each decision has an in-fiction consequence and an explanation of why.
+    guard:
+      all:
+      - slot: support
+        in:
+        - modelled-guided
+      - slot: learner_expertise
+        in:
+        - novice
+        - advanced
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners act; the world guides them.
+    evidence:
+    - claim: minimal-guidance-less-effective-for-novices
+      marker: ~S
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+    - claim: feedback-improves-learning
+      marker: +S
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outside_outcome
+        in:
+        - skill-performance
+        - near-transfer
+    next_observation: Record each decision, the guidance given before it, the in-fiction consequence and the explanation of
+      why it followed.
+  adapt-and-fade-support:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_expertise
+      - support
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Mentor prompts and modelled decisions are frequent early and fade as a learner justifies decisions unprompted
+    guard:
+      all:
+      - slot: support
+        in:
+        - modelled-guided
+      - slot: progression_rule
+        in:
+        - stated
+    source:
+      anchor: Sequence and conditional policy
+      quote: Adjust support to each learner, then withdraw it.
+    evidence:
+    - claim: blanket-scaffolding-in-serious-games-contradicts-scaffolding-notion
+      marker: ~W
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: support
+        in:
+        - modelled-guided
+    next_observation: Record whether the learner justifies successive decisions unprompted and whether support is withdrawn.
+  debrief-frame:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - outside_outcome
+      when: after
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask learners which decision they made, what they weighed, what a practitioner would have weighed
+    guard:
+      all:
+      - slot: duration
+        in:
+        - days-weeks
+        - term-plus
+      - slot: outside_outcome
+        in:
+        - skill-performance
+        - near-transfer
+        - far-transfer
+        - motivation-affect
+    source:
+      anchor: Sequence and conditional policy
+      quote: Debrief on the frame after each session and at the end.
+    evidence:
+    - claim: situated-instruction-outperformed-abstract-control-causality
+      marker: +W
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: outside_outcome
+        in:
+        - skill-performance
+    - claim: organization-simulation-knowledge-practices-support-interdisciplinary-learning
+      marker: +W
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: duration
+        in:
+        - days-weeks
+    next_observation: Record what learners say a practitioner would weigh and where the same reasoning would apply outside
+      the game.
+  outside-game-assessment:
+    status: evidence-supported
+    roles:
+    - evidential
+    - informational
+    observation:
+      reads:
+      - outside_judgment
+      - outcome_timing
+      when: after
+      reactive: true
+      source:
+        anchor: 'Inputs: establish the design brief'
+        quote: A task outside the game, at a stated horizon
+    guard:
+      all:
+      - slot: outside_judgment
+        in:
+        - practice_criteria
+      - slot: outcome_timing
+        in:
+        - immediate
+        - delayed
+    source:
+      anchor: Description and scope
+      quote: the capability must be checked outside the game
+    evidence:
+    - claim: reliability-challenges-epistemic-games
+      marker: ~W
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: outside_judgment
+        in:
+        - practice_criteria
+    next_observation: Give a new outside-game case and score it against criteria drawn from the practice.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A new outside-game case judged against criteria drawn from the practice. This is a local performance criterion,
+      not evidence that epistemic games outperform comparable instruction.
+    records:
+    - outside_judgment: practice_criteria
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use another configuration when the goal is factual or procedural learning.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page says the comparison with equally long case-based practice remains to be tested.
+  decline:
+    kind: decline
+    asserts_criterion: false
+loop:
+  budget_slot: progression_rule
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: a learner moves from modelled to unprompted decisions when they justify two successive decisions in the practice's
+        terms without a prompt
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: a learner who cannot name the considerations after two sessions gets a modelled decision and a checklist again,
+        not more free play
+  note: The page proposes progression rules, but says the doses and move-on rules are untested design proposals.
+diagnoses:
+- observation: Decisions are fluent inside the game but the outside-game case is weak
+  rivals:
+  - the learning may be tied to cues in the game
+  - the outside task may be measuring something else
+  discriminating: Give the same decision type with the game's interface and characters removed.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Give the same decision type with the game's interface and characters removed.
+- observation: Learners search the world aimlessly, or copy one another's choices
+  rivals:
+  - they cannot say what they are trying to decide
+  - they can say what they are trying to decide but need the character or document holding the knowledge
+  discriminating: Ask privately what they are trying to decide and what they would need to know.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask privately what they are trying to decide and what they would need to know.
+- observation: Learners play for the score or the fiction and decisions are not justified
+  rivals:
+  - they can justify when asked
+  - they cannot justify and may lack the domain knowledge or not see what the practice values
+  discriminating: Pause and ask, in role, "why that option, and what would the residents' association say?"
+  source:
+    anchor: Sequence and conditional policy
+    quote: Pause and ask, in role, "why that option, and what would the residents' association say?"
+- observation: An experienced practitioner dismisses the scenario as unrealistic
+  rivals:
+  - the epistemography missed something
+  - the case is atypical by design
+  discriminating: Ask which detail is wrong and what a real case would look like.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask which detail is wrong and what a real case would look like.
+gaps:
+- No claim in this wiki tests epistemic games.
+- The page does not specify a validated dose, and says its doses and move-on rules are untested design proposals.
+- The page does not establish a stop rule for whether the learner has acquired the epistemic frame.
+- The page does not provide a tested comparison with equally long case-based practice with the same feedback.
+- The page does not establish the cost of building a world.
+- The reliability of scoring a short play log is left unresolved.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an epistemography-based, multi-week simulation for novice learners targeting complex-skill
+    decisions, with guided support, debriefs and an outside-game criterion-referenced case.'
+  values:
+    practice_studied: epistemography
+    learner_expertise: novice
+    learner_start: case-observed
+    knowledge_type: complex-skill
+    setting: classroom
+    duration: days-weeks
+    outside_outcome: near-transfer
+    outcome_timing: delayed
+    outside_judgment: practice_criteria
+    support: modelled-guided
+    final_audience: realistic-fictional-audience
+    progression_rule: stated
+  expect:
+    study-practice: excluded
+    build-role-and-world: evidence-supported-in-scope
+    open-in-fiction-brief: untested-default
+    guided-action-feedback: evidence-supported-in-scope
+    adapt-and-fade-support: extrapolated
+    debrief-frame: evidence-supported-in-scope
+    outside-game-assessment: evidence-supported-in-scope
+- id: advanced-opposing-brief
+  label: 'Invented opposing test brief: advanced practitioners receive an atypical transformation game with no studied practice,
+    an immediate in-game score and no outside judgment.'
+  values:
+    practice_studied: textbook-guess
+    learner_expertise: advanced
+    learner_start: case-observed
+    knowledge_type: complex-skill
+    setting: workplace-clinical
+    duration: days-weeks
+    outside_outcome: skill-performance
+    outcome_timing: immediate
+    outside_judgment: in_game_score
+    support: unguided
+    final_audience: none
+    progression_rule: untested
+  expect:
+    study-practice: refuse
+    build-role-and-world: refuse
+    open-in-fiction-brief: refuse
+    guided-action-feedback: refuse
+    adapt-and-fade-support: refuse
+    debrief-frame: refuse
+    outside-game-assessment: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the practice, learner expertise, goal, setting, outcome, support and judgment.
+  values: {}
+  expect:
+    study-practice: elicit
+    build-role-and-world: elicit
+    open-in-fiction-brief: elicit
+    guided-action-feedback: elicit
+    adapt-and-fade-support: elicit
+    debrief-frame: elicit
+    outside-game-assessment: elicit
+- id: simple-goal-brief
+  label: 'Invented opposing test brief: a short factual-learning session rather than a complex professional judgment task.'
+  values:
+    practice_studied: epistemography
+    learner_expertise: novice
+    learner_start: case-observed
+    knowledge_type: concept
+    setting: classroom
+    duration: single-session
+    outside_outcome: skill-performance
+    outcome_timing: immediate
+    outside_judgment: practice_criteria
+    support: modelled-guided
+    final_audience: realistic-fictional-audience
+    progression_rule: untested
+  expect:
+    study-practice: refuse
+    build-role-and-world: refuse
+    open-in-fiction-brief: refuse
+    guided-action-feedback: refuse
+    adapt-and-fade-support: refuse
+    debrief-frame: refuse
+    outside-game-assessment: refuse
+criterion:
+  match:
+  - outside_outcome
+  - outcome_timing
+  - outside_judgment
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: 'A task outside the game, at a stated horizon: a new case to decide and justify'

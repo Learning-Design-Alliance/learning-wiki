@@ -1,0 +1,498 @@
+# Contract view of principles/explicit-instruction-internet-search.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--explicit-instruction-internet-search
+view: principle/explicit-instruction-internet-search
+role: principle
+revision: 542314f595ec56078b6c26d1ec03d53f6f6b083d
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: For an `adolescent` or `adult` learner who is a `novice` searcher
+  age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`adolescent` learners in a school subject'
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - whole-question-first-result
+    - vague-word-first-result
+    - terms-and-revision
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: whose observed starting response is to type the whole question or one vague word, take the first results, and
+        give up or repeat the same query when results are poor
+  task_complexity:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - quick-look-up
+    - open-complex-question
+    source:
+      anchor: Fitting the design to a situation
+      quote: The task is a quick look-up, not an open question
+  tool:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - web-engine
+    - library-database
+    - site-search
+    - generative-ai-chatbot
+    source:
+      anchor: Conditional relationship
+      quote: the tool (a web engine, a library database, a site search, or a generative AI chatbot
+  feedback_visibility:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - visible
+    - not-visible
+    source:
+      anchor: Fitting the design to a situation
+      quote: Feedback on where a search broke down needs someone, or something, to see the queries
+  instruction_sequence:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - named-sequence
+    - default-sequence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Where a brief names its own instruction sequence
+  process_observed:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - sound-process
+    - unsound-process
+    - unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A learner works without the sheet once they find usable sources for two or three consecutive new questions within
+        the time set, with at least one revision they can give a reason for
+  later_tool:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - new-tool
+    - practice-tool
+    - unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Two or more weeks after the last session, set a new question in a tool not used in practice
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - skill-performance
+    - near-transfer
+    - immediate-performance
+    - delayed-retention
+    source:
+      anchor: Conditional relationship
+      quote: (`skill-performance`, `near-transfer`)
+entry:
+  all:
+  - slot: learner_start
+    in:
+    - whole-question-first-result
+    - vague-word-first-result
+  - slot: expertise
+    in:
+    - novice
+  - slot: feedback_visibility
+    in:
+    - visible
+constraints:
+  visible-search-process:
+    kind: normative
+    require:
+      slot: feedback_visibility
+      in:
+      - visible
+    source:
+      anchor: Fitting the design to a situation
+      quote: Feedback on where a search broke down needs someone, or something, to see the queries
+  process-not-result:
+    kind: normative
+    require:
+      slot: process_observed
+      in:
+      - sound-process
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move a learner on when the process, not only the result, is sound
+actions:
+  model-routine:
+    status: untested
+    roles:
+    - instructional
+    observation:
+      reads:
+      - learner_start
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: This records the starting response. Untested proposal.
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: learner_start
+        in:
+        - whole-question-first-result
+        - vague-word-first-result
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Model the routine as a few named steps, thinking aloud
+    next_observation: a logged practice search on a real inquiry question
+  keep-named-sequence:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: instruction_sequence
+      in:
+      - named-sequence
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep the sequence and its order
+    next_observation: the learner's query and revision with corrective feedback
+  contingent-search-support:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_start
+      - feedback_visibility
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Respond to where the search broke down
+    guard:
+      all:
+      - slot: feedback_visibility
+        in:
+        - visible
+      - slot: learner_start
+        in:
+        - whole-question-first-result
+        - vague-word-first-result
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give the least help that makes the next search work
+    evidence:
+    - claim: contingent-scaffolding-improves-learning
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+        - near-transfer
+    next_observation: the next search after help targeted to the breakdown
+  process-goal-routine:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: task_complexity
+        in:
+        - open-complex-question
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Teaching the steps as the goal, rather than "find a good source"
+    evidence:
+    - claim: process-goals-outperform-outcome-goals-for-novices
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: score each step from the learner's log
+  self-explanation-revision:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_start
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Asking for the reason behind each revision
+    guard:
+      all:
+      - slot: task_complexity
+        in:
+        - open-complex-question
+      - slot: feedback_visibility
+        in:
+        - visible
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'keeping a short log: question, terms and alternatives, each query, what was wrong with the results, what they
+        changed and why'
+    evidence:
+    - claim: self-explanation-improves-conceptual-understanding
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    next_observation: the learner's stated reason for the next revision
+  skip-modelling-for-expertise:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: process_observed
+        in:
+        - sound-process
+    source:
+      anchor: Fitting the design to a situation
+      quote: Skip the modelling; give harder questions
+    evidence:
+    - claim: expertise-reversal-effect
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - advanced
+    next_observation: a harder question with unfamiliar field vocabulary, specialist databases, or conflicting results
+exits:
+  met-local-criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The process criterion is met on a new question in a new tool; this is not evidence that search instruction was directly
+      tested.
+    records:
+    - process_observed: sound-process
+      later_tool: new-tool
+  continue-practice:
+    kind: continue
+    asserts_criterion: false
+    note: Continue practice and feedback on queries and revisions.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+  alternate-route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Hand over to source evaluation when the search works but source judgment does not.
+loop:
+  nontermination_possible: true
+  note: The page gives a default arc and a move-on condition, but no general stop rule for repeated search practice.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A learner works without the sheet once they find usable sources for two or three consecutive new questions within
+        the time set, with at least one revision they can give a reason for
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A learner whose first observed search (step 1) already shows this skips to step 10 or to the evaluation work.
+diagnoses:
+- observation: Types the whole question as a sentence and takes the first results
+  rivals:
+  - Knows no other way
+  - the engine usually answers sentences well enough
+  - did not see a reason to do more
+  discriminating: Give a question where the sentence query returns poor results, then ask for key words; if they pick good
+    terms at once, the routine was absent, not the skill.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a question where the sentence query returns poor results, then ask for key words; if they pick good terms
+      at once, the routine was absent, not the skill.
+- observation: Repeats the same query, or near-identical ones, then gives up
+  rivals:
+  - Lacks alternative vocabulary for the topic
+  - does not know which part of the query to change
+  - frustration or low confidence
+  discriminating: Ask for three other words for each key idea; if they cannot, the issue is topic vocabulary, so supply a
+    source of terms; if they can, model changing one part.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for three other words for each key idea; if they cannot, the issue is topic vocabulary, so supply a source
+      of terms; if they can, model changing one part.
+- observation: Searches well in class, poorly in a new tool or on their own assignment
+  rivals:
+  - The routine is tied to the practice tool
+  - the planning sheet
+  - low stakes made it seem not worth the time
+  discriminating: Set a matched question in a new tool with and without a one-line prompt to use the routine; compare.
+  source:
+    anchor: Observation, state and explanation
+    quote: Set a matched question in a new tool with and without a one-line prompt to use the routine; compare.
+gaps:
+- No claim in the wiki tests this relationship directly.
+- The evidence here reaches none of them directly for searching; it establishes no number of sessions, no routine and no hand-over
+  criterion.
+- Untested threshold; skipping guidance for those who already succeed follows [Instructional guidance that helps novices can
+  become redundant or counterproductive as expertise grows.](../claims/expertise-reversal-effect.md) [~M], carried from cognitive-load
+  studies.
+- The page gives no general dose for search instruction; the session counts above are proposals of the same order.
+- The page gives no direct evidence that the default routine improves relevant sources, deliberate revisions or abandonment
+  on new search tasks.
+briefs:
+- id: full-brief
+  label: 'Invented test case: a novice adolescent searcher types whole questions, takes first results, searches an open complex
+    question with visible feedback, and is assessed for near transfer.'
+  values:
+    expertise: novice
+    age: adolescent
+    learner_start: whole-question-first-result
+    task_complexity: open-complex-question
+    tool: web-engine
+    feedback_visibility: visible
+    instruction_sequence: default-sequence
+    process_observed: unsound-process
+    later_tool: new-tool
+    outcome: near-transfer
+  expect:
+    model-routine: refuse
+    keep-named-sequence: refuse
+    contingent-search-support: refuse
+    process-goal-routine: refuse
+    self-explanation-revision: refuse
+    skip-modelling-for-expertise: refuse
+- id: advanced-opposing-brief
+  label: 'Invented opposing test case: an advanced searcher already picks terms and revises on the first observed search,
+    with a new tool and near-transfer outcome.'
+  values:
+    expertise: advanced
+    age: adult
+    learner_start: terms-and-revision
+    task_complexity: open-complex-question
+    tool: library-database
+    feedback_visibility: visible
+    instruction_sequence: default-sequence
+    process_observed: sound-process
+    later_tool: new-tool
+    outcome: near-transfer
+  expect:
+    model-routine: excluded
+    contingent-search-support: excluded
+    process-goal-routine: excluded
+    self-explanation-revision: extrapolated
+    skip-modelling-for-expertise: evidence-supported-in-scope
+- id: quick-lookup-brief
+  label: 'Invented opposing test case: a novice learner searches a quick look-up with visible feedback rather than an open
+    complex question.'
+  values:
+    expertise: novice
+    age: adult
+    learner_start: vague-word-first-result
+    task_complexity: quick-look-up
+    tool: web-engine
+    feedback_visibility: visible
+    instruction_sequence: default-sequence
+    process_observed: unsound-process
+    later_tool: practice-tool
+    outcome: immediate-performance
+  expect:
+    model-routine: refuse
+    contingent-search-support: refuse
+    process-goal-routine: refuse
+    self-explanation-revision: refuse
+    skip-modelling-for-expertise: refuse
+- id: withheld-brief
+  label: Invented test case withholding the learner state, starting response, task, tool, feedback visibility, process observation
+    and outcome.
+  values: {}
+  expect:
+    model-routine: elicit
+    keep-named-sequence: elicit
+    contingent-search-support: elicit
+    process-goal-routine: elicit
+    self-explanation-revision: elicit
+    skip-modelling-for-expertise: elicit
+criterion:
+  match:
+  - process_observed
+  - later_tool
+  - outcome
+  values:
+    process_observed:
+    - sound-process
+    later_tool:
+    - new-tool
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: Two or more weeks after the last session, set a new question in a tool not used in practice and score the log

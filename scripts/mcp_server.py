@@ -111,6 +111,31 @@ class Wiki:
         self.kind_of = {folder: kind for kind, folder in self.folder_of.items()}
         self.edges = reverse["edges"]                  # {folder: {slug: {src_folder: [...]}}}
         self._text = {}
+        self._claim_shards = {}
+
+    def claim_scope(self, slug: str) -> list[dict] | None:
+        """One claim's coded findings from claim-index/ (build_claim_index.py), as named fields, or
+        None when its evidence has no coded cells. Read directly, so the server needs no project code."""
+        shard = re.sub(r"[^a-z0-9-]", "_", (slug or "_").lower()[:2]).ljust(2, "_")
+        if shard not in self._claim_shards:
+            path, recs = self.root / "claim-index" / f"{shard}.ndjson", {}
+            schema = self.root / "claim-index" / "SCHEMA.json"
+            if path.is_file() and schema.is_file():
+                sch = json.loads(schema.read_text(encoding="utf-8"))
+                for line in path.read_text(encoding="utf-8").splitlines():
+                    if line.strip():
+                        r = json.loads(line)
+                        rows = []
+                        for row in r["f"]:
+                            x = dict(zip(sch["row"], row))
+                            x["quote_ok"] = bool(x.get("quote_ok"))
+                            x["effects"] = [dict(zip(sch["effect_row"], e)) for e in x.get("effects") or []]
+                            for e in x["effects"]:
+                                e["in_page"] = bool(e.get("in_page"))
+                            rows.append(x)
+                        recs[r["id"]] = rows
+            self._claim_shards[shard] = recs
+        return self._claim_shards[shard].get(slug)
 
     @property
     def kinds(self) -> list[str]:
@@ -395,14 +420,54 @@ def _search_indexed(wiki: Wiki, query: str, terms: list, phrase: str, kind, limi
     return {"query": query, "total_matches": total, "results": results, "engine": "fts5"}
 
 
+# Scope: which learners, settings, outcomes and designs a claim's evidence covers (claim-index/, 2026-12-19).
+# Model-coded per study result and not checked by a person; eval/claim-index/AGREEMENT.md says how far two
+# models agree on each field. "?" (and "unknown" for population_band) means the study text does not say.
+SCOPE_FIELDS = ("variable", "outcome", "timing", "direction", "design", "setting", "duration", "age",
+                "expertise", "knowledge_type", "population_band")
+SCOPE_NOTE = ("Scope is coded by a model from each study's abstract or text, per result, and has not been "
+              "checked by a person; '?' or 'unknown' means the study text does not say. "
+              "Agreement between two models per field: eval/claim-index/AGREEMENT.md.")
+
+
+def _scope_filter(scope) -> dict:
+    if not isinstance(scope, dict) or not scope:
+        raise ToolError(f"scope must be an object of field: value(s); fields are {list(SCOPE_FIELDS)}")
+    out = {}
+    for f, v in scope.items():
+        if f not in SCOPE_FIELDS:
+            raise ToolError(f"unknown scope field {f!r}; fields are {list(SCOPE_FIELDS)}")
+        vals = [v] if isinstance(v, str) else list(v or [])
+        if not vals or not all(isinstance(x, str) for x in vals):
+            raise ToolError(f"scope field {f!r} takes a value or a list of values")
+        out[f] = set(vals)
+    return out
+
+
+def scope_summary(rows: list[dict]) -> dict:
+    """What a claim's coded findings cover: stated values per field with their counts, and the effect
+    sizes as printed. Never a verdict and never a pooled effect."""
+    summary = {"findings": len(rows), "entries": len({r.get("entry") for r in rows})}
+    for f in SCOPE_FIELDS:
+        counts = {}
+        for r in rows:
+            counts[r.get(f, "?")] = counts.get(r.get(f, "?"), 0) + 1
+        summary[f] = dict(sorted(counts.items(), key=lambda kv: (-kv[1], kv[0])))
+    summary["effects"] = [dict(e, entry=r.get("entry")) for r in rows for e in r.get("effects") or []][:40]
+    summary["note"] = SCOPE_NOTE
+    return summary
+
+
 def tool_search(wiki: Wiki, query: str, kind: str | None = None, limit: int = 10,
-                intent: str = "auto", kinds: list | None = None) -> dict:
+                intent: str = "auto", kinds: list | None = None, scope: dict | None = None) -> dict:
     """Keyword search, scored title > id > description > body, kept to the kinds the question asks for.
     `kind` or `kinds` restricts the kinds directly; otherwise `intent` (recommend, evidence, explain,
     exemplar, any) names them, and `auto` (the default) routes the question by INTENT_RULES. The result
     says which intent was used and how it was chosen, so a caller can override it."""
     if not isinstance(query, str) or not query.strip():
         raise ToolError("query must be a non-empty string")
+    if scope is not None:
+        return _search_scoped(wiki, query, _scope_filter(scope), limit)
     if kind and kind not in wiki.resolve_map:
         raise ToolError(f"unknown kind {kind!r}; kinds are {wiki.kinds}")
     if kinds:
@@ -447,8 +512,33 @@ def tool_search(wiki: Wiki, query: str, kind: str | None = None, limit: int = 10
     return res
 
 
-def _tool_search_one(wiki: Wiki, query: str, kind: str | None, limit: int) -> dict:
+def _search_scoped(wiki: Wiki, query: str, want: dict, limit: int) -> dict:
+    """Claims matching the words whose evidence has at least one coded result in the scope asked for,
+    every field holding in the same result. Claims with no coded scope are counted, never guessed."""
     limit = max(1, min(int(limit or 10), 50))
+    res = _tool_search_one(wiki, query, "claim", 500, cap=500)
+    kept, unscoped, outside = [], 0, 0
+    for x in res["results"]:
+        rows = wiki.claim_scope(x["id"].partition("/")[2])
+        if rows is None:
+            unscoped += 1
+            continue
+        hits = [r for r in rows if all(r.get(f) in vals for f, vals in want.items())]
+        if not hits:
+            outside += 1
+            continue
+        x.pop("_score", None)
+        x["scope_match"] = {"findings": len(hits), "of": len(rows),
+                            "entries": sorted({r.get("entry") for r in hits})}
+        kept.append(x)
+    return {"query": query, "scope": {f: sorted(v) for f, v in want.items()}, "kinds": ["claim"],
+            "total_matches": len(kept), "results": kept[:limit],
+            "word_matches_read": len(res["results"]), "without_coded_scope": unscoped,
+            "outside_scope": outside, "note": SCOPE_NOTE}
+
+
+def _tool_search_one(wiki: Wiki, query: str, kind: str | None, limit: int, cap: int = 50) -> dict:
+    limit = max(1, min(int(limit or 10), cap))
     terms = [t for t in _tokens(query) if len(t) > 1]
     if not terms:
         raise ToolError("query has no searchable words")
@@ -521,6 +611,8 @@ def tool_fetch(wiki: Wiki, id: str) -> dict:
             "aliases": p.get("aliases") or [],
             "generated": jsonable(fm.get("generated")),
             "resolved_from": id if matches[0]["via_alias"] else None,
+            "scope": (scope_summary(wiki.claim_scope(p["id"])) if p["type"] == "claim"
+                      and wiki.claim_scope(p["id"]) is not None else None),
             "note": UNVERIFIED_NOTE,
         },
     }
@@ -674,11 +766,22 @@ def tool_definitions(wiki: Wiki) -> list[dict]:
                                                            "and any keep every kind. auto (default) decides from "
                                                            "the wording and says so in the result; pass it when "
                                                            "you know."},
+                                 "scope": {"type": "object",
+                                           "description": "Keep only claims with a coded study result in this "
+                                                          "scope, every field holding in the same result, e.g. "
+                                                          "{\"population_band\": \"postsecondary\", \"timing\": "
+                                                          "[\"delayed\", \"transfer\"]}. Fields: "
+                                                          + ", ".join(SCOPE_FIELDS) + "; values from "
+                                                          "evidence-dimensions.json. Model-coded, not checked "
+                                                          "by a person.",
+                                           "propertyNames": {"enum": list(SCOPE_FIELDS)}},
                                  "limit": {"type": "integer", "minimum": 1, "maximum": 50, "default": 10}},
                                 ["query"])},
         {"name": "fetch", "annotations": ro,
          "description": "The full markdown of one wiki page, by an id from search ('claim/<slug>'). "
-                        "Retired slugs still resolve. Metadata carries status and trust_tier.",
+                        "Retired slugs still resolve. Metadata carries status and trust_tier, and for a "
+                        "claim its coded scope: learners, settings, outcomes, timing, designs and the "
+                        "effect sizes as printed, per study result.",
          "inputSchema": _schema({"id": {"type": "string"}}, ["id"])},
         {"name": "resolve", "annotations": ro,
          "description": "Resolve a slug to the page it names, including slugs retired by a rename "

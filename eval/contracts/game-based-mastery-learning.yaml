@@ -1,0 +1,486 @@
+# Contract view of patterns/game-based-mastery-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: game-based-mastery-learning
+view: pattern/game-based-mastery-learning
+role: operation
+revision: 5c691448a51367c89feedf47f6746665fbb8d569
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Use `novice`, `intermediate` or `advanced` only where the check shows it; keep unknowns.
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - procedure
+    - complex-skill
+    - concept
+    source:
+      anchor: Description and scope
+      quote: It suits `verbal-association` targets (vocabulary, notation), fact fluency and `procedure`s drilled to accuracy;
+        it does not suit open-ended, whole-task judgement.
+  itemisability:
+    dimension: goal
+    premise: constraint
+    field: element_interactivity
+    local: true
+    domain:
+    - itemisable
+    - open-ended
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether the skill breaks into items scored on the spot.
+  criterion:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - stated
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The capability each level stands for, the criterion that opens the next level, and which later levels depend
+        on it.
+  pacing:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - self-paced
+    - group-paced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Who paces and who sees progress.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - online-self-paced
+    - classroom
+    - online-instructor-led
+    - workplace-clinical
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`online-self-paced`, `classroom`, `online-instructor-led`, `workplace-clinical`)
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - general-achievement
+    - persistence
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Accuracy on new items of passed levels at a stated delay; performance on a task with no game around it; continued
+        practice after week 2
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Sequence and conditional policy
+      quote: taken on a later day than the last lesson
+  reward_basis:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - accuracy-improvement
+    - activity
+    source:
+      anchor: Sequence and conditional policy
+      quote: Give points for accuracy and improvement, never for opening the app.
+  intrinsic_interest:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - already-practises-willingly
+    - does-not-practise-willingly
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether learners already want to do the practice.
+  outside_app_test:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Sequence and conditional policy
+      quote: Judge the course outside the app.
+entry:
+  all:
+  - slot: itemisability
+    in:
+    - itemisable
+  - slot: criterion
+    in:
+    - stated
+  - slot: outside_app_test
+    in:
+    - present
+constraints:
+  itemisable-scope:
+    kind: normative
+    require:
+      slot: itemisability
+      in:
+      - itemisable
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to cumulative skills that break into items scored on the spot.
+  no-activity-reward:
+    kind: normative
+    require:
+      slot: reward_basis
+      in:
+      - accuracy-improvement
+    source:
+      anchor: Sequence and conditional policy
+      quote: Give points for accuracy and improvement, never for opening the app.
+actions:
+  gate-level-on-criterion:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - criterion
+      - knowledge_type
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: A level opens on the step 1 check, taken on a later day than the last lesson
+    guard:
+      all:
+      - slot: itemisability
+        in:
+        - itemisable
+      - slot: criterion
+        in:
+        - stated
+    source:
+      anchor: Sequence and conditional policy
+      quote: Make a level mean the skill passed, and repeat lessons at harder settings.
+    evidence:
+    - claim: mastery-learning-improves-outcomes
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - general-achievement
+    - claim: mastery-learning-effects-vary-with-standard-pacing-and-test-type
+      marker: ~M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: outcome_timing
+        in:
+        - delayed
+    next_observation: A criterion check on the level's target, taken on a later day than the last lesson.
+  attempt-feedback-retry:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads: []
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Each item is answered and marked at once, with the correct answer and one informational sentence
+    guard:
+      all:
+      - slot: itemisability
+        in:
+        - itemisable
+      - slot: knowledge_type
+        in:
+        - verbal-association
+        - procedure
+    source:
+      anchor: Sequence and conditional policy
+      quote: Run each lesson as attempt → immediate feedback → retry.
+    next_observation: Record which items were missed and whether each was answered correctly once after retry.
+  reward-accuracy-and-improvement:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: reward_basis
+        in:
+        - accuracy-improvement
+      - slot: intrinsic_interest
+        in:
+        - already-practises-willingly
+        - does-not-practise-willingly
+    source:
+      anchor: Sequence and conditional policy
+      quote: XP for correct first attempts on new or harder items and for beating the learner's own previous score on a lesson
+    evidence:
+    - claim: rewards-undermine-intrinsic-motivation
+      marker: ~S
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: reward_basis
+        in:
+        - activity
+    next_observation: Record practice before, during and after points are hidden.
+  outside-app-judgement:
+    status: evidence-supported
+    roles:
+    - evidential
+    - informational
+    observation:
+      reads:
+      - outside_app_test
+      - outcome_timing
+      when: after
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Judge the course outside the app.
+    guard:
+      all:
+      - slot: outside_app_test
+        in:
+        - present
+      - slot: outcome_timing
+        in:
+        - delayed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Test the capability on a task with no game around it, at the horizon the objective sets
+    evidence:
+    - claim: mastery-learning-effects-vary-with-standard-pacing-and-test-type
+      marker: ~M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: outcome_timing
+        in:
+        - delayed
+    - claim: behavioural-engagement-not-cognitive-engagement
+      marker: ~M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: outside_app_test
+        in:
+        - absent
+    next_observation: Record the outside-app performance and its stated horizon separately from practice volume, streaks and
+      enjoyment.
+  prompt-next-level:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: pacing
+        in:
+        - self-paced
+    source:
+      anchor: Sequence and conditional policy
+      quote: In a self-paced course, set a weekly target of lessons and a soft deadline per level
+    evidence:
+    - claim: self-paced-mastery-programs-reduce-college-course-completion
+      marker: -M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - persistence
+    - claim: ab-tests-level-interventions-increase-lessons
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - persistence
+    next_observation: Record continued practice after week 2 and after any points are hidden.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The criterion check was passed. This is a local criterion, not evidence that the combined pattern improves outside-app
+      performance.
+    records:
+    - criterion: stated
+      outside_app_test: present
+  outside-app-gap:
+    kind: unknown
+    asserts_criterion: false
+    note: The app measure does not establish performance outside the app.
+  advanced-with-gap:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: Advance with the gap recorded after the local attempt rule.
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  budget_slot: criterion
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: A level opens on the step 1 check
+  - kind: advance-with-gap
+    requires: re-probe the gap in the next level's first lesson
+    source:
+      anchor: Sequence and conditional policy
+      quote: advance with the gap recorded and re-probe it in the next level's first lesson
+  note: The page gives a proposed third failed check as a progression point, but the attempt cap is labelled a proposal.
+diagnoses:
+- observation: Levels and points rise; the outside test does not
+  rivals:
+  - the format is carrying the answer
+  - points come from easy items
+  - the skill has not transferred outside the app
+  discriminating: Give the same items once in the app's format and once outside it; check what share of points came from items
+    already passed.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Give the same items once in the app's format and once outside it; check what share of points came from items already
+      passed.
+- observation: Practice drops after week 2, or when points are hidden
+  rivals:
+  - points displaced interest
+  - difficulty caused the drop
+  - the learner's goal changed
+  discriminating: Compare practice before, during and after; ask what the learner did instead.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare practice before, during and after; ask what the learner did instead.
+- observation: Repeated failed checks on one level
+  rivals:
+  - a prerequisite fails
+  - the correction's form is ineffective
+  - the same lesson is being cycled
+  discriminating: Give a prerequisite item from the level before; ask the learner to explain one wrong answer.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Give a prerequisite item from the level before; ask the learner to explain one wrong answer.
+gaps:
+- The page leaves the size of the standard that suits a given app unstated.
+- The page labels the level size, lesson duration, criterion example and third-failed-check cap as proposals rather than tested
+  quantities.
+- No claim tests the combination as a whole against the same practice without a game layer.
+- The page leaves the stop rule for the corrective loop beyond the proposed third failed check unstated.
+- The page does not establish that in-app performance transfers to outside-app performance.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an itemisable vocabulary skill with a stated criterion, delayed outside-app test, accuracy-based
+    points and self-paced online practice.'
+  values:
+    learner_start: novice
+    knowledge_type: verbal-association
+    itemisability: itemisable
+    criterion: stated
+    pacing: self-paced
+    setting: online-self-paced
+    outcome: delayed-retention
+    outcome_timing: delayed
+    reward_basis: accuracy-improvement
+    intrinsic_interest: does-not-practise-willingly
+    outside_app_test: present
+  expect:
+    gate-level-on-criterion: evidence-supported-in-scope
+    attempt-feedback-retry: untested-default
+    reward-accuracy-and-improvement: extrapolated
+    outside-app-judgement: evidence-supported-in-scope
+    prompt-next-level: extrapolated
+- id: opposing-brief
+  label: 'Invented opposing test brief: an open-ended whole-task performance with no itemisable practice and activity-based
+    points.'
+  values:
+    knowledge_type: complex-skill
+    itemisability: open-ended
+    criterion: missing
+    pacing: group-paced
+    setting: classroom
+    outcome: immediate-performance
+    outcome_timing: immediate
+    reward_basis: activity
+    intrinsic_interest: already-practises-willingly
+    outside_app_test: absent
+  expect:
+    gate-level-on-criterion: refuse
+    attempt-feedback-retry: refuse
+    reward-accuracy-and-improvement: refuse
+    outside-app-judgement: refuse
+    prompt-next-level: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the skill structure, criterion, setting, outcome, reward basis and outside-app test.
+  values: {}
+  expect:
+    gate-level-on-criterion: elicit
+    attempt-feedback-retry: elicit
+    reward-accuracy-and-improvement: elicit
+    outside-app-judgement: elicit
+    prompt-next-level: elicit
+criterion:
+  match:
+  - target
+  - horizon
+  - outside_app_test
+  values:
+    outside_app_test:
+    - present
+  source:
+    anchor: Sequence and conditional policy
+    quote: Test the capability on a task with no game around it, at the horizon the objective sets

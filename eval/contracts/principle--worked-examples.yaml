@@ -1,0 +1,623 @@
+# Contract view of principles/worked-examples.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--worked-examples
+view: principle/worked-examples
+role: principle
+revision: 32b96b7768b80544e95fa8a9b04edbde0dbf13c3
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are new to this task type
+  task_structure:
+    dimension: goal
+    premise: context
+    field: element_interactivity
+    local: true
+    domain:
+    - structured
+    - ill-structured
+    source:
+      anchor: Conditional relationship
+      quote: Most of the wiki's evidence comes from well-structured tasks (algebra, circuits, probability)
+  goal_knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: intended capability
+  assessment_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      state: assumption
+      note: The page distinguishes immediate and delayed assessment in its evidence qualifications, but does not define this
+        slot as a general assessment-horizon field.
+  task_identity:
+    dimension: design-variable
+    premise: context
+    field: comparison
+    local: true
+    domain:
+    - same-structure
+    - different-structure
+    source:
+      anchor: Fitting the design to a situation
+      quote: expect the gain on problems with the same structure as the examples
+  example_configuration:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - full
+    - completion
+    - independent-practice
+    source:
+      anchor: Fitting the design to a situation
+      quote: Replace full examples with completion problems or independent practice
+  sequence_order:
+    dimension: design-variable
+    premise: choice
+    field: comparison
+    local: true
+    domain:
+    - example-first
+    - problem-first
+    source:
+      anchor: Fitting the design to a situation
+      quote: Put each example before its paired problem, not after
+  problem_solving_phase:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - before-instruction
+    - after-instruction
+    - absent
+    source:
+      anchor: Fitting the design to a situation
+      quote: there is time for a designed problem-solving phase before instruction
+  transfer_target:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - near-transfer
+    - far-transfer
+    - conceptual-understanding
+    - skill-performance
+    source:
+      anchor: Fitting the design to a situation
+      quote: The goal is transfer to problems that look different
+  response_observation:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - unsupported-success
+    - unsupported-failure
+    - copies-only
+    - explanation-available
+    source:
+      anchor: Observation, state and explanation
+      quote: Copying, choosing a step, explaining a relation and adapting it are different performances.
+  help_condition:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - no-help
+    - aid-present
+    - solution-help
+    source:
+      anchor: Observation, state and explanation
+      quote: A formula sheet or calculator may be compatible with independence from a worked solution, but not with unaided
+        recall.
+constraints:
+  defined_capability:
+    kind: normative
+    require:
+      slot: goal_knowledge_type
+      in:
+      - verbal-association
+      - concept
+      - procedure
+      - principle
+      - complex-skill
+    source:
+      anchor: Observation, state and explanation
+      quote: Define which capability matters before interpreting help dependence.
+actions:
+  replace-early-practice-with-full-examples:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_expertise
+      - task_structure
+      - task_identity
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Ask for three facts when the brief omits them
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - novice
+      - slot: task_structure
+        in:
+        - structured
+      - slot: task_identity
+        in:
+        - same-structure
+    source:
+      anchor: Fitting the design to a situation
+      quote: Replace some early practice problems with fully worked examples to study, before asking for unaided solutions
+    evidence:
+    - claim: worked-examples-improve-math-performance
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: task_structure
+        in:
+        - structured
+    - claim: worked-examples-reduce-novice-search
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+    next_observation: Ask for an unaided solution to a comparable problem with the same structure as the example.
+  replace-unassisted-discovery:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - novice
+      - slot: task_structure
+        in:
+        - structured
+      - slot: sequence_order
+        in:
+        - example-first
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give worked examples rather than leaving novices to discover the method
+    evidence:
+    - claim: worked-examples-largest-advantage-over-unassisted-discovery
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+    next_observation: Compare performance on a subsequent problem rather than treating discovery participation as evidence
+      of learning.
+  put-example-before-paired-problem:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - sequence_order
+      - assessment_horizon
+      when: after
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: judge the order on an immediate test
+    guard:
+      all:
+      - slot: sequence_order
+        in:
+        - example-first
+      - slot: assessment_horizon
+        in:
+        - immediate
+    source:
+      anchor: Fitting the design to a situation
+      quote: Put each example before its paired problem, not after
+    evidence:
+    - claim: worked-example-problem-sequences
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: assessment_horizon
+        in:
+        - immediate
+    - claim: identical-example-problem-order-advantage-not-detected-at-final-test
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: assessment_horizon
+        in:
+        - delayed
+    next_observation: Assess the paired problem at the stated horizon.
+  switch-experts-to-independent-practice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - response_observation
+      - learner_expertise
+      when: before
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: check first with an unsupported changed problem
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - advanced
+      - slot: response_observation
+        in:
+        - unsupported-success
+    source:
+      anchor: Fitting the design to a situation
+      quote: Replace full examples with completion problems or independent practice
+    evidence:
+    - claim: worked-examples-less-effective-with-expertise
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: learner_expertise
+        in:
+        - advanced
+    - claim: expertise-reversal-worked-examples-review
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: learner_expertise
+        in:
+        - advanced
+    next_observation: Repeat an unsupported changed problem and record whether the learner can start it.
+  use-productive-failure:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: goal_knowledge_type
+        in:
+        - concept
+      - slot: problem_solving_phase
+        in:
+        - before-instruction
+    source:
+      anchor: Fitting the design to a situation
+      quote: Example-first is not the only defensible order here
+    evidence:
+    - claim: productive-failure-improves-conceptual-learning
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: goal_knowledge_type
+        in:
+        - concept
+    next_observation: Assess conceptual knowledge and transfer after the designed problem-solving phase and instruction.
+  fade-worked-steps:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - response_observation
+      when: after
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: Several sessions should move learners to solving alone
+    guard:
+      all:
+      - slot: response_observation
+        in:
+        - unsupported-success
+        - explanation-available
+      - slot: example_configuration
+        in:
+        - full
+        - completion
+    source:
+      anchor: Fitting the design to a situation
+      quote: Fade the worked steps one at a time across examples
+    evidence:
+    - claim: fading-worked-steps-facilitates-example-to-problem-transition
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: transfer_target
+        in:
+        - near-transfer
+        - skill-performance
+    - claim: fading-and-principle-prompts-improve-probability-transfer
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: transfer_target
+        in:
+        - near-transfer
+        - far-transfer
+    next_observation: Record whether the learner can solve without the faded step.
+  add-principle-prompts-and-subgoal-labels:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: transfer_target
+        in:
+        - near-transfer
+        - far-transfer
+      - slot: task_structure
+        in:
+        - structured
+    source:
+      anchor: Fitting the design to a situation
+      quote: Ask learners to name the principle behind each step, and label the subgoals in the example
+    evidence:
+    - claim: fading-and-principle-prompts-improve-probability-transfer
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: transfer_target
+        in:
+        - near-transfer
+        - far-transfer
+    - claim: subgoal-labels-worked-examples-transfer
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: transfer_target
+        in:
+        - near-transfer
+        - far-transfer
+    next_observation: Ask for the principle and subgoal represented by each step on a changed problem.
+  local-diagnostic-branch:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      all:
+      - slot: response_observation
+        in:
+        - copies-only
+        - unsupported-failure
+        - explanation-available
+      - slot: help_condition
+        in:
+        - no-help
+        - aid-present
+        - solution-help
+    source:
+      anchor: Observation, state and explanation
+      quote: Elicit first-step reasoning on matched familiar/changed representations and accessible response modes, recording
+        every hint.
+    next_observation: Elicit first-step reasoning on matched familiar/changed representations and accessible response modes,
+      recording every hint.
+exits:
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue example study, practice, fading or probing as locally chosen.
+  changed-problem-success:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local unsupported changed-task criterion; not a universal mastery claim.
+    records:
+    - response_observation: unsupported-success
+      help_condition: no-help
+  alternate-route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use a different order or configuration when the goal and learner state warrant it.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: Record what remains unresolved rather than selecting an explanation because its name fits.
+loop:
+  nontermination_possible: true
+  note: The present evidence does not establish an optimal fading policy, a numerical individual forecast or universal benefit
+    across domains.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: What would revise this model?
+      quote: A bounded example-first expectation should weaken if comparable learners, configurations and aligned outcomes
+        fail to reproduce it under defensible comparisons.
+  - kind: advance-with-gap
+    source:
+      anchor: Observation, state and explanation
+      quote: Record what remains unresolved rather than selecting an explanation because its name fits.
+diagnoses:
+- observation: Copies accurately, cannot start a changed problem
+  rivals:
+  - Missing task relation
+  - failure to recognize it
+  - inaccessible prompt
+  discriminating: Elicit first-step reasoning on matched familiar/changed representations and accessible response modes, recording
+    every hint.
+  source:
+    anchor: Observation, state and explanation
+    quote: Elicit first-step reasoning on matched familiar/changed representations and accessible response modes, recording
+      every hint.
+- observation: Succeeds with an aid, fails without it
+  rivals:
+  - Tool-supported capability
+  - aid dependence
+  - increased memory demand
+  discriminating: Hold the target reasoning constant and vary the named aid. Decide whether aid removal belongs to the objective.
+  source:
+    anchor: Observation, state and explanation
+    quote: Hold the target reasoning constant and vary the named aid. Decide whether aid removal belongs to the objective.
+- observation: Improves after instruction and repeated probes
+  rivals:
+  - Learning from example
+  - learning from probes
+  - learning from feedback or their combination
+  discriminating: Preserve all exposures. Only a defensible comparison can attribute the gain to one component.
+  source:
+    anchor: Observation, state and explanation
+    quote: Preserve all exposures. Only a defensible comparison can attribute the gain to one component.
+gaps:
+- No numerical individual forecast.
+- No universal benefit across domains.
+- The present evidence does not establish an optimal fading policy.
+- No dose or stop threshold for example study, practice, fading or repeated probes.
+- The page leaves the local diagnostic branches as proposals.
+- The page says the evidence is dense in structured tasks, not a tested boundary.
+- The page does not establish delayed retention, immediate changed-task success and valued real-world use as one claim.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice learners solving structured algebra problems, same-structure immediate performance,
+    example-first full examples and no help.'
+  values:
+    learner_expertise: novice
+    task_structure: structured
+    goal_knowledge_type: procedure
+    assessment_horizon: immediate
+    task_identity: same-structure
+    example_configuration: full
+    sequence_order: example-first
+    problem_solving_phase: absent
+    transfer_target: immediate-performance
+    response_observation: unsupported-failure
+    help_condition: no-help
+  expect:
+    replace-early-practice-with-full-examples: evidence-supported-in-scope
+    replace-unassisted-discovery: evidence-supported-in-scope
+    put-example-before-paired-problem: evidence-supported-in-scope
+    switch-experts-to-independent-practice: excluded
+    use-productive-failure: excluded
+    fade-worked-steps: excluded
+    add-principle-prompts-and-subgoal-labels: excluded
+    local-diagnostic-branch: untested-default
+- id: advanced-brief
+  label: 'Invented opposing test brief: advanced learners who already solve the task reliably, with an unsupported changed
+    problem and independent practice considered.'
+  values:
+    learner_expertise: advanced
+    task_structure: structured
+    goal_knowledge_type: procedure
+    assessment_horizon: immediate
+    task_identity: different-structure
+    example_configuration: independent-practice
+    sequence_order: problem-first
+    problem_solving_phase: absent
+    transfer_target: immediate-performance
+    response_observation: unsupported-success
+    help_condition: no-help
+  expect:
+    replace-early-practice-with-full-examples: excluded
+    replace-unassisted-discovery: excluded
+    put-example-before-paired-problem: excluded
+    switch-experts-to-independent-practice: evidence-supported-in-scope
+    use-productive-failure: excluded
+    fade-worked-steps: excluded
+    add-principle-prompts-and-subgoal-labels: excluded
+    local-diagnostic-branch: excluded
+- id: productive-failure-brief
+  label: 'Invented opposing test brief: novice learners seeking conceptual understanding of a new mathematics concept, with
+    a designed problem-solving phase before instruction.'
+  values:
+    learner_expertise: novice
+    task_structure: structured
+    goal_knowledge_type: concept
+    assessment_horizon: delayed
+    task_identity: different-structure
+    example_configuration: full
+    sequence_order: problem-first
+    problem_solving_phase: before-instruction
+    transfer_target: conceptual-understanding
+    response_observation: unsupported-failure
+    help_condition: no-help
+  expect:
+    replace-early-practice-with-full-examples: excluded
+    replace-unassisted-discovery: excluded
+    put-example-before-paired-problem: excluded
+    switch-experts-to-independent-practice: excluded
+    use-productive-failure: evidence-supported-in-scope
+    fade-worked-steps: excluded
+    add-principle-prompts-and-subgoal-labels: excluded
+    local-diagnostic-branch: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding learner expertise, task structure, goal, horizon, configuration and observations.
+  values: {}
+  expect:
+    replace-early-practice-with-full-examples: elicit
+    replace-unassisted-discovery: elicit
+    put-example-before-paired-problem: elicit
+    switch-experts-to-independent-practice: elicit
+    use-productive-failure: elicit
+    fade-worked-steps: elicit
+    add-principle-prompts-and-subgoal-labels: elicit
+    local-diagnostic-branch: elicit

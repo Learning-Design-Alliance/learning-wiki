@@ -1,0 +1,482 @@
+# Contract view of principles/match-interventions-to-stages-of-concern.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--match-interventions-to-stages-of-concern
+view: principle/match-interventions-to-stages-of-concern
+role: principle
+revision: 92ff5b216cce62e7c57f13c35e72fe8c2c6b37cc
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Most people have not used the innovation yet (`novice` for this innovation)
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: teachers and faculty in a `classroom`, and by extension staff in `adult-workplace` settings
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - nonuser
+    - user
+    source:
+      anchor: Conditional relationship
+      quote: 'what they are actually doing with the innovation (Levels of Use: Nonuse, Orientation, Preparation, Mechanical
+        Use, Routine, Refinement, Integration, Renewal)'
+  concern_profile:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - self-task
+    - impact
+    - mixed
+    - unknown
+    source:
+      anchor: Observation, state and explanation
+      quote: A profile shows concerns at the time it was taken; it does not show readiness, competence or commitment.
+  use_diagnosis:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - nonuse
+    - mechanical
+    - routine-or-beyond
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: 'what they are actually doing with the innovation (Levels of Use: Nonuse, Orientation, Preparation, Mechanical
+        Use, Routine, Refinement, Integration, Renewal)'
+  facilitator_contact:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - continued
+    - launch-only
+    - none
+    source:
+      anchor: Fitting the design to a situation
+      quote: How much facilitator contact there is after launch
+  contact_schedule:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - every-two-to-three-weeks
+    - monthly
+    - unspecified
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: During the first term of use, plan a follow-up contact for each person at least every two to three weeks
+  diagnostic_available:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Conditional relationship
+      quote: The relationship is conditional on an actual reading of where each person stands
+  support_variety:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - multiple-kinds
+    - single-kind
+    source:
+      anchor: Conditional relationship
+      quote: on the facilitator having more than one kind of support to offer
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - general-achievement
+    - delayed-retention
+    - skill-performance
+    - other
+    source:
+      anchor: Conditional relationship
+      quote: on the outcome being use and concerns at a horizon of a term or more (`term-plus`), not attendance or satisfaction.
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: at a horizon of a term or more (`term-plus`), not attendance or satisfaction.
+  valued_goal:
+    dimension: valued-goal
+    premise: observation
+    field: valued_goal
+    local: true
+    domain:
+    - recorded
+    - unrecorded
+    source:
+      anchor: Objective and learner-valued goal
+      quote: Ask, and record both.
+constraints:
+  diagnostic-before-matching:
+    kind: normative
+    require:
+      slot: diagnostic_available
+      in:
+      - available
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Diagnose before planning, person by person.
+  continued-contact:
+    kind: normative
+    require:
+      slot: facilitator_contact
+      in:
+      - continued
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep contact going after use begins.
+  record-valued-goal:
+    kind: normative
+    require:
+      slot: valued_goal
+      in:
+      - recorded
+    source:
+      anchor: Objective and learner-valued goal
+      quote: Ask, and record both.
+actions:
+  diagnose-concerns-and-use:
+    status: untested
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - concern_profile
+      - use_diagnosis
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Before the first session, find each person's concerns and use.
+    guard:
+      all:
+      - slot: diagnostic_available
+        in:
+        - available
+      - slot: support_variety
+        in:
+        - multiple-kinds
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Before the first session, find each person's concerns and use.
+    next_observation: A questionnaire profile, written concern statements, focused conversation, or Levels of Use interview.
+  use-individual-profile:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - concern_profile
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: flag every person whose profile differs from it, and plan for them separately
+    guard:
+      all:
+      - slot: concern_profile
+        in:
+        - self-task
+        - impact
+        - mixed
+      - slot: diagnostic_available
+        in:
+        - available
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Read individual profiles, not only the group average.
+    evidence:
+    - claim: individual-concern-profiles-vary-widely
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: A separate contact for a person whose profile differs from the group profile.
+  match-support-to-profile:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - concern_profile
+      - use_diagnosis
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Shift a person's support when the peak of their profile moves
+    guard:
+      all:
+      - slot: concern_profile
+        in:
+        - self-task
+        - impact
+        - mixed
+      - slot: use_diagnosis
+        in:
+        - nonuse
+        - mechanical
+        - routine-or-beyond
+      - slot: support_variety
+        in:
+        - multiple-kinds
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Match the content of support to the highest stages, as untested proposals
+    next_observation: A new concern reading and use reading after the support.
+  continue-follow-up-contact:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - facilitator_contact
+      - contact_schedule
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: plan a follow-up contact for each person at least every two to three weeks
+    guard:
+      all:
+      - slot: facilitator_contact
+        in:
+        - continued
+      - slot: contact_schedule
+        in:
+        - every-two-to-three-weeks
+        - monthly
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep contact going after use begins.
+    evidence:
+    - claim: follow-up-contact-strongest-adoption-success-factor
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+        - general-achievement
+    next_observation: A follow-up contact about whatever has come up during use.
+  launch-workshop:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: learner_start
+        in:
+        - nonuser
+      - slot: expertise
+        in:
+        - novice
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Use a launch event to move people out of nonuser concerns, then follow it with use-stage support.
+    evidence:
+    - claim: workshop-shifts-concerns-toward-user-profile
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: A concerns reading after the launch event and management support during the first weeks of actual use.
+exits:
+  matched_support_continues:
+    kind: continue
+    asserts_criterion: false
+    note: Continue support and re-diagnosis while use develops.
+  moved_on:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The new reading shows the peak has moved and use is routine or beyond. This is a local progression criterion, not
+      evidence that matching caused it.
+    records:
+    - use_diagnosis: routine-or-beyond
+      concern_profile: impact
+  support_alternate:
+    kind: alternate_route
+    asserts_criterion: false
+    note: If earlier concerns return, return to support for those concerns.
+  no_diagnosis:
+    kind: unknown
+    asserts_criterion: false
+    note: When no diagnostic can be run, ask each person the one open question at the first meeting and sort the answers by
+      hand.
+loop:
+  budget_slot: contact_schedule
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A person "moves on" when the new reading shows the peak has moved and their use is routine or beyond.
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if a person's earlier concerns return, go back to support for those concerns
+  note: Re-diagnose on a schedule, and move people on by what the new reading shows.
+diagnoses:
+- observation: High personal concerns months into use
+  rivals:
+  - The support has stayed on information or logistics
+  - The innovation is tied to evaluation
+  - Something outside the innovation (a new class, a reorganisation) is the worry
+  - A retreat after a setback
+  discriminating: Ask what, specifically, worries them; ask whether the concern is about the innovation or about being judged;
+    compare with their use level.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask what, specifically, worries them; ask whether the concern is about the innovation or about being judged; compare
+      with their use level.
+- observation: Reports high use; observation shows mechanical or partial use
+  rivals:
+  - Self-report reads intention as use
+  - The person's version of the innovation differs from the designers'
+  - The observation does not use the same checklist
+  discriminating: Use a focused use interview or an observation with the same checklist; compare the configuration they run
+    with the intended one.
+  source:
+    anchor: Observation, state and explanation
+    quote: Use a focused use interview or an observation with the same checklist; compare the configuration they run with
+      the intended one.
+- observation: Group profile shows impact concerns, one person shows none
+  rivals:
+  - They have not reached use at that level
+  - They value other aims
+  - Impact concerns may never develop for this person
+  discriminating: Read their individual profile and use level; ask what they want from the innovation, without pressing them
+    towards the group.
+  source:
+    anchor: Observation, state and explanation
+    quote: Read their individual profile and use level; ask what they want from the innovation, without pressing them towards
+      the group.
+gaps:
+- No comparison of stage-matched support with uniform or mismatched support.
+- The interval for follow-up contact is an untested proposal.
+- The schedule and switching rule for re-diagnosis are proposals.
+- No effect size is reported for a concerns outcome.
+- No stop rule is stated for continued support beyond the local progression criterion.
+briefs:
+- id: full-brief
+  label: 'Invented test case: novice nonusers in a pre-k-12 setting, with individual diagnosis, multiple support kinds, continued
+    contact and a term-plus skill-performance outcome.'
+  values:
+    expertise: novice
+    population_band: pre-k-12
+    learner_start: nonuser
+    concern_profile: self-task
+    use_diagnosis: nonuse
+    facilitator_contact: continued
+    contact_schedule: every-two-to-three-weeks
+    diagnostic_available: available
+    support_variety: multiple-kinds
+    outcome: skill-performance
+    outcome_timing: delayed
+    valued_goal: recorded
+  expect:
+    diagnose-concerns-and-use: untested-default
+    use-individual-profile: evidence-supported-in-scope
+    match-support-to-profile: untested-default
+    continue-follow-up-contact: evidence-supported-in-scope
+    launch-workshop: evidence-supported-in-scope
+- id: opposing-brief
+  label: 'Invented opposing test case: an advanced adult-workplace user with launch-only contact, one kind of support and
+    no individual diagnostic.'
+  values:
+    expertise: advanced
+    population_band: adult-workplace
+    learner_start: user
+    concern_profile: impact
+    use_diagnosis: routine-or-beyond
+    facilitator_contact: launch-only
+    contact_schedule: unspecified
+    diagnostic_available: unavailable
+    support_variety: single-kind
+    outcome: general-achievement
+    outcome_timing: delayed
+    valued_goal: unrecorded
+  expect:
+    diagnose-concerns-and-use: refuse
+    use-individual-profile: refuse
+    match-support-to-profile: refuse
+    continue-follow-up-contact: refuse
+    launch-workshop: refuse
+- id: withheld-brief
+  label: Invented test case withholding the learner state, diagnosis, contact, support variety, outcome and goal.
+  values: {}
+  expect:
+    diagnose-concerns-and-use: elicit
+    use-individual-profile: elicit
+    match-support-to-profile: elicit
+    continue-follow-up-contact: elicit
+    launch-workshop: elicit

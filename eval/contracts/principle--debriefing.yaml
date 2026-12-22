@@ -1,0 +1,526 @@
+# Contract view of principles/debriefing.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--debriefing
+view: principle/debriefing
+role: principle
+revision: 83f41c0f369e28c7a7e7c17af77eddf1dfa889c8
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  shared_experience:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Conditional relationship
+      quote: For learners who have just taken part in a simulation, a case, a team exercise, a field task or a real event
+        that they experienced together
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: The relationship is conditional on the learners' expertise on the task (`novice` learners need a more explicit,
+        facilitator-led debrief focused on process and cues; `advanced` learners can lead more of it themselves)
+  facilitator_available:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: The claims behind the default rest on someone who can ask specific questions, respond to answers and give task-level
+        feedback
+  psychological_safety:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - adequate
+    - inadequate
+    source:
+      anchor: Conditional relationship
+      quote: on psychological safety (whether learners will admit errors in front of this group)
+  next_attempt:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - follows
+    - absent
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether a next attempt follows, and what counts as success.
+  stated_criterion:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - stated
+    - unstated
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Write down one to three performance criteria or learning objectives
+  performance_focus:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - procedure
+    - concept
+    - principle
+    - complex-skill
+    source:
+      anchor: Fitting the design to a situation
+      quote: Goal is a `procedure` or psychomotor skill in `workplace-clinical` training
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - workplace-clinical
+    - online-self-paced
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`online-self-paced`, no facilitator'
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - near-transfer
+    - delayed-retention
+    - motivation-affect
+    source:
+      anchor: Conditional relationship
+      quote: The expected gain is in the next performance and in the learner's explanation of it
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Start straight after, and protect the time.
+  response_observed:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - criterion-matched
+    - not-criterion-matched
+    source:
+      anchor: Observation, state and explanation
+      quote: what each learner does at the next attempt
+entry:
+  all:
+  - slot: shared_experience
+    in:
+    - present
+  - slot: stated_criterion
+    in:
+    - stated
+constraints:
+  shared-experience-required:
+    kind: normative
+    require:
+      slot: shared_experience
+      in:
+      - present
+    source:
+      anchor: Conditional relationship
+      quote: This page owns the **facilitated conversation after a shared experience**.
+  no-person-feedback:
+    kind: normative
+    require:
+      slot: stated_criterion
+      in:
+      - stated
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make the facilitator's feedback about the task and the process, never the person.
+actions:
+  structured-facilitated-debrief:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: shared_experience
+        in:
+        - present
+      - slot: facilitator_available
+        in:
+        - available
+      - slot: psychological_safety
+        in:
+        - adequate
+    source:
+      anchor: Conditional relationship
+      quote: a debrief led by someone who knows the target performance
+    next_observation: Observe what happened, ask for reasoning at decision points, give task- and process-level feedback,
+      and record one change to try.
+  self-explanation-at-decision-points:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - response_observed
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: 'At each, ask the learner who acted to explain it: what were you seeing, what did you decide, why.'
+    guard:
+      all:
+      - slot: performance_focus
+        in:
+        - concept
+        - principle
+      - slot: stated_criterion
+        in:
+        - stated
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Analyse two or three decision points, not everything.
+    evidence:
+    - claim: self-explanation-improves-conceptual-understanding
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    next_observation: Ask for a new case and the learner's explanation of the decision.
+  task-and-process-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - response_observed
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: A learner defends a wrong decision with confidence
+    guard:
+      all:
+      - slot: stated_criterion
+        in:
+        - stated
+      - slot: facilitator_available
+        in:
+        - available
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Name what was done, what the standard is, and the strategy that would close the gap.
+    evidence:
+    - claim: feedback-most-effective-at-task-and-process-levels
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    next_observation: Record the correction and check what the learner will do differently.
+  novice-process-focus:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - novice
+      - slot: performance_focus
+        in:
+        - procedure
+        - complex-skill
+    source:
+      anchor: Fitting the design to a situation
+      quote: Novices miss the cues that matter and misjudge their own performance; the facilitator must lead, focus on process
+        and supply the criterion.
+    evidence:
+    - claim: process-goals-outperform-outcome-goals-for-novices
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+    next_observation: Ask which cue the learner used and which step they took.
+  learner-led-advanced-debrief:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - advanced
+      - slot: facilitator_available
+        in:
+        - available
+    source:
+      anchor: Fitting the design to a situation
+      quote: Advanced learners can run the debrief.
+    evidence:
+    - claim: expertise-reversal-effect
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: learner_expertise
+        in:
+        - advanced
+    next_observation: Check whether learners choose the decision points and find the main gap before the facilitator names
+      it.
+  written-self-debrief:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: facilitator_available
+        in:
+        - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: Replace the live debrief with a written self-debrief
+    evidence:
+    - claim: reflective-practice-improves-outcomes-when-structured
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+    next_observation: Answer three to five specific questions tied to the criteria, compare with a model performance, and
+      state one change.
+  close-with-one-change:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: next_attempt
+      in:
+      - follows
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Close with one change per learner, and use it.
+    next_observation: At the next experience, ask whether the stated change was tried.
+exits:
+  changed-next-performance:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A criterion-matched next performance with the stated change tried; not evidence of delayed retention or real-setting
+      use.
+    records:
+    - stated_criterion: stated
+      response_observed: criterion-matched
+  no-next-attempt:
+    kind: alternate_route
+    asserts_criterion: false
+    note: If no next attempt exists, keep the criteria and correction.
+  declined:
+    kind: decline
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page describes repeated debriefed experiences but does not state a general stop rule.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move a group to the next stage when, on two consecutive debriefs, learners find the main gap themselves before
+        the facilitator names it.
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: The next experience opens by reading those changes, and its debrief starts by asking whether they were tried.
+diagnoses:
+- observation: Learners narrate the sequence and name no reason or change
+  rivals:
+  - the question invited narration
+  - learners lack the concept to interpret the event
+  - reluctance to discuss errors in front of others
+  discriminating: Ask the decision-point question in writing, privately; if reasons appear in writing, the setting was the
+    barrier; if not, teach the concept.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the decision-point question in writing, privately ("at minute 6, what did you see and decide, and why?"); if
+      reasons appear in writing, the setting was the barrier; if not, teach the concept.
+- observation: Learners say "it went fine" about a performance that missed the criterion
+  rivals:
+  - they cannot judge the performance
+  - they judge it on a different criterion
+  - they are protecting themselves or a colleague
+  discriminating: Show the recording or the log at the key moment and ask them to score it against the written criterion;
+    compare with an observer's score.
+  source:
+    anchor: Observation, state and explanation
+    quote: Show the recording or the log at the key moment and ask them to score it against the written criterion; compare
+      with an observer's score.
+- observation: A learner defends a wrong decision with confidence
+  rivals:
+  - a misconception
+  - the learner saw a cue others did not
+  - the criterion is contested in practice
+  discriminating: Ask what they were seeing; check the recording; if the decision was wrong, correct it plainly and test it
+    on a new case in the next session.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask what they were seeing; check the recording; if the decision was wrong, correct it plainly and test it on a
+      new case in the next session.
+gaps:
+- No claim here compares the same experience with and without a debrief.
+- No claim here compares one debriefing method with another.
+- The present evidence establishes no debrief length, no best debriefing model and no timing rule.
+- None measures delayed retention or workplace performance after a debrief.
+- No crossover point is given for when the facilitator's role should fade.
+- No general stop rule is given for repeated debriefed experiences.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice group completes a shared workplace-clinical simulation, a facilitator is available,
+    psychological safety is adequate, a criterion is stated, and a next attempt follows.'
+  values:
+    shared_experience: present
+    learner_expertise: novice
+    facilitator_available: available
+    psychological_safety: adequate
+    next_attempt: follows
+    stated_criterion: stated
+    performance_focus: procedure
+    setting: workplace-clinical
+    outcome: immediate-performance
+    timing: immediate
+  expect:
+    structured-facilitated-debrief: untested-default
+    self-explanation-at-decision-points: excluded
+    task-and-process-feedback: evidence-supported-in-scope
+    novice-process-focus: evidence-supported-in-scope
+    learner-led-advanced-debrief: excluded
+    written-self-debrief: excluded
+    close-with-one-change: untested-default
+- id: advanced-brief
+  label: 'Invented opposing test brief: advanced learners have a shared experience, can judge the performance, and a facilitator
+    is available for a shorter learner-led debrief.'
+  values:
+    shared_experience: present
+    learner_expertise: advanced
+    facilitator_available: available
+    psychological_safety: adequate
+    next_attempt: follows
+    stated_criterion: stated
+    performance_focus: principle
+    setting: classroom
+    outcome: immediate-performance
+    timing: immediate
+  expect:
+    structured-facilitated-debrief: untested-default
+    self-explanation-at-decision-points: evidence-supported-in-scope
+    task-and-process-feedback: evidence-supported-in-scope
+    novice-process-focus: excluded
+    learner-led-advanced-debrief: extrapolated
+    written-self-debrief: excluded
+    close-with-one-change: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the shared experience, expertise, facilitator, safety, criterion, next attempt and
+    outcome.
+  values: {}
+  expect:
+    structured-facilitated-debrief: elicit
+    self-explanation-at-decision-points: elicit
+    task-and-process-feedback: elicit
+    novice-process-focus: elicit
+    learner-led-advanced-debrief: elicit
+    written-self-debrief: elicit
+    close-with-one-change: elicit
+- id: no-next-attempt-brief
+  label: 'Invented opposing test brief: a shared experience has no next attempt, so the debrief can retain criteria and correction
+    but cannot use a changed next performance.'
+  values:
+    shared_experience: present
+    learner_expertise: intermediate
+    facilitator_available: available
+    psychological_safety: adequate
+    next_attempt: absent
+    stated_criterion: stated
+    performance_focus: complex-skill
+    setting: classroom
+    outcome: immediate-performance
+    timing: immediate
+  expect:
+    structured-facilitated-debrief: untested-default
+    self-explanation-at-decision-points: excluded
+    task-and-process-feedback: evidence-supported-in-scope
+    novice-process-focus: excluded
+    learner-led-advanced-debrief: excluded
+    written-self-debrief: excluded
+    close-with-one-change: excluded
+criterion:
+  match:
+  - stated_criterion
+  - response_observed
+  values:
+    stated_criterion:
+    - stated
+    response_observed:
+    - criterion-matched
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: Write down one to three performance criteria or learning objectives

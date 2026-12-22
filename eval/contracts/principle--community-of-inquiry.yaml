@@ -1,0 +1,494 @@
+# Contract view of principles/community-of-inquiry.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--community-of-inquiry
+view: principle/community-of-inquiry
+role: principle
+revision: bf3b64815b097c8e8667bf5d5fb074fd702b44d4
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: usually `adult` and `postsecondary`
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - lab
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: often `online-instructor-led`
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: working over `days-weeks` or a `term-plus`
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - principle
+    - complex-skill
+    - concept
+    - procedure
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: each learner's understanding of `principle` and `complex-skill` goals
+  discussion_mode:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - synchronous
+    - asynchronous
+    source:
+      anchor: Fitting the design to a situation
+      quote: whether discussion is synchronous or asynchronous
+  facilitator_time:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - limited
+    - available
+    source:
+      anchor: Fitting the design to a situation
+      quote: how much facilitator time is available
+  individual_task:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - defined
+    - missing
+    source:
+      anchor: Fitting the design to a situation
+      quote: what individual task will show each learner's understanding at the end
+  accuracy_matters:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - 'yes'
+    - 'no'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Discussion is on an asynchronous board and accuracy matters
+  regulation_goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - self-and-other-regulation
+    - other
+    source:
+      anchor: Fitting the design to a situation
+      quote: The goal includes learners regulating their own and each other's work
+  threads_reach_resolution:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - 'yes'
+    - 'no'
+    source:
+      anchor: Observation, state and explanation
+      quote: whether a thread reaches a stated resolution
+  online_lab:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - 'yes'
+    - 'no'
+    source:
+      anchor: Fitting the design to a situation
+      quote: The course includes online laboratory exercises
+  presence_ratings:
+    dimension: outcome
+    premise: observation
+    field: outcome_class
+    local: true
+    domain:
+    - rise
+    - not-rise
+    source:
+      anchor: What would revise this model?
+      quote: show no learning difference while presence ratings rise
+constraints:
+  individual-understanding-check:
+    kind: normative
+    require:
+      slot: individual_task
+      in:
+      - defined
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Judge the design on each learner's own understanding of the target, on an individual task at the horizon the
+        objective sets, not on post counts or presence ratings.
+actions:
+  give-shared-object:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - principle
+        - complex-skill
+      - slot: individual_task
+        in:
+        - defined
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'Give the group one shared object of inquiry: a problem, case, text or question that has more than one defensible
+        answer and needs the group''s reasoning to resolve. Untested; from the earlier page.'
+    next_observation: whether a thread reaches a stated resolution
+  add-synchronous-correction:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - discussion_mode
+      - accuracy_matters
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: Record the prompt, the channel (synchronous or not), every facilitator move, and any private or off-forum help.
+    guard:
+      all:
+      - slot: discussion_mode
+        in:
+        - asynchronous
+      - slot: accuracy_matters
+        in:
+        - 'yes'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add a synchronous channel, text chat or video, where errors get corrected; the board produced no corrective feedback
+    evidence:
+    - claim: discussion-board-no-negative-feedback-synchrony-required
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: discussion_mode
+        in:
+        - asynchronous
+    next_observation: Compare the same group's handling of a seeded error in a synchronous session and on the board.
+  prioritize-organization:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: facilitator_time
+        in:
+        - limited
+      - slot: population_band
+        in:
+        - postsecondary
+    source:
+      anchor: Fitting the design to a situation
+      quote: Put it first into clear organisation (topics, instructions, due dates), the teaching-presence items rated highest,
+        then into facilitation
+    evidence:
+    - claim: coi-presence-uneven-profile-mba
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    next_observation: Record the prompt, the channel (synchronous or not), every facilitator move, and any private or off-forum
+      help.
+  build-social-presence-early:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: regulation_goal
+        in:
+        - self-and-other-regulation
+      - slot: setting
+        in:
+        - online-instructor-led
+    source:
+      anchor: Fitting the design to a situation
+      quote: Build in social presence early (introductions, replying to named peers); it was the presence most associated
+        with self-reported regulation, an association only
+    evidence:
+    - claim: social-presence-strongest-metacognition-association-cbi
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    - claim: co-regulation-stronger-presence-relationships-than-self-regulation
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    next_observation: Ask privately for the learner's view of the question; offer a lower-risk mode (small group, draft-first,
+      audio); compare the private answer with the group's level.
+  add-resolution-prompts:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - threads_reach_resolution
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: whether a thread reaches a stated resolution
+    guard:
+      slot: threads_reach_resolution
+      in:
+      - 'no'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add prompts that ask the group to integrate, test and state a resolution; resolution items were rated lowest
+    evidence:
+    - claim: coi-presence-uneven-profile-mba
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    next_observation: Rewrite the prompt to admit competing answers and, separately, add a facilitator synthesis request;
+      see which, if either, produces posts that test or integrate ideas.
+  use-instructor-scaffolds-online-lab:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      slot: online_lab
+      in:
+      - 'yes'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Have the instructor present online during the lab with prompts before, during and after that direct attention
+        to key steps
+    evidence:
+    - claim: online-labs-better-with-instructor-scaffolds
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: online_lab
+        in:
+        - 'yes'
+    next_observation: Record the prompt, the channel (synchronous or not), every facilitator move, and any private or off-forum
+      help.
+exits:
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: The inquiry continues while discourse and individual understanding are being observed.
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: An individual task at the objective's stated horizon shows the target capability. This is a local criterion, not
+      evidence that the CoI relationship caused learning.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The page states that the same surface pattern can arise from several inferred presences.
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page describes proposals and probes but gives no attempt, time or consent limit for repeating observation and
+    adaptation.
+diagnoses:
+- observation: Many posts, mostly agreement or sharing; threads never reach a resolution
+  rivals:
+  - The prompt has one obvious answer (weak cognitive demand)
+  - norms discourage disagreement
+  - no one prompted integration or synthesis
+  discriminating: Rewrite the prompt to admit competing answers and, separately, add a facilitator synthesis request; see
+    which, if either, produces posts that test or integrate ideas.
+  source:
+    anchor: Observation, state and explanation
+    quote: Rewrite the prompt to admit competing answers and, separately, add a facilitator synthesis request; see which,
+      if either, produces posts that test or integrate ideas.
+- observation: A learner reads but rarely posts
+  rivals:
+  - Low trust or fear of public error
+  - lacks the concepts or language to contribute
+  - low valuing of the task, or time constraints
+  discriminating: Ask privately for the learner's view of the question; offer a lower-risk mode (small group, draft-first,
+    audio); compare the private answer with the group's level.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask privately for the learner's view of the question; offer a lower-risk mode (small group, draft-first, audio);
+      compare the private answer with the group's level.
+- observation: Rich discussion, but individual tests show little gain
+  rivals:
+  - Others carried the reasoning
+  - the discussion addressed a different capability from the test
+  - the gain will appear only later or not at all
+  discriminating: Give an individual probe on the discussed reasoning, then on a new case; check whether the test and the
+    discussion target the same capability.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give an individual probe on the discussed reasoning, then on a new case; check whether the test and the discussion
+      target the same capability.
+gaps:
+- 'No tested causal relationship: the page states, "No claim in the wiki compares learning outcomes under designs that differ
+  in any of the three presences."'
+- No threshold for sufficient social, cognitive or teaching presence.
+- 'No amount of facilitation is specified: the page states, "The present evidence does not establish that the three presences
+  cause learning, how much facilitation is enough".'
+- No stop rule or budget for repeated observation and adaptation.
+- No individual task, target horizon or valued goal is supplied for a particular design brief.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an online-instructor-led postsecondary course over days-weeks, with an asynchronous accuracy-sensitive
+    discussion, limited facilitator time, a defined individual task, no resolution, and an online lab.'
+  values:
+    population_band: postsecondary
+    setting: online-instructor-led
+    duration: days-weeks
+    knowledge_type: principle
+    discussion_mode: asynchronous
+    facilitator_time: limited
+    individual_task: defined
+    accuracy_matters: 'yes'
+    regulation_goal: other
+    threads_reach_resolution: 'no'
+    online_lab: 'yes'
+  expect:
+    give-shared-object: untested-default
+    add-synchronous-correction: evidence-supported-in-scope
+    prioritize-organization: evidence-supported-in-scope
+    build-social-presence-early: excluded
+    add-resolution-prompts: evidence-supported-in-scope
+    use-instructor-scaffolds-online-lab: evidence-supported-in-scope
+- id: opposing-brief
+  label: 'Invented opposing test brief: a self-paced, non-accuracy-sensitive course with available facilitator time, a defined
+    task, no regulation goal, resolved threads, and no online laboratory.'
+  values:
+    population_band: adult-workplace
+    setting: online-self-paced
+    duration: single-session
+    knowledge_type: complex-skill
+    discussion_mode: synchronous
+    facilitator_time: available
+    individual_task: defined
+    accuracy_matters: 'no'
+    regulation_goal: other
+    threads_reach_resolution: 'yes'
+    online_lab: 'no'
+  expect:
+    give-shared-object: untested-default
+    add-synchronous-correction: excluded
+    prioritize-organization: excluded
+    build-social-presence-early: excluded
+    add-resolution-prompts: excluded
+    use-instructor-scaffolds-online-lab: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner population, setting, duration, goal, discussion mode, facilitator time,
+    task, observations and local conditions.
+  values: {}
+  expect:
+    give-shared-object: elicit
+    add-synchronous-correction: elicit
+    prioritize-organization: elicit
+    build-social-presence-early: elicit
+    add-resolution-prompts: elicit
+    use-instructor-scaffolds-online-lab: elicit
+- id: no-individual-task-brief
+  label: Invented opposing test brief where the discussion is active but no individual task can show each learner's understanding.
+  values:
+    population_band: postsecondary
+    setting: online-instructor-led
+    duration: term-plus
+    knowledge_type: principle
+    discussion_mode: asynchronous
+    facilitator_time: available
+    individual_task: missing
+    accuracy_matters: 'no'
+    regulation_goal: other
+    threads_reach_resolution: 'no'
+    online_lab: 'no'
+  expect:
+    give-shared-object: refuse
+    add-synchronous-correction: refuse
+    prioritize-organization: refuse
+    build-social-presence-early: refuse
+    add-resolution-prompts: refuse
+    use-instructor-scaffolds-online-lab: refuse
+criterion:
+  match:
+  - individual_task
+  - knowledge_type
+  source:
+    anchor: Objective and learner-valued goal
+    quote: The designer's objective names the capability the inquiry should build (for example, analysing a case with the
+      discipline's criteria), the individual task that will show it and the horizon.

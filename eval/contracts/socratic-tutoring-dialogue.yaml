@@ -1,0 +1,584 @@
+# Contract view of patterns/socratic-tutoring-dialogue.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: socratic-tutoring-dialogue
+view: pattern/socratic-tutoring-dialogue
+role: operation
+revision: b0c2afbc380c530d2f93bc6ddbb366c1d549a663
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  starting_observation:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - first-attempt
+    - stated-plan
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What the learner can do with the problem before any hint: a first attempt or stated plan is the cheapest observation.'
+  goal_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - complex-skill
+    - metacognitive-strategy
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What the dialogue is for: a `concept` to be reconstructed, a `procedure` to be practised, a misconception to
+        be surfaced, or a reasoning habit.'
+  tutor_kind:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - human
+    - ai-chatbot
+    - human-supervising-ai
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Who tutors (human, AI chatbot, human supervising an AI)
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - online-self-paced
+    - classroom
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: '`online-self-paced` or `classroom`, one-to-one or a small group'
+  learner_goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - answer
+    - understanding
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask what learners want from the session and why.
+  problem_verifiable:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the problem has a defensible solution the tutor can verify
+  tutor_can_verify:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: that the tutor, human or model, can state the correct answer reliably
+  source_material:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - curated
+    - none
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: any teacher-curated sources or notation rules the tutor must follow
+  learner_response:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - reasoning
+    - error
+    - final-solution
+    - no-response
+    source:
+      anchor: Sequence and conditional policy
+      quote: Record the learner's own words, because later probes depend on them.
+  competence_signal:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - growing
+    - not-shown
+    source:
+      anchor: Sequence and conditional policy
+      quote: As the learner's replies show the idea in use
+  repeated_failed_attempts:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Sequence and conditional policy
+      quote: Keep a bottom-out rule for stuck learners
+  fading_rule:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - specified
+    - unspecified
+    source:
+      state: assumption
+      note: The page describes fading as an untested proposal but does not define a slot with specified and unspecified fading-rule
+        values; this projection names that local decision parameter.
+  outcome_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` or `delayed`)
+  individual_check:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - new-problem-alone
+    - tutor-guided
+    - missing
+    source:
+      anchor: Sequence and conditional policy
+      quote: Follow with a new problem answered alone where understanding is the aim.
+entry:
+  all:
+  - slot: problem_verifiable
+    in:
+    - true
+  - slot: tutor_can_verify
+    in:
+    - true
+  - slot: starting_observation
+    in:
+    - first-attempt
+    - stated-plan
+constraints:
+  verifiable-problem:
+    kind: normative
+    require:
+      all:
+      - slot: problem_verifiable
+        in:
+        - true
+      - slot: tutor_can_verify
+        in:
+        - true
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A tutor that withholds answers it does not hold correctly teaches the wrong thing.
+actions:
+  pose-problem-and-withhold:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: problem_verifiable
+        in:
+        - true
+      - slot: tutor_can_verify
+        in:
+        - true
+    source:
+      anchor: Sequence and conditional policy
+      quote: Present a problem the learner can start without new instruction, and say explicitly that the tutor will ask questions
+        and not give the solution.
+    next_observation: Record the problem and what the learner knew at the start.
+  elicit-own-reasoning:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - starting_observation
+      - learner_response
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Before any instruction, ask the learner what they think and why
+    guard:
+      slot: learner_response
+      in:
+      - reasoning
+      - final-solution
+      - error
+    source:
+      anchor: Sequence and conditional policy
+      quote: Ask one question per turn and wait for a reply.
+    next_observation: Record the learner's own words and what they would try first.
+  probe-error-with-counterexample:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_response
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Answer a mistake with a targeted question or a counterexample built from the learner's own statement
+    guard:
+      slot: learner_response
+      in:
+      - error
+    source:
+      anchor: Sequence and conditional policy
+      quote: Answer a mistake with a targeted question or a counterexample built from the learner's own statement, not a correction.
+    evidence:
+    - claim: sustained-scaffolding-differentiates-method-performance
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: goal_type
+        in:
+        - concept
+        - metacognitive-strategy
+    next_observation: Ask the learner to test the claim against a case where it should fail.
+  fade-support:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - competence_signal
+      - learner_response
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: use the learner's last responses, not elapsed turns, as the trigger.
+    guard:
+      all:
+      - slot: competence_signal
+        in:
+        - growing
+      - slot: fading_rule
+        in:
+        - specified
+    source:
+      anchor: Sequence and conditional policy
+      quote: As the learner's replies show the idea in use, make hints less frequent and more general
+    next_observation: Compare hint count and specificity across the last problems.
+  articulate-and-verify:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_response
+      - individual_check
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: The learner states the final answer and the reasons for each step in their own words.
+    guard:
+      all:
+      - slot: learner_response
+        in:
+        - final-solution
+      - slot: individual_check
+        in:
+        - new-problem-alone
+    source:
+      anchor: Sequence and conditional policy
+      quote: The tutor verifies and asks "how do you know?" or offers a case that would break the argument, and does not restate
+        the solution.
+    next_observation: Give a new problem answered alone and assess the stated justification.
+  ground-tutor:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: source_material
+        in:
+        - curated
+      - slot: tutor_can_verify
+        in:
+        - true
+    source:
+      anchor: Fitting the design to a situation
+      quote: Ground the tutor in them and verify its statements against them.
+    evidence:
+    - claim: notebooklm-socratic-tutor-facilitates-dialogue
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: tutor_kind
+        in:
+        - ai-chatbot
+        - human-supervising-ai
+    - claim: kbd-manipulation-check-behavioral-differences-transcripts
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: tutor_kind
+        in:
+        - ai-chatbot
+        - human-supervising-ai
+    next_observation: Check tutor statements against the source or answer key.
+  specify-ai-role:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: tutor_kind
+        in:
+        - ai-chatbot
+        - human-supervising-ai
+      - slot: setting
+        in:
+        - online-self-paced
+        - classroom
+        - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Write explicit role instructions that forbid giving the solution, and read transcripts to check them
+    evidence:
+    - claim: role-engineered-gem-socratic-vs-standard-gemini
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: tutor_kind
+        in:
+        - ai-chatbot
+        - human-supervising-ai
+    next_observation: Read transcripts to check whether the tutor gives the solution directly.
+  bottom-out-after-failed-attempts:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      all:
+      - slot: repeated_failed_attempts
+        in:
+        - true
+      - slot: fading_rule
+        in:
+        - specified
+    source:
+      anchor: Sequence and conditional policy
+      quote: give the answer after a set number of failed attempts
+    next_observation: Record the number of unsuccessful elicitation attempts before the bottom-out answer.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner solves a new problem alone and states and justifies the solution; this is a local observation, not a
+      claim that the dialogue taught it.
+    records:
+    - individual_check: new-problem-alone
+      learner_response: final-solution
+  continue-dialogue:
+    kind: continue
+    asserts_criterion: false
+  alternate-route:
+    kind: alternate_route
+    asserts_criterion: false
+  declined:
+    kind: decline
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: repeated_failed_attempts
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: The learner states the final answer and the reasons for each step in their own words.
+  - kind: budget-or-consent
+    source:
+      anchor: Sequence and conditional policy
+      quote: give the answer after a set number of failed attempts
+  note: The page describes a bottom-out rule but leaves the set number of failed attempts as an untested proposal.
+diagnoses:
+- observation: Learner repeatedly asks "what do I do next?"
+  rivals:
+  - stuck
+  - impatient
+  - testing the tutor
+  discriminating: Ask what they have tried and what they think the problem is asking; check whether the first question was
+    too open for their starting point.
+  source:
+    anchor: Sequence and conditional policy
+    quote: their cause (stuck, impatient, testing the tutor) is not established.
+- observation: Same error survives several probes
+  rivals:
+  - the probe is not suited to the learner's error
+  - missing prior knowledge
+  - the learner has not understood the probe
+  discriminating: Count the probes; ask the learner to restate the probe in their own words; change the kind of probe before
+    repeating it.
+  source:
+    state: assumption
+    note: The page gives the observation and recommends counting probes, asking the learner to restate the probe, and changing
+      the kind of probe, but it does not state these rival explanations for why the same error survives.
+- observation: Learner is frustrated or disengages when answers are withheld
+  rivals:
+  - the learner expected an answer
+  - the questions feel unhelpful
+  - adaptive scaffolding is insufficient
+  discriminating: Ask privately what they expected and whether the questions feel useful.
+  source:
+    state: assumption
+    note: The page states that frustration occurred in one group and that the cause is not established, but it does not state
+      the listed rival explanations for the frustration or disengagement.
+- observation: Learner reaches the answer but cannot justify it
+  rivals:
+  - tutor guidance produced a correct answer without understanding
+  - the learner understands but cannot articulate the reason
+  - the problem was too narrow
+  discriminating: Ask for the reason for a step with the answer hidden; give a variant problem alone.
+  source:
+    state: assumption
+    note: The page says to treat the dialogue as showing the tutor's guidance, not the learner's understanding, and recommends
+      asking for a reason with the answer hidden and giving a variant problem alone; it does not state or support these listed
+      rival explanations for why the learner cannot justify the answer.
+gaps:
+- No tested comparison of the full sequence or withholding the answer against an explaining tutor on a delayed problem solved
+  alone.
+- The page leaves the three-attempt bottom-out as an untested starting point rather than a tested threshold.
+- The page leaves the fading schedule and phase doses as untested proposals.
+- The page gives no general rate for wrong statements from an ungrounded model.
+- The page does not establish that transcript patterns, ratings or perceptions are learning gains.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an AI tutor in an online-self-paced conceptual dialogue, with a stated plan, a verified problem,
+    curated sources, growing competence, a specified fading rule and a new problem solved alone.'
+  values:
+    starting_observation: stated-plan
+    goal_type: concept
+    tutor_kind: ai-chatbot
+    setting: online-self-paced
+    learner_goal: understanding
+    problem_verifiable: true
+    tutor_can_verify: true
+    source_material: curated
+    learner_response: error
+    competence_signal: growing
+    repeated_failed_attempts: false
+    fading_rule: specified
+    outcome_horizon: delayed
+    individual_check: new-problem-alone
+  expect:
+    pose-problem-and-withhold: untested-default
+    elicit-own-reasoning: untested-default
+    probe-error-with-counterexample: extrapolated
+    fade-support: untested-default
+    articulate-and-verify: excluded
+    ground-tutor: evidence-supported-in-scope
+    specify-ai-role: evidence-supported-in-scope
+    bottom-out-after-failed-attempts: excluded
+- id: direct-instruction-opposing-brief
+  label: 'Invented opposing test brief: a procedure goal with no learner attempt, no fading rule and a tutor expected to explain
+    rather than withhold.'
+  values:
+    starting_observation: unknown
+    goal_type: procedure
+    tutor_kind: human
+    setting: classroom
+    learner_goal: answer
+    problem_verifiable: true
+    tutor_can_verify: true
+    source_material: none
+    learner_response: no-response
+    competence_signal: not-shown
+    repeated_failed_attempts: false
+    fading_rule: unspecified
+    outcome_horizon: immediate
+    individual_check: tutor-guided
+  expect:
+    pose-problem-and-withhold: untested-default
+    elicit-own-reasoning: excluded
+    probe-error-with-counterexample: excluded
+    fade-support: excluded
+    articulate-and-verify: excluded
+    ground-tutor: excluded
+    specify-ai-role: excluded
+    bottom-out-after-failed-attempts: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner's starting observation, goal, tutor, setting, verifiability, responses,
+    fading rule and outcome check.
+  values: {}
+  expect:
+    pose-problem-and-withhold: elicit
+    elicit-own-reasoning: elicit
+    probe-error-with-counterexample: elicit
+    fade-support: elicit
+    articulate-and-verify: elicit
+    ground-tutor: elicit
+    specify-ai-role: elicit
+    bottom-out-after-failed-attempts: elicit
+criterion:
+  match:
+  - goal_type
+  - outcome_horizon
+  - individual_check
+  values:
+    individual_check:
+    - new-problem-alone
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: a new problem solved alone without the tutor, a rubric for reasoning quality, and the horizon (`immediate` or `delayed`).

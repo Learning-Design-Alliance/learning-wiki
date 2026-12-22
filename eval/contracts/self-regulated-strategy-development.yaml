@@ -1,0 +1,508 @@
+# Contract view of patterns/self-regulated-strategy-development.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: self-regulated-strategy-development
+view: pattern/self-regulated-strategy-development
+role: operation
+revision: 75a75ad963f36f377acf64267087b0d10b1ca1b3
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - unaided-baseline-known
+    - unaided-baseline-unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What learners can already do on the target task without the strategy: a short unaided sample'
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Record unknowns rather than labelling learners `novice` or "struggling".
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Adult learners in `workplace` or basic education settings
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace`)
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: Sequence and conditional policy
+      quote: plan roughly eight to twelve short sessions over several weeks
+  goal_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - procedure
+    - complex-skill
+    - metacognitive-strategy
+    - concept
+    - principle
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The `skill` or `procedure` to be used independently
+  task_fit:
+    dimension: goal
+    premise: constraint
+    field: element_interactivity
+    local: true
+    domain:
+    - nameable-routine
+    - not-nameable-routine
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Check that the strategy suits the task: steps that cannot be written down as a short, nameable routine give
+        the memorize and support phases nothing to work on.'
+  transfer_aim:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - one-task-use
+    - independent-use-across-tasks
+    source:
+      anchor: Fitting the design to a situation
+      quote: whether the aim is strategy use on one task or independent use across tasks
+  delivery:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - regular-teacher
+    - outside-specialist
+    - researcher
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: who delivers (the regular teacher or an outside specialist)
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    - far-transfer
+    - skill-performance
+    - assessment-accuracy
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The observation that will show it
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate`, maintenance weeks later)
+  strategy_status:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - recalls-steps
+    - applies-with-few-elements
+    - applies-on-practised-task
+    - applies-on-new-task
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners recite the steps but their unaided work shows few strategy elements
+  support_level:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - high
+    - reduced
+    - unaided
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Record the support level at each attempt.
+  self_rating_alignment:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - aligned
+    - higher-than-rubric
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Self-ratings are much higher than rubric scores
+entry:
+  all:
+  - slot: task_fit
+    in:
+    - nameable-routine
+  - slot: learner_start
+    in:
+    - unaided-baseline-known
+constraints:
+  nameable-strategy:
+    kind: normative
+    require:
+      slot: task_fit
+      in:
+      - nameable-routine
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: steps that cannot be written down as a short, nameable routine give the memorize and support phases nothing to
+        work on.
+actions:
+  run-full-sequence:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    guard:
+      all:
+      - slot: learner_start
+        in:
+        - unaided-baseline-known
+      - slot: task_fit
+        in:
+        - nameable-routine
+      - slot: duration
+        in:
+        - days-weeks
+        - term-plus
+    source:
+      anchor: Description and scope
+      quote: develop background knowledge → discuss the strategy and set goals → model with self-instructions → memorize the
+        steps → support practice while fading help → independent performance with self-monitoring
+    next_observation: Collect an unaided product and the learner's own rating on an independent task.
+  use-writing-configuration:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: goal_type
+        in:
+        - procedure
+        - complex-skill
+      - slot: population_band
+        in:
+        - pre-k-12
+      - slot: setting
+        in:
+        - classroom
+      - slot: learner_start
+        in:
+        - unaided-baseline-known
+    source:
+      anchor: Fitting the design to a situation
+      quote: Run the full sequence with a nameable strategy and planning sheet; check outcomes on strategy elements and on
+        length separately
+    evidence:
+    - claim: srsd-pow-tree-increases-persuasive-elements-rural
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - pre-k-12
+        - slot: setting
+          in:
+          - classroom
+    - claim: srsd-pow-tree-increases-words-written-rural
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - pre-k-12
+        - slot: setting
+          in:
+          - classroom
+    next_observation: Score strategy elements and overall quality separately, and check the task at the stated horizon.
+  slow-fade-and-keep-sheet:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - strategy_status
+      - support_level
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Record the support level at each attempt.
+    guard:
+      all:
+      - slot: strategy_status
+        in:
+        - recalls-steps
+        - applies-with-few-elements
+      - slot: support_level
+        in:
+        - high
+        - reduced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Slow the fade; keep the planning sheet or card available longer; check unaided work step by step
+    evidence:
+    - claim: poor-working-memory-hinders-srsd-planning-implementation
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: goal_type
+        in:
+        - procedure
+        - complex-skill
+    next_observation: Check unaided work step by step on a new task.
+  add-varied-transfer-practice:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: strategy_status
+        in:
+        - applies-on-practised-task
+      - slot: transfer_aim
+        in:
+        - independent-use-across-tasks
+    source:
+      anchor: Sequence and conditional policy
+      quote: Add practice on varied tasks and revisit when and why in phase 2 terms.
+    next_observation: Give a new task and ask when and why the learner would use the strategy.
+  separate-regulation-measure:
+    status: evidence-supported
+    roles:
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: strategy_status
+        in:
+        - applies-on-practised-task
+        - applies-on-new-task
+      - slot: outcome
+        in:
+        - skill-performance
+        - assessment-accuracy
+    source:
+      anchor: Sequence and conditional policy
+      quote: Rate regulation separately from strategy elements, with a different observation.
+    evidence:
+    - claim: srsd-groups-improved-executive-functions-vs-waitlist
+      marker: ~M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Rate regulation separately from strategy elements, with a different observation.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Independent use on an untrained task with self-monitoring; this is a local criterion, not evidence that completing
+      the phases produced self-regulation.
+    records:
+    - strategy_status: applies-on-new-task
+      support_level: unaided
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+  different_route:
+    kind: alternate_route
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page says to move learners on by what they can do, not by the calendar, but gives no universal stop rule for the
+    full sequence.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: move a learner down a support level only after an unaided success at the current level.
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners use the strategy alone on a task, then use Self-Assessment to count the strategy elements they produced,
+        compare with their goal from phase 2, and set the next goal.
+diagnoses:
+- observation: Learners recite the steps but their unaided work shows few strategy elements
+  rivals:
+  - the learner cannot implement the planning strategy
+  - the learner needs external planning support
+  - the learner has not transferred recall into application
+  discriminating: Ask for a task done alone; ask the learner to say aloud what they are doing at each step.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask for a task done alone; ask the learner to say aloud what they are doing at each step.
+- observation: Strategy is used well on the practised task but not on a new one
+  rivals:
+  - lack of transfer
+  - missing conditional knowledge
+  - the new task is outside the strategy's suitable conditions
+  discriminating: Give a new task and ask when and why they would use the strategy.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Give a new task and ask when and why they would use the strategy.
+- observation: Self-ratings are much higher than rubric scores
+  rivals:
+  - inaccurate self-assessment
+  - different counting criteria
+  - the learner's strategy use is not yet observable in the rating
+  discriminating: Compare the learner's count of elements with the teacher's count on the same product.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare the learner's count of elements with the teacher's count on the same product.
+gaps:
+- The page leaves the exact dose, despite stating that dose figures are untested proposals.
+- The page leaves the fading rules untested.
+- The page does not state a universal stop rule for the six-phase sequence.
+- The page does not establish that completing the phases produced self-regulation.
+- The page does not provide a comparison separating the contribution of any single phase.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a Grade 5–6 classroom writing task with a known unaided baseline, a nameable procedure, several
+    weeks available, and independent use across tasks as the aim.'
+  values:
+    learner_start: unaided-baseline-known
+    expertise: novice
+    population_band: pre-k-12
+    setting: classroom
+    duration: days-weeks
+    goal_type: procedure
+    task_fit: nameable-routine
+    transfer_aim: independent-use-across-tasks
+    delivery: regular-teacher
+    outcome: skill-performance
+    horizon: delayed
+    strategy_status: applies-on-practised-task
+    support_level: reduced
+    self_rating_alignment: aligned
+  expect:
+    run-full-sequence: untested-default
+    use-writing-configuration: evidence-supported-in-scope
+    slow-fade-and-keep-sheet: excluded
+    add-varied-transfer-practice: untested-default
+    separate-regulation-measure: evidence-supported-in-scope
+- id: adult-workplace-brief
+  label: 'Invented opposing test brief: adult workplace learners using a strategy for comprehension, with a known baseline
+    and a nameable routine.'
+  values:
+    learner_start: unaided-baseline-known
+    expertise: mixed
+    population_band: adult-workplace
+    setting: workplace-clinical
+    duration: days-weeks
+    goal_type: metacognitive-strategy
+    task_fit: nameable-routine
+    transfer_aim: one-task-use
+    delivery: regular-teacher
+    outcome: conceptual-understanding
+    horizon: delayed
+    strategy_status: applies-on-practised-task
+    support_level: reduced
+    self_rating_alignment: unknown
+  expect:
+    run-full-sequence: untested-default
+    use-writing-configuration: excluded
+    slow-fade-and-keep-sheet: excluded
+    add-varied-transfer-practice: excluded
+    separate-regulation-measure: refuse
+- id: no-nameable-task-brief
+  label: 'Invented opposing test brief: the target task has no short, nameable routine.'
+  values:
+    learner_start: unaided-baseline-known
+    task_fit: not-nameable-routine
+    duration: days-weeks
+    goal_type: complex-skill
+  expect:
+    run-full-sequence: refuse
+    use-writing-configuration: refuse
+    slow-fade-and-keep-sheet: refuse
+    add-varied-transfer-practice: refuse
+    separate-regulation-measure: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner baseline, task fit, context, goal, outcome and observations.
+  values: {}
+  expect:
+    run-full-sequence: elicit
+    use-writing-configuration: elicit
+    slow-fade-and-keep-sheet: elicit
+    add-varied-transfer-practice: elicit
+    separate-regulation-measure: elicit

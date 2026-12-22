@@ -1,0 +1,475 @@
+# Contract view of principles/communities-of-practice.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--communities-of-practice
+view: principle/communities-of-practice
+role: principle
+revision: a22d09142e84e084a4f10322e6c71b7fab2a218e
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: mostly `adult`
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: in the `adult-workplace` or `postsecondary` band
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - limited-or-peripheral
+    - established-participation
+    source:
+      anchor: Conditional relationship
+      quote: whose starting response is limited or peripheral participation in that practice
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - complex-skill
+    - principle
+    - procedure
+    - concept
+    - metacognitive-strategy
+    source:
+      anchor: Conditional relationship
+      quote: The knowledge type is a `complex-skill` together with the practice's tacit norms and vocabulary
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - workplace-clinical
+    - classroom
+    - online-instructor-led
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: the setting is `workplace-clinical`, `classroom` or `online-instructor-led`
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: the duration is `term-plus`
+  shared_object:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Conditional relationship
+      quote: a shared object the community is working on
+  active_contribution:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - expected
+    - not-expected
+    source:
+      anchor: Conditional relationship
+      quote: what is expected to matter is active contribution to shared work
+  trust_norms:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - established
+    - not-established
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Build trust norms before asking for critique.
+  objective:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - changed-practice
+    - changed-understanding
+    - student-achievement
+    source:
+      anchor: Objective and learner-valued goal
+      quote: The designer's objective names the practice the community is meant to change and how that change will be observed
+  observed_outcome:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - changed-practice
+    - changed-understanding
+    - student-achievement
+    - not-observed
+    source:
+      anchor: Observation, state and explanation
+      quote: what members say they changed in their own practice, and what the practice itself looks like afterwards
+entry:
+  all:
+  - slot: learner_age
+    in:
+    - adult
+  - slot: population_band
+    in:
+    - adult-workplace
+    - postsecondary
+  - slot: knowledge_type
+    in:
+    - complex-skill
+  - slot: duration
+    in:
+    - term-plus
+  - slot: shared_object
+    in:
+    - present
+  - slot: active_contribution
+    in:
+    - expected
+constraints:
+  shared-object-required:
+    kind: normative
+    require:
+      slot: shared_object
+      in:
+      - present
+    source:
+      anchor: Conditional relationship
+      quote: Membership alone is not the activity
+  active-contribution-required:
+    kind: normative
+    require:
+      slot: active_contribution
+      in:
+      - expected
+    source:
+      anchor: Conditional relationship
+      quote: what is expected to matter is active contribution to shared work
+  legitimate-peripheral-participation:
+    kind: normative
+    require:
+      slot: learner_start
+      in:
+      - limited-or-peripheral
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make non-central participation legitimate.
+actions:
+  name-shared-object:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: shared_object
+        in:
+        - absent
+      - slot: objective
+        in:
+        - changed-practice
+        - changed-understanding
+        - student-achievement
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Name a shared object of practice.
+    next_observation: Record the real problem space, profession or recurring task the group will work on.
+  schedule-recurring-interaction:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: duration
+        in:
+        - term-plus
+      - slot: active_contribution
+        in:
+        - expected
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Schedule recurring interaction over a term or more.
+    next_observation: Record attendance, the cases members bring, and who leads parts of the meeting.
+  build-trust-before-critique:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: trust_norms
+        in:
+        - not-established
+      - slot: active_contribution
+        in:
+        - expected
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Build trust norms before asking for critique.
+    evidence:
+    - claim: plc-norms-three-categories-trust-prerequisite
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+        - adult-workplace
+    next_observation: Record whether criticism is directed at practices rather than people and whether open communication
+      is established.
+  design-entry-point:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      all:
+      - slot: learner_start
+        in:
+        - limited-or-peripheral
+      - slot: active_contribution
+        in:
+        - expected
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Design entry points at manageable levels of participation.
+    observation:
+      reads:
+      - learner_start
+      when: before
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: Offer a specific bounded contribution (report one case, review one artifact) and, separately, ask what the
+          member wants from the community; see which, if either, changes the response.
+    next_observation: Offer a specific bounded contribution and record whether the newcomer takes it up.
+  observe-intended-outcome:
+    status: untested
+    roles:
+    - evidential
+    - informational
+    observation:
+      reads:
+      - observed_outcome
+      when: after
+      reactive: false
+      source:
+        anchor: Observation, state and explanation
+        quote: What can be observed is participation under stated conditions
+    guard:
+      all:
+      - slot: shared_object
+        in:
+        - present
+      - slot: active_contribution
+        in:
+        - expected
+      - slot: objective
+        in:
+        - changed-practice
+        - changed-understanding
+        - student-achievement
+      - slot: observed_outcome
+        in:
+        - not-observed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Observe the outcome you intended, and the ones you did not.
+    next_observation: Compare the community's stated object with an observation of practice before and after, recording unintended
+      outcomes.
+exits:
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue recurring participation and observation.
+  observed_change:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local observation of the intended change, not evidence that the community caused it.
+    records:
+    - observed_outcome: changed-practice
+    - observed_outcome: changed-understanding
+    - observed_outcome: student-achievement
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use another route when the community does not fit the practice or context.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The outcome or its interpretation remains unknown.
+loop:
+  nontermination_possible: true
+  note: The page describes sustained participation and repeated observation but gives no general stop rule.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: What would revise this model?
+      quote: show no difference in observed practice or understanding at a term-or-longer horizon
+  - kind: advance-with-gap
+    source:
+      anchor: Evidence and qualifications
+      quote: the outcome must be observed
+diagnoses:
+- observation: A newcomer attends but rarely contributes
+  rivals:
+  - lacks the practice's vocabulary or a manageable entry point
+  - norms do not yet make contribution safe
+  - values the community for observation alone
+  - time or workload limits
+  discriminating: Offer a specific bounded contribution and, separately, ask what the member wants from the community; see
+    which, if either, changes the response.
+  source:
+    anchor: Observation, state and explanation
+    quote: Offer a specific bounded contribution (report one case, review one artifact) and, separately, ask what the member
+      wants from the community; see which, if either, changes the response.
+- observation: Members report learning, but practice outside the community looks unchanged
+  rivals:
+  - learning of a different kind than intended
+  - the self-report reflects belonging, not change
+  - the change is real but not yet transferred
+  discriminating: Compare the community's stated object with an observation of practice before and after, recording unintended
+    outcomes.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare the community's stated object with an observation of practice (a lesson, a review, a work product) before
+      and after, recording unintended outcomes.
+- observation: Members attend a mandated community but contest its agenda
+  rivals:
+  - disagreement with the reform on its merits
+  - the agenda does not touch their actual practice
+  - workload or distrust of how results will be used
+  discriminating: Ask members to name the practice they would change and their reasons for doubting the one proposed; see
+    whether engagement changes when the agenda is their own problem of practice.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask members to name the practice they would change and their reasons for doubting the one proposed; see whether
+      engagement changes when the agenda is their own problem of practice.
+gaps:
+- 'No dose threshold: the page gives a workable dose of a meeting of an hour or so, monthly at least and more often early
+  on, but calls the session length an untested proposal.'
+- No stop rule for sustained participation and repeated observation.
+- No effect size, outcome horizon, community size or mix of expertise is established.
+- The page does not establish whether online communities behave like co-located ones.
+- No comparison establishes that communities outperform other forms of professional learning.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: adult workplace learners with limited participation, a shared complex-skill practice, term-plus
+    duration, expected contribution, established trust norms and changed-practice as the objective.'
+  values:
+    learner_age: adult
+    population_band: adult-workplace
+    learner_start: limited-or-peripheral
+    knowledge_type: complex-skill
+    setting: workplace-clinical
+    duration: term-plus
+    shared_object: present
+    active_contribution: expected
+    trust_norms: established
+    objective: changed-practice
+    observed_outcome: not-observed
+  expect:
+    name-shared-object: excluded
+    schedule-recurring-interaction: untested-default
+    build-trust-before-critique: excluded
+    design-entry-point: untested-default
+    observe-intended-outcome: untested-default
+- id: opposing-brief
+  label: 'Invented opposing test brief: a single-session child classroom discussion with no shared object and no expected
+    active contribution.'
+  values:
+    learner_age: child
+    population_band: pre-k-12
+    learner_start: established-participation
+    knowledge_type: concept
+    setting: classroom
+    duration: single-session
+    shared_object: absent
+    active_contribution: not-expected
+    trust_norms: not-established
+    objective: changed-understanding
+    observed_outcome: not-observed
+  expect:
+    name-shared-object: refuse
+    schedule-recurring-interaction: refuse
+    build-trust-before-critique: refuse
+    design-entry-point: refuse
+    observe-intended-outcome: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner context, starting participation, duration, shared object, contribution,
+    trust norms and outcome.
+  values: {}
+  expect:
+    name-shared-object: elicit
+    schedule-recurring-interaction: elicit
+    build-trust-before-critique: elicit
+    design-entry-point: elicit
+    observe-intended-outcome: elicit
+- id: no-shared-practice-brief
+  label: Invented test brief where members meet for recurring discussion but no shared object or active contribution is available.
+  values:
+    learner_age: adult
+    population_band: adult-workplace
+    learner_start: limited-or-peripheral
+    knowledge_type: complex-skill
+    setting: online-instructor-led
+    duration: term-plus
+    shared_object: absent
+    active_contribution: not-expected
+    trust_norms: not-established
+    objective: changed-practice
+    observed_outcome: not-observed
+  expect:
+    name-shared-object: refuse
+    schedule-recurring-interaction: refuse
+    build-trust-before-critique: refuse
+    design-entry-point: refuse
+    observe-intended-outcome: refuse

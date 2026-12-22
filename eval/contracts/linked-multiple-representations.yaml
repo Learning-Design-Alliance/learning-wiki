@@ -1,0 +1,538 @@
+# Contract view of patterns/linked-multiple-representations.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: linked-multiple-representations
+view: pattern/linked-multiple-representations
+role: operation
+revision: a5e424c130c8680d3a55cbe6d0166dc39821a93c
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling learners `novice` or `advanced`.
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A `concept` to be understood in several forms, translation among representations as a `skill`, or a `procedure`
+        such as reading values off a graph.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - online-self-paced
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`)
+  simulation_status:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - live-linked-exists
+    - can-be-built
+    - unavailable
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether a simulation with live linked graphs exists or must be built
+  learner_goal:
+    dimension: valued-goal
+    premise: observation
+    field: valued_goal
+    local: true
+    domain:
+    - understanding
+    - exam-passing
+    - procedure-performance
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask what learners want from the activity and why, for example understanding why a graph has its shape or passing
+        an exam.
+  outcome_type:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - near-transfer
+    - skill-performance
+    - other
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: a new case answered alone in a different representation than the one taught, an explanation that links two views
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` or `delayed`)
+  representation_readability:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - readable
+    - not-readable
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: how well learners can already read the scientific representations
+  representations_linked:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - synchronized
+    - overlaid
+    - implicit
+    - unavailable
+    source:
+      anchor: Sequence and conditional policy
+      quote: synchronized or overlaid so that a change in the world view moves the other view in real time
+  prediction_commitment:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - required
+    - not-required
+    source:
+      anchor: Sequence and conditional policy
+      quote: Before each run, ask learners to commit, individually and in writing or sketch
+  procedure_goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    source:
+      anchor: Fitting the design to a situation
+      quote: The aim is a `procedure` such as computing from a formula, or a high-stakes recall test
+entry:
+  all:
+  - slot: knowledge_type
+    in:
+    - concept
+  - slot: simulation_status
+    in:
+    - live-linked-exists
+    - can-be-built
+  - slot: representations_linked
+    in:
+    - synchronized
+    - overlaid
+constraints:
+  concept-not-procedure:
+    kind: normative
+    require:
+      all:
+      - slot: knowledge_type
+        in:
+        - concept
+      - slot: procedure_goal
+        in:
+        - concept
+    source:
+      anchor: Elements and limits
+      quote: It is not suited to material with no concrete or simulable world view, to procedural fluency, or to recall.
+  usable-linked-world-view:
+    kind: normative
+    require:
+      all:
+      - slot: simulation_status
+        in:
+        - live-linked-exists
+        - can-be-built
+      - slot: representations_linked
+        in:
+        - synchronized
+        - overlaid
+    source:
+      anchor: Elements and limits
+      quote: The pattern is scoped to a lesson on one phenomenon whose behaviour can be shown in more than one scientific
+        form.
+actions:
+  begin-with-concrete-world-view:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - concept
+      - slot: representation_readability
+        in:
+        - not-readable
+        - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Let learners observe and manipulate a concrete animated view of the phenomenon before any scientific representation
+        is introduced.
+    evidence:
+    - claim: instructor-concrete-experiments-recommendation
+      marker: +W
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: knowledge_type
+        in:
+        - concept
+    - claim: early-scientific-video-constrained-representations
+      marker: -W
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: representation_readability
+        in:
+        - not-readable
+    next_observation: Ask for a first verbal or written account.
+  link-readable-representations:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: representation_readability
+        in:
+        - readable
+      - slot: representations_linked
+        in:
+        - synchronized
+        - overlaid
+    source:
+      anchor: Choosing configurations from evidence
+      quote: Together these support linking views only after each view is readable.
+    evidence:
+    - claim: multiple-representations-improve-learning
+      marker: ~M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: representation_readability
+        in:
+        - readable
+    - claim: multiple-representations-improve-conceptual-understanding
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: outcome_type
+        in:
+        - conceptual-understanding
+    - claim: multiple-representations-reduce-format-dependence
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: outcome_type
+        in:
+        - near-transfer
+    next_observation: Name what each mark stands for (axis, arrow, term) and point to one correspondence yourself.
+  prompt-translation-prediction:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - prediction_commitment
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Before each run, ask learners to commit, individually and in writing or sketch, to how a change shown in one
+          view will appear in the others.
+    guard:
+      all:
+      - slot: prediction_commitment
+        in:
+        - required
+      - slot: representations_linked
+        in:
+        - synchronized
+        - overlaid
+    source:
+      anchor: Sequence and conditional policy
+      quote: Use separately numbered questions that ask them to compare views; this is what the evidence below supports.
+    evidence:
+    - claim: connections-only-when-prompted
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: prediction_commitment
+        in:
+        - required
+    - claim: explicit-comparison-questions-link-representations
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: prediction_commitment
+        in:
+        - required
+    - claim: distractor-analysis-hidden-conceptual-learning
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome_type
+        in:
+        - conceptual-understanding
+    next_observation: Collect the commitment before running the change.
+  test-and-revise-mismatch:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - prediction_commitment
+      - representations_linked
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Let learners vary one variable at a time, run it and check the coordinated views against their predictions
+          and hypotheses.
+    guard:
+      all:
+      - slot: prediction_commitment
+        in:
+        - required
+      - slot: representations_linked
+        in:
+        - synchronized
+        - overlaid
+    source:
+      anchor: Sequence and conditional policy
+      quote: For each mismatch, ask learners to say which of their ideas it contradicts, to revise their explanation so that
+        it accounts for all views, and to apply the revised explanation to a new case answered alone
+    evidence:
+    - claim: student-checks-math-against-physical-intuition
+      marker: +W
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: outcome_type
+        in:
+        - conceptual-understanding
+    - claim: mr-mechanics-revision-lesson-positive-feedback
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: outcome_type
+        in:
+        - conceptual-understanding
+    next_observation: Apply the revised explanation to a new case answered alone, preferably in a representation not used
+      in the explanation.
+  reduce-views-and-teach-conventions:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: representation_readability
+        in:
+        - not-readable
+      - slot: knowledge_type
+        in:
+        - concept
+    source:
+      anchor: Sequence and conditional policy
+      quote: Teach the reading conventions for that view and drop to fewer views.
+    next_observation: Ask learners to say what each mark in the unused view stands for.
+  use-direct-practice-instead:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - procedure
+      - slot: procedure_goal
+        in:
+        - procedure
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use direct practice instead; the pattern targets conceptual coordination
+    next_observation: Observe performance on the procedure.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A new case answered alone in a different representation, with an explanation that links two views. This is a local
+      observation, not certification of understanding.
+    records:
+    - outcome_type: conceptual-understanding
+      outcome_timing: immediate
+      representation_readability: readable
+  delayed-check:
+    kind: continue
+    asserts_criterion: false
+    note: The brief specifies a delayed horizon.
+  alternate-route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: The page says to use direct practice instead for procedural fluency or recall.
+  unknown-result:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: apply the revised explanation to a new case answered alone, preferably in a representation not used in the explanation
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: Whether this changes the conceptual model is not tested here.
+  note: Phases 3 to 5 are repeated for several changes, but the page gives no fixed dose or general stop rule.
+diagnoses:
+- observation: Predictions are given for one view only, or the other views are left blank
+  rivals:
+  - a conceptual gap
+  - a notation or representation-reading gap
+  discriminating: Ask learners to say what each mark in the unused view stands for
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask learners to say what each mark in the unused view stands for
+- observation: Learners predict well in a familiar view and poorly where two views must be coordinated
+  rivals:
+  - difficulty coordinating representations
+  - difficulty with the underlying concept
+  discriminating: Give two questions on the same event, one answerable from one view and one needing both
+  source:
+    anchor: Sequence and conditional policy
+    quote: Give two questions on the same event, one answerable from one view and one needing both
+- observation: A mismatch is seen but explained away
+  rivals:
+  - the learner's existing idea conflicts with the observation
+  - the learner does not understand what the mismatch would mean
+  discriminating: Ask learners to state what the mismatch would mean if their idea were right
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask learners to state what the mismatch would mean if their idea were right
+gaps:
+- No claim in this wiki tests Linked Multiple Representations as a whole, the five-phase order, or the predict-before-run
+  step on synchronized representations.
+- The sequence and the doses are an untested design proposal.
+- No claim here tests the effect of the whole sequence, of the order of phases, of any dose or of fading the prompts on learning.
+- The page gives no fixed stop rule for repeating phases 3 to 5.
+- The page does not state a threshold for readable representations or a cut score for the closing check.
+- The page does not state a delayed-retention result for this pattern.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a classroom concept lesson with readable representations, a live-linked simulation, synchronized
+    views, required predictions, and an immediate conceptual-understanding outcome.'
+  values:
+    learner_expertise: intermediate
+    knowledge_type: concept
+    setting: classroom
+    simulation_status: live-linked-exists
+    learner_goal: understanding
+    outcome_type: conceptual-understanding
+    outcome_timing: immediate
+    representation_readability: readable
+    representations_linked: synchronized
+    prediction_commitment: required
+    procedure_goal: concept
+  expect:
+    begin-with-concrete-world-view: excluded
+    link-readable-representations: evidence-supported-in-scope
+    prompt-translation-prediction: evidence-supported-in-scope
+    test-and-revise-mismatch: evidence-supported-in-scope
+    reduce-views-and-teach-conventions: excluded
+    use-direct-practice-instead: excluded
+- id: procedure-first-brief
+  label: 'Invented opposing brief: a procedure lesson for computing from a formula, with no conceptual-coordination goal.'
+  values:
+    knowledge_type: procedure
+    setting: classroom
+    simulation_status: unavailable
+    learner_goal: exam-passing
+    outcome_type: skill-performance
+    outcome_timing: immediate
+    representation_readability: readable
+    representations_linked: unavailable
+    prediction_commitment: not-required
+    procedure_goal: procedure
+  expect:
+    begin-with-concrete-world-view: refuse
+    link-readable-representations: refuse
+    prompt-translation-prediction: refuse
+    test-and-revise-mismatch: refuse
+    reduce-views-and-teach-conventions: refuse
+    use-direct-practice-instead: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, goal, setting, simulation, representation linkage, prediction
+    commitment and outcome.
+  values: {}
+  expect:
+    begin-with-concrete-world-view: elicit
+    link-readable-representations: elicit
+    prompt-translation-prediction: elicit
+    test-and-revise-mismatch: elicit
+    reduce-views-and-teach-conventions: elicit
+    use-direct-practice-instead: elicit
+criterion:
+  match:
+  - outcome_type
+  - outcome_timing
+  - representation_readability
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: 'The observation that will show it: predictions made before a run, a new case answered alone in a different representation
+      than the one taught, an explanation that links two views, and the horizon (`immediate` or `delayed`).'

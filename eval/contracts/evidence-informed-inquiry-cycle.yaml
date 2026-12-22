@@ -1,0 +1,643 @@
+# Contract view of patterns/evidence-informed-inquiry-cycle.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: evidence-informed-inquiry-cycle
+view: pattern/evidence-informed-inquiry-cycle
+role: operation
+revision: bb29a0966947b9106c214835df605d60dca84746
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling learners `novice` or `advanced`.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - workplace-clinical
+    - online-self-paced
+    - online-instructor-led
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `workplace`, `online-self-paced`, `online-instructor-led`)
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - can-question-search-appraise
+    - cannot-question-search-appraise
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What learners can do before teaching: write a question about a case, name a source they would consult, say what
+        makes a study trustworthy.'
+  valued_goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - own-practice-decision
+    - designer-objective
+    - disagreement
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask what learners want to be able to decide or do and why.
+  objective:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - complex-skill
+    - metacognitive-strategy
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: a `skill` (writing questions, searching), a `procedure` (appraisal checklists), a `concept` (study design and
+        bias), or a behaviour (using evidence in real decisions)
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - skill-performance
+    - assessment-accuracy
+    - delayed-retention
+    - general-achievement
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Which observation will show it: a scored question, a recorded search strategy, an appraisal of a given article,
+        a justified decision on a new case, or later use of sources in practice.'
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Record the horizon (`immediate` or `delayed`)
+  decision_open:
+    dimension: valued-goal
+    premise: constraint
+    field: valued_goal
+    local: true
+    domain:
+    - open-decision
+    - no-open-decision
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the trigger cases have a decision that evidence could change. A case with no open decision gives the
+        later phases nothing to work on.
+  feedback_available:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - feedback-available
+    - feedback-unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: who gives feedback on questions, searches and appraisals
+  cycle_count:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - at-least-three
+    - fewer-than-three
+    source:
+      anchor: Sequence and conditional policy
+      quote: Plan at least three cycles in a course, so each step is performed more than once with feedback.
+  support_level:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - early-scaffold
+    - middle-scaffold
+    - late-independent
+    source:
+      anchor: Sequence and conditional policy
+      quote: Hold the cycle's shape constant and change how much support the learner gets
+constraints:
+  open-decision-trigger:
+    kind: normative
+    require:
+      slot: decision_open
+      in:
+      - open-decision
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the trigger cases have a decision that evidence could change.
+actions:
+  provide-early-cycle-scaffold:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - learner_expertise
+      - learner_start
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Supply the question frame, source list and appraisal checklist for the first cycles, and model one full cycle
+          before learners run one
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - novice
+      - slot: setting
+        in:
+        - classroom
+        - workplace-clinical
+        - online-self-paced
+        - online-instructor-led
+    source:
+      anchor: Sequence and conditional policy
+      quote: Early on, supply the source list or database and model one search.
+    next_observation: Collect the learner's question, search record and appraisal product before moving to the next level
+      of independence.
+  give-question-frame-and-revise:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_start
+      - objective
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Questions are broad, restate the topic, or cannot be answered by any study
+    guard:
+      all:
+      - slot: learner_start
+        in:
+        - cannot-question-search-appraise
+      - slot: feedback_available
+        in:
+        - feedback-available
+    source:
+      anchor: Sequence and conditional policy
+      quote: Give a question frame and a revise-and-resubmit round before searching.
+    evidence:
+    - claim: question-formulation-weak-nonsignificant-gain
+      marker: ~W
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: objective
+        in:
+        - complex-skill
+    next_observation: Collect each question in writing before any search.
+  provide-worked-search-and-curated-sources:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - learner_start
+      - support_level
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask for the search terms, the sources tried and what was set aside.
+    guard:
+      all:
+      - slot: support_level
+        in:
+        - early-scaffold
+      - slot: feedback_available
+        in:
+        - feedback-available
+    source:
+      anchor: Sequence and conditional policy
+      quote: Provide a worked search and curated sources in early cycles.
+    evidence:
+    - claim: self-peer-assessment-inquiry-process-scaffolded-advantage
+      marker: ~W
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: support_level
+        in:
+        - early-scaffold
+    next_observation: Inspect the written record of search terms, sources consulted and what was excluded.
+  add-appraisal-examples-and-applicability-criterion:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - learner_start
+      - objective
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask the learner to state what the study set out to do and who it applies to in this case.
+    guard:
+      all:
+      - slot: learner_start
+        in:
+        - cannot-question-search-appraise
+      - slot: feedback_available
+        in:
+        - feedback-available
+    source:
+      anchor: Sequence and conditional policy
+      quote: Add worked examples and a criterion on applicability.
+    evidence:
+    - claim: ars-appraisal-question-performance-gaps
+      marker: ~W
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - assessment-accuracy
+    - claim: module-quiz-scores-weaker-on-appraisal-and-mesh
+      marker: ~M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: objective
+        in:
+        - concept
+        - procedure
+        - complex-skill
+    next_observation: Record a verdict on each source for this case, not a general verdict on the study.
+  add-mixed-design-cases:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - learner_start
+      - objective
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Check which designs appear in the cases and checklists used.
+    guard:
+      all:
+      - slot: learner_start
+        in:
+        - cannot-question-search-appraise
+      - slot: objective
+        in:
+        - concept
+        - procedure
+        - complex-skill
+    source:
+      anchor: Sequence and conditional policy
+      quote: Add cases whose best evidence is another design.
+    evidence:
+    - claim: online-ebm-module-covers-most-ebm-competencies
+      marker: ~W
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: objective
+        in:
+        - concept
+        - procedure
+        - complex-skill
+    next_observation: Check whether the learner appraises the purpose and fit of sources across the designs used.
+  require-source-to-claim-map:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_start
+      - outcome
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask which source supports each part of the decision and what would change it.
+    guard:
+      all:
+      - slot: outcome
+        in:
+        - skill-performance
+        - assessment-accuracy
+        - general-achievement
+      - slot: feedback_available
+        in:
+        - feedback-available
+    source:
+      anchor: Sequence and conditional policy
+      quote: Require a source-to-claim map and a structured argument template.
+    evidence:
+    - claim: structuring-supports-argumentation-decision-making-stage
+      marker: +W
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+        - assessment-accuracy
+    next_observation: Compare the justified decision on a new case with the step scores for the same learners.
+  run-multi-component-course:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - workplace-clinical
+      - slot: cycle_count
+        in:
+        - at-least-three
+      - slot: feedback_available
+        in:
+        - feedback-available
+    source:
+      anchor: Fitting the design to a situation
+      quote: Run a multi-component course with practice and mentored consultation across several cycles, and measure by domain
+    evidence:
+    - claim: 40-hour-ebp-training-improves-all-five-hs-ebp-domains
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - workplace-clinical
+    next_observation: Measure outcomes by domain after the multi-component course.
+  add-new-case-decision-task:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - outcome
+      - outcome_timing
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Compare the justified decision on a new case with the step scores for the same learners.
+    guard:
+      all:
+      - slot: outcome
+        in:
+        - conceptual-understanding
+        - assessment-accuracy
+        - general-achievement
+      - slot: outcome_timing
+        in:
+        - immediate
+        - delayed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Add a new-case decision task and revise the application phase. This is a proposal.
+    next_observation: Compare the justified decision on a new case with the step scores for the same learners.
+  advance-support-level:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - support_level
+      - learner_start
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Move a learner to the next level of independence only after the previous product shows the step is working.
+    guard:
+      all:
+      - slot: support_level
+        in:
+        - early-scaffold
+        - middle-scaffold
+      - slot: learner_start
+        in:
+        - can-question-search-appraise
+    source:
+      anchor: Sequence and conditional policy
+      quote: Move a learner to the next level of independence only after the previous product shows the step is working.
+    next_observation: Review the previous product before changing the amount of support.
+exits:
+  cycle-complete:
+    kind: continue
+    asserts_criterion: false
+    note: One cycle ends after the learner applies the appraised evidence to the original case and defends the resulting decision.
+  decision-supported:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A justified decision on a new case is a local criterion, not evidence that the repeated cycle produces evidence-informed
+      decisions.
+    records:
+    - outcome: skill-performance
+      outcome_timing: immediate
+  alternate-route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use a different route when the goal needs recall, fluency or procedural drill.
+  insufficient-brief:
+    kind: unknown
+    asserts_criterion: false
+    note: Inputs remain unspecified, so the cycle cannot be prescribed.
+  declined:
+    kind: decline
+    asserts_criterion: false
+    note: A trigger with no open decision does not provide later phases with work.
+loop:
+  budget_slot: cycle_count
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Move a learner to the next level of independence only after the previous product shows the step is working.
+  - kind: budget-or-consent
+    source:
+      anchor: Sequence and conditional policy
+      quote: Plan at least three cycles in a course, so each step is performed more than once with feedback.
+  - kind: advance-with-gap
+    requires: revise the application phase
+    source:
+      anchor: Sequence and conditional policy
+      quote: Add a new-case decision task and revise the application phase.
+  note: The page does not test any particular number of cycles or fading schedule.
+diagnoses:
+- observation: Questions are broad, restate the topic, or cannot be answered by any study
+  rivals:
+  - the learner lacks a question frame
+  - the learner cannot identify what a useful answer would look like
+  - the question concerns a decision that evidence cannot change
+  discriminating: Ask the learner what a useful answer would look like and what kind of source would give it.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask the learner what a useful answer would look like and what kind of source would give it.
+- observation: Searches return few or off-target sources, or learners stop at the first familiar site
+  rivals:
+  - search terms are unsuitable
+  - the available source list or database is inadequate
+  - the learner is stopping at a familiar site
+  discriminating: Ask for the search terms, the sources tried and what was set aside.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask for the search terms, the sources tried and what was set aside.
+- observation: Appraisal is correct on easy features but misses the study's purpose or its fit to the case
+  rivals:
+  - the learner knows isolated appraisal features but not study purpose
+  - the learner cannot judge applicability
+  - the appraisal criteria are not explicit
+  discriminating: Ask the learner to state what the study set out to do and who it applies to in this case.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask the learner to state what the study set out to do and who it applies to in this case.
+- observation: The decision restates an opinion, or the cited sources do not match the claims made
+  rivals:
+  - the learner has not linked claims to sources
+  - the learner's appraisal does not support the decision
+  - the learner cannot identify what would change the decision
+  discriminating: Ask which source supports each part of the decision and what would change it.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask which source supports each part of the decision and what would change it.
+gaps:
+- No claim in this wiki tests the cycle as a whole, repeated across a course, against another course structure.
+- No claim in this wiki tests the sequence of the five phases as a component, the guided-search phase on its own, or the early-to-late
+  fading of support described below.
+- No claim in this wiki tests any particular number of cycles or fading schedule.
+- The page does not state a universal contact-hour dose or a universal stopping threshold.
+- Nothing offered shows that this cycle works in subjects outside those settings, or that it changes later decisions in practice.
+- The page does not provide a validated assessment tool for every objective or outcome.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a workplace-clinical course for novice learners with an open decision, feedback, at least three
+    cycles, and a skill-performance outcome.'
+  values:
+    learner_expertise: novice
+    setting: workplace-clinical
+    learner_start: cannot-question-search-appraise
+    valued_goal: own-practice-decision
+    objective: complex-skill
+    outcome: skill-performance
+    outcome_timing: immediate
+    decision_open: open-decision
+    feedback_available: feedback-available
+    cycle_count: at-least-three
+    support_level: early-scaffold
+  expect:
+    provide-early-cycle-scaffold: untested-default
+    give-question-frame-and-revise: extrapolated
+    provide-worked-search-and-curated-sources: evidence-supported-in-scope
+    add-appraisal-examples-and-applicability-criterion: evidence-supported-in-scope
+    add-mixed-design-cases: evidence-supported-in-scope
+    require-source-to-claim-map: evidence-supported-in-scope
+    run-multi-component-course: evidence-supported-in-scope
+    add-new-case-decision-task: excluded
+    advance-support-level: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: an online-self-paced course with no open decision, fewer than three cycles, unknown
+    feedback and a delayed-retention objective.'
+  values:
+    learner_expertise: advanced
+    setting: online-self-paced
+    learner_start: can-question-search-appraise
+    valued_goal: designer-objective
+    objective: concept
+    outcome: delayed-retention
+    outcome_timing: delayed
+    decision_open: no-open-decision
+    feedback_available: feedback-unknown
+    cycle_count: fewer-than-three
+    support_level: late-independent
+  expect:
+    provide-early-cycle-scaffold: refuse
+    give-question-frame-and-revise: refuse
+    provide-worked-search-and-curated-sources: refuse
+    add-appraisal-examples-and-applicability-criterion: refuse
+    add-mixed-design-cases: refuse
+    require-source-to-claim-map: refuse
+    run-multi-component-course: refuse
+    add-new-case-decision-task: refuse
+    advance-support-level: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, setting, objective, outcome, decision, feedback, cycle count and
+    support level.
+  values: {}
+  expect:
+    provide-early-cycle-scaffold: elicit
+    give-question-frame-and-revise: elicit
+    provide-worked-search-and-curated-sources: elicit
+    add-appraisal-examples-and-applicability-criterion: elicit
+    add-mixed-design-cases: elicit
+    require-source-to-claim-map: elicit
+    run-multi-component-course: elicit
+    add-new-case-decision-task: elicit
+    advance-support-level: elicit
+criterion:
+  match:
+  - outcome
+  - outcome_timing
+  - decision_open
+  values:
+    outcome:
+    - skill-performance
+    - assessment-accuracy
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: 'Which observation will show it: a scored question, a recorded search strategy, an appraisal of a given article,
+      a justified decision on a new case, or later use of sources in practice. Record the horizon (`immediate` or `delayed`)'

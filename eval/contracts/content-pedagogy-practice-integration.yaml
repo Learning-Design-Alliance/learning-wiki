@@ -1,0 +1,526 @@
+# Contract view of patterns/content-pedagogy-practice-integration.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: content-pedagogy-practice-integration
+view: pattern/content-pedagogy-practice-integration
+role: operation
+revision: ded0bb82e2f389d7684a25d31fa77caa2e2eb671
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling students `novice` or `advanced`.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `workplace`, community site, `online-instructor-led`)
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: term length and contact hours
+  goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - subject-mastery
+    - pedagogical-knowledge
+    - theory-application
+    - readiness-to-teach
+    - teaching-conceptions
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Which is primary: subject mastery, pedagogical knowledge, ability to apply theory in lessons, readiness to teach,
+        or a change in how students conceive of teaching.'
+  real_learners:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that real learners are actually available at a time the course can use.
+  access_observers:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: what access to real learners and observers there is
+  contact_hours:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - short
+    - extended
+    source:
+      anchor: Fitting the design to a situation
+      quote: how many contact hours the course has
+  teaching_goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - teach
+    - apply-theory
+    - master-content
+    source:
+      anchor: Fitting the design to a situation
+      quote: what the students need to be able to do afterwards (teach, apply theory, master the content)
+  teaching_load:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - embedded
+    - added-in-situ-hours
+    source:
+      anchor: Fitting the design to a situation
+      quote: a request is made to add practicum hours
+  reading_context:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - alone
+    - instructor-supported
+    source:
+      anchor: Fitting the design to a situation
+      quote: the readings are done alone
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - skill-performance
+    - immediate-performance
+    - delayed-retention
+    - motivation-affect
+    - learning-time
+    - other
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: an unaided content test, a theory-application task on teaching scenarios, a rated lesson, an artifact such as
+        a written reflection
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` at course end or `delayed` follow-up)
+  stated_observation:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - content-without-reading
+    - descriptive-debrief
+    - right-statements-old-practice
+    - irrelevant-readings
+    - sound-lesson-content-error
+    - sound-lesson-pedagogy-error
+    source:
+      anchor: Sequence and conditional policy
+      quote: Students solve content problems but their lesson plans cite no reading
+actions:
+  integrate-pedagogical-and-content-knowledge:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: teaching_goal
+        in:
+        - apply-theory
+      - slot: goal
+        in:
+        - theory-application
+    source:
+      anchor: Fitting the design to a situation
+      quote: Present the pedagogical/psychological and content-pedagogical readings and tasks together rather than in separate
+        blocks, and budget extra time for PCK.
+    evidence:
+    - claim: integrated-presentation-increases-simultaneous-application
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    - claim: integration-efficiency-varies-by-knowledge-type
+      marker: ~M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - learning-time
+    next_observation: an unaided theory-application task on teaching scenarios
+  keep-real-teaching-in-cycle:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - real_learners
+      when: before
+      reactive: false
+      source:
+        anchor: 'Inputs: establish the design brief'
+        quote: Check that real learners are actually available at a time the course can use.
+    guard:
+      all:
+      - slot: teaching_goal
+        in:
+        - teach
+      - slot: real_learners
+        in:
+        - available
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep real teaching in the cycle rather than substituting oral presentations of plans.
+    evidence:
+    - claim: teach-component-strengthens-motivational-effect
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - motivation-affect
+    next_observation: a rated lesson and a debrief against a named reading
+  map-strands-before-running:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: duration
+        in:
+        - days-weeks
+        - term-plus
+    source:
+      anchor: Fitting the design to a situation
+      quote: map the sessions to the strands, address any gap the mapping shows, then shift time to readings and teaching.
+    evidence:
+    - claim: curriculum-mapping-revealed-physics-gap
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - other
+    next_observation: a mapping of every session to a strand before the course runs
+  attach-reading-prompts:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: reading_context
+        in:
+        - alone
+      - slot: outcome
+        in:
+        - conceptual-understanding
+        - skill-performance
+    source:
+      anchor: Fitting the design to a situation
+      quote: Attach guiding questions or relevance instructions to each reading and require a written link to content.
+    evidence:
+    - claim: prompts-improve-first-order-knowledge-integration
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    next_observation: a written link from each reading to content
+  retain-embedded-design:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: contact_hours
+        in:
+        - short
+      - slot: teaching_load
+        in:
+        - added-in-situ-hours
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep the embedded design and tie teaching to the course content rather than adding unconnected hours.
+    evidence:
+    - claim: insitu-hours-no-achievement-gain
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    next_observation: a short unaided content problem each week
+  use-three-strand-cycle:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      all:
+      - slot: duration
+        in:
+        - days-weeks
+        - term-plus
+      - slot: real_learners
+        in:
+        - available
+      - slot: outcome
+        in:
+        - conceptual-understanding
+        - skill-performance
+        - delayed-retention
+        - other
+    source:
+      anchor: Description and scope
+      quote: learn the subject → study the learning → teach real learners → reflect and connect, repeated across the term
+        rather than taught as separate blocks.
+    next_observation: an unaided content test and a rated lesson at a delay
+  use-peer-teaching-as-stand-in:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: real_learners
+      in:
+      - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: Try Peer Teaching as a stand-in and state that the authentic-practice strand is reduced.
+    next_observation: a statement that the authentic-practice strand is reduced
+exits:
+  evidence_observed:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The selected observation was collected at the stated horizon; this does not certify that students have integrated
+      the strands.
+    records:
+    - outcome: conceptual-understanding
+      horizon: delayed
+    - outcome: skill-performance
+      horizon: delayed
+  missing-brief:
+    kind: unknown
+    asserts_criterion: false
+    note: The design brief is incomplete.
+  no-authentic-access:
+    kind: alternate_route
+    asserts_criterion: false
+    note: The authentic-practice strand is reduced.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The page gives no course-level stop rule for the recurring cycle.
+loop:
+  nontermination_possible: true
+  note: Each phase recurs every week or two; none is a one-off block.
+diagnoses:
+- observation: Students solve content problems but their lesson plans cite no reading
+  rivals:
+  - the reading is not relevant to the content just studied
+  - students can solve content problems but cannot connect planning decisions to theory
+  - the planning task does not require the link
+  discriminating: Ask for each planning decision to be tied to a reading or a content point.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask for each planning decision to be tied to a reading or a content point.
+- observation: Lessons are pedagogically sound but contain content errors, or the reverse
+  rivals:
+  - a subject-matter knowledge error
+  - a pedagogical-quality error
+  - one undifferentiated rating is masking the separate error
+  discriminating: Have the subject expert check accuracy separately from a pedagogy rating of the same lesson.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Have the subject expert check accuracy separately from a pedagogy rating of the same lesson.
+- observation: Students say the right things about teaching but teach as before
+  rivals:
+  - stated views changed without practice changing
+  - the lesson observation is insensitive to the claimed change
+  - students are echoing class discussion
+  discriminating: Observe a lesson against a short rubric and compare it with their stated views.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Observe a lesson against a short rubric and compare it with their stated views.
+gaps:
+- No claim in this wiki tests the four-phase pattern as a whole, or the interleaving of the three strands against a blocked
+  ordering at course level.
+- No claim in this wiki tests the effect of the whole pattern, of the interleaving, of any weekly dose or of the reflection
+  prompts on learning.
+- The weekly dose is an untested proposal.
+- The page leaves the expected gain unstated.
+- No claim in this wiki tests transfer to other disciplines, to younger learners as the "students", or to class sizes beyond
+  those reported.
+- The teaching phase has no element in the wiki yet.
+- The page does not cost out placement logistics, observers and instructor time.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: advanced graduate teaching assistants in a term-plus classroom course, with real learners,
+    a theory-application goal, alone readings, short contact hours, and a delayed skill-performance outcome.'
+  values:
+    expertise: advanced
+    setting: classroom
+    duration: term-plus
+    goal: theory-application
+    real_learners: available
+    access_observers: available
+    contact_hours: short
+    teaching_goal: apply-theory
+    teaching_load: embedded
+    reading_context: alone
+    outcome: skill-performance
+    horizon: delayed
+  expect:
+    integrate-pedagogical-and-content-knowledge: evidence-supported-in-scope
+    keep-real-teaching-in-cycle: excluded
+    map-strands-before-running: extrapolated
+    attach-reading-prompts: extrapolated
+    retain-embedded-design: excluded
+    use-three-strand-cycle: untested-default
+    use-peer-teaching-as-stand-in: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: a short classroom course with no access to real learners, a goal of teaching, and
+    added in-situ hours.'
+  values:
+    expertise: intermediate
+    setting: classroom
+    duration: days-weeks
+    goal: readiness-to-teach
+    real_learners: unavailable
+    access_observers: unavailable
+    contact_hours: short
+    teaching_goal: teach
+    teaching_load: added-in-situ-hours
+    reading_context: instructor-supported
+    outcome: conceptual-understanding
+    horizon: immediate
+  expect:
+    integrate-pedagogical-and-content-knowledge: excluded
+    keep-real-teaching-in-cycle: excluded
+    map-strands-before-running: excluded
+    attach-reading-prompts: excluded
+    retain-embedded-design: evidence-supported-in-scope
+    use-three-strand-cycle: excluded
+    use-peer-teaching-as-stand-in: untested-default
+- id: delayed-observation-brief
+  label: 'Invented test brief: an instructor-supported term-plus course with real learners, teaching as the goal, and delayed
+    motivation-affect observation.'
+  values:
+    expertise: mixed
+    setting: classroom
+    duration: term-plus
+    goal: readiness-to-teach
+    real_learners: available
+    access_observers: available
+    contact_hours: extended
+    teaching_goal: teach
+    teaching_load: embedded
+    reading_context: instructor-supported
+    outcome: motivation-affect
+    horizon: delayed
+  expect:
+    integrate-pedagogical-and-content-knowledge: excluded
+    keep-real-teaching-in-cycle: evidence-supported-in-scope
+    map-strands-before-running: excluded
+    attach-reading-prompts: excluded
+    retain-embedded-design: excluded
+    use-three-strand-cycle: excluded
+    use-peer-teaching-as-stand-in: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner expertise, setting, duration, goal, access, contact hours, teaching goal,
+    reading context, outcome and horizon.
+  values: {}
+  expect:
+    integrate-pedagogical-and-content-knowledge: elicit
+    keep-real-teaching-in-cycle: elicit
+    map-strands-before-running: elicit
+    attach-reading-prompts: elicit
+    retain-embedded-design: elicit
+    use-three-strand-cycle: elicit
+    use-peer-teaching-as-stand-in: elicit
+criterion:
+  match:
+  - goal
+  - outcome
+  - horizon
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: 'The observation that will show it: an unaided content test, a theory-application task on teaching scenarios, a
+      rated lesson, an artifact such as a written reflection, and the horizon (`immediate` at course end or `delayed` follow-up).'

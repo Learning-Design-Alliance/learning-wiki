@@ -1,0 +1,552 @@
+# Contract view of patterns/guided-inquiry-tutorial-cycle.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: guided-inquiry-tutorial-cycle
+view: pattern/guided-inquiry-tutorial-cycle
+role: operation
+revision: 18f3088d196904ddb726a206e80f130c231b9b17
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  documented_difficulty:
+    dimension: diagnosis
+    premise: context
+    field: rival_explanations
+    local: true
+    domain:
+    - exists
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that a documented difficulty exists for the topic.
+  learner_starting_observation:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - low-pretest
+    - high-pretest
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: What learners answer on the pretest before the session, and what they can explain in their own words.
+  goal_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - complex-skill
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A `concept` to be revised against a known misconception, a `skill` such as drawing a diagram or setting up a
+        calculation, or a `procedure`.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`)
+  outcome_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` after the session, or `delayed`).
+  individual_measure:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - pretest-posttest
+    - exam-problem
+    - individual-explanation
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: pretest versus post-test items on the same difficulty, an exam problem, an individual explanation
+  facilitator_experience:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    local: true
+    domain:
+    - new
+    - experienced
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: facilitators' experience
+  support_level:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - tight-support
+    - reduced-support
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Early cycles: tight worksheets, frequent facilitator questions, and an explicit debrief after the checkout.
+        Later cycles: fewer prompts, longer unfacilitated stretches'
+  homework_revisited:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - revisited
+    - not-revisited
+    source:
+      anchor: Description and scope
+      quote: homework that extends the reasoning and is revisited at the start of the next cycle
+  learner_goal_alignment:
+    dimension: valued-goal
+    premise: observation
+    field: valued_goal
+    local: true
+    domain:
+    - aligned
+    - disagreement
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Record disagreement with the designer's objective; attending is not the same as sharing the goal.
+entry:
+  all:
+  - slot: documented_difficulty
+    in:
+    - exists
+  - slot: individual_measure
+    in:
+    - pretest-posttest
+    - exam-problem
+    - individual-explanation
+constraints:
+  documented-difficulty:
+    kind: normative
+    require:
+      slot: documented_difficulty
+      in:
+      - exists
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to topics where a documented difficulty exists and worksheets can be written against it.
+  outcome-specified:
+    kind: normative
+    require:
+      slot: individual_measure
+      in:
+      - pretest-posttest
+      - exam-problem
+      - individual-explanation
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The observation that will show it
+actions:
+  run-full-cycle:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_starting_observation
+      - homework_revisited
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Use what learners got wrong to revise the next pretest and the opening minutes.
+    guard:
+      all:
+      - slot: documented_difficulty
+        in:
+        - exists
+      - slot: goal_type
+        in:
+        - concept
+        - procedure
+        - complex-skill
+      - slot: setting
+        in:
+        - classroom
+        - online-instructor-led
+      - slot: homework_revisited
+        in:
+        - revisited
+    source:
+      anchor: Description and scope
+      quote: ungraded pretest → small-group guided-inquiry tutorial → whole-class checkout → homework that extends the reasoning
+        and is revisited at the start of the next cycle
+    next_observation: Compare individual answers with what the group and the checkout produced.
+  misconception-targeted-pretest:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_starting_observation
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Record the answers and the reasons given, not just right or wrong.
+    guard:
+      all:
+      - slot: documented_difficulty
+        in:
+        - exists
+      - slot: goal_type
+        in:
+        - concept
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners answer a short ungraded pretest alone, before the session, on items built around the known difficulty.
+    next_observation: Record the answers and the reasons given, not just right or wrong.
+  small-group-guided-inquiry:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_starting_observation
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Record where groups stall and which worksheet items draw wrong answers.
+    guard:
+      all:
+      - slot: documented_difficulty
+        in:
+        - exists
+      - slot: goal_type
+        in:
+        - concept
+        - procedure
+        - complex-skill
+    source:
+      anchor: Sequence and conditional policy
+      quote: Groups of three or four work through Socratic worksheets, tutorials or ranking tasks.
+    evidence:
+    - claim: tutorial-outperformed-lecture-post-test
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: goal_type
+        in:
+        - concept
+    - claim: tutorials-improve-quantitative-problem-performance
+      marker: +W
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: goal_type
+        in:
+        - procedure
+    next_observation: Record where groups stall and which worksheet items draw wrong answers.
+  whole-class-checkout:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_starting_observation
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: The instructor puts competing answers side by side and has the class reconcile them against the worksheet's
+          reasoning.
+    guard:
+      all:
+      - slot: documented_difficulty
+        in:
+        - exists
+      - slot: setting
+        in:
+        - classroom
+        - online-instructor-led
+    source:
+      anchor: Sequence and conditional policy
+      quote: Choose reporters at random or collect written group answers.
+    next_observation: Compare the consolidated result with the pretest difficulty.
+  add-debriefing:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: learner_goal_alignment
+        in:
+        - disagreement
+      - slot: setting
+        in:
+        - classroom
+        - online-instructor-led
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add debriefing language at the checkout and have the class answer a key question aloud
+    evidence:
+    - claim: lecture-tutorial-answer-verification-resistance
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: learner_goal_alignment
+        in:
+        - disagreement
+    next_observation: Count requests; ask what they would do with the answers.
+  revise-worksheet-and-homework:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - homework_revisited
+      - learner_starting_observation
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Compare individual answers with what the group and the checkout produced.
+    guard:
+      all:
+      - slot: documented_difficulty
+        in:
+        - exists
+      - slot: homework_revisited
+        in:
+        - revisited
+    source:
+      anchor: Sequence and conditional policy
+      quote: Revise the worksheet and the homework, not the interpretation.
+    evidence:
+    - claim: twelve-fold-scaffolding-improved-six-fold-posttest
+      marker: +W
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: goal_type
+        in:
+        - concept
+    - claim: excluded-region-difficulty-tutorial-support
+      marker: +W
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: goal_type
+        in:
+        - concept
+    next_observation: Compare individual answers with what the group and the checkout produced.
+  facilitate-with-verbal-interaction:
+    status: evidence-supported
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: facilitator_experience
+        in:
+        - new
+      - slot: documented_difficulty
+        in:
+        - exists
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give a facilitator guide and require verbal interaction on the tutorial content, not answer keys alone; keep
+        the course structure fixed
+    evidence:
+    - claim: instructor-quality-matters-with-prior-knowledge
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: facilitator_experience
+        in:
+        - new
+    - claim: coteaching-immediate-reformed-practices
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: facilitator_experience
+        in:
+        - new
+    next_observation: Record where groups stall and which worksheet items draw wrong answers.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local outcome observation at the stated horizon; the page says not to certify understanding because a session
+      ran to plan.
+    records:
+    - individual_measure: pretest-posttest
+      outcome_horizon: immediate
+  continue:
+    kind: continue
+    asserts_criterion: false
+  revise:
+    kind: alternate_route
+    asserts_criterion: false
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: homework_revisited
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: Move to the next level only after the pretest and the homework show the earlier difficulty has eased.
+  note: The cycle is revisited at the start of the next cycle; no general attempt or time limit for the cycle is stated.
+diagnoses:
+- observation: Groups write the same answer with no reasons
+  rivals:
+  - copying
+  - convergence
+  - shared understanding
+  discriminating: Ask one member to explain a partner's reasoning; check worksheet margins.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Matching answers may be copying, convergence or shared understanding; the worksheet cannot say which.
+- observation: The same difficulty reappears in homework or the next pretest
+  rivals:
+  - the worksheet needs revision
+  - the homework needs revision
+  - the interpretation of the difficulty is wrong
+  discriminating: Compare individual answers with what the group and the checkout produced.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Revise the worksheet and the homework, not the interpretation.
+- observation: Pretest scores are already high
+  rivals:
+  - the item difficulty is too low
+  - learners can choose correctly but cannot explain
+  - the tutorial is unnecessary for that topic
+  discriminating: Check item difficulty and whether learners can explain, not just choose.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Check item difficulty and whether learners can explain, not just choose.
+gaps:
+- No claim in this wiki tests the cycle as a whole, or any one phase as a component.
+- The cycle's sequencing, its dose and its support-fading policy are untested design proposals.
+- No claim here contrasts the cycle with the same tutorial lacking a pretest, a checkout or a homework revisit.
+- The group-size and timing numbers are starting points, not figures supported by any claim here.
+- No general attempt or time limit for the cycle is stated.
+- The cited studies come from physics, astronomy, geology and engineering settings, and none tests the cycle in other subjects.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a classroom concept course with a documented misconception, a pretest-to-posttest measure,
+    revisited homework and an experienced facilitator.'
+  values:
+    documented_difficulty: exists
+    learner_starting_observation: low-pretest
+    goal_type: concept
+    setting: classroom
+    outcome_horizon: immediate
+    individual_measure: pretest-posttest
+    facilitator_experience: experienced
+    support_level: tight-support
+    homework_revisited: revisited
+    learner_goal_alignment: aligned
+  expect:
+    run-full-cycle: untested-default
+    misconception-targeted-pretest: untested-default
+    small-group-guided-inquiry: evidence-supported-in-scope
+    whole-class-checkout: untested-default
+    add-debriefing: excluded
+    revise-worksheet-and-homework: extrapolated
+    facilitate-with-verbal-interaction: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: an online instructor-led procedure course with no documented difficulty, no homework
+    revisit and new facilitators.'
+  values:
+    documented_difficulty: missing
+    learner_starting_observation: high-pretest
+    goal_type: procedure
+    setting: online-instructor-led
+    outcome_horizon: delayed
+    individual_measure: exam-problem
+    facilitator_experience: new
+    support_level: reduced-support
+    homework_revisited: not-revisited
+    learner_goal_alignment: disagreement
+  expect:
+    run-full-cycle: refuse
+    misconception-targeted-pretest: refuse
+    small-group-guided-inquiry: refuse
+    whole-class-checkout: refuse
+    add-debriefing: refuse
+    revise-worksheet-and-homework: refuse
+    facilitate-with-verbal-interaction: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the documented difficulty, learner observation, goal, setting, outcome measure, facilitator
+    experience and homework policy.
+  values: {}
+  expect:
+    run-full-cycle: elicit
+    misconception-targeted-pretest: elicit
+    small-group-guided-inquiry: elicit
+    whole-class-checkout: elicit
+    add-debriefing: elicit
+    revise-worksheet-and-homework: elicit
+    facilitate-with-verbal-interaction: elicit
+- id: no-difficulty-brief
+  label: 'Invented test brief: a concept course where no documented difficulty exists, although the designer wants a tutorial.'
+  values:
+    documented_difficulty: missing
+    learner_starting_observation: high-pretest
+    goal_type: concept
+    setting: classroom
+    outcome_horizon: immediate
+    individual_measure: individual-explanation
+    facilitator_experience: experienced
+    support_level: tight-support
+    homework_revisited: revisited
+    learner_goal_alignment: aligned
+  expect:
+    run-full-cycle: refuse
+    misconception-targeted-pretest: refuse
+    small-group-guided-inquiry: refuse
+    whole-class-checkout: refuse
+    add-debriefing: refuse
+    revise-worksheet-and-homework: refuse
+    facilitate-with-verbal-interaction: refuse
+criterion:
+  match:
+  - documented_difficulty
+  - individual_measure
+  - outcome_horizon
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: 'The observation that will show it: pretest versus post-test items on the same difficulty, an exam problem, an
+      individual explanation, and the horizon (`immediate` after the session, or `delayed`).'

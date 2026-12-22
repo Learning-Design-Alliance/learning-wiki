@@ -1,0 +1,527 @@
+# Contract view of principles/contiguity.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--contiguity
+view: principle/contiguity
+role: principle
+revision: 589de332d674010ce9b9c0f95868359e2dceff6b
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  source_interdependence:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - mutually-dependent
+    - independently-understandable
+    source:
+      anchor: Conditional relationship
+      quote: so that neither can be understood alone
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: the learners are new to the material
+  element_interactivity:
+    dimension: goal
+    premise: context
+    field: element_interactivity
+    domain:
+    - low
+    - high
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: The material has many interacting parts
+  presentation_medium:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - print
+    - dynamic-animation
+    - online-self-paced
+    - live-lecture
+    source:
+      anchor: Fitting the design to a situation
+      quote: who controls the pace, in what medium (print or learner-paced screens, system-paced video or a live lecture)?
+  pacing:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - system-paced
+    - learner-paced
+    source:
+      anchor: Fitting the design to a situation
+      quote: who controls the pace, in what medium (print or learner-paced screens, system-paced video or a live lecture)?
+  spatial_integration:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - integrated
+    - separated
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Put each label on, or touching, the part it names
+  temporal_integration:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - synchronized
+    - successive
+    source:
+      anchor: Default design, while the dose is untested
+      quote: say each sentence while its part of the picture is on screen and pointed to
+  explanatory_text_need:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - needed
+    - redundant
+    source:
+      anchor: Fitting the design to a situation
+      quote: The text restates what the picture already shows, or each source makes sense alone
+  figure_explanation:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - can-explain-relation
+    - cannot-explain-relation
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Judge on whether learners can explain how the parts relate
+  changed_condition_response:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - answers-well
+    - does-not-answer-well
+    source:
+      anchor: Default design, while the dose is untested
+      quote: A learner who answers well moves to diagram-only or key-label versions
+entry:
+  all:
+  - slot: source_interdependence
+    in:
+    - mutually-dependent
+  - slot: learner_expertise
+    in:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+constraints:
+  integrate_only_when_needed:
+    kind: normative
+    require:
+      slot: source_interdependence
+      in:
+      - mutually-dependent
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Integrate only the pairs where neither does.
+actions:
+  integrate-spatially:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - source_interdependence
+      - learner_expertise
+      - element_interactivity
+      - spatial_integration
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: 'Ask for them when the brief omits them: do the words and the picture need each other'
+    guard:
+      all:
+      - slot: source_interdependence
+        in:
+        - mutually-dependent
+      - slot: learner_expertise
+        in:
+        - novice
+        - intermediate
+      - slot: spatial_integration
+        in:
+        - separated
+    source:
+      anchor: Fitting the design to a situation
+      quote: Put labels on the diagram parts and the text beside the region it explains, all on one page or screen
+    evidence:
+    - claim: split-attention-effect-degrades-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+    - claim: element-interactivity-moderates-contiguity-effect
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: element_interactivity
+        in:
+        - high
+    next_observation: Judge on whether learners can explain how the parts relate, not on whether they found the page easy.
+  integrate-temporally:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - source_interdependence
+      - learner_expertise
+      - presentation_medium
+      - pacing
+      - temporal_integration
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the dose is untested
+        quote: In video, narrated animation or a live lecture with slides
+    guard:
+      all:
+      - slot: source_interdependence
+        in:
+        - mutually-dependent
+      - slot: learner_expertise
+        in:
+        - novice
+        - intermediate
+      - slot: presentation_medium
+        in:
+        - dynamic-animation
+        - live-lecture
+      - slot: temporal_integration
+        in:
+        - successive
+    source:
+      anchor: Default design, while the dose is untested
+      quote: In video, narrated animation or a live lecture with slides, say each sentence while its part of the picture is
+        on screen and pointed to
+    evidence:
+    - claim: contiguity-principles-mayer-2008
+      marker: +M
+      anchor: Default design, while the dose is untested
+      contrast: descriptive
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+    - claim: spatial-temporal-contiguity-equivalent-magnitudes
+      marker: ~M
+      anchor: Default design, while the dose is untested
+      contrast: descriptive
+      scope:
+        slot: presentation_medium
+        in:
+        - dynamic-animation
+    next_observation: Judge on a transfer question about the content and on a delayed test where the course has one.
+  use-modality-when-space-is-impossible:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - source_interdependence
+      - pacing
+      - presentation_medium
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the dose is untested
+        quote: Where integration is impossible
+    guard:
+      all:
+      - slot: source_interdependence
+        in:
+        - mutually-dependent
+      - slot: pacing
+        in:
+        - system-paced
+      - slot: presentation_medium
+        in:
+        - dynamic-animation
+        - live-lecture
+    source:
+      anchor: Default design, while the dose is untested
+      quote: speak the explanation while learners look at the object, in system-paced settings
+    evidence:
+    - claim: modality-effect-narration-over-text
+      marker: +S
+      anchor: Default design, while the dose is untested
+      contrast: causal
+      scope:
+        slot: pacing
+        in:
+        - system-paced
+    - claim: modality-effect-moderated-by-pacing
+      marker: ~M
+      anchor: Default design, while the dose is untested
+      contrast: descriptive
+      scope:
+        slot: pacing
+        in:
+        - system-paced
+    next_observation: Check the timing of narration against the animation; offer pause control or captions placed by the figure.
+  fade-for-experienced-learner:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_expertise
+      - figure_explanation
+      - changed_condition_response
+      - explanatory_text_need
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: Give the diagram alone with a changed-condition question; if they do as well or better, drop the text for them.
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - advanced
+      - slot: explanatory_text_need
+        in:
+        - redundant
+      - slot: changed_condition_response
+        in:
+        - answers-well
+    source:
+      anchor: Fitting the design to a situation
+      quote: Drop the explanatory text and give the diagram alone or with key labels; check with a changed-condition question
+    evidence:
+    - claim: expertise-reversal-split-attention-redundancy-review
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: learner_expertise
+        in:
+        - advanced
+    - claim: expertise-reversal-effect
+      marker: ~S
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: learner_expertise
+        in:
+        - advanced
+    next_observation: Give the diagram alone with a changed-condition question; if they do as well or better, drop the text
+      for them.
+  audit-and-integrate:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: source_interdependence
+        in:
+        - mutually-dependent
+      - slot: spatial_integration
+        in:
+        - separated
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Audit the materials (before session 1, about 30 minutes for a lesson's materials).
+    next_observation: List every pair of sources that refer to each other and ask whether either source makes sense alone.
+exits:
+  integrated_materials:
+    kind: continue
+    asserts_criterion: false
+    note: The materials have been integrated; the page says to judge learning with explanation or transfer rather than ease.
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner answers the changed-condition question well after the figure check. This is a local design criterion,
+      not a general mastery claim.
+    records:
+    - figure_explanation: can-explain-relation
+      changed_condition_response: answers-well
+  retain_integration:
+    kind: alternate_route
+    asserts_criterion: false
+    note: A learner who does not answer well stays with integrated versions.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page does not specify a decision when the transfer or delayed observation is unavailable.
+loop:
+  nontermination_possible: true
+  note: The page says to re-check at each new topic but does not set a stop rule or a dose for withdrawing integration.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the dose is untested
+      quote: A learner who answers well moves to diagram-only or key-label versions of that topic's materials
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the dose is untested
+      quote: A learner who does not stays with integrated versions
+  budget_slot: null
+diagnoses:
+- observation: Looks back and forth between figure and text; slow; cannot say how the parts relate
+  rivals:
+  - Separated sources force search and matching
+  - the figure itself does not show the relation
+  - the words are too hard to read
+  discriminating: Re-present one section integrated; if the explanation improves, integrate the rest. If not, check reading
+    access and whether the figure shows the relation.
+  source:
+    anchor: Observation, state and explanation
+    quote: Re-present one section integrated; if the explanation improves, integrate the rest. If not, check reading access
+      and whether the figure shows the relation.
+- observation: Explains well with integrated material but not from a plain diagram later
+  rivals:
+  - Integration did its job and the learner now depends on it
+  - the target requires reading unlabelled diagrams
+  discriminating: Decide whether the objective needs unaided reading; if so, fade labels across sessions and check with a
+    plain diagram.
+  source:
+    anchor: Observation, state and explanation
+    quote: Decide whether the objective needs unaided reading; if so, fade labels across sessions and check with a plain diagram.
+- observation: Misses the narration's point in a video
+  rivals:
+  - Narration runs before or after the relevant visual
+  - pace too fast
+  - language or hearing access
+  discriminating: Check the timing of narration against the animation; offer pause control or captions placed by the figure.
+  source:
+    anchor: Observation, state and explanation
+    quote: Check the timing of narration against the animation; offer pause control or captions placed by the figure.
+gaps:
+- The page states that the dose is untested and does not set a dose or a schedule for withdrawing integration.
+- The session count and the check for reversal are an untested proposal.
+- The page does not establish a delayed-test effect for the default design.
+- The page does not test the temporal and modality evidence for learners with sensory impairments.
+- The page does not state a time, attempt or session limit for repeated checks across topics.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice learners study a complex diagram with mutually dependent words and picture in system-paced
+    animation; spatial and temporal layouts are separated.'
+  values:
+    source_interdependence: mutually-dependent
+    learner_expertise: novice
+    element_interactivity: high
+    presentation_medium: dynamic-animation
+    pacing: system-paced
+    spatial_integration: separated
+    temporal_integration: successive
+    explanatory_text_need: needed
+    figure_explanation: cannot-explain-relation
+    changed_condition_response: does-not-answer-well
+  expect:
+    integrate-spatially: evidence-supported-in-scope
+    integrate-temporally: evidence-supported-in-scope
+    use-modality-when-space-is-impossible: evidence-supported-in-scope
+    fade-for-experienced-learner: excluded
+    audit-and-integrate: untested-default
+- id: advanced-opposing-brief
+  label: 'Invented opposing test brief: an advanced learner already answers a changed-condition question well, and the integrated
+    explanatory text is redundant.'
+  values:
+    source_interdependence: mutually-dependent
+    learner_expertise: advanced
+    element_interactivity: high
+    presentation_medium: print
+    pacing: learner-paced
+    spatial_integration: integrated
+    temporal_integration: synchronized
+    explanatory_text_need: redundant
+    figure_explanation: can-explain-relation
+    changed_condition_response: answers-well
+  expect:
+    integrate-spatially: excluded
+    integrate-temporally: excluded
+    use-modality-when-space-is-impossible: excluded
+    fade-for-experienced-learner: extrapolated
+    audit-and-integrate: excluded
+- id: simple-learner-paced-brief
+  label: 'Invented test brief: novice learners study simple material in a learner-paced online course with separated words
+    and picture.'
+  values:
+    source_interdependence: mutually-dependent
+    learner_expertise: novice
+    element_interactivity: low
+    presentation_medium: online-self-paced
+    pacing: learner-paced
+    spatial_integration: separated
+    temporal_integration: successive
+    explanatory_text_need: needed
+    figure_explanation: cannot-explain-relation
+    changed_condition_response: does-not-answer-well
+  expect:
+    integrate-spatially: evidence-supported-in-scope
+    integrate-temporally: excluded
+    use-modality-when-space-is-impossible: excluded
+    fade-for-experienced-learner: excluded
+    audit-and-integrate: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the source relationship, learner expertise, material complexity, medium, pacing and
+    observations.
+  values: {}
+  expect:
+    integrate-spatially: elicit
+    integrate-temporally: elicit
+    use-modality-when-space-is-impossible: elicit
+    fade-for-experienced-learner: elicit
+    audit-and-integrate: elicit
+criterion:
+  match:
+  - source_interdependence
+  - learner_expertise
+  - figure_explanation
+  - changed_condition_response
+  source:
+    anchor: Default design, while the dose is untested
+    quote: A learner who answers well moves to diagram-only or key-label versions of that topic's materials; a learner who
+      does not stays with integrated versions.

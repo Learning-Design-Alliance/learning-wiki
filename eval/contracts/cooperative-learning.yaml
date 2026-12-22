@@ -1,0 +1,484 @@
+# Contract view of patterns/cooperative-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: cooperative-learning
+view: pattern/cooperative-learning
+role: operation
+revision: 3c140cb21b7e211d7383643c02be655c3f8ebce7
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  starting_response:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - individual-response
+    - missing
+    source:
+      anchor: Sequence and conditional policy
+      quote: Take a short individual response on the target before grouping.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (classroom, online, workplace)
+  group_format:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - groups
+    - pairs
+    - peer-tutoring
+    source:
+      anchor: Fitting the design to a situation
+      quote: whether the format is groups, pairs or peer tutoring
+  group_duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: how long groups stay together
+  age_band:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: age band
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - concept
+    - principle
+    - complex-skill
+    - collaboration-itself
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: what kind of knowledge (concept, principle, complex skill, collaboration itself)
+  individual_check:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - new-aligned-task
+    - group-product
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: An individual instrument aligned with the objective
+  check_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: immediate and delayed horizons
+  reward_basis:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - individual-learning
+    - single-product
+    - no-reward
+    source:
+      anchor: Sequence and conditional policy
+      quote: Make the group's recognition depend on each member's individual learning
+  accountability_scheme:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - stated
+    - unstated
+    source:
+      anchor: Sequence and conditional policy
+      quote: say in advance how each member will be checked
+  valued_goal:
+    dimension: valued-goal
+    premise: observation
+    field: valued_goal
+    local: true
+    domain:
+    - individual-mastery
+    - group-grade
+    - even-workload
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Record disagreement with the designer objective, such as valuing the group grade or an even workload over individual
+        mastery.
+constraints:
+  individual-outcome-required:
+    kind: normative
+    require:
+      slot: individual_check
+      in:
+      - new-aligned-task
+    source:
+      anchor: Description and scope
+      quote: each member's learning, not only the group's product, is the target and is checked.
+  accountability-required:
+    kind: normative
+    require:
+      slot: accountability_scheme
+      in:
+      - stated
+    source:
+      anchor: Sequence and conditional policy
+      quote: say in advance how each member will be checked
+actions:
+  elicit-individually-first:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - starting_response
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Take a short individual response on the target before grouping.
+    guard:
+      slot: starting_response
+      in:
+      - missing
+    source:
+      anchor: Sequence and conditional policy
+      quote: Elicit individually first.
+    next_observation: Record each member's short individual response before grouping.
+  choose-group-worthy-task:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: knowledge_type
+      in:
+      - concept
+      - principle
+      - complex-skill
+    source:
+      anchor: Sequence and conditional policy
+      quote: Choose a task that needs the group.
+    next_observation: Check whether the task has something to explain, compare or reconcile.
+  individual-learning-reward:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: age_band
+        in:
+        - child
+        - adolescent
+      - slot: group_duration
+        in:
+        - days-weeks
+        - term-plus
+      - slot: reward_basis
+        in:
+        - single-product
+        - no-reward
+    source:
+      anchor: Choosing configurations from evidence
+      quote: Reward on individual learning, not a single product.
+    evidence:
+    - claim: cooperative-learning-group-rewards-and-individual-accountability
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        all:
+        - slot: age_band
+          in:
+          - child
+          - adolescent
+        - slot: group_duration
+          in:
+          - days-weeks
+          - term-plus
+    next_observation: Record the exact scheme delivered and each member's individual learning.
+  structure-peer-tutoring:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: group_format
+        in:
+        - peer-tutoring
+      - slot: accountability_scheme
+        in:
+        - stated
+    source:
+      anchor: Fitting the design to a situation
+      quote: Script the tutor and tutee roles and train them
+    evidence:
+    - claim: structured-peer-tutoring-outperforms-unstructured
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: group_format
+        in:
+        - peer-tutoring
+    next_observation: Observe whether the scripted tutor and tutee roles are enacted.
+  individual-check-and-adapt:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - individual_check
+      - check_horizon
+      - starting_response
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Check each member individually.
+    guard:
+      all:
+      - slot: starting_response
+        in:
+        - individual-response
+      - slot: individual_check
+        in:
+        - new-aligned-task
+    source:
+      anchor: Description and scope
+      quote: the response-dependent policy is an untested design proposal.
+    next_observation: Reobserve at the stated horizon and compare the individual result with the starting response.
+  asynchronous-role-support:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      slot: setting
+      in:
+      - online-self-paced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use roles in step 4 to organise the process
+    evidence:
+    - claim: interdependence-type-shifts-interaction-nature
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+    - claim: interdependence-type-no-achievement-effect-asynchronous
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+    next_observation: Observe whether roles organise the process and check the individual outcome.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Each member passes an individual check aligned with the objective at the stated horizon; this is a local criterion,
+      not a certification that the group worked.
+    records:
+    - individual_check: new-aligned-task
+  revise-configuration:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Revise the configuration when individual results disagree with the expectation.
+    source:
+      anchor: Sequence and conditional policy
+      quote: if individual results disagree with the expectation, revise the configuration rather than the definition.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The page does not specify a threshold for resolving an individual result.
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Reobserve at the stated horizon
+  - kind: no-decision-change
+    source:
+      anchor: Sequence and conditional policy
+      quote: revise the configuration rather than the definition
+  note: The page specifies reobservation and revision but gives no general attempt or time limit for repeating the cycle.
+diagnoses:
+- observation: Group product is strong but one or more members fail the individual check
+  rivals:
+  - members cannot explain others' parts
+  - members can explain but not transfer
+  - the task is too divisible
+  discriminating: Ask each member to explain or redo a part of the product they did not author; compare with a changed task.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask each member to explain or redo a part of the product they did not author; compare with a changed task.
+- observation: One member dominates talk
+  rivals:
+  - other members had sound answers but participation was constrained
+  - other members had no answer and need targeted support
+  - status supports or roles are inadequate
+  discriminating: Ask each member privately for their answer before group discussion; rotate the reporter role.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask each member privately for their answer before group discussion; rotate the reporter role.
+- observation: Talk is off task
+  rivals:
+  - the task does not need discussion
+  - members cannot start it individually
+  - the problem is not motivation
+  discriminating: Check whether the task needs discussion and whether members can start it individually.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Check whether the task needs discussion and whether members can start it individually.
+- observation: Members converge on a shared misconception
+  rivals:
+  - discussion produced a shared misconception
+  - a confident member is carrying the group
+  - individual answers differed before discussion
+  discriminating: Compare individual answers before and after discussion; present a contrasting case.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare individual answers before and after discussion; present a contrasting case.
+gaps:
+- No threshold is stated for the individual criterion.
+- No general stopping rule or attempt limit is stated for the response-dependent policy.
+- The page states that the response-dependent policy is untested and does not provide validated probabilities for its branches.
+- The page does not specify which structural features account for the programme-level achievement effects.
+- The page does not specify a universal group size or formation rule.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: child learners in a classroom programme lasting four weeks or more, with an individual starting
+    response, individual-learning reward, stated accountability and a new aligned individual check.'
+  values:
+    starting_response: individual-response
+    setting: classroom
+    group_format: groups
+    group_duration: days-weeks
+    age_band: child
+    knowledge_type: concept
+    individual_check: new-aligned-task
+    check_horizon: delayed
+    reward_basis: individual-learning
+    accountability_scheme: stated
+    valued_goal: individual-mastery
+  expect:
+    elicit-individually-first: excluded
+    choose-group-worthy-task: untested-default
+    individual-learning-reward: excluded
+    structure-peer-tutoring: excluded
+    individual-check-and-adapt: untested-default
+    asynchronous-role-support: excluded
+- id: peer-tutoring-brief
+  label: 'Invented opposing test brief: adult peer tutoring in an online self-paced setting, with stated accountability and
+    a new aligned individual check but no individual-learning reward.'
+  values:
+    starting_response: individual-response
+    setting: online-self-paced
+    group_format: peer-tutoring
+    group_duration: days-weeks
+    age_band: adult
+    knowledge_type: complex-skill
+    individual_check: new-aligned-task
+    check_horizon: delayed
+    reward_basis: no-reward
+    accountability_scheme: stated
+    valued_goal: individual-mastery
+  expect:
+    elicit-individually-first: excluded
+    choose-group-worthy-task: untested-default
+    individual-learning-reward: excluded
+    structure-peer-tutoring: evidence-supported-in-scope
+    individual-check-and-adapt: untested-default
+    asynchronous-role-support: evidence-supported-in-scope
+- id: no-accountability-brief
+  label: 'Invented opposing test brief: a classroom group task with a strong group product but no individual check stated.'
+  values:
+    starting_response: individual-response
+    setting: classroom
+    group_format: groups
+    group_duration: single-session
+    age_band: adolescent
+    knowledge_type: concept
+    individual_check: group-product
+    check_horizon: immediate
+    reward_basis: single-product
+    accountability_scheme: unstated
+    valued_goal: group-grade
+  expect:
+    individual-learning-reward: refuse
+    individual-check-and-adapt: refuse
+    choose-group-worthy-task: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the starting observation, setting, format, duration, age, objective, check, reward
+    scheme and accountability.
+  values: {}
+  expect:
+    elicit-individually-first: elicit
+    choose-group-worthy-task: elicit
+    individual-learning-reward: elicit
+    structure-peer-tutoring: elicit
+    individual-check-and-adapt: elicit
+    asynchronous-role-support: elicit
+criterion:
+  match:
+  - knowledge_type
+  - individual_check
+  - check_horizon
+  source:
+    anchor: Sequence and conditional policy
+    quote: Use a new task aligned with the objective, under the agreed aids

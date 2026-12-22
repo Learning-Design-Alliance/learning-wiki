@@ -1,0 +1,493 @@
+# Contract view of patterns/creative-thinking-development-sequence.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: creative-thinking-development-sequence
+view: pattern/creative-thinking-development-sequence
+role: operation
+revision: 91be02fc1066ee50020b9f9a1ffe8af8243b2a8b
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling learners `novice` or "uncreative".
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - complex-skill
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: The brief is a content `procedure` or `skill` with one correct method
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace`)
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: how much time and how many sessions are available
+  target_component:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - fluency
+    - flexibility
+    - originality
+    - elaboration
+    - product-quality
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'The target: more ideas (fluency), more kinds of ideas (flexibility), rarer ideas (originality), more developed
+        ideas (elaboration), a better product against criteria, or content learning through a creative task.'
+  problem_openness:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    local: true
+    domain:
+    - many-valid-solutions
+    - one-defensible-answer
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Check that the problem is open: if it has one defensible answer, the generate and converge phases have nothing
+        to work on.'
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` in the lesson or `delayed`)
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - near-transfer
+    - far-transfer
+    - conceptual-understanding
+    - skill-performance
+    - other
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: counts and categories of ideas, a rubric on the product, a new open task answered alone
+  group_mode:
+    dimension: conditions
+    premise: choice
+    field: setting
+    local: true
+    domain:
+    - individual-first
+    - group-first
+    source:
+      anchor: Sequence and conditional policy
+      quote: Have each learner produce many varied ideas or hypotheses alone first, then add to a shared list in a pair or
+        small group.
+  criteria_status:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - stated
+    - missing
+    source:
+      anchor: Sequence and conditional policy
+      quote: Record the problem as posed and the criteria you will use at the end
+  materials_for_testing:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: materials or tools for trying ideas out
+  support_phase:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - early
+    - middle
+    - late
+    source:
+      anchor: Sequence and conditional policy
+      quote: In early sessions, give the problem, a quantity target, role or turn structure, and the criteria.
+constraints:
+  open-problem-required:
+    kind: normative
+    require:
+      slot: problem_openness
+      in:
+      - many-valid-solutions
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Check that the problem is open: if it has one defensible answer, the generate and converge phases have nothing
+        to work on.'
+  criteria-required:
+    kind: normative
+    require:
+      slot: criteria_status
+      in:
+      - stated
+    source:
+      anchor: Sequence and conditional policy
+      quote: Record the problem as posed and the criteria you will use at the end
+actions:
+  frame-open-problem:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: problem_openness
+      in:
+      - many-valid-solutions
+    source:
+      anchor: Sequence and conditional policy
+      quote: Pose an open, ill-defined problem or phenomenon that admits many valid solutions
+    next_observation: Record the problem as posed and the criteria you will use at the end.
+  generate-many-varied-ideas:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - group_mode
+      - target_component
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Keep the individual list as the first observation before peers influence it.
+    guard:
+      all:
+      - slot: problem_openness
+        in:
+        - many-valid-solutions
+      - slot: group_mode
+        in:
+        - individual-first
+    source:
+      anchor: Sequence and conditional policy
+      quote: Have each learner produce many varied ideas or hypotheses alone first, then add to a shared list in a pair or
+        small group.
+    evidence:
+    - claim: brainstorming-improves-fluency-flexibility-originality
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: target_component
+        in:
+        - fluency
+        - flexibility
+        - originality
+    next_observation: Count ideas and categories per learner from the individual list before sharing.
+  develop-and-test-promising-ideas:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - materials_for_testing
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask each group to say why they chose the ideas they did and what a trial would show.
+    guard:
+      all:
+      - slot: problem_openness
+        in:
+        - many-valid-solutions
+      - slot: materials_for_testing
+        in:
+        - available
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners select, combine and elaborate promising ideas and try them out through investigation using Experimentation.
+    next_observation: Ask each group what a trial would show and what prompted any return to generating.
+  synthesize-creative-product:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    guard:
+      all:
+      - slot: problem_openness
+        in:
+        - many-valid-solutions
+      - slot: criteria_status
+        in:
+        - stated
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners synthesize the selected ideas into a tangible product or solution with Product.
+    next_observation: Require that the product show which ideas it drew on and which it dropped.
+  evaluate-and-revise:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - criteria_status
+      - outcome
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Appraise products against stated criteria
+    guard:
+      all:
+      - slot: criteria_status
+        in:
+        - stated
+      - slot: outcome
+        in:
+        - immediate-performance
+        - near-transfer
+        - far-transfer
+        - skill-performance
+        - other
+    source:
+      anchor: Sequence and conditional policy
+      quote: Appraise products against stated criteria, using Formative Assessment from peers, the instructor or the learners'
+        own checks, and give time to revise.
+    next_observation: Score the ideas, the product and a new task alone, by component.
+  add-generation-support:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: target_component
+        in:
+        - fluency
+        - flexibility
+        - originality
+      - slot: support_phase
+        in:
+        - early
+    source:
+      anchor: Fitting the design to a situation
+      quote: Prioritise the generate phase with a quantity target and a problem with several correct answers
+    next_observation: Count ideas and categories per learner from the individual list before sharing.
+  compare-rounds-before-blaming-design:
+    status: evidence-supported
+    roles:
+    - evidential
+    - informational
+    observation:
+      reads:
+      - outcome
+      when: after
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Compare idea counts across rounds before assuming the lesson design is the cause.
+    guard:
+      all:
+      - slot: target_component
+        in:
+        - fluency
+      - slot: duration
+        in:
+        - days-weeks
+        - term-plus
+    source:
+      anchor: Sequence and conditional policy
+      quote: Compare idea counts across rounds before assuming the lesson design is the cause.
+    evidence:
+    - claim: dbl-case-generating-alternatives-difficulties
+      marker: -W
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    next_observation: Compare idea counts across rounds before assuming the lesson design is the cause.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The product or new open task met the locally stated criteria; completing the phases is not evidence that creative
+      thinking has improved.
+    records:
+    - criteria_status: stated
+      outcome_timing: immediate
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue through the arc or a bounded loop between developing and generating.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page leaves the response-dependent policy and phase timings as untested proposals.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use a configuration for procedural fluency when the content has one correct method.
+  time_or_attempt_limit:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: The page gives lesson and multi-lesson durations but does not state a stop rule for the sequence.
+loop:
+  nontermination_possible: true
+  note: The page permits a return to idea generation when a trial suggests a new idea, but gives no stopping threshold.
+diagnoses:
+- observation: Few ideas, or all variants of the first one
+  rivals:
+  - the problem is not open
+  - learners assumed the problem had restrictive rules
+  - the same kind of challenge was repeated
+  discriminating: Count ideas and categories per learner from the individual list before sharing; ask what rules learners
+    assumed the problem had.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Count ideas and categories per learner from the individual list before sharing; ask what rules learners assumed
+      the problem had.
+- observation: Many ideas, but the group drops them all and builds the obvious one
+  rivals:
+  - selection criteria rewarded safe solutions
+  - the group did not consider the unusual ideas
+  - the ideas were not developed or tested
+  discriminating: Ask which ideas were considered at selection and what reason ended each.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask which ideas were considered at selection and what reason ended each.
+- observation: Idea counts rise but products or later open tasks do not change
+  rivals:
+  - generation improved without product improvement
+  - the product criteria did not measure the target component
+  - the new task differs from the practiced task
+  discriminating: Score the ideas, the product and a new task alone, by component.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Score the ideas, the product and a new task alone, by component.
+gaps:
+- The page leaves the five-phase arc and the divergent-then-convergent ordering untested.
+- The proposed dose and phase proportions are untested.
+- The page gives no threshold for a quantity target, product quality, or sufficient evidence.
+- The page gives no stop rule for bounded loops between idea generation and development.
+- The page gives no validated rubric for product criteria.
+- The page leaves the group size and the number of sessions as local decisions.
+- The page does not state a delayed-creativity effect from in-lesson idea counts.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a classroom open problem with an individual-first generation phase, available materials, stated
+    criteria, a fluency target and immediate product observation.'
+  values:
+    expertise: novice
+    knowledge_type: concept
+    setting: classroom
+    duration: single-session
+    target_component: fluency
+    problem_openness: many-valid-solutions
+    outcome_timing: immediate
+    outcome: immediate-performance
+    group_mode: individual-first
+    criteria_status: stated
+    materials_for_testing: available
+    support_phase: early
+  expect:
+    frame-open-problem: untested-default
+    generate-many-varied-ideas: evidence-supported-in-scope
+    develop-and-test-promising-ideas: untested-default
+    synthesize-creative-product: untested-default
+    evaluate-and-revise: untested-default
+    add-generation-support: untested-default
+    compare-rounds-before-blaming-design: excluded
+- id: procedure-opposing-brief
+  label: 'Invented opposing test brief: a procedure with one correct method and no open problem.'
+  values:
+    expertise: novice
+    knowledge_type: procedure
+    setting: classroom
+    duration: single-session
+    target_component: product-quality
+    problem_openness: one-defensible-answer
+    outcome_timing: immediate
+    outcome: skill-performance
+    group_mode: individual-first
+    criteria_status: missing
+    materials_for_testing: unavailable
+    support_phase: early
+  expect:
+    frame-open-problem: refuse
+    generate-many-varied-ideas: refuse
+    develop-and-test-promising-ideas: refuse
+    synthesize-creative-product: refuse
+    evaluate-and-revise: refuse
+    add-generation-support: refuse
+    compare-rounds-before-blaming-design: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the problem openness, target, timing, criteria, group mode, materials and duration.
+  values: {}
+  expect:
+    frame-open-problem: elicit
+    generate-many-varied-ideas: elicit
+    develop-and-test-promising-ideas: elicit
+    synthesize-creative-product: elicit
+    evaluate-and-revise: elicit
+    add-generation-support: elicit
+    compare-rounds-before-blaming-design: elicit

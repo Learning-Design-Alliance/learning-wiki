@@ -1,0 +1,514 @@
+# Contract view of patterns/research-integrated-teaching.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: research-integrated-teaching
+view: pattern/research-integrated-teaching
+role: operation
+revision: f24afcf17545467e27ded86e4e8499ac7366e9ad
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling students `novice` or `advanced`.
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Learner and starting observation
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`)
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: weeks available
+  goal_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - metacognitive-strategy
+    - attitude-motivation
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: applying a `concept` or `procedure`, a `skill` such as design or analysis
+  artifact_purpose:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - method-application
+    - research-process-insight
+    - research-integrity
+    - publishable-product
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What the artifact is for: applying a `concept` or `procedure`, a `skill` such as design or analysis, interest
+        in research, insight into the research process, research integrity, or a publishable product.'
+  unaided_method:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - can-perform
+    - cannot-perform
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: a short unaided task on the core method is the cheapest observation
+  cohort_size:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - small
+    - hundreds
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: cohort size
+  supervisors:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - available
+    - unavailable
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: who supervises
+  artifact_status:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - required
+    - voluntary
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Decide in advance whether the artifact is required or voluntary with credit, and say so to students.
+  ai_status:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - permitted
+    - not-permitted
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether AI tools are permitted
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - near-transfer
+    - conceptual-understanding
+    - skill-performance
+    - motivation-affect
+    - assessment-accuracy
+    - other
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'The observation that will show it: the artifact scored against a rubric, an unaided task on the methods, a survey
+        of what students say they learned'
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` at course end or `delayed`)
+  limits_objective:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - included
+    - omitted
+    source:
+      anchor: Sequence and conditional policy
+      quote: Use at least one task that makes students judge when a method does not apply
+actions:
+  foundations-with-worked-example:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - unaided_method
+      - expertise
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Close the phase with a short unaided task on the method and record what students can do alone.
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+        - advanced
+        - mixed
+        - '?'
+      - slot: goal_type
+        in:
+        - procedure
+        - concept
+        - principle
+        - complex-skill
+      - slot: outcome
+        in:
+        - near-transfer
+    source:
+      anchor: Sequence and conditional policy
+      quote: Include at least one worked example of the method as applied.
+    evidence:
+    - claim: worked-examples-improve-near-transfer-research-methods
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - near-transfer
+    next_observation: a short unaided task on the method
+  guided-research-practice:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - unaided_method
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Early tasks give the steps, prompts and a worked example. Later tasks remove the steps
+    guard:
+      all:
+      - slot: unaided_method
+        in:
+        - can-perform
+        - cannot-perform
+      - slot: duration
+        in:
+        - days-weeks
+        - term-plus
+        - mixed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Give structured, research-shaped problems (worksheets, computer exercises, homework) that combine several methods
+        and data representations.
+    next_observation: Ask students to state a limitation of the result.
+  add-limits-prompt:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - limits_objective
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: ask them to state a limitation of the result
+    guard:
+      slot: limits_objective
+      in:
+      - included
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add an explicit task or rubric line on limitations; do not rely on practice alone
+    evidence:
+    - claim: interactive-elements-fail-method-limitations-objective
+      marker: -M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: limits_objective
+        in:
+        - included
+    next_observation: Check whether the student identifies when the method does not apply.
+  independent-research-production:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: artifact_status
+        in:
+        - required
+        - voluntary
+      - slot: duration
+        in:
+        - days-weeks
+        - term-plus
+        - mixed
+      - slot: supervisors
+        in:
+        - available
+        - unavailable
+    source:
+      anchor: Sequence and conditional policy
+      quote: Students carry out a small original study, experiment series or proposal on a question open to them.
+    next_observation: Collect the question, plan and draft at the fixed checkpoints.
+  report-with-feedback:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - outcome
+      - timing
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Compare what students can do on an unaided task with what the artifact shows.
+    guard:
+      all:
+      - slot: outcome
+        in:
+        - immediate-performance
+        - near-transfer
+        - conceptual-understanding
+        - skill-performance
+        - assessment-accuracy
+        - other
+      - slot: timing
+        in:
+        - immediate
+        - delayed
+    source:
+      anchor: Phases and elements
+      quote: Students write up or present the research artifact and receive feedback or credit on the research attempt.
+    next_observation: Compare the artifact rubric with an unaided method task.
+  scale-data-collection:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - classroom
+      - slot: cohort_size
+        in:
+        - hundreds
+      - slot: duration
+        in:
+        - days-weeks
+    source:
+      anchor: Fitting the design to a situation
+      quote: Divide the data collection among students so that each carries a share
+    evidence:
+    - claim: large-cohort-early-research-course-feasibility
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: cohort_size
+        in:
+        - hundreds
+    next_observation: Count supervisors, data sources and weeks available.
+exits:
+  brief-established:
+    kind: continue
+    asserts_criterion: false
+    note: The design brief has the requested starting observation, artifact purpose and scale information.
+  artifact-reviewed:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The artifact has been scored and compared with an unaided method task; this is a local observation, not evidence
+      that the full sequence was tested.
+    records:
+    - outcome: skill-performance
+  unsupported-or-unclear:
+    kind: unknown
+    asserts_criterion: false
+  declined-artifact:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page gives observations and proposed adaptations but does not state a general stop rule for revising guided practice
+    or support.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Compare what students can do on an unaided task with what the artifact shows.
+diagnoses:
+- observation: Students complete guided tasks but cannot start the open question
+  rivals:
+  - the guided tasks left no choice
+  - students lack a method prerequisite
+  - the open question is insufficiently supported
+  discriminating: Ask a few students to say what they would do first, and whether the guided tasks ever left a choice to them.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask a few students to say what they would do first, and whether the guided tasks ever left a choice to them.
+- observation: Artifact quality is strong, unaided method task is weak
+  rivals:
+  - students worked in groups
+  - students used outside tools such as AI
+  - the artifact measures supported performance rather than unaided competence
+  discriminating: Compare artifact criteria with the step 1 task, and check whether students worked in groups or used outside
+    tools such as AI.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare artifact criteria with the step 1 task, and check whether students worked in groups or used outside tools
+      such as AI.
+- observation: Few students attempt a voluntary research task
+  rivals:
+  - time stopped participation
+  - the payoff was unclear
+  - students had no starting idea
+  discriminating: 'Ask non-participants (anonymously) what stopped them: time, unclear payoff, or no starting idea.'
+  source:
+    anchor: Sequence and conditional policy
+    quote: 'Ask non-participants (anonymously) what stopped them: time, unclear payoff, or no starting idea.'
+gaps:
+- The page leaves phase lengths unstated as tested parameters; the proposed dose is an untested design proposal.
+- No claim tests Research-Integrated Teaching as a whole, or the ordering of its four phases against another order.
+- No general stop rule is stated for the adaptation loop.
+- The page does not establish that a research artifact produces later research careers.
+- The page does not specify a universal cohort-size threshold, supervisor ratio, or minimum duration.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a postsecondary classroom course with novice learners, a procedure goal, a near-transfer outcome,
+    a required artifact, available supervisors, and a large cohort.'
+  values:
+    expertise: novice
+    population_band: postsecondary
+    setting: classroom
+    duration: days-weeks
+    goal_type: procedure
+    artifact_purpose: method-application
+    unaided_method: cannot-perform
+    cohort_size: hundreds
+    supervisors: available
+    artifact_status: required
+    ai_status: permitted
+    outcome: near-transfer
+    timing: immediate
+    limits_objective: included
+  expect:
+    foundations-with-worked-example: evidence-supported-in-scope
+    guided-research-practice: untested-default
+    add-limits-prompt: evidence-supported-in-scope
+    independent-research-production: untested-default
+    report-with-feedback: untested-default
+    scale-data-collection: evidence-supported-in-scope
+- id: opposing-brief
+  label: 'Invented opposing test brief: an online-self-paced course with no supervisor, a verbal-association goal, a delayed
+    motivation outcome, no artifact, and no large cohort.'
+  values:
+    expertise: advanced
+    population_band: adult-workplace
+    setting: online-self-paced
+    duration: single-session
+    goal_type: verbal-association
+    artifact_purpose: method-application
+    unaided_method: can-perform
+    cohort_size: small
+    supervisors: unavailable
+    artifact_status: voluntary
+    ai_status: not-permitted
+    outcome: motivation-affect
+    timing: delayed
+    limits_objective: omitted
+  expect:
+    foundations-with-worked-example: excluded
+    guided-research-practice: excluded
+    add-limits-prompt: excluded
+    independent-research-production: excluded
+    report-with-feedback: excluded
+    scale-data-collection: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, setting, goal, artifact purpose, scale, supervision, outcome and
+    timing.
+  values: {}
+  expect:
+    foundations-with-worked-example: elicit
+    guided-research-practice: elicit
+    add-limits-prompt: elicit
+    independent-research-production: elicit
+    report-with-feedback: elicit
+    scale-data-collection: elicit

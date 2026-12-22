@@ -1,0 +1,541 @@
+# Contract view of principles/observationshadowing.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--observationshadowing
+view: principle/observationshadowing
+role: principle
+revision: f769aade77238cbf7bf9cdfac82e9ffa657ea78a
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: For a learner who is new to a practice (a `novice` on the `complex-skill` the practice involves
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - complex-skill
+    - concept
+    - procedure
+    - principle
+    - metacognitive-strategy
+    source:
+      anchor: Conditional relationship
+      quote: a `novice` on the `complex-skill` the practice involves
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: often an `adult` in the `postsecondary` or `adult-workplace` band
+  focus:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - stated
+    - unstated
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give two to four specific things to watch for, in writing, before the observation.
+  separated_record:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Use a record that separates what was seen from what it means.
+  explanation_prompt:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Ask the observer to explain, not only to report.
+  debrief:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - same-day-responsive
+    - unavailable
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Debrief the same day where possible, 15–30 minutes, with someone who knows the practice, responding to what this
+        observer noticed and missed.
+  own_attempt:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - within-week
+    - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Follow observation with the learner's own attempt within the same week.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - immediate-performance
+    - near-transfer
+    - delayed-retention
+    - skill-performance
+    source:
+      anchor: Conditional relationship
+      quote: what the learner notices and can explain in that practice (`conceptual-understanding` of its cues and decisions),
+        and their readiness for their own next performance (`immediate-performance`, `near-transfer` to their own attempt).
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: Whether the gain holds at `delayed-retention` or in independent practice is not settled here.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - workplace-clinical
+    - online-self-paced
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`online-self-paced`, recordings only, no one to debrief'
+  access_consent:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - settled
+    - unsettled
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Settle access, consent and confidentiality before the first visit.
+constraints:
+  access-consent-confidentiality:
+    kind: normative
+    require:
+      slot: access_consent
+      in:
+      - settled
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Settle access, consent and confidentiality before the first visit.
+  no-debrief-fallback:
+    kind: normative
+    require:
+      slot: debrief
+      in:
+      - same-day-responsive
+      - unavailable
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if no one who knows the practice can debrief, give the observer a short written account of the decisions at stake
+        (or an annotated recording) to compare their record against
+actions:
+  focus-and-separated-record:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - focus
+      - separated_record
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: The focus, the record and the debrief follow from this choice.
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+      - slot: focus
+        in:
+        - stated
+      - slot: separated_record
+        in:
+        - present
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Use a record that separates what was seen from what it means.
+    next_observation: Record which moments were written down, whether what happened was separated from what it was taken to
+      mean, and which decisions were named.
+  explain-and-debrief:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - explanation_prompt
+      - debrief
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: After each observed segment, or at the end of a shadowing block, the observer writes or says in a sentence
+          or two why the performer acted as they did
+    guard:
+      all:
+      - slot: explanation_prompt
+        in:
+        - present
+      - slot: debrief
+        in:
+        - same-day-responsive
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Debrief the same day where possible, 15–30 minutes, with someone who knows the practice, responding to what this
+        observer noticed and missed.
+    evidence:
+    - claim: self-explanation-improves-conceptual-understanding
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: outcome
+          in:
+          - conceptual-understanding
+        - slot: timing
+          in:
+          - immediate
+    - claim: contingent-scaffolding-improves-learning
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: debrief
+        in:
+        - same-day-responsive
+    next_observation: Compare the observer's explanation with the performer's account and record what the observer noticed
+      and missed.
+  authentic-video-sequence:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - expertise
+      - population_band
+      when: during
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Start with recorded or simplified practice, then move to authentic practice, then live.
+    guard:
+      all:
+      - slot: population_band
+        in:
+        - pre-k-12
+      - slot: knowledge_type
+        in:
+        - complex-skill
+      - slot: expertise
+        in:
+        - novice
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Early sessions use short recordings (5–15 minutes) that can be paused and replayed, or a simplified scenario;
+        then authentic recordings of real practice; then live shadowing.
+    evidence:
+    - claim: av-outperforms-vs-total-observation-score
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    - claim: av-advantage-analysis-support-dimensions
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Score the learner's observation assignment for description, analysis and suggested support.
+  own-attempt:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - own_attempt
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: What can be observed is the observer's record and talk
+    guard:
+      all:
+      - slot: own_attempt
+        in:
+        - within-week
+      - slot: outcome
+        in:
+        - immediate-performance
+        - near-transfer
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Follow observation with the learner's own attempt within the same week.
+    next_observation: Observe whether the learner uses the named decisions in their own attempt, with support and then without.
+  written-key-fallback:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: debrief
+        in:
+        - unavailable
+      - slot: separated_record
+        in:
+        - present
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if no one who knows the practice can debrief, give the observer a short written account of the decisions at stake
+        (or an annotated recording) to compare their record against
+    next_observation: Compare the observer's record with the short written account or annotated recording.
+  advanced-self-focus:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: focus
+        in:
+        - stated
+    source:
+      anchor: Fitting the design to a situation
+      quote: Let them set their own focus, observe whole live performances, and compare directly with their own practice
+    evidence:
+    - claim: expertise-reversal-effect
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: expertise
+        in:
+        - advanced
+    next_observation: Record the learner's chosen focus and compare the observed performance directly with the learner's own
+      practice.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner named and explained cues or decisions and made an own attempt at the stated horizon; this is a local
+      criterion, not proof that shadowing caused a later performance change.
+  orientation_only:
+    kind: alternate_route
+    asserts_criterion: false
+    note: If no attempt by the learner can follow, treat the observation as orientation and do not expect a change in performance.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The record or debrief does not establish whether the observer read the decisions correctly or whether their own
+      performance will change.
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  budget_slot: own_attempt
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move a learner on when, on two consecutive observations, their record names the decision points the debriefer
+        would name and gives a reason the debriefer accepts for at least two of them.
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if no attempt by the learner can follow, treat the observation as orientation and do not expect a change in performance
+  note: The page gives a default arc of four to six observation sessions, but states that the session counts, block lengths
+    and threshold are untested proposals.
+diagnoses:
+- observation: The record is full of what happened, with nothing on why
+  rivals:
+  - Description is easier than analysis for a newcomer
+  - the focus asked for events, not decisions
+  - the observer does not yet know the practice's reasons
+  discriminating: Ask, for one recorded moment, "what might the performer have been noticing?", and compare with the performer's
+    own account.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask, for one recorded moment, "what might the performer have been noticing?", and compare with the performer's
+      own account.
+- observation: Names the right decisions in the debrief, then does not use them in their own attempt
+  rivals:
+  - Recognising a decision is not making it
+  - too long between observation and attempt
+  - the attempt's setting differs
+  discriminating: Shorten the gap; give a rehearsal of the one decision; record whether it appears with support, then without.
+  source:
+    anchor: Observation, state and explanation
+    quote: Shorten the gap; give a rehearsal of the one decision; record whether it appears with support, then without.
+- observation: Copies the observed performer's habits, including idiosyncratic or poor ones
+  rivals:
+  - One performer only, so personal style and practice cannot be told apart
+  - nothing in the debrief marked what was idiosyncratic
+  discriminating: Arrange a second performer doing the same work, and ask what both did and where they differed.
+  source:
+    anchor: Observation, state and explanation
+    quote: Arrange a second performer doing the same work, and ask what both did and where they differed.
+gaps:
+- No claim tests shadowing or peer observation directly.
+- No study compares shadowing or peer observation with an alternative of matched time, or focused with unfocused observation.
+- The page establishes no length of observation, no number of sessions, no order of material and no point at which observation
+  should give way to practice.
+- The session counts, block lengths and threshold here are untested proposals.
+- Whether the gain holds at delayed-retention or in independent practice is not settled here.
+- No stop rule is stated for repeated observation and debrief cycles beyond the local two-consecutive-observation progression
+  proposal.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice adult-workplace learner watches authentic complex practice with a written focus, a
+    separated record, a same-day responsive debrief and an own attempt within the week.'
+  values:
+    expertise: novice
+    knowledge_type: complex-skill
+    population_band: adult-workplace
+    focus: stated
+    separated_record: present
+    explanation_prompt: present
+    debrief: same-day-responsive
+    own_attempt: within-week
+    outcome: near-transfer
+    timing: immediate
+    access_consent: settled
+  expect:
+    focus-and-separated-record: untested-default
+    explain-and-debrief: extrapolated
+    authentic-video-sequence: excluded
+    own-attempt: untested-default
+    written-key-fallback: excluded
+    advanced-self-focus: excluded
+- id: advanced-opposing-brief
+  label: 'Invented opposing test brief: an advanced practitioner chooses a self-directed focus and compares a whole live performance
+    with their own practice.'
+  values:
+    expertise: advanced
+    knowledge_type: complex-skill
+    population_band: adult-workplace
+    focus: stated
+    separated_record: present
+    explanation_prompt: absent
+    debrief: unavailable
+    own_attempt: absent
+    outcome: conceptual-understanding
+    timing: immediate
+    access_consent: settled
+  expect:
+    focus-and-separated-record: excluded
+    explain-and-debrief: excluded
+    authentic-video-sequence: excluded
+    own-attempt: excluded
+    written-key-fallback: untested-default
+    advanced-self-focus: evidence-supported-in-scope
+- id: withheld-brief
+  label: Invented test brief withholding expertise, goal, population, focus, record, debrief, attempt, outcome and access
+    conditions.
+  values: {}
+  expect:
+    focus-and-separated-record: elicit
+    explain-and-debrief: elicit
+    authentic-video-sequence: elicit
+    own-attempt: elicit
+    written-key-fallback: elicit
+    advanced-self-focus: elicit
+- id: no-debrief-brief
+  label: 'Invented test brief: a novice learner has a stated focus and separated record but no person available to debrief.'
+  values:
+    expertise: novice
+    knowledge_type: complex-skill
+    population_band: adult-workplace
+    focus: stated
+    separated_record: present
+    explanation_prompt: present
+    debrief: unavailable
+    own_attempt: absent
+    outcome: conceptual-understanding
+    timing: immediate
+    access_consent: settled
+  expect:
+    focus-and-separated-record: untested-default
+    explain-and-debrief: excluded
+    authentic-video-sequence: excluded
+    own-attempt: excluded
+    written-key-fallback: untested-default
+    advanced-self-focus: excluded
+criterion:
+  match:
+  - outcome
+  - timing
+  - own_attempt
+  source:
+    anchor: Observation, state and explanation
+    quote: A full record shows attention; it does not show that the observer read the decisions correctly, and a fluent debrief
+      does not show that their own performance will change.

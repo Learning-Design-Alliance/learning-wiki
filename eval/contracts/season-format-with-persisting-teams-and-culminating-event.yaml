@@ -1,0 +1,534 @@
+# Contract view of patterns/season-format-with-persisting-teams-and-culminating-event.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: season-format-with-persisting-teams-and-culminating-event
+view: pattern/season-format-with-persisting-teams-and-culminating-event
+role: operation
+revision: e3323d16e860af3f3410fec632eda7caebae25f2
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  unit_duration:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    domain:
+    - days-weeks
+    - term-plus
+    source:
+      anchor: Description and scope
+      quote: A reusable policy for running a multi-week unit as a season
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - workplace-clinical
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `workplace`)
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` at the skill and at running a round
+  target_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - procedure
+    - concept
+    - complex-skill
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: a `skill`, a `procedure`, a `concept` applied in play, decision-making, responsibility, enjoyment or team functioning
+  task_scorable:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the task can be scored in a round by learners
+  persistence_needed:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Choosing configurations from evidence
+      quote: Persisting teams are therefore justified here by what the season needs (records, rotating duties, a team to compete
+        as), not by a knowledge gain.
+  sessions_per_week:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - one
+    - two-or-more
+    source:
+      anchor: Fitting the design to a situation
+      quote: Only one session per week is available (`classroom`)
+  individual_followup:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - included
+    - omitted
+    source:
+      anchor: Sequence and conditional policy
+      quote: Follow the event with an individual observation of the target skill or task done alone
+  outcome_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate`, end of season, or `delayed`)
+  role_rotation:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - planned
+    - not-planned
+    source:
+      anchor: Sequence and conditional policy
+      quote: Plan a rotation so that every learner holds several roles before the final event.
+  team_size:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - four
+    - other
+    source:
+      anchor: Choosing configurations from evidence
+      quote: It fits the four duty roles named in this pattern
+entry:
+  all:
+  - slot: unit_duration
+    in:
+    - days-weeks
+    - term-plus
+  - slot: task_scorable
+    in:
+    - true
+  - slot: role_rotation
+    in:
+    - planned
+constraints:
+  scorable-round:
+    kind: normative
+    require:
+      slot: task_scorable
+      in:
+      - true
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to a multi-week unit with persisting teams and scorable rounds.
+  multi-week-unit:
+    kind: normative
+    require:
+      slot: unit_duration
+      in:
+      - days-weeks
+      - term-plus
+    source:
+      anchor: Elements and limits
+      quote: It is not a fit for a single session
+actions:
+  form-persisting-teams-and-roles:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - learner_expertise
+      - role_rotation
+      - team_size
+      when: before
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: One option is to take a first observation of each learner's skill and use it to balance teams and place roles.
+    guard:
+      all:
+      - slot: persistence_needed
+        in:
+        - true
+      - slot: role_rotation
+        in:
+        - planned
+    source:
+      anchor: Sequence and conditional policy
+      quote: Form teams that stay together for the whole season. Assign differentiated duty roles (coach, referee, scorekeeper,
+        manager) with a written description of each.
+    evidence:
+    - claim: teams-confirmed-ctf-role-assignment-accuracy
+      marker: +W
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: role_rotation
+        in:
+        - planned
+    next_observation: Record who holds which role in which week.
+  train-with-named-roles:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - learner_expertise
+      - target_type
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Later, the coach role leads practice and the teacher observes and prompts.
+    guard:
+      all:
+      - slot: task_scorable
+        in:
+        - true
+      - slot: target_type
+        in:
+        - procedure
+        - complex-skill
+    source:
+      anchor: Sequence and conditional policy
+      quote: Teams run practice sessions on the skills and tactics needed in competition. Give each session a stated goal,
+        small groups and named roles.
+    evidence:
+    - claim: tactical-team-building-improves-role-clarity-and-identification
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: target_type
+        in:
+        - complex-skill
+    next_observation: Compare the written session goal with what teams did.
+  begin-teacher-co-officiated-rounds:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - learner_expertise
+      - task_scorable
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Begin with short, low-stakes rounds in which the teacher co-officiates
+    guard:
+      all:
+      - slot: task_scorable
+        in:
+        - true
+      - slot: learner_expertise
+        in:
+        - novice
+        - intermediate
+    source:
+      anchor: Sequence and conditional policy
+      quote: Begin with short, low-stakes rounds in which the teacher co-officiates, then move officiating fully to the duty
+        team.
+    next_observation: Compare the duty team's scores with the teacher's.
+  run-scheduled-rounds-and-records:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - task_scorable
+      - role_rotation
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: A duty team officiates, scores and keeps season records
+    guard:
+      all:
+      - slot: task_scorable
+        in:
+        - true
+      - slot: role_rotation
+        in:
+        - planned
+    source:
+      anchor: Sequence and conditional policy
+      quote: Teams meet in scheduled rounds. A duty team officiates, scores and keeps season records
+    evidence:
+    - claim: team-management-plan-perception
+      marker: ~M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - online-instructor-led
+    next_observation: Keep a visible results table and a simple written record of who did which duty.
+  hold-culminating-event-and-followup:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - individual_followup
+      - outcome_horizon
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Follow the event with an individual observation of the target skill or task done alone
+    guard:
+      all:
+      - slot: individual_followup
+        in:
+        - included
+      - slot: task_scorable
+        in:
+        - true
+    source:
+      anchor: Sequence and conditional policy
+      quote: Hold a final tournament or showcase with awards that concludes and celebrates the season.
+    next_observation: Compare individual performance alone at the end with team results.
+  add-focused-practice-for-execution:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: target_type
+        in:
+        - complex-skill
+      - slot: individual_followup
+        in:
+        - included
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add focused practice beyond the season routine and track execution separately from decisions
+    evidence:
+    - claim: tgfu-se-game-performance-decision-making-only
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: target_type
+        in:
+        - complex-skill
+    next_observation: Track execution separately from decisions.
+  use-knowledge-application-cautiously:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: target_type
+        in:
+        - concept
+      - slot: persistence_needed
+        in:
+        - true
+    source:
+      anchor: Fitting the design to a situation
+      quote: Persisting teams are not shown to help; use the season only if rounds are a meaningful application
+    evidence:
+    - claim: permanent-vs-temporary-teams-no-dktest-difference
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: target_type
+        in:
+        - concept
+    next_observation: Check whether rounds are a meaningful application.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Individual follow-up observation and the recorded outcome at the stated horizon. This is a local criterion, not
+      evidence that the season as a whole caused learning.
+    records:
+    - task_scorable: true
+      individual_followup: included
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue through training and scheduled competitive rounds.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use another design when the task cannot be turned into a performance or task that learners can score.
+  declined:
+    kind: decline
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page describes repeated training, rounds and observations but does not state a complete stop rule for the conditional
+    policy.
+  stops:
+  - kind: budget-or-consent
+    source:
+      anchor: Sequence and conditional policy
+      quote: Hold a final tournament or showcase with awards that concludes and celebrates the season.
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Follow the event with an individual observation of the target skill or task done alone
+diagnoses:
+- observation: Rounds stall or records are wrong
+  rivals:
+  - unclear rules
+  - weak role holders
+  - scoring procedure is too complex
+  discriminating: Ask each role holder to explain their duty without notes; compare the duty team's scores with the teacher's.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask each role holder to explain their duty without notes; compare the duty team's scores with the teacher's.
+- observation: One or two teams win every round and others disengage
+  rivals:
+  - competition is affecting learning processes
+  - team imbalance
+  - learners' valued goals differ from winning
+  discriminating: Ask learners privately what they want from the season; compare participation logs by team.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask learners privately what they want from the season; compare participation logs by team.
+- observation: Season records look good but individual follow-up is weak
+  rivals:
+  - team results do not represent individual performance
+  - task management or global performance was not retained
+  - the final event was too narrow
+  discriminating: Compare individual performance alone at the end with team results.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare individual performance alone at the end with team results.
+gaps:
+- No claim in this wiki tests the season format as a whole.
+- No claim in this wiki tests any one phase on its own.
+- The page gives no fixed season length, team size or standings rule.
+- The proposed proportions of training, rounds and the culminating event are a design guess.
+- The page gives no stop rule for the conditional policy before the culminating event.
+- The page does not give evidence that awards, persisting teams or the culminating event cause learning.
+- The page does not provide a tested dose for a classroom season.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a term-plus classroom unit with scorable rounds, planned role rotation, complex-skill target,
+    two or more sessions per week, and individual follow-up.'
+  values:
+    unit_duration: term-plus
+    setting: classroom
+    learner_expertise: intermediate
+    target_type: complex-skill
+    task_scorable: true
+    persistence_needed: true
+    sessions_per_week: two-or-more
+    individual_followup: included
+    outcome_horizon: delayed
+    role_rotation: planned
+    team_size: four
+  expect:
+    form-persisting-teams-and-roles: evidence-supported-in-scope
+    train-with-named-roles: evidence-supported-in-scope
+    begin-teacher-co-officiated-rounds: untested-default
+    run-scheduled-rounds-and-records: extrapolated
+    hold-culminating-event-and-followup: untested-default
+    add-focused-practice-for-execution: evidence-supported-in-scope
+    use-knowledge-application-cautiously: excluded
+- id: knowledge-only-brief
+  label: 'Invented opposing test brief: a term-plus classroom unit whose only aim is knowledge gain on a concept, with no
+    meaningful application in rounds.'
+  values:
+    unit_duration: term-plus
+    setting: classroom
+    learner_expertise: advanced
+    target_type: concept
+    task_scorable: true
+    persistence_needed: true
+    sessions_per_week: two-or-more
+    individual_followup: included
+    outcome_horizon: immediate
+    role_rotation: planned
+    team_size: other
+  expect:
+    form-persisting-teams-and-roles: evidence-supported-in-scope
+    train-with-named-roles: excluded
+    begin-teacher-co-officiated-rounds: excluded
+    run-scheduled-rounds-and-records: extrapolated
+    hold-culminating-event-and-followup: untested-default
+    add-focused-practice-for-execution: excluded
+    use-knowledge-application-cautiously: evidence-supported-in-scope
+- id: withheld-brief
+  label: Invented test brief withholding the unit duration, setting, target, scorable task, persistence need, role rotation
+    and follow-up.
+  values: {}
+  expect:
+    form-persisting-teams-and-roles: elicit
+    train-with-named-roles: elicit
+    begin-teacher-co-officiated-rounds: elicit
+    run-scheduled-rounds-and-records: elicit
+    hold-culminating-event-and-followup: elicit
+    add-focused-practice-for-execution: elicit
+    use-knowledge-application-cautiously: elicit
+criterion:
+  match:
+  - target_type
+  - task_scorable
+  - outcome_horizon
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: 'The observation that will show it: individual performance on the task alone, a rubric for role performance, season
+      records, a participation log, a self-report scale, and the horizon (`immediate`, end of season, or `delayed`).'

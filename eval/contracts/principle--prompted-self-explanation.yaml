@@ -1,0 +1,406 @@
+# Contract view of principles/prompted-self-explanation.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--prompted-self-explanation
+view: principle/prompted-self-explanation
+role: principle
+revision: d63cb744b25c7ad60468b9d7703f22d29b81fb28
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  study_material:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - worked-solution
+    - text
+    - diagram
+    - own-attempt
+    source:
+      anchor: Fitting the design to a situation
+      quote: what will learners be studying when the prompt appears (a worked solution, a text, a diagram, their own attempt)?
+  goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - principle-transfer
+    - exact-recall
+    source:
+      anchor: Fitting the design to a situation
+      quote: is the goal a general principle and transfer, or exact recall of details?
+  time_condition:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - additional-time
+    - equal-fixed-time
+    source:
+      anchor: Fitting the design to a situation
+      quote: is there time to add explanation, or must it replace other practice at equal time?
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are novices with little prior knowledge of the principle
+  prompt_form:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - open
+    - assisting
+    source:
+      anchor: Default design, while the dose is untested
+      quote: For novices, give the start of the explanation or a short list of principles to choose from.
+  material_visibility:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - visible
+    - closed-book
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Let the learner see the material while explaining.
+  feedback_available:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Return feedback on the explanation where a tutor, a peer or a system can read it
+  timing:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - before-instruction
+    - during-instruction
+    - after-instruction
+    source:
+      anchor: Fitting the design to a situation
+      quote: Prompts can be placed before, during or after instruction
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - conceptual-understanding
+    - delayed-retention
+    - near-transfer
+    - far-transfer
+    source:
+      anchor: Fitting the design to a situation
+      quote: expect a moderate average gain on immediate tests
+actions:
+  prompt-principle-on-material:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: study_material
+        in:
+        - worked-solution
+        - text
+        - diagram
+      - slot: goal
+        in:
+        - principle-transfer
+      - slot: time_condition
+        in:
+        - additional-time
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add a prompt at each example asking which principle or rule justifies a step, not only what the step does
+    evidence:
+    - claim: self-explanation-improves-conceptual-understanding
+      marker: +S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    - claim: self-explanation-effective-across-instructional-conditions
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    next_observation: Record whether the explanation names the principle and whether performance transfers to a new problem.
+  assisting-prompt-for-novices:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: prompt_form
+        in:
+        - assisting
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use assisting prompts (a partial explanation with a gap to fill, or a choice among principles) rather than an
+        open "explain why"
+    evidence:
+    - claim: assisting-self-explanation-prompt-effect
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    - claim: assisting-prompts-foster-conceptual-knowledge
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: Check whether the learner selects or completes the correct principle rather than merely paraphrasing
+      the step.
+  keep-material-visible:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - material_visibility
+      when: during
+      reactive: false
+      source:
+        anchor: Observation, state and explanation
+        quote: Record what the learner wrote or said under stated conditions (prompt form, material visible or not, time allowed).
+    guard:
+      slot: material_visibility
+      in:
+      - visible
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Let the learner see the material while explaining.
+    evidence:
+    - claim: self-explanations-mediate-open-book-immediate-advantage
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    next_observation: Record the explanation with the material-visible condition and inspect whether it contains a reason.
+  use-retrieval-for-exact-recall:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: goal
+        in:
+        - exact-recall
+      - slot: outcome
+        in:
+        - delayed-retention
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use retrieval practice rather than explanation prompts
+    evidence:
+    - claim: instructional-explanations-sometimes-equal-or-better-than-self-explanation
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    next_observation: Check recall of the specified facts, details or exceptions at the delayed horizon.
+  default-one-prompt-per-example:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: study_material
+        in:
+        - worked-solution
+        - diagram
+        - text
+      - slot: time_condition
+        in:
+        - additional-time
+    source:
+      anchor: Default design, while the dose is untested
+      quote: 'Dose within a session: one prompt per worked example or per key step, not per line. Untested; the claims do
+        not compare prompt counts.'
+    next_observation: Record the number of prompts, time on task and explanation quality.
+exits:
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue prompting and observing the learner's explanation.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use retrieval practice when the goal is exact recall.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The page says that a single response does not identify a cause.
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the dose is untested
+      quote: fade the prompts once the learner's explanations name the right principle unprompted on two or three consecutive
+        examples
+  note: The page gives a proposed fading criterion but no overall session or course stop rule.
+diagnoses:
+- observation: Paraphrases the step ("then I subtracted 3") without a reason
+  rivals:
+  - Prompt read as "describe"
+  - principle unknown
+  - low effort
+  discriminating: Re-prompt with an assisting prompt naming the kind of reason; if the learner then picks the right principle,
+    the open prompt, not the knowledge, was the problem
+  source:
+    anchor: Observation, state and explanation
+    quote: Re-prompt with an assisting prompt naming the kind of reason; if the learner then picks the right principle, the
+      open prompt, not the knowledge, was the problem
+- observation: Names the right principle on studied examples, fails a changed problem
+  rivals:
+  - Principle recalled as a label tied to surface features
+  - transfer not yet built
+  discriminating: Give a problem with the same principle and different surface, and ask for the principle before the answer
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a problem with the same principle and different surface, and ask for the principle before the answer
+- observation: Gives a confident but wrong reason
+  rivals:
+  - A misconception expressed in the explanation
+  - an invented procedure
+  discriminating: Ask the learner to apply their reason to a case where it gives the wrong answer; supply the correct reason
+    afterwards
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the learner to apply their reason to a case where it gives the wrong answer; supply the correct reason afterwards
+gaps:
+- 'No tested number of prompts per session: the page says the number of prompts and the progression across sessions are untested.'
+- 'No universally specified fading threshold: the page calls two or three consecutive examples a proposal.'
+- No overall stop rule for the prompting loop.
+- No page-stated threshold for explanation quality that establishes understanding or transfer.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice studies worked solutions for principle transfer with additional time, uses assisting
+    prompts, keeps the material visible, and seeks conceptual understanding.'
+  values:
+    study_material: worked-solution
+    goal: principle-transfer
+    time_condition: additional-time
+    expertise: novice
+    prompt_form: assisting
+    material_visibility: visible
+    feedback_available: available
+    timing: before-instruction
+    outcome: conceptual-understanding
+  expect:
+    prompt-principle-on-material: evidence-supported-in-scope
+    assisting-prompt-for-novices: evidence-supported-in-scope
+    keep-material-visible: extrapolated
+    use-retrieval-for-exact-recall: excluded
+    default-one-prompt-per-example: untested-default
+- id: exact-recall-brief
+  label: 'Invented opposing test brief: a learner needs delayed recall of specific facts and details at equal fixed time.'
+  values:
+    study_material: text
+    goal: exact-recall
+    time_condition: equal-fixed-time
+    expertise: intermediate
+    prompt_form: open
+    material_visibility: visible
+    feedback_available: unavailable
+    timing: during-instruction
+    outcome: delayed-retention
+  expect:
+    prompt-principle-on-material: excluded
+    assisting-prompt-for-novices: excluded
+    keep-material-visible: extrapolated
+    use-retrieval-for-exact-recall: evidence-supported-in-scope
+    default-one-prompt-per-example: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the study material, goal, time condition, expertise, prompt form, visibility and
+    outcome.
+  values: {}
+  expect:
+    prompt-principle-on-material: elicit
+    assisting-prompt-for-novices: elicit
+    keep-material-visible: elicit
+    use-retrieval-for-exact-recall: elicit
+    default-one-prompt-per-example: elicit
+- id: equal-time-brief
+  label: 'Invented test brief: learners study elementary mathematics at equal fixed time and explanation would replace practice
+    problems.'
+  values:
+    study_material: worked-solution
+    goal: principle-transfer
+    time_condition: equal-fixed-time
+    expertise: novice
+    prompt_form: open
+    material_visibility: visible
+    feedback_available: available
+    timing: during-instruction
+    outcome: near-transfer
+  expect:
+    prompt-principle-on-material: excluded
+    assisting-prompt-for-novices: excluded
+    keep-material-visible: extrapolated
+    use-retrieval-for-exact-recall: excluded
+    default-one-prompt-per-example: excluded

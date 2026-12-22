@@ -1,0 +1,493 @@
+# Contract view of principles/rhetorical-skill-development.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--rhetorical-skill-development
+view: principle/rhetorical-skill-development
+role: principle
+revision: c3694169cf0de8737493eb4157cda1b62cbba6da
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    source:
+      anchor: Conditional relationship
+      quote: a `novice` or `intermediate` writer or speaker in the genre at hand
+  goal_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - complex-skill
+    - principle
+    source:
+      anchor: Conditional relationship
+      quote: The target is a `complex-skill` with high element interactivity
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - skill-performance
+    - near-transfer
+    source:
+      anchor: Conditional relationship
+      quote: better arguments and texts or talk better fitted to their audience (`skill-performance`, `near-transfer` to a
+        new topic or audience)
+  audience_real:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - real-reader
+    - named-described-reader
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Where the audience can be real, make it real
+  learner_adaptation:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - same-for-all-readers
+    - adapts-to-readers
+    source:
+      anchor: Fitting the design to a situation
+      quote: does the learner change anything for that reader, and can they answer one objection?
+  session_floor:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - at-least-three-days
+    - fewer-than-three-days
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: the floor of three days of instruction that every study in the strategy-instruction meta-analysis met
+  process_goal:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - process-goal
+    - outcome-goal
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: set the goal as the move ("include and answer one objection") rather than the effect ("convince the reader")
+  self_explanation:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - included
+    - omitted
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: the learner says or writes in a sentence what the move does for this reader
+  peer_rehearsal:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - included
+    - omitted
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Each draft or run-through goes to one partner who comments against the criteria
+constraints:
+  explicit-criteria:
+    kind: normative
+    require:
+      slot: learner_adaptation
+      in:
+      - same-for-all-readers
+      - adapts-to-readers
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make the criteria explicit before anyone drafts
+actions:
+  use-real-audience:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - audience_real
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: who will actually read or hear the final version, and will they reply or act on it?
+    guard:
+      slot: audience_real
+      in:
+      - real-reader
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Where the audience can be real, make it real
+    evidence:
+    - claim: authentic-audiences-improve-student-work
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    next_observation: Record the product quality for the real audience at the stated horizon.
+  named-reader-alternative:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: audience_real
+      in:
+      - named-described-reader
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if no real audience is available, use a named, described reader who will actually read the piece
+    next_observation: Ask who will actually read or hear the final version and whether they will reply or act on it.
+  teach-process-goals:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - expertise
+      - process_goal
+      when: before
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: A learner who writes with no reader in view needs one move modelled and a process goal
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+      - slot: session_floor
+        in:
+        - at-least-three-days
+      - slot: process_goal
+        in:
+        - process-goal
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For `novice` learners keep every goal a process goal for the whole course
+    evidence:
+    - claim: process-goals-outperform-outcome-goals-for-novices
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    - claim: strategy-instruction-improves-writing-quality
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: session_floor
+        in:
+        - at-least-three-days
+    next_observation: Check whether two consecutive tasks meet the evidence and opposing-view criteria without prompting.
+  set-outcome-goal-for-advanced:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - expertise
+      - learner_adaptation
+      when: before
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: one who already adapts to readers needs harder audiences and outcome goals
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: learner_adaptation
+        in:
+        - adapts-to-readers
+      - slot: process_goal
+        in:
+        - outcome-goal
+    source:
+      anchor: Fitting the design to a situation
+      quote: Drop scripted move-by-move routines; set outcome goals (the reader's response)
+    evidence:
+    - claim: process-goals-outperform-outcome-goals-for-novices
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - advanced
+    next_observation: Give a harder audience or hostile question and record the reader's response.
+  prompt-self-explanation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - self_explanation
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: Asking a learner to explain a choice also teaches it
+    guard:
+      slot: self_explanation
+      in:
+      - included
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Ask why a move works, not only for an imitation of it
+    evidence:
+    - claim: self-explanation-improves-conceptual-understanding
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    next_observation: Ask the learner to explain what the move does for this reader.
+  rehearse-with-peer:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - peer_rehearsal
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: the writer or speaker revises before the final version
+    guard:
+      slot: peer_rehearsal
+      in:
+      - included
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Rehearse at low stakes before the public or graded version
+    evidence:
+    - claim: peer-feedback-improves-writing
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    next_observation: Record what changed between versions and after which comment.
+  vary-audience-situation:
+    status: untested
+    roles:
+    - instructional
+    observation:
+      reads:
+      - learner_adaptation
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: The same text for two different audiences
+    guard:
+      slot: learner_adaptation
+      in:
+      - same-for-all-readers
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give the same message for two situations that differ in how much is at stake and how close the relationship is
+    next_observation: Ask what each reader already knows and wants, and give one sentence rewritten for one reader.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Two consecutive tasks meet the evidence and opposing-view criteria without prompting, and the learner can explain
+      what one choice does for that reader.
+    records:
+    - learner_adaptation: adapts-to-readers
+      process_goal: process-goal
+    criterion:
+      match:
+      - audience
+      - evidence
+      - opposing_view
+      - prompting
+      - explanation
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: once two consecutive tasks meet the evidence and opposing-view criteria without prompting and the learner can
+          explain, for one choice, what it does for that reader
+  return-to-model:
+    kind: alternate_route
+    asserts_criterion: false
+    note: A learner whose drafts still lack evidence after two rounds goes back to a model text and one move.
+  continue-practice:
+    kind: continue
+    asserts_criterion: false
+    note: The page describes practice across situations and revision but does not make this exit a criterion.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: session_floor
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: once two consecutive tasks meet the evidence and opposing-view criteria without prompting
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A learner whose drafts still lack evidence after two rounds goes back to a model text and one move
+  note: The page gives a moving-on condition and a two-round return condition, but does not state a general stop rule for
+    all practice.
+diagnoses:
+- observation: Polished, fluent text with little evidence
+  rivals:
+  - Style taught without substance
+  - The learner does not know what counts as evidence in this subject
+  - The criteria rewarded fluency
+  discriminating: Score evidence and delivery separately; ask the learner what a skeptical reader would ask for, and whether
+    they could find it.
+  source:
+    anchor: Observation, state and explanation
+    quote: Score evidence and delivery separately; ask the learner what a skeptical reader would ask for, and whether they
+      could find it.
+- observation: The same text for two different audiences
+  rivals:
+  - Does not see that the audiences differ
+  - Sees it but lacks the words to change register
+  - Thinks changing it would be insincere
+  discriminating: Ask what each reader already knows and wants; give one sentence rewritten for one reader and ask for the
+    other.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask what each reader already knows and wants; give one sentence rewritten for one reader and ask for the other.
+- observation: Uses a taught move everywhere, including where it does not fit
+  rivals:
+  - The move was learned as a rule, not a choice
+  - Process goal kept too long
+  discriminating: Give a situation where the move would backfire and ask whether to use it and why.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a situation where the move would backfire and ask whether to use it and why.
+gaps:
+- No claim in the wiki tests this relationship as stated.
+- The present evidence establishes no number of sessions beyond the strategy-instruction studies' three-day floor.
+- The present evidence establishes no moving-on threshold beyond the local two-consecutive-task rule.
+- None follows rhetorical skill to a delayed outcome.
+- No claim compares teaching rhetorical choices with teaching fixed forms or style rules.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice writers use a real audience, receive at least three days of instruction, use process
+    goals, include self-explanation and peer rehearsal, and are judged on skill performance.'
+  values:
+    expertise: novice
+    goal_type: complex-skill
+    outcome: skill-performance
+    audience_real: real-reader
+    learner_adaptation: same-for-all-readers
+    session_floor: at-least-three-days
+    process_goal: process-goal
+    self_explanation: included
+    peer_rehearsal: included
+  expect:
+    use-real-audience: evidence-supported-in-scope
+    named-reader-alternative: excluded
+    teach-process-goals: extrapolated
+    set-outcome-goal-for-advanced: excluded
+    prompt-self-explanation: evidence-supported-in-scope
+    rehearse-with-peer: evidence-supported-in-scope
+    vary-audience-situation: untested-default
+- id: advanced-opposing-brief
+  label: 'Invented opposing test brief: advanced learners already adapt to readers, use outcome goals, and work with a named
+    reader rather than a real reader.'
+  values:
+    expertise: advanced
+    goal_type: complex-skill
+    outcome: near-transfer
+    audience_real: named-described-reader
+    learner_adaptation: adapts-to-readers
+    session_floor: fewer-than-three-days
+    process_goal: outcome-goal
+    self_explanation: omitted
+    peer_rehearsal: omitted
+  expect:
+    use-real-audience: excluded
+    named-reader-alternative: untested-default
+    teach-process-goals: excluded
+    set-outcome-goal-for-advanced: extrapolated
+    prompt-self-explanation: excluded
+    rehearse-with-peer: excluded
+    vary-audience-situation: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, audience, outcome, time budget, goal type and design choices.
+  values: {}
+  expect:
+    use-real-audience: elicit
+    named-reader-alternative: elicit
+    teach-process-goals: elicit
+    set-outcome-goal-for-advanced: elicit
+    prompt-self-explanation: elicit
+    rehearse-with-peer: elicit
+    vary-audience-situation: elicit
+- id: no-revision-brief
+  label: 'Invented opposing test brief: the task has no peer rehearsal, no self-explanation and no audience adaptation observation.'
+  values:
+    expertise: intermediate
+    goal_type: principle
+    outcome: skill-performance
+    audience_real: real-reader
+    learner_adaptation: adapts-to-readers
+    session_floor: at-least-three-days
+    process_goal: process-goal
+    self_explanation: omitted
+    peer_rehearsal: omitted
+  expect:
+    use-real-audience: evidence-supported-in-scope
+    named-reader-alternative: excluded
+    teach-process-goals: extrapolated
+    set-outcome-goal-for-advanced: excluded
+    prompt-self-explanation: excluded
+    rehearse-with-peer: excluded
+    vary-audience-situation: excluded

@@ -1,0 +1,481 @@
+# Contract view of patterns/ai-tutoring.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: ai-tutoring
+view: pattern/ai-tutoring
+role: operation
+revision: b13c18c939d8fd4914e8e21684929cc519ce9357
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Task-specific starting knowledge (`novice`, `intermediate`, `advanced`, or `?`)
+  starting_attempt:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - available
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: an unaided attempt at a representative task, with reasoning
+  task_structure:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    local: true
+    domain:
+    - structured
+    - ill-structured
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether the domain is well structured (steps can be checked) or ill structured
+  capability:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - procedure
+    - concept
+    - complex-skill
+    - judgement
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The capability (`procedure`, `concept`, `complex-skill`, `judgement)
+  assessment_aids:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - permitted
+    - not-permitted
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: which aids are permitted when the capability is assessed
+  assessment_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    local: true
+    domain:
+    - immediate
+    - end-of-unit
+    - delayed
+    - transfer
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: a delayed unaided measure and, where it matters, transfer to a changed task
+  human_route:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - reachable
+    - unavailable
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: is a human tutor, mentor or instructor reachable, and how quickly?
+  tutor_validation:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - validated
+    - unvalidated
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check first that the tutor's answers on the course's own problems are correct
+  help_policy:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - withhold-answers
+    - give-answers
+    source:
+      anchor: Sequence and conditional policy
+      quote: to withhold final answers by default
+  unaided_measure:
+    dimension: outcome
+    premise: constraint
+    field: outcome
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Sequence and conditional policy
+      quote: Score an unaided, changed task at the end of the unit and again after a delay, separately from tutored practice
+entry:
+  all:
+  - slot: starting_attempt
+    in:
+    - available
+  - slot: tutor_validation
+    in:
+    - validated
+  - slot: unaided_measure
+    in:
+    - present
+constraints:
+  validated-content:
+    kind: normative
+    require:
+      slot: tutor_validation
+      in:
+      - validated
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check first that the tutor's answers on the course's own problems are correct
+  unaided-evaluation:
+    kind: normative
+    require:
+      slot: unaided_measure
+      in:
+      - present
+    source:
+      anchor: Sequence and conditional policy
+      quote: Move a learner on when unaided work on a changed problem meets the agreed criterion, not when tutored practice
+        does.
+actions:
+  elicit-unaided-baseline:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - starting_attempt
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Before the tutor opens, ask for the learner's own attempt and reasoning on a representative task.
+    guard:
+      slot: starting_attempt
+      in:
+      - available
+    source:
+      anchor: Sequence and conditional policy
+      quote: Elicit an unaided attempt first.
+    next_observation: Record the learner's own attempt and reasoning as a learning exposure.
+  contingent-hint-tutor:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - expertise
+      - capability
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: 'Start contingent: the least help that moves the learner, beginning with a cue or leading question, more only
+          after a failed attempt, less after success.'
+    guard:
+      all:
+      - slot: task_structure
+        in:
+        - structured
+      - slot: tutor_validation
+        in:
+        - validated
+      - slot: help_policy
+        in:
+        - withhold-answers
+    source:
+      anchor: Sequence and conditional policy
+      quote: set the tutor to work step by step, to withhold final answers by default, and to give problem-specific hints
+    evidence:
+    - claim: contingent-scaffolding-improves-learning
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: task_structure
+        in:
+        - structured
+    - claim: contingent-scaffolding-surrenders-full-answer-least
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: help_policy
+        in:
+        - withhold-answers
+    - claim: leakage-reduces-next-turn-independence-all-bases
+      marker: -M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: help_policy
+        in:
+        - withhold-answers
+    next_observation: Record the learner's attempt, the hint level, whether a full answer was given, and the next independent
+      work.
+  tutor-off-recheck:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - assessment_horizon
+      - assessment_aids
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Score an unaided, changed task at the end of the unit and again after a delay, separately from tutored practice.
+    guard:
+      all:
+      - slot: assessment_horizon
+        in:
+        - end-of-unit
+        - delayed
+        - transfer
+      - slot: unaided_measure
+        in:
+        - present
+    source:
+      anchor: Sequence and conditional policy
+      quote: Move a learner on when unaided work on a changed problem meets the agreed criterion, not when tutored practice
+        does.
+    next_observation: Score an unaided, changed task at the stated horizon.
+  human-handoff:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: human_route
+        in:
+        - reachable
+      - slot: assessment_horizon
+        in:
+        - end-of-unit
+        - delayed
+        - transfer
+    source:
+      anchor: Sequence and conditional policy
+      quote: Hand off to a human on named triggers.
+    next_observation: Record the trigger, who takes over, and how fast.
+  reflection-verification:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - assessment_aids
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Add a short reflection or verification prompt
+    guard:
+      all:
+      - slot: assessment_aids
+        in:
+        - permitted
+        - not-permitted
+      - slot: tutor_validation
+        in:
+        - validated
+    source:
+      anchor: Choosing configurations from evidence
+      quote: A brief metacognitive reflection prompt cut acceptance of incorrect AI advice
+    evidence:
+    - claim: reflection-reduces-incorrect-ai-advice-acceptance
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: tutor_validation
+        in:
+        - validated
+    - claim: checking-ai-claims-predicts-gains
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: assessment_horizon
+        in:
+        - end-of-unit
+        - delayed
+        - transfer
+    next_observation: Record whether the learner checked the tutor's claim against a source or a second method.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Unaided performance on a changed task meets the agreed criterion; the page says not to treat assisted practice as
+      the criterion.
+    records:
+    - unaided_measure: present
+      assessment_horizon: end-of-unit
+  delayed-recheck:
+    kind: continue
+    asserts_criterion: false
+    note: A delayed unaided measure remains to be taken.
+  human-route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: A named human tutor, mentor or instructor takes over.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page requires preserving unknowns and does not certify learning from assisted performance.
+loop:
+  nontermination_possible: true
+  note: The page names repeated tutor practice, logging and reobservation but gives no general stop rule for the response-dependent
+    policy.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Move a learner on when unaided work on a changed problem meets the agreed criterion
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: If tutored practice is high and unaided performance is not, treat it as a configuration problem, not as learning.
+diagnoses:
+- observation: Tutored practice scores high, unaided scores flat or lower
+  rivals:
+  - answer-taking dominates
+  - the tutor configuration is not producing independent learning
+  - the unaided task is changed or misaligned with the tutored problems
+  discriminating: 'Compare the log: share of turns asking for the answer or receiving it; give one matched unaided item mid-unit.'
+  source:
+    anchor: Sequence and conditional policy
+    quote: 'Compare the log: share of turns asking for the answer or receiving it; give one matched unaided item mid-unit.'
+- observation: Learner accepts a wrong tutor answer
+  rivals:
+  - the learner did not verify the claim
+  - the tutor's content or grounding is wrong
+  - the learner detected the error but deferred anyway
+  discriminating: Ask them to check the step against a source or a second method.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask them to check the step against a source or a second method.
+- observation: Fluent explanation in dialogue, weak on a changed problem
+  rivals:
+  - the dialogue carried the reasoning
+  - the learner lacks transfer to the changed task
+  - the changed problem introduces a new demand
+  discriminating: A changed problem without the tutor.
+  source:
+    anchor: Sequence and conditional policy
+    quote: A changed problem without the tutor.
+gaps:
+- The page gives proposed session doses of 20–40 minutes but says the session doses are a proposal.
+- The page gives a proposed second-failed-turn and about-three-turn handoff but says no study tests a specific trigger.
+- The page does not state a general threshold for the agreed criterion.
+- The page does not state a general stop rule for the response-dependent policy.
+- The page says no study recorded here follows an LLM tutor across a whole course to a delayed or transfer outcome.
+- The page does not specify a universal human response time.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a structured procedural task with a validated tutor, an unaided changed-task measure, a delayed
+    assessment and a reachable human route.'
+  values:
+    expertise: novice
+    starting_attempt: available
+    task_structure: structured
+    capability: procedure
+    assessment_aids: not-permitted
+    assessment_horizon: delayed
+    human_route: reachable
+    tutor_validation: validated
+    help_policy: withhold-answers
+    unaided_measure: present
+  expect:
+    elicit-unaided-baseline: untested-default
+    contingent-hint-tutor: extrapolated
+    tutor-off-recheck: untested-default
+    human-handoff: untested-default
+    reflection-verification: evidence-supported-in-scope
+- id: open-chat-opposing-brief
+  label: 'Invented opposing test brief: an ill-structured judgement task uses an unvalidated open chatbot that gives answers,
+    with no unaided measure and no human route.'
+  values:
+    expertise: advanced
+    starting_attempt: missing
+    task_structure: ill-structured
+    capability: judgement
+    assessment_aids: unknown
+    assessment_horizon: immediate
+    human_route: unavailable
+    tutor_validation: unvalidated
+    help_policy: give-answers
+    unaided_measure: absent
+  expect:
+    elicit-unaided-baseline: refuse
+    contingent-hint-tutor: refuse
+    tutor-off-recheck: refuse
+    human-handoff: refuse
+    reflection-verification: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner observation, task structure, tutor validation, help policy, assessment
+    horizon and human route.
+  values: {}
+  expect:
+    elicit-unaided-baseline: elicit
+    contingent-hint-tutor: elicit
+    tutor-off-recheck: elicit
+    human-handoff: elicit
+    reflection-verification: elicit
+- id: no-validation-brief
+  label: Invented test brief where the tutor has not been checked on the course's own problems.
+  values:
+    expertise: novice
+    starting_attempt: available
+    task_structure: structured
+    capability: procedure
+    assessment_aids: not-permitted
+    assessment_horizon: delayed
+    human_route: reachable
+    tutor_validation: unvalidated
+    help_policy: withhold-answers
+    unaided_measure: present
+  expect:
+    elicit-unaided-baseline: refuse
+    contingent-hint-tutor: refuse
+    tutor-off-recheck: refuse
+    human-handoff: refuse
+    reflection-verification: refuse

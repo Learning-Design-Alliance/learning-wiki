@@ -1,0 +1,562 @@
+# Contract view of principles/teacher-parent-solidarity-over-remote-sanctions.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--teacher-parent-solidarity-over-remote-sanctions
+view: principle/teacher-parent-solidarity-over-remote-sanctions
+role: principle
+revision: 057a909d5210d40f7a113c8c396e81b568afc09a
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  contact_timing:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - before-problem
+    - after-problem
+    - unstated
+    source:
+      anchor: Conditional relationship
+      quote: whether contact starts before a problem
+  communication_topic:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - learning
+    - rules-incidents
+    - mixed
+    - unstated
+    source:
+      anchor: Conditional relationship
+      quote: whether communication is about learning
+  family_channel_fit:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - fit-known
+    - fit-unknown
+    source:
+      anchor: Conditional relationship
+      quote: whether the family can take part in its own language, channel and time
+  teacher_capacity:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - supported
+    - unsupported
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: whether the teacher has time and guidance from the school to do it
+  family_trust:
+    dimension: learner-state
+    premise: context
+    field: learner_start
+    local: true
+    domain:
+    - low
+    - not-low
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: the family's starting trust in the school
+  learner_age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: mostly `child` and `adolescent` in `pre-k-12`
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: mostly `child` and `adolescent` in `pre-k-12`
+  target_outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - motivation-affect
+    - behavioural
+    - persistence
+    - general-achievement
+    - other
+    source:
+      anchor: Conditional relationship
+      quote: The expected changes are in trust as both sides report it (`self-report`), in children's school behaviour and
+        attendance (`behavioural`), and, more weakly, in `general-achievement`
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: The horizon is a school year or more (`term-plus`).
+  persistent_behaviour_problem:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - 'yes'
+    - 'no'
+    - unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For a child with persistent behaviour difficulties
+  statutory_concern:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - 'yes'
+    - 'no'
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: A safeguarding or legally mandated concern
+  family_consent_for_visit:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - 'yes'
+    - 'no'
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Ask families whether they want a visit and where
+entry:
+  all:
+  - slot: statutory_concern
+    in:
+    - 'no'
+  - slot: communication_topic
+    in:
+    - learning
+    - mixed
+  - slot: family_channel_fit
+    in:
+    - fit-known
+constraints:
+  statutory-procedure:
+    kind: normative
+    require:
+      slot: statutory_concern
+      in:
+      - 'no'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Follow the statutory procedure at once; this page does not override it.
+  family-choice-for-visit:
+    kind: normative
+    require:
+      slot: family_consent_for_visit
+      in:
+      - 'yes'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Ask families whether they want a visit and where; offer a school, community or virtual alternative
+actions:
+  relationship-first-contact:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - contact_timing
+      - family_channel_fit
+      - family_trust
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: ask what they want for the child this year, what the child is good at and likes at home, and how and when they
+          prefer to be contacted
+    guard:
+      all:
+      - slot: contact_timing
+        in:
+        - before-problem
+      - slot: family_channel_fit
+        in:
+        - fit-known
+      - slot: family_consent_for_visit
+        in:
+        - 'yes'
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make the first contact a relationship contact, before the school year or in its first two weeks.
+    next_observation: whether and how fast a family replies, who starts contact and about what
+  positive-learning-message:
+    status: untested
+    roles:
+    - informational
+    guard:
+      all:
+      - slot: contact_timing
+        in:
+        - before-problem
+      - slot: communication_topic
+        in:
+        - learning
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Send a positive, specific message about learning to every family in the first month.
+    next_observation: whether and how fast a family replies
+  two-way-learning-communication:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - family_channel_fit
+      - communication_topic
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Use the channel families answer
+    guard:
+      all:
+      - slot: communication_topic
+        in:
+        - learning
+      - slot: family_channel_fit
+        in:
+        - fit-known
+      - slot: teacher_capacity
+        in:
+        - supported
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep a short two-way message about learning going every one to two weeks.
+    evidence:
+    - claim: mobile-apps-timely-parent-teacher-communication
+      marker: ~W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: family_channel_fit
+        in:
+        - fit-known
+    - claim: app-translation-features-direct-communication
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: family_channel_fit
+        in:
+        - fit-known
+    next_observation: whether and how fast a family replies, who starts contact and about what
+  coached-family-session:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: communication_topic
+        in:
+        - learning
+      - slot: teacher_capacity
+        in:
+        - supported
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Coach, do not only inform, when you ask parents to help at home.
+    next_observation: Ask what they tried and what got in the way; rehearse the routine in the session; ask about effort and
+      process rather than completion.
+  structured-partnership:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - persistent_behaviour_problem
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: For a child with persistent behaviour difficulties
+    guard:
+      all:
+      - slot: persistent_behaviour_problem
+        in:
+        - 'yes'
+      - slot: learner_age
+        in:
+        - child
+      - slot: population_band
+        in:
+        - pre-k-12
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: use a structured teacher–parent partnership, not a sequence of notices
+    evidence:
+    - claim: tapp-strengthens-parent-teacher-relationships
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    - claim: tapp-rural-trial-behavior-problems-improvement
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: the child's attendance, incidents and work
+  family-before-escalation:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - contact_timing
+      - statutory_concern
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: When a problem arises, go to the family before going over their heads.
+    guard:
+      all:
+      - slot: contact_timing
+        in:
+        - after-problem
+      - slot: statutory_concern
+        in:
+        - 'no'
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Call or meet, describe what you saw (not a judgement), ask what the family sees at home, and agree one thing
+        each side will do and when you will speak again
+    next_observation: whether the agreed action settles the problem after one or two weeks
+  statutory-escalation:
+    status: untested
+    roles:
+    - informational
+    guard:
+      slot: statutory_concern
+      in:
+      - 'yes'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Escalate only after two meetings or where policy requires
+    next_observation: what will happen under the statutory procedure
+  remote-sanctions:
+    status: untested
+    roles:
+    - informational
+    guard:
+      all:
+      - slot: contact_timing
+        in:
+        - after-problem
+      - slot: communication_topic
+        in:
+        - rules-incidents
+    source:
+      anchor: Conditional relationship
+      quote: press for more powerful and remote sanctions behind the teaching
+    next_observation: whether cooperation occurs without a loss of trust
+exits:
+  relationship-established:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local criterion for trust or behaviour at the stated horizon; the page says no comparison tests the relationship
+      as Mead framed it.
+    records:
+    - target_outcome: motivation-affect
+      outcome_timing: delayed
+    - target_outcome: behavioural
+      outcome_timing: delayed
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: Trust, behaviour, attendance and achievement remain separate claims.
+  policy-route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: A safeguarding or legally mandated concern follows the statutory procedure.
+  declined:
+    kind: decline
+    asserts_criterion: false
+    note: The family may value being left alone, privacy, or respect for its own ways of raising the child.
+loop:
+  budget_slot: teacher_capacity
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: What would revise this model?
+      quote: show no gain in trust or behaviour, or gains that vanish within a year
+  - kind: budget-or-consent
+    source:
+      anchor: Fitting the design to a situation
+      quote: Ask families whether they want a visit and where
+  note: The page gives no dose of contact, no best channel, and no comparison with sanctions.
+diagnoses:
+- observation: A family never replies to messages
+  rivals:
+  - Wrong channel or language
+  - shift work
+  - past experience of the school only calling with problems
+  - low literacy
+  discriminating: Try a phone call at a different time, in the family's language; ask the child how their family prefers to
+    be reached.
+  source:
+    anchor: Observation, state and explanation
+    quote: Try a phone call at a different time, in the family's language; ask the child how their family prefers to be reached.
+- observation: A parent complains about a teaching method
+  rivals:
+  - Anxiety at an unfamiliar method
+  - the child is struggling and the method is blamed
+  - a real mismatch with the family's goals
+  discriminating: Explain the method and its reason with an example of the child's work; ask what the parent saw at home;
+    check the child's work with the parent.
+  source:
+    anchor: Observation, state and explanation
+    quote: Explain the method and its reason with an example of the child's work; ask what the parent saw at home; check the
+      child's work with the parent.
+- observation: Parents attend sessions but nothing changes at home
+  rivals:
+  - Information without practice
+  - the routine does not fit home life
+  - the routine is compliance-focused
+  discriminating: Ask what they tried and what got in the way; rehearse the routine in the session; ask about effort and process
+    rather than completion.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask what they tried and what got in the way; rehearse the routine in the session; ask about effort and process
+      rather than completion.
+gaps:
+- The page leaves unstated a dose of contact.
+- The page leaves unstated a best channel.
+- The page leaves unstated a comparison with sanctions.
+- The page labels the meeting length and the 'no problem' rule untested proposals.
+- The page labels the communication interval an untested proposal.
+- The page gives no stop rule for the overall contact loop.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a pre-K–12 child with a persistent behaviour problem, no statutory concern, learning-focused
+    communication, known family channel, and school support.'
+  values:
+    contact_timing: after-problem
+    communication_topic: learning
+    family_channel_fit: fit-known
+    teacher_capacity: supported
+    family_trust: not-low
+    learner_age: child
+    population_band: pre-k-12
+    target_outcome: behavioural
+    outcome_timing: delayed
+    persistent_behaviour_problem: 'yes'
+    statutory_concern: 'no'
+    family_consent_for_visit: 'yes'
+  expect:
+    relationship-first-contact: excluded
+    positive-learning-message: excluded
+    two-way-learning-communication: extrapolated
+    coached-family-session: untested-default
+    structured-partnership: evidence-supported-in-scope
+    family-before-escalation: untested-default
+    statutory-escalation: excluded
+    remote-sanctions: excluded
+- id: remote-sanctions-brief
+  label: 'Invented opposing test brief: a pre-K–12 child with no persistent behaviour problem, rules-focused contact after
+    a problem, and no statutory concern.'
+  values:
+    contact_timing: after-problem
+    communication_topic: rules-incidents
+    family_channel_fit: fit-known
+    teacher_capacity: supported
+    family_trust: low
+    learner_age: child
+    population_band: pre-k-12
+    target_outcome: behavioural
+    outcome_timing: delayed
+    persistent_behaviour_problem: 'no'
+    statutory_concern: 'no'
+    family_consent_for_visit: 'no'
+  expect:
+    relationship-first-contact: refuse
+    positive-learning-message: refuse
+    two-way-learning-communication: refuse
+    coached-family-session: refuse
+    structured-partnership: refuse
+    family-before-escalation: refuse
+    statutory-escalation: refuse
+    remote-sanctions: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the contact timing, communication topic, family channel, capacity, learner context,
+    outcome and statutory concern.
+  values: {}
+  expect:
+    relationship-first-contact: elicit
+    positive-learning-message: elicit
+    two-way-learning-communication: elicit
+    coached-family-session: elicit
+    structured-partnership: elicit
+    family-before-escalation: elicit
+    statutory-escalation: elicit
+    remote-sanctions: elicit
+criterion:
+  match:
+  - target_outcome
+  - outcome_timing
+  source:
+    anchor: What would revise this model?
+    quote: show no gain in trust or behaviour, or gains that vanish within a year

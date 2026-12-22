@@ -1,0 +1,566 @@
+# Contract view of patterns/time-bounded-collaborative-project-sprint.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: time-bounded-collaborative-project-sprint
+view: pattern/time-bounded-collaborative-project-sprint
+role: operation
+revision: 0bbd36e944ee6e7b09c78d5e7941566446272f9b
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  designer_objective:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - skill
+    - procedure
+    - concept
+    - mixing
+    - teamwork
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What the event is for: a `skill` or `procedure` to be practised in a real product, a `concept` to be applied,
+        cross-disciplinary mixing, or teamwork itself.'
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - workplace-clinical
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `workplace`)
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - short
+    - medium
+    - long
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: event length
+  event_repeats:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - single-event
+    - short-series
+    source:
+      anchor: Description and scope
+      quote: one event, or a short series of events inside a course
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Participants are `novice` with the needed `skill`
+  team_familiarity:
+    dimension: learner-state
+    premise: context
+    field: learner_start
+    local: true
+    domain:
+    - strangers
+    - familiar
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether participants know each other
+  individual_learning_evidence:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - individual-task
+    - individual-contribution
+    - self-report
+    - team-questionnaire
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: an individually answered task, an assessed product with individual contributions visible, self-reports, team
+        questionnaires
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` at the event or `delayed`)
+  competition:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - competitive
+    - non-competitive
+    source:
+      anchor: Sequence and conditional policy
+      quote: Decide whether to compete before announcing it, since competition is optional in the format.
+entry:
+  all:
+  - slot: designer_objective
+    in:
+    - skill
+    - procedure
+    - concept
+    - mixing
+    - teamwork
+  - slot: duration
+    in:
+    - short
+    - medium
+    - long
+  - slot: individual_learning_evidence
+    in:
+    - individual-task
+    - individual-contribution
+    - self-report
+    - team-questionnaire
+constraints:
+  brief-established:
+    kind: normative
+    require:
+      all:
+      - slot: designer_objective
+        in:
+        - skill
+        - procedure
+        - concept
+        - mixing
+        - teamwork
+      - slot: duration
+        in:
+        - short
+        - medium
+        - long
+      - slot: individual_learning_evidence
+        in:
+        - individual-task
+        - individual-contribution
+        - self-report
+        - team-questionnaire
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask for them before prescribing a schedule, team size or a competition.
+  challenge-scoped:
+    kind: normative
+    require:
+      slot: duration
+      in:
+      - short
+      - medium
+      - long
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the challenge can be scoped to the time available
+  individual-evidence:
+    kind: normative
+    require:
+      slot: individual_learning_evidence
+      in:
+      - individual-task
+      - individual-contribution
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: someone has decided what evidence of individual learning will be collected
+actions:
+  establish-design-brief:
+    status: untested
+    roles:
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: designer_objective
+        in:
+        - skill
+        - procedure
+        - concept
+        - mixing
+        - teamwork
+      - slot: duration
+        in:
+        - short
+        - medium
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask for them before prescribing a schedule, team size or a competition.
+    next_observation: Record what the event is for, how much participants already know and know each other, and how long the
+      event is and whether it repeats.
+  short-tutorial-baseline:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - expertise
+      - designer_objective
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Check individually that each participant can perform the baseline task.
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: designer_objective
+        in:
+        - skill
+        - procedure
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep tutorials short and tied to the next build task, and check each person can do the baseline task
+    evidence:
+    - claim: lecture-intervention-perception-grade-groups
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: Check individually that each participant can perform the baseline task.
+  open-ended-mixing-challenge:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: designer_objective
+        in:
+        - mixing
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use an open-ended challenge, with encouragement and check-ins early
+    evidence:
+    - claim: blue-sky-project-ownership
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: designer_objective
+        in:
+        - mixing
+    - claim: participatory-events-over-lectures-for-mixing
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: designer_objective
+        in:
+        - mixing
+    next_observation: Ask what teams take the challenge to be and check in early.
+  team-management-plan:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - classroom
+      - slot: event_repeats
+        in:
+        - short-series
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add a team-management plan from the second event, and watch team ratings at each event
+    evidence:
+    - claim: team-management-plan-perception
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: event_repeats
+        in:
+        - short-series
+    - claim: team-property-trends-across-hackathon-events
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: event_repeats
+        in:
+        - short-series
+    next_observation: Record team ratings at each event.
+  individual-post-event-task:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: designer_objective
+        in:
+        - skill
+        - procedure
+        - concept
+      - slot: individual_learning_evidence
+        in:
+        - self-report
+        - team-questionnaire
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add an individual task after the event; do not rely on self-report or the demo
+    evidence:
+    - claim: hackathon-self-reported-gains-and-adoption
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: individual_learning_evidence
+        in:
+        - self-report
+        - team-questionnaire
+    - claim: game-jams-develop-4c-skills
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: designer_objective
+        in:
+        - skill
+    next_observation: Collect an individual task after the event.
+  noncompetitive-demo-route:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: competition
+        in:
+        - competitive
+      - slot: setting
+        in:
+        - workplace-clinical
+        - classroom
+    source:
+      anchor: Fitting the design to a situation
+      quote: State criteria in advance, offer a non-competitive route to the demo, and check motivation
+    evidence:
+    - claim: game-jam-challenges-4c-affected
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: competition
+        in:
+        - competitive
+    - claim: quantum-hackathon-enjoyment-motivation-ratings
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: competition
+        in:
+        - competitive
+    next_observation: Ask what would make the challenge worth finishing.
+  narrow-short-challenge:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: duration
+        in:
+        - short
+      - slot: designer_objective
+        in:
+        - skill
+        - procedure
+        - concept
+    source:
+      anchor: Fitting the design to a situation
+      quote: Shrink the product scope, use a defined brief, and give teams common tools
+    next_observation: Record whether teams can complete the scoped product within the available time.
+exits:
+  product-demonstrated:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local product or performance criterion only; the page says not to certify that learning occurred because a demo
+      looked good.
+    records:
+    - individual_learning_evidence: individual-task
+  individual-evidence-collected:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Individual evidence has been collected, but the page does not define a mastery threshold.
+    records:
+    - individual_learning_evidence: individual-task
+  advance-with-observed-gap:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Continue with a changed scope or support when observations show teams losing ground.
+  declined:
+    kind: decline
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page gives no stop rule for repeated observation and adaptation; it says to gather better observations and adjust
+    from what is observed.
+diagnoses:
+- observation: Teams spend a long time unable to settle on what to build
+  rivals:
+  - the brief is ambiguous
+  - participants doubt they can do it
+  - the open-ended challenge is too broad
+  discriminating: Ask team members separately what they take the challenge to be; check whether the brief is ambiguous or
+    participants doubt they can do it
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask team members separately what they take the challenge to be; check whether the brief is ambiguous or participants
+      doubt they can do it
+- observation: One or two members build while others look idle
+  rivals:
+  - tasks and responsibilities are unclear
+  - some members cannot contribute with the available skills
+  - participation is uneven
+  discriminating: Ask each member privately what they contributed and what they could do alone
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask each member privately what they contributed and what they could do alone
+- observation: Demo is polished but members cannot explain it
+  rivals:
+  - the product was built by only some members
+  - the demo measures presentation rather than individual learning
+  - members lack understanding of the product
+  discriminating: Ask a randomly chosen member to explain a part they did not mention
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask a randomly chosen member to explain a part they did not mention
+- observation: Team process or participation ratings fall at a later event
+  rivals:
+  - parallel workload
+  - deadlines
+  - team changes
+  - course progression
+  discriminating: Ask about parallel workload, deadlines and team changes
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask about parallel workload, deadlines and team changes
+gaps:
+- No claim in this wiki tests the hackathon format as a whole, or any single phase in isolation against an alternative.
+- The phase dosing and the support-fading policy below are an untested design proposal.
+- No effect sizes are printed.
+- No stop rule is stated for repeated observation and adaptation.
+- The page does not specify a threshold for an individual learning criterion.
+- The page does not establish delayed retention from a successful demo.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a classroom short-series for novice participants practising a skill, with an individual task
+    and a non-competitive demo.'
+  values:
+    designer_objective: skill
+    setting: classroom
+    duration: short
+    event_repeats: short-series
+    expertise: novice
+    team_familiarity: strangers
+    individual_learning_evidence: individual-task
+    outcome_timing: immediate
+    competition: non-competitive
+  expect:
+    establish-design-brief: untested-default
+    short-tutorial-baseline: evidence-supported-in-scope
+    open-ended-mixing-challenge: excluded
+    team-management-plan: evidence-supported-in-scope
+    individual-post-event-task: excluded
+    noncompetitive-demo-route: excluded
+    narrow-short-challenge: untested-default
+- id: mixing-brief
+  label: 'Invented opposing test brief: an advanced, cross-disciplinary classroom event focused on mixing, with a delayed
+    individual outcome and a competitive format.'
+  values:
+    designer_objective: mixing
+    setting: classroom
+    duration: medium
+    event_repeats: single-event
+    expertise: advanced
+    team_familiarity: mixed
+    individual_learning_evidence: individual-task
+    outcome_timing: delayed
+    competition: competitive
+  expect:
+    establish-design-brief: untested-default
+    short-tutorial-baseline: excluded
+    open-ended-mixing-challenge: evidence-supported-in-scope
+    team-management-plan: excluded
+    individual-post-event-task: excluded
+    noncompetitive-demo-route: evidence-supported-in-scope
+    narrow-short-challenge: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the event purpose, setting, duration, learner state, outcome evidence and competition.
+  values: {}
+  expect:
+    establish-design-brief: elicit
+    short-tutorial-baseline: elicit
+    open-ended-mixing-challenge: elicit
+    team-management-plan: elicit
+    individual-post-event-task: elicit
+    noncompetitive-demo-route: elicit
+    narrow-short-challenge: elicit
+- id: no-individual-evidence-brief
+  label: 'Invented opposing test brief: a medium classroom event with a team product and self-report only, with no individual
+    learning evidence decided.'
+  values:
+    designer_objective: skill
+    setting: classroom
+    duration: medium
+    event_repeats: single-event
+    expertise: mixed
+    team_familiarity: familiar
+    individual_learning_evidence: missing
+    outcome_timing: immediate
+    competition: non-competitive
+  expect:
+    establish-design-brief: refuse
+    short-tutorial-baseline: refuse
+    open-ended-mixing-challenge: refuse
+    team-management-plan: refuse
+    individual-post-event-task: refuse
+    noncompetitive-demo-route: refuse
+    narrow-short-challenge: refuse

@@ -1,0 +1,561 @@
+# Contract view of patterns/project-based-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: project-based-learning
+view: pattern/project-based-learning
+role: operation
+revision: e79319f0e53920754f385e1fad3263a0c8fc60bc
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling learners `novice` or `advanced`.
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - complex-skill
+    - metacognitive-strategy
+    - attitude-motivation
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What the unit is for: a `concept` to be understood and applied, a `procedure` or `skill` to be performed, inquiry
+        or teamwork capacities, or motivation.'
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - classroom
+    - online-instructor-led
+    - online-self-paced
+    - workplace
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace`)
+  unit_length:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: unit length
+  starting_observation:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - known
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: What learners can already do or explain about the domain the question needs
+  audience:
+    dimension: valued-goal
+    premise: context
+    field: valued_goal
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: who can act as an audience
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - general-achievement
+    - conceptual-understanding
+    - skill-performance
+    - motivation-affect
+    - persistence
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The observation that will show it
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` at the end of the unit, or `delayed`)
+  product_criterion:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - public
+    - missing
+    source:
+      anchor: Description and scope
+      quote: It is assessed against public criteria
+  individual_check:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - included
+    - missing
+    source:
+      anchor: Sequence and conditional policy
+      quote: Pair it with an individual check, such as a short written or oral explanation done alone, where understanding
+        is the aim.
+  support_level:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - heavy
+    - reduced
+    source:
+      anchor: Sequence and conditional policy
+      quote: Early on, give heavy structure
+  feedback_checkpoints:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Sequence and conditional policy
+      quote: At set points, teacher and peers review work-in-progress against the criteria
+  team_change_record:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - recorded
+    - unrecorded
+    source:
+      anchor: Sequence and conditional policy
+      quote: Ask each team what it changed after each review.
+entry:
+  all:
+  - slot: knowledge_type
+    in:
+    - concept
+    - procedure
+    - complex-skill
+    - metacognitive-strategy
+    - attitude-motivation
+  - slot: starting_observation
+    in:
+    - known
+  - slot: audience
+    in:
+    - available
+  - slot: product_criterion
+    in:
+    - public
+constraints:
+  project-scope:
+    kind: normative
+    require:
+      all:
+      - slot: audience
+        in:
+        - available
+      - slot: product_criterion
+        in:
+        - public
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to a unit with a tangible product and an audience.
+  no-polished-product-certification:
+    kind: normative
+    require:
+      slot: individual_check
+      in:
+      - included
+    source:
+      anchor: Description and scope
+      quote: Use them to gather better observations of what teams know and can do, not to certify learning because a polished
+        product exists.
+actions:
+  launch-driving-question:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: starting_observation
+        in:
+        - known
+      - slot: audience
+        in:
+        - available
+    source:
+      anchor: Sequence and conditional policy
+      quote: Make clear who the audience is, what the product must do and which public criteria will judge it.
+    evidence:
+    - claim: student-engagement-authenticity-clear-sequence
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - motivation-affect
+    next_observation: Record the question as posed and what learners could say about it beforehand.
+  front-load-scaffolds:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - novice
+      - slot: knowledge_type
+        in:
+        - concept
+      - slot: support_level
+        in:
+        - heavy
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Front-load scaffolds: short explanations, worked examples, structured research plans and frequent check-ins;
+        do not rely on open inquiry alone'
+    evidence:
+    - claim: scaffolding-problem-centered-model-moderation
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    next_observation: Ask teams to record what they have learned at each check-in.
+  student-chosen-inquiry:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - advanced
+      - slot: knowledge_type
+        in:
+        - complex-skill
+      - slot: support_level
+        in:
+        - reduced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Let teams choose their own problem or data set within the criteria, and stage the assessment (proposal, presentation,
+        final report)
+    evidence:
+    - claim: student-led-creative-projects-widespread-successful
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    next_observation: Observe the proposal, presentation and final report.
+  milestone-feedback-and-revision:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - feedback_checkpoints
+      - team_change_record
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Feedback that does not change the work is not working.
+    guard:
+      all:
+      - slot: feedback_checkpoints
+        in:
+        - present
+      - slot: team_change_record
+        in:
+        - recorded
+    source:
+      anchor: Sequence and conditional policy
+      quote: At set points, teacher and peers review work-in-progress against the criteria using the [Formative Assessment](../elements/formative-assessment.md)
+        element, and teams revise.
+    evidence:
+    - claim: student-led-creative-projects-widespread-successful
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    next_observation: Compare successive drafts against the feedback given.
+  present-product-and-individual-check:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - individual_check
+      - product_criterion
+      when: after
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Pair it with an individual check, such as a short written or oral explanation done alone, where understanding
+          is the aim.
+    guard:
+      all:
+      - slot: product_criterion
+        in:
+        - public
+      - slot: audience
+        in:
+        - available
+      - slot: individual_check
+        in:
+        - included
+    source:
+      anchor: Sequence and conditional policy
+      quote: Teams communicate results to an authentic audience and the product is assessed against public criteria
+    evidence:
+    - claim: artifact-performance-assessed-by-rubrics
+      marker: ~M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    - claim: simple-house-final-product-very-good-ratings
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    next_observation: Ask each member to explain a design decision alone, in writing or aloud.
+  revise-question-or-constraint:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      slot: starting_observation
+      in:
+      - known
+    source:
+      anchor: Sequence and conditional policy
+      quote: Reopen the question with a sharper criterion or a constraint. Where the question is too closed for research,
+        rewrite it. This is a proposal, not a tested branch.
+    next_observation: Ask each team what a good answer would look like and what it would still need to find out.
+exits:
+  completed_with_individual_observation:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local observation of product performance and individual explanation, not certification of learning.
+    records:
+    - product_criterion: public
+      individual_check: included
+  continue_inquiry:
+    kind: continue
+    asserts_criterion: false
+  audience_unavailable:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use outside raters, recorded audiences or simulated stakeholders.
+  unit_limit_reached:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+  unresolved_understanding:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: unit_length
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Ask each member to explain a design decision alone, in writing or aloud
+  - kind: advance-with-gap
+    requires: record the gap shown by the individual explanation
+    source:
+      anchor: Sequence and conditional policy
+      quote: Ask teams to record what they have learned at each check-in, as an observation separate from what they have built.
+  note: The page proposes feedback checkpoints but does not state a tested number or a complete stop rule.
+diagnoses:
+- observation: The product is polished but individual explanations are thin
+  rivals:
+  - the product was produced by one or two members
+  - the rubric measured the product but not the intended understanding
+  - learners can perform the design but cannot explain the underlying knowledge
+  discriminating: Ask each member to explain a design decision alone, in writing or aloud.
+  source:
+    anchor: Sequence and conditional policy
+    quote: The product is polished but individual explanations are thin | Ask each member to explain a design decision alone,
+      in writing or aloud
+- observation: Research notes accumulate but teams cannot say what they now understand
+  rivals:
+  - the missing concept has not been learned
+  - teams are collecting information without connecting it to the product
+  - build activity is being mistaken for learning
+  discriminating: Ask each member privately to explain one finding and how it affects the product.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask each member privately to explain one finding and how it affects the product
+- observation: Feedback is requested but drafts do not change
+  rivals:
+  - feedback was not tied to the criteria
+  - teams did not understand or use the feedback
+  - the revision demand exceeds available support
+  discriminating: Compare successive drafts against the feedback given.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare successive drafts against the feedback given
+gaps:
+- No claim in this wiki tests this five-phase sequence as a whole, or the ordering of its phases.
+- No offered claim gives a tested unit length, number of milestones or fading schedule.
+- No claim in this wiki tests the full sequence, the ordering of its phases, the number of milestones, the fading of support
+  or the authenticity of the audience.
+- The page does not state a tested team size comparison.
+- The page does not state whether a simulated audience matches a real one in effect.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice learners pursue a concept goal in a classroom, with a known starting observation, public
+    criteria, an available audience, heavy support, feedback checkpoints and an individual check.'
+  values:
+    learner_expertise: novice
+    knowledge_type: concept
+    setting: classroom
+    unit_length: days-weeks
+    starting_observation: known
+    audience: available
+    outcome: conceptual-understanding
+    outcome_timing: immediate
+    product_criterion: public
+    individual_check: included
+    support_level: heavy
+    feedback_checkpoints: present
+    team_change_record: recorded
+  expect:
+    launch-driving-question: extrapolated
+    front-load-scaffolds: evidence-supported-in-scope
+    student-chosen-inquiry: excluded
+    milestone-feedback-and-revision: extrapolated
+    present-product-and-individual-check: extrapolated
+    revise-question-or-constraint: untested-default
+- id: advanced-brief
+  label: 'Invented opposing test brief: advanced learners pursue a complex-skill goal with reduced support, choose a problem
+    within public criteria, and complete staged assessments.'
+  values:
+    learner_expertise: advanced
+    knowledge_type: complex-skill
+    setting: classroom
+    unit_length: term-plus
+    starting_observation: known
+    audience: available
+    outcome: skill-performance
+    outcome_timing: immediate
+    product_criterion: public
+    individual_check: included
+    support_level: reduced
+    feedback_checkpoints: present
+    team_change_record: recorded
+  expect:
+    launch-driving-question: extrapolated
+    front-load-scaffolds: excluded
+    student-chosen-inquiry: evidence-supported-in-scope
+    milestone-feedback-and-revision: evidence-supported-in-scope
+    present-product-and-individual-check: evidence-supported-in-scope
+    revise-question-or-constraint: untested-default
+- id: no-audience-brief
+  label: 'Invented opposing test brief: a unit has a tangible product but no real audience is available.'
+  values:
+    learner_expertise: intermediate
+    knowledge_type: concept
+    setting: classroom
+    unit_length: days-weeks
+    starting_observation: known
+    audience: unavailable
+    outcome: conceptual-understanding
+    outcome_timing: immediate
+    product_criterion: public
+    individual_check: included
+    support_level: heavy
+    feedback_checkpoints: present
+    team_change_record: recorded
+  expect:
+    launch-driving-question: refuse
+    front-load-scaffolds: refuse
+    student-chosen-inquiry: refuse
+    milestone-feedback-and-revision: refuse
+    present-product-and-individual-check: refuse
+    revise-question-or-constraint: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learners, goal, setting, starting observation, audience, outcome and design choices.
+  values: {}
+  expect:
+    launch-driving-question: elicit
+    front-load-scaffolds: elicit
+    student-chosen-inquiry: elicit
+    milestone-feedback-and-revision: elicit
+    present-product-and-individual-check: elicit
+    revise-question-or-constraint: elicit
+criterion:
+  match:
+  - knowledge_type
+  - outcome
+  - individual_check
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: These need different instruments, and a product rubric alone observes none of them cleanly.

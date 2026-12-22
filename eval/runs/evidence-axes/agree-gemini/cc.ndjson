@@ -1,0 +1,1 @@
+{"key": "86e6d0a302470515", "claim": "cc-cumulative-credits-sigma-grows", "entry": "somers-2022", "run": "agree-gemini", "basis": "full text", "source": "cc-somers-2022-design-parameters-for-planning-the-sample-size-of-individu", "codes": {"q": 2, "i": "?"}, "cells": [], "cost_usd": 0.0115965, "coder": {"model": "google/gemini-3.7-flash", "prompt": "2e0ddb1e34ad"}}

@@ -1,0 +1,462 @@
+# Contract view of principles/analogical-reasoning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--analogical-reasoning
+view: principle/analogical-reasoning
+role: principle
+revision: cd8346b8de1c24213a54d897238ee7b3134c060c
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  comparison_configuration:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - case-comparison
+    - explanatory-analogy
+    source:
+      anchor: Fitting the design to a situation
+      quote: will learners compare two provided cases, or meet one explanatory analogy from a familiar source?
+  source_knowledge:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: do they know the source well?
+  transfer_distance:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - near-transfer
+    - far-transfer
+    source:
+      anchor: Fitting the design to a situation
+      quote: is the target near transfer within the domain or far transfer across domains?
+  test_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Fitting the design to a situation
+      quote: when will transfer be tested?
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - procedure
+    - principle
+    - concept
+    source:
+      anchor: Conditional relationship
+      quote: The target knowledge is a `principle` or a `procedure` whose structure can be shown in more than one surface
+        form.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - online-self-paced
+    - classroom
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners work alone (`online-self-paced`)
+  learner_response:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - shared-relation
+    - surface-feature
+    - no-response
+    source:
+      anchor: Observation, state and explanation
+      quote: a prediction, a solution, a named similarity, a principle stated or not, a transfer attempt with or without a
+        hint
+  hint_status:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - hinted
+    - unprompted
+    - unknown
+    source:
+      anchor: Observation, state and explanation
+      quote: a transfer attempt with or without a hint
+  principle_timing:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - after-comparison
+    - before-comparison
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: State the principle after the comparison
+constraints:
+  valid_relation:
+    kind: normative
+    require:
+      slot: comparison_configuration
+      in:
+      - case-comparison
+      - explanatory-analogy
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Choose a source and target that share a genuine relation, not only a resemblance.
+  transfer_probe:
+    kind: normative
+    require:
+      slot: learner_response
+      in:
+      - shared-relation
+      - surface-feature
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Judge the design on a new case with different surface features
+actions:
+  compare-provided-cases:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_response
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: Record which source or cases were given, every comparison prompt and hint
+    guard:
+      all:
+      - slot: comparison_configuration
+        in:
+        - case-comparison
+      - slot: knowledge_type
+        in:
+        - principle
+        - procedure
+      - slot: transfer_distance
+        in:
+        - near-transfer
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give two or more cases that share the principle, side by side, with a prompt to say what is the same and why
+    evidence:
+    - claim: comparing-contrasting-cases-improves-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: transfer_distance
+        in:
+        - near-transfer
+    - claim: comparing-contrasting-cases-improves-learning
+      marker: +M
+      anchor: Evidence and qualifications
+      contrast: causal
+      scope:
+        slot: source_knowledge
+        in:
+        - novice
+    next_observation: a new case with different surface features
+  state-principle-after-comparison:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: comparison_configuration
+        in:
+        - case-comparison
+      - slot: principle_timing
+        in:
+        - after-comparison
+      - slot: transfer_distance
+        in:
+        - near-transfer
+    source:
+      anchor: Fitting the design to a situation
+      quote: Have learners compare first and state the principle after, connected to what they found
+    evidence:
+    - claim: comparing-contrasting-cases-improves-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: transfer_distance
+        in:
+        - near-transfer
+    next_observation: ask the learner to use the stated principle on a new case
+  repeat-for-delayed-test:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: test_timing
+        in:
+        - delayed
+      - slot: comparison_configuration
+        in:
+        - case-comparison
+    source:
+      anchor: Fitting the design to a situation
+      quote: Repeat the comparison or retrieve the principle later
+    evidence:
+    - claim: comparing-contrasting-cases-improves-learning
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: test_timing
+        in:
+        - delayed
+    next_observation: a later transfer attempt
+  add-cross-domain-comparison:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: transfer_distance
+        in:
+        - far-transfer
+      - slot: comparison_configuration
+        in:
+        - case-comparison
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add a cross-domain comparison and a fresh case from the far domain
+    evidence:
+    - claim: pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: transfer_distance
+        in:
+        - far-transfer
+    next_observation: a fresh case from the far domain
+  check-source-and-breakdown:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: comparison_configuration
+        in:
+        - explanatory-analogy
+      - slot: source_knowledge
+        in:
+        - novice
+        - intermediate
+        - advanced
+        - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Check that learners can reason in the source first, ask them what corresponds to what, and name where the analogy
+        breaks down
+    next_observation: the same prediction in the source domain first, then which parts of the source correspond to which parts
+      of the target
+  diagnose-surface-or-relation:
+    status: untested
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - learner_response
+      - hint_status
+      when: after
+      reactive: false
+      source:
+        anchor: Observation, state and explanation
+        quote: Names surface features when asked what two cases share
+    guard:
+      all:
+      - slot: learner_response
+        in:
+        - surface-feature
+      - slot: hint_status
+        in:
+        - unprompted
+        - hinted
+    source:
+      anchor: Observation, state and explanation
+      quote: Ask what would change the outcome of each case; re-run the comparison with cases aligned on surface and differing
+        on one relation.
+    next_observation: what would change the outcome of each case
+exits:
+  near_transfer:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A new case with different surface features, at the stated horizon; this is a local transfer criterion, not a mastery
+      claim.
+    records:
+    - transfer_distance: near-transfer
+      learner_response: shared-relation
+  far_transfer_unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: Far transfer across domains is not established.
+  explanatory_analogy_untested:
+    kind: alternate_route
+    asserts_criterion: false
+    note: No claim here tests a single explanatory analogy.
+  delayed_gap:
+    kind: continue
+    asserts_criterion: false
+    note: The design repeats the comparison or retrieves the principle later.
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page gives no dose or stop rule for repeated comparison, retrieval, or breakdown probes.
+diagnoses:
+- observation: Names surface features when asked what two cases share
+  rivals:
+  - too little knowledge of either case to see the relation
+  - ambiguous prompt
+  - cases differ on too many dimensions
+  discriminating: Ask what would change the outcome of each case; re-run the comparison with cases aligned on surface and
+    differing on one relation.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask what would change the outcome of each case; re-run the comparison with cases aligned on surface and differing
+      on one relation.
+- observation: Uses the source analogy fluently but makes a wrong prediction in the target
+  rivals:
+  - attribute of the source carried over that does not map
+  - misconception held before the analogy
+  - source domain itself misunderstood
+  discriminating: Ask for the same prediction in the source domain first, then ask which parts of the source correspond to
+    which parts of the target.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for the same prediction in the source domain first, then ask which parts of the source correspond to which
+      parts of the target.
+- observation: Transfers to a near case in the same domain, not to an unrelated domain with the same structure
+  rivals:
+  - structure recognised only within the taught domain
+  - far task demands other knowledge
+  - no cross-domain comparison was given
+  discriminating: Give a cross-domain comparison prompt and then a fresh far case, and record whether the domain knowledge
+    it needs is held.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a cross-domain comparison prompt and then a fresh far case, and record whether the domain knowledge it needs
+      is held.
+gaps:
+- No dose or lag is set.
+- How many cases is enough is not settled.
+- Far transfer across domains, delayed retention and analogies drawn from a familiar source domain are not established.
+- The present evidence does not establish how many cases to use, how similar they should be, or whether analogies a learner
+  generates for themselves help or hurt.
+- No stop rule is stated for repeated comparison, retrieval, or breakdown probes.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice learners compare provided cases for near transfer of a principle, state the principle
+    after comparison, and are tested immediately.'
+  values:
+    comparison_configuration: case-comparison
+    source_knowledge: novice
+    transfer_distance: near-transfer
+    test_timing: immediate
+    knowledge_type: principle
+    setting: classroom
+    learner_response: shared-relation
+    hint_status: unprompted
+    principle_timing: after-comparison
+  expect:
+    compare-provided-cases: evidence-supported-in-scope
+    state-principle-after-comparison: evidence-supported-in-scope
+    repeat-for-delayed-test: excluded
+    add-cross-domain-comparison: excluded
+    check-source-and-breakdown: excluded
+    diagnose-surface-or-relation: excluded
+- id: explanatory-analogy-brief
+  label: 'Invented opposing test brief: learners receive one explanatory analogy from a familiar source domain and the target
+    is far transfer.'
+  values:
+    comparison_configuration: explanatory-analogy
+    source_knowledge: advanced
+    transfer_distance: far-transfer
+    test_timing: immediate
+    knowledge_type: principle
+    setting: classroom
+    learner_response: surface-feature
+    hint_status: unprompted
+    principle_timing: before-comparison
+  expect:
+    compare-provided-cases: excluded
+    state-principle-after-comparison: excluded
+    repeat-for-delayed-test: excluded
+    add-cross-domain-comparison: excluded
+    check-source-and-breakdown: untested-default
+    diagnose-surface-or-relation: untested-default
+- id: delayed-brief
+  label: 'Invented test brief: novice learners compare provided cases for near transfer and are tested after a delay.'
+  values:
+    comparison_configuration: case-comparison
+    source_knowledge: novice
+    transfer_distance: near-transfer
+    test_timing: delayed
+    knowledge_type: procedure
+    setting: online-self-paced
+    learner_response: shared-relation
+    hint_status: unprompted
+    principle_timing: after-comparison
+  expect:
+    compare-provided-cases: evidence-supported-in-scope
+    state-principle-after-comparison: evidence-supported-in-scope
+    repeat-for-delayed-test: evidence-supported-in-scope
+    add-cross-domain-comparison: excluded
+    check-source-and-breakdown: excluded
+    diagnose-surface-or-relation: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the comparison configuration, source knowledge, transfer distance, timing, knowledge
+    type and response.
+  values: {}
+  expect:
+    compare-provided-cases: elicit
+    state-principle-after-comparison: elicit
+    repeat-for-delayed-test: elicit
+    add-cross-domain-comparison: elicit
+    check-source-and-breakdown: elicit
+    diagnose-surface-or-relation: elicit

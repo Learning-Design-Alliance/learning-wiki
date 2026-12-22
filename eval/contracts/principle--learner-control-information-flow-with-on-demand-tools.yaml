@@ -1,0 +1,530 @@
+# Contract view of principles/learner-control-information-flow-with-on-demand-tools.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--learner-control-information-flow-with-on-demand-tools
+view: principle/learner-control-information-flow-with-on-demand-tools
+role: principle
+revision: 3b9617bb4426d0817435b064df80e269a1a67227
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  material_level:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Helps carry most when the learner can follow the gist but not every word
+  goal_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - complex-skill
+    - concept
+    - principle
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: verbal-association learning of the words looked up
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: online-self-paced, no teacher present
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    - conceptual-understanding
+    - skill-performance
+    source:
+      anchor: Conditional relationship
+      quote: immediate-performance, delayed-retention
+  help_control:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - on-demand-learner-controlled
+    - withheld
+    - system-pushed
+    - instructor-driven
+    source:
+      anchor: Conditional relationship
+      quote: put under the learner's control, available at once on request, rather than withheld, pushed by the system on
+        a fixed schedule, or handed out by an instructor who drives the session
+  help_content:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - glossary
+    - replay
+    - first-language-explanation
+    - model-answer
+    - hint
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: a glossary or dictionary for the words in a scene, an explanation in the first language, replaying a scene, a
+        model answer or feedback after an attempt, a hint
+  help_use:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - used
+    - unused
+    - unknown
+    source:
+      anchor: Observation, state and explanation
+      quote: which helps were opened, when (before or after an attempt), how often, on which lines or words
+  attempt_order:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - after-attempt
+    - before-attempt
+    - not-specified
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: the learner responds first and then chooses whether to see or hear the model response or feedback
+  assistance_status:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - assisted
+    - unaided
+    - unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: This is the observation that says what the learner can do without the help
+  proficiency_band:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` in the language
+  device_access:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - individual-device
+    - single-projector
+    - phone-only
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: One projector, no learner devices
+constraints:
+  learner-controlled-help:
+    kind: normative
+    require:
+      slot: help_control
+      in:
+      - on-demand-learner-controlled
+    source:
+      anchor: Conditional relationship
+      quote: keeping the material whole and the helps one step away
+  unaided-observation:
+    kind: normative
+    require:
+      slot: assistance_status
+      in:
+      - unaided
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: End with an unaided pass
+actions:
+  whole-first-pass:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: material_level
+        in:
+        - novice
+        - intermediate
+        - advanced
+        - mixed
+      - slot: help_control
+        in:
+        - on-demand-learner-controlled
+        - system-pushed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Play the scene through, or have the text read through once, without stopping and with the helps closed
+    next_observation: Record what the learner can retell after one play-through without help.
+  on-demand-glosses-and-captions:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: goal_type
+        in:
+        - verbal-association
+      - slot: help_control
+        in:
+        - on-demand-learner-controlled
+      - slot: proficiency_band
+        in:
+        - intermediate
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: The learner replays, backs up and looks up freely
+    evidence:
+    - claim: glossing-medium-large-effects-l2-vocabulary
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: goal_type
+        in:
+        - verbal-association
+    - claim: l1-glosses-improve-immediate-vocabulary-recall
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    - claim: captioning-second-language-videos-large-benefits
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - conceptual-understanding
+    next_observation: Record which helps were opened, when, how often, and on which lines or words.
+  attempt-then-model-choice:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - attempt_order
+      - help_use
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: At each point where the learner must respond
+    guard:
+      all:
+      - slot: attempt_order
+        in:
+        - after-attempt
+      - slot: help_control
+        in:
+        - on-demand-learner-controlled
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: the learner responds first and then chooses whether to see or hear the model response or feedback
+    next_observation: Record the response and whether the learner chose the model response or feedback.
+  hint-before-answer:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: help_content
+        in:
+        - hint
+        - model-answer
+        - mixed
+      - slot: help_control
+        in:
+        - on-demand-learner-controlled
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make a help a hint before it is an answer
+    next_observation: Record whether the learner requested the smaller step first and whether a second request was made.
+  prompt-unused-help:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - help_use
+      - assistance_status
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: If a learner has opened no help in a scene and then answers wrongly
+    guard:
+      all:
+      - slot: help_use
+        in:
+        - unused
+      - slot: assistance_status
+        in:
+        - assisted
+        - unaided
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: prompt once ("the glossary has this word; replay line 4"). Do not force the help
+    evidence:
+    - claim: hint-avoidance-related-greater-wheel-spinning
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: help_use
+        in:
+        - unused
+    next_observation: Record whether the learner opens the suggested help and the subsequent response.
+  unaided-pass:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - assistance_status
+      when: after
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: This is the observation that says what the learner can do without the help
+    guard:
+      all:
+      - slot: assistance_status
+        in:
+        - unaided
+      - slot: outcome
+        in:
+        - immediate-performance
+        - delayed-retention
+        - skill-performance
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: End with an unaided pass (5–10 minutes)
+    next_observation: Record the result of the unaided pass.
+  easier-material-for-novice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: proficiency_band
+        in:
+        - novice
+      - slot: material_level
+        in:
+        - novice
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use shorter scenes (under two minutes) or easier material
+    evidence:
+    - claim: proficiency-moderates-gloss-vocabulary-effects
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: proficiency_band
+        in:
+        - novice
+    next_observation: Record how much of the scene the learner can retell without help.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: An unaided pass at the stated horizon; the page says assisted success does not establish what the learner can do
+      without the help.
+    records:
+    - assistance_status: unaided
+  assisted_only:
+    kind: unknown
+    asserts_criterion: false
+    note: Success with the helps open is not an unaided criterion.
+  no_progress:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Offer an easier segment or a short explanation.
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: return to the previous step of the arc if they cannot follow the unaided pass
+  note: The present evidence establishes no number of helps, no order of helps, and no threshold for moving on.
+diagnoses:
+- observation: Opens no help and answers wrongly
+  rivals:
+  - Does not know the help is there
+  - avoids help (pride, being seen)
+  - misjudges own understanding
+  discriminating: Ask the learner to point to the help; offer it privately; ask for a confidence rating before the answer
+    is shown.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the learner to point to the help; offer it privately; ask for a confidence rating before the answer is shown.
+- observation: Opens every gloss, answers well with helps, fails the unaided pass
+  rivals:
+  - The help carried the task
+  - words looked up were not retained
+  - the unaided pass is harder than intended
+  discriminating: Re-test the looked-up words alone; give an unaided pass on the same scene the next day.
+  source:
+    anchor: Observation, state and explanation
+    quote: Re-test the looked-up words alone; give an unaided pass on the same scene the next day.
+- observation: Looks up words, follows the words, still misses the point of the scene
+  rivals:
+  - Vocabulary was not the barrier
+  - the cultural or pragmatic point was
+  - comprehension needs the whole
+  discriminating: Ask what the character wanted; offer the first-language explanation of the situation rather than more glosses.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask what the character wanted; offer the first-language explanation of the situation rather than more glosses.
+gaps:
+- The present evidence establishes no number of helps.
+- The present evidence establishes no order of helps.
+- The present evidence establishes no threshold for moving on.
+- No claim in the wiki compares on-demand, learner-controlled helps with the same helps pushed by the system or by an instructor.
+- The page gives no dose for help prompts or help use.
+- The page gives no threshold for the unaided pass.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an intermediate second-language learner studies vocabulary in an online self-paced scene with
+    on-demand helps and completes an unaided immediate-performance check.'
+  values:
+    material_level: intermediate
+    proficiency_band: intermediate
+    goal_type: verbal-association
+    setting: online-self-paced
+    outcome: immediate-performance
+    help_control: on-demand-learner-controlled
+    help_content: glossary
+    help_use: used
+    attempt_order: after-attempt
+    assistance_status: unaided
+    device_access: individual-device
+  expect:
+    whole-first-pass: untested-default
+    on-demand-glosses-and-captions: evidence-supported-in-scope
+    attempt-then-model-choice: untested-default
+    hint-before-answer: excluded
+    prompt-unused-help: excluded
+    unaided-pass: untested-default
+    easier-material-for-novice: excluded
+- id: pushed-help-brief
+  label: 'Invented opposing test brief: an intermediate second-language learner receives glossary help pushed by the system
+    and is checked on immediate vocabulary performance.'
+  values:
+    material_level: intermediate
+    proficiency_band: intermediate
+    goal_type: verbal-association
+    setting: online-self-paced
+    outcome: immediate-performance
+    help_control: system-pushed
+    help_content: glossary
+    help_use: used
+    attempt_order: before-attempt
+    assistance_status: assisted
+    device_access: individual-device
+  expect:
+    whole-first-pass: refuse
+    on-demand-glosses-and-captions: refuse
+    attempt-then-model-choice: refuse
+    hint-before-answer: refuse
+    prompt-unused-help: refuse
+    unaided-pass: refuse
+    easier-material-for-novice: refuse
+- id: novice-brief
+  label: 'Invented test brief: a novice learner follows little of a second-language scene, so the designer considers shorter
+    or easier material and first-language helps.'
+  values:
+    material_level: novice
+    proficiency_band: novice
+    goal_type: verbal-association
+    setting: classroom
+    outcome: immediate-performance
+    help_control: on-demand-learner-controlled
+    help_content: mixed
+    help_use: unknown
+    attempt_order: after-attempt
+    assistance_status: unaided
+    device_access: individual-device
+  expect:
+    easier-material-for-novice: evidence-supported-in-scope
+    on-demand-glosses-and-captions: excluded
+    attempt-then-model-choice: untested-default
+    unaided-pass: untested-default
+    prompt-unused-help: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner level, goal, setting, outcome, help control, help use, attempt order
+    and assistance status.
+  values: {}
+  expect:
+    whole-first-pass: elicit
+    on-demand-glosses-and-captions: elicit
+    attempt-then-model-choice: elicit
+    hint-before-answer: elicit
+    prompt-unused-help: elicit
+    unaided-pass: elicit
+    easier-material-for-novice: elicit

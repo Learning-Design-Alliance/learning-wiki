@@ -1,0 +1,459 @@
+# Contract view of patterns/direct-instruction.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: direct-instruction
+view: pattern/direct-instruction
+role: operation
+revision: 6461d9538365825be8c3b1e81fcb0c100e29bf76
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - cannot-start
+    - guided-success
+    - unaided-success
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: An unaided attempt at a representative task, with reasoning
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: task-specific experience (`novice`, `intermediate`, `advanced` or `?` for this task, not for the subject)
+  age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: age band
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - procedure
+    - concept
+    - principle
+    - complex-skill
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Knowledge type (`procedure`, `concept`, `principle`, `complex-skill`)
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - conceptual-understanding
+    - near-transfer
+    - far-transfer
+    - delayed-retention
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether the target is `immediate-performance`, `conceptual-understanding`, `near-transfer`, `far-transfer` or
+        `delayed-retention
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-self-paced`, `online-instructor-led`, `workplace-clinical`)
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon for each
+  aid_condition:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - unaided
+    - agreed-aids
+    source:
+      anchor: Sequence and conditional policy
+      quote: under the agreed aids, criterion and horizon
+  criterion_status:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - stated
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Instrument and local criterion
+  target_structure:
+    dimension: goal
+    premise: constraint
+    field: element_interactivity
+    local: true
+    domain:
+    - structured
+    - open-ended
+    source:
+      anchor: Description and scope
+      quote: teaching a structured target explicitly
+entry:
+  all:
+  - slot: target_structure
+    in:
+    - structured
+  - slot: criterion_status
+    in:
+    - stated
+constraints:
+  structured-target:
+    kind: normative
+    require:
+      slot: target_structure
+      in:
+      - structured
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to structured targets with a definable correct performance.
+  aligned-materials:
+    kind: normative
+    require:
+      slot: criterion_status
+      in:
+      - stated
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the model and worked solutions are correct and aligned with the scoring key before teaching from them.
+actions:
+  explicit-model-guided-practice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_start
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Choose the level of explanation from the starting response, not from a fixed script.
+    guard:
+      all:
+      - slot: learner_start
+        in:
+        - cannot-start
+      - slot: expertise
+        in:
+        - novice
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Run the full sequence: brief elicitation, explanation and model, guided practice with checks, then hand over'
+    evidence:
+    - claim: minimal-guidance-less-effective-for-novices
+      marker: +S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: Compare a first step on matched familiar and changed representations, with an accessible response mode
+      and no reasoning supplied.
+  worked-examples-self-paced:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: learner_start
+        in:
+        - cannot-start
+        - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use worked examples as the model and build feedback into the guided items
+    evidence:
+    - claim: worked-examples-largest-advantage-over-unassisted-discovery
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+    next_observation: Record the response to a guided item with feedback and then to a comparable item.
+  problem-first-conceptual:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: age
+        in:
+        - adolescent
+        - adult
+      - slot: knowledge_type
+        in:
+        - concept
+      - slot: outcome
+        in:
+        - conceptual-understanding
+        - near-transfer
+        - far-transfer
+    source:
+      anchor: Fitting the design to a situation
+      quote: Put a short designed problem attempt before step 2 (the explanation), then teach the method and contrast it with
+        their attempts
+    evidence:
+    - claim: productive-failure-improves-conceptual-learning
+      marker: ~S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: age
+          in:
+          - adolescent
+          - adult
+        - slot: knowledge_type
+          in:
+          - concept
+    next_observation: Compare the learner's problem-first attempt with the later explanation and a changed-condition item.
+  fade-after-unaided-success:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_start
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Withdraw support only after an unaided success.
+    guard:
+      all:
+      - slot: learner_start
+        in:
+        - unaided-success
+      - slot: expertise
+        in:
+        - intermediate
+        - advanced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Route them past the full explanation to varied or changed items; recheck later
+    evidence:
+    - claim: expertise-reversal-effect
+      marker: ~S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - intermediate
+        - advanced
+    next_observation: Change a relevant condition, not only surface details, and ask what changes.
+  contingent-response-policy:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_start
+      - expertise
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Repeat matched probes where feasible; representation, help and practice history can confound their interpretation.
+    guard:
+      all:
+      - slot: learner_start
+        in:
+        - cannot-start
+        - guided-success
+        - unaided-success
+      - slot: criterion_status
+        in:
+        - stated
+    source:
+      anchor: Description and scope
+      quote: the response-dependent policy is an **untested design proposal**
+    next_observation: If the response disagrees with the expectation, revise the interpretation or the configuration.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A new representative item under the agreed aids, criterion and horizon. A local criterion, not a latent-state certification.
+    records:
+    - learner_start: unaided-success
+      aid_condition: unaided
+  continue-guided:
+    kind: continue
+    asserts_criterion: false
+    note: Continue matched probes, guided practice or feedback when the response does not yet warrant handover.
+  revise-configuration:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Revise the interpretation or the configuration when the response disagrees with the expectation.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page requires repeated matched probes where feasible and gives no attempt or time limit for the response-dependent
+    policy.
+diagnoses:
+- observation: Cannot start before instruction
+  rivals:
+  - the method is absent
+  - recognition or access fails
+  - the representation is unsuitable
+  discriminating: Compare a first step on matched familiar and changed representations, with an accessible response mode and
+    no reasoning supplied.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare a first step on matched familiar and changed representations, with an accessible response mode and no reasoning
+      supplied.
+- observation: Correct in guided practice, wrong unaided
+  rivals:
+  - the learner still needs the prompt
+  - the model has not been internalized
+  - the task representation or access condition is blocking performance
+  discriminating: Remove the model but keep the prompt on one matched item, then remove both.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Remove the model but keep the prompt on one matched item, then remove both.
+- observation: Correct procedure, weak explanation or transfer
+  rivals:
+  - procedural performance without understanding
+  - a transfer demand not represented in practice
+  - an expression or language barrier
+  discriminating: Compare a non-verbal application with a verbal explanation of the same relation, and a near with a further
+    transfer item.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare a non-verbal application with a verbal explanation of the same relation, and a near with a further transfer
+      item.
+gaps:
+- The page does not specify the point at which explanation and modelling should be faded.
+- The page gives no attempt or time limit for repeated probes and response-dependent policy.
+- The page does not specify a universal local criterion or cut score.
+- The page does not establish the predictive accuracy of the policy or the role of the learner's valued goal.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice adult cannot start a structured conceptual target in a classroom; the conceptual-understanding
+    outcome and local criterion are stated.'
+  values:
+    learner_start: cannot-start
+    expertise: novice
+    age: adult
+    knowledge_type: concept
+    outcome: conceptual-understanding
+    setting: classroom
+    horizon: delayed
+    aid_condition: unaided
+    criterion_status: stated
+    target_structure: structured
+  expect:
+    explicit-model-guided-practice: extrapolated
+    worked-examples-self-paced: excluded
+    problem-first-conceptual: evidence-supported-in-scope
+    fade-after-unaided-success: excluded
+    contingent-response-policy: untested-default
+- id: advanced-brief
+  label: 'Invented opposing test brief: an advanced adult succeeds unaided on a structured procedure in a classroom, with
+    a stated immediate-performance criterion.'
+  values:
+    learner_start: unaided-success
+    expertise: advanced
+    age: adult
+    knowledge_type: procedure
+    outcome: immediate-performance
+    setting: classroom
+    horizon: immediate
+    aid_condition: unaided
+    criterion_status: stated
+    target_structure: structured
+  expect:
+    explicit-model-guided-practice: excluded
+    worked-examples-self-paced: excluded
+    problem-first-conceptual: excluded
+    fade-after-unaided-success: extrapolated
+    contingent-response-policy: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the learner's starting observation, expertise, target, outcome, setting, criterion
+    and structure.
+  values: {}
+  expect:
+    explicit-model-guided-practice: elicit
+    worked-examples-self-paced: elicit
+    problem-first-conceptual: elicit
+    fade-after-unaided-success: elicit
+    contingent-response-policy: elicit
+criterion:
+  match:
+  - knowledge_type
+  - outcome
+  - horizon
+  - aid_condition
+  source:
+    anchor: Sequence and conditional policy
+    quote: check with a new representative item under the agreed aids, criterion and horizon

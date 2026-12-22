@@ -1,0 +1,449 @@
+# Contract view of principles/mastery-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--mastery-learning
+view: principle/mastery-learning
+role: principle
+revision: e84f6c4df3a3698bfd66db81638003a6c4e30500
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  cumulative_units:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    local: true
+    domain:
+    - cumulative
+    - non-cumulative
+    source:
+      anchor: Fitting the design to a situation
+      quote: whether the units are cumulative
+  pacing:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - group-paced
+    - self-paced
+    source:
+      anchor: Fitting the design to a situation
+      quote: whether the class moves together or each learner sets the pace
+  outcome_test:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - course-test
+    - standardized-test
+    source:
+      anchor: Fitting the design to a situation
+      quote: what test the outcome will be judged on (a course test or a standardized one)
+  extra_time:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: how much extra class time correction can take
+  criterion:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - stated
+    - not-stated
+    source:
+      anchor: Conditional relationship
+      quote: a stated criterion
+  response:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - below-criterion
+    - at-criterion
+    source:
+      anchor: Observation, state and explanation
+      quote: Below-criterion and at-criterion are observations against a locally chosen cut score
+  correction:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - responsive
+    - repeated
+    source:
+      anchor: Conditional relationship
+      quote: the correction must respond to what the response showed rather than repeat the same material
+  recheck:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - comparable
+    - not-comparable
+    source:
+      anchor: Conditional relationship
+      quote: another, comparable check before the learner advances
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - general-achievement
+    - persistence
+    - learning-time
+    - delayed-retention
+    source:
+      anchor: Conditional relationship
+      quote: course-examination gains (`general-achievement`), attitudes, completion (`persistence`) and time (`learning-time`)
+        move separately
+constraints:
+  valid-unit-check:
+    kind: normative
+    require:
+      slot: criterion
+      in:
+      - stated
+    source:
+      anchor: Conditional relationship
+      quote: the check must represent the intended capability
+  extra-time-for-correction:
+    kind: feasibility
+    require:
+      slot: extra_time
+      in:
+      - available
+    source:
+      anchor: Conditional relationship
+      quote: the extra time must be available
+actions:
+  gate-correct-recheck:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - response
+      - criterion
+      - recheck
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: What a mastery check records is a response to one task under stated conditions
+    guard:
+      all:
+      - slot: cumulative_units
+        in:
+        - cumulative
+      - slot: criterion
+        in:
+        - stated
+      - slot: extra_time
+        in:
+        - available
+      - slot: correction
+        in:
+        - responsive
+      - slot: recheck
+        in:
+        - comparable
+      - slot: response
+        in:
+        - below-criterion
+    source:
+      anchor: Conditional relationship
+      quote: a learner whose response on a unit check does not yet meet a stated criterion may do better on later units and
+        on the course examination if that response triggers corrective instruction and another, comparable check before the
+        learner advances
+    evidence:
+    - claim: mastery-learning-improves-outcomes
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - general-achievement
+    next_observation: Use a parallel recheck before the learner advances.
+  set-high-unit-standard:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: criterion
+        in:
+        - not-stated
+      - slot: outcome
+        in:
+        - general-achievement
+    source:
+      anchor: Fitting the design to a situation
+      quote: Set a high unit standard rather than a low one; programmes with higher standards had larger effects
+    evidence:
+    - claim: mastery-learning-effects-vary-with-standard-pacing-and-test-type
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - general-achievement
+    next_observation: Record the stated criterion and the capability it is intended to represent.
+  prefer-group-pacing:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: pacing
+        in:
+        - self-paced
+      - slot: outcome
+        in:
+        - persistence
+    source:
+      anchor: Fitting the design to a situation
+      quote: Prefer group-based pacing with individual correction; if self-paced, add deadlines or pacing support, because
+        completion falls
+    evidence:
+    - claim: self-paced-mastery-programs-reduce-college-course-completion
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - persistence
+    next_observation: Record completion and the learner's pace.
+  recheck-delayed-retention:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: outcome
+        in:
+        - delayed-retention
+      - slot: cumulative_units
+        in:
+        - cumulative
+    source:
+      anchor: Fitting the design to a situation
+      quote: Recheck earlier units at a delay; gains held at about eight weeks
+    evidence:
+    - claim: mastery-learning-gains-persist-at-follow-up
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    next_observation: Recheck earlier units at a delay.
+  responsive-correction:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - response
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: Change the form of correction and observe the next attempt
+    guard:
+      all:
+      - slot: response
+        in:
+        - below-criterion
+      - slot: correction
+        in:
+        - responsive
+    source:
+      anchor: Observation, state and explanation
+      quote: These rows are proposals for interpreting responses, untested with learners.
+    next_observation: Change the form of correction and observe the next attempt.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner meets the locally chosen cut score on the stated capability and comparable check. This is not a mastery
+      forecast for an individual learner.
+    records:
+    - response: at-criterion
+      criterion: stated
+      recheck: comparable
+  advance_with_gap:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Advance with the unresolved gap recorded when the agreed time limit is reached.
+  declined:
+    kind: decline
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: extra_time
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Conditional relationship
+      quote: another, comparable check before the learner advances
+  - kind: budget-or-consent
+    source:
+      anchor: Objective and learner-valued goal
+      quote: what happens when time runs out
+  - kind: advance-with-gap
+    source:
+      anchor: Objective and learner-valued goal
+      quote: a capped number of attempts, a parallel route, or an explicit decision to advance with a recorded gap
+  note: The page requires a decision about what happens at the time limit but does not prescribe one universal stop rule.
+diagnoses:
+- observation: Below criterion on the first unit check
+  rivals:
+  - Missing prerequisite from an earlier unit
+  - current-unit relation not yet learned
+  - check misaligned with what was taught
+  - access or language demand of the items
+  discriminating: Probe the prerequisite separately from the unit task; compare an item on the same relation in a different
+    representation; ask the learner to explain one wrong step.
+  source:
+    anchor: Observation, state and explanation
+    quote: Probe the prerequisite separately from the unit task; compare an item on the same relation in a different representation;
+      ask the learner to explain one wrong step.
+- observation: Passes on the recheck after correction
+  rivals:
+  - Learned the relation
+  - recognised repeated or near-identical items
+  - correction taught to the items
+  - lower cut on the recheck
+  discriminating: Use a parallel form with changed surface and a changed relevant condition; check performance again at a
+    delay or in the next unit's first task.
+  source:
+    anchor: Observation, state and explanation
+    quote: Use a parallel form with changed surface and a changed relevant condition; check performance again at a delay or
+      in the next unit's first task.
+- observation: Slow progress, falling attendance or withdrawal
+  rivals:
+  - Time cost of reattempts exceeds what the learner can give
+  - the gate is experienced as punitive
+  - the learner's goal differs from the unit criterion
+  discriminating: Record time per unit and attempt count; ask what the learner wants from the course; compare with completion
+    in non-gated sections where available.
+  source:
+    anchor: Observation, state and explanation
+    quote: Record time per unit and attempt count; ask what the learner wants from the course; compare with completion in
+      non-gated sections where available.
+gaps:
+- The present evidence does not establish an optimal cut score.
+- The present evidence does not establish a number of attempts.
+- The present evidence does not establish a unit size.
+- The present evidence does not establish a forecast for an individual learner.
+- The page does not prescribe a single time-limit decision.
+- The page does not state a common horizon for the formative-assessment evidence.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: cumulative college units, a stated criterion, responsive correction, a comparable recheck,
+    extra time, and a course-test outcome.'
+  values:
+    cumulative_units: cumulative
+    pacing: group-paced
+    outcome_test: course-test
+    extra_time: available
+    criterion: stated
+    response: below-criterion
+    correction: responsive
+    recheck: comparable
+    outcome: general-achievement
+  expect:
+    gate-correct-recheck: evidence-supported-in-scope
+    set-high-unit-standard: excluded
+    prefer-group-pacing: excluded
+    recheck-delayed-retention: excluded
+    responsive-correction: untested-default
+- id: self-paced-brief
+  label: 'Invented opposing test brief: self-paced cumulative units where completion is the outcome and the learner''s response
+    is at criterion.'
+  values:
+    cumulative_units: cumulative
+    pacing: self-paced
+    outcome_test: course-test
+    extra_time: available
+    criterion: stated
+    response: at-criterion
+    correction: responsive
+    recheck: comparable
+    outcome: persistence
+  expect:
+    gate-correct-recheck: excluded
+    set-high-unit-standard: excluded
+    prefer-group-pacing: evidence-supported-in-scope
+    recheck-delayed-retention: excluded
+    responsive-correction: excluded
+- id: delayed-retention-brief
+  label: 'Invented test brief: cumulative units with delayed retention as the outcome and a stated criterion.'
+  values:
+    cumulative_units: cumulative
+    pacing: group-paced
+    outcome_test: course-test
+    extra_time: available
+    criterion: stated
+    response: at-criterion
+    correction: responsive
+    recheck: comparable
+    outcome: delayed-retention
+  expect:
+    gate-correct-recheck: excluded
+    set-high-unit-standard: excluded
+    prefer-group-pacing: excluded
+    recheck-delayed-retention: evidence-supported-in-scope
+    responsive-correction: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the cumulative structure, pacing, criterion, available time, response, correction,
+    recheck and outcome.
+  values: {}
+  expect:
+    gate-correct-recheck: elicit
+    set-high-unit-standard: elicit
+    prefer-group-pacing: elicit
+    recheck-delayed-retention: elicit
+    responsive-correction: elicit
+criterion:
+  match:
+  - target
+  - representative_task
+  - cut_score
+  source:
+    anchor: Conditional relationship
+    quote: the check must represent the intended capability

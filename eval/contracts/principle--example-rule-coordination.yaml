@@ -1,0 +1,428 @@
+# Contract view of principles/example-rule-coordination.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--example-rule-coordination
+view: principle/example-rule-coordination
+role: principle
+revision: 9a384cf77487bf861630776c393598fa3b5879aa
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - principle
+    - procedure
+    - concept
+    - complex-skill
+    source:
+      anchor: Conditional relationship
+      quote: When the goal is a rule or principle that learners should apply to new cases
+  transfer_target:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - near-transfer
+    - far-transfer
+    - conceptual-understanding
+    - skill-performance
+    source:
+      anchor: Fitting the design to a situation
+      quote: is the goal applying a stated procedure to standard problems, or transferring a principle to cases that look
+        different?
+  feature_recognition:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - can-recognise
+    - cannot-recognise
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: can learners already recognise the cases' relevant features?
+  activity_time:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - before-explanation
+    - alongside-explanation
+    - no-activity
+    source:
+      anchor: Fitting the design to a situation
+      quote: is there time for an activity before the explanation?
+  case_count:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - one
+    - two-or-more
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Choose two or more examples that share the principle and differ on the surface.
+  comparison_response:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - identifies-commonality
+    - surface-only
+    - no-response
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Ask learners to compare them and say what they have in common.
+  representation:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - concrete-to-general
+    - single-representation
+    - abstract-only
+    source:
+      anchor: Fitting the design to a situation
+      quote: Start with a concrete example and fade to the general representation
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - near-transfer
+    - far-transfer
+    - conceptual-understanding
+    - skill-performance
+    source:
+      anchor: Conditional relationship
+      quote: tends to produce more transfer than examples alone or the rule alone
+actions:
+  compare-then-state-rule:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - comparison_response
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the dose is untested
+        quote: Ask learners to compare them and say what they have in common.
+    guard:
+      all:
+      - slot: goal
+        in:
+        - principle
+      - slot: transfer_target
+        in:
+        - near-transfer
+        - far-transfer
+      - slot: feature_recognition
+        in:
+        - can-recognise
+      - slot: activity_time
+        in:
+        - before-explanation
+        - alongside-explanation
+      - slot: case_count
+        in:
+        - two-or-more
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give two or more cases side by side and ask learners what they have in common before or alongside stating the
+        principle
+    evidence:
+    - claim: comparing-contrasting-cases-improves-learning
+      marker: +S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: transfer_target
+        in:
+        - near-transfer
+        - far-transfer
+    - claim: comparison-beats-separate-case-study
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: transfer_target
+        in:
+        - near-transfer
+        - far-transfer
+    - claim: guided-analogy-training-novice-transfer
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: transfer_target
+        in:
+        - far-transfer
+    next_observation: Ask learners to apply the rule to a new case that looks different and identify which feature it shares.
+  follow-cases-with-explanation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - comparison_response
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: Describes what the examples share, but in surface terms
+    guard:
+      all:
+      - slot: goal
+        in:
+        - principle
+      - slot: case_count
+        in:
+        - two-or-more
+      - slot: activity_time
+        in:
+        - before-explanation
+    source:
+      anchor: Fitting the design to a situation
+      quote: Follow the case activity with an explanation of the principle; the cases alone did not prepare learners for the
+        prediction task
+    evidence:
+    - claim: contrasting-cases-prepared-lecture-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: transfer_target
+        in:
+        - near-transfer
+        - far-transfer
+    next_observation: Ask which part of the rule each feature of a new case matches.
+  state-rule-before-standard-practice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: goal
+        in:
+        - procedure
+      - slot: transfer_target
+        in:
+        - skill-performance
+      - slot: activity_time
+        in:
+        - no-activity
+        - alongside-explanation
+    source:
+      anchor: Fitting the design to a situation
+      quote: If standard problem proficiency is the only goal, either order served
+    evidence:
+    - claim: equal-word-problem-proficiency
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: transfer_target
+        in:
+        - skill-performance
+    next_observation: Check standard problem proficiency after learners practise the stated rule.
+  use-concrete-to-general-fading:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: representation
+        in:
+        - concrete-to-general
+      - slot: goal
+        in:
+        - principle
+        - concept
+    source:
+      anchor: Fitting the design to a situation
+      quote: Start with a concrete example and fade to the general representation, linking each step to the last, rather than
+        using only one
+    evidence:
+    - claim: fading-progression-beats-single-representation
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: goal
+        in:
+        - principle
+        - concept
+    - claim: fading-condition-outperformed-generic-and-concrete
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: goal
+        in:
+        - principle
+        - concept
+    next_observation: Ask learners to use the general representation on a new case.
+  add-second-case:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: case_count
+        in:
+        - one
+      - slot: goal
+        in:
+        - principle
+    source:
+      anchor: Fitting the design to a situation
+      quote: add a second case to compare
+    evidence:
+    - claim: verbal-principle-added-to-analog-no-transfer-benefit
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: transfer_target
+        in:
+        - far-transfer
+    next_observation: Ask learners to compare the added case with the first and state what they have in common.
+  use-untested-dose:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: goal
+        in:
+        - principle
+      - slot: case_count
+        in:
+        - two-or-more
+    source:
+      anchor: Default design, while the dose is untested
+      quote: 'Dose: two to three examples per rule in a session. Untested; the studies used pairs or small sets of cases.'
+    next_observation: Ask learners to apply the rule to a new case that looks different.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: 'A local transfer check: the learner applies the rule to a new case that looks different.'
+    records:
+    - comparison_response: identifies-commonality
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page names no stop rule or attempt limit.
+diagnoses:
+- observation: States the rule, cannot apply it to a new case
+  rivals:
+  - Rule held as words, not linked to features
+  - new case looks unrelated
+  discriminating: Ask which part of the rule each feature of the new case matches
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask which part of the rule each feature of the new case matches
+- observation: Solves cases like the examples, fails ones that look different
+  rivals:
+  - Surface matching
+  - no comparison across examples
+  discriminating: A case with the same principle and different surface, before and after a comparison activity
+  source:
+    anchor: Observation, state and explanation
+    quote: A case with the same principle and different surface, before and after a comparison activity
+- observation: Applies the rule where it does not hold
+  rivals:
+  - Over-general rule
+  - no non-examples seen
+  discriminating: Give a near-miss case and ask whether the rule applies
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a near-miss case and ask whether the rule applies
+gaps:
+- 'The page leaves the number of examples untested: "none tests how many examples, or a progression across sessions".'
+- 'The page leaves the progression across sessions untested: "Progression across sessions: from examples the teacher chooses,
+  to examples learners find, to cases where the rule does not apply. Untested; a proposal."'
+- The page names no stop rule or attempt limit.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: learners transfer a principle to different-looking cases, can recognise relevant features,
+    have time to compare two cases before an explanation, and use a concrete-to-general representation.'
+  values:
+    goal: principle
+    transfer_target: far-transfer
+    feature_recognition: can-recognise
+    activity_time: before-explanation
+    case_count: two-or-more
+    comparison_response: identifies-commonality
+    representation: concrete-to-general
+    outcome: far-transfer
+  expect:
+    compare-then-state-rule: extrapolated
+    follow-cases-with-explanation: extrapolated
+    state-rule-before-standard-practice: excluded
+    use-concrete-to-general-fading: evidence-supported-in-scope
+    add-second-case: excluded
+    use-untested-dose: untested-default
+- id: procedure-brief
+  label: 'Invented opposing test brief: learners apply a stated procedure to standard problems, with skill performance as
+    the goal and no case-comparison activity.'
+  values:
+    goal: procedure
+    transfer_target: skill-performance
+    feature_recognition: can-recognise
+    activity_time: no-activity
+    case_count: one
+    representation: single-representation
+    outcome: skill-performance
+  expect:
+    compare-then-state-rule: excluded
+    follow-cases-with-explanation: excluded
+    state-rule-before-standard-practice: evidence-supported-in-scope
+    use-concrete-to-general-fading: excluded
+    add-second-case: excluded
+    use-untested-dose: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the goal, transfer target, learner feature recognition, activity time, case count
+    and representation.
+  values: {}
+  expect:
+    compare-then-state-rule: elicit
+    follow-cases-with-explanation: elicit
+    state-rule-before-standard-practice: elicit
+    use-concrete-to-general-fading: elicit
+    add-second-case: elicit
+    use-untested-dose: elicit

@@ -1,0 +1,516 @@
+# Contract view of patterns/positive-behavioral-interventions-and-supports.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: positive-behavioral-interventions-and-supports
+view: pattern/positive-behavioral-interventions-and-supports
+role: operation
+revision: 078b63ef3f61d0f790b192a881379d8343a9a6fc
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  school_level:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    local: true
+    domain:
+    - elementary
+    - secondary
+    source:
+      anchor: Description and scope
+      quote: No claim here tests PBIS in secondary schools
+  learner_age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Age band (`child`, `adolescent`) and school type.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - office-referrals
+    - out-of-school-suspensions
+    - teacher-rated-behaviour
+    - achievement
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Which the school will weigh: fewer office referrals, fewer out-of-school suspensions, a smaller gap between
+        student groups, more instructional time, perceived safety and climate, or students'' self-management.'
+  outcome_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    local: true
+    domain:
+    - monthly
+    - end-of-year
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: monthly for decisions, end of year for evaluation
+  data_cycle:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - monthly-review
+    - no-fixed-cycle
+    source:
+      anchor: Sequence and conditional policy
+      quote: Review data on a fixed cycle (monthly, 45–60 minutes).
+  intensive_tier_capacity:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether the school can run the intensive tier, not only the universal one.
+  tier_fidelity:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - high
+    - low
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Check fidelity before judging results
+  baseline_risk:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - many-at-risk
+    - not-established
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: a brief behaviour and social-emotional rating shows how many are at risk
+  acknowledgment_form:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - specific-verbal
+    - tangible-token
+    source:
+      anchor: Sequence and conditional policy
+      quote: Specific verbal acknowledgment naming the expectation met
+  target_defined:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - defined
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Designer objective
+  individual_response:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - responds
+    - does-not-respond
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: students who do not respond
+entry:
+  all:
+  - slot: target_defined
+    in:
+    - defined
+  - slot: data_cycle
+    in:
+    - monthly-review
+constraints:
+  school-wide-tiered-scope:
+    kind: normative
+    require:
+      all:
+      - slot: data_cycle
+        in:
+        - monthly-review
+      - slot: target_defined
+        in:
+        - defined
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to a school-wide, tiered system of taught and acknowledged expectations with data-based
+        decisions.
+  no-achievement-substitution:
+    kind: normative
+    require:
+      slot: outcome
+      in:
+      - office-referrals
+      - out-of-school-suspensions
+      - teacher-rated-behaviour
+    source:
+      anchor: Description and scope
+      quote: Gains in achievement are, at most, indirect.
+actions:
+  establish-universal-tier-elementary:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: false
+    observation:
+      reads:
+      - school_level
+      - learner_age
+      when: before
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Disaggregate the data by student group from the first meeting.
+    guard:
+      all:
+      - slot: school_level
+        in:
+        - elementary
+      - slot: learner_age
+        in:
+        - child
+    source:
+      anchor: Sequence and conditional policy
+      quote: Choose three to five positively stated expectations and build a setting matrix
+    evidence:
+    - claim: swpbis-reduces-office-discipline-referrals
+      marker: +M
+      anchor: Description and scope
+      contrast: causal
+      scope:
+        slot: school_level
+        in:
+        - elementary
+    - claim: swpbis-reduces-disruptive-behavior
+      marker: +M
+      anchor: Description and scope
+      contrast: causal
+      scope:
+        slot: school_level
+        in:
+        - elementary
+    next_observation: Review referrals and teacher-rated behaviour over the stated horizon.
+  add-intensive-tier:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - individual_response
+      - intensive_tier_capacity
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: 'Tier 3 for students who still do not respond: a function-based individual plan'
+    guard:
+      all:
+      - slot: intensive_tier_capacity
+        in:
+        - available
+      - slot: individual_response
+        in:
+        - does-not-respond
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Tier 3 for students who still do not respond: a function-based individual plan'
+    evidence:
+    - claim: pbis-three-tiers-fidelity-fewer-oss-pandemic
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - out-of-school-suspensions
+    next_observation: Check the individual plan, its function-based assessment, fidelity and suspension outcomes.
+  review-fixed-cycle:
+    status: untested
+    roles:
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - data_cycle
+      - outcome
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Each review ends with one or two changes
+    guard:
+      all:
+      - slot: data_cycle
+        in:
+        - monthly-review
+      - slot: target_defined
+        in:
+        - defined
+    source:
+      anchor: Sequence and conditional policy
+      quote: Review data on a fixed cycle (monthly, 45–60 minutes).
+    next_observation: 'Look at where, when, who and what: setting, time, grade, student group, behaviour category.'
+  prefer-specific-verbal-acknowledgment:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: false
+    guard:
+      all:
+      - slot: acknowledgment_form
+        in:
+        - specific-verbal
+      - slot: learner_age
+        in:
+        - adolescent
+    source:
+      anchor: Fitting the design to a situation
+      quote: acknowledgment by specific verbal recognition, privileges and positive contact home rather than tokens
+    evidence:
+    - claim: rewards-undermine-intrinsic-motivation
+      marker: ~S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: acknowledgment_form
+        in:
+        - tangible-token
+    - claim: autonomy-supports-intrinsic-motivation
+      marker: +S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: acknowledgment_form
+        in:
+        - specific-verbal
+    next_observation: Ask students what acknowledgment they value and observe whether it names the behaviour or is generic.
+  check-fidelity-before-judgment:
+    status: evidence-supported
+    roles:
+    - evidential
+    - informational
+    history_dependent: false
+    observation:
+      reads:
+      - tier_fidelity
+      - outcome
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Report each tier's fidelity beside its outcomes
+    guard:
+      all:
+      - slot: tier_fidelity
+        in:
+        - high
+        - low
+      - slot: outcome
+        in:
+        - office-referrals
+        - out-of-school-suspensions
+        - teacher-rated-behaviour
+    source:
+      anchor: Sequence and conditional policy
+      quote: Check fidelity before judging results
+    evidence:
+    - claim: tkss-fidelity-ancova-interaction-problem-behavior
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - teacher-rated-behaviour
+    - claim: swpbis-training-high-fidelity-set
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: tier_fidelity
+        in:
+        - high
+    next_observation: Read the fidelity tool and observation before the outcome data.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The selected outcome is read at the selected horizon beside the recorded fidelity. This is a local review criterion,
+      not a claim that PBIS caused the result.
+    records:
+    - outcome: office-referrals
+      outcome_horizon: monthly
+      tier_fidelity: high
+    - outcome: out-of-school-suspensions
+      outcome_horizon: end-of-year
+      tier_fidelity: high
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue the fixed-cycle review and make one or two changes.
+  insufficient-capacity:
+    kind: alternate_route
+    asserts_criterion: false
+    note: The page asks whether the school can run the intensive tier before choosing the configuration.
+  unknown-result:
+    kind: unknown
+    asserts_criterion: false
+    note: The page says to record what is unknown rather than assuming it.
+loop:
+  budget_slot: data_cycle
+  stops:
+  - kind: no-decision-change
+    source:
+      anchor: Sequence and conditional policy
+      quote: Each review ends with one or two changes
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Check fidelity before judging results
+  note: The page gives a fixed review cycle but does not specify a termination rule for the overall school-wide system.
+diagnoses:
+- observation: Referrals cluster in one setting or time
+  rivals:
+  - expectations for that setting were never taught
+  - supervision is thin
+  discriminating: Compare referral counts by setting and time with the setting matrix and with supervision rotas; observe
+    the setting once.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare referral counts by setting and time with the setting matrix and with supervision rotas; observe the setting
+      once.
+- observation: A student on Check In/Check Out is not improving after four to six weeks
+  rivals:
+  - the routine did not run
+  - the behaviour persists because it obtains escape from work
+  discriminating: Check whether the routine ran (cards completed, check-ins held most days) before asking why the behaviour
+    persists; then ask what the behaviour gets the student (adult attention, escape from a task).
+  source:
+    anchor: Sequence and conditional policy
+    quote: Check whether the routine ran (cards completed, check-ins held most days) before asking why the behaviour persists;
+      then ask what the behaviour gets the student (adult attention, escape from a task).
+- observation: Staff report that "PBIS isn't working"
+  rivals:
+  - fidelity is low
+  - fidelity is high and outcomes are flat
+  discriminating: Read the fidelity tool and observation before the outcome data.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Read the fidelity tool and observation before the outcome data.
+- observation: Office referrals fall but out-of-school suspensions do not
+  rivals:
+  - the suspension decision rule did not change
+  - Tier 3 plans do not exist for the students who are suspended
+  discriminating: Check whether the suspension decision rule changed at all, and whether Tier 3 plans exist for the students
+    who are suspended.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Check whether the suspension decision rule changed at all, and whether Tier 3 plans exist for the students who
+      are suspended.
+gaps:
+- The page does not state a validated Tier 2 entry threshold; its proposed rule is "two to five office referrals in a term,
+  or a teacher nomination backed by classroom data" and is labelled untested.
+- The page does not state a validated acknowledgment ratio; "about four acknowledgments for each correction" is labelled untested.
+- The page does not state a stop rule for the overall school-wide system.
+- The page does not test PBIS in secondary schools or compare the tiers with each other by random assignment.
+- The page does not establish that the intensive tier caused the matched suspension difference; "the authors attribute the
+  reduction to the intensive tier" is identified as an untested interpretation.
+- The page does not provide a causal effect for the monthly data-review branch.
+briefs:
+- id: full-brief
+  label: 'Invented test case: an elementary school with child learners, office referrals as the outcome, monthly review, high
+    fidelity, available intensive-tier capacity and a student who does not respond.'
+  values:
+    school_level: elementary
+    learner_age: child
+    outcome: office-referrals
+    outcome_horizon: monthly
+    data_cycle: monthly-review
+    intensive_tier_capacity: available
+    tier_fidelity: high
+    baseline_risk: many-at-risk
+    acknowledgment_form: specific-verbal
+    target_defined: defined
+    individual_response: does-not-respond
+  expect:
+    establish-universal-tier-elementary: evidence-supported-in-scope
+    add-intensive-tier: extrapolated
+    review-fixed-cycle: untested-default
+    prefer-specific-verbal-acknowledgment: excluded
+    check-fidelity-before-judgment: evidence-supported-in-scope
+- id: opposing-brief
+  label: 'Invented test case: a secondary school with adolescent learners, out-of-school suspensions as the outcome, no intensive-tier
+    capacity and tangible tokens.'
+  values:
+    school_level: secondary
+    learner_age: adolescent
+    outcome: out-of-school-suspensions
+    outcome_horizon: end-of-year
+    data_cycle: monthly-review
+    intensive_tier_capacity: unavailable
+    tier_fidelity: low
+    baseline_risk: not-established
+    acknowledgment_form: tangible-token
+    target_defined: defined
+    individual_response: does-not-respond
+  expect:
+    establish-universal-tier-elementary: excluded
+    add-intensive-tier: excluded
+    review-fixed-cycle: untested-default
+    prefer-specific-verbal-acknowledgment: excluded
+    check-fidelity-before-judgment: extrapolated
+- id: withheld-brief
+  label: Invented test case withholding the school level, age, outcome, review cycle, capacity, fidelity, acknowledgment form,
+    objective and learner response.
+  values: {}
+  expect:
+    establish-universal-tier-elementary: elicit
+    add-intensive-tier: elicit
+    review-fixed-cycle: elicit
+    prefer-specific-verbal-acknowledgment: elicit
+    check-fidelity-before-judgment: elicit
+criterion:
+  match:
+  - outcome
+  - outcome_horizon
+  - tier_fidelity
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: 'The measure (referral counts, suspension counts and days, a climate survey, observed engaged time) and when it
+      is read: monthly for decisions, end of year for evaluation'

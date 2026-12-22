@@ -11,40 +11,47 @@ review: {status: unreviewed, by: null, at: null, note: "Drafted by an agent from
 slots:
   target_defined:
     dimension: goal
+    premise: choice
     field: knowledge_type
     local: true
     domain: [defined, missing]
     source: {anchor: "Learner state, objective and valued goal", quote: "Define the intended capability, a representative assessment task and scoring instrument, the criterion chosen for this design, and the assessment horizon."}
   next_action_available:
     dimension: design-variable
+    premise: constraint
     field: treatment
     local: true
     domain: ["yes", "no"]
     source: {anchor: "Observation and adaptation", quote: "a checkpoint without a usable next action is not this pattern"}
   feedback_follows:
     dimension: design-variable
+    premise: choice
     field: treatment
     local: true
     domain: ["yes", "no"]
     source: {anchor: "Fitting the design to a situation", quote: "whether feedback can follow every check"}
   knowledge_type:
     dimension: goal
+    premise: context
     field: knowledge_type
     domain: [verbal-association, concept, procedure, principle, complex-skill]
     source: {anchor: "Fitting the design to a situation", quote: "The goal includes durable recall (facts, vocabulary, the steps of a procedure)"}
   reader:
     dimension: design-variable
+    premise: choice
     field: treatment
     local: true
     domain: [teacher, learner, peers, software]
     source: {anchor: "Fitting the design to a situation", quote: "who or what reads the responses (the teacher, the learner, peers or software)"}
   timing:
     dimension: outcome
+    premise: choice
     field: timing
     domain: [immediate, delayed]
     source: {anchor: "Learner state, objective and valued goal", quote: "So the response that settles a branch is the one taken at the stated horizon, not the one taken during the session."}
   population_band:
     dimension: learner-state
+    premise: context
     field: population_band
     domain: [pre-k-12, postsecondary, adult-workplace, mixed]
     source: {anchor: "Fitting the design to a situation", quote: "Unit-based school course (`pre-k-12`)"}
@@ -58,6 +65,12 @@ constraints:
 actions:
   recall-check-with-corrective-feedback:
     status: evidence-supported
+    roles: [instructional, informational]
+    observation:
+      reads: []
+      when: during
+      reactive: true
+      source: {anchor: "Observation and adaptation", quote: "Elicit with an unassisted recall or production attempt where the target allows it"}
     guard:
       all:
         - {slot: knowledge_type, in: [verbal-association, procedure]}
@@ -77,6 +90,7 @@ actions:
     next_observation: "judge the branch by a check a day or more later"
   multiple-choice-without-feedback:
     status: evidence-supported
+    roles: [instructional, informational]
     guard: {slot: feedback_follows, in: ["no"]}
     source: {anchor: "Fitting the design to a situation", quote: "Prefer multiple-choice items, which learners answer correctly far more often"}
     evidence:
@@ -88,6 +102,7 @@ actions:
     next_observation: "switch to short-answer items once the correct answer will follow"
   judge-from-performance:
     status: evidence-supported
+    roles: [informational]
     guard: {slot: reader, in: [teacher]}
     source: {anchor: "Fitting the design to a situation", quote: "Give the teacher the learner's performance on the task and base each judgment on it"}
     evidence:
@@ -99,6 +114,8 @@ actions:
     next_observation: "note which piece of work each judgment rests on"
   contingent-next-action:
     status: untested
+    roles: [instructional]
+    history_dependent: true
     guard: {slot: target_defined, in: [defined]}
     source: {anchor: "Observation and adaptation", quote: "This diagnostic policy is a **design proposal; synthesis-level effects do not validate its specific branches**."}
     next_observation: "Ask for a new unassisted case and justification, then repeat at the intended delay."

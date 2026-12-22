@@ -1,0 +1,461 @@
+# Contract view of principles/text-to-speech.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--text-to-speech
+view: principle/text-to-speech
+role: principle
+revision: 3a36ca557162f7823fb948dfcb10a178efad666b
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  reading_goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - content-meaning
+    - unaided-reading
+    source:
+      anchor: Conditional relationship
+      quote: when the goal is the meaning of the text rather than reading the words unaided
+  access_barrier:
+    dimension: learner-state
+    premise: context
+    field: learner_start
+    local: true
+    domain:
+    - decoding-vision-fatigue
+    - language-knowledge-vocabulary
+    source:
+      anchor: Conditional relationship
+      quote: For a learner whose barrier to that text is getting the words off the page
+  listening_comprehension:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - follows-by-ear
+    - does-not-follow-by-ear
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Check that the learner follows the text by ear.
+  visual_context:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - plain-text
+    - diagram-or-chart
+    source:
+      anchor: Conditional relationship
+      quote: 'What else is on the screen: words read aloud while the learner must also study a diagram behave differently
+        from words read aloud over plain text.'
+  pace_control:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - learner-controlled
+    - system-controlled
+    source:
+      anchor: Conditional relationship
+      quote: hearing the text while following the print, with control over pace, pausing and replay
+  active_use:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - active
+    - passive
+    source:
+      anchor: Conditional relationship
+      quote: Whether the learner uses the tool actively (pausing, replaying, checking understanding) or lets the audio run.
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Adults in work settings (manuals, procedures, compliance documents, forms)
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - immediate-performance
+    - persistence
+    - skill-performance
+    source:
+      anchor: Conditional relationship
+      quote: understand more of it (`conceptual-understanding`, `immediate-performance`) than print alone, and to keep them
+        working on it longer (`persistence`).
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: What would revise this model?
+      quote: the gain on the day does not carry to later tests on the same content
+constraints:
+  reading-goal-boundary:
+    kind: normative
+    require:
+      slot: reading_goal
+      in:
+      - content-meaning
+      - unaided-reading
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If the goal is decoding, word reading, spelling or reading fluency, keep speech off for that practice and its
+        assessment
+actions:
+  offer-speech-for-content:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: reading_goal
+        in:
+        - content-meaning
+      - slot: access_barrier
+        in:
+        - decoding-vision-fatigue
+      - slot: listening_comprehension
+        in:
+        - follows-by-ear
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If the goal is the content of the text (a science chapter, a policy, a case, a word problem's situation), speech
+        is an access route and may be offered to anyone who needs it.
+    next_observation: Compare answers on a with-speech passage and a matched passage read silently.
+  withhold-speech-from-reading-practice:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: reading_goal
+        in:
+        - unaided-reading
+      - slot: access_barrier
+        in:
+        - decoding-vision-fatigue
+        - language-knowledge-vocabulary
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If the goal is decoding, word reading, spelling or reading fluency, keep speech off for that practice and its
+        assessment
+    next_observation: Check reading the words unaided on the reading practice or assessment.
+  check-listening-before-reliance:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - listening_comprehension
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Before relying on speech, read (or play) a short passage of the target text aloud and ask three or four questions
+          about it
+    guard:
+      all:
+      - slot: reading_goal
+        in:
+        - content-meaning
+      - slot: access_barrier
+        in:
+        - decoding-vision-fatigue
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If the learner understands it heard but not read, speech is likely to help; if neither, work on vocabulary, background
+        knowledge or simpler language first.
+    next_observation: Ask three or four questions about a short passage heard aloud and compare with a matched silently read
+      passage.
+  configure-following-controls:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: reading_goal
+        in:
+        - content-meaning
+      - slot: visual_context
+        in:
+        - plain-text
+      - slot: pace_control
+        in:
+        - learner-controlled
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep the print on screen with the word or sentence being read highlighted as it is spoken; start at the voice's
+        default rate and let the learner change it
+    evidence:
+    - claim: enhancing-features-direct-attention-dual-language-e-books
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Record the rate, pauses, replays and what the learner does at each section break.
+  narrate-explanation-without-full-paragraph:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: reading_goal
+        in:
+        - content-meaning
+      - slot: visual_context
+        in:
+        - diagram-or-chart
+      - slot: pace_control
+        in:
+        - system-controlled
+        - learner-controlled
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If the learner must study a diagram, animation or chart while taking in the words, let the speech carry the explanation
+        and keep on-screen words to labels and key terms
+    evidence:
+    - claim: modality-effect-narration-over-text
+      marker: ~S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: visual_context
+        in:
+        - diagram-or-chart
+    - claim: redundancy-principle
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: visual_context
+        in:
+        - diagram-or-chart
+    next_observation: Ask the learner to explain the diagram or chart after the spoken explanation.
+  chunk-and-check:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - active_use
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Make the learner stop and do something with each section.
+    guard:
+      all:
+      - slot: active_use
+        in:
+        - active
+        - passive
+      - slot: reading_goal
+        in:
+        - content-meaning
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Break the text at paragraph or section boundaries (about 150–300 words, or one screen, as a proposal) and ask
+        for one move at each break
+    next_observation: Record the learner's answer, summary, highlighted sentence or word to look up at each break.
+  continue-decoding-instruction:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: access_barrier
+        in:
+        - decoding-vision-fatigue
+      - slot: population_band
+        in:
+        - pre-k-12
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: time for explicit, systematic decoding instruction stays in the timetable alongside it
+    evidence:
+    - claim: structured-literacy-interventions-help-struggling-readers
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+        slot2:
+          field: outcome
+          in:
+          - skill-performance
+    next_observation: Check whether decoding instruction happened and how much; give a short word-reading measure at the start
+      and end of the term.
+exits:
+  speech-supported-understanding:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Understanding with speech on, at the stated task and time; not a claim about unaided reading.
+    records:
+    - reading_goal: content-meaning
+      outcome: conceptual-understanding
+  speech-withheld:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Speech is withheld when reading the words is the goal.
+  revise-language-or-vocabulary:
+    kind: alternate_route
+    asserts_criterion: false
+    note: When the learner does not follow the text by ear, work on vocabulary, background knowledge or simpler language first.
+  unknown-result:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: timing
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if the two scores are close for two checks in a row, offer the learner the choice to read unaided for that kind
+        of text
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A learner moves from supplied questions to their own once they use pause and replay without prompting and answer
+        most supplied questions correctly on two consecutive texts.
+  note: The page gives an untested default arc and withdrawal condition but no general stop rule for the routine.
+diagnoses:
+- observation: Answers well with speech on, poorly on a matched passage read silently
+  rivals:
+  - Decoding or reading fatigue is the barrier
+  - The with-speech passage was easier
+  - The learner was more attentive in the speech session
+  discriminating: Swap which passage gets speech in the next check; ask the learner to read a few sentences aloud from the
+    silent passage and note where it breaks down.
+  source:
+    anchor: Observation, state and explanation
+    quote: Swap which passage gets speech in the next check; ask the learner to read a few sentences aloud from the silent
+      passage and note where it breaks down.
+- observation: Answers poorly with speech on and off
+  rivals:
+  - The barrier is vocabulary, knowledge or the language
+  - The questions test something the text does not make clear
+  - The learner did not attend to either
+  discriminating: Read one section aloud and ask the learner to retell it in their own words; ask which words they did not
+    know; try a simpler text on the same content.
+  source:
+    anchor: Observation, state and explanation
+    quote: Read one section aloud and ask the learner to retell it in their own words; ask which words they did not know;
+      try a simpler text on the same content.
+- observation: Lets the audio run through, never pausing, then cannot answer
+  rivals:
+  - Passive listening
+  - The rate is too fast
+  - The learner does not know the controls
+  discriminating: Watch one session; show the controls again and set breaks at each section; ask whether the rate felt comfortable
+    and let them lower it.
+  source:
+    anchor: Observation, state and explanation
+    quote: Watch one session; show the controls again and set breaks at each section; ask whether the rate felt comfortable
+      and let them lower it.
+gaps:
+- No claim in the wiki tests text-to-speech as such.
+- The present evidence establishes no rate, no section length, no voice and no criterion for withdrawing speech.
+- No claim in the wiki compares text-to-speech with print alone.
+- The page gives no general stop rule for the section-break routine.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a content-meaning task for a learner with a decoding barrier who follows the text by ear, with
+    plain text, learner-controlled pace, and conceptual understanding as the outcome.'
+  values:
+    reading_goal: content-meaning
+    access_barrier: decoding-vision-fatigue
+    listening_comprehension: follows-by-ear
+    visual_context: plain-text
+    pace_control: learner-controlled
+    active_use: active
+    population_band: postsecondary
+    outcome: conceptual-understanding
+    timing: delayed
+  expect:
+    offer-speech-for-content: untested-default
+    withhold-speech-from-reading-practice: excluded
+    check-listening-before-reliance: untested-default
+    configure-following-controls: extrapolated
+    narrate-explanation-without-full-paragraph: excluded
+    chunk-and-check: untested-default
+    continue-decoding-instruction: excluded
+- id: reading-goal-brief
+  label: 'Invented opposing test brief: a reading-fluency task where reading the words unaided is the goal.'
+  values:
+    reading_goal: unaided-reading
+    access_barrier: decoding-vision-fatigue
+    listening_comprehension: follows-by-ear
+    visual_context: plain-text
+    pace_control: learner-controlled
+    active_use: active
+    population_band: pre-k-12
+    outcome: skill-performance
+    timing: immediate
+  expect:
+    offer-speech-for-content: excluded
+    withhold-speech-from-reading-practice: untested-default
+    check-listening-before-reliance: excluded
+    configure-following-controls: excluded
+    narrate-explanation-without-full-paragraph: excluded
+    chunk-and-check: excluded
+    continue-decoding-instruction: evidence-supported-in-scope
+- id: withheld-brief
+  label: Invented test brief withholding the reading goal, barrier, listening comprehension, visual context, pace, population
+    and outcome.
+  values: {}
+  expect:
+    offer-speech-for-content: elicit
+    withhold-speech-from-reading-practice: elicit
+    check-listening-before-reliance: elicit
+    configure-following-controls: elicit
+    narrate-explanation-without-full-paragraph: elicit
+    chunk-and-check: elicit
+    continue-decoding-instruction: elicit

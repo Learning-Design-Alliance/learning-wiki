@@ -1,0 +1,537 @@
+# Contract view of patterns/staged-problem-solving-heuristic-instruction.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: staged-problem-solving-heuristic-instruction
+view: pattern/staged-problem-solving-heuristic-instruction
+role: operation
+revision: 5823222913b0a287c4b773c8c1b6e1f1eb1df5da
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - starts-computing
+    - restates-first
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the first thing they write, whether they restate the problem, whether they start computing at once
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`novice`; learners do not know which procedures or principles a given problem type calls for'
+  goal_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - complex-skill
+    - procedure
+    - concept
+    - metacognitive-strategy
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A `skill` (a transferable approach to non-routine problems), a `procedure` for one problem type, a `concept`
+        to be learned through problems, or a score on a particular test.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - online-self-paced
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`)
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Run the routine over several sessions, one or two non-routine problems per session, rather than once.
+  problem_status:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - non-routine
+    - routine
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Record whether the problems really are non-routine for these learners; a routine problem gives the planning stage
+        nothing to do.
+  learner_valued_goal:
+    dimension: valued-goal
+    premise: observation
+    field: valued_goal
+    local: true
+    domain:
+    - method-for-getting-unstuck
+    - marks
+    - concept-understanding
+    - disagreement
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask what learners want from the training (a method for getting unstuck, marks, understanding the concepts) and
+        why.
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` or `delayed`)
+  outcome_type:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - skill-performance
+    - immediate-performance
+    - near-transfer
+    - delayed-retention
+    - conceptual-understanding
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: a new non-routine problem solved without prompts, stage-level scores (restatement, plan, execution, check)
+  support_level:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - full-prompts
+    - plan-and-check-prompts
+    - no-prompts
+    source:
+      anchor: Sequence and conditional policy
+      quote: In early sessions the teacher models the stages, a card or worksheet prompts every stage
+  strategy_use_required:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - required
+    - optional
+    source:
+      anchor: Choosing configurations from evidence
+      quote: It supports having learners use a strategy themselves rather than only see it.
+  active_alternative:
+    dimension: design-variable
+    premise: choice
+    field: comparison
+    local: true
+    domain:
+    - offered
+    - not-offered
+    source:
+      anchor: Fitting the design to a situation
+      quote: or an "active" training alternative is on offer
+entry:
+  all:
+  - slot: problem_status
+    in:
+    - non-routine
+  - slot: goal_type
+    in:
+    - complex-skill
+    - procedure
+    - concept
+    - metacognitive-strategy
+constraints:
+  nonroutine-problems:
+    kind: normative
+    require:
+      slot: problem_status
+      in:
+      - non-routine
+    source:
+      anchor: Elements and limits
+      quote: it presumes problems that are non-routine for the learner
+  defined-brief:
+    kind: normative
+    require:
+      all:
+      - slot: goal_type
+        in:
+        - complex-skill
+        - procedure
+        - concept
+        - metacognitive-strategy
+      - slot: outcome_type
+        in:
+        - skill-performance
+        - immediate-performance
+        - near-transfer
+        - delayed-retention
+        - conceptual-understanding
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A request to "teach problem solving" does not specify these inputs. Ask for them before prescribing the number
+        of problems, the stage prompts or an expected gain.
+actions:
+  contextualized-heuristic-instruction:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_start
+      - problem_status
+      - outcome_type
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Look at what they wrote first; ask them to say the unknown and the conditions without the text
+    guard:
+      all:
+      - slot: goal_type
+        in:
+        - complex-skill
+      - slot: problem_status
+        in:
+        - non-routine
+    source:
+      anchor: Choosing configurations from evidence
+      quote: The claim supports teaching stages with the domain's problems and monitoring prompts, not a generic stage poster.
+    evidence:
+    - claim: contextualized-heuristic-instruction-yields-gains
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - classroom
+    next_observation: Observe an unfamiliar problem for unprompted restating, planning and checking.
+  require-learner-strategy-use:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - strategy_use_required
+      - learner_start
+      when: during
+      reactive: true
+      source:
+        anchor: Choosing configurations from evidence
+        quote: It supports having learners use a strategy themselves rather than only see it.
+    guard:
+      all:
+      - slot: strategy_use_required
+        in:
+        - required
+      - slot: goal_type
+        in:
+        - complex-skill
+        - metacognitive-strategy
+    source:
+      anchor: Fitting the design to a situation
+      quote: Include practice in which learners apply the strategy to problems, as in the physics study where required use
+        did best.
+    evidence:
+    - claim: required-strategy-use-beats-exposure-review
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - classroom
+    next_observation: Score whether learners apply the strategy themselves on a later task.
+  teach-procedure-occasions:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - expertise
+      - goal_type
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Teach explicitly the occasions on which the domain's key procedures or principles apply
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: goal_type
+        in:
+        - procedure
+    source:
+      anchor: Fitting the design to a situation
+      quote: Teach explicitly the occasions on which the domain's key procedures or principles apply, as in the Archimedes'
+        principle study.
+    evidence:
+    - claim: eylon-explicit-conditions-advantageous
+      marker: +W
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: goal_type
+        in:
+        - procedure
+    next_observation: Ask learners to identify when the domain procedure applies before solving.
+  add-plan-and-check-prompts:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - learner_start
+      - support_level
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Score planning steps and execution steps separately on the same problem
+    guard:
+      all:
+      - slot: support_level
+        in:
+        - full-prompts
+        - plan-and-check-prompts
+      - slot: problem_status
+        in:
+        - non-routine
+    source:
+      anchor: Sequence and conditional policy
+      quote: Add sub-goal and analogy prompts and a brief teacher check on plans.
+    next_observation: Collect a written plan with a stated sub-goal and one concrete look-back check.
+  compare-active-training:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - active_alternative
+      - outcome_type
+      when: during
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: if both are feasible, observe both on the same outcome
+    guard:
+      all:
+      - slot: active_alternative
+        in:
+        - offered
+      - slot: outcome_type
+        in:
+        - skill-performance
+        - immediate-performance
+    source:
+      anchor: Fitting the design to a situation
+      quote: Do not assume the stage routine will outperform an active training condition; if both are feasible, observe both
+        on the same outcome.
+    evidence:
+    - claim: active-training-best-for-problem-solving
+      marker: -M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome_type
+        in:
+        - immediate-performance
+    next_observation: Compare both feasible conditions on the same outcome.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Observed on a new non-routine problem without prompts; this is not a certificate that learners can solve problems
+      because they can recite the stage names.
+    records:
+    - outcome_type: skill-performance
+      support_level: no-prompts
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue the routine over sessions while observing restatements, plans, execution and checks.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page requires the missing design brief or a discriminating observation before prescribing an intervention.
+  decline:
+    kind: decline
+    asserts_criterion: false
+loop:
+  budget_slot: duration
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Move from one level to the next when restatements and plans can be produced without prompts
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: Spend more modeling and feedback on planning.
+  note: The page describes repeated sessions and a transition criterion, but does not state a fixed session limit.
+diagnoses:
+- observation: Learners start calculating straight after reading the problem
+  rivals:
+  - they do not understand the unknown and conditions
+  - they have a routine-problem expectation
+  - they lack a domain procedure or principle
+  discriminating: Look at what they wrote first; ask them to say the unknown and the conditions without the text.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Look at what they wrote first; ask them to say the unknown and the conditions without the text
+- observation: Restatements copy the wording of the problem
+  rivals:
+  - copying shows no understanding
+  - copying shows unfamiliarity with the task
+  - the learner has not identified what changes in the unknown
+  discriminating: Change a number or a condition and ask what changes in the unknown.
+  source:
+    anchor: Sequence and conditional policy
+    quote: It is unclear whether copying shows no understanding or only unfamiliarity with the task.
+- observation: Learners can name the stages but do not use them on a new problem
+  rivals:
+  - the heuristic is not specific to the domain's problems
+  - the learners need explicit prompts to monitor progress
+  - the learners can recite labels without procedural use
+  discriminating: Give an unfamiliar problem with no prompts and watch for unprompted restating, planning and checking.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Give an unfamiliar problem with no prompts and watch for unprompted restating, planning and checking
+gaps:
+- No claim in this wiki tests the five-phase routine as a whole.
+- The fading schedule and the dose are an untested design proposal.
+- No claim in this wiki tests the plan phase or the look-back phase as isolated components.
+- No fixed number of sessions, problems, plan prompts or stage requirements is stated.
+- No claim in this wiki tests whether the heuristic transfers to other subjects.
+- No claim in this wiki tests the routine against an unstructured alternative.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an in-person, multi-session skill course using non-routine mathematics problems, requiring
+    learner strategy use and measuring a delayed new-problem performance.'
+  values:
+    learner_start: starts-computing
+    expertise: novice
+    goal_type: complex-skill
+    setting: classroom
+    duration: days-weeks
+    problem_status: non-routine
+    learner_valued_goal: method-for-getting-unstuck
+    outcome_timing: delayed
+    outcome_type: skill-performance
+    support_level: full-prompts
+    strategy_use_required: required
+    active_alternative: not-offered
+  expect:
+    contextualized-heuristic-instruction: evidence-supported-in-scope
+    require-learner-strategy-use: evidence-supported-in-scope
+    teach-procedure-occasions: excluded
+    add-plan-and-check-prompts: untested-default
+    compare-active-training: excluded
+- id: active-opposing-brief
+  label: 'Invented opposing test brief: young learners have an active training alternative, and the design compares it with
+    heuristic training on immediate problem-solving performance.'
+  values:
+    learner_start: restates-first
+    expertise: intermediate
+    goal_type: complex-skill
+    setting: classroom
+    duration: single-session
+    problem_status: non-routine
+    learner_valued_goal: marks
+    outcome_timing: immediate
+    outcome_type: immediate-performance
+    support_level: no-prompts
+    strategy_use_required: optional
+    active_alternative: offered
+  expect:
+    contextualized-heuristic-instruction: evidence-supported-in-scope
+    require-learner-strategy-use: excluded
+    teach-procedure-occasions: excluded
+    add-plan-and-check-prompts: excluded
+    compare-active-training: evidence-supported-in-scope
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, goal, setting, problem status, outcome, support and comparison.
+  values: {}
+  expect:
+    contextualized-heuristic-instruction: elicit
+    require-learner-strategy-use: elicit
+    teach-procedure-occasions: elicit
+    add-plan-and-check-prompts: elicit
+    compare-active-training: elicit
+- id: routine-problem-brief
+  label: 'Invented opposing test brief: learners face routine problems rather than problems that are non-routine for them.'
+  values:
+    learner_start: starts-computing
+    expertise: novice
+    goal_type: complex-skill
+    setting: classroom
+    duration: single-session
+    problem_status: routine
+    learner_valued_goal: marks
+    outcome_timing: immediate
+    outcome_type: immediate-performance
+    support_level: full-prompts
+    strategy_use_required: required
+    active_alternative: not-offered
+  expect:
+    contextualized-heuristic-instruction: refuse
+    require-learner-strategy-use: refuse
+    teach-procedure-occasions: refuse
+    add-plan-and-check-prompts: refuse
+    compare-active-training: refuse
+criterion:
+  match:
+  - goal_type
+  - outcome_type
+  - outcome_timing
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: 'The observation that will show it: a new non-routine problem solved without prompts, stage-level scores (restatement,
+      plan, execution, check), written plans, the reported ways learners got past difficulties, and the horizon (`immediate`
+      or `delayed`).'

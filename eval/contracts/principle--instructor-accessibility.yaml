@@ -1,0 +1,588 @@
+# Contract view of principles/instructor-accessibility.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--instructor-accessibility
+view: principle/instructor-accessibility
+role: principle
+revision: 385ff32e3b27f2171ddd577615c4570f8083279e
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: For a learner of any expertise
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: most often an `adult` or `postsecondary` learner
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - lab
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: in an `online-instructor-led` or blended course
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: over `days-weeks` or a `term-plus`
+  learner_stuck_between_contacts:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Conditional relationship
+      quote: whether a learner who is stuck between scheduled contacts
+  route_published:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Publish the routes in the first session, on one page learners can find again.
+  response_window:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - stated-and-kept
+    - stated-not-kept
+    - none
+    source:
+      anchor: Conditional relationship
+      quote: a stated and kept response window
+  invitation_norm:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - normalizes-asking
+    - neutral
+    - makes-asking-risky
+    source:
+      anchor: Conditional relationship
+      quote: an invitation that makes asking normal
+  attempt_brought:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - attempt-described
+    - no-attempt
+    - unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'Ask learners to bring an attempt: what they tried, where it stopped, and what they expected.'
+  reply_alignment:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - responds-to-attempt
+    - topic-general
+    - whole-answer
+    source:
+      anchor: Conditional relationship
+      quote: replies that respond to the learner's actual attempt
+  learner_use:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - used
+    - not-used
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: Access helps only through what happens when it is used
+  demand_load:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - busy
+    - normal
+    - relaxed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: When more learners are waiting than can be seen
+  queue_position:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - new-student-first
+    - other-order
+    - no-queue
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: serve those not yet helped first
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - persistence
+    - immediate-performance
+    - general-achievement
+    - assessment-accuracy
+    source:
+      anchor: Conditional relationship
+      quote: to support `persistence` and performance on the task they were stuck on (`immediate-performance`, `general-achievement`)
+  observation_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: Objective and learner-valued goal
+      quote: learners keep going and complete the work to the criterion
+entry:
+  all:
+  - slot: learner_stuck_between_contacts
+    in:
+    - true
+  - slot: route_published
+    in:
+    - true
+  - slot: response_window
+    in:
+    - stated-and-kept
+constraints:
+  usable_route:
+    kind: normative
+    require:
+      slot: route_published
+      in:
+      - true
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For each channel say what it is for, when it is answered and how fast
+  sustainable_promise:
+    kind: normative
+    require:
+      slot: response_window
+      in:
+      - stated-and-kept
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A slower window that is always met is preferred over a fast one that is met sometimes
+actions:
+  publish-routes-and-response-window:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      any:
+      - slot: route_published
+        in:
+        - false
+      - slot: response_window
+        in:
+        - none
+        - stated-not-kept
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Publish the routes in the first session, on one page learners can find again.
+    next_observation: Record whether learners know how and when to reach the instructor.
+  normalize-first-contact:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: route_published
+        in:
+        - true
+      - slot: invitation_norm
+        in:
+        - neutral
+        - makes-asking-risky
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Have every learner use a route once before they need it.
+    next_observation: Record whether each learner makes one short contact in the first two weeks.
+  request-and-respond-to-attempt:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - attempt_brought
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: 'Ask learners to bring an attempt: what they tried, where it stopped, and what they expected.'
+    guard:
+      all:
+      - slot: attempt_brought
+        in:
+        - attempt-described
+      - slot: response_window
+        in:
+        - stated-and-kept
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Reply to that, not to the topic in general.
+    next_observation: Record what the learner did next.
+  contingent-reply:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - attempt_brought
+      - reply_alignment
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Reply with the least help that moves the learner on.
+    guard:
+      all:
+      - slot: attempt_brought
+        in:
+        - attempt-described
+      - slot: reply_alignment
+        in:
+        - responds-to-attempt
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A question back or a hint first, then a worked step, a full explanation last; check with one follow-up item that
+        the learner can now go on.
+    evidence:
+    - claim: contingent-scaffolding-improves-learning
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    - claim: tutoring-effectiveness-comes-from-scaffolding-and-feedback
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+        - postsecondary
+    next_observation: Check with one follow-up item that the learner can now go on.
+  serve-new-learners-first:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: demand_load
+        in:
+        - busy
+        - normal
+      - slot: queue_position
+        in:
+        - new-student-first
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: take learners who have not yet had help in this session before returning to anyone already helped
+    evidence:
+    - claim: nsf-strategy-increases-helped-students-busy-normal-queues
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: demand_load
+        in:
+        - busy
+        - normal
+    next_observation: Record which learners receive any help and how long they wait.
+  reach-out-to-quiet-learner:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: learner_use
+        in:
+        - not-used
+      - slot: route_published
+        in:
+        - true
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Reach out when a learner goes quiet.
+    next_observation: Record whether the learner replies and what they did next.
+  keep-access-log:
+    status: untested
+    roles:
+    - evidential
+    - informational
+    guard:
+      any:
+      - slot: learner_use
+        in:
+        - used
+        - not-used
+      - slot: route_published
+        in:
+        - true
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep a short log.
+    next_observation: Review who never asks, which topics recur and whether the window is being kept.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The observed route, reply and next action meet this local criterion; the page states that no claim tests instructor
+      accessibility as such.
+    records:
+    - route_published: true
+      response_window: stated-and-kept
+      attempt_brought: attempt-described
+      reply_alignment: responds-to-attempt
+      learner_use: used
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: If the instructor cannot keep any reply window, route task questions to a staffed or peer forum.
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page says to review the log every two or three weeks and change the design from that, but names no overall stop
+    rule.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Observation, state and explanation
+      quote: keep the explanations that remain open rather than choosing the one that fits
+  - kind: budget-or-consent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Set the response window from the hours available, not from what sounds generous
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: check with one follow-up item that the learner can now go on
+diagnoses:
+- observation: A learner never asks and their work is weak or missing
+  rivals:
+  - Does not know the routes
+  - asking feels risky or remedial
+  - time is the problem, not understanding
+  - has already disengaged
+  discriminating: Send one personal message offering a specific slot; ask privately what would help this week; check whether
+    the routes were ever used, and whether work stops at the same point each week.
+  source:
+    anchor: Observation, state and explanation
+    quote: Send one personal message offering a specific slot; ask privately what would help this week; check whether the
+      routes were ever used, and whether work stops at the same point each week.
+- observation: Replies are read but the next attempt shows the same error
+  rivals:
+  - The reply was too general or too complete
+  - it arrived after the learner had moved on
+  - the learner could not apply it
+  discriminating: Ask the learner to say what the reply meant; reply with a hint about the step and check one follow-up item.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the learner to say what the reply meant; reply with a hint about the step and check one follow-up item.
+- observation: Many learners ask the same question
+  rivals:
+  - The task or materials are unclear
+  - a common misconception
+  - one learner's question has spread
+  discriminating: Post one public answer and see whether the question stops; give a short item where the misconception and
+    the correct idea predict different answers.
+  source:
+    anchor: Observation, state and explanation
+    quote: Post one public answer and see whether the question stops; give a short item where the misconception and the correct
+      idea predict different answers.
+gaps:
+- No claim in the wiki tests instructor accessibility as such.
+- The present evidence establishes no response window, no number of channels or live hours, and no effect of outreach.
+- The page names no overall stop rule for repeated review and design changes.
+- The quantities are untested proposals.
+- The page does not state a threshold for deciding that a learner has received enough help.
+- The page does not state a dose for replies, outreach or live contact.
+briefs:
+- id: full-brief
+  label: 'Invented test case: an adult postsecondary learner in an online-instructor-led course is stuck, routes are published,
+    the response window is kept, an attempt is brought, and a reply responds to it.'
+  values:
+    learner_expertise: novice
+    population_band: postsecondary
+    setting: online-instructor-led
+    duration: days-weeks
+    learner_stuck_between_contacts: true
+    route_published: true
+    response_window: stated-and-kept
+    invitation_norm: normalizes-asking
+    attempt_brought: attempt-described
+    reply_alignment: responds-to-attempt
+    learner_use: used
+    demand_load: busy
+    queue_position: new-student-first
+    outcome: persistence
+    observation_horizon: delayed
+  expect:
+    publish-routes-and-response-window: excluded
+    normalize-first-contact: excluded
+    request-and-respond-to-attempt: untested-default
+    contingent-reply: extrapolated
+    serve-new-learners-first: evidence-supported-in-scope
+    reach-out-to-quiet-learner: excluded
+    keep-access-log: untested-default
+- id: opposing-brief
+  label: 'Invented opposing test case: a learner is not stuck, no route is needed, the response window is absent, no attempt
+    is brought, and the queue is relaxed.'
+  values:
+    learner_expertise: advanced
+    population_band: adult-workplace
+    setting: workplace-clinical
+    duration: single-session
+    learner_stuck_between_contacts: false
+    route_published: false
+    response_window: none
+    invitation_norm: makes-asking-risky
+    attempt_brought: no-attempt
+    reply_alignment: topic-general
+    learner_use: not-used
+    demand_load: relaxed
+    queue_position: other-order
+    outcome: immediate-performance
+    observation_horizon: immediate
+  expect:
+    publish-routes-and-response-window: refuse
+    normalize-first-contact: refuse
+    request-and-respond-to-attempt: refuse
+    contingent-reply: refuse
+    serve-new-learners-first: refuse
+    reach-out-to-quiet-learner: refuse
+    keep-access-log: refuse
+- id: withheld-brief
+  label: Invented test case withholding the learner state, route, response window, attempt, queue, outcome and observations.
+  values: {}
+  expect:
+    publish-routes-and-response-window: elicit
+    normalize-first-contact: elicit
+    request-and-respond-to-attempt: elicit
+    contingent-reply: elicit
+    serve-new-learners-first: elicit
+    reach-out-to-quiet-learner: elicit
+    keep-access-log: elicit
+- id: queue-brief
+  label: 'Invented test case: a postsecondary online-instructor-led course has a learner waiting in a busy queue, and New
+    Student First is selected.'
+  values:
+    learner_expertise: mixed
+    population_band: postsecondary
+    setting: online-instructor-led
+    duration: term-plus
+    learner_stuck_between_contacts: true
+    route_published: true
+    response_window: stated-and-kept
+    invitation_norm: normalizes-asking
+    attempt_brought: attempt-described
+    reply_alignment: responds-to-attempt
+    learner_use: used
+    demand_load: busy
+    queue_position: new-student-first
+    outcome: persistence
+    observation_horizon: delayed
+  expect:
+    serve-new-learners-first: evidence-supported-in-scope
+    contingent-reply: extrapolated
+    publish-routes-and-response-window: excluded
+    normalize-first-contact: excluded
+    request-and-respond-to-attempt: untested-default
+    reach-out-to-quiet-learner: excluded
+    keep-access-log: untested-default
+criterion:
+  match:
+  - route_published
+  - response_window
+  - attempt_brought
+  - reply_alignment
+  - learner_use
+  source:
+    anchor: Observation, state and explanation
+    quote: 'What can be observed is the use of a route: who asked, when (relative to the work and the deadline), through which
+      channel, what they asked, how long the reply took, what the reply did, and what the learner did next.'

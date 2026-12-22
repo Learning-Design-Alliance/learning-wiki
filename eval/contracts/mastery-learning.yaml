@@ -11,62 +11,79 @@ review: {status: unreviewed, by: null, at: null, note: "Drafted by an agent from
 slots:
   unit_response:
     dimension: learner-state
+    premise: observation
     field: learner_start
     local: true
     domain: [below-criterion, at-criterion]
     source: {anchor: "Sequence and conditional policy", quote: "Score it against the criterion and record the reasoning or error, not only the score."}
   criterion_stated:
     dimension: outcome
+    premise: choice
     field: measure_alignment
     local: true
     domain: [stated, not-stated]
     source: {anchor: "Sequence and conditional policy", quote: "Name the capability, the representative task, the cut score, permitted aids, and a parallel form for rechecks."}
   parallel_form:
     dimension: outcome
+    premise: constraint
     field: measure_alignment
     local: true
     domain: [exists, missing]
     source: {anchor: "Inputs: establish the design brief", quote: "Check that the unit check samples the capability the next unit needs and that a parallel form exists before relying on a recheck."}
   attempt_limit:
     dimension: conditions
+    premise: choice
     field: duration
     local: true
     domain: [set, not-set]
     source: {anchor: "Sequence and conditional policy", quote: "Advance on criterion, or by the agreed rule when the attempt or time limit is reached, recording any unresolved gap"}
   pacing:
     dimension: conditions
+    premise: context
     field: setting
     local: true
     domain: [group-paced, self-paced]
     source: {anchor: "Fitting the design to a situation", quote: "group-paced or self-paced progression"}
   population_band:
     dimension: learner-state
+    premise: context
     field: population_band
     domain: [pre-k-12, postsecondary, adult-workplace, mixed]
     source: {anchor: "Inputs: establish the design brief", quote: "Use `expertise`, `age` and `population_band` values where known"}
   outcome:
     dimension: outcome
+    premise: choice
     field: outcome
     domain: [general-achievement, delayed-retention, persistence, learning-time]
     source: {anchor: "Inputs: establish the design brief", quote: "the course or programme examination (`general-achievement`)"}
   response_task:
     dimension: outcome
+    premise: observation
     field: measure_alignment
     local: true
     domain: [new-representative, repeated-item, example-following]
     source: {anchor: "Sequence and conditional policy", quote: "do not count a repeated-item pass as meeting the criterion"}
   assistance:
     dimension: design-variable
+    premise: observation
     field: treatment
     local: true
     domain: [none, access-aids, solution-hints]
     source: {anchor: "Inputs: establish the design brief", quote: "aids permitted on checks"}
   aid_status:
     dimension: design-variable
+    premise: observation
     field: treatment
     local: true
     domain: [known, unknown]
     source: {state: assumption, note: "The page records permitted aids; whether the aid actually used is known is this projection's slot, following the issue's distinction between aid offered and aid used."}
+
+# The criterion a recheck reports against. A criterion carried from an earlier step counts here only when it
+# recorded the same target, horizon and task form; otherwise composition reports the claim as not transported.
+criterion:
+  match: [target, horizon, response_task]
+  values: {response_task: [new-representative]}
+  source: {anchor: "Sequence and conditional policy", quote: "Name the capability, the representative task, the cut score, permitted aids, and a parallel form for rechecks."}
 
 # The input a criterion-referenced recheck may count: a parallel task, with the help actually used known, and no
 # solution assistance. An accessibility aid the target permits is not solution assistance.
@@ -79,6 +96,12 @@ entry:
 actions:
   gate-correct-recheck:
     status: evidence-supported
+    roles: [instructional, evidential]
+    observation:
+      reads: [response_task, assistance, aid_status]
+      when: after
+      reactive: true
+      source: {anchor: "Sequence and conditional policy", quote: "Change surface features and at least one relevant condition. Record the attempt number."}
     guard:
       all:
         - {slot: criterion_stated, in: [stated]}
@@ -94,6 +117,7 @@ actions:
     next_observation: "Recheck on a parallel task with changed surface features and at least one relevant condition."
   add-pacing-checkpoints:
     status: evidence-supported
+    roles: [instructional]
     guard:
       all:
         - {slot: pacing, in: [self-paced]}
@@ -108,6 +132,7 @@ actions:
     next_observation: "Record time and attempts per unit; ask what the learner wants from the course."
   change-correction-form:
     status: untested
+    roles: [instructional]
     guard: {slot: unit_response, in: [below-criterion]}
     source: {anchor: "Sequence and conditional policy", quote: "Change the form of instruction to address what the response showed, rather than replaying the unit."}
     next_observation: "A short prerequisite probe set apart from the unit task"
@@ -132,6 +157,14 @@ exits:
 
 loop:
   budget_slot: attempt_limit
+  stops:
+    - kind: sufficient-evidence
+      source: {anchor: "Sequence and conditional policy", quote: "Advance on criterion"}
+    - kind: budget-or-consent
+      source: {anchor: "Sequence and conditional policy", quote: "by the agreed rule when the attempt or time limit is reached"}
+    - kind: advance-with-gap
+      requires: "re-probe the gap at the next unit's first task"
+      source: {anchor: "Sequence and conditional policy", quote: "recording any unresolved gap so the next unit's first task can re-probe it"}
   note: "Correct and recheck until the criterion is met or the agreed attempt or time limit is reached."
 
 diagnoses:

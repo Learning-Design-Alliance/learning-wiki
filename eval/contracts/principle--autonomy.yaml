@@ -1,0 +1,435 @@
+# Contract view of principles/autonomy.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--autonomy
+view: principle/autonomy
+role: principle
+revision: 619d44f772f973acd10cea52b6cf1d62ee842fa4
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  pressure_or_reward:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Conditional relationship
+      quote: For a learner whose participation is driven by pressure, threat, or a promised reward
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - motivation-affect
+    - persistence
+    - general-achievement
+    - delayed-retention
+    source:
+      anchor: Conditional relationship
+      quote: The evidence for motivation outcomes (free-choice persistence, interest) is stronger than the evidence for learning
+        outcomes.
+  horizon:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - single-session
+    - term-plus
+    source:
+      anchor: Conditional relationship
+      quote: Durable effects in a course over a term (`term-plus`) are not shown here.
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: The learner's starting state. Prior knowledge of the task and the ability to direct one's own learning both matter.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - lab
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: An open, self-directed course with little structure (`online-self-paced`, MOOC-style)
+  incentives:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - tangible-reward
+    - no-tangible-reward
+    source:
+      anchor: Fitting the design to a situation
+      quote: what incentives are already in place (grades, points, prizes)
+  choice_scope:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - bounded
+    - unbounded
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For learners new to the task, offer two or three vetted options and model how to choose
+  feedback_choice_timing:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - before-attempt
+    - after-attempt
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Put the learner's choice after their own performance where possible.
+  objective_defined:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - defined
+    - missing
+    source:
+      anchor: Objective and learner-valued goal
+      quote: The designer's objective is a capability, measured by a stated instrument at a stated horizon.
+  measure_alignment:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - aligned
+    - unaligned
+    source:
+      anchor: Objective and learner-valued goal
+      quote: Record both the engagement and the test result, so that a gain in one is not read as a gain in the other.
+entry:
+  all:
+  - slot: objective_defined
+    in:
+    - defined
+  - slot: measure_alignment
+    in:
+    - aligned
+constraints:
+  objective-and-measure:
+    kind: normative
+    require:
+      slot: objective_defined
+      in:
+      - defined
+    source:
+      anchor: Objective and learner-valued goal
+      quote: The designer's objective is a capability, measured by a stated instrument at a stated horizon.
+  aligned-learning-measure:
+    kind: normative
+    require:
+      slot: measure_alignment
+      in:
+      - aligned
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Judge the design on the outcome that matters. Check a learning measure as well as a motivation measure.
+actions:
+  support-meaningful-choice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: pressure_or_reward
+        in:
+        - present
+      - slot: outcome
+        in:
+        - motivation-affect
+        - persistence
+      - slot: choice_scope
+        in:
+        - bounded
+    source:
+      anchor: Conditional relationship
+      quote: Autonomy support here means choices that matter within a stated structure, a reason for work that is not negotiable,
+        and informational rather than controlling language and feedback.
+    evidence:
+    - claim: autonomy-supports-intrinsic-motivation
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - motivation-affect
+        - persistence
+    next_observation: Record whether the learner starts or returns to a task when nothing requires it, what they choose, and
+      how long they persist.
+  remove-tangible-rewards:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: incentives
+        in:
+        - tangible-reward
+      - slot: outcome
+        in:
+        - motivation-affect
+        - persistence
+    source:
+      anchor: Fitting the design to a situation
+      quote: Drop rewards for merely doing the task; keep feedback about competence, which did not undermine engagement
+    evidence:
+    - claim: rewards-undermine-intrinsic-motivation
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - motivation-affect
+        - persistence
+    next_observation: Remove the incentive but keep the structure and a stated rationale, and record free-time engagement.
+  structure-open-self-direction:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: choice_scope
+        in:
+        - unbounded
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep the choice of topic or project, but supply a plan, milestones and a few vetted options; teach planning as
+        in [Self-Regulated Learning](self-regulated-learning.md)
+    evidence:
+    - claim: connectivist-courses-student-agency-problems
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+    next_observation: Observe whether execution follows after supplying a plan or narrowing the options.
+  delay-feedback-choice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: feedback_choice_timing
+        in:
+        - before-attempt
+      - slot: setting
+        in:
+        - lab
+      - slot: outcome
+        in:
+        - delayed-retention
+    source:
+      anchor: Fitting the design to a situation
+      quote: Let them ask after they have seen how an attempt went, not decide in advance; check whether this carries over
+        from the motor task it was found on
+    evidence:
+    - claim: self-controlled-kr-decided-after-trial-improves-motor-retention
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    next_observation: Check whether the result carries over from the motor task it was found on.
+  bound-choice-for-novices:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: choice_scope
+        in:
+        - unbounded
+    source:
+      anchor: Fitting the design to a situation
+      quote: Offer two or three options that target the same objective, model how to choose, and widen the options as unsupported
+        performance improves
+    next_observation: Observe unsupported performance before widening the options.
+  add-learning-measure:
+    status: untested
+    roles:
+    - evidential
+    guard:
+      slot: outcome
+      in:
+      - motivation-affect
+      - persistence
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add a learning measure at the stated horizon; enjoyment of a choice does not show that learning improved
+    next_observation: Reobserve at a delayed horizon.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The stated instrument at the stated horizon shows the chosen criterion; motivation and learning remain separate
+      claims.
+    records:
+    - objective_defined: defined
+      measure_alignment: aligned
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue observing engagement and learning separately.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+  declined:
+    kind: decline
+    asserts_criterion: false
+diagnoses:
+- observation: Given a choice, the learner picks the easiest option or does not choose.
+  rivals:
+  - Avoiding effort or risk
+  - Cannot tell the options apart because of too little task knowledge
+  - Options are trivial or irrelevant to them
+  - Choosing is unfamiliar or culturally unexpected
+  discriminating: Ask the learner to say what each option involves; offer fewer, more distinct options with a model of choosing;
+    check whether the choice changes when the options are tied to something the learner said they value.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the learner to say what each option involves; offer fewer, more distinct options with a model of choosing;
+      check whether the choice changes when the options are tied to something the learner said they value.
+- observation: The learner disengages or becomes anxious in an open, self-directed task.
+  rivals:
+  - Missing task knowledge or regulation skill rather than missing autonomy
+  - Too many decisions
+  - The learner does not value the goal
+  discriminating: Supply a plan or narrow the options, keep the choice of topic, and observe whether execution follows; give
+    a content probe with support; ask what the learner is trying to achieve.
+  source:
+    anchor: Observation, state and explanation
+    quote: Supply a plan or narrow the options, keep the choice of topic, and observe whether execution follows; give a content
+      probe with support; ask what the learner is trying to achieve.
+- observation: The learner reports enjoying the choice but learns no more.
+  rivals:
+  - Motivation moved and learning did not
+  - The choice concerned features unrelated to learning
+  - The chosen option was weaker
+  - The learning measure is not aligned with what was chosen
+  discriminating: Compare learning across options on the same aligned measure; check whether the options were equal in rigour;
+    reobserve at a delayed horizon.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare learning across options on the same aligned measure; check whether the options were equal in rigour; reobserve
+      at a delayed horizon.
+gaps:
+- The present evidence does not establish how many options to offer.
+- The present evidence does not establish how to sequence widening choice.
+- The present evidence does not establish how culture and age moderate any of it.
+- No claim in the wiki tests the full relationship as stated.
+- No stop rule is stated for repeated observation and adjustment.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice learner in an online-self-paced course has unbounded choice, tangible rewards, and
+    motivation-affect is the aligned outcome.'
+  values:
+    pressure_or_reward: present
+    outcome: motivation-affect
+    horizon: single-session
+    expertise: novice
+    setting: online-self-paced
+    incentives: tangible-reward
+    choice_scope: unbounded
+    feedback_choice_timing: before-attempt
+    objective_defined: defined
+    measure_alignment: aligned
+  expect:
+    support-meaningful-choice: excluded
+    remove-tangible-rewards: evidence-supported-in-scope
+    structure-open-self-direction: evidence-supported-in-scope
+    delay-feedback-choice: excluded
+    bound-choice-for-novices: untested-default
+    add-learning-measure: untested-default
+- id: rewards-opposing-brief
+  label: 'Invented opposing test brief: there is no tangible reward, the learner is advanced, and the outcome is delayed retention
+    in a lab task.'
+  values:
+    pressure_or_reward: absent
+    outcome: delayed-retention
+    horizon: single-session
+    expertise: advanced
+    setting: lab
+    incentives: no-tangible-reward
+    choice_scope: bounded
+    feedback_choice_timing: before-attempt
+    objective_defined: defined
+    measure_alignment: aligned
+  expect:
+    support-meaningful-choice: excluded
+    remove-tangible-rewards: excluded
+    structure-open-self-direction: excluded
+    delay-feedback-choice: evidence-supported-in-scope
+    bound-choice-for-novices: excluded
+    add-learning-measure: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, outcome, setting, incentives, choice scope, feedback timing and
+    measure.
+  values: {}
+  expect:
+    support-meaningful-choice: elicit
+    remove-tangible-rewards: elicit
+    structure-open-self-direction: elicit
+    delay-feedback-choice: elicit
+    bound-choice-for-novices: elicit
+    add-learning-measure: elicit
+criterion:
+  match:
+  - objective_defined
+  - horizon
+  - measure_alignment
+  source:
+    anchor: Objective and learner-valued goal
+    quote: The designer's objective is a capability, measured by a stated instrument at a stated horizon.

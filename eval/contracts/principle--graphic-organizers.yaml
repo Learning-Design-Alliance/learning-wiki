@@ -1,0 +1,609 @@
+# Contract view of principles/graphic-organizers.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--graphic-organizers
+view: principle/graphic-organizers
+role: principle
+revision: 1fb5d5aa08a190053d8777fe4d05ce2413bbc234
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: a `novice` on this material, whatever their standing in the wider domain
+  goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - principle
+    - complex-skill
+    - '?'
+    source:
+      anchor: Objective and learner-valued goal
+      quote: explaining how its parts relate, writing an organised answer, solving a problem that uses the structure
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - conceptual-understanding
+    - near-transfer
+    source:
+      anchor: Conditional relationship
+      quote: '`immediate-performance`, `conceptual-understanding`'
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Setting is `online-self-paced`, no teacher present
+  structure_fit:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - matches-content-and-task
+    - does-not-match
+    - unclear
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether the content has one clear structure, and whether the later task uses it.
+  organizer_provider:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - provided
+    - partial
+    - learner-built
+    - none
+    source:
+      anchor: Conditional relationship
+      quote: a provided organizer, a partly completed one or one built from scratch
+  learner_activity:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - look-only
+    - complete
+    - explain
+    - build
+    - retrieve
+    source:
+      anchor: Conditional relationship
+      quote: explains, writes, discusses or retrieves from it, or only fills in labels
+  text_access:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - open
+    - closed
+    source:
+      anchor: Observation, state and explanation
+      quote: with the text open or closed
+  task_relation:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - aligned
+    - different
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: will the assessment ask about that relation?
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Evidence and qualifications
+      quote: meta-analyses spanning Grade 4 to postsecondary
+  age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `child` (primary age) reading stories
+  dose:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - single-session
+    - four-to-six-sessions
+    - other
+    - unspecified
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: The arc, the durations and the thresholds are untested proposals.
+entry:
+  all:
+  - slot: structure_fit
+    in:
+    - matches-content-and-task
+  - slot: goal
+    in:
+    - concept
+    - principle
+    - complex-skill
+constraints:
+  matched-structure:
+    kind: normative
+    require:
+      slot: structure_fit
+      in:
+      - matches-content-and-task
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Do not force a template: use a sparse outline, or two organizers for two relations; align the organizer with
+        the relation the assessment asks about'
+actions:
+  provide-organizer-to-novice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - expertise
+      - goal
+      - structure_fit
+      when: before
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: which organizer (provided, partial, blank, chosen by the learner)
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: structure_fit
+        in:
+        - matches-content-and-task
+      - slot: goal
+        in:
+        - concept
+        - principle
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: With material new to the learners, provide a finished organizer alongside the text
+    evidence:
+    - claim: graphic-organizers-support-novice-comprehension
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    - claim: learner-constructed-graphic-organizers-outperform-provided
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: organizer_provider
+        in:
+        - provided
+        - learner-built
+    next_observation: Record what an unaided check shows and whether the learner can explain the organizer's links.
+  explain-organizer-links:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_activity
+      - goal
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: which links they can explain
+    guard:
+      all:
+      - slot: learner_activity
+        in:
+        - complete
+        - explain
+        - look-only
+      - slot: goal
+        in:
+        - concept
+        - principle
+        - complex-skill
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: After completing or studying an organizer, ask the learner to explain two or three links
+    evidence:
+    - claim: self-explanation-improves-conceptual-understanding
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: goal
+        in:
+        - concept
+        - principle
+    next_observation: Ask why one link points where it does and what would change if one cell changed.
+  build-from-memory:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - text_access
+      - outcome
+      - learner_activity
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: which organizer (provided, partial, blank, chosen by the learner), with the text open or closed
+    guard:
+      all:
+      - slot: outcome
+        in:
+        - delayed-retention
+      - slot: text_access
+        in:
+        - closed
+      - slot: learner_activity
+        in:
+        - build
+        - retrieve
+    source:
+      anchor: Fitting the design to a situation
+      quote: After comprehension, have learners build or complete the organizer with the text closed, then check against the
+        text
+    evidence:
+    - claim: closed-book-versions-of-quizzes-and-concept-maps-outperform-open-book-versions
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    - claim: concept-mapping-improves-learning
+      marker: ~S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    next_observation: Check the closed-book organizer against the text and judge performance at the delayed horizon.
+  learner-builds-with-scaffold:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - organizer_provider
+      - learner_activity
+      - expertise
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Once learners complete partial organizers accurately, have them build their own from a given list of concepts
+          or a blank template of the right shape
+    guard:
+      all:
+      - slot: organizer_provider
+        in:
+        - partial
+      - slot: learner_activity
+        in:
+        - build
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'Middle sessions: learners build it, with a scaffold.'
+    evidence:
+    - claim: concept-mapping-improves-learning
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: learner_activity
+        in:
+        - build
+    - claim: interactive-beats-constructive-concept-mapping
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - classroom
+    next_observation: Compare the learner-built organizer with a reference organizer and record differences.
+  use-sparse-outline:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: structure_fit
+        in:
+        - does-not-match
+        - unclear
+      - slot: task_relation
+        in:
+        - different
+        - unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If no shape fits, use a sparse outline or let learners sketch their own rather than forcing the content into
+        a template.
+    next_observation: Ask the learner what relation the material has and whether the sparse outline supports the later task.
+  skip-provided-organizer-for-advanced:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - expertise
+      - organizer_provider
+      when: before
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: A learner who can already say how the ideas relate needs little or no provided organizer and may be slowed
+          by one
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: organizer_provider
+        in:
+        - provided
+    source:
+      anchor: Fitting the design to a situation
+      quote: Drop the provided organizer; ask learners to sketch their own quickly, or use none
+    evidence:
+    - claim: expertise-reversal-effect
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - advanced
+    - claim: graphic-organizers-support-novice-comprehension
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - advanced
+    next_observation: Ask the learner to sketch their own and compare the outcome with the next text without an organizer.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner chooses a fitting shape and explains why on two consecutive new texts or problems; this is a local criterion,
+      not a mastery certificate.
+    records:
+    - task_relation: aligned
+      organizer_provider: none
+      learner_activity: build
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue the organizer arc when the learner has not met the local criterion.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use a sparse outline or let learners sketch their own rather than forcing the content into a template.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page does not state enough to determine whether the learner understands the structure.
+loop:
+  budget_slot: dose
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move a learner on when they choose a fitting shape and explain why on two consecutive new texts or problems
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: one whose partial organizers are mostly wrong stays on provided organizers for another session
+  note: The arc, the durations and the thresholds are untested proposals.
+diagnoses:
+- observation: Every cell filled correctly, but the learner cannot explain a link
+  rivals:
+  - Copied phrases from the text into slots
+  - The template carried the structure
+  - The explanation is blocked by language rather than understanding
+  discriminating: Ask for one link explained in their own words, or shown by pointing and gesture; give a closed-book completion
+    of the same organizer.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for one link explained in their own words, or shown by pointing and gesture; give a closed-book completion
+      of the same organizer.
+- observation: Builds an organizer of the wrong shape (a list where a chain was needed)
+  rivals:
+  - Does not see the relation
+  - Has seen only one template and reuses it
+  - The content genuinely supports two structures
+  discriminating: Ask what relation the material is about, and give two candidate shapes to choose between with a reason.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask what relation the material is about, and give two candidate shapes to choose between with a reason.
+- observation: Builds rich organizers but remembers little a week later
+  rivals:
+  - Mapping was done with the text open, so little was retrieved
+  - Time went on layout
+  discriminating: Compare a closed-book rebuild with an open-book one on the next unit and test both at a delay.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare a closed-book rebuild with an open-book one on the next unit and test both at a delay.
+- observation: An `advanced` learner ignores the provided organizer or works slower with it
+  rivals:
+  - The organizer is redundant for them
+  - It conflicts with their own organization of the material
+  discriminating: Ask them to sketch their own and compare; give the next text without an organizer and check the outcome.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask them to sketch their own and compare; give the next text without an organizer and check the outcome.
+gaps:
+- No organizer size, no proportion of blanks, and no criterion for withdrawing the organizer.
+- No claim tests partly completed organizers, writing-planning organizers, or fading an organizer across a unit.
+- The arc, the durations and the thresholds are untested proposals.
+- No claim tests other organizer forms, partial organizers or fading.
+- No stated dose or stop rule beyond the local proposal of two consecutive new texts or problems.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice learners studying a concept with a matching structure for conceptual understanding,
+    using a provided organizer and later closed-book retrieval.'
+  values:
+    expertise: novice
+    goal: concept
+    outcome: conceptual-understanding
+    setting: classroom
+    structure_fit: matches-content-and-task
+    organizer_provider: provided
+    learner_activity: explain
+    text_access: open
+    task_relation: aligned
+    population_band: postsecondary
+    age: adult
+    dose: four-to-six-sessions
+  expect:
+    provide-organizer-to-novice: evidence-supported-in-scope
+    explain-organizer-links: evidence-supported-in-scope
+    build-from-memory: excluded
+    learner-builds-with-scaffold: excluded
+    use-sparse-outline: excluded
+    skip-provided-organizer-for-advanced: excluded
+- id: advanced-opposing-brief
+  label: 'Invented opposing test brief: advanced learners already explain the structure and are given a provided organizer.'
+  values:
+    expertise: advanced
+    goal: concept
+    outcome: immediate-performance
+    setting: classroom
+    structure_fit: matches-content-and-task
+    organizer_provider: provided
+    learner_activity: look-only
+    text_access: open
+    task_relation: aligned
+    population_band: postsecondary
+    age: adult
+    dose: single-session
+  expect:
+    provide-organizer-to-novice: excluded
+    explain-organizer-links: evidence-supported-in-scope
+    build-from-memory: excluded
+    learner-builds-with-scaffold: excluded
+    use-sparse-outline: excluded
+    skip-provided-organizer-for-advanced: evidence-supported-in-scope
+- id: delayed-retention-brief
+  label: 'Invented test brief: novice learners use a matching concept map for delayed retention and rebuild it with the text
+    closed.'
+  values:
+    expertise: novice
+    goal: concept
+    outcome: delayed-retention
+    setting: classroom
+    structure_fit: matches-content-and-task
+    organizer_provider: partial
+    learner_activity: build
+    text_access: closed
+    task_relation: aligned
+    population_band: postsecondary
+    age: adult
+    dose: four-to-six-sessions
+  expect:
+    provide-organizer-to-novice: evidence-supported-in-scope
+    explain-organizer-links: excluded
+    build-from-memory: extrapolated
+    learner-builds-with-scaffold: extrapolated
+    use-sparse-outline: excluded
+    skip-provided-organizer-for-advanced: excluded
+- id: withheld-brief
+  label: Invented test brief withholding expertise, goal, outcome, structure fit, organizer, activity and access conditions.
+  values: {}
+  expect:
+    provide-organizer-to-novice: elicit
+    explain-organizer-links: elicit
+    build-from-memory: elicit
+    learner-builds-with-scaffold: elicit
+    use-sparse-outline: elicit
+    skip-provided-organizer-for-advanced: elicit
+criterion:
+  match:
+  - goal
+  - task_relation
+  - outcome
+  source:
+    anchor: Objective and learner-valued goal
+    quote: The designer's objective is usually a capability on the content (explaining how its parts relate, writing an organised
+      answer, solving a problem that uses the structure) at a stated horizon, without the organizer present.

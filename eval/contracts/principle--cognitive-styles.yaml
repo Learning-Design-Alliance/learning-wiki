@@ -1,0 +1,403 @@
+# Contract view of principles/cognitive-styles.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--cognitive-styles
+view: principle/cognitive-styles
+role: principle
+revision: ae4a47457ab363d8b629f1b358cb96f3b4c69d3c
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  task_demand:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - analytic
+    - holistic
+    - deliberate
+    - spontaneous
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'For each main task, write which approach it needs: part-by-part analysis (a lab report, a multi-step `procedure`),
+        a holistic overview (summarising a text''s argument, reading a map), deliberate checking (multi-step mathematics,
+        proof-reading), or quick spontaneous response (brainstorming, cooperative turn-taking, team sport).'
+  difficulty_explanation:
+    dimension: diagnosis
+    premise: choice
+    field: rival_explanations
+    local: true
+    domain:
+    - approach-habit
+    - missing-knowledge
+    source:
+      anchor: Fitting the design to a situation
+      quote: What the task demands, and whether the learner's difficulty is about approach or knowledge.
+  evidence_basis:
+    dimension: diagnosis
+    premise: observation
+    field: discriminating_observation
+    local: true
+    domain:
+    - task-attempts
+    - style-inventory
+    - teacher-impression
+    source:
+      anchor: Fitting the design to a situation
+      quote: An inventory score, a teacher's impression and a record of several task attempts are different evidence
+  sessions:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - single-session
+    - multiple-sessions
+    source:
+      anchor: Fitting the design to a situation
+      quote: Building an approach needs several sessions with fading; a single session can only give everyone the structure
+        the task needs.
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` on the task, or `advanced`
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `child` (primary age)
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`online-self-paced`, no teacher present'
+  target_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: Whether the habit itself changes, and whether a gain lasts to `delayed-retention`, are separate questions the
+        evidence here does not settle.
+  target_outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - skill-performance
+    - other
+    source:
+      anchor: Conditional relationship
+      quote: is expected to produce better `immediate-performance` on that kind of task
+actions:
+  give_content_required_format:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      slot: evidence_basis
+      in:
+      - style-inventory
+      - teacher-impression
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give every learner the format the content needs.
+    evidence:
+    - claim: learning-styles-matching-does-not-improve-learning
+      marker: -S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: target_outcome
+        in:
+        - immediate-performance
+        - delayed-retention
+        - skill-performance
+        - other
+    next_observation: Observe the learner's performance on the task with the format the content needs.
+  observe_task_attempts:
+    status: untested
+    roles:
+    - evidential
+    guard:
+      slot: evidence_basis
+      in:
+      - style-inventory
+      - teacher-impression
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Observe before describing a habit, and describe the habit on a task.
+    next_observation: Look at how they tackle at least three tasks with different demands over two or three weeks.
+  teach_analytic_structure:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - difficulty_explanation
+      - task_demand
+      when: before
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: A learner who cannot organise a lab report may lack the structure, or may not understand the content.
+    guard:
+      all:
+      - slot: task_demand
+        in:
+        - analytic
+      - slot: difficulty_explanation
+        in:
+        - approach-habit
+      - slot: sessions
+        in:
+        - multiple-sessions
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Where a learner stalls on an analytic task, teach the structure explicitly and fade it over four to six sessions.
+    next_observation: Around week 8, re-observe on a fresh task of the kind that stalled, with no frame, and record what changed.
+  add_stop_and_check:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    guard:
+      all:
+      - slot: task_demand
+        in:
+        - deliberate
+      - slot: difficulty_explanation
+        in:
+        - approach-habit
+      - slot: sessions
+        in:
+        - multiple-sessions
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Where quick answers produce avoidable errors, add a stop-and-check step and fade it.
+    next_observation: Compare errors with and without the check.
+  timed_spontaneity_rounds:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    guard:
+      all:
+      - slot: task_demand
+        in:
+        - spontaneous
+      - slot: difficulty_explanation
+        in:
+        - approach-habit
+      - slot: sessions
+        in:
+        - multiple-sessions
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Where deliberate learners hold back on a task that needs spontaneity, give short timed rounds with judgement
+        deferred.
+    next_observation: Run a round where ideas are anonymous and ungraded.
+  keep_expression_routes_open:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: target_outcome
+      in:
+      - immediate-performance
+      - skill-performance
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep more than one route of expression open where the goal allows it, and let the learner choose.
+    next_observation: Compare a diagram, a written explanation or an oral account of the same concept against the same criterion.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner performs the target task on a fresh task without the frame.
+    records:
+    - evidence_basis: task-attempts
+      target_outcome: immediate-performance
+  continue_fading:
+    kind: continue
+    asserts_criterion: false
+  compensate_with_job_aid:
+    kind: alternate_route
+    asserts_criterion: false
+    note: If after six sessions the learner still needs the frame or checklist, let them keep it as a permanent job aid.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: sessions
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move on when two consecutive tasks are organised correctly without the frame.
+  - kind: budget-or-consent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If after six sessions the learner still needs the frame or checklist
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: let them keep it as a permanent job aid on assessed work where the goal is the product, not the unaided structuring.
+  note: The page states session ranges and some stopping conditions, but does not establish them as tested dose thresholds.
+diagnoses:
+- observation: Produces a disorganised solo lab report
+  rivals:
+  - a holistic approach without a structure for analysis
+  - weak grasp of the content
+  - reading or writing load
+  - prefers working with others
+  discriminating: Ask the learner to explain the experiment aloud; give the same task with a frame; give an equivalent task
+    with less writing.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the learner to explain the experiment aloud; give the same task with a frame; give an equivalent task with
+      less writing.
+- observation: Fast answers with many errors on multi-step problems
+  rivals:
+  - a habit of quick response
+  - does not know the procedure
+  - time pressure or anxiety
+  - low interest in the task
+  discriminating: Give an untimed problem with a required check and ask the learner to explain each step; compare errors with
+    and without the check.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give an untimed problem with a required check and ask the learner to explain each step; compare errors with and
+      without the check.
+- observation: Low score on an embedded-figures or style test
+  rivals:
+  - an analytic approach not habitually used
+  - lower general ability
+  - unfamiliar test format or language
+  discriminating: Compare with the learner's attempts on real analytic tasks; repeat with non-verbal instructions.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare with the learner's attempts on real analytic tasks; repeat with non-verbal instructions.
+gaps:
+- The page does not establish the session counts, timings or fading points as evidence-supported doses.
+- The page does not state a threshold for deciding that a difficulty is an approach habit rather than missing knowledge.
+- The page does not provide evidence testing building a cognitive style or matching tasks to field dependence or reflectivity.
+- The page does not settle whether a gain lasts to `delayed-retention`.
+- The page does not state a general stop rule for every branch.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a learner''s task attempts suggest an approach habit on an analytic task, the learner is a
+    novice, several sessions are available, and immediate performance is the target.'
+  values:
+    task_demand: analytic
+    difficulty_explanation: approach-habit
+    evidence_basis: task-attempts
+    sessions: multiple-sessions
+    learner_expertise: novice
+    target_outcome: immediate-performance
+    target_horizon: immediate
+  expect:
+    give_content_required_format: excluded
+    observe_task_attempts: excluded
+    teach_analytic_structure: untested-default
+    add_stop_and_check: excluded
+    timed_spontaneity_rounds: excluded
+    keep_expression_routes_open: untested-default
+- id: matching-opposing-brief
+  label: 'Invented opposing test brief: a designer proposes sorting learners by a style inventory and giving matched materials,
+    with no task-attempt evidence.'
+  values:
+    task_demand: holistic
+    difficulty_explanation: approach-habit
+    evidence_basis: style-inventory
+    sessions: multiple-sessions
+    learner_expertise: mixed
+    target_outcome: immediate-performance
+    target_horizon: immediate
+  expect:
+    give_content_required_format: evidence-supported-in-scope
+    observe_task_attempts: untested-default
+    teach_analytic_structure: excluded
+    add_stop_and_check: excluded
+    timed_spontaneity_rounds: excluded
+    keep_expression_routes_open: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the task demand, difficulty explanation, evidence basis, sessions and outcome.
+  values: {}
+  expect:
+    give_content_required_format: elicit
+    observe_task_attempts: elicit
+    teach_analytic_structure: elicit
+    add_stop_and_check: elicit
+    timed_spontaneity_rounds: elicit
+    keep_expression_routes_open: elicit
+- id: no-session-brief
+  label: 'Invented test brief: a single session is available for a learner who stalls on an analytic task.'
+  values:
+    task_demand: analytic
+    difficulty_explanation: approach-habit
+    evidence_basis: task-attempts
+    sessions: single-session
+    learner_expertise: novice
+    target_outcome: immediate-performance
+    target_horizon: immediate
+  expect:
+    give_content_required_format: excluded
+    observe_task_attempts: excluded
+    teach_analytic_structure: excluded
+    add_stop_and_check: excluded
+    timed_spontaneity_rounds: excluded
+    keep_expression_routes_open: untested-default
+criterion:
+  match:
+  - task_demand
+  - target_outcome
+  - target_horizon
+  source:
+    anchor: Objective and learner-valued goal
+    quote: The designer's objective is usually a capability on a kind of task (an organised lab report, accurate multi-step
+      problem solving, a set of ideas in a brainstorm), unaided or with a stated aid, at a stated horizon.

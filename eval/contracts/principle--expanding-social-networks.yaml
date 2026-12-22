@@ -1,0 +1,550 @@
+# Contract view of principles/expanding-social-networks.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--expanding-social-networks
+view: principle/expanding-social-networks
+role: principle
+revision: 88ac2108083ea4cb20bb5f9136bcaedf17ae595e
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_population:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: For a learner, usually `adult` and often in transition
+  starting_ties:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - few-relevant-contacts
+    - several-relevant-contacts
+    source:
+      anchor: Conditional relationship
+      quote: whose starting response is that they name few people, other than family, whom they could ask about their goal
+  contact_duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - days-weeks
+    - term-plus
+    source:
+      anchor: Conditional relationship
+      quote: the duration that matters is `days-weeks` to `term-plus`
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - classroom
+    - online-instructor-led
+    - adult-workplace
+    source:
+      anchor: Conditional relationship
+      quote: the settings are `classroom`, `online-instructor-led` and `adult-workplace` programmes
+  goal_type:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - specific-contact-goal
+    - unspecified-goal
+    source:
+      anchor: Fitting the design to a situation
+      quote: What the learner wants the ties for.
+  facilitator_capacity:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - available
+    - scarce
+    source:
+      anchor: Fitting the design to a situation
+      quote: who has time to make introductions and check on follow-up
+  contact_relevance:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - relevant-and-trusted
+    - information-only
+    source:
+      anchor: Conditional relationship
+      quote: Ties have to be relevant and trusted to be usable
+  follow_up:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - completed
+    - not-completed
+    source:
+      anchor: Observation, state and explanation
+      quote: the contacts they make and whether they initiated them, whether they followed up
+  learner_initiative:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - unaided
+    - supported
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move a learner on when they have made two contacts on their own initiative and followed both up.
+  equity_risk:
+    dimension: diagnosis
+    premise: context
+    field: rival_explanations
+    local: true
+    domain:
+    - few-existing-ties
+    - already-connected
+    source:
+      anchor: Conditional relationship
+      quote: Programmes that "network" tend to serve those already connected, so who gets a mentor or an introduction has
+        to be watched.
+entry:
+  all:
+  - slot: learner_population
+    in:
+    - adult-workplace
+    - mixed
+  - slot: starting_ties
+    in:
+    - few-relevant-contacts
+  - slot: goal_type
+    in:
+    - specific-contact-goal
+  - slot: contact_duration
+    in:
+    - days-weeks
+    - term-plus
+constraints:
+  relevant-and-trusted:
+    kind: normative
+    require:
+      slot: contact_relevance
+      in:
+      - relevant-and-trusted
+    source:
+      anchor: Conditional relationship
+      quote: Ties have to be relevant and trusted to be usable
+  follow-up-required:
+    kind: normative
+    require:
+      slot: follow_up
+      in:
+      - completed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Build the follow-up into the design.
+actions:
+  define-contact-goal:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - goal_type
+      - starting_ties
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Ask what they want access to
+    guard:
+      all:
+      - slot: goal_type
+        in:
+        - unspecified-goal
+      - slot: starting_ties
+        in:
+        - few-relevant-contacts
+        - several-relevant-contacts
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Turn the goal into a specific contact goal for each period.
+    evidence:
+    - claim: specific-difficult-goals-lead-to-higher-performance
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: goal_type
+        in:
+        - specific-contact-goal
+    next_observation: Record both what the learner wants access to and whom they turn to now.
+  stable-peer-group:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - starting_ties
+      - setting
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: attendance at the peer group
+    guard:
+      all:
+      - slot: starting_ties
+        in:
+        - few-relevant-contacts
+      - slot: contact_duration
+        in:
+        - days-weeks
+        - term-plus
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Begin with peers in the same situation, and keep the group stable.
+    evidence:
+    - claim: repeated-convenings-trust-enables-critique
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: contact_duration
+        in:
+        - days-weeks
+        - term-plus
+    - claim: cop-relationships-combat-aie-director-isolation
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: starting_ties
+        in:
+        - few-relevant-contacts
+    next_observation: Record attendance and what learners say about feeling alone.
+  outreach-to-nonjoiners:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - starting_ties
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: Does not join the group at all
+    guard:
+      all:
+      - slot: starting_ties
+        in:
+        - few-relevant-contacts
+      - slot: facilitator_capacity
+        in:
+        - available
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Reach out; do not wait for learners to join.
+    evidence:
+    - claim: youmedia-teens-needed-mentor-outreach-to-connect
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: learner_population
+        in:
+        - mixed
+    next_observation: Ask privately about timing and what would make participation easier.
+  brokered-introduction:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: goal_type
+        in:
+        - specific-contact-goal
+      - slot: facilitator_capacity
+        in:
+        - available
+      - slot: contact_duration
+        in:
+        - days-weeks
+        - term-plus
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Broker introductions outward from about week 4.
+    next_observation: Record whether the learner made the introduction and what was offered.
+  follow-up-step:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - contact_relevance
+      - follow_up
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: the contacts they make and whether they initiated them, whether they followed up
+    guard:
+      all:
+      - slot: contact_relevance
+        in:
+        - information-only
+      - slot: follow_up
+        in:
+        - not-completed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: After each new contact the learner notes what was offered and one next step
+    evidence:
+    - claim: core-to-college-interactions-primarily-information-sharing
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: contact_relevance
+        in:
+        - information-only
+    next_observation: At the next session ask what happened.
+  fade-to-learner-initiation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_initiative
+      - follow_up
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: the learner initiates with a rehearsed script and the facilitator debriefs afterwards
+    guard:
+      all:
+      - slot: learner_initiative
+        in:
+        - supported
+      - slot: follow_up
+        in:
+        - completed
+        - not-completed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Hand initiative over across sessions.
+    evidence:
+    - claim: fading-support-promotes-transfer-of-responsibility
+      marker: ~S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: learner_initiative
+        in:
+        - supported
+        - unaided
+    next_observation: Record whether the learner initiates a contact unaided and follows it up.
+  equity-brokerage:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - equity_risk
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Check monthly who has no new tie, and broker for them first.
+    guard:
+      all:
+      - slot: equity_risk
+        in:
+        - few-existing-ties
+      - slot: facilitator_capacity
+        in:
+        - available
+        - scarce
+    source:
+      anchor: Fitting the design to a situation
+      quote: Broker for the least connected first
+    evidence:
+    - claim: mentor-coach-access-inequity-poverty
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: equity_risk
+        in:
+        - few-existing-ties
+    next_observation: Keep a simple list of who has a mentor, a peer partner and an outside contact.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner has made two contacts on their own initiative and followed both up; this is a local criterion, not a
+      causal claim about persistence or employment.
+    records:
+    - goal_type: specific-contact-goal
+      contact_relevance: relevant-and-trusted
+      follow_up: completed
+      learner_initiative: unaided
+  continue-building:
+    kind: continue
+    asserts_criterion: false
+    note: Continue repeated contact, outreach, introductions and follow-up.
+  later-outcome-unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: Later persistence, employment or settlement has not been established.
+  declined:
+    kind: decline
+    asserts_criterion: false
+    note: The page states that the learner controls what is shared and with whom.
+loop:
+  budget_slot: contact_duration
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move a learner on when they have made two contacts on their own initiative and followed both up.
+  - kind: advance-with-gap
+    requires: record ties formed and used and measure the outcome that matters at a later point
+    source:
+      anchor: Fitting the design to a situation
+      quote: record ties formed and used, and measure the outcome that matters at a later point
+  note: Network effects are slow and indirect, and the page does not provide a validated programme dose.
+diagnoses:
+- observation: Attends sessions but makes no outside contact
+  rivals:
+  - Does not know whom to ask
+  - lacks the language or the script
+  - fears rejection
+  - the goal is not yet clear
+  - practical barriers (time, transport, care duties)
+  discriminating: Ask them to name one person they would like to reach and what stops them; rehearse the ask with a peer;
+    offer a facilitator-made introduction and see whether they take it up.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask them to name one person they would like to reach and what stops them; rehearse the ask with a peer; offer a
+      facilitator-made introduction and see whether they take it up.
+- observation: Makes many contacts, none followed up
+  rivals:
+  - Contacts were not relevant to the goal
+  - no follow-up routine
+  - the learner treats contact as the goal
+  discriminating: Look at whether any contact matched the stated goal; ask what the next step with one contact would be.
+  source:
+    anchor: Observation, state and explanation
+    quote: Look at whether any contact matched the stated goal; ask what the next step with one contact would be.
+- observation: Reports feeling less alone, but nothing has changed in access to work or services
+  rivals:
+  - The peer group meets the social need but brokers nothing outward
+  - outside links not yet made
+  - outcomes lag
+  discriminating: Check whether any outside introduction has been made; record the outcome later rather than now.
+  source:
+    anchor: Observation, state and explanation
+    quote: Check whether any outside introduction has been made; record the outcome later rather than now.
+gaps:
+- No claim in the wiki tests this relationship.
+- Group size and minutes are untested proposals.
+- The thresholds are untested proposals.
+- The page provides no validated dose for repeated contact, outreach or follow-up.
+- The page states that ties formed, ties used, reduced isolation, persistence, and employment or settlement are separate claims,
+  and the present evidence establishes none of them causally.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an adult learner with few relevant contacts has a specific contact goal, several weeks available,
+    facilitator time available, and completed follow-up.'
+  values:
+    learner_population: adult-workplace
+    starting_ties: few-relevant-contacts
+    contact_duration: days-weeks
+    setting: classroom
+    goal_type: specific-contact-goal
+    facilitator_capacity: available
+    contact_relevance: relevant-and-trusted
+    follow_up: completed
+    learner_initiative: supported
+    equity_risk: few-existing-ties
+  expect:
+    define-contact-goal: excluded
+    stable-peer-group: evidence-supported-in-scope
+    outreach-to-nonjoiners: extrapolated
+    brokered-introduction: untested-default
+    follow-up-step: excluded
+    fade-to-learner-initiation: extrapolated
+    equity-brokerage: evidence-supported-in-scope
+- id: learner-already-connected-brief
+  label: 'Invented opposing test brief: an adult learner already has several relevant contacts, an unspecified goal, scarce
+    facilitator time and information-only contacts.'
+  values:
+    learner_population: adult-workplace
+    starting_ties: several-relevant-contacts
+    contact_duration: days-weeks
+    setting: adult-workplace
+    goal_type: unspecified-goal
+    facilitator_capacity: scarce
+    contact_relevance: information-only
+    follow_up: not-completed
+    learner_initiative: unaided
+    equity_risk: already-connected
+  expect:
+    define-contact-goal: refuse
+    stable-peer-group: refuse
+    outreach-to-nonjoiners: refuse
+    brokered-introduction: refuse
+    follow-up-step: refuse
+    fade-to-learner-initiation: refuse
+    equity-brokerage: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner population, starting ties, goal, duration, facilitator capacity, contact
+    relevance and follow-up.
+  values: {}
+  expect:
+    define-contact-goal: elicit
+    stable-peer-group: elicit
+    outreach-to-nonjoiners: elicit
+    brokered-introduction: elicit
+    follow-up-step: elicit
+    fade-to-learner-initiation: elicit
+    equity-brokerage: elicit
+criterion:
+  match:
+  - goal_type
+  - contact_relevance
+  - follow_up
+  source:
+    anchor: Objective and learner-valued goal
+    quote: The designer's objective is usually a set of usable ties

@@ -5,6 +5,30 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-22 · Claim scope index; contract views for every converted page; issue #717
+
+Three pieces, each at the maintainer's request.
+
+- **Claim scope index** (`claim-index/`, CLAUDE.md proposals 1 and 3). `build_claim_index.py` writes, per claim,
+  one row per coded study result from the evidence cells: variable, outcome, timing, direction, design, setting,
+  duration, age, expertise, knowledge type, a rule-derived population band and the effect sizes as printed. To
+  cover the whole wiki, 16,362 uncoded or rewritten entries were coded (about $40); about 19,000 more whose
+  citation alone had changed kept their cells (`build_claim_index.current`), and `code_evidence_axes.py` no
+  longer pays to re-code those. 102,382 of 103,370 claims are indexed; the other 988 were coded and hold no
+  study result. Each new cell record names its coder. Two models agree where both state a value (design 0.90,
+  timing 0.90, age 0.94), and most disagreement is over whether a value is stated at all
+  (`eval/claim-index/AGREEMENT.md`). The rule-derived population band agreed with a model on 93% of entries
+  where both stated one, on a sample drawn after the rule was tuned. The MCP `search` takes `scope`, and
+  `fetch` returns a claim's scope. No human-coded sample, by the maintainer's decision.
+- **Issue #717** on the three pilot views: premise kinds and value provenance, minimal sufficient premises with
+  a counterexample, activity roles and reactive reads, claim transport kept apart from the workflow check,
+  `menu()`, `consequences()` and stop kinds, with 15 tests (`eval/contracts/REVIEW-717.md`).
+- **Contract views beyond the pilots.** `draft_contracts.py` drafted a view for 283 of the 303 other converted
+  principle and pattern pages, each kept only if it passed the fixture tests and a second model found every
+  item faithful to its quotation (about $45 in all). The 20 that failed even with a stronger model are the
+  longest pages; they are listed in `eval/contracts/drafting.ndjson` and have no view. `--stale` re-drafts a
+  view whose page has moved on, in every batch.
+
 ## 2026-12-19 · Contract views for three patterns (issue #715); evidence markers capped
 
 The maintainer's issue #715 proposed typed "contracts" for principles, patterns and operations, to be piloted

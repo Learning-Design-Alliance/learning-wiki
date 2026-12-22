@@ -1,0 +1,651 @@
+# Contract view of principles/explicit-instruction-math-strategies.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--explicit-instruction-math-strategies
+view: principle/explicit-instruction-math-strategies
+role: principle
+revision: 1932ccba5bf8696945c5ec9257221b1d6116fca2
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  computation_and_concept:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - secure
+    - not-secure
+    source:
+      anchor: Conditional relationship
+      quote: For a learner who can already carry out the computation and holds the basic concept
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `advanced` or already fluent in one method
+  goal_knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - procedure
+    - principle
+    - concept
+    - complex-skill
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: The target knowledge is a `procedure` together with the `principle` that tells the learner when to use it.
+  valued_outcome:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - flexible-method-choice
+    - correct-equation-or-plan
+    - correct-answer
+    - conceptual-understanding
+    - delayed-transfer
+    source:
+      anchor: Objective and learner-valued goal
+      quote: The designer's objective is usually that the learner chooses an appropriate method for a new problem, writes
+        a correct equation or plan, and reaches the right answer, unaided
+  outcome_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    local: true
+    domain:
+    - immediate
+    - delayed
+    source:
+      state: assumption
+      note: The page names 'a stated horizon' and discusses immediate and delayed findings, but does not define this projection's
+        immediate/delayed slot domain.
+  response_observed:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - computation-secure-word-problem-stalled
+    - method-chosen-and-justified
+    - method-not-chosen-or-justified
+    - concept-fails
+    source:
+      anchor: Conditional relationship
+      quote: the starting response to look for is a correct calculation on bare numbers but a stalled, keyword-driven or piecemeal
+        attempt at a word problem or non-routine problem
+  strategy_sequence:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - problem-first
+    - strategy-first
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For a new concept with secondary-age or older learners, let them try first
+  comparison_available:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - side-by-side
+    - one-method-only
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Compare methods side by side
+  learner_reason_visible:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - visible
+    - not-visible
+    source:
+      anchor: Fitting the design to a situation
+      quote: The design depends on someone or something reading the learner's stated reason for a method, not only the answer.
+  aids_status:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - unaided
+    - plan-card
+    - worked-example
+    - calculator
+    source:
+      anchor: Observation, state and explanation
+      quote: the aids available (plan card, worked example, calculator)
+  age_band:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: learners are secondary-school age or older
+entry:
+  all:
+  - slot: computation_and_concept
+    in:
+    - secure
+  - slot: learner_reason_visible
+    in:
+    - visible
+constraints:
+  concept-footing-before-strategy:
+    kind: normative
+    require:
+      slot: computation_and_concept
+      in:
+      - secure
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If the calculation or the concept fails, teach it first and do not add strategies yet.
+  reason-must-be-observed:
+    kind: normative
+    require:
+      slot: learner_reason_visible
+      in:
+      - visible
+    source:
+      anchor: Fitting the design to a situation
+      quote: The design depends on someone or something reading the learner's stated reason for a method, not only the answer.
+actions:
+  check-footing-and-teach-concept-first:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - response_observed
+      - computation_and_concept
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Ask the learner to do one or two real items of the work in front of them and to say what the quantities mean
+    guard:
+      slot: computation_and_concept
+      in:
+      - not-secure
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If the calculation or the concept fails, teach it first and do not add strategies yet.
+    evidence:
+    - claim: computation-outperforms-word-problems-same-numbers
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: response_observed
+        in:
+        - computation-secure-word-problem-stalled
+    next_observation: one or two real items of the work and what the quantities mean
+  problem-first-then-comparison:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - goal_knowledge_type
+      - age_band
+      - response_observed
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Give one problem the target strategy solves, let learners attempt it in pairs, and collect their methods, including
+          wrong ones.
+    guard:
+      all:
+      - slot: goal_knowledge_type
+        in:
+        - concept
+      - slot: age_band
+        in:
+        - adolescent
+        - adult
+      - slot: strategy_sequence
+        in:
+        - problem-first
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Then teach the strategy by comparing it with their attempts.
+    evidence:
+    - claim: productive-failure-improves-conceptual-learning
+      marker: ~S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: valued_outcome
+        in:
+        - conceptual-understanding
+        - delayed-transfer
+    - claim: ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: comparison_available
+        in:
+        - side-by-side
+    next_observation: collect the learner's method, including wrong ones, and compare it with the taught strategy
+  model-decision-points:
+    status: untested
+    roles:
+    - instructional
+    observation:
+      reads:
+      - response_observed
+      when: during
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Work a problem aloud and say, at each choice, what you looked at and why this strategy fits
+    guard:
+      slot: strategy_sequence
+      in:
+      - strategy-first
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Model one strategy, naming its decision points
+    next_observation: a closely related problem
+  compare-methods-side-by-side:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - comparison_available
+      - response_observed
+      - learner_reason_visible
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: 'ask: where do they part, what in the problem shows which is right, and how would you check?'
+    guard:
+      all:
+      - slot: comparison_available
+        in:
+        - side-by-side
+      - slot: learner_reason_visible
+        in:
+        - visible
+      - slot: computation_and_concept
+        in:
+        - secure
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Compare methods side by side, and use the learners' own error as one of the cases
+    evidence:
+    - claim: comparing-contrasting-cases-improves-learning
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: valued_outcome
+        in:
+        - flexible-method-choice
+        - conceptual-understanding
+        - delayed-transfer
+    - claim: alternative-strategies-most-effective-for-procedural-flexibility
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: valued_outcome
+        in:
+        - flexible-method-choice
+    - claim: self-explanation-improves-conceptual-understanding
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: valued_outcome
+        in:
+        - conceptual-understanding
+    next_observation: a new problem on which the learner chooses a method and gives a reason
+  whole-problem-polya-strategy:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - response_observed
+      - learner_reason_visible
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Teach learners to ask what is unknown, what relation links the quantities, to write one equation for the whole
+          problem, solve it and check the answer against the story
+    guard:
+      all:
+      - slot: response_observed
+        in:
+        - computation-secure-word-problem-stalled
+        - method-not-chosen-or-justified
+      - slot: learner_reason_visible
+        in:
+        - visible
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For verbal (word) problems in algebra, teach a whole-problem strategy and keep translation as a sub-step.
+    evidence:
+    - claim: polya-method-beats-dahmus-on-equation-criterion
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: valued_outcome
+        in:
+        - correct-equation-or-plan
+    - claim: dahmus-students-translate-but-no-single-equation
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: response_observed
+        in:
+        - computation-secure-word-problem-stalled
+    next_observation: ask for the unknown, the relation, one equation, a solution and a check against the story
+  fade-support-and-mix-problems:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - aids_status
+      - response_observed
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: mixed problems where the learner must choose the method
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - intermediate
+        - advanced
+      - slot: aids_status
+        in:
+        - plan-card
+        - worked-example
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Fade the support across sessions and mix the problems.
+    evidence:
+    - claim: fading-support-promotes-transfer-of-responsibility
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: valued_outcome
+        in:
+        - flexible-method-choice
+        - delayed-transfer
+    next_observation: a mixed problem in the form of the target assessment, with no card
+  process-goals-early:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - novice
+      - slot: valued_outcome
+        in:
+        - flexible-method-choice
+        - correct-equation-or-plan
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Set process goals early, answer goals later.
+    evidence:
+    - claim: process-goals-outperform-outcome-goals-for-novices
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+    next_observation: whether the learner follows the strategy's steps and states a reason
+  unaided-move-on-check:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - response_observed
+      - aids_status
+      - learner_reason_visible
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: look at the written plan or equation and the answer separately
+    guard:
+      all:
+      - slot: aids_status
+        in:
+        - unaided
+      - slot: learner_reason_visible
+        in:
+        - visible
+      - slot: response_observed
+        in:
+        - method-chosen-and-justified
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A learner moves to the next strategy or to mixed independent work when they choose an appropriate method and
+        give a correct reason on two of three new problems, unaided.
+    next_observation: two of three new problems with an appropriate method and a correct reason
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local move-on criterion, not a mastery claim.
+    records:
+    - aids_status: unaided
+      response_observed: method-chosen-and-justified
+  concept-first:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Teach the computation or concept first; strategy teaching is postponed.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The page gives no general attempt limit or stop rule for the instructional loop.
+loop:
+  nontermination_possible: true
+  note: The page gives a proposed six-to-eight-session arc and a proposed move-on threshold, but does not establish a general
+    stop rule.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: when they choose an appropriate method and give a correct reason on two of three new problems, unaided
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Learners who already do this at the start skip to step 5 or 8.
+diagnoses:
+- observation: Correct on bare calculations, wrong on word problems with the same numbers
+  rivals:
+  - Reading or language demand
+  - no plan for representing the story
+  - the learner picks an operation by keyword
+  discriminating: Read the problem aloud and ask the learner to retell it, then ask for the unknown before any numbers; compare
+    with a version with the keyword removed.
+  source:
+    anchor: Observation, state and explanation
+    quote: Read the problem aloud and ask the learner to retell it, then ask for the unknown before any numbers; compare with
+      a version with the keyword removed.
+- observation: Chooses a method correctly but cannot say why
+  rivals:
+  - The choice rests on surface features that happen to align
+  - the learner lacks words for the reason
+  - the reason is held but not verbalised
+  discriminating: Give a pair of problems with the same surface but different structure; allow a reason to be shown by pointing
+    or drawing.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a pair of problems with the same surface but different structure; allow a reason to be shown by pointing or
+      drawing.
+- observation: Right equation, wrong answer (or the reverse)
+  rivals:
+  - Algebra execution errors
+  - checking skipped
+  - the answer reached by a different route than the written plan
+  discriminating: Score plan and answer separately on a few items; ask the learner to check the answer against the story aloud.
+  source:
+    anchor: Observation, state and explanation
+    quote: Score plan and answer separately on a few items; ask the learner to check the answer against the story aloud.
+gaps:
+- The present evidence sets no number of strategies, no dose and no move-on criterion.
+- Session lengths and thresholds are untested proposals unless a claim is linked.
+- No claim in the wiki tests this page's whole relationship.
+- No claim in the wiki compares explicit strategy instruction with practice that lacks it after the same concept teaching.
+- The page states no general attempt limit or stop rule for the instructional loop.
+- None measures delayed transfer of a taught strategy against no strategy teaching.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a secondary learner can compute and understands the concept, stalls on word problems, needs
+    flexible method choice, can state reasons, and will work unaided at a delayed horizon.'
+  values:
+    computation_and_concept: secure
+    learner_expertise: novice
+    goal_knowledge_type: procedure
+    valued_outcome: flexible-method-choice
+    outcome_horizon: delayed
+    response_observed: computation-secure-word-problem-stalled
+    strategy_sequence: strategy-first
+    comparison_available: side-by-side
+    learner_reason_visible: visible
+    aids_status: unaided
+    age_band: adolescent
+  expect:
+    check-footing-and-teach-concept-first: excluded
+    problem-first-then-comparison: excluded
+    model-decision-points: untested-default
+    compare-methods-side-by-side: evidence-supported-in-scope
+    whole-problem-polya-strategy: evidence-supported-in-scope
+    fade-support-and-mix-problems: excluded
+    process-goals-early: evidence-supported-in-scope
+    unaided-move-on-check: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: a child lacks the concept, the goal is procedural accuracy, only one method is available,
+    and no one can see the learner''s reason.'
+  values:
+    computation_and_concept: not-secure
+    learner_expertise: novice
+    goal_knowledge_type: procedure
+    valued_outcome: correct-answer
+    outcome_horizon: immediate
+    response_observed: concept-fails
+    strategy_sequence: problem-first
+    comparison_available: one-method-only
+    learner_reason_visible: not-visible
+    aids_status: plan-card
+    age_band: child
+  expect:
+    check-footing-and-teach-concept-first: refuse
+    problem-first-then-comparison: refuse
+    model-decision-points: refuse
+    compare-methods-side-by-side: refuse
+    whole-problem-polya-strategy: refuse
+    fade-support-and-mix-problems: refuse
+    process-goals-early: refuse
+    unaided-move-on-check: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner's footing, expertise, goal, outcome, response, comparison conditions,
+    reason visibility and aids.
+  values: {}
+  expect:
+    check-footing-and-teach-concept-first: elicit
+    problem-first-then-comparison: elicit
+    model-decision-points: elicit
+    compare-methods-side-by-side: elicit
+    whole-problem-polya-strategy: elicit
+    fade-support-and-mix-problems: elicit
+    process-goals-early: elicit
+    unaided-move-on-check: elicit
+- id: no-reason-observation-brief
+  label: 'Invented opposing test brief: the learner can compute and has a stalled word-problem response, but the design cannot
+    read the learner''s stated reason.'
+  values:
+    computation_and_concept: secure
+    learner_expertise: novice
+    goal_knowledge_type: procedure
+    valued_outcome: flexible-method-choice
+    outcome_horizon: immediate
+    response_observed: computation-secure-word-problem-stalled
+    strategy_sequence: strategy-first
+    comparison_available: side-by-side
+    learner_reason_visible: not-visible
+    aids_status: unaided
+    age_band: adolescent
+  expect:
+    check-footing-and-teach-concept-first: refuse
+    problem-first-then-comparison: refuse
+    model-decision-points: refuse
+    compare-methods-side-by-side: refuse
+    whole-problem-polya-strategy: refuse
+    fade-support-and-mix-problems: refuse
+    process-goals-early: refuse
+    unaided-move-on-check: refuse
+criterion:
+  match:
+  - valued_outcome
+  - outcome_horizon
+  - aids_status
+  values:
+    aids_status:
+    - unaided
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: A learner moves to the next strategy or to mixed independent work when they choose an appropriate method and give
+      a correct reason on two of three new problems, unaided.

@@ -1,0 +1,543 @@
+# Contract view of patterns/gagnes-9-events-of-instruction.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: gagnes-9-events-of-instruction
+view: pattern/gagnes-9-events-of-instruction
+role: operation
+revision: 22f9d8321f46a867d8147642fb4e3727bc815334
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  starting_observation:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - cannot-begin
+    - already-performs
+    - guided-success-unaided-fail
+    - later-weaker
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A first attempt at a representative task before instruction, with the reasoning given, the help used and the
+        time taken.
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Record task-specific `expertise` as observed (`novice`, `intermediate`, `advanced`, or unknown), age band and
+        setting.
+  target_defined:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    local: true
+    domain:
+    - structured-target
+    - open-inquiry
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Whether the target is a structured `concept` or `procedure`, or a `complex-skill` that has to be practised as
+        a whole; whether the aim is open inquiry, in which case this pattern is likely the wrong frame.
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - complex-skill
+    source:
+      anchor: Description and scope
+      quote: one bounded lesson on a structured target (a `concept`, `procedure` or rule with a defined correct performance)
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    - far-transfer
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate-performance`, `delayed-retention`, `near-transfer`, `far-transfer`).
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      state: assumption
+      note: The page names outcome horizons and a stated horizon, but does not define a separate timing variable with the
+        values `immediate` and `delayed`; this projection names that local timing distinction to express the evidence scopes.
+  delivery:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Lesson length, delivery (`classroom`, `online-self-paced`, `online-instructor-led`)
+  time_available:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - short
+    - sufficient
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Time is short and events must be cut
+  transfer_goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Fitting the design to a situation
+      quote: The target is a complex skill with a transfer goal
+  objective_stated:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - stated
+    - omitted
+    source:
+      anchor: Sequence and conditional policy
+      quote: Say what the learner will be able to do and how it will be checked.
+  aids:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - agreed
+    - not-agreed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: which aids are permitted
+  learner_valued_goal:
+    dimension: valued-goal
+    premise: observation
+    field: valued_goal
+    local: true
+    domain:
+    - stated
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask what the learner wants from the lesson and why.
+constraints:
+  structured-bounded-lesson:
+    kind: normative
+    require:
+      all:
+      - slot: target_defined
+        in:
+        - structured-target
+      - slot: delivery
+        in:
+        - classroom
+        - online-self-paced
+        - online-instructor-led
+        - workplace-clinical
+        - mixed
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to a bounded lesson on a structured target.
+actions:
+  keep-performance-with-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - time_available
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Keep practice with feedback (event 6–7) above all
+    guard:
+      all:
+      - slot: time_available
+        in:
+        - short
+      - slot: target_defined
+        in:
+        - structured-target
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep practice with feedback (event 6–7) above all; it was the one event whose removal lowered the posttest
+    evidence:
+    - claim: practice-presence-raises-cbi-posttest-achievement
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: outcome
+          in:
+          - immediate-performance
+        - slot: delivery
+          in:
+          - online-self-paced
+    next_observation: unaided task matched to the target, under the agreed aids
+  run-presentation-and-guidance:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - starting_observation
+      - expertise
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: If reasoning is absent, run events 4–5 in full.
+    guard:
+      all:
+      - slot: starting_observation
+        in:
+        - cannot-begin
+      - slot: expertise
+        in:
+        - novice
+    source:
+      anchor: Fitting the design to a situation
+      quote: Run events 4 and 5 (presentation and guidance) in full
+    evidence:
+    - claim: minimal-guidance-less-effective-for-novices
+      marker: +S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: A first step on the same relation in a familiar and in a changed representation, with an accessible
+      response mode, recording any hint.
+  shorten-presentation-and-guidance:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - starting_observation
+      - expertise
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Already performs the target unaided at the start
+    guard:
+      all:
+      - slot: starting_observation
+        in:
+        - already-performs
+      - slot: expertise
+        in:
+        - intermediate
+        - advanced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Shorten events 4 and 5 for them and move to performance, feedback and transfer
+    evidence:
+    - claim: expertise-reversal-effect
+      marker: ~S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - intermediate
+        - advanced
+    next_observation: A changed problem and a request to say why each step is licensed.
+  add-spaced-retrieval:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - outcome
+      - timing
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Re-test with a new item at the delay; record what practice and exposure happened in between.
+    guard:
+      all:
+      - slot: outcome
+        in:
+        - delayed-retention
+      - slot: timing
+        in:
+        - delayed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Make event 9 retrieval practice in later sessions rather than a review at the end of this lesson
+    evidence:
+    - claim: retrieval-practice-improves-retention
+      marker: +S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    next_observation: A short set of new labels is sent to the same learners.
+  replace-with-whole-tasks:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - complex-skill
+      - slot: transfer_goal
+        in:
+        - true
+    source:
+      anchor: Fitting the design to a situation
+      quote: Replace a single linear pass through the events with whole tasks of increasing complexity
+    evidence:
+    - claim: whole-task-performance-improves-transfer
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        all:
+        - slot: knowledge_type
+          in:
+          - complex-skill
+        - slot: outcome
+          in:
+          - near-transfer
+          - far-transfer
+    next_observation: A changed problem, or use in a fuller task.
+  conditional-event-selection:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - starting_observation
+      - objective_stated
+      - learner_valued_goal
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Between events, choose the next activity provisionally from what the learner does
+    guard:
+      all:
+      - slot: target_defined
+        in:
+        - structured-target
+      - slot: starting_observation
+        in:
+        - cannot-begin
+        - already-performs
+        - guided-success-unaided-fail
+        - later-weaker
+    source:
+      anchor: Sequence and conditional policy
+      quote: These rows are proposals for local observation, untested with learners.
+    next_observation: Record which events were run, merged or skipped, and why; help used during guided items; unaided responses
+      and feedback given; check result.
+  state-objective-for-self-paced-learners:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: delivery
+        in:
+        - online-self-paced
+      - slot: objective_stated
+        in:
+        - omitted
+    source:
+      anchor: Fitting the design to a situation
+      quote: State the objective briefly in performance terms and let learners check their own attempt against it
+    next_observation: Let learners check their own attempt against the objective.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: An unaided task matched to the target, under the agreed aids, at the stated horizon.
+    records:
+    - aids: agreed
+      objective_stated: stated
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue provisionally from what the learner does.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The page leaves the relevant cause or next event unresolved.
+  declined:
+    kind: decline
+    asserts_criterion: false
+    note: The learner's valued goal or disagreement has not been negotiated.
+loop:
+  nontermination_possible: true
+  note: The page describes repeated probes, checks and later re-tests but states no attempt, time or cycle limit.
+diagnoses:
+- observation: Cannot begin the representative task before instruction
+  rivals:
+  - reasoning is absent
+  - only recognition or access fails
+  - the response mode or representation is blocking performance
+  discriminating: Ask for a first step on the same relation in a familiar and in a changed representation, with an accessible
+    response mode, recording any hint.
+  source:
+    anchor: Sequence and conditional policy
+    quote: If reasoning is absent, run events 4–5 in full. If only recognition or access fails, change the representation
+      or the response mode first. Neither branch is a validated diagnosis.
+gaps:
+- The page does not specify how much practice with feedback is required.
+- The page does not specify when guidance should be faded.
+- The page does not specify a stop rule or attempt limit for the conditional policy.
+- The page does not report the posttest's horizon for the practice experiment.
+- The page does not test the full nine-event lesson, its order, or event 1 or 9 as such.
+- The page does not specify a calibrated probability of mastery.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice adult learner cannot begin a structured procedure in a short online lesson, with immediate
+    performance as the outcome.'
+  values:
+    starting_observation: cannot-begin
+    expertise: novice
+    target_defined: structured-target
+    knowledge_type: procedure
+    outcome: immediate-performance
+    timing: immediate
+    delivery: online-self-paced
+    time_available: short
+    transfer_goal: false
+    objective_stated: omitted
+    aids: agreed
+    learner_valued_goal: stated
+  expect:
+    keep-performance-with-feedback: evidence-supported-in-scope
+    run-presentation-and-guidance: evidence-supported-in-scope
+    shorten-presentation-and-guidance: excluded
+    add-spaced-retrieval: excluded
+    replace-with-whole-tasks: excluded
+    conditional-event-selection: untested-default
+    state-objective-for-self-paced-learners: untested-default
+- id: advanced-brief
+  label: 'Invented opposing test brief: an advanced learner already performs a structured procedure unaided in a sufficiently
+    long classroom lesson with a near-transfer goal.'
+  values:
+    starting_observation: already-performs
+    expertise: advanced
+    target_defined: structured-target
+    knowledge_type: procedure
+    outcome: near-transfer
+    timing: immediate
+    delivery: classroom
+    time_available: sufficient
+    transfer_goal: true
+    objective_stated: stated
+    aids: agreed
+    learner_valued_goal: stated
+  expect:
+    keep-performance-with-feedback: excluded
+    run-presentation-and-guidance: excluded
+    shorten-presentation-and-guidance: extrapolated
+    add-spaced-retrieval: excluded
+    replace-with-whole-tasks: excluded
+    conditional-event-selection: untested-default
+    state-objective-for-self-paced-learners: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the starting observation, expertise, target, outcome, delivery and learner goal.
+  values: {}
+  expect:
+    keep-performance-with-feedback: elicit
+    run-presentation-and-guidance: elicit
+    shorten-presentation-and-guidance: elicit
+    add-spaced-retrieval: elicit
+    replace-with-whole-tasks: elicit
+    conditional-event-selection: elicit
+    state-objective-for-self-paced-learners: elicit
+- id: complex-skill-brief
+  label: 'Invented test brief: a complex skill has a transfer goal and is taught in a bounded classroom lesson.'
+  values:
+    starting_observation: cannot-begin
+    expertise: novice
+    target_defined: structured-target
+    knowledge_type: complex-skill
+    outcome: far-transfer
+    timing: delayed
+    delivery: classroom
+    time_available: sufficient
+    transfer_goal: true
+    objective_stated: stated
+    aids: agreed
+    learner_valued_goal: stated
+  expect:
+    replace-with-whole-tasks: evidence-supported-in-scope
+    run-presentation-and-guidance: evidence-supported-in-scope
+    shorten-presentation-and-guidance: excluded
+    add-spaced-retrieval: excluded
+    keep-performance-with-feedback: excluded
+    conditional-event-selection: untested-default
+    state-objective-for-self-paced-learners: excluded
+criterion:
+  match:
+  - target
+  - horizon
+  - outcome
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: The capability the lesson is for and a representative task that shows it; which aids are permitted; the instrument,
+      the locally chosen criterion and the horizon

@@ -1,0 +1,500 @@
+# Contract view of patterns/learner-question-driven-instruction.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: learner-question-driven-instruction
+view: pattern/learner-question-driven-instruction
+role: operation
+revision: 0f4c31691954caaa56fa71809e07d6e4b7297f5d
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  outcome_list:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    local: true
+    domain:
+    - present
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the required outcomes the unit must reach, written as a list the questions can be mapped against
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - sample-available
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: What learners can already say or ask about the topic, shown by a short sample of their questions before any instruction.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - online-self-paced
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`)
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: number of lessons in the unit
+  curator:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - teacher
+    - teacher-and-experts
+    - person-on-schedule
+    - none
+    source:
+      anchor: Sequence and conditional policy
+      quote: The teacher, optionally with experts, selects questions that are meaningful and map to the required outcomes.
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`novice` learners with little background on the topic'
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: a `concept`, a `skill`, a `procedure`, or an investigation practice
+  outcome_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` at unit end or `delayed`)
+  question_alignment:
+    dimension: goal
+    premise: observation
+    field: knowledge_type
+    local: true
+    domain:
+    - maps-to-required-outcomes
+    - few-map
+    source:
+      anchor: Sequence and conditional policy
+      quote: Map each question to an outcome
+  question_volume:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - few
+    - sufficient
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners produce few questions, or mostly statements and opinions
+  investigation_status:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - stalled
+    - progressing
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners stall during investigation
+  consolidation_status:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - reconciled
+    - not-reconciled
+    source:
+      anchor: Sequence and conditional policy
+      quote: Findings are reported but not reconciled with canonical content
+entry:
+  all:
+  - slot: outcome_list
+    in:
+    - present
+  - slot: learner_start
+    in:
+    - sample-available
+  - slot: curator
+    in:
+    - teacher
+    - teacher-and-experts
+    - person-on-schedule
+constraints:
+  required-outcomes:
+    kind: normative
+    require:
+      slot: outcome_list
+      in:
+      - present
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Without it, curation has nothing to align against
+  curator-available:
+    kind: normative
+    require:
+      slot: curator
+      in:
+      - teacher
+      - teacher-and-experts
+      - person-on-schedule
+    source:
+      anchor: Elements and limits
+      quote: It fits poorly where the outcomes are mainly procedures or recall, where the teacher cannot curate between sessions,
+        or where learners lack the background to ask anything beyond naming what they do not know.
+actions:
+  guided-investigation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - question_alignment
+      - expertise
+      - knowledge_type
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: 'Later lessons hand over more: learners propose their own methods and sources.'
+    guard:
+      all:
+      - slot: question_alignment
+        in:
+        - maps-to-required-outcomes
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+        - complex-skill
+    source:
+      anchor: Sequence and conditional policy
+      quote: Each lesson is a guided investigation of one selected question or a cluster of them.
+    evidence:
+    - claim: inquiry-based-teaching-improves-science-achievement
+      marker: +S
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: knowledge_type
+        in:
+        - concept
+        - principle
+    next_observation: Record who asked each question and who is investigating it.
+  strict-curation:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: outcome_list
+        in:
+        - present
+      - slot: knowledge_type
+        in:
+        - concept
+    source:
+      anchor: Fitting the design to a situation
+      quote: Curate strictly to the outcomes, keep investigations guided, and add direct explanation for uncovered gaps
+    next_observation: Tabulate questions against the outcome list and check whether the stimulus pointed learners elsewhere.
+  novice-exposure-and-scaffolding:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: learner_start
+        in:
+        - sample-available
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give a short exposure or example before eliciting, and scaffold experiment planning; do not rely on research
+        questions alone
+    next_observation: Collect a new sample of learner questions after the short exposure.
+  advanced-method-handover:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: setting
+        in:
+        - classroom
+        - online-instructor-led
+        - online-self-paced
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Hand over more of the planning: let learners propose and defend their own investigations'
+    evidence:
+    - claim: research-proposal-participation-and-insights
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: expertise
+        in:
+        - advanced
+    next_observation: Record whether learners propose and defend their own investigations.
+  explicit-consolidation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: consolidation_status
+        in:
+        - not-reconciled
+      - slot: outcome_list
+        in:
+        - present
+    source:
+      anchor: Sequence and conditional policy
+      quote: Add explicit comparison and explanation time.
+    evidence:
+    - claim: data-routine-sensemaking-least-common-open-questioning
+      marker: ~M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome_horizon
+        in:
+        - immediate
+        - delayed
+    next_observation: Ask each learner for a written explanation citing evidence, then compare it with the canon.
+  concrete-stimulus-and-question-model:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: question_volume
+        in:
+        - few
+      - slot: learner_start
+        in:
+        - sample-available
+    source:
+      anchor: Sequence and conditional policy
+      quote: Use a more concrete stimulus and model question types.
+    next_observation: Ask a few learners privately what they understood the invitation to be.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The required outcomes were addressed and an individual explanation or new problem showed the selected outcome at
+      the stated horizon. This is a local criterion, not a certification that the whole pattern worked.
+    records:
+    - outcome_list: present
+      consolidation_status: reconciled
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use another configuration where the goal is a procedure or fluent recall.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page does not specify a resolution when the observation does not separate the available explanations.
+  decline:
+    kind: decline
+    asserts_criterion: false
+    note: Decline when the design brief lacks the outcome list or when no curator is available.
+loop:
+  budget_slot: duration
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Close with an individual written explanation or a new problem answered alone.
+  - kind: budget-or-consent
+    source:
+      anchor: Fitting the design to a situation
+      quote: Only a few lessons are available
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: returns to the parked and leftover questions
+  note: The page proposes investigation cycles and consolidation, but does not specify a general stopping threshold beyond
+    the unit's outcome observation and available lessons.
+diagnoses:
+- observation: Learners produce few questions, or mostly statements and opinions
+  rivals:
+  - the stimulus did not support question formation
+  - learners misunderstood the invitation
+  - the invitation alone did not produce student questions
+  discriminating: Sort the list by what answering each would require; ask a few learners privately what they understood the
+    invitation to be.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Sort the list by what answering each would require; ask a few learners privately what they understood the invitation
+      to be.
+- observation: Learners stall during investigation
+  rivals:
+  - learners cannot form a plan
+  - learners lack secondary research skills
+  - learners cannot apply concepts to new problems
+  discriminating: 'Watch where: forming a plan, finding sources, or applying the idea to a new case.'
+  source:
+    anchor: Sequence and conditional policy
+    quote: 'Watch where: forming a plan, finding sources, or applying the idea to a new case.'
+- observation: Learners say their question was ignored
+  rivals:
+  - the question was selected
+  - the question was parked
+  - the question was deferred without a visible reason
+  discriminating: Ask where their question went; check the parked list.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask where their question went; check the parked list.
+gaps:
+- No claim in this wiki tests Learner-Question-Driven Instruction as a whole.
+- No claim in this wiki tests curation of learner questions against required outcomes as a component.
+- No claim in this wiki tests the effect of curation on motivation.
+- No claim in this wiki tests any particular number of questions, cycles or fading schedule.
+- The page gives no general cut score for the outcome observation.
+- The page gives no general stop rule for investigation cycles beyond the unit outcome observation and available lesson time.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a classroom concept unit with a question sample, required outcomes, teacher curation, progressing
+    investigations and unreconciled findings.'
+  values:
+    outcome_list: present
+    learner_start: sample-available
+    setting: classroom
+    duration: days-weeks
+    curator: teacher
+    expertise: intermediate
+    knowledge_type: concept
+    outcome_horizon: immediate
+    question_alignment: maps-to-required-outcomes
+    question_volume: sufficient
+    investigation_status: progressing
+    consolidation_status: not-reconciled
+  expect:
+    guided-investigation: extrapolated
+    strict-curation: untested-default
+    novice-exposure-and-scaffolding: excluded
+    advanced-method-handover: excluded
+    explicit-consolidation: evidence-supported-in-scope
+    concrete-stimulus-and-question-model: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: a procedure unit with no curator between sessions and questions that do not map to
+    the required outcomes.'
+  values:
+    outcome_list: present
+    learner_start: sample-available
+    setting: online-self-paced
+    duration: days-weeks
+    curator: none
+    expertise: novice
+    knowledge_type: procedure
+    outcome_horizon: delayed
+    question_alignment: few-map
+    question_volume: few
+    investigation_status: stalled
+    consolidation_status: not-reconciled
+  expect:
+    guided-investigation: refuse
+    strict-curation: refuse
+    novice-exposure-and-scaffolding: refuse
+    advanced-method-handover: refuse
+    explicit-consolidation: refuse
+    concrete-stimulus-and-question-model: refuse
+- id: advanced-brief
+  label: 'Invented test brief: an advanced university-style inquiry with a question sample, required outcomes, a teacher curator
+    and learners ready to propose methods.'
+  values:
+    outcome_list: present
+    learner_start: sample-available
+    setting: online-instructor-led
+    duration: term-plus
+    curator: teacher
+    expertise: advanced
+    knowledge_type: complex-skill
+    outcome_horizon: delayed
+    question_alignment: maps-to-required-outcomes
+    question_volume: sufficient
+    investigation_status: progressing
+    consolidation_status: reconciled
+  expect:
+    guided-investigation: extrapolated
+    strict-curation: excluded
+    novice-exposure-and-scaffolding: excluded
+    advanced-method-handover: evidence-supported-in-scope
+    explicit-consolidation: excluded
+    concrete-stimulus-and-question-model: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the outcome list, learner starting observation, curator, expertise, goal type and
+    observed question or consolidation states.
+  values: {}
+  expect:
+    guided-investigation: elicit
+    strict-curation: elicit
+    novice-exposure-and-scaffolding: elicit
+    advanced-method-handover: elicit
+    explicit-consolidation: elicit
+    concrete-stimulus-and-question-model: elicit

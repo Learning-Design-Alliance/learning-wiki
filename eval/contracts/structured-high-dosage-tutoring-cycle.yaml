@@ -1,0 +1,493 @@
+# Contract view of patterns/structured-high-dosage-tutoring-cycle.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: structured-high-dosage-tutoring-cycle
+view: pattern/structured-high-dosage-tutoring-cycle
+role: operation
+revision: c2c2b9c3512fd505de18351e46bdf97883f98d72
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - recent-measure
+    - label-only
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: What the learner can do on the target skill now, from a recent measure rather than a label.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom` push-in, pull-out, after school, `online-instructor-led`)
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: The learners are in grades K–2 and the tutoring is one-to-one
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - procedure
+    - concept
+    - complex-skill
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: a `skill` or `procedure` to automate, or a `concept` to understand
+  learner_valued_goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - elicited
+    - not-elicited
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask what the learner (and caregiver) wants from the sessions and why.
+  tutor_training:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - minimally-trained
+    - trained
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: who tutors and how they were trained
+  tutor_stability:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - stable
+    - turnover-likely
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: who the tutors are and how long they will stay
+  sessions_per_week:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - two
+    - three-or-more
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Run sessions three to five times a week
+  measure_alignment:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - target-aligned
+    - not-stated
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Say which measure feeds the next session's target and which is reserved for judging the programme.
+  data_change_plan:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - changes-next-target
+    - record-only
+    source:
+      anchor: Sequence and conditional policy
+      quote: A log that does not change the next plan is record-keeping, not progress monitoring.
+  goal_outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    - general-achievement
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'The observation that will show it: a within-session accuracy or fluency measure, a periodic benchmark, a standardized
+        test, and the horizon (`immediate`, end of block or `delayed`).'
+constraints:
+  required-brief:
+    kind: normative
+    require:
+      all:
+      - slot: learner_start
+        in:
+        - recent-measure
+      - slot: measure_alignment
+        in:
+        - target-aligned
+      - slot: learner_valued_goal
+        in:
+        - elicited
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A request for "high-dosage tutoring" does not specify these inputs. Ask for them before fixing session length,
+        frequency or the measure that drives targeting.
+  data-must-drive-targeting:
+    kind: normative
+    require:
+      slot: data_change_plan
+      in:
+      - changes-next-target
+    source:
+      anchor: Sequence and conditional policy
+      quote: A log that does not change the next plan is record-keeping, not progress monitoring.
+actions:
+  run-five-phase-cycle:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - learner_start
+      - measure_alignment
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Progress-monitoring scores are flat over several sessions
+    guard:
+      all:
+      - slot: learner_start
+        in:
+        - recent-measure
+      - slot: measure_alignment
+        in:
+        - target-aligned
+      - slot: data_change_plan
+        in:
+        - changes-next-target
+    source:
+      anchor: Description and scope
+      quote: familiar warm-up → targeted instruction → guided practice with immediate feedback → independent application →
+        progress monitoring
+    next_observation: Log accuracy, fluency or items needing prompts from phases 3 and 4, then write the next session's single
+      target and warm-up material.
+  use-k2-literacy-configuration:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: population_band
+        in:
+        - pre-k-12
+      - slot: knowledge_type
+        in:
+        - procedure
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use short daily sessions of about 20–30 minutes, the length and frequency the reviewed programme used.
+    evidence:
+    - claim: literacy-first-strong-evidence-phonics-fluency-comprehension
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Record phonics, fluency or comprehension using the measure chosen for the programme.
+  prefer-secondary-one-to-one:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: population_band
+        in:
+        - pre-k-12
+    source:
+      anchor: Fitting the design to a situation
+      quote: Prefer one-to-one where staffing allows; if groups are needed, keep the warm-up and instruction shared and monitor
+        each learner individually
+    evidence:
+    - claim: secondary-tutoring-reading-programs-effective
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Monitor each learner individually and record whether the one-to-one arrangement was delivered.
+  keep-online-monitoring:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - setting
+      - measure_alignment
+      when: during
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: Keep guided practice and per-session progress monitoring
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-instructor-led
+      - slot: measure_alignment
+        in:
+        - target-aligned
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep guided practice and per-session progress monitoring; log data in a shared record and have a second representation
+        ready
+    evidence:
+    - claim: tutor-practices-progress-monitoring-guided-practice
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - online-instructor-led
+    next_observation: Log per-session performance in the shared record and prepare a second explanation or representation.
+  schedule-frequent-in-school-sessions:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - classroom
+      - slot: sessions_per_week
+        in:
+        - three-or-more
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use the in-school slot to schedule more than two sessions a week, and treat the effect of frequency as unsettled
+    evidence:
+    - claim: ontrack-timing-frequency-association
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - classroom
+    - claim: ontrack-no-implementation-feature-progress-association
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - classroom
+    next_observation: Record sessions delivered, attendance and the outcome measure separately from the schedule.
+  support-minimally-trained-tutors:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: tutor_training
+        in:
+        - minimally-trained
+      - slot: tutor_stability
+        in:
+        - stable
+        - turnover-likely
+    source:
+      anchor: Fitting the design to a situation
+      quote: Provide a script and a short observation checklist, and keep a handoff log of targets and data
+    evidence:
+    - claim: minimally-trained-tutors-high-fidelity
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: tutor_training
+        in:
+        - minimally-trained
+    - claim: tutor-retention-biggest-implementation-challenge
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: tutor_stability
+        in:
+        - turnover-likely
+    next_observation: Review the observation checklist and handoff log after each tutor change.
+exits:
+  continued-cycle:
+    kind: continue
+    asserts_criterion: false
+    note: Continue the recurring routine while each session's data set the next session's target.
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local accuracy criterion may be met; this does not establish a gain for the whole cycle.
+    records:
+    - measure_alignment: target-aligned
+      data_change_plan: changes-next-target
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Change delivery or targeting when the observation indicates a different route.
+  declined:
+    kind: decline
+    asserts_criterion: false
+    note: The learner or caregiver does not want the designer's objective.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The observation does not separate the stated rival explanations.
+loop:
+  budget_slot: sessions_per_week
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Once the learner meets a stated accuracy criterion, move the skill into the warm-up and set a new target.
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: otherwise re-teach with a different explanation
+  note: The page describes recurring sessions and target changes but does not specify a complete programme stop rule.
+diagnoses:
+- observation: Warm-up accuracy is low on material thought to be familiar
+  rivals:
+  - forgetting
+  - a gap from the original lesson
+  - a bad day
+  discriminating: Check when the material was last taught and at what accuracy; try a shorter or easier piece.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Low accuracy may reflect forgetting, a gap from the original lesson or a bad day; one session cannot separate them.
+- observation: Learner succeeds in guided practice but fails independent application
+  rivals:
+  - the new text or task is harder than the guided items
+  - the learner still needs tutor prompts
+  - the skill is not yet independently established
+  discriminating: Compare accuracy with and without tutor prompts; check whether the new text or task is harder than the guided
+    items.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare accuracy with and without tutor prompts; check whether the new text or task is harder than the guided items.
+- observation: Progress-monitoring scores are flat over several sessions
+  rivals:
+  - sessions were not attended
+  - the routine did not run as written
+  - the level does not match the learner
+  - the measure does not match the taught skill
+  discriminating: Check sessions attended, whether the routine ran as written, whether the level matches the learner and whether
+    the measure matches the taught skill.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Check sessions attended, whether the routine ran as written, whether the level matches the learner and whether
+      the measure matches the taught skill.
+gaps:
+- The page leaves the exact session dose, frequency and phase split as an untested proposal rather than an established optimum.
+- The page does not specify a stop rule for the recurring tutoring block.
+- The page does not test the five-phase cycle as a whole, the fixed order of its phases, or the use of each session's data
+  to set the next target.
+- The page does not provide a predicted gain for this routine from the reported effect sizes.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a pre-k-12 learner with a recent measure, a target-aligned outcome, elicited learner goal,
+    stable minimally trained tutor, and online sessions.'
+  values:
+    learner_start: recent-measure
+    setting: online-instructor-led
+    population_band: pre-k-12
+    knowledge_type: procedure
+    learner_valued_goal: elicited
+    tutor_training: minimally-trained
+    tutor_stability: stable
+    sessions_per_week: three-or-more
+    measure_alignment: target-aligned
+    data_change_plan: changes-next-target
+    goal_outcome: immediate-performance
+  expect:
+    run-five-phase-cycle: untested-default
+    use-k2-literacy-configuration: evidence-supported-in-scope
+    prefer-secondary-one-to-one: evidence-supported-in-scope
+    keep-online-monitoring: evidence-supported-in-scope
+    schedule-frequent-in-school-sessions: excluded
+    support-minimally-trained-tutors: evidence-supported-in-scope
+- id: postsecondary-brief
+  label: 'Invented opposing test brief: a postsecondary learner receiving classroom tutoring for a concept, with target-aligned
+    monitoring and minimally trained tutors.'
+  values:
+    learner_start: recent-measure
+    setting: classroom
+    population_band: postsecondary
+    knowledge_type: concept
+    learner_valued_goal: elicited
+    tutor_training: minimally-trained
+    tutor_stability: turnover-likely
+    sessions_per_week: three-or-more
+    measure_alignment: target-aligned
+    data_change_plan: changes-next-target
+    goal_outcome: near-transfer
+  expect:
+    run-five-phase-cycle: untested-default
+    use-k2-literacy-configuration: excluded
+    prefer-secondary-one-to-one: excluded
+    keep-online-monitoring: excluded
+    schedule-frequent-in-school-sessions: evidence-supported-in-scope
+    support-minimally-trained-tutors: evidence-supported-in-scope
+- id: withheld-brief
+  label: Invented test brief withholding the learner observation, setting, population, goal, tutor details, schedule and outcome.
+  values: {}
+  expect:
+    run-five-phase-cycle: elicit
+    use-k2-literacy-configuration: elicit
+    prefer-secondary-one-to-one: elicit
+    keep-online-monitoring: elicit
+    schedule-frequent-in-school-sessions: elicit
+    support-minimally-trained-tutors: elicit

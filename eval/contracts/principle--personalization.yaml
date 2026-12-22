@@ -1,0 +1,597 @@
+# Contract view of principles/personalization.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--personalization
+view: principle/personalization
+role: principle
+revision: e32fbb9c9f8624ef6bcd8118c3a3dcd444907542
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  shared_goal:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    local: true
+    domain:
+    - stated
+    - missing
+    source:
+      anchor: Conditional relationship
+      quote: while the goal, the criterion and the final assessment stay common
+  learner_difference:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - prior-knowledge
+    - interest
+    - access
+    - preferred-means
+    - style-inventory
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: Where learners differ in what they already know on the target task, in what interests them, in how they can access
+        the material (a disability, a communication system, a language) or in what they prefer among equivalent means
+  tailoring_basis:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - task-responses
+    - stated-access-needs
+    - learner-account
+    - style-inventory
+    - guessed-interest
+    source:
+      anchor: Conditional relationship
+      quote: responses on the task and stated access needs are better grounds than a style inventory or a guessed interest
+  tailoring_target:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - worked-examples
+    - example-problem-sequencing
+    - scaffolding
+    - learner-determined-context
+    - learner-choice
+    - access-means
+    - learning-style-match
+    source:
+      anchor: Conditional relationship
+      quote: support and pace for knowledge differences; context and choice for interest and motivation; means for access
+        and preference
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - motivation-affect
+    - persistence
+    - general-achievement
+    - learning-time
+    source:
+      anchor: Conditional relationship
+      quote: is expected to raise engagement and interest (`motivation-affect`, `persistence`) and, where the tailoring rests
+        on a diagnosis of the learner's responses, achievement on an aligned measure (`general-achievement`, `learning-time`,
+        mostly `immediate`)
+  outcome_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: mostly `immediate`
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Adult learner groups are more heterogeneous than child groups, calling for individualized instruction and varied
+        learning strategies
+  fidelity:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - enacted
+    - not-enacted
+    - unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Review the tailoring weekly, and check it was enacted.
+  review_capacity:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if no one will review the tailoring (step 9), keep the number of separate paths to two or three that a teacher
+        can track
+  diagnostic_available:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Find out where each learner is, at the start of each unit.
+constraints:
+  common-goal-and-criterion:
+    kind: normative
+    require:
+      slot: shared_goal
+      in:
+      - stated
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Write the unit's goal, the criterion for success and the final assessment once, for everyone
+  no-style-matching:
+    kind: normative
+    require:
+      not:
+        slot: tailoring_target
+        in:
+        - learning-style-match
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Do not tailor on learning styles.
+actions:
+  diagnose-and-tailor-path:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - diagnostic_available
+      - learner_difference
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Give a 10–15 minute diagnostic on the unit's prerequisite skills (a short set of items scored by part, not
+          a total)
+    history_dependent: true
+    guard:
+      all:
+      - slot: shared_goal
+        in:
+        - stated
+      - slot: diagnostic_available
+        in:
+        - available
+      - slot: tailoring_basis
+        in:
+        - task-responses
+      - slot: tailoring_target
+        in:
+        - example-problem-sequencing
+        - scaffolding
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Diagnosis-based paths beat a fixed sequence in one experiment
+    evidence:
+    - claim: personalized-paths-experiment-outcomes
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: outcome
+          in:
+          - general-achievement
+          - learning-time
+        - slot: outcome_horizon
+          in:
+          - immediate
+        - slot: population_band
+          in:
+          - postsecondary
+    - claim: expertise-reversal-effect
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: tailoring_target
+        in:
+        - worked-examples
+        - scaffolding
+    next_observation: Check on unsupported items before removing support.
+  tailor-problem-context:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - learner_difference
+      - tailoring_basis
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: ask each learner, in their own words, what they are interested in or what they use outside school
+    guard:
+      all:
+      - slot: shared_goal
+        in:
+        - stated
+      - slot: learner_difference
+        in:
+        - interest
+      - slot: tailoring_basis
+        in:
+        - learner-account
+      - slot: tailoring_target
+        in:
+        - learner-determined-context
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Set problems in contexts the learner named, and check that they fit.
+    evidence:
+    - claim: personalized-problem-contexts-boost-engagement-grades-4-8
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - motivation-affect
+    - claim: students-report-topic-mismatch-interests
+      marker: -W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: tailoring_target
+        in:
+        - learner-determined-context
+    next_observation: Ask learners after a few problems whether the context is one they care about, and let them change it.
+  offer-bounded-choice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - learner_difference
+      - population_band
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Two to four tasks or media of equal rigour
+    guard:
+      all:
+      - slot: shared_goal
+        in:
+        - stated
+      - slot: tailoring_target
+        in:
+        - learner-choice
+      - slot: outcome
+        in:
+        - motivation-affect
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Offer bounded choice among options that serve the same objective.
+    evidence:
+    - claim: autonomy-supports-intrinsic-motivation
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - motivation-affect
+    - claim: moderate-agency-better-learning-outcomes
+      marker: ~W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: tailoring_target
+        in:
+        - learner-choice
+    next_observation: Record what each learner chose and how they did.
+  tailor-access-means:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_difference
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: offer the options in turn over several sessions, record which the learner chooses when free to choose and how
+          quickly they acquire the target skill with each
+    history_dependent: true
+    guard:
+      all:
+      - slot: learner_difference
+        in:
+        - access
+        - preferred-means
+      - slot: tailoring_basis
+        in:
+        - stated-access-needs
+        - learner-account
+      - slot: tailoring_target
+        in:
+        - access-means
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: assess preference with the individual
+    evidence:
+    - claim: sgd-preference-over-pe-and-manual-signs
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: learner_difference
+        in:
+        - access
+        - preferred-means
+    next_observation: Repeat the choice across sessions and settings; record acquisition per device over the same number of
+      trials.
+  reject-style-matching:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: tailoring_basis
+        in:
+        - style-inventory
+      - slot: tailoring_target
+        in:
+        - learning-style-match
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Do not sort learners by a visual, auditory or kinesthetic inventory and match the format to it
+    evidence:
+    - claim: learning-styles-matching-does-not-improve-learning
+      marker: -S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: tailoring_target
+        in:
+        - learning-style-match
+    - claim: cook-medical-education-no-style-interaction
+      marker: -M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: tailoring_target
+        in:
+        - learning-style-match
+    next_observation: Choose the format by what the content needs, and diagnose prior knowledge instead.
+  review-enactment:
+    status: evidence-supported
+    roles:
+    - evidential
+    - informational
+    observation:
+      reads:
+      - fidelity
+      - review_capacity
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: who advanced, who has been held at one section for two or more weeks
+    history_dependent: true
+    guard:
+      all:
+      - slot: review_capacity
+        in:
+        - available
+      - slot: fidelity
+        in:
+        - enacted
+        - not-enacted
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Review the tailoring weekly, and check it was enacted.
+    evidence:
+    - claim: personalized-learning-effects-vary-with-fidelity
+      marker: ~M
+      anchor: Evidence and qualifications
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - general-achievement
+    - claim: scaffolds-changed-srl-processes-not-outcomes
+      marker: ~W
+      anchor: Evidence and qualifications
+      contrast: causal
+      scope:
+        slot: fidelity
+        in:
+        - enacted
+    next_observation: Judge the personalization only where it was used.
+exits:
+  common-criterion-met:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The common criterion was met on the aligned final assessment; this is a local criterion, not a claim that personalization
+      as a whole caused the result.
+    records:
+    - shared_goal: stated
+  keep-path-common:
+    kind: alternate_route
+    asserts_criterion: false
+    note: If there is no time for a diagnostic, personalize only context and choice and keep the path common.
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if there is no time for a diagnostic, personalize only context and choice (steps 5–6) and keep the path common
+  decline-tailoring:
+    kind: decline
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: review_capacity
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Judge the personalization only where it was used.
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: a learner moves on from a section after passing its unaided check
+  note: The page gives a weekly review proposal but does not state a general stop rule for personalization.
+diagnoses:
+- observation: Engaged with the personalized context but scores no better than on standard problems
+  rivals:
+  - the context changed interest, not the mathematics
+  - the context added reading load
+  - the learner already knew the skill
+  discriminating: Give a matched standard-context item; compare reading time and errors; ask whether the context was one they
+    chose.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a matched standard-context item; compare reading time and errors; ask whether the context was one they chose.
+- observation: Always picks the easiest option on a choice board
+  rivals:
+  - low confidence
+  - low prior knowledge
+  - the options are not equal in rigour
+  - choosing quickly to finish
+  discriminating: Check that options share a criterion; offer one item from a harder option with support; ask why they chose
+    it.
+  source:
+    anchor: Observation, state and explanation
+    quote: Check that options share a criterion; offer one item from a harder option with support; ask why they chose it.
+- observation: A learner has been given easier materials or a slower path than peers with similar check results
+  rivals:
+  - the placement followed an expectation (a group label, an old placement) rather than the work
+  - a need the checks do not show
+  - the learner asked for it
+  discriminating: Set the learner's check results beside those of peers on the harder materials; offer one item from the harder
+    material with support; ask the learner which they want and why.
+  source:
+    anchor: Observation, state and explanation
+    quote: Set the learner's check results beside those of peers on the harder materials; offer one item from the harder material
+      with support; ask the learner which they want and why.
+gaps:
+- The page states that the 10–15 minute diagnostic is an untested proposal and leaves its adequacy threshold unstated.
+- The page leaves the number of sessions for an AAC preference assessment unstated beyond calling several sessions an untested
+  proposal.
+- The page gives no general stop rule for the personalization loop.
+- The page does not test personalization as a whole against uniform instruction.
+- The page gives no crossover point for withdrawing support as expertise grows.
+- The page does not state a threshold for deciding that tailoring was enacted with sufficient fidelity.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: postsecondary learners with diagnosed prior-knowledge differences, a common goal, task-response
+    diagnosis, path tailoring, immediate aligned achievement, and weekly review.'
+  values:
+    shared_goal: stated
+    learner_difference: prior-knowledge
+    tailoring_basis: task-responses
+    tailoring_target: example-problem-sequencing
+    outcome: general-achievement
+    outcome_horizon: immediate
+    population_band: postsecondary
+    fidelity: enacted
+    review_capacity: available
+    diagnostic_available: available
+  expect:
+    diagnose-and-tailor-path: extrapolated
+    tailor-problem-context: excluded
+    offer-bounded-choice: excluded
+    tailor-access-means: excluded
+    reject-style-matching: excluded
+    review-enactment: extrapolated
+- id: style-matching-brief
+  label: 'Invented opposing test brief: a teacher proposes matching media to a learner''s style inventory and wants an achievement
+    gain.'
+  values:
+    shared_goal: stated
+    learner_difference: style-inventory
+    tailoring_basis: style-inventory
+    tailoring_target: learning-style-match
+    outcome: general-achievement
+    outcome_horizon: immediate
+    population_band: postsecondary
+    fidelity: enacted
+    review_capacity: available
+  expect:
+    reject-style-matching: refuse
+    diagnose-and-tailor-path: refuse
+    tailor-problem-context: refuse
+    offer-bounded-choice: refuse
+    tailor-access-means: refuse
+    review-enactment: refuse
+- id: no-diagnostic-brief
+  label: 'Invented opposing test brief: a single-session design with no time for a diagnostic, a common goal, learner-named
+    contexts, choice, and an engagement outcome.'
+  values:
+    shared_goal: stated
+    learner_difference: interest
+    tailoring_basis: learner-account
+    tailoring_target: learner-determined-context
+    outcome: motivation-affect
+    outcome_horizon: immediate
+    population_band: mixed
+    diagnostic_available: unavailable
+    fidelity: enacted
+    review_capacity: unavailable
+  expect:
+    diagnose-and-tailor-path: excluded
+    tailor-problem-context: evidence-supported-in-scope
+    offer-bounded-choice: excluded
+    tailor-access-means: excluded
+    reject-style-matching: excluded
+    review-enactment: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the common goal, learner difference, tailoring basis, target, outcome, fidelity and
+    review capacity.
+  values: {}
+  expect:
+    diagnose-and-tailor-path: elicit
+    tailor-problem-context: elicit
+    offer-bounded-choice: elicit
+    tailor-access-means: elicit
+    reject-style-matching: elicit
+    review-enactment: elicit

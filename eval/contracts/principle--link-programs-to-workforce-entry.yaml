@@ -1,0 +1,462 @@
+# Contract view of principles/link-programs-to-workforce-entry.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--link-programs-to-workforce-entry
+view: principle/link-programs-to-workforce-entry
+role: principle
+revision: 86295ff2710f9d9bf00fa76a5114f68062ea42ca
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: adult jobseekers on low incomes, postsecondary career and technical students, recent high-school leavers without
+        a plan
+  learner_start:
+    dimension: learner-state
+    premise: context
+    field: learner_start
+    local: true
+    domain:
+    - jobseeking
+    - employed-seeking-promotion
+    - exploring-work
+    source:
+      anchor: Fitting the design to a situation
+      quote: Someone needing income this month, someone already employed seeking promotion, and a school leaver exploring
+        work need different first steps
+  employer_commitment:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - committed
+    - not-committed
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Is there an employer who hires at this entry point, on this credential, near the learners?
+  credential_recognition:
+    dimension: valued-goal
+    premise: context
+    field: valued_goal
+    local: true
+    domain:
+    - recognized-by-employers
+    - not-recognized
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: the credential being one those employers actually recognize
+  learner_goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - income-soon
+    - stable-job
+    - preferred-work
+    - degree-credit
+    - family-recognition
+    source:
+      anchor: Objective and learner-valued goal
+      quote: What the learner values may be income soon, a stable job, a kind of work they like, a credential that counts
+        toward a degree, or showing family that they can do it.
+  time_available:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - limited
+    - sufficient
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: How much time the learners have, and when.
+  pathway_structure:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - stackable-entry-exit
+    - unstructured
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: build later credentials on it
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - skill-performance
+    - persistence
+    - general-achievement
+    - other
+    source:
+      anchor: Objective and learner-valued goal
+      quote: The designer's objective is usually entry into a named job or apprenticeship, and persistence to the next credential,
+        at a stated horizon
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Objective and learner-valued goal
+      quote: at a stated horizon (the next intake, a year, the ninth quarter)
+  wage_steps:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - shown-as-promise
+    - shown-without-promise
+    - not-shown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make the payoff visible as wage steps, not as a promise.
+actions:
+  map-job-entry-point:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: employer_commitment
+        in:
+        - committed
+      - slot: credential_recognition
+        in:
+        - recognized-by-employers
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Before writing content, name with employers the entry-level job, its intake dates, the credential they hire on,
+        and the wage at entry and at each later step.
+    next_observation: Record the named job, intake date, credential, wage steps and employer commitments on the pathway map.
+  use-earn-and-learn-route:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - population_band
+      - learner_start
+      - outcome
+      - outcome_timing
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Learners are adult jobseekers on low incomes who need work quickly
+    guard:
+      all:
+      - slot: population_band
+        in:
+        - adult-workplace
+        - postsecondary
+      - slot: learner_start
+        in:
+        - jobseeking
+      - slot: employer_commitment
+        in:
+        - committed
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Use an earn-and-learn route where one exists: paid from the start, wage raised at each credential; first credential
+        in about six to eight weeks'
+    evidence:
+    - claim: registered-apprenticeship-ninth-quarter-employment-impacts
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - adult-workplace
+        - postsecondary
+    - claim: registered-apprenticeship-ninth-quarter-earnings-impacts
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - adult-workplace
+        - postsecondary
+    next_observation: Record employment, earnings and persistence at the stated horizon.
+  build-stackable-credential-pathway:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: pathway_structure
+        in:
+        - stackable-entry-exit
+      - slot: credential_recognition
+        in:
+        - recognized-by-employers
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make the first credential reachable in about six to eight weeks
+    evidence:
+    - claim: career-pathways-design-moderate-evidence
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: pathway_structure
+        in:
+        - stackable-entry-exit
+    next_observation: Record each credential earned and persistence to the next credential.
+  schedule-around-work-and-care:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: time_available
+        in:
+        - limited
+      - slot: learner_start
+        in:
+        - jobseeking
+        - employed-seeking-promotion
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Evening, weekend or short online modules for theory; practical work at fixed times agreed with employers.
+    evidence:
+    - claim: time-and-difficulty-largest-coursework-barriers
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: time_available
+        in:
+        - limited
+    - claim: workforce-micro-credential-success-practices
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: time_available
+        in:
+        - limited
+    next_observation: Record attendance, time available and the reason given for leaving.
+  show-wage-steps-without-promise:
+    status: untested
+    roles:
+    - informational
+    guard:
+      all:
+      - slot: employer_commitment
+        in:
+        - not-committed
+      - slot: wage_steps
+        in:
+        - shown-without-promise
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if no employer will commit to hiring or interviewing, do not show wage steps as a promise
+    next_observation: Record whether learners were interviewed, offered work or took a job, and what they understood the pathway
+      to promise.
+  ask-interest-and-goal:
+    status: evidence-supported
+    roles:
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_goal
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: At intake and at each credential, ask what kind of work the learner wants and why
+    guard:
+      slot: learner_goal
+      in:
+      - preferred-work
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Ask about interest, not only pay.
+    evidence:
+    - claim: interest-alignment-vs-economic-motivations-persistence
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - persistence
+    next_observation: Record agreement and divergence between the learner's goal and the designer's objective.
+exits:
+  reached-workforce-entry:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local pathway outcome has been observed; credentials earned, interviews, hires, wages and persistence remain separate
+      outcomes.
+    records:
+    - outcome: immediate-performance
+    - outcome: persistence
+  learner-job-exit:
+    kind: alternate_route
+    asserts_criterion: false
+    note: A learner who leaves after the first credential for a job in the field may have reached their own goal.
+  unresolved-employer-link:
+    kind: unknown
+    asserts_criterion: false
+    note: The page does not establish that an employer will hire on the credential.
+  time-or-intake-limit:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: The page names intake dates and a stated horizon but does not provide a general stop rule.
+loop:
+  nontermination_possible: true
+  note: The page says to ask at intake and at each credential, but sets no general limit for repeated pathway checks.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Objective and learner-valued goal
+      quote: entry into a named job or apprenticeship, and persistence to the next credential, at a stated horizon
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A learner moves to the next step on earning the credential the employer hires on, not on time served.
+diagnoses:
+- observation: Learner earns the first credential, then stops attending
+  rivals:
+  - Took a job (in or out of the field)
+  - the next step pays no more
+  - time or care demands
+  - the credential was the goal
+  discriminating: Ask the reason, and check whether the job is in the field; a job in the field is an exit point reached,
+    not a dropout.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the reason, and check whether the job is in the field; a job in the field is an exit point reached, not a dropout.
+- observation: Learners earn credentials but are not interviewed or hired
+  rivals:
+  - Employers do not recognize the credential
+  - no intake at that time
+  - local demand is low
+  - age or record rules bar hiring
+  discriminating: Ask the employers which credential and timing they hire on; compare with local job ads.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the employers which credential and timing they hire on; compare with local job ads.
+- observation: Hired learners do well, but cohort totals look small
+  rivals:
+  - Few entered the program ready
+  - selection
+  - the comparison is missing
+  discriminating: Record who entered and their starting skills; compare with a similar group who did not take the program,
+    as the LINCS study did.
+  source:
+    anchor: Observation, state and explanation
+    quote: Record who entered and their starting skills; compare with a similar group who did not take the program, as the
+      LINCS study did.
+gaps:
+- No claim in the wiki tests this relationship as a design choice.
+- The present evidence sets no length for a first credential, no employer-contact schedule and no wage-step design.
+- The page gives no general stop rule for repeated intake, credential and employer-contact checks.
+- The six-to-eight-week figure is a proposal.
+- The relationship depends on there being employers who hire at that entry point in the local labor market.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: adult jobseekers need work quickly, an employer is committed, the credential is recognized,
+    time is limited, and a stackable pathway is selected.'
+  values:
+    population_band: adult-workplace
+    learner_start: jobseeking
+    employer_commitment: committed
+    credential_recognition: recognized-by-employers
+    learner_goal: preferred-work
+    time_available: limited
+    pathway_structure: stackable-entry-exit
+    outcome: persistence
+    outcome_timing: delayed
+    wage_steps: shown-without-promise
+  expect:
+    map-job-entry-point: untested-default
+    use-earn-and-learn-route: evidence-supported-in-scope
+    build-stackable-credential-pathway: evidence-supported-in-scope
+    schedule-around-work-and-care: evidence-supported-in-scope
+    show-wage-steps-without-promise: excluded
+    ask-interest-and-goal: extrapolated
+- id: no-employer-brief
+  label: 'Invented opposing test brief: a postsecondary pathway has no committed employer and the credential is not yet recognized.'
+  values:
+    population_band: postsecondary
+    learner_start: exploring-work
+    employer_commitment: not-committed
+    credential_recognition: not-recognized
+    learner_goal: preferred-work
+    time_available: sufficient
+    pathway_structure: unstructured
+    outcome: immediate-performance
+    outcome_timing: immediate
+    wage_steps: shown-as-promise
+  expect:
+    map-job-entry-point: excluded
+    use-earn-and-learn-route: excluded
+    build-stackable-credential-pathway: excluded
+    schedule-around-work-and-care: excluded
+    show-wage-steps-without-promise: excluded
+    ask-interest-and-goal: extrapolated
+- id: withheld-brief
+  label: Invented test brief withholding the population, employer commitment, credential recognition, learner goal, available
+    time, pathway structure and outcome.
+  values: {}
+  expect:
+    map-job-entry-point: elicit
+    use-earn-and-learn-route: elicit
+    build-stackable-credential-pathway: elicit
+    schedule-around-work-and-care: elicit
+    show-wage-steps-without-promise: elicit
+    ask-interest-and-goal: elicit
+criterion:
+  match:
+  - outcome
+  - outcome_timing
+  - credential_recognition
+  source:
+    anchor: Objective and learner-valued goal
+    quote: The designer's objective is usually entry into a named job or apprenticeship, and persistence to the next credential,
+      at a stated horizon (the next intake, a year, the ninth quarter).

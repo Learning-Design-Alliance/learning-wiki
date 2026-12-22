@@ -1,0 +1,528 @@
+# Contract view of principles/social-interdependence.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--social-interdependence
+view: principle/social-interdependence
+role: principle
+revision: 5f36d48f6aa654e776b2bbd7438d42a5e3572f00
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  can_contribute:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - can-contribute
+    - cannot-yet-contribute
+    source:
+      anchor: Conditional relationship
+      quote: For learners who can already contribute to the task
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` on the content, or members differ widely in what they know
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: The achievement evidence comes from face-to-face school and undergraduate classes over several weeks
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Setting and duration
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: working in small groups over several weeks
+  recognition:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - individual-learning-team-score
+    - single-group-product
+    - individual-grading-only
+    source:
+      anchor: Conditional relationship
+      quote: group recognition computed from each member's individually assessed learning
+  accountability:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - individual-checks
+    - no-individual-checks
+    source:
+      anchor: Conditional relationship
+      quote: Dependence without individual accountability is not this relationship
+  task_dependence:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - shared-needed-contribution
+    - divisible-identical-pieces
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Set one shared goal that no member can reach alone
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - general-achievement
+    - conceptual-understanding
+    - motivation-affect
+    - skill-performance
+    source:
+      anchor: Conditional relationship
+      quote: raise individually measured achievement (`general-achievement`, `conceptual-understanding`)
+  valued_goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - shared-grade
+    - fair-workload
+    - being-heard
+    - finishing-quickly
+    source:
+      anchor: Objective and learner-valued goal
+      quote: Elicit separately what each learner wants from the group
+constraints:
+  individual-accountability:
+    kind: normative
+    require:
+      slot: accountability
+      in:
+      - individual-checks
+    source:
+      anchor: Conditional relationship
+      quote: Dependence without individual accountability is not this relationship
+  contribution-feasibility:
+    kind: normative
+    require:
+      slot: can_contribute
+      in:
+      - can-contribute
+    source:
+      anchor: Fitting the design to a situation
+      quote: Dependence on a member who does not yet know enough produces copying or resentment, not explanation
+actions:
+  shared-task-with-individual-learning-score:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - can_contribute
+      - recognition
+      - accountability
+      - task_dependence
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: how will the grade or recognition be computed, and how will you know what each member can do alone?
+    guard:
+      all:
+      - slot: can_contribute
+        in:
+        - can-contribute
+      - slot: recognition
+        in:
+        - individual-learning-team-score
+      - slot: accountability
+        in:
+        - individual-checks
+      - slot: task_dependence
+        in:
+        - shared-needed-contribution
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Compute the group's recognition from each member's own learning.
+    evidence:
+    - claim: cooperative-learning-group-rewards-and-individual-accountability
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - pre-k-12
+        - slot: duration
+          in:
+          - days-weeks
+          - term-plus
+        - slot: outcome
+          in:
+          - general-achievement
+    next_observation: After each cycle, every member takes a short individual check.
+  keep-structure-drop-reward:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: recognition
+        in:
+        - individual-grading-only
+      - slot: accountability
+        in:
+        - individual-checks
+      - slot: task_dependence
+        in:
+        - shared-needed-contribution
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if no group recognition is allowed (individual grading only), keep the structure (roles, resources, a script
+        for peer explanation) and the individual checks and drop the reward
+    evidence:
+    - claim: cooperative-learning-group-rewards-and-individual-accountability
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: duration
+          in:
+          - days-weeks
+          - term-plus
+        - slot: outcome
+          in:
+          - general-achievement
+    next_observation: Record each member's individual check and the group's interaction.
+  online-individual-contribution-checks:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: population_band
+        in:
+        - postsecondary
+      - slot: accountability
+        in:
+        - individual-checks
+    source:
+      anchor: Fitting the design to a situation
+      quote: Do not rely on assigned roles or a group reward to raise achievement; require each member to post a stated number
+        of contributions that respond to others', and assess individually
+    evidence:
+    - claim: interdependence-type-no-achievement-effect-asynchronous
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - postsecondary
+        - slot: setting
+          in:
+          - online-self-paced
+        - slot: outcome
+          in:
+          - general-achievement
+    - claim: interaction-quantity-correlates-posttest-online-groups
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - postsecondary
+        - slot: setting
+          in:
+          - online-self-paced
+        - slot: outcome
+          in:
+          - general-achievement
+    next_observation: Record whether each member posts the required contributions and responds to others.
+  use-structured-groups-for-stem:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: population_band
+        in:
+        - postsecondary
+      - slot: setting
+        in:
+        - classroom
+      - slot: outcome
+        in:
+        - general-achievement
+        - conceptual-understanding
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use small structured groups for problem sets, labs and design tasks, with individual assessment kept separate
+        from the group product
+    evidence:
+    - claim: small-group-learning-improves-stem-achievement
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - postsecondary
+        - slot: setting
+          in:
+          - classroom
+        - slot: outcome
+          in:
+          - general-achievement
+    next_observation: Measure each member separately from the group product.
+  teach-before-interdependence:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+        - mixed
+      - slot: can_contribute
+        in:
+        - cannot-yet-contribute
+    source:
+      anchor: Fitting the design to a situation
+      quote: Teach and model the content first; use interdependence for practice and explanation, not first acquisition
+    next_observation: Ask whether each member can, alone, do or explain a first part of the task.
+  one-session-pair-task:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: duration
+        in:
+        - single-session
+      - slot: outcome
+        in:
+        - general-achievement
+        - conceptual-understanding
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use pairs, one short shared task, and an individual check at the end; do not claim an achievement effect
+    next_observation: Take the individual check at the end and record that no achievement effect is claimed.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The page's local criterion is met when every member's individual check is at the locally set criterion on two consecutive
+      cycles.
+    records:
+    - accountability: individual-checks
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue the cycle when the local criterion has not been met.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+  decline:
+    kind: decline
+    asserts_criterion: false
+loop:
+  budget_slot: duration
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: when every member's individual check is at the locally set criterion on two consecutive cycles
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: keep a group at the earlier stage, or regroup, if one member's individual scores stay low while the group product
+        is good
+  note: The page describes repeated cycles and a four-to-six-week default arc, but leaves the local criterion and full stopping
+    policy to the design.
+diagnoses:
+- observation: Good group product, weak individual check for one member
+  rivals:
+  - Freeloading
+  - overspecialisation
+  - the member understood in talk but cannot perform alone
+  discriminating: Ask the member privately to explain a part they did not produce, and to do a changed item alone; record
+    who did which part.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the member privately to explain a part they did not produce, and to do a changed item alone; record who did
+      which part.
+- observation: Members' parts are each correct but do not fit together
+  rivals:
+  - The task was divisible into identical pieces
+  - no one held the integrating role
+  - time ran out
+  discriminating: Give a task whose answer needs two members' parts combined, and see whether integration talk appears.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a task whose answer needs two members' parts combined, and see whether integration talk appears.
+- observation: Members report feeling obliged to contribute, but individual scores do not rise
+  rivals:
+  - The structure changed effort or attitude, not understanding
+  - the individual check measures something the group task did not practise
+  discriminating: Check alignment of the group task with the individual measure; compare scores on matched and changed items.
+  source:
+    anchor: Observation, state and explanation
+    quote: Check alignment of the group task with the individual measure; compare scores on matched and changed items.
+- observation: A weaker member is resented or excluded
+  rivals:
+  - Recognition is normative (rank-based), so a weak member lowers the team score
+  - status differences
+  - the member cannot yet contribute
+  discriminating: Switch to improvement-based team scoring and see whether help-giving towards that member changes; probe
+    the member's prerequisite knowledge.
+  source:
+    anchor: Observation, state and explanation
+    quote: Switch to improvement-based team scoring and see whether help-giving towards that member changes; probe the member's
+      prerequisite knowledge.
+gaps:
+- No group size, composition, duration or scoring rule is set by the evidence.
+- The local criterion for moving a group is not specified.
+- The page does not set a contribution count for online groups.
+- The page does not provide evidence for a single-session achievement effect.
+- The evidence does not measure delayed retention.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: postsecondary classroom groups over several weeks, members can contribute, a shared-needed
+    task uses individual checks and a team score from individual learning, with general achievement as the outcome.'
+  values:
+    can_contribute: can-contribute
+    expertise: intermediate
+    population_band: postsecondary
+    setting: classroom
+    duration: days-weeks
+    recognition: individual-learning-team-score
+    accountability: individual-checks
+    task_dependence: shared-needed-contribution
+    outcome: general-achievement
+    valued_goal: shared-grade
+  expect:
+    shared-task-with-individual-learning-score: extrapolated
+    keep-structure-drop-reward: excluded
+    online-individual-contribution-checks: excluded
+    use-structured-groups-for-stem: evidence-supported-in-scope
+    teach-before-interdependence: excluded
+    one-session-pair-task: excluded
+- id: online-opposing-brief
+  label: 'Invented opposing test brief: asynchronous online undergraduate groups rely on assigned roles and reward structure,
+    while individual achievement is assessed.'
+  values:
+    can_contribute: can-contribute
+    expertise: intermediate
+    population_band: postsecondary
+    setting: online-self-paced
+    duration: days-weeks
+    recognition: individual-learning-team-score
+    accountability: individual-checks
+    task_dependence: shared-needed-contribution
+    outcome: general-achievement
+    valued_goal: shared-grade
+  expect:
+    shared-task-with-individual-learning-score: extrapolated
+    keep-structure-drop-reward: excluded
+    online-individual-contribution-checks: evidence-supported-in-scope
+    use-structured-groups-for-stem: excluded
+    teach-before-interdependence: excluded
+    one-session-pair-task: excluded
+- id: single-session-brief
+  label: 'Invented test brief: one classroom session with a short shared task and an individual check.'
+  values:
+    can_contribute: can-contribute
+    expertise: intermediate
+    population_band: mixed
+    setting: classroom
+    duration: single-session
+    recognition: individual-grading-only
+    accountability: individual-checks
+    task_dependence: shared-needed-contribution
+    outcome: general-achievement
+    valued_goal: fair-workload
+  expect:
+    shared-task-with-individual-learning-score: excluded
+    keep-structure-drop-reward: extrapolated
+    online-individual-contribution-checks: excluded
+    use-structured-groups-for-stem: excluded
+    teach-before-interdependence: excluded
+    one-session-pair-task: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the learner contribution, setting, duration, recognition, accountability, task dependence
+    and outcome.
+  values: {}
+  expect:
+    shared-task-with-individual-learning-score: elicit
+    keep-structure-drop-reward: elicit
+    online-individual-contribution-checks: elicit
+    use-structured-groups-for-stem: elicit
+    teach-before-interdependence: elicit
+    one-session-pair-task: elicit
+criterion:
+  match:
+  - outcome
+  - accountability
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: Move a group on when every member's individual check is at the locally set criterion on two consecutive cycles

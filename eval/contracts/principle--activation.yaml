@@ -1,0 +1,432 @@
+# Contract view of principles/activation.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--activation
+view: principle/activation
+role: principle
+revision: 92e264f6cadc8dcdf324c0b323e8da65f47139ce
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  prior_knowledge_state:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - relevant-accurate
+    - little
+    - misconception
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: that the learner has relevant and accurate knowledge to activate
+  following_instruction_use:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - uses-activated-knowledge
+    - does-not-use-activated-knowledge
+    source:
+      anchor: Conditional relationship
+      quote: that the activity surfaces knowledge that the following instruction actually uses
+  activation_form:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - pre-question
+    - organizer
+    - open-recall
+    - refutation
+    source:
+      anchor: Conditional relationship
+      quote: a prediction, an explanation of a familiar case, a pre-question, an organizer that relates the new content to
+        the known
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - conceptual-understanding
+    - delayed-retention
+    source:
+      anchor: Conditional relationship
+      quote: the outcome and horizon (`immediate-performance`, `conceptual-understanding`, `delayed-retention`)
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Objective and learner-valued goal
+      quote: the designer's objective is a capability on the new material, with a representative instrument, a criterion and
+        a horizon
+  objective_alignment:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - aligned
+    - not-aligned
+    source:
+      anchor: Objective and learner-valued goal
+      quote: activation is a means to it, and its own output (a list of ideas, a concept map) is not the outcome
+  feedback_timing:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - immediate
+    - delayed
+    - none
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give the correct answer immediately after each pre-question; delayed feedback removed the benefit for paired
+        items
+constraints:
+  follow-through:
+    kind: normative
+    require:
+      slot: following_instruction_use
+      in:
+      - uses-activated-knowledge
+    source:
+      state: assumption
+      note: The page describes instruction that uses activated knowledge as a condition of the relationship, but does not
+        state a general normative requirement that all subsequent instruction must use it.
+  aligned-outcome:
+    kind: normative
+    require:
+      slot: objective_alignment
+      in:
+      - aligned
+    source:
+      anchor: Objective and learner-valued goal
+      quote: activation is a means to it, and its own output (a list of ideas, a concept map) is not the outcome
+actions:
+  question-first-activation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - prior_knowledge_state
+      - activation_form
+      when: before
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: What a designer observes is a response to an activation prompt under stated conditions
+    guard:
+      all:
+      - slot: activation_form
+        in:
+        - pre-question
+      - slot: objective_alignment
+        in:
+        - aligned
+      - slot: following_instruction_use
+        in:
+        - uses-activated-knowledge
+      - slot: prior_knowledge_state
+        in:
+        - relevant-accurate
+        - little
+    source:
+      anchor: Fitting the design to a situation
+      quote: Put a few pre-questions before the reading or between video segments, and expect the gain mainly on the questioned
+        content
+    evidence:
+    - claim: pretesting-enhances-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+        - conceptual-understanding
+    - claim: pretesting-enhances-memory-tested-video
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: activation_form
+        in:
+        - pre-question
+    next_observation: Record later performance on the questioned content at the stated horizon.
+  designer-organizer:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - prior_knowledge_state
+      - activation_form
+      when: before
+      reactive: false
+      source:
+        anchor: Observation, state and explanation
+        quote: Accurate ideas, but not connected to the new task
+    guard:
+      all:
+      - slot: activation_form
+        in:
+        - organizer
+      - slot: objective_alignment
+        in:
+        - aligned
+      - slot: following_instruction_use
+        in:
+        - uses-activated-knowledge
+      - slot: prior_knowledge_state
+        in:
+        - relevant-accurate
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use one, and expect a small effect, larger for higher-ability learners
+    evidence:
+    - claim: advance-organizers-improve-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+        - delayed-retention
+    next_observation: Ask the learner to say how the activated idea bears on the new problem.
+  confront-activated-misconception:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - prior_knowledge_state
+      - activation_form
+      - following_instruction_use
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: Ask for the reasoning behind it and a prediction for a discrepant case
+    guard:
+      all:
+      - slot: prior_knowledge_state
+        in:
+        - misconception
+      - slot: activation_form
+        in:
+        - refutation
+      - slot: following_instruction_use
+        in:
+        - uses-activated-knowledge
+      - slot: objective_alignment
+        in:
+        - aligned
+    source:
+      anchor: Fitting the design to a situation
+      quote: Surface the belief, then confront it directly (state the misbelief, then the fact and why) rather than presenting
+        the correct account alone
+    evidence:
+    - claim: misconceptions-interfere-with-new-learning
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: activation_form
+        in:
+        - refutation
+    - claim: refutational-text-order-enhances-retention
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    next_observation: Check whether the same idea recurs on a differently worded item.
+  probe-and-reask:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: prior_knowledge_state
+        in:
+        - little
+        - unknown
+      - slot: activation_form
+        in:
+        - open-recall
+      - slot: objective_alignment
+        in:
+        - aligned
+    source:
+      anchor: Observation, state and explanation
+      quote: Re-ask with a concrete familiar case or a recognition item instead of open recall, privately; record whether
+        the response changes.
+    next_observation: Record whether the response changes after the concrete familiar case or recognition item.
+exits:
+  activation-completed:
+    kind: continue
+    asserts_criterion: false
+    note: Activation is followed by instruction that uses what was activated.
+  local-outcome-observed:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local outcome observation at the stated horizon, not a claim that activation caused it.
+    records:
+    - objective_alignment: aligned
+      following_instruction_use: uses-activated-knowledge
+  unresolved-interpretation:
+    kind: unknown
+    asserts_criterion: false
+    note: The probe does not identify a cause on its own.
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: These observations can shift confidence between explanations; none identifies a cause on its own, and the probe itself
+    is a further activation that can change the state.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Observation, state and explanation
+      quote: Record how many relevant ideas were produced, the outcome instrument and the delay
+  - kind: advance-with-gap
+    source:
+      anchor: Observation, state and explanation
+      quote: a null on one outcome does not establish equivalence on another
+diagnoses:
+- observation: Little or nothing relevant produced
+  rivals:
+  - No relevant knowledge
+  - Knowledge present but the cue does not reach it
+  - Unwillingness to guess in front of others
+  discriminating: Re-ask with a concrete familiar case or a recognition item instead of open recall, privately; record whether
+    the response changes.
+  source:
+    anchor: Observation, state and explanation
+    quote: No relevant knowledge; knowledge present but the cue does not reach it; unwillingness to guess in front of others
+- observation: Fluent, confident but inaccurate idea
+  rivals:
+  - A coherent misconception
+  - A correct idea in the wrong context
+  - A guess stated with assurance
+  discriminating: Ask for the reasoning behind it and a prediction for a discrepant case; check whether the same idea recurs
+    on a differently worded item.
+  source:
+    anchor: Observation, state and explanation
+    quote: A coherent misconception; a correct idea in the wrong context; a guess stated with assurance
+- observation: No later difference after activation
+  rivals:
+  - Activation added nothing beyond what instruction supplied
+  - Too little relevant knowledge was surfaced to matter
+  - Outcome measured only immediately or on a measure the activation does not touch
+  discriminating: Record how many relevant ideas were produced, the outcome instrument and the delay; a null on one outcome
+    does not establish equivalence on another.
+  source:
+    anchor: Observation, state and explanation
+    quote: Activation added nothing beyond what instruction supplied; too little relevant knowledge was surfaced to matter;
+      outcome measured only immediately or on a measure the activation does not touch
+gaps:
+- The present evidence does not establish an optimal activation format or duration.
+- The present evidence does not establish a benefit for learners with little relevant knowledge.
+- The present evidence does not establish durability beyond the tests the studies used.
+- No stop rule or budget is stated for repeated activation probes.
+- The exact delay to the later test is not reported on the claim page.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: relevant and accurate prior knowledge, a pre-question aligned with the coming content, instruction
+    that uses it, and delayed conceptual understanding.'
+  values:
+    prior_knowledge_state: relevant-accurate
+    following_instruction_use: uses-activated-knowledge
+    activation_form: pre-question
+    outcome: conceptual-understanding
+    horizon: delayed
+    objective_alignment: aligned
+    feedback_timing: immediate
+  expect:
+    question-first-activation: evidence-supported-in-scope
+    designer-organizer: excluded
+    confront-activated-misconception: excluded
+    probe-and-reask: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: little topic knowledge, an open brainstorm, no stated use of the activation, and immediate
+    performance.'
+  values:
+    prior_knowledge_state: little
+    following_instruction_use: does-not-use-activated-knowledge
+    activation_form: open-recall
+    outcome: immediate-performance
+    horizon: immediate
+    objective_alignment: not-aligned
+    feedback_timing: none
+  expect:
+    question-first-activation: refuse
+    designer-organizer: refuse
+    confront-activated-misconception: refuse
+    probe-and-reask: refuse
+- id: misconception-brief
+  label: 'Invented test brief: a learner offers a misconception, the designer uses a refutation, the following instruction
+    confronts it, and delayed retention is observed.'
+  values:
+    prior_knowledge_state: misconception
+    following_instruction_use: uses-activated-knowledge
+    activation_form: refutation
+    outcome: delayed-retention
+    horizon: delayed
+    objective_alignment: aligned
+    feedback_timing: immediate
+  expect:
+    question-first-activation: excluded
+    designer-organizer: excluded
+    confront-activated-misconception: extrapolated
+    probe-and-reask: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, activation form, follow-through, outcome, horizon and alignment.
+  values: {}
+  expect:
+    question-first-activation: elicit
+    designer-organizer: elicit
+    confront-activated-misconception: elicit
+    probe-and-reask: elicit
+criterion:
+  match:
+  - objective_alignment
+  - outcome
+  - horizon
+  source:
+    anchor: Objective and learner-valued goal
+    quote: the designer's objective is a capability on the new material, with a representative instrument, a criterion and
+      a horizon

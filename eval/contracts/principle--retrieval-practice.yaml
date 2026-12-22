@@ -1,0 +1,493 @@
+# Contract view of principles/retrieval-practice.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--retrieval-practice
+view: principle/retrieval-practice
+role: principle
+revision: c3642a0d73043af4d6874fa2498391b032770f36
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  studied_material:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - studied
+    - not-studied
+    source:
+      anchor: Conditional relationship
+      quote: For a learner who has already studied some material
+  goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - complex-skill
+    - '?'
+    source:
+      anchor: Objective and learner-valued goal
+      quote: the capability (recall a term, explain a relation, apply it to a case)
+  target:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - delayed-retention
+    - near-transfer
+    - skill-performance
+    - immediate-performance
+    source:
+      anchor: Conditional relationship
+      quote: performance on a delayed test of that material
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: how long until the test that matters?
+  feedback:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Fitting the design to a situation
+      quote: will feedback be given?
+  initial_success:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - mostly-succeeds
+    - mostly-fails
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: The initial retrieval has to mostly succeed, or be followed by corrective feedback
+  format:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - free-recall
+    - cued-recall
+    - short-answer
+    - multiple-choice
+    source:
+      anchor: Observation, state and explanation
+      quote: the item format (free recall, cued recall, short answer, multiple choice)
+  spacing:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - spaced
+    - massed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Space the quizzes across sessions rather than massing them
+  element_interactivity:
+    dimension: goal
+    premise: context
+    field: element_interactivity
+    domain:
+    - low
+    - high
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: Whether the benefit holds for material high in element interactivity is contested
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are school children, older adults, or the material is visual or spatial
+constraints:
+  retention-target:
+    kind: normative
+    require:
+      slot: studied_material
+      in:
+      - studied
+    source:
+      anchor: Conditional relationship
+      quote: For a learner who has already studied some material
+  record-conditions:
+    kind: normative
+    require:
+      slot: horizon
+      in:
+      - immediate
+      - delayed
+    source:
+      anchor: Observation, state and explanation
+      quote: Record a response under stated conditions
+actions:
+  retrieve-for-delayed-retention:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - studied_material
+      - horizon
+      - target
+      - format
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: A score on a quiz is an observation.
+    guard:
+      all:
+      - slot: studied_material
+        in:
+        - studied
+      - slot: target
+        in:
+        - delayed-retention
+      - slot: horizon
+        in:
+        - delayed
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Replace some restudy or rereading time with recall: low-stakes quizzes or practice tests on the material just
+        studied'
+    evidence:
+    - claim: retrieval-practice-improves-retention
+      marker: +S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: target
+        in:
+        - delayed-retention
+    - claim: practice-testing-overall-meta-analytic-benefit
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: target
+        in:
+        - delayed-retention
+    next_observation: Judge the design on a test a day or more later.
+  add-corrective-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - initial_success
+      - format
+      - feedback
+      when: after
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: Give corrective feedback after each attempt
+    guard:
+      all:
+      - slot: feedback
+        in:
+        - present
+      - slot: initial_success
+        in:
+        - mostly-fails
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give corrective feedback after each attempt, and make the correction of a confident error explicit
+    evidence:
+    - claim: feedback-enhances-retrieval-practice
+      marker: +S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: target
+        in:
+        - delayed-retention
+    - claim: feedback-reduces-lure-intrusions
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: format
+        in:
+        - multiple-choice
+    next_observation: Record whether feedback followed and probe retention at the stated horizon.
+  space-retrieval:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - spacing
+      - horizon
+      when: during
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Practice can recur across the course
+    guard:
+      all:
+      - slot: spacing
+        in:
+        - spaced
+      - slot: horizon
+        in:
+        - delayed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Space the quizzes across sessions rather than massing them
+    evidence:
+    - claim: spaced-retrieval-improves-retention
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: target
+        in:
+        - delayed-retention
+    - claim: spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: target
+        in:
+        - delayed-retention
+    next_observation: Compare later retention after spaced attempts with the intended delayed outcome.
+  practice-transfer:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - target
+      - goal
+      - format
+      when: during
+      reactive: true
+      source:
+        anchor: Objective and learner-valued goal
+        quote: a recall quiz serves the designer's objective directly and the learner's only in part
+    guard:
+      all:
+      - slot: target
+        in:
+        - near-transfer
+      - slot: goal
+        in:
+        - concept
+        - procedure
+        - complex-skill
+    source:
+      anchor: Fitting the design to a situation
+      quote: Ask practice questions that require inference or application, not only the items to be remembered
+    evidence:
+    - claim: retrieval-practice-improves-transfer
+      marker: +S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: target
+        in:
+        - near-transfer
+    - claim: transfer-weakest-rearranged-untested-materials-worked-examples
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: target
+        in:
+        - near-transfer
+    next_observation: Assess the application at its own horizon rather than inferring it from quiz scores.
+  use-restudy-at-short-delay:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: horizon
+        in:
+        - immediate
+      - slot: target
+        in:
+        - immediate-performance
+    source:
+      anchor: Fitting the design to a situation
+      quote: Expect a smaller benefit, or none; restudy can match retrieval at very short delays
+    evidence:
+    - claim: retention-interval-moderates-testing-effect
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: horizon
+        in:
+        - immediate
+    next_observation: Judge the design on a test a day or more later.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A response meets the locally chosen criterion on the representative instrument at the stated horizon; this does
+      not establish a durable memory or valued use.
+  continue:
+    kind: continue
+    asserts_criterion: false
+  uncertain:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The present evidence does not establish an optimal success rate for an individual, an optimal schedule, or a benefit
+    across all domains.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: What would revise this model?
+      quote: show no advantage for retrieval over restudy in defensible comparisons
+  - kind: advance-with-gap
+    source:
+      anchor: Objective and learner-valued goal
+      quote: assess the application at its own horizon rather than inferring it from quiz scores
+diagnoses:
+- observation: Recalls well right after studying, poorly a week later
+  rivals:
+  - Fluent restudy created short-lived access
+  - the material was never well encoded
+  - later learning interfered
+  discriminating: Compare an unaided recall probe at the delay with the immediate one, on matched items; ask for a prediction
+    of later recall first, and record whether any retrieval or feedback came between.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare an unaided recall probe at the delay with the immediate one, on matched items; ask for a prediction of
+      later recall first, and record whether any retrieval or feedback came between.
+- observation: Fails most items on a first unaided attempt
+  rivals:
+  - The material was not studied or not encoded
+  - the cues on the probe do not match how it was learned
+  - the stakes or anxiety suppressed responding
+  discriminating: Re-present the material, then probe again after a short gap; compare a cued with a free-recall version;
+    compare a low-stakes attempt with a graded one.
+  source:
+    anchor: Observation, state and explanation
+    quote: Re-present the material, then probe again after a short gap; compare a cued with a free-recall version; compare
+      a low-stakes attempt with a graded one.
+- observation: Recalls the fact, cannot use it on an application question
+  rivals:
+  - The retrieved item is not connected to the principle the question needs
+  - the question demands knowledge that was never practised
+  - reading or language load
+  discriminating: Ask the application question with the fact supplied and without it; ask the learner to explain the relation;
+    vary the wording of the question.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the application question with the fact supplied and without it; ask the learner to explain the relation; vary
+      the wording of the question.
+gaps:
+- No optimal success rate for an individual.
+- No optimal schedule.
+- 'No threshold for one learner: the success threshold comes from a between-study moderator analysis.'
+- No stated dose or required number of retrieval attempts.
+- No general benefit across all domains.
+- Whether the benefit holds for material high in element interactivity is contested.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: studied university material, delayed retention target, delayed horizon, mostly successful retrieval,
+    feedback present and spaced practice.'
+  values:
+    studied_material: studied
+    goal: verbal-association
+    target: delayed-retention
+    horizon: delayed
+    feedback: present
+    initial_success: mostly-succeeds
+    format: short-answer
+    spacing: spaced
+    element_interactivity: low
+    population_band: postsecondary
+  expect:
+    retrieve-for-delayed-retention: evidence-supported-in-scope
+    add-corrective-feedback: excluded
+    space-retrieval: evidence-supported-in-scope
+    practice-transfer: excluded
+    use-restudy-at-short-delay: excluded
+- id: immediate-restudy-brief
+  label: 'Invented opposing test brief: the only target is immediate performance minutes after study.'
+  values:
+    studied_material: studied
+    goal: verbal-association
+    target: immediate-performance
+    horizon: immediate
+    feedback: absent
+    initial_success: mostly-succeeds
+    format: multiple-choice
+    spacing: massed
+    element_interactivity: low
+    population_band: postsecondary
+  expect:
+    retrieve-for-delayed-retention: excluded
+    add-corrective-feedback: excluded
+    space-retrieval: excluded
+    practice-transfer: excluded
+    use-restudy-at-short-delay: evidence-supported-in-scope
+- id: withheld-brief
+  label: Invented test brief withholding the studied-material status, goal, target, horizon, feedback, success, format and
+    schedule.
+  values: {}
+  expect:
+    retrieve-for-delayed-retention: elicit
+    add-corrective-feedback: elicit
+    space-retrieval: elicit
+    practice-transfer: elicit
+    use-restudy-at-short-delay: elicit
+criterion:
+  match:
+  - target
+  - horizon
+  - format
+  source:
+    anchor: Objective and learner-valued goal
+    quote: 'Then fix the target: the capability (recall a term, explain a relation, apply it to a case), a representative
+      instrument, a criterion chosen locally, the aids permitted, and the horizon.'

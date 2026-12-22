@@ -1,0 +1,588 @@
+# Contract view of principles/handoutsonline-guidesvisual-reading-aids.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--handoutsonline-guidesvisual-reading-aids
+view: principle/handoutsonline-guidesvisual-reading-aids
+role: principle
+revision: 7a5c647b7044cc463c4c262848df27b1eeba4c17
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: a `novice` on this material, whatever their general reading level
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Finding facts for a test, following a procedure, understanding an argument, or learning vocabulary call for different
+        marks, organizers and prompts.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - conceptual-understanding
+    - far-transfer
+    - other
+    source:
+      anchor: Conditional relationship
+      quote: improve comprehension and recall of that material (`immediate-performance`, `conceptual-understanding`)
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: A printed sheet in class, a page on a phone, a guide shared with remote learners, a patient handout read alone
+        at home, and a guide translated for second-language readers each need a different format.
+  language_context:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    local: true
+    domain:
+    - first-language
+    - second-language
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners read in a second language
+  completed_aid:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - matches-reference
+    - does-not-match-reference
+    - unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move a learner to the next stage when their completed aid on the current text matches a reference version on
+        the essential points
+  aid_stage:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - full-aid
+    - partial-aid
+    - blank-template
+    - no-aid
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: in the first two or three sessions, a full aid
+  whole_aid_evidence:
+    dimension: assignment
+    premise: constraint
+    field: assignment
+    local: true
+    domain:
+    - component-only
+    - whole-aid-comparison
+    source:
+      anchor: Conditional relationship
+      quote: No claim in this wiki tests a handout, online reading guide or visual reading aid as a whole against the same
+        text without one.
+constraints:
+  whole-aid-claim:
+    kind: normative
+    require:
+      slot: whole_aid_evidence
+      in:
+      - component-only
+    source:
+      anchor: Evidence and qualifications
+      quote: No claim in the wiki tests a handout, reading guide or visual reading aid as a whole.
+actions:
+  mark-essential-points:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+        - mixed
+      - slot: knowledge_type
+        in:
+        - verbal-association
+        - concept
+        - procedure
+        - principle
+        - complex-skill
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Use headings or numbered sections that follow the text's own organization, and bold or a margin arrow only for
+        the essential terms and claims.
+    evidence:
+    - claim: signaling-improves-learning
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - conceptual-understanding
+    - claim: relevancy-of-emphasis-directs-attention
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+        - intermediate
+        - mixed
+    next_observation: Check every mark against the task in step 1.
+  group-into-chunks:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+        - mixed
+      - slot: knowledge_type
+        in:
+        - concept
+        - procedure
+        - principle
+        - complex-skill
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Put the essential points into three to five labelled groups rather than a long list.
+    evidence:
+    - claim: chunking-reduces-working-memory-load
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - conceptual-understanding
+    next_observation: A chunk helps only if it is meaningful to the reader.
+  add-organizer-or-picture:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+        - mixed
+      - slot: knowledge_type
+        in:
+        - concept
+        - procedure
+        - principle
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Where the content has a definite structure, add one diagram of it.
+    evidence:
+    - claim: graphic-organizers-support-novice-comprehension
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+        - mixed
+    - claim: dual-coding-improves-learning
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - conceptual-understanding
+    next_observation: A sequence, a hierarchy, a comparison or a cause-and-effect chain goes in a simple node-and-link or
+      table form beside the text.
+  gloss-terms:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: language_context
+        in:
+        - second-language
+      - slot: knowledge_type
+        in:
+        - verbal-association
+        - concept
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Gloss unfamiliar terms beside where they occur.
+    evidence:
+    - claim: glossing-medium-large-effects-l2-vocabulary
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: language_context
+        in:
+        - second-language
+    next_observation: Do not assume learners know which gloss helps them.
+  prompt-self-explanation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+        - complex-skill
+      - slot: outcome
+        in:
+        - immediate-performance
+        - conceptual-understanding
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: at the end of each section, one prompt asking the reader to explain why a step follows or how two parts connect.
+    evidence:
+    - claim: self-explanation-improves-conceptual-understanding
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - conceptual-understanding
+    next_observation: Ask the reader to explain why a step follows or how two parts connect.
+  use-guided-notes:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - classroom
+        - online-instructor-led
+      - slot: knowledge_type
+        in:
+        - verbal-association
+        - concept
+        - procedure
+        - principle
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Use a guided-notes handout: the lecture outline with blanks for key terms and points, filled during the lecture'
+    evidence:
+    - claim: guided-notes-improve-note-accuracy
+      marker: +S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - classroom
+        - online-instructor-led
+    next_observation: collect or check one section
+  provide-template-or-no-aid:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: aid_stage
+        in:
+        - blank-template
+        - no-aid
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give a blank template or headings only, or no aid; drop marks and organizers that repeat what they can already
+        see
+    evidence:
+    - claim: expertise-reversal-effect
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - advanced
+    - claim: signaling-improves-learning
+      marker: ~S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - advanced
+    next_observation: 'Ask: given one similar text with no aid, can the learner say its three main points and how they connect?'
+  cut-irrelevant-material:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+        - advanced
+        - mixed
+      - slot: knowledge_type
+        in:
+        - verbal-association
+        - concept
+        - procedure
+        - principle
+        - complex-skill
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: No decorative images, clip art, background patterns, extra "fun facts" or sidebars that the task does not need
+    evidence:
+    - claim: coherence-principle-irrelevant-material-hurts-learning
+      marker: -S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - conceptual-understanding
+        - far-transfer
+    next_observation: Keep generous spacing and readable type.
+  assemble-whole-aid:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: whole_aid_evidence
+        in:
+        - component-only
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+        - mixed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: The whole-aid design is an untested proposal; each step's evidence status is stated beside it.
+    next_observation: Compare comprehension with the aid against the same text alone.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The completed aid matches a reference version on the essential points. This is a local transition criterion, not
+      evidence of independent reading.
+    records:
+    - completed_aid: matches-reference
+  continue_with_support:
+    kind: continue
+    asserts_criterion: false
+    note: Continue with the current aid stage when the learner has not yet matched the reference version.
+  withdraw_or_reduce:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Move from a full aid to a partial aid, blank template or no aid as the completed aid matches the reference version.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: aid_stage
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move a learner to the next stage when their completed aid on the current text matches a reference version on
+        the essential points
+  - kind: advance-with-gap
+    source:
+      anchor: What would revise this model?
+      quote: If learners given a full aid for several sessions read new texts less well than learners given a template from
+        the start, the withdrawal arc is too slow.
+  note: The page gives an untested withdrawal arc, but the present evidence sets no withdrawal schedule.
+diagnoses:
+- observation: Blanks filled correctly, "why" prompts blank or restated
+  rivals:
+  - The blanks were findable by matching words
+  - The reader did not understand the link
+  - The prompt was unclear or language was a barrier
+  discriminating: Ask the "why" question orally, or allow a diagram or example instead of a sentence.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the "why" question orally, or allow a diagram or example instead of a sentence.
+- observation: Good answers on marked points, poor on unmarked material the task also needed
+  rivals:
+  - The marks steered attention away from the rest
+  - The unmarked material was harder
+  - The task was not the one the marks served
+  discriminating: Compare with a reader given the same text with no marks, or move one mark and see whether scores follow
+    it.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare with a reader given the same text with no marks, or move one mark and see whether scores follow it.
+- observation: Does well with the aid, poorly on a new text without it
+  rivals:
+  - The aid carried the selection
+  - The new text is a different genre
+  - Support was withdrawn too fast
+  discriminating: Give a blank template for a new text of the same kind before removing the aid entirely.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a blank template for a new text of the same kind before removing the aid entirely.
+gaps:
+- No claim tests a handout, online reading guide or visual reading aid as a whole.
+- Whether the gain lasts (`delayed-retention`) or carries to reading new texts without the aid (`far-transfer`) is a separate
+  question this page cannot settle.
+- The number of groups is an untested proposal.
+- The stages and threshold are untested proposals.
+- The present evidence sets no number of marks, no length of aid and no withdrawal schedule.
+- Legibility, contrast and device fit are untested here.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice reader studies a concept in class with an immediate comprehension outcome and a component-only
+    evidence claim.'
+  values:
+    expertise: novice
+    knowledge_type: concept
+    outcome: conceptual-understanding
+    setting: classroom
+    language_context: first-language
+    aid_stage: full-aid
+    whole_aid_evidence: component-only
+  expect:
+    mark-essential-points: evidence-supported-in-scope
+    group-into-chunks: evidence-supported-in-scope
+    add-organizer-or-picture: evidence-supported-in-scope
+    gloss-terms: excluded
+    prompt-self-explanation: evidence-supported-in-scope
+    use-guided-notes: evidence-supported-in-scope
+    provide-template-or-no-aid: excluded
+    cut-irrelevant-material: evidence-supported-in-scope
+    assemble-whole-aid: untested-default
+- id: advanced-opposing-brief
+  label: 'Invented opposing test brief: an advanced reader already finds the structure unaided and is assigned a blank template
+    for a new text.'
+  values:
+    expertise: advanced
+    knowledge_type: concept
+    outcome: far-transfer
+    setting: classroom
+    language_context: first-language
+    aid_stage: blank-template
+    whole_aid_evidence: component-only
+  expect:
+    mark-essential-points: excluded
+    group-into-chunks: excluded
+    add-organizer-or-picture: excluded
+    gloss-terms: excluded
+    prompt-self-explanation: excluded
+    use-guided-notes: evidence-supported-in-scope
+    provide-template-or-no-aid: extrapolated
+    cut-irrelevant-material: evidence-supported-in-scope
+    assemble-whole-aid: excluded
+- id: withheld-brief
+  label: Invented test brief withholding expertise, goal, outcome, setting, language context, aid stage and evidence scope.
+  values: {}
+  expect:
+    mark-essential-points: elicit
+    group-into-chunks: elicit
+    add-organizer-or-picture: elicit
+    gloss-terms: elicit
+    prompt-self-explanation: elicit
+    use-guided-notes: elicit
+    provide-template-or-no-aid: elicit
+    cut-irrelevant-material: elicit
+    assemble-whole-aid: elicit
+- id: second-language-brief
+  label: 'Invented test brief: a novice second-language reader studies vocabulary and immediate performance is checked.'
+  values:
+    expertise: novice
+    knowledge_type: verbal-association
+    outcome: immediate-performance
+    setting: online-self-paced
+    language_context: second-language
+    aid_stage: full-aid
+    whole_aid_evidence: component-only
+  expect:
+    mark-essential-points: evidence-supported-in-scope
+    group-into-chunks: excluded
+    add-organizer-or-picture: excluded
+    gloss-terms: evidence-supported-in-scope
+    prompt-self-explanation: excluded
+    use-guided-notes: excluded
+    provide-template-or-no-aid: excluded
+    cut-irrelevant-material: evidence-supported-in-scope
+    assemble-whole-aid: untested-default
+criterion:
+  match:
+  - expertise
+  - completed_aid
+  - aid_stage
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: Move a learner to the next stage when their completed aid on the current text matches a reference version on the
+      essential points

@@ -1,0 +1,554 @@
+# Contract view of principles/cognitive-flexibility.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--cognitive-flexibility
+view: principle/cognitive-flexibility
+role: principle
+revision: 57886031a78dca07515f66d639b0af85b36cedfe
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Expertise `novice` in the domain, high element interactivity
+  age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Age `child` (under 12)
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    source:
+      anchor: Conditional relationship
+      quote: The target knowledge is a `principle`, a `concept` or a `complex-skill` whose application varies across situations
+  element_interactivity:
+    dimension: goal
+    premise: context
+    field: element_interactivity
+    domain:
+    - low
+    - high
+    source:
+      anchor: Fitting the design to a situation
+      quote: Expertise `novice` in the domain, high element interactivity
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - rigid-use
+    - thin-knowledge
+    - flexible-use
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: How rigid or how thin the learner's current knowledge is.
+  domain_structure:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - ill-structured
+    - well-structured
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether the domain really varies across situations.
+  assessment_priority:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - transfer
+    - factual-recall
+    - both
+    source:
+      anchor: Fitting the design to a situation
+      quote: What the assessment rewards.
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Evidence and qualifications
+      quote: with larger benefits when learners looked for similarities, when the principle came after the comparison, with
+        perceptual content, and at immediate tests
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    source:
+      anchor: Fitting the design to a situation
+      quote: Duration `single-session`
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - lab
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Setting `online-self-paced` or hypertext
+  representation_skill:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - can-connect
+    - cannot-connect
+    - unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: check that learners can read each one
+  hint_status:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - unassisted
+    - hint-needed
+    - unknown
+    source:
+      anchor: Observation, state and explanation
+      quote: whether a hint was needed
+  reading_load:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - ordinary
+    - heavy
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Constraint: cases in a second language, or heavy reading load'
+actions:
+  start-simple:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: element_interactivity
+        in:
+        - high
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For learners new to the domain, start with one clear case or one representation and the parts of the task separately
+    evidence:
+    - claim: part-task-practice-reduces-load-for-novices
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: Record whether learners can complete the simple version unaided before adding variability.
+  criss-cross-cases:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - intermediate
+        - advanced
+      - slot: domain_structure
+        in:
+        - ill-structured
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+        - complex-skill
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Use criss-crossing: revisit each concept in several short cases under different themes across sessions; drop
+        the step-by-step part tasks.'
+    evidence:
+    - claim: cognitive-flexibility-theory-multiple-cases
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: expertise
+          in:
+          - intermediate
+          - advanced
+        - slot: domain_structure
+          in:
+          - ill-structured
+        - slot: timing
+          in:
+          - immediate
+    next_observation: Assess transfer with an unfamiliar case.
+  compare-cases-explicitly:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - concept
+        - procedure
+        - principle
+        - complex-skill
+      - slot: learner_start
+        in:
+        - rigid-use
+        - flexible-use
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'Prompt the comparison explicitly: "What stays the same across these cases? What changes, and why does the rule
+        apply differently here?"'
+    evidence:
+    - claim: comparing-contrasting-cases-improves-learning
+      marker: ~M
+      anchor: Evidence and qualifications
+      contrast: causal
+      scope:
+        all:
+        - slot: knowledge_type
+          in:
+          - concept
+          - procedure
+          - principle
+          - complex-skill
+        - slot: timing
+          in:
+          - immediate
+    next_observation: Ask the learner to state what stays the same and what changes, then apply the principle in a new case.
+  add-representation-with-connection:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+      - slot: representation_skill
+        in:
+        - can-connect
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Add a second representation (a diagram, a simulation, a formula) only with instruction in how the representations
+        connect
+    evidence:
+    - claim: multiple-representations-improve-learning
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: representation_skill
+        in:
+        - can-connect
+    next_observation: Ask the learner to predict in one representation and confirm in the other, in both directions.
+  self-explanation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - concept
+        - procedure
+        - principle
+        - complex-skill
+      - slot: hint_status
+        in:
+        - unassisted
+        - hint-needed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Have learners explain why the familiar rule cannot be applied mechanically to a new case.
+    evidence:
+    - claim: self-explanation-improves-conceptual-understanding
+      marker: +M
+      anchor: Evidence and qualifications
+      contrast: causal
+      scope:
+        slot: timing
+        in:
+        - immediate
+    next_observation: Ask for a new case and a justification of why the familiar rule does or does not apply.
+  separate-fact-practice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: assessment_priority
+        in:
+        - factual-recall
+        - both
+      - slot: knowledge_type
+        in:
+        - verbal-association
+        - concept
+        - procedure
+        - principle
+        - complex-skill
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep fact learning separate, and judge the design on a new case.
+    evidence:
+    - claim: cognitive-flexibility-theory-multiple-cases
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: assessment_priority
+        in:
+        - factual-recall
+        - both
+    next_observation: Score fact items and case items separately.
+  guided-route-online:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      slot: setting
+      in:
+      - online-self-paced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give a guided route through the cases (a theme per pass) rather than free browsing, and build the comparison
+        prompts into the pages.
+    evidence:
+    - claim: cft-hypertext-design-higher-achievement-scores
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+    next_observation: Record the route taken and whether the learner uses the comparison prompts.
+  untested-reading-load-support:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: reading_load
+      in:
+      - heavy
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep cases short, give them in accessible language, and present the comparison as a table learners fill in
+    next_observation: Ask the learner to compare the cases after completing the table.
+exits:
+  transfer-demonstrated:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A new case is handled at the stated horizon. This is a local transfer criterion, not a general flexibility certificate.
+    records:
+    - hint_status: unassisted
+  recall-protected:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Facts receive separate retrieval practice while varied cases address transfer.
+  not-ready-for-variability:
+    kind: alternate_route
+    asserts_criterion: false
+    note: The learner cannot complete the simple version unaided.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page gives no number of cases or sessions and states that no stop rule for adding variability is established.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: add variability once they can complete the simple version unaided
+  - kind: advance-with-gap
+    source:
+      anchor: Objective and learner-valued goal
+      quote: what counts as adapting it well
+diagnoses:
+- observation: Applies the familiar rule to a case it does not fit
+  rivals:
+  - Knowledge held as one rigid schema
+  - Did not notice the case differs
+  - Noticed but has no alternative to apply
+  discriminating: Ask what is different about this case before asking for a solution; give a matched case where the difference
+    is made salient and see whether the choice changes.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask what is different about this case before asking for a solution; give a matched case where the difference is
+      made salient and see whether the choice changes.
+- observation: Solves taught cases well, fails a new case in the same domain
+  rivals:
+  - Learned the cases, not the concept
+  - New case needs knowledge not taught
+  - Test case harder in ways unrelated to flexibility
+  discriminating: Give a new case with the taught surface and a different principle, and one with a new surface and the taught
+    principle; score which one fails.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a new case with the taught surface and a different principle, and one with a new surface and the taught principle;
+      score which one fails.
+- observation: 'Overwhelmed by several cases or representations: stops, picks one at random'
+  rivals:
+  - Working memory exceeded
+  - Cannot read one of the representations
+  - Unclear what the comparison is for
+  discriminating: Reduce to two cases or one representation and repeat; ask the learner to read each representation alone;
+    give the comparison question before the cases.
+  source:
+    anchor: Observation, state and explanation
+    quote: Reduce to two cases or one representation and repeat; ask the learner to read each representation alone; give the
+      comparison question before the cases.
+gaps:
+- No number of cases or sessions is established.
+- Delayed transfer, professional learners, children, and the number of cases are not established.
+- The page leaves unstated how different cases should be and whether multiple perspectives add anything beyond case comparison.
+- No stop rule is given for the loop of revisiting cases and representations.
+- The page does not establish whether the advantage grows at `delayed-retention`.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: intermediate learners in an ill-structured domain study a principle through varied cases, with
+    immediate transfer as the assessment priority.'
+  values:
+    expertise: intermediate
+    age: adult
+    knowledge_type: principle
+    element_interactivity: low
+    learner_start: rigid-use
+    domain_structure: ill-structured
+    assessment_priority: transfer
+    timing: immediate
+    duration: days-weeks
+    setting: online-self-paced
+    representation_skill: can-connect
+    hint_status: unassisted
+    reading_load: ordinary
+  expect:
+    start-simple: excluded
+    criss-cross-cases: evidence-supported-in-scope
+    compare-cases-explicitly: evidence-supported-in-scope
+    add-representation-with-connection: evidence-supported-in-scope
+    self-explanation: evidence-supported-in-scope
+    separate-fact-practice: excluded
+    guided-route-online: evidence-supported-in-scope
+    untested-reading-load-support: excluded
+- id: novice-procedure-brief
+  label: 'Invented opposing test brief: novice learners face a high-interactivity procedure and need factual recall before
+    varied cases.'
+  values:
+    expertise: novice
+    age: adolescent
+    knowledge_type: procedure
+    element_interactivity: high
+    learner_start: thin-knowledge
+    domain_structure: well-structured
+    assessment_priority: factual-recall
+    timing: immediate
+    duration: single-session
+    setting: classroom
+    representation_skill: cannot-connect
+    hint_status: hint-needed
+    reading_load: heavy
+  expect:
+    start-simple: evidence-supported-in-scope
+    criss-cross-cases: excluded
+    compare-cases-explicitly: excluded
+    add-representation-with-connection: excluded
+    self-explanation: evidence-supported-in-scope
+    separate-fact-practice: evidence-supported-in-scope
+    guided-route-online: excluded
+    untested-reading-load-support: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, goal, domain, assessment, timing, duration, setting, representation
+    skill and reading load.
+  values: {}
+  expect:
+    start-simple: elicit
+    criss-cross-cases: elicit
+    compare-cases-explicitly: elicit
+    add-representation-with-connection: elicit
+    self-explanation: elicit
+    separate-fact-practice: elicit
+    guided-route-online: elicit
+    untested-reading-load-support: elicit
+criterion:
+  match:
+  - knowledge_type
+  - timing
+  - assessment_priority
+  source:
+    anchor: Objective and learner-valued goal
+    quote: The designer's objective names the concept that should travel, the kinds of new case it should be used on (near
+      or far, with or without a hint), what counts as adapting it well, and the horizon.

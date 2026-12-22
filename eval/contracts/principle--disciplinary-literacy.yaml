@@ -1,0 +1,533 @@
+# Contract view of principles/disciplinary-literacy.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--disciplinary-literacy
+view: principle/disciplinary-literacy
+role: principle
+revision: 52a351b5a175e9fdbc6a911b2b1f61b1573b99af
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: meets the texts of a discipline as a `novice`
+  age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: the relationship is tested for `adolescent` learners
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`adult` learners in work settings'
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - lab
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: classroom settings
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: over a semester or longer
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - metacognitive-strategy
+    - attitude-motivation
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: the practised kind of disciplinary thinking (`near-transfer`)
+  practice:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - sourcing
+    - corroboration
+    - contextualisation
+    - continuity-and-change
+    - multi-text-explanation
+    - mathematical-justification
+    - other
+    source:
+      anchor: Default design
+      quote: Name one disciplinary practice at a time, and choose the texts for it.
+  text_kind:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - discipline-own-texts
+    - textbook-summary
+    - unfamiliar-website
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: the discipline's own texts
+  modeler:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - disciplinary-modeler-available
+    - published-model-available
+    - no-model-available
+    source:
+      anchor: Fitting the design to a situation
+      quote: Who can model the discipline's reading.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - near-transfer
+    - conceptual-understanding
+    - skill-performance
+    - immediate-performance
+    - other
+    source:
+      anchor: Conditional relationship
+      quote: improve comprehension of new texts in that discipline and the practised kind of disciplinary thinking (`near-transfer`)
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: Default design
+      quote: at the end of the unit and again later
+  writing_goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - writing-is-goal
+    - writing-is-not-goal
+    source:
+      anchor: Fitting the design to a situation
+      quote: The goal is disciplinary **writing**
+  web_task:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - disciplinary-texts
+    - websites-or-online-claims
+    source:
+      anchor: Fitting the design to a situation
+      quote: The task is judging websites or online claims, not the discipline's own texts
+actions:
+  tested-disciplinary-literacy-arc:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - expertise
+      - age
+      - setting
+      - duration
+      - text_kind
+      - outcome
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Learners are `adolescent`, reading adequately but new to the discipline's texts
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: age
+        in:
+        - adolescent
+      - slot: setting
+        in:
+        - classroom
+      - slot: duration
+        in:
+        - term-plus
+      - slot: text_kind
+        in:
+        - discipline-own-texts
+      - slot: modeler
+        in:
+        - disciplinary-modeler-available
+        - published-model-available
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Use the default design as written, over a semester: one practice at a time, modelled, then text sets in pairs,
+        then unaided arguments'
+    evidence:
+    - claim: disciplinary-literacy-instruction-improves-comprehension
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        all:
+        - slot: age
+          in:
+          - adolescent
+        - slot: setting
+          in:
+          - classroom
+        - slot: duration
+          in:
+          - term-plus
+        - slot: text_kind
+          in:
+          - discipline-own-texts
+        - slot: outcome
+          in:
+          - near-transfer
+    next_observation: an unaided response to new texts, scored for the named practice and comprehension
+  compare-expert-and-novice-readings:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - expertise
+      - text_kind
+      when: during
+      reactive: true
+      source:
+        anchor: Default design
+        quote: ask learners what the second did that the first did not
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: text_kind
+        in:
+        - discipline-own-texts
+    source:
+      anchor: Default design
+      quote: Set an expert reading beside a novice one (10 minutes).
+    evidence:
+    - claim: comparing-contrasting-cases-improves-learning
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        all:
+        - slot: outcome
+          in:
+          - near-transfer
+        - slot: text_kind
+          in:
+          - discipline-own-texts
+    next_observation: a new-text response explaining what the expert reading did that the novice reading did not
+  argument-from-disciplinary-texts:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - practice
+      - text_kind
+      - writing_goal
+      when: after
+      reactive: true
+      source:
+        anchor: Default design
+        quote: End each text set with a short written or spoken argument
+    guard:
+      all:
+      - slot: text_kind
+        in:
+        - discipline-own-texts
+      - slot: practice
+        in:
+        - sourcing
+        - corroboration
+        - contextualisation
+        - multi-text-explanation
+        - mathematical-justification
+      - slot: writing_goal
+        in:
+        - writing-is-goal
+        - writing-is-not-goal
+    source:
+      anchor: Default design
+      quote: Argue from the texts in the discipline's genre.
+    evidence:
+    - claim: argumentation-improves-reasoning
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    next_observation: a short argument with a claim, evidence from the texts, reasoning and a reply to a counterclaim
+  lateral-reading-route:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - web_task
+      - text_kind
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Teach lateral reading (leave the page, search what others say about the source)
+    guard:
+      slot: web_task
+      in:
+      - websites-or-online-claims
+    source:
+      anchor: Fitting the design to a situation
+      quote: Teach lateral reading (leave the page, search what others say about the source) rather than document sourcing
+    evidence:
+    - claim: civic-online-reasoning-instruction-improves-evaluation
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: web_task
+          in:
+          - websites-or-online-claims
+        - slot: outcome
+          in:
+          - skill-performance
+    next_observation: a judgment of an online claim after leaving the page and searching what others say about the source
+  model-and-guided-practice:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      all:
+      - slot: text_kind
+        in:
+        - discipline-own-texts
+      - slot: modeler
+        in:
+        - disciplinary-modeler-available
+        - published-model-available
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+    source:
+      anchor: Default design
+      quote: The teacher reads a document or text set as an insider would
+    next_observation: a learner applies the named practice to a new text set with the question card and then without the card
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Unaided use of the named practice on new texts at the stated assessment time; the page says the present evidence
+      establishes no criterion for moving on.
+    records:
+    - text_kind: discipline-own-texts
+      timing: immediate
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue the proposed arc when the learner has not yet used the practice unaided.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use lateral reading for websites or online claims rather than document sourcing.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page does not state a criterion or dose sufficient to determine the exit.
+loop:
+  nontermination_possible: true
+  note: The page states that the present evidence establishes no dose per practice and no criterion for moving on.
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Default design
+      quote: Add the next practice once most learners apply the current one unaided on a new text set
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design
+      quote: move an individual learner on after two consecutive unaided text sets in which every interpretation is tied to
+        a source
+diagnoses:
+- observation: Summarises the document's content and never asks who wrote it
+  rivals:
+  - The practice was not taught or not yet transferred
+  - The learner treats all texts as textbooks
+  - The text was too hard to get past its content
+  discriminating: Ask the sourcing question directly on a short, easy text; if they answer it there, the issue is transfer
+    or load, not the concept.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the sourcing question directly on a short, easy text; if they answer it there, the issue is transfer or load,
+      not the concept.
+- observation: Good discussion of the texts, weak essay
+  rivals:
+  - The writing step was not supported
+  - Genre conventions unknown
+  - Time
+  discriminating: Give the same argument as a spoken answer, then a writing frame for the genre; compare.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give the same argument as a spoken answer, then a writing frame for the genre; compare.
+- observation: Applies the history question card to a website, or the web checklist to a primary source
+  rivals:
+  - Practice learned as a routine without its purpose
+  - The two kinds of text were not distinguished
+  discriminating: Give one of each and ask which questions fit which, and why.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give one of each and ask which questions fit which, and why.
+gaps:
+- The page states that the present evidence establishes no dose per practice.
+- The page states that the present evidence establishes no criterion for moving on.
+- The page states that none measures a gain beyond a school year.
+- No claim in the wiki compares disciplinary-literacy instruction with well-taught generic comprehension-strategy instruction.
+- The page states that the horizon beyond a semester is untested here.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: adolescent novice readers in a classroom, using disciplinary texts for a semester-plus with
+    a disciplinary modeler and a near-transfer outcome.'
+  values:
+    expertise: novice
+    age: adolescent
+    population_band: pre-k-12
+    setting: classroom
+    duration: term-plus
+    knowledge_type: complex-skill
+    practice: sourcing
+    text_kind: discipline-own-texts
+    modeler: disciplinary-modeler-available
+    outcome: near-transfer
+    timing: delayed
+    writing_goal: writing-is-not-goal
+    web_task: disciplinary-texts
+  expect:
+    tested-disciplinary-literacy-arc: evidence-supported-in-scope
+    compare-expert-and-novice-readings: evidence-supported-in-scope
+    argument-from-disciplinary-texts: extrapolated
+    lateral-reading-route: excluded
+    model-and-guided-practice: untested-default
+- id: web-opposing-brief
+  label: 'Invented opposing test brief: learners judge websites or online claims rather than the discipline''s own texts.'
+  values:
+    expertise: intermediate
+    age: adolescent
+    population_band: pre-k-12
+    setting: classroom
+    duration: days-weeks
+    knowledge_type: complex-skill
+    practice: sourcing
+    text_kind: unfamiliar-website
+    modeler: disciplinary-modeler-available
+    outcome: skill-performance
+    timing: immediate
+    writing_goal: writing-is-not-goal
+    web_task: websites-or-online-claims
+  expect:
+    tested-disciplinary-literacy-arc: excluded
+    compare-expert-and-novice-readings: excluded
+    argument-from-disciplinary-texts: excluded
+    lateral-reading-route: evidence-supported-in-scope
+    model-and-guided-practice: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, context, practice, text type, modeler, outcome and timing.
+  values: {}
+  expect:
+    tested-disciplinary-literacy-arc: elicit
+    compare-expert-and-novice-readings: elicit
+    argument-from-disciplinary-texts: elicit
+    lateral-reading-route: elicit
+    model-and-guided-practice: elicit
+criterion:
+  match:
+  - practice
+  - text_kind
+  - timing
+  values:
+    text_kind:
+    - discipline-own-texts
+  source:
+    anchor: Default design
+    quote: Otherwise, check comprehension and the practised skill on texts the learners have not seen, scoring each practice
+      separately

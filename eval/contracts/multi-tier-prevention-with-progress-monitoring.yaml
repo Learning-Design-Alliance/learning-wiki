@@ -1,0 +1,694 @@
+# Contract view of patterns/multi-tier-prevention-with-progress-monitoring.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: multi-tier-prevention-with-progress-monitoring
+view: pattern/multi-tier-prevention-with-progress-monitoring
+role: operation
+revision: f408dbdd261035b6da0abec421f729ec463ac155
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  skill:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - reading
+    - mathematics
+    - other
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the `skill` or `concept` to be secured
+  age_group:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: which skill and age group the screen and monitoring measure cover
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Learner and starting observation
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`)
+  subject_grade:
+    dimension: learner-state
+    premise: context
+    field: learner_start
+    local: true
+    domain:
+    - first-grade
+    - grades-2-or-8
+    - preschool
+    - secondary
+    - other
+    source:
+      anchor: Fitting the design to a situation
+      quote: which skill and age group the screen and monitoring measure cover
+  screen_status:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - flagged
+    - unflagged
+    - near-cut-point
+    source:
+      anchor: Sequence and conditional policy
+      quote: For learners near the cut point, add a short second-stage measure before assigning a tier.
+  screen_stage:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - first-stage
+    - second-stage
+    source:
+      anchor: Sequence and conditional policy
+      quote: Briefly assess every learner at entry, using the same measure and cut-point rule for all.
+  tier:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - core
+    - targeted-small-group
+    - intensive-individual
+    source:
+      anchor: Description and scope
+      quote: give targeted small-group intervention → apply decision rules to the progress data → intensify for persistent
+        non-responders
+  response_pattern:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - benchmark-met
+    - positive-below-goal-line
+    - flat
+    - scores-fall
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: exit when the benchmark is met at consecutive monitoring points, retain when growth is positive but the goal
+        line is not yet reached, escalate when growth is flat after a full cycle with delivery confirmed
+  monitoring_schedule:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - fixed
+    - slipping
+    - absent
+    source:
+      anchor: Sequence and conditional policy
+      quote: Re-assess flagged learners on a fixed schedule
+  decision_criterion:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - status
+    - slope
+    - both
+    source:
+      anchor: Sequence and conditional policy
+      quote: They name the criterion (status, slope or both)
+  fidelity:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - confirmed
+    - not-confirmed
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: a fidelity and attendance check before any escalation
+  delivery_capacity:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - classroom-teacher-only
+    - additional-personnel
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: who can deliver each tier and for how many minutes
+  high_stakes:
+    dimension: valued-goal
+    premise: context
+    field: valued_goal
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`high stakes`: tier placement or a disability referral hangs on the decision'
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    - skill-performance
+    - general-achievement
+    - assessment-accuracy
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'The observation that shows it: growth on a repeated measure, status against a benchmark, an individual transfer
+        task'
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` within a cycle, or `delayed` across terms)
+entry:
+  all:
+  - slot: skill
+    in:
+    - reading
+    - mathematics
+    - other
+  - slot: age_group
+    in:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+  - slot: decision_criterion
+    in:
+    - status
+    - slope
+    - both
+  - slot: monitoring_schedule
+    in:
+    - fixed
+constraints:
+  design-brief-before-prescription:
+    kind: normative
+    require:
+      all:
+      - slot: skill
+        in:
+        - reading
+        - mathematics
+        - other
+      - slot: age_group
+        in:
+        - child
+        - adolescent
+        - adult
+        - mixed
+        - '?'
+      - slot: delivery_capacity
+        in:
+        - classroom-teacher-only
+        - additional-personnel
+        - unknown
+      - slot: decision_criterion
+        in:
+        - status
+        - slope
+        - both
+      - slot: monitoring_schedule
+        in:
+        - fixed
+        - slipping
+        - absent
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask for them before prescribing group sizes, cycle lengths or cut points.
+actions:
+  add-second-stage-screen:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - screen_status
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: For learners near the cut point, add a short second-stage measure before assigning a tier.
+    guard:
+      slot: screen_status
+      in:
+      - near-cut-point
+    source:
+      anchor: Sequence and conditional policy
+      quote: For learners near the cut point, add a short second-stage measure before assigning a tier.
+    evidence:
+    - claim: multistage-screening-accurate-identification
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: skill
+        in:
+        - reading
+        - mathematics
+    next_observation: Record the second-stage measure before assigning a tier.
+  assign-flagged-readers-immediately:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - screen_status
+      - subject_grade
+      - setting
+      when: after
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: Assign flagged learners to Tier 2 or 3 immediately and keep monitoring, not waiting for a failed core period
+    guard:
+      all:
+      - slot: screen_status
+        in:
+        - flagged
+      - slot: subject_grade
+        in:
+        - first-grade
+      - slot: skill
+        in:
+        - reading
+      - slot: setting
+        in:
+        - classroom
+    source:
+      anchor: Fitting the design to a situation
+      quote: Assign flagged learners to Tier 2 or 3 immediately and keep monitoring, not waiting for a failed core period
+    evidence:
+    - claim: dynamic-rti-beats-typical-rti-spring-reading
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: subject_grade
+        in:
+        - first-grade
+    - claim: tier2-eligible-dynamic-outperform-waiting-tier2
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: subject_grade
+        in:
+        - first-grade
+    next_observation: Keep monitoring the flagged learner after immediate assignment.
+  tailored-small-group-mathematics:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - skill
+      - subject_grade
+      - response_pattern
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Teach flagged learners in small groups on the specific skills the screen and monitoring data show.
+    guard:
+      all:
+      - slot: skill
+        in:
+        - mathematics
+      - slot: subject_grade
+        in:
+        - grades-2-or-8
+      - slot: tier
+        in:
+        - targeted-small-group
+      - slot: screen_status
+        in:
+        - flagged
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use tailored small-group instruction as the targeted tier; for other grades treat it as a hypothesis
+    evidence:
+    - claim: tailored-small-group-math-instruction-improves-low-achievers
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: subject_grade
+        in:
+        - grades-2-or-8
+    next_observation: Chart the learner's growth against the goal line.
+  intensify-persistent-nonresponders:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - response_pattern
+      - fidelity
+      - tier
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: For persistent non-responders, give individualized, higher-intensity support
+    guard:
+      all:
+      - slot: response_pattern
+        in:
+        - flat
+      - slot: fidelity
+        in:
+        - confirmed
+      - slot: tier
+        in:
+        - targeted-small-group
+    source:
+      anchor: Sequence and conditional policy
+      quote: For persistent non-responders, give individualized, higher-intensity support
+    evidence:
+    - claim: tier-3-intensive-intervention-nonresponders
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: skill
+        in:
+        - reading
+    - claim: denton-2013-adapted-responsive-reading-tier3
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: skill
+        in:
+        - reading
+    next_observation: Open with a diagnostic probe of the specific gap and adjust instruction from the monitoring data.
+  fix-decision-meetings:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - monitoring_schedule
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: At the end of each cycle, apply decision rules written in advance.
+    guard:
+      slot: monitoring_schedule
+      in:
+      - slipping
+      - absent
+    source:
+      anchor: Fitting the design to a situation
+      quote: Put dated decision meetings and named owners in the design
+    evidence:
+    - claim: kansas-mtss-data-decision-making-least-met-criterion
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Check the calendar, who owns each decision, and whether the data reach that person.
+  proposed-exit-or-escalation-rule:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - response_pattern
+      - decision_criterion
+      - fidelity
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: 'Untested proposal: **exit** when the benchmark is met at consecutive monitoring points, **retain** when growth
+          is positive but the goal line is not yet reached, **escalate** when growth is flat after a full cycle with delivery
+          confirmed.'
+    guard:
+      all:
+      - slot: response_pattern
+        in:
+        - benchmark-met
+        - positive-below-goal-line
+        - flat
+      - slot: decision_criterion
+        in:
+        - status
+        - slope
+        - both
+      - slot: fidelity
+        in:
+        - confirmed
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Untested proposal: **exit** when the benchmark is met at consecutive monitoring points, **retain** when growth
+        is positive but the goal line is not yet reached, **escalate** when growth is flat after a full cycle with delivery
+        confirmed.'
+    next_observation: Apply both rules and plot all available time points, not only the last.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The benchmark is met at consecutive monitoring points. This is a local response criterion, not a general mastery
+      claim.
+    records:
+    - response_pattern: benchmark-met
+      fidelity: confirmed
+  continue_monitoring:
+    kind: continue
+    asserts_criterion: false
+    note: Retain when growth is positive but the goal line is not yet reached.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Return to targeted groups when an exited learner's scores fall.
+  unknown_decision:
+    kind: unknown
+    asserts_criterion: false
+    note: Different responsiveness criteria identify different students, and no agreed standard for adequate response exists.
+loop:
+  budget_slot: monitoring_schedule
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: exit when the benchmark is met at consecutive monitoring points
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: retain when growth is positive but the goal line is not yet reached
+  note: No claim in this wiki tests the full decision-rule loop, the cycle length, the exit and escalation thresholds, or
+    the proposed doses above.
+diagnoses:
+- observation: A flagged learner's chart is flat after a cycle
+  rivals:
+  - attendance is insufficient
+  - delivery fidelity is insufficient
+  - sessions did not target the flagged skill
+  discriminating: Check attendance and delivery fidelity, and whether sessions targeted the flagged skill.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Check attendance and delivery fidelity, and whether sessions targeted the flagged skill.
+- observation: Status and slope rules disagree about a learner
+  rivals:
+  - the status criterion indicates adequate response
+  - the slope criterion indicates adequate response
+  - available time points are insufficient for a stable decision
+  discriminating: Apply both rules and plot all available time points, not only the last.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Apply both rules and plot all available time points, not only the last.
+- observation: A learner escalated with more minutes shows no gain
+  rivals:
+  - time alone was insufficient
+  - targeting was inadequate
+  - group size, instructor expertise or data-based adjustment was inadequate
+  discriminating: List what changed from the earlier tier (time, group size, instructor, content, data use).
+  source:
+    anchor: Sequence and conditional policy
+    quote: List what changed from the earlier tier (time, group size, instructor, content, data use).
+gaps:
+- No claim in this wiki tests the six-phase sequence with its decision rules as a whole.
+- The page leaves cycle length, exit thresholds and escalation thresholds unstated as tested quantities.
+- The proposed doses are untested, including screening frequency, core frequency, monitoring frequency, group size, session
+  length and cycle length.
+- No agreed standard for adequate response exists.
+- No claim in this wiki compares tiered movement against a single well-run small-group intervention.
+- No claim in this wiki tests the timing of assignment for other grades or subjects.
+- No post-exit monitoring schedule is set by the cited evidence.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a flagged first-grade reading learner in a classroom, with fixed monitoring, a status-and-slope
+    criterion, confirmed delivery, and a targeted small-group tier.'
+  values:
+    skill: reading
+    age_group: child
+    population_band: pre-k-12
+    setting: classroom
+    subject_grade: first-grade
+    screen_status: flagged
+    screen_stage: first-stage
+    tier: targeted-small-group
+    response_pattern: flat
+    monitoring_schedule: fixed
+    decision_criterion: both
+    fidelity: confirmed
+    delivery_capacity: additional-personnel
+    high_stakes: false
+    outcome: skill-performance
+    horizon: immediate
+  expect:
+    add-second-stage-screen: excluded
+    assign-flagged-readers-immediately: evidence-supported-in-scope
+    tailored-small-group-mathematics: excluded
+    intensify-persistent-nonresponders: extrapolated
+    fix-decision-meetings: excluded
+    proposed-exit-or-escalation-rule: untested-default
+- id: opposing-brief
+  label: 'Invented opposing test brief: a grade-8 mathematics learner in an online-self-paced setting who is not flagged and
+    has no confirmed fidelity issue.'
+  values:
+    skill: mathematics
+    age_group: adolescent
+    population_band: pre-k-12
+    setting: online-self-paced
+    subject_grade: grades-2-or-8
+    screen_status: unflagged
+    screen_stage: first-stage
+    tier: core
+    response_pattern: positive-below-goal-line
+    monitoring_schedule: fixed
+    decision_criterion: status
+    fidelity: unknown
+    delivery_capacity: classroom-teacher-only
+    high_stakes: false
+    outcome: skill-performance
+    horizon: immediate
+  expect:
+    add-second-stage-screen: excluded
+    assign-flagged-readers-immediately: excluded
+    tailored-small-group-mathematics: excluded
+    intensify-persistent-nonresponders: excluded
+    fix-decision-meetings: excluded
+    proposed-exit-or-escalation-rule: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the skill, learner group, setting, screening result, tier, response, monitoring schedule,
+    criterion and fidelity.
+  values: {}
+  expect:
+    add-second-stage-screen: elicit
+    assign-flagged-readers-immediately: elicit
+    tailored-small-group-mathematics: elicit
+    intensify-persistent-nonresponders: elicit
+    fix-decision-meetings: elicit
+    proposed-exit-or-escalation-rule: elicit
+- id: high-stakes-brief
+  label: 'Invented test brief: a high-stakes first-grade reading placement decision with a learner near the cut point.'
+  values:
+    skill: reading
+    age_group: child
+    population_band: pre-k-12
+    setting: classroom
+    subject_grade: first-grade
+    screen_status: near-cut-point
+    screen_stage: first-stage
+    tier: core
+    response_pattern: unknown
+    monitoring_schedule: fixed
+    decision_criterion: both
+    fidelity: unknown
+    delivery_capacity: additional-personnel
+    high_stakes: true
+    outcome: assessment-accuracy
+    horizon: immediate
+  expect:
+    add-second-stage-screen: evidence-supported-in-scope
+    assign-flagged-readers-immediately: excluded
+    tailored-small-group-mathematics: excluded
+    intensify-persistent-nonresponders: excluded
+    fix-decision-meetings: excluded
+    proposed-exit-or-escalation-rule: excluded
+criterion:
+  match:
+  - skill
+  - subject_grade
+  - decision_criterion
+  - horizon
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: Record which responsiveness criterion will define "adequate response".

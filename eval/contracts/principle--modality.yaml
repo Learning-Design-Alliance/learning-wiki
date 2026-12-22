@@ -1,0 +1,528 @@
+# Contract view of principles/modality.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--modality
+view: principle/modality
+role: principle
+revision: 4d8e004900b53131c8078e75c052b118ac247944
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  pace_control:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - system-paced
+    - learner-paced
+    source:
+      anchor: Conditional relationship
+      quote: Who controls the pace. In Ginns's meta-analysis the effect was large for system-paced material
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: How much the learner already knows. In the experiments reviewed by Kalyuga et al. (2003), diagram-plus-narration
+        helped inexperienced trainees
+  complexity:
+    dimension: goal
+    premise: context
+    field: element_interactivity
+    domain:
+    - low
+    - high
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: How complex the material is
+  content_field:
+    dimension: valued-goal
+    premise: context
+    field: valued_goal
+    local: true
+    domain:
+    - science-engineering-mathematics
+    - social-science
+    - other
+    source:
+      anchor: Fitting the design to a situation
+      quote: Content is social science (argument, policy, history) rather than science, engineering or mathematics
+  medium:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - computer-screen
+    - virtual-reality
+    - print-only
+    - live-teacher
+    - other
+    source:
+      anchor: Fitting the design to a situation
+      quote: VR headset or immersive scene
+  words_explain_picture:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Conditional relationship
+      quote: When the words explain a diagram, animation or scene that the learner has to look at while taking the words in
+  hearing_access:
+    dimension: learner-state
+    premise: constraint
+    field: learner_start
+    local: true
+    domain:
+    - can-follow-speech
+    - cannot-follow-speech
+    source:
+      anchor: Fitting the design to a situation
+      quote: can every learner listen (hearing, language of instruction, a quiet place and headphones?)
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - near-transfer
+    - conceptual-understanding
+    - immediate-performance
+    - delayed-retention
+    source:
+      anchor: Conditional relationship
+      quote: typically measured on a transfer or comprehension test soon after the lesson
+  captions_policy:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - off-by-default
+    - on-for-everyone
+    - on-demand
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Offer a transcript or captions on demand, off by default
+  learner_test:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - transfer-or-explanation
+    - recall-of-words
+    - other
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Judge it on the brief's own test, ideally a transfer or explanation question rather than recall of the words
+actions:
+  narrate-system-paced:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - pace_control
+      - words_explain_picture
+      - expertise
+      - complexity
+      - hearing_access
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the dose is untested
+        quote: Check the condition. Do the words explain something in a picture, animation or scene that must be watched at
+          the same moment?
+    guard:
+      all:
+      - slot: pace_control
+        in:
+        - system-paced
+      - slot: words_explain_picture
+        in:
+        - true
+      - slot: expertise
+        in:
+        - novice
+        - mixed
+      - slot: hearing_access
+        in:
+        - can-follow-speech
+    source:
+      anchor: Fitting the design to a situation
+      quote: System-paced video, narrated animation or lecture, `novice` learners, words explain the picture
+    evidence:
+    - claim: modality-effect-narration-over-text
+      marker: +S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: pace_control
+          in:
+          - system-paced
+        - slot: words_explain_picture
+          in:
+          - true
+    - claim: modality-effect-moderated-by-pacing
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: pace_control
+        in:
+        - system-paced
+    next_observation: Judge the narrated lesson on the brief's own test, ideally a transfer or explanation question.
+  keep-words-printed:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - pace_control
+      - words_explain_picture
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: 'Ask for them when the brief omits them: who controls the pace'
+    guard:
+      all:
+      - slot: pace_control
+        in:
+        - learner-paced
+      - slot: words_explain_picture
+        in:
+        - true
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learner-paced slides, web pages or an e-book learners scroll through themselves
+    evidence:
+    - claim: modality-effect-moderated-by-pacing
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: pace_control
+        in:
+        - learner-paced
+    next_observation: Check learning on the brief's own test after learners can pause, scroll and reread.
+  reduce-or-optional-narration-for-experts:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - expertise
+      - words_explain_picture
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the dose is untested
+        quote: Once a learner can explain the diagram unaided on a short check
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: words_explain_picture
+        in:
+        - true
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners already know this content well, or have used the device or diagram before (`advanced`)
+    evidence:
+    - claim: expertise-reversal-modality-effect-review
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: expertise
+        in:
+        - advanced
+    - claim: expertise-reversal-effect
+      marker: ~M
+      anchor: Conditional relationship
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - advanced
+    next_observation: Offer the diagram alone and compare the learner's explanation of a new case.
+  pilot-both-vr-channels:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - medium
+      - learner_test
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Pilot both channels on the brief's own test
+    guard:
+      all:
+      - slot: medium
+        in:
+        - virtual-reality
+      - slot: learner_test
+        in:
+        - transfer-or-explanation
+        - recall-of-words
+    source:
+      anchor: Fitting the design to a situation
+      quote: VR headset or immersive scene
+    evidence:
+    - claim: modality-effect-stronger-in-virtual-reality
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: medium
+        in:
+        - virtual-reality
+    - claim: vr-reverse-modality-bayesian-evidence
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: medium
+        in:
+        - virtual-reality
+    next_observation: Compare printed text and narration on the brief's own test.
+  provide-captions-route:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: hearing_access
+        in:
+        - cannot-follow-speech
+      - slot: captions_policy
+        in:
+        - on-demand
+        - on-for-everyone
+    source:
+      anchor: Fitting the design to a situation
+      quote: Deaf or hard-of-hearing learners | Printed words (captions or text) are required
+    next_observation: Compare the learner's performance with the captioned or transcript route on the brief's own assessment.
+  keep-key-terms-not-verbatim:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: words_explain_picture
+        in:
+        - true
+      - slot: captions_policy
+        in:
+        - off-by-default
+        - on-demand
+        - on-for-everyone
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Narrate the explanation, and keep only labels or key terms on screen.
+    evidence:
+    - claim: redundancy-hurts-learning
+      marker: ~S
+      anchor: Default design, while the dose is untested
+      contrast: descriptive
+      scope:
+        slot: words_explain_picture
+        in:
+        - true
+    - claim: redundancy-principle-mayer-2008
+      marker: +M
+      anchor: Default design, while the dose is untested
+      contrast: descriptive
+      scope:
+        slot: words_explain_picture
+        in:
+        - true
+    next_observation: Check whether learners can explain the picture rather than only recall the words.
+exits:
+  selected-channel:
+    kind: continue
+    asserts_criterion: false
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A transfer or explanation result on the brief's own test; the page does not call this mastery.
+  pilot-required:
+    kind: alternate_route
+    asserts_criterion: false
+  access-route:
+    kind: alternate_route
+    asserts_criterion: false
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Judge it on the brief's own test
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Once a learner can explain the diagram unaided on a short check
+  note: The page supplies no general segment, narration-rate or withdrawal stop rule.
+diagnoses:
+- observation: Learners with narration do worse than with printed text
+  rivals:
+  - the lesson was in fact learner-paced
+  - learners could not follow the spoken language
+  - the learners already knew the content
+  discriminating: Ask how they used pause; test listening comprehension of the narration alone; check prior knowledge.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask how they used pause; test listening comprehension of the narration alone; check prior knowledge.
+- observation: Learners repeatedly pause and rewind the narration
+  rivals:
+  - the narration is too fast or dense
+  - second-language listening
+  - the material is complex
+  discriminating: Offer captions on demand or a slower segment and compare.
+  source:
+    anchor: Observation, state and explanation
+    quote: Offer captions on demand or a slower segment and compare.
+- observation: Learners repeatedly pause and rewind the narration
+  rivals:
+  - the narration is too fast or dense
+  - second-language listening
+  - the material is complex
+  discriminating: Offer captions on demand or a slower segment and compare.
+  source:
+    anchor: Observation, state and explanation
+    quote: Offer captions on demand or a slower segment and compare.
+gaps:
+- No segment length, narration rate or point at which to withdraw narration.
+- The switching criterion is an untested proposal, and none of these studies says how many sessions the withdrawal takes.
+- The wiki holds no claim on delayed retention, on narration in long courses, or on learners who cannot hear or follow the
+  spoken words.
+- In immersive VR the recorded studies point in opposite directions.
+- No general stop rule is stated for the proposed checks and withdrawal process.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a system-paced, complex science animation for novice learners who can follow speech, assessed
+    with a transfer question.'
+  values:
+    pace_control: system-paced
+    expertise: novice
+    complexity: high
+    content_field: science-engineering-mathematics
+    medium: computer-screen
+    words_explain_picture: true
+    hearing_access: can-follow-speech
+    outcome: near-transfer
+    captions_policy: off-by-default
+    learner_test: transfer-or-explanation
+  expect:
+    narrate-system-paced: evidence-supported-in-scope
+    keep-words-printed: excluded
+    reduce-or-optional-narration-for-experts: excluded
+    pilot-both-vr-channels: excluded
+    provide-captions-route: excluded
+    keep-key-terms-not-verbatim: evidence-supported-in-scope
+- id: learner-paced-brief
+  label: 'Invented opposing test brief: a learner-paced web page for novice learners who can follow speech, with a transfer
+    assessment.'
+  values:
+    pace_control: learner-paced
+    expertise: novice
+    complexity: high
+    content_field: science-engineering-mathematics
+    medium: computer-screen
+    words_explain_picture: true
+    hearing_access: can-follow-speech
+    outcome: near-transfer
+    captions_policy: off-by-default
+    learner_test: transfer-or-explanation
+  expect:
+    narrate-system-paced: excluded
+    keep-words-printed: evidence-supported-in-scope
+    reduce-or-optional-narration-for-experts: excluded
+    pilot-both-vr-channels: excluded
+    provide-captions-route: excluded
+    keep-key-terms-not-verbatim: evidence-supported-in-scope
+- id: vr-brief
+  label: 'Invented test brief: a virtual-reality lesson whose words explain an immersive scene, with both recall and comprehension
+    available.'
+  values:
+    pace_control: system-paced
+    expertise: novice
+    complexity: high
+    content_field: science-engineering-mathematics
+    medium: virtual-reality
+    words_explain_picture: true
+    hearing_access: can-follow-speech
+    outcome: conceptual-understanding
+    captions_policy: off-by-default
+    learner_test: transfer-or-explanation
+  expect:
+    narrate-system-paced: evidence-supported-in-scope
+    keep-words-printed: excluded
+    reduce-or-optional-narration-for-experts: excluded
+    pilot-both-vr-channels: evidence-supported-in-scope
+    provide-captions-route: excluded
+    keep-key-terms-not-verbatim: evidence-supported-in-scope
+- id: withheld-brief
+  label: Invented test brief withholding pace, expertise, content, medium, access, outcome and learner test.
+  values: {}
+  expect:
+    narrate-system-paced: elicit
+    keep-words-printed: elicit
+    reduce-or-optional-narration-for-experts: elicit
+    pilot-both-vr-channels: elicit
+    provide-captions-route: elicit
+    keep-key-terms-not-verbatim: elicit
+criterion:
+  match:
+  - outcome
+  - learner_test
+  values:
+    learner_test:
+    - transfer-or-explanation
+  source:
+    anchor: Default design, while the dose is untested
+    quote: ideally a transfer or explanation question rather than recall of the words

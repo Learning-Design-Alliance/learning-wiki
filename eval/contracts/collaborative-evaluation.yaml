@@ -1,0 +1,649 @@
+# Contract view of patterns/collaborative-evaluation.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: collaborative-evaluation
+view: pattern/collaborative-evaluation
+role: operation
+revision: e8675c630953bfb8a83c7a7727e07f58252f7f8a
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling learners `novice`.
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Record prior knowledge of the domain the objects come from, age band, language of instruction and any status
+        or friendship differences in the groups.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace-clinical`)
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: '`single-session` or `days-weeks`'
+  reference_status:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - defensible-reference
+    - no-reference
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether a defensible reference judgment exists for it
+  object_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - source
+    - draft
+    - proposal
+    - solution
+    - performance
+    source:
+      anchor: Description and scope
+      quote: an object to evaluate (sources, drafts, proposals, solutions, performances)
+  criteria_status:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - given
+    - co-constructed
+    - learner-chosen
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Who writes them (given, co-constructed from contrasting exemplars, or left to learners)
+  criterion_complexity:
+    dimension: goal
+    premise: context
+    field: element_interactivity
+    local: true
+    domain:
+    - simple-objective
+    - subjective-complex
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether they are simple and objective (format, length, presence of a citation) or subjective and complex (quality
+        of reasoning, audience fit)
+  grade_dependence:
+    dimension: valued-goal
+    premise: constraint
+    field: valued_goal
+    local: true
+    domain:
+    - ratings-count
+    - formative-only
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'What the judgments are for: learning, or a grade.'
+  target:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - judgment-accuracy
+    - conceptual-understanding
+    - skill-performance
+    - general-achievement
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Which capability is the target: judging new work accurately against the criteria, explaining a judgment, improving
+        one''s own work, or the discussion skill of settling a disagreement by evidence.'
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - assessment-accuracy
+    - conceptual-understanding
+    - skill-performance
+    - general-achievement
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: An individual judgment of new, unseen objects scored against a reference (`assessment-accuracy`)
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: on `immediate-performance` or `delayed-retention`
+  learner_judgment:
+    dimension: outcome
+    premise: observation
+    field: outcome_class
+    local: true
+    domain:
+    - individual
+    - group
+    source:
+      anchor: Description and scope
+      quote: The intended change is in each learner's evaluative judgment
+  alone_check:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - new-object
+    - own-draft
+    - missing
+    source:
+      anchor: Sequence and conditional policy
+      quote: Each learner judges one new object, or revises their own draft against the same criteria.
+  quality_level:
+    dimension: outcome
+    premise: observation
+    field: score_range
+    local: true
+    domain:
+    - within-one-level
+    - two-or-more-levels
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: match the reference within one level on most criteria
+entry:
+  all:
+  - slot: reference_status
+    in:
+    - defensible-reference
+  - slot: criteria_status
+    in:
+    - given
+    - co-constructed
+    - learner-chosen
+  - slot: learner_judgment
+    in:
+    - individual
+constraints:
+  reference-for-calibration:
+    kind: normative
+    require:
+      slot: reference_status
+      in:
+      - defensible-reference
+    source:
+      anchor: Fitting the design to a situation
+      quote: Without one, the group can only agree with itself, and the step that corrects shared misjudgments disappears.
+  individual-outcome:
+    kind: normative
+    require:
+      slot: learner_judgment
+      in:
+      - individual
+    source:
+      anchor: Description and scope
+      quote: a group product is not
+actions:
+  present-object-and-criteria:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: reference_status
+        in:
+        - defensible-reference
+      - slot: criteria_status
+        in:
+        - given
+        - co-constructed
+      - slot: criterion_complexity
+        in:
+        - simple-objective
+        - subjective-complex
+    source:
+      anchor: Sequence and conditional policy
+      quote: Use two or three objects that differ in quality on the criteria; in early sessions these are anchor exemplars
+        whose quality the teacher has already judged. Give three or four criteria, each with a described level.
+    evidence:
+    - claim: rubrics-improve-peer-feedback-quality
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: criterion_complexity
+        in:
+        - subjective-complex
+    next_observation: Each learner's written judgment of one or two objects, with the criterion each reason rests on and their
+      confidence.
+  model-one-judgment:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: duration
+        in:
+        - days-weeks
+        - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use anchor exemplars with known quality, three or four criteria with described levels, teacher modelling each
+        session, and the reference comparison after every round
+    evidence:
+    - claim: self-assessment-accuracy-is-low-without-training
+      marker: ~M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: Given one strong and one weak example, can they say which is stronger and why, without help?
+  judge-alone:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - object_type
+      - criteria_status
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Each learner rates each object on each criterion and writes one reason that points to the object. No talk yet.
+    guard:
+      all:
+      - slot: reference_status
+        in:
+        - defensible-reference
+      - slot: learner_judgment
+        in:
+        - individual
+    source:
+      anchor: Sequence and conditional policy
+      quote: Each learner rates each object on each criterion and writes one reason that points to the object. No talk yet.
+    next_observation: Record each learner's alone rating and reason, per criterion.
+  reveal-and-compare:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_judgment
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Show all ratings at once before anyone speaks.
+    guard:
+      all:
+      - slot: learner_judgment
+        in:
+        - individual
+      - slot: reference_status
+        in:
+        - defensible-reference
+    source:
+      anchor: Sequence and conditional policy
+      quote: Show all ratings at once before anyone speaks. Discuss only the criteria where ratings differ by a level or more;
+        each side states the evidence in the object; the group records a judgment or a reasoned disagreement.
+    evidence:
+    - claim: peer-assessment-improves-performance
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - general-achievement
+    next_observation: Which criteria were discussed, who spoke first, what evidence was cited, and whether the group recorded
+      a judgment or reasoned disagreement.
+  compare-with-reference:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: reference_status
+        in:
+        - defensible-reference
+      - slot: learner_judgment
+        in:
+        - individual
+        - group
+    source:
+      anchor: Sequence and conditional policy
+      quote: The teacher gives the reference judgment and its reasons, and the class discusses where groups departed from
+        it and why.
+    evidence:
+    - claim: peer-discussion-improves-conceptual-understanding
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    next_observation: Departure from the reference and the class's account of it.
+  check-each-learner-alone:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - alone_check
+      - target
+      - reference_status
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Each learner judges one new object, or revises their own draft against the same criteria. Score the judgment
+          against the reference, or the revision on the rubric.
+    guard:
+      all:
+      - slot: reference_status
+        in:
+        - defensible-reference
+      - slot: alone_check
+        in:
+        - new-object
+        - own-draft
+      - slot: learner_judgment
+        in:
+        - individual
+    source:
+      anchor: Sequence and conditional policy
+      quote: Each learner judges one new object, or revises their own draft against the same criteria. Score the judgment
+        against the reference, or the revision on the rubric.
+    evidence:
+    - claim: rubrics-improve-student-work
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: target
+        in:
+        - skill-performance
+    - claim: peer-assessment-benefits-assessor
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: target
+        in:
+        - skill-performance
+    next_observation: Reobserve each learner's judgment of a new object, or revision of own work, at the stated horizon.
+  use-lateral-reading:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: object_type
+        in:
+        - source
+      - slot: setting
+        in:
+        - classroom
+        - online-instructor-led
+        - online-self-paced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Make leaving the site to check who is behind it and what others say (lateral reading) the criterion
+    evidence:
+    - claim: civic-online-reasoning-instruction-improves-evaluation
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: object_type
+        in:
+        - source
+    next_observation: Compare what each member found off the page.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner's alone judgment of new objects matches the reference within one level on most criteria in two consecutive
+      sessions. This is a local criterion, not a general mastery claim.
+    records:
+    - alone_check: new-object
+      quality_level: within-one-level
+      learner_judgment: individual
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use a neighbouring configuration when no reference exists or the aim is a contested position.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page leaves the response-dependent branch as an untested design proposal.
+  decline:
+    kind: decline
+    asserts_criterion: false
+    note: The learner-valued goal may disagree with the designer objective.
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Move on when a learner's alone judgments of new objects match the reference within one level on most criteria
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: Keep a learner on anchor exemplars, with modelling, while their judgments sit two or more levels from the reference.
+  note: Across sessions (four to six sessions over a unit, proposed; untested); the page gives proposed thresholds but does
+    not establish a mandatory stop rule.
+diagnoses:
+- observation: The group's judgment matches the reference, but a member's alone judgment of a new object does not
+  rivals:
+  - the agreement was adopted rather than reached
+  - the learner can justify the group rating but misjudges new work
+  - the learner lacks criterion knowledge
+  discriminating: Ask that member to justify the group's rating on one criterion from the object; compare their step 3 rating
+    with the group's.
+  source:
+    anchor: Sequence and conditional policy
+    quote: The group's judgment matches the reference, but a member's alone judgment of a new object does not
+- observation: Ratings converge quickly on the first or most confident view
+  rivals:
+  - final ratings track one member rather than the evidence
+  - the group reached agreement without accuracy
+  - a dominant voice shaped the judgment
+  discriminating: Compare step 3 ratings with the group's final rating; check who spoke first.
+  source:
+    anchor: Sequence and conditional policy
+    quote: If final ratings track one member rather than the evidence, reveal ratings simultaneously, rotate who speaks first,
+      and require one piece of evidence per rating.
+- observation: Learners agree with each other but not with the reference
+  rivals:
+  - the criterion is ambiguous
+  - the group shares a misconception about quality
+  - the reference judgment is being applied differently
+  discriminating: Ask which criterion the group read differently, and show one anchor at the disputed level.
+  source:
+    anchor: Sequence and conditional policy
+    quote: If the criterion is ambiguous, rewrite it with a described level and an anchor. If the group shares a misconception
+      about quality, model a judgment on that criterion.
+- observation: Judgments are generic ("good", "clear") with no evidence from the object
+  rivals:
+  - the criterion is beyond learners' domain knowledge
+  - the learner cannot identify evidence in the object
+  - the criterion is too broad
+  discriminating: Ask for the line, figure or feature that earned the rating.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask for the line, figure or feature that earned the rating.
+gaps:
+- No claim in this wiki tests collaborative evaluation as such.
+- The group comparison and the thresholds are local choices to observe, not settled ones.
+- The page does not provide a settled dose beyond four to six proposed sessions over a unit.
+- The page does not establish whether judging together and comparing with a reference improves later alone judgments more
+  than judging alone with the same reference.
+- The page does not establish the time cost of group discussion.
+- The page does not provide a general stop rule for the response-dependent policy.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: postsecondary novices evaluate online sources in a classroom, with a defensible reference,
+    formative-only ratings, a new-object individual check, and conceptual-judgment accuracy as the target.'
+  values:
+    expertise: novice
+    population_band: postsecondary
+    setting: classroom
+    duration: days-weeks
+    reference_status: defensible-reference
+    object_type: source
+    criteria_status: given
+    criterion_complexity: subjective-complex
+    grade_dependence: formative-only
+    target: judgment-accuracy
+    outcome: assessment-accuracy
+    timing: delayed
+    learner_judgment: individual
+    alone_check: new-object
+    quality_level: within-one-level
+  expect:
+    present-object-and-criteria: evidence-supported-in-scope
+    model-one-judgment: evidence-supported-in-scope
+    judge-alone: untested-default
+    reveal-and-compare: extrapolated
+    compare-with-reference: extrapolated
+    check-each-learner-alone: extrapolated
+    use-lateral-reading: evidence-supported-in-scope
+- id: no-reference-brief
+  label: 'Invented opposing test brief: learners evaluate a contested proposal without a defensible reference judgment.'
+  values:
+    expertise: intermediate
+    population_band: postsecondary
+    setting: classroom
+    duration: single-session
+    reference_status: no-reference
+    object_type: proposal
+    criteria_status: given
+    criterion_complexity: subjective-complex
+    grade_dependence: formative-only
+    target: conceptual-understanding
+    outcome: conceptual-understanding
+    timing: immediate
+    learner_judgment: individual
+    alone_check: new-object
+  expect:
+    present-object-and-criteria: refuse
+    model-one-judgment: refuse
+    judge-alone: refuse
+    reveal-and-compare: refuse
+    compare-with-reference: refuse
+    check-each-learner-alone: refuse
+    use-lateral-reading: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner expertise, object, criteria, reference, setting, target, outcome and
+    individual check.
+  values: {}
+  expect:
+    present-object-and-criteria: elicit
+    model-one-judgment: elicit
+    judge-alone: elicit
+    reveal-and-compare: elicit
+    compare-with-reference: elicit
+    check-each-learner-alone: elicit
+    use-lateral-reading: elicit
+- id: high-stakes-brief
+  label: 'Invented opposing test brief: peer ratings count towards marks, so collaborative evaluation is kept formative and
+    individual judgments are assessed instead.'
+  values:
+    expertise: advanced
+    population_band: adult-workplace
+    setting: online-instructor-led
+    duration: days-weeks
+    reference_status: defensible-reference
+    object_type: draft
+    criteria_status: given
+    criterion_complexity: subjective-complex
+    grade_dependence: ratings-count
+    target: skill-performance
+    outcome: skill-performance
+    timing: delayed
+    learner_judgment: individual
+    alone_check: own-draft
+  expect:
+    present-object-and-criteria: evidence-supported-in-scope
+    model-one-judgment: excluded
+    judge-alone: untested-default
+    reveal-and-compare: extrapolated
+    compare-with-reference: extrapolated
+    check-each-learner-alone: extrapolated
+    use-lateral-reading: excluded
+criterion:
+  match:
+  - target
+  - outcome
+  - alone_check
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: Name the one the assessment will weigh.

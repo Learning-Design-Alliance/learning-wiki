@@ -1,0 +1,427 @@
+# Contract view of patterns/simulate-then-authenticate.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: simulate-then-authenticate
+view: pattern/simulate-then-authenticate
+role: operation
+revision: 83ffa417e2d0bdb6c9421beefe0771e83d116df1
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - can-predict
+    - cannot-predict
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What learners can predict or explain about the experiment before any simulation: a short written prediction
+        is the cheapest observation.'
+  goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - complex-skill
+    - principle
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A `concept` to be understood, a `procedure` to be carried out, a `skill` such as handling instruments, or judgement
+        about when a model can be trusted.
+  real_access:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - on-site
+    - remote-access
+    - home-kit
+    - none
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether the real experiment is on-site, remote-access or a home kit
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-self-paced`, `online-instructor-led`, `workplace`)
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - skill-performance
+    - immediate-performance
+    - delayed-retention
+    - learning-time
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: a prediction compared with a result, a skills test or rater-scored task, a theory test, an unprompted real-instrument
+        task, and the horizon (`immediate` or `delayed`).
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` or `delayed`)
+  simulation_practice:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - logged
+    - not-logged
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Logging run counts is cheap, and nothing says what number is enough.
+  reconcile_data:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - both-data-sets
+    - backup-data
+    - no-data
+    - unknown
+    source:
+      anchor: Description and scope
+      quote: They finish by comparing the two data sets and explaining any discrepancy.
+constraints:
+  real-run-or-data:
+    kind: normative
+    require:
+      slot: real_access
+      in:
+      - on-site
+      - remote-access
+      - home-kit
+    source:
+      anchor: Elements and limits
+      quote: This pattern fits experiments where a simulation of the same system exists and a real run, or at least real data,
+        is obtainable.
+actions:
+  sequence-four-phases:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - learner_start
+      - simulation_practice
+      - reconcile_data
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Use the prompts to bring out the assumptions of the model.
+    guard:
+      all:
+      - slot: goal
+        in:
+        - concept
+        - procedure
+        - complex-skill
+        - principle
+      - slot: real_access
+        in:
+        - on-site
+        - remote-access
+        - home-kit
+      - slot: reconcile_data
+        in:
+        - both-data-sets
+        - backup-data
+    source:
+      anchor: Description and scope
+      quote: ground in theory → simulate → authenticate on the real experiment → reconcile simulated and real data
+    next_observation: A prediction, simulated runs, a real run or labelled backup data, and an explanation of discrepancies.
+  keep-real-phase-after-immediate-gain:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: horizon
+        in:
+        - immediate
+      - slot: real_access
+        in:
+        - on-site
+        - remote-access
+        - home-kit
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep a short real or remote run, and test again after a delay
+    evidence:
+    - claim: simulation-advantage-immediate-not-sustained
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: horizon
+        in:
+        - immediate
+    next_observation: Give a delayed question on the same concept.
+  count-simulation-practice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - simulation_practice
+      when: during
+      reactive: true
+      source:
+        anchor: Choosing configurations from evidence
+        quote: It supports making simulation practice visible and countable, not setting a particular number.
+    guard:
+      all:
+      - slot: goal
+        in:
+        - procedure
+        - complex-skill
+      - slot: simulation_practice
+        in:
+        - logged
+    source:
+      anchor: Fitting the design to a situation
+      quote: Count simulation practice attempts and keep a rated real-task assessment at the end
+    evidence:
+    - claim: doubled-practice-attempts-correlate-with-skills-scores
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    next_observation: A rated real-task assessment at the end.
+  add-live-briefing:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-instructor-led
+      - slot: real_access
+        in:
+        - on-site
+        - remote-access
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add a short live briefing before the real-lab phase
+    evidence:
+    - claim: onlabs-skype-satisfaction-arcs-positive
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - online-instructor-led
+    next_observation: Ask learners what the real experiment should show before the real-lab phase.
+  offer-labelled-backup-data:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: real_access
+        in:
+        - none
+      - slot: reconcile_data
+        in:
+        - no-data
+    source:
+      anchor: Sequence and conditional policy
+      quote: Offer a backup data set so the reconcile phase can go ahead, and say plainly that it is not a real run.
+    evidence:
+    - claim: home-experiment-kits-met-critical-learning-goals
+      marker: ~M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: real_access
+        in:
+        - home-kit
+    next_observation: A written comparison that labels the backup data as not a real run.
+exits:
+  completed-reconcile:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: 'A local criterion: the learner compares the simulated and real or labelled backup data and explains discrepancies.'
+    records:
+    - reconcile_data: both-data-sets
+    - reconcile_data: backup-data
+  no-real-data:
+    kind: alternate_route
+    asserts_criterion: false
+    note: The reconcile phase may use a labelled backup data set, but it is not a real run.
+  delayed-recheck:
+    kind: continue
+    asserts_criterion: false
+    note: Continue to a delayed observation.
+  unavailable:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page gives no number of runs that is enough and no general stop rule for repeating the experiment.
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: written comparison per experiment, due before the next one starts.
+diagnoses:
+- observation: Simulated and real data agree and students write "it worked"
+  rivals:
+  - the model genuinely predicts the real result
+  - the real run was not independent
+  - students have not explained the model's assumptions
+  discriminating: Ask for one reason the real data should differ from the simulation, and for the noise or error source in
+    the real run.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask for one reason the real data should differ from the simulation, and for the noise or error source in the real
+      run.
+- observation: Real data depart from the simulation and students blame their own error
+  rivals:
+  - a real model limit
+  - a real error
+  - an unrecognised assumption of the simulation
+  discriminating: Ask what the simulation leaves out, and compare repeated real runs.
+  source:
+    anchor: Sequence and conditional policy
+    quote: The departure may be a real model limit or a real error; the comparison alone cannot say which.
+- observation: Strong simulation work but weak real-instrument handling
+  rivals:
+  - too little practice
+  - too little guidance
+  - a transfer problem from simulation to real equipment
+  discriminating: Give a short unprompted task on the real equipment.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Give a short unprompted task on the real equipment.
+gaps:
+- No claim in this wiki tests the four-phase sequence as a whole.
+- No claim compares simulate-then-authenticate with the reverse order or with real-only or simulation-only versions of the
+  same course.
+- The dose and the support-fading schedule are untested proposals.
+- Nothing says what number of simulation runs is enough.
+- The page gives no general threshold for agreement or discrepancy between simulated and real data.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a classroom physics experiment with a concept goal, remote real-lab access, logged simulation
+    practice, and a delayed outcome.'
+  values:
+    learner_start: cannot-predict
+    goal: concept
+    real_access: remote-access
+    setting: classroom
+    outcome: conceptual-understanding
+    horizon: delayed
+    simulation_practice: logged
+    reconcile_data: both-data-sets
+  expect:
+    sequence-four-phases: untested-default
+    keep-real-phase-after-immediate-gain: excluded
+    count-simulation-practice: excluded
+    add-live-briefing: excluded
+    offer-labelled-backup-data: excluded
+- id: skill-online-brief
+  label: 'Invented opposing test brief: an online-instructor-led technical programme with a procedure goal, remote access,
+    logged practice, and a skill-performance outcome.'
+  values:
+    learner_start: can-predict
+    goal: procedure
+    real_access: remote-access
+    setting: online-instructor-led
+    outcome: skill-performance
+    horizon: delayed
+    simulation_practice: logged
+    reconcile_data: both-data-sets
+  expect:
+    sequence-four-phases: untested-default
+    keep-real-phase-after-immediate-gain: excluded
+    count-simulation-practice: evidence-supported-in-scope
+    add-live-briefing: evidence-supported-in-scope
+    offer-labelled-backup-data: excluded
+- id: immediate-real-access-brief
+  label: 'Invented test brief: a classroom experiment with an immediate outcome and real equipment available.'
+  values:
+    learner_start: can-predict
+    goal: concept
+    real_access: on-site
+    setting: classroom
+    outcome: immediate-performance
+    horizon: immediate
+    simulation_practice: not-logged
+    reconcile_data: both-data-sets
+  expect:
+    sequence-four-phases: untested-default
+    keep-real-phase-after-immediate-gain: evidence-supported-in-scope
+    count-simulation-practice: excluded
+    add-live-briefing: excluded
+    offer-labelled-backup-data: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner observation, goal, access, setting, outcome, horizon, practice record
+    and data status.
+  values: {}
+  expect:
+    sequence-four-phases: elicit
+    keep-real-phase-after-immediate-gain: elicit
+    count-simulation-practice: elicit
+    add-live-briefing: elicit
+    offer-labelled-backup-data: elicit
+criterion:
+  match:
+  - goal
+  - outcome
+  - horizon
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: Designer objective | A `concept` to be understood, a `procedure` to be carried out, a `skill` such as handling
+      instruments, or judgement about when a model can be trusted.

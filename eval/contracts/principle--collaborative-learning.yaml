@@ -1,0 +1,519 @@
+# Contract view of principles/collaborative-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--collaborative-learning
+view: principle/collaborative-learning
+role: principle
+revision: ad94e3cb6426a0e77069369644dc095fac222ea2
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_eligibility:
+    dimension: learner-state
+    premise: constraint
+    field: learner_start
+    local: true
+    domain:
+    - can-participate
+    - cannot-participate
+    source:
+      anchor: Conditional relationship
+      quote: For learners who can already take part in the target task
+  target:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - own-understanding
+    - shared-product
+    - collaboration-itself
+    source:
+      anchor: Fitting the design to a situation
+      quote: is the target each member's own understanding, a shared product, or collaboration itself?
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - principle
+    - complex-skill
+    source:
+      anchor: Conditional relationship
+      quote: concepts, principles and complex skills more than verbal associations
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: is the group work synchronous in a room or asynchronous online?
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    source:
+      anchor: Fitting the design to a situation
+      quote: is this one session or recurring work over several weeks?
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: The synthesis evidence comes from school and undergraduate classrooms
+  individual_measure:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Observation, state and explanation
+      quote: None of them is an observation of any member's understanding.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - general-achievement
+    - conceptual-understanding
+    - delayed-retention
+    - skill-performance
+    source:
+      anchor: Conditional relationship
+      quote: raise individually measured understanding
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Fitting the design to a situation
+      quote: at a later test
+  group_size:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - pair-or-three
+    - four-or-more
+    source:
+      anchor: Fitting the design to a situation
+      quote: Default to pairs or threes; in groups of four or more, rotate who does each step so every member does every step.
+constraints:
+  individual-understanding-check:
+    kind: normative
+    require:
+      slot: individual_measure
+      in:
+      - present
+    source:
+      anchor: Observation, state and explanation
+      quote: A group product, a group's report of its own success and a member's satisfaction are observations about the group
+        or about feelings. None of them is an observation of any member's understanding.
+actions:
+  joint-explaining-task:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: learner_eligibility
+        in:
+        - can-participate
+      - slot: target
+        in:
+        - own-understanding
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+        - complex-skill
+      - slot: individual_measure
+        in:
+        - present
+      - slot: setting
+        in:
+        - classroom
+      - slot: duration
+        in:
+        - days-weeks
+        - term-plus
+    source:
+      anchor: Fitting the design to a situation
+      quote: Put small-group work on tasks that need explaining and comparing alongside instruction, rather than instruction
+        alone; expect a programme-level gain, not one for every learner
+    evidence:
+    - claim: collaborative-learning-improves-outcomes
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - pre-k-12
+          - postsecondary
+        - slot: setting
+          in:
+          - classroom
+        - slot: duration
+          in:
+          - days-weeks
+          - term-plus
+        - slot: outcome
+          in:
+          - general-achievement
+    - claim: small-group-learning-improves-stem-achievement
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - postsecondary
+        - slot: setting
+          in:
+          - classroom
+        - slot: duration
+          in:
+          - days-weeks
+          - term-plus
+        - slot: outcome
+          in:
+          - general-achievement
+    next_observation: Record each member's individual response before and after the group task.
+  individual-explanation-recheck:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - individual_measure
+      - outcome
+      - timing
+      when: after
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: After the group task, ask each member alone for the explanation, straight away and again later, on changed
+          wording
+    guard:
+      all:
+      - slot: target
+        in:
+        - own-understanding
+      - slot: individual_measure
+        in:
+        - present
+      - slot: timing
+        in:
+        - delayed
+    source:
+      anchor: Fitting the design to a situation
+      quote: do not let the group's answer stand for it
+    evidence:
+    - claim: personal-construction-required-stable-conceptual-change
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        all:
+        - slot: target
+          in:
+          - own-understanding
+        - slot: outcome
+          in:
+          - conceptual-understanding
+          - delayed-retention
+        - slot: timing
+          in:
+          - delayed
+    - claim: high-equality-mutuality-not-sufficient-conceptual-change
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: target
+          in:
+          - own-understanding
+        - slot: outcome
+          in:
+          - conceptual-understanding
+    next_observation: Ask each member individually, straight after the group task and again later, for the explanation on
+      matched and changed wording.
+  explicit-online-interaction:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: target
+        in:
+        - own-understanding
+      - slot: individual_measure
+        in:
+        - present
+    source:
+      anchor: Fitting the design to a situation
+      quote: Plan the interaction explicitly (shared task, deadlines for responding to each other); do not expect a role or
+        reward scheme alone to raise achievement
+    evidence:
+    - claim: interdependence-type-no-achievement-effect-asynchronous
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+    - claim: collaboration-interest-belonging-worse-online
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+    next_observation: Check each member's confidence in taking part online, not only the product.
+  small-group-rotation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: group_size
+        in:
+        - four-or-more
+      - slot: individual_measure
+        in:
+        - present
+    source:
+      anchor: Fitting the design to a situation
+      quote: in groups of four or more, rotate who does each step so every member does every step
+    evidence:
+    - claim: mixed-courses-and-small-groups-strongest-cps-effects
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: group_size
+        in:
+        - pair-or-three
+        - four-or-more
+    - claim: large-group-size-limited-participation-confidence
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: group_size
+        in:
+        - four-or-more
+    next_observation: Record who does each step and each member's individual response.
+  one-session-individual-before-after:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: duration
+        in:
+        - single-session
+      - slot: individual_measure
+        in:
+        - present
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep the joint task to one question with an individual answer before and after; do not expect the multi-week
+        effect
+    next_observation: Compare the individual answer before and after the one-question joint task.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Each member independently explains the target on the stated individual check and later check. This is a local criterion,
+      not a guarantee of benefit.
+    records:
+    - target: own-understanding
+      individual_measure: present
+      timing: delayed
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue the recurring group work while recording individual responses.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: A group product, self-report or satisfaction observation does not settle individual understanding.
+  revise-model:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Revise the interpretation when matched individual outcomes do not show the expected difference.
+diagnoses:
+- observation: The group reaches a correct shared explanation; some members later revert to their earlier idea
+  rivals:
+  - Shared understanding was carried by one member
+  - The member followed the talk but did not reconstruct it personally
+  - The later probe is worded differently from the group task
+  discriminating: Ask each member individually, straight after the group task and again later, for the explanation on matched
+    and changed wording; record who proposed each step in the group.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask each member individually, straight after the group task and again later, for the explanation on matched and
+      changed wording; record who proposed each step in the group.
+- observation: Talk is balanced and on task, but individual gains are uneven
+  rivals:
+  - Participation was equal but not about the same reasoning
+  - Members differed in prerequisite knowledge
+  - One member's gain came from explaining, another's loss from deferring
+  discriminating: Compare each member's pre- and post-task individual response; probe prerequisite knowledge individually;
+    note who explained and who accepted explanations.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare each member's pre- and post-task individual response; probe prerequisite knowledge individually; note who
+      explained and who accepted explanations.
+- observation: Members quickly settle on the same answer
+  rivals:
+  - They were convinced by reasons
+  - They deferred to a partner to agree
+  - They converged on the same sources without weighing them
+  discriminating: Ask each member for an answer, a confidence rating and a reason alone before and after the exchange; record
+    whether a change followed a reason.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask each member for an answer, a confidence rating and a reason alone before and after the exchange; record whether
+      a change followed a reason.
+gaps:
+- The page does not establish an optimal group size.
+- The page does not establish composition as a causal determinant of individual learning.
+- The page does not give a general stop rule for recurring collaborative work.
+- The page does not forecast a single session, an adult workplace team, an online group or a particular learner.
+- The page does not provide a universal dose, threshold or individual probability of benefit.
+- The page does not establish that group satisfaction or a group product demonstrates individual understanding.
+briefs:
+- id: full-brief
+  label: 'Invented test case: a postsecondary classroom course running several weeks, with concept learning, an individual
+    delayed measure, and groups of two or three.'
+  values:
+    learner_eligibility: can-participate
+    target: own-understanding
+    knowledge_type: concept
+    setting: classroom
+    duration: days-weeks
+    population_band: postsecondary
+    individual_measure: present
+    outcome: general-achievement
+    timing: delayed
+    group_size: pair-or-three
+  expect:
+    joint-explaining-task: evidence-supported-in-scope
+    individual-explanation-recheck: extrapolated
+    explicit-online-interaction: excluded
+    small-group-rotation: excluded
+    one-session-individual-before-after: excluded
+- id: shared-product-brief
+  label: 'Invented opposing test case: a classroom group project judged by a shared product, without an individual understanding
+    measure.'
+  values:
+    learner_eligibility: can-participate
+    target: shared-product
+    knowledge_type: concept
+    setting: classroom
+    duration: days-weeks
+    population_band: postsecondary
+    individual_measure: absent
+    outcome: general-achievement
+    timing: immediate
+    group_size: four-or-more
+  expect:
+    joint-explaining-task: refuse
+    individual-explanation-recheck: refuse
+    small-group-rotation: refuse
+    explicit-online-interaction: refuse
+    one-session-individual-before-after: refuse
+- id: withheld-brief
+  label: Invented test case withholding the learner eligibility, target, knowledge type, setting, duration, outcome, measure
+    and group size.
+  values: {}
+  expect:
+    joint-explaining-task: elicit
+    individual-explanation-recheck: elicit
+    explicit-online-interaction: elicit
+    small-group-rotation: elicit
+    one-session-individual-before-after: elicit
+- id: online-brief
+  label: 'Invented test case: an online-self-paced asynchronous group with an individual achievement measure and explicit
+    deadlines for responding.'
+  values:
+    learner_eligibility: can-participate
+    target: own-understanding
+    knowledge_type: principle
+    setting: online-self-paced
+    duration: days-weeks
+    population_band: postsecondary
+    individual_measure: present
+    outcome: general-achievement
+    timing: delayed
+    group_size: pair-or-three
+  expect:
+    explicit-online-interaction: evidence-supported-in-scope
+    joint-explaining-task: excluded
+    individual-explanation-recheck: extrapolated
+    small-group-rotation: excluded
+    one-session-individual-before-after: excluded
+criterion:
+  match:
+  - target
+  - outcome
+  - timing
+  - individual_measure
+  values:
+    target:
+    - own-understanding
+    individual_measure:
+    - present
+  source:
+    anchor: Objective and learner-valued goal
+    quote: The designer may want each member to be able to explain the idea independently a week later.

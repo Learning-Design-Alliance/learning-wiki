@@ -1,0 +1,30 @@
+{
+  "about": "One record per claim: {id, f}. Each row in f is one coded result (evidence cell) of one evidence entry. Read through scripts/build_claim_index.py expand(). '?' means the study's text available does not say.",
+  "row": [
+    "entry",
+    "variable",
+    "outcome",
+    "timing",
+    "direction",
+    "design",
+    "setting",
+    "duration",
+    "age",
+    "expertise",
+    "knowledge_type",
+    "population_band",
+    "quote_ok",
+    "basis",
+    "effects"
+  ],
+  "effect_row": [
+    "metric",
+    "value",
+    "ci",
+    "in_page"
+  ],
+  "population_band": "derived by rule from the coded age and the entry's own words, not coded by a model; 'unknown' where they do not say (the vocabulary's spelling)",
+  "effects": "parsed as printed from the cell's effect text; no conversion; in_page 1 when the number is in the claim page's evidence entry",
+  "coder": "scripts/code_evidence_axes.py; each record names its model and prompt digest under 'coder' from 2026-12-19; earlier records name none (the default then was openai/gpt-5.6-luna)",
+  "agreement": "eval/claim-index/AGREEMENT.md"
+}

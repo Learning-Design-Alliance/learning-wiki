@@ -6,6 +6,7 @@ are read from the live pages; the page-identity cases use a small synthetic wiki
     python3 scripts/test_contract_view.py
 """
 import copy
+import json
 import itertools
 import shutil
 import sys
@@ -234,6 +235,149 @@ class Negative(unittest.TestCase):
                   "action": "full-example-then-problem",
                   "bindings": {"task_structure": "structured", "example_checked": "checked", "first_response": "weak-reasoning"}}
         self.assertTrue(any("does not link" in p for p in CV.instantiate(c, design)))
+
+
+class Issue717(unittest.TestCase):
+    """The follow-up review (issue #717): premises, activity and observation roles, scope-aware composition,
+    the decision menu with edit-time consequences, and stopping."""
+
+    # 1. premises and counterexamples
+    def test_unknown_guard_returns_minimal_sufficient_premises_and_a_counterexample(self):
+        c = FIXTURES["worked-examples"]
+        row = CV.decide(c, brief(c, "withheld-brief"))["actions"]["full-example-then-problem"]
+        self.assertEqual(row["category"], "elicit")
+        sets = row["premises"]["sufficient"]
+        self.assertIn({"example_checked": "checked", "first_response": "weak-reasoning"}, sets)
+        self.assertIn({"example_checked": "checked", "first_response": "not-started"}, sets)
+        for a, b in itertools.permutations(sets, 2):          # inclusion-minimal: none contains another
+            self.assertFalse(all(b.get(k) == v for k, v in a.items()), (a, b))
+        ce = row["premises"]["counterexample"]
+        self.assertFalse(CV.holds(c["actions"]["full-example-then-problem"]["guard"], {"task_structure": "structured", **ce}))
+
+    def test_an_assumed_or_defaulted_observation_does_not_settle_a_hard_guard(self):
+        c = FIXTURES["worked-examples"]
+        b = copy.deepcopy(brief(c, "full-brief"))
+        for pv in ("assumption", "public-default", "elicited"):
+            b["provenance"] = {"first_response": pv}
+            rec = CV.decide(c, b)
+            self.assertEqual(rec["actions"]["full-example-then-problem"]["category"], "elicit", pv)
+            self.assertIn("first_response", rec["actions"]["full-example-then-problem"]["set_aside"])
+        b["provenance"] = {"first_response": "observed"}
+        self.assertEqual(CV.decide(c, b)["actions"]["full-example-then-problem"]["category"], "evidence-supported-in-scope")
+
+    def test_a_default_may_fill_a_choice_slot(self):
+        c = FIXTURES["worked-examples"]
+        b = copy.deepcopy(brief(c, "full-brief"))
+        b["provenance"] = {"timing": "public-default", "duration": "elicited"}
+        self.assertEqual(CV.decide(c, b)["actions"]["full-example-then-problem"]["category"], "evidence-supported-in-scope")
+
+    def test_conflicting_brief_still_refuses_when_set_aside(self):
+        c = FIXTURES["worked-examples"]
+        b = {"values": {"first_response": "mastered"}, "provenance": {"first_response": "assumption"}}
+        self.assertEqual(CV.decide(c, b)["actions"]["full-example-then-problem"]["category"], "refuse")
+
+    # 2. roles of activities and observations
+    def test_activity_roles_and_reactive_reads_are_declared(self):
+        we = FIXTURES["worked-examples"]["actions"]["elicit-first-attempt"]
+        self.assertEqual(set(we["roles"]), {"informational", "instructional"})
+        self.assertTrue(we["observation"]["reactive"])
+        self.assertEqual(we["observation"]["when"], "before")
+        bad = copy.deepcopy(FIXTURES["worked-examples"])
+        bad["actions"]["elicit-first-attempt"]["observation"].pop("reactive")
+        self.assertTrue(any("reactive" in e for e in CV.validate(bad)[0]))
+        bad["actions"]["elicit-first-attempt"]["roles"] = ["motivational"]
+        self.assertTrue(any("roles" in e for e in CV.validate(bad)[0]))
+
+    def test_same_response_different_evidence_scope(self):
+        c = FIXTURES["worked-examples"]
+        nov = CV.decide(c, brief(c, "full-brief"))["actions"]["full-example-then-problem"]
+        mid = CV.decide(c, brief(c, "intermediate-weak-brief"))["actions"]["full-example-then-problem"]
+        self.assertEqual((nov["guard"], mid["guard"]), ("true", "true"))
+        self.assertEqual((nov["category"], mid["category"]), ("evidence-supported-in-scope", "extrapolated"))
+
+    def test_read_without_action_refuses_while_feedback_and_reobservation_is_supported(self):
+        f = FIXTURES["formative-assessment"]
+        self.assertTrue(all(r["category"] == "refuse" for r in CV.decide(f, brief(f, "no-next-action-brief"))["actions"].values()))
+        row = CV.decide(f, brief(f, "full-brief"))["actions"]["recall-check-with-corrective-feedback"]
+        self.assertEqual(row["category"], "evidence-supported-in-scope")
+        self.assertTrue(row["next_observation"])
+
+    # 3. composition without composed claims
+    def test_workflow_passes_but_the_criterion_claim_is_not_transported(self):
+        r = CV.compose(FIXTURES["worked-examples"], "met_local_criterion", FIXTURES["mastery-learning"])
+        self.assertEqual(r["verdict"], "true")
+        self.assertEqual(r["claims"]["transport"], "unknown")
+        self.assertEqual(set(r["claims"]["fields"]), {"target", "horizon"})
+
+    def test_matched_criterion_transports_and_an_altered_one_does_not(self):
+        m = FIXTURES["mastery-learning"]
+        rec = {"response_task": "new-representative", "assistance": "access-aids", "aid_status": "known",
+               "target": "unit-3", "horizon": "delayed"}
+        a = {"contract": "x", "exits": {"e": {"asserts_criterion": True, "records": [rec]}}}
+        r = CV.compose(a, "e", m)
+        self.assertEqual((r["verdict"], r["claims"]["transport"]), ("true", "matched"))   # an access aid is permitted
+        a["exits"]["e"]["records"] = [{**rec, "response_task": "repeated-item"}]
+        self.assertEqual(CV.compose(a, "e", m)["claims"]["transport"], "mismatched")
+        self.assertEqual(CV.compose(m, "advanced_at_limit", m)["claims"]["transport"], "none")
+
+    def test_a_fixed_sequence_contrast_is_not_transported_to_an_adaptive_branch(self):
+        c = copy.deepcopy(FIXTURES["worked-examples"])
+        c["actions"]["full-example-then-problem"]["history_dependent"] = True
+        row = CV.decide(c, brief(c, "full-brief"))["actions"]["full-example-then-problem"]
+        self.assertEqual(row["category"], "extrapolated")
+        self.assertTrue(row["qualifications"])
+        c["actions"]["full-example-then-problem"]["evidence"][1]["design"] = "adaptive"
+        self.assertEqual(CV.decide(c, brief(c, "full-brief"))["actions"]["full-example-then-problem"]["category"],
+                         "evidence-supported-in-scope")
+
+    # 4. decision menu and edit-time consequences
+    def test_menu_offers_feasible_alternatives_with_provenance_not_a_ranking(self):
+        c = FIXTURES["worked-examples"]
+        m = CV.menu(c, brief(c, "withheld-brief"))
+        names = [x["action"] for x in m["candidates"]]
+        self.assertGreater(len(names), 1)
+        self.assertNotIn("best", json.dumps(m).lower().replace("not a best action", ""))
+        for x in m["candidates"]:
+            self.assertIn(x["category"], {"elicit", "untested-default", "extrapolated", "evidence-supported-in-scope"})
+            self.assertIn("read", x)
+        full = CV.menu(c, brief(c, "full-brief"))
+        self.assertNotIn("fade-steps-across-unit", [x["action"] for x in full["candidates"]])   # excluded is not offered
+
+    def test_edit_flags_lost_evidence_and_how_to_restore_it(self):
+        c = FIXTURES["worked-examples"]
+        before = brief(c, "full-brief")
+        after = copy.deepcopy(before)
+        after["values"]["timing"] = "delayed"
+        r = CV.consequences(c, before, after)["actions"]["full-example-then-problem"]
+        self.assertIn("worked-example-problem-sequences", r["no_longer_applies"])
+        self.assertIn("lower-prior-knowledge-learners-score-higher-with-full-than-completion-worked-examples", r["still_applies"])
+        self.assertEqual(r["restore_with"]["worked-example-problem-sequences"], {"timing": ["immediate"]})
+
+    def test_an_edit_to_an_irrelevant_field_invalidates_nothing(self):
+        c = FIXTURES["worked-examples"]
+        before = brief(c, "full-brief")
+        after = copy.deepcopy(before)
+        after["values"]["aids_defined"] = "undefined"
+        for r in CV.consequences(c, before, after)["actions"].values():
+            self.assertEqual(r["no_longer_applies"], [])
+            self.assertEqual(r["before"], r["after"])
+
+    # 5. stopping
+    def test_stop_kinds_are_distinct_and_a_limit_is_not_criterion_met(self):
+        m = FIXTURES["mastery-learning"]
+        st = CV.decide(m, brief(m, "full-brief"))["stopping"]
+        self.assertEqual({x["kind"] for x in st["stops"]}, {"sufficient-evidence", "budget-or-consent", "advance-with-gap"})
+        self.assertTrue(next(x for x in st["stops"] if x["kind"] == "advance-with-gap")["requires"])
+        self.assertFalse(m["exits"]["advanced_at_limit"]["asserts_criterion"])
+        for cid in ("worked-examples", "formative-assessment"):        # no stop rule on the page: the gap stays
+            st = CV.decide(FIXTURES[cid], {"values": {}})["stopping"]
+            self.assertTrue(st["nontermination_possible"])
+            self.assertEqual(st["stops"], [])
+
+    def test_an_unknown_stop_kind_is_refused(self):
+        bad = copy.deepcopy(FIXTURES["mastery-learning"])
+        bad["loop"]["stops"][0]["kind"] = "good-enough"
+        self.assertTrue(any("stops" in e for e in CV.validate(bad)[0]))
 
 
 if __name__ == "__main__":

@@ -1,0 +1,552 @@
+# Contract view of patterns/professional-vision-development-through-video-analysis.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: professional-vision-development-through-video-analysis
+view: pattern/professional-vision-development-through-video-analysis
+role: operation
+revision: bb04c1eedc67adc95709094c6377b5c02a451235
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling learners `novice` or `advanced`.
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Description and scope
+      quote: Much of it comes from preservice or university teachers, with one study of preschool teacher candidates.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-self-paced`, `online-instructor-led`, `workplace`)
+  goal_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - principle
+    - complex-skill
+    - metacognitive-strategy
+    - '?'
+    source:
+      anchor: Elements and limits
+      quote: The pattern is scoped to training what learners notice and how they interpret classroom events.
+  target:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - noticing
+    - reasoning
+    - changed-practice
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether the target is **noticing** (what is seen), **reasoning** (how it is interpreted with concepts), or changed
+        practice
+  video_source:
+    dimension: conditions
+    premise: choice
+    field: setting
+    local: true
+    domain:
+    - provided
+    - peers
+    - own
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: where the video comes from (provided, peers', own)
+  support_level:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - high
+    - reduced
+    - none
+    source:
+      anchor: Sequence and conditional policy
+      quote: Early sessions would show the framework in view, give events pre-marked and include expert commentary. Later
+        sessions would use unmarked episodes, no framework card, no commentary and then the learner's own footage.
+  sessions:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - one-two
+    - six
+    - more-than-six
+    source:
+      anchor: Fitting the design to a situation
+      quote: Only one or two sessions are available
+  outcome_measure:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - noticing-score
+    - reasoning-score
+    - own-video-rubric
+    - later-teaching
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Scored written or oral analyses of unseen clips, with noticing and reasoning scored separately.
+  criterion:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - local-threshold
+    - no-threshold
+    source:
+      anchor: Sequence and conditional policy
+      quote: Practise until agreement with expert coding reaches a threshold you set locally.
+  consent_privacy:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - checked
+    - unchecked
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Also check consent and privacy rules for recording and showing learners' own lessons before step 6.
+entry:
+  all:
+  - slot: target
+    in:
+    - noticing
+    - reasoning
+    - changed-practice
+  - slot: outcome_measure
+    in:
+    - noticing-score
+    - reasoning-score
+    - own-video-rubric
+    - later-teaching
+  - slot: consent_privacy
+    in:
+    - checked
+constraints:
+  own-footage-consent:
+    kind: normative
+    require:
+      slot: consent_privacy
+      in:
+      - checked
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Also check consent and privacy rules for recording and showing learners' own lessons before step 6.
+actions:
+  orient-framework:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: target
+        in:
+        - noticing
+        - reasoning
+      - slot: support_level
+        in:
+        - high
+        - reduced
+    source:
+      anchor: Sequence and conditional policy
+      quote: Present the dimensions (for example forms of discussion, or classroom management and instructional support) with
+        one short, concrete illustration each.
+    next_observation: Record how learners describe a clip before and after, so the framework's effect on attention can be
+      seen.
+  model-expert-analysis:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: target
+        in:
+        - noticing
+        - reasoning
+      - slot: support_level
+        in:
+        - high
+        - reduced
+    observation:
+      reads:
+      - support_level
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Show an expert analysing classroom video, with the analysis skill paired with the content it illustrates.
+    source:
+      anchor: Choosing configurations from evidence
+      quote: Treat the Model phase as the weakest-supported phase, and see whether a no-example variant does as well.
+    evidence:
+    - claim: modeling-videos-prompts-no-additional-vision-gains
+      marker: -M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    - claim: double-content-examples-hindered-noticing-reasoning
+      marker: -M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    next_observation: Compare outcomes against a no-example variant or an earlier cohort.
+  compare-contrasting-cases:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: target
+        in:
+        - noticing
+        - reasoning
+      - slot: goal_type
+        in:
+        - concept
+        - principle
+    observation:
+      reads:
+      - target
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask learners, alone or in pairs, to list differences before labels are given, then to say which clip is better
+          and why.
+    source:
+      anchor: Choosing configurations from evidence
+      quote: Together these support the Compare phase for discussion features, in one small sample.
+    evidence:
+    - claim: blair2024-noticing-time-subject-focus-interaction
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    - claim: blair2024-ranking-values-vs-noticing
+      marker: ~W
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    next_observation: Record the ranking and the reasons separately.
+  diagnose-novel-episodes:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    guard:
+      all:
+      - slot: target
+        in:
+        - noticing
+        - reasoning
+      - slot: outcome_measure
+        in:
+        - noticing-score
+        - reasoning-score
+      - slot: criterion
+        in:
+        - local-threshold
+    observation:
+      reads:
+      - target
+      - outcome_measure
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: They identify and interpret them against the framework and then compare with an expert analysis.
+    source:
+      anchor: Sequence and conditional policy
+      quote: Practise until agreement with expert coding reaches a threshold you set locally.
+    next_observation: Score noticing and reasoning apart and chart agreement with expert coding.
+  synthesize-written-principles:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: target
+        in:
+        - reasoning
+      - slot: outcome_measure
+        in:
+        - reasoning-score
+    observation:
+      reads:
+      - target
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask learners to state, in writing, general principles from the cases they have distinguished, and to test each
+          on a clip not yet seen.
+    source:
+      anchor: Choosing configurations from evidence
+      quote: This suggests the Synthesize phase should involve writing or annotation, not video alone.
+    evidence:
+    - claim: stage2-synthesis-annotation-and-writing-gains-video-only-null
+      marker: ~M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    next_observation: Collect the written principles and their application to an unseen clip.
+  transfer-own-recorded-practice:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    guard:
+      all:
+      - slot: video_source
+        in:
+        - own
+      - slot: consent_privacy
+        in:
+        - checked
+      - slot: target
+        in:
+        - noticing
+        - reasoning
+        - changed-practice
+    observation:
+      reads:
+      - video_source
+      - target
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Learners record a lesson or episode, analyse it with the framework, and where feasible give a stimulated-recall
+          account of what they were thinking.
+    source:
+      anchor: Sequence and conditional policy
+      quote: Use a coding form such as [GSA coding forms and teaching-behavior profiles] if the objective is a profile of
+        teaching behaviour.
+    next_observation: Compare the stimulated-recall account with coding of the lesson video itself.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Agreement with expert coding reaches a threshold set locally; this is not evidence that the whole sequence or later
+      teaching changed.
+  continue:
+    kind: continue
+    asserts_criterion: false
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page gives a local threshold for Diagnose practice but no general stop rule for the six-phase sequence.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Practise until agreement with expert coding reaches a threshold you set locally.
+diagnoses:
+- observation: Written analyses describe mainly the teacher and miss what students are doing or not doing
+  rivals:
+  - attention remains teacher-focused
+  - student contributions or absences are not being noticed
+  - the framework has not shifted attention
+  discriminating: Code each note for whether its subject is the teacher or students, as a pre/post comparison
+  source:
+    anchor: Sequence and conditional policy
+    quote: Code each note for whether its subject is the teacher or students, as a pre/post comparison
+- observation: Reasoning with framework concepts improves but incidents noticed do not
+  rivals:
+  - reasoning improved without noticing improvement
+  - the selected incidents were not detected
+  - the scoring instruments do not separate noticing and reasoning
+  discriminating: Score the number of predefined incidents noticed separately from the quality of interpretation
+  source:
+    anchor: Sequence and conditional policy
+    quote: Score the number of predefined incidents noticed separately from the quality of interpretation
+- observation: Many Diagnose sessions but agreement with experts stops rising
+  rivals:
+  - a practice plateau has been reached
+  - the episodes do not provide a new demand
+  - the support or comparison is not changing
+  discriminating: Chart agreement per session
+  source:
+    anchor: Sequence and conditional policy
+    quote: Chart agreement per session
+gaps:
+- The page leaves the threshold for agreement with expert coding to a local decision.
+- The page gives no stop rule for the whole six-phase sequence.
+- The fading policy is an untested proposal.
+- The session dose is an untested proposal.
+- No claim in this wiki tests the six-phase sequence as a whole, the order of the phases, or the Diagnose phase as a distinct
+  step.
+- No claim in this wiki tests the effect of the whole unit on later teaching.
+- The page does not state a general number of episodes or a general fading schedule.
+- The page does not provide evidence about other professions or school-age learners.
+briefs:
+- id: full-brief
+  label: 'Invented test case: postsecondary preservice teachers in an online-self-paced setting, targeting noticing and reasoning
+    with separate scores, a local threshold, and checked consent.'
+  values:
+    expertise: novice
+    population_band: postsecondary
+    setting: online-self-paced
+    goal_type: concept
+    target: noticing
+    video_source: provided
+    support_level: high
+    sessions: six
+    outcome_measure: noticing-score
+    criterion: local-threshold
+    consent_privacy: checked
+  expect:
+    orient-framework: untested-default
+    model-expert-analysis: evidence-supported-in-scope
+    compare-contrasting-cases: evidence-supported-in-scope
+    diagnose-novel-episodes: untested-default
+    synthesize-written-principles: excluded
+    transfer-own-recorded-practice: excluded
+- id: opposing-brief
+  label: 'Invented opposing test case: learners analyse their own recorded workplace teaching with unchecked consent and the
+    intended outcome is later teaching.'
+  values:
+    expertise: advanced
+    population_band: adult-workplace
+    setting: workplace-clinical
+    goal_type: complex-skill
+    target: changed-practice
+    video_source: own
+    support_level: none
+    sessions: more-than-six
+    outcome_measure: later-teaching
+    criterion: no-threshold
+    consent_privacy: unchecked
+  expect:
+    orient-framework: refuse
+    model-expert-analysis: refuse
+    compare-contrasting-cases: refuse
+    diagnose-novel-episodes: refuse
+    synthesize-written-principles: refuse
+    transfer-own-recorded-practice: refuse
+- id: withheld-brief
+  label: Invented test case withholding the learner population, target, video source, support, outcome, criterion and consent
+    status.
+  values: {}
+  expect:
+    orient-framework: elicit
+    model-expert-analysis: elicit
+    compare-contrasting-cases: elicit
+    diagnose-novel-episodes: elicit
+    synthesize-written-principles: elicit
+    transfer-own-recorded-practice: elicit
+- id: short-concept-brief
+  label: 'Invented test case: one or two sessions for a postsecondary concept goal, using provided video to shift interpretations
+    rather than claiming changed noticing.'
+  values:
+    expertise: novice
+    population_band: postsecondary
+    setting: online-instructor-led
+    goal_type: concept
+    target: reasoning
+    video_source: provided
+    support_level: high
+    sessions: one-two
+    outcome_measure: reasoning-score
+    criterion: local-threshold
+    consent_privacy: checked
+  expect:
+    orient-framework: untested-default
+    model-expert-analysis: evidence-supported-in-scope
+    compare-contrasting-cases: evidence-supported-in-scope
+    diagnose-novel-episodes: untested-default
+    synthesize-written-principles: evidence-supported-in-scope
+    transfer-own-recorded-practice: excluded
+criterion:
+  match:
+  - target
+  - outcome_measure
+  - criterion
+  values:
+    target:
+    - noticing
+    - reasoning
+    outcome_measure:
+    - noticing-score
+    - reasoning-score
+    criterion:
+    - local-threshold
+  source:
+    anchor: Sequence and conditional policy
+    quote: Practise until agreement with expert coding reaches a threshold you set locally.

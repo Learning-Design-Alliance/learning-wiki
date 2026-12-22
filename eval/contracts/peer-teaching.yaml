@@ -1,0 +1,572 @@
+# Contract view of patterns/peer-teaching.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: peer-teaching
+view: pattern/peer-teaching
+role: operation
+revision: eab828bebf42da98a9cbd4389014a4a8bd7638cb
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - recorded
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Before pairing, give each learner one short task on the material alone
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Some learners are well ahead (`advanced`) or the school can use older pupils
+  studied_part:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    local: true
+    domain:
+    - met
+    - unstudied
+    source:
+      anchor: Fitting the design to a situation
+      quote: Teaching material one has studied helps the one teaching; teaching what one has not met passes on errors
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - complex-skill
+    - metacognitive-strategy
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A `concept`, a `procedure`, a reading skill (fluency, decoding, comprehension), or an interpretation.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace-clinical`)
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: '`single-session` or `days-weeks`'
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Effects in the claims differ for kindergarten, first grade, learners with learning disabilities, English learners
+        and older learners
+  correction_basis:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - key-or-criterion
+    - teacher-only
+    source:
+      anchor: Fitting the design to a situation
+      quote: is there an answer key or criterion the partner can check against?
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - near-transfer
+    - conceptual-understanding
+    - skill-performance
+    source:
+      anchor: Description and scope
+      quote: The intended change is in what each learner can do alone afterwards (`immediate-performance` on the taught `concept`,
+        `procedure` or reading skill)
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: An individual check on new items or a new passage, scored for each learner apart from the pair's work; immediate
+        or `delayed`
+  measure_alignment:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - new-material
+    - taught-material
+    - standardized-test
+    source:
+      anchor: Choosing configurations from evidence
+      quote: each learner's individual check, on new material, before and after
+  roles_trained:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - trained
+    - untrained
+    source:
+      anchor: Sequence and conditional policy
+      quote: Teach the roles once before relying on them
+entry:
+  all:
+  - slot: learner_start
+    in:
+    - recorded
+  - slot: studied_part
+    in:
+    - met
+  - slot: correction_basis
+    in:
+    - key-or-criterion
+constraints:
+  teach-only-studied-material:
+    kind: normative
+    require:
+      slot: studied_part
+      in:
+      - met
+    source:
+      anchor: Fitting the design to a situation
+      quote: Do not ask them to teach unstudied material.
+actions:
+  form-pairs:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_start
+      - expertise
+      when: before
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Use the starting task to pair learners so that each pair has one learner a little further along, and plan to
+          swap who leads.
+    guard:
+      all:
+      - slot: learner_start
+        in:
+        - recorded
+      - slot: expertise
+        in:
+        - mixed
+        - intermediate
+        - advanced
+    source:
+      anchor: Sequence and conditional policy
+      quote: Untested proposal; the tested programmes the claims describe pair learners for turn-taking
+    next_observation: Record what each learner can do unaided and whether each can read the material.
+  teach-roles:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - correction_basis
+      - roles_trained
+      when: before
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Model one exchange in front of the class with a deliberate error and the correction move
+    guard:
+      all:
+      - slot: roles_trained
+        in:
+        - untrained
+      - slot: correction_basis
+        in:
+        - key-or-criterion
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Give each role a card: the learner teaching states the step, gives an example and asks the partner to do it'
+    evidence:
+    - claim: structured-peer-tutoring-outperforms-unstructured
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - conceptual-understanding
+        - skill-performance
+    next_observation: Ask the partner to restate, attempt and ask one 'why'.
+  prepare-to-teach:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: studied_part
+        in:
+        - met
+      - slot: knowledge_type
+        in:
+        - concept
+        - procedure
+        - complex-skill
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Each learner studies their part and writes or marks what they will teach: the main idea or step, one example,
+        and the question they expect.'
+    evidence:
+    - claim: learning-by-teaching-improves-tutor-learning
+      marker: +S
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+        - skill-performance
+    next_observation: Record the main idea or step, one example and the expected question.
+  teach-responding-partner:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - studied_part
+      - correction_basis
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: the partner attempts the task or answers, and the learner teaching corrects with the scripted move
+    guard:
+      all:
+      - slot: studied_part
+        in:
+        - met
+      - slot: correction_basis
+        in:
+        - key-or-criterion
+      - slot: roles_trained
+        in:
+        - trained
+    source:
+      anchor: Sequence and conditional policy
+      quote: Teach with a partner who must respond (8–10 minutes per role).
+    evidence:
+    - claim: learning-by-teaching-improves-tutor-learning
+      marker: +S
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+        - skill-performance
+    - claim: peer-tutoring-improves-achievement
+      marker: +S
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - conceptual-understanding
+        - skill-performance
+    next_observation: Ask the partner for an attempt or answer, then record the correction and retry.
+  swap-roles:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      all:
+      - slot: roles_trained
+        in:
+        - trained
+      - slot: studied_part
+        in:
+        - met
+    source:
+      anchor: Sequence and conditional policy
+      quote: The learner who was taught now teaches the same or the next part.
+    next_observation: Record which learner teaches and which learner responds after the swap.
+  individual-check:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - outcome_timing
+      - measure_alignment
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: The pair's answer shows what the pair can do together, not what either can do alone.
+    guard:
+      all:
+      - slot: measure_alignment
+        in:
+        - new-material
+      - slot: outcome_timing
+        in:
+        - immediate
+        - delayed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Check each learner alone (5 minutes).
+    next_observation: Record each learner's individual check on new material, by date.
+  adult-route-for-nonresponse:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    guard:
+      all:
+      - slot: population_band
+        in:
+        - pre-k-12
+      - slot: outcome
+        in:
+        - immediate-performance
+        - conceptual-understanding
+    source:
+      anchor: Fitting the design to a situation
+      quote: Prefer one-to-one or small-group teaching by an adult for the skill they missed; keep the peer routine for practice,
+        not as the intervention.
+    evidence:
+    - claim: pals-mcmaster-comprehension-negative-effect
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    next_observation: Check whether the failure is on the same skill each time and whether the learner reads the material
+      accurately.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Each learner passes an individual check on new material. This is a local criterion, not a mastery certificate.
+    records:
+    - measure_alignment: new-material
+  continue:
+    kind: continue
+    asserts_criterion: false
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page gives an untested proposal for when a learner moves on, but no claim tests the doses, role swaps or hand-over
+    points.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: passes the individual check in two consecutive sessions moves to harder material
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: A learner who fails the individual check twice in a row is taken out of the pair for that part and taught by
+        an adult before rejoining.
+diagnoses:
+- observation: Pair answers correctly; one learner's individual check is wrong
+  rivals:
+  - the partner carried the reasoning
+  - the material is not yet learned
+  - the individual check differs from the pair task
+  discriminating: Ask that learner to teach the step back to the teacher; give a matched item with and then without the partner
+    present.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask that learner to teach the step back to the teacher; give a matched item with and then without the partner present.
+- observation: Both learners give the same wrong explanation
+  rivals:
+  - both started with the error
+  - the learner teaching passed the error on
+  - the correction key or criterion was unavailable
+  discriminating: 'Check each learner''s starting task: did both start with it?'
+  source:
+    anchor: Sequence and conditional policy
+    quote: 'Check each learner''s starting task: did both start with the error?'
+- observation: The learner teaching reads from the card or text; the partner only agrees
+  rivals:
+  - the exchange is recitation
+  - the partner has not studied the material
+  - the partner cannot answer without more accessible support
+  discriminating: Ask the partner a 'what if' question the text does not answer.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask the partner a "what if" question the text does not answer.
+- observation: Gains on taught passages or items but not on a new passage or a standardised test
+  rivals:
+  - the gain is specific to the taught material
+  - the individual check is not aligned with the intended capability
+  - the standardised test measures a different outcome
+  discriminating: Compare the individual check on taught and untaught material.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare the individual check on taught and untaught material.
+gaps:
+- The page leaves session lengths, the number of weeks, the point at which scripts are thinned, and the rule for when a learner
+  moves on untested.
+- The page does not establish whether peer teaching does better than an equal-time individual or adult-led alternative.
+- The page leaves the dose and horizon for a particular design to local choice.
+- The page leaves the correction key or criterion unspecified beyond asking whether one exists.
+- The page does not state a mastery threshold for the individual check.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a classroom days-weeks routine for intermediate learners who have met a procedure, with trained
+    roles, a correction key, new-material individual checks and immediate performance as the outcome.'
+  values:
+    learner_start: recorded
+    expertise: intermediate
+    studied_part: met
+    knowledge_type: procedure
+    setting: classroom
+    duration: days-weeks
+    population_band: pre-k-12
+    correction_basis: key-or-criterion
+    outcome: immediate-performance
+    outcome_timing: immediate
+    measure_alignment: new-material
+    roles_trained: trained
+  expect:
+    form-pairs: untested-default
+    teach-roles: excluded
+    prepare-to-teach: extrapolated
+    teach-responding-partner: extrapolated
+    swap-roles: untested-default
+    individual-check: untested-default
+    adult-route-for-nonresponse: extrapolated
+- id: adult-alternative-brief
+  label: 'Invented opposing test brief: a postsecondary workplace-clinical routine with a delayed skill-performance outcome
+    and no claim scope covering that population and setting.'
+  values:
+    learner_start: recorded
+    expertise: advanced
+    studied_part: met
+    knowledge_type: complex-skill
+    setting: workplace-clinical
+    duration: days-weeks
+    population_band: adult-workplace
+    correction_basis: key-or-criterion
+    outcome: skill-performance
+    outcome_timing: delayed
+    measure_alignment: new-material
+    roles_trained: trained
+  expect:
+    form-pairs: untested-default
+    teach-roles: excluded
+    prepare-to-teach: evidence-supported-in-scope
+    teach-responding-partner: extrapolated
+    swap-roles: untested-default
+    individual-check: untested-default
+    adult-route-for-nonresponse: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner starting observation, studied status, correction basis, outcome and measurement.
+  values: {}
+  expect:
+    form-pairs: elicit
+    teach-roles: elicit
+    prepare-to-teach: elicit
+    teach-responding-partner: elicit
+    swap-roles: elicit
+    individual-check: elicit
+    adult-route-for-nonresponse: elicit
+- id: unstudied-material-brief
+  label: 'Invented opposing test brief: novice learners are meeting the material for the first time and no learner has studied
+    the part.'
+  values:
+    learner_start: recorded
+    expertise: novice
+    studied_part: unstudied
+    knowledge_type: concept
+    setting: classroom
+    duration: single-session
+    population_band: pre-k-12
+    correction_basis: key-or-criterion
+    outcome: immediate-performance
+    outcome_timing: immediate
+    measure_alignment: new-material
+    roles_trained: untrained
+  expect:
+    form-pairs: refuse
+    teach-roles: refuse
+    prepare-to-teach: refuse
+    teach-responding-partner: refuse
+    swap-roles: refuse
+    individual-check: refuse
+    adult-route-for-nonresponse: refuse
+criterion:
+  match:
+  - outcome
+  - outcome_timing
+  - measure_alignment
+  values:
+    measure_alignment:
+    - new-material
+  source:
+    anchor: Sequence and conditional policy
+    quote: Check each learner alone (5 minutes). A new passage, two new items, or a one-sentence explanation in writing, without
+      the partner.

@@ -1,0 +1,459 @@
+# Contract view of patterns/declared-use-process-assessment.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: declared-use-process-assessment
+view: pattern/declared-use-process-assessment
+role: operation
+revision: 9c827a69410cfa131467e63d2d902ceb4299c9ed
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_starting_point:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - can-do-without-ai
+    - cannot-do-without-ai
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: What learners can already do in the domain without AI, and how they have judged AI output before.
+  ai_terms:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - task-specific-permission
+    - permission-level-only
+    - unstated
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Which functions the brief permits and which it rules out, stated per activity
+  task_redesign:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - redesigned
+    - unchanged
+    source:
+      anchor: Sequence and conditional policy
+      quote: Redesign the task if needed, so the declared terms are not a permission level stuck onto an unchanged task.
+  process_record:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - versioned-drafts-and-raw-log
+    - summary-only
+    - missing
+    source:
+      anchor: Sequence and conditional policy
+      quote: Students submit versioned drafts and the raw record of prompts and AI responses, not a tidied summary.
+  critique_present:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - adopt-adapt-reject-with-reasons
+    - agreement-only
+    - missing
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Students comment on the AI-generated answers: accuracy, what they adopted, adapted or rejected, and why.'
+  external_check:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - source-check-present
+    - source-check-missing
+    source:
+      anchor: Sequence and conditional policy
+      quote: Require a reason for each decision and at least one check against a source outside the AI.
+  checkpoint:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - human-mediated
+    - absent
+    - recorded-reflection-only
+    source:
+      anchor: Description and scope
+      quote: Finally a human-mediated checkpoint (targeted oral questions or an in-class task) checks that the student can
+        do what the documented process claims.
+  objective:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - complex-skill
+    - metacognitive-strategy
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What the cycle certifies: a `concept` understood, a `procedure` carried out, a `skill` demonstrated, or the
+        judgement to use AI well.'
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-self-paced`, `online-instructor-led`, `workplace`)
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` at the checkpoint or `delayed`)
+  stakes:
+    dimension: valued-goal
+    premise: context
+    field: valued_goal
+    local: true
+    domain:
+    - low-stakes
+    - high-stakes
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the stakes of the mark
+  verification_capacity:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - every-student-check
+    - sampled-check
+    - insufficient
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Staff time per student, whether sampling is acceptable, and whether any outcome must be certified without AI.
+  unaided_checkpoint_performance:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - does-what-process-claims
+    - does-not-do-what-process-claims
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Check individually, with a human present, that the student can do what the process claims.
+actions:
+  declare-task-specific-terms:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: ai_terms
+        in:
+        - task-specific-permission
+      - slot: task_redesign
+        in:
+        - redesigned
+    source:
+      anchor: Sequence and conditional policy
+      quote: Before the task is released, state in the brief which AI functions are permitted and which are not, and why each
+        rule follows from the intended outcome.
+    next_observation: Compare the declaration with the brief and the student's declared starting point.
+  document-versioned-process:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - process_record
+      when: after
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Students submit versioned drafts and the raw record of prompts and AI responses, not a tidied summary.
+    guard:
+      slot: process_record
+      in:
+      - versioned-drafts-and-raw-log
+    source:
+      anchor: Sequence and conditional policy
+      quote: Students submit versioned drafts and the raw record of prompts and AI responses, not a tidied summary.
+    next_observation: Compare each declaration with the log and drafts.
+  require-critique-and-external-check:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - critique_present
+      - external_check
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Require a reason for each decision and at least one check against a source outside the AI.
+    guard:
+      all:
+      - slot: critique_present
+        in:
+        - adopt-adapt-reject-with-reasons
+      - slot: external_check
+        in:
+        - source-check-present
+    source:
+      anchor: Choosing configurations from evidence
+      quote: Together these support asking for critique and an external check explicitly, and not expecting them to appear
+        on their own.
+    evidence:
+    - claim: critical-evaluation-of-ai-outputs-increased-unevenly
+      marker: ~M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: critique_present
+        in:
+        - adopt-adapt-reject-with-reasons
+    - claim: verification-routines-ethical-self-regulation
+      marker: +W
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: external_check
+        in:
+        - source-check-present
+    next_observation: Ask the student to name one thing the AI got wrong or one alternative they rejected, and check it against
+      a source.
+  verify-individual-mastery:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - checkpoint
+      - unaided_checkpoint_performance
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Check individually, with a human present, that the student can do what the process claims.
+    guard:
+      all:
+      - slot: checkpoint
+        in:
+        - human-mediated
+      - slot: verification_capacity
+        in:
+        - every-student-check
+        - sampled-check
+      - slot: unaided_checkpoint_performance
+        in:
+        - does-what-process-claims
+    source:
+      anchor: Sequence and conditional policy
+      quote: Use targeted oral questions about decisions in their own drafts or critique, or a short in-class task of the
+        same kind.
+    next_observation: Record what the student says or does unaided at the checkpoint.
+  redesign-unchanged-task:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: ai_terms
+        in:
+        - permission-level-only
+      - slot: task_redesign
+        in:
+        - unchanged
+    source:
+      anchor: Fitting the design to a situation
+      quote: Redesign the task around the intended outcome first, then write the permitted functions for it
+    evidence:
+    - claim: aias-retrofit-validity-risk-compliance-layer
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: task_redesign
+        in:
+        - unchanged
+    next_observation: Record the intended outcome and the task-specific permitted functions.
+exits:
+  verified_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The checkpoint observation supports the local criterion for what the process claims; the page says not to certify
+      mastery because the log looks thorough.
+    records:
+    - checkpoint: human-mediated
+      unaided_checkpoint_performance: does-what-process-claims
+  artefacts-without-checkpoint:
+    kind: unknown
+    asserts_criterion: false
+    note: Process artefacts alone do not show that the student learned.
+  separate-controlled-assessment:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Where an outcome must be certified without AI, use a separate controlled assessment.
+  sampled-or-triggered:
+    kind: continue
+    asserts_criterion: false
+    note: Sample students at random and add anyone whose artefacts and answers disagree.
+  capacity-limit:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: Checkpoint staff time exceeds capacity.
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Check individually, with a human present, that the student can do what the process claims.
+  - kind: budget-or-consent
+    source:
+      anchor: Sequence and conditional policy
+      quote: Later, sample students at random and add anyone whose artefacts and answers disagree.
+  note: The page gives no general attempt limit or stop rule for repeated teaching and re-checking.
+diagnoses:
+- observation: Artefacts are strong but checkpoint answers are weak
+  rivals:
+  - anxiety
+  - language
+  - format
+  - the student did not understand the documented process
+  discriminating: Ask a follow-up on a specific decision in the student's own draft. Compare with an earlier unaided piece
+    of work if one exists.
+  source:
+    anchor: Sequence and conditional policy
+    quote: A gap may reflect anxiety, language or format, so do not treat it as misconduct without another observation.
+- observation: Declarations are vague, identical across students, or do not match the logs
+  rivals:
+  - unclear permitted functions
+  - students misunderstood the declaration
+  - the declaration does not describe the logged use
+  discriminating: Compare each declaration with the log and drafts. Ask a few students what they took the permitted functions
+    to mean.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare each declaration with the log and drafts. Ask a few students what they took the permitted functions to
+      mean.
+- observation: Critique agrees with the AI throughout
+  rivals:
+  - confirmation-seeking
+  - lack of domain knowledge
+  - unexamined agreement
+  discriminating: Ask the student to name one thing the AI got wrong or one alternative they rejected, and check it against
+    a source.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask the student to name one thing the AI got wrong or one alternative they rejected, and check it against a source.
+gaps:
+- No claim tests Declared-Use Process Assessment as a whole, or the sequence of declaration, process record, critique and
+  checkpoint as a package.
+- No claim tests whether any phase improves learning or the validity of inferences about mastery.
+- The page gives proposed doses but no tested dose for declarations, logs, critique or checkpoints.
+- The page gives no general threshold for adequate critique, complete logs or checkpoint performance.
+- The page gives no general stop rule for repeated teaching and re-checking.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a redesigned classroom procedure task with task-specific AI terms, versioned drafts and raw
+    logs, critique with an external check, a human checkpoint, and sufficient verification capacity.'
+  values:
+    learner_starting_point: can-do-without-ai
+    ai_terms: task-specific-permission
+    task_redesign: redesigned
+    process_record: versioned-drafts-and-raw-log
+    critique_present: adopt-adapt-reject-with-reasons
+    external_check: source-check-present
+    checkpoint: human-mediated
+    objective: procedure
+    setting: classroom
+    outcome_timing: immediate
+    stakes: low-stakes
+    verification_capacity: every-student-check
+    unaided_checkpoint_performance: does-what-process-claims
+  expect:
+    declare-task-specific-terms: untested-default
+    document-versioned-process: untested-default
+    require-critique-and-external-check: evidence-supported-in-scope
+    verify-individual-mastery: untested-default
+    redesign-unchanged-task: excluded
+- id: output-only-brief
+  label: 'Invented opposing test brief: an unchanged high-stakes task with only a permission level, no process record, no
+    critique, and no human checkpoint.'
+  values:
+    ai_terms: permission-level-only
+    task_redesign: unchanged
+    process_record: summary-only
+    critique_present: agreement-only
+    external_check: source-check-missing
+    checkpoint: absent
+    objective: complex-skill
+    setting: online-self-paced
+    outcome_timing: delayed
+    stakes: high-stakes
+    verification_capacity: insufficient
+    unaided_checkpoint_performance: unknown
+  expect:
+    declare-task-specific-terms: excluded
+    document-versioned-process: excluded
+    require-critique-and-external-check: excluded
+    verify-individual-mastery: excluded
+    redesign-unchanged-task: evidence-supported-in-scope
+- id: withheld-brief
+  label: Invented test brief withholding the AI terms, task redesign, process record, critique, checkpoint, objective, stakes
+    and verification capacity.
+  values: {}
+  expect:
+    declare-task-specific-terms: elicit
+    document-versioned-process: elicit
+    require-critique-and-external-check: elicit
+    verify-individual-mastery: elicit
+    redesign-unchanged-task: elicit
+criterion:
+  match:
+  - objective
+  - outcome_timing
+  - checkpoint
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: 'What the cycle certifies: a `concept` understood, a `procedure` carried out, a `skill` demonstrated, or the judgement
+      to use AI well.'

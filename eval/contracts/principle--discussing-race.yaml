@@ -1,0 +1,585 @@
+# Contract view of principles/discussing-race.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--discussing-race
+view: principle/discussing-race
+role: principle
+revision: a6b90040f9fd05ee534236370d848f92d6d8aa9e
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  topic_race_relevance:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    local: true
+    domain:
+    - race-shapes-topic
+    - race-irrelevant-or-unstated
+    source:
+      anchor: Conditional relationship
+      quote: For learners studying a topic in which race shapes outcomes, policy, representation or experience
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` on the topic
+  learner_age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `child` (primary age)
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`adult-workplace` or professional training'
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - classroom
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`online-self-paced`, no facilitator present'
+  goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - analysis
+    - attitude-toward-a-group
+    - professional-skill
+    - willingness-to-speak
+    - later-conduct
+    source:
+      anchor: Fitting the design to a situation
+      quote: Analysis of a text or case, a change in attitudes toward a group, a professional skill
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Objective and learner-valued goal
+      quote: at a stated horizon
+  risk_distribution:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    local: true
+    domain:
+    - minority-risk-present
+    - no-minority-risk-stated
+    source:
+      anchor: Fitting the design to a situation
+      quote: who carries the risk
+  facilitator_prepared:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - prepared
+    - not-prepared
+    source:
+      anchor: Fitting the design to a situation
+      quote: A facilitator who cannot yet interrupt a harmful exchange
+  shared_object:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Anchor every discussion in a shared object
+  agreed_norms:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - agreed
+    - not-agreed
+    source:
+      anchor: Conditional relationship
+      quote: under norms the group has agreed
+  disclosure:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - optional
+    - required
+    source:
+      anchor: Conditional relationship
+      quote: with participation and personal disclosure kept optional
+  debrief:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Conditional relationship
+      quote: and a debrief afterwards
+  discussion_structure:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - structured
+    - unstructured
+    source:
+      anchor: Conditional relationship
+      quote: than either leaving race unnamed ("color-blind" or neutral treatment) or opening an unstructured conversation
+        and leaving it there
+constraints:
+  protect_learners_at_risk:
+    kind: normative
+    require:
+      all:
+      - slot: disclosure
+        in:
+        - optional
+      - slot: debrief
+        in:
+        - present
+    source:
+      anchor: Conditional relationship
+      quote: 'Learners from groups that carry more risk in the room should be no more exposed than others: not asked to speak
+        for a group, and not left with an unresolved exchange.'
+actions:
+  prepare_facilitator:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: facilitator_prepared
+      in:
+      - not-prepared
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Prepare the facilitator before the learners.
+    next_observation: the two or three exchanges they expect to be hardest
+  use_shared_object_and_written_entry:
+    status: untested
+    roles:
+    - instructional
+    observation:
+      reads:
+      - shared_object
+      - risk_distribution
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Give a private written entry before any public talk
+    guard:
+      all:
+      - slot: shared_object
+        in:
+        - present
+      - slot: disclosure
+        in:
+        - optional
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Anchor every discussion in a shared object.
+    next_observation: what in the shared object supports their reading
+  structure_discussion:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - discussion_structure
+      - shared_object
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Track who has spoken, who has gone silent after a particular remark, and where a misunderstanding is spreading
+    guard:
+      all:
+      - slot: discussion_structure
+        in:
+        - structured
+      - slot: shared_object
+        in:
+        - present
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Ask learners to say what in the shared object supports their reading.
+    evidence:
+    - claim: structured-discussion-methods-improve-comprehension
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: goal
+        in:
+        - analysis
+    next_observation: whether an analysis names a specific racial mechanism and the evidence for it
+  prompt_self_explanation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - goal
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: with the reasoning that leads to it
+    guard:
+      all:
+      - slot: goal
+        in:
+        - analysis
+      - slot: outcome_timing
+        in:
+        - immediate
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Making reasoning explicit is supported in general on immediate tests in other domains
+    evidence:
+    - claim: self-explanation-improves-conceptual-understanding
+      marker: ~S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome_timing
+        in:
+        - immediate
+    next_observation: what learners write in the private entry and debrief
+  respond_contingently:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - risk_distribution
+      - agreed_norms
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Track who has spoken, who has gone silent after a particular remark, and where a misunderstanding is spreading
+    guard:
+      all:
+      - slot: facilitator_prepared
+        in:
+        - prepared
+      - slot: agreed_norms
+        in:
+        - agreed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: slow down, return to the shared object, re-state the norm, or move to written response when an exchange turns
+        harmful
+    evidence:
+    - claim: contingent-scaffolding-improves-learning
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: goal
+        in:
+        - analysis
+    next_observation: which remarks are followed by silence or withdrawal
+  name_race_in_analysis:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: shared_object
+        in:
+        - present
+      - slot: goal
+        in:
+        - analysis
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: When talk slides to euphemism, name race plainly and invite the group to.
+    evidence:
+    - claim: colorblindness-blocks-distribution-discussion
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: goal
+        in:
+        - analysis
+    next_observation: whether the written entries name mechanisms the talk avoids
+  use_attitude_program:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: goal
+        in:
+        - attitude-toward-a-group
+      - slot: outcome_timing
+        in:
+        - delayed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use a sustained program (several weeks) of concrete accounts from members of the group plus discussion of variation
+        within the group and similarity across groups
+    evidence:
+    - claim: building-empathy-improves-intergroup-attitudes
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: goal
+        in:
+        - attitude-toward-a-group
+    next_observation: measure attitudes weeks later, and do not expect behavior to follow
+  postpone_open_talk:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: facilitator_prepared
+        in:
+        - not-prepared
+      - slot: shared_object
+        in:
+        - present
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: use a shared object and written responses only and postpone open whole-group talk
+    next_observation: what learners write in the private entry and debrief
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local analysis criterion, not evidence that the discussion relationship has been tested.
+    records:
+    - goal: analysis
+      shared_object: present
+      outcome_timing: immediate
+  unresolved_exchange:
+    kind: unknown
+    asserts_criterion: false
+    note: The page says not to end on an unresolved exchange.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use a written route, a case-based structure, or another linked design.
+  declined:
+    kind: decline
+    asserts_criterion: false
+    note: A learner may choose whether to join an affinity-group time.
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if one is unresolved, say when the group will return to it
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: when most learners can name, in writing, a specific racial mechanism in the case and the evidence for it
+  note: The page gives an arc over four to six sessions, but says its doses and thresholds are untested proposals.
+diagnoses:
+- observation: A learner who wrote a detailed private entry says nothing in the whole group
+  rivals:
+  - Risk of speaking in this group is higher for them
+  - They processed it in writing and have nothing to add
+  - Language or confidence in speaking
+  discriminating: Compare their written entry with the pair report; offer a written or pair route to contribute and see whether
+    they use it; ask privately, after the session, what would make it easier.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare their written entry with the pair report; offer a written or pair route to contribute and see whether they
+      use it; ask privately, after the session, what would make it easier.
+- observation: The discussion stays general ("everyone is equal", "we should treat people the same") and never names a mechanism
+  rivals:
+  - Learners hold a color-blind framing
+  - They do not yet know the mechanisms
+  - They are avoiding a risk
+  - The shared object does not show a mechanism
+  discriminating: Restate the point naming race and ask the group to say it too; give a shared object in which outcomes differ
+    by race and ask what explains it; check whether the written entries name mechanisms the talk avoids.
+  source:
+    anchor: Observation, state and explanation
+    quote: Restate the point naming race and ask the group to say it too; give a shared object in which outcomes differ by
+      race and ask what explains it; check whether the written entries name mechanisms the talk avoids.
+- observation: Heated exchange between two learners, then the group goes quiet
+  rivals:
+  - A harmful remark was made and not interrupted
+  - A genuine disagreement on the evidence
+  - A norm was broken and the group is waiting for the facilitator
+  discriminating: Name the norm, return to the shared object, give 3 minutes of private writing, then ask what the evidence
+    in the object says; read the debrief entries before the next session.
+  source:
+    anchor: Observation, state and explanation
+    quote: Name the norm, return to the shared object, give 3 minutes of private writing, then ask what the evidence in the
+      object says; read the debrief entries before the next session.
+gaps:
+- No claim in the wiki tests this relationship.
+- The page gives no tested dose or session count for the discussion.
+- The page gives no validated threshold for specific, better-evidenced analysis.
+- The page gives no tested stop rule for the four to six session arc.
+- The page gives no comparison evidence for harm to learners from groups carrying more risk.
+- The page does not establish whether immediate or later analysis is improved by this discussion design.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a prepared classroom facilitator uses a shared case, agreed norms, optional disclosure and
+    a closing debrief for analysis of how race operates.'
+  values:
+    topic_race_relevance: race-shapes-topic
+    learner_expertise: novice
+    learner_age: adult
+    population_band: postsecondary
+    setting: classroom
+    goal: analysis
+    outcome_timing: immediate
+    risk_distribution: minority-risk-present
+    facilitator_prepared: prepared
+    shared_object: present
+    agreed_norms: agreed
+    disclosure: optional
+    debrief: present
+    discussion_structure: structured
+  expect:
+    prepare_facilitator: excluded
+    use_shared_object_and_written_entry: untested-default
+    structure_discussion: evidence-supported-in-scope
+    prompt_self_explanation: evidence-supported-in-scope
+    respond_contingently: extrapolated
+    name_race_in_analysis: evidence-supported-in-scope
+    use_attitude_program: excluded
+    postpone_open_talk: excluded
+- id: unstructured-opposing-brief
+  label: 'Invented opposing test brief: race is left unnamed and the group opens an unstructured conversation without a debrief.'
+  values:
+    topic_race_relevance: race-shapes-topic
+    learner_expertise: novice
+    learner_age: adult
+    population_band: postsecondary
+    setting: classroom
+    goal: analysis
+    outcome_timing: immediate
+    risk_distribution: minority-risk-present
+    facilitator_prepared: prepared
+    shared_object: absent
+    agreed_norms: not-agreed
+    disclosure: required
+    debrief: absent
+    discussion_structure: unstructured
+  expect:
+    prepare_facilitator: refuse
+    use_shared_object_and_written_entry: refuse
+    structure_discussion: refuse
+    prompt_self_explanation: refuse
+    respond_contingently: refuse
+    name_race_in_analysis: refuse
+    use_attitude_program: refuse
+    postpone_open_talk: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the topic, learner group, goal, setting, preparation, norms, disclosure and debrief.
+  values: {}
+  expect:
+    prepare_facilitator: elicit
+    use_shared_object_and_written_entry: elicit
+    structure_discussion: elicit
+    prompt_self_explanation: elicit
+    respond_contingently: elicit
+    name_race_in_analysis: elicit
+    use_attitude_program: elicit
+    postpone_open_talk: elicit
+- id: no-debrief-brief
+  label: 'Invented opposing test brief: a structured classroom analysis has a shared object and optional disclosure but no
+    closing debrief.'
+  values:
+    topic_race_relevance: race-shapes-topic
+    learner_expertise: intermediate
+    learner_age: adult
+    population_band: adult-workplace
+    setting: workplace-clinical
+    goal: analysis
+    outcome_timing: immediate
+    risk_distribution: minority-risk-present
+    facilitator_prepared: prepared
+    shared_object: present
+    agreed_norms: agreed
+    disclosure: optional
+    debrief: absent
+    discussion_structure: structured
+  expect:
+    prepare_facilitator: refuse
+    use_shared_object_and_written_entry: refuse
+    structure_discussion: refuse
+    prompt_self_explanation: refuse
+    respond_contingently: refuse
+    name_race_in_analysis: refuse
+    use_attitude_program: refuse
+    postpone_open_talk: refuse
+criterion:
+  match:
+  - goal
+  - outcome_timing
+  - shared_object
+  source:
+    anchor: Objective and learner-valued goal
+    quote: The designer's objective is usually specific, evidence-based analysis of how race operates in the topic, at a stated
+      horizon

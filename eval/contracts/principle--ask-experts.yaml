@@ -1,0 +1,589 @@
+# Contract view of principles/ask-experts.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--ask-experts
+view: principle/ask-experts
+role: principle
+revision: 4206de357c938598544f10bc86c489f1c64be671
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: For a learner who is `novice` or `intermediate` on the task
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - metacognitive-strategy
+    source:
+      anchor: Conditional relationship
+      quote: The knowledge type is usually a `principle` or `complex-skill
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: the settings range from one-to-one tutoring to `classroom` office hours and `workplace-clinical` mentoring
+  attempt_available:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - can-attempt
+    - cannot-attempt
+    source:
+      anchor: Fitting the design to a situation
+      quote: A learner who cannot yet attempt the task needs a model before a consultation is useful
+  starting_response:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - stalls
+    - self-diagnoses
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: one who can already diagnose their own errors needs critique, not explanation
+  expert_access:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - live
+    - written
+    - none
+    source:
+      state: assumption
+      note: The page describes live, written and no-live-expert alternatives, but does not define expert access as a slot
+        with these domain values.
+  learner_explains_first:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Learner explains first.
+  support_response:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - contingent-ladder
+    - answer-first
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Respond on a ladder, smallest help first.
+  advice_applied:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - within-week
+    - later
+    - unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Apply within a week.
+  support_faded:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - fades
+    - remains
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Hand responsibility back across the series.
+  follow_up:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - planned
+    - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: The learner revises or attempts a comparable task within about a week (sooner for a single-session visit), and
+        brings the revision to the next consultation or submits it for brief written comment.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - near-transfer
+    - skill-performance
+    - conceptual-understanding
+    source:
+      anchor: Conditional relationship
+      quote: is expected to produce better unaided performance on that task (`immediate-performance`, `near-transfer`)
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `adult` professionals or trainees
+  social_cost:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - low
+    - high
+    source:
+      anchor: Conditional relationship
+      quote: whether the learner can ask at all without social cost
+entry:
+  all:
+  - slot: expertise
+    in:
+    - novice
+    - intermediate
+    - advanced
+  - slot: attempt_available
+    in:
+    - can-attempt
+  - slot: expert_access
+    in:
+    - live
+    - written
+  - slot: follow_up
+    in:
+    - planned
+actions:
+  learner-explains-first:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - attempt_available
+      - starting_response
+      - learner_explains_first
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: what they said when asked to explain it
+    guard:
+      all:
+      - slot: attempt_available
+        in:
+        - can-attempt
+      - slot: learner_explains_first
+        in:
+        - true
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: The expert opens by asking the learner to talk through their attempt and their reasoning at the point where it
+        stalled, before saying anything about it
+    evidence:
+    - claim: self-explanation-improves-conceptual-understanding
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    - claim: tutoring-effectiveness-comes-from-scaffolding-and-feedback
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+        - intermediate
+    next_observation: what the learner said when asked to explain it
+  contingent-help-ladder:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - starting_response
+      - support_response
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: A question that points at the decision; then a hint; then the expert thinking aloud through the same decision
+          on a parallel case, naming the cues they look at and the criteria they apply; a full explanation only if those fail.
+    guard:
+      all:
+      - slot: starting_response
+        in:
+        - stalls
+      - slot: support_response
+        in:
+        - contingent-ladder
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Respond on a ladder, smallest help first.
+    evidence:
+    - claim: contingent-scaffolding-improves-learning
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    - claim: tutoring-effectiveness-comes-from-scaffolding-and-feedback
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+        - intermediate
+    next_observation: which level of help was needed (question, hint, model, explanation)
+  critique-for-advanced:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - expertise
+      - starting_response
+      when: during
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: the learner presents work and their own critique, and the expert adds only what the learner missed
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: starting_response
+        in:
+        - self-diagnoses
+    source:
+      anchor: Fitting the design to a situation
+      quote: Drop the explanation and modelling steps; the learner presents work and their own critique
+    evidence:
+    - claim: expertise-reversal-effect
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - advanced
+    next_observation: the learner presents work and their own critique
+  workplace-model-then-observe:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - setting
+      - advice_applied
+      when: during
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: the mentor models the decision on one case, then observes the learner on the next and debriefs
+    guard:
+      all:
+      - slot: setting
+        in:
+        - workplace-clinical
+      - slot: population_band
+        in:
+        - adult-workplace
+    source:
+      anchor: Fitting the design to a situation
+      quote: Hold consultations on real cases from the learner's work
+    evidence:
+    - claim: mentor-modelling-strategies-transfer-mentee-behaviour-management
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - workplace-clinical
+    next_observation: what the next revision or attempt shows
+  apply-advice:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: advice_applied
+        in:
+        - within-week
+      - slot: follow_up
+        in:
+        - planned
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: The learner revises or attempts a comparable task within about a week
+    next_observation: what they tried and what stopped them
+  fade-responsibility:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      all:
+      - slot: support_faded
+        in:
+        - fades
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move a learner to the next stage when, on two consecutive consultations, they name the criterion the expert would
+        have applied before the expert does
+    next_observation: their revision deals with the previous points without further help
+  make-asking-safe:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: social_cost
+        in:
+        - high
+      - slot: expert_access
+        in:
+        - live
+        - written
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Ask for questions in writing or in small groups as well as aloud
+    next_observation: see whether questions appear
+exits:
+  unaided-performance:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: 'A local criterion: unaided performance on a representative task at the stated horizon, not evidence that expert
+      access itself caused the gain.'
+    records:
+    - outcome: immediate-performance
+      advice_applied: within-week
+      support_faded: fades
+  continue-consultation:
+    kind: continue
+    asserts_criterion: false
+    note: The page describes a series of consultations and a next consultation.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The page says that the explanations remain open rather than choosing the one whose name fits.
+  no-expert-route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: If no expert is available live, the page gives a recorded or written alternative.
+loop:
+  nontermination_possible: true
+  note: The page establishes no number of consultations in a series and no criterion for withdrawing the expert.
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move a learner to the next stage when, on two consecutive consultations, they name the criterion the expert would
+        have applied before the expert does
+  - kind: budget-or-consent
+    source:
+      anchor: What would revise this model?
+      quote: The present evidence establishes no length or frequency of consultation, no number of consultations in a series
+diagnoses:
+- observation: Nods and agrees, then the revision ignores the advice
+  rivals:
+  - Did not understand and did not say so
+  - understood but could not apply it
+  - did not value the change
+  discriminating: Before leaving, ask for the change in their own words; at the next meeting, ask what they tried and what
+    stopped them.
+  source:
+    anchor: Observation, state and explanation
+    quote: Before leaving, ask for the change in their own words; at the next meeting, ask what they tried and what stopped
+      them.
+- observation: Applies the advice to this piece of work but repeats the error on the next
+  rivals:
+  - Learned a fix, not the criterion behind it
+  - the next task looks different enough to hide the same decision
+  discriminating: Give a changed task where the same criterion applies and ask which of the expert's points is relevant before
+    they start.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a changed task where the same criterion applies and ask which of the expert's points is relevant before they
+      start.
+- observation: Returns with the same kind of question every time
+  rivals:
+  - Dependent on the expert's judgement
+  - the expert has been answering rather than prompting
+  - the task is too far beyond them
+  discriminating: Have them propose an answer first and rate their confidence; compare accuracy of proposals with and without
+    the expert's confirmation.
+  source:
+    anchor: Observation, state and explanation
+    quote: Have them propose an answer first and rate their confidence; compare accuracy of proposals with and without the
+      expert's confirmation.
+gaps:
+- No claim in the wiki tests access to an expert, as such, against no access, or compares ways of running a consultation.
+- The present evidence establishes no length or frequency of consultation, no number of consultations in a series, and no
+  criterion for withdrawing the expert.
+- The default arc's three to five consultations, 15–20 minutes each, and the two-consecutive-consultations threshold are untested
+  quantities.
+- No claim establishes that expert consultation improves delayed unaided performance.
+- No criterion is stated for how much help is the least help that works.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an intermediate workplace learner can attempt a real case, explains first, receives contingent
+    help, applies advice within a week, and responsibility fades.'
+  values:
+    expertise: intermediate
+    knowledge_type: principle
+    setting: workplace-clinical
+    attempt_available: can-attempt
+    starting_response: stalls
+    expert_access: live
+    learner_explains_first: true
+    support_response: contingent-ladder
+    advice_applied: within-week
+    support_faded: fades
+    follow_up: planned
+    outcome: near-transfer
+    population_band: adult-workplace
+    social_cost: low
+  expect:
+    learner-explains-first: evidence-supported-in-scope
+    contingent-help-ladder: extrapolated
+    workplace-model-then-observe: evidence-supported-in-scope
+    apply-advice: untested-default
+    fade-responsibility: untested-default
+    make-asking-safe: excluded
+- id: advanced-opposing-brief
+  label: 'Invented opposing test brief: an advanced learner already self-diagnoses errors and needs critique rather than explanation.'
+  values:
+    expertise: advanced
+    knowledge_type: complex-skill
+    setting: classroom
+    attempt_available: can-attempt
+    starting_response: self-diagnoses
+    expert_access: live
+    learner_explains_first: false
+    support_response: answer-first
+    advice_applied: later
+    support_faded: remains
+    follow_up: planned
+    outcome: immediate-performance
+    population_band: postsecondary
+    social_cost: low
+  expect:
+    learner-explains-first: excluded
+    contingent-help-ladder: excluded
+    critique-for-advanced: evidence-supported-in-scope
+    workplace-model-then-observe: excluded
+    apply-advice: excluded
+    fade-responsibility: excluded
+    make-asking-safe: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner's expertise, attempt, access, response, follow-through and outcome.
+  values: {}
+  expect:
+    learner-explains-first: elicit
+    contingent-help-ladder: elicit
+    critique-for-advanced: elicit
+    workplace-model-then-observe: elicit
+    apply-advice: elicit
+    fade-responsibility: elicit
+    make-asking-safe: elicit
+- id: no-follow-up-brief
+  label: 'Invented opposing test brief: the learner can consult an expert, but no revision, practice or reflection can follow.'
+  values:
+    expertise: novice
+    knowledge_type: principle
+    setting: classroom
+    attempt_available: can-attempt
+    starting_response: stalls
+    expert_access: live
+    learner_explains_first: true
+    support_response: contingent-ladder
+    advice_applied: unknown
+    support_faded: fades
+    follow_up: absent
+    outcome: near-transfer
+    population_band: postsecondary
+    social_cost: low
+  expect:
+    learner-explains-first: evidence-supported-in-scope
+    contingent-help-ladder: extrapolated
+    critique-for-advanced: excluded
+    workplace-model-then-observe: excluded
+    apply-advice: excluded
+    fade-responsibility: untested-default
+    make-asking-safe: excluded
+criterion:
+  match:
+  - outcome
+  - advice_applied
+  - support_faded
+  source:
+    anchor: Objective and learner-valued goal
+    quote: The designer's objective is usually better unaided performance on a representative task, with the learner able
+      to apply the criteria an expert would apply, at a stated horizon.

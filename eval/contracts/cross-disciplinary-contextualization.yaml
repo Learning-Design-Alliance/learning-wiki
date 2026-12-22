@@ -1,0 +1,606 @@
+# Contract view of patterns/cross-disciplinary-contextualization.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: cross-disciplinary-contextualization
+view: pattern/cross-disciplinary-contextualization
+role: operation
+revision: 0b8fa2889919daa042661129c7061570fd02787f
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  partner_discipline:
+    dimension: valued-goal
+    premise: context
+    field: valued_goal
+    local: true
+    domain:
+    - identified
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Which discipline, which faculty or practitioners will consult
+  partner_review:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: who can check partner-discipline content for accuracy
+  learner_partner_knowledge:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - known
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: What learners can say or do with partner-discipline content before the course
+  learner_link:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - seen
+    - not-seen
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether they see any link between the two fields
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - online-self-paced
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`)
+  course_duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: term length
+  objective:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - home-concept
+    - cross-disciplinary-reasoning
+    - skill
+    - attitude
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A home-discipline `concept`, a `skill` such as modeling, the ability to reason across the two disciplines, or
+        changed attitudes
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - conceptual-understanding
+    - near-transfer
+    - far-transfer
+    - skill-performance
+    - motivation-affect
+    - other
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The observation that will show it
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` within the course or `delayed` in a later course)
+  context_authenticity:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - authentic
+    - decorative
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: does solving it give "a deeper understanding of why the biological system behaves the way it does"?
+  unseen_context:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - included
+    - absent
+    source:
+      anchor: Sequence and conditional policy
+      quote: Include at least some items in a partner-discipline context not used in teaching
+  home_concept_check:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - included
+    - absent
+    source:
+      anchor: Sequence and conditional policy
+      quote: keep a home-discipline concept check that is not tied to the context
+  group_requirement:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - both-disciplines-required
+    - single-discipline-sufficient
+    source:
+      anchor: Sequence and conditional policy
+      quote: neither kind of knowledge alone suffices
+  hands_on_access:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: access to partner-discipline systems, organisms or data for hands-on work
+entry:
+  all:
+  - slot: partner_discipline
+    in:
+    - identified
+  - slot: partner_review
+    in:
+    - available
+constraints:
+  partner-review-for-authenticity:
+    kind: normative
+    require:
+      slot: partner_review
+      in:
+      - available
+    source:
+      anchor: Fitting the design to a situation
+      quote: find a reviewer for every problem or limit contextual content to what can be checked
+  whole-course-scope:
+    kind: normative
+    require:
+      slot: partner_discipline
+      in:
+      - identified
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to a whole course organized around one partner discipline.
+actions:
+  select-authentic-content:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - partner_review
+      - context_authenticity
+      when: before
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Record what was dropped and what was corrected.
+    guard:
+      all:
+      - slot: partner_discipline
+        in:
+        - identified
+      - slot: partner_review
+        in:
+        - available
+      - slot: context_authenticity
+        in:
+        - authentic
+    source:
+      anchor: Sequence and conditional policy
+      quote: With partner-discipline faculty or practitioners, list the home-discipline concepts that have genuine applications
+        in the partner discipline and drop the rest.
+    evidence:
+    - claim: biological-authenticity-criterion-interdisciplinary-problems
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: partner_review
+        in:
+        - available
+    next_observation: Ask the partner side to check each candidate problem and record what was dropped and what was corrected.
+  open-unit-in-context:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - learner_link
+      - learner_partner_knowledge
+      when: before
+      reactive: false
+      source:
+        anchor: Choosing configurations from evidence
+        quote: students may not start with the link in view, so the opener should show it
+    guard:
+      all:
+      - slot: partner_discipline
+        in:
+        - identified
+      - slot: learner_link
+        in:
+        - not-seen
+        - unknown
+      - slot: context_authenticity
+        in:
+        - authentic
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Open each unit with a Problem Scenario: a real phenomenon or question from the partner discipline that the unit''s
+        concepts are needed to explain.'
+    evidence:
+    - claim: real-world-context-cues-everyday-and-curricular-knowledge
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: objective
+        in:
+        - home-concept
+        - cross-disciplinary-reasoning
+        - mixed
+    - claim: student-uncertainty-interdisciplinary-relevance-physics
+      marker: ~M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: learner_link
+        in:
+        - not-seen
+    next_observation: Ask learners what the context adds and whether they see the two fields relating.
+  bridge-in-groups:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_partner_knowledge
+      - group_requirement
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Circulate and note who supplies the partner-discipline content.
+    guard:
+      all:
+      - slot: group_requirement
+        in:
+        - both-disciplines-required
+      - slot: learner_partner_knowledge
+        in:
+        - known
+        - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Use Guided Inquiry tasks in small groups that need both the home discipline's reasoning and partner-discipline
+        knowledge.
+    evidence:
+    - claim: mesosystem-cross-course-connections-amplify-relevance-maria
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: learner_partner_knowledge
+        in:
+        - known
+    - claim: leveraging-biology-identity-engages-physics
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: objective
+        in:
+        - cross-disciplinary-reasoning
+        - mixed
+    next_observation: Check recordings or notes for who supplies the partner content, and ask groups what the partner side
+      adds.
+  investigate-partner-system:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: hands_on_access
+        in:
+        - available
+      - slot: course_duration
+        in:
+        - days-weeks
+        - term-plus
+        - mixed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Use Experimentation with systems, organisms or data drawn from the partner discipline, so that the home discipline's
+        measurement and modeling are applied to the partner system itself.
+    next_observation: Observe whether the home discipline's measurement and modeling are applied to the partner system itself.
+  assess-in-unseen-context:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - unseen_context
+      - home_concept_check
+      - outcome
+      when: after
+      reactive: true
+      source:
+        anchor: Choosing configurations from evidence
+        quote: 'A precise abstention names the missing comparison: a course matched on everything except the partner-discipline
+          framing, with a common home-discipline measure.'
+    guard:
+      all:
+      - slot: unseen_context
+        in:
+        - included
+      - slot: home_concept_check
+        in:
+        - included
+      - slot: outcome
+        in:
+        - near-transfer
+        - far-transfer
+        - conceptual-understanding
+    source:
+      anchor: Sequence and conditional policy
+      quote: Use Constructed-Response Assessment Items set in partner-discipline situations.
+    evidence:
+    - claim: far-transfer-failure-motivates-transformation-focus
+      marker: ~W
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: unseen_context
+        in:
+        - included
+    - claim: ipls-biological-focus-no-fci-decrease
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: home_concept_check
+        in:
+        - included
+    next_observation: Compare performance on an unseen partner-discipline context with the context-free home-discipline concept
+      check.
+  keep-context-free-concept-check:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - objective
+      - home_concept_check
+      when: after
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Keep a context-free concept check beside the contextual items
+    guard:
+      all:
+      - slot: objective
+        in:
+        - home-concept
+        - mixed
+      - slot: home_concept_check
+        in:
+        - included
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep a context-free concept check beside the contextual items
+    evidence:
+    - claim: ipls-biological-focus-no-fci-decrease
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: objective
+        in:
+        - home-concept
+        - mixed
+    next_observation: Compare with a concept check without the partner context.
+exits:
+  contextualized-course:
+    kind: continue
+    asserts_criterion: false
+  assessed-locally:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The selected local outcome observation has been collected; this does not establish that the whole pattern worked.
+  revise-or-drop:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Revise the context or drop the topic when observations indicate inauthenticity or a home-discipline score problem.
+  incomplete-evidence:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Revise the schedule from what learners produce, not from the plan.
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: If concurrent enrollment is absent, do not expect it to make the link for you.
+  note: The page gives no general dose or fixed stop rule for revising the contextualized course.
+diagnoses:
+- observation: Partner-discipline faculty call a problem biologically wrong or trivial
+  rivals:
+  - the partner-discipline content is inaccurate
+  - the problem is authentic but trivial
+  - the home-discipline task should be dropped
+  discriminating: Ask them whether solving it explains why the system behaves as it does, and which facts are incorrect.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask them whether solving it explains why the system behaves as it does, and which facts are incorrect
+- observation: Students or colleagues call the context decoration
+  rivals:
+  - the context is decorative
+  - the concepts are not needed to explain the context
+  - the context has not been made explicit to learners
+  discriminating: Ask students what the context adds; ask whether the task would change with the context removed.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask students what the context adds; ask whether the task would change with the context removed
+- observation: Strong in familiar partner contexts, weak in a new one
+  rivals:
+  - direct transfer failed across contexts
+  - students need to restate the home-discipline idea in a new form
+  - the new context contains missing partner-discipline knowledge
+  discriminating: Pose an item in a partner context not used in class and compare.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Pose an item in a partner context not used in class and compare
+- observation: Contextual items lower scores on home-discipline concepts
+  rivals:
+  - context reading load alters scores
+  - the home-discipline concept is not learned
+  - the item wording is unclear
+  discriminating: Compare with a concept check without the partner context.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare with a concept check without the partner context
+gaps:
+- No claim in this wiki tests the pattern as a whole, the five-phase sequence, or any dose of its phases.
+- No claim in this wiki gives a dose for any phase.
+- The dose and support policy is an untested design proposal.
+- The page gives no fixed stop rule for revising the schedule.
+- Whether the pattern carries to other discipline pairs, to non-course settings or to learners other than those described
+  is not shown by any claim here.
+- No claim here tests contextual free-response exams as such.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an introductory classroom course with a biology partner, partner review available, learners
+    not yet seeing the link, authentic contexts, group tasks requiring both disciplines, unseen assessment contexts and a
+    home-discipline concept check.'
+  values:
+    partner_discipline: identified
+    partner_review: available
+    learner_partner_knowledge: unknown
+    learner_link: not-seen
+    setting: classroom
+    course_duration: term-plus
+    objective: mixed
+    outcome: conceptual-understanding
+    outcome_timing: delayed
+    context_authenticity: authentic
+    unseen_context: included
+    home_concept_check: included
+    group_requirement: both-disciplines-required
+    hands_on_access: available
+  expect:
+    select-authentic-content: evidence-supported-in-scope
+    open-unit-in-context: evidence-supported-in-scope
+    bridge-in-groups: extrapolated
+    investigate-partner-system: untested-default
+    assess-in-unseen-context: evidence-supported-in-scope
+    keep-context-free-concept-check: evidence-supported-in-scope
+- id: fixed-syllabus-brief
+  label: 'Invented opposing test brief: a fixed home-discipline syllabus with no partner-discipline reviewer and no authentic-use
+    decision.'
+  values:
+    partner_discipline: identified
+    partner_review: unavailable
+    learner_partner_knowledge: unknown
+    learner_link: unknown
+    setting: classroom
+    course_duration: term-plus
+    objective: home-concept
+    outcome: conceptual-understanding
+    outcome_timing: immediate
+    context_authenticity: unknown
+    unseen_context: absent
+    home_concept_check: included
+    group_requirement: single-discipline-sufficient
+    hands_on_access: unavailable
+  expect:
+    select-authentic-content: refuse
+    open-unit-in-context: refuse
+    bridge-in-groups: refuse
+    investigate-partner-system: refuse
+    assess-in-unseen-context: refuse
+    keep-context-free-concept-check: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the partner discipline, reviewer, learner starting observation, setting, objective,
+    outcome, context, assessment choices and access.
+  values: {}
+  expect:
+    select-authentic-content: elicit
+    open-unit-in-context: elicit
+    bridge-in-groups: elicit
+    investigate-partner-system: elicit
+    assess-in-unseen-context: elicit
+    keep-context-free-concept-check: elicit
+criterion:
+  match:
+  - objective
+  - outcome
+  - outcome_timing
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: 'The observation that will show it: free-response answers in a familiar partner context, answers in an unfamiliar
+      one, a concept inventory in the home discipline, interviews, and the horizon (`immediate` within the course or `delayed`
+      in a later course).'

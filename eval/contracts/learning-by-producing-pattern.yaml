@@ -1,0 +1,508 @@
+# Contract view of patterns/learning-by-producing-pattern.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: learning-by-producing-pattern
+view: pattern/learning-by-producing-pattern
+role: operation
+revision: 6049ed78a325b415e082a6e6f63d2694cd61f785
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: task-specific starting knowledge of the content (`novice`, `intermediate`, `advanced`, or `?`)
+  age_band:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Age band (`child`, `adolescent`, `adult`)
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace-clinical`, mixed)
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: duration (`single-session`, `days-weeks`)
+  objective:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - subject-content
+    - media-literacy
+    - collaboration
+    - audience-effect
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Which of these the assessment will weigh: the subject content, the media composition skill, collaboration, or
+        the product''s effect on its audience.'
+  audience:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - real
+    - simulated
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether the audience is real or simulated
+  content_check:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - accurate
+    - inaccurate
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'At the end, check each learner individually: a few sentences explaining the core idea.'
+  blueprint_status:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - approved
+    - not-approved
+    source:
+      anchor: Sequence and conditional policy
+      quote: production starts only on an approved blueprint
+  facilitator_capacity:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - sufficient
+    - scarce
+    source:
+      anchor: Fitting the design to a situation
+      quote: How much facilitator time and equipment there is per team.
+  product_length:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - fixed
+    - expandable
+    source:
+      anchor: Sequence and conditional policy
+      quote: fix the product's length so production cannot expand to fill the unit
+  individual_check:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - separate
+    - combined
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Separate instruments for individual understanding of the content
+entry:
+  all:
+  - slot: duration
+    in:
+    - days-weeks
+    - term-plus
+  - slot: blueprint_status
+    in:
+    - approved
+  - slot: individual_check
+    in:
+    - separate
+constraints:
+  content-before-production:
+    kind: normative
+    require:
+      slot: blueprint_status
+      in:
+      - approved
+    source:
+      anchor: Sequence and conditional policy
+      quote: production starts only on an approved blueprint
+  individual-content-assessment:
+    kind: normative
+    require:
+      slot: individual_check
+      in:
+      - separate
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Separate instruments for individual understanding of the content
+actions:
+  explicit-content-teaching-for-novices:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_start
+      - content_check
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: For learners who are `novice` in the content, teach the essential content explicitly
+    guard:
+      slot: learner_start
+      in:
+      - novice
+    source:
+      anchor: Sequence and conditional policy
+      quote: teach the essential content explicitly (a short explanation, a worked example, sources selected for them) before
+        or alongside their own research
+    evidence:
+    - claim: minimal-guidance-less-effective-for-novices
+      marker: ~S
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: learner_start
+        in:
+        - novice
+    next_observation: a few sentences explaining the core idea
+  check-and-approve-blueprint:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - content_check
+      - blueprint_status
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: The teacher checks each blueprint against the content criteria and returns it with one or two corrections
+    guard:
+      all:
+      - slot: content_check
+        in:
+        - accurate
+      - slot: individual_check
+        in:
+        - separate
+    source:
+      anchor: Sequence and conditional policy
+      quote: Each team writes what the audience should understand by the end, then a storyboard or script naming, for each
+        scene or segment, the content point it carries and the evidence for it.
+    next_observation: blueprint checked against the content criteria
+  assign-roles-with-named-content:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - blueprint_status
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Assign roles (for example writer, illustrator or camera, editor, sound, narrator), each responsible for named
+          content in the blueprint
+    guard:
+      all:
+      - slot: blueprint_status
+        in:
+        - approved
+      - slot: product_length
+        in:
+        - fixed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Assign roles (for example writer, illustrator or camera, editor, sound, narrator), each responsible for named
+        content in the blueprint, and rotate them on the next project.
+    evidence:
+    - claim: collaborative-learning-improves-outcomes
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: objective
+        in:
+        - collaboration
+    next_observation: each member names their part and the content it carries
+  present-to-authentic-audience:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - audience
+      - individual_check
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Afterwards, check each learner's understanding of the content individually, apart from the product.
+    guard:
+      all:
+      - slot: audience
+        in:
+        - real
+      - slot: duration
+        in:
+        - days-weeks
+        - term-plus
+    source:
+      anchor: Sequence and conditional policy
+      quote: Show the product to the audience it was made for, or the nearest real one
+    evidence:
+    - claim: authentic-audiences-improve-student-work
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: audience
+        in:
+        - real
+    next_observation: audience questions or response, followed by an individual content check
+  explain-part-and-answer-question:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - content_check
+      - individual_check
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Each learner prepares to explain the part they made and answer a question about it.
+    guard:
+      all:
+      - slot: individual_check
+        in:
+        - separate
+      - slot: content_check
+        in:
+        - accurate
+    source:
+      anchor: Sequence and conditional policy
+      quote: Each learner prepares to explain the part they made and answer a question about it.
+    evidence:
+    - claim: learning-by-teaching-improves-tutor-learning
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: objective
+        in:
+        - subject-content
+    next_observation: each learner's explanation of their part and answer to a question
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Individual content understanding is checked apart from the product at the stated horizon.
+    records:
+    - content_check: accurate
+      individual_check: separate
+  continue_to_revision:
+    kind: continue
+    asserts_criterion: false
+    note: The product is revised against the content and media criteria.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: If production overhead dominates, simplify the medium, give a template, or cut the length.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The page leaves the branch unresolved when the individual content check is not available.
+loop:
+  nontermination_possible: true
+  note: The page describes repeated checking and revision but gives no general stop rule for the response-dependent policy.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Move on when most can; reteach the rest before planning.
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: Move a learner or team on to more open planning when their blueprint passes the content check without correction
+        and their individual content explanation is accurate
+  - kind: budget-or-consent
+    source:
+      anchor: Sequence and conditional policy
+      quote: fix the product's length so production cannot expand to fill the unit
+diagnoses:
+- observation: Polished product, thin or wrong content
+  rivals:
+  - the effort went to production
+  - the blueprint lost the content
+  - one member held the content
+  discriminating: Ask each team member, separately, to explain the core idea without the product; score the product's content
+    and media rows apart.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask each team member, separately, to explain the core idea without the product; score the product's content and
+      media rows apart.
+- observation: Team stalls at planning; blueprint stays empty
+  rivals:
+  - the stall is content
+  - the stall is planning
+  discriminating: Ask what the audience should understand by the end; check whether they can state the content at all.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask what the audience should understand by the end; check whether they can state the content at all.
+- observation: Content correct in the product but not on the later individual check
+  rivals:
+  - the product was assembled from sources without understanding
+  - one member held the content
+  - the later question differs from the product demand
+  discriminating: Same content in a new question, at a delay.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Same content in a new question, at a delay.
+gaps:
+- The page gives no tested comparison of learning by producing media with another way of teaching the same content.
+- The response-dependent policy is an untested design proposal.
+- The page does not state a general threshold for how many learners must pass the individual content check.
+- The page does not specify a universal stop rule or attempt limit for reteaching, correction and rechecking.
+- 'The page''s first-project dose is labelled an untested proposal: about 8 sessions of 45–60 minutes over 2–4 weeks.'
+- The page does not state a dose for all settings, formats, audiences or equipment conditions.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: adolescent learners in a classroom over days-weeks, novice in the subject content, with a real
+    audience, a fixed product length, an approved blueprint and separate individual content checks.'
+  values:
+    learner_start: novice
+    age_band: adolescent
+    setting: classroom
+    duration: days-weeks
+    objective: subject-content
+    audience: real
+    content_check: accurate
+    blueprint_status: approved
+    facilitator_capacity: sufficient
+    product_length: fixed
+    individual_check: separate
+  expect:
+    explicit-content-teaching-for-novices: evidence-supported-in-scope
+    check-and-approve-blueprint: untested-default
+    assign-roles-with-named-content: extrapolated
+    present-to-authentic-audience: evidence-supported-in-scope
+    explain-part-and-answer-question: evidence-supported-in-scope
+- id: media-literacy-brief
+  label: 'Invented opposing test brief: advanced learners in an online-self-paced unit whose objective is media literacy,
+    with a simulated audience and an expandable product.'
+  values:
+    learner_start: advanced
+    age_band: adult
+    setting: online-self-paced
+    duration: days-weeks
+    objective: media-literacy
+    audience: simulated
+    content_check: unknown
+    blueprint_status: not-approved
+    facilitator_capacity: scarce
+    product_length: expandable
+    individual_check: combined
+  expect:
+    explicit-content-teaching-for-novices: refuse
+    check-and-approve-blueprint: refuse
+    assign-roles-with-named-content: refuse
+    present-to-authentic-audience: refuse
+    explain-part-and-answer-question: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner starting knowledge, audience, duration, objective, blueprint status and
+    assessment arrangements.
+  values: {}
+  expect:
+    explicit-content-teaching-for-novices: elicit
+    check-and-approve-blueprint: elicit
+    assign-roles-with-named-content: elicit
+    present-to-authentic-audience: elicit
+    explain-part-and-answer-question: elicit
+- id: single-session-brief
+  label: 'Invented opposing test brief: a single-session activity with no approved blueprint and an expandable product.'
+  values:
+    learner_start: intermediate
+    age_band: adolescent
+    setting: classroom
+    duration: single-session
+    objective: subject-content
+    audience: simulated
+    content_check: unknown
+    blueprint_status: not-approved
+    facilitator_capacity: sufficient
+    product_length: expandable
+    individual_check: separate
+  expect:
+    explicit-content-teaching-for-novices: refuse
+    check-and-approve-blueprint: refuse
+    assign-roles-with-named-content: refuse
+    present-to-authentic-audience: refuse
+    explain-part-and-answer-question: refuse
+criterion:
+  match:
+  - objective
+  - individual_check
+  - content_check
+  values:
+    individual_check:
+    - separate
+    content_check:
+    - accurate
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: Separate instruments for individual understanding of the content

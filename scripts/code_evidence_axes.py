@@ -74,6 +74,12 @@ def vocab(axis: str, field: str) -> list:
     return list(AXES[axis][field])
 
 
+def _prompt_digest() -> str:
+    import hashlib
+    probe = prompt_for("<entry>", "abstract", "<source>", "<text>")
+    return hashlib.sha256((SYSTEM + "\n" + probe).encode()).hexdigest()[:12]
+
+
 def prompt_for(block: str, basis: str, source: str, text) -> str:
     study = (f"## The study ({basis}: {source})\n{text}\n\n" if text else
              "## The study\nNo text of the study is available; only the wiki's entry below.\n\n")
@@ -141,6 +147,9 @@ def malformed(cells: list) -> str:
     return ""
 
 
+PROMPT_DIGEST = _prompt_digest()
+
+
 def code_one(job, api_key, model, run):
     from scripts.eval import openrouter_client as oc
     from scripts.eval.jsonutil import extract_json
@@ -170,7 +179,10 @@ def code_one(job, api_key, model, run):
         cells.append(c)
     return {"key": ckr.key(r["claim"], anchor, block), "claim": r["claim"], "entry": anchor, "run": run,
             "basis": basis, "source": source, "codes": okf_lib.parse_evidence_codes(block),
-            "cells": cells, "cost_usd": gen.cost_usd}
+            "cells": cells, "cost_usd": gen.cost_usd,
+            # who coded it (added 2026-12-19): earlier records name no model; the default then
+            # was openai/gpt-5.6-luna. The digest changes whenever the prompt text does.
+            "coder": {"model": model, "prompt": PROMPT_DIGEST}}
 
 
 def main():
@@ -193,7 +205,16 @@ def main():
         claims = set(a.claims) if a.claims else decision_claims(a.pages)
     out = evidence_cells.run_dir(a.run)
     have = evidence_cells.keys(a.run)
-    todo = [j for j in jobs(claims) if ckr.key(j[0]["claim"], j[1], j[2]) not in have]
+    # a record coded from the study's abstract still describes the entry after an edit to its citation
+    # when the entry cites the same source (build_claim_index.current): not paid for twice
+    stored = evidence_cells.read(a.run)
+    read_from = {(r["claim"], r["entry"], r["source"]) for r in stored
+                 if r.get("basis") in ("abstract", "full text") and r.get("source")}
+    # and one read from the full article stands for the entry under the same anchor
+    full_text = {(r["claim"], r["entry"]) for r in stored if r.get("basis") == "full text"}
+    todo = [j for j in jobs(claims) if ckr.key(j[0]["claim"], j[1], j[2]) not in have
+            and (j[0]["claim"], j[1], j[3]) not in read_from
+            and (j[0]["claim"], j[1]) not in full_text]
     by = {}
     for j in todo:
         by[j[4]] = by.get(j[4], 0) + 1

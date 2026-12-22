@@ -1,0 +1,436 @@
+# Contract view of principles/mindfulness-activities.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--mindfulness-activities
+view: principle/mindfulness-activities
+role: principle
+revision: b09b56d4eb438fd9426c6d7fd968b03355c0b67e
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  purpose:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - task-readiness
+    - regulation-as-skill
+    source:
+      anchor: Conditional relationship
+      quote: For a learner whose attention or composure is unsettled at the start of demanding work
+  goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - readiness-for-task
+    - regulation
+    source:
+      anchor: Fitting the design to a situation
+      quote: What the routine is for. Settling before a lesson, getting through an assessment, de-escalating after conflict
+        and teaching regulation as a skill are different designs
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Age, prior experience of mindfulness, and especially stress or trauma history change which practices are safe
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: prior experience of mindfulness
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learning is in software or `online-self-paced`
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Plan the hand-over across sessions, not only one session.
+  target_outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - motivation-affect
+    - persistence
+    - general-achievement
+    source:
+      anchor: Conditional relationship
+      quote: to support performance on the task (`immediate-performance`)
+  participation:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - optional
+    - required
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make it an invitation, never a requirement
+  facilitator:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - trained-willing
+    - limited-buy-in
+    - software
+    - volunteer
+    source:
+      anchor: Fitting the design to a situation
+      quote: A trained, willing facilitator with a stable group can run a daily routine
+  distress:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - absent
+    - present
+    source:
+      state: assumption
+      note: The page describes distress during inward-focus practice, but does not establish a learner-state variable whose
+        values are absent or present; this projection names that local observation parameter.
+  time_available:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - spare
+    - none
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if there is no time to spare, skip the routine and keep the instruction
+constraints:
+  optional-participation:
+    kind: normative
+    require:
+      slot: participation
+      in:
+      - optional
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make it an invitation, never a requirement, and ask for no disclosure.
+  no-instructional-displacement:
+    kind: normative
+    require:
+      slot: time_available
+      in:
+      - spare
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if there is no time to spare, skip the routine and keep the instruction
+actions:
+  task-tied-optional-routine:
+    status: untested
+    roles:
+    - instructional
+    observation:
+      reads:
+      - distress
+      - time_available
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: What can be observed is behaviour around the routine
+    guard:
+      all:
+      - slot: purpose
+        in:
+        - task-readiness
+      - slot: participation
+        in:
+        - optional
+      - slot: time_available
+        in:
+        - spare
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Name the task the routine prepares for, and put it right before that task.
+    next_observation: Record how long the group takes to start the task and time on task in the first minutes.
+  skip-and-keep-instruction:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: time_available
+      in:
+      - none
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if there is no time to spare, skip the routine and keep the instruction
+    next_observation: Record the task start without the routine.
+  outward-focus-adaptation:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - distress
+      when: during
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: are there learners for whom closing their eyes or attending to their body is likely to be distressing
+    guard:
+      slot: distress
+      in:
+      - present
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if learners show distress during inward-focus practice, switch to an outward-focus one (eyes open, describe five
+        things in the room) or drop it for them.
+    next_observation: Offer an eyes-open, outward-focus alternative privately and see whether they take it.
+  programme-for-regulation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: purpose
+        in:
+        - regulation-as-skill
+      - slot: duration
+        in:
+        - term-plus
+      - slot: population_band
+        in:
+        - pre-k-12
+        - postsecondary
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If regulation itself is the goal, plan a programme, not a routine.
+    evidence:
+    - claim: mindfulness-programs-benefit-adolescent-regulation
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        all:
+        - slot: purpose
+          in:
+          - regulation-as-skill
+        - slot: duration
+          in:
+          - term-plus
+        - slot: population_band
+          in:
+          - pre-k-12
+          - postsecondary
+    next_observation: Observe practice in real situations and use a debrief.
+  do-not-count-on-achievement:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: purpose
+        in:
+        - task-readiness
+      - slot: target_outcome
+        in:
+        - immediate-performance
+        - general-achievement
+      - slot: population_band
+        in:
+        - pre-k-12
+      - slot: setting
+        in:
+        - classroom
+    source:
+      anchor: Fitting the design to a situation
+      quote: Do not count on the routine for it; keep instruction and practice time whole
+    evidence:
+    - claim: no-condition-difference-math-learning
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: target_outcome
+          in:
+          - immediate-performance
+          - general-achievement
+        - slot: population_band
+          in:
+          - pre-k-12
+        - slot: setting
+          in:
+          - classroom
+    next_observation: Check whether practice time and task performance change, without treating a quiet room as evidence of
+      learning.
+exits:
+  routine-completed:
+    kind: continue
+    asserts_criterion: false
+    note: Start the task at once; the routine is a readiness support, not instruction.
+  no-time:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Skip the routine and keep the instruction.
+  learner-distress:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Switch to an outward-focus one or drop it for them.
+  regulation-programme:
+    kind: continue
+    asserts_criterion: false
+    note: A multi-week programme is required when regulation itself is the goal.
+  declined:
+    kind: decline
+    asserts_criterion: false
+    note: Participation is optional.
+loop:
+  nontermination_possible: true
+  note: The page gives a default arc across weeks but does not specify a complete stop rule for all routine use.
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'When to move on: once most learners start the routine on the cue without instructions, and can say when they
+        would use it on their own, shorten or fade the whole-class version.'
+  - kind: no-decision-change
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If the routine has become a chat or a struggle to start, shorten it to the breath cue alone or drop it.
+diagnoses:
+- observation: The group settles faster after the routine than on days without it
+  rivals:
+  - the routine helped
+  - the fixed start signal did the work
+  - the days differed in other ways
+  discriminating: Compare with days that open with a different consistent start signal (say, a do-now task) of the same length.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare with days that open with a different consistent start signal (say, a do-now task) of the same length.
+- observation: A learner refuses or sits out every time
+  rivals:
+  - discomfort with inward focus (possibly trauma-related)
+  - belief or cultural objection
+  - finds it pointless
+  - wants to avoid being watched
+  discriminating: Offer an eyes-open, outward-focus alternative privately and see whether they take it; ask privately what
+    would help them start work.
+  source:
+    anchor: Observation, state and explanation
+    quote: Offer an eyes-open, outward-focus alternative privately and see whether they take it; ask privately what would
+      help them start work.
+- observation: Learners report feeling calmer, but task performance does not change
+  rivals:
+  - the routine affects mood but not the task
+  - the task's difficulty, not the learner's state, limited performance
+  - the measure is not sensitive
+  discriminating: Look at whether learners started and stayed on the task, not only at scores; compare with a session where
+    support for the task itself was added.
+  source:
+    anchor: Observation, state and explanation
+    quote: Look at whether learners started and stayed on the task, not only at scores; compare with a session where support
+      for the task itself was added.
+gaps:
+- No claim in the wiki tests the classroom routine itself.
+- The present evidence establishes no dose, no best practice and no effect of a single routine on learning.
+- No stop rule is specified for all routine use.
+- No threshold is stated for deciding when distress requires dropping the routine.
+- The share of session time is an untested proposal.
+- The page states that no specific practice can yet be recommended over another.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a pre-K-12 classroom uses an optional task-readiness routine with spare time, no observed distress,
+    and immediate performance as the target.'
+  values:
+    purpose: task-readiness
+    goal: readiness-for-task
+    population_band: pre-k-12
+    setting: classroom
+    duration: single-session
+    target_outcome: immediate-performance
+    participation: optional
+    time_available: spare
+    distress: absent
+  expect:
+    task-tied-optional-routine: untested-default
+    skip-and-keep-instruction: excluded
+    outward-focus-adaptation: excluded
+    programme-for-regulation: excluded
+    do-not-count-on-achievement: evidence-supported-in-scope
+- id: regulation-programme-brief
+  label: 'Invented opposing test brief: a postsecondary setting seeks regulation as a skill through a term-plus programme.'
+  values:
+    purpose: regulation-as-skill
+    goal: regulation
+    population_band: postsecondary
+    setting: classroom
+    duration: term-plus
+    target_outcome: motivation-affect
+    participation: optional
+    time_available: spare
+    distress: absent
+  expect:
+    task-tied-optional-routine: excluded
+    skip-and-keep-instruction: excluded
+    outward-focus-adaptation: excluded
+    programme-for-regulation: evidence-supported-in-scope
+    do-not-count-on-achievement: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the purpose, population, setting, duration, outcome, participation, time and learner
+    response.
+  values: {}
+  expect:
+    task-tied-optional-routine: elicit
+    skip-and-keep-instruction: elicit
+    outward-focus-adaptation: elicit
+    programme-for-regulation: elicit
+    do-not-count-on-achievement: elicit

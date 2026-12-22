@@ -1,0 +1,527 @@
+# Contract view of principles/least-restrictive-environment.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--least-restrictive-environment
+view: principle/least-restrictive-environment
+role: principle
+revision: ad62aa1c457ed6eb94c68b62302bfe4393216056
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  documented_disability:
+    dimension: learner-state
+    premise: constraint
+    field: population_band
+    local: true
+    domain:
+    - documented
+    - not-documented
+    source:
+      anchor: Conditional relationship
+      quote: for a student with a documented disability
+  general_class_need:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - supported-class-can-meet
+    - supported-class-cannot-meet
+    source:
+      anchor: Fitting the design to a situation
+      quote: what this student needs that the supported general class cannot yet give
+  separate_setting_deliverable:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - specified
+    - unspecified
+    source:
+      anchor: Fitting the design to a situation
+      quote: what instruction happens in the separate time, how is progress checked
+  core_class_displaced:
+    dimension: conditions
+    premise: observation
+    field: setting
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Fitting the design to a situation
+      quote: which class does the student miss to get it
+  support_available:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Bring support to the student before moving the student to support.
+  peer_support:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - scaffolded
+    - not-used
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: add structured peer support
+  data_responsive_instruction:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make the separate time specially designed and responsive to assessment data
+  team_available:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Build the plan as a team, in writing, with the student in it.
+  student_participation:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - participates
+    - does-not-participate
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: and the student wherever possible
+  review_data:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Conditional relationship
+      quote: and reviewed against data
+  alternatives_documented:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - documented
+    - not-documented
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: the team lists the in-district alternatives tried and the reason each did not meet the need
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - general-achievement
+    - motivation-affect
+    - skill-performance
+    - persistence
+    source:
+      anchor: Conditional relationship
+      quote: learning (`general-achievement`) and adjustment (`motivation-affect`)
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Adults in work settings (transition to work, workplace or vocational training)
+entry:
+  all:
+  - slot: documented_disability
+    in:
+    - documented
+  - slot: team_available
+    in:
+    - available
+constraints:
+  case-by-case-placement:
+    kind: normative
+    require:
+      slot: general_class_need
+      in:
+      - supported-class-can-meet
+      - supported-class-cannot-meet
+    source:
+      anchor: Conditional relationship
+      quote: The mix is set case by case by a team
+actions:
+  start-from-general-class:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: documented_disability
+        in:
+        - documented
+      - slot: general_class_need
+        in:
+        - supported-class-can-meet
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Start from the general class and write down the reason for every minute away from it.
+    next_observation: Record the student's work, participation, supports delivered and score on the goal measure in the general
+      class.
+  bring-support-before-separate-setting:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: support_available
+        in:
+        - available
+      - slot: general_class_need
+        in:
+        - supported-class-cannot-meet
+      - slot: peer_support
+        in:
+        - scaffolded
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Bring support to the student before moving the student to support.
+    evidence:
+    - claim: peer-tutoring-improves-achievement
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - general-achievement
+    next_observation: Check the student's work and participation after structured peer support and class-wide design options.
+  schedule-separate-time-away-from-core:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: general_class_need
+        in:
+        - supported-class-cannot-meet
+      - slot: separate_setting_deliverable
+        in:
+        - specified
+      - slot: core_class_displaced
+        in:
+        - false
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If separate instruction is needed, schedule it so it does not replace grade-level content in a core subject.
+    evidence:
+    - claim: lli-more-dosage-pullout-negatively-affected
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Record the separate instruction, the class time displaced, and the student's progress on the goal measure.
+  use-data-responsive-separate-instruction:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: general_class_need
+        in:
+        - supported-class-cannot-meet
+      - slot: separate_setting_deliverable
+        in:
+        - specified
+      - slot: data_responsive_instruction
+        in:
+        - true
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make the separate time specially designed and responsive to assessment data, with an entry and an exit criterion.
+    evidence:
+    - claim: specially-designed-instruction-responsive-to-assessment-data-improves-outcomes
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - general-achievement
+        - skill-performance
+    next_observation: Check the stated skill measure and the score or pattern used to end the block.
+  build-team-plan:
+    status: evidence-supported
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - student_participation
+      when: before
+      reactive: true
+      source:
+        anchor: Objective and learner-valued goal
+        quote: Elicit separately what the student wants
+    guard:
+      all:
+      - slot: team_available
+        in:
+        - available
+      - slot: student_participation
+        in:
+        - participates
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Build the plan as a team, in writing, with the student in it.
+    evidence:
+    - claim: self-directed-iep-increases-student-participation
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - motivation-affect
+    next_observation: Record the team's reasons, the student's strengths and goals, the supports, and the placement mix.
+  review-and-adjust-mix:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - review_data
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Review the mix on a short cycle, and move toward the general class when the data allow.
+    guard:
+      all:
+      - slot: review_data
+        in:
+        - available
+      - slot: team_available
+        in:
+        - available
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: when the student meets the goal criterion at two consecutive checks, reduce the separate time by one block
+    next_observation: Check the curriculum-based measure, class work, group participation, behavior incidents and support
+      delivery at the next review.
+  retain-out-of-district-last:
+    status: evidence-supported
+    roles:
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: general_class_need
+        in:
+        - supported-class-cannot-meet
+      - slot: alternatives_documented
+        in:
+        - documented
+      - slot: separate_setting_deliverable
+        in:
+        - specified
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep out-of-district and residential placements for last.
+    evidence:
+    - claim: progressive-inclusion-limited-out-of-district-placements
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - persistence
+    next_observation: Record the in-district alternatives tried and the reason each did not meet the need.
+exits:
+  less_restrictive:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local review decision to move toward the general class; this does not establish a universal placement rule.
+    records:
+    - review_data: available
+      general_class_need: supported-class-can-meet
+  continue-review:
+    kind: continue
+    asserts_criterion: false
+  alternate-setting:
+    kind: alternate_route
+    asserts_criterion: false
+  team-review-required:
+    kind: unknown
+    asserts_criterion: false
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  budget_slot: review_data
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: when the student meets the goal criterion at two consecutive checks
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: the annual IEP review is the legal minimum, not the review cycle
+  note: The page specifies a short review cycle but leaves the general review duration and the separate-instruction dose as
+    untested proposals.
+diagnoses:
+- observation: Completes little class work in the general class
+  rivals:
+  - The task is far from the student's current level
+  - supports were planned but not delivered
+  - an access barrier (cannot see, hear or read the material)
+  - a trigger in the setting
+  discriminating: Compare the support log with the plan for two weeks; give the same task one-to-one with the planned support;
+    give it with the access barrier removed.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare the support log with the plan for two weeks; give the same task one-to-one with the planned support; give
+      it with the access barrier removed.
+- observation: Progresses in the separate setting, not in the class
+  rivals:
+  - The skill was learned in one format only
+  - the class pace or materials differ
+  - supports present there are absent in class
+  discriminating: Give a class-format item in the separate setting, and the separate setting's format in class; check which
+    supports travel with the student.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a class-format item in the separate setting, and the separate setting's format in class; check which supports
+      travel with the student.
+- observation: Behavior incidents rise after a move to the general class
+  rivals:
+  - A specific trigger (noise, a demand, a transition)
+  - escape from work that is too hard
+  - a short adjustment period
+  discriminating: Record what comes before and after each incident for two weeks before deciding anything; compare incidents
+    in tasks matched and unmatched to the student's level.
+  source:
+    anchor: Observation, state and explanation
+    quote: Record what comes before and after each incident for two weeks before deciding anything; compare incidents in tasks
+      matched and unmatched to the student's level.
+gaps:
+- The page leaves the entry and exit criteria as untested proposals.
+- 'The default dose of separate instruction is an untested proposal: "no more than 30 to 45 minutes a day".'
+- The page states no universal rule for when to move a student to a more or less restrictive setting.
+- The page leaves the general review-cycle stop rule and the number of reviews unstated.
+- No claim in the wiki tests the case-by-case decision procedure itself.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a documented disability, a supported class that cannot yet meet the need, specified separate
+    instruction, no core class displaced, available review data and a team.'
+  values:
+    documented_disability: documented
+    general_class_need: supported-class-cannot-meet
+    separate_setting_deliverable: specified
+    core_class_displaced: false
+    support_available: available
+    peer_support: scaffolded
+    data_responsive_instruction: true
+    team_available: available
+    student_participation: participates
+    review_data: available
+    alternatives_documented: documented
+    outcome: general-achievement
+    population_band: pre-k-12
+  expect:
+    start-from-general-class: excluded
+    bring-support-before-separate-setting: evidence-supported-in-scope
+    schedule-separate-time-away-from-core: evidence-supported-in-scope
+    use-data-responsive-separate-instruction: evidence-supported-in-scope
+    build-team-plan: extrapolated
+    review-and-adjust-mix: untested-default
+    retain-out-of-district-last: extrapolated
+- id: separate-core-displacement-brief
+  label: 'Invented opposing test brief: separate instruction is specified but replaces a core class, with general-achievement
+    as the outcome.'
+  values:
+    documented_disability: documented
+    general_class_need: supported-class-cannot-meet
+    separate_setting_deliverable: specified
+    core_class_displaced: true
+    support_available: available
+    peer_support: not-used
+    data_responsive_instruction: true
+    team_available: available
+    student_participation: participates
+    review_data: available
+    alternatives_documented: documented
+    outcome: general-achievement
+    population_band: pre-k-12
+  expect:
+    start-from-general-class: excluded
+    bring-support-before-separate-setting: excluded
+    schedule-separate-time-away-from-core: excluded
+    use-data-responsive-separate-instruction: evidence-supported-in-scope
+    build-team-plan: extrapolated
+    review-and-adjust-mix: untested-default
+    retain-out-of-district-last: extrapolated
+- id: withheld-brief
+  label: Invented test brief withholding the disability status, need, separate-setting deliverable, team, review data and
+    outcomes.
+  values: {}
+  expect:
+    start-from-general-class: elicit
+    bring-support-before-separate-setting: elicit
+    schedule-separate-time-away-from-core: elicit
+    use-data-responsive-separate-instruction: elicit
+    build-team-plan: elicit
+    review-and-adjust-mix: elicit
+    retain-out-of-district-last: elicit
+criterion:
+  match:
+  - general_class_need
+  - review_data
+  - separate_setting_deliverable
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: State the skill targeted, the measure used to check it (a short curriculum-based measure is a common choice), and
+      the score or pattern that ends the block.

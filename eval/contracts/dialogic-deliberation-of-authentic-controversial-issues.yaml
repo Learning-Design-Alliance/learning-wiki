@@ -1,0 +1,571 @@
+# Contract view of patterns/dialogic-deliberation-of-authentic-controversial-issues.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: dialogic-deliberation-of-authentic-controversial-issues
+view: pattern/dialogic-deliberation-of-authentic-controversial-issues
+role: operation
+revision: 1af5d9a3f141057bfbbd17f7a67227abe6e0fe90
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  issue_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    local: true
+    domain:
+    - open-ended-societal
+    - closed-or-single-answer
+    source:
+      anchor: Description and scope
+      quote: The issue has no single correct answer and matters to participants.
+  assigned_sides:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - none
+    - assigned
+    source:
+      anchor: Sequence and conditional policy
+      quote: including that no side will be assigned and no one will win
+  winner:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - none
+    - declared
+    source:
+      anchor: Description and scope
+      quote: It is neither a contest nor a search for the one right answer.
+  disciplinary_preparation:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - limited
+    - substantial
+    source:
+      anchor: Fitting the design to a situation
+      quote: how much disciplinary preparation the learners already have
+  objective:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - concept
+    - argumentation-skill
+    - ethical-policy-reasoning
+    - real-decision
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What the unit is for: disciplinary `concept` knowledge, an argumentation `skill`'
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `workplace`)
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`advanced` graduate learners or a `workplace` or institutional consultation'
+  sessions_available:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - one-or-two
+    - three-or-more
+    source:
+      anchor: Fitting the design to a situation
+      quote: Only one or two sessions are available
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - position-with-reasons
+    - no-position
+    source:
+      anchor: Sequence and conditional policy
+      quote: Collect an individual written position with reasons first.
+  outcome_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: and the horizon (`immediate` or `delayed`)
+  recorded_dialogue:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - recorded
+    - unrecorded
+    source:
+      anchor: Sequence and conditional policy
+      quote: Record the dialogue (audio, transcript or written posts) so the next step has something to review.
+constraints:
+  authentic-open-issue:
+    kind: normative
+    require:
+      slot: issue_type
+      in:
+      - open-ended-societal
+    source:
+      anchor: Description and scope
+      quote: A unit-level design for an authentic, open-ended societal or socio-scientific issue
+  no-assigned-sides-or-winner:
+    kind: normative
+    require:
+      all:
+      - slot: assigned_sides
+        in:
+        - none
+      - slot: winner
+        in:
+        - none
+    source:
+      anchor: Description and scope
+      quote: facilitated small groups without assigned sides or a winner
+actions:
+  frame-open-issue:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - issue_type
+      - learner_start
+      when: before
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Present an issue that has no single correct answer and that matters to participants.
+    guard:
+      all:
+      - slot: issue_type
+        in:
+        - open-ended-societal
+      - slot: learner_start
+        in:
+        - position-with-reasons
+        - no-position
+    source:
+      anchor: Sequence and conditional policy
+      quote: Frame the dilemma
+    evidence:
+    - claim: ssi-integration-improves-bioethical-decision-making
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Collect an individual written position with reasons before any teaching.
+  build-disciplinary-grounding:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - disciplinary_preparation
+      - objective
+      when: before
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Have students develop the concepts, evidence and skills from the relevant subject or subjects that the issue
+          needs
+    guard:
+      all:
+      - slot: disciplinary_preparation
+        in:
+        - limited
+      - slot: objective
+        in:
+        - concept
+        - argumentation-skill
+        - ethical-policy-reasoning
+    source:
+      anchor: Sequence and conditional policy
+      quote: Build disciplinary grounding
+    evidence:
+    - claim: subtle-teacher-guidance-not-imposition-enables-interdisciplinary-integration
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    - claim: absl-student-views-difficulties
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: disciplinary_preparation
+        in:
+        - limited
+    next_observation: Check which concept or evidence from the inquiry phase appears in each argument.
+  construct-arguments-with-counterargument:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - objective
+      - disciplinary_preparation
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Each student writes a claim with evidence and reasons, then the strongest objection to it and a reply.
+    guard:
+      all:
+      - slot: objective
+        in:
+        - argumentation-skill
+        - ethical-policy-reasoning
+      - slot: disciplinary_preparation
+        in:
+        - limited
+        - substantial
+    source:
+      anchor: Sequence and conditional policy
+      quote: Construct arguments
+    evidence:
+    - claim: argumentation-improves-reasoning
+      marker: +S
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: objective
+        in:
+        - argumentation-skill
+    - claim: claims-counterarguments-predict-delayed-dck
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome_horizon
+        in:
+        - delayed
+    next_observation: Review each learner's claim, evidence, reasons, strongest objection and reply.
+  facilitate-dialogic-deliberation:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - assigned_sides
+      - winner
+      - recorded_dialogue
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Run small-group dialogue in which students exchange, critique and weigh each other's arguments.
+    guard:
+      all:
+      - slot: assigned_sides
+        in:
+        - none
+      - slot: winner
+        in:
+        - none
+      - slot: recorded_dialogue
+        in:
+        - recorded
+    source:
+      anchor: Description and scope
+      quote: No claim in this wiki tests the five-phase sequence as a whole against another sequence.
+    next_observation: Code a transcript for counterarguments, challenges and explicit disagreement.
+  repeated-dialogic-practice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - objective
+      - sessions_available
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Run at least two issues if the aim is skill and not a single decision
+    guard:
+      all:
+      - slot: objective
+        in:
+        - argumentation-skill
+      - slot: sessions_available
+        in:
+        - three-or-more
+    source:
+      anchor: Fitting the design to a situation
+      quote: Run several deliberations with the same norms and measure counterargument use on a new topic
+    evidence:
+    - claim: im-dialogue-raises-counterargument-usage-both-domains
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: objective
+        in:
+        - argumentation-skill
+    - claim: counter-critique-strategy-increases-with-practice
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: sessions_available
+        in:
+        - three-or-more
+    next_observation: Measure counterargument use on a new topic.
+  reflect-on-dialogue:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - recorded_dialogue
+      - objective
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Students and teacher review the quality of reasoning and adherence to the norms against an excerpt of their
+          own dialogue and their written arguments.
+    guard:
+      all:
+      - slot: recorded_dialogue
+        in:
+        - recorded
+      - slot: objective
+        in:
+        - argumentation-skill
+        - ethical-policy-reasoning
+    source:
+      anchor: Sequence and conditional policy
+      quote: Reflect on the dialogue
+    evidence:
+    - claim: reflection-boosts-topic-knowledge-gains
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome_horizon
+        in:
+        - delayed
+    - claim: reflection-boosts-weakening-other-argument-skill
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: objective
+        in:
+        - argumentation-skill
+    next_observation: Ask for a specific moment in the transcript and what could have been said instead.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner has produced the selected outcome observation at the stated horizon; this is a local criterion, not
+      evidence that the whole sequence caused it.
+    records:
+    - learner_start: position-with-reasons
+      recorded_dialogue: recorded
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue to the next phase or issue when the design still has a later phase or issue.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use a different route when the brief calls for a debate, assigned positions or a single correct answer.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page states that the five-phase sequence as a whole has not been tested.
+loop:
+  nontermination_possible: true
+  note: The page proposes repeated issues and reflection after each deliberation but gives no general stop rule for the sequence.
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: Run at least two issues if the aim is skill and not a single decision
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: the next step has something to review
+diagnoses:
+- observation: Arguments rest on opinion or everyday experience with little disciplinary content
+  rivals:
+  - missing disciplinary content
+  - inexperience at the start
+  - the argument does not display the relevant grounding
+  discriminating: 'Check each argument against the grounding list: which concept or evidence from the inquiry phase appears?'
+  source:
+    anchor: Sequence and conditional policy
+    quote: 'Check each argument against the grounding list: which concept or evidence from the inquiry phase appears?'
+- observation: Some students stay silent or are talked over
+  rivals:
+  - the learner feels they do not have the right to speak
+  - the learner is disengaged
+  - the group structure suppresses participation
+  discriminating: Ask each learner for an individual written position after the dialogue and compare it with who spoke.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask each learner for an individual written position after the dialogue and compare it with who spoke.
+- observation: Groups swap claims and say "I agree" without critique
+  rivals:
+  - there are no explicit counterargument norms
+  - learners lack experience with deliberative dialogue
+  - the transcript does not capture the relevant dialogue
+  discriminating: Code a transcript for counterarguments, challenges and explicit disagreement.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Code a transcript for counterarguments, challenges and explicit disagreement.
+- observation: Groups harden into camps or push toward a winner
+  rivals:
+  - the issue framing has become adversarial
+  - the no-winner norm is not being followed
+  - viewpoints are polarising
+  discriminating: Compare individual positions before and after, and note whether reasons or only positions changed.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare individual positions before and after, and note whether reasons or only positions changed.
+gaps:
+- No claim in this wiki tests the five-phase sequence as a whole against another sequence.
+- No claim tests a facilitated format with no assigned sides and no winner against an assigned-sides format.
+- The proposed 2–4 sessions of grounding per deliberation session is untested.
+- Group size, grouping rule and whether to seek agreement are not set by any offered claim.
+- No claim tests how long the grounding phase should be, the best group size, or whether a self-assessment phase against dialogue
+  norms adds to the dialogue itself.
+- The page gives no general stop rule for repeated issues and reflection.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an open socio-scientific issue in a pre-k-12 classroom, with no assigned sides or winner, limited
+    preparation, an argumentation-skill goal, recorded dialogue and three or more sessions.'
+  values:
+    issue_type: open-ended-societal
+    assigned_sides: none
+    winner: none
+    disciplinary_preparation: limited
+    objective: argumentation-skill
+    setting: classroom
+    population_band: pre-k-12
+    sessions_available: three-or-more
+    learner_start: position-with-reasons
+    outcome_horizon: delayed
+    recorded_dialogue: recorded
+  expect:
+    frame-open-issue: evidence-supported-in-scope
+    build-disciplinary-grounding: evidence-supported-in-scope
+    construct-arguments-with-counterargument: evidence-supported-in-scope
+    facilitate-dialogic-deliberation: untested-default
+    repeated-dialogic-practice: extrapolated
+    reflect-on-dialogue: evidence-supported-in-scope
+- id: opposing-brief
+  label: 'Invented opposing test brief: a closed issue with assigned sides and a declared winner.'
+  values:
+    issue_type: closed-or-single-answer
+    assigned_sides: assigned
+    winner: declared
+    disciplinary_preparation: substantial
+    objective: concept
+    setting: classroom
+    population_band: postsecondary
+    sessions_available: one-or-two
+    learner_start: no-position
+    outcome_horizon: immediate
+    recorded_dialogue: unrecorded
+  expect:
+    frame-open-issue: refuse
+    build-disciplinary-grounding: refuse
+    construct-arguments-with-counterargument: refuse
+    facilitate-dialogic-deliberation: refuse
+    repeated-dialogic-practice: refuse
+    reflect-on-dialogue: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the issue type, side assignment, winner, preparation, objective, session availability,
+    recording and outcome horizon.
+  values: {}
+  expect:
+    frame-open-issue: elicit
+    build-disciplinary-grounding: elicit
+    construct-arguments-with-counterargument: elicit
+    facilitate-dialogic-deliberation: elicit
+    repeated-dialogic-practice: elicit
+    reflect-on-dialogue: elicit
+- id: concept-brief
+  label: 'Invented test brief: an open classroom issue with substantial preparation and a concept-knowledge goal, where the
+    dialogue is recorded but the target is immediate.'
+  values:
+    issue_type: open-ended-societal
+    assigned_sides: none
+    winner: none
+    disciplinary_preparation: substantial
+    objective: concept
+    setting: classroom
+    population_band: pre-k-12
+    sessions_available: three-or-more
+    learner_start: position-with-reasons
+    outcome_horizon: immediate
+    recorded_dialogue: recorded
+  expect:
+    frame-open-issue: evidence-supported-in-scope
+    build-disciplinary-grounding: excluded
+    construct-arguments-with-counterargument: excluded
+    facilitate-dialogic-deliberation: untested-default
+    repeated-dialogic-practice: excluded
+    reflect-on-dialogue: excluded

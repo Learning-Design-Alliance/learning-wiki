@@ -1,0 +1,465 @@
+# Contract view of principles/digital-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--digital-learning
+view: principle/digital-learning
+role: principle
+revision: d2c1913ce84c45a2ba6bc64726109bfdcc2d4f66
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  method_named:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - named
+    - unnamed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Name the method before the tool.
+  unmet_function:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Fitting the design to a situation
+      quote: What the digital tool will do that cannot be done otherwise.
+  access_status:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - even
+    - uneven
+    source:
+      anchor: Fitting the design to a situation
+      quote: The learners' access and their starting response on the task.
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    source:
+      anchor: Fitting the design to a situation
+      quote: Goal is a `procedure` or `verbal-association` with checkable answers
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Prior knowledge decides how much guidance the software should give.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether a person is in the loop, and how quickly.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - general-achievement
+    - immediate-performance
+    - delayed-retention
+    - conceptual-understanding
+    source:
+      anchor: Conditional relationship
+      quote: raise outcomes on an aligned measure (`general-achievement`, `immediate-performance`).
+  evaluation_comparison:
+    dimension: design-variable
+    premise: choice
+    field: comparison
+    local: true
+    domain:
+    - same-method
+    - different-method
+    - whole-medium
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Evaluate the method, not the medium.
+  unaided_check:
+    dimension: outcome
+    premise: choice
+    field: timing
+    local: true
+    domain:
+    - included
+    - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Measure unaided performance at least once after a delay.
+  learner_response:
+    dimension: outcome
+    premise: observation
+    field: outcome_class
+    local: true
+    domain:
+    - high-practice-score
+    - low-unaided-score
+    - high-unaided-score
+    source:
+      anchor: Observation, state and explanation
+      quote: High scores on practice items, low on the unaided check
+constraints:
+  named-function:
+    kind: normative
+    require:
+      slot: unmet_function
+      in:
+      - present
+    source:
+      anchor: Conditional relationship
+      quote: Suppose a course needs a function that cannot be supplied well enough face to face
+  access-equity:
+    kind: normative
+    require:
+      slot: access_status
+      in:
+      - even
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If access is uneven and cannot be fixed, make the digital route optional and equivalent, not required.
+actions:
+  name-method-before-tool:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      slot: method_named
+      in:
+      - unnamed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: The one-line test itself is an untested proposal.
+    next_observation: Record what the tool lets learners do, how often, and what cannot be supplied in class.
+  practice-with-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - learner_response
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Show the correct answer and a reason after each item
+    guard:
+      all:
+      - slot: unmet_function
+        in:
+        - present
+      - slot: method_named
+        in:
+        - named
+      - slot: knowledge_type
+        in:
+        - verbal-association
+        - procedure
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Use the medium for practice with feedback on each item.
+    evidence:
+    - claim: practice-presence-raises-cbi-posttest-achievement
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - general-achievement
+    next_observation: Measure unaided performance at least once after a delay.
+  explanation-prompts:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - learner_response
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Add one "why does this step work?" or "what principle applies here?" prompt
+    guard:
+      all:
+      - slot: method_named
+        in:
+        - named
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Ask for explanations, not only answers.
+    evidence:
+    - claim: self-explanation-improves-conceptual-understanding
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - conceptual-understanding
+    next_observation: Check an explanation on a changed item and at the intended assessment horizon.
+  contingent-hints:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_response
+      - expertise
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: After an error, give a cue first, then a more specific hint, then the worked step.
+    guard:
+      all:
+      - slot: unmet_function
+        in:
+        - present
+      - slot: method_named
+        in:
+        - named
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give hints that respond to the attempt.
+    evidence:
+    - claim: contingent-scaffolding-improves-learning
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+        - intermediate
+    - claim: adaptive-learning-improves-outcomes
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - general-achievement
+    next_observation: Compare accuracy on items done with no hints against those with hints.
+  evaluate-method-not-medium:
+    status: evidence-supported
+    roles:
+    - evidential
+    - informational
+    guard:
+      slot: evaluation_comparison
+      in:
+      - same-method
+      - different-method
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Compare two versions of the same digital component that differ in one thing
+    evidence:
+    - claim: media-comparison-studies-produce-uninterpretable-results
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: evaluation_comparison
+        in:
+        - same-method
+        - different-method
+    - claim: curriculum-equivalence-moderates-effect-size
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: evaluation_comparison
+        in:
+        - same-method
+    next_observation: Measure unaided performance at least once after a delay.
+exits:
+  digital_route:
+    kind: continue
+    asserts_criterion: false
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Unaided performance on an aligned measure at the stated horizon; this is a local criterion, not proof that the medium
+      caused the result.
+    records:
+    - unaided_check: included
+  keep_off_screen:
+    kind: alternate_route
+    asserts_criterion: false
+  decline:
+    kind: decline
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page proposes repeated observation and adaptation but gives no general stop rule for that cycle.
+diagnoses:
+- observation: Learner never logs in after enrolling, or stops in week 1
+  rivals:
+  - Access problem (device, bandwidth, password)
+  - unclear what to do first
+  - no human contact yet
+  - competing commitments
+  discriminating: Contact the learner directly in week 1. Ask whether they could reach the platform and what they would need,
+    and record the reason.
+  source:
+    anchor: Observation, state and explanation
+    quote: Contact the learner directly in week 1. Ask whether they could reach the platform and what they would need, and
+      record the reason.
+- observation: High scores on practice items, low on the unaided check
+  rivals:
+  - Hints carried the answers
+  - the items were too close to worked examples
+  - answers were looked up or guessed
+  - an AI assistant did the work
+  discriminating: Compare accuracy on items done with no hints against those with hints, and give a changed item with no hints
+    or AI available.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare accuracy on items done with no hints against those with hints, and give a changed item with no hints or
+      AI available.
+- observation: Outcomes better than last year's face-to-face cohort
+  rivals:
+  - More practice or time on task
+  - a different cohort
+  - a different test
+  - a novelty effect
+  - a real method effect
+  discriminating: Compare time on task and the test used; run the same items on paper with a matched group; re-check after
+    the novelty has worn off.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare time on task and the test used; run the same items on paper with a matched group; re-check after the novelty
+      has worn off.
+gaps:
+- The one-line test itself is an untested proposal.
+- The set sizes and frequency are untested proposals.
+- The contact task and its timings are untested proposals.
+- The arc, the 80% figure and the two-set rule are untested proposals.
+- The page gives no general stop rule for the observation-and-adaptation cycle.
+- None measures `delayed-retention` of a digital-versus-non-digital difference.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a named digital practice method supplies an otherwise unavailable function for procedural learning,
+    with even access and immediate-performance as the outcome.'
+  values:
+    method_named: named
+    unmet_function: present
+    access_status: even
+    knowledge_type: procedure
+    expertise: novice
+    setting: online-self-paced
+    outcome: immediate-performance
+    evaluation_comparison: same-method
+    unaided_check: included
+  expect:
+    name-method-before-tool: excluded
+    practice-with-feedback: evidence-supported-in-scope
+    explanation-prompts: excluded
+    contingent-hints: extrapolated
+    evaluate-method-not-medium: evidence-supported-in-scope
+- id: no-function-brief
+  label: 'Invented opposing test brief: the proposed screen activity names no function unavailable elsewhere and access is
+    even.'
+  values:
+    method_named: unnamed
+    unmet_function: absent
+    access_status: even
+    knowledge_type: concept
+    expertise: advanced
+    setting: classroom
+    outcome: conceptual-understanding
+    evaluation_comparison: whole-medium
+    unaided_check: absent
+  expect:
+    name-method-before-tool: refuse
+    practice-with-feedback: refuse
+    explanation-prompts: refuse
+    contingent-hints: refuse
+    evaluate-method-not-medium: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the method, function, access, goal, expertise, setting, outcome and comparison.
+  values: {}
+  expect:
+    name-method-before-tool: elicit
+    practice-with-feedback: elicit
+    explanation-prompts: elicit
+    contingent-hints: elicit
+    evaluate-method-not-medium: elicit
+- id: uneven-access-brief
+  label: 'Invented opposing test brief: the digital route is required although learner access is uneven and cannot be fixed.'
+  values:
+    method_named: named
+    unmet_function: present
+    access_status: uneven
+    knowledge_type: procedure
+    expertise: novice
+    setting: online-self-paced
+    outcome: general-achievement
+    evaluation_comparison: same-method
+    unaided_check: included
+  expect:
+    name-method-before-tool: refuse
+    practice-with-feedback: refuse
+    explanation-prompts: refuse
+    contingent-hints: refuse
+    evaluate-method-not-medium: refuse

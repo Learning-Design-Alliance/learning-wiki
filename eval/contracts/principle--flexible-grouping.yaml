@@ -1,0 +1,465 @@
+# Contract view of principles/flexible-grouping.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--flexible-grouping
+view: principle/flexible-grouping
+role: principle
+revision: f269b48886830f8e24b6b6a385425a1db6b52896
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  task_difference:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: In a class whose learners differ on the current task
+  evidence_recency:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - recent-task-specific
+    - general-or-old
+    source:
+      anchor: Conditional relationship
+      quote: the grouping evidence is recent and specific to the task, not a general ranking
+  grouping_purpose:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - targeted-support
+    - extension
+    - discussion
+    - practice
+    - peer-teaching
+    - interest-project
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'One of: targeted support on a shown gap, extension for those already secure, discussion of a shared question,
+        practice, peer teaching, or an interest or project group.'
+  groups_change:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - reformed-as-evidence-changes
+    - fixed
+    source:
+      anchor: Conditional relationship
+      quote: the groups actually change, so that membership does not become a status label
+  individual_check:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - unaided-check
+    - group-output-only
+    source:
+      anchor: Conditional relationship
+      quote: every grouping cycle ends with each learner's own unaided check
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Evidence and qualifications
+      quote: Learners, settings and outcomes differ across these
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `advanced` on this task, or most already pass the check
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - general-achievement
+    - immediate-performance
+    - delayed-retention
+    - motivation-affect
+    - persistence
+    source:
+      anchor: Conditional relationship
+      quote: better individually measured achievement (`general-achievement`, `immediate-performance` on the task grouped
+        for)
+  facilitator_attention:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - near-one-to-one
+    - many-groups-one-facilitator
+    source:
+      anchor: Fitting the design to a situation
+      quote: How much facilitator attention there is.
+  target_defined:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - stated
+    - unstated
+    source:
+      anchor: Fitting the design to a situation
+      quote: what should each group be able to do at the end of the session
+entry:
+  all:
+  - slot: task_difference
+    in:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+  - slot: evidence_recency
+    in:
+    - recent-task-specific
+  - slot: groups_change
+    in:
+    - reformed-as-evidence-changes
+  - slot: individual_check
+    in:
+    - unaided-check
+constraints:
+  task-specific-grouping:
+    kind: normative
+    require:
+      slot: evidence_recency
+      in:
+      - recent-task-specific
+    source:
+      anchor: Conditional relationship
+      quote: the grouping evidence is recent and specific to the task, not a general ranking
+  individual-accountability:
+    kind: normative
+    require:
+      slot: individual_check
+      in:
+      - unaided-check
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: End every grouping cycle with individual work.
+actions:
+  form-similar-need-groups:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - evidence_recency
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Use a short check on the skill in hand
+    guard:
+      all:
+      - slot: grouping_purpose
+        in:
+        - targeted-support
+        - extension
+      - slot: evidence_recency
+        in:
+        - recent-task-specific
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Form similar-need groups from a recent, task-specific check, not from a general label.
+    evidence:
+    - claim: assessment-for-learning-improves-achievement
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+      scope_outcome:
+        slot: outcome
+        in:
+        - general-achievement
+    next_observation: Record the check items, each learner's responses, and each placement.
+  run-contingent-support:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - individual_check
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: the teacher watches each attempt and gives more help after a failure and less after a success
+    guard:
+      all:
+      - slot: grouping_purpose
+        in:
+        - targeted-support
+      - slot: facilitator_attention
+        in:
+        - near-one-to-one
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Run a similar-need group short and contingent.
+    evidence:
+    - claim: contingent-scaffolding-improves-learning
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+      scope_outcome:
+        slot: outcome
+        in:
+        - immediate-performance
+    next_observation: Record each attempt and the help given after failure or success.
+  run-mixed-accountability:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - individual_check
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: a shared product plus a short individual check
+    guard:
+      all:
+      - slot: grouping_purpose
+        in:
+        - discussion
+        - practice
+        - peer-teaching
+      - slot: individual_check
+        in:
+        - unaided-check
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make mixed groups depend on every member's learning.
+    evidence:
+    - claim: cooperative-learning-group-rewards-and-individual-accountability
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+      scope_outcome:
+        slot: outcome
+        in:
+        - general-achievement
+    - claim: learning-by-teaching-improves-tutor-learning
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+        - postsecondary
+      scope_outcome:
+        slot: outcome
+        in:
+        - general-achievement
+    next_observation: Record who explained, who asked, who was silent, and each learner's individual check.
+  reform-when-evidence-changes:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - groups_change
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: record each check and each placement so the history, not one score, guides the next decision
+    guard:
+      all:
+      - slot: target_defined
+        in:
+        - stated
+      - slot: groups_change
+        in:
+        - fixed
+    source:
+      anchor: Conditional relationship
+      quote: re-forming them when the evidence changes
+    next_observation: Compare the next task-specific check with the recorded placement history.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: An individual unaided check judged against stated criteria; this does not establish that flexible grouping itself
+      caused the result.
+    records:
+    - individual_check: unaided-check
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  budget_slot: groups_change
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Dissolve a support group as soon as its members succeed unaided.
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A learner moves on (out of a support group, into extension) on two consecutive unaided successes
+  note: The page specifies re-forming groups as evidence changes and a two-success rule, but does not provide a general regrouping
+    budget.
+diagnoses:
+- observation: The same learners return to the support group cycle after cycle
+  rivals:
+  - the instruction in the group is not addressing the gap
+  - the gap is wider than the check showed
+  - the group has become a placement
+  discriminating: Give a check on the prerequisite; look at the attempts made in the group, not only the result; compare their
+    progress on items taught in the group with items not taught there.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a check on the prerequisite; look at the attempts made in the group, not only the result; compare their progress
+      on items taught in the group with items not taught there.
+- observation: A mixed group's product is good but one member fails the individual check
+  rivals:
+  - the work was done by others
+  - the member understood in the group but cannot do it alone
+  - the check measures something the task did not
+  discriminating: Ask that member to explain one step of the group's product; give a parallel item with the group's notes
+    available, then without.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask that member to explain one step of the group's product; give a parallel item with the group's notes available,
+      then without.
+gaps:
+- No claim in the wiki tests flexible grouping itself.
+- The present evidence establishes no group size, duration, regrouping interval or composition rule.
+- The page does not state a general stop rule for the grouping cycle beyond the two consecutive unaided successes proposal.
+- The page does not establish a threshold for when a group has sufficient facilitator attention.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: pre-k-12 learners differ on the current task, a recent task-specific check supports targeted
+    support, groups will change, and each learner receives an unaided check.'
+  values:
+    task_difference: mixed
+    evidence_recency: recent-task-specific
+    grouping_purpose: targeted-support
+    groups_change: reformed-as-evidence-changes
+    individual_check: unaided-check
+    population_band: pre-k-12
+    outcome: general-achievement
+    facilitator_attention: near-one-to-one
+    target_defined: stated
+  expect:
+    form-similar-need-groups: evidence-supported-in-scope
+    run-contingent-support: evidence-supported-in-scope
+    run-mixed-accountability: excluded
+    reform-when-evidence-changes: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: groups are fixed by a general ability label, the purpose is targeted support, and
+    performance is judged from group output only.'
+  values:
+    task_difference: mixed
+    evidence_recency: general-or-old
+    grouping_purpose: targeted-support
+    groups_change: fixed
+    individual_check: group-output-only
+    population_band: pre-k-12
+    outcome: general-achievement
+    facilitator_attention: many-groups-one-facilitator
+    target_defined: stated
+  expect:
+    form-similar-need-groups: refuse
+    run-contingent-support: refuse
+    run-mixed-accountability: refuse
+    reform-when-evidence-changes: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the task difference, evidence, purpose, group history, individual check and context.
+  values: {}
+  expect:
+    form-similar-need-groups: elicit
+    run-contingent-support: elicit
+    run-mixed-accountability: elicit
+    reform-when-evidence-changes: elicit
+- id: mixed-discussion-brief
+  label: 'Invented test brief: postsecondary mixed-group discussion with individual checks, recent evidence and changing membership.'
+  values:
+    task_difference: mixed
+    evidence_recency: recent-task-specific
+    grouping_purpose: discussion
+    groups_change: reformed-as-evidence-changes
+    individual_check: unaided-check
+    population_band: postsecondary
+    outcome: general-achievement
+    facilitator_attention: many-groups-one-facilitator
+    target_defined: stated
+  expect:
+    form-similar-need-groups: excluded
+    run-contingent-support: excluded
+    run-mixed-accountability: evidence-supported-in-scope
+    reform-when-evidence-changes: excluded
+criterion:
+  match:
+  - task
+  - stated-criteria
+  - learner
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: Judge that check against the stated criteria, not against the rest of the group

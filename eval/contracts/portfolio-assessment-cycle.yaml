@@ -1,0 +1,593 @@
+# Contract view of patterns/portfolio-assessment-cycle.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: portfolio-assessment-cycle
+view: pattern/portfolio-assessment-cycle
+role: operation
+revision: 9ff72c4fe2368c078d565d01380966e8ccaf7a6d
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - novice
+    - experienced
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Whether learners have kept a portfolio before
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      state: assumption
+      note: The page does not state or define a population-band field; this slot uses the controlled vocabulary as an elicitation
+        parameter.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-self-paced`, `online-instructor-led`, `workplace`)
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - single-unit
+    - course-length
+    - programme-length
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to a course-length or unit-length span with a final scored portfolio.
+  goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - skill
+    - concept
+    - progress-record
+    - certification
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: a `skill` such as writing that improves through revision, a `concept` to be explained and connected, a record
+        of progress over time, or certification of competence
+  feedback_provider:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - teacher
+    - peers
+    - supervisor
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: who gives feedback (teacher, peers, supervisor)
+  feedback_frequency:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - unspecified
+    - recurring
+    source:
+      anchor: Fitting the design to a situation
+      quote: who will give feedback and how often
+  criteria_status:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - fixed-before-collection
+    - not-fixed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Fix the criteria before the first piece is filed.
+  resubmission:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - allowed
+    - not-allowed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether work can be resubmitted
+  final_outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - end-span-score
+    - new-alone-task
+    - reflection-quality
+    - completion
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the end-of-span score against criteria, a new task done alone, a rubric for reflection quality, completion of
+        required parts
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` at the end of the span or `delayed`).
+  new_alone_task:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - included
+    - omitted
+    source:
+      anchor: Sequence and conditional policy
+      quote: Where understanding is the aim, add a new task answered alone.
+  scope:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - unit-course
+    - whole-programme
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to a course-length or unit-length span
+entry:
+  all:
+  - slot: criteria_status
+    in:
+    - fixed-before-collection
+  - slot: final_outcome
+    in:
+    - end-span-score
+constraints:
+  criteria-before-collection:
+    kind: normative
+    require:
+      slot: criteria_status
+      in:
+      - fixed-before-collection
+    source:
+      anchor: Sequence and conditional policy
+      quote: Fix the criteria before the first piece is filed.
+  final-scored-portfolio:
+    kind: normative
+    require:
+      slot: final_outcome
+      in:
+      - end-span-score
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to a course-length or unit-length span with a final scored portfolio.
+  whole-programme-expansion:
+    kind: feasibility
+    require:
+      slot: scope
+      in:
+      - unit-course
+    source:
+      anchor: Fitting the design to a situation
+      quote: The portfolio would span a whole programme, not one course
+actions:
+  set-criteria:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      slot: criteria_status
+      in:
+      - not-fixed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Define the outcomes and criteria the portfolio must evidence, write them down before any work is collected
+    next_observation: Check that the criteria can actually be evidenced by pieces learners will produce.
+  collect-over-time:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - duration
+      when: during
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Record what is filed and when.
+    guard:
+      slot: criteria_status
+      in:
+      - fixed-before-collection
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners file drafts and finished work throughout the span, not only at the end.
+    next_observation: Record filing times and whether the portfolio is a running record or a deadline file.
+  require-specific-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - feedback_provider
+      - feedback_frequency
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask that comments tie to the criteria and name a next step.
+    guard:
+      all:
+      - slot: feedback_provider
+        in:
+        - teacher
+        - peers
+        - supervisor
+        - mixed
+      - slot: feedback_frequency
+        in:
+        - recurring
+    source:
+      anchor: Sequence and conditional policy
+      quote: Teacher, supervisor or peers comment on collected work while it can still change.
+    evidence:
+    - claim: nonspecific-feedback-in-gp-eportfolios
+      marker: -M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: feedback_provider
+        in:
+        - supervisor
+    - claim: eportfolio-improved-progress-monitoring
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: feedback_frequency
+        in:
+        - recurring
+    next_observation: Sample comments and check whether each names a feature of the work and an action.
+  revise-with-change-note:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - resubmission
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Learners rework earlier pieces and say what they changed in response to which comment.
+    guard:
+      slot: resubmission
+      in:
+      - allowed
+    source:
+      anchor: Sequence and conditional policy
+      quote: The final scoring credits the improvement shown, not the first draft.
+    next_observation: Compare draft and revision against the comment; ask the learner what changed and why.
+  curate-artifacts:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - goal
+      when: after
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Learners judge which artifacts best evidence their growth against the criteria and choose a small set.
+    guard:
+      slot: goal
+      in:
+      - skill
+      - concept
+    source:
+      anchor: Sequence and conditional policy
+      quote: Late in the span, learners judge which artifacts best evidence their growth against the criteria and choose a
+        small set.
+    next_observation: Ask learners to point to the criterion each choice meets.
+  open-reflection:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - goal
+      - final_outcome
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Learners write a cover letter or reflection explaining how the selected artifacts meet the criteria, citing
+          specific passages in the work.
+    guard:
+      all:
+      - slot: final_outcome
+        in:
+        - end-span-score
+        - reflection-quality
+      - slot: goal
+        in:
+        - skill
+        - concept
+        - progress-record
+        - certification
+    source:
+      anchor: Fitting the design to a situation
+      quote: Offer a few open prompts instead of one fixed format
+    evidence:
+    - claim: reflective-portfolio-dissatisfaction-forced-reflection
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: feedback_provider
+        in:
+        - teacher
+        - peers
+        - supervisor
+        - mixed
+    - claim: portfolio-assessment-fosters-socially-acceptable-content
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: final_outcome
+        in:
+        - reflection-quality
+    next_observation: Compare the reflection with the artifacts and ask a few learners privately what they would write if
+      it were not scored.
+  evaluate-at-end:
+    status: untested
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - criteria_status
+      - final_outcome
+      - outcome_timing
+      when: after
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Score the finished portfolio and reflection against the fixed criteria at the end of the span.
+    guard:
+      all:
+      - slot: criteria_status
+        in:
+        - fixed-before-collection
+      - slot: final_outcome
+        in:
+        - end-span-score
+      - slot: outcome_timing
+        in:
+        - immediate
+    source:
+      anchor: Sequence and conditional policy
+      quote: Score the finished portfolio and reflection against the fixed criteria at the end of the span.
+    next_observation: Record the end-of-span score against criteria; where understanding is the aim, use a new task answered
+      alone.
+  add-individual-check:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: goal
+        in:
+        - concept
+      - slot: new_alone_task
+        in:
+        - included
+    source:
+      anchor: Fitting the design to a situation
+      quote: Have learners select and explain artifacts against criteria for explanation quality, and check understanding
+        with a task done alone
+    evidence:
+    - claim: portfolio-principles-higher-conceptual-understanding
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: goal
+        in:
+        - concept
+    next_observation: Give a new task or ask for an unprompted explanation of a filed piece.
+exits:
+  completed:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Finished portfolio and reflection scored against fixed criteria at the end of the span. This is a local criterion,
+      not certification that learning occurred.
+    records:
+    - criteria_status: fixed-before-collection
+      final_outcome: end-span-score
+  insufficient-evidence:
+    kind: unknown
+    asserts_criterion: false
+    note: The page says to treat the portfolio score as one observation when learners explain little in their own words.
+  alternate-route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: A single timed check of recall or procedural fluency is outside this pattern.
+  declined:
+    kind: decline
+    asserts_criterion: false
+    note: No decline procedure is specified on the page.
+loop:
+  nontermination_possible: true
+  note: The page proposes repeated filing, feedback and revision but gives no universal stop rule or dose for the cycle.
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: Late in the span, learners judge which artifacts best evidence their growth against the criteria and choose a
+        small set.
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Score the finished portfolio and reflection against the fixed criteria at the end of the span.
+diagnoses:
+- observation: Feedback comments are generic or give no next step
+  rivals:
+  - the comment does not identify a feature of the work
+  - the comment does not identify an action
+  - the criteria are not being used
+  discriminating: Sample comments and check whether each names a feature of the work and an action.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Sample comments and check whether each names a feature of the work and an action.
+- observation: Revisions are absent or cosmetic
+  rivals:
+  - the learner did not act on the comment
+  - the comment was not tied to a criterion
+  - the change is cosmetic rather than improvement
+  discriminating: Compare draft and revision against the comment; ask the learner what changed and why.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare draft and revision against the comment; ask the learner what changed and why.
+- observation: Scores are fine but learners explain little in their own words
+  rivals:
+  - the portfolio score overstates understanding
+  - the learner can reproduce filed work but not explain it alone
+  - the portfolio did not deepen learning
+  discriminating: Give a new task or ask for an unprompted explanation of a filed piece.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Give a new task or ask for an unprompted explanation of a filed piece.
+gaps:
+- No claim in this wiki tests the whole cycle.
+- No offered claim studies criteria fixed in advance, deferral of grading, or credit for revision over first drafts as a component.
+- The page gives no universal number of artifacts, feedback schedule or weighting.
+- The stated dose is an untested proposal.
+- The page gives no threshold for sufficient reflection, revision quality or portfolio evidence.
+- The page gives no universal stop rule for the feedback and revision loop.
+- No claim predicts delayed retention from end-of-span portfolio scores.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a course-length classroom writing portfolio with criteria fixed before collection, recurring
+    teacher feedback, resubmission, end-of-span scoring and an individual check.'
+  values:
+    learner_start: novice
+    population_band: postsecondary
+    setting: classroom
+    duration: course-length
+    goal: skill
+    feedback_provider: teacher
+    feedback_frequency: recurring
+    criteria_status: fixed-before-collection
+    resubmission: allowed
+    final_outcome: end-span-score
+    outcome_timing: immediate
+    new_alone_task: included
+    scope: unit-course
+  expect:
+    set-criteria: excluded
+    collect-over-time: untested-default
+    require-specific-feedback: evidence-supported-in-scope
+    revise-with-change-note: untested-default
+    curate-artifacts: untested-default
+    open-reflection: evidence-supported-in-scope
+    evaluate-at-end: untested-default
+    add-individual-check: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: a whole-programme portfolio with no fixed criteria, no resubmission and a delayed
+    outcome.'
+  values:
+    learner_start: experienced
+    population_band: adult-workplace
+    setting: workplace-clinical
+    duration: programme-length
+    goal: certification
+    feedback_provider: supervisor
+    feedback_frequency: unspecified
+    criteria_status: not-fixed
+    resubmission: not-allowed
+    final_outcome: new-alone-task
+    outcome_timing: delayed
+    new_alone_task: included
+    scope: whole-programme
+  expect:
+    set-criteria: refuse
+    collect-over-time: refuse
+    require-specific-feedback: refuse
+    revise-with-change-note: refuse
+    curate-artifacts: refuse
+    open-reflection: refuse
+    evaluate-at-end: refuse
+    add-individual-check: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, setting, goal, feedback arrangement, criteria, revision permission
+    and outcome.
+  values: {}
+  expect:
+    set-criteria: elicit
+    collect-over-time: elicit
+    require-specific-feedback: elicit
+    revise-with-change-note: elicit
+    curate-artifacts: elicit
+    open-reflection: elicit
+    evaluate-at-end: elicit
+    add-individual-check: elicit
+criterion:
+  match:
+  - goal
+  - criteria_status
+  - final_outcome
+  source:
+    anchor: Sequence and conditional policy
+    quote: Define the outcomes and criteria the portfolio must evidence, write them down before any work is collected, and
+      ideally build them with learners using sample work.

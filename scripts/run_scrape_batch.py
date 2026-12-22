@@ -562,6 +562,10 @@ def run(args) -> None:
             _run_chained_step([sys.executable, "-u", *step], SCRAPE_CONSOLE_LOG_PATH)
         _run_chained_step([sys.executable, "-u", "scripts/add_evidence_profile.py", "--apply"],
                           SCRAPE_CONSOLE_LOG_PATH)
+        # A page this batch edited can leave its contract view quoting a passage or a marker it no longer
+        # has (eval/contracts/, issue #715): re-draft those, or remove one that cannot be, so CI stays green.
+        _run_chained_step([sys.executable, "-u", "scripts/draft_contracts.py", "--stale", "--budget", "2"],
+                          SCRAPE_CONSOLE_LOG_PATH)
         _run_chained_step([sys.executable, "-u", "scripts/build_indexes.py"], SCRAPE_CONSOLE_LOG_PATH)
 
         # The judge the batch no longer gates on is spent here, on every claim three or

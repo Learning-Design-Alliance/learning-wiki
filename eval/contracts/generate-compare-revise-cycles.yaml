@@ -1,0 +1,558 @@
+# Contract view of patterns/generate-compare-revise-cycles.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: generate-compare-revise-cycles
+view: pattern/generate-compare-revise-cycles
+role: operation
+revision: 99109e2f75ef5f9021ea143b9083ad399110f193
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_starting_observation:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - can_attempt_unaided
+    - cannot_attempt_unaided
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: What learners can produce before seeing the external candidate.
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` on the topic
+  goal_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - complex-skill
+    - metacognitive-strategy
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What the cycle is for: a `concept` revised, a `skill` of evaluating outputs, a `procedure` improved, or the
+        habit of iterating.'
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace`).
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: Choosing configurations from evidence
+      quote: an eight-week intervention
+  external_candidate:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - ai-output
+    - dataset
+    - expert-model
+    - planted-flawed-case
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: What the external candidate is, who or what produced it, and whether it has known flaws the designer planted.
+  candidate_reliability:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - reliable
+    - flawed
+    - reliability-unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: what the external candidate is and how reliable it is
+  commit_recorded:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - 'yes'
+    - 'no'
+    source:
+      anchor: Sequence and conditional policy
+      quote: Withhold the candidate until the commit is submitted.
+  criteria_support:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - provided
+    - learner-generated
+    - absent
+    source:
+      anchor: Sequence and conditional policy
+      quote: In early cycles, give the criteria, the comparison template and a candidate with planted flaws
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - near-transfer
+    - conceptual-understanding
+    - skill-performance
+    - assessment-accuracy
+    - other
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'The observation that will show it: the revised artifact, the stated reasons for preferring one attempt, an individual
+        re-attempt made without the external source, a reflection note'
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` in the lesson or `delayed`).
+  cycle_budget:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - one-cycle
+    - two-to-three-cycles
+    - several-cycles
+    - not-set
+    source:
+      anchor: Sequence and conditional policy
+      quote: In a lesson-length session, run one full cycle with a commit of a few minutes, and two to three short cycles
+        if the artifact is small.
+entry:
+  all:
+  - slot: learner_starting_observation
+    in:
+    - can_attempt_unaided
+  - slot: commit_recorded
+    in:
+    - 'yes'
+constraints:
+  commit-before-candidate:
+    kind: normative
+    require:
+      slot: commit_recorded
+      in:
+      - 'yes'
+    source:
+      anchor: Description and scope
+      quote: the learner's own attempt exists and is recorded before the external source is seen
+actions:
+  commit-before-compare:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_starting_observation
+      - commit_recorded
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: This is the only observation of the learner's thinking that the external source has not yet shaped.
+    guard:
+      all:
+      - slot: learner_starting_observation
+        in:
+        - can_attempt_unaided
+      - slot: commit_recorded
+        in:
+        - 'no'
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners produce their own answer, prediction or artifact before seeing the external candidate
+    next_observation: Record what was asked and the time given.
+  compare-and-critique:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - commit_recorded
+      - external_candidate
+      - candidate_reliability
+      - criteria_support
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Learners place their attempt and the candidate side by side and list differences before judging either
+    guard:
+      all:
+      - slot: commit_recorded
+        in:
+        - 'yes'
+      - slot: external_candidate
+        in:
+        - ai-output
+        - dataset
+        - expert-model
+        - planted-flawed-case
+      - slot: criteria_support
+        in:
+        - provided
+        - learner-generated
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners argue which attempt is better and why, citing evidence, and must name at least one error or limit on
+        **both** sides
+    evidence:
+    - claim: comparison-cycles-reflection-sophistication
+      marker: ~M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - classroom
+    - claim: deep-engagement-llm-feedback-reflection-rebuttal-acceptance
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: external_candidate
+        in:
+        - ai-output
+    next_observation: Record the evidence, the verdict, and one error or limit on both sides.
+  revise-or-rerun:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - commit_recorded
+      - criteria_support
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: record what they changed and the reason for each change
+    guard:
+      all:
+      - slot: commit_recorded
+        in:
+        - 'yes'
+      - slot: outcome
+        in:
+        - near-transfer
+        - conceptual-understanding
+        - skill-performance
+    source:
+      anchor: Sequence and conditional policy
+      quote: record what they changed and the reason for each change
+    evidence:
+    - claim: comparison-cycles-sustained-method-changes
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - classroom
+    - claim: genai-feedback-design-argument-quality-gain
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: external_candidate
+        in:
+        - ai-output
+    next_observation: Compare the revision log with the critique.
+  require-written-revision-before-consultation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - external_candidate
+      - commit_recorded
+      when: before
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: Require the written commit before the tool opens, a revision written before further consultation, and a reflection
+          note naming the trigger
+    guard:
+      all:
+      - slot: external_candidate
+        in:
+        - ai-output
+      - slot: commit_recorded
+        in:
+        - 'yes'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Require the written commit before the tool opens, a revision written before further consultation, and a reflection
+        note naming the trigger
+    evidence:
+    - claim: chatgpt-process-map-loop-metacognitive-disengagement
+      marker: ~M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: external_candidate
+        in:
+        - ai-output
+    next_observation: Ask learners to explain each change without the tool open.
+  individual-new-attempt:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - outcome
+      - commit_recorded
+      when: after
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: Add an individual re-attempt on a new prompt with no candidate available, and grade it separately from the
+          group product
+    guard:
+      all:
+      - slot: outcome
+        in:
+        - near-transfer
+        - conceptual-understanding
+        - skill-performance
+      - slot: commit_recorded
+        in:
+        - 'yes'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add an individual re-attempt on a new prompt with no candidate available
+    next_observation: Record the individual re-attempt separately from the revised artifact.
+  repeat-on-new-case:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - cycle_budget
+      - commit_recorded
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Then start the next cycle on a new prompt, dataset or case
+    guard:
+      all:
+      - slot: cycle_budget
+        in:
+        - two-to-three-cycles
+        - several-cycles
+      - slot: commit_recorded
+        in:
+        - 'yes'
+    source:
+      anchor: Sequence and conditional policy
+      quote: Then start the next cycle on a new prompt, dataset or case, so the cycle is not repeated on the same item.
+    next_observation: Check the next critique for whether both sides' limits are named.
+exits:
+  cycle-complete:
+    kind: continue
+    asserts_criterion: false
+    note: The cycle proceeds to a new prompt, dataset or case.
+  revised-artifact:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A revised artifact and stated reasons are recorded. This is a local product observation, not evidence that learners
+      reason well.
+    records:
+    - commit_recorded: 'yes'
+  individual-retry:
+    kind: alternate_route
+    asserts_criterion: false
+    note: An individual re-attempt is used when a group product is shared or the aim is to know what each learner can do alone.
+  no-unaided-attempt:
+    kind: decline
+    asserts_criterion: false
+    note: If learners cannot attempt the prompt unaided, the commit step produces nothing to compare.
+  unresolved-observation:
+    kind: unknown
+    asserts_criterion: false
+    note: The page does not specify a mastery threshold for the cycle.
+loop:
+  budget_slot: cycle_budget
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Move to the next stage on the observed critiques (are both sides' limits named?), not on the number of cycles
+        completed.
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: Then start the next cycle on a new prompt, dataset or case
+  note: The phase-by-phase policy and its dose are untested design proposals; the page does not give a general stop rule.
+diagnoses:
+- observation: Commits are blank, one line, or look copied from the candidate
+  rivals:
+  - the candidate was shown before the commit was submitted
+  - learners lack the concept
+  - the prompt is unclear rather than learners being reluctant
+  discriminating: Compare saved commit times with the time the candidate was shown. Ask a few learners what they took the
+    prompt to ask.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare saved commit times with the time the candidate was shown. Ask a few learners what they took the prompt
+      to ask.
+- observation: Learners adopt the candidate without naming limits
+  rivals:
+  - learners are seeking confirmation from AI
+  - learners cannot evaluate the candidate
+  - the comparison criteria are not sufficiently explicit
+  discriminating: Ask each learner for one error or limit of the candidate and one of their own.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask each learner for one error or limit of the candidate and one of their own.
+- observation: Revision is mostly consulting the tool again
+  rivals:
+  - the revision process is centred on consulting ChatGPT
+  - learners cannot explain the change without the tool
+  - the revision log does not reflect the critique
+  discriminating: Ask learners to explain each change without the tool open. Compare the revision log with the critique.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask learners to explain each change without the tool open. Compare the revision log with the critique.
+- observation: Revised artifact improves but individual re-attempts are weak
+  rivals:
+  - the revised artifact reflects product improvement only
+  - learners cannot perform without the external source
+  - the individual re-attempt uses a different demand
+  discriminating: Give a new, similar prompt to answer alone, with no candidate.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Give a new, similar prompt to answer alone, with no candidate.
+gaps:
+- No claim in this wiki tests the Generate-Compare-Revise sequence as a whole.
+- No claim in this wiki tests committing before seeing the external candidate as a component.
+- The phase-by-phase policy and its dose are untested design proposals.
+- No mastery threshold is stated for the revised artifact, critique, reflection or individual re-attempt.
+- No general stop rule or fixed number of cycles is stated.
+- No claim here compares cycles that begin with a learner commit against cycles that begin with the external candidate.
+- The page leaves the minutes per phase and how many cycles fit to the design brief.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a classroom lesson with an unaided learner attempt, an AI candidate, provided criteria, a recorded
+    commit, and a two-to-three-cycle budget.'
+  values:
+    learner_starting_observation: can_attempt_unaided
+    learner_expertise: intermediate
+    goal_type: concept
+    setting: classroom
+    duration: single-session
+    external_candidate: ai-output
+    candidate_reliability: reliability-unknown
+    commit_recorded: 'yes'
+    criteria_support: provided
+    outcome: conceptual-understanding
+    outcome_timing: immediate
+    cycle_budget: two-to-three-cycles
+  expect:
+    commit-before-compare: excluded
+    compare-and-critique: extrapolated
+    revise-or-rerun: extrapolated
+    require-written-revision-before-consultation: extrapolated
+    individual-new-attempt: untested-default
+    repeat-on-new-case: untested-default
+- id: opposing-brief
+  label: 'Invented opposing test brief: learners cannot attempt the prompt unaided, the candidate is shown before a commit,
+    and no comparison criteria are provided.'
+  values:
+    learner_starting_observation: cannot_attempt_unaided
+    learner_expertise: novice
+    goal_type: concept
+    setting: online-self-paced
+    duration: single-session
+    external_candidate: ai-output
+    candidate_reliability: reliability-unknown
+    commit_recorded: 'no'
+    criteria_support: absent
+    outcome: immediate-performance
+    outcome_timing: immediate
+    cycle_budget: one-cycle
+  expect:
+    commit-before-compare: refuse
+    compare-and-critique: refuse
+    revise-or-rerun: refuse
+    require-written-revision-before-consultation: refuse
+    individual-new-attempt: refuse
+    repeat-on-new-case: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner starting observation, candidate, commit status, criteria, outcome and
+    cycle budget.
+  values: {}
+  expect:
+    commit-before-compare: elicit
+    compare-and-critique: elicit
+    revise-or-rerun: elicit
+    require-written-revision-before-consultation: elicit
+    individual-new-attempt: elicit
+    repeat-on-new-case: elicit

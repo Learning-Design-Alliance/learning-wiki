@@ -1,0 +1,520 @@
+# Contract view of principles/concreteness-fading.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--concreteness-fading
+view: principle/concreteness-fading
+role: principle
+revision: f51318aa86060522fa364a70560cba35cfd21910
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  target_structure:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - abstract-symbol-system
+    - formal-structure
+    source:
+      anchor: Conditional relationship
+      quote: When the target is an abstract symbol system or formal structure
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are novices who cannot yet say what the symbols mean
+  notation_readiness:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - opaque
+    - meaningful
+    source:
+      anchor: Default design, while the dose is untested
+      quote: do they not yet read it as meaning anything?
+  goal_horizon:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - abstract-structure-and-transfer
+    - concrete-situation
+    source:
+      anchor: Fitting the design to a situation
+      quote: is the goal the abstract structure and transfer, or fluent use of the concrete situation itself?
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - near-transfer
+    - conceptual-understanding
+    - skill-performance
+    - delayed-retention
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Judge it on the abstract notation and on transfer items without the objects
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Self-paced online, no teacher to make the links
+  material_mode:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - physical-objects
+    - virtual-objects
+    - iconic-only
+    - notation-only
+    source:
+      anchor: Fitting the design to a situation
+      quote: what can learners handle, and for how long? (objects, a screen, paper only; minutes per session)
+  time_budget:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - single-session
+    - multi-session
+    source:
+      anchor: Default design, while the dose is untested
+      quote: They set no stage length, no number of sessions and no criterion for moving on.
+  current_stage:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - concrete
+    - iconic
+    - abstract
+    source:
+      anchor: Conditional relationship
+      quote: beginning with a concrete model of the structure (objects to handle, or a familiar situation), moving to an iconic
+        version of the same model (a drawing, a diagram, a schematic), and ending with the abstract notation
+  transition_criterion:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - two-linked-new-items
+    - not-set
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Move a learner from one stage to the next when they can do two new items at the current stage
+  error_pattern:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - no-consecutive-errors
+    - two-consecutive-errors
+    source:
+      anchor: Default design, while the dose is untested
+      quote: move back a stage after two errors in a row on the same structure
+  learner_valued_goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - symbolic-test
+    - concrete-situation
+    - not-elicited
+    source:
+      anchor: Objective and learner-valued goal
+      quote: Ask separately what the learner wants
+entry:
+  all:
+  - slot: target_structure
+    in:
+    - abstract-symbol-system
+    - formal-structure
+  - slot: goal_horizon
+    in:
+    - abstract-structure-and-transfer
+actions:
+  check-notation-readiness:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - notation_readiness
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the dose is untested
+        quote: Ask them to say what the symbol means, or to solve one item in notation and explain it.
+    guard:
+      slot: notation_readiness
+      in:
+      - opaque
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Check the condition.
+    next_observation: Ask them to say what the symbol means, or to solve one item in notation and explain it.
+  use-three-linked-stages:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - notation_readiness
+      - current_stage
+      when: during
+      reactive: true
+      source:
+        anchor: Conditional relationship
+        quote: beginning with a concrete model of the structure (objects to handle, or a familiar situation), moving to an
+          iconic version of the same model (a drawing, a diagram, a schematic), and ending with the abstract notation
+    guard:
+      all:
+      - slot: notation_readiness
+        in:
+        - opaque
+      - slot: target_structure
+        in:
+        - abstract-symbol-system
+        - formal-structure
+      - slot: goal_horizon
+        in:
+        - abstract-structure-and-transfer
+    source:
+      anchor: Conditional relationship
+      quote: beginning with a concrete model of the structure (objects to handle, or a familiar situation), moving to an iconic
+        version of the same model (a drawing, a diagram, a schematic), and ending with the abstract notation
+    evidence:
+    - claim: fading-condition-outperformed-generic-and-concrete
+      marker: +W
+      anchor: Default design, while the dose is untested
+      contrast: descriptive
+      scope:
+        all:
+        - slot: learner_expertise
+          in:
+          - novice
+          - intermediate
+          - mixed
+        - slot: outcome
+          in:
+          - near-transfer
+          - conceptual-understanding
+    - claim: manipulatives-require-connection-to-concept
+      marker: +M
+      anchor: Default design, while the dose is untested
+      contrast: descriptive
+      scope:
+        slot: notation_readiness
+        in:
+        - opaque
+    next_observation: Judge performance on abstract notation and transfer items without the objects.
+  link-concrete-model-to-symbol:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - current_stage
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the dose is untested
+        quote: Ask what each mark in the notation corresponds to in the drawing.
+    guard:
+      all:
+      - slot: current_stage
+        in:
+        - concrete
+        - iconic
+      - slot: notation_readiness
+        in:
+        - opaque
+    source:
+      anchor: Default design, while the dose is untested
+      quote: From the start, name the parts with the words the notation will use
+    evidence:
+    - claim: manipulatives-require-connection-to-concept
+      marker: +M
+      anchor: Default design, while the dose is untested
+      contrast: descriptive
+      scope:
+        slot: notation_readiness
+        in:
+        - opaque
+    next_observation: Ask what each mark in the notation corresponds to in the model or drawing.
+  start-at-abstract-stage:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - notation_readiness
+      - learner_expertise
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the dose is untested
+        quote: If they can, start at step 5.
+    guard:
+      all:
+      - slot: notation_readiness
+        in:
+        - meaningful
+      - slot: learner_expertise
+        in:
+        - advanced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Start at the abstract stage; keep a drawing ready to point back to on errors
+    evidence:
+    - claim: expertise-reversal-effect
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: learner_expertise
+        in:
+        - advanced
+    next_observation: Give an item in notation and keep a drawing ready to point back to on errors.
+  use-virtual-concrete-stage:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+        - online-instructor-led
+      - slot: material_mode
+        in:
+        - virtual-objects
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use virtual objects learners move on screen for the concrete stage
+    evidence:
+    - claim: physical-experience-enhances-science-learning
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: material_mode
+        in:
+        - virtual-objects
+    next_observation: Ask the learner to move the virtual objects and identify the matching part of the symbol.
+  increase-task-size-to-force-fading:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: current_stage
+        in:
+        - concrete
+      - slot: notation_readiness
+        in:
+        - meaningful
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Raise the size of the problems (more cubes, larger numbers) until handling the objects is slower than writing
+        the symbol
+    next_observation: Ask the learner to predict with symbols and check with objects.
+  assess-abstract-and-transfer:
+    status: untested
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - outcome
+      - current_stage
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the dose is untested
+        quote: Judge it on the abstract notation and on transfer items without the objects
+    guard:
+      all:
+      - slot: current_stage
+        in:
+        - abstract
+      - slot: outcome
+        in:
+        - near-transfer
+        - conceptual-understanding
+        - delayed-retention
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Judge it on the abstract notation and on transfer items without the objects
+    next_observation: Give abstract-notation items and transfer items without the objects.
+exits:
+  abstract_transfer_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local criterion on abstract notation and transfer without the objects; not a general mastery claim.
+    records:
+    - current_stage: abstract
+      outcome: near-transfer
+  return_to_earlier_stage:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Return to an earlier representation after the stated error pattern.
+  concrete_goal_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: A learner whose goal is the concrete situation itself may not need to reach the abstract stage.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page states that it sets no stage length, no number of sessions and no criterion for moving on; the timing, counts
+    and rules are labelled proposals.
+diagnoses:
+- observation: Learner handles the objects fluently but cannot write or read the symbol
+  rivals:
+  - the link was never made
+  - the model's structure does not match the notation's
+  discriminating: Ask them to point to what each symbol stands for in the model; check whether the model has a part for every
+    symbol.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask them to point to what each symbol stands for in the model; check whether the model has a part for every symbol.
+- observation: Learner solves items in notation but cannot say what any step means
+  rivals:
+  - they skipped to a memorised rule
+  - the abstract stage came before the links were secure
+  discriminating: Ask them to draw the item; if they cannot, go back to the iconic stage.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask them to draw the item; if they cannot, go back to the iconic stage.
+- observation: Learner transfers to a problem with the same objects but not to one without
+  rivals:
+  - Knowledge is tied to the model's surface
+  - the abstract notation was not learned as meaningful
+  discriminating: Give a second, different concrete model of the same structure and ask what the two share.
+  source:
+    state: assumption
+    note: The page lists only "Knowledge is tied to the model's surface" as the explanation for this observation; the second
+      rival is an assumption added by this projection and is not elicited by the page.
+gaps:
+- No stage length, number of sessions or criterion for moving on is established; the page labels timing, counts and rules
+  as proposals.
+- No dose for the concrete, iconic or abstract stage is established.
+- The page states that the iconic stage on its own has not been tested.
+- The page does not establish a general stop rule for repeated errors or repeated attempts.
+- The page does not establish that the sequence generalizes beyond the domains represented in its evidence.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice learners with opaque notation, an abstract structure-and-transfer goal, a multi-session
+    classroom design and a near-transfer outcome.'
+  values:
+    target_structure: formal-structure
+    learner_expertise: novice
+    notation_readiness: opaque
+    goal_horizon: abstract-structure-and-transfer
+    outcome: near-transfer
+    setting: classroom
+    material_mode: physical-objects
+    time_budget: multi-session
+    current_stage: concrete
+    transition_criterion: two-linked-new-items
+    error_pattern: no-consecutive-errors
+    learner_valued_goal: symbolic-test
+  expect:
+    check-notation-readiness: untested-default
+    use-three-linked-stages: extrapolated
+    link-concrete-model-to-symbol: evidence-supported-in-scope
+    start-at-abstract-stage: excluded
+    use-virtual-concrete-stage: excluded
+    increase-task-size-to-force-fading: excluded
+    assess-abstract-and-transfer: excluded
+- id: advanced-opposing-brief
+  label: 'Invented opposing test brief: advanced learners already read the notation and need fluent use of a concrete situation
+    rather than abstract transfer.'
+  values:
+    target_structure: formal-structure
+    learner_expertise: advanced
+    notation_readiness: meaningful
+    goal_horizon: concrete-situation
+    outcome: skill-performance
+    setting: classroom
+    material_mode: physical-objects
+    time_budget: single-session
+    current_stage: abstract
+    transition_criterion: not-set
+    error_pattern: no-consecutive-errors
+    learner_valued_goal: concrete-situation
+  expect:
+    check-notation-readiness: excluded
+    use-three-linked-stages: excluded
+    link-concrete-model-to-symbol: excluded
+    start-at-abstract-stage: evidence-supported-in-scope
+    use-virtual-concrete-stage: excluded
+    increase-task-size-to-force-fading: excluded
+    assess-abstract-and-transfer: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the target, learner readiness, goal, outcome, setting, materials and stage state.
+  values: {}
+  expect:
+    check-notation-readiness: elicit
+    use-three-linked-stages: elicit
+    link-concrete-model-to-symbol: elicit
+    start-at-abstract-stage: elicit
+    use-virtual-concrete-stage: elicit
+    increase-task-size-to-force-fading: elicit
+    assess-abstract-and-transfer: elicit
+criterion:
+  match:
+  - target_structure
+  - current_stage
+  - outcome
+  values:
+    current_stage:
+    - abstract
+  source:
+    anchor: Default design, while the dose is untested
+    quote: Judge it on the abstract notation and on transfer items without the objects

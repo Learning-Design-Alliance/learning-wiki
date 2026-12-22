@@ -1,0 +1,556 @@
+# Contract view of principles/cognitive-disequilibrium.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--cognitive-disequilibrium
+view: principle/cognitive-disequilibrium
+role: principle
+revision: 334cf7a1f5c09c34a43f537635dbaff06f11be34
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  starting_model:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - recorded-inaccurate
+    - absent-or-unknown
+    source:
+      anchor: Conditional relationship
+      quote: that the learner's starting response actually shows the inaccurate model
+  confidence_recorded:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - high
+    - low-or-unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: record the learner's confidence
+  contradiction_target:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - principle
+    - concept
+    source:
+      anchor: Conditional relationship
+      quote: The knowledge type is mainly `principle` (causal models and explanations, most often in science), sometimes `concept`.
+  support_available:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: will there be support to resolve the conflict once it is noticed?
+  learner_setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - alone
+    - pairs-or-groups
+    - text
+    source:
+      anchor: Fitting the design to a situation
+      quote: do learners work alone, in pairs or from text?
+  conflict_noticed:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - noticed
+    - not-noticed-or-unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Check that the conflict was noticed.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - delayed-retention
+    - near-transfer
+    - far-transfer
+    source:
+      anchor: Conditional relationship
+      quote: is expected to improve `conceptual-understanding` of the target principle
+  test_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: whether the revision holds at `delayed-retention` and in unfamiliar contexts (`near-transfer`, `far-transfer`)
+        is a separate question
+  revised_model_observed:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - revised
+    - not-revised-or-unknown
+    source:
+      anchor: Observation, state and explanation
+      quote: the explanation given afterwards
+entry:
+  all:
+  - slot: starting_model
+    in:
+    - recorded-inaccurate
+  - slot: contradiction_target
+    in:
+    - principle
+    - concept
+  - slot: support_available
+    in:
+    - available
+constraints:
+  recorded-starting-model:
+    kind: normative
+    require:
+      slot: starting_model
+      in:
+      - recorded-inaccurate
+    source:
+      anchor: Conditional relationship
+      quote: a guess, a gap or a misread prompt is not a misconception
+  resolution-support:
+    kind: normative
+    require:
+      slot: support_available
+      in:
+      - available
+    source:
+      anchor: Conditional relationship
+      quote: support for resolving it follows
+actions:
+  elicit-and-record-model:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - starting_model
+      - confidence_recorded
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Ask for a committed prediction or explanation of a case the target concept decides, and record the learner's
+          confidence.
+    guard:
+      slot: starting_model
+      in:
+      - absent-or-unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Elicit and record the learner's model first.
+    next_observation: Record a committed prediction or explanation, the case used, the prompt and the learner's confidence.
+  confront-with-targeted-evidence:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - starting_model
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Show the disconfirming evidence soon after the commitment, while the prediction is still active.
+    guard:
+      all:
+      - slot: starting_model
+        in:
+        - recorded-inaccurate
+      - slot: contradiction_target
+        in:
+        - principle
+        - concept
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Build the unit as predict, confront, resolve: elicit a committed prediction, show the case it gets wrong, then
+        teach the better model explicitly'
+    evidence:
+    - claim: cognitive-disequilibrium-motivates-conceptual-change
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: contradiction_target
+          in:
+          - principle
+          - concept
+        - slot: outcome
+          in:
+          - conceptual-understanding
+    - claim: misconceptions-interfere-with-new-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: contradiction_target
+          in:
+          - principle
+          - concept
+        - slot: outcome
+          in:
+          - conceptual-understanding
+    next_observation: Ask what was expected and what happened before explaining.
+  support-resolution:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - conflict_noticed
+      - starting_model
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Prompt the learner to explain the mismatch, discuss rival explanations, and then state the better model explicitly
+    guard:
+      all:
+      - slot: conflict_noticed
+        in:
+        - noticed
+      - slot: support_available
+        in:
+        - available
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Support the resolution.
+    evidence:
+    - claim: misconceptions-interfere-with-new-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: contradiction_target
+          in:
+          - principle
+          - concept
+        - slot: outcome
+          in:
+          - conceptual-understanding
+    - claim: peer-conflicts-conditional-on-reflection
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        all:
+        - slot: learner_setting
+          in:
+          - pairs-or-groups
+        - slot: outcome
+          in:
+          - conceptual-understanding
+    next_observation: Record the explanation given after the learner explains the mismatch and the better model is stated.
+  correct-high-confidence-error:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - confidence_recorded
+      - starting_model
+      when: after
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: Ask for confidence with each answer, and give immediate, clear, non-punitive correction
+    guard:
+      all:
+      - slot: confidence_recorded
+        in:
+        - high
+      - slot: starting_model
+        in:
+        - recorded-inaccurate
+    source:
+      anchor: Fitting the design to a situation
+      quote: confident errors are then corrected best
+    evidence:
+    - claim: high-confidence-errors-improve-retention
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: confidence_recorded
+          in:
+          - high
+        - slot: outcome
+          in:
+          - delayed-retention
+    next_observation: Give immediate, clear, non-punitive correction and judge the corrected answer later.
+  individual-reflection-after-group-conflict:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_setting
+      - starting_model
+      when: after
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: each learner writes what they expected, what happened and how they now explain it
+    guard:
+      all:
+      - slot: learner_setting
+        in:
+        - pairs-or-groups
+      - slot: support_available
+        in:
+        - available
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Add an individual step: each learner writes what they expected, what happened and how they now explain it'
+    evidence:
+    - claim: peer-conflicts-conditional-on-reflection
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        all:
+        - slot: learner_setting
+          in:
+          - pairs-or-groups
+        - slot: outcome
+          in:
+          - conceptual-understanding
+    - claim: personal-construction-required-stable-conceptual-change
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        all:
+        - slot: learner_setting
+          in:
+          - pairs-or-groups
+        - slot: outcome
+          in:
+          - delayed-retention
+    next_observation: Record each learner's account of the expectation, result and revised explanation.
+  delayed-old-model-probe:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - starting_model
+      - test_horizon
+      - revised_model_observed
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: a delayed, differently worded probe where the old explanation would give a different answer
+    guard:
+      all:
+      - slot: starting_model
+        in:
+        - recorded-inaccurate
+      - slot: test_horizon
+        in:
+        - delayed
+      - slot: outcome
+        in:
+        - conceptual-understanding
+        - delayed-retention
+        - near-transfer
+        - far-transfer
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Judge on the old model's home ground
+    next_observation: Give a differently worded probe where the old explanation and the new explanation predict different
+      outcomes.
+exits:
+  revised-on-probe:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner gives the revised explanation on the probe; this is a local criterion, not evidence that the old model
+      is gone.
+    records:
+    - starting_model: recorded-inaccurate
+      test_horizon: delayed
+      revised_model_observed: revised
+  unresolved-conflict:
+    kind: unknown
+    asserts_criterion: false
+    note: The page states that contradiction without support may leave the model unchanged, or produce confusion and defensiveness
+      instead.
+  support-route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use support for resolving the mismatch rather than more contradiction.
+  no-stop-rule:
+    kind: continue
+    asserts_criterion: false
+    note: The page gives design steps and observations but no general attempt or time limit.
+loop:
+  nontermination_possible: true
+  note: The page does not state a general stop rule for repeating contradiction, support and probing.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: What would revise this model?
+      quote: a delayed explanatory probe
+diagnoses:
+- observation: Confident wrong prediction; after the discrepant result, says "that was a trick" or keeps the prediction
+  rivals:
+  - A coherent model the learner protects
+  - The result is read as an exception or a fault in the demonstration
+  - Low trust in the source
+  - Face-saving in front of peers
+  discriminating: Ask privately for the learner's account of the result, and offer a second case the same model also predicts
+    wrongly
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask privately for the learner's account of the result, and offer a second case the same model also predicts wrongly
+- observation: Shows surprise, then gives the taught explanation
+  rivals:
+  - Revised model
+  - The taught words repeated without a changed model
+  - Compliance with the teacher
+  discriminating: A delayed, differently worded case where the old model and the new one predict different outcomes, answered
+    without the lesson's vocabulary as a cue
+  source:
+    anchor: Observation, state and explanation
+    quote: A delayed, differently worded case where the old model and the new one predict different outcomes, answered without
+      the lesson's vocabulary as a cue.
+- observation: Becomes confused and stops, or gives up
+  rivals:
+  - Conflict without enough support to resolve it
+  - The case carries too much else to process
+  - Low confidence in the domain
+  discriminating: Offer a structured prompt (compare your prediction and the result; which part of your explanation fails?)
+    and see whether work resumes
+  source:
+    anchor: Observation, state and explanation
+    quote: Offer a structured prompt (compare your prediction and the result; which part of your explanation fails?) and see
+      whether work resumes
+gaps:
+- No general threshold for how much contradiction should be used.
+- No general stop rule or attempt limit for repeated contradiction, support and probing.
+- The page does not establish whether a revised model persists at delayed-retention or transfers to unfamiliar contexts.
+- The page does not establish which learners respond with defence rather than revision.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a learner''s inaccurate principle model is recorded with high confidence, support is available,
+    the learner works in a group, and the target is conceptual understanding at a delayed horizon.'
+  values:
+    starting_model: recorded-inaccurate
+    confidence_recorded: high
+    contradiction_target: principle
+    support_available: available
+    learner_setting: pairs-or-groups
+    conflict_noticed: noticed
+    outcome: conceptual-understanding
+    test_horizon: delayed
+  expect:
+    elicit-and-record-model: excluded
+    confront-with-targeted-evidence: extrapolated
+    support-resolution: extrapolated
+    correct-high-confidence-error: extrapolated
+    individual-reflection-after-group-conflict: extrapolated
+    delayed-old-model-probe: untested-default
+- id: text-only-brief
+  label: 'Invented opposing test brief: the material is mainly read as text, the learner''s model is not recorded, and the
+    outcome is immediate conceptual understanding.'
+  values:
+    starting_model: absent-or-unknown
+    confidence_recorded: low-or-unknown
+    contradiction_target: concept
+    support_available: available
+    learner_setting: text
+    conflict_noticed: not-noticed-or-unknown
+    outcome: conceptual-understanding
+    test_horizon: immediate
+  expect:
+    elicit-and-record-model: refuse
+    confront-with-targeted-evidence: refuse
+    support-resolution: refuse
+    correct-high-confidence-error: refuse
+    individual-reflection-after-group-conflict: refuse
+    delayed-old-model-probe: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the starting model, confidence, support, setting, conflict observation, outcome and
+    test horizon.
+  values: {}
+  expect:
+    elicit-and-record-model: elicit
+    confront-with-targeted-evidence: elicit
+    support-resolution: elicit
+    correct-high-confidence-error: elicit
+    individual-reflection-after-group-conflict: elicit
+    delayed-old-model-probe: elicit
+- id: no-support-brief
+  label: 'Invented opposing test brief: an inaccurate principle model is recorded, but no support is available after the contradiction.'
+  values:
+    starting_model: recorded-inaccurate
+    confidence_recorded: high
+    contradiction_target: principle
+    support_available: unavailable
+    learner_setting: alone
+    conflict_noticed: noticed
+    outcome: conceptual-understanding
+    test_horizon: immediate
+  expect:
+    confront-with-targeted-evidence: refuse
+    support-resolution: refuse
+    correct-high-confidence-error: refuse
+    individual-reflection-after-group-conflict: refuse
+    delayed-old-model-probe: refuse
+criterion:
+  match:
+  - starting_model
+  - contradiction_target
+  - test_horizon
+  - outcome
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: 'Judge on the old model''s home ground, at the horizon the objective sets: a delayed, differently worded probe
+      where the old explanation would give a different answer.'

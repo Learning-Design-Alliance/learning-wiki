@@ -1,0 +1,402 @@
+# Contract view of principles/ongoing-study-teams-peer-coaching-in-service.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--ongoing-study-teams-peer-coaching-in-service
+view: principle/ongoing-study-teams-peer-coaching-in-service
+role: principle
+revision: 69a74d3bcfaf256a864cafaf5eb5513ae4361e69
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_population:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: For in-service teachers (`adult`, working in `pre-k-12` schools)
+  learning_setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - classroom
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: ongoing, school-based structures
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: adding such structures over a `term-plus` span
+  target_outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - skill-performance
+    - general-achievement
+    - motivation-affect
+    - persistence
+    source:
+      anchor: Conditional relationship
+      quote: more change in observed classroom practice (`skill-performance`, observed in lessons) and, less reliably and
+        by less, in students' `general-achievement`
+  protected_time:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - protected
+    - unprotected
+    source:
+      anchor: Conditional relationship
+      quote: the ongoing time is protected from other duties
+  instructional_focus:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    domain:
+    - active-learning
+    - explicit-instruction
+    - formative-assessment
+    - other
+    source:
+      anchor: Conditional relationship
+      quote: the structure focuses on instruction
+  participation_evaluation:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - non-evaluative
+    - evaluative
+    source:
+      anchor: Conditional relationship
+      quote: participation is not tied to evaluation
+  support_structure:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - study-team
+    - peer-coaching
+    - school-based-coach
+    - large-group-session
+    source:
+      anchor: Conditional relationship
+      quote: ongoing, school-based structures (a study team of colleagues that meets regularly to examine its own practice
+        and students' work, peer coaching in which colleagues observe and debrief each other's lessons, or a school-based
+        coach such as a literacy coach)
+constraints:
+  protected-ongoing-time:
+    kind: normative
+    require:
+      slot: protected_time
+      in:
+      - protected
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if no time can be protected for teams or coaching, the ongoing structures will be the first thing daily demands
+        push out
+  separate-from-appraisal:
+    kind: normative
+    require:
+      slot: participation_evaluation
+      in:
+      - non-evaluative
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if participation is tied to evaluation, separate the peer structures from appraisal before starting
+actions:
+  add-ongoing-structures-to-group-training:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: learner_population
+        in:
+        - pre-k-12
+      - slot: duration
+        in:
+        - term-plus
+      - slot: support_structure
+        in:
+        - study-team
+        - peer-coaching
+        - school-based-coach
+    source:
+      anchor: Conditional relationship
+      quote: adding such structures over a `term-plus` span is expected to produce more change in observed classroom practice
+    evidence:
+    - claim: coaching-complementary-elements-moderators
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: target_outcome
+        in:
+        - skill-performance
+        - general-achievement
+    next_observation: the practice as seen in an observed lesson against the look-for list
+  protect-instructional-time:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: protected_time
+        in:
+        - protected
+      - slot: instructional_focus
+        in:
+        - active-learning
+        - explicit-instruction
+        - formative-assessment
+        - other
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Each meeting has a facilitator and a written agenda in which instruction is a formally led item, not left to
+        spare time
+    evidence:
+    - claim: daily-demands-compete-with-developmental-focus
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: target_outcome
+        in:
+        - skill-performance
+    next_observation: Read the last three agendas and notes; ask who led the instructional item
+  use-voluntary-non-evaluative-participation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: participation_evaluation
+        in:
+        - non-evaluative
+      - slot: support_structure
+        in:
+        - study-team
+        - peer-coaching
+        - school-based-coach
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep participation voluntary and separate from appraisal.
+    evidence:
+    - claim: coaching-partnership-voluntary-non-evaluative
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: target_outcome
+        in:
+        - skill-performance
+        - motivation-affect
+    - claim: coaching-culture-increases-teacher-participation
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: target_outcome
+        in:
+        - persistence
+        - motivation-affect
+    next_observation: will anything seen in a peer observation or team meeting reach a teacher's appraisal?
+  run-peer-coaching-cycle:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    guard:
+      all:
+      - slot: support_structure
+        in:
+        - peer-coaching
+      - slot: participation_evaluation
+        in:
+        - non-evaluative
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Run peer coaching in pairs or trios, one cycle every two to three weeks.
+    next_observation: Ask each pair what one change was agreed last time and whether it happened
+  check-maintenance-after-support:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: duration
+        in:
+        - term-plus
+      - slot: target_outcome
+        in:
+        - skill-performance
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Check practice again after support ends, and give later adopters the same start.
+    next_observation: Observe each teacher with the same look-for list at least six weeks after coaching stops
+exits:
+  practice-observed:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local observed-practice criterion, not evidence that the comparison in the principle was tested.
+    records:
+    - target_outcome: skill-performance
+  support-continues:
+    kind: continue
+    asserts_criterion: false
+    note: The team or coaching structure continues.
+  support-reduced:
+    kind: alternate_route
+    asserts_criterion: false
+    note: A teacher or team moves to the next practice, or to less coach support.
+  time-unprotected:
+    kind: decline
+    asserts_criterion: false
+    note: Shrink the design (one focus, one cycle a month) rather than keep a schedule that will not run.
+  interpretation-unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: Observed states remain inferred rather than directly established.
+loop:
+  nontermination_possible: true
+  note: The page gives ongoing cycles and later checks, but no complete stop rule for the overall support structure.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A teacher or team moves to the next practice, or to less coach support, when the practice is seen at the agreed
+        level in two consecutive observed lessons
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if no time can be protected for teams or coaching, the ongoing structures will be the first thing daily demands
+        push out
+  - kind: budget-or-consent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if participation is tied to evaluation, separate the peer structures from appraisal
+diagnoses:
+- observation: Study-team meetings happen, but talk is about logistics, attendance or test dates
+  rivals:
+  - Daily demands crowd out instruction
+  - No one leads the instructional item
+  - The team does not trust each other enough to show work
+  discriminating: Read the last three agendas and notes; ask who led the instructional item; run one meeting with a facilitator
+    and a protocol and compare what is discussed.
+  source:
+    anchor: Observation, state and explanation
+    quote: Read the last three agendas and notes; ask who led the instructional item; run one meeting with a facilitator and
+      a protocol and compare what is discussed.
+- observation: Teachers describe the practice well in meetings, but it does not appear in observed lessons
+  rivals:
+  - They do not yet know how to do it
+  - Materials or pacing block it
+  - The observation came too soon
+  discriminating: Ask the teacher to plan the next use of it aloud; if they can, find the constraint; if not, the coach models
+    it in their class.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the teacher to plan the next use of it aloud; if they can, find the constraint; if not, the coach models it
+      in their class.
+- observation: Practice changes, but student work does not
+  rivals:
+  - The practice is enacted in form but not purpose
+  - The student measure is not aligned
+  - The horizon is too short
+  discriminating: Look at what students did in a filmed segment; check whether the student measure tests what the practice
+    targets.
+  source:
+    anchor: Observation, state and explanation
+    quote: Look at what students did in a filmed segment; check whether the student measure tests what the practice targets.
+gaps:
+- No claim in this wiki compares study teams or peer coaching with occasional large-group sessions alone.
+- The present evidence in this wiki establishes no dose, no team size and no peer-coaching cycle.
+- No specific coaching dosage is established as necessary.
+- The page gives no threshold for protected time.
+- The page gives no universal cut score for the agreed level in observed lessons.
+- None measures observed practice a year after support ends.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: in-service pre-k-12 teachers receive term-plus school-based support with protected instructional
+    time, non-evaluative participation and observed-practice as the target.'
+  values:
+    learner_population: pre-k-12
+    learning_setting: classroom
+    duration: term-plus
+    target_outcome: skill-performance
+    protected_time: protected
+    instructional_focus: formative-assessment
+    participation_evaluation: non-evaluative
+    support_structure: school-based-coach
+  expect:
+    add-ongoing-structures-to-group-training: evidence-supported-in-scope
+    protect-instructional-time: evidence-supported-in-scope
+    use-voluntary-non-evaluative-participation: evidence-supported-in-scope
+    run-peer-coaching-cycle: excluded
+    check-maintenance-after-support: untested-default
+- id: opposing-brief
+  label: 'Invented opposing test brief: a single-session, evaluative arrangement with unprotected time and general-achievement
+    as the only target.'
+  values:
+    learner_population: pre-k-12
+    learning_setting: classroom
+    duration: single-session
+    target_outcome: general-achievement
+    protected_time: unprotected
+    instructional_focus: other
+    participation_evaluation: evaluative
+    support_structure: school-based-coach
+  expect:
+    add-ongoing-structures-to-group-training: refuse
+    protect-instructional-time: refuse
+    use-voluntary-non-evaluative-participation: refuse
+    run-peer-coaching-cycle: refuse
+    check-maintenance-after-support: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner population, duration, outcome, time protection, evaluation relation and
+    support structure.
+  values: {}
+  expect:
+    add-ongoing-structures-to-group-training: elicit
+    protect-instructional-time: elicit
+    use-voluntary-non-evaluative-participation: elicit
+    run-peer-coaching-cycle: elicit
+    check-maintenance-after-support: elicit

@@ -1,0 +1,458 @@
+# Contract view of principles/systemic-understanding-guides-change-efforts.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--systemic-understanding-guides-change-efforts
+view: principle/systemic-understanding-guides-change-efforts
+role: principle
+revision: 08336916bd5821005b5fcc8674d659734da87082
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  change_scope:
+    dimension: design-variable
+    premise: context
+    field: variable
+    local: true
+    domain:
+    - single-tool-or-course
+    - district-or-organisation-wide
+    source:
+      anchor: Fitting the design to a situation
+      quote: A district-, college- or organisation-wide change across many sites
+  adopters_have_voice:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - chosen-or-shaped-by-adopters
+    - mandated-or-handed-down
+    source:
+      anchor: Fitting the design to a situation
+      quote: An innovation the adopters chose differs from one handed to them.
+  system_mapped:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - mapped
+    - not-mapped
+    source:
+      state: assumption
+      note: The page instructs the team to map the system, but does not state a passage that establishes whether the system
+        has already been mapped; this is a projection slot.
+  multiple_levers:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - more-than-one
+    - single-lever
+    source:
+      anchor: Conditional relationship
+      quote: There must be more than one lever to pull
+  horizon:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - term-plus
+    - shorter-than-term
+    source:
+      anchor: Conditional relationship
+      quote: Lasting, faithful use at a horizon of a term or more (`term-plus`)
+  review_revisits_map:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - revisited
+    - written-once
+    source:
+      anchor: Conditional relationship
+      quote: the reading of the system must be revisited as implementation proceeds, rather than written once
+  blocking_part:
+    dimension: diagnosis
+    premise: observation
+    field: rival_explanations
+    local: true
+    domain:
+    - adopters
+    - resistance
+    - environment
+    - innovation
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: ask which part of the system is blocking
+  outcome_target:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - behavioural
+    - skill-performance
+    source:
+      anchor: Conditional relationship
+      quote: The outcome is adoption and continued use, observed as `behavioural` use and sustained practice
+  planning_time:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Conditional relationship
+      quote: Someone must have time and access to look at the system before and during the change.
+  learner_or_adopter_goal:
+    dimension: valued-goal
+    premise: observation
+    field: valued_goal
+    local: true
+    domain:
+    - elicited
+    - not-elicited
+    source:
+      anchor: Objective and learner-valued goal
+      quote: Elicit separately what the adopters want from the change
+entry:
+  all:
+  - slot: planning_time
+    in:
+    - available
+  - slot: multiple_levers
+    in:
+    - more-than-one
+  - slot: horizon
+    in:
+    - term-plus
+constraints:
+  systemic-conditions:
+    kind: normative
+    require:
+      all:
+      - slot: planning_time
+        in:
+        - available
+      - slot: multiple_levers
+        in:
+        - more-than-one
+      - slot: horizon
+        in:
+        - term-plus
+    source:
+      anchor: Conditional relationship
+      quote: The relationship is conditional on four things.
+  revisit-required:
+    kind: normative
+    require:
+      slot: review_revisits_map
+      in:
+      - revisited
+    source:
+      anchor: Conditional relationship
+      quote: the reading of the system must be revisited as implementation proceeds, rather than written once
+actions:
+  start-from-local-need:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: system_mapped
+        in:
+        - not-mapped
+      - slot: planning_time
+        in:
+        - available
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Start from the problem and the local need, not the solution.
+    next_observation: Record the problem the change is meant to solve, for whom, and how it shows locally.
+  map-entering-system:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: planning_time
+        in:
+        - available
+      - slot: multiple_levers
+        in:
+        - more-than-one
+      - slot: system_mapped
+        in:
+        - not-mapped
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Map the system the innovation enters.
+    next_observation: Record the system's purpose and members, its subsystems, stakeholders, neighbouring systems, and what
+      each would have to do differently.
+  plan-coordinated-bundle:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: system_mapped
+        in:
+        - mapped
+      - slot: multiple_levers
+        in:
+        - more-than-one
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Plan the bundle, not the single item.
+    next_observation: List the other changes the innovation needs in order to fit, with a named owner for each.
+  involve-adopters:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      slot: adopters_have_voice
+      in:
+      - mandated-or-handed-down
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Involve the adopters in choosing and shaping it.
+    next_observation: Ask what would need to change for adopters to use the innovation.
+  work-on-blocking-part:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - blocking_part
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Diagnose the blockage, then work on that part.
+    guard:
+      all:
+      - slot: system_mapped
+        in:
+        - mapped
+      - slot: blocking_part
+        in:
+        - adopters
+        - resistance
+        - environment
+        - innovation
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: When progress stalls, ask which part of the system is blocking, and act on that part while keeping the map in
+        view
+    next_observation: Observe who is using the innovation, which components are present, what else in the system has changed,
+      and what is blocking.
+  continue-follow-up-contact:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: horizon
+        in:
+        - term-plus
+      - slot: outcome_target
+        in:
+        - behavioural
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep contact going after launch.
+    next_observation: Record what has come up during follow-up contact with each site or team through the first term of use.
+  revisit-system-map:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: review_revisits_map
+        in:
+        - revisited
+      - slot: system_mapped
+        in:
+        - mapped
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Revisit the map with the people in it at each review point
+    next_observation: Ask what has changed and whether the bundle still fits.
+  elicit-adopter-goal:
+    status: untested
+    roles:
+    - informational
+    - evidential
+    guard:
+      slot: learner_or_adopter_goal
+      in:
+      - not-elicited
+    source:
+      anchor: Objective and learner-valued goal
+      quote: Record both aims, and plan the bundle so that one part of it serves the adopters' own goal.
+    next_observation: Record the adopters' own goal separately from the change team's objective.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Use is observed as behavioural use and sustained practice at the stated horizon; this is a local criterion, not
+      evidence that systemic planning caused the use.
+    records:
+    - outcome_target: behavioural
+      horizon: term-plus
+      review_revisits_map: revisited
+  insufficient-capacity:
+    kind: alternate_route
+    asserts_criterion: false
+    note: There is no time to map the whole system; record what each group would need to do differently and what would stop
+      them.
+  short-horizon:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: The horizon is shorter than term-plus; the page says early gains and systemic change should not be treated as the
+      same outcome.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page requires the reading of the system to be revisited as implementation proceeds, but gives no general stop
+    rule for that review loop.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move from trial to wider use when the trial group is using the innovation as intended and the blocking parts
+        named in the map have owners and plans.
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move from close support to light support when use is routine at a review point.
+diagnoses:
+- observation: Use starts after launch and fades within a term
+  rivals:
+  - No follow-up support
+  - something else in the system works against it (assessment, timetable, incentives)
+  - the innovation does not solve a problem the users have
+  discriminating: Ask users what stopped them. Check whether the assessment and timetable changed with it. Compare sites that
+    kept contact with those that did not.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask users what stopped them. Check whether the assessment and timetable changed with it. Compare sites that kept
+      contact with those that did not.
+- observation: Use is reported, but what happens differs from what was planned
+  rivals:
+  - Critical components dropped in adapting it
+  - the routine is run without its reasons (technical without adaptive)
+  - reports are compliance
+  discriminating: Observe use against a list of critical components. Ask users why each step matters.
+  source:
+    anchor: Observation, state and explanation
+    quote: Observe use against a list of critical components. Ask users why each step matters.
+- observation: One site or group adopts quickly; others do not
+  rivals:
+  - Healthier starting conditions at the fast site
+  - different leadership
+  - different fit with local needs
+  discriminating: Compare baseline conditions across sites. Ask the slow sites what they would need.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare baseline conditions across sites. Ask the slow sites what they would need.
+gaps:
+- No tested comparison of change efforts planned from a systemic reading with change efforts that were not.
+- No general stop rule for repeated map reviews.
+- The page gives untested intervals for follow-up contact and planning sessions.
+- The page does not state a threshold for faithful use or sustained practice.
+- The page does not state how many levers are sufficient for the relationship.
+- The page does not state a dose for the coordinated bundle.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an organisation-wide change with available planning time, more than one lever, a term-plus
+    horizon, a mapped system and revisited reviews.'
+  values:
+    change_scope: district-or-organisation-wide
+    adopters_have_voice: chosen-or-shaped-by-adopters
+    system_mapped: mapped
+    multiple_levers: more-than-one
+    horizon: term-plus
+    review_revisits_map: revisited
+    blocking_part: environment
+    outcome_target: behavioural
+    planning_time: available
+    learner_or_adopter_goal: elicited
+  expect:
+    start-from-local-need: excluded
+    map-entering-system: excluded
+    plan-coordinated-bundle: untested-default
+    involve-adopters: excluded
+    work-on-blocking-part: untested-default
+    continue-follow-up-contact: untested-default
+    revisit-system-map: untested-default
+    elicit-adopter-goal: excluded
+- id: single-tool-opposing-brief
+  label: 'Invented opposing test brief: a single tool for one class that touches nothing else, with no second lever and a
+    shorter horizon.'
+  values:
+    change_scope: single-tool-or-course
+    adopters_have_voice: chosen-or-shaped-by-adopters
+    system_mapped: not-mapped
+    multiple_levers: single-lever
+    horizon: shorter-than-term
+    review_revisits_map: written-once
+    blocking_part: innovation
+    outcome_target: behavioural
+    planning_time: unavailable
+    learner_or_adopter_goal: not-elicited
+  expect:
+    start-from-local-need: refuse
+    map-entering-system: refuse
+    plan-coordinated-bundle: refuse
+    involve-adopters: refuse
+    work-on-blocking-part: refuse
+    continue-follow-up-contact: refuse
+    revisit-system-map: refuse
+    elicit-adopter-goal: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the planning capacity, system state, number of levers, horizon, review practice and
+    blocking part.
+  values: {}
+  expect:
+    start-from-local-need: elicit
+    map-entering-system: elicit
+    plan-coordinated-bundle: elicit
+    involve-adopters: elicit
+    work-on-blocking-part: elicit
+    continue-follow-up-contact: elicit
+    revisit-system-map: elicit
+    elicit-adopter-goal: elicit
+criterion:
+  match:
+  - outcome_target
+  - horizon
+  - review_revisits_map
+  source:
+    anchor: Fitting the design to a situation
+    quote: First use, faithful routine use, and effects on learners come at different times.

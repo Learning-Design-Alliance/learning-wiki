@@ -1,0 +1,581 @@
+# Contract view of patterns/massive-open-online-course.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: massive-open-online-course
+view: pattern/massive-open-online-course
+role: operation
+revision: a05c4cb3b1c367c74ef58f475657424ab52b530b
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: prior knowledge of the content (`novice`, `intermediate`, `advanced`, `mixed`) from a short optional entry task
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Description and scope
+      quote: for mostly `adult` learners in `postsecondary` and `adult-workplace` bands
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - online-self-paced
+    - online-instructor-led
+    - mixed
+    - '?'
+    source:
+      anchor: Description and scope
+      quote: '`online-self-paced` (or on a weekly release that learners follow at their own pace)'
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: Description and scope
+      quote: over `days-weeks`
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - metacognitive-strategy
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the capability and its knowledge type (`concept`, `procedure`, `principle`, `complex-skill`, `metacognitive-strategy`)
+  learner_purpose:
+    dimension: valued-goal
+    premise: observation
+    field: valued_goal
+    local: true
+    domain:
+    - one-module
+    - whole-course
+    - certificate
+    - browsing
+    source:
+      anchor: Sequence and conditional policy
+      quote: what do you want from this course?" (one module, the whole course, a certificate, a look around)
+  route:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - audit
+    - completion
+    source:
+      anchor: Sequence and conditional policy
+      quote: Offer an audit route (any module, no deadlines) and a completion route (all modules, a final task).
+  staff_capacity:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - few-hours
+    - substantial-hours
+    source:
+      anchor: Fitting the design to a situation
+      quote: How much staff time there is, and whether anyone is local.
+  judge:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - machine
+    - calibrated-peer
+    - expert
+    source:
+      anchor: Fitting the design to a situation
+      quote: Who or what can judge the representative task.
+  planning_activity:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - included
+    - omitted
+    source:
+      anchor: Sequence and conditional policy
+      quote: In week 1, run an eight-minute planning activity.
+  monitoring_prompts:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - included
+    - omitted
+    source:
+      anchor: Sequence and conditional policy
+      quote: Put planning and monitoring prompts into every week.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - general-achievement
+    - skill-performance
+    - persistence
+    - learning-time
+    - assessment-accuracy
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Performance on the individual final task
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: with its instrument and horizon
+  language_background:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    local: true
+    domain:
+    - first-language
+    - second-language
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: learners write in a second language
+  comparison_available:
+    dimension: assignment
+    premise: constraint
+    field: assignment
+    local: true
+    domain:
+    - absent
+    - present
+    source:
+      anchor: Choosing configurations from evidence
+      quote: none compares them
+constraints:
+  no_comparison_claim:
+    kind: normative
+    require:
+      slot: comparison_available
+      in:
+      - absent
+    source:
+      anchor: Description and scope
+      quote: No claim in this wiki tests a MOOC against another way of teaching the same content
+actions:
+  ask-purpose-and-offer-routes:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - learner_purpose
+      when: before
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask each registrant what they are here for, and offer routes.
+    guard:
+      all:
+      - slot: learner_purpose
+        in:
+        - one-module
+        - whole-course
+        - certificate
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'At enrolment, two optional questions: "what do you want from this course?" (one module, the whole course, a
+        certificate, a look around)'
+    next_observation: Record outcomes by route.
+  run-if-then-planning:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - planning_activity
+      - learner_purpose
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Each learner writes the best outcome of finishing, the most likely obstacle, and an if-then plan
+    guard:
+      all:
+      - slot: planning_activity
+        in:
+        - included
+      - slot: population_band
+        in:
+        - postsecondary
+      - slot: learner_purpose
+        in:
+        - whole-course
+        - certificate
+    source:
+      anchor: Sequence and conditional policy
+      quote: In week 1, run an eight-minute planning activity.
+    evidence:
+    - claim: implementation-intentions-improve-goal-attainment
+      marker: ~S
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    next_observation: Show it back at the midpoint and record whether the obstacle recurred.
+  use-recurring-prompts:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - monitoring_prompts
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: after each segment's questions, "which question did you get wrong, and what will you re-watch?"
+    guard:
+      all:
+      - slot: monitoring_prompts
+        in:
+        - included
+      - slot: setting
+        in:
+        - online-self-paced
+        - mixed
+      - slot: outcome
+        in:
+        - general-achievement
+        - skill-performance
+    source:
+      anchor: Sequence and conditional policy
+      quote: Put planning and monitoring prompts into every week.
+    evidence:
+    - claim: metacognitive-prompts-improve-learning
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - general-achievement
+        - skill-performance
+    - claim: srl-interventions-moderate-effect-online-blended
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+        - mixed
+    next_observation: Record prompts answered and the learner's response to the weekly self-check.
+  use-calibrated-peer-review:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - judge
+      - knowledge_type
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: before reviewing, each learner rates two or three anchor samples and sees the expert ratings
+    guard:
+      all:
+      - slot: judge
+        in:
+        - calibrated-peer
+      - slot: knowledge_type
+        in:
+        - complex-skill
+        - principle
+    source:
+      anchor: Sequence and conditional policy
+      quote: Score closed items by machine, open work by calibrated peers, and audit both.
+    evidence:
+    - claim: rubrics-improve-peer-feedback-quality
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: judge
+        in:
+        - calibrated-peer
+    next_observation: Compare peer ratings by criterion with staff spot-checks.
+  audit-automated-scoring:
+    status: evidence-supported
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - judge
+      - language_background
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: compare its scores with expert scores on a sample that includes non-native writers before relying on it
+    guard:
+      all:
+      - slot: judge
+        in:
+        - machine
+      - slot: language_background
+        in:
+        - second-language
+        - mixed
+    source:
+      anchor: Sequence and conditional policy
+      quote: If open text is scored automatically, compare its scores with expert scores on a sample that includes non-native
+        writers before relying on it.
+    evidence:
+    - claim: automated-grading-bias-non-native-english
+      marker: -W
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: language_background
+        in:
+        - second-language
+        - mixed
+    next_observation: Compare matched staff and machine scores by language background.
+  keep-final-task-individual:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: route
+        in:
+        - completion
+      - slot: outcome
+        in:
+        - general-achievement
+        - skill-performance
+    source:
+      anchor: Sequence and conditional policy
+      quote: The final task is the representative task, done alone; the optional certificate (step 1) rests on it.
+    next_observation: Record performance on the individual final task and the week each learner stopped.
+  add-structure-for-novices:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: setting
+        in:
+        - online-self-paced
+        - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Shorten segments to 3–5 minutes with worked examples; keep the start- and end-of-week prompts all course with
+        model answers for the first three weeks
+    next_observation: Record whether learners use the prompts and complete the reduced route.
+exits:
+  audit_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: The learner may take any module with no deadlines.
+    records:
+    - route: audit
+  completed_final_task:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Individual final-task performance is recorded for the completion route; this is not evidence that the MOOC outperforms
+      another course form.
+    records:
+    - route: completion
+      outcome: general-achievement
+    - route: completion
+      outcome: skill-performance
+  stopped:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: Record the week each learner stopped.
+  unknown-purpose:
+    kind: unknown
+    asserts_criterion: false
+    note: Most registrants will not answer; record non-response as unknown, not as low motivation.
+loop:
+  budget_slot: duration
+  nontermination_possible: true
+  note: The page specifies recurring weekly prompts and observation, but does not state a general stop rule for the course
+    loop.
+diagnoses:
+- observation: Large drop between enrolment and first video
+  rivals:
+  - browsing rather than loss
+  - access difficulty involving device, data or start date
+  - a completion-route registrant did not start
+  discriminating: Compare by the intent each registrant gave at enrolment; look at whether non-starters opened the course
+    page at all.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare by the intent each registrant gave at enrolment; look at whether non-starters opened the course page at
+      all.
+- observation: Learners watch to the end of short segments but fail the questions after them
+  rivals:
+  - the point was only implied
+  - the questions test something not taught
+  - watching did not show understanding
+  discriminating: 'Compare the wrong answers with the segment: is the point stated, shown in a worked example, or only implied?'
+  source:
+    anchor: Sequence and conditional policy
+    quote: 'Compare the wrong answers with the segment: is the point stated, shown in a worked example, or only implied?'
+- observation: Peer ratings disagree widely with staff spot-checks
+  rivals:
+  - disagreement on subjective, complex criteria
+  - disagreement on simple criteria
+  - insufficient rubric calibration
+  discriminating: 'Compare by criterion: are the disagreements on subjective, complex criteria or simple ones?'
+  source:
+    anchor: Sequence and conditional policy
+    quote: 'Compare by criterion: are the disagreements on subjective, complex criteria or simple ones?'
+gaps:
+- The segment length and question count are proposals.
+- The anchor-sample calibration and the number of reviews are proposals.
+- The page does not state a general stop rule for recurring weekly monitoring.
+- No claim here separates cost, credential, pacing and staff changes from the MOOC format.
+- Whether a MOOC built this way teaches as much as the same content taught another way remains untested in this wiki.
+briefs:
+- id: full-brief
+  label: 'Invented test case: an adult-workplace, self-paced completion-route course using an if-then plan, recurring prompts
+    and calibrated peer review for a complex skill.'
+  values:
+    expertise: intermediate
+    population_band: postsecondary
+    setting: online-self-paced
+    duration: days-weeks
+    knowledge_type: complex-skill
+    learner_purpose: certificate
+    route: completion
+    staff_capacity: few-hours
+    judge: calibrated-peer
+    planning_activity: included
+    monitoring_prompts: included
+    outcome: skill-performance
+    outcome_timing: delayed
+    language_background: first-language
+    comparison_available: absent
+  expect:
+    ask-purpose-and-offer-routes: untested-default
+    run-if-then-planning: evidence-supported-in-scope
+    use-recurring-prompts: extrapolated
+    use-calibrated-peer-review: evidence-supported-in-scope
+    audit-automated-scoring: excluded
+    keep-final-task-individual: untested-default
+    add-structure-for-novices: excluded
+- id: no-planning-brief
+  label: 'Invented opposing test case: a self-paced postsecondary course for whole-course learners that omits the planning
+    activity but includes monitoring prompts.'
+  values:
+    expertise: intermediate
+    population_band: postsecondary
+    setting: online-self-paced
+    duration: days-weeks
+    knowledge_type: concept
+    learner_purpose: whole-course
+    route: completion
+    staff_capacity: few-hours
+    judge: machine
+    planning_activity: omitted
+    monitoring_prompts: included
+    outcome: general-achievement
+    outcome_timing: delayed
+    language_background: second-language
+    comparison_available: absent
+  expect:
+    ask-purpose-and-offer-routes: untested-default
+    run-if-then-planning: excluded
+    use-recurring-prompts: extrapolated
+    use-calibrated-peer-review: excluded
+    audit-automated-scoring: evidence-supported-in-scope
+    keep-final-task-individual: untested-default
+    add-structure-for-novices: excluded
+- id: withheld-brief
+  label: Invented test case withholding the learner purpose, route, setting, judge, outcome and activity choices.
+  values: {}
+  expect:
+    ask-purpose-and-offer-routes: elicit
+    run-if-then-planning: elicit
+    use-recurring-prompts: elicit
+    use-calibrated-peer-review: elicit
+    audit-automated-scoring: elicit
+    keep-final-task-individual: elicit
+    add-structure-for-novices: elicit
+criterion:
+  match:
+  - route
+  - outcome
+  values:
+    route:
+    - completion
+    outcome:
+    - general-achievement
+    - skill-performance
+  source:
+    anchor: Sequence and conditional policy
+    quote: The final task is the representative task, done alone; the optional certificate (step 1) rests on it.

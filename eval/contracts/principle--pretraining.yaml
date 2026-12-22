@@ -1,0 +1,436 @@
+# Contract view of principles/pretraining.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--pretraining
+view: principle/pretraining
+role: principle
+revision: 1872611c65bbb829458544151a5c99120910505c
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: For a learner who is new to a system or topic (a `novice` on that content)
+  unfamiliar_components:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - unfamiliar
+    - familiar
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Will the main lesson use parts or terms these learners have not met
+  lesson_complexity:
+    dimension: goal
+    premise: context
+    field: element_interactivity
+    local: true
+    domain:
+    - low
+    - high
+    source:
+      anchor: Fitting the design to a situation
+      quote: how complex is the main lesson
+  pacing:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - system-paced
+    - learner-paced
+    source:
+      anchor: Fitting the design to a situation
+      quote: who controls its pace
+  lesson_medium:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - immersive-vr
+    - other
+    source:
+      anchor: Fitting the design to a situation
+      quote: The lesson is in immersive VR or a simulation
+  component_scope:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - presupposed-only
+    - whole-lesson-preview
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Keep to that list; the primer is not a preview of the whole lesson.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - near-transfer
+    - far-transfer
+    - immediate-performance
+    - conceptual-understanding
+    source:
+      anchor: Default design, while the dose is untested
+      quote: transfer to a changed problem or a real task is what the recorded experiments measured
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: The tests recorded are transfer and knowledge tests given soon after a short lesson.
+  naming_performance:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - names-without-help
+    - names-with-help
+    - cannot-name
+    source:
+      anchor: Default design, while the dose is untested
+      quote: drop it once learners name them without help
+  primer_dose:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - about-2–5-minutes
+    - other
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Primer, about 2–5 minutes, immediately before the main lesson
+entry:
+  all:
+  - slot: component_scope
+    in:
+    - presupposed-only
+constraints:
+  presupposed-components-only:
+    kind: normative
+    require:
+      slot: component_scope
+      in:
+      - presupposed-only
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Keep to that list; the primer is not a preview of the whole lesson.
+actions:
+  give-primer:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: unfamiliar_components
+        in:
+        - unfamiliar
+      - slot: lesson_complexity
+        in:
+        - high
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Give the primer: name, location and behaviour of each component, before the main lesson'
+    evidence:
+    - claim: pretraining-principle-mayer-2008
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: expertise
+        in:
+        - novice
+    - claim: pretraining-improves-transfer
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: outcome
+          in:
+          - near-transfer
+          - far-transfer
+        - slot: timing
+          in:
+          - immediate
+    next_observation: Judge the brief's own test of the main lesson.
+  skip-or-naming-check:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      any:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: unfamiliar_components
+        in:
+        - familiar
+    source:
+      anchor: Fitting the design to a situation
+      quote: Skip the primer, or replace it with a 1-minute naming check and teach only the parts they miss
+    evidence:
+    - claim: expertise-reversal-effect
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - advanced
+    next_observation: Ask learners to name the parts before any primer.
+  short-primer:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: unfamiliar_components
+        in:
+        - unfamiliar
+      - slot: lesson_complexity
+        in:
+        - low
+    source:
+      anchor: Fitting the design to a situation
+      quote: The primer is unlikely to pay for its time; fold the few terms into the lesson
+    next_observation: Count the components the lesson actually uses and check the lesson's wording against the primer's.
+  primer-before-vr:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: lesson_medium
+        in:
+        - immersive-vr
+      - slot: expertise
+        in:
+        - novice
+    source:
+      anchor: Fitting the design to a situation
+      quote: Give the primer outside the headset or simulation, as a short video naming the parts, before learners enter
+    evidence:
+    - claim: pretraining-improves-transfer
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: lesson_medium
+          in:
+          - immersive-vr
+        - slot: outcome
+          in:
+          - near-transfer
+          - far-transfer
+        - slot: timing
+          in:
+          - immediate
+    next_observation: Record knowledge scores and errors on the real-life transfer task.
+  naming-check:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - naming_performance
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the dose is untested
+        quote: Close the primer with learners naming the parts
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+        - mixed
+      - slot: component_scope
+        in:
+        - presupposed-only
+    source:
+      anchor: Default design, while the dose is untested
+      quote: labelling a picture, pointing to a named part, or saying what one part does
+    next_observation: Ask learners to name the parts from a picture.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner names the parts without help; this is a local naming criterion, not evidence of transfer.
+    records:
+    - naming_performance: names-without-help
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the dose is untested
+      quote: drop it once learners name them without help
+  note: Across sessions, later primers can be replaced with a 1-minute recall and dropped after learners name the parts without
+    help.
+diagnoses:
+- observation: Names the parts after the primer but cannot explain how the system works
+  rivals:
+  - The primer worked
+  - The main lesson did not show the interactions
+  - The test asked for more than the lesson taught
+  discriminating: Ask a "what happens if this part fails" question with a picture available; check whether the lesson showed
+    that interaction.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask a "what happens if this part fails" question with a picture available; check whether the lesson showed that
+      interaction.
+- observation: Cannot name the parts at the end of the primer
+  rivals:
+  - Too many components at once
+  - The names were not tied to a picture or object
+  - The language of the primer is not the learner's
+  discriminating: Repeat with fewer components per screen, each with its picture; try the first-language word beside it.
+  source:
+    anchor: Observation, state and explanation
+    quote: Repeat with fewer components per screen, each with its picture; try the first-language word beside it.
+- observation: Does no better on transfer with the primer than without
+  rivals:
+  - The learners already knew the parts
+  - The main lesson was simple or learner-paced
+  - The lesson did not reuse the primer's names
+  discriminating: Ask learners to name the parts before any primer; count the components the lesson actually uses; check the
+    lesson's wording against the primer's.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask learners to name the parts before any primer; count the components the lesson actually uses; check the lesson's
+      wording against the primer's.
+- observation: Finds the primer tedious, skips it, or rates it unnecessary
+  rivals:
+  - Prior knowledge (expertise reversal)
+  - The primer covers parts the lesson does not use
+  discriminating: Give a 1-minute naming check first and drop the primer for those who pass.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a 1-minute naming check first and drop the primer for those who pass.
+gaps:
+- The page leaves the primer's length and distance from the lesson as untested choices.
+- The page does not establish the size of the expertise boundary for pre-training itself.
+- The recorded tests do not measure a delayed test, a classroom course, or a comparison of the primer with the same content
+  given during or after the lesson.
+- The page does not specify a threshold for deciding when a learner has named the parts without help.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice learners face a complex lesson with unfamiliar components, the outcome is immediate
+    near-transfer, and the primer covers only presupposed components.'
+  values:
+    expertise: novice
+    unfamiliar_components: unfamiliar
+    lesson_complexity: high
+    pacing: system-paced
+    lesson_medium: other
+    component_scope: presupposed-only
+    outcome: near-transfer
+    timing: immediate
+    naming_performance: cannot-name
+  expect:
+    give-primer: evidence-supported-in-scope
+    skip-or-naming-check: excluded
+    short-primer: excluded
+    primer-before-vr: excluded
+    naming-check: untested-default
+- id: advanced-brief
+  label: 'Invented opposing test brief: advanced learners already know the parts, the lesson is complex, and the brief asks
+    for immediate near-transfer.'
+  values:
+    expertise: advanced
+    unfamiliar_components: familiar
+    lesson_complexity: high
+    pacing: learner-paced
+    lesson_medium: other
+    component_scope: presupposed-only
+    outcome: near-transfer
+    timing: immediate
+  expect:
+    give-primer: excluded
+    skip-or-naming-check: evidence-supported-in-scope
+    short-primer: excluded
+    primer-before-vr: excluded
+    naming-check: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner expertise, component familiarity, lesson complexity, medium, scope, outcome
+    and timing.
+  values: {}
+  expect:
+    give-primer: elicit
+    skip-or-naming-check: elicit
+    short-primer: elicit
+    primer-before-vr: elicit
+    naming-check: elicit
+- id: invalid-scope-brief
+  label: Invented test brief where the proposed primer previews the whole lesson rather than only its presupposed components.
+  values:
+    expertise: novice
+    unfamiliar_components: unfamiliar
+    lesson_complexity: high
+    lesson_medium: other
+    component_scope: whole-lesson-preview
+    outcome: near-transfer
+    timing: immediate
+  expect:
+    give-primer: refuse
+    skip-or-naming-check: refuse
+    short-primer: refuse
+    primer-before-vr: refuse
+    naming-check: refuse
+criterion:
+  match:
+  - outcome
+  - timing
+  source:
+    anchor: Default design, while the dose is untested
+    quote: Judge it on the brief's own test of the main lesson

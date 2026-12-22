@@ -1,0 +1,519 @@
+# Contract view of patterns/gamified-team-competition.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: gamified-team-competition
+view: pattern/gamified-team-competition
+role: operation
+revision: 9fb807360f6df93808b1a7ea2b9c0914e09141a9
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_starting_observation:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - known
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: What learners can already do on the content the challenges draw on
+  goal_knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - complex-skill
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: consolidating a `concept`, rehearsing a `procedure` or `skill`, a low-pressure check before an assessment, or
+        engagement
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `workplace`)
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    source:
+      anchor: Fitting the design to a situation
+      quote: The event runs across several weeks
+  learner_valued_goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - wants_ranking
+    - does_not_want_ranking
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask what learners want from the event and whether they want to be ranked at all.
+  stakes:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - ungraded_review
+    - graded_event
+    - high_stakes_assessment
+    source:
+      anchor: Fitting the design to a situation
+      quote: how high the stakes are (ungraded review or graded event)
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - skill-performance
+    - motivation-affect
+    - persistence
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: an individual follow-up question answered alone, a skills check, exam marks, participation or engagement counts,
+        satisfaction
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` or `delayed`)
+  teams_and_standings:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - persistent_team_public_standings
+    - individual_or_non_ranked
+    source:
+      anchor: Fitting the design to a situation
+      quote: how teams and standings will run (cohort size, setting and platform, number of sessions)
+  challenge_alignment:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - aligned_to_briefing
+    - not_aligned
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the challenges can be answered from the briefing and the learners' prior work.
+  individual_followup:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Sequence and conditional policy
+      quote: End with an individual question or short task answered alone, so that learning is observed apart from team points.
+  competition_response:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - engaged
+    - disengaged
+    - uncomfortable
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners withdraw, joke off the ranking, or say they feel judged
+  team_participation:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - distributed
+    - dominated_by_one_or_two_members
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: One or two members answer for the team
+entry:
+  all:
+  - slot: challenge_alignment
+    in:
+    - aligned_to_briefing
+  - slot: individual_followup
+    in:
+    - present
+constraints:
+  content_before_competition:
+    kind: normative
+    require:
+      slot: challenge_alignment
+      in:
+      - aligned_to_briefing
+    source:
+      anchor: Elements and limits
+      quote: It is not a substitute for first teaching of unfamiliar content
+  individual_learning_observation:
+    kind: normative
+    require:
+      slot: individual_followup
+      in:
+      - present
+    source:
+      anchor: Sequence and conditional policy
+      quote: End with an individual question or short task answered alone, so that learning is observed apart from team points.
+actions:
+  content-briefing:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: goal_knowledge_type
+        in:
+        - concept
+        - procedure
+        - complex-skill
+      - slot: challenge_alignment
+        in:
+        - aligned_to_briefing
+    source:
+      anchor: Sequence and conditional policy
+      quote: Open with a focused overview of the knowledge and skills the challenges will draw on.
+    next_observation: A few unscored questions to see what was understood.
+  persistent-team-rounds:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - team_participation
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask each member separately for a short answer to a round question.
+    guard:
+      all:
+      - slot: teams_and_standings
+        in:
+        - persistent_team_public_standings
+      - slot: challenge_alignment
+        in:
+        - aligned_to_briefing
+    source:
+      anchor: Sequence and conditional policy
+      quote: Run sequenced challenges aligned to the briefing, awarding points for accuracy and, where used, speed.
+    evidence:
+    - claim: team-based-kahoot-quiz-scores-higher-than-individual
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    - claim: repeated-kahoot-quiz-enhances-team-scores
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    next_observation: Compare accuracy and speed per round and look at which errors recur.
+  live-standings:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: teams_and_standings
+        in:
+        - persistent_team_public_standings
+      - slot: competition_response
+        in:
+        - engaged
+        - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Update and display team scores between rounds.
+    evidence:
+    - claim: weekly-leaderboard-competition-engagement-peak
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - motivation-affect
+    - claim: leaderboard-top-motivator-residents-kaizen-im
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - motivation-affect
+    next_observation: Compare round-by-round participation and answer rates by standing.
+  debrief:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: individual_followup
+        in:
+        - present
+      - slot: challenge_alignment
+        in:
+        - aligned_to_briefing
+    source:
+      anchor: Sequence and conditional policy
+      quote: Review answers and performance gaps with all teams, after rounds where an error is common and again at the close.
+    next_observation: An individual question or short task answered alone.
+  individual-follow-up:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - outcome
+      - outcome_timing
+      when: after
+      reactive: true
+      source:
+        anchor: 'Inputs: establish the design brief'
+        quote: an individual follow-up question answered alone
+    guard:
+      all:
+      - slot: individual_followup
+        in:
+        - present
+      - slot: outcome
+        in:
+        - immediate-performance
+        - delayed-retention
+        - skill-performance
+    source:
+      anchor: Sequence and conditional policy
+      quote: End with an individual question or short task answered alone, so that learning is observed apart from team points.
+    next_observation: Record the individual response separately from the team's points.
+  reduce-speed-and-verify:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - team_participation
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Compare accuracy and speed per round and look at which errors recur.
+    guard:
+      all:
+      - slot: team_participation
+        in:
+        - distributed
+        - dominated_by_one_or_two_members
+        - unknown
+      - slot: challenge_alignment
+        in:
+        - aligned_to_briefing
+    source:
+      anchor: Sequence and conditional policy
+      quote: Cut the speed weighting, add a verify step before submission, and spend debrief time on the common error.
+    next_observation: Accuracy and speed in the next round, including whether the recurring error remains.
+exits:
+  individual_learning_observed:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: An individual follow-up response is recorded apart from team points; this is a local observation, not a mastery
+      certificate.
+    records:
+    - individual_followup: present
+  continue_to_next_round:
+    kind: continue
+    asserts_criterion: false
+  alternate_non_ranked_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Offer an individual or non-ranked route.
+  unresolved_individual_learning:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page proposes sequenced rounds but does not state a stop rule for the response-dependent policy.
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: End with an individual question or short task answered alone, so that learning is observed apart from team points.
+diagnoses:
+- observation: Teams answer fast but wrongly
+  rivals:
+  - speed weighting is encouraging guessing
+  - a common content error is not understood
+  - the challenge is not aligned to the briefing
+  discriminating: Compare accuracy and speed per round and look at which errors recur.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare accuracy and speed per round and look at which errors recur.
+- observation: Scores are high but the individual follow-up is weak
+  rivals:
+  - team points reflect team performance rather than individual learning
+  - one or two members answered for the team
+  - the rounds did not measure the intended content
+  discriminating: Compare the follow-up with the round performance of each learner's team.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare the follow-up with the round performance of each learner's team.
+- observation: Learners withdraw or say they feel judged
+  rivals:
+  - public ranking is causing discomfort
+  - team friction is affecting participation
+  - the event is too high-stakes
+  discriminating: Ask privately; compare participation of those who were most often at the bottom.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask privately; compare participation of those who were most often at the bottom.
+gaps:
+- No claim in this wiki tests the five-phase pattern as a whole.
+- The sequence, doses and response-dependent actions are an untested design proposal.
+- No stop rule for the number of challenge rounds is stated.
+- No claim settles whether tournaments improve delayed individual learning compared with the same content taught without competition.
+- No tested dose for briefing, rounds, standings or debrief is supplied.
+- No claim tests the persistence of teams, the dose of rounds, the form of the standings display or the debrief as components.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an aligned classroom concept review with persistent teams, public standings, a delayed individual
+    follow-up and engaged learners.'
+  values:
+    learner_starting_observation: known
+    goal_knowledge_type: concept
+    setting: classroom
+    duration: single-session
+    learner_valued_goal: wants_ranking
+    stakes: ungraded_review
+    outcome: delayed-retention
+    outcome_timing: delayed
+    teams_and_standings: persistent_team_public_standings
+    challenge_alignment: aligned_to_briefing
+    individual_followup: present
+    competition_response: engaged
+    team_participation: distributed
+  expect:
+    content-briefing: untested-default
+    persistent-team-rounds: extrapolated
+    live-standings: extrapolated
+    debrief: untested-default
+    individual-follow-up: untested-default
+    reduce-speed-and-verify: untested-default
+- id: individual-non-ranked-brief
+  label: 'Invented opposing test brief: learners prefer individual answers and do not want public ranking.'
+  values:
+    learner_starting_observation: known
+    goal_knowledge_type: procedure
+    setting: classroom
+    duration: single-session
+    learner_valued_goal: does_not_want_ranking
+    stakes: ungraded_review
+    outcome: immediate-performance
+    outcome_timing: immediate
+    teams_and_standings: individual_or_non_ranked
+    challenge_alignment: aligned_to_briefing
+    individual_followup: present
+    competition_response: uncomfortable
+    team_participation: distributed
+  expect:
+    content-briefing: untested-default
+    persistent-team-rounds: excluded
+    live-standings: excluded
+    debrief: untested-default
+    individual-follow-up: untested-default
+    reduce-speed-and-verify: untested-default
+- id: high-stakes-brief
+  label: 'Invented test brief: a graded event with public ranking, team challenges and no individual follow-up.'
+  values:
+    learner_starting_observation: unknown
+    goal_knowledge_type: complex-skill
+    setting: workplace-clinical
+    duration: single-session
+    learner_valued_goal: unknown
+    stakes: high_stakes_assessment
+    outcome: skill-performance
+    outcome_timing: immediate
+    teams_and_standings: persistent_team_public_standings
+    challenge_alignment: aligned_to_briefing
+    individual_followup: absent
+    competition_response: unknown
+    team_participation: unknown
+  expect:
+    content-briefing: refuse
+    persistent-team-rounds: refuse
+    live-standings: refuse
+    debrief: refuse
+    individual-follow-up: refuse
+    reduce-speed-and-verify: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, goal, setting, stakes, outcome, team structure, alignment and
+    individual follow-up.
+  values: {}
+  expect:
+    content-briefing: elicit
+    persistent-team-rounds: elicit
+    live-standings: elicit
+    debrief: elicit
+    individual-follow-up: elicit
+    reduce-speed-and-verify: elicit
+criterion:
+  match:
+  - outcome
+  - outcome_timing
+  - individual_followup
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: 'The observation that will show it: an individual follow-up question answered alone, a skills check, exam marks,
+      participation or engagement counts, satisfaction, and the horizon (`immediate` or `delayed`).'

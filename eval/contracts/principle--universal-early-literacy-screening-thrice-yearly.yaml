@@ -1,0 +1,494 @@
+# Contract view of principles/universal-early-literacy-screening-thrice-yearly.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--universal-early-literacy-screening-thrice-yearly
+view: principle/universal-early-literacy-screening-thrice-yearly
+role: principle
+revision: 53ec6e82dacd9f18db41287bc0586b0c02d52b06
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: In the first years of school (kindergarten to grade 3, `child`, `pre-k-12`)
+  age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: In the first years of school (kindergarten to grade 3, `child`, `pre-k-12`)
+  grade_band:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    local: true
+    domain:
+    - kindergarten
+    - grade-1
+    - grade-2
+    - grade-3
+    - grade-4-plus
+    source:
+      anchor: Fitting the design to a situation
+      quote: Kindergarten (`child`, age 5–6)
+  schedule:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - three-times-yearly
+    - once-yearly
+    - twice-yearly
+    - other
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Screen every child near the start of the year, then at midyear and the end.
+  screener_accuracy:
+    dimension: outcome
+    premise: context
+    field: measure_alignment
+    local: true
+    domain:
+    - known
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: the screener predicts later reading on the measures that matter locally, with known error
+  local_outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    - far-transfer
+    - general-achievement
+    source:
+      anchor: Fitting the design to a situation
+      quote: what later reading measure does the school care about?
+  flag_status:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - flagged
+    - not-flagged
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For every child below the cut score, give a short diagnostic assessment
+  added_instruction:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Conditional relationship
+      quote: flagged children actually receive added instruction and are rescreened
+  teacher_concern:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - concerned
+    - not-concerned
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: keep a route for teacher referral and recheck any child whose classroom reading does not match a passing screen
+  screening_language:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - home-language
+    - English
+    - both
+    - other
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Where a screener exists in the child's home language, screen in both languages
+  english_proficiency:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - known
+    - unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: read an English-only result alongside the child's English proficiency
+entry:
+  all:
+  - slot: population_band
+    in:
+    - pre-k-12
+  - slot: age
+    in:
+    - child
+  - slot: grade_band
+    in:
+    - kindergarten
+    - grade-1
+    - grade-2
+    - grade-3
+constraints:
+  added-instruction-before-screening:
+    kind: normative
+    require:
+      slot: added_instruction
+      in:
+      - available
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if flagged children cannot receive added instruction, screening only labels them and should be paired with a
+        plan for the instruction before it starts
+  screen-not-diagnosis:
+    kind: normative
+    require:
+      slot: flag_status
+      in:
+      - flagged
+      - not-flagged
+    source:
+      anchor: Conditional relationship
+      quote: the cut score is read as a flag for a closer look, not as a diagnosis or a label
+actions:
+  choose-locally-accurate-screener:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: screener_accuracy
+        in:
+        - known
+      - slot: local_outcome
+        in:
+        - immediate-performance
+        - delayed-retention
+        - near-transfer
+        - far-transfer
+        - general-achievement
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Choose a screener for its accuracy on the outcome that matters locally, and keep it.
+    evidence:
+    - claim: map-growth-screening-accuracy-08-criteria
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: grade_band
+        in:
+        - kindergarten
+        - grade-1
+        - grade-2
+        - grade-3
+    next_observation: Re-read the new screener's cut scores before switching screeners.
+  screen-at-set-points:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: schedule
+        in:
+        - three-times-yearly
+      - slot: population_band
+        in:
+        - pre-k-12
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Screen every child near the start of the year, then at midyear and the end.
+    next_observation: Record each child's screener score and classification at each time point.
+  diagnostic-follow-up:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - flag_status
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: A diagnostic of component skills; a home-language screen; the teacher's observation of the child reading; a
+          recheck after two weeks of instruction.
+    guard:
+      all:
+      - slot: flag_status
+        in:
+        - flagged
+      - slot: added_instruction
+        in:
+        - available
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Treat a flag as a question, and look closer within two weeks.
+    evidence:
+    - claim: massachusetts-threshold-adjacent-students-no-mcas-difference
+      marker: ~W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Gather a short diagnostic assessment of component skills and the teacher's observations before deciding
+      on instruction.
+  add-diagnosis-matched-instruction:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: flag_status
+        in:
+        - flagged
+      - slot: added_instruction
+        in:
+        - available
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give flagged children added instruction matched to the diagnosis, and monitor it.
+    next_observation: Record the instruction's timing, duration and focus, then give a short progress check.
+  language-separated-screen:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: screening_language
+        in:
+        - English
+      - slot: english_proficiency
+        in:
+        - known
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Screen English learners in a way that separates language from reading risk.
+    next_observation: Compare the English result with the child's English proficiency and, where available, a home-language
+      screen.
+  teacher-referral-after-pass:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - flag_status
+      - teacher_concern
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: A child passes the screen but struggles in class
+    guard:
+      all:
+      - slot: flag_status
+        in:
+        - not-flagged
+      - slot: teacher_concern
+        in:
+        - concerned
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Do not let a "met benchmark" result clear a child the teacher is worried about.
+    evidence:
+    - claim: screeners-predict-mcas-failure-not-success
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: grade_band
+        in:
+        - grade-3
+    next_observation: Use a teacher-referral check with a diagnostic; a comprehension or vocabulary measure.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local screening and follow-up criterion, not a diagnosis or a claim that screening caused improvement.
+    records:
+    - flag_status: flagged
+      added_instruction: available
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+  decline:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: change the instruction when the checks do not move
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: children now at benchmark leave added instruction but are watched at the next check
+  note: The page gives proposed screening and progress-check intervals but does not establish a validated stopping threshold
+    for added instruction.
+diagnoses:
+- observation: A child is flagged at the start of the year
+  rivals:
+  - a gap in early reading skills
+  - the screen was in a language the child is still learning
+  - unfamiliarity with timed tasks
+  - a bad day
+  discriminating: A diagnostic of component skills; a home-language screen; the teacher's observation of the child reading;
+    a recheck after two weeks of instruction.
+  source:
+    anchor: Observation, state and explanation
+    quote: A diagnostic of component skills; a home-language screen; the teacher's observation of the child reading; a recheck
+      after two weeks of instruction.
+- observation: A child passes the screen but struggles in class
+  rivals:
+  - the screener misses this child
+  - the difficulty is in comprehension or vocabulary that the early screen does not measure
+  discriminating: A teacher-referral check with a diagnostic; a comprehension or vocabulary measure.
+  source:
+    anchor: Observation, state and explanation
+    quote: A teacher-referral check with a diagnostic; a comprehension or vocabulary measure.
+- observation: One school or group is flagged far more often
+  rivals:
+  - fewer resources and less instruction so far
+  - teacher turnover
+  - attendance
+  - the screen's language
+  - a screener with a different cut score
+  discriminating: Compare by screener and language of screening; look at the school's instruction, staffing and attendance;
+    compare progress after added instruction.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare by screener and language of screening; look at the school's instruction, staffing and attendance; compare
+      progress after added instruction.
+gaps:
+- The wiki holds no test of screening itself.
+- No claim in this wiki compares children who were screened with children who were not, or screening three times a year with
+  once or twice.
+- The three-times-a-year schedule itself is policy, not a tested comparison.
+- The two-week window is a proposal.
+- Frequency and group size are untested proposals.
+- The present evidence establishes no schedule, cut score or screener.
+- The page gives no validated stopping threshold for added instruction.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a child in grade 1 receives three screens yearly, the screener''s local accuracy is known,
+    added instruction is available, and no English-language complication is present.'
+  values:
+    population_band: pre-k-12
+    age: child
+    grade_band: grade-1
+    schedule: three-times-yearly
+    screener_accuracy: known
+    local_outcome: delayed-retention
+    flag_status: flagged
+    added_instruction: available
+    teacher_concern: not-concerned
+    screening_language: home-language
+    english_proficiency: known
+  expect:
+    choose-locally-accurate-screener: evidence-supported-in-scope
+    screen-at-set-points: untested-default
+    diagnostic-follow-up: evidence-supported-in-scope
+    add-diagnosis-matched-instruction: untested-default
+    language-separated-screen: excluded
+    teacher-referral-after-pass: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: an English-language screen is passed, the teacher is concerned, added instruction
+    is unavailable, and the brief proposes a high-stakes decision from the screen.'
+  values:
+    population_band: pre-k-12
+    age: child
+    grade_band: grade-3
+    schedule: once-yearly
+    screener_accuracy: unknown
+    local_outcome: general-achievement
+    flag_status: not-flagged
+    added_instruction: unavailable
+    teacher_concern: concerned
+    screening_language: English
+    english_proficiency: unknown
+  expect:
+    choose-locally-accurate-screener: refuse
+    screen-at-set-points: refuse
+    diagnostic-follow-up: refuse
+    add-diagnosis-matched-instruction: refuse
+    language-separated-screen: refuse
+    teacher-referral-after-pass: refuse
+- id: english-learner-brief
+  label: 'Invented test brief: a kindergarten English learner has an English-only screen, known English proficiency, a flag
+    and available added instruction.'
+  values:
+    population_band: pre-k-12
+    age: child
+    grade_band: kindergarten
+    schedule: three-times-yearly
+    screener_accuracy: unknown
+    local_outcome: immediate-performance
+    flag_status: flagged
+    added_instruction: available
+    teacher_concern: not-concerned
+    screening_language: English
+    english_proficiency: known
+  expect:
+    choose-locally-accurate-screener: excluded
+    screen-at-set-points: untested-default
+    diagnostic-follow-up: evidence-supported-in-scope
+    add-diagnosis-matched-instruction: untested-default
+    language-separated-screen: untested-default
+    teacher-referral-after-pass: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner population, grade, schedule, screener accuracy, flag, instruction availability
+    and teacher concern.
+  values: {}
+  expect:
+    choose-locally-accurate-screener: elicit
+    screen-at-set-points: elicit
+    diagnostic-follow-up: elicit
+    add-diagnosis-matched-instruction: elicit
+    language-separated-screen: elicit
+    teacher-referral-after-pass: elicit

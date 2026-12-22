@@ -1,0 +1,575 @@
+# Contract view of principles/teach-conceptual-underpinnings-of-l2-forms.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--teach-conceptual-underpinnings-of-l2-forms
+view: principle/teach-conceptual-underpinnings-of-l2-forms
+role: principle
+revision: 28351b717ad76ccb57d63ea7c8db012f4ede745c
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: usually `intermediate` or `advanced` in the L2
+  age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: usually `adult`
+  form_present:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - already-produces
+    - does-not-yet-produce
+    source:
+      anchor: Conditional relationship
+      quote: who already produces a form
+  deviation:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - overuse
+    - avoidance
+    - misuse
+    - no-deviation
+    source:
+      anchor: Fitting the design to a situation
+      quote: Overuse, avoidance and misuse each call for different work
+  l1_range_difference:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - different-range
+    - same-or-unknown
+    source:
+      anchor: Conditional relationship
+      quote: that the first language's nearest equivalent covers a different range of meaning
+  meaning_motivation:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    local: true
+    domain:
+    - describable
+    - none
+    source:
+      anchor: Conditional relationship
+      quote: that the form's uses do have a describable meaning motivation
+  explanation_access:
+    dimension: learner-state
+    premise: context
+    field: learner_start
+    local: true
+    domain:
+    - can-follow
+    - cannot-follow
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: that the learner can follow an explanation about meaning, in the L2 or the L1
+  target_skill:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - comprehension
+    - production
+    - both
+    source:
+      anchor: Fitting the design to a situation
+      quote: The use that counts
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: The expected change is at an `immediate` horizon
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - skill-performance
+    source:
+      anchor: Conditional relationship
+      quote: '`concept` knowledge of where the form fits, and `skill-performance`'
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - lab
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`online-self-paced`, or phone-only'
+  sample_status:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - collected
+    - missing
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Collect a sample of 15–20 of each learner's uses
+  criterion_status:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - stated
+    - missing
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: within a tolerance the teacher sets and records
+  target_form:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - other
+    - learner-determined
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Confirm that the problem is distribution, and for which form
+entry:
+  all:
+  - slot: meaning_motivation
+    in:
+    - describable
+  - slot: form_present
+    in:
+    - already-produces
+  - slot: deviation
+    in:
+    - overuse
+    - avoidance
+    - misuse
+  - slot: l1_range_difference
+    in:
+    - different-range
+  - slot: explanation_access
+    in:
+    - can-follow
+constraints:
+  no-conceptual-story:
+    kind: normative
+    require:
+      slot: meaning_motivation
+      in:
+      - describable
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if the form has no describable meaning motivation, teach the pattern as a rule or as fixed phrases and do not
+        invent a conceptual story
+  no-core-sense-before-production:
+    kind: normative
+    require:
+      slot: form_present
+      in:
+      - already-produces
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if the learner does not yet produce the form at all, teach high-frequency uses first and come back to the core
+        sense once there are several uses to connect
+actions:
+  confirm-distribution-problem:
+    status: untested
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - sample_status
+      - deviation
+      - form_present
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Collect a sample of 15–20 of each learner's uses of the candidate form from their own writing or speech, plus
+          a short comprehension task
+    guard:
+      all:
+      - slot: sample_status
+        in:
+        - collected
+      - slot: form_present
+        in:
+        - already-produces
+      - slot: deviation
+        in:
+        - overuse
+        - avoidance
+        - misuse
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Choose forms where learners' choices deviate from proficient use, and spend class time there.
+    next_observation: A sample of the learners' own writing or speech, a short comprehension task, and an elicitation that
+      requires the form.
+  contrast-l1-and-l2:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    guard:
+      all:
+      - slot: l1_range_difference
+        in:
+        - different-range
+      - slot: sample_status
+        in:
+        - collected
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Set the L1 and L2 meanings side by side.
+    next_observation: Which contexts the L1's nearest equivalent covers and which the L2 form covers, and where they part.
+  present-core-sense-diagram:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: meaning_motivation
+        in:
+        - describable
+      - slot: form_present
+        in:
+        - already-produces
+      - slot: expertise
+        in:
+        - advanced
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Present the core sense first, with a diagram.
+    evidence:
+    - claim: cl-core-sense-preposition-instruction-improves-use
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        all:
+        - slot: expertise
+          in:
+          - advanced
+        - slot: outcome
+          in:
+          - conceptual-understanding
+        - slot: horizon
+          in:
+          - immediate
+    next_observation: A learner chooses the form in new contexts and explains the link to the core sense.
+  practise-target-skill:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - target_skill
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: ask for the choice and a one-line reason
+    guard:
+      all:
+      - slot: target_skill
+        in:
+        - comprehension
+        - production
+      - slot: meaning_motivation
+        in:
+        - describable
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Practise choosing, not only producing.
+    evidence:
+    - claim: skill-specificity-l2-grammar-practice
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: target_skill
+        in:
+        - comprehension
+        - production
+    next_observation: A choice in the skill the target uses, including contexts where the form does not fit.
+  use-meaning-focused-task:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: meaning_motivation
+        in:
+        - describable
+      - slot: target_skill
+        in:
+        - production
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Use the form in a meaning-focused task, and give feedback that names the meaning.
+    next_observation: A learner writes or speaks in a task that needs the form.
+  re-sample-later:
+    status: evidence-supported
+    roles:
+    - evidential
+    - informational
+    observation:
+      reads:
+      - horizon
+      - sample_status
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: take a fresh sample of uses from learners' own work and tally it as in step 1
+    guard:
+      all:
+      - slot: horizon
+        in:
+        - delayed
+      - slot: sample_status
+        in:
+        - collected
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Re-sample later.
+    evidence:
+    - claim: explicit-teaching-effective-but-not-durable
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: horizon
+        in:
+        - delayed
+    next_observation: A fresh sample of uses from learners' own work two to four weeks on.
+  teach-high-frequency-uses-first:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: form_present
+      in:
+      - does-not-yet-produce
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: teach high-frequency uses first
+    next_observation: Several uses of the form that can later be connected to a core sense.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A fresh sample is close to the reference distribution and the learner can say why the form fits in about four of
+      five new contexts. These thresholds are untested.
+    records:
+    - criterion_status: stated
+      horizon: delayed
+  continue:
+    kind: continue
+    asserts_criterion: false
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Teach the pattern as a rule or as fixed phrases when there is no describable meaning motivation.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page gives a moving-on criterion but does not state a limit for repeated sampling and practice.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: a fresh sample from their own work is close to the reference distribution
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: the learner can say why the form fits in about four of five new contexts
+diagnoses:
+- observation: Overuses one form
+  rivals:
+  - The L1 equivalent covers more contexts
+  - The learner knows few alternatives
+  - The form was taught early as a safe all-purpose choice
+  discriminating: Ask what the learner would use in the L1 in those contexts; give a choice task that offers the alternatives
+    and see whether they are known.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask what the learner would use in the L1 in those contexts; give a choice task that offers the alternatives and
+      see whether they are known.
+- observation: Never errs on the form
+  rivals:
+  - It is known
+  - It is avoided
+  - The tasks so far never required it
+  discriminating: An elicitation task in which the form is the natural choice, and a comprehension item.
+  source:
+    anchor: Observation, state and explanation
+    quote: An elicitation task in which the form is the natural choice, and a comprehension item
+- observation: Correct on gap-fill items, wrong in own writing
+  rivals:
+  - The choice is known but not yet used without time to think
+  - The gap-fill cued the answer
+  - The writing genre differs from the practice items
+  discriminating: Compare a timed with an untimed version of the same item, and a cued with an uncued one.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare a timed with an untimed version of the same item, and a cued with an uncued one
+gaps:
+- The sample size is an untested proposal.
+- Timings are untested proposals.
+- The interval is an untested proposal.
+- Both thresholds are untested.
+- No claim in the wiki tests this relationship.
+- None measures appropriate use of a form in learners' own unplanned production at a delay.
+- The page gives no stop limit for repeated sampling and practice.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an advanced adult learner already produces a form with misuse, a collected sample shows a different
+    L1 range, the meaning motivation is describable, the target is production at an immediate horizon, and the outcome is
+    skill performance.'
+  values:
+    expertise: advanced
+    age: adult
+    form_present: already-produces
+    deviation: misuse
+    l1_range_difference: different-range
+    meaning_motivation: describable
+    explanation_access: can-follow
+    target_skill: production
+    horizon: immediate
+    outcome: skill-performance
+    sample_status: collected
+    criterion_status: stated
+  expect:
+    confirm-distribution-problem: untested-default
+    contrast-l1-and-l2: untested-default
+    present-core-sense-diagram: extrapolated
+    practise-target-skill: evidence-supported-in-scope
+    use-meaning-focused-task: untested-default
+    re-sample-later: excluded
+    teach-high-frequency-uses-first: excluded
+- id: structural-only-brief
+  label: 'Invented opposing test brief: an intermediate adult learner does not yet produce the form, has no established distributional
+    deviation, and the form''s meaning motivation is not yet established.'
+  values:
+    expertise: intermediate
+    age: adult
+    form_present: does-not-yet-produce
+    deviation: no-deviation
+    l1_range_difference: same-or-unknown
+    meaning_motivation: none
+    explanation_access: can-follow
+    target_skill: production
+    horizon: immediate
+    outcome: skill-performance
+    sample_status: missing
+  expect:
+    confirm-distribution-problem: refuse
+    contrast-l1-and-l2: refuse
+    present-core-sense-diagram: refuse
+    practise-target-skill: refuse
+    use-meaning-focused-task: refuse
+    re-sample-later: refuse
+    teach-high-frequency-uses-first: refuse
+- id: delayed-brief
+  label: 'Invented test brief: an advanced adult learner already produces an overused form, the sample is collected, the meaning
+    motivation is describable, and delayed use in the learner''s own work is the target.'
+  values:
+    expertise: advanced
+    age: adult
+    form_present: already-produces
+    deviation: overuse
+    l1_range_difference: different-range
+    meaning_motivation: describable
+    explanation_access: can-follow
+    target_skill: production
+    horizon: delayed
+    outcome: skill-performance
+    sample_status: collected
+    criterion_status: stated
+  expect:
+    confirm-distribution-problem: untested-default
+    contrast-l1-and-l2: untested-default
+    present-core-sense-diagram: extrapolated
+    practise-target-skill: evidence-supported-in-scope
+    use-meaning-focused-task: untested-default
+    re-sample-later: evidence-supported-in-scope
+    teach-high-frequency-uses-first: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner's expertise, form production, deviation, L1 contrast, meaning motivation,
+    target skill, horizon and sample.
+  values: {}
+  expect:
+    confirm-distribution-problem: elicit
+    contrast-l1-and-l2: elicit
+    present-core-sense-diagram: elicit
+    practise-target-skill: elicit
+    use-meaning-focused-task: elicit
+    re-sample-later: elicit
+    teach-high-frequency-uses-first: elicit
+criterion:
+  match:
+  - target_skill
+  - horizon
+  - target_form
+  source:
+    anchor: Objective and learner-valued goal
+    quote: The designer's objective is usually that learners choose the form where proficient users of the L2 would, in their
+      own writing or speech, at a stated horizon.

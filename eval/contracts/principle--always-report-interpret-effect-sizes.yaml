@@ -1,0 +1,660 @@
+# Contract view of principles/always-report-interpret-effect-sizes.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--always-report-interpret-effect-sizes
+view: principle/always-report-interpret-effect-sizes
+role: principle
+revision: c87f3398bf7c2bbde5392522ee3ca9ef48d7ee9b
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  primary_outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    - far-transfer
+    - conceptual-understanding
+    - skill-performance
+    - learning-time
+    - cognitive-load
+    - motivation-affect
+    - persistence
+    - general-achievement
+    - assessment-accuracy
+    - other
+    source:
+      anchor: Conditional relationship
+      quote: for every primary outcome
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: the horizon of the outcome (`immediate-performance`, `delayed-retention`)
+  effect_size:
+    dimension: effect
+    premise: observation
+    field: direction
+    local: true
+    domain:
+    - reported
+    - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Report a standardized effect size for every primary outcome, with an interval.
+  interval:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - reported
+    - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: and its 95% confidence interval
+  comparison:
+    dimension: design-variable
+    premise: observation
+    field: comparison
+    local: true
+    domain:
+    - named
+    - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Say what was compared with what.
+  measure_type:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - researcher-made-aligned
+    - standardized
+    - other-or-unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Name the measure and its alignment.
+  assigned_unit:
+    dimension: assignment
+    premise: observation
+    field: assignment
+    local: true
+    domain:
+    - learners
+    - classes
+    - schools
+    - unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: the unit assigned (learners, classes, schools)
+  design:
+    dimension: assignment
+    premise: observation
+    field: design
+    domain:
+    - randomized
+    - controlled-nonrandom
+    - within-subject
+    - correlational
+    - synthesis-experimental
+    - synthesis-mixed
+    - qualitative
+    - argument
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: the design (randomized or not, individuals or clusters, how many)
+  significance:
+    dimension: effect
+    premise: observation
+    field: direction
+    local: true
+    domain:
+    - significant
+    - non-significant
+    - not-reported
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: keep the effect size whatever the test says
+  cluster_design:
+    dimension: assignment
+    premise: context
+    field: assignment
+    local: true
+    domain:
+    - individual
+    - class-or-school
+    - unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: In a class- or school-randomized study, test at the level assigned or correct for clustering
+  minimum_detectable_effect:
+    dimension: effect
+    premise: observation
+    field: standardization_denominator
+    local: true
+    domain:
+    - reported
+    - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Report the minimum detectable effect size
+  reference_class:
+    dimension: diagnosis
+    premise: choice
+    field: rival_explanations
+    local: true
+    domain:
+    - matched
+    - universal-label
+    - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Interpret the size against a reference class, not a universal label.
+  reader_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: an `adult`, often a `novice` at reading statistics
+  decision:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - adopt
+    - revise
+    - drop
+    - test-again
+    source:
+      anchor: Conditional relationship
+      quote: adopt, revise, drop, test again
+  report_source:
+    dimension: assignment
+    premise: observation
+    field: assignment
+    local: true
+    domain:
+    - fixed-allocation
+    - adaptive
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: An online platform assigned learners adaptively (a multi-armed bandit or similar)
+constraints:
+  report-effect-size-with-interval:
+    kind: normative
+    require:
+      slot: effect_size
+      in:
+      - reported
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give the group means, standard deviations and n, the effect size (Cohen's d or Hedges' g for two groups; name
+        the index), and its 95% confidence interval, every time a p value is reported.
+  name-comparison-and-measure:
+    kind: normative
+    require:
+      slot: comparison
+      in:
+      - named
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: An effect size without its comparison cannot be read.
+actions:
+  report-standardized-effect-size:
+    status: untested
+    roles:
+    - informational
+    - instructional
+    observation:
+      reads:
+      - primary_outcome
+      - effect_size
+      - interval
+      - significance
+      when: after
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Give the group means, standard deviations and n, the effect size (Cohen's d or Hedges' g for two groups; name
+          the index), and its 95% confidence interval, every time a p value is reported.
+    guard:
+      all:
+      - slot: primary_outcome
+        in:
+        - immediate-performance
+        - delayed-retention
+        - near-transfer
+        - far-transfer
+        - conceptual-understanding
+        - skill-performance
+        - learning-time
+        - cognitive-load
+        - motivation-affect
+        - persistence
+        - general-achievement
+        - assessment-accuracy
+        - other
+      - slot: significance
+        in:
+        - significant
+        - non-significant
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Report a standardized effect size for every primary outcome, with an interval.
+    next_observation: Check that the report gives the group means, standard deviations, n, the named effect-size index and
+      its 95% confidence interval.
+  name-comparison-and-horizon:
+    status: untested
+    roles:
+    - informational
+    observation:
+      reads:
+      - comparison
+      - horizon
+      - primary_outcome
+      when: after
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Name the comparison condition (business as usual, an active alternative, no treatment, a pre-test), the unit
+          assigned (learners, classes, schools) and the horizon of the outcome
+    guard:
+      all:
+      - slot: comparison
+        in:
+        - named
+      - slot: horizon
+        in:
+        - immediate
+        - delayed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Say what was compared with what.
+    next_observation: Record the comparison condition, assigned unit and outcome horizon.
+  report-measure-separately:
+    status: evidence-supported
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - measure_type
+      - primary_outcome
+      when: after
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: The outcome is a researcher-made or aligned test
+    guard:
+      all:
+      - slot: measure_type
+        in:
+        - researcher-made-aligned
+        - standardized
+      - slot: effect_size
+        in:
+        - reported
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Name the measure and its alignment.
+    evidence:
+    - claim: test-type-moderates-its-effects
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: measure_type
+        in:
+        - researcher-made-aligned
+        - standardized
+    next_observation: Check whether the outcome is a researcher-made or aligned test or a standardized test, and report them
+      separately when both exist.
+  correct-for-clustering:
+    status: evidence-supported
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - cluster_design
+      - assigned_unit
+      - significance
+      - effect_size
+      when: after
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: In a class- or school-randomized study, test at the level assigned or correct for clustering
+    guard:
+      all:
+      - slot: cluster_design
+        in:
+        - class-or-school
+      - slot: effect_size
+        in:
+        - reported
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Correct the significance test for the design, and keep the effect size whatever the test says.
+    evidence:
+    - claim: cwpt-ctbs-effect-significance-discrepancy
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: cluster_design
+        in:
+        - class-or-school
+    - claim: clustering-effects-large-school-samples-education-trials
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: cluster_design
+        in:
+        - class-or-school
+    next_observation: Record the number of clusters and whether the test was corrected at the level assigned.
+  report-minimum-detectable-effect:
+    status: evidence-supported
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - minimum_detectable_effect
+      - significance
+      - design
+      when: after
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Report the minimum detectable effect size
+    guard:
+      all:
+      - slot: significance
+        in:
+        - non-significant
+      - slot: design
+        in:
+        - randomized
+        - controlled-nonrandom
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Read a non-significant result against the smallest effect the study could detect.
+    evidence:
+    - claim: cluster-randomized-quasi-experiment-powered-for-large-effects
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: significance
+        in:
+        - non-significant
+    next_observation: Compare the minimum detectable effect size with the effect that would matter.
+  interpret-against-reference-class:
+    status: untested
+    roles:
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - reference_class
+      - measure_type
+      - primary_outcome
+      - reader_expertise
+      when: after
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Compare it with effects from studies of the same kind of outcome, measure type, subject and grade
+    guard:
+      all:
+      - slot: reference_class
+        in:
+        - matched
+      - slot: effect_size
+        in:
+        - reported
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Interpret the size against a reference class, not a universal label.
+    next_observation: Record the matched outcome, measure type, subject and grade reference class.
+  translate-effect:
+    status: untested
+    roles:
+    - informational
+    - instructional
+    observation:
+      reads:
+      - effect_size
+      - reader_expertise
+      - decision
+      when: after
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: 'Add one plain sentence: the improvement in percentile points, or the raw-score difference on the test the
+          reader knows.'
+    guard:
+      all:
+      - slot: effect_size
+        in:
+        - reported
+      - slot: reader_expertise
+        in:
+        - novice
+        - intermediate
+        - advanced
+        - mixed
+        - '?'
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Translate the size into the reader's terms.
+    next_observation: Ask the reader to state the size in percentile points and the comparison condition.
+  discount-adaptive-effect:
+    status: evidence-supported
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - report_source
+      - effect_size
+      when: after
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Report that assignment was adaptive and treat the effect size as likely overstated
+    guard:
+      all:
+      - slot: report_source
+        in:
+        - adaptive
+      - slot: effect_size
+        in:
+        - reported
+    source:
+      anchor: Fitting the design to a situation
+      quote: An online platform assigned learners adaptively (a multi-armed bandit or similar)
+    evidence:
+    - claim: mab-overestimates-effect-sizes
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: report_source
+        in:
+        - adaptive
+    next_observation: Confirm with a fixed-allocation comparison.
+exits:
+  report-ready:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The report contains the local reporting fields named by this view; this is not evidence that the reporting routine
+      improves decisions.
+    records:
+    - effect_size: reported
+      interval: reported
+      comparison: named
+      measure_type: researcher-made-aligned
+  revise-report:
+    kind: alternate_route
+    asserts_criterion: false
+    note: A required comparison, measure, interval or effect size is absent.
+  inconclusive-result:
+    kind: unknown
+    asserts_criterion: false
+    note: A non-significant result with insufficient detectable-effect information remains inconclusive.
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if it is larger than the effect that would matter, call the result inconclusive, not "no effect"
+  no-computable-effect:
+    kind: alternate_route
+    asserts_criterion: false
+    note: The source prints no SDs; report the test statistic and n rather than estimating an effect size.
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if the source prints no SDs, report the test statistic, the n per group and that no effect size could be computed;
+        do not estimate one by assumption.
+loop:
+  nontermination_possible: true
+  note: The page gives no general stop rule for revising and rereading a report; it states that reporting and the decision
+    that follows are separate claims.
+diagnoses:
+- observation: A report gives p values and no effect sizes
+  rivals:
+  - the writer was not asked for them
+  - the analysis has no obvious single effect size
+  - the effect is small and the writer prefers not to show it
+  discriminating: Ask for the means, SDs and n per outcome and compute d; compare with the significance verdict.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for the means, SDs and n per outcome and compute d; compare with the significance verdict.
+- observation: A large effect from a small or single study
+  rivals:
+  - a real large effect
+  - inflation from the significance filter
+  - an aligned measure written for the intervention
+  discriminating: Check the measure, the sample, the minimum detectable effect, and whether a larger or independent study
+    found a similar size.
+  source:
+    anchor: Observation, state and explanation
+    quote: Check the measure, the sample, the minimum detectable effect, and whether a larger or independent study found a
+      similar size.
+- observation: A reader concludes "it works" or "it doesn't" from p alone, or reads d as a percentage
+  rivals:
+  - habit from training that emphasized significance
+  - no translation given
+  discriminating: Ask the reader to state the size in percentile points and the comparison condition; see whether their decision
+    changes.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the reader to state the size in percentile points and the comparison condition; see whether their decision
+      changes.
+gaps:
+- No claim in the wiki tests whether reporting and interpreting effect sizes improves decisions or later learning outcomes.
+- The page gives no discount factor for a single study.
+- The page establishes no threshold that makes an education effect worth acting on.
+- The amount to discount an effect after significance filtering is not given by any claim here.
+- No reference class serves every outcome.
+- The page gives no general stop rule for the report-revision loop.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a randomized evaluation reports a delayed primary outcome, a standardized effect size and interval,
+    a named comparison, a standardized measure, and a matched reference class.'
+  values:
+    primary_outcome: delayed-retention
+    horizon: delayed
+    effect_size: reported
+    interval: reported
+    comparison: named
+    measure_type: standardized
+    assigned_unit: learners
+    design: randomized
+    significance: non-significant
+    cluster_design: individual
+    minimum_detectable_effect: reported
+    reference_class: matched
+    reader_expertise: novice
+    decision: adopt
+    report_source: fixed-allocation
+  expect:
+    report-standardized-effect-size: untested-default
+    name-comparison-and-horizon: untested-default
+    report-measure-separately: evidence-supported-in-scope
+    correct-for-clustering: excluded
+    report-minimum-detectable-effect: evidence-supported-in-scope
+    interpret-against-reference-class: untested-default
+    translate-effect: untested-default
+    discount-adaptive-effect: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: an adaptive online platform reports a significant effect on a researcher-made immediate
+    outcome without an interval, comparison, or matched reference class.'
+  values:
+    primary_outcome: immediate-performance
+    horizon: immediate
+    effect_size: reported
+    interval: absent
+    comparison: absent
+    measure_type: researcher-made-aligned
+    assigned_unit: learners
+    design: controlled-nonrandom
+    significance: significant
+    cluster_design: individual
+    minimum_detectable_effect: absent
+    reference_class: universal-label
+    reader_expertise: novice
+    decision: adopt
+    report_source: adaptive
+  expect:
+    report-standardized-effect-size: refuse
+    name-comparison-and-horizon: refuse
+    report-measure-separately: refuse
+    correct-for-clustering: refuse
+    report-minimum-detectable-effect: refuse
+    interpret-against-reference-class: refuse
+    translate-effect: refuse
+    discount-adaptive-effect: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the outcome, horizon, reported numbers, comparison, measure, design, reference class
+    and decision.
+  values: {}
+  expect:
+    report-standardized-effect-size: elicit
+    name-comparison-and-horizon: elicit
+    report-measure-separately: elicit
+    correct-for-clustering: elicit
+    report-minimum-detectable-effect: elicit
+    interpret-against-reference-class: elicit
+    translate-effect: elicit
+    discount-adaptive-effect: elicit

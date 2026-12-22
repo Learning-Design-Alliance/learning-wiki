@@ -1,0 +1,567 @@
+# Contract view of principles/mentoring-and-coaching.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--mentoring-and-coaching
+view: principle/mentoring-and-coaching
+role: principle
+revision: ce19dedafc93209de9240e864e6379047c17c85e
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_start:
+    dimension: learner-state
+    premise: context
+    field: learner_start
+    local: true
+    domain:
+    - new-to-role
+    - not-new-to-role
+    source:
+      anchor: Conditional relationship
+      quote: a learner who is doing real work in a role, programme or practice that is new to them
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: What the learner is doing and what the relationship should change
+  age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `adult` college students at risk of leaving
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: The three facts that most change the decision
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - skill-performance
+    - persistence
+    - general-achievement
+    - delayed-retention
+    source:
+      anchor: Objective and learner-valued goal
+      quote: a change in the learner's practice (observed teaching, a skill performed unaided) or continued participation
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    local: true
+    domain:
+    - within-term
+    - after-term
+    - later
+    source:
+      anchor: Objective and learner-valued goal
+      quote: at a stated horizon
+  observed_work:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - seen
+    - not-seen
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Anchor every contact in an observation of real work.
+  continuity:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - cycle-available
+    - insufficient
+    source:
+      anchor: Conditional relationship
+      quote: there is enough continuity for a cycle of attempt, feedback and reattempt
+  mentor_capacity:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - adequate
+    - inadequate
+    source:
+      anchor: Conditional relationship
+      quote: the person in the support role has the skill and time to observe and give specific feedback
+  evaluation_role:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - separate
+    - dual
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep the mentor out of judging the mentee.
+  scale:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - small-programme
+    - many-sites
+    source:
+      anchor: Fitting the design to a situation
+      quote: One mentor for a few learners can follow each learner's work; a programme across many sites cannot assume the
+        same quality.
+  mentor_type:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - human-coach
+    - peer-or-mentor
+    - software-coach
+    source:
+      anchor: Conditional relationship
+      quote: a mentor teacher, an instructional coach, a success coach, a faculty or research mentor, a near-peer, or, increasingly,
+        a software coach
+  valued_goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - practice
+    - persistence
+    - belonging
+    - competence
+    - other
+    source:
+      anchor: Objective and learner-valued goal
+      quote: Elicit separately what the mentee values
+constraints:
+  observed-work-required:
+    kind: normative
+    require:
+      slot: observed_work
+      in:
+      - seen
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if the mentor cannot observe real work, treat the relationship as support and advice and do not expect change
+        in the practice
+  evaluation-separated:
+    kind: normative
+    require:
+      slot: evaluation_role
+      in:
+      - separate
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if the mentor must also evaluate, keep evaluative and developmental meetings apart and tell the learner which
+        is which
+actions:
+  observed-work-feedback-cycle:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - observed_work
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: The mentor watches the learner do the work
+    guard:
+      all:
+      - slot: learner_start
+        in:
+        - new-to-role
+      - slot: observed_work
+        in:
+        - seen
+      - slot: continuity
+        in:
+        - cycle-available
+      - slot: mentor_capacity
+        in:
+        - adequate
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'Respond to what the work shows: model, ask, give specific feedback, set the next attempt.'
+    next_observation: the change agreed and whether it appears in the learner's next piece of work
+  separate-developmental-evaluation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: evaluation_role
+        in:
+        - dual
+      - slot: observed_work
+        in:
+        - seen
+    source:
+      anchor: Fitting the design to a situation
+      quote: Separate developmental and evaluative meetings, say which is which, and keep notes from developmental meetings
+        out of ratings
+    evidence:
+    - claim: dual-evaluator-coach-role-undermines-learning
+      marker: -W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: evaluation_role
+        in:
+        - dual
+    - claim: coaching-partnership-voluntary-non-evaluative
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: evaluation_role
+        in:
+        - separate
+    next_observation: Ask privately (or through someone else) whether meetings feel evaluative
+  teacher-practice-coaching:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: population_band
+        in:
+        - pre-k-12
+      - slot: outcome
+        in:
+        - skill-performance
+      - slot: observed_work
+        in:
+        - seen
+    source:
+      anchor: Fitting the design to a situation
+      quote: Run coaching cycles on one observable practice and pair them with group sessions and materials
+    evidence:
+    - claim: coaching-pooled-instruction-effect-0-49-sd
+      marker: +S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - pre-k-12
+        - slot: outcome
+          in:
+          - skill-performance
+    next_observation: the learner's unaided performance on the target
+  proactive-college-persistence-coaching:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: age
+        in:
+        - adult
+      - slot: population_band
+        in:
+        - postsecondary
+      - slot: outcome
+        in:
+        - persistence
+    source:
+      anchor: Fitting the design to a situation
+      quote: Assign a coach to each student with proactive outreach on enrolment, planning and obstacles
+    evidence:
+    - claim: insidetrack-coaching-potentially-positive-persistence
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - postsecondary
+        - slot: outcome
+          in:
+          - persistence
+    - claim: insidetrack-coaching-no-discernible-attainment-effect
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - general-achievement
+    next_observation: persistence first; do not expect grades or completion to follow automatically
+  hand-over-judgement:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    guard:
+      all:
+      - slot: observed_work
+        in:
+        - seen
+      - slot: continuity
+        in:
+        - cycle-available
+      - slot: outcome
+        in:
+        - skill-performance
+        - persistence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Hand over judgement, then end or change the relationship.
+    evidence:
+    - claim: fading-support-promotes-transfer-of-responsibility
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    next_observation: the mentee's unaided performance on the target and whether the mentee can plan their own next step
+  child-learner-mentoring:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: age
+        in:
+        - child
+        - adolescent
+      - slot: observed_work
+        in:
+        - seen
+    source:
+      anchor: Fitting the design to a situation
+      quote: A named adult or near-peer who meets the learner regularly about their own schoolwork, with the teacher's knowledge;
+        keep sessions short and frequent
+    next_observation: whether the learner's schoolwork changes after the regular meetings
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner meets the agreed targets unaided and can plan their own next step. This is a local criterion, not a
+      general mentoring effect.
+    records:
+    - observed_work: seen
+      outcome: skill-performance
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: If the mentor cannot observe real work, treat the relationship as support and advice.
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue the relationship while observed cycles and reattempts remain necessary.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page does not establish whether the agreed target has been met unaided.
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: when the mentee can meet the agreed targets unaided and plan their own next step
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: the relationship ends, or becomes occasional, when the learner meets the targets unaided for two cycles in a
+        row
+  note: The page gives an end condition for the relationship but does not specify a general maximum number of cycles.
+diagnoses:
+- observation: The mentee reports the mentoring helped, but their observed practice does not change
+  rivals:
+  - the meetings were about logistics or reassurance, not the practice
+  - the mentor never saw the work
+  - the target is too broad
+  discriminating: Read the meeting notes for topics; check whether an observation preceded each debrief; look for the agreed
+    change in the next lesson or draft.
+  source:
+    anchor: Observation, state and explanation
+    quote: Read the meeting notes for topics; check whether an observation preceded each debrief; look for the agreed change
+      in the next lesson or draft.
+- observation: The mentee's work improves while the mentor is present and falls back without them
+  rivals:
+  - the mentor is still doing part of the work
+  - the support was never withdrawn
+  - the improvement was in compliance, not in judgement
+  discriminating: Observe one cycle with no prompts; ask the mentee to plan the next change themselves and see whether it
+    is sound.
+  source:
+    anchor: Observation, state and explanation
+    quote: Observe one cycle with no prompts; ask the mentee to plan the next change themselves and see whether it is sound.
+- observation: The mentee stops coming or says little in meetings
+  rivals:
+  - the mentor also evaluates them
+  - the meeting time clashes with something they value
+  - the match is poor
+  discriminating: Ask privately (or through someone else) whether meetings feel evaluative; offer a different mentor or time;
+    restate the targets in the mentee's own terms.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask privately (or through someone else) whether meetings feel evaluative; offer a different mentor or time; restate
+      the targets in the mentee's own terms.
+- observation: A programme shows good retention but no change in practice or achievement
+  rivals:
+  - the relationship works as support and belonging rather than as instruction
+  - the practice measure is not aligned with what was coached
+  - selection
+  discriminating: Compare those assigned with those not assigned, if assignment was by lottery or rule; check whether the
+    practice measure covers what meetings worked on.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare those assigned with those not assigned, if assignment was by lottery or rule; check whether the practice
+      measure covers what meetings worked on.
+gaps:
+- The present evidence establishes no contact frequency, session length, mentor-to-mentee ratio or matching rule.
+- Preparation content and length are untested.
+- The rhythm is an untested proposal.
+- No general maximum number of mentoring cycles is specified.
+- No claim in this wiki isolates the components this page names as causes.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice adult learner in a new role, observed by an adequately prepared mentor, with cycle
+    continuity, separate evaluation, and a skill-performance outcome.'
+  values:
+    learner_start: new-to-role
+    expertise: novice
+    age: adult
+    population_band: adult-workplace
+    outcome: skill-performance
+    horizon: after-term
+    observed_work: seen
+    continuity: cycle-available
+    mentor_capacity: adequate
+    evaluation_role: separate
+    scale: small-programme
+    mentor_type: human-coach
+    valued_goal: practice
+  expect:
+    observed-work-feedback-cycle: untested-default
+    separate-developmental-evaluation: excluded
+    teacher-practice-coaching: excluded
+    proactive-college-persistence-coaching: excluded
+    hand-over-judgement: extrapolated
+    child-learner-mentoring: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: an adult postsecondary learner whose outcome is persistence, with proactive coaching
+    and no observed-work requirement.'
+  values:
+    learner_start: new-to-role
+    expertise: novice
+    age: adult
+    population_band: postsecondary
+    outcome: persistence
+    horizon: after-term
+    observed_work: not-seen
+    continuity: cycle-available
+    mentor_capacity: adequate
+    evaluation_role: separate
+    scale: small-programme
+    mentor_type: human-coach
+    valued_goal: persistence
+  expect:
+    observed-work-feedback-cycle: refuse
+    separate-developmental-evaluation: refuse
+    teacher-practice-coaching: refuse
+    proactive-college-persistence-coaching: refuse
+    hand-over-judgement: refuse
+    child-learner-mentoring: refuse
+- id: child-brief
+  label: 'Invented opposing test brief: an adolescent school learner with a named adult or near-peer who observes schoolwork
+    regularly.'
+  values:
+    learner_start: new-to-role
+    expertise: novice
+    age: adolescent
+    population_band: pre-k-12
+    outcome: skill-performance
+    horizon: within-term
+    observed_work: seen
+    continuity: cycle-available
+    mentor_capacity: adequate
+    evaluation_role: separate
+    scale: small-programme
+    mentor_type: peer-or-mentor
+    valued_goal: practice
+  expect:
+    child-learner-mentoring: untested-default
+    observed-work-feedback-cycle: untested-default
+    teacher-practice-coaching: excluded
+    proactive-college-persistence-coaching: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner, outcome, observation, continuity, mentor capacity and evaluation role.
+  values: {}
+  expect:
+    observed-work-feedback-cycle: elicit
+    separate-developmental-evaluation: elicit
+    teacher-practice-coaching: elicit
+    proactive-college-persistence-coaching: elicit
+    hand-over-judgement: elicit
+    child-learner-mentoring: elicit
+criterion:
+  match:
+  - outcome
+  - horizon
+  - observed_work
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: End or change the relationship when the mentee can meet the agreed targets unaided and plan their own next step.

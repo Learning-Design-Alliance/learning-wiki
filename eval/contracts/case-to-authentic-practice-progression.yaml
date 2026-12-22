@@ -1,0 +1,632 @@
+# Contract view of patterns/case-to-authentic-practice-progression.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: case-to-authentic-practice-progression
+view: pattern/case-to-authentic-practice-progression
+role: operation
+revision: 9b21c7fcf6fe7a6e7ffbb17adb5311b13f7a3671
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling learners `novice` or `advanced`.
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - can-perform
+    - cannot-yet-perform
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What learners can already say or do on the target task: a short pre-check, a first case answered alone, or a
+        first simulated run.'
+  goal_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - complex-skill
+    - principle
+    - metacognitive-strategy
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What the unit is for: a `concept` to be understood, a `procedure` to be performed, a `skill` such as communication,
+        or integrated clinical or professional reasoning.'
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - workplace-clinical
+    - online-self-paced
+    - online-instructor-led
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `workplace`, `online-self-paced`, `online-instructor-led`)
+  authentic_access:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - exists
+    - unavailable
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that authentic placement actually exists
+  supervision:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: and that supervisors are available
+  time_budget:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - four-to-six-weeks
+    - other
+    source:
+      anchor: Sequence and conditional policy
+      quote: The doses below are an untested proposal for a unit of roughly four to six weeks.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    - far-transfer
+    - skill-performance
+    - conceptual-understanding
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'The observations that will show it: a readiness check, an individual written case analysis, a scored simulated
+        performance, supervisor observation of the full task, and the horizon (`immediate`, or `delayed` after return to practice).'
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: and the horizon (`immediate`, or `delayed` after return to practice).
+  simulation_feedback:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Sequence and conditional policy
+      quote: and get feedback after each run.
+  placement_task:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - whole-task
+    - no-authentic-task
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners perform the full task with real patients, clients or projects under supervision.
+  target_observation:
+    dimension: outcome
+    premise: observation
+    field: outcome_class
+    local: true
+    domain:
+    - written-analysis
+    - simulated-performance
+    - supervised-performance
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: a readiness check, an individual written case analysis, a scored simulated performance, supervisor observation
+        of the full task
+entry:
+  all:
+  - slot: authentic_access
+    in:
+    - exists
+  - slot: supervision
+    in:
+    - available
+constraints:
+  authentic-placement-required:
+    kind: normative
+    require:
+      slot: authentic_access
+      in:
+      - exists
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to units where an authentic setting with supervision exists and where case reasoning and
+        performance are both targets.
+  supervision-required:
+    kind: normative
+    require:
+      slot: supervision
+      in:
+      - available
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to units where an authentic setting with supervision exists and where case reasoning and
+        performance are both targets.
+  not-purely-informational:
+    kind: normative
+    require:
+      slot: goal_type
+      in:
+      - procedure
+      - complex-skill
+      - principle
+    source:
+      anchor: Elements and limits
+      quote: It does not fit units that are purely informational
+actions:
+  knowledge-preparation-and-readiness-check:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_start
+      - target_observation
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Add a short readiness check, such as a few questions answered alone before the session, so that you observe
+          what was actually learned.
+    guard:
+      all:
+      - slot: goal_type
+        in:
+        - concept
+        - procedure
+        - principle
+        - complex-skill
+      - slot: target_observation
+        in:
+        - written-analysis
+        - simulated-performance
+    source:
+      anchor: Sequence and conditional policy
+      quote: Give learners a bounded set of core concepts, manuals or materials before each case session, with stated learning
+        objectives.
+    next_observation: A short readiness check answered alone before the case session.
+  facilitator-led-case-analysis:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_start
+      - target_observation
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask each learner to record their own reasoning before the group converges.
+    guard:
+      all:
+      - slot: goal_type
+        in:
+        - concept
+        - procedure
+        - principle
+        - complex-skill
+      - slot: target_observation
+        in:
+        - written-analysis
+    source:
+      anchor: Sequence and conditional policy
+      quote: Small groups work representative cases with a facilitator. Order cases from simple to complex and point out the
+        reasoning steps that recur across cases.
+    evidence:
+    - claim: clinical-pathway-cbt-higher-theoretical-scores
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    - claim: stepwise-complexity-similar-reasoning-steps-themes
+      marker: +W
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: target_observation
+        in:
+        - written-analysis
+    next_observation: Each learner's written reasoning for a new case alone.
+  simulation-with-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - target_observation
+      - simulation_feedback
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: get feedback after each run
+    guard:
+      all:
+      - slot: goal_type
+        in:
+        - procedure
+        - complex-skill
+      - slot: simulation_feedback
+        in:
+        - available
+      - slot: target_observation
+        in:
+        - simulated-performance
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners perform the procedure, decision or encounter on a simulator, with a simulated patient or in a virtual
+        case, and get feedback after each run.
+    evidence:
+    - claim: hybrid-cbl-sst-higher-segue-communication-than-lbl
+      marker: +W
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    - claim: simulator-training-efficiency-gains-both-groups
+      marker: +W
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    next_observation: A later run alone and without prompts on a varied case.
+  supervised-authentic-application:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - placement_task
+      - target_observation
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask for a short individual reflection or case presentation after each task.
+    guard:
+      all:
+      - slot: authentic_access
+        in:
+        - exists
+      - slot: supervision
+        in:
+        - available
+      - slot: placement_task
+        in:
+        - whole-task
+      - slot: target_observation
+        in:
+        - supervised-performance
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners perform the full task with real patients, clients or projects under supervision.
+    evidence:
+    - claim: contextualized-teaching-facilitates-transfer
+      marker: +W
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - near-transfer
+        - far-transfer
+        - skill-performance
+    - claim: vp-implementation-six-themes-clerkship
+      marker: +W
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: target_observation
+        in:
+        - supervised-performance
+    next_observation: Supervisor observation of the full task and a short individual reflection or case presentation.
+  simulation-first-for-experienced-learners:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_expertise
+      - learner_start
+      when: before
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: Open with a simulation run to find gaps
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - advanced
+      - slot: learner_start
+        in:
+        - can-perform
+        - cannot-yet-perform
+    source:
+      anchor: Fitting the design to a situation
+      quote: Open with a simulation run to find gaps, shorten readings, and read the lecture-or-reading step afterwards
+    evidence:
+    - claim: nrp-senior-trainees-simulation-first-gain
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: learner_expertise
+        in:
+        - advanced
+    next_observation: A simulation run that identifies gaps before the lecture-or-reading step.
+  closer-simulation-to-authentic-setting:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - target_observation
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Compare supervisor notes with simulation scores; ask learners what differed from the simulation.
+    guard:
+      all:
+      - slot: authentic_access
+        in:
+        - exists
+      - slot: target_observation
+        in:
+        - supervised-performance
+    source:
+      anchor: Sequence and conditional policy
+      quote: Bring simulated cases closer to the real setting (starting information, interruptions, equipment) and add a lower-stakes
+        supervised task before the full one.
+    evidence:
+    - claim: contextualized-teaching-facilitates-transfer
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - near-transfer
+        - far-transfer
+        - skill-performance
+    next_observation: Supervisor notes compared with simulation scores, including what differed from the simulation.
+  report-stage-unfulfilled:
+    status: untested
+    roles:
+    - informational
+    - evidential
+    guard:
+      slot: authentic_access
+      in:
+      - unavailable
+    source:
+      anchor: Sequence and conditional policy
+      quote: Report the stage as unfulfilled rather than counting simulation as equivalent.
+    next_observation: Count the supervised full tasks learners actually completed.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local readiness or performance criterion has been observed; the page does not establish readiness for supervised
+      practice from earlier smooth stages.
+    records:
+    - target_observation: supervised-performance
+      placement_task: whole-task
+  continue:
+    kind: continue
+    asserts_criterion: false
+  stage-unfulfilled:
+    kind: alternate_route
+    asserts_criterion: false
+  unavailable-supervision:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page proposes repeated cases, simulation runs and supervised tasks but gives no universal stop rule or dose for
+    them.
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: add a lower-stakes supervised task before the full one.
+  - kind: budget-or-consent
+    source:
+      anchor: Fitting the design to a situation
+      quote: Check locally whether added preparatory or reflective steps earn their time
+diagnoses:
+- observation: Case discussion is fluent but simulated performance is poor
+  rivals:
+  - fluent discussion may reflect knowledge without performance
+  - a component that fails during performance needs part-task practice
+  - the written case analysis does not capture the performance demand
+  discriminating: Observe a simulated run against a checklist; compare with the written case analysis.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Observe a simulated run against a checklist; compare with the written case analysis.
+- observation: Simulated performance improves across runs but the first supervised task goes badly
+  rivals:
+  - simulation may have been too unlike practice
+  - the first real task may have been too unsupported
+  - the sequence alone cannot say which
+  discriminating: Compare supervisor notes with simulation scores; ask learners what differed from the simulation.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Simulation may have been too unlike practice, or the first real task too unsupported; the sequence alone cannot
+      say which.
+- observation: Learners cannot get authentic tasks or supervisors
+  rivals:
+  - authentic placement is unavailable
+  - supervisors are unavailable
+  - simulation is being counted as equivalent to authentic practice
+  discriminating: Count the supervised full tasks learners actually completed.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Count the supervised full tasks learners actually completed.
+gaps:
+- No claim in this wiki tests the four-stage sequence as a whole.
+- No claim in this wiki tests any one stage's placement before the next as a component.
+- The doses are an untested proposal.
+- No claim in this wiki tests the effect of any dose of cases, runs or supervised tasks on later performance.
+- No universal stop rule is stated for repeated cases, simulation runs or supervised tasks.
+- No claim in this wiki tests delayed retention or patient outcomes from in-class or simulator results.
+- The page does not provide a cut score for the readiness check, simulated performance or supervised performance.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an advanced learner with a procedure target, authentic placement and supervision, available
+    simulation feedback, supervised-performance observation, and a near-transfer outcome.'
+  values:
+    learner_expertise: advanced
+    learner_start: cannot-yet-perform
+    goal_type: procedure
+    setting: workplace-clinical
+    authentic_access: exists
+    supervision: available
+    time_budget: four-to-six-weeks
+    outcome: near-transfer
+    horizon: delayed
+    simulation_feedback: available
+    placement_task: whole-task
+    target_observation: supervised-performance
+  expect:
+    knowledge-preparation-and-readiness-check: excluded
+    facilitator-led-case-analysis: excluded
+    simulation-with-feedback: excluded
+    supervised-authentic-application: evidence-supported-in-scope
+    simulation-first-for-experienced-learners: extrapolated
+    closer-simulation-to-authentic-setting: evidence-supported-in-scope
+    report-stage-unfulfilled: excluded
+- id: concept-only-brief
+  label: 'Invented opposing test brief: a concept-only unit with no performance target and no authentic practice requirement.'
+  values:
+    learner_expertise: intermediate
+    learner_start: can-perform
+    goal_type: concept
+    setting: classroom
+    authentic_access: unavailable
+    supervision: unavailable
+    time_budget: four-to-six-weeks
+    outcome: conceptual-understanding
+    horizon: immediate
+    simulation_feedback: unavailable
+    placement_task: no-authentic-task
+    target_observation: written-analysis
+  expect:
+    knowledge-preparation-and-readiness-check: refuse
+    facilitator-led-case-analysis: refuse
+    simulation-with-feedback: refuse
+    supervised-authentic-application: refuse
+    simulation-first-for-experienced-learners: refuse
+    closer-simulation-to-authentic-setting: refuse
+    report-stage-unfulfilled: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner, goal, setting, authentic access, supervision, outcome, feedback and
+    observation values.
+  values: {}
+  expect:
+    knowledge-preparation-and-readiness-check: elicit
+    facilitator-led-case-analysis: elicit
+    simulation-with-feedback: elicit
+    supervised-authentic-application: elicit
+    simulation-first-for-experienced-learners: elicit
+    closer-simulation-to-authentic-setting: elicit
+    report-stage-unfulfilled: elicit
+- id: no-authentic-placement-brief
+  label: 'Invented opposing test brief: a procedure unit where authentic placement and supervision are unavailable.'
+  values:
+    learner_expertise: novice
+    learner_start: cannot-yet-perform
+    goal_type: procedure
+    setting: classroom
+    authentic_access: unavailable
+    supervision: unavailable
+    time_budget: other
+    outcome: skill-performance
+    horizon: immediate
+    simulation_feedback: available
+    placement_task: no-authentic-task
+    target_observation: simulated-performance
+  expect:
+    knowledge-preparation-and-readiness-check: refuse
+    facilitator-led-case-analysis: refuse
+    simulation-with-feedback: refuse
+    supervised-authentic-application: refuse
+    simulation-first-for-experienced-learners: refuse
+    closer-simulation-to-authentic-setting: refuse
+    report-stage-unfulfilled: refuse
+criterion:
+  match:
+  - target_observation
+  - outcome
+  - horizon
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: 'The observations that will show it: a readiness check, an individual written case analysis, a scored simulated
+      performance, supervisor observation of the full task, and the horizon (`immediate`, or `delayed` after return to practice).'

@@ -1,0 +1,644 @@
+# Contract view of patterns/human-gated-ai-collaboration.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: human-gated-ai-collaboration
+view: pattern/human-gated-ai-collaboration
+role: operation
+revision: 6545744040594dd505a3736b7725ab7908d49e3a
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_starting_observation:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - unaided-artefact
+    - no-artefact
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What learners can produce on this task alone: a short unaided draft, decision or defence is the cheapest observation.'
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling learners `novice` or "over-reliant".
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace`)
+  goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - complex-skill
+    - metacognitive-strategy
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What the task is for: a `concept` understood, a `skill` practised, a `procedure` carried out, a better product,
+        or a human decision made faster.'
+  learner_valued_goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - finished-product
+    - independent-performance
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask what learners want from using AI here and why.
+  criteria:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - written
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the task has criteria that can be written down, since the critique phase has nothing to judge against
+        otherwise.
+  ai_role:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - bounded
+    - open
+    - missing
+    source:
+      anchor: Sequence and conditional policy
+      quote: state what the AI may produce (for example questions, error flags, a score on named criteria) and what it may
+        not (for example the full draft, the final answer).
+  unaided_phase:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - before-ai
+    - after-ai
+    source:
+      anchor: Sequence and conditional policy
+      quote: Before any AI output appears, learners (or instructors) draft, decide or defend, and the result is saved.
+  human_final_decision:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - human-owned
+    - ai-owned
+    source:
+      anchor: Sequence and conditional policy
+      quote: The human makes the final revision or decision, compares it with the unaided version from step 2, and owns the
+        product of record.
+  independent_observation:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - supported-product
+    - independent-no-ai-task
+    - accepted-rejected-log
+    - rubric-score
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'The observation that will show it: a supported product, an independent no-AI task at a later point, a log of
+        what was accepted and rejected, a rubric on the criteria, and the horizon (`immediate` or `delayed`).'
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: and the horizon (`immediate` or `delayed`).
+  justification:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - written
+    - absent
+    source:
+      anchor: Sequence and conditional policy
+      quote: with a written reason for what is accepted.
+  oversight:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - human-checks
+    - no-human-check
+    source:
+      anchor: Sequence and conditional policy
+      quote: For each AI output the learner or instructor judges it against the criteria
+  task_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - complex-skill
+    - metacognitive-strategy
+    source:
+      anchor: Fitting the design to a situation
+      quote: The `concept` or `procedure` is being learned for the first time
+entry:
+  all:
+  - slot: criteria
+    in:
+    - written
+  - slot: ai_role
+    in:
+    - bounded
+  - slot: human_final_decision
+    in:
+    - human-owned
+constraints:
+  criteria-required:
+    kind: normative
+    require:
+      slot: criteria
+      in:
+      - written
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the task has criteria that can be written down, since the critique phase has nothing to judge against
+        otherwise.
+  human-finalization-required:
+    kind: normative
+    require:
+      slot: human_final_decision
+      in:
+      - human-owned
+    source:
+      anchor: Sequence and conditional policy
+      quote: The human makes the final revision or decision, compares it with the unaided version from step 2, and owns the
+        product of record.
+actions:
+  set-criteria-and-ai-role:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: criteria
+        in:
+        - written
+      - slot: ai_role
+        in:
+        - bounded
+        - open
+    source:
+      anchor: Sequence and conditional policy
+      quote: Write the quality criteria for the product or decision and state what the AI may produce
+    next_observation: Record who sets the criteria and the AI's allowed role.
+  require-unaided-effort-first:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_starting_observation
+      - unaided_phase
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Before any AI output appears, learners (or instructors) draft, decide or defend, and the result is saved.
+    guard:
+      all:
+      - slot: unaided_phase
+        in:
+        - before-ai
+      - slot: learner_starting_observation
+        in:
+        - unaided-artefact
+    source:
+      anchor: Choosing configurations from evidence
+      quote: For **doing the thinking first**, [the regulated "think first, ChatGPT later" group](../claims/regulated-ai-outperforms-independent-originality.md)
+        [+M] produced more original solutions than both other groups on an unassisted product invention task
+    evidence:
+    - claim: regulated-ai-outperforms-independent-originality
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: independent_observation
+        in:
+        - independent-no-ai-task
+    - claim: collaborative-prompts-mediate-independent-originality
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: ai_role
+        in:
+        - bounded
+    next_observation: Compare the saved unaided artefact with the later product.
+  constrain-ai-output:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: ai_role
+        in:
+        - bounded
+      - slot: unaided_phase
+        in:
+        - before-ai
+    source:
+      anchor: Sequence and conditional policy
+      quote: The AI works only inside its assigned role.
+    next_observation: Log every prompt and output and check that the output stayed inside the assigned role.
+  critique-ai-output-with-justification:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - criteria
+      - justification
+      - oversight
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: For each AI output the learner or instructor judges it against the criteria and records accept, revise, regenerate
+          or reject, with a written reason for what is accepted.
+    guard:
+      all:
+      - slot: criteria
+        in:
+        - written
+      - slot: justification
+        in:
+        - written
+      - slot: oversight
+        in:
+        - human-checks
+    source:
+      anchor: Choosing configurations from evidence
+      quote: For **critique before acceptance**, [requiring written justification](../claims/written-justification-reduces-flawed-suggestion-acceptance.md)
+        [+M] lowered acceptance of flawed AI writing suggestions (65% to 41%) without lowering acceptance of sound ones (81%
+        vs. 86%).
+    evidence:
+    - claim: written-justification-reduces-flawed-suggestion-acceptance
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: task_type
+        in:
+        - complex-skill
+    next_observation: Record whether each AI item was accepted, revised, regenerated or rejected and why.
+  human-finalizes:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - human_final_decision
+      - oversight
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: The human makes the final revision or decision, compares it with the unaided version from step 2, and owns
+          the product of record.
+    guard:
+      all:
+      - slot: human_final_decision
+        in:
+        - human-owned
+      - slot: oversight
+        in:
+        - human-checks
+    source:
+      anchor: Choosing configurations from evidence
+      quote: For **teachers treating output as provisional**, [teachers described AI as a starting point whose outputs they
+        adapted rather than adopted](../claims/ai-provisional-thinking-partner-iterative-design.md) [+M] in qualitative lesson-design
+        reflections.
+    evidence:
+    - claim: ai-provisional-thinking-partner-iterative-design
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: human_final_decision
+        in:
+        - human-owned
+    next_observation: Compare the final product with the unaided version and record what the human changed.
+  schedule-independent-no-ai-task:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - independent_observation
+      - horizon
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Where understanding is the aim, follow with a task done alone, with no AI, at the stated horizon.
+    guard:
+      all:
+      - slot: goal
+        in:
+        - concept
+        - procedure
+        - complex-skill
+      - slot: independent_observation
+        in:
+        - independent-no-ai-task
+      - slot: horizon
+        in:
+        - delayed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use a bounded AI role, put unaided drafting first, and schedule an independent no-AI task.
+    evidence:
+    - claim: bounded-beats-open-week8-independent-outcomes
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: independent_observation
+        in:
+        - independent-no-ai-task
+    next_observation: Give a short task alone and compare it with the supported work.
+  narrow-ai-role-for-reflective-writing:
+    status: evidence-supported
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: goal
+        in:
+        - metacognitive-strategy
+      - slot: ai_role
+        in:
+        - bounded
+    source:
+      anchor: Fitting the design to a situation
+      quote: Restrict the AI to asking questions, not drafting text.
+    evidence:
+    - claim: generative-refusal-reduces-cognitive-burden-journaling
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: goal
+        in:
+        - metacognitive-strategy
+    next_observation: Check whether the learner generated or revised the reflective text rather than receiving drafted text.
+  calibrate-human-oversight:
+    status: untested
+    roles:
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: oversight
+        in:
+        - human-checks
+      - slot: setting
+        in:
+        - classroom
+        - online-instructor-led
+        - workplace-clinical
+    source:
+      anchor: Fitting the design to a situation
+      quote: Calibrate the AI against human judgments on a sample first, then let the human decide each case.
+    next_observation: Compare AI scores with an instructor's on a sample.
+exits:
+  independent-evidence:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Independent no-AI performance at the stated horizon is observed; this is not a certification that the complete sequence
+      caused it.
+    records:
+    - independent_observation: independent-no-ai-task
+      horizon: delayed
+  supported-product-only:
+    kind: continue
+    asserts_criterion: false
+    note: A supported product is available, but the page distinguishes supported performance from independent performance.
+  revise-design:
+    kind: alternate_route
+    asserts_criterion: false
+    note: The page proposes tightening the AI role or lengthening the unaided phase when supported work is strong and independent
+      work is weak.
+  incomplete-observation:
+    kind: unknown
+    asserts_criterion: false
+    note: The independent observation or stated horizon is missing.
+  declined:
+    kind: decline
+    asserts_criterion: false
+    note: The page does not specify a separate decline procedure.
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Where understanding is the aim, follow with a task done alone, with no AI, at the stated horizon.
+  - kind: budget-or-consent
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Untested proposal: a single AI cycle per lesson at first, with every prompt and output logged.'
+  note: The page proposes a single AI cycle per lesson but does not state a general stop rule for critique, revision or regeneration.
+diagnoses:
+- observation: Supported product is strong, independent no-AI task is weak
+  rivals:
+  - the AI role supplied too much of the thinking
+  - the unaided phase was too short
+  - the independent task introduced a different demand
+  discriminating: Give a short task alone and compare it with the supported work.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Supported product is strong, independent no-AI task is weak | Give a short task alone and compare it with the supported
+      work. | Tighten the AI role or lengthen the unaided phase.
+- observation: Learners accept most AI suggestions unchanged
+  rivals:
+  - learners did not inspect the suggestions
+  - the AI output contained few flaws
+  - the criteria were unclear
+  discriminating: Compare the final product with the step 2 artefact; ask for a one-line reason per accepted item.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare the final product with the step 2 artefact; ask for a one-line reason per accepted item.
+- observation: AI output sounds fluent but conflicts with the criteria or sources
+  rivals:
+  - surface fluency concealed a factual or citation problem
+  - the output failed on rhetorical structure or contextual nuance
+  - the human's criteria were not applied
+  discriminating: Check claims and citations against course materials or sources; compare AI scores with an instructor's on
+    a sample.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Check claims and citations against course materials or sources; compare AI scores with an instructor's on a sample.
+gaps:
+- No claim in this wiki tests the five-phase sequence as a whole.
+- No claim in this wiki tests setting criteria and the AI role first as a component.
+- No claim in this wiki tests the order effect of unaided effort first.
+- No claim in this wiki tests the dose of each phase or the fading schedule.
+- No general stop rule is stated for critique, revision or regeneration.
+- The page does not specify a universal independent-task threshold or cut score.
+- The page states that the pattern is scoped to a single AI-supported task inside a lesson.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a classroom complex-skill task with a saved unaided artefact, written criteria, bounded AI
+    role, human oversight, written justification and a delayed independent no-AI observation.'
+  values:
+    learner_starting_observation: unaided-artefact
+    expertise: intermediate
+    setting: classroom
+    goal: complex-skill
+    learner_valued_goal: independent-performance
+    criteria: written
+    ai_role: bounded
+    unaided_phase: before-ai
+    human_final_decision: human-owned
+    independent_observation: independent-no-ai-task
+    horizon: delayed
+    justification: written
+    oversight: human-checks
+    task_type: complex-skill
+  expect:
+    set-criteria-and-ai-role: untested-default
+    require-unaided-effort-first: evidence-supported-in-scope
+    constrain-ai-output: untested-default
+    critique-ai-output-with-justification: evidence-supported-in-scope
+    human-finalizes: evidence-supported-in-scope
+    schedule-independent-no-ai-task: evidence-supported-in-scope
+    narrow-ai-role-for-reflective-writing: excluded
+    calibrate-human-oversight: untested-default
+- id: open-product-brief
+  label: 'Invented opposing test brief: a classroom task aimed at a better product now, with open collaboration and no later
+    independent performance target.'
+  values:
+    learner_starting_observation: unaided-artefact
+    expertise: advanced
+    setting: classroom
+    goal: complex-skill
+    learner_valued_goal: finished-product
+    criteria: written
+    ai_role: open
+    unaided_phase: before-ai
+    human_final_decision: human-owned
+    independent_observation: supported-product
+    horizon: immediate
+    justification: absent
+    oversight: human-checks
+    task_type: complex-skill
+  expect:
+    set-criteria-and-ai-role: untested-default
+    require-unaided-effort-first: extrapolated
+    constrain-ai-output: excluded
+    critique-ai-output-with-justification: excluded
+    human-finalizes: evidence-supported-in-scope
+    schedule-independent-no-ai-task: excluded
+    narrow-ai-role-for-reflective-writing: excluded
+    calibrate-human-oversight: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the learner observation, setting, goal, criteria, AI role, ordering, ownership, outcome,
+    horizon, justification and oversight.
+  values: {}
+  expect:
+    set-criteria-and-ai-role: elicit
+    require-unaided-effort-first: elicit
+    constrain-ai-output: elicit
+    critique-ai-output-with-justification: elicit
+    human-finalizes: elicit
+    schedule-independent-no-ai-task: elicit
+    narrow-ai-role-for-reflective-writing: elicit
+    calibrate-human-oversight: elicit
+- id: no-criteria-brief
+  label: Invented test brief where the task has no written criteria and the AI is otherwise bounded.
+  values:
+    learner_starting_observation: unaided-artefact
+    expertise: intermediate
+    setting: online-instructor-led
+    goal: procedure
+    learner_valued_goal: independent-performance
+    criteria: missing
+    ai_role: bounded
+    unaided_phase: before-ai
+    human_final_decision: human-owned
+    independent_observation: independent-no-ai-task
+    horizon: delayed
+    justification: written
+    oversight: human-checks
+    task_type: procedure
+  expect:
+    set-criteria-and-ai-role: refuse
+    require-unaided-effort-first: refuse
+    constrain-ai-output: refuse
+    critique-ai-output-with-justification: refuse
+    human-finalizes: refuse
+    schedule-independent-no-ai-task: refuse
+    narrow-ai-role-for-reflective-writing: refuse
+    calibrate-human-oversight: refuse
+criterion:
+  match:
+  - criteria
+  - ai_role
+  - human_final_decision
+  source:
+    anchor: Sequence and conditional policy
+    quote: Write the quality criteria for the product or decision and state what the AI may produce

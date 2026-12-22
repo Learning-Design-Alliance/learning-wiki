@@ -1,0 +1,457 @@
+# Contract view of principles/pretesting.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--pretesting
+view: principle/pretesting
+role: principle
+revision: 061ffee7cdea0f28c7462846cc2cf2781cdaaef8
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` on the topic and will know almost none of the answers
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: a text, a video, a lecture, a set of facts or terms
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - lab
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`online-self-paced` course or MOOC'
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: A single session
+  assessed_content:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - questioned-content
+    - whole-material
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: What does the end assessment cover?
+  answer_arrival:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - soon
+    - delayed
+    - never
+    source:
+      anchor: Fitting the design to a situation
+      quote: will the study that follows answer the questions, and when?
+  answer_timing:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - immediate
+    - later
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: with arbitrary paired items (word pairs), only immediate correct-answer feedback produced the effect
+  retention_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Judge it at a delay, on the questioned content.
+  material_association:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    local: true
+    domain:
+    - meaningful-link
+    - arbitrary-pair
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Paired items with no meaningful link (arbitrary codes, unrelated word pairs) to be recalled from a cue
+  persistence_risk:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - low
+    - high
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Can learners leave, and how will they take failing?
+  pretest_dose:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - within-proposal
+    - other
+    - unknown
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Three to six questions per segment of study, two to five minutes.
+actions:
+  attempted-pretest-before-study:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_expertise
+      - assessed_content
+      - answer_arrival
+      when: before
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: each pretest answer, whether it was blank or a guess
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - novice
+        - intermediate
+        - mixed
+      - slot: assessed_content
+        in:
+        - questioned-content
+      - slot: answer_arrival
+        in:
+        - soon
+        - delayed
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Ask for an answer or a best guess on every item, privately and unscored.
+    evidence:
+    - claim: pretesting-enhances-learning
+      marker: +S
+      anchor: Conditional relationship
+      contrast: causal
+      scope:
+        slot: assessed_content
+        in:
+        - questioned-content
+    - claim: pretesting-effect-grows-with-retention-interval
+      marker: +M
+      anchor: Conditional relationship
+      contrast: descriptive
+      scope:
+        slot: retention_timing
+        in:
+        - immediate
+        - delayed
+    next_observation: whether they reached the study that followed, and later performance on questioned and unquestioned items
+  immediate-answer-for-paired-items:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: material_association
+        in:
+        - arbitrary-pair
+      - slot: answer_arrival
+        in:
+        - soon
+      - slot: answer_timing
+        in:
+        - immediate
+    source:
+      anchor: Fitting the design to a situation
+      quote: Show the correct answer immediately after each pretest item, not at the end of the set
+    evidence:
+    - claim: feedback-timing-moderates-pretesting
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: answer_timing
+        in:
+        - immediate
+    - claim: semantic-association-moderates-pretesting
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: material_association
+        in:
+        - arbitrary-pair
+    next_observation: Check guesses against the correct answer after each item.
+  drop-for-advanced-learners:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: learner_expertise
+      in:
+      - advanced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Drop the pretest; use [retrieval practice](retrieval-practice.md) after study instead, or pretest only the genuinely
+        new content
+    next_observation: whether the learner already answers most items before study
+  avoid-unanswered-pretest:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: answer_arrival
+        in:
+        - never
+      - slot: assessed_content
+        in:
+        - questioned-content
+        - whole-material
+    source:
+      anchor: Fitting the design to a situation
+      quote: Do not pretest; an unresolved guess is a guess left standing
+    evidence:
+    - claim: retrieval-failure-reduces-benefit
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: answer_arrival
+        in:
+        - never
+    next_observation: Check whether each item's answer is in the material and when it was met.
+  protect-persistence:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: persistence_risk
+        in:
+        - high
+        - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep the pretest to two or three unscored items, framed as a puzzle; show answers in the next screen; watch drop-off
+        at the pretest screen and remove it if completion falls
+    evidence:
+    - claim: pretesting-can-harm-motivation
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+    next_observation: Compare completion with and without the step, or with an unscored "guesses expected" version.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Later assessment performance on questioned content at the stated delay; a local criterion, not a general mastery
+      claim.
+    records:
+    - assessed_content: questioned-content
+      retention_timing: delayed
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use retrieval practice after study or productive failure where the page names a neighbouring design.
+  decline:
+    kind: decline
+    asserts_criterion: false
+    note: Learners can leave or stop at the pretest.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page leaves the interpretation unresolved until later performance or a persistence comparison.
+loop:
+  nontermination_possible: true
+  note: The page gives a course arc but no complete stop rule for repeated pretests across a course.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the dose is untested
+      quote: when a learner gets most of a unit's pretest right, skip the pretest for that learner
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the dose is untested
+      quote: in late sessions, when learners already answer most pretest items correctly before study, the pretest has become
+        a review, so drop it or replace it with harder items on the coming material
+diagnoses:
+- observation: Most pretest items answered correctly
+  rivals:
+  - The material is not new to these learners
+  - items are too easy or guessable
+  discriminating: Ask how they knew; if they knew, drop the pretest for them and use retrieval practice after study.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask how they knew; if they knew, drop the pretest for them and use retrieval practice after study.
+- observation: No gain on questioned items
+  rivals:
+  - The study did not answer them
+  - the answer came too late for paired items
+  - the test came at once and the effect shows later
+  discriminating: Check that each item's answer is in the material and when it was met; re-test at a week.
+  source:
+    anchor: Observation, state and explanation
+    quote: Check that each item's answer is in the material and when it was met; re-test at a week.
+- observation: Learners leave or skip at the pretest screen (online)
+  rivals:
+  - Discouraged by failing
+  - the step looks like a graded test
+  - time cost
+  discriminating: Compare completion with and without the step, or with an unscored "guesses expected" version.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare completion with and without the step, or with an unscored "guesses expected" version.
+gaps:
+- The page says the number of questions, length of attempt and schedule across a course are labelled proposals.
+- The count for other material is an untested proposal.
+- The arc and the threshold are untested proposals.
+- No complete stop rule is stated for repeated pretests across a course.
+- Whether the pretests carried marks is not recorded.
+- 'No evidence scope for children: every pretesting study whose learners the claims name used adults.'
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice learners study questioned material immediately after an unscored pretest, with a delayed
+    assessment and a meaningful link.'
+  values:
+    learner_expertise: novice
+    assessed_content: questioned-content
+    answer_arrival: soon
+    answer_timing: immediate
+    retention_timing: delayed
+    material_association: meaningful-link
+    setting: classroom
+    persistence_risk: low
+    pretest_dose: within-proposal
+  expect:
+    attempted-pretest-before-study: evidence-supported-in-scope
+    immediate-answer-for-paired-items: excluded
+    drop-for-advanced-learners: excluded
+    avoid-unanswered-pretest: excluded
+    protect-persistence: excluded
+- id: advanced-brief
+  label: 'Invented opposing test brief: advanced learners already answer most coming-material items before study.'
+  values:
+    learner_expertise: advanced
+    assessed_content: questioned-content
+    answer_arrival: soon
+    answer_timing: immediate
+    retention_timing: delayed
+    material_association: meaningful-link
+    setting: classroom
+    persistence_risk: low
+    pretest_dose: within-proposal
+  expect:
+    attempted-pretest-before-study: excluded
+    immediate-answer-for-paired-items: excluded
+    drop-for-advanced-learners: untested-default
+    avoid-unanswered-pretest: excluded
+    protect-persistence: excluded
+- id: no-answer-brief
+  label: 'Invented opposing test brief: the study material arrives weeks later and cannot answer the pretest soon.'
+  values:
+    learner_expertise: novice
+    assessed_content: questioned-content
+    answer_arrival: never
+    answer_timing: unknown
+    retention_timing: delayed
+    material_association: meaningful-link
+    setting: online-self-paced
+    persistence_risk: unknown
+    pretest_dose: within-proposal
+  expect:
+    attempted-pretest-before-study: excluded
+    immediate-answer-for-paired-items: excluded
+    drop-for-advanced-learners: excluded
+    avoid-unanswered-pretest: evidence-supported-in-scope
+    protect-persistence: evidence-supported-in-scope
+- id: withheld-brief
+  label: Invented test brief withholding learner expertise, assessment coverage, answer arrival, timing and setting.
+  values: {}
+  expect:
+    attempted-pretest-before-study: elicit
+    immediate-answer-for-paired-items: elicit
+    drop-for-advanced-learners: elicit
+    avoid-unanswered-pretest: elicit
+    protect-persistence: elicit
+criterion:
+  match:
+  - assessed_content
+  - retention_timing
+  source:
+    anchor: Objective and learner-valued goal
+    quote: learners remember and can use the questioned content on a later assessment the course already has, at a stated
+      delay.

@@ -1,0 +1,498 @@
+# Contract view of patterns/integrated-spiral-curriculum.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: integrated-spiral-curriculum
+view: pattern/integrated-spiral-curriculum
+role: operation
+revision: e702735e1acf2de5a9f3108a1a5d0e160c5daa4f
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether learners are `novice` or `advanced` in each discipline
+  learner_starting_observation:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - separate-only
+    - cross-discipline
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: What learners can already do with each discipline separately and what they can do across disciplines
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: reasoning across disciplines (`concept`), applying content in a clinical or applied task (`skill`), reducing
+        duplication, or earlier relevance
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace`)
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: contact time per unit
+  timetable_control:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - joint-control
+    - separate-timetables
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: who controls the timetable and the teachers across departments
+  teachers_available:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - cross-department
+    - single-department
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: integration usually needs teachers from different departments to plan and sometimes teach together
+  learner_valued_goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - licensing-exam-readiness
+    - clinical-relevance
+    - fewer-duplicated-lectures
+    - other
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask learners what they want from the program and why (for example licensing-exam readiness, clinical relevance,
+        fewer duplicated lectures).
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - near-transfer
+    - far-transfer
+    - immediate-performance
+    - delayed-retention
+    - conceptual-understanding
+    - skill-performance
+    - general-achievement
+    - motivation-affect
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'The observation that will show it: a cross-discipline case answered alone, item-level results on revisited content,
+        a program-level exam'
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` at the end of a unit, or `delayed` at later units or at exit)
+  phase_status:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - proposed
+    - implemented
+    source:
+      anchor: Description and scope
+      quote: The phase-by-phase policy is an **untested design proposal**.
+  assessment_format:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - cross-disciplinary
+    - separate-subject
+    - mixed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Assess combined, cross-disciplinary performance, for example cases or item sets that need content from more than
+        one discipline, not separate subject exams alone.
+entry:
+  all:
+  - slot: learner_starting_observation
+    in:
+    - separate-only
+    - cross-discipline
+  - slot: knowledge_type
+    in:
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+  - slot: outcome
+    in:
+    - near-transfer
+    - far-transfer
+    - immediate-performance
+    - delayed-retention
+    - conceptual-understanding
+    - skill-performance
+    - general-achievement
+    - motivation-affect
+constraints:
+  evidence_scope:
+    kind: normative
+    require:
+      slot: phase_status
+      in:
+      - proposed
+      - implemented
+    source:
+      anchor: Description and scope
+      quote: Do not use it to certify that "integrated" teaching is integrated, or that integration improves learning, because
+        the schedule says so.
+  dedicated_procedure_practice:
+    kind: normative
+    require:
+      slot: knowledge_type
+      in:
+      - concept
+      - principle
+      - complex-skill
+    source:
+      anchor: Elements and limits
+      quote: Procedural fluency may need discipline-specific practice.
+actions:
+  map-and-cluster-objectives:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - learner_starting_observation
+      when: before
+      reactive: false
+      source:
+        anchor: 'Inputs: establish the design brief'
+        quote: What learners can already do with each discipline separately and what they can do across disciplines
+    guard:
+      all:
+      - slot: phase_status
+        in:
+        - proposed
+      - slot: learner_starting_observation
+        in:
+        - separate-only
+        - cross-discipline
+    source:
+      anchor: Sequence and conditional policy
+      quote: List the learning objectives of each discipline and cluster them by shared theme, such as an organ system or
+        a presenting problem, rather than by subject.
+    next_observation: Record where each core concept first appears and where it should recur.
+  organize-theme-based-units:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: phase_status
+        in:
+        - proposed
+      - slot: duration
+        in:
+        - days-weeks
+        - term-plus
+      - slot: timetable_control
+        in:
+        - joint-control
+    source:
+      anchor: Sequence and conditional policy
+      quote: Re-sequence into theme-based units in which the disciplines are taught within the same sessions, not only in
+        the same weeks.
+    next_observation: Check whether the unit states the links between disciplines explicitly.
+  deliver-through-integrated-cases:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - knowledge_type
+      - learner_starting_observation
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Present the unit content inside authentic clinical or applied cases that need more than one discipline to resolve.
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+        - complex-skill
+      - slot: phase_status
+        in:
+        - proposed
+        - implemented
+    source:
+      anchor: Fitting the design to a situation
+      quote: Deliver the unit through integrated cases that need two or more disciplines
+    evidence:
+    - claim: integrated-case-study-module-design-cep
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: knowledge_type
+        in:
+        - concept
+        - complex-skill
+        - principle
+    next_observation: Check whether the case needs more than one discipline to resolve.
+  spiral-revisit:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - timing
+      - outcome
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Return to core content in later units and cases, at greater depth each time, rather than treating it once.
+    guard:
+      all:
+      - slot: duration
+        in:
+        - days-weeks
+        - term-plus
+      - slot: timing
+        in:
+        - delayed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Return to core content in later units and cases, at greater depth each time, rather than treating it once.
+    evidence:
+    - claim: spiral-curriculum-better-long-term-sequelae-knowledge
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    next_observation: Compare item-level results on revisited and new content.
+  integrate-cross-disciplinary-assessment:
+    status: untested
+    roles:
+    - instructional
+    observation:
+      reads:
+      - assessment_format
+      - outcome
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Assess combined, cross-disciplinary performance, for example cases or item sets that need content from more
+          than one discipline, not separate subject exams alone.
+    guard:
+      all:
+      - slot: assessment_format
+        in:
+        - cross-disciplinary
+        - mixed
+      - slot: outcome
+        in:
+        - near-transfer
+        - far-transfer
+        - immediate-performance
+        - delayed-retention
+        - conceptual-understanding
+        - skill-performance
+        - general-achievement
+    source:
+      anchor: Sequence and conditional policy
+      quote: Run cross-discipline practice items before the certifying assessment so that learners have met the format.
+    next_observation: Check item difficulty and discrimination on the integrated items.
+exits:
+  configured:
+    kind: continue
+    asserts_criterion: false
+    note: The design is structured, but the page states that the phase-by-phase policy is an untested design proposal.
+  observed-performance:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local performance observation at the stated horizon; it does not certify that integration improves learning.
+  implementation-barrier:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Change the timetable or teaching arrangement before building units.
+  declined:
+    kind: decline
+    asserts_criterion: false
+    note: The page does not specify a further route after declining.
+loop:
+  nontermination_possible: true
+  note: The page gives no stop rule for revising maps, units or spiral revisits.
+diagnoses:
+- observation: The timetable shows themed units but sessions still run discipline by discipline
+  rivals:
+  - the timetable is integrated only in name
+  - teachers lack coordination
+  - the shared theme does not create cross-discipline teaching
+  discriminating: Read session plans for cross-discipline content within a single session; ask which teachers are in the room
+  source:
+    anchor: Sequence and conditional policy
+    quote: Read session plans for cross-discipline content within a single session; ask which teachers are in the room
+- observation: Performance on revisited content falls in later units
+  rivals:
+  - forgetting
+  - later items are harder
+  - the earlier content was not connected to the new case
+  discriminating: Compare item-level results on revisited and new content; ask learners what they recall of the earlier unit
+  source:
+    anchor: Sequence and conditional policy
+    quote: A drop may reflect harder items rather than forgetting; do not infer forgetting without an item-difficulty check.
+- observation: Cross-discipline exam scores are low while single-discipline scores hold
+  rivals:
+  - unfamiliar integrated-item format
+  - missing foundations
+  - true difficulty of the integrated task
+  discriminating: Check item difficulty and discrimination on the integrated items; ask whether learners practised that item
+    format
+  source:
+    anchor: Sequence and conditional policy
+    quote: Low scores may reflect unfamiliar format, missing foundations or true difficulty.
+gaps:
+- No claim tests the five phases together as a sequence.
+- No claim tests mapping as a component.
+- No claim gives a unit length, a number of revisits or an assessment weighting.
+- No claim tests the number or spacing of revisits.
+- No claim in this wiki establishes that this pattern improves learning.
+- No stop rule is given for revising the map, units or revisits.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a postsecondary classroom concept course with cross-discipline starting observations, joint
+    timetable control, delayed conceptual-understanding outcome and cross-disciplinary assessment.'
+  values:
+    learner_starting_observation: separate-only
+    expertise: novice
+    knowledge_type: concept
+    setting: classroom
+    duration: term-plus
+    timetable_control: joint-control
+    teachers_available: cross-department
+    learner_valued_goal: clinical-relevance
+    outcome: conceptual-understanding
+    timing: delayed
+    phase_status: proposed
+    assessment_format: cross-disciplinary
+  expect:
+    map-and-cluster-objectives: untested-default
+    organize-theme-based-units: untested-default
+    deliver-through-integrated-cases: evidence-supported-in-scope
+    spiral-revisit: extrapolated
+    integrate-cross-disciplinary-assessment: untested-default
+- id: separate-procedure-brief
+  label: 'Invented opposing test brief: a short procedure-fluency course with separate timetables, single-discipline teachers
+    and immediate skill-performance outcome.'
+  values:
+    learner_starting_observation: separate-only
+    expertise: novice
+    knowledge_type: procedure
+    setting: classroom
+    duration: single-session
+    timetable_control: separate-timetables
+    teachers_available: single-department
+    learner_valued_goal: licensing-exam-readiness
+    outcome: skill-performance
+    timing: immediate
+    phase_status: proposed
+    assessment_format: separate-subject
+  expect:
+    map-and-cluster-objectives: refuse
+    organize-theme-based-units: refuse
+    deliver-through-integrated-cases: refuse
+    spiral-revisit: refuse
+    integrate-cross-disciplinary-assessment: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner starting observation, goal, setting, duration, timetable, teachers, outcome,
+    timing, phase status and assessment format.
+  values: {}
+  expect:
+    map-and-cluster-objectives: elicit
+    organize-theme-based-units: elicit
+    deliver-through-integrated-cases: elicit
+    spiral-revisit: elicit
+    integrate-cross-disciplinary-assessment: elicit
+criterion:
+  match:
+  - outcome
+  - timing
+  - assessment_format
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: 'The observation that will show it: a cross-discipline case answered alone, item-level results on revisited content,
+      a program-level exam, and the horizon (`immediate` at the end of a unit, or `delayed` at later units or at exit).'

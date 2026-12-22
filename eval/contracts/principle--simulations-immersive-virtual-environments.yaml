@@ -1,0 +1,501 @@
+# Contract view of principles/simulations-immersive-virtual-environments.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--simulations-immersive-virtual-environments
+view: principle/simulations-immersive-virtual-environments
+role: principle
+revision: 039b93e3ae81c93035d9ecafa0b67afca2a11785
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: The relationship is conditional on the learner's expertise on the task
+  performance_risk:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - risky-costly-rare-invisible
+    - ordinary
+    source:
+      anchor: Conditional relationship
+      quote: For a learner preparing for a performance that is costly, risky, rare or invisible in the real setting
+  goal_knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - complex-skill
+    - principle
+    - verbal-association
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: gains are reported for communication confidence, structured knowledge and procedural skill
+  task_representation:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - keeps-decisions-and-cues
+    - does-not-keep-decisions-and-cues
+    source:
+      anchor: Conditional relationship
+      quote: the simulation keeps the parts of the task the learner must attend to, not only its look
+  guidance:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - guided
+    - free-exploration
+    source:
+      anchor: Conditional relationship
+      quote: learners are guided while they explore
+  debrief:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - feedback-or-debrief
+    - neither
+    source:
+      anchor: Conditional relationship
+      quote: each run is followed by feedback or a debrief that connects what happened to the real task
+  comparison:
+    dimension: design-variable
+    premise: choice
+    field: comparison
+    local: true
+    domain:
+    - no-simulated-practice
+    - passive-instruction
+    - active-practice
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: not, on present evidence, more than active practice of another kind
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - skill-performance
+    - immediate-performance
+    - near-transfer
+    - delayed-retention
+    - far-transfer
+    - conceptual-understanding
+    source:
+      anchor: Conditional relationship
+      quote: skill-performance, immediate-performance, near-transfer
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - lab
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      state: assumption
+      note: The page discusses who can guide and debrief and how long support is available, but does not establish a delivery
+        setting or a domain for this setting slot.
+  tactile_goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - tactile-psychomotor
+    - decisions-communication-concept
+    source:
+      anchor: Default design
+      quote: Where the skill depends on touch or force
+  delayed_check:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Fitting the design to a situation
+      quote: schedule a delayed check, not only an immediate one
+constraints:
+  represented-task:
+    kind: normative
+    require:
+      slot: task_representation
+      in:
+      - keeps-decisions-and-cues
+    source:
+      anchor: Default design
+      quote: if the simulation cannot represent the decisions that matter, do not use it for that objective
+  tactile-substitution:
+    kind: normative
+    require:
+      slot: tactile_goal
+      in:
+      - decisions-communication-concept
+    source:
+      anchor: Default design
+      quote: Keep tactile skills on physical practice.
+actions:
+  guided-repeated-simulation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - guidance
+      - task_representation
+      when: during
+      reactive: true
+      source:
+        anchor: Default design
+        quote: during it, use built-in prompts or a facilitator who responds to what the learner actually does
+    guard:
+      all:
+      - slot: guidance
+        in:
+        - guided
+      - slot: task_representation
+        in:
+        - keeps-decisions-and-cues
+      - slot: comparison
+        in:
+        - no-simulated-practice
+        - passive-instruction
+    source:
+      anchor: Conditional relationship
+      quote: repeated attempts in a simulation that represents the task's decisions and cues are expected to improve performance
+        on that task
+    evidence:
+    - claim: simulation-based-education-improves-outcomes
+      marker: +M
+      anchor: Conditional relationship
+      contrast: causal
+      scope:
+        slot: comparison
+        in:
+        - no-simulated-practice
+    - claim: assimilators-gain-most-vr-guided-exploration
+      marker: +M
+      anchor: Conditional relationship
+      contrast: causal
+      scope:
+        slot: guidance
+        in:
+        - guided
+        slot2: comparison
+        in2:
+        - no-simulated-practice
+    - claim: non-guided-vr-no-better-than-non-vr
+      marker: ~M
+      anchor: Conditional relationship
+      contrast: causal
+      scope:
+        slot: guidance
+        in:
+        - free-exploration
+    next_observation: a second attempt at the same or a varied scenario after the debrief
+  guided-inquiry-lab:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - guidance
+      - goal_knowledge_type
+      when: during
+      reactive: true
+      source:
+        anchor: Virtual, remote and online laboratories (added 2026-10-17)
+        quote: prompts during the run
+    guard:
+      all:
+      - slot: goal_knowledge_type
+        in:
+        - concept
+        - principle
+      - slot: guidance
+        in:
+        - guided
+    source:
+      anchor: Virtual, remote and online laboratories (added 2026-10-17)
+      quote: 'Inquiry skill (planning an experiment, testing a hypothesis, reading data): a virtual lab is a cheap place to
+        practise it, but only with guidance.'
+    evidence:
+    - claim: guidance-improves-inquiry-learning-activities
+      marker: +M
+      anchor: Virtual, remote and online laboratories (added 2026-10-17)
+      contrast: causal
+      scope:
+        slot: goal_knowledge_type
+        in:
+        - concept
+        - principle
+    - claim: guidance-improves-inquiry-learning-outcomes
+      marker: +M
+      anchor: Virtual, remote and online laboratories (added 2026-10-17)
+      contrast: causal
+      scope:
+        slot: goal_knowledge_type
+        in:
+        - concept
+        - principle
+    next_observation: explain the result with the simulation off
+  physical-practice-supplement:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: tactile_goal
+        in:
+        - tactile-psychomotor
+      - slot: goal_knowledge_type
+        in:
+        - procedure
+        - complex-skill
+    source:
+      anchor: Default design
+      quote: use a mannequin, model, standardized patient or real equipment for the skill itself
+    evidence:
+    - claim: ai-simulation-inferior-bse-skills
+      marker: -M
+      anchor: Default design
+      contrast: descriptive
+      scope:
+        slot: tactile_goal
+        in:
+        - tactile-psychomotor
+    next_observation: a hands-on session assessed on real equipment before the skill is credited
+  explicit-bridge-and-delayed-check:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: delayed_check
+        in:
+        - delayed
+      - slot: outcome
+        in:
+        - near-transfer
+        - far-transfer
+        - delayed-retention
+    source:
+      anchor: Default design
+      quote: Build the bridge to the real task explicitly.
+    evidence:
+    - claim: simulation-near-transfer-robust-far-transfer-weak
+      marker: ~M
+      anchor: Default design
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - near-transfer
+        - far-transfer
+    - claim: bridging-activities-connect-game-learning-to-instruction
+      marker: +M
+      anchor: Default design
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - near-transfer
+    - claim: simulation-advantage-immediate-not-sustained
+      marker: ~M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    next_observation: a check in a non-simulated or real setting
+  untested-default-sequence:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      all:
+      - slot: guidance
+        in:
+        - guided
+      - slot: debrief
+        in:
+        - feedback-or-debrief
+      - slot: task_representation
+        in:
+        - keeps-decisions-and-cues
+    source:
+      anchor: Default design
+      quote: Plan across sessions, not one event (proposal).
+    next_observation: two consecutive unfamiliar scenarios without prompts and the non-simulated check
+exits:
+  criterion_met:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local design criterion, not a mastery certificate.
+    criterion:
+      match:
+      - outcome
+      - delayed_check
+      - task_representation
+      source:
+        anchor: Default design
+        quote: Move a learner on when they meet the stated criterion on two consecutive unfamiliar scenarios without prompts
+          and pass the non-simulated check
+  real_task_check:
+    kind: continue
+    asserts_criterion: false
+    note: Continue to the non-simulated or real-setting check.
+  not_represented:
+    kind: decline
+    asserts_criterion: false
+    note: Do not use the simulation for that objective.
+  unknown_outcome:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design
+      quote: two consecutive unfamiliar scenarios without prompts and pass the non-simulated check
+  - kind: advance-with-gap
+    source:
+      anchor: Default design
+      quote: add a refresher run after a gap
+  note: The page states a criterion for moving on but gives no attempt or time limit for the repeated-run loop.
+diagnoses:
+- observation: The learner performs well in the simulation but not in the real or non-simulated setting.
+  rivals:
+  - the simulation did not represent the decisions and cues that matter
+  - the learner needs an explicit bridge to the real task
+  - the result reflects near transfer rather than far transfer
+  discriminating: a check in a non-simulated or real setting
+  source:
+    anchor: Default design
+    quote: End each unit with an activity that names how the simulated case maps onto the real setting, then a check in a
+      non-simulated or real setting
+- observation: The learner does not improve during free exploration.
+  rivals:
+  - the learner needed guidance during exploration
+  - the task representation omitted important decisions or cues
+  - the comparison is active practice rather than no simulated practice
+  discriminating: a goal for each run, prompts or a facilitator who responds to what they do
+  source:
+    anchor: Conditional relationship
+    quote: learners are guided while they explore (a goal for each run, prompts or a facilitator who responds to what they
+      do)
+- observation: A learner reports confidence or enjoyment after the simulation.
+  rivals:
+  - favourable engagement without learning
+  - immediate performance without sustained retention
+  - actual improvement in the represented task
+  discriminating: a delayed conceptual check or a check in a non-simulated or real setting
+  source:
+    anchor: Virtual, remote and online laboratories (added 2026-10-17)
+    quote: expect favourable reports, and do not read them as learning
+gaps:
+- The page does not test the whole relationship, including the combined effects of guidance, repetition, feedback or debriefing.
+- No claim compares a simulation with and without a debrief, varies the number of runs, or compares levels of fidelity directly.
+- The page gives no general dose, sequence or threshold; the numbers are labelled as untested proposals.
+- The page gives no attempt or time limit for the repeated-run loop.
+- The page does not establish a general threshold for when a simulation represents enough of the task.
+- The page does not establish a delivery setting for the setting slot.
+briefs:
+- id: full-brief
+  label: 'Invented test case: a novice learner practises a represented procedural task with guided runs, debriefing, no simulated-practice
+    comparison and a delayed near-transfer check.'
+  values:
+    learner_expertise: novice
+    performance_risk: risky-costly-rare-invisible
+    goal_knowledge_type: procedure
+    task_representation: keeps-decisions-and-cues
+    guidance: guided
+    debrief: feedback-or-debrief
+    comparison: no-simulated-practice
+    outcome: near-transfer
+    setting: workplace-clinical
+    tactile_goal: decisions-communication-concept
+    delayed_check: delayed
+  expect:
+    guided-repeated-simulation: extrapolated
+    guided-inquiry-lab: excluded
+    physical-practice-supplement: excluded
+    explicit-bridge-and-delayed-check: evidence-supported-in-scope
+    untested-default-sequence: untested-default
+- id: active-comparison-brief
+  label: 'Invented opposing test case: an active hands-on comparison is already available for a procedural task, with a guided
+    simulation used as a supplement.'
+  values:
+    learner_expertise: intermediate
+    performance_risk: risky-costly-rare-invisible
+    goal_knowledge_type: procedure
+    task_representation: keeps-decisions-and-cues
+    guidance: guided
+    debrief: feedback-or-debrief
+    comparison: active-practice
+    outcome: skill-performance
+    setting: workplace-clinical
+    tactile_goal: decisions-communication-concept
+    delayed_check: immediate
+  expect:
+    guided-repeated-simulation: excluded
+    guided-inquiry-lab: excluded
+    physical-practice-supplement: excluded
+    explicit-bridge-and-delayed-check: excluded
+    untested-default-sequence: untested-default
+- id: withheld-brief
+  label: Invented test case withholding the learner expertise, task representation, guidance, debrief, comparison, goal and
+    outcome.
+  values: {}
+  expect:
+    guided-repeated-simulation: elicit
+    guided-inquiry-lab: elicit
+    physical-practice-supplement: elicit
+    explicit-bridge-and-delayed-check: elicit
+    untested-default-sequence: elicit

@@ -1,0 +1,547 @@
+# Contract view of principles/guided-practice.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--guided-practice
+view: principle/guided-practice
+role: principle
+revision: 5e3647a0506500a127ee87e5e4a95753c7f7ccf8
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  target_knowledge:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    source:
+      anchor: Conditional relationship
+      quote: a `procedure`, `concept` or `principle` with a defined correct performance, or a component of a `complex-skill`
+  task_starting_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: '`novice` for this task; guidance can become redundant for an `advanced` learner'
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - cannot-start
+    - slow-or-inaccurate
+    - succeeds-unaided
+    source:
+      anchor: Conditional relationship
+      quote: whose own first attempts are slow, inaccurate or stall at a decision point
+  support_available:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Conditional relationship
+      quote: several practice attempts on comparable items with help and feedback still available
+  attempt_observer:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - one-to-one
+    - small-group
+    - classroom
+    - automatic
+    - none
+    source:
+      anchor: Conditional relationship
+      quote: whether someone or something can actually see each attempt and respond to it
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - lab
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Setting is `online-self-paced`, no teacher present
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `child` (primary age), or `adult` / professionals
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - near-transfer
+    - delayed-retention
+    - far-transfer
+    - skill-performance
+    source:
+      anchor: Conditional relationship
+      quote: more accurate **unaided** performance on that target (`immediate-performance`, `near-transfer`)
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: Whether the gain holds at `delayed-retention` or `far-transfer` is a separate claim the evidence here does not
+        settle
+  success_threshold:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - locally-set
+    - not-set
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: set the threshold locally and record it
+  unaided_check:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Objective and learner-valued goal
+      quote: The designer's objective is usually unaided performance on a representative task, with stated aids, at a stated
+        horizon.
+entry:
+  all:
+  - slot: target_knowledge
+    in:
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+  - slot: task_starting_expertise
+    in:
+    - novice
+    - intermediate
+    - mixed
+    - '?'
+  - slot: support_available
+    in:
+    - available
+constraints:
+  unaided-readiness-check:
+    kind: normative
+    require:
+      slot: unaided_check
+      in:
+      - present
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Before removing support, ask the learner to do or explain the next step unaided
+actions:
+  model-then-practice:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: learner_start
+        in:
+        - cannot-start
+        - slow-or-inaccurate
+      - slot: task_starting_expertise
+        in:
+        - novice
+        - intermediate
+        - mixed
+        - '?'
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Model first, then practise at once.
+    next_observation: A practice attempt on an item close to the model, with the learner's response and support recorded.
+  contingent-support:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_start
+      - support_available
+      - attempt_observer
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Help where the attempt shows it is needed (a cue first, then a more specific hint, then a demonstration of
+          the step), and less after a success.
+    guard:
+      all:
+      - slot: support_available
+        in:
+        - available
+      - slot: attempt_observer
+        in:
+        - one-to-one
+        - small-group
+      - slot: task_starting_expertise
+        in:
+        - novice
+        - intermediate
+        - mixed
+        - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: The evidence for contingent help comes mostly from one-to-one tutoring
+    evidence:
+    - claim: contingent-scaffolding-improves-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: task_starting_expertise
+        in:
+        - novice
+    next_observation: Record the attempt, the level of help given, the answer, and what the learner did with the feedback
+      on the next item.
+  automatic-practice-with-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - setting
+      - attempt_observer
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: 'When a condition is not met: if no one can see attempts as they happen (a large class, self-paced online work),
+          use items whose answers can be checked automatically, with worked feedback after each one, and a short unaided check
+          before moving on'
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: attempt_observer
+        in:
+        - automatic
+    source:
+      anchor: Fitting the design to a situation
+      quote: Build practice items with automatic checking and feedback after each item into the lesson; do not cut them to
+        save time; add an unaided check item before the next topic
+    evidence:
+    - claim: practice-presence-raises-cbi-posttest-achievement
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - postsecondary
+        - slot: setting
+          in:
+          - online-self-paced
+        - slot: outcome
+          in:
+          - immediate-performance
+    next_observation: Collect a short unaided check item before the next topic.
+  reduce-guidance-for-advanced-learner:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - task_starting_expertise
+      - learner_start
+      when: after
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: extra guidance can become redundant.
+    guard:
+      any:
+      - slot: task_starting_expertise
+        in:
+        - advanced
+      - slot: learner_start
+        in:
+        - succeeds-unaided
+    source:
+      anchor: Fitting the design to a situation
+      quote: Drop most guided rounds; give one check item, then independent or whole-task practice with selective feedback
+    evidence:
+    - claim: expertise-reversal-effect
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: task_starting_expertise
+        in:
+        - advanced
+    next_observation: Give one unaided check item and record whether the learner can perform the target without support.
+  correct-before-next-attempt:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - support_available
+      - attempt_observer
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Give feedback on each attempt before the next, so that an error is not practised again.
+    guard:
+      all:
+      - slot: support_available
+        in:
+        - available
+      - slot: attempt_observer
+        in:
+        - one-to-one
+        - small-group
+        - classroom
+        - automatic
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Correct errors during practice, not after it.
+    next_observation: Give the next comparable item and record whether the learner used the feedback.
+  fade-after-unaided-success:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - unaided_check
+      - learner_start
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: withdraw only after that succeeds on two or three consecutive items
+    guard:
+      all:
+      - slot: unaided_check
+        in:
+        - present
+      - slot: learner_start
+        in:
+        - succeeds-unaided
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Hand over on unaided success, checked.
+    next_observation: Give another comparable unaided item and record whether success continues after support is reduced.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local unaided-performance criterion has been met; the page states that no hand-over criterion is established by
+      the present evidence.
+    records:
+    - unaided_check: present
+  independent-practice:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Move to independent or whole-task practice when the learner succeeds unaided.
+  delayed-or-transfer-unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: Delayed retention and far transfer are separate claims not settled by this page.
+  declined:
+    kind: decline
+    asserts_criterion: false
+    note: The page does not specify a separate decline policy.
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Before removing support, ask the learner to do or explain the next step unaided
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: move a learner to independent or extension work once they are accurate on two consecutive unaided rounds
+  note: The page proposes several rounds and local thresholds but does not establish a fixed number of rounds or a skill-practice
+    success threshold.
+diagnoses:
+- observation: Correct on guided items, wrong on the first unaided item
+  rivals:
+  - The help carried the decision
+  - The unaided item differs more than intended
+  - The learner had it but lost it under time pressure or anxiety
+  discriminating: Give a matched unaided item with no time limit, then one with only a minimal cue; ask for the first step
+    and why.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a matched unaided item with no time limit, then one with only a minimal cue; ask for the first step and why.
+- observation: Makes the same error across several rounds
+  rivals:
+  - Feedback was not seen or not understood
+  - A misconception the feedback did not address
+  - The learner is copying an earlier wrong attempt
+  discriminating: Ask the learner to say what the feedback meant, and give an item where the misconception and the correct
+    rule predict different answers.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the learner to say what the feedback meant, and give an item where the misconception and the correct rule predict
+      different answers.
+- observation: Accurate at the end of the session, much weaker a week later
+  rivals:
+  - Little consolidation
+  - Guided items too close to the model
+  - Interference from later work
+  discriminating: Re-test with a new item at the delay and record all practice and exposure in between.
+  source:
+    anchor: Observation, state and explanation
+    quote: Re-test with a new item at the delay and record all practice and exposure in between.
+gaps:
+- The page establishes no number of guided rounds.
+- The page establishes no success threshold for skill practice.
+- The page establishes no hand-over criterion.
+- The evidence does not settle whether the gain holds at delayed retention or far transfer.
+- No claim compares guided practice with independent practice following the same model.
+- The page does not state a stop rule for repeated guided attempts when the learner neither succeeds nor declines.
+briefs:
+- id: full-brief
+  label: 'Invented test case: a novice postsecondary learner in online self-paced practice, with automatic checking, immediate
+    unaided performance as the outcome, and a learner who cannot yet start.'
+  values:
+    target_knowledge: procedure
+    task_starting_expertise: novice
+    learner_start: cannot-start
+    support_available: available
+    attempt_observer: automatic
+    setting: online-self-paced
+    population_band: postsecondary
+    outcome: immediate-performance
+    horizon: immediate
+    success_threshold: locally-set
+    unaided_check: present
+  expect:
+    model-then-practice: untested-default
+    contingent-support: excluded
+    automatic-practice-with-feedback: evidence-supported-in-scope
+    reduce-guidance-for-advanced-learner: excluded
+    correct-before-next-attempt: untested-default
+    fade-after-unaided-success: excluded
+- id: advanced-opposing-brief
+  label: 'Invented opposing test case: an advanced learner succeeds unaided on the first item, so extended guided practice
+    is not selected.'
+  values:
+    target_knowledge: procedure
+    task_starting_expertise: advanced
+    learner_start: succeeds-unaided
+    support_available: available
+    attempt_observer: one-to-one
+    setting: classroom
+    population_band: adult-workplace
+    outcome: immediate-performance
+    horizon: immediate
+    success_threshold: locally-set
+    unaided_check: present
+  expect:
+    model-then-practice: excluded
+    contingent-support: excluded
+    automatic-practice-with-feedback: excluded
+    reduce-guidance-for-advanced-learner: evidence-supported-in-scope
+    correct-before-next-attempt: untested-default
+    fade-after-unaided-success: untested-default
+- id: classroom-brief
+  label: 'Invented test case: a novice classroom learner on a structured concept task, with small-group observation and feedback
+    available, targeting near transfer.'
+  values:
+    target_knowledge: concept
+    task_starting_expertise: novice
+    learner_start: slow-or-inaccurate
+    support_available: available
+    attempt_observer: small-group
+    setting: classroom
+    population_band: pre-k-12
+    outcome: near-transfer
+    horizon: immediate
+    success_threshold: not-set
+    unaided_check: present
+  expect:
+    model-then-practice: untested-default
+    contingent-support: extrapolated
+    automatic-practice-with-feedback: excluded
+    reduce-guidance-for-advanced-learner: excluded
+    correct-before-next-attempt: untested-default
+    fade-after-unaided-success: excluded
+- id: withheld-brief
+  label: Invented test case withholding the learner's starting response, support, observer, setting, outcome and unaided check.
+  values: {}
+  expect:
+    model-then-practice: elicit
+    contingent-support: elicit
+    automatic-practice-with-feedback: elicit
+    reduce-guidance-for-advanced-learner: elicit
+    correct-before-next-attempt: elicit
+    fade-after-unaided-success: elicit
+criterion:
+  match:
+  - outcome
+  - horizon
+  - unaided_check
+  source:
+    anchor: Objective and learner-valued goal
+    quote: The designer's objective is usually unaided performance on a representative task, with stated aids, at a stated
+      horizon.

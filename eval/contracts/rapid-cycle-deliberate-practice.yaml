@@ -1,0 +1,543 @@
+# Contract view of patterns/rapid-cycle-deliberate-practice.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: rapid-cycle-deliberate-practice
+view: pattern/rapid-cycle-deliberate-practice
+role: operation
+revision: 86defef2e5b6939c793cb041e5a7f8a5b050fac2
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - procedure
+    - complex-skill
+    - concept
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Which `procedure`, `skill` or team behaviour is to be performed
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - workplace-clinical
+    - online-instructor-led
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `workplace`, `online-instructor-led`)
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Elements and limits
+      quote: the evidence cited is from clinical and simulation settings; no claim in this wiki tests it in other subjects,
+        with young learners or online.
+  starting_observation:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - known
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: What each learner can already do on the target task, ideally from a first uncorrected attempt scored against
+        the checklist.
+  target_skill:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - performable-skill
+    - conceptual-goal
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: If the goal is conceptual understanding rather than a performable skill, the pattern has no checklist to cycle
+        against.
+  checklist:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - exists
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: to what criterion (a checklist threshold, a time, a count of critical actions)
+  criterion:
+    dimension: outcome
+    premise: choice
+    field: score_range
+    local: true
+    domain:
+    - stated
+    - unstated
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Which `procedure`, `skill` or team behaviour is to be performed, to what criterion (a checklist threshold, a
+        time, a count of critical actions), and which errors count as "critical" and trigger a stop.
+  coach_available:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Elements and limits
+      quote: a coach who can see errors as they happen
+  interruption_signal:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - stated
+    - unstated
+    source:
+      anchor: Sequence and conditional policy
+      quote: the interruption signal (for example "pause" or a raised hand)
+  outcome_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` or `delayed`)
+  cold_retest:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - planned
+    - not-planned
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: a new scenario answered cold, a retest after an interval
+  cycle_duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - short
+    - unspecified
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Proposed: 3–5 minutes per cycle, untested.'
+  performance_observation:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - criterion-met
+    - criterion-not-met
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Cycles end when the checklist criterion is met without interruption.
+  error_recurrence:
+    dimension: diagnosis
+    premise: observation
+    field: rival_explanations
+    local: true
+    domain:
+    - recurs
+    - does-not-recur
+    source:
+      anchor: Sequence and conditional policy
+      quote: The same error recurs after the rewind
+  learner_response:
+    dimension: diagnosis
+    premise: observation
+    field: discriminating_observation
+    local: true
+    domain:
+    - overwhelmed-or-quiet
+    - willing-to-perform
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners go quiet, hesitate or report feeling overwhelmed by stops
+entry:
+  all:
+  - slot: target_skill
+    in:
+    - performable-skill
+  - slot: checklist
+    in:
+    - exists
+  - slot: coach_available
+    in:
+    - true
+  - slot: criterion
+    in:
+    - stated
+constraints:
+  observable-checklist-skill:
+    kind: normative
+    require:
+      all:
+      - slot: target_skill
+        in:
+        - performable-skill
+      - slot: checklist
+        in:
+        - exists
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to a skills lesson with an observable checklist
+  coach-can-see-errors:
+    kind: normative
+    require:
+      slot: coach_available
+      in:
+      - true
+    source:
+      anchor: Elements and limits
+      quote: a coach who can see errors as they happen
+actions:
+  establish-prebrief:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: interruption_signal
+        in:
+        - stated
+      - slot: criterion
+        in:
+        - stated
+    source:
+      anchor: Sequence and conditional policy
+      quote: Tell learners the scenario, the criterion they are working toward, who plays which role, and the interruption
+        signal
+    next_observation: Record the length and what was said.
+  interrupt-and-correct:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - performance_observation
+      - checklist
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Stop at the first critical error, not at every imperfection.
+    guard:
+      all:
+      - slot: checklist
+        in:
+        - exists
+      - slot: coach_available
+        in:
+        - true
+      - slot: performance_observation
+        in:
+        - criterion-not-met
+        - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Give one brief, directive correction: what to do instead, and why in one sentence.'
+    evidence:
+    - claim: process-mining-feedback-reduces-rework-cvc
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: knowledge_type
+        in:
+        - procedure
+        - complex-skill
+    - claim: repetitive-practice-intermittent-feedback-improves-procedural-skills
+      marker: ~M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: knowledge_type
+        in:
+        - procedure
+        - complex-skill
+    next_observation: Observe whether the learner performs the corrected action after the interruption.
+  rewind-and-repeat:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - performance_observation
+      - error_recurrence
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Restart at the point of interruption and repeat until the segment is performed correctly.
+    guard:
+      all:
+      - slot: checklist
+        in:
+        - exists
+      - slot: performance_observation
+        in:
+        - criterion-not-met
+      - slot: error_recurrence
+        in:
+        - recurs
+        - does-not-recur
+    source:
+      anchor: Sequence and conditional policy
+      quote: Then extend the segment or add a complication
+    evidence:
+    - claim: rcdp-exvivo-model-higher-air-enema-scores
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: knowledge_type
+        in:
+        - procedure
+        - complex-skill
+    - claim: rcdp-more-feedback-cycles-same-repetitions
+      marker: ~M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: knowledge_type
+        in:
+        - procedure
+        - complex-skill
+    next_observation: Score the repeated segment and observe whether the checklist criterion is met without interruption.
+  shorten-segment-and-explicitly-correct:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      all:
+      - slot: error_recurrence
+        in:
+        - recurs
+      - slot: performance_observation
+        in:
+        - criterion-not-met
+    source:
+      anchor: Sequence and conditional policy
+      quote: Shorten the segment, give the correct action explicitly and have the learner say it before repeating. Untested.
+    next_observation: Check whether the learner says and performs the corrected action on the next repetition.
+  schedule-spaced-rerun:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: cold_retest
+        in:
+        - planned
+      - slot: outcome_horizon
+        in:
+        - delayed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Add a spaced re-run.
+    next_observation: Retest on a new scenario after an interval; compare with the in-session scored run.
+  closing-debrief:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - performance_observation
+      - learner_response
+      when: after
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Once cycles end, the group reviews patterns across the cycles
+    guard:
+      all:
+      - slot: performance_observation
+        in:
+        - criterion-met
+        - criterion-not-met
+      - slot: learner_response
+        in:
+        - overwhelmed-or-quiet
+        - willing-to-perform
+        - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Once cycles end, the group reviews patterns across the cycles
+    next_observation: Record which errors recurred, which corrections held, and takeaways for the next case.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The in-session checklist criterion was met without interruption; the page says, "Use them to observe what learners
+      do after each correction, not to certify that a criterion met in the room will hold later."
+    records:
+    - performance_observation: criterion-met
+      outcome_horizon: immediate
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The page asks for a retest plan and says, "do not predict retention from the in-session criterion."
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: If the goal is conceptual understanding rather than a performable skill, "Choose a discussion or direct-instruction
+      design."
+loop:
+  nontermination_possible: true
+  note: The page says to repeat until the segment is performed correctly and gives no general cycle or attempt limit.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Cycles end when the checklist criterion is met without interruption.
+diagnoses:
+- observation: The same error recurs after the rewind
+  rivals:
+  - the correction named what was wrong rather than an action
+  - the segment was too long
+  - the learner may lack a prerequisite step
+  discriminating: Ask the learner what they changed; check whether the correction named an action or only said what was wrong;
+    check whether the segment was too long.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask the learner what they changed; check whether the correction named an action or only said what was wrong; check
+      whether the segment was too long.
+- observation: Learners go quiet, hesitate or report feeling overwhelmed by stops
+  rivals:
+  - the number of interruptions is too high
+  - the interruptions are not limited to critical errors
+  - the feedback load is imposing cognitive load
+  discriminating: Ask privately how many interruptions they could use; compare their notes on the feedback with the checklist
+    items you stopped on.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask privately how many interruptions they could use; compare their notes on the feedback with the checklist items
+      you stopped on.
+- observation: Checklist criterion reached in the session, but a later cold run drops
+  rivals:
+  - the in-session criterion does not hold after an interval
+  - the later scenario introduces a new demand
+  - the session observation was too narrow
+  discriminating: Retest on a new scenario after an interval; compare with the in-session scored run.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Retest on a new scenario after an interval; compare with the in-session scored run.
+gaps:
+- 'The page leaves the cycle dose untested: "Proposed: 3–5 minutes per cycle, untested."'
+- 'The page leaves the prebrief dose untested: "Proposed: 5–10 minutes, untested."'
+- The page leaves the fading of coach support untested.
+- 'The page leaves the length of the debrief untested: "Proposed: 10 minutes, untested."'
+- No claim in the wiki tests the effect of the whole sequence.
+- No claim in the wiki tests the sequence "against another design" with its dose, escalation rule and criterion.
+- The page does not provide a general stopping budget beyond the checklist criterion.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a postsecondary procedural simulation with a checklist, stated criterion, available coach,
+    immediate observation and a delayed cold retest.'
+  values:
+    knowledge_type: procedure
+    setting: classroom
+    population_band: postsecondary
+    starting_observation: known
+    target_skill: performable-skill
+    checklist: exists
+    criterion: stated
+    coach_available: true
+    interruption_signal: stated
+    outcome_horizon: delayed
+    cold_retest: planned
+    cycle_duration: short
+    performance_observation: criterion-not-met
+    error_recurrence: recurs
+    learner_response: willing-to-perform
+  expect:
+    establish-prebrief: untested-default
+    interrupt-and-correct: evidence-supported-in-scope
+    rewind-and-repeat: extrapolated
+    shorten-segment-and-explicitly-correct: untested-default
+    schedule-spaced-rerun: untested-default
+    closing-debrief: untested-default
+- id: conceptual-opposing-brief
+  label: 'Invented opposing test brief: a conceptual-understanding lesson without an observable performable skill or checklist.'
+  values:
+    knowledge_type: concept
+    setting: classroom
+    population_band: postsecondary
+    target_skill: conceptual-goal
+    checklist: missing
+    criterion: unstated
+    coach_available: false
+    interruption_signal: unstated
+    outcome_horizon: immediate
+    cold_retest: not-planned
+    performance_observation: unknown
+    error_recurrence: does-not-recur
+    learner_response: unknown
+  expect:
+    establish-prebrief: refuse
+    interrupt-and-correct: refuse
+    rewind-and-repeat: refuse
+    shorten-segment-and-explicitly-correct: refuse
+    schedule-spaced-rerun: refuse
+    closing-debrief: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the target skill, checklist, criterion, coach, outcome horizon and observations.
+  values: {}
+  expect:
+    establish-prebrief: elicit
+    interrupt-and-correct: elicit
+    rewind-and-repeat: elicit
+    shorten-segment-and-explicitly-correct: elicit
+    schedule-spaced-rerun: elicit
+    closing-debrief: elicit
+criterion:
+  match:
+  - target_skill
+  - checklist
+  - criterion
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: Which `procedure`, `skill` or team behaviour is to be performed, to what criterion

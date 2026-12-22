@@ -1,0 +1,543 @@
+# Contract view of principles/understanding-cultivated-not-described.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--understanding-cultivated-not-described
+view: principle/understanding-cultivated-not-described
+role: principle
+revision: 46e9adba728979f09dadaa17be028382d8415206
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - concept
+    - principle
+    - procedure
+    - verbal-association
+    - complex-skill
+    - metacognitive-strategy
+    source:
+      anchor: Conditional relationship
+      quote: For a learner meeting a `concept` or `principle`
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: The relationship is conditional on the learner's prior knowledge of the target (guidance matters most for `novice`
+        learners and its advantage recedes with high prior knowledge)
+  age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `child` (about 7 to 11)
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - can-attempt
+    - cannot-attempt
+    source:
+      anchor: Fitting the design to a situation
+      quote: Clue-led exploration needs learners who can make attempts and talk about them
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`online-self-paced`, no teacher present'
+  questioner:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - teacher-present
+    - peer-present
+    - built-in-prompts
+    - none
+    source:
+      anchor: Fitting the design to a situation
+      quote: Who can ask the questions during exploration, and how often.
+  principle_named:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - after-exploration
+    - before-exploration
+    - not-named
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether the principle will be named after the exploration, and what outcome counts.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - near-transfer
+    - immediate-performance
+    - delayed-retention
+    - skill-performance
+    source:
+      anchor: Conditional relationship
+      quote: is expected to produce better `conceptual-understanding` and transfer to new cases (`near-transfer`)
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: Evidence and qualifications
+      quote: None is from a design studio except the last, and none measures delayed retention of understanding gained by
+        exploring against understanding gained by being told.
+  attempt_response:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - new-case-success
+    - new-case-failure
+    source:
+      anchor: Observation, state and explanation
+      quote: A fluent oral explanation shows the learner can talk about this work; it does not show they can use the principle
+        on a case the clue did not carry.
+  audience_constraint:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - private
+    - shared
+    source:
+      anchor: Fitting the design to a situation
+      quote: The learner decides what is shown to the group and what stays with them
+entry:
+  all:
+  - slot: knowledge_type
+    in:
+    - concept
+    - principle
+  - slot: learner_start
+    in:
+    - can-attempt
+  - slot: principle_named
+    in:
+    - after-exploration
+actions:
+  guided-exploration:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_start
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: wait until a learner has a position, then ask one specific question that sharpens something the learner has
+          already half-said
+    guard:
+      all:
+      - slot: learner_start
+        in:
+        - can-attempt
+      - slot: questioner
+        in:
+        - teacher-present
+        - peer-present
+        - built-in-prompts
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Guide by questions on the learner's own idea, not by explanation.
+    evidence:
+    - claim: enhanced-discovery-beats-other-instruction
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: knowledge_type
+          in:
+          - concept
+          - principle
+        - slot: outcome
+          in:
+          - conceptual-understanding
+          - near-transfer
+    - claim: tutoring-effectiveness-comes-from-scaffolding-and-feedback
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: questioner
+        in:
+        - teacher-present
+    next_observation: what the learner did next
+  critique-contrasting-works:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - attempt_response
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Treat a weak composition as data about the principle.
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+      - slot: learner_start
+        in:
+        - can-attempt
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Critique every work, strengths and weaknesses together.
+    evidence:
+    - claim: erroneous-examples-build-conceptual-knowledge
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: knowledge_type
+          in:
+          - concept
+          - principle
+        - slot: outcome
+          in:
+          - conceptual-understanding
+          - near-transfer
+    next_observation: Compare a work showing the principle with one that breaks it.
+  name-principle-from-work:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - attempt_response
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Then name the principle, from their work.
+    guard:
+      all:
+      - slot: principle_named
+        in:
+        - after-exploration
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: state the principle explicitly and its usual name, pointing to the pinned-up works that show it and to those
+        that break it.
+    evidence:
+    - claim: productive-failure-improves-conceptual-learning
+      marker: ~S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: knowledge_type
+          in:
+          - concept
+          - principle
+        - slot: outcome
+          in:
+          - conceptual-understanding
+          - near-transfer
+    - claim: ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: principle_named
+        in:
+        - after-exploration
+    next_observation: the learner's explanation of the named principle
+  check-new-case:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - attempt_response
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Check on a new case, without the clue.
+    guard:
+      all:
+      - slot: principle_named
+        in:
+        - after-exploration
+      - slot: outcome
+        in:
+        - near-transfer
+        - conceptual-understanding
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: it shows whether the principle transfers beyond the clue that carried it.
+    next_observation: a new composition to judge or adjust, explained in a sentence or a sketch
+  tell-first:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      any:
+      - slot: knowledge_type
+        in:
+        - procedure
+        - verbal-association
+      - slot: learner_start
+        in:
+        - cannot-attempt
+      - slot: age
+        in:
+        - child
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Tell first when the conditions fail.
+    evidence:
+    - claim: minimal-guidance-less-effective-for-novices
+      marker: -M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        any:
+        - slot: knowledge_type
+          in:
+          - procedure
+          - verbal-association
+        - slot: learner_start
+          in:
+          - cannot-attempt
+        - slot: age
+          in:
+          - child
+    next_observation: let them explore afterwards
+  built-in-prompts-and-examples:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: questioner
+        in:
+        - built-in-prompts
+    source:
+      anchor: Fitting the design to a situation
+      quote: Build the questions into the task as prompts after each attempt; then show contrasting example works
+    next_observation: the learner's attempt and response to the contrasting example works
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: 'A local criterion: the learner uses the principle on a new case unaided; this is not a claim of lasting understanding.'
+    records:
+    - attempt_response: new-case-success
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+  direct-route:
+    kind: alternate_route
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A learner moves to the looser stage when they can name and use the week's principle on a new case unaided in
+        two consecutive weeks.
+  note: The present evidence establishes no amount of exploration time, no number of clues and no hand-over criterion.
+diagnoses:
+- observation: Uses the clue's vocabulary fluently but cannot handle a new case
+  rivals:
+  - The clue carried the idea
+  - The learner learned words without the principle
+  - The new case differs more than intended
+  discriminating: Give a new case close to the clue and one far from it; ask what to change and why, with sketching allowed.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a new case close to the clue and one far from it; ask what to change and why, with sketching allowed.
+- observation: Keeps producing near-copies of the clue
+  rivals:
+  - Does not yet see what the clue is an example of
+  - Plays safe for the critique
+  - Time ran short
+  discriminating: Ask for a second version that keeps the principle but looks nothing like the clue; compare the two.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for a second version that keeps the principle but looks nothing like the clue; compare the two.
+- observation: Stalls during making and waits for the teacher
+  rivals:
+  - Too little prior knowledge to attempt
+  - Afraid of a public weak result
+  - The problem is too open
+  discriminating: Offer a narrower version of the problem and a private first attempt; if they still cannot begin, show one
+    example and its principle, then let them try.
+  source:
+    anchor: Observation, state and explanation
+    quote: Offer a narrower version of the problem and a private first attempt; if they still cannot begin, show one example
+      and its principle, then let them try.
+- observation: Explains the principle well in the closing, makes the same mistake next week
+  rivals:
+  - Understanding without the habit of checking
+  - Interference from a new clue
+  - The naming came too late to connect to the work
+  discriminating: Ask the learner to check last week's principle in this week's work before the critique.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the learner to check last week's principle in this week's work before the critique.
+gaps:
+- No direct comparison tests indirect, clue-and-question guidance against direct explanation of the same principle.
+- No amount of exploration time is established.
+- No number of clues is established.
+- No hand-over criterion is established beyond the untested proposal of two consecutive weeks.
+- No delayed-retention outcome is measured.
+- No crossover point is given for when the guidance advantage recedes with prior knowledge.
+- The page does not state a threshold for the new-case criterion.
+briefs:
+- id: full-brief
+  label: 'Invented test case: a novice learner can attempt a new concept in a teacher-present classroom; the principle is
+    named after exploration and the outcome is near transfer.'
+  values:
+    knowledge_type: concept
+    expertise: novice
+    age: adult
+    learner_start: can-attempt
+    setting: classroom
+    questioner: teacher-present
+    principle_named: after-exploration
+    outcome: near-transfer
+    timing: delayed
+    attempt_response: new-case-failure
+    audience_constraint: shared
+  expect:
+    guided-exploration: evidence-supported-in-scope
+    critique-contrasting-works: evidence-supported-in-scope
+    name-principle-from-work: evidence-supported-in-scope
+    check-new-case: untested-default
+    tell-first: excluded
+    built-in-prompts-and-examples: excluded
+- id: direct-instruction-brief
+  label: 'Invented opposing test case: a child learner has not seen a procedure and cannot yet make an attempt.'
+  values:
+    knowledge_type: procedure
+    expertise: novice
+    age: child
+    learner_start: cannot-attempt
+    setting: classroom
+    questioner: teacher-present
+    principle_named: before-exploration
+    outcome: skill-performance
+    timing: immediate
+    attempt_response: new-case-failure
+    audience_constraint: private
+  expect:
+    guided-exploration: excluded
+    critique-contrasting-works: excluded
+    name-principle-from-work: excluded
+    check-new-case: excluded
+    tell-first: evidence-supported-in-scope
+    built-in-prompts-and-examples: excluded
+- id: online-prompts-brief
+  label: 'Invented test case: an adult learner explores a principle in online self-paced work with questions built into the
+    task.'
+  values:
+    knowledge_type: principle
+    expertise: intermediate
+    age: adult
+    learner_start: can-attempt
+    setting: online-self-paced
+    questioner: built-in-prompts
+    principle_named: after-exploration
+    outcome: conceptual-understanding
+    timing: immediate
+    attempt_response: new-case-success
+    audience_constraint: private
+  expect:
+    guided-exploration: evidence-supported-in-scope
+    critique-contrasting-works: evidence-supported-in-scope
+    name-principle-from-work: evidence-supported-in-scope
+    check-new-case: untested-default
+    tell-first: excluded
+    built-in-prompts-and-examples: untested-default
+- id: withheld-brief
+  label: Invented test case withholding the target type, learner's ability to attempt, questioner, naming order and outcome.
+  values: {}
+  expect:
+    guided-exploration: elicit
+    critique-contrasting-works: elicit
+    name-principle-from-work: elicit
+    check-new-case: elicit
+    tell-first: elicit
+    built-in-prompts-and-examples: elicit

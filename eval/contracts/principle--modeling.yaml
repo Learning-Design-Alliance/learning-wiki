@@ -1,0 +1,524 @@
+# Contract view of principles/modeling.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--modeling
+view: principle/modeling
+role: principle
+revision: a2cd465d81673a6559e60d4cbed8c1cd982b36d6
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: a `novice` for this task
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - cannot-produce
+    - surface-imitation
+    - unaided-success
+    source:
+      anchor: Conditional relationship
+      quote: For a learner whose first response on a task shows they cannot yet produce the performance, or can produce a
+        surface imitation of the product without its decisions
+  hidden_decisions:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    local: true
+    domain:
+    - hidden
+    - visible
+    source:
+      anchor: Fitting the design to a situation
+      quote: Which decisions the finished product hides
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - metacognitive-strategy
+    source:
+      anchor: Conditional relationship
+      quote: on a `procedure`, `principle`, `complex-skill` or `metacognitive-strategy` whose key moves are not visible in
+        the product
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - near-transfer
+    - delayed-retention
+    - far-transfer
+    - conceptual-understanding
+    - skill-performance
+    - motivation-affect
+    source:
+      anchor: Conditional relationship
+      quote: better unaided performance on comparable tasks (`immediate-performance`, `near-transfer`)
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: Whether the gain holds at `delayed-retention` or `far-transfer` is not settled here
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Setting is `online-self-paced`, or video only
+  model_purpose:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - performance
+    - confidence-persistence
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'What the model is for: the performance, or the learner''s belief they can do it'
+  fading_planned:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - planned
+    - not-planned
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Plan the withdrawal of the model across sessions
+actions:
+  full-narrated-model-first:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - expertise
+      - learner_start
+      - hidden_decisions
+      when: before
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: can they produce one example of this performance now, unaided, and say why they made its main choices?
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: learner_start
+        in:
+        - cannot-produce
+        - surface-imitation
+      - slot: hidden_decisions
+        in:
+        - hidden
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For a learner new to the task, model before the first attempt. Show the model first, then the attempt
+    evidence:
+    - claim: worked-examples-with-practice-improve-transfer
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    - claim: worked-examples-reduce-novice-search
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: The learner's own attempt on a comparable item, with help still available, then an unaided item.
+  prompt-predict-or-explain:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - knowledge_type
+      - outcome
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: At each pause, ask learners to predict the next move, or to say (or write in a line) why the move just made
+          was made
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+        - complex-skill
+        - metacognitive-strategy
+      - slot: outcome
+        in:
+        - immediate-performance
+        - conceptual-understanding
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make the learner do something with each segment
+    evidence:
+    - claim: self-explanation-improves-conceptual-understanding
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - conceptual-understanding
+    next_observation: The learner's prediction or explanation at each pause and the next attempt.
+  include-error-and-repair:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - knowledge_type
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: then ask learners what gave it away
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+      - slot: hidden_decisions
+        in:
+        - hidden
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Include a mistake and its repair
+    evidence:
+    - claim: erroneous-examples-build-conceptual-knowledge
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: knowledge_type
+        in:
+        - concept
+        - principle
+    next_observation: A new task where the learner identifies what gave the error away and explains or performs the repair.
+  shorten-or-skip-for-expertise:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - expertise
+      - learner_start
+      when: before
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: A learner who cannot begin needs a full, slowed, narrated model first; one who succeeds unaided needs at most
+          a brief model of the new decision
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: learner_start
+        in:
+        - unaided-success
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Skip the full model: let them attempt first, then compare their work with an expert model and name the differences'
+    evidence:
+    - claim: expertise-reversal-effect
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - advanced
+    - claim: worked-examples-less-effective-with-expertise
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: expertise
+        in:
+        - advanced
+    next_observation: One unaided item and the learner's comparison of their work with the expert model.
+  fade-support-across-sessions:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - fading_planned
+      - learner_start
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Move a learner to the next stage once they can do the modelled decisions unaided, and say why, on two consecutive
+          items
+    guard:
+      all:
+      - slot: fading_planned
+        in:
+        - planned
+      - slot: learner_start
+        in:
+        - surface-imitation
+        - unaided-success
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Plan the withdrawal of the model across sessions
+    evidence:
+    - claim: fading-support-promotes-transfer-of-responsibility
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - near-transfer
+    next_observation: Two consecutive items on which the learner performs the modelled decisions unaided and says why.
+  record-short-online-model:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: learner_start
+        in:
+        - cannot-produce
+        - surface-imitation
+    source:
+      anchor: Fitting the design to a situation
+      quote: Record short clips, one decision each (about 2–5 minutes), each ending in a predict-or-explain question
+    next_observation: The learner's answer to the pause question and automatically checked practice items.
+  re-model-error-decision:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - learner_start
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: When several learners make the same error, model again only that decision
+    guard:
+      all:
+      - slot: learner_start
+        in:
+        - surface-imitation
+        - unaided-success
+      - slot: hidden_decisions
+        in:
+        - hidden
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: model again only that decision, narrating what you check
+    next_observation: A comparable item showing whether the repeated decision error changes.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Unaided performance on a comparable task at the stated horizon. Not a claim about delayed retention or far transfer.
+    records:
+    - learner_start: unaided-success
+      outcome: immediate-performance
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The present evidence establishes no segment length, no number of models, no kind of model and no point at which to
+    stop modelling.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move a learner to the next stage once they can do the modelled decisions unaided, and say why, on two consecutive
+        items
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Follow each model within the same session with the learner's own attempt on a comparable item, with help still
+        available, then an unaided item
+diagnoses:
+- observation: The learner's product closely copies the model's wording or layout, but the decisions are wrong on a new task
+  rivals:
+  - Copying the surface
+  - Only one model seen, so its features and its decisions cannot be told apart
+  - The decisions were not narrated, or not attended to
+  discriminating: Give a task where the model's surface would be wrong, and ask the learner to say which of the model's choices
+    they kept and why.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a task where the model's surface would be wrong, and ask the learner to say which of the model's choices they
+      kept and why.
+- observation: Watched attentively, predicted well at the pauses, then cannot start alone
+  rivals:
+  - The prediction relied on the model being in view
+  - The first decision was never modelled
+  - Low confidence rather than missing skill
+  discriminating: Ask for the first move only, with the model hidden, then with only the decision list; ask how sure they
+    are before they start.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for the first move only, with the model hidden, then with only the decision list; ask how sure they are before
+      they start.
+- observation: Finds the model too slow, or tunes out
+  rivals:
+  - The learner already has the decisions (redundancy)
+  - The segment is too long
+  - The task or model is not one they value
+  discriminating: 'Give one unaided item at once: if it is right, shorten or skip the model; if wrong, keep the model and
+    shorten its segments.'
+  source:
+    anchor: Observation, state and explanation
+    quote: 'Give one unaided item at once: if it is right, shorten or skip the model; if wrong, keep the model and shorten
+      its segments.'
+gaps:
+- No direct test compares narrated with silent modelling, process with product, or one kind of model with another.
+- No segment length, number of models, kind of model or point at which to stop modelling is established.
+- Whether the gain holds at delayed-retention or far-transfer is not settled here.
+- The page gives no crossover point for when to stop full modelling.
+- The page's default arc names sessions 1–2, 3–4 and 5–6, but states that the session counts and the threshold are untested
+  proposals.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice cannot produce a hidden-decision procedure, the target is immediate performance, and
+    fading is planned.'
+  values:
+    expertise: novice
+    learner_start: cannot-produce
+    hidden_decisions: hidden
+    knowledge_type: procedure
+    outcome: immediate-performance
+    timing: immediate
+    setting: classroom
+    model_purpose: performance
+    fading_planned: planned
+  expect:
+    full-narrated-model-first: evidence-supported-in-scope
+    prompt-predict-or-explain: excluded
+    include-error-and-repair: excluded
+    shorten-or-skip-for-expertise: excluded
+    fade-support-across-sessions: excluded
+    record-short-online-model: excluded
+    re-model-error-decision: excluded
+- id: advanced-opposing-brief
+  label: 'Invented opposing test brief: an advanced learner succeeds unaided on a hidden-decision procedure, with near-transfer
+    as the outcome.'
+  values:
+    expertise: advanced
+    learner_start: unaided-success
+    hidden_decisions: hidden
+    knowledge_type: procedure
+    outcome: near-transfer
+    timing: immediate
+    setting: classroom
+    model_purpose: performance
+    fading_planned: not-planned
+  expect:
+    full-narrated-model-first: excluded
+    prompt-predict-or-explain: excluded
+    include-error-and-repair: excluded
+    shorten-or-skip-for-expertise: extrapolated
+    fade-support-across-sessions: excluded
+    record-short-online-model: excluded
+    re-model-error-decision: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the learner's expertise, starting performance, hidden decisions, knowledge type,
+    outcome, setting and fading choice.
+  values: {}
+  expect:
+    full-narrated-model-first: elicit
+    prompt-predict-or-explain: elicit
+    include-error-and-repair: elicit
+    shorten-or-skip-for-expertise: elicit
+    fade-support-across-sessions: elicit
+    record-short-online-model: elicit
+    re-model-error-decision: elicit
+criterion:
+  match:
+  - learner_start
+  - outcome
+  - timing
+  values:
+    learner_start:
+    - unaided-success
+    outcome:
+    - immediate-performance
+    - near-transfer
+  source:
+    anchor: Objective and learner-valued goal
+    quote: The designer's objective is usually unaided performance on a representative task, with stated aids, at a stated
+      horizon

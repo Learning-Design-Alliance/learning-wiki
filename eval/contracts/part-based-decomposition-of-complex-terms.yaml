@@ -1,0 +1,536 @@
+# Contract view of patterns/part-based-decomposition-of-complex-terms.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: part-based-decomposition-of-complex-terms
+view: pattern/part-based-decomposition-of-complex-terms
+role: operation
+revision: 57b9c26a08cbb82f4aa8d420fd6b2e43f44c6226
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_starting_observation:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - recognises-parts
+    - does-not-recognise-parts
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Which parts learners already recognise and what they do with an unfamiliar complex term before teaching: a short
+        pretest of decomposition and inference is the cheapest observation.'
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`novice` learners with no knowledge of the parts or the script'
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - metacognitive-strategy
+    - attitude-motivation
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What the unit is for: recognising and segmenting parts, inferring meanings of untaught words, remembering a
+        word set, spelling, or comprehending independent reading.'
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-self-paced`, `online-instructor-led`, `workplace`)
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: time per session and number of sessions
+  learner_valued_goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - passing-a-test
+    - reading-course-texts
+    - work-vocabulary
+    - spelling
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Ask what learners want from the words and why: passing a test, reading course texts, work vocabulary or spelling.'
+  target_terms:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    local: true
+    domain:
+    - decomposable
+    - not-decomposable
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the target terms are decomposable.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    - far-transfer
+    - conceptual-understanding
+    - skill-performance
+    - general-achievement
+    - other
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'The observation that will show it: decomposition of taught terms, inference on terms with taught parts and on
+        terms with untaught parts, an independent reading passage with no support, and the horizon (`immediate` or `delayed`).'
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` or `delayed`)
+  support_level:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - high
+    - partial
+    - withdrawn
+    source:
+      anchor: Sequence and conditional policy
+      quote: Support is at its highest
+  independent_reading:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - unsupported-passage
+    - decomposition-test
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Keep the independent step in connected reading
+  feedback_available:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - teacher-feedback
+    - automatic-checking
+    - none
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: who gives feedback
+  review_schedule:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - distributed
+    - single-session
+    source:
+      anchor: Sequence and conditional policy
+      quote: Revisit the parts and the decomposed terms across later sessions
+entry:
+  all:
+  - slot: target_terms
+    in:
+    - decomposable
+constraints:
+  decomposable-target:
+    kind: normative
+    require:
+      slot: target_terms
+      in:
+      - decomposable
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A term whose meaning does not follow from its parts gives the strategy nothing to work on.
+actions:
+  teach-selected-part-inventory:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_starting_observation
+      - target_terms
+      when: before
+      reactive: true
+      source:
+        anchor: 'Inputs: establish the design brief'
+        quote: a short pretest of decomposition and inference is the cheapest observation
+    guard:
+      all:
+      - slot: target_terms
+        in:
+        - decomposable
+      - slot: learner_starting_observation
+        in:
+        - recognises-parts
+        - does-not-recognise-parts
+    source:
+      anchor: Sequence and conditional policy
+      quote: Teach explicitly a small, selected set of recurring parts and their meanings, chosen from the terms learners
+        will meet.
+    evidence:
+    - claim: twp-posttest-word-part-instruction-effect
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - classroom
+    - claim: morphological-instruction-improves-vocabulary
+      marker: +S
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+        - intermediate
+        - mixed
+    next_observation: Measure decomposition and inference on terms with taught parts.
+  model-decomposition:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: target_terms
+        in:
+        - decomposable
+      - slot: support_level
+        in:
+        - high
+    source:
+      anchor: Sequence and conditional policy
+      quote: Show familiar complex terms being split into parts, the part meanings being named, and the parts being recombined
+        into a whole meaning.
+    next_observation: Ask the learner to identify the parts, name their meanings and infer the whole meaning.
+  guided-decomposition-with-feedback:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - feedback_available
+      - support_level
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask for the parts, the meaning of each part and the meaning of the whole as separate answers, so errors can
+          be located.
+    guard:
+      all:
+      - slot: target_terms
+        in:
+        - decomposable
+      - slot: feedback_available
+        in:
+        - teacher-feedback
+        - automatic-checking
+      - slot: support_level
+        in:
+        - partial
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners decompose new terms using parts they have been taught, and the teacher gives feedback on both the split
+        and the inferred meaning.
+    next_observation: Record separate answers for the split, each part meaning and the whole meaning.
+  fade-to-independent-connected-reading:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - independent_reading
+      - support_level
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Include terms with taught parts and terms with untaught parts, so that transfer is observed rather than assumed.
+    guard:
+      all:
+      - slot: target_terms
+        in:
+        - decomposable
+      - slot: independent_reading
+        in:
+        - unsupported-passage
+      - slot: support_level
+        in:
+        - withdrawn
+    source:
+      anchor: Sequence and conditional policy
+      quote: finally present terms in running text with no scaffold
+    evidence:
+    - claim: no-transfer-to-independent-reading
+      marker: -M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - far-transfer
+    - claim: teaching-effect-exceeds-transfer-effect-cloze
+      marker: ~S
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - near-transfer
+        - far-transfer
+    next_observation: Give an unsupported passage that contains target terms.
+  base-centric-matrix-consolidation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - review_schedule
+      when: after
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: Display the terms in a matrix organised by shared base and revisit it across sessions
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - verbal-association
+      - slot: review_schedule
+        in:
+        - distributed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Display the terms in a matrix organised by shared base and revisit it across sessions
+    evidence:
+    - claim: base-centric-matrix-higher-recall-exp2
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    - claim: spaced-repetition-supplement-triples-vocabulary-retention
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    next_observation: Ask for the meaning of parts taught earlier, without cues, at the start of each session.
+  attempt-before-definition:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: learner_valued_goal
+        in:
+        - reading-course-texts
+        - work-vocabulary
+      - slot: feedback_available
+        in:
+        - teacher-feedback
+        - automatic-checking
+    source:
+      anchor: Fitting the design to a situation
+      quote: asking for an inference attempt before showing the definition is a proposal
+    next_observation: Compare inference attempts made before and after a definition is shown.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Success on the selected local observation; the page says not to treat success on taught items as evidence that learners
+      can analyse any complex term.
+    records:
+    - outcome: immediate-performance
+  transfer_gap:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Gains on taught items do not establish gains on untaught items or independent reading.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Phases and elements
+      quote: Parts and decomposed terms are revisited over time until retrieval is secure.
+  note: The page gives no cut score, number of sessions or operational rule for when retrieval is secure.
+diagnoses:
+- observation: Learners split words correctly but give wrong or part-only meanings
+  rivals:
+  - conflation of the instructed word's meaning with the root's meaning
+  - the whole meaning differs from the sum of its parts
+  - the part meanings are not yet linked to the whole meaning
+  discriminating: Ask separately for each part's meaning, the whole meaning and a sentence using the word.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask separately for each part's meaning, the whole meaning and a sentence using the word.
+- observation: Good on taught parts, weak on terms with untaught parts
+  rivals:
+  - limited transfer to untaught parts
+  - insufficient breadth of the part inventory
+  - the fading phase has not produced independent inference
+  discriminating: Compare accuracy on terms built from taught parts with terms containing parts never taught.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare accuracy on terms built from taught parts with terms containing parts never taught.
+- observation: Gains on decomposition tests, no gain on independent reading
+  rivals:
+  - no transfer to independent reading
+  - definitions or glosses are unavailable during reading
+  - the decomposition test does not measure independent reading
+  discriminating: Give an unsupported passage that contains target terms.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Give an unsupported passage that contains target terms.
+- observation: Parts are forgotten between sessions
+  rivals:
+  - the gaps between sessions are too long
+  - retrieval of the parts has not been practised
+  - the parts are not organised by shared base
+  discriminating: Ask for the meaning of parts taught earlier, without cues, at the start of each session.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask for the meaning of parts taught earlier, without cues, at the start of each session.
+gaps:
+- No claim in this wiki tests the five-phase sequence as a whole, or any phase as a component against its absence.
+- No claim in this wiki compares doses.
+- The page gives no inventory size or number of sessions; it says to ask for these inputs before prescribing them.
+- The page gives no cut score or operational definition of when retrieval is secure.
+- No claim in this wiki tests spaced review of word parts specifically.
+- No claim in this wiki tests whether a definition shown after an inference attempt differs from one shown first.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: decomposable terms for a classroom vocabulary unit, a mixed starting observation, a near-transfer
+    outcome, teacher feedback and distributed review.'
+  values:
+    learner_starting_observation: does-not-recognise-parts
+    expertise: mixed
+    knowledge_type: verbal-association
+    setting: classroom
+    duration: days-weeks
+    learner_valued_goal: reading-course-texts
+    target_terms: decomposable
+    outcome: near-transfer
+    outcome_timing: delayed
+    support_level: partial
+    independent_reading: unsupported-passage
+    feedback_available: teacher-feedback
+    review_schedule: distributed
+  expect:
+    teach-selected-part-inventory: evidence-supported-in-scope
+    model-decomposition: excluded
+    guided-decomposition-with-feedback: untested-default
+    fade-to-independent-connected-reading: excluded
+    base-centric-matrix-consolidation: extrapolated
+    attempt-before-definition: untested-default
+- id: independent-reading-brief
+  label: 'Invented opposing test brief: the target is independent reading in a classroom, with unsupported passage performance
+    as the outcome.'
+  values:
+    learner_starting_observation: recognises-parts
+    expertise: intermediate
+    knowledge_type: complex-skill
+    setting: classroom
+    duration: days-weeks
+    learner_valued_goal: reading-course-texts
+    target_terms: decomposable
+    outcome: far-transfer
+    outcome_timing: delayed
+    support_level: withdrawn
+    independent_reading: unsupported-passage
+    feedback_available: teacher-feedback
+    review_schedule: single-session
+  expect:
+    teach-selected-part-inventory: evidence-supported-in-scope
+    model-decomposition: excluded
+    guided-decomposition-with-feedback: excluded
+    fade-to-independent-connected-reading: extrapolated
+    base-centric-matrix-consolidation: excluded
+    attempt-before-definition: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, target, setting, goal, outcome, support, feedback and review schedule.
+  values: {}
+  expect:
+    teach-selected-part-inventory: elicit
+    model-decomposition: elicit
+    guided-decomposition-with-feedback: elicit
+    fade-to-independent-connected-reading: elicit
+    base-centric-matrix-consolidation: elicit
+    attempt-before-definition: elicit

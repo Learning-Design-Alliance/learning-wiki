@@ -1,0 +1,461 @@
+# Contract view of principles/explicit-instruction-online-reading-strategies.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--explicit-instruction-online-reading-strategies
+view: principle/explicit-instruction-online-reading-strategies
+role: principle
+revision: 7d3b38d4c53ce6cac6147e7441d890d77356cc7a
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  print_reading:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - adequate
+    - weak
+    - unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give one short print passage with two comprehension questions and one short online task
+  online_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: but is a `novice` online reader
+  online_starting_response:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - goal_directed
+    - drifts
+    - copies
+    - loses_question
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: and whose observed starting response on an open online reading task is to click whatever looks interesting
+  link_environment:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - curated
+    - partially_open
+    - open_web
+    source:
+      anchor: Conditional relationship
+      quote: how open the link environment is (a curated set of pages against the open web)
+  path_observer:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - teacher_or_software
+    - nobody
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: who (or what) will see the pages they open and the notes they keep, and how soon?
+  reading_task:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - orienting
+    - finding_evidence
+    - synthesising
+    source:
+      anchor: Conditional relationship
+      quote: the kind of online reading task (skimming to orient, reading for evidence and synthesising across pages call
+        for different moves)
+  target_outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - near-transfer
+    - delayed-retention
+    - far-transfer
+    source:
+      anchor: Conditional relationship
+      quote: better comprehension and integration of information from several linked pages, and more goal-directed navigation,
+        on new online reading tasks (`immediate-performance`, `near-transfer`)
+  unaided_check:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - unaided_target_task
+    - assisted_practice
+    - strategy_quiz
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Judge progress on an unaided online task like the target, not on assisted practice or a strategy quiz.
+  sessions_budget:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - set
+    - not_set
+    source:
+      anchor: What would revise this model?
+      quote: The present evidence establishes no number of sessions, no link budget and no hand-over criterion for online
+        reading.
+  next_action:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - goal_entry
+    - page_record
+    - prompt
+    - none
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Build the supports into the course: a goal box that must be filled before links open, a notes panel beside the
+        reading, a prompt at each page change ("does this page answer your question?"), and a "review your notes and revise
+        your summary" step before the answer is submitted'
+entry:
+  all:
+  - slot: print_reading
+    in:
+    - adequate
+  - slot: online_expertise
+    in:
+    - novice
+  - slot: online_starting_response
+    in:
+    - drifts
+    - copies
+    - loses_question
+  - slot: reading_task
+    in:
+    - orienting
+    - finding_evidence
+    - synthesising
+constraints:
+  handover_credibility:
+    kind: normative
+    require:
+      slot: reading_task
+      in:
+      - orienting
+      - finding_evidence
+      - synthesising
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If the answer turns on whether a page is trustworthy, hand over to [Evaluating Sources](evaluating-sources.md).
+  target_check:
+    kind: normative
+    require:
+      slot: unaided_check
+      in:
+      - unaided_target_task
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Judge progress on an unaided online task like the target, not on assisted practice or a strategy quiz.
+actions:
+  check-print-and-online-start:
+    status: untested
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - print_reading
+      - online_starting_response
+      when: during
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: 'Watch: does the learner read the print text adequately, and online do they state a purpose, pick links, lose
+          the question, or copy?'
+    guard:
+      all:
+      - slot: print_reading
+        in:
+        - adequate
+        - weak
+      - slot: online_starting_response
+        in:
+        - goal_directed
+        - drifts
+        - copies
+        - loses_question
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Check print reading and the online starting response first (10 minutes, once).
+    next_observation: A short print passage with two comprehension questions and one short online task.
+  model-online-reading-moves:
+    status: untested
+    roles:
+    - instructional
+    observation:
+      reads:
+      - online_starting_response
+      - reading_task
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: say each decision aloud
+    guard:
+      all:
+      - slot: online_expertise
+        in:
+        - novice
+      - slot: link_environment
+        in:
+        - curated
+        - partially_open
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Model the moves by thinking aloud on real pages (8–10 minutes, first two sessions).
+    next_observation: One guided practice task on authentic linked texts with prompts and feedback.
+  use-goal-record-and-prompts:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - online_starting_response
+      - path_observer
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: the teacher or the software prompts at visible drift or stalls
+    guard:
+      all:
+      - slot: next_action
+        in:
+        - goal_entry
+        - page_record
+        - prompt
+      - slot: path_observer
+        in:
+        - teacher_or_software
+        - nobody
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Build the supports into the course: a goal box that must be filled before links open, a notes panel beside the
+        reading, a prompt at each page change ("does this page answer your question?"), and a "review your notes and revise
+        your summary" step before the answer is submitted'
+    evidence:
+    - claim: metacognitive-prompts-improve-learning
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: reading_task
+        in:
+        - finding_evidence
+        - synthesising
+    next_observation: The goal written, pages opened and in what order, the record kept, and what the learner did next.
+  limit-links-and-widen:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      all:
+      - slot: online_expertise
+        in:
+        - novice
+      - slot: link_environment
+        in:
+        - curated
+        - partially_open
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Limit the links, then widen them.
+    next_observation: A synthesis using two or more pages, with the learner's link choices recorded.
+  run-unaided-synthesis-check:
+    status: untested
+    roles:
+    - evidential
+    - instructional
+    observation:
+      reads:
+      - reading_task
+      - unaided_check
+      - target_outcome
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: End with one unaided task on a new topic.
+    guard:
+      all:
+      - slot: unaided_check
+        in:
+        - unaided_target_task
+      - slot: target_outcome
+        in:
+        - immediate-performance
+        - near-transfer
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move a learner on (to open-web tasks, or out of the sequence) when on two consecutive unaided tasks their synthesis
+        answers the goal questions from at least two relevant pages and their record shows a return to the goal after any
+        drift
+    next_observation: A new unaided online reading task and a synthesis that answers the goal questions from at least two
+      relevant pages.
+exits:
+  advance:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local progression decision, not evidence of lasting change.
+    records:
+    - unaided_check: unaided_target_task
+      target_outcome: near-transfer
+  continue_curated:
+    kind: continue
+    asserts_criterion: false
+    note: Keep a learner on the curated set while they lose the question or copy from one page.
+  hand_over:
+    kind: alternate_route
+    asserts_criterion: false
+    note: A credibility decision is handed to Evaluating Sources.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: on two consecutive unaided tasks their synthesis answers the goal questions from at least two relevant pages
+        and their record shows a return to the goal after any drift
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: keep a learner on the curated set while they lose the question or copy from one page
+  note: The arc, the minutes and the threshold are untested proposals.
+diagnoses:
+- observation: Opens many pages quickly, synthesis is thin
+  rivals:
+  - No goal held
+  - The pages are too hard to read so the learner skims for something easier
+  - The learner thinks the task is to collect, not to answer
+  discriminating: Ask the learner to state the question mid-task; give one of the pages in print and ask two questions on
+    it; show a model synthesis and ask what the task wants.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the learner to state the question mid-task; give one of the pages in print and ask two questions on it; show
+      a model synthesis and ask what the task wants.
+- observation: Record is full, synthesis does not join pages
+  rivals:
+  - Notes taken page by page with no linking
+  - The learner cannot see how pages relate
+  - The task did not ask for a relation
+  discriminating: Ask "how does page 3 relate to page 1?" orally; give a two-column record (what it says / how it connects)
+    and compare.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask "how does page 3 relate to page 1?" orally; give a two-column record (what it says / how it connects) and compare.
+- observation: Uses the moves when prompted, not without prompts
+  rivals:
+  - The routine is not yet the learner's
+  - Prompts are doing the monitoring
+  - The unaided task is harder or on a less familiar topic
+  discriminating: Give a matched unaided task on a familiar topic, then one with only the goal box; compare records.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a matched unaided task on a familiar topic, then one with only the goal box; compare records.
+gaps:
+- No claim in the wiki tests this relationship.
+- The present evidence establishes no number of sessions, no link budget and no hand-over criterion for online reading.
+- Whether the gain lasts (`delayed-retention`) or transfers to unlike tasks (`far-transfer`) is not settled by anything here.
+- The arc, the minutes and the threshold are untested proposals.
+- The budget numbers are untested proposals.
+briefs:
+- id: full-brief
+  label: 'Invented test case: a novice online reader with adequate print reading, a drifting start response, a curated environment,
+    and an unaided near-transfer check.'
+  values:
+    print_reading: adequate
+    online_expertise: novice
+    online_starting_response: drifts
+    link_environment: curated
+    path_observer: teacher_or_software
+    reading_task: synthesising
+    target_outcome: near-transfer
+    unaided_check: unaided_target_task
+    next_action: prompt
+  expect:
+    check-print-and-online-start: untested-default
+    model-online-reading-moves: untested-default
+    use-goal-record-and-prompts: extrapolated
+    limit-links-and-widen: untested-default
+    run-unaided-synthesis-check: untested-default
+- id: advanced-reader-brief
+  label: 'Invented opposing test case: an advanced online reader already keeps to a goal and joins pages on the check task.'
+  values:
+    print_reading: adequate
+    online_expertise: advanced
+    online_starting_response: goal_directed
+    link_environment: open_web
+    path_observer: nobody
+    reading_task: synthesising
+    target_outcome: far-transfer
+    unaided_check: unaided_target_task
+    next_action: none
+  expect:
+    check-print-and-online-start: untested-default
+    model-online-reading-moves: excluded
+    use-goal-record-and-prompts: excluded
+    limit-links-and-widen: excluded
+    run-unaided-synthesis-check: excluded
+- id: withheld-brief
+  label: Invented test case withholding the learner state, starting response, environment, task, outcome and check.
+  values: {}
+  expect:
+    check-print-and-online-start: elicit
+    model-online-reading-moves: elicit
+    use-goal-record-and-prompts: elicit
+    limit-links-and-widen: elicit
+    run-unaided-synthesis-check: elicit
+criterion:
+  match:
+  - reading_task
+  - unaided_check
+  - target_outcome
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: Judge progress on an unaided online task like the target

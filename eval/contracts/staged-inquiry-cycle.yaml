@@ -1,0 +1,485 @@
+# Contract view of patterns/staged-inquiry-cycle.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: staged-inquiry-cycle
+view: pattern/staged-inquiry-cycle
+role: operation
+revision: 4048582462a324665e7edf7991721ba96de8bf14
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling learners `novice` or `advanced`.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`)
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      state: unfilled
+      note: The page does not elicit a population_band value in its design brief.
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - metacognitive-strategy
+    - attitude-motivation
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: a `concept` to be built from evidence, an inquiry `skill` (posing questions, planning, drawing conclusions),
+        a `procedure` for a method, or engagement with a problem
+  inquiry_aim:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - concept
+    - inquiry-skill
+    - procedure
+    - engagement
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What the cycle is for: a `concept` to be built from evidence, an inquiry `skill` (posing questions, planning,
+        drawing conclusions), a `procedure` for a method, or engagement with a problem.'
+  data_source:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - learner-collected
+    - provided-real-data
+    source:
+      anchor: Sequence and conditional policy
+      quote: Where learners cannot collect data themselves, give them real data and say so; this is an untested substitution.
+  facilitator:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: how the teacher or facilitator is present
+  question_status:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - investigable
+    - not-investigable
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: revise questions that cannot be investigated with what is available
+  plan_status:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - linked-to-question
+    - no-link
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners cannot plan, or the plan has no link to the question
+  phase_time:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - sufficient
+    - insufficient
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: The lesson ran out of time before Analyze or Conclude
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - skill-performance
+    - immediate-performance
+    - delayed-retention
+    - far-transfer
+    - other
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'The observation that will show it: the questions learners write, the quality of a plan or hypothesis, the evidence-to-claim
+        link in a written conclusion, a new problem answered alone'
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` in the lesson or `delayed`)
+constraints:
+  investigable-question:
+    kind: normative
+    require:
+      slot: question_status
+      in:
+      - investigable
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the orienting problem leaves room for several investigable questions.
+  obtainable-evidence:
+    kind: normative
+    require:
+      slot: data_source
+      in:
+      - learner-collected
+      - provided-real-data
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to a lesson or short sequence in which learners can pose investigable questions and obtain
+        evidence.
+actions:
+  model-hypothesis-and-argument:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - expertise
+      - knowledge_type
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Learners are `novice` at inquiry and have not been shown a good hypothesis or argument
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: knowledge_type
+        in:
+        - concept
+        - complex-skill
+    source:
+      anchor: Fitting the design to a situation
+      quote: Show a worked model of a hypothesis and a claim with evidence before Formulate and Conclude, and keep teacher
+        control high through Explore
+    evidence:
+    - claim: video-modeling-improves-inquiry-products-training
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    next_observation: Check the quality of a new hypothesis and evidence-based claim.
+  support-far-transfer:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: inquiry_aim
+        in:
+        - concept
+      - slot: outcome
+        in:
+        - far-transfer
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use the cycle, and keep an explanation step after Conclude and an individual far-transfer question
+    evidence:
+    - claim: eysink-four-methods-inquiry-far-transfer-advantage
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - far-transfer
+    next_observation: Ask an individual far-transfer question after the explanation step.
+  formative-subskill-checks:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - inquiry_aim
+      - outcome
+      when: during
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: Observe each subskill separately (question, plan, conclusion) and add formative checks inside the cycle
+    guard:
+      all:
+      - slot: inquiry_aim
+        in:
+        - inquiry-skill
+      - slot: outcome
+        in:
+        - skill-performance
+    source:
+      anchor: Fitting the design to a situation
+      quote: Observe each subskill separately (question, plan, conclusion) and add formative checks inside the cycle
+    evidence:
+    - claim: facts-improve-inquiry-skills-teacher-centred
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    - claim: inquiry-skill-gains-largest-for-conclusions
+      marker: ~M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    next_observation: Record separate observations of the question, plan and conclusion.
+  add-orient-conclude-guidance:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: facilitator
+        in:
+        - absent
+    source:
+      anchor: Fitting the design to a situation
+      quote: Build prompts, models and checks into Orient and Conclude as well as the middle phases; do not assume learners
+        will supply them
+    evidence:
+    - claim: guidance-uneven-across-inquiry-phases
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+    next_observation: Check the learner's orientation and individual conclusion.
+  revise-question:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - question_status
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask what observation would answer each question; compare questions with what the problem scenario contained.
+    guard:
+      slot: question_status
+      in:
+      - not-investigable
+    source:
+      anchor: Sequence and conditional policy
+      quote: Revise the scenario or give a stem list and a few worked examples of investigable questions.
+    next_observation: Ask what observation would answer each question; compare questions with what the problem scenario contained.
+exits:
+  completed-cycle:
+    kind: continue
+    asserts_criterion: false
+    note: A completed cycle is not evidence that learners can do inquiry.
+  observed-conclusion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A new, related question answered alone at the stated horizon; a local observation, not a claim that the cycle caused
+      later learning.
+    records:
+    - outcome: skill-performance
+      timing: delayed
+  split-across-lessons:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Split across lessons rather than dropping Conclude silently.
+  time-exhausted:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: The lesson ran out of time before Analyze or Conclude; the unresolved observation is recorded.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The page says to preserve unknowns rather than labelling learners `novice` or `advanced`.
+loop:
+  budget_slot: phase_time
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Move to the next level only when the observations below show that the previous one worked.
+  - kind: budget-or-consent
+    source:
+      anchor: Sequence and conditional policy
+      quote: Shorten Formulate or Explore, supply part of the plan, or split across lessons.
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: Do not drop Conclude silently; learners then cannot be observed reasoning from evidence.
+  note: Across repeated cycles, change who controls what.
+diagnoses:
+- observation: Learners' questions are recall questions, or cannot be investigated with the available data or equipment
+  rivals:
+  - the problem scenario did not support investigable questions
+  - learners need a stem list or worked examples
+  - learners lack the relevant concept
+  discriminating: Ask what observation would answer each question; compare questions with what the problem scenario contained.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask what observation would answer each question; compare questions with what the problem scenario contained.
+- observation: Learners cannot plan, or the plan has no link to the question
+  rivals:
+  - the needed method was not taught
+  - the concept is missing
+  - learners need more planning support
+  discriminating: Ask each learner to say what they will measure and how that answers the question; check whether the needed
+    method was taught.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask each learner to say what they will measure and how that answers the question; check whether the needed method
+      was taught.
+- observation: Conclusions restate the question or go beyond the evidence
+  rivals:
+  - weak evidence-to-claim reasoning
+  - polished wording masks weak reasoning
+  - the learner lacks the concept
+  discriminating: Ask learners to point to the specific data supporting each claim.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask learners to point to the specific data supporting each claim.
+gaps:
+- No claim in this wiki gives a tested duration for any phase.
+- No claim in this wiki tests the full six-phase sequence, its phase times, the fading of teacher control, or the effect of
+  any phase on later learning.
+- The dose and fading policy are an untested design proposal.
+- The page does not state a threshold for deciding that a previous level worked.
+- No claim in this wiki gives a tested delayed-retention effect for completion of the cycle.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice secondary science learners pursue a concept in an online self-paced setting without
+    a facilitator, with a far-transfer outcome and investigable questions.'
+  values:
+    expertise: novice
+    setting: online-self-paced
+    facilitator: absent
+    knowledge_type: concept
+    inquiry_aim: concept
+    outcome: far-transfer
+    timing: delayed
+    question_status: investigable
+    plan_status: linked-to-question
+    data_source: provided-real-data
+    phase_time: sufficient
+  expect:
+    model-hypothesis-and-argument: extrapolated
+    support-far-transfer: evidence-supported-in-scope
+    formative-subskill-checks: excluded
+    add-orient-conclude-guidance: evidence-supported-in-scope
+    revise-question: excluded
+- id: advanced-skill-brief
+  label: 'Invented opposing test brief: advanced learners pursue an inquiry skill in a classroom with a facilitator, using
+    learner-collected data; a plan has no link to the question.'
+  values:
+    expertise: advanced
+    setting: classroom
+    facilitator: present
+    knowledge_type: complex-skill
+    inquiry_aim: inquiry-skill
+    outcome: skill-performance
+    timing: immediate
+    question_status: investigable
+    plan_status: no-link
+    data_source: learner-collected
+    phase_time: sufficient
+  expect:
+    model-hypothesis-and-argument: excluded
+    support-far-transfer: excluded
+    formative-subskill-checks: extrapolated
+    add-orient-conclude-guidance: excluded
+    revise-question: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, setting, facilitator, aim, outcome, data source, observations
+    and phase time.
+  values: {}
+  expect:
+    model-hypothesis-and-argument: elicit
+    support-far-transfer: elicit
+    formative-subskill-checks: elicit
+    add-orient-conclude-guidance: elicit
+    revise-question: elicit

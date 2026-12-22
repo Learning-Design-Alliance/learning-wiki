@@ -1,0 +1,489 @@
+# Contract view of patterns/spaced-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: spaced-learning
+view: pattern/spaced-learning
+role: operation
+revision: d4cfaa686f4a0e6c8d9d1e107d10205afaecfb5b
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  goal_task:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - item-recall
+    - meaningful-use
+    source:
+      state: assumption
+      note: The page asks the designer to define the intended capability and representative assessment task, but does not
+        state the domain values item-recall and meaningful-use; this projection names them as local decision parameters.
+  assessment_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Learner state, objective and valued goal
+      quote: the stated horizon
+  response_status:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - recalled
+    - missed
+    source:
+      anchor: Observation and adaptation
+      quote: Start with an unassisted sample of the target items, record item-level errors and the time since last exposure
+  gap:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - short
+    - long
+    source:
+      anchor: Observation and adaptation
+      quote: which one it is depends mostly on how long the gap was
+  feedback_available:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Fitting the design to a situation
+      quote: whether reviews can be recall attempts with feedback
+  schedule_arrangement:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - equal
+    - expanding
+    source:
+      anchor: Evidence-bounded expectation
+      quote: An equal schedule may be selected for practical reasons while this exact comparison remains unresolved
+  practice_amount:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - preserved
+    - increased
+    source:
+      anchor: Evidence-bounded expectation
+      quote: Retain total practice, corrective feedback, initial learning criterion, actual gaps and final-test horizon when
+        comparing schedules.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - lab
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      state: assumption
+      note: The page names educational situations such as a course, classroom, app or LMS, online-self-paced study, lab experiments
+        and workplace contexts, but does not define this complete setting domain; this projection uses the controlled values
+        as a contextual parameter.
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      state: assumption
+      note: The page mentions adults, undergraduates, preschool children, a middle-school language course and a post high
+        school precalculus course, but does not define or ask for population-band values; this projection names the controlled
+        values as a contextual parameter.
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - complex-skill
+    source:
+      anchor: Fitting the design to a situation
+      quote: The skill is a complex task or a motor skill rather than recall of items
+constraints:
+  preserve-comparison:
+    kind: normative
+    require:
+      all:
+      - slot: practice_amount
+        in:
+        - preserved
+    source:
+      anchor: Evidence-bounded expectation
+      quote: Retain total practice, corrective feedback, initial learning criterion, actual gaps and final-test horizon when
+        comparing schedules.
+  delayed-check:
+    kind: normative
+    require:
+      all:
+      - slot: assessment_horizon
+        in:
+        - delayed
+    source:
+      anchor: Observation and adaptation
+      quote: Use an unassisted check after the target delay.
+actions:
+  unassisted-sample:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - response_status
+      when: before
+      reactive: true
+      source:
+        anchor: Observation and adaptation
+        quote: Start with an unassisted sample of the target items, record item-level errors and the time since last exposure
+    guard:
+      all:
+      - slot: goal_task
+        in:
+        - item-recall
+      - slot: response_status
+        in:
+        - recalled
+        - missed
+    source:
+      anchor: Phases and elements
+      quote: Attempt the target items without help to yield a sample response.
+    next_observation: record item-level errors and the time since last exposure
+  spaced-retrieval-with-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - response_status
+      - assessment_horizon
+      - feedback_available
+      when: during
+      reactive: true
+      source:
+        anchor: Observation and adaptation
+        quote: If understood but inaccessible, use corrective feedback and another separated retrieval.
+    guard:
+      all:
+      - slot: assessment_horizon
+        in:
+        - delayed
+      - slot: feedback_available
+        in:
+        - true
+      - slot: practice_amount
+        in:
+        - preserved
+    source:
+      anchor: Fitting the design to a situation
+      quote: Make each review a recall attempt with corrective feedback rather than a reread, and space the quizzes rather
+        than giving them together.
+    evidence:
+    - claim: spaced-retrieval-improves-retention
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: assessment_horizon
+        in:
+        - delayed
+    - claim: retrieval-practice-improves-retention
+      marker: +S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: assessment_horizon
+        in:
+        - delayed
+    next_observation: retest after relearning and an interval instead of trusting fluent immediate recall
+  equal-gap-schedule:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: schedule_arrangement
+        in:
+        - equal
+      - slot: practice_amount
+        in:
+        - preserved
+    source:
+      anchor: Fitting the design to a situation
+      quote: Default to equal intervals for simplicity
+    next_observation: the delayed check, not the feeling, decide whether an item leaves the schedule
+  long-gap-dropout:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - response_status
+      - gap
+      when: after
+      reactive: true
+      source:
+        anchor: Observation and adaptation
+        quote: If the gap before that recall was long, the item may leave this session's practice and the time go to missed
+          items
+    guard:
+      all:
+      - slot: response_status
+        in:
+        - recalled
+      - slot: gap
+        in:
+        - long
+      - slot: population_band
+        in:
+        - postsecondary
+      - slot: knowledge_type
+        in:
+        - verbal-association
+    source:
+      anchor: Fitting the design to a situation
+      quote: Drop an item from the session's practice once it is recalled, but only where other items separate its repetitions
+        by a long gap; spend the saved trials on missed items.
+    evidence:
+    - claim: dropout-long-isi-similar-performance-fewer-trials
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    - claim: dropout-benefits-initially-incorrect-items
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    - claim: dropout-effectiveness-depends-on-interval
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: gap
+        in:
+        - long
+    next_observation: retest unassisted after relearning and an interval
+  short-gap-continue:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - response_status
+      - gap
+      when: after
+      reactive: true
+      source:
+        anchor: Observation and adaptation
+        quote: If the gap was short, keep practising it after a longer gap rather than dropping it.
+    guard:
+      all:
+      - slot: response_status
+        in:
+        - recalled
+      - slot: gap
+        in:
+        - short
+    source:
+      anchor: Fitting the design to a situation
+      quote: With short gaps, keep the item in practice.
+    evidence:
+    - claim: short-isi-dropout-lower-performance
+      marker: -W
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: gap
+        in:
+        - short
+    next_observation: keep practising it after a longer gap rather than dropping it
+exits:
+  delayed-check:
+    kind: continue
+    asserts_criterion: false
+    note: Use an unassisted check after the target delay.
+  retired-after-longest-gap:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: An item is retired from the schedule only when it is recalled unassisted after the longest gap planned for it.
+    records:
+    - response_status: recalled
+      gap: long
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: None alone proves learning.
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Observation and adaptation
+      quote: Maintain the delayed check rather than count fluency as retained learning; revise the schedule only after collecting
+        later evidence.
+  - kind: advance-with-gap
+    source:
+      anchor: Fitting the design to a situation
+      quote: Set longer gaps between first study and review for material needed later; review again closer to the date.
+  note: The page gives no general attempt or time limit for repeated review and checking.
+diagnoses:
+- observation: An item is not recalled
+  rivals:
+  - weak initial encoding
+  - loss of access across the gap
+  discriminating: Check comprehension/recognition with a cue and whether the learner can explain the association; retest unassisted
+    after relearning and an interval.
+  source:
+    anchor: Observation and adaptation
+    quote: Weak initial encoding and loss of access across the gap are different possibilities. Check comprehension/recognition
+      with a cue and whether the learner can explain the association; retest unassisted after relearning and an interval.
+- observation: Immediate recall is fluent
+  rivals:
+  - recent repetition
+  - durable retrieval
+  discriminating: Use an unassisted check after the target delay.
+  source:
+    anchor: Observation and adaptation
+    quote: Recent repetition and durable retrieval both predict this. Use an unassisted check after the target delay.
+- observation: The learner wants to skip reviews because the items feel known
+  rivals:
+  - feeling of knowing after recent exposure
+  - durable recall
+  discriminating: Compare the report with an unassisted check after a gap.
+  source:
+    anchor: Observation and adaptation
+    quote: Compare the report with an unassisted check after a gap; the observation table on the principle gives the item-rating
+      version of this row.
+gaps:
+- The page leaves the exact dose, calendar timing and criterion as local choices.
+- The page gives no general attempt or time limit for the review-and-check loop.
+- The page does not validate the proposed scheduling algorithm or its specific branches.
+- The page states that conversational use is not validated by a word-pair recall study.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: postsecondary verbal-association recall with a delayed assessment, preserved practice, feedback,
+    and a long gap after a correct recall.'
+  values:
+    goal_task: item-recall
+    assessment_horizon: delayed
+    response_status: recalled
+    gap: long
+    feedback_available: true
+    schedule_arrangement: equal
+    practice_amount: preserved
+    setting: classroom
+    population_band: postsecondary
+    knowledge_type: verbal-association
+  expect:
+    unassisted-sample: untested-default
+    spaced-retrieval-with-feedback: evidence-supported-in-scope
+    equal-gap-schedule: untested-default
+    long-gap-dropout: extrapolated
+    short-gap-continue: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: a short gap after a correct recall, with no feedback and an immediate assessment.'
+  values:
+    goal_task: item-recall
+    assessment_horizon: immediate
+    response_status: recalled
+    gap: short
+    feedback_available: false
+    schedule_arrangement: expanding
+    practice_amount: preserved
+    setting: lab
+    population_band: postsecondary
+    knowledge_type: verbal-association
+  expect:
+    unassisted-sample: refuse
+    spaced-retrieval-with-feedback: refuse
+    equal-gap-schedule: refuse
+    long-gap-dropout: refuse
+    short-gap-continue: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, target, gap, feedback, schedule, practice amount and assessment
+    horizon.
+  values: {}
+  expect:
+    unassisted-sample: elicit
+    spaced-retrieval-with-feedback: elicit
+    equal-gap-schedule: elicit
+    long-gap-dropout: elicit
+    short-gap-continue: elicit
+- id: no-feedback-brief
+  label: 'Invented test brief: a classroom review with a delayed assessment and preserved practice, but feedback cannot be
+    immediate.'
+  values:
+    goal_task: item-recall
+    assessment_horizon: delayed
+    response_status: missed
+    gap: long
+    feedback_available: false
+    schedule_arrangement: equal
+    practice_amount: preserved
+    setting: classroom
+    population_band: postsecondary
+    knowledge_type: verbal-association
+  expect:
+    unassisted-sample: untested-default
+    spaced-retrieval-with-feedback: excluded
+    equal-gap-schedule: untested-default
+    long-gap-dropout: excluded
+    short-gap-continue: excluded
+criterion:
+  match:
+  - goal_task
+  - assessment_horizon
+  - response_status
+  source:
+    anchor: Evidence-bounded expectation
+    quote: the gap and the criterion are local choices recorded with the design.

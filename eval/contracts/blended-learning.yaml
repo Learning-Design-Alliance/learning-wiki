@@ -1,0 +1,600 @@
+# Contract view of patterns/blended-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: blended-learning
+view: pattern/blended-learning
+role: operation
+revision: 6f0cbdd0a1ed163b78bde746fba82279bb8acfcc
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Prior knowledge of the content (`novice`, `intermediate`, `advanced`, `mixed`)
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: '`age` and `population_band`'
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - task-specific-response
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: a short task-specific response on the course's first topic
+  goal_knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - attitude-motivation
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the capability and its knowledge type (`verbal-association`, `concept`, `procedure`, `principle`, `complex-skill`,
+        `attitude-motivation`)
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - workplace-clinical
+    - online-self-paced
+    - online-instructor-led
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting of each part (`classroom` or `workplace-clinical` for in-person, `online-self-paced` or `online-instructor-led`
+        for online)
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: duration (`days-weeks`, `term-plus`)
+  online_share:
+    dimension: conditions
+    premise: choice
+    field: setting
+    local: true
+    domain:
+    - low
+    - medium
+    - high
+    - unknown
+    source:
+      anchor: Description and scope
+      quote: a course delivering roughly 30–80% of its content online
+  online_study_experience:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - little
+    - substantial
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: How well the learners study without a teacher
+  device_access:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - adequate
+    - limited
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: access to a device and connection
+  teacher_between_sessions:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - present
+    - absent
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: No teacher present between sessions, or a large group
+  representative_task:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - needs-live-observation
+    - needs-equipment-or-partner
+    - self-paced-exposure
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: which parts need equipment, a live partner, a teacher's observation or a safe practice space
+  comparison:
+    dimension: design-variable
+    premise: choice
+    field: comparison
+    local: true
+    domain:
+    - face-to-face
+    - fully-online
+    - nothing
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What the blend replaces: a face-to-face course, a fully online one, or nothing'
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - general-achievement
+    - skill-performance
+    - delayed-retention
+    - persistence
+    - learning-time
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Course assessment or examination (`general-achievement`), performance on the representative task (`skill-performance`),
+        `delayed-retention` if targeted, completion and withdrawal (`persistence`), time spent (`learning-time`)
+  participation:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - completed
+    - not-completed
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Record who completes the preparation before each session
+  application_check:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - passes
+    - fails
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Give a short in-session check on the online content before applying it
+constraints:
+  linked_modes:
+    kind: normative
+    require:
+      slot: online_share
+      in:
+      - low
+      - medium
+      - high
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check first that the online and in-person parts are linked
+actions:
+  assign_by_activity_need:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: representative_task
+        in:
+        - needs-live-observation
+        - needs-equipment-or-partner
+        - self-paced-exposure
+      - slot: online_share
+        in:
+        - low
+        - medium
+        - high
+    source:
+      anchor: Sequence and conditional policy
+      quote: Assign each activity to a mode by what it needs.
+    next_observation: Record the activity and the mode it was assigned to, with the reason.
+  link_regular_rhythm:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: duration
+        in:
+        - days-weeks
+        - term-plus
+        - mixed
+      - slot: online_share
+        in:
+        - low
+        - medium
+        - high
+    source:
+      anchor: Sequence and conditional policy
+      quote: Set a regular rhythm that links the modes.
+    next_observation: Record the online work that prepares for each in-person session and the online work that follows from
+      it.
+  active_in_person_practice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: goal_knowledge_type
+        in:
+        - procedure
+        - complex-skill
+      - slot: representative_task
+        in:
+        - needs-live-observation
+        - needs-equipment-or-partner
+    observation:
+      reads:
+      - representative_task
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Spend most of it on learners generating, explaining or applying with feedback rather than on repeating the
+          online exposition.
+    source:
+      anchor: Fitting the design to a situation
+      quote: Reserve most in-person time for learners carrying out the task with feedback, not for exposition; move the exposition
+        online.
+    evidence:
+    - claim: active-learning-improves-exam-performance
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - general-achievement
+    next_observation: Measure performance on the representative task and record what besides the mode changed.
+  support_online_self_regulation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+        - mixed
+      - slot: online_study_experience
+        in:
+        - little
+    source:
+      anchor: Sequence and conditional policy
+      quote: Support the online part's self-regulation.
+    evidence:
+    - claim: srl-interventions-moderate-effect-online-blended
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - general-achievement
+        - skill-performance
+    next_observation: Record planning prompts, self-monitoring checks, deadlines and the learner's completion.
+  monitor_online_participation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    guard:
+      all:
+      - slot: teacher_between_sessions
+        in:
+        - absent
+      - slot: setting
+        in:
+        - online-self-paced
+        - mixed
+    observation:
+      reads:
+      - participation
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Watch participation and withdrawal in the online part from week 1.
+    source:
+      anchor: Sequence and conditional policy
+      quote: Record who completes the preparation before each session, and contact non-starters early.
+    evidence:
+    - claim: online-continuing-education-persistence-lower-than-onground
+      marker: ~W
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - persistence
+    next_observation: Record completion and withdrawal in the online part and ask about time, access and purpose.
+  probe_online_application:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    guard:
+      all:
+      - slot: participation
+        in:
+        - completed
+      - slot: application_check
+        in:
+        - passes
+        - fails
+        - unknown
+    observation:
+      reads:
+      - participation
+      - application_check
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Learners do the online part but in-person performance is weak
+    source:
+      anchor: Sequence and conditional policy
+      quote: Give a short in-session check on the online content before applying it
+    next_observation: Record whether the check fails too or passes before application.
+  reobserve_course_horizon:
+    status: untested
+    roles:
+    - evidential
+    guard:
+      all:
+      - slot: outcome
+        in:
+        - general-achievement
+        - skill-performance
+        - delayed-retention
+        - persistence
+        - learning-time
+      - slot: learner_start
+        in:
+        - task-specific-response
+    observation:
+      reads:
+      - learner_start
+      - participation
+      when: after
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Reobserve at the course horizon.
+    source:
+      anchor: Sequence and conditional policy
+      quote: Measure the representative task and completion, and compare with the course's earlier version only after recording
+        what besides the mode changed
+    next_observation: Measure the representative task and completion at the course horizon.
+exits:
+  observed_at_horizon:
+    kind: continue
+    asserts_criterion: false
+    note: The page requires measurement at the course horizon; it does not establish a mastery threshold.
+  completion_gap:
+    kind: unknown
+    asserts_criterion: false
+    note: Completion and withdrawal are recorded, but the page does not state a stopping threshold.
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  budget_slot: duration
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Reobserve at the course horizon.
+  - kind: advance-with-gap
+    requires: record completion and performance at the next session
+    source:
+      anchor: Illustrative design instance and observation record
+      quote: completion and performance at the next session and at the unit's end
+  note: The page specifies repeated observation but does not state a general attempt limit.
+diagnoses:
+- observation: Many learners arrive at the in-person session without having done the online preparation
+  rivals:
+  - lack of time
+  - lack of access
+  - lack of purpose
+  discriminating: Check completion data by learner; ask about time, access and whether the session used the preparation last
+    time.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Low completion alone does not separate lack of time, lack of access and lack of purpose.
+- observation: Learners do the online part but in-person performance is weak
+  rivals:
+  - the online part is not teaching enough
+  - the gap is in application
+  - a missing prerequisite
+  discriminating: Give a short in-session check on the online content before applying it; compare learners who did and did
+    not complete it.
+  source:
+    anchor: Sequence and conditional policy
+    quote: If the check fails too, the online part is not teaching enough
+- observation: Some learners fall behind steadily in the online part
+  rivals:
+  - low self-regulation
+  - competing work
+  - access
+  - a missing prerequisite
+  discriminating: Look at when they log in and what they skip; ask how they plan their study.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Falling behind does not establish low self-regulation; competing work, access and a missing prerequisite each fit.
+- observation: The blended version scores no better than the face-to-face version it replaced
+  rivals:
+  - the blend added nothing
+  - time, materials, practice or feedback did not change
+  - the comparison is confounded
+  discriminating: Record whether time, materials, practice or feedback actually changed; compare sections that changed more
+    of them.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Read a null result as possibly a blend that added nothing before reading it as a failure of the pattern
+gaps:
+- 'No optimal online share: the page says it does not establish an optimal online share.'
+- 'No weekly quantity: the page says the earlier page gives no quantity.'
+- No general stopping threshold or attempt limit for the observation loop.
+- No evidence that a blend itself produces a gain with the same content, time and materials.
+- 'No individual forecast: the page says it does not establish a forecast for an individual learner.'
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a term-long adult-workplace course with self-paced online work, little online-study experience,
+    absent teacher between sessions, a complex skill needing live observation, persistence as the outcome, and linked modes.'
+  values:
+    expertise: novice
+    population_band: adult-workplace
+    learner_start: task-specific-response
+    goal_knowledge_type: complex-skill
+    setting: mixed
+    duration: term-plus
+    online_share: medium
+    online_study_experience: little
+    device_access: adequate
+    teacher_between_sessions: absent
+    representative_task: needs-live-observation
+    comparison: face-to-face
+    outcome: persistence
+    participation: not-completed
+    application_check: unknown
+  expect:
+    assign_by_activity_need: untested-default
+    link_regular_rhythm: untested-default
+    active_in_person_practice: extrapolated
+    support_online_self_regulation: extrapolated
+    monitor_online_participation: extrapolated
+    probe_online_application: excluded
+    reobserve_course_horizon: untested-default
+- id: complex-skill-brief
+  label: 'Invented opposing test brief: a postsecondary complex-skill course where the representative task needs equipment
+    or a live partner, the outcome is general achievement, and learners have substantial online-study experience.'
+  values:
+    expertise: intermediate
+    population_band: postsecondary
+    learner_start: task-specific-response
+    goal_knowledge_type: complex-skill
+    setting: mixed
+    duration: days-weeks
+    online_share: medium
+    online_study_experience: substantial
+    device_access: adequate
+    teacher_between_sessions: present
+    representative_task: needs-equipment-or-partner
+    comparison: fully-online
+    outcome: general-achievement
+    participation: completed
+    application_check: passes
+  expect:
+    assign_by_activity_need: untested-default
+    link_regular_rhythm: untested-default
+    active_in_person_practice: evidence-supported-in-scope
+    support_online_self_regulation: excluded
+    monitor_online_participation: excluded
+    probe_online_application: untested-default
+    reobserve_course_horizon: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the learner, goal, setting, duration, online share, comparison, outcome and observations.
+  values: {}
+  expect:
+    assign_by_activity_need: elicit
+    link_regular_rhythm: elicit
+    active_in_person_practice: elicit
+    support_online_self_regulation: elicit
+    monitor_online_participation: elicit
+    probe_online_application: elicit
+    reobserve_course_horizon: elicit
+- id: no-linked-modes-brief
+  label: Invented test brief where the online and in-person parts are not linked.
+  values:
+    expertise: novice
+    population_band: postsecondary
+    learner_start: task-specific-response
+    goal_knowledge_type: procedure
+    setting: mixed
+    duration: term-plus
+    online_share: medium
+    online_study_experience: little
+    device_access: adequate
+    teacher_between_sessions: present
+    representative_task: needs-equipment-or-partner
+    comparison: face-to-face
+    outcome: skill-performance
+    participation: completed
+    application_check: passes
+  expect:
+    assign_by_activity_need: untested-default
+    link_regular_rhythm: untested-default
+    active_in_person_practice: extrapolated
+    support_online_self_regulation: evidence-supported-in-scope
+    monitor_online_participation: excluded
+    probe_online_application: untested-default
+    reobserve_course_horizon: untested-default
+criterion:
+  match:
+  - outcome
+  - representative_task
+  source:
+    anchor: Sequence and conditional policy
+    quote: Measure the representative task and completion

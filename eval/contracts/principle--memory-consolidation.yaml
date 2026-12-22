@@ -1,0 +1,398 @@
+# Contract view of principles/memory-consolidation.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--memory-consolidation
+view: principle/memory-consolidation
+role: principle
+revision: 11ec48a988f0f7fdfcc5598dccdd9b1714680007
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_state:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: What the learner can already do with this material.
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Goal is a `procedure` or motor skill, not facts or vocabulary
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Name the horizon before planning the sessions.
+  check_assistance:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - unaided
+    - aided
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Write down when the learner must be able to do this unaided
+  later_encounters:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - multiple-sessions
+    - one-session
+    source:
+      anchor: Fitting the design to a situation
+      quote: How many later encounters the design controls.
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - can-perform-now
+    - cannot-perform-now
+    source:
+      anchor: Fitting the design to a situation
+      quote: A learner who cannot yet recall or use it needs first learning and short-gap returns; one who already can needs
+        only occasional spaced checks
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: A course with weekly sessions can schedule returns; a one-off workshop or a self-paced app with irregular use
+        cannot
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - delayed-retention
+    - immediate-performance
+    - near-transfer
+    - skill-performance
+    - conceptual-understanding
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Judge readiness on a delayed, unaided check, not on end-of-session fluency or confidence.
+entry:
+  all:
+  - slot: learner_start
+    in:
+    - can-perform-now
+  - slot: horizon
+    in:
+    - delayed
+  - slot: check_assistance
+    in:
+    - unaided
+constraints:
+  delayed-unaided-security:
+    kind: normative
+    require:
+      all:
+      - slot: horizon
+        in:
+        - delayed
+      - slot: check_assistance
+        in:
+        - unaided
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Judge readiness on a delayed, unaided check, not on end-of-session fluency or confidence.
+actions:
+  schedule-spaced-returns:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: later_encounters
+        in:
+        - multiple-sessions
+      - slot: outcome
+        in:
+        - delayed-retention
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Space the returns rather than massing them.
+    evidence:
+    - claim: spaced-practice-improves-retention
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    next_observation: A delayed unaided check after the planned returns.
+  open-with-unaided-recall:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_start
+      - check_assistance
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Open each later session with 5–10 minutes of unaided recall of earlier material.
+    guard:
+      all:
+      - slot: later_encounters
+        in:
+        - multiple-sessions
+      - slot: check_assistance
+        in:
+        - unaided
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Three to six short items drawn from the last session and from one or two sessions before it, answered without
+        notes, then corrected with the answer and a one-line reason.
+    evidence:
+    - claim: high-confidence-errors-improve-retention
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    next_observation: Record the unaided response and confidence, then correct the response.
+  measure-after-gap:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_start
+      - check_assistance
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: What can be observed is a response under stated conditions
+    guard:
+      all:
+      - slot: later_encounters
+        in:
+        - one-session
+      - slot: check_assistance
+        in:
+        - unaided
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: After a gap, measure before re-teaching.
+    evidence:
+    - claim: l2-fluency-gains-persist-weeks-without-practice
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    next_observation: A short unaided check after the break.
+  integrate-earlier-material:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      slot: knowledge_type
+      in:
+      - concept
+      - procedure
+      - principle
+      - complex-skill
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make later work need the earlier material.
+    next_observation: A later task that cannot be done without an idea from two or more units back.
+  ask-self-explanation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: learner_start
+        in:
+        - cannot-perform-now
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Ask for an explanation when the idea is first learned, but do not count on it to last.
+    evidence:
+    - claim: self-explanation-improves-conceptual-understanding
+      marker: ~S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - conceptual-understanding
+    next_observation: A delayed check paired with the explanation prompt's immediate response.
+exits:
+  secure-at-horizon:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: 'A delayed unaided check is passed. The page says: "The present evidence establishes no number of returns, no gap
+      for a particular learner and no release criterion."'
+  retention-unmeasured:
+    kind: unknown
+    asserts_criterion: false
+    note: Retention was not measured.
+  no-follow-up:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Hand over a short self-test sheet with dates on it.
+loop:
+  nontermination_possible: true
+  note: The page gives proposed return routines but no general stop rule for the consolidation sequence.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Judge readiness on a delayed, unaided check
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A learner who misses it twice returns to a re-explanation, not just another recall attempt.
+diagnoses:
+- observation: Correct and confident at the end of the session, wrong a week later
+  rivals:
+  - Short-lived access from recent exposure
+  - the idea was never well understood
+  - later material interfered
+  discriminating: 'Give a cued version and ask for an explanation: if they can explain it once cued, re-access is the problem;
+    if not, re-teach.'
+  source:
+    anchor: Observation, state and explanation
+    quote: 'Give a cued version and ask for an explanation: if they can explain it once cued, re-access is the problem; if
+      not, re-teach.'
+- observation: Correct on recall items, cannot use the idea in a later task
+  rivals:
+  - Item memory without the connection the task needs
+  - the later task's wording hides the cue
+  discriminating: Give the later task with the idea named and without it; ask how the two connect.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give the later task with the idea named and without it; ask how the two connect.
+- observation: Returns after a long gap and does better than expected
+  rivals:
+  - Little was lost
+  - outside practice the record missed
+  - the check is easier than the earlier one
+  discriminating: Ask what they did in the gap; compare matched items before and after.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask what they did in the gap; compare matched items before and after.
+gaps:
+- The page leaves no claim testing the whole relationship as a sequence that reactivates earlier material inside later work.
+- The present evidence establishes no number of returns.
+- The present evidence establishes no gap for a particular learner.
+- The present evidence establishes no release criterion.
+- The minutes and item counts are untested proposals.
+- The gap to choose for a given test delay is owned by Spaced Learning.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a learner can perform now, has weekly later sessions, and needs delayed unaided retention.'
+  values:
+    learner_start: can-perform-now
+    later_encounters: multiple-sessions
+    horizon: delayed
+    check_assistance: unaided
+    outcome: delayed-retention
+    knowledge_type: procedure
+    setting: classroom
+  expect:
+    schedule-spaced-returns: evidence-supported-in-scope
+    open-with-unaided-recall: evidence-supported-in-scope
+    measure-after-gap: excluded
+    integrate-earlier-material: untested-default
+    ask-self-explanation: excluded
+- id: immediate-fluency-brief
+  label: 'Invented opposing test brief: the learner is judged immediately with aids after one session.'
+  values:
+    learner_start: can-perform-now
+    later_encounters: one-session
+    horizon: immediate
+    check_assistance: aided
+    outcome: immediate-performance
+    knowledge_type: concept
+    setting: classroom
+  expect:
+    schedule-spaced-returns: refuse
+    open-with-unaided-recall: refuse
+    measure-after-gap: refuse
+    integrate-earlier-material: refuse
+    ask-self-explanation: refuse
+- id: withheld-brief
+  label: Invented test brief withholding learner state, horizon, assistance, encounters and outcome.
+  values: {}
+  expect:
+    schedule-spaced-returns: elicit
+    open-with-unaided-recall: elicit
+    measure-after-gap: elicit
+    integrate-earlier-material: elicit
+    ask-self-explanation: elicit
+criterion:
+  match:
+  - horizon
+  - check_assistance
+  - outcome
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: The whole design is judged at that point, not at the end of today's session.

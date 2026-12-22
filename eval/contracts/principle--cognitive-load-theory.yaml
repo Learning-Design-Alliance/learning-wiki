@@ -1,0 +1,468 @@
+# Contract view of principles/cognitive-load-theory.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--cognitive-load-theory
+view: principle/cognitive-load-theory
+role: principle
+revision: 8081cd0e8b71d7b39baf1c97360f55635f45a15b
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: For a learner who is a novice on the particular task
+  element_interactivity:
+    dimension: goal
+    premise: observation
+    field: element_interactivity
+    domain:
+    - low
+    - high
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: meets material high in element interactivity
+  pacing:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - system-paced
+    - learner-paced
+    source:
+      anchor: Fitting the design to a situation
+      quote: who sets the pace
+  presentation:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - integrated
+    - split
+    - narration-with-picture
+    - printed-text-with-picture
+    source:
+      anchor: Fitting the design to a situation
+      quote: Place each label or explanation on or next to the part it describes
+  support_level:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - full
+    - reduced
+    - none
+    source:
+      anchor: Fitting the design to a situation
+      quote: fade full examples as independent success holds
+  response_performance:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - success
+    - failure
+    - mixed
+    source:
+      anchor: Observation, state and explanation
+      quote: Accuracy, time, a rated mental effort and confidence are observations
+  goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - complex-skill
+    - principle
+    - '?'
+    source:
+      state: assumption
+      note: The page discusses the designer's representative task and criterion but does not define a knowledge-type variable
+        or specify these knowledge-type values; this projection names them as an assumption for distinguishing the page's
+        procedural and complex-task branches.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - near-transfer
+    - delayed-retention
+    - learning-time
+    - cognitive-load
+    - skill-performance
+    source:
+      anchor: Conditional relationship
+      quote: Which outcome changes (performance, effort, efficiency)
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: and at what horizon (immediate, delayed)
+  valued_goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - aligned
+    - divergent
+    - unknown
+    source:
+      anchor: Objective and learner-valued goal
+      quote: Ask what the learner wants to accomplish and why, separately from the designer's objective
+constraints:
+  preserve_target_processing:
+    kind: normative
+    require:
+      slot: valued_goal
+      in:
+      - aligned
+    source:
+      anchor: Fitting the design to a situation
+      quote: Before removing it, ask whether that processing is the target
+actions:
+  integrate-related-sources:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - presentation
+      - response_performance
+      when: before
+      reactive: false
+      source:
+        anchor: Observation, state and explanation
+        quote: Record a response under stated conditions
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: element_interactivity
+        in:
+        - high
+      - slot: presentation
+        in:
+        - split
+      - slot: valued_goal
+        in:
+        - aligned
+    source:
+      anchor: Fitting the design to a situation
+      quote: Place each label or explanation on or next to the part it describes
+    evidence:
+    - claim: cognitive-load-reduction-improves-learning
+      marker: +S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: presentation
+        in:
+        - split
+    - claim: split-attention-effect-degrades-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: presentation
+        in:
+        - split
+    next_observation: Record accuracy, time, a rated mental effort and confidence with the integrated presentation.
+  use-full-worked-examples:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: element_interactivity
+        in:
+        - high
+      - slot: goal
+        in:
+        - procedure
+        - complex-skill
+    source:
+      anchor: Fitting the design to a situation
+      quote: Open with a full worked example, not a problem
+    evidence:
+    - claim: worked-example-problem-sequences
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: expertise
+          in:
+          - novice
+        - slot: outcome
+          in:
+          - immediate-performance
+    - claim: lower-prior-knowledge-learners-score-higher-with-full-than-completion-worked-examples
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: Give a completion problem or an unsupported changed problem.
+  isolate-parts-before-whole:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: element_interactivity
+        in:
+        - high
+      - slot: goal
+        in:
+        - complex-skill
+        - procedure
+    source:
+      anchor: Fitting the design to a situation
+      quote: Teach the interacting parts separately first, then the whole task
+    evidence:
+    - claim: part-task-practice-reduces-load-for-novices
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: expertise
+          in:
+          - novice
+        - slot: element_interactivity
+          in:
+          - high
+    next_observation: Present the same whole task with the sources integrated, then with one interacting element pre-taught.
+  adapt-support-to-response:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - response_performance
+      - support_level
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: record which change restores performance and every support given
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+      - slot: element_interactivity
+        in:
+        - high
+      - slot: response_performance
+        in:
+        - failure
+        - success
+    source:
+      anchor: Observation, state and explanation
+      quote: These rows are proposals, untested with learners.
+    next_observation: If independent success holds, reduce support provisionally; if it fails, the guidance may still be needed.
+  remove-redundant-guidance:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: element_interactivity
+        in:
+        - high
+      - slot: support_level
+        in:
+        - full
+    source:
+      anchor: Fitting the design to a situation
+      quote: Remove explanatory text from diagrams and other guidance that repeats what they know
+    evidence:
+    - claim: expertise-reversal-effect
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: expertise
+        in:
+        - advanced
+    - claim: expertise-reversal-split-attention-redundancy-review
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: expertise
+        in:
+        - advanced
+    next_observation: Check with an unsupported task.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local performance or transfer criterion at the stated horizon; not a mastery certificate.
+    records:
+    - response_performance: success
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page describes response-dependent probes and support changes but gives no universal stop rule.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Observation, state and explanation
+      quote: If independent success holds, reduce support provisionally.
+  - kind: advance-with-gap
+    source:
+      anchor: Observation, state and explanation
+      quote: If it fails, the guidance may still be needed.
+diagnoses:
+- observation: Fails a complex task but succeeds on each component in isolation
+  rivals:
+  - Interacting elements exceed what the learner can coordinate
+  - A missing integrating relation
+  - A presentation that splits mutually referring sources
+  discriminating: Present the same whole task with the sources integrated, then with one interacting element pre-taught; record
+    which change restores performance and every support given.
+  source:
+    anchor: Observation, state and explanation
+    quote: Present the same whole task with the sources integrated, then with one interacting element pre-taught; record which
+      change restores performance and every support given.
+- observation: High rated effort and slow progress with full support
+  rivals:
+  - Material genuinely high in element interactivity for this learner
+  - Redundant support the learner must reconcile with what they already know
+  - The support itself adds processing
+  - Unfamiliar representation or language
+  discriminating: Offer the same task with the redundant support removed and compare accuracy and effort; probe the representation
+    separately.
+  source:
+    anchor: Observation, state and explanation
+    quote: Offer the same task with the redundant support removed (e.g. diagram without duplicating text) and compare accuracy
+      and effort; probe the representation separately.
+- observation: Learns well from full examples early, then slows or stops improving with them
+  rivals:
+  - Rising task-specific expertise making the guidance redundant
+  - Fatigue or loss of interest
+  - A plateau on the target relation
+  discriminating: Give a completion problem or an unsupported changed problem; if independent success holds, reduce support
+    provisionally.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a completion problem or an unsupported changed problem; if independent success holds, reduce support provisionally.
+gaps:
+- No threshold of expertise at which to remove support.
+- No universal ordering of techniques.
+- No stop rule for response-dependent support changes.
+- The page does not establish that reduced load causes the gains it accompanies.
+- The designer's criterion and permitted aids are not specified.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a task-specific novice meets high-element-interactivity procedural material presented with
+    split sources, with aligned learner and designer goals.'
+  values:
+    expertise: novice
+    element_interactivity: high
+    pacing: system-paced
+    presentation: split
+    support_level: full
+    response_performance: failure
+    goal: procedure
+    outcome: immediate-performance
+    horizon: immediate
+    valued_goal: aligned
+  expect:
+    integrate-related-sources: evidence-supported-in-scope
+    use-full-worked-examples: evidence-supported-in-scope
+    isolate-parts-before-whole: evidence-supported-in-scope
+    adapt-support-to-response: untested-default
+    remove-redundant-guidance: excluded
+- id: advanced-brief
+  label: 'Invented opposing test brief: an advanced learner on a high-element-interactivity procedure is receiving full explanatory
+    guidance.'
+  values:
+    expertise: advanced
+    element_interactivity: high
+    pacing: learner-paced
+    presentation: integrated
+    support_level: full
+    response_performance: success
+    goal: procedure
+    outcome: delayed-retention
+    horizon: delayed
+    valued_goal: aligned
+  expect:
+    integrate-related-sources: excluded
+    use-full-worked-examples: excluded
+    isolate-parts-before-whole: excluded
+    adapt-support-to-response: excluded
+    remove-redundant-guidance: evidence-supported-in-scope
+- id: withheld-brief
+  label: Invented test brief withholding expertise, element interactivity, presentation, support, goal and learner-valued
+    goal.
+  values: {}
+  expect:
+    integrate-related-sources: elicit
+    use-full-worked-examples: elicit
+    isolate-parts-before-whole: elicit
+    adapt-support-to-response: elicit
+    remove-redundant-guidance: elicit

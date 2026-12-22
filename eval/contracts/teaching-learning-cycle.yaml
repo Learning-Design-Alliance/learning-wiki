@@ -1,0 +1,504 @@
+# Contract view of patterns/teaching-learning-cycle.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: teaching-learning-cycle
+view: pattern/teaching-learning-cycle
+role: operation
+revision: 5f7d1c63bd661bb136abbddcfbf3e1fe9cc4a02b
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - unsupported-attempt
+    - no-attempt
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A short unsupported attempt at the target text before teaching is the cheapest observation.
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: novice learners in a second language
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace`)
+  target_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - skill
+    - procedure
+    - principle
+    - other
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The `skill` or `procedure` to be acquired
+  genre_purpose:
+    dimension: valued-goal
+    premise: constraint
+    field: valued_goal
+    local: true
+    domain:
+    - real-purpose-and-reader
+    - no-real-purpose-or-reader
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the genre has a real purpose and reader
+  target_defined:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - defined
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A request to "teach students to write reports" does not specify these inputs. Ask for them before prescribing
+        phase lengths or fading steps.
+  teacher_presence:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - live-teacher
+    - no-live-teacher
+    source:
+      anchor: Fitting the design to a situation
+      quote: what teacher presence the unit has
+  outcome_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` at the unit's end or `delayed`, on a new topic or purpose)
+  independent_observation:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - unsupported-new-text
+    - supported-text-only
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: an unsupported text written after the unit
+  fading_status:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - support-faded
+    - support-retained
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Proposed fading: first a plan or partly filled frame, then sentence starters on request only, then none.'
+entry:
+  all:
+  - slot: genre_purpose
+    in:
+    - real-purpose-and-reader
+  - slot: target_defined
+    in:
+    - defined
+constraints:
+  real-purpose-and-reader:
+    kind: normative
+    require:
+      slot: genre_purpose
+      in:
+      - real-purpose-and-reader
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the genre has a real purpose and reader, because without one there is no field to build and no criteria
+        to compare against.
+  defined-target:
+    kind: normative
+    require:
+      slot: target_defined
+      in:
+      - defined
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask for them before prescribing phase lengths or fading steps.
+actions:
+  explicit-modeling:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_start
+      when: before
+      reactive: true
+      source:
+        anchor: Description and scope
+        quote: Use them to gather observations of what learners can produce alone
+    guard:
+      all:
+      - slot: target_type
+        in:
+        - skill
+      - slot: expertise
+        in:
+        - novice
+      - slot: setting
+        in:
+        - classroom
+    source:
+      anchor: Fitting the design to a situation
+      quote: Name lexical and discourse features explicitly in phase 2 and keep a shared checklist
+    evidence:
+    - claim: explicit-task-based-outperform-implicit-self-study-classified-ads
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        all:
+        - slot: expertise
+          in:
+          - novice
+        - slot: setting
+          in:
+          - classroom
+    next_observation: Learners discuss the mentor texts but cannot name features
+  direct-explanation-of-language-features:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_start
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Analyse together how the stages of the text serve its purpose and which language choices recur.
+    guard:
+      all:
+      - slot: target_type
+        in:
+        - skill
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add direct explanation of those devices; do not rely on showing models alone
+    evidence:
+    - claim: coherence-devices-direct-instruction-advantage
+      marker: ~M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        all:
+        - slot: expertise
+          in:
+          - novice
+          - intermediate
+    next_observation: Score the text feature by feature against the checklist
+  live-joint-construction:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_start
+      - teacher_presence
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Learners propose wording, the teacher steers decisions, asks why a choice fits the purpose, and scribes or
+          edits on a visible surface.
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-instructor-led
+      - slot: teacher_presence
+        in:
+        - live-teacher
+    source:
+      anchor: Fitting the design to a situation
+      quote: Run joint construction live in the document with the teacher steering; consider AI feedback as a co-pilot, not
+        a replacement
+    evidence:
+    - claim: ai-mediated-feedback-valued-joint-construction-tlc
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        all:
+        - slot: setting
+          in:
+          - online-instructor-led
+    next_observation: Joint text is produced mostly by the teacher or a few voices
+  independent-construction-with-fading:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_start
+      - fading_status
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Compare drafts written with and without the frame or starters.
+    guard:
+      all:
+      - slot: independent_observation
+        in:
+        - unsupported-new-text
+      - slot: fading_status
+        in:
+        - support-faded
+    source:
+      anchor: Description and scope
+      quote: The phase dosing and fading schedule below are an **untested design proposal**.
+    next_observation: After the unit, reobserve with a new unsupported text on a new topic or purpose, scored against the
+      same criteria, at a stated horizon.
+  extend-field-building:
+    status: untested
+    roles:
+    - instructional
+    observation:
+      reads:
+      - learner_start
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask a few learners privately to state the purpose and reader in their own words.
+    guard:
+      slot: learner_start
+      in:
+      - unsupported-attempt
+    source:
+      anchor: Sequence and conditional policy
+      quote: Extend phase 1 with more content and examples of the text in use. Untested proposal.
+    next_observation: Ask a few learners privately to state the purpose and reader in their own words.
+  replace-joint-construction:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: teacher_presence
+        in:
+        - no-live-teacher
+    source:
+      anchor: Fitting the design to a situation
+      quote: Replace joint construction with an annotated, jointly built example and a checklist for self-comparison; check
+        independent texts with some form of feedback
+    next_observation: Check independent texts with some form of feedback.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: An unsupported text on a new topic or purpose, scored against the same criteria at the stated horizon. This is a
+      local criterion, not evidence that the cycle as a whole was tested.
+    records:
+    - independent_observation: unsupported-new-text
+      fading_status: support-faded
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue through the four phases and reobserve.
+  decline:
+    kind: decline
+    asserts_criterion: false
+    note: Decline when the genre has no real purpose and reader or the target is not defined.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page leaves the relevant starting observation, target, purpose, reader, teacher presence or horizon unknown.
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: After the unit, reobserve with a new unsupported text on a new topic or purpose, scored against the same criteria,
+        at a stated horizon.
+  - kind: advance-with-gap
+    requires: return to the joint stage for that part only
+    source:
+      anchor: Sequence and conditional policy
+      quote: Add targeted explicit teaching on the weak feature and return to the joint stage for that part only.
+  note: No general stop rule or fixed phase dose is established; the stated four to eight lessons and proposed phase doses
+    remain untested proposals.
+diagnoses:
+- observation: Independent texts copy a model's wording or structure
+  rivals:
+  - copying is masking a lack of transfer
+  - copying is sound for a fixed conventional form
+  - the objective is adaptation rather than reproducing a conventional form
+  discriminating: Change the purpose or audience and ask for a short new text.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Change the purpose or audience and ask for a short new text.
+- observation: Texts are good with scaffolds, poor once withdrawn
+  rivals:
+  - support was withdrawn too quickly
+  - the learner can perform only with the frame or starters
+  - the learner has not yet learned the target language features
+  discriminating: Compare drafts written with and without the frame or starters.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare drafts written with and without the frame or starters.
+- observation: Structure is right but language features are weak
+  rivals:
+  - the structural criteria were learned but language features were not
+  - the criteria or checklist were not sufficiently explicit
+  - the response is blocked by an access or language condition
+  discriminating: Score the text feature by feature against the checklist.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Score the text feature by feature against the checklist.
+gaps:
+- No claim in this wiki tests the cycle as a whole, or any single phase of it, against a comparison condition.
+- The phase dosing and fading schedule is an untested design proposal.
+- No claim here tests the whole cycle, the order of its phases, any phase length, or the speed of fading support.
+- The page does not state a universal cut score for the independent text.
+- The page does not state a general stop rule for repeating phases or fading support.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice learners in a classroom learning the skill of writing a conventional text with a real
+    purpose and reader, an unsupported new-text observation, and support faded.'
+  values:
+    learner_start: unsupported-attempt
+    expertise: novice
+    setting: classroom
+    target_type: skill
+    genre_purpose: real-purpose-and-reader
+    target_defined: defined
+    teacher_presence: live-teacher
+    outcome_horizon: delayed
+    independent_observation: unsupported-new-text
+    fading_status: support-faded
+  expect:
+    explicit-modeling: evidence-supported-in-scope
+    direct-explanation-of-language-features: evidence-supported-in-scope
+    live-joint-construction: excluded
+    independent-construction-with-fading: untested-default
+    extend-field-building: untested-default
+    replace-joint-construction: excluded
+- id: self-paced-brief
+  label: 'Invented opposing test brief: advanced learners in an online-self-paced setting with no live teacher, a defined
+    target and real reader, and support retained.'
+  values:
+    learner_start: unsupported-attempt
+    expertise: advanced
+    setting: online-self-paced
+    target_type: procedure
+    genre_purpose: real-purpose-and-reader
+    target_defined: defined
+    teacher_presence: no-live-teacher
+    outcome_horizon: immediate
+    independent_observation: supported-text-only
+    fading_status: support-retained
+  expect:
+    explicit-modeling: excluded
+    direct-explanation-of-language-features: excluded
+    live-joint-construction: excluded
+    independent-construction-with-fading: excluded
+    extend-field-building: untested-default
+    replace-joint-construction: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the learner start, expertise, setting, target, purpose, teacher presence, outcome
+    and fading status.
+  values: {}
+  expect:
+    explicit-modeling: elicit
+    direct-explanation-of-language-features: elicit
+    live-joint-construction: elicit
+    independent-construction-with-fading: elicit
+    extend-field-building: elicit
+    replace-joint-construction: elicit
+- id: no-purpose-brief
+  label: 'Invented opposing test brief: the target and instructional context are specified, but the genre has no real purpose
+    or reader.'
+  values:
+    learner_start: unsupported-attempt
+    expertise: novice
+    setting: classroom
+    target_type: skill
+    genre_purpose: no-real-purpose-or-reader
+    target_defined: defined
+    teacher_presence: live-teacher
+    outcome_horizon: immediate
+    independent_observation: unsupported-new-text
+    fading_status: support-faded
+  expect:
+    explicit-modeling: refuse
+    direct-explanation-of-language-features: refuse
+    live-joint-construction: refuse
+    independent-construction-with-fading: refuse
+    extend-field-building: refuse
+    replace-joint-construction: refuse
+criterion:
+  match:
+  - target_type
+  - outcome_horizon
+  - independent_observation
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: an unsupported text written after the unit, scored against criteria drawn from the modeled examples, and the horizon
+      (`immediate` at the unit's end or `delayed`, on a new topic or purpose).

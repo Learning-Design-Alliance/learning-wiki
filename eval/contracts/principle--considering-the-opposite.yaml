@@ -1,0 +1,567 @@
+# Contract view of principles/considering-the-opposite.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--considering-the-opposite
+view: principle/considering-the-opposite
+role: principle
+revision: 90b0b580e7dd92825015f9c2b6709e71ef2ad5de
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  position_formed:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - formed
+    - not-formed
+    source:
+      anchor: Conditional relationship
+      quote: after a learner has committed to a judgment
+  evidence_both_sides:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Conditional relationship
+      quote: that evidence bearing on both sides is available to them
+  alternative_capacity:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: the learner knows enough of the domain to produce a plausible alternative
+  task_structure:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    local: true
+    domain:
+    - open-judgment
+    - single-method-procedure
+    source:
+      anchor: Fitting the design to a situation
+      quote: An open diagnostic, predictive or interpretive judgment suits the move; a procedure with one correct method does
+        not
+  judgment_target:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - principle
+    - metacognitive-strategy
+    - complex-skill
+    source:
+      anchor: Conditional relationship
+      quote: The knowledge type is mainly `principle` (causal explanations, diagnoses, interpretations) and `metacognitive-strategy`
+        (checking one's own judgment)
+  outcome_target:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - assessment-accuracy
+    - conceptual-understanding
+    - immediate-performance
+    - near-transfer
+    source:
+      anchor: Conditional relationship
+      quote: the outcomes are the quality of the revised judgment, `assessment-accuracy` of the learner's confidence, and,
+        where the alternative was wrong, `conceptual-understanding` of why
+  evidence_directness:
+    dimension: assignment
+    premise: context
+    field: assignment
+    local: true
+    domain:
+    - direct
+    - indirect
+    source:
+      anchor: Evidence and qualifications
+      quote: No claim in the wiki tests a considering-the-opposite prompt against a generic warning or no prompt
+  conviction_status:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    local: true
+    domain:
+    - ordinary-judgment
+    - personal-conviction
+    source:
+      anchor: Fitting the design to a situation
+      quote: a personal or identity-linked conviction needs a different, more private design
+  time_budget:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - fixed
+    - open-ended
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: One alternative and a fixed time per judgment
+  prompt_support:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - supplied-alternative
+    - prompt-only
+    - none
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Supply the alternative when the learner cannot produce one
+  criterion_target:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - judgment-quality
+    - confidence-calibration
+    - counterargument
+    - conceptual-change
+    - unprompted-habit
+    source:
+      anchor: Fitting the design to a situation
+      quote: A better final judgment, better-calibrated confidence, a written counterargument, and a changed explanation of
+        a phenomenon are different targets with different checks
+entry:
+  all:
+  - slot: position_formed
+    in:
+    - formed
+  - slot: evidence_both_sides
+    in:
+    - available
+  - slot: task_structure
+    in:
+    - open-judgment
+  - slot: conviction_status
+    in:
+    - ordinary-judgment
+constraints:
+  position-required:
+    kind: normative
+    require:
+      slot: position_formed
+      in:
+      - formed
+    source:
+      anchor: Conditional relationship
+      quote: the move has nothing to act on otherwise
+  discriminating-evidence-required:
+    kind: normative
+    require:
+      slot: evidence_both_sides
+      in:
+      - available
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if no discriminating evidence is available, stop at step 3 and record the judgment as open rather than resolved
+  avoid-single-method-procedure:
+    kind: normative
+    require:
+      slot: task_structure
+      in:
+      - open-judgment
+    source:
+      anchor: Fitting the design to a situation
+      quote: a procedure with one correct method does not
+actions:
+  commit-with-confidence:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - position_formed
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Before any prompt, each learner records their judgment and how sure they are
+    guard:
+      all:
+      - slot: position_formed
+        in:
+        - formed
+      - slot: task_structure
+        in:
+        - open-judgment
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Commit first, in writing, with a confidence rating
+    next_observation: Record the learner's judgment and confidence rating before the opposite prompt.
+  prompt-specific-opposite:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - position_formed
+      - alternative_capacity
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Give two or three reasons the other diagnosis (prediction, reading) could be right
+    guard:
+      all:
+      - slot: position_formed
+        in:
+        - formed
+      - slot: task_structure
+        in:
+        - open-judgment
+      - slot: evidence_directness
+        in:
+        - indirect
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Ask for reasons for the opposite, not for open-mindedness
+    evidence:
+    - claim: considering-the-opposite-reduces-bias
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: evidence_directness
+        in:
+        - indirect
+    next_observation: Record whether the learner gives specific, plausible reasons for the opposite.
+  supply-alternative-and-compare:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - alternative_capacity
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: Supply a strong alternative and ask for its best case
+    guard:
+      all:
+      - slot: alternative_capacity
+        in:
+        - novice
+      - slot: prompt_support
+        in:
+        - supplied-alternative
+      - slot: task_structure
+        in:
+        - open-judgment
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Supply the alternative when the learner cannot produce one
+    evidence:
+    - claim: comparing-contrasting-cases-improves-learning
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: judgment_target
+        in:
+        - principle
+    - claim: misconceptions-interfere-with-new-learning
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: judgment_target
+        in:
+        - principle
+    next_observation: Record whether the learner can make the best case for the supplied alternative and compare it side by
+      side with their own.
+  check-evidence-and-decide-again:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - evidence_both_sides
+      - criterion_target
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: ask for a final judgment and a second confidence rating
+    guard:
+      all:
+      - slot: evidence_both_sides
+        in:
+        - available
+      - slot: position_formed
+        in:
+        - formed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Check the alternative against evidence, then decide again
+    next_observation: Record the final judgment, second confidence rating, and what changed or why it did not.
+  contrast-worked-methods:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: task_structure
+        in:
+        - single-method-procedure
+      - slot: position_formed
+        in:
+        - formed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Do not use the move; contrast two worked methods side by side and ask which suits which problem
+    evidence:
+    - claim: comparing-contrasting-cases-improves-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: judgment_target
+        in:
+        - principle
+    next_observation: Record which worked method the learner selects and which problem it suits.
+  bound-and-commit:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: time_budget
+        in:
+        - fixed
+      - slot: position_formed
+        in:
+        - formed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: One alternative and a fixed time per judgment
+    next_observation: Record the alternative considered and the judgment after the fixed time.
+  fade-prompt:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - prompt_support
+      - alternative_capacity
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: A learner moves on from supplied to self-generated alternatives once they give at least two domain-relevant
+          reasons for the alternative on two consecutive cases
+    guard:
+      all:
+      - slot: prompt_support
+        in:
+        - supplied-alternative
+        - prompt-only
+      - slot: alternative_capacity
+        in:
+        - intermediate
+        - advanced
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Plan the arc across sessions, and fade the prompt
+    next_observation: Record whether the learner gives at least two domain-relevant reasons on the next cases with less support.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The selected local target was observed on the stated task. It is not evidence of a debiased habit.
+    records:
+    - criterion_target: judgment-quality
+  open-judgment:
+    kind: unknown
+    asserts_criterion: false
+    note: The judgment remains open when no discriminating evidence is available.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use a different design for a personal or identity-linked conviction, or contrast worked methods for a single-method
+      procedure.
+  time_or_attempt_limit:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: Commit after the fixed time; the page does not establish a learning criterion for this exit.
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  budget_slot: time_budget
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Check the alternative against evidence, then decide again
+  - kind: budget-or-consent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: One alternative and a fixed time per judgment
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if no discriminating evidence is available, stop at step 3 and record the judgment as open rather than resolved
+diagnoses:
+- observation: Writes a weak or straw-man alternative
+  rivals:
+  - lacks the domain knowledge to build one
+  - protecting the first answer
+  - does not see why the task matters
+  discriminating: Supply a strong alternative and ask for its best case; if this produces good reasons, knowledge was the
+    gap. Ask what would have to be true for the alternative to be right.
+  source:
+    anchor: Observation, state and explanation
+    quote: Supply a strong alternative and ask for its best case; if this produces good reasons, knowledge was the gap. Ask
+      what would have to be true for the alternative to be right.
+- observation: Never changes the answer, high confidence throughout
+  rivals:
+  - answers were right
+  - anchoring
+  - the question touches a conviction
+  discriminating: Score the first judgments against outcomes; offer a low-stakes question of the same form.
+  source:
+    anchor: Observation, state and explanation
+    quote: Score the first judgments against outcomes; offer a low-stakes question of the same form.
+- observation: Confidence falls but accuracy does not change
+  rivals:
+  - calibration improved
+  - the prompt induced general doubt
+  discriminating: Track calibration across several judgments, not one.
+  source:
+    anchor: Observation, state and explanation
+    quote: Track calibration across several judgments, not one.
+gaps:
+- No claim in the wiki tests the relationship directly.
+- The present evidence establishes none of the better judgment, calibrated confidence, written counterargument, conceptual
+  change or unprompted habit claims for this move directly.
+- The present evidence sets no dose, no threshold and no number of sessions.
+- The thresholds in the arc are untested proposals.
+- No stop rule is given for repeated prompt-and-reobserve cycles beyond the fixed-time proposal.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an advanced learner makes an open diagnostic judgment, can name an alternative, has evidence
+    bearing on both sides, and seeks judgment quality.'
+  values:
+    position_formed: formed
+    evidence_both_sides: available
+    alternative_capacity: advanced
+    task_structure: open-judgment
+    judgment_target: principle
+    outcome_target: assessment-accuracy
+    evidence_directness: indirect
+    conviction_status: ordinary-judgment
+    time_budget: fixed
+    prompt_support: prompt-only
+    criterion_target: judgment-quality
+  expect:
+    commit-with-confidence: untested-default
+    prompt-specific-opposite: evidence-supported-in-scope
+    supply-alternative-and-compare: excluded
+    check-evidence-and-decide-again: untested-default
+    contrast-worked-methods: excluded
+    bound-and-commit: untested-default
+    fade-prompt: untested-default
+- id: procedure-opposing-brief
+  label: 'Invented opposing test brief: the task is a procedure with one correct method.'
+  values:
+    position_formed: formed
+    evidence_both_sides: available
+    alternative_capacity: intermediate
+    task_structure: single-method-procedure
+    judgment_target: complex-skill
+    outcome_target: immediate-performance
+    evidence_directness: indirect
+    conviction_status: ordinary-judgment
+    time_budget: fixed
+    prompt_support: prompt-only
+    criterion_target: judgment-quality
+  expect:
+    commit-with-confidence: refuse
+    prompt-specific-opposite: refuse
+    supply-alternative-and-compare: refuse
+    check-evidence-and-decide-again: refuse
+    contrast-worked-methods: refuse
+    bound-and-commit: refuse
+    fade-prompt: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner's position, alternative capacity, task structure, evidence, target and
+    time budget.
+  values: {}
+  expect:
+    commit-with-confidence: elicit
+    prompt-specific-opposite: elicit
+    supply-alternative-and-compare: elicit
+    check-evidence-and-decide-again: elicit
+    contrast-worked-methods: elicit
+    bound-and-commit: elicit
+    fade-prompt: elicit
+- id: no-evidence-brief
+  label: 'Invented test brief: the learner has formed an open judgment, but no discriminating evidence is available.'
+  values:
+    position_formed: formed
+    evidence_both_sides: unavailable
+    alternative_capacity: advanced
+    task_structure: open-judgment
+    judgment_target: principle
+    outcome_target: assessment-accuracy
+    evidence_directness: indirect
+    conviction_status: ordinary-judgment
+    time_budget: fixed
+    prompt_support: prompt-only
+    criterion_target: judgment-quality
+  expect:
+    commit-with-confidence: refuse
+    prompt-specific-opposite: refuse
+    supply-alternative-and-compare: refuse
+    check-evidence-and-decide-again: refuse
+    contrast-worked-methods: refuse
+    bound-and-commit: refuse
+    fade-prompt: refuse
+criterion:
+  match:
+  - judgment_target
+  - outcome_target
+  - criterion_target
+  source:
+    anchor: Fitting the design to a situation
+    quote: A better final judgment, better-calibrated confidence, a written counterargument, and a changed explanation of
+      a phenomenon are different targets with different checks

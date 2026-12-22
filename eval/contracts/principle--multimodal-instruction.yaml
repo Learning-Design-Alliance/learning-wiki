@@ -1,0 +1,480 @@
+# Contract view of principles/multimodal-instruction.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--multimodal-instruction
+view: principle/multimodal-instruction
+role: principle
+revision: d5f21de89d3298a5146a1d4ed341f6b81960873d
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` on this content and unfamiliar with its representations; or `advanced`
+  goal_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: The goal is a `principle` or `concept` in a mathematical or physical domain
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    - conceptual-understanding
+    source:
+      anchor: Conditional relationship
+      quote: The outcome is a task that needs the relation, measured soon after instruction (`immediate-performance`).
+  pacing:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - system-paced
+    - learner-paced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Pacing. Who controls the flow decides whether to speak or write words beside a visual.
+  access:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - accessible
+    - barrier-present
+    source:
+      anchor: Fitting the design to a situation
+      quote: Access to each mode. Language proficiency, hearing, vision and the device all limit which modes carry meaning
+        for this learner.
+  representational_competence:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - can-read-first
+    - cannot-read-first
+    source:
+      anchor: Fitting the design to a situation
+      quote: Can these learners already read a graph (or diagram, or schematic) of this kind and say what it shows, unaided?
+  redundancy:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - complementary
+    - duplicative
+    source:
+      anchor: Conditional relationship
+      quote: whether two modes carry the same words and compete for the same channel
+  translation_prompt:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - included
+    - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Have learners translate between representations at least once per new idea.
+  representative_task:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - relation-required
+    - term-recall
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Judge the design on a task that needs the relation
+  objective_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Objective and learner-valued goal
+      quote: Choose a representative task, criterion, permitted aids (may the diagram or transcript be consulted?) and horizon.
+entry:
+  all:
+  - slot: representative_task
+    in:
+    - relation-required
+  - slot: access
+    in:
+    - accessible
+constraints:
+  content_task_fit:
+    kind: normative
+    require:
+      all:
+      - slot: representative_task
+        in:
+        - relation-required
+      - slot: access
+        in:
+        - accessible
+    source:
+      anchor: Conditional relationship
+      quote: It is a relationship about the content and the task, not about a learner's style.
+  no_style_matching:
+    kind: normative
+    require:
+      slot: representational_competence
+      in:
+      - can-read-first
+      - cannot-read-first
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Choose modes from the content and the task, not from learner type.
+actions:
+  coordinated-modes-with-translation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - representational_competence
+      - translation_prompt
+      - representative_task
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: Reading a value off a graph, explaining what a diagram shows, translating between representations and using
+          the idea in a new task are different performances.
+    guard:
+      all:
+      - slot: representational_competence
+        in:
+        - can-read-first
+      - slot: translation_prompt
+        in:
+        - included
+      - slot: redundancy
+        in:
+        - complementary
+      - slot: representative_task
+        in:
+        - relation-required
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Have learners translate between representations at least once per new idea.
+    evidence:
+    - claim: multiple-representations-improve-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: goal_type
+          in:
+          - concept
+          - principle
+        - slot: outcome
+          in:
+          - immediate-performance
+    next_observation: Ask the learner to translate one element and then use the idea in a new task.
+  teach-first-representation:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: representational_competence
+        in:
+        - cannot-read-first
+      - slot: expertise
+        in:
+        - novice
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If learners cannot read the first representation, teach how to read it before adding another.
+    next_observation: Ask whether the learner can read the first representation and say what it shows, unaided.
+  narrate-system-paced-visual:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - pacing
+      - redundancy
+      when: during
+      reactive: false
+      source:
+        anchor: Observation, state and explanation
+        quote: 'Record what the learner did with each representation under stated conditions: which modes they had, who controlled
+          pacing, whether text could be re-read, and what they were asked to produce.'
+    guard:
+      all:
+      - slot: pacing
+        in:
+        - system-paced
+      - slot: redundancy
+        in:
+        - complementary
+    source:
+      anchor: Fitting the design to a situation
+      quote: Narrate the explanation over the animation. Keep only labels and key terms on screen. Avoid full-sentence duplicate
+        text.
+    evidence:
+    - claim: modality-effect-narration-over-text
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: pacing
+        in:
+        - system-paced
+    - claim: redundancy-principle
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: redundancy
+        in:
+        - complementary
+    next_observation: Compare the explanation produced under system pacing with the relevant words carried by narration and
+      key terms on screen.
+  preserve-text-for-l2:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: access
+        in:
+        - barrier-present
+      - slot: pacing
+        in:
+        - system-paced
+        - learner-paced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep the text available alongside narration and video rather than removing it as redundant.
+    evidence:
+    - claim: video-narration-text-improves-immediate-macs-comprehension
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: objective_horizon
+          in:
+          - immediate
+        - slot: outcome
+          in:
+          - immediate-performance
+    next_observation: Monitor comprehension of the words alone and compare the learner's explanation afterwards.
+  single-efficient-representation:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: representational_competence
+        in:
+        - can-read-first
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Advanced: cut to the most efficient representation, drop duplicating modes, and use translation tasks for checking
+        rather than teaching.'
+    next_observation: Use a translation task for checking and record whether a single representation suffices.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner completed a relation-required task at the objective horizon. This is a local criterion, not a general
+      claim about retention or transfer.
+    records:
+    - representative_task: relation-required
+      outcome: immediate-performance
+  revise_access_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Change the access route rather than adding modes.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page says to compare, re-probe and record what remains unresolved, but gives no attempt or time limit.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: What would revise this model?
+      quote: show no advantage of coordinated multiple modes with translation prompts over a single well-designed mode under
+        defensible comparisons
+  - kind: advance-with-gap
+    source:
+      anchor: Observation, state and explanation
+      quote: Record what remains unresolved.
+diagnoses:
+- observation: Can work with each representation alone but cannot connect them
+  rivals:
+  - Low representational competence
+  - The representations were never explicitly mapped
+  - Too many representations at once
+  discriminating: Ask the learner to translate one element; give one mapping prompt and re-probe; remove one representation
+    and see if the link appears.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the learner to translate one element (point to it, sketch it); give one mapping prompt and re-probe; remove
+      one representation and see if the link appears.
+- observation: Reports high effort and does no better with the added modes
+  rivals:
+  - Duplicated words competing with the visual
+  - An added mode carries nothing new
+  - System pacing too fast
+  discriminating: Remove one mode at a time (duplicate text first) and compare the explanation produced and the reported effort;
+    vary one feature only.
+  source:
+    anchor: Observation, state and explanation
+    quote: Remove one mode at a time (duplicate text first) and compare the explanation produced and the reported effort;
+      vary one feature only.
+- observation: Says "I'm a visual learner" and asks for video instead of text
+  rivals:
+  - A stable preference with no learning consequence
+  - A real access need
+  - Earlier text materials were poorly designed
+  discriminating: Give the same content in both forms and compare what the learner can explain afterwards; check whether reading
+    the words alone, in an accessible form, is the barrier.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give the same content in both forms and compare what the learner can explain afterwards; check whether reading
+      the words alone, in an accessible form, is the barrier.
+gaps:
+- The page does not establish an optimal number of modes.
+- The page does not establish a best mode for any learner.
+- The page gives no attempt or time limit for the comparison and re-probe loop.
+- The page says the immediate outcome is separate from delayed retention and near-transfer, and nothing here tests those outcomes.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice learners can read the first representation, the modes are complementary, translation
+    is prompted, the task requires the relation, and the target is immediate performance.'
+  values:
+    expertise: novice
+    goal_type: concept
+    outcome: immediate-performance
+    pacing: system-paced
+    access: accessible
+    representational_competence: can-read-first
+    redundancy: complementary
+    translation_prompt: included
+    representative_task: relation-required
+    objective_horizon: immediate
+  expect:
+    coordinated-modes-with-translation: extrapolated
+    teach-first-representation: excluded
+    narrate-system-paced-visual: evidence-supported-in-scope
+    preserve-text-for-l2: excluded
+    single-efficient-representation: excluded
+- id: style-matching-brief
+  label: 'Invented opposing test brief: an advanced learner requests a visual mode because of a self-reported learning style,
+    while the task and content do not establish a style-based need.'
+  values:
+    expertise: advanced
+    goal_type: concept
+    outcome: immediate-performance
+    pacing: learner-paced
+    access: accessible
+    representational_competence: can-read-first
+    redundancy: duplicative
+    translation_prompt: absent
+    representative_task: relation-required
+    objective_horizon: immediate
+  expect:
+    coordinated-modes-with-translation: excluded
+    teach-first-representation: excluded
+    narrate-system-paced-visual: excluded
+    preserve-text-for-l2: excluded
+    single-efficient-representation: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, goal, outcome, pacing, access, representation competence, redundancy,
+    translation prompt and task.
+  values: {}
+  expect:
+    coordinated-modes-with-translation: elicit
+    teach-first-representation: elicit
+    narrate-system-paced-visual: elicit
+    preserve-text-for-l2: elicit
+    single-efficient-representation: elicit
+- id: access-brief
+  label: 'Invented opposing test brief: a second-language learner has an access barrier, needs immediate performance, and
+    receives narration with text and video.'
+  values:
+    expertise: intermediate
+    goal_type: concept
+    outcome: immediate-performance
+    pacing: learner-paced
+    access: barrier-present
+    representational_competence: can-read-first
+    redundancy: duplicative
+    translation_prompt: included
+    representative_task: relation-required
+    objective_horizon: immediate
+  expect:
+    coordinated-modes-with-translation: refuse
+    teach-first-representation: refuse
+    narrate-system-paced-visual: refuse
+    preserve-text-for-l2: refuse
+    single-efficient-representation: refuse
+criterion:
+  match:
+  - representative_task
+  - objective_horizon
+  - outcome
+  values:
+    representative_task:
+    - relation-required
+    outcome:
+    - immediate-performance
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: Judge the design on a task that needs the relation, in the mode the objective needs, at the horizon the objective
+      sets.

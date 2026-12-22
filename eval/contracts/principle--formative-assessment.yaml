@@ -1,0 +1,472 @@
+# Contract view of principles/formative-assessment.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--formative-assessment
+view: principle/formative-assessment
+role: principle
+revision: 2fa1b55de7fb25b31c259aa0ec7ced24dab55fd5
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  target_defined:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - defined
+    - missing
+    source:
+      anchor: Learner state, objective and valued goal
+      quote: Define the intended capability, a representative assessment task and scoring instrument, the criterion chosen
+        for this design, and the assessment horizon.
+  next_action_available:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - 'yes'
+    - 'no'
+    source:
+      anchor: Observation and adaptation
+      quote: a checkpoint without a usable next action is not this pattern
+  decision_defined:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - defined
+    - missing
+    source:
+      anchor: Fitting the design to a situation
+      quote: what decision each check is meant to inform
+  feedback_follows:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - 'yes'
+    - 'no'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add information about the task and how to improve it to what goes back to the learner; a verdict or praise alone
+        carries little
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    source:
+      state: assumption
+      note: The page records intended capabilities, target tasks and representations, but does not explicitly define a knowledge-type
+        variable with these controlled values.
+  reader:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - teacher
+    - learner
+    - peers
+    - software
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'who will read the evidence: the teacher, the learner, peers or software'
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      state: assumption
+      note: The page distinguishes an assessment horizon and later checks, but does not explicitly define the controlled outcome-timing
+        values immediate and delayed.
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: School classes (`pre-k-12`)
+  class_size:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - large
+    - small
+    source:
+      anchor: Fitting the design to a situation
+      quote: A large class with one teacher, and written work
+constraints:
+  usable-next-action:
+    kind: normative
+    require:
+      slot: next_action_available
+      in:
+      - 'yes'
+    source:
+      anchor: Observation and adaptation
+      quote: a checkpoint without a usable next action is not this pattern
+actions:
+  run-elicit-interpret-adjust-cycle:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - target_defined
+      - decision_defined
+      - next_action_available
+      when: during
+      reactive: true
+      source:
+        anchor: Observation and adaptation
+        quote: Elicit an unassisted explanation or application aligned with the intended capability, plus the learner's reasoning
+          and confidence.
+    guard:
+      all:
+      - slot: target_defined
+        in:
+        - defined
+      - slot: decision_defined
+        in:
+        - defined
+      - slot: next_action_available
+        in:
+        - 'yes'
+    source:
+      anchor: Conditional relationship
+      quote: When an aligned response supplies interpretable evidence and is used to select a relevant next action, assessment
+        can support a learning transition
+    next_observation: response at the stated horizon
+  achievement-cycle-for-school-classes:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: population_band
+        in:
+        - pre-k-12
+      - slot: decision_defined
+        in:
+        - defined
+    source:
+      anchor: Fitting the design to a situation
+      quote: Run the elicit–interpret–adjust cycle within or between units, not only at the end of a course, and plan for
+        a small gain
+    evidence:
+    - claim: assessment-for-learning-improves-achievement
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: achievement on unit tests
+  add-informative-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - feedback_follows
+      - reader
+      when: after
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: Add information about the task and how to improve it to what goes back to the learner
+    guard:
+      all:
+      - slot: feedback_follows
+        in:
+        - 'yes'
+      - slot: reader
+        in:
+        - teacher
+        - learner
+        - peers
+        - software
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add information about the task and how to improve it to what goes back to the learner; a verdict or praise alone
+        carries little
+    evidence:
+    - claim: feedback-improves-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: feedback_follows
+        in:
+        - 'yes'
+    - claim: feedback-most-effective-at-task-and-process-levels
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: reader
+        in:
+        - teacher
+        - learner
+        - peers
+        - software
+    next_observation: a subsequent response showing whether the learner used the information
+  contingent-scaffolding:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - class_size
+      when: after
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: 'Adjust the help after each response: less after success, more after failure, rather than a fixed level of
+          support'
+    guard:
+      all:
+      - slot: class_size
+        in:
+        - small
+      - slot: next_action_available
+        in:
+        - 'yes'
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Adjust the help after each response: less after success, more after failure, rather than a fixed level of support'
+    evidence:
+    - claim: contingent-scaffolding-improves-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: class_size
+        in:
+        - small
+    next_observation: the learner's next response after the adjusted help
+  trained-self-assessment:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      slot: reader
+      in:
+      - learner
+    source:
+      anchor: Fitting the design to a situation
+      quote: show a worked model of self-assessment before relying on it
+    evidence:
+    - claim: self-assessment-improves-self-regulated-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: reader
+        in:
+        - learner
+    - claim: self-assessment-accuracy-is-low-without-training
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: reader
+        in:
+        - learner
+    next_observation: a short aligned task paired with the learner's rating
+  private-low-stakes-channel:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      slot: reader
+      in:
+      - teacher
+      - software
+    source:
+      anchor: Fitting the design to a situation
+      quote: Offer a private, low-stakes response channel and compare its answers with the public ones before deciding what
+        the silence means
+    next_observation: a private response compared with the public response
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A response at the stated horizon that matches the locally chosen criterion. None alone proves learning.
+    records:
+    - target_defined: defined
+      decision_defined: defined
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page specifies a repeated response-and-adjust model but gives no general attempt or time limit.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Learner state, objective and valued goal
+      quote: how to check later independent performance
+  - kind: advance-with-gap
+    source:
+      anchor: Conditional relationship
+      quote: the response does not directly reveal the underlying state
+diagnoses:
+- observation: An explanation omits an important relation
+  rivals:
+  - a conceptual misconception
+  - an expression/language barrier
+  discriminating: Compare two cases varying one relevant quantity, ask for a prediction and justification, and allow a diagram
+    or accessible oral response.
+  source:
+    anchor: Observation and adaptation
+    quote: Compare two cases varying one relevant quantity, ask for a prediction and justification, and allow a diagram or
+      accessible oral response.
+- observation: A revised answer becomes correct
+  rivals:
+  - answer copying
+  - revised understanding
+  discriminating: Ask for a new unassisted case and justification, then repeat at the intended delay.
+  source:
+    anchor: Observation and adaptation
+    quote: Ask for a new unassisted case and justification, then repeat at the intended delay.
+- observation: A learner stays silent or guesses
+  rivals:
+  - uncertainty about the concept
+  - evaluative threat/disengagement
+  discriminating: Ask privately about purpose and constraints and compare a low-stakes accessible attempt with the original
+    response.
+  source:
+    anchor: Observation and adaptation
+    quote: Ask privately about purpose and constraints and compare a low-stakes accessible attempt with the original response.
+gaps:
+- No general attempt or time limit for the repeated response-and-adjust loop.
+- Criteria are local decisions, not universal mastery thresholds.
+- The page does not establish the optimality of the local examples.
+- The page cannot forecast this learner's response, distinguish these diagnostic branches or establish next-week transfer.
+- The exact dose is left to elicitation when the brief only asks for better learning.
+- The page does not explicitly define a knowledge-type variable with the controlled values used here.
+- The page does not explicitly define the controlled outcome-timing values immediate and delayed.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a defined school-course target with a usable next action, a teacher reader, feedback, and a
+    small-class setting.'
+  values:
+    target_defined: defined
+    decision_defined: defined
+    next_action_available: 'yes'
+    feedback_follows: 'yes'
+    knowledge_type: procedure
+    reader: teacher
+    timing: delayed
+    population_band: pre-k-12
+    class_size: small
+  expect:
+    run-elicit-interpret-adjust-cycle: untested-default
+    achievement-cycle-for-school-classes: evidence-supported-in-scope
+    add-informative-feedback: evidence-supported-in-scope
+    contingent-scaffolding: extrapolated
+    trained-self-assessment: excluded
+    private-low-stakes-channel: untested-default
+- id: no-feedback-brief
+  label: 'Invented opposing test brief: a postsecondary course with no feedback following checks and software reading the
+    evidence.'
+  values:
+    target_defined: defined
+    decision_defined: defined
+    next_action_available: 'yes'
+    feedback_follows: 'no'
+    knowledge_type: concept
+    reader: software
+    timing: immediate
+    population_band: postsecondary
+    class_size: large
+  expect:
+    run-elicit-interpret-adjust-cycle: untested-default
+    achievement-cycle-for-school-classes: excluded
+    add-informative-feedback: excluded
+    contingent-scaffolding: excluded
+    trained-self-assessment: excluded
+    private-low-stakes-channel: untested-default
+- id: no-next-action-brief
+  label: 'Invented opposing test brief: the target is defined but the checkpoint has no usable next action.'
+  values:
+    target_defined: defined
+    decision_defined: defined
+    next_action_available: 'no'
+    feedback_follows: 'yes'
+    knowledge_type: procedure
+    reader: teacher
+    timing: delayed
+    population_band: pre-k-12
+    class_size: small
+  expect:
+    run-elicit-interpret-adjust-cycle: refuse
+    achievement-cycle-for-school-classes: refuse
+    add-informative-feedback: refuse
+    contingent-scaffolding: refuse
+    trained-self-assessment: refuse
+    private-low-stakes-channel: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the target, decision, next action, feedback, reader, timing, population and class
+    size.
+  values: {}
+  expect:
+    run-elicit-interpret-adjust-cycle: elicit
+    achievement-cycle-for-school-classes: elicit
+    add-informative-feedback: elicit
+    contingent-scaffolding: elicit
+    trained-self-assessment: elicit
+    private-low-stakes-channel: elicit
+criterion:
+  match:
+  - target
+  - horizon
+  - response
+  source:
+    anchor: Learner state, objective and valued goal
+    quote: Define the intended capability, a representative assessment task and scoring instrument, the criterion chosen for
+      this design, and the assessment horizon.

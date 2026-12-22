@@ -1,0 +1,478 @@
+# Contract view of principles/productive-usage-guaranteed-by-design.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--productive-usage-guaranteed-by-design
+view: principle/productive-usage-guaranteed-by-design
+role: principle
+revision: 326667fc6afca7c65585731e07bcd1abdfe355f1
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  productive_use_defined:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - defined
+    - missing
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Write down the productive use and the shortcuts.
+  shortcut_cost:
+    dimension: outcome
+    premise: context
+    field: measure_alignment
+    local: true
+    domain:
+    - costly
+    - negligible
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: What the shortcut is and what it would cost.
+  constraint_location:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - tool
+    - prompt
+    - task-assessment
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Hold the constraint in the tool, not only in a prompt, and test that it holds.
+  unaided_outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - measured
+    - not-measured
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether the outcome is measured with the tool removed.
+  tool_control:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - designer
+    - teacher
+    - learner
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Who controls the tool.
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - principle
+    - procedure
+    - complex-skill
+    source:
+      anchor: Fitting the design to a situation
+      quote: Goal is open exploration of a `concept` or `principle`
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `advanced` on the task, or already use the tool efficiently
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `adult` in a work setting (`adult-workplace`), using a tool on the job
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`online-self-paced`, no teacher present'
+  learner_use:
+    dimension: diagnosis
+    premise: observation
+    field: discriminating_observation
+    local: true
+    domain:
+    - productive
+    - shortcut
+    - unknown
+    source:
+      anchor: Observation, state and explanation
+      quote: What can be observed is use under stated conditions
+entry:
+  all:
+  - slot: productive_use_defined
+    in:
+    - defined
+  - slot: unaided_outcome
+    in:
+    - measured
+constraints:
+  unaided-check-required:
+    kind: normative
+    require:
+      slot: unaided_outcome
+      in:
+      - measured
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Judge the tool by what learners can do without it.
+  productive-use-required:
+    kind: normative
+    require:
+      slot: productive_use_defined
+      in:
+      - defined
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Write down the productive use and the shortcuts.
+actions:
+  define-productive-use-and-shortcuts:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: productive_use_defined
+        in:
+        - missing
+      - slot: shortcut_cost
+        in:
+        - unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Before designing, list in one line each what learners should do with the tool
+    next_observation: Record what learners should do with the tool and what they could do instead that skips the thinking.
+  make-first-action-obvious:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: productive_use_defined
+        in:
+        - defined
+      - slot: population_band
+        in:
+        - pre-k-12
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make the first productive action obvious on the opening screen.
+    evidence:
+    - claim: implicit-scaffolding-supports-immediate-exploration
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Record the time to the first productive action.
+  bound-shortcuts:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - shortcut_cost
+      - learner_use
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: the requests made to an assistant and what it returned
+    guard:
+      all:
+      - slot: shortcut_cost
+        in:
+        - costly
+      - slot: constraint_location
+        in:
+        - tool
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Block or bound the shortcuts that cost learning; leave the rest open.
+    evidence:
+    - claim: gpt-tutor-exam-effect-null
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    - claim: gpt-base-harms-unassisted-exam-performance
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Test direct answer requests and record whether the constraint holds.
+  keep-constraints-light:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: shortcut_cost
+        in:
+        - negligible
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Keep constraints light: block only the shortcut that skips the target; leave choice of tasks and features open'
+    evidence:
+    - claim: constraints-selectively-affect-inefficient-strategies
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: expertise
+        in:
+        - advanced
+    next_observation: Record whether the learner uses the tool efficiently and whether the constraint changes task selection.
+  add-written-guide:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: tool_control
+        in:
+        - learner
+      - slot: constraint_location
+        in:
+        - prompt
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Add a short instruction where the design cannot carry the use.
+    evidence:
+    - claim: guided-llm-training-raises-rule-following-compliance
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    next_observation: Record whether transcript-coded use follows the intended process-over-answer and stepwise-hint behaviors.
+  measure-unaided-performance:
+    status: untested
+    roles:
+    - evidential
+    - instructional
+    observation:
+      reads:
+      - unaided_outcome
+      when: after
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Judge the tool by what learners can do without it.
+    guard:
+      all:
+      - slot: unaided_outcome
+        in:
+        - measured
+      - slot: shortcut_cost
+        in:
+        - costly
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Measure the target unaided, on items like the ones practised and on some that differ
+    next_observation: Give a matched unaided item and an item that differs from the practised items.
+  move-on-after-unaided-success:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    guard:
+      all:
+      - slot: unaided_outcome
+        in:
+        - measured
+      - slot: learner_use
+        in:
+        - productive
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move a learner on when they complete two consecutive target tasks unaided.
+    next_observation: Record whether two consecutive target tasks were completed unaided.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Two consecutive target tasks completed unaided. This is a local criterion, not a general mastery claim.
+    records:
+    - unaided_outcome: measured
+      learner_use: productive
+  continue:
+    kind: continue
+    asserts_criterion: false
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: When the shortcut cannot be blocked, move the constraint to the task and assessment.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: unaided_outcome
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move a learner on when they complete two consecutive target tasks unaided.
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: loosen the bounds as unaided success appears
+  note: Watch learners use it with no written directions, then fix what needed text; the page gives no general stop rule for
+    this redesign loop.
+diagnoses:
+- observation: High in-tool scores, weak unaided result
+  rivals:
+  - The tool did the work (answer copying)
+  - The unaided items differ more than intended
+  - The constraint was not holding
+  discriminating: Read the assistant log for answer requests and what came back; give a matched unaided item.
+  source:
+    anchor: Observation, state and explanation
+    quote: Read the assistant log for answer requests and what came back; give a matched unaided item.
+- observation: Learner gets round the constraint
+  rivals:
+  - The constraint is in a prompt, not in the tool
+  - The learner values finishing quickly
+  - The task is graded on completion
+  discriminating: Test the configuration with direct answer requests; ask what the learner was trying to get done.
+  source:
+    anchor: Observation, state and explanation
+    quote: Test the configuration with direct answer requests; ask what the learner was trying to get done.
+- observation: Learner uses the tool as intended and still learns little
+  rivals:
+  - The productive use is not the right activity for this target
+  - The constraint removes work the learner needed to see modelled
+  discriminating: Compare with a learner given a worked example first; check what the unaided task asks.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare with a learner given a worked example first; check what the unaided task asks.
+gaps:
+- No claim in the wiki compares a tool that builds in productive use with the same tool plus instructions.
+- The test size and threshold are untested proposals.
+- The evidence here establishes no time-to-first-action threshold, no constraint level and no schedule for loosening bounds.
+- The page gives no general stop rule for the redesign loop.
+- The page does not state a dose for how many unaided checks establish the target beyond the untested proposal of two consecutive
+  target tasks.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a high-school procedure tool with costly answer shortcuts, tool-level hints, and unaided assessment.'
+  values:
+    productive_use_defined: defined
+    shortcut_cost: costly
+    constraint_location: tool
+    unaided_outcome: measured
+    tool_control: designer
+    knowledge_type: procedure
+    expertise: novice
+    population_band: pre-k-12
+    setting: classroom
+    learner_use: unknown
+  expect:
+    define-productive-use-and-shortcuts: excluded
+    make-first-action-obvious: evidence-supported-in-scope
+    bound-shortcuts: evidence-supported-in-scope
+    keep-constraints-light: excluded
+    add-written-guide: excluded
+    measure-unaided-performance: untested-default
+    move-on-after-unaided-success: excluded
+- id: advanced-open-exploration-brief
+  label: 'Invented opposing test brief: an advanced learner exploring a concept with a shortcut that costs little.'
+  values:
+    productive_use_defined: defined
+    shortcut_cost: negligible
+    constraint_location: tool
+    unaided_outcome: measured
+    tool_control: designer
+    knowledge_type: concept
+    expertise: advanced
+    population_band: postsecondary
+    setting: online-self-paced
+    learner_use: productive
+  expect:
+    define-productive-use-and-shortcuts: excluded
+    make-first-action-obvious: excluded
+    bound-shortcuts: excluded
+    keep-constraints-light: evidence-supported-in-scope
+    add-written-guide: excluded
+    measure-unaided-performance: excluded
+    move-on-after-unaided-success: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the productive use, shortcut cost, constraint location, unaided outcome and learner
+    context.
+  values: {}
+  expect:
+    define-productive-use-and-shortcuts: elicit
+    make-first-action-obvious: elicit
+    bound-shortcuts: elicit
+    keep-constraints-light: elicit
+    add-written-guide: elicit
+    measure-unaided-performance: elicit
+    move-on-after-unaided-success: elicit
+criterion:
+  match:
+  - unaided_outcome
+  - shortcut_cost
+  - knowledge_type
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: Measure the target unaided, on items like the ones practised and on some that differ

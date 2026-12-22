@@ -1,0 +1,490 @@
+# Contract view of patterns/differentiated-instruction.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: differentiated-instruction
+view: pattern/differentiated-instruction
+role: operation
+revision: 4ea5fadf2367e96738c4d96b742411ba4e907a60
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - known
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: What each learner can do on the unit's goals before instruction
+  shared_goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - complex-skill
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The shared goal for everyone (a `concept`, `procedure` or `skill)
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace`)
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      state: assumption
+      note: The page mentions populations and settings, including `pre-k-12`, primary-age learners, secondary mathematics,
+        university teachers, and adult learners, but does not define or elicit a population-band field.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - general-achievement
+    - motivation-affect
+    - other
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The observation that will show it
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` at unit end or `delayed`)
+  evidence_available:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: what evidence of learners' starting points exists or can be gathered cheaply
+  management_capacity:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - manageable
+    - difficult
+    source:
+      anchor: Fitting the design to a situation
+      quote: how many tasks and groups the teacher can manage at once
+  grouping_basis:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - readiness-interest-profile
+    - learning-style
+    source:
+      anchor: Choosing configurations from evidence
+      quote: Base the grouping on readiness, interest and observed performance, and do not sort learners by a style label.
+  common_assessment:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - same-for-all
+    - different-goals
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to a unit with shared goals
+  grouping_evidence:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - new-evidence
+    - first-diagnostic-only
+    source:
+      anchor: Sequence and conditional policy
+      quote: Form and dissolve groups by readiness, interest or profile as new evidence arrives
+entry:
+  all:
+  - slot: shared_goal
+    in:
+    - concept
+    - procedure
+    - complex-skill
+  - slot: common_assessment
+    in:
+    - same-for-all
+  - slot: learner_start
+    in:
+    - known
+    - unknown
+constraints:
+  shared-goals:
+    kind: normative
+    require:
+      slot: common_assessment
+      in:
+      - same-for-all
+    source:
+      anchor: Elements and limits
+      quote: It is not a way to give different learners different goals
+  no-learning-style-sorting:
+    kind: normative
+    require:
+      slot: grouping_basis
+      in:
+      - readiness-interest-profile
+    source:
+      anchor: Choosing configurations from evidence
+      quote: Base the grouping on readiness, interest and observed performance, and do not sort learners by a style label.
+actions:
+  diagnose-before-variation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_start
+      - evidence_available
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Before planning variation, gather baseline evidence on readiness, interests and learning profile.
+    guard:
+      all:
+      - slot: learner_start
+        in:
+        - known
+        - unknown
+      - slot: evidence_available
+        in:
+        - available
+    source:
+      anchor: Sequence and conditional policy
+      quote: Diagnose readiness first, interests second, and treat "learning profile" as the least supported of the three
+    evidence:
+    - claim: diagnose-learner-before-teaching-rationale
+      marker: +W
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - general-achievement
+        - other
+    - claim: learner-adapted-format-higher-gains
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Record who was diagnosed and with what.
+  vary-content-by-readiness:
+    status: untested
+    roles:
+    - instructional
+    observation:
+      reads:
+      - learner_start
+      - shared_goal
+      when: before
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Offer the same concepts at more than one level of complexity, text difficulty or modality, matched to the diagnosed
+          readiness.
+    guard:
+      all:
+      - slot: learner_start
+        in:
+        - known
+      - slot: shared_goal
+        in:
+        - concept
+        - procedure
+        - complex-skill
+    source:
+      anchor: Sequence and conditional policy
+      quote: Vary content (tier input; no element in the wiki yet).
+    next_observation: Check whether the task actually sampled the prerequisites; ask a few learners to explain a miss.
+  vary-process-by-scaffolding:
+    status: untested
+    roles:
+    - instructional
+    observation:
+      reads:
+      - learner_start
+      - shared_goal
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Run parallel tasks at different scaffolding levels toward the same goals.
+    guard:
+      all:
+      - slot: learner_start
+        in:
+        - known
+      - slot: shared_goal
+        in:
+        - procedure
+        - complex-skill
+    source:
+      anchor: Sequence and conditional policy
+      quote: Vary process (tier practice; no element in the wiki yet).
+    next_observation: Compare the tier tasks with the shared goal; sample learners' final work.
+  vary-products-with-common-rubric:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - shared_goal
+      - common_assessment
+      when: during
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Let learners show the same learning through different product formats or challenge levels, judged against one
+          rubric tied to the shared goal.
+    guard:
+      all:
+      - slot: common_assessment
+        in:
+        - same-for-all
+      - slot: shared_goal
+        in:
+        - concept
+        - procedure
+        - complex-skill
+    source:
+      anchor: Sequence and conditional policy
+      quote: Vary products (tier output; no element in the wiki yet).
+    next_observation: Score a sample of products with the single rubric; look for criteria that fit one format only.
+  regroup-on-new-evidence:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - grouping_evidence
+      - management_capacity
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Form and dissolve groups by readiness, interest or profile as new evidence arrives
+    guard:
+      all:
+      - slot: grouping_evidence
+        in:
+        - new-evidence
+      - slot: management_capacity
+        in:
+        - manageable
+        - difficult
+    source:
+      anchor: Sequence and conditional policy
+      quote: Re-form groups from the newest evidence.
+    next_observation: Compare current group membership with the latest check results.
+  avoid-learning-style-sorting:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - grouping_basis
+      when: before
+      reactive: false
+      source:
+        anchor: Choosing configurations from evidence
+        quote: Base the grouping on readiness, interest and observed performance, and do not sort learners by a style label.
+    guard:
+      slot: grouping_basis
+      in:
+      - learning-style
+    source:
+      anchor: Fitting the design to a situation
+      quote: Do not; sort by readiness and interest from the diagnostic, and spend the time on tasks
+    evidence:
+    - claim: learning-styles-problematic-for-di
+      marker: -W
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: grouping_basis
+        in:
+        - learning-style
+    next_observation: Record readiness, interest and observed performance instead of a style label.
+exits:
+  diagnosed:
+    kind: continue
+    asserts_criterion: false
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A common individual task on the shared goal at the stated horizon; this is a local criterion, not evidence for the
+      full cycle.
+    records:
+    - common_assessment: same-for-all
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The policy says to loop back to diagnosis as new evidence arrives, but no stop rule for the full cycle is stated.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The observation that will show it
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: Then return to step 1 for the next unit segment.
+diagnoses:
+- observation: Diagnostic results are uniform, or too thin to place anyone
+  rivals:
+  - the task did not sample the prerequisites
+  - the learners' profile data are missing
+  - the learners are genuinely similar on the sampled prerequisites
+  discriminating: Check whether the task actually sampled the prerequisites; ask a few learners to explain a miss.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Check whether the task actually sampled the prerequisites; ask a few learners to explain a miss.
+- observation: Product choices produce work that cannot be compared
+  rivals:
+  - the rubric contains criteria that fit one format only
+  - the products do not represent the shared goal
+  - the product formats differ in challenge level
+  discriminating: Score a sample of products with the single rubric; look for criteria that fit one format only.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Score a sample of products with the single rubric; look for criteria that fit one format only.
+- observation: Groups stay fixed after the first diagnostic
+  rivals:
+  - new evidence has not been gathered
+  - group membership was not compared with the latest check results
+  - group tasks are hard to manage
+  discriminating: Compare current group membership with the latest check results.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare current group membership with the latest check results.
+gaps:
+- No claim in this wiki tests the five-phase cycle as a whole.
+- No claim in this wiki tests varying content, process or products, or regrouping, as a separate component.
+- No claim here tests a number of tiers, a regrouping frequency or a fading schedule.
+- The page gives no stop rule for the full diagnostic, variation and regrouping loop.
+- The dose and the early-to-late change in support below are untested design proposals.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a pre-k-12 classroom concept unit with starting evidence available, a common assessment, new
+    evidence for regrouping, and an immediate general-achievement outcome.'
+  values:
+    learner_start: known
+    shared_goal: concept
+    setting: classroom
+    population_band: pre-k-12
+    outcome: general-achievement
+    timing: immediate
+    evidence_available: available
+    management_capacity: manageable
+    grouping_basis: readiness-interest-profile
+    common_assessment: same-for-all
+    grouping_evidence: new-evidence
+  expect:
+    diagnose-before-variation: evidence-supported-in-scope
+    vary-content-by-readiness: untested-default
+    vary-process-by-scaffolding: excluded
+    vary-products-with-common-rubric: untested-default
+    regroup-on-new-evidence: untested-default
+    avoid-learning-style-sorting: excluded
+- id: learning-style-brief
+  label: 'Invented opposing test brief: the designer proposes sorting learners by a learning-style label in a pre-k-12 classroom.'
+  values:
+    learner_start: known
+    shared_goal: concept
+    setting: classroom
+    population_band: pre-k-12
+    outcome: general-achievement
+    timing: immediate
+    evidence_available: available
+    management_capacity: manageable
+    grouping_basis: learning-style
+    common_assessment: same-for-all
+    grouping_evidence: first-diagnostic-only
+  expect:
+    diagnose-before-variation: refuse
+    vary-content-by-readiness: refuse
+    vary-process-by-scaffolding: refuse
+    vary-products-with-common-rubric: refuse
+    regroup-on-new-evidence: refuse
+    avoid-learning-style-sorting: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner starting observation, goal, setting, outcome, evidence availability,
+    management capacity and grouping basis.
+  values: {}
+  expect:
+    diagnose-before-variation: elicit
+    vary-content-by-readiness: elicit
+    vary-process-by-scaffolding: elicit
+    vary-products-with-common-rubric: elicit
+    regroup-on-new-evidence: elicit
+    avoid-learning-style-sorting: elicit
+criterion:
+  match:
+  - shared_goal
+  - outcome
+  - timing
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: a common individual task on the shared goal

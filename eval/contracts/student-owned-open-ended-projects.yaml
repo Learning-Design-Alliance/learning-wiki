@@ -1,0 +1,542 @@
+# Contract view of patterns/student-owned-open-ended-projects.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: student-owned-open-ended-projects
+view: pattern/student-owned-open-ended-projects
+role: operation
+revision: d879ec695488aeea22720c879e570fa512db2b64
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling learners `novice` or `advanced`.
+  goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - experimental-practice
+    - concept-depth
+    - disciplinary-experience
+    - student-ownership
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What the block is for: a `skill` such as experimental or analytic practice, a `concept` to be explored in depth,
+        an experience of how the discipline works, or student ownership.'
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace`)
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: Description and scope
+      quote: sets aside an extended block of a course
+  grouping:
+    dimension: conditions
+    premise: choice
+    field: setting
+    local: true
+    domain:
+    - individual
+    - small-groups
+    source:
+      anchor: Description and scope
+      quote: Students work individually or in small groups.
+  advisor_capacity:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Check that advisor time exists: mentoring is the costliest part of the design.'
+  advisor_hours:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - sufficient
+    - limited
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: number of advisors and their hours
+  advisor_help_uncertainty:
+    dimension: diagnosis
+    premise: observation
+    field: rival_explanations
+    local: true
+    domain:
+    - uncertain
+    - clear
+    source:
+      anchor: Sequence and conditional policy
+      quote: Advisors cannot tell how much to help
+  workload:
+    dimension: conditions
+    premise: observation
+    field: duration
+    local: true
+    domain:
+    - heavy
+    - not-heavy
+    source:
+      anchor: Sequence and conditional policy
+      quote: Students report the load or scope is too much
+  assessment_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` at the end of the block or `delayed`).
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - skill-performance
+    - conceptual-understanding
+    - motivation-affect
+    - persistence
+    - other
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'The observation that will show it: the proposal agreed, milestone records, an individual explanation of what
+        was done and why, a rubric on the final product'
+  analysis_need:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - required
+    - not-required
+    source:
+      anchor: Sequence and conditional policy
+      quote: Require an analysis step at milestones.
+constraints:
+  advisor-time:
+    kind: normative
+    require:
+      slot: advisor_capacity
+      in:
+      - available
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Check that advisor time exists: mentoring is the costliest part of the design.'
+  design-brief:
+    kind: normative
+    require:
+      slot: goal
+      in:
+      - experimental-practice
+      - concept-depth
+      - disciplinary-experience
+      - student-ownership
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A request to "add a final project" does not specify these inputs.
+actions:
+  curated-menu-with-scaffolds:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - learner_expertise
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Students are `novice` at open projects or at the domain
+    guard:
+      slot: learner_expertise
+      in:
+      - novice
+    source:
+      anchor: Fitting the design to a situation
+      quote: Use a curated menu with example proposals and starter materials, shorten the scope, and add early just-in-time
+        sessions
+    evidence:
+    - claim: computational-essay-openness-challenging-scaffolds-appreciated
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+    next_observation: Ask what students took the constraints to be and whether they had an example to start from.
+  student-defined-project-with-proposal:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_expertise
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Students are `advanced` and used to lab work
+    guard:
+      slot: learner_expertise
+      in:
+      - advanced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Offer student-defined projects with a short proposal and let advisors fade early
+    evidence:
+    - claim: student-proposed-projects-most-successful
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: learner_expertise
+        in:
+        - advanced
+    next_observation: Record the agreed proposal as the first observation of what each student intends.
+  require-analysis-at-milestones:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - goal
+      - analysis_need
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: At a check-in, ask what the data say and what would change the design.
+    guard:
+      all:
+      - slot: goal
+        in:
+        - experimental-practice
+      - slot: analysis_need
+        in:
+        - required
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep the open project and require analysis at milestones
+    evidence:
+    - claim: open-project-students-emphasize-experimental-process
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: goal
+        in:
+        - experimental-practice
+    - claim: instructors-report-upsides-and-mentoring-difficulty
+      marker: -W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: goal
+        in:
+        - experimental-practice
+    next_observation: Ask what the data say and what would change the design.
+  rescope-heavy-project:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - workload
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Compare the milestone plan with logged hours and what is finished.
+    guard:
+      slot: workload
+      in:
+      - heavy
+    source:
+      anchor: Sequence and conditional policy
+      quote: Rescope at a check-in.
+    evidence:
+    - claim: student-feedback-am-course-scope-concerns
+      marker: -M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: workload
+        in:
+        - heavy
+    next_observation: Compare the revised milestone plan with logged hours and what is finished.
+  negotiate-next-steps:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - advisor_help_uncertainty
+      - grouping
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask the student what they decided and who did the work after a session.
+    guard:
+      all:
+      - slot: advisor_help_uncertainty
+        in:
+        - uncertain
+      - slot: grouping
+        in:
+        - small-groups
+    source:
+      anchor: Sequence and conditional policy
+      quote: Negotiate next steps rather than supplying them, and agree in advance what advisors will and will not do.
+    evidence:
+    - claim: division-of-labor-collective-brainstorming-balance-ownership
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: grouping
+        in:
+        - small-groups
+    next_observation: Ask each member privately to explain the next step and why.
+  public-presentation-and-individual-explanation:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: outcome
+        in:
+        - skill-performance
+        - conceptual-understanding
+      - slot: assessment_horizon
+        in:
+        - immediate
+        - delayed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Add audience questions and an individual explanation.
+    next_observation: Ask each student individually what changed in their understanding and why.
+  just-in-time-instruction:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: advisor_capacity
+        in:
+        - available
+      - slot: duration
+        in:
+        - days-weeks
+        - term-plus
+    source:
+      anchor: Description and scope
+      quote: support them with feedback, negotiated next steps and instruction at the moment the project needs it.
+    next_observation: Log what was requested so that the next offering can teach common needs earlier.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local design observation is met when the agreed project evidence is present; this is not evidence that the project
+      block caused learning.
+    records:
+    - outcome: skill-performance
+      assessment_horizon: immediate
+  continue:
+    kind: continue
+    asserts_criterion: false
+  declined:
+    kind: decline
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: duration
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: milestone check-ins
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: negotiate next steps with the team
+  note: The page proposes extended work cycles and milestone check-ins but does not specify a complete stop rule for the response-dependent
+    policy.
+diagnoses:
+- observation: Students cannot settle on a topic, or choose late
+  rivals:
+  - students misunderstood the constraints
+  - students lacked an example to start from
+  discriminating: Ask what they took the constraints to be and whether they had an example to start from.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask what they took the constraints to be and whether they had an example to start from.
+- observation: Teams build or collect data but do little analysis
+  rivals:
+  - students focused on the experiment itself
+  - students need an analysis step at milestones
+  discriminating: At a check-in, ask what the data say and what would change the design.
+  source:
+    anchor: Sequence and conditional policy
+    quote: At a check-in, ask what the data say and what would change the design.
+- observation: The final presentation is polished but students describe little they learned
+  rivals:
+  - the deliverable was polished without new understanding
+  - students have individual understanding that the presentation did not reveal
+  discriminating: Ask each student individually what changed in their understanding and why.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask each student individually what changed in their understanding and why.
+gaps:
+- No claim in this wiki tests this pattern as a whole, or any phase as a component against an alternative.
+- The response-dependent policy, the doses and the support schedule are untested proposals.
+- No claim in this wiki tests instructor-delivered just-in-time teaching as a phase.
+- No claim in this wiki tests a public defence against a private submission.
+- No claim in this wiki tests the effect of the whole design, of any phase, of the dose and fading schedule, or of the public
+  culmination on learning.
+- The page does not specify a complete stop rule for the response-dependent policy.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice learners in a classroom, working in small groups on experimental practice over several
+    weeks, with available advisor time, uncertain advisor help and a heavy workload.'
+  values:
+    learner_expertise: novice
+    goal: experimental-practice
+    setting: classroom
+    duration: days-weeks
+    grouping: small-groups
+    advisor_capacity: available
+    advisor_hours: sufficient
+    advisor_help_uncertainty: uncertain
+    workload: heavy
+    assessment_horizon: immediate
+    outcome: skill-performance
+    analysis_need: required
+  expect:
+    curated-menu-with-scaffolds: evidence-supported-in-scope
+    student-defined-project-with-proposal: excluded
+    require-analysis-at-milestones: evidence-supported-in-scope
+    rescope-heavy-project: evidence-supported-in-scope
+    negotiate-next-steps: extrapolated
+    public-presentation-and-individual-explanation: untested-default
+    just-in-time-instruction: untested-default
+- id: advanced-opposing-brief
+  label: 'Invented opposing test brief: advanced learners used to lab work, individually defining projects for conceptual
+    understanding.'
+  values:
+    learner_expertise: advanced
+    goal: concept-depth
+    setting: classroom
+    duration: term-plus
+    grouping: individual
+    advisor_capacity: available
+    advisor_hours: sufficient
+    advisor_help_uncertainty: clear
+    workload: not-heavy
+    assessment_horizon: delayed
+    outcome: conceptual-understanding
+    analysis_need: not-required
+  expect:
+    curated-menu-with-scaffolds: excluded
+    student-defined-project-with-proposal: evidence-supported-in-scope
+    require-analysis-at-milestones: excluded
+    rescope-heavy-project: excluded
+    negotiate-next-steps: excluded
+    public-presentation-and-individual-explanation: untested-default
+    just-in-time-instruction: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, goal, context, grouping, advisor capacity, advisor help uncertainty,
+    workload and outcome.
+  values: {}
+  expect:
+    curated-menu-with-scaffolds: elicit
+    student-defined-project-with-proposal: elicit
+    require-analysis-at-milestones: elicit
+    rescope-heavy-project: elicit
+    negotiate-next-steps: elicit
+    public-presentation-and-individual-explanation: elicit
+    just-in-time-instruction: elicit
+- id: no-advisor-time-brief
+  label: 'Invented opposing test brief: a course-level project block with no available advisor time.'
+  values:
+    learner_expertise: intermediate
+    goal: student-ownership
+    setting: online-self-paced
+    duration: days-weeks
+    grouping: individual
+    advisor_capacity: unavailable
+    advisor_hours: limited
+    advisor_help_uncertainty: clear
+    workload: not-heavy
+    assessment_horizon: immediate
+    outcome: motivation-affect
+    analysis_need: not-required
+  expect:
+    curated-menu-with-scaffolds: refuse
+    student-defined-project-with-proposal: refuse
+    require-analysis-at-milestones: refuse
+    rescope-heavy-project: refuse
+    negotiate-next-steps: refuse
+    public-presentation-and-individual-explanation: refuse
+    just-in-time-instruction: refuse

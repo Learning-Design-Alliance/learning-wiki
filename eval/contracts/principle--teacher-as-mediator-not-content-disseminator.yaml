@@ -1,0 +1,476 @@
+# Contract view of principles/teacher-as-mediator-not-content-disseminator.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--teacher-as-mediator-not-content-disseminator
+view: principle/teacher-as-mediator-not-content-disseminator
+role: principle
+revision: f43be29ff75889ffba0c07652165bfa15757f209
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: How much the learners already know about this target.
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - can-begin-unaided
+    - cannot-begin-unaided
+    source:
+      anchor: Fitting the design to a situation
+      quote: can these learners begin a representative task now, unaided?
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - metacognitive-strategy
+    - attitude-motivation
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: a `concept`, `principle`, a communicative or writing skill, a value or attitude
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - lab
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`online-self-paced` or web-based course, teacher not present in real time'
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - near-transfer
+    - immediate-performance
+    - delayed-retention
+    - general-achievement
+    - skill-performance
+    - motivation-affect
+    source:
+      anchor: Conditional relationship
+      quote: more engagement and more usable understanding (`conceptual-understanding`, `near-transfer`)
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: delayed retention is not established here
+  teacher_reach:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - one-to-one-or-small-group
+    - whole-class-only
+    source:
+      anchor: Fitting the design to a situation
+      quote: How much of each learner's work the teacher can see and respond to.
+  transfer_task:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - included
+    - omitted
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Close with a transfer task
+  learner_response:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - explains-and-transfers-unaided
+    - cannot-explain-or-transfer
+    - unknown
+    source:
+      anchor: Observation, state and explanation
+      quote: what learners say when asked to explain in their own words, and how they do on a changed task without help
+constraints:
+  novice-guidance:
+    kind: normative
+    require:
+      slot: learner_start
+      in:
+      - can-begin-unaided
+      - cannot-begin-unaided
+    source:
+      anchor: Conditional relationship
+      quote: '"facilitating" that leaves the essential content to be discovered does worse than explicit instruction'
+actions:
+  explicit-guidance-for-novices:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - expertise
+      - learner_start
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: Learners are `novice` on the target and cannot begin a representative task
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: learner_start
+        in:
+        - cannot-begin-unaided
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For learners new to the target, explain or model it briefly first (up to 10 minutes).
+    evidence:
+    - claim: minimal-guidance-less-effective-for-novices
+      marker: ~S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: Give the task after one worked example and record whether the learner can continue with prompts and
+      feedback.
+  contingent-mediation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_response
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: when a learner is stuck give the least help that lets them continue
+    guard:
+      all:
+      - slot: learner_start
+        in:
+        - can-begin-unaided
+        - cannot-begin-unaided
+      - slot: teacher_reach
+        in:
+        - one-to-one-or-small-group
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'Mediate while they work: question, challenge, help contingently.'
+    evidence:
+    - claim: contingent-scaffolding-improves-learning
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: teacher_reach
+        in:
+        - one-to-one-or-small-group
+    next_observation: Record how explicit the help had to be before the learner could go on.
+  active-learning-task:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - classroom
+      - slot: outcome
+        in:
+        - general-achievement
+        - conceptual-understanding
+    source:
+      anchor: Fitting the design to a situation
+      quote: Replace a large share of lecture time with tasks learners do in class with feedback on what they produce
+    evidence:
+    - claim: active-learning-improves-exam-performance
+      marker: +S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - general-achievement
+    next_observation: Compare task items with exam items and give one exam-like item unaided at the end of a session.
+  teacher-guided-inquiry:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+      - slot: setting
+        in:
+        - classroom
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Keep the inquiry, but teacher-led: the teacher structures the question, prompts, monitors and leads the synthesis
+        of findings'
+    evidence:
+    - claim: teacher-guided-inquiry-outperforms-student-led
+      marker: +S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - classroom
+    next_observation: Observe whether learners can explain the finding and carry it to a new situation.
+  online-edge-mediation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: teacher_reach
+        in:
+        - whole-class-only
+        - one-to-one-or-small-group
+    source:
+      anchor: Fitting the design to a situation
+      quote: Provide the task, tools and criteria up front; mediate through written questions on submitted work and scheduled
+        feedback rather than live circulation
+    evidence:
+    - claim: e-teachers-widen-object-toward-independent-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+    next_observation: Review submitted work and record whether the learner can continue after written questions and scheduled
+      feedback.
+  learner-explanation-transfer:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - learner_response
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: what learners say when asked to explain in their own words, and how they do on a changed task without help
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+        - complex-skill
+        - attitude-motivation
+      - slot: transfer_task
+        in:
+        - included
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Have learners express and check their understanding
+    next_observation: Ask learners to explain the idea in their own words and use it in a situation beyond the lesson.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: 'A local design criterion: most learners explain the idea in their own words and complete a changed task unaided
+      in two consecutive sessions.'
+    records:
+    - learner_response: explains-and-transfers-unaided
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page states a condition for moving to the next stage but gives no general time, attempt or cycle limit for mediation
+    and adaptation.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move a group to the next stage when most learners can explain the idea in their own words and complete a changed
+        task unaided in two consecutive sessions
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: move an individual back to more explanation when they cannot start a task
+diagnoses:
+- observation: Learners are busy and talkative during the task but cannot explain the idea afterwards
+  rivals:
+  - The task could be done without the idea
+  - the key content was never made available
+  - explanation in words is the barrier, not the idea
+  discriminating: Ask for the idea on a changed case and accept a demonstration or drawing; check whether the task's product
+    required the idea.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for the idea on a changed case and accept a demonstration or drawing; check whether the task's product required
+      the idea.
+- observation: Learners wait for the teacher to give the answer
+  rivals:
+  - They are novices who cannot start
+  - earlier lessons rewarded waiting
+  - the goal was unclear
+  discriminating: Give a matched task with one worked example; ask a learner to say the goal; withhold the answer for one
+    more move and see whether they continue.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a matched task with one worked example; ask a learner to say the goal; withhold the answer for one more move
+      and see whether they continue.
+- observation: Learners do well in class tasks but poorly on the course exam
+  rivals:
+  - Tasks were not aligned to what the exam asks
+  - the exam tests recall the tasks did not practise
+  - gains fade by the exam
+  discriminating: Compare task items with exam items; give one exam-like item unaided at the end of a session.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare task items with exam items; give one exam-like item unaided at the end of a session.
+gaps:
+- The present evidence in this wiki sets no ratio of teacher talk to learner work.
+- The present evidence in this wiki sets no rule for when to step in.
+- Delayed retention is not established here.
+- No general time, attempt or cycle limit is stated for mediation and adaptation.
+- No claim in this wiki compares a mediating teacher with a content-disseminating teacher directly.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice learners cannot begin a classroom concept task unaided; the outcome is conceptual understanding,
+    teacher reach is one-to-one or small-group, and a transfer task is included.'
+  values:
+    expertise: novice
+    learner_start: cannot-begin-unaided
+    knowledge_type: concept
+    setting: classroom
+    outcome: conceptual-understanding
+    timing: immediate
+    teacher_reach: one-to-one-or-small-group
+    transfer_task: included
+  expect:
+    explicit-guidance-for-novices: evidence-supported-in-scope
+    contingent-mediation: evidence-supported-in-scope
+    active-learning-task: extrapolated
+    teacher-guided-inquiry: evidence-supported-in-scope
+    online-edge-mediation: excluded
+    learner-explanation-transfer: untested-default
+- id: opposing-brief
+  label: 'Invented opposing test brief: advanced learners already begin a classroom task unaided, with general achievement
+    as the outcome and no transfer task.'
+  values:
+    expertise: advanced
+    learner_start: can-begin-unaided
+    knowledge_type: procedure
+    setting: classroom
+    outcome: general-achievement
+    timing: immediate
+    teacher_reach: whole-class-only
+    transfer_task: omitted
+  expect:
+    explicit-guidance-for-novices: excluded
+    contingent-mediation: excluded
+    active-learning-task: evidence-supported-in-scope
+    teacher-guided-inquiry: excluded
+    online-edge-mediation: excluded
+    learner-explanation-transfer: excluded
+- id: online-brief
+  label: 'Invented test brief: an online self-paced concept course uses written questions and scheduled feedback, with conceptual
+    understanding as the outcome.'
+  values:
+    expertise: intermediate
+    learner_start: can-begin-unaided
+    knowledge_type: concept
+    setting: online-self-paced
+    outcome: conceptual-understanding
+    timing: immediate
+    teacher_reach: whole-class-only
+    transfer_task: included
+  expect:
+    explicit-guidance-for-novices: excluded
+    contingent-mediation: excluded
+    active-learning-task: excluded
+    teacher-guided-inquiry: excluded
+    online-edge-mediation: evidence-supported-in-scope
+    learner-explanation-transfer: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding expertise, learner starting point, knowledge type, setting, outcome, teacher reach
+    and transfer task.
+  values: {}
+  expect:
+    explicit-guidance-for-novices: elicit
+    contingent-mediation: elicit
+    active-learning-task: elicit
+    teacher-guided-inquiry: elicit
+    online-edge-mediation: elicit
+    learner-explanation-transfer: elicit
+criterion:
+  match:
+  - knowledge_type
+  - learner_start
+  - learner_response
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: Move a group to the next stage when most learners can explain the idea in their own words and complete a changed
+      task unaided in two consecutive sessions

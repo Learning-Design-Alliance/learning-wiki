@@ -1,0 +1,475 @@
+# Contract view of patterns/content-and-language-integrated-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: content-and-language-integrated-learning
+view: pattern/content-and-language-integrated-learning
+role: operation
+revision: b9ee7a565a03065b846bcf8b3b0322e8949ea430
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  target_language_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: What learners can do in the target language on a sample task from this unit
+  content_start:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - new
+    - known
+    - mixed
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: and what they already know of the content
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace`)
+  hours_available:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - few
+    - sufficient
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: hours available
+  objective_priority:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - content
+    - language
+    - balanced
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Say which has priority if they conflict.
+  language_outcomes_stated:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - stated
+    - unstated
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the language outcomes are stated at all
+  content_outcomes_stated:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - stated
+    - unstated
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Name separately the content outcomes
+  first_language_policy:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - planned
+    - unplanned
+    - not-permitted
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Decide in advance what the first language may be used for
+  grammar_or_fluency_goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - stated
+    - not-stated
+    source:
+      anchor: Fitting the design to a situation
+      quote: Grammar or fluency is a stated objective, not only vocabulary
+  individual_sample:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - collected
+    - missing
+    source:
+      anchor: Sequence and conditional policy
+      quote: Collect at least one individual sample
+  outcome_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` or `delayed`)
+entry:
+  all:
+  - slot: content_outcomes_stated
+    in:
+    - stated
+  - slot: language_outcomes_stated
+    in:
+    - stated
+constraints:
+  dual_objectives:
+    kind: normative
+    require:
+      all:
+      - slot: content_outcomes_stated
+        in:
+        - stated
+      - slot: language_outcomes_stated
+        in:
+        - stated
+    source:
+      anchor: Description and scope
+      quote: subject outcomes and target-language outcomes are planned together and both are assessed
+  individual_output:
+    kind: normative
+    require:
+      slot: individual_sample
+      in:
+      - collected
+    source:
+      anchor: Sequence and conditional policy
+      quote: Collect at least one individual sample, since group products can hide who produced what.
+actions:
+  scaffold-content-input:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: target_language_start
+        in:
+        - novice
+        - intermediate
+      - slot: content_start
+        in:
+        - new
+    source:
+      anchor: Sequence and conditional policy
+      quote: Present new subject matter through the target language with an organizer, visuals and a glossary of the few terms
+        the content cannot do without.
+    next_observation: Compare a content answer in the target language with a parallel answer with less language load, or with
+      visuals.
+  plan-first-language-support:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: target_language_start
+        in:
+        - novice
+      - slot: first_language_policy
+        in:
+        - planned
+    source:
+      anchor: Sequence and conditional policy
+      quote: Add the missing words or frames, and allow planned first-language use for explanation and comprehension.
+    evidence:
+    - claim: l1-academic-functions-facilitate-comprehension
+      marker: ~M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: first_language_policy
+        in:
+        - planned
+    next_observation: Ask a few learners privately whether they lacked the content, the words or the structures; compare with
+      an answer given in the first language.
+  add-form-focused-work:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: grammar_or_fluency_goal
+        in:
+        - stated
+      - slot: individual_sample
+        in:
+        - collected
+    observation:
+      reads:
+      - grammar_or_fluency_goal
+      - individual_sample
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Score the first and last individual samples on the same language criteria.
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add explicit form-focused work and feedback in step 3, and score form separately in step 6
+    evidence:
+    - claim: focus-on-form-needed-adult-emi-gains
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: grammar_or_fluency_goal
+        in:
+        - stated
+    - claim: clil-gains-vocabulary-pronunciation-only
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: grammar_or_fluency_goal
+        in:
+        - stated
+    next_observation: Score the first and last individual samples on the same language criteria.
+  dual-focused-output:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: content_outcomes_stated
+        in:
+        - stated
+      - slot: language_outcomes_stated
+        in:
+        - stated
+      - slot: individual_sample
+        in:
+        - collected
+    observation:
+      reads:
+      - content_outcomes_stated
+      - language_outcomes_stated
+      - individual_sample
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Learners produce a content artifact (a report, a presentation, a worked solution, a project) assessed on content
+          and language criteria that are scored separately, so a language error is not read as a content gap or the reverse.
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners produce a content artifact (a report, a presentation, a worked solution, a project) assessed on content
+        and language criteria that are scored separately
+    next_observation: Collect an individual content artifact and score content and language criteria separately.
+  simplify-language-not-concept:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: content_start
+        in:
+        - known
+        - mixed
+      - slot: objective_priority
+        in:
+        - content
+        - balanced
+    source:
+      anchor: Sequence and conditional policy
+      quote: Simplify the language of the task, not the concept, and add input support.
+    evidence:
+    - claim: double-burden-language-of-ai-instruction
+      marker: ~M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: objective_priority
+        in:
+        - content
+        - balanced
+    next_observation: Give a parallel content item with less language load, or with visuals, and compare.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Both content and language criteria are scored separately on an individual sample; this is a local criterion, not
+      evidence that the whole sequence works.
+    records:
+    - content_outcomes_stated: stated
+      language_outcomes_stated: stated
+      individual_sample: collected
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue the unit while observations are still being gathered.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use another configuration when the target-language policy or available support does not fit the situation.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page requires measurement rather than prediction when the brief does not establish the relevant learner and
+      context facts.
+loop:
+  nontermination_possible: true
+  note: The page says to revisit the language focus when learners still depend on support, but names no fixed stop rule for
+    the observation and support-adjustment loop.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: If the individual samples show learners still depend on a support, keep it and revisit the language focus rather
+        than assuming the fade is ready.
+diagnoses:
+- observation: Learners stay silent or answer content tasks only in the first language
+  rivals:
+  - they lacked the content
+  - they lacked the words
+  - they lacked the structures
+  discriminating: Ask a few learners privately whether they lacked the content, the words or the structures; compare with
+    an answer given in the first language.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask a few learners privately whether they lacked the content, the words or the structures; compare with an answer
+      given in the first language.
+- observation: Content results lag what the same learners show in a language they command
+  rivals:
+  - the language of the task created an access barrier
+  - the content was not learned
+  - the input support was insufficient
+  discriminating: Give a parallel content item with less language load, or with visuals, and compare.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Give a parallel content item with less language load, or with visuals, and compare.
+- observation: Content talk is fluent but grammar and fluency scores do not move
+  rivals:
+  - content participation is not producing language-form gains
+  - the language measure is not aligned with the task
+  - the language focus and feedback were insufficient
+  discriminating: Score the first and last individual samples on the same language criteria.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Score the first and last individual samples on the same language criteria.
+gaps:
+- The page leaves the phase lengths, doses and support-fading rule as an untested design proposal.
+- The page gives no threshold for deciding when content or language performance is sufficient.
+- The page gives no stop rule for repeated observation and support adjustment.
+- The page states that no claim tests the six-phase sequence as a whole.
+- The page does not establish an expected gain for a particular class, setting or objective.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a classroom unit for learners new to the content and intermediate in the target language, with
+    both objectives stated, planned first-language use, an individual sample and a stated grammar objective.'
+  values:
+    target_language_start: intermediate
+    content_start: new
+    setting: classroom
+    hours_available: sufficient
+    objective_priority: balanced
+    language_outcomes_stated: stated
+    content_outcomes_stated: stated
+    first_language_policy: planned
+    grammar_or_fluency_goal: stated
+    individual_sample: collected
+    outcome_horizon: delayed
+  expect:
+    scaffold-content-input: untested-default
+    plan-first-language-support: excluded
+    add-form-focused-work: evidence-supported-in-scope
+    dual-focused-output: untested-default
+    simplify-language-not-concept: excluded
+- id: no-language-objective-brief
+  label: 'Invented opposing test brief: a content-only unit in another language, with no language outcome stated.'
+  values:
+    target_language_start: novice
+    content_start: known
+    setting: classroom
+    hours_available: sufficient
+    objective_priority: content
+    language_outcomes_stated: unstated
+    content_outcomes_stated: stated
+    first_language_policy: planned
+    grammar_or_fluency_goal: not-stated
+    individual_sample: collected
+    outcome_horizon: immediate
+  expect:
+    scaffold-content-input: refuse
+    plan-first-language-support: refuse
+    add-form-focused-work: refuse
+    dual-focused-output: refuse
+    simplify-language-not-concept: refuse
+- id: workplace-advanced-brief
+  label: 'Invented test brief: advanced workplace learners with specialized occupational content and language objectives,
+    but no individual sample yet.'
+  values:
+    target_language_start: advanced
+    content_start: known
+    setting: workplace-clinical
+    hours_available: sufficient
+    objective_priority: language
+    language_outcomes_stated: stated
+    content_outcomes_stated: stated
+    first_language_policy: not-permitted
+    grammar_or_fluency_goal: stated
+    individual_sample: missing
+    outcome_horizon: immediate
+  expect:
+    scaffold-content-input: refuse
+    plan-first-language-support: refuse
+    add-form-focused-work: refuse
+    dual-focused-output: refuse
+    simplify-language-not-concept: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner starting observation, objectives, first-language policy, individual sample
+    and outcome horizon.
+  values: {}
+  expect:
+    scaffold-content-input: elicit
+    plan-first-language-support: elicit
+    add-form-focused-work: elicit
+    dual-focused-output: elicit
+    simplify-language-not-concept: elicit

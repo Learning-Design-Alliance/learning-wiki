@@ -1,0 +1,434 @@
+# Contract view of patterns/traditional-lecture-based-instruction.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: traditional-lecture-based-instruction
+view: pattern/traditional-lecture-based-instruction
+role: operation
+revision: 9be3e55c4581257dd098ec2b8a2a786506d0ab00
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  objective_kind:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - information
+    - thought
+    - attitude
+    - skill
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Sort each learning objective into one of four kinds: acquiring information, promoting thought (problem-solving,
+        application, synthesis), changing attitudes or beliefs, or a behavioral skill.'
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - verbal-association
+    - concept
+    - principle
+    - complex-skill
+    source:
+      anchor: Description and scope
+      quote: The intended change is that learners acquire information they will be tested on (`verbal-association`, `concept`
+        and `principle` knowledge, measured by `course-assessment`).
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the learners' age band (`adolescent`, `adult`) and setting (`postsecondary`, `pre-k-12`, `adult-workplace`).
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - online-self-paced
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Room or mode (`classroom`, `online-instructor-led` live, `online-self-paced` recorded, mixed with some learners
+        remote)
+  response_channel:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: Segmenting and checks need a response channel
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - general-achievement
+    - conceptual-understanding
+    - skill-performance
+    - motivation-affect
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: The instrument (course exam, concept inventory, practical or `skill-performance` assessment)
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: when it is given (`immediate`, end of term, `delayed`)
+  check_accuracy:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - mostly-correct
+    - intermediate
+    - mostly-incorrect
+    source:
+      anchor: Sequence and conditional policy
+      quote: if most learners (about 70% or more) answer a check correctly
+  learner_response:
+    dimension: outcome
+    premise: observation
+    field: outcome_class
+    local: true
+    domain:
+    - answers
+    - does-not-answer
+    source:
+      anchor: Sequence and conditional policy
+      quote: each followed by 2–5 minutes in which every learner answers a question, predicts, or explains a point to a neighbour
+constraints:
+  information_objective:
+    kind: normative
+    require:
+      slot: objective_kind
+      in:
+      - information
+    source:
+      anchor: Fitting the design to a situation
+      quote: The evidence separates acquiring information, where lecture holds its own, from thought, attitudes and skills,
+        where it does not.
+  response_channel_required:
+    kind: normative
+    require:
+      slot: response_channel
+      in:
+      - available
+    source:
+      anchor: Fitting the design to a situation
+      quote: Segmenting and checks need a response channel
+actions:
+  lecture-information-objective:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: objective_kind
+        in:
+        - information
+      - slot: knowledge_type
+        in:
+        - verbal-association
+        - concept
+        - principle
+    source:
+      anchor: Sequence and conditional policy
+      quote: Lecture the objectives that are about acquiring information.
+    evidence:
+    - claim: discussion-promotes-more-active-thought-than-lecture
+      marker: ~M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: objective_kind
+        in:
+        - information
+    - claim: active-learning-improves-exam-performance
+      marker: -S
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - general-achievement
+    next_observation: Record check-question accuracy and the outcome instrument at its stated horizon.
+  move-thought-to-discussion:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: objective_kind
+        in:
+        - thought
+      - slot: outcome
+        in:
+        - conceptual-understanding
+        - general-achievement
+    source:
+      anchor: Sequence and conditional policy
+      quote: For objectives about thinking with the content, plan discussion or problem work
+    evidence:
+    - claim: discussion-promotes-more-active-thought-than-lecture
+      marker: ~M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: objective_kind
+        in:
+        - thought
+    - claim: active-learning-improves-exam-performance
+      marker: -S
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - general-achievement
+    next_observation: Give an application or problem item and record the reasoning.
+  practice-skill-objective:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: objective_kind
+        in:
+        - skill
+      - slot: outcome
+        in:
+        - skill-performance
+    source:
+      anchor: Fitting the design to a situation
+      quote: spend the rest on practicing the whole task with feedback, and assess the performance, not a written test.
+    evidence:
+    - claim: no-knowledge-difference-lecture-vs-4cid-consent-training
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    - claim: osce-advantage-4cid-not-significant
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    next_observation: Assess performance of the whole task with feedback.
+  segmented-lecture-response-task:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - learner_response
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: each followed by 2–5 minutes in which every learner answers a question, predicts, or explains a point to a
+          neighbour
+    guard:
+      all:
+      - slot: response_channel
+        in:
+        - available
+      - slot: setting
+        in:
+        - classroom
+        - online-instructor-led
+        - mixed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Lecture in segments, each followed by a response task.
+    next_observation: Show the distribution of answers and record whether learners answered.
+  branch-on-check-answers:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - check_accuracy
+      - learner_response
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Decide from the answers whether to move on.
+    guard:
+      all:
+      - slot: learner_response
+        in:
+        - answers
+      - slot: check_accuracy
+        in:
+        - mostly-correct
+        - intermediate
+        - mostly-incorrect
+    source:
+      anchor: Sequence and conditional policy
+      quote: if most learners (about 70% or more) answer a check correctly, briefly confirm and move to the next segment;
+        if fewer than about 40%, re-explain with a different example before re-asking; in between, have learners discuss their
+        answers in pairs and ask again.
+    next_observation: Re-ask the check after confirmation, re-explanation, or pair discussion.
+exits:
+  move-on:
+    kind: continue
+    asserts_criterion: false
+    note: Briefly confirm and move to the next segment.
+  re-explain:
+    kind: continue
+    asserts_criterion: false
+    note: Re-explain with a different example before re-asking.
+  pair-discussion:
+    kind: continue
+    asserts_criterion: false
+    note: Have learners discuss their answers in pairs and ask again.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The page gives proposed branches but does not state a stop rule for repeated unsuccessful checks.
+loop:
+  nontermination_possible: true
+  note: The page says to re-explain before re-asking or to discuss answers and ask again, but does not state a limit for repeated
+    checks.
+diagnoses:
+- observation: Learners answer recall checks well and fail application items on the exam
+  rivals:
+  - the objective was about thought and was taught only by lecture
+  - the information itself did not land
+  - the assessment or application demand differs from the recall check
+  discriminating: Give one application item in class on content they recalled correctly; ask for the reasoning.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Give one application item in class on content they recalled correctly; ask for the reasoning.
+- observation: Notes and summaries miss the point the lecturer stressed
+  rivals:
+  - the point was only spoken
+  - the point was written but buried
+  - learners did not attend to the intended key point
+  discriminating: Collect the end-of-session summaries; compare them with the intended key point.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Collect the end-of-session summaries; compare them with the intended key point.
+- observation: Few learners answer the in-session checks, or the same few answer
+  rivals:
+  - the barrier is access
+  - the barrier is confidence
+  - attendance and silent compliance are being mistaken for learning
+  discriminating: Compare response counts across segments and sessions; ask privately what stops them answering.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare response counts across segments and sessions; ask privately what stops them answering.
+gaps:
+- The segment length and gap are untested proposals.
+- The page gives about 70% and about 40% as proposed thresholds, not validated decision thresholds.
+- The page does not state a stop rule for repeated re-explanation and re-asking.
+- Whether a segmented lecture with checks does better than the same lecture without them is not tested.
+- The page does not provide evidence for the proposed doses of assigned study, weekly quizzes or learner-written summaries.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a postsecondary information objective measured by a delayed course exam, with a response channel
+    available.'
+  values:
+    objective_kind: information
+    knowledge_type: concept
+    population_band: postsecondary
+    setting: classroom
+    response_channel: available
+    outcome: general-achievement
+    outcome_timing: delayed
+    check_accuracy: mostly-correct
+    learner_response: answers
+  expect:
+    lecture-information-objective: evidence-supported-in-scope
+    move-thought-to-discussion: excluded
+    practice-skill-objective: excluded
+    segmented-lecture-response-task: untested-default
+    branch-on-check-answers: untested-default
+- id: opposing-brief
+  label: 'Invented opposing test brief: a skill objective assessed by skill performance rather than a written exam.'
+  values:
+    objective_kind: skill
+    knowledge_type: complex-skill
+    population_band: adult-workplace
+    setting: classroom
+    response_channel: available
+    outcome: skill-performance
+    outcome_timing: delayed
+    check_accuracy: mostly-incorrect
+    learner_response: answers
+  expect:
+    lecture-information-objective: refuse
+    move-thought-to-discussion: refuse
+    practice-skill-objective: refuse
+    segmented-lecture-response-task: refuse
+    branch-on-check-answers: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the objective, knowledge type, setting, response channel and outcome.
+  values: {}
+  expect:
+    lecture-information-objective: elicit
+    move-thought-to-discussion: elicit
+    practice-skill-objective: elicit
+    segmented-lecture-response-task: elicit
+    branch-on-check-answers: elicit
+- id: no-response-channel-brief
+  label: 'Invented opposing test brief: an information objective in a setting without a response channel.'
+  values:
+    objective_kind: information
+    knowledge_type: verbal-association
+    population_band: postsecondary
+    setting: online-self-paced
+    response_channel: unavailable
+    outcome: general-achievement
+    outcome_timing: immediate
+    check_accuracy: intermediate
+    learner_response: does-not-answer
+  expect:
+    lecture-information-objective: refuse
+    move-thought-to-discussion: refuse
+    practice-skill-objective: refuse
+    segmented-lecture-response-task: refuse
+    branch-on-check-answers: refuse

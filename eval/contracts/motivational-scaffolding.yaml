@@ -1,0 +1,603 @@
+# Contract view of patterns/motivational-scaffolding.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: motivational-scaffolding
+view: pattern/motivational-scaffolding
+role: operation
+revision: c19a0d104749597b739ee236aefaed7362df0f04
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling learners `novice` or "unmotivated".
+  target_knowledge:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - complex-skill
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A `skill`, `procedure` or `concept` to be performed alone
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-self-paced`, `online-instructor-led`, `workplace`)
+  independent_work:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - short
+    - long
+    - mixed
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: independent working time per session
+  mentor_capacity:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - available
+    - unavailable
+    - limited
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: who can mentor and how often
+  learner_goal:
+    dimension: valued-goal
+    premise: observation
+    field: valued_goal
+    local: true
+    domain:
+    - elicited
+    - not-elicited
+    - disagreement-recorded
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask what learners want from the unit and why.
+  motivational_state:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - low-confidence
+    - high-confidence
+    - mixed
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Record skill and motivational state separately, because a learner can be capable and discouraged or the reverse.
+  outcome_focus:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - skill-performance
+    - motivation-affect
+    - persistence
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'The observation that will show it: performance with scaffolds removed, a motivation or effort measure (and whether
+        it is self-report), learners stating their own strategies, and the horizon (`immediate` or `delayed`).'
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` or `delayed`)
+  independent_performance:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - shown
+    - not-shown
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Begin fading a given support when the learner shows independent performance on that part of the task, not on
+        the calendar.
+  support_level:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - heavy
+    - adjusted
+    - light
+    - withdrawn
+    source:
+      anchor: Sequence and conditional policy
+      quote: Early sessions carry the most structure.
+entry:
+  all:
+  - slot: target_knowledge
+    in:
+    - verbal-association
+    - concept
+    - procedure
+    - complex-skill
+  - slot: learner_goal
+    in:
+    - elicited
+    - disagreement-recorded
+  - slot: outcome_focus
+    in:
+    - skill-performance
+    - motivation-affect
+    - persistence
+    - mixed
+constraints:
+  task_scope:
+    kind: normative
+    require:
+      slot: target_knowledge
+      in:
+      - verbal-association
+      - concept
+      - procedure
+      - complex-skill
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to a unit in which a learner is moving toward independent performance of a task.
+  not_direct_explanation:
+    kind: normative
+    require:
+      slot: target_knowledge
+      in:
+      - verbal-association
+      - concept
+      - procedure
+      - complex-skill
+    source:
+      anchor: Elements and limits
+      quote: It is not a substitute for direct explanation of content
+  mentor_cost_fit:
+    kind: normative
+    require:
+      slot: mentor_capacity
+      in:
+      - available
+      - limited
+    source:
+      anchor: Elements and limits
+      quote: It adds design and mentor effort, so check whether that cost fits the brief.
+actions:
+  diagnose-skill-and-motivation:
+    status: untested
+    roles:
+    - evidential
+    - informational
+    observation:
+      reads:
+      - motivational_state
+      - independent_performance
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Use the answers to set the kind and amount of support for the next phase, not to label the learner.
+    guard:
+      all:
+      - slot: learner_goal
+        in:
+        - elicited
+        - disagreement-recorded
+      - slot: outcome_focus
+        in:
+        - skill-performance
+        - motivation-affect
+        - persistence
+        - mixed
+    source:
+      anchor: Sequence and conditional policy
+      quote: sample each learner's performance on the target task and ask a few brief questions on confidence, interest and
+        worries
+    next_observation: Repeat a one-minute version at the start of every session or work block.
+  contingent-task-scaffolding:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - independent_performance
+      - support_level
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: adjust as responses come in rather than fixing the support in advance
+    guard:
+      all:
+      - slot: target_knowledge
+        in:
+        - verbal-association
+        - concept
+        - procedure
+        - complex-skill
+      - slot: independent_work
+        in:
+        - long
+        - mixed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Early on, give structure, hints and strategic prompts at the level of each learner's current performance
+    evidence:
+    - claim: contingent-scaffolding-improves-learning
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome_focus
+        in:
+        - skill-performance
+        - mixed
+    - claim: contingency-working-time-task-effort-interaction
+      marker: ~M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: independent_work
+        in:
+        - long
+        - mixed
+    next_observation: Record responses and adjust the support rather than fixing it in advance.
+  pretask-motivational-support:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - motivational_state
+      - learner_goal
+      when: before
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Place motivational scaffolds before the task begins as well as during it.
+    guard:
+      all:
+      - slot: target_knowledge
+        in:
+        - concept
+      - slot: outcome_focus
+        in:
+        - motivation-affect
+        - mixed
+      - slot: learner_goal
+        in:
+        - elicited
+        - disagreement-recorded
+    source:
+      anchor: Fitting the design to a situation
+      quote: Offer the motivational-regulation prompt before the task, not only during or after.
+    evidence:
+    - claim: bef-scaffolding-best-motivational-regulation
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: target_knowledge
+        in:
+        - concept
+    next_observation: Compare check-in answers across sessions and record the motivational-regulation response.
+  mentor-guidance-and-encouragement:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - mentor_capacity
+      - motivational_state
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: The mentor works from the check-in notes and does both jobs in one conversation
+    guard:
+      all:
+      - slot: mentor_capacity
+        in:
+        - available
+        - limited
+      - slot: learner_goal
+        in:
+        - elicited
+        - disagreement-recorded
+    source:
+      anchor: Sequence and conditional policy
+      quote: Give each learner a named mentor, even if only a short conversation each week or session.
+    next_observation: Record what mentors actually say in a sample of sessions.
+  fade-task-support:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - independent_performance
+      - support_level
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Re-run the check-in after each withdrawal.
+    guard:
+      all:
+      - slot: independent_performance
+        in:
+        - shown
+      - slot: support_level
+        in:
+        - heavy
+        - adjusted
+        - light
+    source:
+      anchor: Sequence and conditional policy
+      quote: Withdraw one thing at a time, for example the hints, then the structure, then the mentor's prompts.
+    evidence:
+    - claim: fading-support-promotes-transfer-of-responsibility
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: outcome_focus
+        in:
+        - skill-performance
+    - claim: within-teacher-performance-trajectories-as-scaffolds-faded
+      marker: ~M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: outcome_focus
+        in:
+        - skill-performance
+    next_observation: Measure performance at each support level and re-run the check-in after each withdrawal.
+  pause-or-slow-withdrawal:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - independent_performance
+      - support_level
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Compare performance at each support level, and record what the teacher or mentor does at each level.
+    guard:
+      all:
+      - slot: independent_performance
+        in:
+        - not-shown
+      - slot: support_level
+        in:
+        - light
+        - withdrawn
+    source:
+      anchor: Sequence and conditional policy
+      quote: Pause or slow the withdrawal and re-run the check-in; this is an untested proposal.
+    next_observation: Compare performance at each support level and record what the teacher or mentor does at each level.
+exits:
+  independent-performance:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Performance, and a stated motivational strategy, without prompting.
+    records:
+    - independent_performance: shown
+      support_level: withdrawn
+    criterion:
+      match:
+      - target_knowledge
+      - outcome_focus
+      - outcome_timing
+      source:
+        anchor: Sequence and conditional policy
+        quote: The late-unit target is performance, and a stated motivational strategy, without prompting.
+  support-adjustment:
+    kind: continue
+    asserts_criterion: false
+    note: Continue after observing skill and motivational state separately.
+  fade-risk:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Performance falls as scaffolds are withdrawn; the page does not show which remedy works.
+  mentor-unavailable:
+    kind: decline
+    asserts_criterion: false
+    note: Mentor capacity does not fit the design brief.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: independent_work
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Begin fading a given support when the learner shows independent performance on that part of the task
+  - kind: no-decision-change
+    source:
+      anchor: Sequence and conditional policy
+      quote: Re-run the check-in after each withdrawal.
+  note: The page specifies repeated check-ins and withdrawal triggers but gives no general attempt or time limit for the loop.
+diagnoses:
+- observation: Learner is low on both skill and confidence at check-in
+  rivals:
+  - low skill is primary
+  - low confidence is primary
+  - the performance sample and motivational read do not measure the same state
+  discriminating: Ask the learner what they would attempt alone and what worries them; compare with the performance sample.
+  source:
+    state: assumption
+    note: The page states the discriminating probe, but does not state or support these rival explanations; they are projection
+      assumptions rather than page claims.
+- observation: Effort drops during long independent stretches
+  rivals:
+  - independent working time is too long
+  - contingency of support is insufficient
+  - the task or learner state changed
+  discriminating: Compare effort ratings or on-task observation at the start and end of independent blocks.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare effort ratings or on-task observation at the start and end of independent blocks.
+- observation: Performance falls as scaffolds are withdrawn
+  rivals:
+  - withdrawal was too rapid
+  - the learner has not yet achieved independent performance
+  - teacher or mentor support differed across levels
+  discriminating: Compare performance at each support level, and record what the teacher or mentor does at each level.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare performance at each support level, and record what the teacher or mentor does at each level.
+- observation: Self-reported motivation worsens during the unit
+  rivals:
+  - task difficulty changed
+  - choice or feedback changed
+  - amotivation rose despite need support
+  discriminating: Compare check-in answers across sessions; ask what changed.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare check-in answers across sessions; ask what changed.
+gaps:
+- No claim tests the whole pattern, that is, cognitive and motivational support paired in each phase and then faded together.
+- No stop rule or general attempt limit is stated for repeated check-ins, support adjustment and withdrawal.
+- Dose figures are an untested proposal for a unit of roughly 6 to 10 sessions.
+- 'No fixed ratio is given for check-in frequency: use it to plan check-in frequency, not as a fixed ratio.'
+- No claim in this wiki tests persistence on tasks.
+- No claim shows which remedy works when performance falls as scaffolds fade.
+- No effect-size-based ranking of motivational moves or delayed-retention prediction is stated.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a classroom concept unit with long independent work, learner goals elicited, a mentor available,
+    observed independent performance, and motivation plus performance as outcomes.'
+  values:
+    expertise: novice
+    target_knowledge: concept
+    setting: classroom
+    independent_work: long
+    mentor_capacity: available
+    learner_goal: elicited
+    motivational_state: low-confidence
+    outcome_focus: mixed
+    outcome_timing: delayed
+    independent_performance: shown
+    support_level: heavy
+  expect:
+    diagnose-skill-and-motivation: untested-default
+    contingent-task-scaffolding: evidence-supported-in-scope
+    pretask-motivational-support: evidence-supported-in-scope
+    mentor-guidance-and-encouragement: untested-default
+    fade-task-support: extrapolated
+    pause-or-slow-withdrawal: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: an advanced learner already performing a procedure in a short classroom session, with
+    no mentor capacity and a performance-only aim.'
+  values:
+    expertise: advanced
+    target_knowledge: procedure
+    setting: classroom
+    independent_work: short
+    mentor_capacity: unavailable
+    learner_goal: not-elicited
+    motivational_state: high-confidence
+    outcome_focus: skill-performance
+    outcome_timing: immediate
+    independent_performance: shown
+    support_level: light
+  expect:
+    diagnose-skill-and-motivation: refuse
+    contingent-task-scaffolding: refuse
+    pretask-motivational-support: refuse
+    mentor-guidance-and-encouragement: refuse
+    fade-task-support: refuse
+    pause-or-slow-withdrawal: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the target, learner goal, work time, mentor capacity, outcome, and observations.
+  values: {}
+  expect:
+    diagnose-skill-and-motivation: elicit
+    contingent-task-scaffolding: elicit
+    pretask-motivational-support: elicit
+    mentor-guidance-and-encouragement: elicit
+    fade-task-support: elicit
+    pause-or-slow-withdrawal: elicit
+- id: no-mentor-brief
+  label: 'Invented test brief: an online self-paced skill unit with the learner goal elicited, long independent work, no live
+    mentor, and motivation plus performance as outcomes.'
+  values:
+    expertise: intermediate
+    target_knowledge: complex-skill
+    setting: online-self-paced
+    independent_work: long
+    mentor_capacity: unavailable
+    learner_goal: elicited
+    motivational_state: mixed
+    outcome_focus: mixed
+    outcome_timing: delayed
+    independent_performance: not-shown
+    support_level: heavy
+  expect:
+    diagnose-skill-and-motivation: refuse
+    contingent-task-scaffolding: refuse
+    pretask-motivational-support: refuse
+    mentor-guidance-and-encouragement: refuse
+    fade-task-support: refuse
+    pause-or-slow-withdrawal: refuse

@@ -1,0 +1,487 @@
+# Contract view of principles/video-replay-analysis.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--video-replay-analysis
+view: principle/video-replay-analysis
+role: principle
+revision: 209f7e5a4144849d02a02dc345049eae55842dbc
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` (teacher candidates, first-year trainees)
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: usually an `adult` in the `postsecondary` or `adult-workplace` band
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - complex-skill
+    - metacognitive-strategy
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: building a `complex-skill` performed in real time
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - skill-performance
+    - conceptual-understanding
+    - near-transfer
+    - immediate-performance
+    source:
+      anchor: Conditional relationship
+      quote: the next comparable performance (`skill-performance`, `near-transfer`)
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - cannot-accurately-explain
+    - can-accurately-explain
+    source:
+      anchor: Conditional relationship
+      quote: whose starting response is that they cannot say accurately what they did at the moments that mattered
+  focus:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - stated
+    - missing
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Set one focus before anything is recorded.
+  recording:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - permitted
+    - not-permitted
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if recording is not allowed, use a short audio recording or an observer's time-stamped notes
+  consent:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - obtained
+    - missing
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: everyone else in frame (pupils, patients, clients) has consented or is cropped out
+  debrief:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if no one can debrief, give the learner a written prompt card
+  next_attempt:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - recorded
+    - not-recorded
+    source:
+      anchor: Fitting the design to a situation
+      quote: What the next performance is, and when.
+  learner_choice:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - designer-focus
+    - learner-focus
+    source:
+      anchor: Objective and learner-valued goal
+      quote: Agreement and divergence are both observations.
+actions:
+  set-one-focus:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - learner_start
+      - learner_choice
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: 'If unstated, ask: after one viewing of a two-minute clip, which moments does the learner pick out, and would
+          an experienced colleague pick the same ones?'
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - complex-skill
+      - slot: focus
+        in:
+        - stated
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Name one to three things to look for, tied to what the learner is trying to improve
+    evidence:
+    - claim: self-monitoring-improves-self-regulation
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+        - conceptual-understanding
+    next_observation: Which moments the learner picks out after one viewing of a two-minute clip.
+  analyse-others-first:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - expertise
+      when: before
+      reactive: false
+      source:
+        anchor: Fitting the design to a situation
+        quote: A novice needs a narrow focus, others' clips first and a coach choosing the moments
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: knowledge_type
+        in:
+        - complex-skill
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: In the first one or two sessions, learners analyse a peer's or an anonymous practitioner's clip with the same
+        focus, before their own.
+    evidence:
+    - claim: av-advantage-analysis-support-dimensions
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: The learner's analysis and support scores on an observation assignment.
+  pause-and-explain:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - focus
+      - learner_start
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: which moments they stop at, what they write at each (description, interpretation, alternative)
+    guard:
+      all:
+      - slot: focus
+        in:
+        - stated
+      - slot: learner_start
+        in:
+        - cannot-accurately-explain
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'For each moment: what was I trying to do, what happened, why do I think it happened, what else could I have
+        done.'
+    evidence:
+    - claim: self-explanation-improves-conceptual-understanding
+      marker: ~S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    next_observation: A description, interpretation and alternative for each paused moment.
+  contingent-debrief:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - debrief
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: A coach, mentor or peer opens with questions about the learner's own moments, listens, then adds what the learner
+          did not see and one suggestion.
+    guard:
+      all:
+      - slot: debrief
+        in:
+        - available
+      - slot: focus
+        in:
+        - stated
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Debrief with someone who asks before telling.
+    evidence:
+    - claim: contingent-scaffolding-improves-learning
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: debrief
+        in:
+        - available
+    next_observation: The learner's own moments, what the learner did not see and one suggestion.
+  carry-one-change:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - next_attempt
+      - learner_choice
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: the one change they name, and what they do in the next recorded attempt at the same moment
+    guard:
+      all:
+      - slot: next_attempt
+        in:
+        - recorded
+      - slot: focus
+        in:
+        - stated
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: The learner names one change to try, tries it in the next comparable performance, records it, and compares the
+        two clips at the same moments.
+    next_observation: What the learner does in the next recorded attempt at the same moment.
+  protected-recording:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: recording
+        in:
+        - permitted
+      - slot: consent
+        in:
+        - obtained
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'The learner owns their recording: they decide who watches it, it is deleted when the cycle ends unless they
+        choose to keep it'
+    next_observation: Who may watch the clip, where it is kept, and whether everyone in it agreed.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A proposed local criterion for handing choice to the learner, not a mastery claim.
+    records:
+    - focus: stated
+      learner_choice: learner-focus
+  continue:
+    kind: continue
+    asserts_criterion: false
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use a short audio recording or an observer's time-stamped notes when recording is not allowed.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page leaves the next performance, the learner's explanation and lasting change as separate claims.
+loop:
+  nontermination_possible: true
+  note: The present evidence establishes no number of review cycles, no clip length and no criterion for handing the choice
+    of clip to the learner.
+diagnoses:
+- observation: Comments only on appearance, voice or mannerisms
+  rivals:
+  - Self-consciousness on first viewing
+  - no focus given
+  - the learner cannot yet see the decisions in the scene
+  discriminating: Give a clip of someone else with the same focus; if the comments move to decisions there, the issue is exposure,
+    not seeing.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a clip of someone else with the same focus; if the comments move to decisions there, the issue is exposure,
+      not seeing.
+- observation: Names a change but does the same thing in the next recording
+  rivals:
+  - The change was not practicable in the moment
+  - the cue that should trigger it was not recognised
+  - the change was not the learner's own
+  discriminating: Ask what happened just before the moment in the new clip; rehearse the change once on its cue before the
+    next attempt.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask what happened just before the moment in the new clip; rehearse the change once on its cue before the next attempt.
+- observation: Declines to record or to show a clip
+  rivals:
+  - Fear of judgement
+  - a real privacy or consent problem
+  - no value seen in it
+  discriminating: Ask which of these it is; offer private self-review, audio only, or others' clips first.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask which of these it is; offer private self-review, audio only, or others' clips first.
+gaps:
+- The page leaves unstated a validated clip length.
+- The page leaves unstated a validated number of review cycles.
+- The page leaves unstated a validated criterion for handing the choice of clip to the learner.
+- The page leaves unstated whether reviewing one's own recording improves the next performance relative to a matched-time
+  alternative.
+briefs:
+- id: full-brief
+  label: 'Invented test case: a novice adult learner building a complex-skill performance, with a stated focus, permitted
+    recording, consent, a debrief and a recorded next attempt.'
+  values:
+    expertise: novice
+    population_band: adult-workplace
+    knowledge_type: complex-skill
+    outcome: skill-performance
+    learner_start: cannot-accurately-explain
+    focus: stated
+    recording: permitted
+    consent: obtained
+    debrief: available
+    next_attempt: recorded
+    learner_choice: designer-focus
+  expect:
+    set-one-focus: evidence-supported-in-scope
+    analyse-others-first: extrapolated
+    pause-and-explain: extrapolated
+    contingent-debrief: evidence-supported-in-scope
+    carry-one-change: untested-default
+    protected-recording: untested-default
+- id: advanced-brief
+  label: 'Invented opposing test case: an advanced adult practitioner who can accurately explain the relevant moments and
+    chooses the focus.'
+  values:
+    expertise: advanced
+    population_band: adult-workplace
+    knowledge_type: complex-skill
+    outcome: skill-performance
+    learner_start: can-accurately-explain
+    focus: stated
+    recording: permitted
+    consent: obtained
+    debrief: available
+    next_attempt: recorded
+    learner_choice: learner-focus
+  expect:
+    set-one-focus: evidence-supported-in-scope
+    analyse-others-first: excluded
+    pause-and-explain: excluded
+    contingent-debrief: evidence-supported-in-scope
+    carry-one-change: untested-default
+    protected-recording: untested-default
+- id: no-consent-brief
+  label: 'Invented opposing test case: recording is permitted technically, but consent is missing for someone else in the
+    frame.'
+  values:
+    expertise: novice
+    population_band: postsecondary
+    knowledge_type: complex-skill
+    outcome: skill-performance
+    learner_start: cannot-accurately-explain
+    focus: stated
+    recording: permitted
+    consent: missing
+    debrief: available
+    next_attempt: recorded
+    learner_choice: designer-focus
+  expect:
+    set-one-focus: evidence-supported-in-scope
+    analyse-others-first: extrapolated
+    pause-and-explain: extrapolated
+    contingent-debrief: evidence-supported-in-scope
+    protected-recording: excluded
+    carry-one-change: untested-default
+- id: withheld-brief
+  label: Invented test case withholding the learner state, goal, focus, recording conditions, debrief and next attempt.
+  values: {}
+  expect:
+    set-one-focus: elicit
+    analyse-others-first: elicit
+    pause-and-explain: elicit
+    contingent-debrief: elicit
+    carry-one-change: elicit
+    protected-recording: elicit
+criterion:
+  match:
+  - focus
+  - learner_choice
+  - next_attempt
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: Move the learner on to choosing their own clip once, in two consecutive cycles, the moments they pick and explain
+      match those a coach would pick (a proposed criterion).

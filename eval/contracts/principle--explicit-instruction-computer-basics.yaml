@@ -1,0 +1,600 @@
+# Contract view of principles/explicit-instruction-computer-basics.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--explicit-instruction-computer-basics
+view: principle/explicit-instruction-computer-basics
+role: principle
+revision: ea6bd4be18d6ac926b3add3b057ab343aff16103
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    source:
+      anchor: Conditional relationship
+      quote: For an `adult` learner who is a `novice` on these routines
+  learner_age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - adult
+    - mixed
+    - adolescent
+    source:
+      anchor: Conditional relationship
+      quote: often an older adult or someone returning to learning with little prior access to computers
+  starting_response:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - stops-or-hesitates
+    - performs-unaided
+    source:
+      anchor: Conditional relationship
+      quote: whose observed starting response is to hesitate, ask for help at each screen, click at random, or stop when something
+        unexpected appears
+  own_device:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - same-device
+    - different-device
+    source:
+      anchor: Conditional relationship
+      quote: on the learner's own device
+  routine_status:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - not-unaided
+    - unaided
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: skip what they already do unaided
+  learner_task:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - named
+    - not-named
+    source:
+      anchor: Objective and learner-valued goal
+      quote: Elicit separately what the learner wants
+  responsive_help:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Conditional relationship
+      quote: on whether someone can see each attempt and respond to it
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - procedure
+    - complex-skill
+    source:
+      anchor: Conditional relationship
+      quote: The target is a `procedure`
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - skill-performance
+    - near-transfer
+    source:
+      anchor: Conditional relationship
+      quote: more accurate and more confident unaided performance of the taught routines
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    local: true
+    domain:
+    - end-of-course
+    - delayed
+    source:
+      anchor: Objective and learner-valued goal
+      quote: at a stated horizon (the end of the course; a month later at home)
+  help_level:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - pointing-or-naming
+    - showing-again
+    source:
+      anchor: Observation, state and explanation
+      quote: 'record its level: pointing, naming the step, showing again'
+  step_card:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - allowed
+    - not-allowed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: without help, card allowed, on the real task
+  unaided_success:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - two-consecutive-sessions
+    - not-two-consecutive-sessions
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Count a routine as learned when the learner does it unaided, without the card, at the start of two sessions in
+        a row
+  new_screen:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - coping-demonstrated
+    - coping-not-demonstrated
+    source:
+      anchor: Conditional relationship
+      quote: coping with an unfamiliar screen is further transfer that this model does not promise
+  session_limit:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - single-session
+    - multiple-sessions
+    source:
+      anchor: Fitting the design to a situation
+      quote: Time is a single session only (a drop-in clinic, one workshop)
+entry:
+  all:
+  - slot: learner_expertise
+    in:
+    - novice
+  - slot: knowledge_type
+    in:
+    - procedure
+  - slot: learner_task
+    in:
+    - named
+  - slot: own_device
+    in:
+    - same-device
+constraints:
+  device-and-task-access:
+    kind: normative
+    require:
+      all:
+      - slot: own_device
+        in:
+        - same-device
+      - slot: learner_task
+        in:
+        - named
+    source:
+      anchor: Fitting the design to a situation
+      quote: The task and device the learner will use afterwards
+  responsive-practice:
+    kind: normative
+    require:
+      slot: responsive_help
+      in:
+      - available
+    source:
+      anchor: Conditional relationship
+      quote: on whether someone can see each attempt and respond to it
+actions:
+  elicit-real-task:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      slot: learner_task
+      in:
+      - named
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Start from a task the learner wants to do
+    next_observation: Ask what the learner wants to use the device for and choose the first routines from that task.
+  watch-starting-point:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - starting_response
+      - routine_status
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Find the starting point by watching, not asking
+    guard:
+      all:
+      - slot: own_device
+        in:
+        - same-device
+      - slot: starting_response
+        in:
+        - stops-or-hesitates
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Hand the learner their own device and ask them to do the first step of the chosen task
+    next_observation: Note where they stop or what they do instead.
+  demonstrate-one-routine:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - learner_expertise
+      - routine_status
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Teach from the first step they cannot do; skip what they already do unaided
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - novice
+      - slot: routine_status
+        in:
+        - not-unaided
+      - slot: own_device
+        in:
+        - same-device
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Demonstrate the routine on the learner's device, slowly, saying each step
+    evidence:
+    - claim: minimal-guidance-less-effective-for-novices
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+    - claim: process-goals-outperform-outcome-goals-for-novices
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+    next_observation: Ask the learner to carry out the steps at once.
+  learner-practice-with-contingent-help:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - help_level
+      - responsive_help
+      - routine_status
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: the tutor watches and helps only where the attempt shows it is needed
+    guard:
+      all:
+      - slot: responsive_help
+        in:
+        - available
+      - slot: own_device
+        in:
+        - same-device
+      - slot: routine_status
+        in:
+        - not-unaided
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Have the learner do it at once, with hands on the device
+    evidence:
+    - claim: practice-presence-raises-cbi-posttest-achievement
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+    - claim: contingent-scaffolding-improves-learning
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: responsive_help
+        in:
+        - available
+    next_observation: Record the help given and what the learner does on the next attempt.
+  fade-help-after-success:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - unaided_success
+      - help_level
+      - routine_status
+      when: after
+      reactive: true
+      source:
+        anchor: Conditional relationship
+        quote: and withdraw that help as they succeed
+    guard:
+      all:
+      - slot: unaided_success
+        in:
+        - two-consecutive-sessions
+      - slot: routine_status
+        in:
+        - not-unaided
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: withdrawing help as success appears
+    evidence:
+    - claim: fading-support-promotes-transfer-of-responsibility
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+    next_observation: Ask the learner to perform the routine unaided, without the card, at the start of the next session.
+  use-step-card-without-watcher:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: responsive_help
+        in:
+        - unavailable
+      - slot: step_card
+        in:
+        - allowed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if no one can watch each attempt (a large group with one tutor, a self-paced video course), give every learner
+        the same short routine with a printed step card
+    next_observation: Ask the learner to show their screen at a set point so the tutor can scan it.
+  teach-recovery-routine:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: routine_status
+        in:
+        - unaided
+      - slot: learner_task
+        in:
+        - named
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Teach recovery as a routine of its own
+    next_observation: Practise the recovery routine on a staged error or an error the learner made earlier.
+  move-to-untaught-task:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: unaided_success
+        in:
+        - two-consecutive-sessions
+      - slot: learner_task
+        in:
+        - named
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: then one task they have not been taught that uses the same routines
+    next_observation: Observe whether the learner copes with an unfamiliar screen.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local routine criterion, not a claim that the ability will last weeks later or transfer to an unfamiliar screen.
+    records:
+    - routine_status: unaided
+      step_card: not-allowed
+      unaided_success: two-consecutive-sessions
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue practice when the routine has not met the local criterion.
+  single_session_end:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: Record what the learner did unaided at the end and do not claim it will last.
+  unknown_transfer:
+    kind: unknown
+    asserts_criterion: false
+    note: Doing a routine unaided at the end of a session does not establish performance at home weeks later or coping with
+      a new screen.
+loop:
+  budget_slot: session_limit
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A learner moves on from a routine after two consecutive sessions of unaided success
+  - kind: budget-or-consent
+    source:
+      anchor: Fitting the design to a situation
+      quote: Time is a single session only (a drop-in clinic, one workshop)
+  - kind: advance-with-gap
+    requires: go back to a smaller routine
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: one who still cannot start a routine after two sessions on it goes back to a smaller routine, not to more of
+        the same demonstration
+  note: Practice the same routine again in the next session, unaided first.
+diagnoses:
+- observation: Watches the demonstration, then cannot start
+  rivals:
+  - the demonstration was too fast or had too many steps
+  - the learner did not see what was pressed
+  - fear of pressing the wrong thing
+  discriminating: Repeat only the first step and ask them to point to where they would press before pressing; check they can
+    see and hit the target; tell them nothing will break, and see if they start.
+  source:
+    anchor: Observation, state and explanation
+    quote: Repeat only the first step and ask them to point to where they would press before pressing; check they can see
+      and hit the target; tell them nothing will break, and see if they start.
+- observation: Does the routine with the tutor beside them, fails at home or at the next session
+  rivals:
+  - help carried the decisions
+  - the home device or screen differs
+  - the routine was not practised between sessions
+  discriminating: Ask for an unaided run-through at the start of the session, on the learner's own device, card allowed, then
+    without the card; ask what was different at home.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for an unaided run-through at the start of the session, on the learner's own device, card allowed, then without
+      the card; ask what was different at home.
+- observation: Follows the step card exactly but stops when a screen looks different
+  rivals:
+  - the routine was learned as positions, not as what to look for
+  - the update or pop-up was never shown
+  discriminating: Show the same routine on a different device or after an update and ask what they look for to find the next
+    step.
+  source:
+    anchor: Observation, state and explanation
+    quote: Show the same routine on a different device or after an update and ask what they look for to find the next step.
+gaps:
+- No claim in the wiki tests this relationship directly.
+- The step counts are untested proposals.
+- The number of run-throughs is an untested proposal.
+- The present evidence establishes no number of sessions, no routine size and no hand-over criterion.
+- None measures whether an adult novice still performs a taught routine, unaided, weeks later on their own device.
+- No crossover point is given for when guidance becomes redundant or counterproductive.
+- No threshold is stated for how much help should be withdrawn after success.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an adult novice has a named task, uses the same device, cannot yet perform the routine unaided,
+    and has responsive help.'
+  values:
+    learner_expertise: novice
+    learner_age: adult
+    starting_response: stops-or-hesitates
+    own_device: same-device
+    routine_status: not-unaided
+    learner_task: named
+    responsive_help: available
+    knowledge_type: procedure
+    outcome: skill-performance
+    horizon: end-of-course
+    step_card: allowed
+    unaided_success: not-two-consecutive-sessions
+    session_limit: multiple-sessions
+  expect:
+    elicit-real-task: untested-default
+    watch-starting-point: untested-default
+    demonstrate-one-routine: evidence-supported-in-scope
+    learner-practice-with-contingent-help: evidence-supported-in-scope
+    fade-help-after-success: excluded
+    use-step-card-without-watcher: excluded
+    teach-recovery-routine: excluded
+    move-to-untaught-task: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: an intermediate learner already performs the routine unaided.'
+  values:
+    learner_expertise: intermediate
+    learner_age: adult
+    starting_response: performs-unaided
+    own_device: same-device
+    routine_status: unaided
+    learner_task: named
+    responsive_help: available
+    knowledge_type: procedure
+    outcome: near-transfer
+    horizon: delayed
+    step_card: not-allowed
+    unaided_success: two-consecutive-sessions
+    session_limit: multiple-sessions
+  expect:
+    demonstrate-one-routine: excluded
+    learner-practice-with-contingent-help: excluded
+    fade-help-after-success: excluded
+    use-step-card-without-watcher: excluded
+    teach-recovery-routine: untested-default
+    move-to-untaught-task: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, task, device, starting response, help availability and criterion
+    observations.
+  values: {}
+  expect:
+    elicit-real-task: elicit
+    watch-starting-point: elicit
+    demonstrate-one-routine: elicit
+    learner-practice-with-contingent-help: elicit
+    fade-help-after-success: elicit
+    use-step-card-without-watcher: elicit
+    teach-recovery-routine: elicit
+    move-to-untaught-task: elicit
+criterion:
+  match:
+  - routine_status
+  - horizon
+  - step_card
+  values:
+    routine_status:
+    - unaided
+    step_card:
+    - not-allowed
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: Count a routine as learned when the learner does it unaided, without the card, at the start of two sessions in
+      a row

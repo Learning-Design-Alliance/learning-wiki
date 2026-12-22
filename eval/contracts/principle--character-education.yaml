@@ -1,0 +1,461 @@
+# Contract view of principles/character-education.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--character-education
+view: principle/character-education
+role: principle
+revision: f5c256f21878090c7845dcc4be0ab9b687366f61
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  scope:
+    dimension: conditions
+    premise: choice
+    field: setting
+    local: true
+    domain:
+    - classroom
+    - whole-school
+    - programme
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'Choose the scope first: a school, a grade or year group, or a programme, not one class.'
+  learner_age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: For school-age learners (`child`, `adolescent`, `pre-k-12`), and in a narrower form for university students (`postsecondary`)
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: The learners' age and setting. Primary, secondary and university evidence comes from different programmes and
+        arguments.
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: over a `term-plus` horizon
+  goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - attitude-motivation
+    - complex-skill
+    - concept
+    - principle
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: The target is `attitude-motivation` and a `complex-skill` (judging and acting in a real situation), not the ability
+        to state the right answer to a hypothetical dilemma.
+  outcome_class:
+    dimension: outcome
+    premise: choice
+    field: outcome_class
+    domain:
+    - behavioural
+    - self-report
+    - standardized-achievement
+    - course-assessment
+    - other
+    source:
+      anchor: Conditional relationship
+      quote: 'change observed behaviour (`behavioural` outcomes: conduct, violence, absence)'
+  shared_approach:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - adopted
+    - not-adopted
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if the school will not adopt a shared approach
+  learner_action:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - acts-and-discusses
+    - discusses-only
+    source:
+      anchor: Conditional relationship
+      quote: on whether learners act as well as discuss
+  reflection_link:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - connected-to-moral-question
+    - not-connected
+    source:
+      anchor: Conditional relationship
+      quote: on whether reflection connects the action to a moral question
+actions:
+  adopt-schoolwide-programme:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: scope
+        in:
+        - whole-school
+        - programme
+      - slot: learner_age
+        in:
+        - child
+      - slot: outcome_class
+        in:
+        - behavioural
+      - slot: duration
+        in:
+        - term-plus
+    source:
+      anchor: Fitting the design to a situation
+      quote: Adopt a schoolwide programme with several components (classroom lessons, schoolwide climate, family involvement)
+        and keep it for more than a year; record conduct, violence and absence from the start
+    evidence:
+    - claim: positive-action-positive-effects-behavior
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: scope
+          in:
+          - whole-school
+          - programme
+        - slot: learner_age
+          in:
+          - child
+        - slot: outcome_class
+          in:
+          - behavioural
+    - claim: csc-potentially-positive-behavior-effects
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: scope
+          in:
+          - whole-school
+          - programme
+        - slot: learner_age
+          in:
+          - child
+        - slot: outcome_class
+          in:
+          - behavioural
+    next_observation: Record conduct, violence and absence from the start.
+  work-situational-moral-problem:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: goal
+        in:
+        - attitude-motivation
+        - complex-skill
+      - slot: learner_action
+        in:
+        - acts-and-discusses
+      - slot: reflection_link
+        in:
+        - connected-to-moral-question
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: take a real problem from the class, school or a text, ask what each option would do to whom, and decide
+    evidence:
+    - claim: moral-knowledge-product-of-moral-inquiry
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: goal
+        in:
+        - complex-skill
+        - attitude-motivation
+    - claim: dewey-virtues-not-fixed-meaning
+      marker: ~W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: goal
+        in:
+        - complex-skill
+        - attitude-motivation
+    next_observation: Ask what each option would do to whom, and record the decision.
+  pair-ethics-service-reflection:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: learner_age
+        in:
+        - adolescent
+      - slot: learner_action
+        in:
+        - acts-and-discusses
+      - slot: reflection_link
+        in:
+        - connected-to-moral-question
+    source:
+      anchor: Fitting the design to a situation
+      quote: Pair a short ethics curriculum (deciding between competing values) with a service project and reflection
+    evidence:
+    - claim: bds-service-learning-potentially-positive-kav
+      marker: +M
+      anchor: Evidence and qualifications
+      contrast: causal
+      scope:
+        all:
+        - slot: learner_age
+          in:
+          - adolescent
+        - slot: learner_action
+          in:
+          - acts-and-discusses
+    - claim: bds-curriculum-adds-beyond-service-learning-alone
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: learner_age
+          in:
+          - adolescent
+        - slot: reflection_link
+          in:
+          - connected-to-moral-question
+    next_observation: Record ethical awareness and ethical perspective separately from service participation.
+  measure-outcomes-separately:
+    status: evidence-supported
+    roles:
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: outcome_class
+        in:
+        - behavioural
+        - self-report
+        - standardized-achievement
+      - slot: duration
+        in:
+        - term-plus
+        - mixed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Count behaviour and civic commitment separately from knowledge, attitudes and achievement.
+    evidence:
+    - claim: csc-no-discernible-kav-effects
+      marker: ~M
+      anchor: Evidence and qualifications
+      contrast: causal
+      scope:
+        slot: outcome_class
+        in:
+        - self-report
+    - claim: csc-no-discernible-academic-effects
+      marker: ~M
+      anchor: Evidence and qualifications
+      contrast: causal
+      scope:
+        slot: outcome_class
+        in:
+        - standardized-achievement
+    next_observation: Record conduct incidents, absence and participation, and survey commitment and attitudes, at the start
+      and at the end of each year.
+  classroom-fallback:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: scope
+        in:
+        - classroom
+      - slot: shared_approach
+        in:
+        - not-adopted
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: run steps 3, 4 and 6 in the classroom you control, expect a smaller reach, and say so
+    next_observation: Record whether the class reaches and keeps a decision without adult enforcement.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The group reaches a decision and then keeps it without adult enforcement; this is a local stage criterion, not a
+      character certificate.
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move a group to the next stage when most meetings reach a decision the group then keeps without adult enforcement.
+  note: The page gives an untested stage-change condition but does not state a complete stop rule for the year-long arc.
+diagnoses:
+- observation: Conduct incidents fall, survey attitudes do not change
+  rivals:
+  - Behaviour changed through routines and adult consistency, not through belief
+  - The survey does not measure what changed
+  - Ceiling on attitudes
+  discriminating: Ask learners to explain a recent repair conversation; compare classes with stronger and weaker routines.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask learners to explain a recent repair conversation; compare classes with stronger and weaker routines.
+- observation: Learners give model answers in meetings, behaviour unchanged
+  rivals:
+  - Learners know what the adults want to hear
+  - The problems are hypothetical, not theirs
+  - No action follows a decision
+  discriminating: Switch to a real class problem with a decision the group then has to keep; watch whether it is kept.
+  source:
+    anchor: Observation, state and explanation
+    quote: Switch to a real class problem with a decision the group then has to keep; watch whether it is kept.
+- observation: A service project is enjoyed, reflection is thin
+  rivals:
+  - Reflection prompts are generic
+  - The moral question was never named
+  - The project felt like an outing
+  discriminating: Ask one specific question (who was helped, who was left out, what would you do differently) and compare
+    answers.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask one specific question (who was helped, who was left out, what would you do differently) and compare answers.
+gaps:
+- The present evidence establishes no dose for class meetings, no project length and no stage-change criterion.
+- Thresholds untested.
+- No claim in the wiki compares this integrated, schoolwide approach with a separate character or civic course for the same
+  learners.
+- The page gives no complete stop rule for the year-long arc.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a whole-school primary programme lasting more than a year, targeting behavioural conduct outcomes
+    with shared adult practice.'
+  values:
+    scope: whole-school
+    learner_age: child
+    population_band: pre-k-12
+    duration: term-plus
+    goal: complex-skill
+    outcome_class: behavioural
+    shared_approach: adopted
+    learner_action: acts-and-discusses
+    reflection_link: connected-to-moral-question
+  expect:
+    adopt-schoolwide-programme: evidence-supported-in-scope
+    work-situational-moral-problem: evidence-supported-in-scope
+    pair-ethics-service-reflection: excluded
+    measure-outcomes-separately: extrapolated
+    classroom-fallback: excluded
+- id: separate-course-brief
+  label: 'Invented opposing test brief: a separate civic course for university learners, with no integrated schoolwide approach
+    and an achievement outcome.'
+  values:
+    scope: programme
+    learner_age: adult
+    population_band: postsecondary
+    duration: term-plus
+    goal: concept
+    outcome_class: standardized-achievement
+    shared_approach: not-adopted
+    learner_action: discusses-only
+    reflection_link: not-connected
+  expect:
+    adopt-schoolwide-programme: excluded
+    work-situational-moral-problem: excluded
+    pair-ethics-service-reflection: excluded
+    measure-outcomes-separately: evidence-supported-in-scope
+    classroom-fallback: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the scope, learner age, duration, goal, outcome and implementation conditions.
+  values: {}
+  expect:
+    adopt-schoolwide-programme: elicit
+    work-situational-moral-problem: elicit
+    pair-ethics-service-reflection: elicit
+    measure-outcomes-separately: elicit
+    classroom-fallback: elicit
+- id: classroom-fallback-brief
+  label: 'Invented test brief: one teacher controls one classroom, the school will not adopt a shared approach, and learners
+    act on a connected moral problem.'
+  values:
+    scope: classroom
+    learner_age: adolescent
+    population_band: pre-k-12
+    duration: term-plus
+    goal: complex-skill
+    outcome_class: behavioural
+    shared_approach: not-adopted
+    learner_action: acts-and-discusses
+    reflection_link: connected-to-moral-question
+  expect:
+    adopt-schoolwide-programme: excluded
+    work-situational-moral-problem: evidence-supported-in-scope
+    pair-ethics-service-reflection: evidence-supported-in-scope
+    measure-outcomes-separately: extrapolated
+    classroom-fallback: untested-default
+criterion:
+  match:
+  - meeting_decision
+  - group_keeps_decision
+  source:
+    anchor: Default design, while the relationship is untested
+    quote: Move a group to the next stage when most meetings reach a decision the group then keeps without adult enforcement.

@@ -1,0 +1,506 @@
+# Contract view of patterns/experiential-learning-cycle.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: experiential-learning-cycle
+view: pattern/experiential-learning-cycle
+role: operation
+revision: d6e00055e5553ebdfeb475217782ce114253c195
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - known
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Before the first experience, a short probe of the target task: ask learners what they would do first and what
+        they would watch for, and record what they say.'
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: What learners already know about the task the experience is meant to teach.
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - procedure
+    - concept
+    - complex-skill
+    - attitude-motivation
+    - principle
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: a `procedure` or psychomotor skill, a `concept`, a judgement in practice (clinical reasoning, teaching, facilitation),
+        or an `attitude-motivation` goal
+  principle_named:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    local: true
+    domain:
+    - named
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Name the principle the experience is meant to illustrate; if no one can name it, the experience is not yet designed.
+  debrief_support:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: Who can debrief and whether there is a second attempt.
+  second_attempt:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - possible
+    - impossible
+    source:
+      anchor: Fitting the design to a situation
+      quote: an experience with no debrief and no retry is not this pattern
+  goal_outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - skill-performance
+    - conceptual-understanding
+    - near-transfer
+    - far-transfer
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A new, unaided task scored apart from the debrief or journal; a statement of the principle scored apart from
+        performance; immediate or `delayed`; and whether it must hold in a different setting (`near-transfer`, `far-transfer`).
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: immediate or `delayed`
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      state: assumption
+      note: The page gives examples involving children, postsecondary learners and workplace-clinical learners, but does not
+        define or ask for a population_band variable.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - workplace-clinical
+    - online-self-paced
+    - online-instructor-led
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `workplace-clinical`, field, `online-self-paced`, `online-instructor-led`)
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: '`single-session` or `days-weeks`'
+  loops:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - one
+    - four-to-six
+    - more-than-six
+    source:
+      anchor: Sequence and conditional policy
+      quote: Proposal for a unit of four to six loops, one or two a week
+  attempt_observed:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - new-unaided-task
+    - debrief-only
+    - journal-only
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A new, unaided task scored apart from the debrief or journal
+entry:
+  all:
+  - slot: principle_named
+    in:
+    - named
+  - slot: debrief_support
+    in:
+    - available
+  - slot: second_attempt
+    in:
+    - possible
+constraints:
+  named-principle:
+    kind: normative
+    require:
+      slot: principle_named
+      in:
+      - named
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: if no one can name it, the experience is not yet designed
+  required-debrief-and-retry:
+    kind: normative
+    require:
+      all:
+      - slot: debrief_support
+        in:
+        - available
+      - slot: second_attempt
+        in:
+        - possible
+    source:
+      anchor: Fitting the design to a situation
+      quote: an experience with no debrief and no retry is not this pattern
+actions:
+  guided-first-loop:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_start
+      - expertise
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: If the probe shows learners cannot name the first move or what to watch, demonstrate it with a worked example
+          before the experience, and narrow the experience so only one or two things can vary.
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` on the target task
+    evidence:
+    - claim: minimal-guidance-less-effective-for-novices
+      marker: ~S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: Record whether the learner can name the first move and what to watch for before the experience.
+  structured-debrief:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - debrief_support
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: 'Specific prompts, in writing first and then in discussion: what did you expect, what happened, where did they
+          differ, why.'
+    guard:
+      all:
+      - slot: debrief_support
+        in:
+        - available
+      - slot: goal_outcome
+        in:
+        - conceptual-understanding
+        - near-transfer
+    source:
+      anchor: Choosing configurations from evidence
+      quote: specific prompts after the experience are more likely to help than an open invitation
+    evidence:
+    - claim: reflective-practice-improves-outcomes-when-structured
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: goal_outcome
+        in:
+        - conceptual-understanding
+        - near-transfer
+    next_observation: Collect the learner's written answer to what was expected, what happened, where they differed and why.
+  simulation-deliberate-practice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - knowledge_type
+      - setting
+      - second_attempt
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Learners apply the stated rule to a new, structurally similar situation that differs in its surface, and get
+          feedback on whether the rule held.
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - procedure
+      - slot: setting
+        in:
+        - workplace-clinical
+      - slot: second_attempt
+        in:
+        - possible
+    source:
+      anchor: Fitting the design to a situation
+      quote: Run the experience as simulated practice repeated to a stated mastery standard, feedback after each attempt,
+        rising difficulty, then a debrief
+    evidence:
+    - claim: simulation-based-education-with-deliberate-practice-improves-clinical-outcomes
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: knowledge_type
+        in:
+        - procedure
+    next_observation: Score the repeated attempt against the stated standard and record the feedback given.
+  complete-cycle:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - principle_named
+      - second_attempt
+      - loops
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: The changed attempt's result and the stated rule open the next loop.
+    guard:
+      all:
+      - slot: principle_named
+        in:
+        - named
+      - slot: second_attempt
+        in:
+        - possible
+      - slot: loops
+        in:
+        - four-to-six
+        - more-than-six
+    source:
+      anchor: Description and scope
+      quote: A reusable sequence, repeated across a unit or course
+    next_observation: Record the principle, changed attempt, result against the criterion, feedback, and support level for
+      the next loop.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A changed attempt meets the stated criterion unaided in two consecutive loops; this is a local criterion, not evidence
+      that the cycle as a whole improves learning.
+    records:
+    - attempt_observed: new-unaided-task
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: The changed attempt's result and the stated rule open the next loop.
+  insufficient-evidence:
+    kind: unknown
+    asserts_criterion: false
+    note: No local observation yet establishes the intended change on a new, unaided task.
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  budget_slot: loops
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: when a learner's stated rule is correct and their changed attempt meets the stated criterion unaided in two consecutive
+        loops
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: stay at the same level, or add a demonstration, after a failed retry
+  note: These thresholds are untested proposals; the page states a proposal for a unit of four to six loops.
+diagnoses:
+- observation: Debrief narrates what happened and names no rule or next step
+  rivals:
+  - the prompt or the public setting was the problem
+  - the learner may lack the concept
+  discriminating: Repeat the "expected / happened / why" prompt in writing, privately; then ask directly for the principle
+    in the course's terms.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Repeat the "expected / happened / why" prompt in writing, privately; then ask directly for the principle in the
+      course's terms.
+- observation: Correct rule stated, the same error on the changed attempt
+  rivals:
+  - the retry differed in more than intended or load was too high
+  - the rule is held verbally but not yet proceduralized
+  discriminating: A component probe of just that step, then a matched retry at the same load.
+  source:
+    anchor: Sequence and conditional policy
+    quote: A component probe of just that step, then a matched retry at the same load.
+- observation: Performs well in simulation, poorly on placement
+  rivals:
+  - the simulation is missing features of the placement
+  - setting-specific stress affects performance
+  discriminating: Compare the two tasks feature by feature; observe a second real attempt with a known stressor removed.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare the two tasks feature by feature; observe a second real attempt with a known stressor removed.
+gaps:
+- No claim in the wiki tests the experiential learning cycle as a whole.
+- The noticing focus itself is untested.
+- How soon after the experience is untested.
+- The thresholds for moving to a less supported loop are untested proposals.
+- Whether repeated loops produce better performance or transfer than matched-time instruction with the same practice remains
+  to be tested.
+- The page does not specify a general dose for the experience, debrief or retry beyond proposals.
+- The page gives examples involving children, postsecondary learners and workplace-clinical learners, but does not define
+  or ask for a population_band variable.
+briefs:
+- id: full-brief
+  label: 'Invented test case: a novice workplace-clinical procedure with a named principle, available debrief, possible second
+    attempt and four to six loops.'
+  values:
+    learner_start: known
+    expertise: novice
+    knowledge_type: procedure
+    principle_named: named
+    debrief_support: available
+    second_attempt: possible
+    goal_outcome: skill-performance
+    timing: delayed
+    population_band: adult-workplace
+    setting: workplace-clinical
+    duration: days-weeks
+    loops: four-to-six
+    attempt_observed: new-unaided-task
+  expect:
+    guided-first-loop: extrapolated
+    structured-debrief: excluded
+    simulation-deliberate-practice: extrapolated
+    complete-cycle: untested-default
+- id: advanced-concept-brief
+  label: 'Invented opposing test case: an advanced learner studying a concept in a classroom with a named principle, debrief
+    support and a possible retry.'
+  values:
+    learner_start: known
+    expertise: advanced
+    knowledge_type: concept
+    principle_named: named
+    debrief_support: available
+    second_attempt: possible
+    goal_outcome: conceptual-understanding
+    timing: delayed
+    population_band: postsecondary
+    setting: classroom
+    duration: single-session
+    loops: one
+    attempt_observed: new-unaided-task
+  expect:
+    guided-first-loop: excluded
+    structured-debrief: evidence-supported-in-scope
+    simulation-deliberate-practice: excluded
+    complete-cycle: excluded
+- id: no-retry-brief
+  label: 'Invented opposing test case: a named-principle experience with debrief support but no possible second attempt.'
+  values:
+    principle_named: named
+    debrief_support: available
+    second_attempt: impossible
+    knowledge_type: concept
+    goal_outcome: conceptual-understanding
+  expect:
+    guided-first-loop: refuse
+    structured-debrief: refuse
+    simulation-deliberate-practice: refuse
+    complete-cycle: refuse
+- id: withheld-brief
+  label: Invented test case withholding the learner state, goal, principle, debrief, retry, setting and outcome.
+  values: {}
+  expect:
+    guided-first-loop: elicit
+    structured-debrief: elicit
+    simulation-deliberate-practice: elicit
+    complete-cycle: elicit
+criterion:
+  match:
+  - goal_outcome
+  - attempt_observed
+  values:
+    attempt_observed:
+    - new-unaided-task
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: A new, unaided task scored apart from the debrief or journal

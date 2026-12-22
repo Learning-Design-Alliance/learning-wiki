@@ -1,0 +1,607 @@
+# Contract view of patterns/develop-understanding.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: develop-understanding
+view: pattern/develop-understanding
+role: operation
+revision: 7d1b40766f3b65f9d82a1b3bcc7dafdb860ece08
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  knowledge_type:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    domain:
+    - concept
+    - principle
+    - procedure
+    - complex-skill
+    source:
+      anchor: Description and scope
+      quote: A reusable lesson policy for teaching a `concept` or `principle`
+  element_interactivity:
+    dimension: goal
+    premise: context
+    field: element_interactivity
+    domain:
+    - low
+    - high
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Whether element interactivity is `low` or `high` for these learners.
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Record task-specific `expertise` as observed (`novice`, `intermediate`, `advanced`, or `?`), age band (`child`,
+        `adolescent`, `adult`) and setting.
+  age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: age band (`child`, `adolescent`, `adult`)
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-self-paced`, `online-instructor-led`, `workplace-clinical`)
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: '`single-session` or `days-weeks`'
+  explanation_reader:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether someone can read learners' explanations during the lesson and respond
+  goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - principle
+    - procedure
+    - complex-skill
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: What the `concept` or `principle` is
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - near-transfer
+    - far-transfer
+    - immediate-performance
+    - delayed-retention
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether the idea must be used inside a richer task (`near-transfer`, `far-transfer`)
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: immediate or `delayed`
+  changed_item:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - changed
+    - unchanged
+    source:
+      anchor: Sequence and conditional policy
+      quote: check understanding on a changed item
+  starting_response:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - correct
+    - wrong
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Before instruction, a prediction or explanation of one familiar case
+  misconception:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - held
+    - absent
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: What learners already think about the idea, and whether it is wrong.
+  prompts:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - self-explanation
+    - no-self-explanation
+    source:
+      anchor: Sequence and conditional policy
+      quote: each with a prompt to explain why the step or outcome follows
+  comparison:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - case-comparison
+    - no-case-comparison
+    source:
+      anchor: Sequence and conditional policy
+      quote: Put two cases side by side
+constraints:
+  target-scope:
+    kind: normative
+    require:
+      all:
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+      - slot: goal
+        in:
+        - concept
+        - principle
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to building understanding of a `concept` or `principle` over one lesson or a short unit.
+  explanation-response:
+    kind: normative
+    require:
+      slot: explanation_reader
+      in:
+      - available
+    source:
+      anchor: Fitting the design to a situation
+      quote: The explanation prompts and contingent help depend on someone or something responding to what learners write
+actions:
+  elicit-prior-thinking:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - starting_response
+      - misconception
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask for a prediction or explanation of a familiar case the new idea governs
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+      - slot: starting_response
+        in:
+        - correct
+        - wrong
+        - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: Ask for a prediction or explanation of a familiar case the new idea governs, in writing and privately before
+        any discussion
+    next_observation: Record the prediction, reasoning and how confidently it was offered.
+  explain-and-refute:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - misconception
+      - starting_response
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Where step 1 or the subject's literature shows a common wrong idea
+    guard:
+      all:
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+      - slot: misconception
+        in:
+        - held
+        - absent
+    source:
+      anchor: Sequence and conditional policy
+      quote: Give a clear explanation with one representation that shows the relationship
+    evidence:
+    - claim: misconceptions-interfere-with-new-learning
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: misconception
+        in:
+        - held
+    - claim: minimal-guidance-less-effective-for-novices
+      marker: +S
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: Ask for a prediction and reason on a case not used in the explanation.
+  guided-self-explanation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - prompts
+      - explanation_reader
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Help is given in response to what the explanation shows
+    guard:
+      all:
+      - slot: explanation_reader
+        in:
+        - available
+      - slot: prompts
+        in:
+        - self-explanation
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+        - mixed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Two or three worked cases, then two or three cases for learners to work, each with a prompt to explain why the
+        step or outcome follows
+    evidence:
+    - claim: self-explanation-improves-conceptual-understanding
+      marker: +S
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    - claim: contingent-scaffolding-improves-learning
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: explanation_reader
+        in:
+        - available
+    next_observation: Record the explanation, cue, hint or demonstration given, and performance on the next case.
+  changed-item-check-and-repair:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - changed_item
+      - starting_response
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Repair what the answers show (rows below), and re-check with a second changed item.
+    guard:
+      all:
+      - slot: changed_item
+        in:
+        - changed
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+    source:
+      anchor: Sequence and conditional policy
+      quote: One item in a representation or context not used in steps 2–3, asking for a prediction and a reason
+    next_observation: Re-check with a second changed item after the repair.
+  compare-contrasting-cases:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - comparison
+      - outcome
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: ask learners what they share and how they differ
+    guard:
+      all:
+      - slot: comparison
+        in:
+        - case-comparison
+      - slot: outcome
+        in:
+        - conceptual-understanding
+        - near-transfer
+        - far-transfer
+    source:
+      anchor: Sequence and conditional policy
+      quote: Put two cases side by side, one where the idea applies and one where a neighbouring idea applies
+    evidence:
+    - claim: comparing-contrasting-cases-improves-learning
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+        - near-transfer
+        - far-transfer
+    next_observation: Ask what the cases share, how they differ, and where the idea will be used next.
+  skip-redundant-guidance:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - starting_response
+      - expertise
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: one who already does this at step 1 skips steps 2–3 and goes to step 5 or to independent application
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: starting_response
+        in:
+        - correct
+    source:
+      anchor: Fitting the design to a situation
+      quote: For an `advanced` learner, the same worked cases and prompts can become redundant.
+    evidence:
+    - claim: expertise-reversal-effect
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - advanced
+    next_observation: Give one harder changed item and ask where the idea stops applying.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local criterion based on two consecutive changed items without prompts; not a claim that the sequence as a whole
+      was tested.
+    records:
+    - changed_item: changed
+      prompts: no-self-explanation
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue to the next step or session.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use another configuration when the target is a procedure or complex skill.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page says that one contrast does not identify a cause.
+loop:
+  nontermination_possible: true
+  note: The page gives a proposed progression across sessions but does not state a general stop rule for the full sequence.
+diagnoses:
+- observation: A confident, wrong prediction at step 1
+  rivals:
+  - a held misconception
+  - a guess
+  - an inaccurate but fluent explanation
+  discriminating: Ask for the reasoning, then a prediction for a case where that reasoning gives a clearly wrong answer.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask for the reasoning, then a prediction for a case where that reasoning gives a clearly wrong answer.
+- observation: Correct definition stated, wrong prediction on the changed item
+  rivals:
+  - the idea is tied to one representation
+  - the explanation has not been connected to cases
+  - a wrong idea is suppressed but held
+  discriminating: Give a near case in the lesson's own representation and one in a new representation.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Give a near case in the lesson's own representation and one in a new representation.
+- observation: Correct answers during guided cases, wrong on the unaided changed item
+  rivals:
+  - prompts supplied the needed reasoning
+  - the idea is not yet connected to cases
+  - the learner needs more varied cases
+  discriminating: A matched item with prompts kept, then one with prompts removed.
+  source:
+    anchor: Sequence and conditional policy
+    quote: A matched item with prompts kept, then one with prompts removed.
+- observation: Correct on the day, wrong idea back a week later
+  rivals:
+  - the wrong idea was suppressed but held
+  - the delayed context is unfamiliar
+  - the idea was not retained
+  discriminating: Re-ask the step 1 prediction in a new context; record what happened in between.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Re-ask the step 1 prediction in a new context; record what happened in between.
+gaps:
+- 'The page leaves the amount of time for each step as an untested proposal: ''Timings are for one 50-minute lesson and are
+  untested proposals.'''
+- The page leaves the threshold for moving from guided to independent cases as an untested proposal.
+- The page does not state a general stop rule for the full sequence.
+- The page says no claim tests Develop Understanding as a sequence.
+- The page does not establish whether the proposed sequence is better than explanation followed by independent practice.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice classroom learner meets a concept, holds a misconception, can receive contingent help,
+    and needs conceptual understanding on a changed item.'
+  values:
+    knowledge_type: concept
+    goal: concept
+    expertise: novice
+    setting: classroom
+    duration: days-weeks
+    explanation_reader: available
+    misconception: held
+    prompts: self-explanation
+    changed_item: changed
+    outcome: conceptual-understanding
+    outcome_timing: delayed
+    starting_response: wrong
+    comparison: case-comparison
+  expect:
+    elicit-prior-thinking: untested-default
+    explain-and-refute: evidence-supported-in-scope
+    guided-self-explanation: evidence-supported-in-scope
+    changed-item-check-and-repair: untested-default
+    compare-contrasting-cases: evidence-supported-in-scope
+    skip-redundant-guidance: excluded
+- id: advanced-brief
+  label: 'Invented opposing test brief: an advanced learner gives a correct starting explanation and needs far transfer, so
+    worked cases may be redundant.'
+  values:
+    knowledge_type: concept
+    goal: concept
+    expertise: advanced
+    setting: classroom
+    duration: single-session
+    explanation_reader: available
+    misconception: absent
+    prompts: no-self-explanation
+    changed_item: changed
+    outcome: far-transfer
+    outcome_timing: immediate
+    starting_response: correct
+    comparison: case-comparison
+  expect:
+    elicit-prior-thinking: untested-default
+    explain-and-refute: extrapolated
+    guided-self-explanation: excluded
+    changed-item-check-and-repair: untested-default
+    compare-contrasting-cases: evidence-supported-in-scope
+    skip-redundant-guidance: extrapolated
+- id: procedure-brief
+  label: 'Invented opposing test brief: the target is a fluent procedure rather than a concept or principle.'
+  values:
+    knowledge_type: procedure
+    goal: procedure
+    expertise: novice
+    setting: classroom
+    duration: single-session
+    explanation_reader: available
+    misconception: absent
+    prompts: self-explanation
+    changed_item: changed
+    outcome: immediate-performance
+    outcome_timing: immediate
+    starting_response: unknown
+    comparison: no-case-comparison
+  expect:
+    elicit-prior-thinking: refuse
+    explain-and-refute: refuse
+    guided-self-explanation: refuse
+    changed-item-check-and-repair: refuse
+    compare-contrasting-cases: refuse
+    skip-redundant-guidance: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the target, learner state, setting, response, outcome and available reader.
+  values: {}
+  expect:
+    elicit-prior-thinking: elicit
+    explain-and-refute: elicit
+    guided-self-explanation: elicit
+    changed-item-check-and-repair: elicit
+    compare-contrasting-cases: elicit
+    skip-redundant-guidance: elicit
+criterion:
+  match:
+  - knowledge_type
+  - outcome
+  - outcome_timing
+  - changed_item
+  values:
+    changed_item:
+    - changed
+  source:
+    anchor: Sequence and conditional policy
+    quote: a correct prediction with a correct reason on two consecutive changed items without prompts

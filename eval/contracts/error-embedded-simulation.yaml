@@ -1,0 +1,642 @@
+# Contract view of patterns/error-embedded-simulation.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: error-embedded-simulation
+view: pattern/error-embedded-simulation
+role: operation
+revision: 8f32a407751a2ad9d9c18bc60177d6d1f4004f1e
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - can-spot-common-errors
+    - cannot-yet-spot-common-errors
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What learners can already spot or do on this task: a short individual checklist or walk-through before the scenario
+        is the cheapest observation.'
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`novice` learners, first placement, `classroom`'
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - workplace-clinical
+    - online-self-paced
+    - online-instructor-led
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `workplace`, `online-instructor-led`, `online-self-paced`)
+  format:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - physical
+    - virtual
+    - in-situ
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: physical, virtual or in-situ scenario
+  goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - noticing-hazards
+    - procedure
+    - principle
+    - error-culture
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What the errors are for: noticing hazards (situational awareness), carrying out a `procedure` correctly, understanding
+        a `principle` behind a rule, or building an error culture.'
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: understanding a `principle` behind a rule
+  error_visibility:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - visible
+    - latent
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: which are visible versus latent (in documentation, orders, equipment).
+  team_mode:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - alone
+    - teams
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners detect, prioritize and record the errors, first alone and then comparing in a team if the design uses
+        teams.
+  facilitator:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - live
+    - absent
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`online-self-paced`, no live facilitator'
+  audit_data:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: with audit data available
+  phase_time:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - under-45-minutes
+    - 45-minutes-or-more
+    source:
+      anchor: Fitting the design to a situation
+      quote: Under 45 minutes
+  debrief_mode:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - facilitator-led
+    - learner-led
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Early sessions: facilitator-led, error by error. Later sessions: learners present their own findings and the
+        facilitator fills gaps.'
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - near-transfer
+    - skill-performance
+    - assessment-accuracy
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: errors found and missed per learner, a written reason for each, a fresh scenario worked alone, an audit of later
+        practice
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` in session or `delayed`).
+  certification_use:
+    dimension: valued-goal
+    premise: constraint
+    field: valued_goal
+    local: true
+    domain:
+    - practice-only
+    - graded-or-certification
+    source:
+      anchor: Fitting the design to a situation
+      quote: The session will be graded or used for certification
+constraints:
+  no_whole-pattern-certification:
+    kind: normative
+    require:
+      slot: certification_use
+      in:
+      - practice-only
+    source:
+      anchor: Description and scope
+      quote: Use the pattern to observe what learners notice and miss, not to certify safe practice because the debrief went
+        well.
+  define_inputs-before-design:
+    kind: normative
+    require:
+      all:
+      - slot: goal
+        in:
+        - noticing-hazards
+        - procedure
+        - principle
+        - error-culture
+      - slot: setting
+        in:
+        - classroom
+        - workplace-clinical
+        - online-self-paced
+        - online-instructor-led
+        - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask for them before choosing the number of errors, the time limits or the debrief format.
+actions:
+  prebrief-common-visible-errors:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: setting
+        in:
+        - classroom
+    source:
+      anchor: Fitting the design to a situation
+      quote: Plant a few common, visible errors, give category prompts on the record form and debrief every one
+    evidence:
+    - claim: roh-students-recognized-common-safety-errors
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: Record which common errors each learner recognizes.
+  latent-hazard-practice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: setting
+        in:
+        - workplace-clinical
+      - slot: goal
+        in:
+        - procedure
+    source:
+      anchor: Fitting the design to a situation
+      quote: Plant subtler and latent hazards, drawn from local incident or audit data; remove prompts; make prioritization
+        part of the record.
+    evidence:
+    - claim: iss-assessment-identifies-risks
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - workplace-clinical
+    next_observation: Audit later practice for the defects identified in the scenario.
+  audit-based-defect-repractice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: goal
+        in:
+        - procedure
+      - slot: audit_data
+        in:
+        - available
+      - slot: outcome
+        in:
+        - skill-performance
+    source:
+      anchor: Fitting the design to a situation
+      quote: Build the scenario around the defects the audit finds, repeat the step correctly in re-practice and audit later
+        practice
+    evidence:
+    - claim: dbss-reduces-clinical-practice-error-rates
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    next_observation: Audit later practice for the defects used to build the scenario.
+  team-hunt-after-individual-list:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      slot: team_mode
+      in:
+      - teams
+    source:
+      anchor: Fitting the design to a situation
+      quote: Record individual lists first, then compare in teams of mixed roles
+    evidence:
+    - claim: interprofessional-teams-better-pressure-ulcer-hazard-identification
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: team_mode
+        in:
+        - teams
+    - claim: physical-roe-hazard-detection-under-half
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: team_mode
+        in:
+        - teams
+    next_observation: Compare each learner's individual list with the team's list.
+  virtual-consequential-feedback:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: facilitator
+        in:
+        - absent
+      - slot: format
+        in:
+        - virtual
+    source:
+      anchor: Fitting the design to a situation
+      quote: Build consequential and corrective feedback into the scenario and give each error a written debrief screen.
+    evidence:
+    - claim: vp-mooc-learning-from-errors
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+    next_observation: Collect the learner's written explanation of each error and corrective action.
+  principle-debrief-and-err:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: goal
+        in:
+        - principle
+      - slot: knowledge_type
+        in:
+        - concept
+        - principle
+    source:
+      anchor: Fitting the design to a situation
+      quote: After the hunt, have learners make the errors themselves, for example write a flawed scenario for a peer, before
+        re-practice
+    next_observation: Ask the learner to explain the principle behind each planted error before correct re-practice.
+  debrief-every-error:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: debrief_mode
+        in:
+        - facilitator-led
+      - slot: outcome_timing
+        in:
+        - immediate
+        - delayed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Go through every planted error, including ones nobody found.
+    next_observation: Ask who saw each error, what they made of it, and what the correct action is.
+  correct-repractice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - outcome
+      - outcome_timing
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: the second observation is individual
+    guard:
+      all:
+      - slot: outcome
+        in:
+        - near-transfer
+        - skill-performance
+      - slot: outcome_timing
+        in:
+        - immediate
+        - delayed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners redo the task correctly, or apply the checks to a fresh scenario with different planted errors
+    evidence:
+    - claim: guided-deliberate-practice-explanation-error-reduction
+      marker: +W
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    next_observation: Observe an individual correct re-practice on the same task or a fresh scenario.
+  reduce-error-count-for-short-session:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: phase_time
+        in:
+        - under-45-minutes
+      - slot: outcome
+        in:
+        - immediate-performance
+        - assessment-accuracy
+    source:
+      anchor: Fitting the design to a situation
+      quote: Plant three or four errors, shorten the hunt and keep the debrief of each error and one correct repeat
+    next_observation: Record detection, debrief participation and one correct repeat within the shortened session.
+exits:
+  completed-correct-repractice:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local correct-repractice observation, not a certification of safe practice.
+    records:
+    - outcome: skill-performance
+      outcome_timing: immediate
+  proceed-with-gap:
+    kind: continue
+    asserts_criterion: false
+    note: Continue when the learner finds errors but cannot say why they matter.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use another route when the learner has no concept of the correct practice.
+  declined:
+    kind: decline
+    asserts_criterion: false
+    note: Do not use the pattern as certification because the debrief went well.
+loop:
+  nontermination_possible: true
+  note: The page gives no general stop rule for additional cycles; it says, 'Add another cycle' when re-practice errors repeat.
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: the second observation is individual
+  - kind: budget-or-consent
+    source:
+      anchor: Sequence and conditional policy
+      quote: State the rules (what may be touched, time limit, how to record)
+diagnoses:
+- observation: Learners find obvious errors but nearly all miss one class
+  rivals:
+  - the item was not taught
+  - the item was not visible
+  - the item was not tied to the stated criteria
+  discriminating: Check whether the item was taught, visible or tied to the stated criteria. Ask a few learners privately
+    where they looked.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Check whether the item was taught, visible or tied to the stated criteria. Ask a few learners privately where they
+      looked.
+- observation: Detection is low overall
+  rivals:
+  - the room or scenario is causing the difficulty
+  - the time given is insufficient
+  - the learners have low detection
+  discriminating: Compare individual lists with team lists. Count how many errors were visible within the time given.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare individual lists with team lists. Count how many errors were visible within the time given.
+- observation: Learners find errors but cannot say why they matter
+  rivals:
+  - the learner found the error without understanding the principle
+  - the record did not require an explanation
+  discriminating: Ask for the principle behind each item, in writing and alone.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask for the principle behind each item, in writing and alone.
+- observation: Learners seem anxious or treat the session as a trap
+  rivals:
+  - the session is perceived as individual evaluation
+  - errors are being treated as something to hide
+  discriminating: Ask in writing what the session felt like and what they would hide.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask in writing what the session felt like and what they would hide.
+gaps:
+- The page states that no claim tests the five-phase pattern as a whole.
+- The page leaves the dose and fading policy as an untested design proposal.
+- The page states that no claim tests the debrief step, the number of planted errors, any phase length, or a fading schedule.
+- The page does not provide a general stop rule for repeated cycles.
+- The page states that the offered evidence is mostly from health-professions education and much is learner evaluation, pilot
+  or single-setting.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice classroom learners inspect a physical scenario for visible hazards, work in teams after
+    individual lists, and complete an immediate skill re-practice.'
+  values:
+    learner_start: can-spot-common-errors
+    expertise: novice
+    setting: classroom
+    format: physical
+    goal: noticing-hazards
+    knowledge_type: procedure
+    error_visibility: visible
+    team_mode: teams
+    facilitator: live
+    audit_data: unavailable
+    phase_time: 45-minutes-or-more
+    debrief_mode: facilitator-led
+    outcome: skill-performance
+    outcome_timing: immediate
+    certification_use: practice-only
+  expect:
+    prebrief-common-visible-errors: evidence-supported-in-scope
+    latent-hazard-practice: excluded
+    audit-based-defect-repractice: excluded
+    team-hunt-after-individual-list: evidence-supported-in-scope
+    virtual-consequential-feedback: excluded
+    principle-debrief-and-err: excluded
+    debrief-every-error: untested-default
+    correct-repractice: evidence-supported-in-scope
+    reduce-error-count-for-short-session: excluded
+- id: advanced-workplace-brief
+  label: 'Invented opposing test brief: advanced workplace learners practice a procedure with latent hazards and available
+    audit data, using later skill performance as the outcome.'
+  values:
+    learner_start: can-spot-common-errors
+    expertise: advanced
+    setting: workplace-clinical
+    format: in-situ
+    goal: procedure
+    knowledge_type: procedure
+    error_visibility: latent
+    team_mode: alone
+    facilitator: live
+    audit_data: available
+    phase_time: 45-minutes-or-more
+    debrief_mode: learner-led
+    outcome: skill-performance
+    outcome_timing: delayed
+    certification_use: practice-only
+  expect:
+    prebrief-common-visible-errors: excluded
+    latent-hazard-practice: evidence-supported-in-scope
+    audit-based-defect-repractice: evidence-supported-in-scope
+    team-hunt-after-individual-list: excluded
+    virtual-consequential-feedback: excluded
+    principle-debrief-and-err: excluded
+    debrief-every-error: excluded
+    correct-repractice: evidence-supported-in-scope
+    reduce-error-count-for-short-session: excluded
+- id: graded-brief
+  label: 'Invented opposing test brief: the exercise is intended for grading or certification.'
+  values:
+    learner_start: can-spot-common-errors
+    expertise: intermediate
+    setting: classroom
+    format: physical
+    goal: noticing-hazards
+    knowledge_type: procedure
+    error_visibility: visible
+    team_mode: alone
+    facilitator: live
+    audit_data: unavailable
+    phase_time: 45-minutes-or-more
+    debrief_mode: facilitator-led
+    outcome: assessment-accuracy
+    outcome_timing: immediate
+    certification_use: graded-or-certification
+  expect:
+    prebrief-common-visible-errors: refuse
+    latent-hazard-practice: refuse
+    audit-based-defect-repractice: refuse
+    team-hunt-after-individual-list: refuse
+    virtual-consequential-feedback: refuse
+    principle-debrief-and-err: refuse
+    debrief-every-error: refuse
+    correct-repractice: refuse
+    reduce-error-count-for-short-session: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, setting, goal, format, error visibility, team mode, outcome and
+    use.
+  values: {}
+  expect:
+    prebrief-common-visible-errors: elicit
+    latent-hazard-practice: elicit
+    audit-based-defect-repractice: elicit
+    team-hunt-after-individual-list: elicit
+    virtual-consequential-feedback: elicit
+    principle-debrief-and-err: elicit
+    debrief-every-error: elicit
+    correct-repractice: elicit
+    reduce-error-count-for-short-session: elicit

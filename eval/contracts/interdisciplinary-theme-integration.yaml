@@ -1,0 +1,525 @@
+# Contract view of patterns/interdisciplinary-theme-integration.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: interdisciplinary-theme-integration
+view: pattern/interdisciplinary-theme-integration
+role: operation
+revision: 4b766d9be5f00a24f052ddcc13294b175f2b7ef5
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling learners `novice` or `advanced`.
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Choosing configurations from evidence
+      quote: The claim describes middle-school teams; adults, online delivery and a single driving question running through
+        a whole course are outside what it describes.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace`)
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: Description and scope
+      quote: A course-grain design
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - complex-skill
+    - attitude-motivation
+    - '?'
+    - verbal-association
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: disciplinary `concept` knowledge, an integration `skill` (connecting and merging perspectives), broadened attitudes
+        toward a field, or interest
+  objective:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - disciplinary-content
+    - integration-skill
+    - attitude-interest
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: what the objective is (disciplinary content, integration skill, or attitude and interest)
+  valued_goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - theme
+    - integration
+    - career
+    - civic
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A learner may value the theme (a civic dilemma, a career) without valuing integration for its own sake.
+  disciplines:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - two
+    - three-plus
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to a whole course or a long unit with at least two disciplines.
+  theme_scope:
+    dimension: goal
+    premise: constraint
+    field: element_interactivity
+    local: true
+    domain:
+    - exceeds-one-discipline
+    - answerable-by-one-discipline
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the theme cannot be answered fully by one discipline's teacher.
+  lens_grounding:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - observed
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: What learners can already do in each contributing discipline, shown by a short individual task in each.
+  planning_time:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - available
+    - limited
+    source:
+      anchor: Fitting the design to a situation
+      quote: how many disciplines and teachers are available and how much shared planning time they have
+  teachers:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - one-teacher
+    - team-or-guests
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: who teaches each lens (one teacher, a team, guest experts)
+  integration_degree:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - substantial
+    - loose
+    source:
+      anchor: Choosing configurations from evidence
+      quote: Interdisciplinary sequences benefited interest only when the disciplines were sufficiently integrated
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - near-transfer
+    - motivation-affect
+    - skill-performance
+    - assessment-accuracy
+    - other
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: an integrative product judged against a rubric for connections, an individual measure of integration actions,
+        discourse samples from group work, an interest or perception measure
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` at course end or `delayed`)
+entry:
+  all:
+  - slot: theme_scope
+    in:
+    - exceeds-one-discipline
+  - slot: disciplines
+    in:
+    - two
+    - three-plus
+  - slot: duration
+    in:
+    - term-plus
+    - mixed
+constraints:
+  cross-disciplinary-theme:
+    kind: normative
+    require:
+      slot: theme_scope
+      in:
+      - exceeds-one-discipline
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Check that the theme cannot be answered fully by one discipline's teacher.
+  minimum-disciplines:
+    kind: normative
+    require:
+      slot: disciplines
+      in:
+      - two
+      - three-plus
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to a whole course or a long unit with at least two disciplines.
+actions:
+  anchor-theme-and-baseline:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      slot: theme_scope
+      in:
+      - exceeds-one-discipline
+    source:
+      anchor: Sequence and conditional policy
+      quote: Open with a scenario or driving question that deliberately exceeds one discipline.
+    observation:
+      reads:
+      - theme_scope
+      when: before
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Have learners record their first, unaided account of what they would need to know and who could help.
+    next_observation: Record learners' first, unaided account of what they would need to know and who could help.
+  model-disciplinary-lenses:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: disciplines
+        in:
+        - two
+      - slot: teachers
+        in:
+        - one-teacher
+        - team-or-guests
+    source:
+      anchor: Sequence and conditional policy
+      quote: Each discipline's teacher or guest models how the field frames the theme
+    observation:
+      reads:
+      - lens_grounding
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Close each lens with a short individual task in that discipline, so that grounding is observed before synthesis.
+    next_observation: A short individual task in each discipline before synthesis.
+  assess-integration-actions:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: objective
+        in:
+        - integration-skill
+      - slot: population_band
+        in:
+        - pre-k-12
+      - slot: duration
+        in:
+        - term-plus
+        - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Assess integration actions directly. Plan teaching teams and multi-month implementation
+    evidence:
+    - claim: interdisciplinary-humanities-units-improve-interdisciplinary-competences
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - pre-k-12
+        - slot: objective
+          in:
+          - integration-skill
+        - slot: duration
+          in:
+          - term-plus
+          - mixed
+    observation:
+      reads:
+      - outcome
+      when: after
+      reactive: true
+      source:
+        anchor: Choosing configurations from evidence
+        quote: It supports measuring integration actions directly.
+    next_observation: An individual measure of integration actions.
+  make-integration-substantial:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: objective
+        in:
+        - attitude-interest
+      - slot: setting
+        in:
+        - classroom
+    source:
+      anchor: Fitting the design to a situation
+      quote: Make the integration substantial. A loose multidisciplinary sequence may not help
+    evidence:
+    - claim: integration-degree-moderates-interest-effects
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: objective
+          in:
+          - attitude-interest
+        - slot: outcome
+          in:
+          - motivation-affect
+        - slot: setting
+          in:
+          - classroom
+    next_observation: An interest or perception measure at the stated horizon.
+  add-individual-synthesis-component:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: outcome
+        in:
+        - skill-performance
+        - assessment-accuracy
+        - conceptual-understanding
+      - slot: teachers
+        in:
+        - one-teacher
+        - team-or-guests
+    history_dependent: true
+    source:
+      anchor: Sequence and conditional policy
+      quote: Add an individual synthesis task and revise the rubric.
+    observation:
+      reads:
+      - outcome
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask each learner for a short written account of how two lenses bear on the theme
+    next_observation: A short individual written account of how two lenses bear on the theme.
+exits:
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue the course sequence while observing whether learners connect disciplines.
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The local rubric criterion for connections and merging is met; this is not certification of integration.
+    records:
+    - integration_degree: substantial
+      outcome: skill-performance
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use a preparation session, shared template, or another proposed branch when observations warrant it.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The observation does not establish whether learners are connecting disciplines.
+loop:
+  nontermination_possible: true
+  note: The page gives an iterative observation and adaptation policy but states no course-level stop rule or attempt limit.
+  stops:
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: Fade on the evidence of the lens checkpoints and synthesis writing, not on the calendar.
+diagnoses:
+- observation: Lens blocks run as separate mini-courses; learner talk and work rarely mention another discipline
+  rivals:
+  - the theme does not exceed one discipline
+  - the lens tasks are not using the shared theme question
+  - learners lack disciplinary grounding
+  discriminating: Count cross-lens references in discussion and written work; check whether each lens's tasks use the theme
+    question
+  source:
+    anchor: Sequence and conditional policy
+    quote: Count cross-lens references in discussion and written work; check whether each lens's tasks use the theme question
+- observation: Synthesis artifacts list points from each discipline
+  rivals:
+  - learners hold differing conceptions of synthesis
+  - the rubric does not make connections explicit
+  - learners cannot yet transform knowledge across lenses
+  discriminating: Compare artifacts for connections across lenses; ask learners what they take "synthesis" to mean
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare artifacts for connections across lenses; ask learners what they take "synthesis" to mean
+- observation: The product is polished but individual understanding of the connections is thin
+  rivals:
+  - the group artifact masks individual understanding
+  - the product rubric rewards polish rather than connections
+  - the learner can describe the product but cannot explain how lenses bear on the theme
+  discriminating: Ask each learner for a short written account of how two lenses bear on the theme
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask each learner for a short written account of how two lenses bear on the theme
+gaps:
+- No claim in this wiki tests Interdisciplinary Theme Integration as a whole.
+- No claim in this wiki tests any of its four phases as a component.
+- The sequence, doses and fading below are an untested design proposal.
+- No stop rule or course-level attempt limit is stated.
+- No claim in this wiki compares a theme-anchored, lens-rotating course against the same content taught in separate disciplinary
+  courses.
+- No claim in this wiki compares integrative products with other end-of-course assessments.
+briefs:
+- id: full-brief
+  label: 'Invented test case: a middle-school classroom course lasting a term-plus, with an integration-skill objective, a
+    theme exceeding one discipline, two or more disciplines, observed lens grounding, and an individual integration outcome.'
+  values:
+    expertise: mixed
+    population_band: pre-k-12
+    setting: classroom
+    duration: term-plus
+    objective: integration-skill
+    valued_goal: integration
+    disciplines: two
+    theme_scope: exceeds-one-discipline
+    lens_grounding: observed
+    planning_time: available
+    teachers: team-or-guests
+    integration_degree: substantial
+    outcome: skill-performance
+    timing: delayed
+  expect:
+    anchor-theme-and-baseline: untested-default
+    model-disciplinary-lenses: untested-default
+    assess-integration-actions: evidence-supported-in-scope
+    make-integration-substantial: excluded
+    add-individual-synthesis-component: untested-default
+- id: interest-opposing-brief
+  label: 'Invented opposing test case: a classroom course whose objective and outcome are interest, with a loose multidisciplinary
+    sequence.'
+  values:
+    population_band: postsecondary
+    setting: classroom
+    duration: term-plus
+    objective: attitude-interest
+    valued_goal: theme
+    disciplines: three-plus
+    theme_scope: exceeds-one-discipline
+    lens_grounding: observed
+    teachers: team-or-guests
+    integration_degree: loose
+    outcome: motivation-affect
+    timing: immediate
+  expect:
+    anchor-theme-and-baseline: untested-default
+    model-disciplinary-lenses: excluded
+    assess-integration-actions: excluded
+    make-integration-substantial: evidence-supported-in-scope
+    add-individual-synthesis-component: excluded
+- id: withheld-brief
+  label: Invented test case withholding the objective, theme scope, number of disciplines, duration, setting, learner grounding
+    and outcome.
+  values: {}
+  expect:
+    anchor-theme-and-baseline: elicit
+    model-disciplinary-lenses: elicit
+    assess-integration-actions: elicit
+    make-integration-substantial: elicit
+    add-individual-synthesis-component: elicit
+criterion:
+  match:
+  - objective
+  - integration_degree
+  - outcome
+  source:
+    anchor: Sequence and conditional policy
+    quote: assessed against a rubric whose criteria name connections and merging, not one criterion per discipline

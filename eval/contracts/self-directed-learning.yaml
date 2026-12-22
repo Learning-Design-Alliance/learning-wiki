@@ -1,0 +1,517 @@
+# Contract view of patterns/self-directed-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: self-directed-learning
+view: pattern/self-directed-learning
+role: operation
+revision: 65e4f1b2379f83173ae9f882c4f1cfad4de4f23c
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: prior knowledge of the domain
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - plans-unprompted
+    - needs-prompting
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Record whether the learner plans unprompted
+  probe_status:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - not-yet-done
+    - done
+    source:
+      anchor: Sequence and conditional policy
+      quote: Content probe, a plan for a sample week, and a score prediction before the probe is marked
+  calibration:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - within-band
+    - outside-band
+    - unknown
+    source:
+      anchor: Sequence and conditional policy
+      quote: the self-rating fell within about 10 percentage points of the scored result
+  handover_scope:
+    dimension: valued-goal
+    premise: constraint
+    field: valued_goal
+    local: true
+    domain:
+    - pace-resources-sequence
+    - goals-resources-pace-evaluation
+    - none
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Which of goals, resources, sequence, pace, products and evaluation criteria the course can actually let learners
+        decide
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-self-paced`, `online-instructor-led`, `workplace-clinical`, mixed)
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: '`single-session` or `days-weeks`'
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - general-achievement
+    - persistence
+    - assessment-accuracy
+    - learning-time
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the subject test or product rubric; completion by the deadline; calibration
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Horizon: end of unit, end of course, `delayed`'
+  facilitator_contact:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - regular
+    - scarce
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether a facilitator will see the learners regularly, and for how long.
+  checkpoints:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - dated
+    - absent
+    source:
+      anchor: Sequence and conditional policy
+      quote: Keep scheduled check-ins and dated checkpoints throughout
+  plan_status:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - written
+    - missing
+    source:
+      anchor: Sequence and conditional policy
+      quote: Agree a written plan, a learning contract
+constraints:
+  usable_scope:
+    kind: normative
+    require:
+      slot: handover_scope
+      in:
+      - pace-resources-sequence
+      - goals-resources-pace-evaluation
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to a course or unit in which control is handed to learners in stages within a structured
+        environment.
+actions:
+  probe-readiness:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_start
+      - calibration
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Content probe, a plan for a sample week, and a score prediction before the probe is marked
+    guard:
+      all:
+      - slot: probe_status
+        in:
+        - not-yet-done
+      - slot: learner_start
+        in:
+        - plans-unprompted
+        - needs-prompting
+    source:
+      anchor: Description and scope
+      quote: probe what the learner can already plan and judge
+    evidence:
+    - claim: self-assessment-accuracy-is-low-without-training
+      marker: ~S
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - assessment-accuracy
+    next_observation: Show the learner the gap between the prediction and the actual score.
+  agree-written-plan:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - expertise
+      - learner_start
+      when: during
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: 'The plan names: the course goal and, for learners new to the content, process goals'
+    guard:
+      all:
+      - slot: plan_status
+        in:
+        - missing
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+        - advanced
+        - mixed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Agree a written plan, a learning contract
+    evidence:
+    - claim: process-goals-outperform-outcome-goals-for-novices
+      marker: +S
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    - claim: implementation-intentions-improve-goal-attainment
+      marker: +S
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: checkpoints
+        in:
+        - dated
+    next_observation: Record the course goal, process goals where relevant, if-then plans, evidence of progress and dated
+      checkpoints.
+  teach-self-direction-moves:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_start
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: check work against the criterion and choose a next action
+    guard:
+      all:
+      - slot: duration
+        in:
+        - days-weeks
+        - term-plus
+        - mixed
+      - slot: plan_status
+        in:
+        - written
+    source:
+      anchor: Sequence and conditional policy
+      quote: Teach the self-direction moves inside the subject work
+    evidence:
+    - claim: self-regulated-learning-improves-achievement
+      marker: +S
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - general-achievement
+    - claim: metacognitive-prompts-improve-learning
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - general-achievement
+    next_observation: Observe whether the learner can set a session goal, choose between two resources, check work against
+      the criterion and choose a next action.
+  release-control-stage:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - calibration
+      - checkpoints
+      - handover_scope
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Move on when, on two consecutive checkpoints, the learner completed what the plan said
+    guard:
+      all:
+      - slot: plan_status
+        in:
+        - written
+      - slot: calibration
+        in:
+        - within-band
+      - slot: checkpoints
+        in:
+        - dated
+    source:
+      anchor: Sequence and conditional policy
+      quote: Release control in stages, each earned (untested proposal).
+    next_observation: Record the stage, the choices made, the checkpoints met or missed, and whether the learner moves on
+      or steps back.
+  scheduled-check-in:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - plan_status
+      - checkpoints
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Review the plan against what was done; the learner names the next action.
+    guard:
+      all:
+      - slot: plan_status
+        in:
+        - written
+      - slot: checkpoints
+        in:
+        - dated
+    source:
+      anchor: Sequence and conditional policy
+      quote: Keep scheduled check-ins and dated checkpoints throughout
+    next_observation: Record what was done, what is next and one obstacle.
+  evaluate-next-cycle:
+    status: untested
+    roles:
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - calibration
+      - outcome_timing
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: The learner rates the work against the stated criteria first, then an outside check
+    guard:
+      all:
+      - slot: plan_status
+        in:
+        - written
+      - slot: checkpoints
+        in:
+        - dated
+      - slot: outcome_timing
+        in:
+        - immediate
+        - delayed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Evaluate and plan the next cycle
+    next_observation: Write down the difference between the learner rating and the outside check, and the next plan.
+exits:
+  release-continues:
+    kind: continue
+    asserts_criterion: false
+    note: Continue the staged policy while the learner remains in the current stage.
+  stage-advanced:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A proposed release criterion was met; this is not a validated readiness threshold.
+  stage-stepped-back:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Return to an earlier stage after missed checkpoints.
+  cycle-unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page does not specify a general stop rule for the next cycle.
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Move on when, on two consecutive checkpoints, the learner completed what the plan said and the self-rating fell
+        within about 10 percentage points of the scored result
+  - kind: no-decision-change
+    source:
+      anchor: Sequence and conditional policy
+      quote: Step back a stage after two missed checkpoints in a row.
+  note: 'The page describes repeated cycles but does not state a final stop rule: ''the next cycle is planned.'''
+diagnoses:
+- observation: Plan written, checkpoints missed
+  rivals:
+  - the planned work was too large
+  - the content was too hard
+  - time was taken by something else
+  discriminating: Ask what got in the way; check whether the planned work was too large, the content too hard, or time was
+    taken by something else.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask what got in the way; check whether the planned work was too large, the content too hard, or time was taken
+      by something else.
+- observation: Self-ratings far above scores
+  rivals:
+  - calibration is poor
+  - the learner has a knowledge gap
+  - the learner needs exemplar-scoring
+  discriminating: Have the learner score an exemplar with the rubric, then rate their own work again; run a short content
+    probe.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Have the learner score an exemplar with the rubric, then rate their own work again; run a short content probe.
+- observation: Chooses only easy or familiar options from the menu
+  rivals:
+  - the learner cannot say what an option shows against the criteria
+  - the choice is deliberate avoidance
+  discriminating: Ask what each option would show against the criteria; compare chosen options with the plan's goal.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask what each option would show against the criteria; compare chosen options with the plan's goal.
+gaps:
+- The release criteria are proposals to observe, not thresholds.
+- The page does not state a final stop rule for repeated cycles.
+- 'The page leaves the calibration band to local decision: ''set the band locally''.'
+- The page does not establish a validated comparison with a teacher-directed course.
+- The durations and release criteria are labelled proposals.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice learner in a multi-week online-self-paced course with an uncompleted readiness probe,
+    a written plan, dated checkpoints, calibration within the proposed band, and general achievement as the outcome.'
+  values:
+    expertise: novice
+    learner_start: needs-prompting
+    probe_status: not-yet-done
+    calibration: within-band
+    handover_scope: pace-resources-sequence
+    setting: online-self-paced
+    duration: days-weeks
+    outcome: general-achievement
+    outcome_timing: delayed
+    facilitator_contact: regular
+    checkpoints: dated
+    plan_status: written
+  expect:
+    probe-readiness: extrapolated
+    agree-written-plan: excluded
+    teach-self-direction-moves: evidence-supported-in-scope
+    release-control-stage: untested-default
+    scheduled-check-in: untested-default
+    evaluate-next-cycle: untested-default
+- id: teacher-directed-brief
+  label: 'Invented opposing test brief: a teacher-directed single-session course with no written plan, no dated checkpoints,
+    and no learner control to hand over.'
+  values:
+    expertise: novice
+    learner_start: needs-prompting
+    probe_status: done
+    calibration: outside-band
+    handover_scope: none
+    setting: classroom
+    duration: single-session
+    outcome: general-achievement
+    outcome_timing: immediate
+    facilitator_contact: regular
+    checkpoints: absent
+    plan_status: missing
+  expect:
+    probe-readiness: refuse
+    agree-written-plan: refuse
+    teach-self-direction-moves: refuse
+    release-control-stage: refuse
+    scheduled-check-in: refuse
+    evaluate-next-cycle: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, readiness probe, handover scope, setting, duration, outcome, checkpoints
+    and plan status.
+  values: {}
+  expect:
+    probe-readiness: elicit
+    agree-written-plan: elicit
+    teach-self-direction-moves: elicit
+    release-control-stage: elicit
+    scheduled-check-in: elicit
+    evaluate-next-cycle: elicit

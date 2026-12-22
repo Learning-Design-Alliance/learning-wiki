@@ -1,0 +1,518 @@
+# Contract view of patterns/structured-academic-controversy.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: structured-academic-controversy
+view: pattern/structured-academic-controversy
+role: operation
+revision: 9045336e1d3fd581a4a51e799186b19426bec2e5
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  question_status:
+    dimension: valued-goal
+    premise: constraint
+    field: valued_goal
+    local: true
+    domain:
+    - arguable
+    - false-equivalence-or-set-against-group
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Whether it supports two or more evidence-bearing positions that informed people hold, or would create a false
+        equivalence (one side has no credible evidence) or set learners against a group present in the room.
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether learners know enough about the topic to argue both sides from evidence.
+  age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adolescent
+    - adult
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Age `child` (upper primary)
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`)
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: '`single-session` or `days-weeks`'
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - principle
+    - attitude-motivation
+    - complex-skill
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: knowledge of the topic (`concept`, `principle`), or a disposition (`attitude-motivation`)
+  target:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - perspective-taking
+    - evidence-based-argumentation
+    - weighing-evidence
+    - topic-knowledge
+    - attitude-motivation
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Which capability is the target: stating the opposing case fairly (perspective-taking), building claims from
+        evidence, weighing evidence into a reasoned judgment, knowledge of the topic (`concept`, `principle`), or a disposition
+        (`attitude-motivation`).'
+  individual_outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - near-transfer
+    - far-transfer
+    - conceptual-understanding
+    - motivation-affect
+    - other
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: an individual written argument after the session on the same question or a new one (`near-transfer`, `far-transfer`);
+        a fair restatement of the opposing case scored on a rubric; `conceptual-understanding` of the topic; or a self-report
+        of attitude (`motivation-affect`).
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Say which is `immediate` and which `delayed`.
+  starting_position:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - collected
+    - missing
+    source:
+      anchor: Sequence and conditional policy
+      quote: Collect each learner's starting position in writing
+  individual_check:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - stated
+    - missing
+    source:
+      anchor: Description and scope
+      quote: The cooperative learning model's rule (check members individually; do not read the group product as anyone's
+        capability) applies here unchanged.
+  source_pack:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - covers-both-sides
+    - missing
+    source:
+      anchor: Sequence and conditional policy
+      quote: give a source pack covering both sides
+  personal_or_charged:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - false
+    - true
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether the question is personal or charged for anyone present.
+entry:
+  all:
+  - slot: question_status
+    in:
+    - arguable
+  - slot: source_pack
+    in:
+    - covers-both-sides
+  - slot: individual_check
+    in:
+    - stated
+constraints:
+  arguable-question:
+    kind: normative
+    require:
+      slot: question_status
+      in:
+      - arguable
+    source:
+      anchor: Sequence and conditional policy
+      quote: It must admit at least two defensible, evidence-bearing positions.
+  individual-check-required:
+    kind: normative
+    require:
+      slot: individual_check
+      in:
+      - stated
+    source:
+      anchor: Description and scope
+      quote: The cooperative learning model's rule (check members individually; do not read the group product as anyone's
+        capability) applies here unchanged.
+  evidence-for-both-sides:
+    kind: feasibility
+    require:
+      slot: source_pack
+      in:
+      - covers-both-sides
+    source:
+      anchor: Sequence and conditional policy
+      quote: give a source pack covering both sides
+actions:
+  refuse-false-equivalence:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      slot: question_status
+      in:
+      - false-equivalence-or-set-against-group
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'If one side has no credible evidence, do not run SAC: teach the evidence, or run a discussion of why the question
+        is settled.'
+    next_observation: Record whether the question was reframed around policies or interpretations, or whether SAC was replaced
+      with a different format.
+  collect-starting-position:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - starting_position
+      when: before
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Its job is to give the synthesis and the individual check something to compare with.
+    guard:
+      slot: starting_position
+      in:
+      - missing
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'Collect each learner''s starting position in writing: one position, one reason for, one against'
+    next_observation: A short individual written position with the best reason for it and the best reason against it.
+  assigned-positions-and-source-pack:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: question_status
+        in:
+        - arguable
+      - slot: source_pack
+        in:
+        - covers-both-sides
+    source:
+      anchor: Sequence and conditional policy
+      quote: Form groups of four (two pairs), assign each pair a position, and give a source pack covering both sides.
+    next_observation: Record the groups, assigned positions, source pack, and preparation time.
+  reverse-and-synthesize:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - target
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Each pair argues the side it has just heard, adding at least one point the other pair did not make.
+    guard:
+      all:
+      - slot: question_status
+        in:
+        - arguable
+      - slot: source_pack
+        in:
+        - covers-both-sides
+      - slot: target
+        in:
+        - perspective-taking
+        - evidence-based-argumentation
+        - weighing-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Drop advocacy and write a joint conclusion
+    evidence:
+    - claim: considering-the-opposite-reduces-bias
+      marker: ~W
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: target
+        in:
+        - perspective-taking
+        - weighing-evidence
+    next_observation: A reversed argument with one new point, followed by a joint conclusion stating agreement, unresolved
+      tension, and the best-supported judgment with its evidence.
+  individual-reasoned-check:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - starting_position
+      - individual_check
+      - individual_outcome
+      - horizon
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask for a revised position, the strongest point against it, and what changed.
+    guard:
+      all:
+      - slot: individual_check
+        in:
+        - stated
+      - slot: individual_outcome
+        in:
+        - near-transfer
+        - far-transfer
+        - conceptual-understanding
+      - slot: horizon
+        in:
+        - immediate
+        - delayed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Check each learner individually
+    evidence:
+    - claim: argumentation-improves-reasoning
+      marker: ~M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: individual_outcome
+        in:
+        - near-transfer
+        - far-transfer
+    - claim: cooperative-learning-group-rewards-and-individual-accountability
+      marker: ~M
+      anchor: The evidence by question
+      contrast: descriptive
+      scope:
+        slot: individual_check
+        in:
+        - stated
+    next_observation: Each learner's revised position, strongest counter-point, and explanation of what changed at the stated
+      horizon.
+exits:
+  refused:
+    kind: decline
+    asserts_criterion: false
+    note: SAC is not run when one side has no credible evidence or the question sets learners against a group present in the
+      room.
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: An individual response was checked against the locally stated target and instrument. This is not evidence that SAC
+      as a whole improves learning.
+    records:
+    - individual_check: stated
+      individual_outcome: near-transfer
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The page does not provide a validated threshold for perspective-taking, argument quality, topic understanding or
+      attitudes.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Reframe the question, allow a written or observer role, or replace SAC with a different format for this topic.
+loop:
+  nontermination_possible: true
+  note: The page gives response-dependent branches and says to continue until accepted restatement or adequate preparation,
+    but gives no general stop rule for the complete sequence.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: the group's best-supported judgment with its evidence
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: 'If they cannot find it in the sources, the gap is knowledge: give the evidence and a listening template before
+        the reversal.'
+diagnoses:
+- observation: A pair cannot restate the other side's argument, or restates a weak version of it
+  rivals:
+  - a knowledge gap
+  - advocacy is blocking fair restatement
+  - the learner cannot locate the relevant evidence
+  discriminating: Ask one member, away from the group, for the other side's strongest piece of evidence; compare with the
+    source pack.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask one member, away from the group, for the other side's strongest piece of evidence; compare with the source
+      pack.
+- observation: Role reversal produces a caricature
+  rivals:
+  - reluctance to argue the assigned side
+  - insufficient preparation with the sources
+  - failure to understand the other side
+  discriminating: Ask for one new point for the reversed side that the original pair did not make.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask for one new point for the reversed side that the original pair did not make.
+- observation: Group consensus occurs, but individual positions afterwards are unchanged and unjustified, or simply repeat
+    the group text
+  rivals:
+  - adoption of the group line
+  - unchanged and unexamined reasoning
+  - reasoned individual revision
+  discriminating: Compare each learner's starting and revised positions and reasons; ask each to defend one sentence of the
+    joint report alone.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare each learner's starting and revised positions and reasons; ask each to defend one sentence of the joint
+      report alone.
+gaps:
+- No validated threshold for an individual reasoned position or fair restatement.
+- No claim tests Structured Academic Controversy against debate, discussion, or no activity.
+- No claim tests the reversal or synthesis step on its own.
+- The quantities are proposals for one 60–90-minute session and are labelled as such.
+- The page gives no general stop rule for response-dependent retries.
+- The page does not establish whether a single session changes delayed attitudes.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an arguable classroom question with evidence for both sides, an individual near-transfer check,
+    and a target of weighing evidence.'
+  values:
+    question_status: arguable
+    source_pack: covers-both-sides
+    individual_check: stated
+    starting_position: collected
+    learner_expertise: intermediate
+    age: adolescent
+    setting: classroom
+    duration: single-session
+    target: weighing-evidence
+    individual_outcome: near-transfer
+    horizon: immediate
+    personal_or_charged: false
+  expect:
+    refuse-false-equivalence: excluded
+    collect-starting-position: excluded
+    assigned-positions-and-source-pack: untested-default
+    reverse-and-synthesize: extrapolated
+    individual-reasoned-check: extrapolated
+- id: opposing-brief
+  label: 'Invented opposing test brief: a question with no credible evidence for one side and no individual check.'
+  values:
+    question_status: false-equivalence-or-set-against-group
+    source_pack: missing
+    individual_check: missing
+    target: topic-knowledge
+    individual_outcome: conceptual-understanding
+    horizon: immediate
+  expect:
+    refuse-false-equivalence: refuse
+    assigned-positions-and-source-pack: refuse
+    reverse-and-synthesize: refuse
+    individual-reasoned-check: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the question, evidence, target, individual check and outcome.
+  values: {}
+  expect:
+    refuse-false-equivalence: elicit
+    collect-starting-position: elicit
+    assigned-positions-and-source-pack: elicit
+    reverse-and-synthesize: elicit
+    individual-reasoned-check: elicit
+- id: no-individual-check-brief
+  label: Invented test brief where the group conclusion is recorded but no learner is checked alone.
+  values:
+    question_status: arguable
+    source_pack: covers-both-sides
+    individual_check: missing
+    target: weighing-evidence
+    individual_outcome: near-transfer
+    horizon: immediate
+  expect:
+    assigned-positions-and-source-pack: refuse
+    reverse-and-synthesize: refuse
+    individual-reasoned-check: refuse
+criterion:
+  match:
+  - target
+  - individual_outcome
+  - horizon
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: Name the one the assessment will weigh.

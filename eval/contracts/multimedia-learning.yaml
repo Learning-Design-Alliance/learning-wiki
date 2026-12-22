@@ -1,0 +1,570 @@
+# Contract view of patterns/multimedia-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: multimedia-learning
+view: pattern/multimedia-learning
+role: operation
+revision: 407278620c959b5b5929f333fdc31a615da1e127
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  prior_explanation:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - describes-relation
+    - cannot-describe-relation
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: What the learner can already say or do about this structure or process
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the knowledge type (`concept`, `procedure`, `principle`, `complex-skill`)
+  pace:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - system-paced
+    - learner-paced
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether learners can pause, replay or re-read (system-paced or learner-paced)
+  material_complexity:
+    dimension: goal
+    premise: context
+    field: element_interactivity
+    domain:
+    - low
+    - high
+    source:
+      anchor: Fitting the design to a situation
+      quote: how complex the material is (how many parts must be held in mind together)
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: the learners' prior knowledge and reading fluency in the language of instruction
+  picture_job:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - structure
+    - change-over-time
+    - spatial-relation
+    - none
+    source:
+      anchor: Sequence and conditional policy
+      quote: Decide whether a picture has a job.
+  target_outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    - far-transfer
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: immediate or delayed horizon (`immediate-performance`, `delayed-retention`, `near-transfer`, `far-transfer`)
+  response_quality:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - meets-criterion
+    - disagrees-with-expectation
+    source:
+      anchor: Sequence and conditional policy
+      quote: If the response disagrees with the expectation, revise the interpretation or configuration rather than adding
+        more media.
+  access_requirement:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - required
+    - not-required
+    source:
+      anchor: Sequence and conditional policy
+      quote: Captions required for access stay.
+  learner_control:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - pause-replay
+    - no-pause-replay
+    source:
+      anchor: Fitting the design to a situation
+      quote: Build the pauses into the presentation, or tell learners when to pause and replay
+entry:
+  all:
+  - slot: prior_explanation
+    in:
+    - describes-relation
+    - cannot-describe-relation
+  - slot: knowledge_type
+    in:
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+  - slot: target_outcome
+    in:
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    - far-transfer
+constraints:
+  establish-design-brief:
+    kind: normative
+    require:
+      all:
+      - slot: prior_explanation
+        in:
+        - describes-relation
+        - cannot-describe-relation
+      - slot: knowledge_type
+        in:
+        - concept
+        - procedure
+        - principle
+        - complex-skill
+      - slot: target_outcome
+        in:
+        - immediate-performance
+        - delayed-retention
+        - near-transfer
+        - far-transfer
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Record or elicit
+  preserve-access:
+    kind: normative
+    require:
+      slot: access_requirement
+      in:
+      - required
+      - not-required
+    source:
+      anchor: Sequence and conditional policy
+      quote: Captions required for access stay.
+actions:
+  elicit-briefly:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - knowledge_type
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask the learner to explain or sketch how the thing works, or to predict what happens when one part changes,
+          before the lesson.
+    guard:
+      slot: picture_job
+      in:
+      - structure
+      - change-over-time
+      - spatial-relation
+    source:
+      anchor: Sequence and conditional policy
+      quote: Elicit briefly.
+    next_observation: Record the response and any help given; this probe is itself an exposure.
+  add-informative-picture:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - prior_explanation
+      - picture_job
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: If the explanation concerns a structure, process or spatial relation the learner cannot yet describe, consider
+          adding a picture that shows that relation.
+    guard:
+      all:
+      - slot: prior_explanation
+        in:
+        - cannot-describe-relation
+      - slot: picture_job
+        in:
+        - structure
+        - change-over-time
+        - spatial-relation
+    source:
+      anchor: Choosing configurations from evidence
+      quote: Add an informative picture to words.
+    evidence:
+    - claim: multimedia-principle-improves-learning
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: target_outcome
+        in:
+        - immediate-performance
+        - near-transfer
+    next_observation: Use a new representative task under the agreed aids, criterion and horizon.
+  integrate-labels-and-captions:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - material_complexity
+      - expertise
+      - response_quality
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Write labels and captions into the picture at the part they describe
+    guard:
+      all:
+      - slot: material_complexity
+        in:
+        - high
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+        - mixed
+    source:
+      anchor: Choosing configurations from evidence
+      quote: Place mutually referring words and pictures together.
+    evidence:
+    - claim: integration-of-related-elements-large-mean-effect
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: material_complexity
+        in:
+        - high
+    - claim: element-interactivity-moderates-contiguity-effect
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: material_complexity
+        in:
+        - high
+    next_observation: Re-present one segment with labels placed on the picture and no duplicated on-screen text; compare effort
+      and the explanation produced.
+  narration-for-system-paced:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: pace
+        in:
+        - system-paced
+      - slot: access_requirement
+        in:
+        - not-required
+    source:
+      anchor: Fitting the design to a situation
+      quote: Apply the configuration rules strictly (words beside the picture, narration rather than printed text, no extras)
+    evidence:
+    - claim: modality-effect-narration-over-text
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: pace
+        in:
+        - system-paced
+    next_observation: Check comprehension of the words and then use a new representative task.
+  retain-written-text-for-learner-paced:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: pace
+        in:
+        - learner-paced
+      - slot: access_requirement
+        in:
+        - not-required
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep the words printed next to the picture; do not convert them to narration
+    evidence:
+    - claim: modality-effect-moderated-by-pacing
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: pace
+        in:
+        - learner-paced
+    next_observation: Check comprehension after the learner has controlled the pace.
+  choose-animation-or-static:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      any:
+      - slot: picture_job
+        in:
+        - change-over-time
+      - slot: picture_job
+        in:
+        - structure
+        - spatial-relation
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Choose by what the learner must identify: an animation for how parts move, a single static picture for how they
+        are arranged'
+    evidence:
+    - claim: animation-beats-static-pictures-for-identifying-motions
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: picture_job
+        in:
+        - change-over-time
+    - claim: single-picture-beats-animation-for-spatial-arrangements
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: picture_job
+        in:
+        - structure
+        - spatial-relation
+    next_observation: Ask the learner to identify the relevant motion or arrangement in a new representative task.
+  segment-new-content:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: pace
+        in:
+        - system-paced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Break it into meaningful segments with a pause or "next" between them
+    evidence:
+    - claim: segmenting-improves-multimedia-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    next_observation: Check whether segmentation is still needed on a new representative task.
+  revise-configuration:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - response_quality
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: If the response disagrees with the expectation, revise the interpretation or configuration rather than adding
+          more media.
+    guard:
+      slot: response_quality
+      in:
+      - disagrees-with-expectation
+    source:
+      anchor: Description and scope
+      quote: the response-dependent policy is an **untested design proposal**
+    next_observation: Use a new representative task under the revised configuration.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner answers a new representative task under the agreed aids, criterion and horizon.
+    records:
+    - response_quality: meets-criterion
+  revise-and-reobserve:
+    kind: continue
+    asserts_criterion: false
+    note: Retain unresolved explanations and revise the interpretation or configuration.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The page says to retain unresolved explanations.
+  declined:
+    kind: decline
+    asserts_criterion: false
+    note: The page says to negotiate rather than assume agreement.
+loop:
+  nontermination_possible: true
+  note: The page gives reobserve and revise steps but no general limit for the response-dependent policy.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Once the learner answers a new "what if" question correctly without supports on two occasions
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: Retain unresolved explanations.
+diagnoses:
+- observation: Can repeat the words but not explain how parts relate
+  rivals:
+  - the picture does not show the relation
+  - the learner cannot integrate the words and picture
+  - independence from the picture is required by the objective
+  discriminating: Ask for a "what if this part changed" prediction with the picture present, then withdrawn.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask for a "what if this part changed" prediction with the picture present, then withdrawn.
+- observation: Reports the screen as hard to follow; looks back and forth
+  rivals:
+  - duplicated on-screen text is competing with the visualization
+  - pacing is causing the difficulty
+  - language access is causing the difficulty
+  discriminating: Re-present one segment with labels placed on the picture and no duplicated on-screen text; compare effort
+    and the explanation produced.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Re-present one segment with labels placed on the picture and no duplicated on-screen text; compare effort and the
+      explanation produced.
+- observation: Misses spoken content in a narrated animation
+  rivals:
+  - language access is insufficient
+  - hearing access is insufficient
+  - the terminology is too dense
+  discriminating: Offer pause control or the same words as re-readable text with the same picture; check comprehension of
+    the words alone.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Offer pause control or the same words as re-readable text with the same picture; check comprehension of the words
+      alone.
+gaps:
+- The page does not state how many sessions the withdrawal takes.
+- The segment length and the switching criterion are proposals.
+- The page does not provide a general stop rule for the response-dependent policy.
+- The evidence for adding an informative picture reports that the horizon was not reported.
+- The page does not state a universal criterion for deciding that a picture has a job.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice learners study a system-paced explanation of a complex process, cannot yet describe
+    the relation, and the target is near transfer.'
+  values:
+    prior_explanation: cannot-describe-relation
+    knowledge_type: concept
+    pace: system-paced
+    material_complexity: high
+    expertise: novice
+    picture_job: change-over-time
+    target_outcome: near-transfer
+    response_quality: disagrees-with-expectation
+    access_requirement: not-required
+  expect:
+    elicit-briefly: untested-default
+    add-informative-picture: evidence-supported-in-scope
+    integrate-labels-and-captions: evidence-supported-in-scope
+    narration-for-system-paced: evidence-supported-in-scope
+    retain-written-text-for-learner-paced: excluded
+    choose-animation-or-static: evidence-supported-in-scope
+    segment-new-content: evidence-supported-in-scope
+    revise-configuration: untested-default
+- id: learner-paced-brief
+  label: 'Invented opposing test brief: advanced learners use learner-paced pages to study a structure, with a delayed-retention
+    target.'
+  values:
+    prior_explanation: describes-relation
+    knowledge_type: principle
+    pace: learner-paced
+    material_complexity: low
+    expertise: advanced
+    picture_job: structure
+    target_outcome: delayed-retention
+    response_quality: meets-criterion
+    access_requirement: not-required
+  expect:
+    elicit-briefly: untested-default
+    add-informative-picture: excluded
+    integrate-labels-and-captions: excluded
+    narration-for-system-paced: excluded
+    retain-written-text-for-learner-paced: evidence-supported-in-scope
+    choose-animation-or-static: evidence-supported-in-scope
+    segment-new-content: excluded
+    revise-configuration: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner observation, pace, expertise, picture job, outcome and response.
+  values: {}
+  expect:
+    elicit-briefly: elicit
+    add-informative-picture: elicit
+    integrate-labels-and-captions: elicit
+    narration-for-system-paced: elicit
+    retain-written-text-for-learner-paced: elicit
+    choose-animation-or-static: elicit
+    segment-new-content: elicit
+    revise-configuration: elicit
+criterion:
+  match:
+  - target_outcome
+  - response_quality
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: Instrument, locally chosen criterion, immediate or delayed horizon

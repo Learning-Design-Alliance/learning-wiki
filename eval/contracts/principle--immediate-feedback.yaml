@@ -1,0 +1,454 @@
+# Contract view of principles/immediate-feedback.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--immediate-feedback
+view: principle/immediate-feedback
+role: principle
+revision: abb90f9f82803cc68cb2b038cb95ee140209ae32
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  error_visible:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - visible
+    - not-visible
+    source:
+      anchor: Conditional relationship
+      quote: For a learner practising a task where an error can be seen and corrected
+  attempt_before_feedback:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Let the attempt come first. Give feedback after the learner has tried, not instead of trying
+  repeat_before_feedback:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: If the learner will answer the same or a similar item again before any feedback arrives, deliver the correction
+        before that attempt.
+  material:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    local: true
+    domain:
+    - paired-associates
+    - trivia-facts
+    - incidental-vocabulary
+    - multiple-choice
+    - simple-motor
+    - whole-performance
+    source:
+      anchor: Fitting the design to a situation
+      quote: what kind of material or skill is practised (word pairs, facts, prose, a second language, a motor or clinical
+        skill)
+  feedback_timing:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: 'when corrective feedback arrives relative to a learner''s attempt: during or straight after it'
+  outcome_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Objective and learner-valued goal
+      quote: getting today's items right, remembering them next month, or performing a whole task unaided
+  next_attempt:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Conditional relationship
+      quote: keep a chance to use the correction
+  correction_content:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - correct-answer-only
+    - actionable-correction
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Say what to change, not only whether it was right.
+  social_setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - public
+    - private
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Avoid correcting in front of peers by default where it may embarrass
+entry:
+  all:
+  - slot: error_visible
+    in:
+    - visible
+  - slot: attempt_before_feedback
+    in:
+    - true
+  - slot: next_attempt
+    in:
+    - available
+constraints:
+  visible-action:
+    kind: normative
+    require:
+      slot: error_visible
+      in:
+      - visible
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Feedback needs a step, response, draft move or decision to respond to.
+  attempt-first:
+    kind: normative
+    require:
+      slot: attempt_before_feedback
+      in:
+      - true
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give feedback after the learner has tried, not instead of trying
+actions:
+  correct-after-attempt:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - attempt_before_feedback
+      - next_attempt
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: What can be observed is a response on an attempt, the feedback given (its content, its timing relative to the
+          attempt, who gave it, in front of whom), and the next response.
+    guard:
+      all:
+      - slot: attempt_before_feedback
+        in:
+        - true
+      - slot: next_attempt
+        in:
+        - available
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Let the attempt come first. Give feedback after the learner has tried, not instead of trying
+    evidence:
+    - claim: feedback-enhances-retrieval-practice
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: material
+        in:
+        - paired-associates
+    next_observation: Record the next response after the correction.
+  correct-before-repeat:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - repeat_before_feedback
+      - feedback_timing
+      when: before
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: Record the delay, what happened in between, and whether the learner had another attempt.
+    guard:
+      all:
+      - slot: attempt_before_feedback
+        in:
+        - true
+      - slot: repeat_before_feedback
+        in:
+        - true
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Correct errors before they are practised again, confident errors first.
+    evidence:
+    - claim: feedback-after-multiple-choice-tests-halves-lure-intrusions
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: material
+        in:
+        - multiple-choice
+    next_observation: Record whether the same or a similar item is attempted after the correction.
+  delay-for-incidental-vocabulary:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: material
+        in:
+        - incidental-vocabulary
+      - slot: outcome_horizon
+        in:
+        - delayed
+      - slot: feedback_timing
+        in:
+        - delayed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Consider delayed rather than immediate feedback; the one reported comparison favoured delay
+    evidence:
+    - claim: incidental-vocabulary-retention-problems
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: material
+        in:
+        - incidental-vocabulary
+    next_observation: Measure retention at the stated delayed horizon.
+  learner-chooses-after-motor-trial:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - material
+      - feedback_timing
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Consider letting the learner ask for feedback after an attempt.
+    guard:
+      all:
+      - slot: material
+        in:
+        - simple-motor
+      - slot: feedback_timing
+        in:
+        - immediate
+      - slot: next_attempt
+        in:
+        - available
+    source:
+      anchor: Fitting the design to a situation
+      quote: Let the learner decide after each trial whether to see the result, rather than fixing the schedule
+    evidence:
+    - claim: self-controlled-kr-decided-after-trial-improves-motor-retention
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: material
+          in:
+          - simple-motor
+        - slot: outcome_horizon
+          in:
+          - delayed
+    next_observation: Record whether the learner requests the result after the trial and test motor retention at 24 hours.
+  synthesized-whole-performance-feedback:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      all:
+      - slot: material
+        in:
+        - whole-performance
+      - slot: next_attempt
+        in:
+        - available
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For whole performances (writing, projects, discussion, complex skills), consider synthesised feedback after the
+        performance
+    next_observation: Compare a later whole-task performance after synthesised feedback with the relevant step-level performance.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The response meets the locally chosen outcome and horizon; the page does not establish a general timing rule.
+    records:
+    - outcome_horizon: delayed
+      next_attempt: available
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+  unavailable:
+    kind: alternate_route
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page gives probes and comparisons but does not state a general attempt, time or cycle limit.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: What would revise this model?
+      quote: An advantage for immediate over delayed feedback should be stated if controlled comparisons with comparable learners,
+        tasks and aligned delayed outcomes reproduce one
+  - kind: advance-with-gap
+    source:
+      anchor: Observation, state and explanation
+      quote: A probe can shift confidence between explanations; it does not identify a cause
+diagnoses:
+- observation: Repeats the same error on the next attempt despite immediate feedback
+  rivals:
+  - Feedback not read or not understood
+  - feedback said only "wrong"
+  - the error reflects a missing concept, not a slip
+  discriminating: Ask the learner to restate the correction before the next attempt; vary answer-only against explained feedback
+    on matched items; note the gap between feedback and the next item.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the learner to restate the correction before the next attempt; vary answer-only against explained feedback
+      on matched items; note the gap between feedback and the next item.
+- observation: Corrects at once with feedback, fails the same item a week later
+  rivals:
+  - Correction held in short-term memory only
+  - the learner copied the shown answer
+  - later learning interfered
+  discriminating: Compare a delayed probe after immediate feedback with one after end-of-session feedback on matched items;
+    record whether any retrieval came between.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare a delayed probe after immediate feedback with one after end-of-session feedback on matched items; record
+      whether any retrieval came between.
+- observation: Stops trying and waits for the hint
+  rivals:
+  - Feedback arrives before the learner has attempted
+  - dependence on step-level support
+  - low confidence or fear of error
+  discriminating: Delay feedback until the learner commits to an answer or confidence rating, and see whether attempts return.
+  source:
+    anchor: Observation, state and explanation
+    quote: Delay feedback until the learner commits to an answer or confidence rating, and see whether attempts return.
+gaps:
+- The page does not establish an optimal delay.
+- The page does not establish a timing rule across domains.
+- The page does not state a general attempt, time or cycle limit.
+- No claim here compares elaborated with answer-only feedback.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a learner attempts paired-associate items, receives correction before the next attempt, and
+    delayed retention is the outcome.'
+  values:
+    error_visible: visible
+    attempt_before_feedback: true
+    repeat_before_feedback: true
+    material: paired-associates
+    feedback_timing: immediate
+    outcome_horizon: delayed
+    next_attempt: available
+    correction_content: actionable-correction
+    social_setting: private
+  expect:
+    correct-after-attempt: evidence-supported-in-scope
+    correct-before-repeat: extrapolated
+    delay-for-incidental-vocabulary: excluded
+    learner-chooses-after-motor-trial: excluded
+    synthesized-whole-performance-feedback: excluded
+- id: delayed-vocabulary-brief
+  label: 'Invented opposing test brief: incidental vocabulary from reading is judged by delayed retention and feedback is
+    delayed.'
+  values:
+    error_visible: visible
+    attempt_before_feedback: true
+    repeat_before_feedback: false
+    material: incidental-vocabulary
+    feedback_timing: delayed
+    outcome_horizon: delayed
+    next_attempt: available
+    correction_content: actionable-correction
+    social_setting: private
+  expect:
+    correct-after-attempt: extrapolated
+    correct-before-repeat: excluded
+    delay-for-incidental-vocabulary: evidence-supported-in-scope
+    learner-chooses-after-motor-trial: excluded
+    synthesized-whole-performance-feedback: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the material, attempt order, feedback timing, horizon and next attempt.
+  values: {}
+  expect:
+    correct-after-attempt: elicit
+    correct-before-repeat: elicit
+    delay-for-incidental-vocabulary: elicit
+    learner-chooses-after-motor-trial: elicit
+    synthesized-whole-performance-feedback: elicit
+- id: no-visible-action-brief
+  label: Invented opposing test brief in which no learner action is visible to respond to.
+  values:
+    error_visible: not-visible
+    attempt_before_feedback: false
+    next_attempt: unavailable
+    material: whole-performance
+    feedback_timing: delayed
+    outcome_horizon: immediate
+  expect:
+    correct-after-attempt: refuse
+    correct-before-repeat: refuse
+    delay-for-incidental-vocabulary: refuse
+    learner-chooses-after-motor-trial: refuse
+    synthesized-whole-performance-feedback: refuse
+criterion:
+  match:
+  - material
+  - outcome_horizon
+  source:
+    anchor: Objective and learner-valued goal
+    quote: The designer's objective fixes what the feedback is for and the horizon it is judged at

@@ -1,0 +1,607 @@
+# Contract view of principles/multimedia-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--multimedia-learning
+view: principle/multimedia-learning
+role: principle
+revision: 17231223449758aaa547c2d030900f268b426540
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  content_relation:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    local: true
+    domain:
+    - informative-process-or-structure
+    - decorative-or-unstated
+    source:
+      anchor: Fitting the design to a situation
+      quote: does the picture depict what the words explain
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: a `novice` on that task
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - principle
+    - concept
+    - procedure
+    - verbal-association
+    - complex-skill
+    source:
+      anchor: Conditional relationship
+      quote: principle`-type knowledge (how something works)
+  representation:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - static-picture
+    - animation
+    - no-picture
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Use a single static diagram for how parts are arranged and an animation for how they move or change
+  pacing:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - system-paced
+    - learner-paced
+    source:
+      anchor: Fitting the design to a situation
+      quote: who controls the pace
+  placement:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - integrated
+    - separated
+    source:
+      anchor: Fitting the design to a situation
+      quote: Put each label or sentence next to the part of the picture it refers to
+  duplicated_text:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - duplicated
+    - not-duplicated
+    source:
+      anchor: Fitting the design to a situation
+      quote: on-screen text repeats the narration word for word
+  study_activity:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - read-twice
+    - answer-questions-while-reading
+    source:
+      anchor: Fitting the design to a situation
+      quote: Leave time to study the diagram with the text (a second reading); do not expect the diagram to add on its own
+        while attention goes to the questions
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    - far-transfer
+    source:
+      anchor: Objective and learner-valued goal
+      quote: Recalling the explanation, explaining a mechanism, troubleshooting a real device and passing a recognition quiz
+        require different evidence.
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Conditional relationship
+      quote: the outcome and horizon being assessed
+  dose:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - one-to-three-minute-segments
+    - other-or-unstated
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Segments of one to three minutes of narration
+  support_status:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - supports-needed
+    - explains-unaided
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Once a learner answers a new changed-condition question correctly without supports on two occasions
+constraints:
+  informative-picture-required:
+    kind: normative
+    require:
+      slot: content_relation
+      in:
+      - informative-process-or-structure
+    source:
+      anchor: Conditional relationship
+      quote: An image added without a job can change nothing
+actions:
+  add-informative-picture:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: content_relation
+        in:
+        - informative-process-or-structure
+      - slot: expertise
+        in:
+        - novice
+      - slot: knowledge_type
+        in:
+        - principle
+      - slot: representation
+        in:
+        - static-picture
+        - animation
+      - slot: horizon
+        in:
+        - immediate
+    source:
+      anchor: Fitting the design to a situation
+      quote: Add a picture that depicts the process or structure the words describe
+    evidence:
+    - claim: multimedia-principle-improves-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: expertise
+          in:
+          - novice
+        - slot: knowledge_type
+          in:
+          - principle
+        - slot: outcome
+          in:
+          - immediate-performance
+    - claim: generative-processing-principles-mayer-2008
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: knowledge_type
+        in:
+        - principle
+    next_observation: Judge it on the brief's own test and horizon, preferably an explanation or transfer item rather than
+      recall of the words.
+  choose-representation-by-change:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: content_relation
+        in:
+        - informative-process-or-structure
+      - slot: representation
+        in:
+        - animation
+        - static-picture
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Choose by what the learner must identify: an animation for how parts move or change, a single static picture
+        for how they are arranged'
+    evidence:
+    - claim: animation-beats-static-pictures-for-identifying-motions
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: representation
+        in:
+        - animation
+    - claim: single-picture-beats-animation-for-spatial-arrangements
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: representation
+        in:
+        - static-picture
+    - claim: animation-small-overall-advantage-over-static-graphics
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: representation
+        in:
+        - animation
+        - static-picture
+    next_observation: Record what the learner must identify and compare the explanation or transfer item with the brief's
+      test.
+  integrate-words-and-picture:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: content_relation
+        in:
+        - informative-process-or-structure
+      - slot: placement
+        in:
+        - integrated
+    source:
+      anchor: Fitting the design to a situation
+      quote: Put each label or sentence next to the part of the picture it refers to
+    evidence:
+    - claim: split-attention-effect-degrades-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: placement
+        in:
+        - integrated
+    - claim: contiguity-principles-mayer-2008
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: placement
+        in:
+        - integrated
+    next_observation: Record whether the learner can explain how one part acts on another.
+  segment-long-presentation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: representation
+        in:
+        - animation
+      - slot: pacing
+        in:
+        - system-paced
+        - learner-paced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Break it into meaningful segments, with a pause or "next" between them
+    evidence:
+    - claim: segmenting-improves-multimedia-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+        - near-transfer
+    - claim: segmenting-effects-confirmed-system-paced
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: pacing
+        in:
+        - system-paced
+    next_observation: Record learning time and the learner's performance on the brief's own test and horizon.
+  remove-irrelevant-material:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      slot: content_relation
+      in:
+      - informative-process-or-structure
+    source:
+      anchor: Fitting the design to a situation
+      quote: Cut it, and keep only what the explanation needs
+    evidence:
+    - claim: coherence-principle-irrelevant-material-hurts-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    - claim: seductive-details-effect
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    next_observation: Compare explanation quality, not liking.
+  replace-duplicated-text:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: duplicated_text
+        in:
+        - duplicated
+      - slot: representation
+        in:
+        - static-picture
+        - animation
+    source:
+      anchor: Fitting the design to a situation
+      quote: Drop the duplicated on-screen text, or keep only key terms
+    evidence:
+    - claim: redundancy-hurts-learning
+      marker: ~S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: duplicated_text
+        in:
+        - duplicated
+    - claim: redundancy-effect-not-significant-middle-school
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: duplicated_text
+        in:
+        - duplicated
+    next_observation: Check whether the words are hard to follow without the duplicated text.
+  use-second-reading:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: study_activity
+        in:
+        - read-twice
+      - slot: representation
+        in:
+        - static-picture
+        - animation
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Leave time to study the picture with the words. In one experiment the diagram helped only when learners read
+        the lesson twice
+    evidence:
+    - claim: diagrams-help-posttest-only-read-twice-condition
+      marker: ~M
+      anchor: Default design, while the dose is untested
+      contrast: causal
+      scope:
+        slot: study_activity
+        in:
+        - read-twice
+    next_observation: Judge the posttest after the learner has studied the diagram with the words.
+  propose-learner-explanation-withdrawal:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    guard:
+      slot: support_status
+      in:
+      - explains-unaided
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Across sessions, withdraw support as the learner explains unaided (proposal).
+    next_observation: Ask a new changed-condition question without supports and record whether it is answered correctly.
+exits:
+  judged-on-brief-test:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The configuration is judged on the brief's own test and horizon; this is a local criterion, not a universal multimedia
+      benefit.
+    records:
+    - content_relation: informative-process-or-structure
+      outcome: immediate-performance
+  revise-local-interpretation:
+    kind: alternate_route
+    asserts_criterion: false
+    note: If placement, pacing or language access explains difficulty better than the presence of a picture, revise the local
+      interpretation.
+  unresolved-horizon:
+    kind: unknown
+    asserts_criterion: false
+    note: The evidence does not establish delayed retention, transfer to use, or benefit for every kind of content.
+  decline-media:
+    kind: decline
+    asserts_criterion: false
+    note: A picture may add nothing when it has no job.
+loop:
+  nontermination_possible: true
+  note: No claim in the wiki sets how long a segment should run, how many pictures a lesson needs, or when to withdraw support.
+diagnoses:
+- observation: Recalls the words but cannot explain how the parts relate
+  rivals:
+  - No integrated model built
+  - the picture did not show the relation
+  - the test asked for recall and the learner answered at that level
+  discriminating: Ask for a prediction or a "what if this part changed" explanation with the picture available and then withdrawn;
+    compare a version where the picture depicts the causal relation with one where it only shows the object.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for a prediction or a "what if this part changed" explanation with the picture available and then withdrawn;
+      compare a version where the picture depicts the causal relation with one where it only shows the object.
+- observation: Describes the picture but not the explanation's key steps
+  rivals:
+  - Attention went to the visual and the words were not processed
+  - the words were too fast to follow (system-paced narration)
+  - language access to the words is limited
+  discriminating: Offer the same words as re-readable text or with pause control and the same picture; check comprehension
+    of the words alone in an accessible form.
+  source:
+    anchor: Observation, state and explanation
+    quote: Offer the same words as re-readable text or with pause control and the same picture; check comprehension of the
+      words alone in an accessible form.
+- observation: Does well with or without the picture
+  rivals:
+  - The learner already has the model (prior knowledge)
+  - the test is too easy or close to the words
+  - the picture adds nothing for this content
+  discriminating: Give a harder changed-condition question before deciding; record prior knowledge of this content.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a harder changed-condition question before deciding; record prior knowledge of this content.
+gaps:
+- No claim in the wiki sets how long a segment should run.
+- No claim in the wiki sets how many pictures a lesson needs.
+- The criterion and the number of sessions are untested.
+- The present evidence does not establish delayed retention, transfer to use, or benefit for every kind of content.
+- The present evidence does not establish a universal best format or an optimal segment length.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice postsecondary learners study a principle about a process with an informative picture,
+    integrated placement, immediate performance outcome and a read-twice activity.'
+  values:
+    content_relation: informative-process-or-structure
+    expertise: novice
+    knowledge_type: principle
+    representation: animation
+    pacing: system-paced
+    placement: integrated
+    duplicated_text: not-duplicated
+    study_activity: read-twice
+    outcome: immediate-performance
+    horizon: immediate
+    dose: one-to-three-minute-segments
+    support_status: supports-needed
+  expect:
+    add-informative-picture: evidence-supported-in-scope
+    choose-representation-by-change: evidence-supported-in-scope
+    integrate-words-and-picture: evidence-supported-in-scope
+    segment-long-presentation: evidence-supported-in-scope
+    remove-irrelevant-material: evidence-supported-in-scope
+    replace-duplicated-text: excluded
+    use-second-reading: evidence-supported-in-scope
+    propose-learner-explanation-withdrawal: excluded
+- id: static-arrangement-brief
+  label: 'Invented opposing test brief: intermediate learners must identify a spatial arrangement from a static picture, with
+    learner-paced study and a transfer outcome.'
+  values:
+    content_relation: informative-process-or-structure
+    expertise: intermediate
+    knowledge_type: principle
+    representation: static-picture
+    pacing: learner-paced
+    placement: integrated
+    duplicated_text: not-duplicated
+    study_activity: read-twice
+    outcome: near-transfer
+    horizon: immediate
+    dose: other-or-unstated
+    support_status: explains-unaided
+  expect:
+    add-informative-picture: excluded
+    choose-representation-by-change: evidence-supported-in-scope
+    integrate-words-and-picture: evidence-supported-in-scope
+    segment-long-presentation: excluded
+    remove-irrelevant-material: extrapolated
+    replace-duplicated-text: excluded
+    use-second-reading: evidence-supported-in-scope
+    propose-learner-explanation-withdrawal: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the picture's job, learner expertise, representation, pacing, placement, study activity,
+    outcome and horizon.
+  values: {}
+  expect:
+    add-informative-picture: elicit
+    choose-representation-by-change: elicit
+    integrate-words-and-picture: elicit
+    segment-long-presentation: elicit
+    remove-irrelevant-material: elicit
+    replace-duplicated-text: elicit
+    use-second-reading: elicit
+    propose-learner-explanation-withdrawal: elicit
+- id: decorative-brief
+  label: 'Invented opposing test brief: a decorative or unstated picture is proposed for verbal facts, with no informative
+    job.'
+  values:
+    content_relation: decorative-or-unstated
+    expertise: novice
+    knowledge_type: verbal-association
+    representation: static-picture
+    pacing: learner-paced
+    placement: separated
+    duplicated_text: not-duplicated
+    study_activity: answer-questions-while-reading
+    outcome: immediate-performance
+    horizon: immediate
+    dose: other-or-unstated
+    support_status: supports-needed
+  expect:
+    add-informative-picture: refuse
+    choose-representation-by-change: refuse
+    integrate-words-and-picture: refuse
+    segment-long-presentation: refuse
+    remove-irrelevant-material: refuse
+    replace-duplicated-text: refuse
+    use-second-reading: refuse
+    propose-learner-explanation-withdrawal: refuse
+criterion:
+  match:
+  - content_relation
+  - representation
+  - outcome
+  - horizon
+  source:
+    anchor: Default design, while the dose is untested
+    quote: Judge it on the brief's own test and horizon, preferably an explanation or transfer item rather than recall of
+      the words.

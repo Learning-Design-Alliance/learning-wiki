@@ -1,0 +1,411 @@
+# Contract view of patterns/modeling-cycle.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: modeling-cycle
+view: pattern/modeling-cycle
+role: operation
+revision: fa54dbb284528af5d3a3b1f00fc105b239c0c567
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling learners `novice` or `advanced`.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - lab
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`)
+  system_can_contradict:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Check that the system can be put at risk: if the model cannot plausibly disagree with the data, the later phases
+        have nothing to work on.'
+  goal_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - procedure
+    - complex-skill
+    - principle
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A `concept` to be tested against observation, a `skill` such as measurement modeling or troubleshooting, a `procedure`
+        such as building a computational model, or a habit of resolving discrepancies.
+  valued_goal:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - working-model
+    - grade
+    - understanding-device
+    - other
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Ask what learners want from the unit (a working model, a grade, understanding of a device) and why.
+  cycles_available:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - one
+    - several
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the number of cycles available
+  time_available:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - limited
+    - sufficient
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: how many passes and how much time the unit has
+  prompt_schedule:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - every-phase
+    - comparison-revision
+    - faded
+    - none
+    source:
+      anchor: Sequence and conditional policy
+      quote: In the first pass, prompt at every phase, in particular for a stated threshold, a written comparison and an explicit
+        revise-or-justify decision. In middle passes, keep the prompt only at comparison and revision. In later passes, let
+        learners choose the system and remove the prompts
+entry:
+  all:
+  - slot: system_can_contradict
+    in:
+    - true
+constraints:
+  measurable-risk:
+    kind: normative
+    require:
+      slot: system_can_contradict
+      in:
+      - true
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Check that the system can be put at risk: if the model cannot plausibly disagree with the data, the later phases
+        have nothing to work on.'
+actions:
+  require-threshold-comparison-revision:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - expertise
+      - setting
+      - system_can_contradict
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask what difference would have counted as disagreement and when they decided. Compare the stated threshold
+          with the written one from step 2.
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - advanced
+      - slot: setting
+        in:
+        - lab
+      - slot: system_can_contradict
+        in:
+        - true
+    source:
+      anchor: Fitting the design to a situation
+      quote: Require a stated threshold before measurement, a written comparison and a revise-or-justify decision in the guide
+    evidence:
+    - claim: explicit-prompting-increases-model-refinement
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - lab
+    - claim: electromagnet-no-iteration-most-agreement
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - lab
+    next_observation: Compare the stated threshold with the written one from step 2.
+  center-prediction-on-concept:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - goal_type
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Before any data are taken, learners derive a measurable outcome and state in advance what size of difference
+          they would count as agreement.
+    guard:
+      all:
+      - slot: goal_type
+        in:
+        - concept
+      - slot: system_can_contradict
+        in:
+        - true
+    source:
+      anchor: Fitting the design to a situation
+      quote: Make the prediction commitment the centre of the first pass and compare it with observation before explaining
+    evidence:
+    - claim: learning-concepts-cluster-prediction-observation
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: goal_type
+        in:
+        - concept
+    next_observation: Compare the prediction commitment with observation before explaining.
+  ask-qualitative-prediction-before-change:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - goal_type
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask what each change was meant to test and what they expected.
+    guard:
+      all:
+      - slot: goal_type
+        in:
+        - complex-skill
+      - slot: system_can_contradict
+        in:
+        - true
+    source:
+      anchor: Fitting the design to a situation
+      quote: Ask for a qualitative prediction before each change to the apparatus
+    evidence:
+    - claim: model-based-troubleshooting-episodes
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: goal_type
+        in:
+        - complex-skill
+    - claim: students-meaningfully-model-measurement-tools
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: goal_type
+        in:
+        - complex-skill
+    next_observation: Ask what each change was meant to test and what learners expected.
+  fade-prompts:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: cycles_available
+        in:
+        - several
+      - slot: time_available
+        in:
+        - sufficient
+    source:
+      anchor: Fitting the design to a situation
+      quote: Fade prompts from the first pass to the last, and watch later passes for unprompted comparison
+    next_observation: Watch later passes for unprompted comparison.
+exits:
+  revised_or_justified:
+    kind: continue
+    asserts_criterion: false
+    note: Continue when the learner has written a comparison and a revise-or-justify decision.
+  cycle_stopped_with_agreement:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local stopping criterion only; agreement may sometimes be correct.
+    records:
+    - system_can_contradict: true
+  no_more_cycles:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: Record that no second pass was available, so revision was not observed.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: cycles_available
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: If it shows agreement, they say what the test could have shown and did not, and what the model still cannot do.
+  - kind: advance-with-gap
+    source:
+      anchor: Fitting the design to a situation
+      quote: record that no second pass was available, so revision was not observed
+  note: If the comparison shows disagreement beyond the threshold, learners revise the model or the apparatus or procedure
+    and return to step 2 with a new prediction.
+diagnoses:
+- observation: Learners judge agreement sufficient and stop, with no revision
+  rivals:
+  - the stated threshold was absent or unsophisticated
+  - the agreement was genuinely sufficient
+  - the learner did not understand when to revise
+  discriminating: Ask what difference would have counted as disagreement and when they decided. Compare the stated threshold
+    with the written one from step 2.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask what difference would have counted as disagreement and when they decided. Compare the stated threshold with
+      the written one from step 2.
+- observation: Learners name the discrepancy and its likely source but leave the model unchanged
+  rivals:
+  - the learner lacks a revised prediction
+  - the prompt did not require revision
+  - the learner judged the existing model adequate
+  discriminating: Ask what the revised model would predict and whether they wrote it down.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask what the revised model would predict and whether they wrote it down.
+- observation: Learners change settings or components and re-measure without naming a cause
+  rivals:
+  - the learner is converging on a cause through iteration
+  - the learner is changing variables without a testable prediction
+  - the apparatus or procedure is the source of the discrepancy
+  discriminating: Ask what each change was meant to test and what they expected.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask what each change was meant to test and what they expected.
+gaps:
+- No claim in this wiki tests the Modeling Cycle as a whole against another unit design.
+- No claim in this wiki tests a phase order or number of cycles for its effect on learning.
+- The sequencing, dose and fading below are an untested design proposal.
+- No claim in this wiki tests the cycle in a workplace or a fully online setting.
+- No claim in this wiki compares multiple cycles with one, or prompted with unprompted learners in a non-lab setting.
+- 'No effect size is reported: the page states `0 of 20 report an effect size`.'
+briefs:
+- id: full-brief
+  label: 'Invented test brief: advanced lab learners use a system that can contradict the model, with a concept goal, several
+    cycles and a faded prompt schedule.'
+  values:
+    expertise: advanced
+    setting: lab
+    system_can_contradict: true
+    goal_type: concept
+    valued_goal: working-model
+    cycles_available: several
+    time_available: sufficient
+    prompt_schedule: faded
+  expect:
+    require-threshold-comparison-revision: evidence-supported-in-scope
+    center-prediction-on-concept: evidence-supported-in-scope
+    ask-qualitative-prediction-before-change: excluded
+    fade-prompts: untested-default
+- id: procedure-brief
+  label: 'Invented opposing test brief: a novice online-self-paced learner builds a computational model as a procedure, with
+    one cycle and no prompt fading.'
+  values:
+    expertise: novice
+    setting: online-self-paced
+    system_can_contradict: true
+    goal_type: procedure
+    valued_goal: understanding-device
+    cycles_available: one
+    time_available: limited
+    prompt_schedule: none
+  expect:
+    require-threshold-comparison-revision: excluded
+    center-prediction-on-concept: excluded
+    ask-qualitative-prediction-before-change: excluded
+    fade-prompts: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner expertise, setting, system risk, goal, cycle count, time and prompt schedule.
+  values: {}
+  expect:
+    require-threshold-comparison-revision: elicit
+    center-prediction-on-concept: elicit
+    ask-qualitative-prediction-before-change: elicit
+    fade-prompts: elicit
+- id: no-risk-brief
+  label: 'Invented opposing test brief: the model cannot plausibly disagree with the data.'
+  values:
+    expertise: advanced
+    setting: lab
+    system_can_contradict: false
+    goal_type: concept
+    cycles_available: several
+    time_available: sufficient
+    prompt_schedule: faded
+  expect:
+    require-threshold-comparison-revision: refuse
+    center-prediction-on-concept: refuse
+    ask-qualitative-prediction-before-change: refuse
+    fade-prompts: refuse

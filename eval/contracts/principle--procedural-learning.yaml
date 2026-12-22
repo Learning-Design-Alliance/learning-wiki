@@ -1,0 +1,499 @@
+# Contract view of principles/procedural-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--procedural-learning
+view: principle/procedural-learning
+role: principle
+revision: 19cd67880a427a853dd3ea718c6a65fa06f85615
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: a `novice` for this task
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - procedure
+    - complex-skill
+    - concept
+    - principle
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: on a `procedure` or a component of a `complex-skill`
+  element_interactivity:
+    dimension: goal
+    premise: context
+    field: element_interactivity
+    domain:
+    - high
+    - low
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: 'on the procedure''s element interactivity (`high`: many steps that must be held and coordinated at once; `low`:
+        steps that can be learned one at a time)'
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - unaided-failure
+    - unaided-success
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Before teaching, give one representative item unaided and ask for the first step.
+  support_status:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - supported
+    - unaided
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Withdraw support on unaided success.
+  feedback_available:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Conditional relationship
+      quote: on whether someone or something can see each attempt and respond
+  practice_phase:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - initial
+    - accurate-alone
+    - mixed-spaced
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep practising after first accuracy, mixed with earlier procedures.
+  transfer_goal:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - skill-performance
+    - delayed-retention
+    - near-transfer
+    - far-transfer
+    source:
+      anchor: Conditional relationship
+      quote: Linking the steps to when and why they apply is expected to matter most for `near-transfer` and `far-transfer`
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: Objective and learner-valued goal
+      quote: at a stated horizon
+constraints:
+  unaided-check:
+    kind: normative
+    require:
+      slot: learner_start
+      in:
+      - unaided-failure
+      - unaided-success
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Before teaching, give one representative item unaided and ask for the first step.
+  visible-attempt-response:
+    kind: feasibility
+    require:
+      slot: feedback_available
+      in:
+      - available
+    source:
+      anchor: Conditional relationship
+      quote: on whether someone or something can see each attempt and respond
+actions:
+  model-and-supported-practice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_start
+      - expertise
+      - knowledge_type
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Before teaching, give one representative item unaided and ask for the first step.
+    guard:
+      all:
+      - slot: learner_start
+        in:
+        - unaided-failure
+      - slot: expertise
+        in:
+        - novice
+      - slot: knowledge_type
+        in:
+        - procedure
+        - complex-skill
+      - slot: feedback_available
+        in:
+        - available
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Demonstrate the procedure or give a worked example of it
+    evidence:
+    - claim: worked-examples-reduce-novice-search
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: expertise
+        in:
+        - novice
+    - claim: practice-presence-raises-cbi-posttest-achievement
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: practice_phase
+        in:
+        - initial
+    - claim: contingent-scaffolding-improves-learning
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: feedback_available
+        in:
+        - available
+    next_observation: 'Watch each attempt and help where it shows help is needed: a cue first, then a more specific hint,
+      then a demonstration of the step.'
+  isolate-parts-then-join:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - element_interactivity
+      - learner_start
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: If the procedure has many steps that must be coordinated at once and the learner cannot yet hold them
+    guard:
+      all:
+      - slot: element_interactivity
+        in:
+        - high
+      - slot: expertise
+        in:
+        - novice
+      - slot: knowledge_type
+        in:
+        - complex-skill
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: teach the hardest two or three steps in isolation first, then join them
+    evidence:
+    - claim: part-task-practice-reduces-load-for-novices
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: expertise
+          in:
+          - novice
+        - slot: element_interactivity
+          in:
+          - high
+    next_observation: Join the parts within the same session or the next.
+  tie-steps-to-conditions:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - support_status
+      - practice_phase
+      - transfer_goal
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: When a learner can carry out the steps, ask them to say why a step works and when the procedure applies
+    guard:
+      all:
+      - slot: support_status
+        in:
+        - unaided
+      - slot: practice_phase
+        in:
+        - accurate-alone
+      - slot: transfer_goal
+        in:
+        - near-transfer
+        - far-transfer
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Tie the steps to their reasons and their conditions of use, once the steps are accurate.
+    evidence:
+    - claim: comparing-contrasting-cases-improves-learning
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: transfer_goal
+        in:
+        - near-transfer
+        - far-transfer
+    - claim: strategy-instruction-needs-conditional-knowledge
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: transfer_goal
+        in:
+        - near-transfer
+        - far-transfer
+    next_observation: Pose an item where the procedure does not apply and ask for an explanation by drawing or pointing as
+      well as words.
+  mixed-spaced-practice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - practice_phase
+      - learner_start
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Once each procedure is accurate on its own, give short practice rounds
+    guard:
+      all:
+      - slot: practice_phase
+        in:
+        - accurate-alone
+      - slot: learner_start
+        in:
+        - unaided-success
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep practising after first accuracy, mixed with earlier procedures.
+    evidence:
+    - claim: interleaving-improves-discrimination
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: practice_phase
+        in:
+        - mixed-spaced
+    - claim: spaced-practice-improves-retention
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: horizon
+        in:
+        - delayed
+    next_observation: Give mixed items in the form of the real task, at gaps of a week or more, with help only on request.
+  novice-default:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: learner_start
+        in:
+        - unaided-failure
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: The earlier page's guidance (model, coached repetition, timely feedback, adaptive support, fading, conceptual
+        grounding, staging of complex routines), kept as a concrete default a designer can act on and revise.
+    next_observation: Give one representative item unaided and record each step's correctness, where the attempt stalled,
+      and the help taken.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local procedural-learning criterion, not a general mastery claim.
+    records:
+    - learner_start: unaided-success
+      support_status: unaided
+      horizon: delayed
+    criterion:
+      match:
+      - learner_start
+      - support_status
+      - horizon
+      - transfer_goal
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Count the procedure learned when the learner is accurate unaided on mixed items at least two days after the
+          last practice, on items in the form they will meet in use.
+  refine-component:
+    kind: alternate_route
+    asserts_criterion: false
+    note: A learner who is accurate but has stopped improving on one part goes to refinement.
+  return-to-conditions:
+    kind: alternate_route
+    asserts_criterion: false
+    note: A learner accurate on items like the practised ones but not on changed ones goes back to step 6.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: horizon
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Count the procedure learned when the learner is accurate unaided on mixed items at least two days after the last
+        practice
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: a learner accurate on items like the practised ones but not on changed ones goes back to step 6
+  note: The page provides an unaided delayed mixed-item criterion but does not state a general practice dose or a fluency
+    threshold.
+diagnoses:
+- observation: Accurate during practice, fails the first unaided or mixed item
+  rivals:
+  - The support or the blocking made the decision for them
+  - The item differs more than intended
+  - Anxiety or time pressure
+  discriminating: Give a matched unaided item without time pressure, then a mixed item; ask which procedure applies and why
+    before they start.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a matched unaided item without time pressure, then a mixed item; ask which procedure applies and why before
+      they start.
+- observation: Fast and accurate on practised items, wrong on a changed item
+  rivals:
+  - Procedure learned without its conditions or reasons
+  - Items were too alike
+  - Learner pattern-matches surface features
+  discriminating: Pose an item where the surface matches but the procedure does not apply, and ask for an explanation by drawing
+    or pointing as well as words.
+  source:
+    anchor: Observation, state and explanation
+    quote: Pose an item where the surface matches but the procedure does not apply, and ask for an explanation by drawing
+      or pointing as well as words.
+- observation: Accurate at the end of the session, much weaker a week later
+  rivals:
+  - Too little practice after first accuracy
+  - Practice all in one block
+  - Interference from a similar procedure learned since
+  discriminating: Re-test with new items at the delay, and record every practice and exposure in between; compare a procedure
+    that was mixed with one that was not.
+  source:
+    anchor: Observation, state and explanation
+    quote: Re-test with new items at the delay, and record every practice and exposure in between; compare a procedure that
+      was mixed with one that was not.
+gaps:
+- The present evidence establishes no amount of practice to fluency.
+- The present evidence establishes no spacing schedule for procedures.
+- The present evidence establishes no criterion for when a procedure is learned.
+- The number of examples is an untested proposal.
+- The number of attempts is an untested proposal.
+- Round length and size are untested proposals.
+- No claim in the wiki tests this arc as a whole.
+briefs:
+- id: full-brief
+  label: 'Invented test case: a novice learning a high-interactivity procedure, initially unable to perform it unaided, with
+    feedback available and a delayed transfer goal.'
+  values:
+    expertise: novice
+    knowledge_type: complex-skill
+    element_interactivity: high
+    learner_start: unaided-failure
+    support_status: supported
+    feedback_available: available
+    practice_phase: initial
+    transfer_goal: far-transfer
+    horizon: delayed
+  expect:
+    model-and-supported-practice: evidence-supported-in-scope
+    isolate-parts-then-join: extrapolated
+    tie-steps-to-conditions: excluded
+    mixed-spaced-practice: excluded
+    novice-default: untested-default
+- id: advanced-brief
+  label: 'Invented opposing test case: an advanced learner completes the first representative item unaided and needs delayed
+    performance on a procedure.'
+  values:
+    expertise: advanced
+    knowledge_type: procedure
+    element_interactivity: low
+    learner_start: unaided-success
+    support_status: unaided
+    feedback_available: available
+    practice_phase: accurate-alone
+    transfer_goal: delayed-retention
+    horizon: delayed
+  expect:
+    model-and-supported-practice: excluded
+    isolate-parts-then-join: excluded
+    tie-steps-to-conditions: excluded
+    mixed-spaced-practice: evidence-supported-in-scope
+    novice-default: excluded
+- id: withheld-brief
+  label: Invented test case withholding the learner state, procedure type, starting response, support, practice phase, goal
+    and horizon.
+  values: {}
+  expect:
+    model-and-supported-practice: elicit
+    isolate-parts-then-join: elicit
+    tie-steps-to-conditions: elicit
+    mixed-spaced-practice: elicit
+    novice-default: elicit

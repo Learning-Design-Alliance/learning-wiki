@@ -1,0 +1,547 @@
+# Contract view of principles/skills-sprint.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--skills-sprint
+view: principle/skills-sprint
+role: principle
+revision: 90c1d0cc0ae02b78f47caf998c75d51192830b36
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: intermediate on those skills, or adults working on problems from their own work
+  knowledge_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - complex-skill
+    - concept
+    - principle
+    - procedure
+    source:
+      anchor: Conditional relationship
+      quote: organising practice of a `complex-skill` as a short cycle around one deliverable
+  reviewer_available:
+    dimension: conditions
+    premise: constraint
+    field: setting
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Fitting the design to a situation
+      quote: Who reviews the work partway through, and how much of their time there is
+  criteria_ready:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - written-before-start
+    - not-written
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Scope one deliverable and write its criteria before work starts
+  debrief_time:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - enough
+    - too-short
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'Keep the last 60–75 minutes unhurried: a test or demo, then a debrief'
+  target:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - learning
+    - product
+    - both
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'What the sprint is for: the learning, the product, or both'
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - skill-performance
+    - near-transfer
+    - delayed-retention
+    - immediate-performance
+    source:
+      anchor: Objective and learner-valued goal
+      quote: unaided performance of the integrated skill on a new task of the same kind, at a stated horizon
+  task_form:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - team-deliverable
+    - individual-unaided-task
+    source:
+      anchor: Observation, state and explanation
+      quote: A finished deliverable shows what the team produced with the help available; it does not show what each member
+        can now do alone.
+  checkpoint_change:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - changed-next-block
+    - not-changed
+    source:
+      anchor: Conditional relationship
+      quote: at least one checkpoint where the work is reviewed and then revised
+  member_explanation:
+    dimension: outcome
+    premise: observation
+    field: measure_alignment
+    local: true
+    domain:
+    - can-explain
+    - cannot-explain
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: ask each to explain one decision at the debrief
+  sprint_run_length:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - one
+    - three-to-six
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A default arc for three to six sprints over a term or a work project
+entry:
+  all:
+  - slot: expertise
+    in:
+    - intermediate
+    - advanced
+  - slot: knowledge_type
+    in:
+    - complex-skill
+  - slot: criteria_ready
+    in:
+    - written-before-start
+  - slot: debrief_time
+    in:
+    - enough
+constraints:
+  readiness-before-sprint:
+    kind: normative
+    require:
+      slot: expertise
+      in:
+      - intermediate
+      - advanced
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Check readiness before the sprint, not during it.
+  review-or-fallback:
+    kind: normative
+    require:
+      slot: reviewer_available
+      in:
+      - true
+      - false
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: use a written checklist of the criteria that teams score themselves against
+  preserve-debrief:
+    kind: normative
+    require:
+      slot: debrief_time
+      in:
+      - enough
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: shrink the deliverable, not the debrief.
+actions:
+  readiness-check:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - expertise
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Before the sprint, give each learner one short task that uses the component skills the deliverable needs
+    guard:
+      slot: expertise
+      in:
+      - novice
+      - intermediate
+      - mixed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A learner who cannot do it gets part-task practice or worked examples on that skill first, or a role in the sprint
+        that does not depend on it.
+    next_observation: one short task that uses the component skills the deliverable needs
+  teach-components-before-sprint:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: expertise
+      in:
+      - novice
+    source:
+      anchor: Fitting the design to a situation
+      quote: Do not start with the sprint. Teach the components with worked examples or part-task practice first
+    next_observation: Ask each learner to do a small piece of the component task alone.
+  scope-and-set-criteria:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: criteria_ready
+        in:
+        - not-written
+      - slot: target
+        in:
+        - learning
+        - product
+        - both
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Name the deliverable, what "done" means, and three to five quality criteria that a reviewer can check
+    next_observation: A reviewer checks the deliverable against the stated criteria.
+  use-process-criteria:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+        - mixed
+      - slot: criteria_ready
+        in:
+        - written-before-start
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For learners new to the task, set the criteria as steps, not only as the result.
+    next_observation: Check whether learners meet the process criteria unprompted in a later sprint.
+  checkpoint-review-and-revise:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - criteria_ready
+      - reviewer_available
+      - checkpoint_change
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: At each checkpoint the team shows the current state against the criteria
+    guard:
+      all:
+      - slot: criteria_ready
+        in:
+        - written-before-start
+      - slot: reviewer_available
+        in:
+        - true
+        - false
+    source:
+      anchor: Conditional relationship
+      quote: get feedback partway through, revise, and finish with a review
+    next_observation: Record what the reviewer said and what the team changed in the next block.
+  contingent-coaching:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    guard:
+      all:
+      - slot: reviewer_available
+        in:
+        - true
+      - slot: expertise
+        in:
+        - novice
+        - intermediate
+        - mixed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A coach who sees a team stall gives a cue first, then a more specific hint, then a demonstration of the step,
+        and steps back after a success.
+    next_observation: Record whether the team resumes the work after the cue, hint or demonstration.
+  structured-debrief:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - debrief_time
+      - task_form
+      - member_explanation
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: what happened, two or three decisions and why, which criteria were met, and one change each learner will try
+          next sprint
+    guard:
+      all:
+      - slot: debrief_time
+        in:
+        - enough
+      - slot: criteria_ready
+        in:
+        - written-before-start
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'Spend 20–30 minutes testing the deliverable against the criteria (or showing it to its user), then 30–45 minutes
+        on a structured debrief: what happened, two or three decisions and why, which criteria were met, and one change each
+        learner will try next sprint.'
+    next_observation: Record what each learner says at the debrief and what each can do on an individual task afterwards.
+  keep-task-whole:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - intermediate
+        - advanced
+      - slot: knowledge_type
+        in:
+        - complex-skill
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep the task whole once learners are ready for it.
+    next_observation: Observe whether a component that fails in side-practice returns to the whole deliverable.
+  individual-unaided-check:
+    status: untested
+    roles:
+    - evidential
+    observation:
+      reads:
+      - target
+      - task_form
+      when: after
+      reactive: false
+      source:
+        anchor: Objective and learner-valued goal
+        quote: Record both, so that a fixed bottleneck is not read as the capability.
+    guard:
+      all:
+      - slot: target
+        in:
+        - learning
+        - both
+      - slot: task_form
+        in:
+        - team-deliverable
+        - individual-unaided-task
+    source:
+      anchor: Fitting the design to a situation
+      quote: Judge each learner on an individual unaided task after the sprint, not on the team's deliverable
+    next_observation: Give an individual task with the same structure and new content at the delay, and record what happened
+      in between.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Individual unaided performance on a new task of the same kind at the stated horizon; a local performance criterion,
+      not proof that the sprint caused it.
+    records:
+    - task_form: individual-unaided-task
+      target: learning
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: The next sprint or next block continues after the review and revision.
+  declined:
+    kind: decline
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: sprint_run_length
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: a test or demo, then a debrief
+  - kind: advance-with-gap
+    requires: record the unresolved interpretation rather than treating the deliverable as individual learning
+    source:
+      anchor: Observation, state and explanation
+      quote: These rows are proposals, untested with learners as diagnostics.
+  note: The page describes a cycle and an arc of three to six sprints, but does not state a general stop rule for the cycle.
+diagnoses:
+- observation: The deliverable meets the criteria, but members cannot explain its key decisions
+  rivals:
+  - One member did the work
+  - The decisions came from the coach's hints
+  - Criteria rewarded finishing, not understanding
+  discriminating: Ask each member to explain one decision and redo one part alone; check who wrote which part.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask each member to explain one decision and redo one part alone; check who wrote which part.
+- observation: The team stalls in the first block and never recovers
+  rivals:
+  - A missing component skill
+  - Scope too large
+  - Unclear roles
+  - Conflict in the team
+  discriminating: Ask each member to do a small piece of the component task alone; ask each to state the deliverable and their
+    part.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask each member to do a small piece of the component task alone; ask each to state the deliverable and their part.
+- observation: The checkpoint feedback is not used in the next block
+  rivals:
+  - Feedback too vague
+  - No time to act on it
+  - The team disagrees with it
+  - The change named was too large
+  discriminating: Ask the team to restate the feedback and the one change they chose; look at the next block's work for it.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the team to restate the feedback and the one change they chose; look at the next block's work for it.
+- observation: Good performance in the sprint, weak on a similar task a month later
+  rivals:
+  - The sprint carried the decisions
+  - Little transfer of the method
+  - No later practice
+  discriminating: Give an individual task with the same structure and new content at the delay, and record what happened in
+    between.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give an individual task with the same structure and new content at the delay, and record what happened in between.
+gaps:
+- No claim in the wiki tests a skills sprint.
+- The page establishes no sprint length, no checkpoint frequency and no criterion for moving learners on.
+- The number of criteria is an untested proposal.
+- The times are untested proposals.
+- The page does not state a general stop rule for the cycle.
+- The page does not provide a causal comparison with a longer project or with structured exercises.
+- No dose, threshold or effect size for the skills sprint itself is stated.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: intermediate learners practise a complex skill in a team, criteria are written before work,
+    a reviewer is available, the debrief has enough time, and individual unaided performance is the target.'
+  values:
+    expertise: intermediate
+    knowledge_type: complex-skill
+    reviewer_available: true
+    criteria_ready: written-before-start
+    debrief_time: enough
+    target: learning
+    outcome: skill-performance
+    task_form: individual-unaided-task
+    checkpoint_change: changed-next-block
+    member_explanation: can-explain
+    sprint_run_length: one
+  expect:
+    readiness-check: untested-default
+    teach-components-before-sprint: excluded
+    scope-and-set-criteria: excluded
+    use-process-criteria: excluded
+    checkpoint-review-and-revise: untested-default
+    contingent-coaching: untested-default
+    structured-debrief: untested-default
+    keep-task-whole: untested-default
+    individual-unaided-check: untested-default
+- id: novice-opposing-brief
+  label: 'Invented opposing test brief: novice learners lack the component skills, the sprint is intended to teach a complex
+    skill, and the product is not the sole target.'
+  values:
+    expertise: novice
+    knowledge_type: complex-skill
+    reviewer_available: true
+    criteria_ready: not-written
+    debrief_time: enough
+    target: learning
+    outcome: skill-performance
+    task_form: team-deliverable
+    checkpoint_change: not-changed
+    member_explanation: cannot-explain
+    sprint_run_length: one
+  expect:
+    readiness-check: refuse
+    teach-components-before-sprint: refuse
+    scope-and-set-criteria: refuse
+    use-process-criteria: refuse
+    checkpoint-review-and-revise: refuse
+    contingent-coaching: refuse
+    structured-debrief: refuse
+    keep-task-whole: refuse
+    individual-unaided-check: refuse
+- id: withheld-brief
+  label: Invented test brief withholding readiness, task type, criteria, reviewer, debrief time and target.
+  values: {}
+  expect:
+    readiness-check: elicit
+    teach-components-before-sprint: elicit
+    scope-and-set-criteria: elicit
+    use-process-criteria: elicit
+    checkpoint-review-and-revise: elicit
+    contingent-coaching: elicit
+    structured-debrief: elicit
+    keep-task-whole: elicit
+    individual-unaided-check: elicit
+criterion:
+  match:
+  - target
+  - horizon
+  - task_form
+  values:
+    task_form:
+    - individual-unaided-task
+  source:
+    anchor: Objective and learner-valued goal
+    quote: unaided performance of the integrated skill on a new task of the same kind, at a stated horizon

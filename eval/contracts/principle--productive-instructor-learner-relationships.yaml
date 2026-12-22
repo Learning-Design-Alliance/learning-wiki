@@ -1,0 +1,459 @@
+# Contract view of principles/productive-instructor-learner-relationships.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--productive-instructor-learner-relationships
+view: principle/productive-instructor-learner-relationships
+role: principle
+revision: 4c01a7912954d97a75be89c69a229bd37401b20d
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_population:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: For `adult` learners (`postsecondary` or `adult-workplace`)
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `adult` professionals or `advanced` in the field
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: a workplace course, continuing education
+  contact_time:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - single-session
+    - limited
+    - sufficient
+    source:
+      anchor: Fitting the design to a situation
+      quote: How much contact time the instructor has with each learner
+  relationship_purpose:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - participation
+    - persistence
+    - opposing-arguments
+    - critical-feedback
+    source:
+      anchor: Fitting the design to a situation
+      quote: what the relationship is for in this course
+  mistrust_history:
+    dimension: learner-state
+    premise: context
+    field: learner_start
+    local: true
+    domain:
+    - present
+    - absent
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Adults who have been failed, judged or mistreated by schools or other institutions, or who belong to groups that
+        report fewer caring adults at school, need slower, more private early steps and more consistency
+  group_size:
+    dimension: conditions
+    premise: context
+    field: setting
+    local: true
+    domain:
+    - small
+    - large
+    source:
+      anchor: Fitting the design to a situation
+      quote: A cohort of 15 over a term allows one-to-ones and names by the second week; 200 learners or a single workshop
+        does not.
+  relationship_check:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - comfortable
+    - uncomfortable
+    - participation-limited
+    - unknown
+    source:
+      anchor: Observation, state and explanation
+      quote: The anonymous check says the group feels comfortable, but few speak
+  learner_participation:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - written-or-pair
+    - whole-group
+    - absent
+    - unknown
+    source:
+      anchor: Observation, state and explanation
+      quote: who speaks, posts or volunteers in a session and in what format
+entry:
+  all:
+  - slot: relationship_purpose
+    in:
+    - participation
+    - persistence
+    - opposing-arguments
+    - critical-feedback
+  - slot: learner_population
+    in:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+constraints:
+  keep_instruction_intact:
+    kind: normative
+    require:
+      slot: relationship_purpose
+      in:
+      - participation
+      - persistence
+      - opposing-arguments
+      - critical-feedback
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Keep the instruction intact.
+  preserve_optional_disclosure:
+    kind: normative
+    require:
+      slot: mistrust_history
+      in:
+      - present
+      - absent
+      - unknown
+    source:
+      anchor: Objective and learner-valued goal
+      quote: make them optional and keep the course workable without them
+actions:
+  learn-names-and-goals:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: contact_time
+        in:
+        - limited
+        - sufficient
+      - slot: group_size
+        in:
+        - small
+        - large
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Learn about each learner before or in the first session, and find what you share.
+    next_observation: Read every answer before the second session and note one thing you have in common with each learner,
+      or one thing you will ask them about.
+  greet-by-name:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_population
+      when: before
+      reactive: false
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Greet each learner by name as they arrive, and use names from the second session on.
+    guard:
+      all:
+      - slot: learner_population
+        in:
+        - pre-k-12
+        - postsecondary
+        - adult-workplace
+        - mixed
+      - slot: setting
+        in:
+        - classroom
+        - online-instructor-led
+        - mixed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Greeting middle-school students individually at the door raised engaged time and cut disruption against an attention
+        control
+    evidence:
+    - claim: positive-greetings-at-the-door-improve-engagement
+      marker: +M
+      anchor: Conditional relationship
+      contrast: causal
+      scope:
+        slot: learner_population
+        in:
+        - pre-k-12
+    next_observation: Observe engaged time and disruption.
+  state-working-terms:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: contact_time
+        in:
+        - limited
+        - sufficient
+      - slot: relationship_purpose
+        in:
+        - participation
+        - persistence
+        - opposing-arguments
+        - critical-feedback
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: State the working terms in the first session.
+    next_observation: Ask whether learners can raise a need privately and whether disagreement with you or with peers is welcome
+      when it gives reasons.
+  private-low-exposure-start:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      all:
+      - slot: learner_participation
+        in:
+        - written-or-pair
+        - unknown
+      - slot: mistrust_history
+        in:
+        - present
+        - unknown
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Ask for low-exposure participation first, public participation later.
+    next_observation: Compare their contributions in writing and in pairs with their whole-group silence.
+  trust-first-consistency:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: mistrust_history
+        in:
+        - present
+      - slot: relationship_purpose
+        in:
+        - participation
+        - persistence
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Make trust the first goal: more consistency (same time, same greeting, promises kept), private rather than public
+        contact, no personal disclosure required, and no withdrawal of warmth after a setback'
+    evidence:
+    - claim: trust-first-goal-foster-care-students
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: learner_population
+        in:
+        - pre-k-12
+    next_observation: Ask privately what happened; restate the standard with an assurance they can reach it; see whether they
+      return.
+  adapt-from-relationship-check:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - relationship_check
+      - learner_participation
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: Check the relationship from the learner's side every three to four weeks, and act on it.
+    guard:
+      all:
+      - slot: relationship_check
+        in:
+        - comfortable
+        - uncomfortable
+        - participation-limited
+      - slot: learner_participation
+        in:
+        - written-or-pair
+        - whole-group
+        - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: One or two anonymous questions at the end of a session
+    next_observation: Answer with one visible change at the next session.
+exits:
+  continued:
+    kind: continue
+    asserts_criterion: false
+    note: Continue relationship work and instruction.
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Learners show the locally chosen relationship purpose; this is not evidence of adult causal effectiveness.
+    records:
+    - relationship_check: comfortable
+      learner_participation: whole-group
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use a private route or a group alternative when the available contact does not support one-to-ones.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The page does not state a threshold for judging a productive relationship.
+loop:
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: act on it
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: A learner who has stopped attending or speaking goes back to the early stage individually
+  note: These rows are proposals, untested as diagnostics.
+  nontermination_possible: true
+diagnoses:
+- observation: A learner never speaks in the whole group by mid-course
+  rivals:
+  - Not yet comfortable with the group or with you
+  - language or literacy load
+  - a cultural norm against disagreeing with a teacher
+  - disengagement from the content
+  discriminating: Compare their contributions in writing and in pairs with their whole-group silence; ask in a one-to-one
+    which format they prefer.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare their contributions in writing and in pairs with their whole-group silence; ask in a one-to-one which format
+      they prefer.
+- observation: Warm in one-to-ones but never raises a need until it is a crisis
+  rivals:
+  - Asking feels like an imposition
+  - does not know what counts as a need here
+  - past help came with judgement
+  discriminating: Name a specific route and time ("bring the draft on Thursday"), and see whether a specific invitation is
+    used where a general one was not.
+  source:
+    anchor: Observation, state and explanation
+    quote: Name a specific route and time ("bring the draft on Thursday"), and see whether a specific invitation is used where
+      a general one was not.
+- observation: The anonymous check says the group feels comfortable, but few speak
+  rivals:
+  - Comfort is real but participation is limited by the task
+  - the time
+  - one dominant voice
+  discriminating: Change the participation format for one session (roles, turns) and compare who speaks.
+  source:
+    anchor: Observation, state and explanation
+    quote: Change the participation format for one session (roles, turns) and compare who speaks.
+gaps:
+- No claim in the wiki tests this relationship for adult learners.
+- The present evidence establishes no dose of relationship time, no order of steps and no effect on adult learning.
+- The page states no threshold for a productive relationship or for sufficient participation.
+- The page states no stop rule for repeated relationship checks.
+- The page states no causal evidence that deliberate relationship work raises adult participation, persistence or openness
+  to opposing arguments.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: adult learners in an instructor-led course, with sufficient contact time, a small group, participation
+    as the purpose, no known mistrust history, and an unresolved relationship check.'
+  values:
+    learner_population: adult-workplace
+    learner_expertise: intermediate
+    setting: online-instructor-led
+    contact_time: sufficient
+    relationship_purpose: participation
+    mistrust_history: absent
+    group_size: small
+    relationship_check: participation-limited
+    learner_participation: written-or-pair
+  expect:
+    learn-names-and-goals: untested-default
+    greet-by-name: extrapolated
+    state-working-terms: untested-default
+    private-low-exposure-start: excluded
+    trust-first-consistency: excluded
+    adapt-from-relationship-check: untested-default
+- id: child-evidence-brief
+  label: 'Invented opposing test brief: middle-school classroom learners, a classroom greeting opportunity, and engagement
+    as the local purpose.'
+  values:
+    learner_population: pre-k-12
+    learner_expertise: novice
+    setting: classroom
+    contact_time: sufficient
+    relationship_purpose: participation
+    mistrust_history: unknown
+    group_size: small
+    relationship_check: unknown
+    learner_participation: whole-group
+  expect:
+    greet-by-name: evidence-supported-in-scope
+    learn-names-and-goals: untested-default
+    state-working-terms: untested-default
+    private-low-exposure-start: excluded
+    trust-first-consistency: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the learner population, setting, contact time, relationship purpose, mistrust history,
+    group size and observations.
+  values: {}
+  expect:
+    learn-names-and-goals: elicit
+    greet-by-name: elicit
+    state-working-terms: elicit
+    private-low-exposure-start: elicit
+    trust-first-consistency: elicit
+    adapt-from-relationship-check: elicit

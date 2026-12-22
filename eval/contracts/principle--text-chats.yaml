@@ -1,0 +1,433 @@
+# Contract view of principles/text-chats.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--text-chats
+view: principle/text-chats
+role: principle
+revision: e646e4e6820b7e91f8be3a829ce80cdbba8ab620
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  chat_purpose:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - task-conversation
+    - question-channel
+    - peer-response
+    - brainstorming
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'One of: a task conversation (learners must reach an outcome together), a question and example channel during
+        a presentation, a short peer response to work just shown, or brainstorming before writing.'
+  task_structure:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - closed
+    - open
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Prefer a closed task for task conversations.
+  content_preparation:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - prepared
+    - not-prepared
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Prepare the content before the chat.
+  moderation:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - monitor-present
+    - no-monitor
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For a question channel during a presentation, assign a monitor and stop for it.
+  learner_typing_access:
+    dimension: learner-state
+    premise: context
+    field: learner_start
+    local: true
+    domain:
+    - can-keep-pace
+    - cannot-keep-pace
+    source:
+      anchor: Fitting the design to a situation
+      quote: can every learner type short replies in this language at conversation speed, on the device they will use?
+  goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - negotiating-meaning
+    - spoken-interaction
+    - extended-argument
+    - question-answering
+    source:
+      anchor: Fitting the design to a situation
+      quote: Negotiating meaning in a second language, asking questions during a talk, giving peer response, or reasoning
+        at length each need a different task and mode
+  channel:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    local: true
+    domain:
+    - text-chat
+    - discussion-board
+    - audio-video
+    source:
+      anchor: Conditional relationship
+      quote: This page covers live or near-live written exchange among learners, or between learners and a teacher, used for
+        a learning purpose
+  outcome_reached:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - reached
+    - not-reached
+    source:
+      anchor: Observation, state and explanation
+      quote: whether the group reached the task's outcome
+  learner_response_pattern:
+    dimension: outcome
+    premise: observation
+    field: outcome
+    local: true
+    domain:
+    - self-corrected
+    - errors-left
+    - no-posts
+    - many-posts
+    source:
+      anchor: Observation, state and explanation
+      quote: self-corrections
+constraints:
+  defined-purpose:
+    kind: normative
+    require:
+      slot: chat_purpose
+      in:
+      - task-conversation
+      - question-channel
+      - peer-response
+      - brainstorming
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Do not open a chat "for discussion" with no outcome.
+  accessible-participation:
+    kind: normative
+    require:
+      slot: learner_typing_access
+      in:
+      - can-keep-pace
+    source:
+      anchor: Fitting the design to a situation
+      quote: can every learner type short replies in this language at conversation speed, on the device they will use?
+actions:
+  run-closed-task:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: chat_purpose
+        in:
+        - task-conversation
+      - slot: task_structure
+        in:
+        - closed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give a task with one outcome the group must agree on (choose, rank, solve, decide), rather than an open exchange
+        of opinions.
+    evidence:
+    - claim: closed-tasks-foster-more-negotiation-than-open-tasks
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: goal
+        in:
+        - negotiating-meaning
+    next_observation: Record whether the group reached the task's outcome and count negotiation routines.
+  prepare-content:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: chat_purpose
+        in:
+        - task-conversation
+      - slot: content_preparation
+        in:
+        - prepared
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give learners 5–10 minutes with the material the task draws on (a short subtitled video, a text, a worked case)
+        before the chat opens.
+    evidence:
+    - claim: subtitled-videos-increase-negotiation-of-meaning-online-tbll
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: goal
+        in:
+        - negotiating-meaning
+    next_observation: Count the share of negotiated turns in the chat.
+  monitor-question-channel:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: chat_purpose
+        in:
+        - question-channel
+      - slot: moderation
+        in:
+        - monitor-present
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: One person (a co-teacher, teaching assistant or rotating learner) reads the chat, groups questions, and raises
+        them at planned pauses every 10–15 minutes
+    next_observation: Record which questions the monitor groups and raises at the planned pauses.
+  prompt-self-correction:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_response_pattern
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: After the chat, give each learner the log and ask them to mark and fix two of their own messages against a
+          stated criterion
+    guard:
+      all:
+      - slot: channel
+        in:
+        - text-chat
+      - slot: goal
+        in:
+        - negotiating-meaning
+      - slot: learner_response_pattern
+        in:
+        - self-corrected
+        - errors-left
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Leave correction mostly to the learner, and prompt it.
+    evidence:
+    - claim: self-correction-dominates-negative-feedback-face-saving
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: channel
+        in:
+        - text-chat
+    next_observation: Record how many of two messages each learner finds and fixes unaided.
+  rehearse-then-audio-video:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: goal
+        in:
+        - spoken-interaction
+      - slot: channel
+        in:
+        - text-chat
+      - slot: outcome_reached
+        in:
+        - reached
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Use chat as a rehearsal stage only: run the task in chat first, then the same task by audio or video'
+    evidence:
+    - claim: videoconferencing-more-negotiated-turns-than-chat-and-board
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: goal
+        in:
+        - spoken-interaction
+    next_observation: Count clarification requests and negotiated turns in the audio or video task.
+  switch-to-slower-channel:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: moderation
+        in:
+        - no-monitor
+      - slot: channel
+        in:
+        - text-chat
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if no one can monitor a fast chat, switch to a slower channel (a shared document or a board with a 24-hour reply
+        window) and lose live correction
+    next_observation: Record whether learners respond within the slower channel's reply window.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The group reached the task's outcome and the recorded interaction matched the local task criterion; this is not
+      a learning or mastery claim.
+    records:
+    - outcome_reached: reached
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use another channel when the chat does not fit the goal or cannot be monitored.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The page says that "Engaged", "understands" or "too shy to speak" are inferred states.
+  declined:
+    kind: decline
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Move a group to the next step when its last chat reached an outcome every member contributed to, with the norms
+        kept without reminder.
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Where the goal is spoken interaction, move the same tasks from chat to audio or video once learners complete
+        them in chat with few clarification requests
+  note: The page gives progression conditions but no general attempt or time stop rule for repeated chat cycles.
+diagnoses:
+- observation: A learner posts nothing or only "ok", "yes"
+  rivals:
+  - Typing or language speed cannot keep pace
+  - the learner does not know what kind of post is wanted
+  - the learner fears being seen wrong
+  - the learner is reading and following
+  discriminating: Give a specific, anonymous post type (one question, one thing heard) and a dyad; see whether posts appear.
+    Ask afterwards what they would have said.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a specific, anonymous post type (one question, one thing heard) and a dyad; see whether posts appear. Ask
+      afterwards what they would have said.
+- observation: Many messages, no outcome reached
+  rivals:
+  - Open task with no defined end
+  - threads competing
+  - no one summarising
+  discriminating: Re-run with a closed task and a summariser role; count whether an outcome is posted.
+  source:
+    anchor: Observation, state and explanation
+    quote: Re-run with a closed task and a summariser role; count whether an outcome is posted.
+- observation: Errors left uncorrected in the log
+  rivals:
+  - Learners do not notice them
+  - face concerns stop peer correction
+  - the task rewards speed over accuracy
+  discriminating: Give the log back and ask learners to mark two of their own errors; see how many they find unaided.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give the log back and ask learners to mark two of their own errors; see how many they find unaided.
+gaps:
+- No claim in the wiki compares learning with a text chat against the same task without one, against speaking, or against
+  an asynchronous board on a learning outcome.
+- The durations and group sizes are untested proposals unless a claim is linked.
+- The present evidence establishes no group size, segment length, or best mode for any of them.
+- None measures delayed learning.
+- No general stop rule or dose for repeated chat cycles is stated.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a meaning-focused second-language task uses a closed text chat with prepared content, learners
+    can keep pace, and the group reaches its outcome.'
+  values:
+    chat_purpose: task-conversation
+    task_structure: closed
+    content_preparation: prepared
+    moderation: monitor-present
+    learner_typing_access: can-keep-pace
+    goal: negotiating-meaning
+    channel: text-chat
+    outcome_reached: reached
+    learner_response_pattern: self-corrected
+  expect:
+    run-closed-task: evidence-supported-in-scope
+    prepare-content: evidence-supported-in-scope
+    monitor-question-channel: excluded
+    prompt-self-correction: extrapolated
+    rehearse-then-audio-video: excluded
+    switch-to-slower-channel: excluded
+- id: spoken-goal-brief
+  label: 'Invented opposing test brief: the goal is spoken interaction, the task is completed in text chat, and the group
+    reaches its outcome.'
+  values:
+    chat_purpose: task-conversation
+    task_structure: open
+    content_preparation: not-prepared
+    moderation: monitor-present
+    learner_typing_access: can-keep-pace
+    goal: spoken-interaction
+    channel: text-chat
+    outcome_reached: reached
+    learner_response_pattern: errors-left
+  expect:
+    run-closed-task: excluded
+    prepare-content: excluded
+    monitor-question-channel: excluded
+    prompt-self-correction: excluded
+    rehearse-then-audio-video: evidence-supported-in-scope
+    switch-to-slower-channel: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the chat purpose, task structure, preparation, moderation, access, goal, channel
+    and observations.
+  values: {}
+  expect:
+    run-closed-task: elicit
+    prepare-content: elicit
+    monitor-question-channel: elicit
+    prompt-self-correction: elicit
+    rehearse-then-audio-video: elicit
+    switch-to-slower-channel: elicit

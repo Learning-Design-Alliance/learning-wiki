@@ -1,0 +1,587 @@
+# Contract view of principles/goal-setting-monitoring.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--goal-setting-monitoring
+view: principle/goal-setting-monitoring
+role: principle
+revision: 2bbd57ef9184a2cbd7d2174546d437a7ecaf57ab
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: The learner's experience with this task.
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - complex-skill
+    - principle
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'What the goal is for: a behaviour, a completion, or learning.'
+  goal_specificity:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - specific-checkable
+    - vague
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Name one goal per task, specific and checkable.
+  goal_difficulty:
+    dimension: goal
+    premise: choice
+    field: element_interactivity
+    local: true
+    domain:
+    - challenging-reachable
+    - not-challenging-or-unreachable
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make it challenging but reachable for this learner.
+  goal_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - process
+    - outcome
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For a learner new to the task, set process goals first.
+  learner_acceptance:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - accepted
+    - rejected
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether the learner accepts the goal and believes it reachable.
+  self_efficacy:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - believes-reachable
+    - doubts-reachability
+    - unknown
+    source:
+      anchor: Conditional relationship
+      quote: a goal the learner does not accept, or does not believe reachable, is not expected to work.
+  feedback_channel:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if there is no feedback channel, do not add goals alone, add the check first.
+  if_then_plan:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Add an if-then plan for the likeliest obstacle
+  progress_monitoring:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - against-criterion
+    - effort-or-time-only
+    - absent
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: records the result against the criterion, not effort or time alone
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    - persistence
+    - general-achievement
+    - other
+    source:
+      anchor: Conditional relationship
+      quote: most of the evidence below measures work performance, health behaviour, course completion or on-task behaviour,
+        not learning on a `delayed-retention` or `near-transfer` test
+  outcome_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Judge the design on the learning outcome the objective names, at its horizon.
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: adult or adult-workplace learners
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - lab
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: Fitting the design to a situation
+      quote: online-self-paced, no teacher present
+constraints:
+  accepted-reachable-goal:
+    kind: normative
+    require:
+      all:
+      - slot: learner_acceptance
+        in:
+        - accepted
+      - slot: self_efficacy
+        in:
+        - believes-reachable
+    source:
+      anchor: Conditional relationship
+      quote: a goal the learner does not accept, or does not believe reachable, is not expected to work.
+  feedback-before-goals-alone:
+    kind: normative
+    require:
+      slot: feedback_channel
+      in:
+      - present
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if there is no feedback channel, do not add goals alone, add the check first.
+actions:
+  set-specific-challenging-goal:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: goal_specificity
+        in:
+        - specific-checkable
+      - slot: goal_difficulty
+        in:
+        - challenging-reachable
+      - slot: learner_acceptance
+        in:
+        - accepted
+      - slot: feedback_channel
+        in:
+        - present
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: State what will be done, to what criterion, by when
+    evidence:
+    - claim: specific-difficult-goals-lead-to-higher-performance
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+    - claim: goal-setting-improves-performance
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - persistence
+    next_observation: Record the result against the criterion at the stated horizon.
+  set-process-goal-for-novice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - expertise
+      - goal_type
+      when: before
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: 'If unstated, ask: have they carried out a task like this before, unaided, to the standard required?'
+    guard:
+      all:
+      - slot: expertise
+        in:
+        - novice
+      - slot: goal_type
+        in:
+        - process
+      - slot: learner_acceptance
+        in:
+        - accepted
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'Novices: process goals naming the strategy steps, split into proximal sub-goals'
+    evidence:
+    - claim: process-goals-outperform-outcome-goals-for-novices
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        all:
+        - slot: expertise
+          in:
+          - novice
+        - slot: population_band
+          in:
+          - pre-k-12
+        - slot: outcome
+          in:
+          - immediate-performance
+    next_observation: Observe whether the learner carries out the process without prompting on two consecutive tasks.
+  add-proximal-subgoals:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: goal_difficulty
+        in:
+        - challenging-reachable
+      - slot: outcome_horizon
+        in:
+        - delayed
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Break a distant goal into proximal sub-goals, each reachable within a session or a week, so progress is visible
+        early.
+    evidence:
+    - claim: proximal-goals-feedback-peer-models-build-learning-efficacy
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - persistence
+    next_observation: Check progress on the proximal sub-goal within a session or a week.
+  add-if-then-plan:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: if_then_plan
+        in:
+        - present
+      - slot: learner_acceptance
+        in:
+        - accepted
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Add an if-then plan for the likeliest obstacle
+    evidence:
+    - claim: implementation-intentions-improve-goal-attainment
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: outcome
+          in:
+          - persistence
+        - slot: setting
+          in:
+          - online-self-paced
+    next_observation: Record whether the named obstacle occurred and whether the planned response was used.
+  monitor-against-criterion:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - progress_monitoring
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: A goal sheet, a progress chart, a streak count, a self-rating against a target and a completed check-in are
+          observations.
+    guard:
+      all:
+      - slot: progress_monitoring
+        in:
+        - against-criterion
+      - slot: feedback_channel
+        in:
+        - present
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Make progress visible against the goal at every session.
+    next_observation: Record what was observed, under which supports, and what the learner did differently after the last
+      check.
+  lower-to-reachable-subgoal:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: self_efficacy
+        in:
+        - doubts-reachability
+      - slot: learner_acceptance
+        in:
+        - accepted
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: if the learner doubts they can reach it, lower it to a reachable sub-goal and show the first success before raising
+        it
+    next_observation: Observe whether the learner reaches the reachable sub-goal and record the first success.
+  ask-learner-goal:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - learner_acceptance
+      - self_efficacy
+      when: before
+      reactive: true
+      source:
+        anchor: Objective and learner-valued goal
+        quote: Ask what the learner wants to accomplish and why before proposing a goal
+    guard:
+      any:
+      - slot: learner_acceptance
+        in:
+        - rejected
+        - unknown
+      - slot: self_efficacy
+        in:
+        - unknown
+    source:
+      anchor: Objective and learner-valued goal
+      quote: Ask what the learner wants to accomplish and why before proposing a goal
+    next_observation: Record the learner's own goal with the record, and judge the course on the conversation outcome, at
+      its horizon.
+exits:
+  criterion-observed:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner's stated outcome is observed at its horizon. This is a local criterion, not evidence of durable learning.
+    records:
+    - progress_monitoring: against-criterion
+  continue-monitoring:
+    kind: continue
+    asserts_criterion: false
+  alternate-route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Change the goal or strategy after the progress observation.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The present evidence does not establish an optimal goal difficulty for a learner, a criterion for switching from process
+    to outcome goals, a monitoring frequency, or durable effects once goal support is removed.
+diagnoses:
+- observation: Sets a specific goal, makes no progress
+  rivals:
+  - Missing task knowledge or strategy
+  - Obstacle with no plan
+  - Goal too far above current performance
+  discriminating: Give a short supported probe of the first step; ask what stopped them and whether an if-then plan exists;
+    compare with a nearer sub-goal.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a short supported probe of the first step; ask what stopped them and whether an if-then plan exists; compare
+      with a nearer sub-goal.
+- observation: Progress log is kept, performance flat
+  rivals:
+  - Logging is compliance, not monitoring
+  - The logged measure is not the target capability
+  - No action follows the log
+  discriminating: Compare log entries with task traces (attempts, revisions); check that the logged measure matches the outcome;
+    ask what they did differently after the last check.
+  source:
+    anchor: Observation, state and explanation
+    quote: Compare log entries with task traces (attempts, revisions); check that the logged measure matches the outcome;
+      ask what they did differently after the last check.
+- observation: Reaches an outcome goal, cannot repeat the task
+  rivals:
+  - Goal met through help or a narrow route
+  - Outcome goal set before the process was learned
+  discriminating: Repeat a matched task without support; ask the learner to describe the steps; switch to a process goal and
+    reobserve.
+  source:
+    anchor: Observation, state and explanation
+    quote: Repeat a matched task without support; ask the learner to describe the steps; switch to a process goal and reobserve.
+gaps:
+- No stated optimal goal difficulty for a learner.
+- No criterion for switching from process to outcome goals.
+- No monitoring frequency.
+- No stop rule for repeated goal-setting and monitoring cycles.
+- No evidence establishing durable effects once goal support is removed.
+- The page states that completion is not learning.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice adolescent learner accepts a reachable process goal for writing revision, with progress
+    feedback and an immediate performance outcome.'
+  values:
+    expertise: novice
+    population_band: pre-k-12
+    knowledge_type: procedure
+    goal_specificity: specific-checkable
+    goal_difficulty: challenging-reachable
+    goal_type: process
+    learner_acceptance: accepted
+    self_efficacy: believes-reachable
+    feedback_channel: present
+    if_then_plan: present
+    progress_monitoring: against-criterion
+    outcome: immediate-performance
+    outcome_horizon: immediate
+    setting: classroom
+  expect:
+    set-specific-challenging-goal: evidence-supported-in-scope
+    set-process-goal-for-novice: extrapolated
+    add-proximal-subgoals: excluded
+    add-if-then-plan: extrapolated
+    monitor-against-criterion: untested-default
+    lower-to-reachable-subgoal: excluded
+    ask-learner-goal: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: an advanced adult learner rejects an assigned goal, doubts it is reachable, and has
+    no feedback channel.'
+  values:
+    expertise: advanced
+    population_band: adult-workplace
+    knowledge_type: complex-skill
+    goal_specificity: specific-checkable
+    goal_difficulty: not-challenging-or-unreachable
+    goal_type: outcome
+    learner_acceptance: rejected
+    self_efficacy: doubts-reachability
+    feedback_channel: absent
+    if_then_plan: absent
+    progress_monitoring: absent
+    outcome: skill-performance
+    outcome_horizon: immediate
+    setting: workplace-clinical
+  expect:
+    set-specific-challenging-goal: refuse
+    set-process-goal-for-novice: refuse
+    add-proximal-subgoals: refuse
+    add-if-then-plan: refuse
+    monitor-against-criterion: refuse
+    lower-to-reachable-subgoal: refuse
+    ask-learner-goal: refuse
+- id: online-completion-brief
+  label: 'Invented test brief: adult learners in an online self-paced course accept a specific reachable goal, use an if-then
+    plan, and are observed for course completion.'
+  values:
+    expertise: intermediate
+    population_band: adult-workplace
+    knowledge_type: procedure
+    goal_specificity: specific-checkable
+    goal_difficulty: challenging-reachable
+    goal_type: outcome
+    learner_acceptance: accepted
+    self_efficacy: believes-reachable
+    feedback_channel: present
+    if_then_plan: present
+    progress_monitoring: against-criterion
+    outcome: persistence
+    outcome_horizon: delayed
+    setting: online-self-paced
+  expect:
+    set-specific-challenging-goal: evidence-supported-in-scope
+    set-process-goal-for-novice: excluded
+    add-proximal-subgoals: evidence-supported-in-scope
+    add-if-then-plan: evidence-supported-in-scope
+    monitor-against-criterion: untested-default
+    lower-to-reachable-subgoal: excluded
+    ask-learner-goal: excluded
+- id: withheld-brief
+  label: Invented test brief withholding expertise, goal type, acceptance, reachability, feedback, monitoring and outcome.
+  values: {}
+  expect:
+    set-specific-challenging-goal: elicit
+    set-process-goal-for-novice: elicit
+    add-proximal-subgoals: elicit
+    add-if-then-plan: elicit
+    monitor-against-criterion: elicit
+    lower-to-reachable-subgoal: elicit
+    ask-learner-goal: elicit

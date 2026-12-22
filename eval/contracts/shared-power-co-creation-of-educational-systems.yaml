@@ -1,0 +1,494 @@
+# Contract view of patterns/shared-power-co-creation-of-educational-systems.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: shared-power-co-creation-of-educational-systems
+view: pattern/shared-power-co-creation-of-educational-systems
+role: operation
+revision: 93a4d0d227943da691e74507fa1afaa365d77765
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  double_bind:
+    dimension: diagnosis
+    premise: observation
+    field: rival_explanations
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Description and scope
+      quote: when a group is in the room but structurally unable to exercise the decision (a "double-bind")
+  decision_standing:
+    dimension: valued-goal
+    premise: constraint
+    field: valued_goal
+    local: true
+    domain:
+    - written
+    - absent
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: what exactly can be decided (a budget share, a policy draft, a survey, school norms), by whom, and what the institution
+        is bound to do with the group's decision or recommendation
+  interactional_mismatch:
+    dimension: conditions
+    premise: observation
+    field: setting
+    local: true
+    domain:
+    - language
+    - agenda
+    - pacing
+    - meeting-time
+    - none
+    source:
+      anchor: Fitting the design to a situation
+      quote: Language, meeting times, agenda control and pacing each call for a different redesign.
+  cycle_length:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the cycle length (`single-session`, `days-weeks`, `term-plus`)
+  group_population:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Description and scope
+      quote: The participants are `adult` family and community members, `adolescent` students and staff
+  meeting_mode:
+    dimension: conditions
+    premise: choice
+    field: setting
+    local: true
+    domain:
+    - in-person
+    - remote
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: meeting mode (in person, remote, mixed, phone-only)
+  handover_readiness:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - ready
+    - not-ready
+    source:
+      anchor: Sequence and conditional policy
+      quote: Move to the next stage when members are running the previous stage's tasks without being prompted
+  turnover_risk:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - likely
+    - unlikely
+    source:
+      anchor: Fitting the design to a situation
+      quote: Leadership turnover is likely (new principal, new superintendent)
+entry:
+  all:
+  - slot: double_bind
+    in:
+    - present
+  - slot: decision_standing
+    in:
+    - written
+constraints:
+  real-decision:
+    kind: normative
+    require:
+      slot: decision_standing
+      in:
+      - written
+    source:
+      anchor: Fitting the design to a situation
+      quote: The policy depends on a decision with written standing; without it, the honest design is consultation, named
+        as such.
+actions:
+  document-double-bind:
+    status: evidence-supported
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - double_bind
+      - group_population
+      when: before
+      reactive: false
+      source:
+        anchor: Sequence and conditional policy
+        quote: Observe two or three existing meetings; count attendance by group at each; note where the group is present
+          but silent or absent, especially in the deciding phase
+    guard:
+      all:
+      - slot: double_bind
+        in:
+        - present
+      - slot: cycle_length
+        in:
+        - days-weeks
+        - term-plus
+    source:
+      anchor: Sequence and conditional policy
+      quote: Document the double-bind (2–4 weeks, before anything is redesigned).
+    evidence:
+    - claim: resolving-participation-double-bind-requires-redesigned-activity-structures
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: group_population
+        in:
+        - adult-workplace
+    next_observation: Attendance by group at each meeting and speaking in the input phase and deciding phase.
+  grant-decision-standing:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - decision_standing
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Write down which decisions the body makes or co-makes, what share of the budget or policy it controls, and
+          what the institution must do with its recommendations
+    guard:
+      all:
+      - slot: double_bind
+        in:
+        - present
+      - slot: decision_standing
+        in:
+        - written
+    source:
+      anchor: Sequence and conditional policy
+      quote: Give the group a body or seats with written decision standing.
+    evidence:
+    - claim: resolving-participation-double-bind-requires-redesigned-activity-structures
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: group_population
+        in:
+        - adult-workplace
+    next_observation: Record which decisions the body makes or co-makes and how each recommendation is adopted or declined.
+  redesign-meeting-tools:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - interactional_mismatch
+      - meeting_mode
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Deliberate in the group's own language rather than through turn-by-turn interpretation; let members put their
+          own priorities on the agenda
+    guard:
+      any:
+      - slot: interactional_mismatch
+        in:
+        - language
+      - slot: interactional_mismatch
+        in:
+        - agenda
+      - slot: interactional_mismatch
+        in:
+        - pacing
+      - slot: interactional_mismatch
+        in:
+        - meeting-time
+    source:
+      anchor: Sequence and conditional policy
+      quote: Redesign the meeting's tools around the group.
+    evidence:
+    - claim: resolving-participation-double-bind-requires-redesigned-activity-structures
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: group_population
+        in:
+        - adult-workplace
+    - claim: youth-designed-norm-setting-and-flexibility-tech-talk
+      marker: +W
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: group_population
+        in:
+        - pre-k-12
+    next_observation: Attendance, speaking turns, agenda priorities and participation in the deciding phase after the redesign.
+  hand-over-work:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - handover_readiness
+      - cycle_length
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: 'Middle sessions: group members co-facilitate and interpret data with staff. Late sessions: members run the
+          meetings, decide and present; staff support on request.'
+    guard:
+      all:
+      - slot: cycle_length
+        in:
+        - term-plus
+      - slot: handover_readiness
+        in:
+        - ready
+    source:
+      anchor: Sequence and conditional policy
+      quote: Hand the work over across the cycle.
+    evidence:
+    - claim: calibrated-support-co-leadership
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: cycle_length
+        in:
+        - term-plus
+    next_observation: Who prepared the last two meetings and who presented.
+  embed-for-turnover:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: turnover_risk
+        in:
+        - likely
+      - slot: cycle_length
+        in:
+        - term-plus
+        - days-weeks
+    source:
+      anchor: Sequence and conditional policy
+      quote: Before the cycle ends, write the body into an existing system (a standing committee, the school improvement plan,
+        a budget line), secure support at more than one level of the district, and brief any incoming leader.
+    evidence:
+    - claim: inclusive-innovation-sustainability-factors
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: cycle_length
+        in:
+        - term-plus
+    - claim: turnover-threatens-sustainability-inclusive-innovation
+      marker: ~M
+      anchor: Sequence and conditional policy
+      contrast: descriptive
+      scope:
+        slot: turnover_risk
+        in:
+        - likely
+    next_observation: Whether the body appears in any written plan, budget or policy.
+  outreach-only:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: double_bind
+        in:
+        - present
+      - slot: decision_standing
+        in:
+        - absent
+    source:
+      anchor: Description and scope
+      quote: outreach plus interpretation into the unchanged process is expected to fail
+    next_observation: Attendance by group after outreach and interpretation without a changed decision structure.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The group has sustained participation and the record shows what decisions changed; this is a local criterion, not
+      proof that power was shared.
+    records:
+    - decision_standing: written
+      double_bind: present
+  consultation:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Without written decision standing, the honest design is consultation, named as such.
+  single-session-limit:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: A single meeting can document the double-bind and agree what comes next.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: cycle_length
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Track two kinds of success separately.
+  - kind: advance-with-gap
+    requires: record the local observation and agree what comes next
+    source:
+      anchor: Fitting the design to a situation
+      quote: a single meeting can only document the double-bind and agree what comes next
+  note: The page gives proposed cycle lengths and says to move to the next stage when members are running the previous stage's
+    tasks without being prompted.
+diagnoses:
+- observation: The group's attendance falls after the first one or two meetings
+  rivals:
+  - time
+  - language
+  - not being able to affect anything
+  - something at home
+  discriminating: 'Ask members privately (in their language) what made it hard to come back: time, language, not being able
+    to affect anything, or something at home.'
+  source:
+    anchor: Sequence and conditional policy
+    quote: 'Ask members privately (in their language) what made it hard to come back: time, language, not being able to affect
+      anything, or something at home.'
+- observation: Recommendations go up and nothing visible comes back
+  rivals:
+  - the decision rule was not written down
+  - the decision rule was not followed
+  - the institution filtered the group's voice
+  discriminating: Check whether the decision rule (adopt or decline in writing) was written down and followed.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Check whether the decision rule (adopt or decline in writing) was written down and followed.
+- observation: Staff are still running agendas, data and minutes by mid-cycle
+  rivals:
+  - members are not yet ready to take over
+  - staff are retaining control
+  - the process has not assigned a task for handover
+  discriminating: Ask who prepared the last two meetings and who presented.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask who prepared the last two meetings and who presented.
+gaps:
+- The page proposes doses of 2–4 weeks, 60–90 minute meetings and two weeks for report-back, but does not establish them as
+  tested thresholds.
+- No comparison tests a redesigned body against own-language deliberation without separate standing.
+- No claim measures a learning outcome for students.
+- The page does not specify a universal threshold for sustained participation, decisions changed, adoption or institutionalization.
+- The page states that the response-dependent branches are untested proposals.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an adult community group in a term-plus school decision process has a documented double-bind,
+    written decision standing, a language mismatch, and members ready to take over.'
+  values:
+    double_bind: present
+    decision_standing: written
+    interactional_mismatch: language
+    cycle_length: term-plus
+    group_population: adult-workplace
+    meeting_mode: mixed
+    handover_readiness: ready
+    turnover_risk: likely
+  expect:
+    document-double-bind: evidence-supported-in-scope
+    grant-decision-standing: evidence-supported-in-scope
+    redesign-meeting-tools: evidence-supported-in-scope
+    hand-over-work: extrapolated
+    embed-for-turnover: evidence-supported-in-scope
+    outreach-only: excluded
+- id: consultation-opposing-brief
+  label: 'Invented opposing test brief: an adolescent group is asked for views, but the institution has not granted written
+    decision standing.'
+  values:
+    double_bind: present
+    decision_standing: absent
+    interactional_mismatch: agenda
+    cycle_length: days-weeks
+    group_population: pre-k-12
+    meeting_mode: in-person
+    handover_readiness: not-ready
+    turnover_risk: unlikely
+  expect:
+    document-double-bind: refuse
+    grant-decision-standing: refuse
+    redesign-meeting-tools: refuse
+    hand-over-work: refuse
+    embed-for-turnover: refuse
+    outreach-only: refuse
+- id: single-session-brief
+  label: 'Invented test brief: a single session can document where the group drops out but cannot yet run a full co-creation
+    cycle.'
+  values:
+    double_bind: present
+    decision_standing: written
+    interactional_mismatch: none
+    cycle_length: single-session
+    group_population: postsecondary
+    meeting_mode: remote
+    handover_readiness: not-ready
+    turnover_risk: unlikely
+  expect:
+    document-double-bind: excluded
+    grant-decision-standing: extrapolated
+    redesign-meeting-tools: excluded
+    hand-over-work: excluded
+    embed-for-turnover: excluded
+    outreach-only: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the double-bind, decision standing, mismatch, cycle length and population.
+  values: {}
+  expect:
+    document-double-bind: elicit
+    grant-decision-standing: elicit
+    redesign-meeting-tools: elicit
+    hand-over-work: elicit
+    embed-for-turnover: elicit
+    outreach-only: elicit
+criterion:
+  match:
+  - decision_standing
+  - cycle_length
+  - interactional_mismatch
+  source:
+    anchor: 'Inputs: establish the design brief'
+    quote: Name the one that will be checked.

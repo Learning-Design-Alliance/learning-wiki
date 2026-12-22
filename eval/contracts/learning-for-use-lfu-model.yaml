@@ -1,0 +1,444 @@
+# Contract view of patterns/learning-for-use-lfu-model.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: learning-for-use-lfu-model
+view: pattern/learning-for-use-lfu-model
+role: operation
+revision: 8599bd712b3a2d2eb0af318af657aec46261997c
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling learners `novice`.
+  target_knowledge:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - principle
+    - procedure
+    - complex-skill
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Whether it is a `concept` or `principle` that a task can make necessary, a `procedure` or domain-general skill
+        (for which teaching first did better), or facts to recall.
+  element_interactivity:
+    dimension: goal
+    premise: context
+    field: element_interactivity
+    domain:
+    - low
+    - high
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: How high its element interactivity is in the whole task.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: '`classroom`, `online-self-paced`, `online-instructor-led`, `workplace-clinical` or mixed'
+  duration:
+    dimension: conditions
+    premise: context
+    field: duration
+    domain:
+    - single-session
+    - days-weeks
+    - term-plus
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: '`single-session` or `days-weeks`'
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - near-transfer
+    - far-transfer
+    - skill-performance
+    - general-achievement
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Which outcome the assessment weighs: conceptual explanation, use on a new case (`near-transfer`, `far-transfer`),
+        procedure fluency, or factual recall'
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: immediate or `delayed`
+  learner_start:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - can-begin-and-generate
+    - can-begin-only
+    - cannot-read-task
+    - cannot-begin
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'If unstated, ask: given the task cold, can they describe at least one way to start?'
+  task_requires_target:
+    dimension: goal
+    premise: constraint
+    field: knowledge_type
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Whether the second task can be done without the target knowledge: if it can, it does not refine it.'
+  teacher_guidance:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - guided
+    - unguided
+    source:
+      anchor: Sequence and conditional policy
+      quote: Guidance is planned, not optional
+  prior_attempt:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - attempted
+    - not-attempted
+    source:
+      anchor: Sequence and conditional policy
+      quote: let learners attempt it briefly, alone or in pairs, before any teaching
+constraints:
+  target-and-task-scope:
+    kind: normative
+    require:
+      all:
+      - slot: target_knowledge
+        in:
+        - concept
+        - principle
+      - slot: task_requires_target
+        in:
+        - true
+    source:
+      anchor: Elements and limits
+      quote: This pattern is scoped to units in which a task can make a concept or principle necessary and a later task can
+        require it.
+actions:
+  motivate-attempt-first:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - prior_attempt
+      - learner_start
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Ask each to write what they tried and what they would need to know; collect the questions publicly.
+    guard:
+      all:
+      - slot: target_knowledge
+        in:
+        - concept
+        - principle
+      - slot: prior_attempt
+        in:
+        - not-attempted
+    source:
+      anchor: Sequence and conditional policy
+      quote: Present the motivating task (a local problem, a design challenge, a decision) and let learners attempt it briefly,
+        alone or in pairs, before any teaching.
+    next_observation: Record what learners tried and what they would need to know.
+  guided-construct-with-synthesis:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - learner_start
+      - teacher_guidance
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Each session ends with a teacher-led synthesis (10–15 minutes) that compares learners' findings and attempts
+          with the canonical idea and states it.
+    guard:
+      all:
+      - slot: target_knowledge
+        in:
+        - concept
+        - principle
+      - slot: teacher_guidance
+        in:
+        - guided
+      - slot: duration
+        in:
+        - days-weeks
+        - term-plus
+        - mixed
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners investigate with data, a simulation, readings or experiments chosen so the target idea is what explains
+        the results.
+    evidence:
+    - claim: inquiry-based-teaching-improves-science-achievement
+      marker: +S
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - classroom
+    - claim: guidance-improves-inquiry-learning-outcomes
+      marker: +M
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: teacher_guidance
+        in:
+        - guided
+    next_observation: Record each investigation and what the synthesis stated.
+  refine-with-self-explanation:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - task_requires_target
+      - outcome
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Prompt them to explain why their solution follows from the idea.
+    guard:
+      all:
+      - slot: task_requires_target
+        in:
+        - true
+      - slot: outcome
+        in:
+        - conceptual-understanding
+        - near-transfer
+        - far-transfer
+    source:
+      anchor: Sequence and conditional policy
+      quote: Learners apply what they built to the motivating task, now in full, or to a new task that cannot be done without
+        the idea
+    evidence:
+    - claim: self-explanation-improves-conceptual-understanding
+      marker: +S
+      anchor: Sequence and conditional policy
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+    next_observation: Record whether the learner used the idea and why the solution follows.
+  revisit-new-case:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - timing
+      - prior_attempt
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Give a case with different surface features and ask learners to use and explain the idea without the unit's
+          materials.
+    guard:
+      all:
+      - slot: timing
+        in:
+        - delayed
+      - slot: outcome
+        in:
+        - near-transfer
+        - far-transfer
+        - conceptual-understanding
+    source:
+      anchor: Sequence and conditional policy
+      quote: Revisit on a new case (one 20–30 minute task, 1–2 weeks after the unit, proposed).
+    next_observation: Record individual use and explanation on the revisit case at the stated delay.
+exits:
+  refined:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The learner uses the idea on a consequential task and explains why the solution follows; this is a local observation,
+      not a tested LfU effect.
+    records:
+    - task_requires_target: true
+  revisit-observed:
+    kind: continue
+    asserts_criterion: false
+    note: The delayed new-case observation is recorded for the unit outcome.
+  insufficient-evidence:
+    kind: unknown
+    asserts_criterion: false
+    note: The page requires preserving unknowns and does not provide a general mastery threshold.
+  direct-teaching-route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: A learner who meets neither proposed transition condition gets explicit teaching of the idea with a worked example,
+      not another round of open investigation.
+  time-limited:
+    kind: time_or_attempt_limit
+    asserts_criterion: false
+    note: The page names proposed phase doses but does not establish a tested stopping rule.
+loop:
+  nontermination_possible: true
+  note: The page gives proposed session ranges and a revisit task, but does not specify a general stop rule for response-dependent
+    support and progression.
+diagnoses:
+- observation: Learners produce nothing in the motivating attempt
+  rivals:
+  - they cannot read the task's parts
+  - they can read the task but cannot generate an approach
+  - they lack the target concept
+  discriminating: Ask for any approach, however rough, and check they can read the task's parts (the map, the graph, the terms).
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask for any approach, however rough, and check they can read the task's parts (the map, the graph, the terms).
+- observation: Learners finish the investigation with findings but no idea
+  rivals:
+  - the synthesis did not connect findings to the idea
+  - learners experienced unassisted discovery
+  - the target idea was not what explained the results
+  discriminating: Ask them to predict a new case from their finding.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask them to predict a new case from their finding.
+- observation: The refine task is done well without using the idea
+  rivals:
+  - the task does not require the knowledge
+  - the learner used the idea without explaining which part depended on it
+  - the consequential task is too easy
+  discriminating: Ask which part of their solution depended on the idea.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask which part of their solution depended on the idea.
+- observation: The class agrees on the idea but individuals cannot use it
+  rivals:
+  - group agreement was mistaken for individual understanding
+  - the individual explanation or prediction is not yet learned
+  - the revisit task presents an unrecognized new demand
+  discriminating: Collect individual written explanations before discussion; score individual use on the revisit case.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Collect individual written explanations before discussion; score individual use on the revisit case.
+gaps:
+- No claim in this wiki tests Learning-for-Use as such.
+- The page does not establish a tested dose for the phases; the stated session lengths are proposed.
+- The page does not provide a general threshold for deciding when a learner moves on.
+- The page does not establish a tested stopping rule for response-dependent support and progression.
+- The page does not establish whether the full arc outperforms explanation-first teaching at a specified time cost and delay.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a classroom, days-weeks unit for novice learners targeting a concept, with guided inquiry,
+    a consequential task requiring the target, and a delayed transfer outcome.'
+  values:
+    expertise: novice
+    target_knowledge: concept
+    element_interactivity: low
+    setting: classroom
+    duration: days-weeks
+    outcome: near-transfer
+    timing: delayed
+    learner_start: can-begin-and-generate
+    task_requires_target: true
+    teacher_guidance: guided
+    prior_attempt: not-attempted
+  expect:
+    motivate-attempt-first: untested-default
+    guided-construct-with-synthesis: extrapolated
+    refine-with-self-explanation: extrapolated
+    revisit-new-case: untested-default
+- id: procedure-first-brief
+  label: 'Invented opposing test brief: a single-session procedure lesson for novice learners in which the target is taught
+    explicitly before application.'
+  values:
+    expertise: novice
+    target_knowledge: procedure
+    element_interactivity: high
+    setting: classroom
+    duration: single-session
+    outcome: skill-performance
+    timing: immediate
+    learner_start: cannot-begin
+    task_requires_target: true
+    teacher_guidance: guided
+    prior_attempt: not-attempted
+  expect:
+    motivate-attempt-first: refuse
+    guided-construct-with-synthesis: refuse
+    refine-with-self-explanation: refuse
+    revisit-new-case: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, target, setting, duration, outcome, task requirement, guidance
+    and prior attempt.
+  values: {}
+  expect:
+    motivate-attempt-first: elicit
+    guided-construct-with-synthesis: elicit
+    refine-with-self-explanation: elicit
+    revisit-new-case: elicit

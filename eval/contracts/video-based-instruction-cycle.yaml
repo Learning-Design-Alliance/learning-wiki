@@ -1,0 +1,543 @@
+# Contract view of patterns/video-based-instruction-cycle.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: video-based-instruction-cycle
+view: pattern/video-based-instruction-cycle
+role: operation
+revision: 111562429fa288eab6edec2f833b1e9845bfddbb
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_starting_observation:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - topic-or-vocabulary-present
+    - topic-or-vocabulary-missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: What learners can say or write about the video's topic before viewing; a short written answer to the organizer
+        questions is the cheapest observation.
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Preserve unknowns rather than labelling learners `novice` or `advanced`.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-instructor-led
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    - '?'
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-instructor-led`, `online-self-paced`, `workplace`)
+  video_purpose:
+    dimension: valued-goal
+    premise: choice
+    field: valued_goal
+    local: true
+    domain:
+    - concept
+    - procedure
+    - language-input
+    - skill-model
+    - shared-case
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'What the video is for: a `concept` to be understood, a `procedure` to be copied, language input for comprehension
+        or vocabulary, a model for a `skill`, or a shared case to discuss.'
+  objective_defined:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - defined
+    - missing
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Designer objective | What the video is for
+  captions:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - true
+    - false
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether captions are on
+  viewing_control:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - learner
+    - instructor
+    - shared
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: who controls pausing and replay
+  response_collection:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - individual-written
+    - individual-spoken
+    - produced-output
+    - discussion-only
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the form of the response (talk, written answers, produced output)
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    - far-transfer
+    - conceptual-understanding
+    - skill-performance
+    - motivation-affect
+    - other
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'The observation that will show it: an individual written answer alone after the discussion, a comprehension
+        or vocabulary test, a produced text or talk scored with a rubric'
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate` in the session or `delayed`)
+  individual_check:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: how the response will be collected and checked individually
+entry:
+  all:
+  - slot: objective_defined
+    in:
+    - defined
+  - slot: individual_check
+    in:
+    - available
+constraints:
+  specified-brief:
+    kind: normative
+    require:
+      all:
+      - slot: objective_defined
+        in:
+        - defined
+      - slot: response_collection
+        in:
+        - individual-written
+        - individual-spoken
+        - produced-output
+      - slot: individual_check
+        in:
+        - available
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: A request to "use this video in the lesson" does not specify these inputs. Ask for them before prescribing phase
+        lengths, question counts or an expected gain.
+actions:
+  add-pre-viewing-support:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - learner_starting_observation
+      - video_purpose
+      when: before
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: If the written answers show the topic or key vocabulary is missing, add a brief explanation or example before
+          viewing
+    guard:
+      all:
+      - slot: learner_starting_observation
+        in:
+        - topic-or-vocabulary-missing
+      - slot: video_purpose
+        in:
+        - concept
+        - language-input
+        - skill-model
+        - shared-case
+    source:
+      anchor: Sequence and conditional policy
+      quote: If the written answers show the topic or key vocabulary is missing, add a brief explanation or example before
+        viewing
+    next_observation: A short written answer or prediction to the organizer questions before viewing.
+  guided-viewing-with-questions:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - viewing_control
+      - setting
+      when: during
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: 'Give the viewing a task: a few guiding questions or named aspects to attend to.'
+    guard:
+      all:
+      - slot: viewing_control
+        in:
+        - learner
+        - instructor
+        - shared
+      - slot: setting
+        in:
+        - classroom
+        - online-instructor-led
+        - online-self-paced
+        - mixed
+    source:
+      anchor: Choosing configurations from evidence
+      quote: students who answered guiding questions while watching scored higher on a later test, and students who controlled
+        movement through a video showed better achievement and satisfaction.
+    evidence:
+    - claim: guiding-questions-and-video-control-improve-learning
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - classroom
+        - online-instructor-led
+        - online-self-paced
+        - mixed
+    - claim: instructions-outweigh-material-inverted-classroom
+      marker: ~M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+    next_observation: Record answers to the guiding questions and whether learners controlled movement through the video.
+  self-paced-viewing-check:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - setting
+      - viewing_control
+      when: after
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: check at the start of the session that learners watched
+    guard:
+      all:
+      - slot: setting
+        in:
+        - online-self-paced
+      - slot: viewing_control
+        in:
+        - learner
+        - shared
+    source:
+      anchor: Fitting the design to a situation
+      quote: Put guiding questions inside the viewing, allow pausing and replay, and check at the start of the session that
+        learners watched
+    evidence:
+    - claim: guiding-questions-and-video-control-improve-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+    - claim: just-in-time-video-viewing-assessment-day
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+    next_observation: Viewing logs if the platform gives them, and a short entry check at the start of the session.
+  individual-post-viewing-response:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - response_collection
+      - outcome
+      - timing
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: Where the objective is understanding, end with an individual answer or new question done alone, at the stated
+          horizon.
+    guard:
+      all:
+      - slot: response_collection
+        in:
+        - individual-written
+        - individual-spoken
+        - produced-output
+      - slot: individual_check
+        in:
+        - available
+      - slot: timing
+        in:
+        - immediate
+        - delayed
+    source:
+      anchor: Description and scope
+      quote: The response phase uses a discussion prompt, questions or a produced output that depends on what the video showed.
+    next_observation: An individual answer, new question, or produced text or talk at the stated horizon.
+  application-or-comparison-prompt:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    observation:
+      reads:
+      - video_purpose
+      - response_collection
+      when: after
+      reactive: true
+      source:
+        anchor: Sequence and conditional policy
+        quote: compare with the earlier prediction, apply the content to a new case, or produce a short written or spoken
+          output
+    guard:
+      all:
+      - slot: video_purpose
+        in:
+        - concept
+        - skill-model
+        - shared-case
+      - slot: response_collection
+        in:
+        - individual-written
+        - individual-spoken
+        - produced-output
+    source:
+      anchor: Sequence and conditional policy
+      quote: Use a prompt that needs what the video showed and a reason beyond it
+    next_observation: One reason or one application not stated in the video.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: An individual response at the stated horizon. This is a local observation, not certification of understanding.
+    records:
+    - response_collection: individual-written
+      individual_check: available
+    - response_collection: individual-spoken
+      individual_check: available
+    - response_collection: produced-output
+      individual_check: available
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: The individual response does not yet establish the intended capability.
+  declined:
+    kind: decline
+    asserts_criterion: false
+    note: The page does not specify a separate decline procedure.
+loop:
+  nontermination_possible: true
+  note: The page proposes repeated observations and support changes but gives no general stop rule or attempt limit.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Sequence and conditional policy
+      quote: Where the objective is understanding, end with an individual answer or new question done alone, at the stated
+        horizon.
+  - kind: budget-or-consent
+    source:
+      anchor: Sequence and conditional policy
+      quote: budget time for replay
+  - kind: advance-with-gap
+    source:
+      anchor: Sequence and conditional policy
+      quote: Treat ratings as impressions, not learning, and add explanation and another individual check.
+diagnoses:
+- observation: Organizer answers are blank or off-topic
+  rivals:
+  - the question was unclear
+  - the topic or vocabulary was never taught
+  - the learner lacks relevant prior knowledge
+  discriminating: Ask a few learners privately what they took the question to mean; check whether the topic or vocabulary
+    was ever taught.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask a few learners privately what they took the question to mean; check whether the topic or vocabulary was ever
+      taught.
+- observation: Learners say the video helped, but a new question alone goes badly
+  rivals:
+  - the video produced an impression of learning
+  - the learner learned the targeted content
+  - the new question introduces an unfamiliar demand
+  discriminating: Compare individual follow-up answers with their ratings.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare individual follow-up answers with their ratings.
+- observation: Discussion restates the video without reasons or new use
+  rivals:
+  - copying from the video
+  - understanding without transfer
+  - an insufficiently demanding response prompt
+  discriminating: Ask each learner for one reason or one application not stated in the video.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Ask each learner for one reason or one application not stated in the video.
+gaps:
+- No claim in this wiki tests the Video-Based Instruction Cycle as a whole.
+- No claim in this wiki tests a pre-viewing organizer phase or the pre/during/post ordering as a component.
+- The doses and the support-fading schedule proposed here are untested proposals.
+- The page gives no general stop rule or attempt limit for repeated observation and adaptation.
+- The page says to ask for video length, phase minutes, question counts and replay time but does not establish them as general
+  thresholds.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a classroom concept lesson with a defined objective, topic knowledge present, shared viewing
+    control, an individual written delayed response, and an individual check.'
+  values:
+    learner_starting_observation: topic-or-vocabulary-present
+    learner_expertise: intermediate
+    setting: classroom
+    video_purpose: concept
+    objective_defined: defined
+    captions: true
+    viewing_control: shared
+    response_collection: individual-written
+    outcome: conceptual-understanding
+    timing: delayed
+    individual_check: available
+  expect:
+    add-pre-viewing-support: excluded
+    guided-viewing-with-questions: evidence-supported-in-scope
+    self-paced-viewing-check: excluded
+    individual-post-viewing-response: untested-default
+    application-or-comparison-prompt: untested-default
+- id: self-paced-opposing-brief
+  label: 'Invented opposing test brief: an online-self-paced language-input lesson with learner-controlled viewing and a delayed
+    individual written response.'
+  values:
+    learner_starting_observation: topic-or-vocabulary-present
+    learner_expertise: intermediate
+    setting: online-self-paced
+    video_purpose: language-input
+    objective_defined: defined
+    captions: true
+    viewing_control: learner
+    response_collection: individual-written
+    outcome: delayed-retention
+    timing: delayed
+    individual_check: available
+  expect:
+    add-pre-viewing-support: excluded
+    guided-viewing-with-questions: evidence-supported-in-scope
+    self-paced-viewing-check: evidence-supported-in-scope
+    individual-post-viewing-response: untested-default
+    application-or-comparison-prompt: excluded
+- id: high-stakes-no-individual-check-brief
+  label: 'Invented opposing test brief: a classroom procedure lesson where the response is discussion-only and no individual
+    check is available.'
+  values:
+    learner_starting_observation: topic-or-vocabulary-present
+    learner_expertise: novice
+    setting: classroom
+    video_purpose: procedure
+    objective_defined: defined
+    captions: unknown
+    viewing_control: instructor
+    response_collection: discussion-only
+    outcome: skill-performance
+    timing: immediate
+    individual_check: unavailable
+  expect:
+    add-pre-viewing-support: refuse
+    guided-viewing-with-questions: refuse
+    self-paced-viewing-check: refuse
+    individual-post-viewing-response: refuse
+    application-or-comparison-prompt: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner observation, setting, video purpose, objective, viewing control, response
+    form, outcome, timing and individual check.
+  values: {}
+  expect:
+    add-pre-viewing-support: elicit
+    guided-viewing-with-questions: elicit
+    self-paced-viewing-check: elicit
+    individual-post-viewing-response: elicit
+    application-or-comparison-prompt: elicit
+criterion:
+  match:
+  - outcome
+  - timing
+  - response_collection
+  source:
+    anchor: Sequence and conditional policy
+    quote: Where the objective is understanding, end with an individual answer or new question done alone, at the stated horizon.

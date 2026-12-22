@@ -1,0 +1,553 @@
+# Contract view of principles/adaptive-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--adaptive-learning
+view: principle/adaptive-learning
+role: principle
+revision: 1e916d3e8833f50aa27f90580612086d9dd62468
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  goal_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - metacognitive-strategy
+    - attitude-motivation
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: cumulative `procedure`, `principle` or `verbal-association` goals
+  task_structure:
+    dimension: goal
+    premise: context
+    field: element_interactivity
+    domain:
+    - low
+    - high
+    source:
+      anchor: Conditional relationship
+      quote: a task whose parts can be checked separately
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: including worked or partly worked examples for low starting responses
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    - unknown
+    source:
+      anchor: Fitting the design to a situation
+      quote: University learners, a cumulative topic with checkable parts
+  adaptation_target:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    domain:
+    - worked-examples
+    - example-problem-sequencing
+    - fading
+    - scaffolding
+    - feedback-type
+    - learner-difference
+    - other
+    source:
+      anchor: Fitting the design to a situation
+      quote: what the system will adapt (the support after a response, or only difficulty and order)
+  evidence_basis:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    domain:
+    - response-items
+    - self-reported-preferences
+    local: true
+    source:
+      anchor: Fitting the design to a situation
+      quote: what evidence it adapts on (responses to items, or self-reported preferences)
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - general-achievement
+    - delayed-retention
+    - far-transfer
+    - learning-time
+    - persistence
+    - other
+    source:
+      anchor: Conditional relationship
+      quote: the outcome and horizon must be stated
+  horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: aligned test scores, standardised achievement, `delayed-retention`, `far-transfer` and `learning-time` move separately
+  outcome_alignment:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - aligned
+    - standardised
+    - system-own-items
+    source:
+      anchor: Fitting the design to a situation
+      quote: which outcome and horizon count (the system's own items, an aligned test, a standardised test)
+  support_withdrawal:
+    dimension: design-variable
+    premise: choice
+    field: variable
+    domain:
+    - reduced-as-performance-improves
+    - retained
+    local: true
+    source:
+      anchor: Conditional relationship
+      quote: support must be reduced as the learner's unassisted performance improves
+  diagnosis_quality:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - diagnoses-target-task
+    - does-not-diagnose-target
+    source:
+      anchor: Conditional relationship
+      quote: the responses must diagnose what the learner can and cannot yet do on the target task
+  teacher_data_use:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - used
+    - not-used
+    source:
+      anchor: Fitting the design to a situation
+      quote: who will look at the learner data
+constraints:
+  response-based-evidence:
+    kind: normative
+    require:
+      slot: evidence_basis
+      in:
+      - response-items
+    source:
+      anchor: Fitting the design to a situation
+      quote: Adapt on responses to items and on prior knowledge instead
+actions:
+  select-from-recent-responses:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - diagnosis_quality
+      - adaptation_target
+      when: before
+      reactive: true
+      source:
+        anchor: Conditional relationship
+        quote: selecting each learner's next task, hint, feedback or check from that learner's recent responses
+    guard:
+      all:
+      - slot: task_structure
+        in:
+        - low
+      - slot: diagnosis_quality
+        in:
+        - diagnoses-target-task
+      - slot: evidence_basis
+        in:
+        - response-items
+    source:
+      anchor: Conditional relationship
+      quote: selecting each learner's next task, hint, feedback or check from that learner's recent responses, instead of
+        moving everyone through one fixed sequence
+    evidence:
+    - claim: personalized-paths-experiment-outcomes
+      marker: +M
+      anchor: Conditional relationship
+      contrast: causal
+      scope:
+        all:
+        - slot: population_band
+          in:
+          - postsecondary
+        - slot: outcome
+          in:
+          - general-achievement
+          - learning-time
+        - slot: outcome_alignment
+          in:
+          - aligned
+    next_observation: record the items, the help given and the model's estimate side by side
+  adapt-support-after-error:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - adaptation_target
+      - diagnosis_quality
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: raising support after an error and lowering it after success
+    guard:
+      all:
+      - slot: adaptation_target
+        in:
+        - scaffolding
+        - feedback-type
+      - slot: diagnosis_quality
+        in:
+        - diagnoses-target-task
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Adapt the support, not only the difficulty or order
+    evidence:
+    - claim: feedback-most-effective-at-task-and-process-levels
+      marker: +S
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: adaptation_target
+        in:
+        - feedback-type
+    - claim: questioning-benefit-decays-with-impasse-depth
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: adaptation_target
+        in:
+        - feedback-type
+    next_observation: after a failed question, address the learner's error rather than repeating the question
+  begin-with-worked-example:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - novice
+      - slot: adaptation_target
+        in:
+        - worked-examples
+        - example-problem-sequencing
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: including worked or partly worked examples for low starting responses
+    evidence:
+    - claim: worked-example-problem-sequences
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        all:
+        - slot: learner_expertise
+          in:
+          - novice
+        - slot: outcome
+          in:
+          - general-achievement
+        - slot: horizon
+          in:
+          - immediate
+    next_observation: a worked example
+  withdraw-support:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - support_withdrawal
+      - learner_expertise
+      when: after
+      reactive: true
+      source:
+        anchor: Fitting the design to a situation
+        quote: checking unsupported items before each removal
+    guard:
+      all:
+      - slot: support_withdrawal
+        in:
+        - reduced-as-performance-improves
+      - slot: learner_expertise
+        in:
+        - intermediate
+        - advanced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Withdraw worked steps and hints as unassisted performance improves, checking unsupported items before each removal
+    evidence:
+    - claim: fading-support-promotes-transfer-of-responsibility
+      marker: +S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - far-transfer
+    - claim: expertise-reversal-effect
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: learner_expertise
+        in:
+        - intermediate
+        - advanced
+    next_observation: an item on the same relation in a different format and without hints
+  constrain-inefficient-choice:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: adaptation_target
+        in:
+        - learner-difference
+      - slot: learner_expertise
+        in:
+        - mixed
+        - intermediate
+        - advanced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Constrain choice where a learner's selections are inefficient
+    evidence:
+    - claim: constraints-selectively-affect-inefficient-strategies
+      marker: ~W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: adaptation_target
+        in:
+        - learner-difference
+    next_observation: review learners routed to remediation repeatedly or advanced quickly on sparse evidence
+  do-not-use-learning-styles:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      slot: evidence_basis
+      in:
+      - self-reported-preferences
+    source:
+      anchor: Fitting the design to a situation
+      quote: The brief proposes adapting to learning styles or stated preferences
+    evidence:
+    - claim: learning-styles-matching-does-not-improve-learning
+      marker: -S
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: evidence_basis
+        in:
+        - self-reported-preferences
+    next_observation: responses to items and prior knowledge
+  add-diagnostic-check:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      slot: diagnosis_quality
+      in:
+      - does-not-diagnose-target
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Build a diagnosis the adaptation can rest on
+    next_observation: Frequent, fine-grained checks on the parts of the task
+  inspect-extreme-estimates:
+    status: evidence-supported
+    roles:
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: evidence_basis
+        in:
+        - response-items
+      - slot: diagnosis_quality
+        in:
+        - diagnoses-target-task
+    source:
+      anchor: Fitting the design to a situation
+      quote: Treat estimates at the extremes (very low or very high predicted success) as least reliable
+    evidence:
+    - claim: learner-models-miscalibrated-outside-data-interval
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: evidence_basis
+        in:
+        - response-items
+    next_observation: add a teacher check or an unassisted probe before repeated remediation or a fast skip
+exits:
+  aligned-adaptation-ready:
+    kind: continue
+    asserts_criterion: false
+    note: The page describes a conditional relationship; no mastery threshold is supplied.
+  unsupported:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use a teacher check or an unassisted probe before repeated remediation or a fast skip.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+    note: Record what remains unresolved rather than letting the system's estimate settle it.
+loop:
+  nontermination_possible: true
+  note: The page describes repeated checking and adaptation but does not establish an optimal difficulty band, mastery threshold,
+    or general stop rule.
+diagnoses:
+- observation: Correct on the system's items, fails a teacher's or standardised test of the same topic
+  rivals:
+  - System items narrower than the target
+  - capability tied to the system's format or hints
+  - forgetting between practice and test
+  discriminating: Give an item on the same relation in a different format and without hints, soon after practice and again
+    later
+  source:
+    anchor: Observation, state and explanation
+    quote: Give an item on the same relation in a different format and without hints, soon after practice and again later;
+      compare which conditions the system's items omitted.
+- observation: Many hint requests, then correct answers
+  rivals:
+  - Learning from the hints
+  - using hints to reach the answer without the reasoning
+  - low confidence rather than low knowledge
+  discriminating: Present a comparable item with hints withheld and ask for the first step
+  source:
+    anchor: Observation, state and explanation
+    quote: Present a comparable item with hints withheld and ask for the first step; ask the learner why they asked for help.
+- observation: Routed to remediation repeatedly on one skill
+  rivals:
+  - A prerequisite gap the system does not model
+  - a skill estimate biased where the learner's data are sparse or extreme
+  - items misaligned with the instruction
+  - disengagement after repeated failure
+  discriminating: Probe the prerequisite separately; have a teacher check two or three of the failed items with the learner
+  source:
+    anchor: Observation, state and explanation
+    quote: Probe the prerequisite separately; have a teacher check two or three of the failed items with the learner; compare
+      with other learners' results on the same items.
+gaps:
+- The present evidence does not establish which adaptation target matters most.
+- The present evidence does not establish an optimal difficulty band or mastery threshold.
+- The present evidence does not establish a forecast for an individual learner.
+- The page does not give a general stop rule for repeated adaptive checking.
+- The page says delayed and far-transfer outcomes were not tested for the worked-example sequence evidence.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice postsecondary learner on a cumulative, separately checkable topic, with response-based
+    diagnosis, support adaptation, fading, and an aligned achievement outcome.'
+  values:
+    goal_type: procedure
+    task_structure: low
+    learner_expertise: novice
+    population_band: postsecondary
+    adaptation_target: scaffolding
+    evidence_basis: response-items
+    outcome: general-achievement
+    horizon: immediate
+    outcome_alignment: aligned
+    support_withdrawal: reduced-as-performance-improves
+    diagnosis_quality: diagnoses-target-task
+    teacher_data_use: used
+  expect:
+    select-from-recent-responses: extrapolated
+    adapt-support-after-error: extrapolated
+    begin-with-worked-example: excluded
+    withdraw-support: excluded
+    constrain-inefficient-choice: excluded
+    do-not-use-learning-styles: excluded
+    add-diagnostic-check: excluded
+    inspect-extreme-estimates: evidence-supported-in-scope
+- id: styles-opposing-brief
+  label: 'Invented opposing test brief: the system adapts to self-reported learning styles rather than responses to items.'
+  values:
+    evidence_basis: self-reported-preferences
+    adaptation_target: learner-difference
+    learner_expertise: mixed
+    outcome: general-achievement
+    horizon: immediate
+    outcome_alignment: aligned
+    diagnosis_quality: does-not-diagnose-target
+  expect:
+    do-not-use-learning-styles: refuse
+    select-from-recent-responses: refuse
+    add-diagnostic-check: refuse
+    adapt-support-after-error: refuse
+    inspect-extreme-estimates: refuse
+- id: withheld-brief
+  label: Invented test brief withholding the learner state, task structure, adaptation target, evidence basis, outcome, horizon,
+    alignment, support policy and diagnosis.
+  values: {}
+  expect:
+    select-from-recent-responses: elicit
+    adapt-support-after-error: elicit
+    begin-with-worked-example: elicit
+    withdraw-support: elicit
+    constrain-inefficient-choice: elicit
+    do-not-use-learning-styles: elicit
+    add-diagnostic-check: elicit
+    inspect-extreme-estimates: elicit

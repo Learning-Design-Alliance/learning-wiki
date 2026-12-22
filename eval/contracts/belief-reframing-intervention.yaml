@@ -1,0 +1,415 @@
+# Contract view of patterns/belief-reframing-intervention.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: belief-reframing-intervention
+view: pattern/belief-reframing-intervention
+role: operation
+revision: 2c913682b9079eaee909d032c1aa4e36ee38c73d
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  belief_target:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - malleability
+    - attribution
+    - comparison
+    - purpose
+    - belonging
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: 'Which belief and which behavior: belonging worries, malleability of ability, attribution of failure to strategy,
+        comparison processes, purpose or relevance of the work.'
+  behavior_target:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - strategy-use
+    - task-choice
+    - practice
+    - help-seeking
+    - challenge-seeking
+    - grades
+    - persistence
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Belief measures, a behavior (strategy use, task choice, practice, help-seeking), grades or persistence if the
+        horizon allows
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Setting (`classroom`, `online-self-paced`, `online-instructor-led`)
+  duration:
+    dimension: conditions
+    premise: choice
+    field: duration
+    local: true
+    domain:
+    - one-session
+    - multiple-sessions
+    - unit-plus
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: number and length of sessions
+  followup_contact:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - possible
+    - impossible
+    source:
+      anchor: Fitting the design to a situation
+      quote: what follow-up contact is possible after the first session
+  strategies_available:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - has-strategies
+    - lacks-strategies
+    - unknown
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: whether students already have strategies to act on the reframe
+  credibility:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - credible
+    - not-credible
+    source:
+      anchor: Sequence and conditional policy
+      quote: Make it specific, true for the course, and not an instruction to "think positively".
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Learner and starting observation
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: the horizon (`immediate`, weeks later, end of term)
+  outcome_measure:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    local: true
+    domain:
+    - belief-change
+    - behavior-change
+    - achievement
+    - persistence
+    source:
+      anchor: 'Inputs: establish the design brief'
+      quote: Belief measures, a behavior (strategy use, task choice, practice, help-seeking), grades or persistence if the
+        horizon allows
+constraints:
+  credible-reframe:
+    kind: normative
+    require:
+      slot: credibility
+      in:
+      - credible
+    source:
+      anchor: Elements and limits
+      quote: A reframe that denies real structural barriers is not credible and may be harmed by that.
+  honest-non-manipulative:
+    kind: normative
+    require:
+      slot: credibility
+      in:
+      - credible
+    source:
+      anchor: Elements and limits
+      quote: Reframing messages are often delivered unobtrusively, so keep the content honest and non-manipulative
+actions:
+  run-four-phase-sequence:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    history_dependent: true
+    observation:
+      reads:
+      - belief_target
+      - behavior_target
+      when: during
+      reactive: true
+      source:
+        anchor: Description and scope
+        quote: Use it to observe whether beliefs and behavior move, not to assume that a message delivered is a belief changed.
+    guard:
+      all:
+      - slot: credibility
+        in:
+        - credible
+      - slot: duration
+        in:
+        - multiple-sessions
+        - unit-plus
+      - slot: followup_contact
+        in:
+        - possible
+    source:
+      anchor: Description and scope
+      quote: reframe → self-persuade → plan application → reinforce
+    next_observation: Measure the belief and behavior at the stated horizon.
+  growth-mindset-reframe:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - belief_target
+      - population_band
+      - outcome_measure
+      when: after
+      reactive: true
+      source:
+        anchor: Choosing configurations from evidence
+        quote: Different reframes target different beliefs.
+    guard:
+      all:
+      - slot: belief_target
+        in:
+        - malleability
+      - slot: population_band
+        in:
+        - pre-k-12
+    source:
+      anchor: Choosing configurations from evidence
+      quote: A growth mindset intervention reduced fixed-mindset beliefs
+    evidence:
+    - claim: growth-mindset-reduces-fixed-mindset-beliefs
+      marker: +M
+      anchor: Choosing configurations from evidence
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - pre-k-12
+    next_observation: Measure fixed-mindset beliefs and challenge-seeking separately.
+  add-strategy-teaching:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: strategies_available
+        in:
+        - lacks-strategies
+      - slot: behavior_target
+        in:
+        - strategy-use
+        - practice
+        - help-seeking
+    source:
+      anchor: Fitting the design to a situation
+      quote: Pair the reframe with explicit strategy teaching and check strategy use separately from belief
+    next_observation: Check strategy use separately from belief.
+  add-followup-cues:
+    status: untested
+    roles:
+    - instructional
+    - informational
+    guard:
+      all:
+      - slot: followup_contact
+        in:
+        - possible
+      - slot: outcome_timing
+        in:
+        - delayed
+    source:
+      anchor: Fitting the design to a situation
+      quote: add follow-up cues and course supports
+    next_observation: Re-measure the belief at the first follow-up and ask whether students recall their plan.
+  change-course-signal:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: setting
+        in:
+        - classroom
+        - online-instructor-led
+      - slot: credibility
+        in:
+        - not-credible
+    source:
+      anchor: Fitting the design to a situation
+      quote: Change the course signal, for example by adding a teacher note that affords the same perspective, before or with
+        the message
+    evidence:
+    - claim: context-change-complements-wise-interventions
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: setting
+        in:
+        - classroom
+        - online-instructor-led
+    next_observation: Ask students what in the course tells them how ability works.
+exits:
+  belief_or_behavior_observed:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Belief or behavior was measured at the stated horizon; this is a local observation, not an achievement claim.
+    records:
+    - outcome_measure: belief-change
+      outcome_timing: immediate
+    - outcome_measure: behavior-change
+      outcome_timing: delayed
+  followup-unavailable:
+    kind: alternate_route
+    asserts_criterion: false
+  declined:
+    kind: decline
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: duration
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Description and scope
+      quote: Use it to observe whether beliefs and behavior move
+  - kind: budget-or-consent
+    source:
+      anchor: Sequence and conditional policy
+      quote: One main session covering steps 1–3, then two to four light cues spread across the unit
+  note: No claim in this wiki tests the dose, the support-fading schedule or the follow-up cue schedule.
+diagnoses:
+- observation: Self-persuasion texts restate the message in generic or copied wording
+  rivals:
+  - an unclear prompt
+  - low credibility
+  - low effort
+  discriminating: Ask a few students for a specific past setback and how they would now read it.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Generic text may reflect an unclear prompt, low credibility or low effort; the text alone cannot say which.
+- observation: Beliefs shift but behavior and grades do not
+  rivals:
+  - students lack strategies
+  - the reframe is not credible
+  - the course contradicts the message
+  discriminating: Compare behavior change by prior performance; ask students what they would actually do when stuck.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Compare behavior change by prior performance; ask students what they would actually do when stuck.
+- observation: A belief measure moves right after the session, then drifts back
+  rivals:
+  - the message had only a short-lived effect
+  - students do not recall their plan
+  - follow-up cues are too late
+  discriminating: Re-measure the belief at the first follow-up and ask whether students recall their plan.
+  source:
+    anchor: Sequence and conditional policy
+    quote: Re-measure the belief at the first follow-up and ask whether students recall their plan.
+gaps:
+- No claim in this wiki tests the four-phase sequence as a whole, or tests any phase by removing it.
+- No claim in this wiki tests the dose, the support-fading schedule or the follow-up cue schedule.
+- 'No expected gain is specified: a request to run a growth mindset intervention does not specify these inputs.'
+- No claim in this wiki tests if-then plans specifically, or planning as a separate phase of a reframing sequence.
+- No claim in this wiki tests repeated spaced cues as a reinforcement phase.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a credible classroom malleability reframe for pre-k-12 students, with strategies available
+    and delayed belief measurement plus follow-up.'
+  values:
+    belief_target: malleability
+    behavior_target: challenge-seeking
+    setting: classroom
+    duration: multiple-sessions
+    followup_contact: possible
+    strategies_available: has-strategies
+    credibility: credible
+    population_band: pre-k-12
+    outcome_timing: delayed
+    outcome_measure: belief-change
+  expect:
+    run-four-phase-sequence: untested-default
+    growth-mindset-reframe: evidence-supported-in-scope
+    add-strategy-teaching: excluded
+    add-followup-cues: untested-default
+    change-course-signal: excluded
+- id: no-strategies-brief
+  label: 'Invented opposing test brief: a credible classroom malleability reframe for students who lack strategies and need
+    strategy-use evidence.'
+  values:
+    belief_target: malleability
+    behavior_target: strategy-use
+    setting: classroom
+    duration: one-session
+    followup_contact: possible
+    strategies_available: lacks-strategies
+    credibility: credible
+    population_band: postsecondary
+    outcome_timing: delayed
+    outcome_measure: behavior-change
+  expect:
+    run-four-phase-sequence: excluded
+    growth-mindset-reframe: excluded
+    add-strategy-teaching: untested-default
+    add-followup-cues: untested-default
+    change-course-signal: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the belief, behavior, setting, credibility, learner strategies, follow-up and outcome
+    horizon.
+  values: {}
+  expect:
+    run-four-phase-sequence: elicit
+    growth-mindset-reframe: elicit
+    add-strategy-teaching: elicit
+    add-followup-cues: elicit
+    change-course-signal: elicit

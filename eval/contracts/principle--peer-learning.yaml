@@ -1,0 +1,436 @@
+# Contract view of principles/peer-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--peer-learning
+view: principle/peer-learning
+role: principle
+revision: f70ec4bca48df7e487540559fee6ba7493f1b990
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  prior_study:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - studied
+    - first-time
+    source:
+      anchor: Conditional relationship
+      quote: For learners who have already studied the material (they are not meeting it for the first time in the pair)
+  goal_type:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    domain:
+    - concept
+    - principle
+    - procedure
+    - complex-skill
+    source:
+      anchor: Conditional relationship
+      quote: goals that gain from explaining and checking ideas (`concept`, `principle` and `procedure` knowledge, reading
+        comprehension, writing)
+  role_structure:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - structured
+    - unstructured
+    source:
+      anchor: Conditional relationship
+      quote: structure (defined roles, trained tutors, a script for questions and feedback
+  individual_check:
+    dimension: outcome
+    premise: constraint
+    field: measure_alignment
+    local: true
+    domain:
+    - planned
+    - absent
+    source:
+      anchor: Default design
+      quote: End with an individual check.
+  facilitator_monitoring:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: Who can hear the exchange and correct it, and how often.
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether the explainer knows enough to explain correctly.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - online-instructor-led
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: classroom with one teacher and a large group, or scarce facilitator time
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    - far-transfer
+    - conceptual-understanding
+    - skill-performance
+    source:
+      anchor: Conditional relationship
+      quote: individually measured achievement (`immediate-performance`, course or test achievement)
+  timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Objective and learner-valued goal
+      quote: answer, explain or perform on a representative task, at a stated horizon
+entry:
+  all:
+  - slot: prior_study
+    in:
+    - studied
+  - slot: individual_check
+    in:
+    - planned
+actions:
+  structured-peer-exchange:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - prior_study
+      - role_structure
+      - learner_expertise
+      when: during
+      reactive: true
+      source:
+        anchor: Default design
+        quote: the partner must restate the idea in their own words and ask at least two "why" or "how" questions; the explainer
+          answers
+    guard:
+      all:
+      - slot: prior_study
+        in:
+        - studied
+      - slot: role_structure
+        in:
+        - structured
+      - slot: goal_type
+        in:
+        - concept
+        - principle
+        - procedure
+    source:
+      anchor: Default design
+      quote: Explain to a partner who must respond (5–8 minutes per turn).
+    evidence:
+    - claim: learning-by-teaching-improves-tutor-learning
+      marker: +S
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+        - immediate-performance
+    - claim: structured-peer-tutoring-outperforms-unstructured
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: role_structure
+        in:
+        - structured
+    next_observation: Record what each learner said when explaining, which questions the partner asked, and whether the partner's
+      restatement matched.
+  facilitator-corrective-monitoring:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - facilitator_monitoring
+      when: during
+      reactive: true
+      source:
+        anchor: Default design
+        quote: The teacher or facilitator listens to two or three pairs per round, notes any wrong explanation, and corrects
+          it for everyone at the end of the round with a correct model
+    guard:
+      all:
+      - slot: facilitator_monitoring
+        in:
+        - available
+      - slot: role_structure
+        in:
+        - structured
+    source:
+      anchor: Default design
+      quote: respond to what the learner said rather than a fixed reteach
+    evidence:
+    - claim: contingent-scaffolding-improves-learning
+      marker: ~M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - conceptual-understanding
+    next_observation: Record when the facilitator joined a pair and what explanation was corrected.
+  individual-unaided-check:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - individual_check
+      - prior_study
+      when: after
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: A correct pair answer shows what the pair can do with each other's help, not what either can do alone.
+    guard:
+      all:
+      - slot: individual_check
+        in:
+        - planned
+      - slot: prior_study
+        in:
+        - studied
+    source:
+      anchor: Default design
+      quote: Each learner answers one new item alone, or explains the idea in writing, and rates how sure they are before
+        seeing the answer.
+    evidence:
+    - claim: self-monitoring-improves-self-regulation
+      marker: ~M
+      anchor: Default design
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+        - immediate-performance
+    next_observation: Compare each learner's answer with the criterion and note one thing to fix.
+  study-before-explaining:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: prior_study
+      in:
+      - first-time
+    source:
+      anchor: Default design
+      quote: Give the pair material each learner has already met
+    next_observation: Ask whether each learner can answer one question on the material alone.
+  swap-roles:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    observation:
+      reads:
+      - role_structure
+      when: during
+      reactive: true
+      source:
+        anchor: Default design
+        quote: Each learner explains a different part, or the same part to a new partner, so no one is fixed as the helper
+          or the helped.
+    guard:
+      all:
+      - slot: role_structure
+        in:
+        - structured
+      - slot: prior_study
+        in:
+        - studied
+    source:
+      anchor: Default design
+      quote: Swap roles.
+    next_observation: Compare the two learners' individual checks.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The individual check succeeds; this is a local performance criterion, not a mastery certificate.
+    records:
+    - individual_check: planned
+      timing: immediate
+  continue:
+    kind: continue
+    asserts_criterion: false
+    note: Continue the exchange or corrective cycle when the individual check does not yet support moving on.
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Use studying a worked example together when the explainer does not yet have the content.
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+    note: The page does not specify how to resolve an ambiguous individual check.
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design
+      quote: Move on when the explanation is correct and the individual check succeeds.
+  - kind: advance-with-gap
+    requires: record the unresolved gap
+    source:
+      anchor: Default design
+      quote: one who cannot explain after two rounds goes back to studying the material (or a worked example) with the teacher
+        before explaining again.
+  note: The page names thresholds as untested proposals and states that the present evidence establishes no session length,
+    no number of rounds and no rule for when to swap roles.
+diagnoses:
+- observation: Pair answer correct, one learner's individual check wrong
+  rivals:
+  - The partner carried the reasoning
+  - The learner understood in talk but cannot produce it alone
+  - The check item differs more than intended
+  discriminating: Ask that learner to explain the idea to the facilitator; give a matched item with the partner's explanation
+    available, then without it.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask that learner to explain the idea to the facilitator; give a matched item with the partner's explanation available,
+      then without it.
+- observation: Both learners give the same wrong explanation
+  rivals:
+  - The explainer passed on an error
+  - Both share a misconception from instruction
+  - The material was not studied before the exchange
+  - The less sure learner deferred to the more confident one
+  discriminating: Check each learner's answer, and how sure each is, before the exchange next time; give an item where the
+    misconception and the correct idea predict different answers.
+  source:
+    anchor: Observation, state and explanation
+    quote: Check each learner's answer, and how sure each is, before the exchange next time; give an item where the misconception
+      and the correct idea predict different answers.
+- observation: One learner does all the explaining, the other only agrees
+  rivals:
+  - Uneven confidence or status
+  - The partner has nothing to ask
+  - The role card is not being used
+  discriminating: Swap roles with a fresh part; require the partner's restatement before the explainer continues; ask the
+    quieter learner privately what was unclear.
+  source:
+    anchor: Observation, state and explanation
+    quote: Swap roles with a fresh part; require the partner's restatement before the explainer continues; ask the quieter
+      learner privately what was unclear.
+gaps:
+- The page states that every dose, time and threshold in the default design is an untested proposal.
+- The present evidence establishes no session length, no number of rounds and no rule for when to swap roles.
+- No claim tests the doses, the role rotation or the hand-over points in the default design.
+- The page does not specify a universal cut score for the individual check.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: learners have studied a procedural task, use structured roles, have facilitator monitoring
+    and an individual immediate check.'
+  values:
+    prior_study: studied
+    goal_type: procedure
+    role_structure: structured
+    individual_check: planned
+    facilitator_monitoring: available
+    learner_expertise: intermediate
+    setting: classroom
+    outcome: immediate-performance
+    timing: immediate
+  expect:
+    structured-peer-exchange: extrapolated
+    facilitator-corrective-monitoring: evidence-supported-in-scope
+    individual-unaided-check: evidence-supported-in-scope
+    study-before-explaining: excluded
+    swap-roles: untested-default
+- id: first-time-brief
+  label: 'Invented opposing test brief: novice learners are meeting the material for the first time and no prior study has
+    occurred.'
+  values:
+    prior_study: first-time
+    goal_type: procedure
+    role_structure: structured
+    individual_check: planned
+    facilitator_monitoring: available
+    learner_expertise: novice
+    setting: classroom
+    outcome: immediate-performance
+    timing: immediate
+  expect:
+    structured-peer-exchange: excluded
+    facilitator-corrective-monitoring: evidence-supported-in-scope
+    individual-unaided-check: excluded
+    study-before-explaining: untested-default
+    swap-roles: excluded
+- id: withheld-brief
+  label: Invented test brief withholding study status, goal, structure, check, monitoring and outcome.
+  values: {}
+  expect:
+    structured-peer-exchange: elicit
+    facilitator-corrective-monitoring: elicit
+    individual-unaided-check: elicit
+    study-before-explaining: elicit
+    swap-roles: elicit
+criterion:
+  match:
+  - individual_check
+  - timing
+  - outcome
+  values:
+    individual_check:
+    - planned
+  source:
+    anchor: Default design
+    quote: Each learner answers one new item alone, or explains the idea in writing, and rates how sure they are before seeing
+      the answer.

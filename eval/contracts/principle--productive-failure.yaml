@@ -1,0 +1,452 @@
+# Contract view of principles/productive-failure.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--productive-failure
+view: principle/productive-failure
+role: principle
+revision: b7ca9959c74d8478ed14ee7aaeeba796fa1c4726
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  goal_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - concept
+    - procedure
+    - complex-skill
+    source:
+      anchor: Conditional relationship
+      quote: When the goal is conceptual understanding of a new concept and transfer to problems not yet seen
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - near-transfer
+    - skill-performance
+    source:
+      anchor: Fitting the design to a situation
+      quote: is the outcome conceptual and transfer, or procedural?
+  learner_age:
+    dimension: learner-state
+    premise: context
+    field: age
+    domain:
+    - child
+    - adult
+    source:
+      anchor: Fitting the design to a situation
+      quote: how old are the learners and what do they already know?
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are novices with little prior knowledge of the domain
+  prior_knowledge:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - enough-to-generate
+    - insufficient-to-generate
+    source:
+      anchor: Conditional relationship
+      quote: learners already have enough prior knowledge to generate several partial or wrong solutions of their own
+  domain:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    local: true
+    domain:
+    - domain-concept
+    - domain-general-skill
+    source:
+      anchor: Fitting the design to a situation
+      quote: is the target a domain concept or a domain-general skill?
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners work alone (`online-self-paced`)
+  time_available:
+    dimension: conditions
+    premise: constraint
+    field: duration
+    local: true
+    domain:
+    - single-short-session
+    - multiple-sessions
+    source:
+      anchor: Fitting the design to a situation
+      quote: how much time is there?
+  attempts_collected:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Collect the attempts. Note the three or four most common or most instructive methods, including wrong ones.
+  instruction_basis:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - own-attempts
+    - prepared-solutions-or-contrasting-cases
+    - neither
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Present the learners' methods, ask what each captures and misses, compare them with each other and then with
+        the canonical method
+  guidance:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - content-general
+    - canonical-method-hints
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Do not teach, give hints toward the canonical method, or grade correctness
+constraints:
+  full_instruction:
+    kind: normative
+    require:
+      slot: instruction_basis
+      in:
+      - own-attempts
+      - prepared-solutions-or-contrasting-cases
+    source:
+      anchor: Conditional relationship
+      quote: productive failure always ends with full instruction
+  no_canonical_guidance:
+    kind: normative
+    require:
+      slot: guidance
+      in:
+      - content-general
+    source:
+      anchor: Default design, while the dose is untested
+      quote: Do not teach, give hints toward the canonical method, or grade correctness
+actions:
+  attempt-first-conceptual:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - attempts_collected
+      - instruction_basis
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the dose is untested
+        quote: Collect the attempts. Note the three or four most common or most instructive methods, including wrong ones.
+    guard:
+      all:
+      - slot: goal_type
+        in:
+        - concept
+      - slot: outcome
+        in:
+        - conceptual-understanding
+        - near-transfer
+      - slot: prior_knowledge
+        in:
+        - enough-to-generate
+      - slot: learner_age
+        in:
+        - adult
+      - slot: domain
+        in:
+        - domain-concept
+      - slot: instruction_basis
+        in:
+        - own-attempts
+        - prepared-solutions-or-contrasting-cases
+      - slot: guidance
+        in:
+        - content-general
+    source:
+      anchor: Conditional relationship
+      quote: letting them first attempt problems the concept solves (problem solving followed by instruction, PS-I), and then
+        teaching the concept by comparing their attempts with the canonical solution
+    evidence:
+    - claim: productive-failure-improves-conceptual-learning
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+        - near-transfer
+    next_observation: Judge it on a conceptual or transfer test, not on the attempt phase.
+  teach-first-procedure:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      any:
+      - slot: goal_type
+        in:
+        - procedure
+      - slot: outcome
+        in:
+        - skill-performance
+      - slot: learner_age
+        in:
+        - child
+      - slot: domain
+        in:
+        - domain-general-skill
+    source:
+      anchor: Fitting the design to a situation
+      quote: Teach first
+    evidence:
+    - claim: psi-procedural-knowledge-null-pooled-effect
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    - claim: psi-effect-increases-with-grade-level
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: learner_age
+        in:
+        - child
+    - claim: domain-general-skills-favor-ips
+      marker: -M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: domain
+        in:
+        - domain-general-skill
+    next_observation: Practise the procedure after instruction and judge it on a procedural test.
+  micro-attempts-before-steps:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: goal_type
+        in:
+        - procedure
+      - slot: outcome
+        in:
+        - skill-performance
+      - slot: learner_age
+        in:
+        - child
+    source:
+      anchor: Fitting the design to a situation
+      quote: 'an alternative is "micro" attempts: a few minutes'' attempt before each step is taught, repeated step by step'
+    evidence:
+    - claim: micro-productive-failure-improves-isomorphic-procedural-problems
+      marker: +M
+      anchor: Fitting the design to a situation
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - skill-performance
+    next_observation: Check isomorphic procedural problem solving and conceptual explanation separately.
+  build-on-prepared-solutions:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    observation:
+      reads:
+      - attempts_collected
+      - instruction_basis
+      when: after
+      reactive: true
+      source:
+        anchor: Default design, while the dose is untested
+        quote: Where the learners' own attempts cannot be collected (a self-paced course, no time to sort them), set prepared
+          typical student solutions, or contrasting cases, side by side instead
+    guard:
+      all:
+      - slot: goal_type
+        in:
+        - concept
+      - slot: outcome
+        in:
+        - conceptual-understanding
+        - near-transfer
+      - slot: instruction_basis
+        in:
+        - prepared-solutions-or-contrasting-cases
+      - slot: attempts_collected
+        in:
+        - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: Build it on prepared typical student solutions or contrasting cases instead, and have learners compare the cases
+        explicitly
+    evidence:
+    - claim: ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions
+      marker: +W
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: instruction_basis
+        in:
+        - prepared-solutions-or-contrasting-cases
+    next_observation: Ask learners to compare the cases and say what differs, then teach the concept in full.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Conceptual or transfer performance after full instruction and practice; a local criterion, not a mastery certificate.
+    records:
+    - outcome: conceptual-understanding
+    - outcome: near-transfer
+  procedural_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: Teach first when the target is procedural, young learners are involved, or the target is a domain-general skill.
+  unknown_result:
+    kind: unknown
+    asserts_criterion: false
+    note: The page does not specify a threshold for judging conceptual or transfer performance.
+loop:
+  nontermination_possible: true
+  note: The page gives no general stopping rule for repeating attempt, instruction and practice; it says to use a full attempt
+    for each foundational concept rather than every topic.
+diagnoses:
+- observation: Learners produce one method, or none, during the attempt
+  rivals:
+  - The problem admits too few methods
+  - Learners lack the prior knowledge to generate
+  - They are waiting to be told
+  discriminating: Ask what they would try if the first method were not allowed; check the prior knowledge the problem assumes.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask what they would try if the first method were not allowed; check the prior knowledge the problem assumes.
+- observation: Conceptual test no better than with teaching first
+  rivals:
+  - The instruction did not build on the attempts
+  - The learners were too young or too new to the domain
+  - The test measured procedure
+  discriminating: Check whether the instruction compared their methods with the canonical one; check what the test asked.
+  source:
+    anchor: Observation, state and explanation
+    quote: Check whether the instruction compared their methods with the canonical one; check what the test asked.
+gaps:
+- The page does not set a dose for the attempt phase.
+- The page does not specify a threshold for conceptual or transfer performance.
+- The page does not provide a general stop rule for repeating the design.
+- The self-paced PS-I design as a whole is an untested proposal.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: an adult learner studies a new domain concept for conceptual understanding and transfer, has
+    enough prior knowledge to generate solutions, and instruction will build on the attempts.'
+  values:
+    goal_type: concept
+    outcome: conceptual-understanding
+    learner_age: adult
+    expertise: intermediate
+    prior_knowledge: enough-to-generate
+    domain: domain-concept
+    setting: classroom
+    time_available: multiple-sessions
+    attempts_collected: available
+    instruction_basis: own-attempts
+    guidance: content-general
+  expect:
+    attempt-first-conceptual: evidence-supported-in-scope
+    teach-first-procedure: excluded
+    micro-attempts-before-steps: excluded
+    build-on-prepared-solutions: excluded
+- id: procedural-opposing-brief
+  label: 'Invented opposing test brief: a child learns a procedure and the outcome is skill performance.'
+  values:
+    goal_type: procedure
+    outcome: skill-performance
+    learner_age: child
+    expertise: novice
+    prior_knowledge: insufficient-to-generate
+    domain: domain-general-skill
+    setting: classroom
+    time_available: single-short-session
+    attempts_collected: available
+    instruction_basis: neither
+    guidance: canonical-method-hints
+  expect:
+    attempt-first-conceptual: refuse
+    teach-first-procedure: refuse
+    micro-attempts-before-steps: refuse
+    build-on-prepared-solutions: refuse
+- id: prepared-solutions-brief
+  label: 'Invented test brief: an adult self-paced learner studies a new concept for near transfer, cannot provide attempts
+    for collection, and receives prepared contrasting cases.'
+  values:
+    goal_type: concept
+    outcome: near-transfer
+    learner_age: adult
+    expertise: intermediate
+    prior_knowledge: enough-to-generate
+    domain: domain-concept
+    setting: online-self-paced
+    time_available: multiple-sessions
+    attempts_collected: unavailable
+    instruction_basis: prepared-solutions-or-contrasting-cases
+    guidance: content-general
+  expect:
+    attempt-first-conceptual: evidence-supported-in-scope
+    build-on-prepared-solutions: extrapolated
+    teach-first-procedure: excluded
+    micro-attempts-before-steps: excluded
+- id: withheld-brief
+  label: Invented test brief withholding the goal, outcome, learner state, prior knowledge, domain, instruction basis and
+    guidance.
+  values: {}
+  expect:
+    attempt-first-conceptual: elicit
+    teach-first-procedure: elicit
+    micro-attempts-before-steps: elicit
+    build-on-prepared-solutions: elicit

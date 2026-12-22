@@ -1,0 +1,530 @@
+# Contract view of principles/holistic-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--holistic-learning
+view: principle/holistic-learning
+role: principle
+revision: aeab04b228b8c78153e6e7194fc3c98e6c7c2c7e
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-21'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_expertise:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: a `novice` for that content's structure, not necessarily for the wider field
+  goal_knowledge:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - principle
+    - complex-skill
+    - verbal-association
+    source:
+      anchor: Conditional relationship
+      quote: '`principle` and `concept` goals: explaining, deriving, solving problems'
+  element_interactivity:
+    dimension: goal
+    premise: context
+    field: element_interactivity
+    domain:
+    - low
+    - high
+    source:
+      anchor: Conditional relationship
+      quote: how much the ideas interact against what the learner already knows
+  task_match:
+    dimension: diagnosis
+    premise: observation
+    field: discriminating_observation
+    local: true
+    domain:
+    - matched
+    - unmatched
+    source:
+      anchor: Conditional relationship
+      quote: whether the tasks the learner will face match the ideas placed at the top of the whole
+  learner_work:
+    dimension: design-variable
+    premise: observation
+    field: treatment
+    local: true
+    domain:
+    - works-on-whole
+    - shown-only
+    source:
+      anchor: Conditional relationship
+      quote: whether the learner works on the whole (arranges, places, redraws, applies) rather than only being shown it
+  prior_attainment:
+    dimension: learner-state
+    premise: observation
+    field: expertise
+    local: true
+    domain:
+    - weaker
+    - not-weaker
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Do not rely on the whole alone for learners with weaker prior attainment.
+  whole_defined:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - structure
+    - complete-simple-task
+    - missing
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Decide what the whole is before planning parts.
+  goal_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - concept
+    - principle
+    - complex-skill
+    - verbal-association
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: For a skill (writing, programming, a clinical or design workflow) the whole is a complete task
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: '`online-self-paced`, no teacher present'
+  assessment_horizon:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    source:
+      anchor: Observation, state and explanation
+      quote: their score on an integrative task and on a detail task, at a stated delay
+  overview_threshold:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - met
+    - not-met
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: once they can, unaided, place two new details correctly and explain one relation two levels down, in two consecutive
+        sessions
+constraints:
+  no-whole-for-list-like-goals:
+    kind: normative
+    require:
+      slot: goal_type
+      in:
+      - concept
+      - principle
+      - complex-skill
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Do not force a whole onto list-like goals.
+  usable-whole:
+    kind: normative
+    require:
+      slot: whole_defined
+      in:
+      - structure
+      - complete-simple-task
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Give a usable whole, not a slogan
+actions:
+  give-usable-whole:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - novice
+      - slot: goal_type
+        in:
+        - concept
+        - principle
+        - complex-skill
+      - slot: task_match
+        in:
+        - matched
+      - slot: whole_defined
+        in:
+        - structure
+        - complete-simple-task
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Present three to five top-level ideas as a labelled diagram or model, or one complete simple version of the task
+        worked through end to end
+    evidence:
+    - claim: hierarchical-organization-improves-complex-task-performance
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: goal_type
+        in:
+        - concept
+        - principle
+    - claim: organization-task-match-determines-benefit
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: task_match
+        in:
+        - matched
+    next_observation: Ask the learner to place a later detail in the whole and explain its relation.
+  preteach-parts-then-return:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_expertise
+      - element_interactivity
+      when: before
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: If learners cannot follow the whole, pre-teach its parts briefly, then return.
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - novice
+      - slot: element_interactivity
+        in:
+        - high
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: teach the one or two elements the whole depends on in isolation (one short segment), then present the whole again
+        in the same session
+    evidence:
+    - claim: part-task-practice-reduces-load-for-novices
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+    - claim: pretraining-improves-transfer
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+    next_observation: Present the whole again in the same session and ask whether the learner can follow its top-level relations.
+  skip-overview-for-established-structure:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: learner_expertise
+        in:
+        - intermediate
+        - advanced
+      - slot: overview_threshold
+        in:
+        - met
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: keep a learner who already meets the threshold out of overview work
+    evidence:
+    - claim: expertise-reversal-effect
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: learner_expertise
+        in:
+        - intermediate
+        - advanced
+    next_observation: Ask for the opening sketch and start at the first part the learner cannot explain.
+  learner-built-placement:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - learner_work
+      when: during
+      reactive: true
+      source:
+        anchor: Default design, while the relationship is untested
+        quote: end with learners placing the new detail on the map, arranging items into it, or saying how the part changes
+          the whole
+    guard:
+      all:
+      - slot: learner_work
+        in:
+        - works-on-whole
+      - slot: goal_type
+        in:
+        - concept
+        - principle
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: from the middle sessions on have learners redraw the map from memory before checking it
+    evidence:
+    - claim: strong-acquisition-tasks-improve-internalization
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: learner_work
+        in:
+        - works-on-whole
+    - claim: concept-mapping-improves-learning
+      marker: ~S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: learner_work
+        in:
+        - works-on-whole
+    next_observation: Check the learner's placement against the relevant parent idea and relation.
+  plain-grouping-and-retrieval:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      slot: goal_type
+      in:
+      - verbal-association
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: use plain grouping and retrieval practice instead
+    evidence:
+    - claim: no-organization-effect-on-local-tasks
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: goal_type
+        in:
+        - verbal-association
+    next_observation: Check recall of the specific facts, names or vocabulary.
+  apply-integrative-task:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      all:
+      - slot: goal_type
+        in:
+        - concept
+        - principle
+        - complex-skill
+      - slot: task_match
+        in:
+        - matched
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Apply to a whole task every one or two sessions.
+    next_observation: Give one integrative task and record whether the learner uses several parts together.
+  fade-provided-whole:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      all:
+      - slot: overview_threshold
+        in:
+        - met
+      - slot: learner_work
+        in:
+        - works-on-whole
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Fade the provided whole across sessions.
+    next_observation: Ask the learner to build or extend their own map for new material with the map hidden.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: The local overview threshold is met; this is not a general mastery claim.
+    records:
+    - overview_threshold: met
+  continue:
+    kind: continue
+    asserts_criterion: false
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+  unknown:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page gives an overview threshold but does not state a general session, attempt or time limit for the whole-and-parts
+    cycle.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: once they can, unaided, place two new details correctly and explain one relation two levels down, in two consecutive
+        sessions
+  - kind: advance-with-gap
+    source:
+      anchor: Fitting the design to a situation
+      quote: start at the first part they cannot explain
+diagnoses:
+- observation: Restates the overview but cannot place a new detail in it
+  rivals:
+  - The overview is held as words, not as a structure
+  - The detail's link to the whole was never stated
+  - The overview's top level does not fit this kind of detail
+  discriminating: Give the detail and ask which top-level idea it belongs to and why; then give a detail from an earlier part.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give the detail and ask which top-level idea it belongs to and why; then give a detail from an earlier part.
+- observation: Places details correctly but cannot solve an integrative problem
+  rivals:
+  - Knows where things go but has not used parts together
+  - The problem draws on ideas not at the top of the whole
+  discriminating: Give a matched problem with the relevant two ideas named; if that succeeds, add integrative tasks; if not,
+    re-teach the relation.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a matched problem with the relevant two ideas named; if that succeeds, add integrative tasks; if not, re-teach
+      the relation.
+- observation: Cannot follow the overview at all
+  rivals:
+  - The ideas interact too much for the learner's prior knowledge
+  - Vocabulary is missing
+  - The overview is too abstract
+  discriminating: Present one top-level idea on its own and ask what it means; if that works, simplify or make the whole concrete;
+    if not, pre-teach the elements.
+  source:
+    anchor: Observation, state and explanation
+    quote: Present one top-level idea on its own and ask what it means; if that works, simplify or make the whole concrete;
+      if not, pre-teach the elements.
+gaps:
+- No claim in this wiki tests "whole first" against "parts first" as an order, or tests holistic design as a whole.
+- The present evidence establishes no overview size, no number of parts per session and no criterion for leaving the overview
+  behind.
+- The three-to-five figure is not a tested overview size.
+- The arc and the threshold are untested proposals.
+- The cadence for applying a whole task is an untested proposal.
+- No general session, attempt or time limit is stated for the whole-and-parts cycle.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a novice studies a matched conceptual task with high-interactivity content, can work on a defined
+    structure, and has not met the overview threshold.'
+  values:
+    learner_expertise: novice
+    goal_type: concept
+    element_interactivity: high
+    task_match: matched
+    learner_work: works-on-whole
+    prior_attainment: not-weaker
+    whole_defined: structure
+    overview_threshold: not-met
+    assessment_horizon: delayed
+  expect:
+    give-usable-whole: evidence-supported-in-scope
+    preteach-parts-then-return: evidence-supported-in-scope
+    skip-overview-for-established-structure: excluded
+    learner-built-placement: evidence-supported-in-scope
+    plain-grouping-and-retrieval: excluded
+    apply-integrative-task: untested-default
+    fade-provided-whole: excluded
+- id: opposing-brief
+  label: 'Invented opposing test brief: an advanced learner has a verbal-association goal and has already met the overview
+    threshold.'
+  values:
+    learner_expertise: advanced
+    goal_type: verbal-association
+    element_interactivity: low
+    task_match: unmatched
+    learner_work: shown-only
+    prior_attainment: not-weaker
+    whole_defined: structure
+    overview_threshold: met
+    assessment_horizon: immediate
+  expect:
+    give-usable-whole: refuse
+    preteach-parts-then-return: refuse
+    skip-overview-for-established-structure: refuse
+    learner-built-placement: refuse
+    plain-grouping-and-retrieval: refuse
+    apply-integrative-task: refuse
+    fade-provided-whole: refuse
+- id: withheld-brief
+  label: Invented test brief withholding learner expertise, goal, interactivity, task match, learner work and overview threshold.
+  values: {}
+  expect:
+    give-usable-whole: elicit
+    preteach-parts-then-return: elicit
+    skip-overview-for-established-structure: elicit
+    learner-built-placement: elicit
+    plain-grouping-and-retrieval: elicit
+    apply-integrative-task: elicit
+    fade-provided-whole: elicit
+- id: no-whole-brief
+  label: Invented test brief where the whole has not been defined for a conceptual goal.
+  values:
+    learner_expertise: novice
+    goal_type: concept
+    element_interactivity: low
+    task_match: matched
+    learner_work: shown-only
+    prior_attainment: not-weaker
+    whole_defined: missing
+    overview_threshold: not-met
+    assessment_horizon: delayed
+  expect:
+    give-usable-whole: refuse
+    preteach-parts-then-return: refuse
+    skip-overview-for-established-structure: refuse
+    learner-built-placement: refuse
+    plain-grouping-and-retrieval: refuse
+    apply-integrative-task: refuse
+    fade-provided-whole: refuse

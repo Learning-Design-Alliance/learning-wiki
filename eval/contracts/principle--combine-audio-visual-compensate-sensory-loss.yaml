@@ -1,0 +1,501 @@
+# Contract view of principles/combine-audio-visual-compensate-sensory-loss.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--combine-audio-visual-compensate-sensory-loss
+view: principle/combine-audio-visual-compensate-sensory-loss
+role: principle
+revision: 6bdef6b4b27af327c04d23b2ecc121538b998a84
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  learner_population:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: For an adult learner, often an older one, whose hearing or eyesight has declined
+  sensory_channel:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - hearing
+    - vision
+    - both
+    - neither
+    source:
+      anchor: Fitting the design to a situation
+      quote: Which channel is unreliable, and how much. Hearing loss, low vision, both, or neither but a noisy room each calls
+        for a different visual or auditory half.
+  setting:
+    dimension: conditions
+    premise: context
+    field: setting
+    domain:
+    - classroom
+    - online-self-paced
+    - workplace-clinical
+    - mixed
+    source:
+      anchor: Fitting the design to a situation
+      quote: online-self-paced recordings
+  pacing:
+    dimension: conditions
+    premise: choice
+    field: setting
+    local: true
+    domain:
+    - system-paced
+    - learner-paced
+    source:
+      anchor: Conditional relationship
+      quote: Who controls the pace. The written-plus-spoken advantage appeared in system-paced material and not in learner-paced
+        material
+  picture_required:
+    dimension: design-variable
+    premise: context
+    field: treatment
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether learners also need to look at a picture, object or demonstration while words are spoken.
+  print_access:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - can-read
+    - cannot-read
+    source:
+      anchor: Conditional relationship
+      quote: Adding print helps a learner who can read it
+  listening_goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - true
+    - false
+    source:
+      anchor: Fitting the design to a situation
+      quote: Whether understanding speech without print is part of the goal.
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - conceptual-understanding
+    - skill-performance
+    - delayed-retention
+    source:
+      anchor: Conditional relationship
+      quote: the learner take in more of the new material (`immediate-performance`, `conceptual-understanding`) than speech
+        alone
+  support_stage:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - full-written-support
+    - key-word-support
+    - no-print
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'Weeks 1–2: full written support.'
+  reduction_criterion:
+    dimension: outcome
+    premise: choice
+    field: measure_alignment
+    local: true
+    domain:
+    - stated
+    - not-stated
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: 'When to reduce support: a learner who follows a short passage at normal speed, in the room''s usual noise, with
+        key words only, on two consecutive sessions moves to the next stage'
+constraints:
+  privacy-of-sensory-information:
+    kind: normative
+    require:
+      slot: print_access
+      in:
+      - can-read
+      - cannot-read
+    source:
+      anchor: Fitting the design to a situation
+      quote: The learner decides who knows; provide the supports to all, record needs only with the learner's agreement, and
+        let the learner choose the seat
+actions:
+  spoken-written-new-items:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - sensory_channel
+      - print_access
+      when: before
+      reactive: false
+      source:
+        anchor: Observation, state and explanation
+        quote: whether the learner responds to a spoken question, a written one, or both
+    guard:
+      all:
+      - slot: print_access
+        in:
+        - can-read
+      - slot: picture_required
+        in:
+        - false
+      - slot: outcome
+        in:
+        - immediate-performance
+        - conceptual-understanding
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Every new item spoken is also shown.
+    evidence:
+    - claim: spoken-written-beats-spoken-only-not-written-only
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - conceptual-understanding
+    - claim: captioning-second-language-videos-large-benefits
+      marker: +M
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: setting
+        in:
+        - online-self-paced
+    next_observation: whether the learner responds to a spoken question, a written one, or both
+  room-fixes:
+    status: untested
+    roles:
+    - instructional
+    observation:
+      reads:
+      - sensory_channel
+      when: before
+      reactive: false
+      source:
+        anchor: Observation, state and explanation
+        quote: how their responses change when the room is quieter or the print larger
+    guard:
+      all:
+      - slot: sensory_channel
+        in:
+        - hearing
+        - vision
+        - both
+      - slot: setting
+        in:
+        - classroom
+        - workplace-clinical
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Fix the room before teaching.
+    next_observation: Note the room conditions each session; try the afternoon with doors closed and blinds adjusted before
+      concluding anything about the learner.
+  key-words-with-picture:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    observation:
+      reads:
+      - picture_required
+      - sensory_channel
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: what they write down when asked to note new words
+    guard:
+      all:
+      - slot: picture_required
+        in:
+        - true
+      - slot: print_access
+        in:
+        - can-read
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: When the learner must also study a picture, show key words, not a full script.
+    evidence:
+    - claim: images-animation-eliminate-redundancy-benefit
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: picture_required
+        in:
+        - true
+    - claim: redundancy-hurts-learning
+      marker: ~S
+      anchor: Default design, while the relationship is untested
+      contrast: causal
+      scope:
+        slot: picture_required
+        in:
+        - true
+    next_observation: whether the learner can follow the explanation while looking at the picture
+  pace-and-replay-support:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: pacing
+        in:
+        - learner-paced
+      - slot: outcome
+        in:
+        - immediate-performance
+        - conceptual-understanding
+    source:
+      anchor: Fitting the design to a situation
+      quote: online-self-paced recordings | Give captions or a transcript the learner can switch on, plus pause and replay;
+        no need to force both channels at once
+    evidence:
+    - claim: system-paced-moderates-verbal-redundancy
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: pacing
+        in:
+        - learner-paced
+    - claim: modality-effect-moderated-by-pacing
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: pacing
+        in:
+        - learner-paced
+    next_observation: whether the learner pauses, replays or rereads to recover misperceived information
+  avoid-fast-listening-drills:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: learner_population
+        in:
+        - adult-workplace
+        - postsecondary
+      - slot: sensory_channel
+        in:
+        - hearing
+        - both
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: Do not depend on fast, listening-only practice.
+    evidence:
+    - claim: rote-drills-disadvantage-older-learners
+      marker: ~M
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: learner_population
+        in:
+        - adult-workplace
+        - postsecondary
+    next_observation: Give the same items with the written form in view and no time limit
+  captioned-listening-sequence:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    history_dependent: true
+    guard:
+      all:
+      - slot: listening_goal
+        in:
+        - true
+      - slot: setting
+        in:
+        - online-self-paced
+        - classroom
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: a first listening with no print, then the same passage with captions or script to check, then a third listening
+        without
+    evidence:
+    - claim: bimodal-captioned-input-improves-segmentation
+      marker: +W
+      anchor: Default design, while the relationship is untested
+      contrast: descriptive
+      scope:
+        slot: listening_goal
+        in:
+        - true
+    next_observation: whether the learner follows a short passage at normal speed without print
+exits:
+  continue:
+    kind: continue
+    asserts_criterion: false
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local support-reduction criterion, not a claim that sensory access or listening mastery has been established.
+    records:
+    - reduction_criterion: stated
+      support_stage: key-word-support
+      listening_goal: true
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: a learner who follows a short passage at normal speed, in the room's usual noise, with key words only, on two
+        consecutive sessions moves to the next stage
+  - kind: advance-with-gap
+    source:
+      anchor: Default design, while the relationship is untested
+      quote: one who misses much of it stays
+  note: The page gives a support-reduction condition but does not give a general limit for repeating checks or maintaining
+    support.
+diagnoses:
+- observation: Does not answer, or answers a different question, when asked aloud
+  rivals:
+  - did not hear the question
+  - heard it but did not understand the language
+  - understood but does not know
+  discriminating: Ask the same question in writing, then aloud in a quiet moment face to face; if the written answer is right,
+    the problem is hearing or listening, not knowledge.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask the same question in writing, then aloud in a quiet moment face to face; if the written answer is right, the
+      problem is hearing or listening, not knowledge.
+- observation: Slower than younger classmates on oral drills
+  rivals:
+  - hearing or speed of response, not learning ability
+  - drills that rely on short-term memory
+  - low learning ability
+  discriminating: Give the same items with the written form in view and no time limit; healthy older adults are reported not
+    to lose learning ability
+  source:
+    anchor: Observation, state and explanation
+    quote: Give the same items with the written form in view and no time limit; healthy older adults are reported not to lose
+      learning ability
+- observation: Follows well in the morning session, poorly in the afternoon
+  rivals:
+  - room noise or light changes
+  - fatigue from listening effort
+  discriminating: Note the room conditions each session; try the afternoon with doors closed and blinds adjusted before concluding
+    anything about the learner.
+  source:
+    anchor: Observation, state and explanation
+    quote: Note the room conditions each session; try the afternoon with doors closed and blinds adjusted before concluding
+      anything about the learner.
+gaps:
+- No claim in the wiki tests this relationship with older learners or with learners who have a hearing or vision loss.
+- Nothing here establishes a print size, a segment length or a criterion for reducing support.
+- None measures delayed retention, and none includes learners selected for age-related sensory loss.
+- No stop rule or general dose is given for repeating checks or maintaining support.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: adult-workplace learners with hearing difficulty in a noisy setting, readable print, no picture,
+    a content goal, and immediate conceptual understanding.'
+  values:
+    learner_population: adult-workplace
+    sensory_channel: hearing
+    setting: workplace-clinical
+    pacing: system-paced
+    picture_required: false
+    print_access: can-read
+    listening_goal: false
+    outcome: conceptual-understanding
+    support_stage: full-written-support
+    reduction_criterion: not-stated
+  expect:
+    spoken-written-new-items: evidence-supported-in-scope
+    room-fixes: untested-default
+    key-words-with-picture: excluded
+    pace-and-replay-support: excluded
+    avoid-fast-listening-drills: evidence-supported-in-scope
+    captioned-listening-sequence: excluded
+- id: picture-listening-brief
+  label: 'Invented opposing test brief: a postsecondary learner needs to listen without print while viewing a diagram, can
+    read, and receives learner-paced material.'
+  values:
+    learner_population: postsecondary
+    sensory_channel: hearing
+    setting: online-self-paced
+    pacing: learner-paced
+    picture_required: true
+    print_access: can-read
+    listening_goal: true
+    outcome: conceptual-understanding
+    support_stage: key-word-support
+    reduction_criterion: stated
+  expect:
+    spoken-written-new-items: excluded
+    room-fixes: excluded
+    key-words-with-picture: evidence-supported-in-scope
+    pace-and-replay-support: evidence-supported-in-scope
+    avoid-fast-listening-drills: evidence-supported-in-scope
+    captioned-listening-sequence: extrapolated
+- id: withheld-brief
+  label: Invented test brief withholding the learner population, sensory channel, setting, pacing, picture requirement, print
+    access, goal and outcome.
+  values: {}
+  expect:
+    spoken-written-new-items: elicit
+    room-fixes: elicit
+    key-words-with-picture: elicit
+    pace-and-replay-support: elicit
+    avoid-fast-listening-drills: elicit
+    captioned-listening-sequence: elicit
+criterion:
+  match:
+  - listening_goal
+  - support_stage
+  - reduction_criterion
+  source:
+    anchor: Objective and learner-valued goal
+    quote: Record both the objective and the goal; agreement and divergence are both observations that change the plan.

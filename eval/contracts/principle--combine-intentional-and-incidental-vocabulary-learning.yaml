@@ -1,0 +1,420 @@
+# Contract view of principles/combine-intentional-and-incidental-vocabulary-learning.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--combine-intentional-and-incidental-vocabulary-learning
+view: principle/combine-intentional-and-incidental-vocabulary-learning
+role: principle
+revision: ed6ce7661349d2fdb603d648ad4b8a376d6cc271
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-22'
+  tool: scripts/draft_contracts.py
+slots:
+  coverage:
+    dimension: learner-state
+    premise: observation
+    field: learner_start
+    local: true
+    domain:
+    - below-95-percent
+    - at-or-above-95-percent
+    source:
+      anchor: Default design
+      quote: 'If fewer than about 95 of 100 are known, do not rely on inference from context: teach or gloss more.'
+  input_volume:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - low
+    - substantial
+    source:
+      anchor: Fitting the design to a situation
+      quote: A course with an hour of reading a week can rely on input more than one with ten minutes
+  knowledge_type:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    source:
+      anchor: Conditional relationship
+      quote: The capability is word knowledge (`verbal-association` for form and meaning)
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - immediate-performance
+    - delayed-retention
+    source:
+      anchor: Conditional relationship
+      quote: the outcomes are `immediate-performance` on taught and met words and `delayed-retention`
+  population_band:
+    dimension: learner-state
+    premise: context
+    field: population_band
+    domain:
+    - pre-k-12
+    - postsecondary
+    - adult-workplace
+    - mixed
+    source:
+      anchor: Conditional relationship
+      quote: The evidence here is mostly from second-language learners at university; carrying it to children or to adults
+        learning the terms of a job is an extrapolation.
+  expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - advanced
+    source:
+      anchor: Fitting the design to a situation
+      quote: Learners are `novice` in the language (beginners, below about the first thousand words)
+  productive_use:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    local: true
+    domain:
+    - required
+    - not-required
+    source:
+      anchor: Fitting the design to a situation
+      quote: The goal is productive use (speaking, writing), not only reading
+  review_schedule:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - spaced
+    - none
+    source:
+      anchor: Default design
+      quote: Bring met and taught words back on a spaced schedule.
+actions:
+  check-coverage-before-mode:
+    status: evidence-supported
+    roles:
+    - informational
+    - evidential
+    observation:
+      reads:
+      - coverage
+      when: before
+      reactive: true
+      source:
+        anchor: Default design
+        quote: Take a 100-word sample of the next text the learner will read or hear and have the learner mark the words they
+          do not know
+    guard:
+      slot: knowledge_type
+      in:
+      - verbal-association
+    source:
+      anchor: Default design
+      quote: Check coverage before choosing the mode.
+    evidence:
+    - claim: vocabulary-coverage-thresholds-for-inference
+      marker: +M
+      anchor: Default design
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - delayed-retention
+    next_observation: Count unknown words in the next 100-word sample.
+  lead-with-deliberate-study:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: coverage
+      in:
+      - below-95-percent
+    source:
+      anchor: Default design
+      quote: While coverage is low, lead with deliberate study of the most frequent words.
+    next_observation: Check coverage on a 100-word sample before the next text.
+  combine-preteach-and-input:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: coverage
+        in:
+        - below-95-percent
+        - at-or-above-95-percent
+      - slot: input_volume
+        in:
+        - substantial
+    source:
+      anchor: Default design
+      quote: Pre-teach a few key words, then read or listen for meaning.
+    evidence:
+    - claim: pairing-contextual-encounters-with-explicit-instruction-produces-stronger-vocabulary-outcomes-than-either-alone
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - immediate-performance
+        - delayed-retention
+    - claim: combined-intentional-incidental-greater-gains
+      marker: +M
+      anchor: Default design
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    next_observation: Record recall of taught and met words at the stated horizon.
+  gloss-and-recur:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: coverage
+        in:
+        - below-95-percent
+        - at-or-above-95-percent
+      - slot: outcome
+        in:
+        - delayed-retention
+    source:
+      anchor: Default design
+      quote: Gloss the other unknown words in the margin; leave a few for the dictionary.
+    evidence:
+    - claim: marginal-glosses-dictionary-recurrence-improve-incidental-learning
+      marker: +M
+      anchor: Default design
+      contrast: descriptive
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    - claim: vocabulary-knowledge-grows-incrementally-with-repeated-encounters-in-varied-contexts
+      marker: +M
+      anchor: Default design
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    next_observation: Record gloss use, dictionary lookups and the number of target-word encounters.
+  after-input-production:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: productive_use
+      in:
+      - required
+    source:
+      anchor: Default design
+      quote: After the input, turn met words into studied words.
+    next_observation: Ask for a sentence of the learner's own or a short spoken answer.
+  spaced-review:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: review_schedule
+        in:
+        - spaced
+      - slot: outcome
+        in:
+        - delayed-retention
+    source:
+      anchor: Default design
+      quote: Bring met and taught words back on a spaced schedule.
+    evidence:
+    - claim: incidental-vocabulary-retention-problems
+      marker: ~M
+      anchor: Default design
+      contrast: descriptive
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    - claim: spaced-repetition-supplement-triples-vocabulary-retention
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: population_band
+        in:
+        - postsecondary
+    next_observation: Recall each kept word after about 1, 3, 7 and 14 days.
+  shift-balance-by-coverage:
+    status: untested
+    roles:
+    - instructional
+    history_dependent: true
+    guard:
+      all:
+      - slot: coverage
+        in:
+        - at-or-above-95-percent
+      - slot: outcome
+        in:
+        - delayed-retention
+    source:
+      anchor: Default design
+      quote: Shift the balance across the course, and move on by coverage and recall.
+    next_observation: Take another 100-word coverage sample and check recall of most reviewed words at the two-week review.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: Recall at the stated horizon and use in the specified task. This is a local criterion, not a general vocabulary
+      certificate.
+    records:
+    - outcome: delayed-retention
+      coverage: at-or-above-95-percent
+  continue:
+    kind: continue
+    asserts_criterion: false
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+  alternate_route:
+    kind: alternate_route
+    asserts_criterion: false
+loop:
+  nontermination_possible: true
+  note: The page describes a course arc and repeated reviews but does not state a general stop rule for the loop.
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design
+      quote: Move a learner to the next text level when a 100-word sample of it shows about 95% known and they recall the
+        meaning of most reviewed words (say four in five) at the two-week review.
+  - kind: advance-with-gap
+    source:
+      anchor: Default design
+      quote: Move a learner to the next text level
+  - kind: budget-or-consent
+    source:
+      anchor: Fitting the design to a situation
+      quote: A single session only, or a fixed short time budget (for example 30 minutes)
+diagnoses:
+- observation: Understands the text but cannot give the meaning of new words in it afterwards
+  rivals:
+  - read for gist and skipped the words
+  - context let them understand without resolving the word
+  - glosses unused
+  discriminating: Ask for the meaning of three words in their sentence before and after pointing to the gloss; record gloss
+    use.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for the meaning of three words in their sentence before and after pointing to the gloss; record gloss use.
+- observation: Infers wrong meanings from context
+  rivals:
+  - too few known words around the target (low coverage)
+  - misleading context
+  - carried a first-language meaning
+  discriminating: Count unknown words in the sentence and the paragraph; give a text at higher coverage with the same word
+    and compare.
+  source:
+    anchor: Observation, state and explanation
+    quote: Count unknown words in the sentence and the paragraph; give a text at higher coverage with the same word and compare.
+- observation: Recalls taught words in review but does not use them
+  rivals:
+  - recognition without production
+  - no task that needed the word
+  - the word met only in lists
+  discriminating: Give a speaking or writing task that needs the word, with and without a sentence frame.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a speaking or writing task that needs the word, with and without a sentence frame.
+- observation: Gains at the end of the unit, lost at two weeks
+  rivals:
+  - too few encounters
+  - no spaced review
+  - words met only in one passage
+  discriminating: Check how many times each word recurred in the input and in review between the tests.
+  source:
+    anchor: Observation, state and explanation
+    quote: Check how many times each word recurred in the input and in review between the tests.
+gaps:
+- No claim in the wiki tests the order of the two modes, the ratio between them, the coverage at which to shift, or how many
+  encounters a word needs.
+- The ratios and criteria are untested proposals.
+- The minutes are untested proposals.
+- The default of at least five or six encounters across a week is an untested proposal.
+- The page does not state a general stop rule for repeated course cycles.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: a postsecondary second-language learner below 95% coverage, with substantial input, delayed
+    retention as the outcome, productive use required and spaced review selected.'
+  values:
+    coverage: below-95-percent
+    input_volume: substantial
+    knowledge_type: verbal-association
+    outcome: delayed-retention
+    population_band: postsecondary
+    expertise: novice
+    productive_use: required
+    review_schedule: spaced
+  expect:
+    check-coverage-before-mode: evidence-supported-in-scope
+    lead-with-deliberate-study: untested-default
+    combine-preteach-and-input: evidence-supported-in-scope
+    gloss-and-recur: evidence-supported-in-scope
+    after-input-production: untested-default
+    spaced-review: evidence-supported-in-scope
+    shift-balance-by-coverage: excluded
+- id: high-coverage-opposing-brief
+  label: 'Invented opposing test brief: an advanced learner already at or above 95% coverage, with substantial input and immediate
+    performance as the outcome.'
+  values:
+    coverage: at-or-above-95-percent
+    input_volume: substantial
+    knowledge_type: verbal-association
+    outcome: immediate-performance
+    population_band: postsecondary
+    expertise: advanced
+    productive_use: not-required
+    review_schedule: none
+  expect:
+    check-coverage-before-mode: evidence-supported-in-scope
+    lead-with-deliberate-study: excluded
+    combine-preteach-and-input: evidence-supported-in-scope
+    gloss-and-recur: excluded
+    after-input-production: excluded
+    spaced-review: excluded
+    shift-balance-by-coverage: excluded
+- id: withheld-brief
+  label: Invented test brief withholding coverage, input volume, outcome, population, learner expertise, productive-use goal
+    and review schedule.
+  values: {}
+  expect:
+    check-coverage-before-mode: elicit
+    lead-with-deliberate-study: elicit
+    combine-preteach-and-input: elicit
+    gloss-and-recur: elicit
+    after-input-production: elicit
+    spaced-review: elicit
+    shift-balance-by-coverage: elicit

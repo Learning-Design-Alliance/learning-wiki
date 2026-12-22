@@ -1,0 +1,485 @@
+# Contract view of principles/dual-coding.md (issue #715). A read-only projection, not a source of truth: the page is
+# canonical. Drafted by a model from the page and kept only because it passed scripts/contract_view.py's
+# checks against the live page and the fixture tests, and a second model found each item faithful to
+# its quotation; no person has read it. `local: true` marks local
+# decision parameters this projection names. Briefs are invented test cases, not learners or evidence.
+contract: principle--dual-coding
+view: principle/dual-coding
+role: principle
+revision: 8e27d899bec84ae3e2efeee73be4d4c2108077c6
+review:
+  status: unreviewed
+  by: null
+  at: null
+  note: Drafted by a model from the page and checked mechanically against it; no person has read it.
+drafted_by:
+  model: openai/gpt-5.6-luna
+  checked_by: google/gemini-3.7-flash
+  at: '2026-12-19'
+  tool: scripts/draft_contracts.py
+slots:
+  visual_structure:
+    dimension: goal
+    premise: context
+    field: knowledge_type
+    local: true
+    domain:
+    - present
+    - absent
+    source:
+      anchor: Conditional relationship
+      quote: Some ideas have a structure that a picture can show directly
+  learner_expertise:
+    dimension: learner-state
+    premise: context
+    field: expertise
+    domain:
+    - novice
+    - intermediate
+    - advanced
+    - mixed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: For a learner who cannot yet describe that structure from words alone (a `novice` on this content)
+  goal:
+    dimension: goal
+    premise: choice
+    field: knowledge_type
+    domain:
+    - verbal-association
+    - concept
+    - procedure
+    - principle
+    - complex-skill
+    - '?'
+    source:
+      anchor: Objective and learner-valued goal
+      quote: The designer's objective is usually that the learner can explain, predict or use the structure the visual shows
+  outcome:
+    dimension: outcome
+    premise: choice
+    field: outcome
+    domain:
+    - conceptual-understanding
+    - immediate-performance
+    - delayed-retention
+    - near-transfer
+    - far-transfer
+    source:
+      anchor: Conditional relationship
+      quote: improve comprehension and recall (`conceptual-understanding`, `immediate-performance`)
+  outcome_timing:
+    dimension: outcome
+    premise: choice
+    field: timing
+    domain:
+    - immediate
+    - delayed
+    - '?'
+    source:
+      anchor: Conditional relationship
+      quote: Whether gains last (`delayed-retention`) is a separate claim that the evidence here barely touches.
+  construction_time:
+    dimension: conditions
+    premise: context
+    field: duration
+    local: true
+    domain:
+    - sufficient
+    - limited
+    source:
+      anchor: Fitting the design to a situation
+      quote: Time, and who checks learner-made visuals.
+  visual_checker:
+    dimension: design-variable
+    premise: constraint
+    field: treatment
+    local: true
+    domain:
+    - available
+    - unavailable
+    source:
+      anchor: Fitting the design to a situation
+      quote: a wrong diagram studied as right does harm
+  visual_source:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - supplied
+    - learner-made
+    - both
+    source:
+      anchor: Conditional relationship
+      quote: The visual can be supplied with the text (a diagram, map, flow chart or labelled picture), or produced by the
+        learner (a drawing, a concept map, a completed organizer).
+  drawing_support:
+    dimension: design-variable
+    premise: choice
+    field: treatment
+    local: true
+    domain:
+    - none
+    - partial
+    - global
+    source:
+      anchor: Default design
+      quote: give a partly completed diagram or map (key nodes given, links to label) only to a learner who cannot start,
+        or where time is short, and treat it as a time saver, not a learning aid
+entry:
+  all:
+  - slot: visual_structure
+    in:
+    - present
+  - slot: outcome
+    in:
+    - conceptual-understanding
+    - immediate-performance
+    - near-transfer
+    - far-transfer
+    - delayed-retention
+constraints:
+  relevant_visual:
+    kind: normative
+    require:
+      slot: visual_structure
+      in:
+      - present
+    source:
+      anchor: Default design
+      quote: Remove images that are there only to look good.
+  checked_learner_visual:
+    kind: normative
+    require:
+      slot: visual_checker
+      in:
+      - available
+    source:
+      anchor: Default design
+      quote: Check each learner-made visual against a correct one.
+actions:
+  supply-relevant-labelled-visual:
+    status: evidence-supported
+    roles:
+    - instructional
+    - informational
+    - evidential
+    guard:
+      all:
+      - slot: visual_structure
+        in:
+        - present
+      - slot: learner_expertise
+        in:
+        - novice
+        - mixed
+        - intermediate
+    source:
+      anchor: Default design
+      quote: Supply one relevant visual for each key idea, labelled in the words of the text.
+    evidence:
+    - claim: dual-coding-improves-learning
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+        - immediate-performance
+    - claim: graphic-organizers-support-novice-comprehension
+      marker: ~M
+      anchor: Fitting the design to a situation
+      contrast: descriptive
+      scope:
+        slot: learner_expertise
+        in:
+        - novice
+        - intermediate
+    next_observation: Ask the learner to point to the part of the diagram this sentence names and say in words what the arrow
+      shows.
+  direct-to-redraw-for-advanced:
+    status: untested
+    roles:
+    - instructional
+    guard:
+      slot: learner_expertise
+      in:
+      - advanced
+    source:
+      anchor: Default design
+      quote: if learners already have the model (`advanced`), drop the supplied visuals and go straight to a redraw-from-memory
+        check
+    next_observation: Ask for a redraw from memory and record whether every key relation is present.
+  learner-makes-visual:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - visual_source
+      - drawing_support
+      - construction_time
+      when: during
+      reactive: true
+      source:
+        anchor: Observation, state and explanation
+        quote: which visual they had or made, how long it took, what support they had
+    history_dependent: true
+    guard:
+      all:
+      - slot: visual_structure
+        in:
+        - present
+      - slot: construction_time
+        in:
+        - sufficient
+      - slot: visual_checker
+        in:
+        - available
+      - slot: learner_expertise
+        in:
+        - novice
+        - intermediate
+        - advanced
+        - mixed
+    source:
+      anchor: Default design
+      quote: Then have learners make the visual themselves, with a clear instruction and little added support.
+    evidence:
+    - claim: drawing-improves-learning
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - conceptual-understanding
+        - near-transfer
+        - far-transfer
+    - claim: drawing-outperforms-control-transfer
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - near-transfer
+        - far-transfer
+    - claim: concept-mapping-improves-learning
+      marker: +M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: goal
+        in:
+        - concept
+        - principle
+    next_observation: Compare the learner's drawing or map with a model, mark what is missing or wrong, and fix it.
+  keep-supplied-and-use-recall:
+    status: evidence-supported
+    roles:
+    - instructional
+    - evidential
+    observation:
+      reads:
+      - visual_source
+      - outcome_timing
+      when: after
+      reactive: true
+      source:
+        anchor: Default design
+        quote: Once a learner has seen or made the visual, have them redraw it or explain it from memory, without the text,
+          then check.
+    guard:
+      any:
+      - slot: construction_time
+        in:
+        - limited
+      - slot: outcome
+        in:
+        - delayed-retention
+      - slot: visual_source
+        in:
+        - supplied
+    source:
+      anchor: Fitting the design to a situation
+      quote: Keep the supplied visual; replace building a map while viewing with redrawing or explaining it from memory
+    evidence:
+    - claim: concept-mapping-improves-learning
+      marker: ~M
+      anchor: Default design
+      contrast: causal
+      scope:
+        slot: outcome
+        in:
+        - delayed-retention
+    next_observation: Give a redraw-from-memory task at the delay, and record all practice in between.
+  check-relation-task:
+    status: untested
+    roles:
+    - instructional
+    - evidential
+    guard:
+      all:
+      - slot: visual_structure
+        in:
+        - present
+      - slot: outcome
+        in:
+        - near-transfer
+        - far-transfer
+        - conceptual-understanding
+    source:
+      anchor: Default design
+      quote: Judge it on a task that needs the relation.
+    next_observation: Use open-ended or mixed items that ask the learner to explain, predict or sketch.
+exits:
+  met_local_criterion:
+    kind: met_local_criterion
+    asserts_criterion: true
+    note: A local redraw criterion, not a mastery claim.
+    records:
+    - visual_structure: present
+      outcome_timing: delayed
+  advance_with_gap:
+    kind: continue
+    asserts_criterion: false
+    note: The page does not state an alternative advance rule when the learner cannot redraw it.
+  no_visual_route:
+    kind: alternate_route
+    asserts_criterion: false
+    note: If the content has no visual structure, the page says to skip the visual.
+  unresolved:
+    kind: unknown
+    asserts_criterion: false
+loop:
+  budget_slot: construction_time
+  stops:
+  - kind: sufficient-evidence
+    source:
+      anchor: Default design
+      quote: A learner moves on when they can draw the visual from memory with every key relation correct and explain each
+        link in words, on two separate days.
+  - kind: advance-with-gap
+    source:
+      anchor: What would revise this model?
+      quote: The present evidence establishes no number of visuals per lesson, no length of drawing activity and no criterion
+        for moving from supplied to learner-made visuals.
+  note: The page gives a local redraw criterion but does not state a general dose or stop rule for the full sequence.
+diagnoses:
+- observation: Labels the supplied diagram correctly but cannot explain the process in words
+  rivals:
+  - The labels were matched by position, not understood
+  - The diagram shows parts but not the relation
+  - The test asks for words the learner lacks
+  discriminating: Ask what happens when one part changes, with the diagram present and then removed; allow an answer by drawing
+    or pointing.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask what happens when one part changes, with the diagram present and then removed; allow an answer by drawing or
+      pointing.
+- observation: Learner-made drawing is detailed but leaves out the key relation
+  rivals:
+  - Effort went to appearance
+  - The learner does not see which relation matters
+  - The instruction asked for a picture, not a model
+  discriminating: Ask for a second drawing limited to five labelled parts and the arrows between them; compare with a model
+    and ask what is missing.
+  source:
+    anchor: Observation, state and explanation
+    quote: Ask for a second drawing limited to five labelled parts and the arrows between them; compare with a model and ask
+      what is missing.
+- observation: Does well with the visual in view, poorly a week later
+  rivals:
+  - The visual carried the structure and was not learned
+  - Little recall practice
+  - Interference from later material
+  discriminating: Give a redraw-from-memory task at the delay, and record all practice in between.
+  source:
+    anchor: Observation, state and explanation
+    quote: Give a redraw-from-memory task at the delay, and record all practice in between.
+gaps:
+- No claim in the wiki tests the sequence below, the dose, or the move from a supplied visual to a learner-made one.
+- The present evidence establishes no number of visuals per lesson, no length of drawing activity and no criterion for moving
+  from supplied to learner-made visuals.
+- Whether gains last (`delayed-retention`) is a separate claim that the evidence here barely touches.
+- The page gives no general threshold for deciding when a visual has enough relevant structure.
+briefs:
+- id: full-brief
+  label: 'Invented test brief: novice learners studying a concept with a present visual structure, sufficient construction
+    time, an available checker, and an immediate-understanding outcome.'
+  values:
+    visual_structure: present
+    learner_expertise: novice
+    goal: concept
+    outcome: conceptual-understanding
+    outcome_timing: immediate
+    construction_time: sufficient
+    visual_checker: available
+    visual_source: both
+    drawing_support: none
+  expect:
+    supply-relevant-labelled-visual: evidence-supported-in-scope
+    direct-to-redraw-for-advanced: excluded
+    learner-makes-visual: extrapolated
+    keep-supplied-and-use-recall: excluded
+    check-relation-task: untested-default
+- id: no-visual-structure-brief
+  label: 'Invented opposing test brief: learners study a list-like verbal topic with no visual structure.'
+  values:
+    visual_structure: absent
+    learner_expertise: novice
+    goal: verbal-association
+    outcome: immediate-performance
+    outcome_timing: immediate
+    construction_time: limited
+    visual_checker: unavailable
+    visual_source: supplied
+    drawing_support: none
+  expect:
+    supply-relevant-labelled-visual: refuse
+    direct-to-redraw-for-advanced: refuse
+    learner-makes-visual: refuse
+    keep-supplied-and-use-recall: refuse
+    check-relation-task: refuse
+- id: advanced-brief
+  label: 'Invented test brief: advanced learners already have the model and can redraw the relevant structure.'
+  values:
+    visual_structure: present
+    learner_expertise: advanced
+    goal: concept
+    outcome: conceptual-understanding
+    outcome_timing: immediate
+    construction_time: sufficient
+    visual_checker: available
+    visual_source: learner-made
+    drawing_support: none
+  expect:
+    supply-relevant-labelled-visual: excluded
+    direct-to-redraw-for-advanced: untested-default
+    learner-makes-visual: extrapolated
+    keep-supplied-and-use-recall: excluded
+    check-relation-task: untested-default
+- id: withheld-brief
+  label: Invented test brief withholding the visual structure, learner expertise, goal, outcome, time, checker and visual
+    source.
+  values: {}
+  expect:
+    supply-relevant-labelled-visual: elicit
+    direct-to-redraw-for-advanced: elicit
+    learner-makes-visual: elicit
+    keep-supplied-and-use-recall: elicit
+    check-relation-task: elicit
+criterion:
+  match:
+  - visual_structure
+  - outcome
+  - outcome_timing
+  source:
+    anchor: Default design
+    quote: A learner moves on when they can draw the visual from memory with every key relation correct and explain each link
+      in words, on two separate days.

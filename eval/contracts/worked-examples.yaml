@@ -12,53 +12,73 @@ review: {status: unreviewed, by: null, at: null, note: "Drafted by an agent from
 slots:
   first_response:
     dimension: learner-state
+    premise: observation
     field: learner_start
     local: true
     domain: [not-started, weak-reasoning, aid-dependent, routine-correct-explained, fluent-weak-integration, low-participation]
     source: {anchor: "Sequence and conditional policy", quote: "Ask for a first decision and justification without showing the worked answer."}
   task_structure:
     dimension: goal
+    premise: context
     field: knowledge_type
     local: true
     domain: [structured, open-ended]
     source: {anchor: "Elements and limits", quote: "This pattern is scoped to selecting solution support for structured tasks."}
   example_checked:
     dimension: design-variable
+    premise: constraint
     field: treatment
     local: true
     domain: [checked, unchecked]
     source: {anchor: "Inputs: establish the design brief", quote: "Check the solution and scoring key for correctness and alignment first."}
   aids_defined:
     dimension: design-variable
+    premise: choice
     field: treatment
     local: true
     domain: [defined, undefined]
     source: {anchor: "Inputs: establish the design brief", quote: "identify what must be independent and which aids are permitted"}
   expertise:
     dimension: learner-state
+    premise: context
     field: expertise
     domain: [novice, intermediate, advanced, mixed]
     source: {state: not-elicited, note: "The page asks for a first response, not a label; expertise is used only to read the scope a claim reports."}
   timing:
     dimension: outcome
+    premise: choice
     field: timing
     domain: [immediate, delayed]
     source: {anchor: "Inputs: establish the design brief", quote: "immediate/delayed horizon"}
   duration:
     dimension: conditions
+    premise: choice
     field: duration
     domain: [single-session, days-weeks, term-plus]
     source: {anchor: "Fitting the design to a situation", quote: "A unit of several lessons"}
   valued_goal:
     dimension: valued-goal
+    premise: choice
     field: valued_goal
     local: true
     domain: [stated, not-elicited]
     source: {anchor: "Inputs: establish the design brief", quote: "Ask what the learner wants and why."}
 
 actions:
+  elicit-first-attempt:
+    status: untested
+    roles: [informational, instructional]
+    guard: {slot: task_structure, in: [structured]}
+    source: {anchor: "Sequence and conditional policy", quote: "Ask for a first decision and justification without showing the worked answer."}
+    observation:
+      reads: [first_response]
+      when: before
+      reactive: true
+      source: {anchor: "Sequence and conditional policy", quote: "Avoid turning a diagnostic attempt into a long unguided treatment. Record its learning exposure."}
+    next_observation: "Ask which relation licenses a step or how a relevant condition would change it."
   full-example-then-problem:
     status: evidence-supported
+    roles: [instructional]
     guard:
       all:
         - {slot: task_structure, in: [structured]}
@@ -79,6 +99,7 @@ actions:
     next_observation: "Ask which relation licenses a step or how a relevant condition would change it."
   fade-steps-across-unit:
     status: evidence-supported
+    roles: [instructional]
     guard:
       all:
         - {slot: duration, in: [days-weeks, term-plus]}
@@ -94,6 +115,7 @@ actions:
     next_observation: "Reobserve on a new representative task under the agreed aids, rubric and horizon."
   independent-work-or-targeted-help:
     status: untested
+    roles: [instructional]
     guard: {slot: first_response, in: [routine-correct-explained]}
     source: {anchor: "Sequence and conditional policy", quote: "If varied independent performance is already available, consider independent work or targeted help"}
     evidence:
@@ -105,11 +127,13 @@ actions:
     next_observation: "Change a relevant condition as well as surface details; ask what changes and why."
   model-relation-and-reattempt:
     status: untested
+    roles: [instructional]
     guard: {slot: first_response, in: [not-started]}
     source: {anchor: "Sequence and conditional policy", quote: "If reasoning remains weak, model the relevant relation and invite another attempt."}
     next_observation: "Compare first-step reasoning in matched familiar and changed representations"
   negotiate-purpose-or-conditions:
     status: untested
+    roles: [instructional, informational]
     guard: {slot: first_response, in: [low-participation]}
     source: {anchor: "Sequence and conditional policy", quote: "Negotiate purpose or conditions when warranted."}
     next_observation: "Ask about purpose and barriers; compare accuracy/reasoning under accessible, meaningful conditions."
