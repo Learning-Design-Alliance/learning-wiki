@@ -25,10 +25,13 @@ import os
 from html import escape as html_escape
 import posixpath
 import re
+import sys
 from pathlib import Path
 from urllib.parse import quote, urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+import lda_bar  # noqa: E402
 LONGTAIL_ALWAYS = ("claims", "strategies", "products", "research-methods", "designs")
 LONGTAIL_UNLESS_CANONICAL = ("elements", "theories")
 LONGTAIL_FOLDERS = LONGTAIL_ALWAYS + LONGTAIL_UNLESS_CANONICAL
@@ -293,28 +296,28 @@ HEADER_SEARCH = ('<form class="lt-header-search" action="{rel}search/" role="sea
                  '></form>')
 
 
-# The header's links to the other LDA sites and to the source, shared by both tiers: here on the
-# curated pages, and from lt-nav.js on the long tail (scripts/build_longtail.py). They match the
-# header of reports.learningdesignalliance.org and sim.learningdesignalliance.org.
-LDA_HOME = "https://www.learningdesignalliance.org"
-WIKI_NAME = "Learning Design Wiki"
-HEADER_LINKS = (("Reports", "https://reports.learningdesignalliance.org"),
-                ("Simulator", "https://sim.learningdesignalliance.org"),
-                ("GitHub", "https://github.com/Learning-Design-Alliance/learning-wiki"))
-HEADER_NAV = ('<nav class="lda-out" aria-label="Learning Design Alliance sites and source">'
-              + "".join(f'<a href="{url}">{name} <span aria-hidden="true">\u2197</span></a>' for name, url in HEADER_LINKS)
-              + "</nav>")
-_SOURCE = re.compile(r'<div class="md-header__source">.*?</div>\s*(?=</nav>)', re.S)
-_DRAWER = '<label class="md-header__button md-icon" for="__drawer">'
+# The header and footer shared with the reports and simulator sites (scripts/lda_bar.py), on both tiers: here on the
+# curated pages, and from the shared scripts on the long tail (scripts/build_longtail.py).
+LAZULI = '<a href="https://lazuli.design">Lazuli</a>'  # in the footer bar
+MENU_ICON = ('<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">'
+             '<path d="M3 6.5h18M3 12h18M3 17.5h18"/></svg>')
+_HEADER = re.compile(r'<header class="md-header.*?</header>', re.S)
+_PALETTE = re.compile(r'<form class="md-header__option" data-md-component="palette">.*?</form>\s*<script>.*?</script>', re.S)
 
 
 def _header(output: str, rel: str) -> str:
-    """Material's header with the wiki's name beside the mark, a search box (the theme's own went
-    with its lunr search) and HEADER_LINKS in place of the theme's repository icon."""
-    if output.count(_DRAWER) != 1 or not _SOURCE.search(output):
+    """The LDA header in place of Material's. Material's script still finds what it needs: the header component, the
+    drawer's label and, hidden, its palette form, which the header's theme button works (branding/lda-bar.js)."""
+    old = _HEADER.search(output)
+    palette = old and _PALETTE.search(old[0])
+    if not palette or output.count("</body>") != 1:
         raise ValueError("two_tier: the theme's header has changed; update _header()")
-    output = output.replace(_DRAWER, f'<a class="lda-home" href="{rel or "./"}">{WIKI_NAME}</a>{_DRAWER}')
-    return _SOURCE.sub(lambda _: HEADER_SEARCH.format(rel=rel) + HEADER_NAV, output, count=1)
+    home = rel or "./"
+    new = lda_bar.header("wiki", home, attrs=' data-md-component="header"', search=HEADER_SEARCH.format(rel=rel),
+                         lead=f'<label class="lda-menu" for="__drawer" aria-label="Menu" title="Menu">{MENU_ICON}</label>')
+    output = output[:old.start()] + new + f"<div hidden>{palette[0]}</div>" + output[old.end():]
+    output = output.replace("</head>", f'<script src="{home}branding/lda-bar.js" data-palette="{home}"></script></head>', 1)
+    return output.replace("</body>", lda_bar.footer("wiki", home, LAZULI) + "</body>")
 
 
 def on_post_page(output, page, config):

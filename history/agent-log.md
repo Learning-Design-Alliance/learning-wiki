@@ -5,12 +5,18 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
-## 2026-12-23 · Site header links to GitHub, the reports and the simulator
+## 2026-12-23 · One header and footer across the wiki, the reports and the simulator
 
-- Every page's header names the wiki and links to Reports, Simulator and GitHub in words, matching the reports and simulator
-  sites (maintainer: the GitHub link was "kind of hidden"; claim and strategy pages had none). The mark now goes to
-  learningdesignalliance.org and the name beside it to the wiki's home. The links are defined once, in `docs_hooks/two_tier.py`
-  (`HEADER_LINKS`); long-tail pages get them from `lt-nav.js`, so the 137,000 pages carry no extra bytes. The footer gains Simulator.
+- **The three sites share three files, byte for byte** (`scripts/lda_bar.py`, `branding/lda-bar.css`, `branding/lda-bar.js` here):
+  the mark and the site's name, then Reports, Simulator and Wiki, a GitHub icon and one theme button (system, light, dark), and the same footer bar
+  (maintainer: the sites should be "in alignment", with different treatments of the brand's colours "so they don't all feel like
+  the same page"). The wiki is lapis on lavender. Change them in all three repositories together.
+- Curated pages get the header in place of Material's (`docs_hooks/two_tier.py`, `_header`); long-tail pages, which had no
+  GitHub link or theme switch, get it from one cached script. The wiki now follows the reader's system unless they choose; a
+  reader who had chosen dark keeps it. The footer bar links Lazuli.
+- **A PR preview had stopped two deploys of main**: a preview is a whole copy of the site (741 MB), and with one open the
+  published tree was 1,473 MB against GitHub Pages' 1,000 MB. `docs.yml` now leaves a preview out when both do not fit.
+
 ## 2026-12-23 · December refresh finished: batches c, d and e, and the prune
 
 - **918 more sources** (c 316, d 294, e 308; e was extracted by agents), read in three git worktrees beside batch b and merged with the

@@ -75,6 +75,13 @@ jobs:
           open=$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --limit 200 --json number --jq '.[].number')
           for n in $open; do
             if git cat-file -e "origin/gh-pages:pr-preview/pr-$n" 2>/dev/null; then
+              # A preview is a whole second copy of the site (741 MB on 2026-12-23, when one stopped two
+              # deploys of main at the size check below), so it is carried only when both fit.
+              size=$(git ls-tree -r -l origin/gh-pages "pr-preview/pr-$n" | awk '{s+=$4} END {printf "%d", s}')
+              if [ $(($(du -sb site | cut -f1) + size)) -ge 1000000000 ]; then
+                echo "::warning title=Preview not kept::pr-preview/pr-$n does not fit under the GitHub Pages limit beside the site."
+                continue
+              fi
               git archive origin/gh-pages "pr-preview/pr-$n" | tar -x -C site
               echo "carried pr-preview/pr-$n"
             fi
