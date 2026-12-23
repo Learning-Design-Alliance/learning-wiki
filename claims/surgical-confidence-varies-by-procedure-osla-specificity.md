@@ -46,5 +46,5 @@ Author-built sixteen-procedure surgical-confidence component of the resident sur
 
 
 ## Related Claims
-- [Residents report low confidence in managing OSA patients (45.5%) and CPAP therapy (15.2%) despite high knowledge](osa-low-confidence-managing-patients-cpap.md) — related
+- Residents report low confidence in managing OSA patients (45.5%) and CPAP therapy (15.2%) despite high knowledge — related
 - [Stations covering frequently practised tasks (ward rounds, tonsillectomy, elective tracheostomy) showed high baseline self-rated confidence and smaller rises in confidence from pre-test to post-test after the bootcamp, in one uncontrolled pre-post study](high-baseline-common-ent-stations-smaller-gains.md) — related

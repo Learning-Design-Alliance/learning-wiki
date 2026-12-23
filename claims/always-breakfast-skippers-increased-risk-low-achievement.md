@@ -46,7 +46,7 @@ Poisson regression analysis of linked 2021 population data (Wellbeing and Engage
 
 ## Related Claims
 - [Students who sometimes skip breakfast also have increased risk of low achievement on all five NAPLAN tests, though lower than always skippers](sometimes-skippers-increased-risk-all-five-tests.md) — related
-- [Skipping breakfast is associated with low academic performance in univariate analysis but not after adjustment for other lifestyle factors](breakfast-skipping-null-after-adjustment-academic-performance.md) — reports the opposite
+- Skipping breakfast is associated with low academic performance in univariate analysis but not after adjustment for other lifestyle factors — reports the opposite
 - [Breakfast skipping is associated with poor academic performance among Ethiopian students (pooled effect size 3.47)](breakfast-skipping-poor-academic-performance-ethiopia.md) — related
 - [A gradient in low achievement prevalence exists across breakfast skipping categories for all NAPLAN tests](low-achievement-gradient-skipping-categories.md) — related
 - [Breakfast skipping is associated with higher odds of poor Mathematics performance](breakfast-skipping-poor-mathematics-performance.md) — related

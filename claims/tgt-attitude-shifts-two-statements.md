@@ -67,5 +67,5 @@ Conclusion-section descriptive report of the two significant attitude items: "pa
 - Gender had no significant multivariate effect on students' attitudes toward web-based computer games after TGT — related
 - Three game-attitude variables (Learning, Confidence, Leisure) correlated with experimental-group posttest scores — related
 - Students in Cooperative TGT classrooms learned to socialise while learning mathematics and became more active learners — related
-- [Both groups showed statistically significant improvements in attitudes toward mathematics from pre-test to post-test](both-groups-attitude-gains-significant.md) — related
+- Both groups showed statistically significant improvements in attitudes toward mathematics from pre-test to post-test — related
 - [The role-playing game increased students' perceived enjoyment of learning from pretest to posttest](rpg-increased-perceived-enjoyment-learning.md) — related

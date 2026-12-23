@@ -46,8 +46,8 @@ Analysis of SASS data linking school recruitment difficulties to retention. Alth
 
 
 ## Related Claims
-- [Charter administrators reported greater difficulty recruiting and hiring teachers and much higher teacher turnover, but far less difficulty removing poor teachers, than non-charter administrators in 2017](charter-non-charter-staffing-roadblock-differences.md) — related
+- Charter administrators reported greater difficulty recruiting and hiring teachers and much higher teacher turnover, but far less difficulty removing poor teachers, than non-charter administrators in 2017 — related
 - [Teacher turnover is 35%–37% higher in schools with the largest concentrations of students of color and students from low-income backgrounds than in schools with the smallest](school-composition-turnover-inequity.md) — related
-- [Most surveyed California districts faced increased teacher vacancies over pre-COVID-19 years and greater difficulty filling them](pandemic-increased-teacher-vacancies-california-districts.md) — related
+- Most surveyed California districts faced increased teacher vacancies over pre-COVID-19 years and greater difficulty filling them — related
 - [Teacher attrition and turnover are primary drivers of California teacher shortages, with 12% turnover between 2016–17 and 2017–18](attrition-turnover-primary-shortage-drivers.md) — related
-- [Shortage districts fill vacancies with substandard-credential teachers (55%), substitutes (24%), and out-of-field assignments (22%), with high-poverty districts using substandard credentials most](districts-staff-vacancies-substandard-credentials-substitutes.md) — related
+- Shortage districts fill vacancies with substandard-credential teachers (55%), substitutes (24%), and out-of-field assignments (22%), with high-poverty districts using substandard credentials most — related

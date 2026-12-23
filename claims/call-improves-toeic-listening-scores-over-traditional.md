@@ -65,7 +65,7 @@ Same quasi-experimental ANOVA analysis. The interaction between test type and gr
 
 ## Related Claims
 - [84% of treatment-group students reported their TOEIC listening skills were enhanced through the CALL course with authentic materials](call-course-perceived-listening-improvement.md) — related
-- [TOEIC listening scores improved significantly from pre-test to post-test regardless of group (test-type effect, partial eta-squared = .231)](toeic-listening-pre-post-improvement-significant.md) — related
+- TOEIC listening scores improved significantly from pre-test to post-test regardless of group (test-type effect, partial eta-squared = .231) — related
 - [Treatment students preferred communicative CALL tasks or a combination of methods over traditional teacher/CD-player listening (48% preferred both, 36% preferred CALL)](students-prefer-communicative-call-tasks.md) — related
 - [Interactive multimedia materials using Wondershare Quizcreator produced significantly higher posttest listening scores than audio materials in a quasi-experiment with 72 undergraduates](wondershare-quizcreator-multimedia-higher-posttest-listening.md) — related
 - Learners taught 40 figurative idioms via WhatsApp MMS messages scored significantly higher on the posttest than learners taught with traditional paper-based activities — related

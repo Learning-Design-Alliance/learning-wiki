@@ -58,7 +58,7 @@ Differential item and test functioning analyses across seven teacher characteris
 - [The Fisher Fellowship selection instrument is reliable, though three of 34 items had relatively low levels of one type of reliability](fisher-fellowship-selection-instrument-reliable.md) — related
 - [The 4-category rating scale of the POET-O functions properly overall but its threshold structure could be improved](poet-o-rating-scale-functions-with-disordered-thresholds.md) — related
 - [Differential item functioning appeared for home language (item 16) and teaching subject (items 2 and 3), but differential test functioning showed no overall group benefit](ctck-dif-dtf-results.md) — possibly the same claim (merge candidate)
-- [Institutional context showed the most extensive differential item functioning, with significant direct effects on all 12 resource-use indicators.](institution-dif-all-indicators.md) — related
+- Institutional context showed the most extensive differential item functioning, with significant direct effects on all 12 resource-use indicators. — related
 - [Expert sensitivity review attributed most DIF-flagged items to poor item writing or unclear images](sensitivity-review-item-flaws-unclear-images.md) — related
 - [The ULTrA measure functions equivalently across gender, race/ethnicity, first-generation status, disability status, first language, institution type, and course enrolled](ultra-measurement-invariance.md) — related
 - [Pre-university GPA was positively related to performance on six of 19 selection items, while gender and age effects outweighed each other and did not affect overall performance.](pu-gpa-dif-selection-items-gender-age-null.md) — related

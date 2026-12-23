@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Lee CT 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` The between-group difference in ORSIM simulator performance was not statistically significant in any of the five scenarios. [→ Lee CT 2026](#lee-ct-2026)

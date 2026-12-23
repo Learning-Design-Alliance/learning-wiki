@@ -49,4 +49,4 @@ Thematic analysis of 54 interviews identified seven challenge themes; "the four 
 - [AIED technologies span school administration to personalised learning, with ethical risks including surveillance, privacy loss, and dehumanising prescriptive teaching](aied-technologies-applications-ethical-challenges-synthesis.md) — related
 - [Educators face challenges at the student level, teacher level, and institutional level](makerspace-three-level-challenges.md) — related
 - [Senior manager buy-in, teaching staff buy-in, legal framework, privacy protection, and ethics guidelines were rated critically important to achieving LA potential](la-potential-critical-elements.md) — related
-- [Institutions adopting LA were particularly wrestling with social issues rather than technical ones](la-social-not-technical-challenges.md) — a narrower finding that bears on this claim
+- Institutions adopting LA were particularly wrestling with social issues rather than technical ones — a narrower finding that bears on this claim

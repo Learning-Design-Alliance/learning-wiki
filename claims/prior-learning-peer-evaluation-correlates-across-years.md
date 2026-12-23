@@ -46,7 +46,7 @@ Correlational analysis of a longitudinal cohort of 340 medical students from thr
 
 
 ## Related Claims
-- [Cooperative attitude scores correlate across school years (rs = 0.225) and with paper test scores in both settings](cooperative-attitude-correlates-across-years-and-achievement.md) — related
+- Cooperative attitude scores correlate across school years (rs = 0.225) and with paper test scores in both settings — related
 - [Contribution to group discussion in book review sessions correlates only weakly with paper test scores (rs = 0.146), unlike PBL discussion scores (rs = 0.515)](discussion-book-review-weak-achievement-correlation.md) — related
 - [Peer evaluation scores in all three domains were significantly higher in PBL sessions than in first-year book review sessions](pbl-peer-evaluation-scores-higher-than-book-review.md) — related
 - [PBL peer evaluation scores for degree of prior learning correlate most strongly with paper test scores (rs = 0.551), the strongest relationship among the domains](prior-learning-pbl-strongest-correlation-achievement.md) — related

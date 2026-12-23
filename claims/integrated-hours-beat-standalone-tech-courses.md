@@ -49,7 +49,7 @@ A correlational finding about pre-service teacher preparation reported in the Pr
 
 - [Teachers receiving 11 or more hours of training on integrating digital content report almost double the reliance on software and the Internet compared with untrained teachers](pd-integration-training-doubles-reliance.md) — the general claim this finding bears on, with the studies behind it
 - [Pre-service primary teachers' science teaching self-efficacy beliefs correlate weakly but positively with their ability to determine suitable taxonomy, strategy, and method-techniques](self-efficacy-weakly-correlates-objective-aligned-instructional-planning.md) — related
-- [Pre-study survey found most art teachers spend 1-3 hours daily planning and struggle to integrate and assess teaching resources across platforms](art-teachers-resource-integration-challenges-prestudy.md) — related
+- Pre-study survey found most art teachers spend 1-3 hours daily planning and struggle to integrate and assess teaching resources across platforms — related
 - [AI training for pre-service primary teachers is predominantly short-term interventions embedded within existing courses rather than standalone AI courses](ai-training-short-term-embedded-existing-courses.md) — a narrower finding that bears on this claim
 - Teacher candidates perceive their preparation to integrate technology as comparable to general program preparation but lower than their teaching efficacy and TAP indicator preparation — related
 - [Uzbek teacher preparation for conceptual tables and graphic organizers is insufficient: no instructional hours in the methods course and only about 20% of textbook tasks use organizers](curricular-gaps-organizer-preparation.md) — related

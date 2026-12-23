@@ -48,6 +48,6 @@ Independent-samples t-test comparing post-test scores of the CAVI group (n=16) a
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: instruction changes it
 
 ## Related Claims
-- [CAVI and TVI groups were equivalent in target vocabulary knowledge before the experiment](cavi-tvi-pretest-equivalence.md) — related
+- CAVI and TVI groups were equivalent in target vocabulary knowledge before the experiment — related
 - [Computer assisted vocabulary instruction produces a statistically significant vocabulary gain in preschool EFL children](cavi-significant-vocabulary-gain-preschool.md) — related
 - [Traditional vocabulary instruction also produces a statistically significant vocabulary gain in preschool EFL children](tvi-significant-vocabulary-gain-preschool.md) — related

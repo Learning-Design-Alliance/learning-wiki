@@ -69,7 +69,7 @@ ANCOVA row from Table 2 comparing post-training orthographic knowledge of the ex
 - [After training, the experimental group significantly outperformed the control group in Chinese character reading, onset awareness, rime awareness, and rapid naming](ancova-post-training-group-differences.md) — related
 - [Phoneme awareness is a stronger predictor of reading development than rhyme awareness](phoneme-awareness-stronger-predictor-than-rhyme.md) — related
 - [The multisensory phonics program significantly improved each phonemic awareness subskill (rhyme supply, onset and rime, blending, segmenting) with a large calculated effect size](multisensory-phonics-pa-subskills-gains.md) — related
-- [Reading-defined regions uniquely predict distinct cognitive subcomponents: LSTG for phonetic representation, LSMG for phonological awareness, and LITG for orthography-phonology mapping](word-reading-regions-predict-distinct-subcomponents.md) — related
+- Reading-defined regions uniquely predict distinct cognitive subcomponents: LSTG for phonetic representation, LSMG for phonological awareness, and LITG for orthography-phonology mapping — related
 - [Training changed the association between rime awareness and Chinese character reading from non-significant to significant in the experimental group only](rime-awareness-reading-correlation-changed-after-training.md) — related
 - [A multisensory phonics program significantly improved overall EFL phonemic awareness of kindergarten pre-service teachers from pre-test to post-test](multisensory-phonics-overall-phonemic-awareness-gain.md) — related
 - [Phonological n-back working memory training did not improve orthographic awareness in Chinese children with dyslexia](phonological-wm-training-no-orthographic-gain.md) — related

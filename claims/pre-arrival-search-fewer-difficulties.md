@@ -46,6 +46,6 @@ Thematic analysis of 40 semi-structured interviews using a three-stage protocol 
 
 ## Related Claims
 - [Nearly half of physics PhD students in the sample committed to a research group during or before their first semester of graduate school](half-phd-students-commit-group-first-semester-or-before.md) — related
-- [REU participation and prior family familiarity gave Alex access to prospective advisors before matriculation, enabling pre-graduate-school matching](reu-access-enabled-early-advisor-matching.md) — a narrower finding that bears on this claim
-- [Two physics PhD students had drastically different experiences joining a research group in graduate school](drastically-different-phd-group-search-experiences.md) — related
+- REU participation and prior family familiarity gave Alex access to prospective advisors before matriculation, enabling pre-graduate-school matching — a narrower finding that bears on this claim
+- Two physics PhD students had drastically different experiences joining a research group in graduate school — related
 - [A first-generation student's search was delayed by missing norms knowledge, conflicting departmental guidance, and funding-based rejections](conflicting-guidance-and-funding-rejections-delayed-group-search.md) — related

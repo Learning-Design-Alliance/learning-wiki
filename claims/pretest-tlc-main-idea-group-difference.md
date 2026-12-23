@@ -46,4 +46,4 @@ Pretest comparison between randomized groups on the TLC-2 Main Idea subtest, rep
 
 
 ## Related Claims
-- [Before implementation, treatment students performed significantly below control students on the standardized reading test](core5-treatment-pretest-disadvantage.md) — related
+- Before implementation, treatment students performed significantly below control students on the standardized reading test — related

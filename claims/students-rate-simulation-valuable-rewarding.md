@@ -45,5 +45,5 @@ Course evaluation data from the intervention cohort in the non-randomized histor
 
 
 ## Related Claims
-- [Trainees rate the simulation experience highly and overwhelmingly agree simulation training is essential in cardiovascular fellowship](high-trainee-satisfaction-with-simulation-training.md) — related
-- [Most students rate asthma exacerbation simulation-based training as necessary and valuable](students-rate-asthma-sbt-valuable.md) — related
+- Trainees rate the simulation experience highly and overwhelmingly agree simulation training is essential in cardiovascular fellowship — related
+- Most students rate asthma exacerbation simulation-based training as necessary and valuable — related

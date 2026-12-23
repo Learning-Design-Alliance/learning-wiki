@@ -47,7 +47,7 @@ Qualitative content analysis (manifest and latent content) of individual semi-st
 
 ## Related Claims
 - [Semi-structured interviews with 16 peritoneal dialysis nurses identify four core themes including role differentiation, core responsibilities, priority competencies, and dual-track training needs.](semi-structured-interviews-identify-four-core-themes-nurse-advancement.md) — related
-- [Qualitative interviews identify five themes: learning interest, self-directed learning, communication and humanistic care, clinical thinking, and improvement suggestions](boppps-virtual-simulation-qualitative-themes.md) — related
+- Qualitative interviews identify five themes: learning interest, self-directed learning, communication and humanistic care, clinical thinking, and improvement suggestions — related
 - [Post-coaching interviews revealed professional growth and personal gains among program participants](field-coaching-professional-personal-gains.md) — related
-- [Trainees reported 100% overall satisfaction with the redesigned competency-based CPD programme](military-nurse-cpd-100-percent-satisfaction.md) — related
-- [RNs enroll in wound care specialization for four motivations of equal frequency: topical interest, workplace need, desire for knowledge and skills, and career advancement](wcns-specialization-motivations-four-themes.md) — related
+- Trainees reported 100% overall satisfaction with the redesigned competency-based CPD programme — related
+- RNs enroll in wound care specialization for four motivations of equal frequency: topical interest, workplace need, desire for knowledge and skills, and career advancement — related

@@ -48,12 +48,12 @@ Learning curve analysis of the first 100 RDPs at each of 16 expert centers (1109
 - [Textbook outcome rates increase after reaching mastery at 73 RDP procedures](rdp-textbook-outcome-increase-after-mastery.md) — a narrower finding that bears on this claim
 - [Major complications decrease after reaching proficiency at 63 RDP procedures](rdp-major-complications-decrease-after-proficiency.md) — a narrower finding that bears on this claim
 - [Operative time decreases significantly after reaching competency at 46 RDP procedures](rdp-operative-time-decrease-after-competency.md) — a narrower finding that bears on this claim
-- [Postoperative pancreatic fistula rates remain stable along the RDP learning curve](rdp-popf-stable-along-learning-curve.md) — related
+- Postoperative pancreatic fistula rates remain stable along the RDP learning curve — related
 - [Annual RDP volume above 15 procedures per year is associated with earlier decrease in operative time](rdp-volume-15-per-year-earlier-operative-time-decrease.md) — related
 - [Previous laparoscopic experience accelerates the RDP learning curve](prior-laparoscopic-experience-accelerates-rdp-learning.md) — related
 - [Learning curve estimates in robot-assisted surgery vary substantially between studies of the same procedure and are subject to considerable uncertainty](robotic-learning-curve-estimates-heterogeneous-uncertain.md) — a broader claim this one bears on
 - [Methods and terminology used to define the point at which the robot-assisted learning curve is overcome are inconsistent and often lack statistical validation](inconsistent-thresholds-terminology-learning-curve-overcome.md) — a broader claim this one bears on
 - [Both centers reached pre-defined institutional proficiency in robotic liver surgery at comparable case volumes (case 124 at UMCU and case 133 at KUH)](institutional-proficiency-124-133-cases.md) — related
-- [Prior studies of the robot-assisted sacrocolpopexy learning curve report considerably higher proficiency case numbers than this study, with heterogeneous analysis methods](rscp-prior-literature-higher-proficiency-numbers.md) — related
+- Prior studies of the robot-assisted sacrocolpopexy learning curve report considerably higher proficiency case numbers than this study, with heterogeneous analysis methods — related
 - [Reported caseloads required to reach the surgical learning curve vary widely by procedure, from 15 cases for robotic-assisted left internal mammary harvest to more than 100 for off-pump endoscopic CABG](caseloads-learning-curve-vary-by-procedure.md) — a broader claim this one bears on
 - [Learning-curve literature suggests a certain number of repetitions is required for proficiency, favouring trainees with a workplace to themselves](learning-curve-repetitions-favour-solo-workplace.md) — a broader claim this one bears on

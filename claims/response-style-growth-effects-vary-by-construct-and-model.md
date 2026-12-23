@@ -81,5 +81,5 @@ Empirical and simulation analyses scored four years of longitudinal survey data 
 
 - [Multidimensional IRT scores that account for latent variable covariances over time produce better recovery of growth parameters in longitudinal growth models than sum scores and other IRT approaches](multidimensional-irt-covariance-scores-better-growth-recovery.md) — related
 - [Differing response styles create a construct-irrelevant source of bias that distorts inferences from survey data](response-styles-construct-irrelevant-bias.md) — related
-- [Little of the existing IRT scaling and linking expertise from large-scale educational assessment is applied to scaling psychological and social-emotional survey constructs](scaling-expertise-gap-sel-constructs.md) — related
+- Little of the existing IRT scaling and linking expertise from large-scale educational assessment is applied to scaling psychological and social-emotional survey constructs — related
 - In a four-timepoint quadratic-growth simulation, the MIRT model marginally outperforms sum score and cross-sectional models for slope and quadratic means and much better recovers intercept and slope variances — related

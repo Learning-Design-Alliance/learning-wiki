@@ -64,7 +64,6 @@ The same PLS-SEM hypothesis testing supported the positive-emotions path; Table 
 
 
 ## Related Claims
-- [Opportunity Usefulness Negative Emotions Null Chatgpt Intention](opportunity-usefulness-negative-emotions-null-chatgpt-intention.md)
 - [Hedonic motivation and habit were the strongest predictors of behavioral intention, and habit also substantially predicted use behavior](hedonic-motivation-habit-strongest-intention-predictors.md) — related
 - [In extended UTAUT models, attitude is a significant positive predictor of both behavioral intention and use behavior](attitude-significant-predictor-bi-ub-utaut.md) — related
 - [Personal innovativeness did not significantly influence behavioral intention to use ChatGPT](personal-innovativeness-null-intention.md) — related

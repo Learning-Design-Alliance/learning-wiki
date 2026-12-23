@@ -65,5 +65,5 @@ Exploratory analysis of attendance and tardiness data from school records; the a
 
 ## Related Claims
 - [Exploratory analyses suggest intervention effects concentrate among underserved students, narrowing the achievement gap by about two-thirds](similarity-intervention-effects-concentrated-underserved-students.md) — related
-- [Participants and school staff reported improved attendance and reduced tardiness among Compass Care students](compass-care-reported-attendance-improvements.md) — related
+- Participants and school staff reported improved attendance and reduced tardiness among Compass Care students — related
 - [Later school start times reduce tardiness but show no significant effect on school absences](later-start-times-reduce-tardiness-not-absences.md) — related

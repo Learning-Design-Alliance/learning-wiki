@@ -64,7 +64,7 @@ The same dynamic models estimated for the senior student subsample found no cred
 
 
 ## Related Claims
-- [Peer-based inter-brain coupling predicts math improvement only via class-average coupling and shows subject-specific static patterns](peer-coupling-subject-specific-prediction.md) — related
+- Peer-based inter-brain coupling predicts math improvement only via class-average coupling and shows subject-specific static patterns — related
 - [Within-student increases in high-beta student-teacher inter-brain coupling predict subsequent improvement in both Chinese and math scores](high-beta-coupling-increase-predicts-score-improvement.md) — related
 - [School level significantly moderates effects: AI-enabled personalized STEM education is more effective in junior and senior high school than in kindergarten](school-level-moderates-ai-stem-effects.md) — related
 - [The coupling-performance relationship differs across baseline achievement groups](coupling-effects-vary-by-achievement-group.md) — related

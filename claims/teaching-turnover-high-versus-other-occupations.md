@@ -46,9 +46,9 @@ Descriptive comparison of TFS turnover rates against Bureau of National Affairs 
 
 
 ## Related Claims
-- [Teacher turnover costs districts billions annually and harms student achievement](teacher-turnover-costs-and-achievement-harm.md) — related
+- Teacher turnover costs districts billions annually and harms student achievement — related
 - [Between 2020–21 and 2021–22, 15.1% of U.S. public school teachers moved schools or left the profession, and turnover is now about 20% higher than in 1992](us-teacher-turnover-15-percent-2021-22.md) — related
 - [Overall U.S. teacher turnover is about 16% annually, with about 8% leaving the profession and about 8% moving schools](teacher-turnover-16-percent-annual.md) — related
-- [Turnover rates are about 50% higher in Title I schools than in non-Title I schools](turnover-50-percent-higher-title-i.md) — a narrower finding that bears on this claim
-- [Texas teacher attrition has exceeded the national average by about 25% over the past decade, reaching nearly 12% in 2021–22](texas-attrition-above-national-average.md) — a narrower finding that bears on this claim
+- Turnover rates are about 50% higher in Title I schools than in non-Title I schools — a narrower finding that bears on this claim
+- Texas teacher attrition has exceeded the national average by about 25% over the past decade, reaching nearly 12% in 2021–22 — a narrower finding that bears on this claim
 - [Teachers of color leave the teaching profession at higher rates than white teachers (about 19 percent vs. 15 percent turnover).](toc-higher-turnover-than-white-teachers.md) — a narrower finding that bears on this claim

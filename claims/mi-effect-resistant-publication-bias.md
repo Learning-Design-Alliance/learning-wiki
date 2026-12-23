@@ -48,7 +48,7 @@ Publication-bias assessment of the meta-analysis using funnel scatter plot, clip
 
 - Funnel plot analysis showed no publication bias among the 15 studies included in the AR meta-analysis — related
 - Fail-safe N analyses (Rosenthal N = 902.2; Orwin N = 140.0) indicate the meta-analytic result is robust to unpublished conflicting studies — related
-- [The meta-analytic effect of learning stations is resistant to publication bias](learning-stations-publication-bias-resistance.md) — related
+- The meta-analytic effect of learning stations is resistant to publication bias — related
 - Publication-bias checks give mixed results: Egger's test indicates funnel-plot asymmetry while Trim and Fill and Fail-Safe N indicate no bias — related
 - The digital story meta-analysis is resistant to publication bias by fail-safe N and trim-and-fill tests — related
 - The meta-analysis is resistant to publication bias by Rosenthal's fail-safe N criterion — related

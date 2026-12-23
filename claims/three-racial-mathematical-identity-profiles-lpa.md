@@ -53,11 +53,11 @@ Longitudinal latent profile analysis of survey data from Black adolescents in fi
 - [Five cross-domain motivational profiles emerge among ninth-graders in both semesters: Adjusted, Highly motivated, Unattached, Math-motivated, and Language-motivated](five-cross-domain-motivational-profiles-grade-9.md) — related
 - [Five distinct emotion regulation profiles emerge among teachers, three common to both measurement bursts and two unique to one burst](five-teacher-er-profiles-three-common-two-burst-unique.md) — related
 - [Latent profile analysis of 2015 PISA data identifies four collaborative problem-solver profiles among Chinese 15-year-old students](four-collaborative-problem-solver-profiles-pisa.md) — related
-- [Interest profiles combine homogeneous and heterogeneous patterns across the six dimensions](interest-profiles-homogeneous-and-heterogeneous-patterns.md) — related
+- Interest profiles combine homogeneous and heterogeneous patterns across the six dimensions — related
 - [Four distinct action-control belief profiles (agentic, moderate, avoidant, and mixed) emerge among Finnish ninth graders](four-action-control-belief-profiles-ninth-graders.md) — related
 - [No cross-lag effects were observed between racial discrimination and racial centrality over three years](no-cross-lag-discrimination-centrality.md) — related
 - [Latent profile analyses of interest dimensions best support two nearly identical sets of six profiles at both time points](lpa-six-interest-profiles-two-time-points.md) — related
-- [Adolescents' math and L1 self-concept and interest development across Grades 7–9 is best described by a single homogeneous trajectory profile](one-class-motivational-trajectory-grades-7-9.md) — related
+- Adolescents' math and L1 self-concept and interest development across Grades 7–9 is best described by a single homogeneous trajectory profile — related
 - [Instructors' strategies and beliefs were associated with the organization and trajectory in which they worked](organization-associated-with-instructor-beliefs.md) — related
 - [Greek secondary students' motivational beliefs and metacognitive self-regulation form three synergistic profiles, with no incompatible motivation–metacognition profiles emerging](three-synergistic-motivation-metacognition-profiles.md) — related
 - [A child's knowledge profile at one point in time predicts their knowledge profiles at later points in time](knowledge-profile-predicts-later-profiles.md) — related

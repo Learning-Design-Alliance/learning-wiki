@@ -64,6 +64,5 @@ Planned statistical analysis stated in the Analyses section of the protocol. Ana
 
 
 ## Related Claims
-- [Case Vignette Sjt Primary Outcome Hcp Competency](case-vignette-sjt-primary-outcome-hcp-competency.md)
 - [A simulation-based training programme for urgent laryngectomy care is feasible, with 93% of accepted multidisciplinary healthcare professionals completing all activities](simulation-laryngectomy-training-feasible.md) — related
 - [The revised inter-professional dementia care course is feasible, with all components carried out as planned and near-full attendance in a pilot with 10 medical and 8 nursing students](komppidem-course-feasibility-pilot.md) — related

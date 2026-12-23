@@ -49,7 +49,7 @@ Quasi-experimental pre-post study with control group of 253 nursing students; in
 - [The escape room's effect on stigmatizing attitudes does not differ by gender](escape-room-stigma-effect-no-gender-difference.md) — related
 - [Escape-room gains in stigmatizing attitudes are maintained at 6 months, though post-test to follow-up change is very small in magnitude](escape-room-stigma-gains-maintained-six-months.md) — related
 - [An escape room group achieved higher declarative mental health knowledge than case-based learning, but elevated anxiety and motivation negatively correlated with knowledge acquisition](escape-room-mental-health-knowledge-anxiety-motivation-tradeoff.md) — related
-- [Stigmatizing beliefs about mental illness were prevalent, including agreement that patients with mental illness are more prone to violence (48.6%)](stigmatizing-beliefs-icu-nurses-violence-stereotype.md) — related
+- Stigmatizing beliefs about mental illness were prevalent, including agreement that patients with mental illness are more prone to violence (48.6%) — related
 - [Prior escape room research lacks robust effectiveness evidence, with very few controlled or pre-post designs](escape-room-evidence-gap-few-controlled-studies.md) — a broader claim this one bears on
 - [An immersive cinematic escape room approach improved nurses' disaster preparedness over time compared with traditional teaching](immersive-cinematic-escape-room-improved-preparedness.md) — related
 - [Students learning software modeling through an educational escape room outperform students taught by traditional lecture in knowledge acquisition (ANCOVA-adjusted post-test, r = 0.25)](escape-room-outperforms-lecture-software-modeling.md) — related

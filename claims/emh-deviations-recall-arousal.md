@@ -48,4 +48,4 @@ During panic about a noticed mistake, time pressure at the end, and excitement a
 ## Related Claims
 - [The eye-mind hypothesis predominantly held in a geometry problem-solving case study, but even when it held, mental processes were not unambiguously inferable from eye movements](emh-predominantly-held-geometry-ambiguous.md) — a broader claim this one bears on
 - [When the EMH held in geometry, the same eye movement patterns corresponded to multiple different mental processes (e.g., looking back and forth between two corners)](same-pattern-multiple-mental-processes.md) — related
-- [Eye-tracking offers opportunities for geometry education, including insights into the sensory/cognitive dichotomy and real-time supportive feedback based on eye movement data](et-opportunities-geometry-education.md) — related
+- Eye-tracking offers opportunities for geometry education, including insights into the sensory/cognitive dichotomy and real-time supportive feedback based on eye movement data — related

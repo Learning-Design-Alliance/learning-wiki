@@ -55,4 +55,4 @@ Descriptive analysis of the Chinese-version System Usability Scale completed by 
 - [The e-learning course achieves above-average perceived usability (mean SUS 80.8) among health, fitness and lifestyle professionals](sci-pa-elearning-course-above-average-usability.md) — related
 - [The Ethics Quarter e-learning intervention achieves good usability among nurse managers (mean SUS 85.40)](ethics-quarter-good-usability-sus-85.md) — related
 - [Perceived usability of desktop VR on the System Usability Scale was non-inferior to paper-based simulation with no significant difference](desktop-vr-sus-non-inferior.md) — related
-- [The nursing VR simulation content achieved a usability score of 78.13±9.80 out of 100, rated acceptable and good](vr-nursing-simulation-usability-78-good.md) — related
+- The nursing VR simulation content achieved a usability score of 78.13±9.80 out of 100, rated acceptable and good — related

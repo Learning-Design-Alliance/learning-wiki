@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Fatema Al-Ghafiriya 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` Omani Grade 7 students taught with the generative learning model scored significantly higher on the posttest total achievement score than the control group (η² = 0.381). [→ Fatema Al-Ghafiriya 2026](#fatema-al-ghafiriya-2026)

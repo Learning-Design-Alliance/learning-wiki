@@ -52,7 +52,7 @@ End-of-workshop self-reported satisfaction survey administered across the 41 wor
 - [Across all survey items, learners rated the CME modules highly, with median Likert scores of 4 and means above 4.0 for content quality, clarity, motivation, competence, and perceived educational value](espe-cme-high-likert-satisfaction.md) — related
 - [Students rated the peer-assisted simulation workshops highly, with mean satisfaction scores above 4 of 5](high-satisfaction-peer-simulation-workshops.md) — related
 - [Residents reported very high satisfaction with the team-based simulation course (96.3 ± 3.7 of 100)](high-resident-satisfaction-simulation.md) — related
-- [Students were highly satisfied with the FC-EBM course, rating every surveyed aspect above 4 on a 5-point scale](fc-ebm-student-satisfaction-above-four.md) — related
+- Students were highly satisfied with the FC-EBM course, rating every surveyed aspect above 4 on a 5-point scale — related
 - [Participants rated the NoTSUS course and full immersion simulation highly, with a mean Likert score of 4.5 out of 5 across survey parameters](notsus-course-positive-educational-value.md) — related
 - [Participants were highly satisfied with the online oncogenetics module, with satisfaction item scores of at least 4.1 and a global score of 7.9](high-satisfaction-online-genetics-cpd-module.md) — related
 - [Students rated the redesigned introductory physics course very positively, with increased interest in studying physics](intro-physics-survey-high-ratings-increased-interest.md) — related
@@ -61,5 +61,5 @@ End-of-workshop self-reported satisfaction survey administered across the 41 wor
 - [A two-day accelerator workshop in which students join an ongoing francium beam experiment motivated participants' interest in accelerator physics and radiation, by the authors' account and participant feedback](accel-kitchen-motivates-interest-accelerator-physics.md) — related
 - [Students rate the project component of the sustainable physics course very positively](high-student-ratings-project-component.md) — related
 - [Undergraduate students rated the two-day forest physics exercise highly, averaging 6.1 on a 1–7 enjoyment scale](positive-student-feedback-forest-physics-exercise.md) — related
-- [91.4% of surveyed students rated the three-day AI bootcamp's overall quality as high or very high](bootcamp-survey-91-4-percent-overall-satisfaction.md) — related
+- 91.4% of surveyed students rated the three-day AI bootcamp's overall quality as high or very high — related
 - [After ENSAR-based sessions with the Qureka! Box, seven groups' grades on a 10-point assessment rose by an average of 3.91 points, in an uncontrolled pre/post comparison](qureka-box-ensar-average-grade-increase-3-91-points.md) — related

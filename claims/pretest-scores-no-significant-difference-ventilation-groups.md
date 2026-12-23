@@ -46,5 +46,5 @@ Pre-test t-test in the two-group teaching experiment, with a Levene test for var
 
 ## Related Claims
 - [The three intact classes were equivalent in general proficiency before treatment, supporting comparability of groups](pretest-homogeneity-three-intact-classes.md) — a broader claim this one bears on
-- [Experimental and control classes had equivalent pretest narrative writing scores before treatment](vak-study-pretest-equivalence-narrative-writing.md) — related
+- Experimental and control classes had equivalent pretest narrative writing scores before treatment — related
 - [The experimental and control groups did not differ significantly on the Turkish grammar pretest, establishing homogeneity before the intervention](pretest-homogeneity-personalized-turkish-groups.md) — related

@@ -67,7 +67,7 @@ The discussion attributes the weak prediction of high GPA to unexplored factors 
 - [Among low-performing medical undergraduates (lower GPA quartile), low optimism, low resilience and high perceived stress predict poor academic performance](low-optimism-low-resilience-high-stress-predict-poor-gpa-medical-students.md) — related
 - [WASSCE aggregate score and psychological preparedness constructs were not independently associated with GPA after adjustment](preparedness-constructs-not-associated-gpa-ghana-nursing.md) — related
 - [Depressive symptoms are negatively related to GPA among college students](depressive-symptoms-negatively-related-to-gpa.md) — related
-- [No significant gender differences in self-efficacy, optimism, resilience, perceived stress or GPA among medical undergraduates](no-gender-differences-psychosocial-variables-gpa.md) — related
+- No significant gender differences in self-efficacy, optimism, resilience, perceived stress or GPA among medical undergraduates — related
 - [Depression and anxiety are prevalent among medical students and generally negatively associated with academic performance, though findings are mixed](depression-anxiety-negative-academic-performance-medical-students.md) — related
 - [High-risk students (high stress plus elevated cortisol) show increased risk of lower GPA in both semesters (RR 3.10 and 2.54)](high-risk-profile-lower-gpa-two-semesters.md) — related
 - [Perceived stress correlates negatively with GPA only in clinical medical students, suggesting a cumulative effect of preclinical stress](stress-gpa-negative-correlation-only-clinical-students.md) — related

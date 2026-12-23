@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Anna Apostolidi 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` Second-year students in the differentiated instruction condition demonstrated significantly higher engagement levels (p_adj = 0.001, r = 0.51). [→ Anna Apostolidi 2026](#anna-apostolidi-2026)

@@ -45,4 +45,4 @@ Observational analysis of clickstream logs for the Fall 2013 semester: 622 total
 
 
 ## Related Claims
-- [Podcast utilization was measured mainly as downloads, views, and website traffic, and no paper measured listener retention within a single episode](utilization-metrics-downloads-no-retention.md) — related
+- Podcast utilization was measured mainly as downloads, views, and website traffic, and no paper measured listener retention within a single episode — related

@@ -46,5 +46,5 @@ Table 5 survey of teachers' views on initial exposure timing; the article notes 
 
 ## Related Claims
 - [Iranian EFL teachers hold positive attitudes toward using authentic listening materials and report enhanced listening comprehension relative to simplified materials](iranian-efl-teachers-positive-attitudes-authentic-listening.md) — related
-- [Iranian EFL learners at pre-intermediate proficiency level hold positive attitudes toward authentic listening materials](pre-intermediate-iranian-efl-learners-positive-attitudes-authentic-listening.md) — related
+- Iranian EFL learners at pre-intermediate proficiency level hold positive attitudes toward authentic listening materials — related
 - [Most teachers prefer listening classes combining both authentic and simplified materials rather than either type alone](teachers-prefer-mix-authentic-simplified-materials.md) — related

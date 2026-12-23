@@ -50,5 +50,5 @@ Two-way ANOVA on post-test communication scores with instructional model and dis
 ## Related Claims
 - [Low-disposition students achieved higher mathematical communication scores under differentiated DI than under differentiated PBL](low-disposition-di-advantage.md) — a narrower finding that bears on this claim
 - [High-disposition students achieved higher mathematical communication scores under differentiated PBL than under differentiated DI](high-disposition-pbl-advantage.md) — a narrower finding that bears on this claim
-- [In CORE-model classes, mathematical communication, connection and disposition are significantly intercorrelated](core-class-communication-connection-disposition-correlations.md) — related
+- In CORE-model classes, mathematical communication, connection and disposition are significantly intercorrelated — related
 - [Cognitive, affective and connative dispositional mental functions worked together when mathematical disposition was developed](three-dispositional-functions-work-together.md) — related

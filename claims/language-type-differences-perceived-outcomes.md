@@ -64,5 +64,5 @@ In the Polish group, concentration also differed by language studied: "Learning 
 
 ## Related Claims
 - [Polish senior learners express stronger agreement than Czech seniors on most positive outcomes of foreign language learning](polish-seniors-higher-agreement-positive-outcomes.md) — related
-- [Older adults attending foreign language courses report high positive emotional and social well-being outcomes from FLL](fll-high-wellbeing-outcomes-seniors.md) — related
+- Older adults attending foreign language courses report high positive emotional and social well-being outcomes from FLL — related
 - [Number of languages studied correlates negatively with positive FLL outcomes in Czech seniors but positively in Polish seniors](number-of-languages-opposite-correlations.md) — related

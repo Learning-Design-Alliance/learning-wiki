@@ -45,6 +45,6 @@ Structural model assessment (PLS-SEM, SmartPLS 3) in a cross-sectional survey of
 
 
 ## Related Claims
-- [Collaboration, Collegiality, Emphasis on Learning and Professional Value showed no significant relationship with PLC](four-school-culture-dimensions-nonsignificant-plc.md) — related
+- Collaboration, Collegiality, Emphasis on Learning and Professional Value showed no significant relationship with PLC — related
 - [The six school-culture dimensions collectively explain 55.3% of the variance in PLC](school-culture-model-r2-55-percent-plc.md) — a broader claim this one bears on
 - [Transformational Leadership is significantly related to PLC practice among Malaysian teachers (β=0.04, t=11.573)](transformational-leadership-significant-plc-predictor.md) — related

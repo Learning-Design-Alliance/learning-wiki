@@ -68,10 +68,10 @@ On a 4-point Likert scale, average ratings for enjoyment and perceived improveme
 - [EFL learners rated explicit strategy instruction favorably and reported increased confidence and efficiency in learning.](learners-perceive-strategy-instruction-as-useful.md) — related
 - [Explicit bottom-up listening instruction improves overall listening proficiency as measured by the CASEC listening test](bu-instruction-improves-listening-proficiency.md) — related
 - [Explicit bottom-up listening instruction improves dictation test performance in lower-intermediate Japanese university EFL learners](bu-instruction-improves-dictation-scores.md) — related
-- [Treatment and contrast groups showed no significant differences in listening ability before instruction](no-pretest-group-differences.md) — related
+- Treatment and contrast groups showed no significant differences in listening ability before instruction — related
 - Teachers and pupils reported that P4C benefited wider outcomes such as confidence to speak, listening, and self-esteem — related
 - [Iranian EFL teachers hold positive attitudes toward using authentic listening materials and report enhanced listening comprehension relative to simplified materials](iranian-efl-teachers-positive-attitudes-authentic-listening.md) — related
-- [Iranian EFL learners at pre-intermediate proficiency level hold positive attitudes toward authentic listening materials](pre-intermediate-iranian-efl-learners-positive-attitudes-authentic-listening.md) — related
+- Iranian EFL learners at pre-intermediate proficiency level hold positive attitudes toward authentic listening materials — related
 - [Heritage and non-heritage learners perceive textbook listening activities in reversed ways: no HLL found them difficult and no NHLL found them easy](reversed-perceptions-textbook-listening-activities.md) — related
-- [Students hold positive attitudes toward culture-based activities](positive-attitudes-toward-culture-based-activities.md) — related
+- Students hold positive attitudes toward culture-based activities — related
 - [The self-confidence effect increased significantly according to the year of the survey (2003 d = .48 to 2015 d = .67)](self-confidence-effect-increased-significantly-according-to-survey-year.md) — related

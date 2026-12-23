@@ -48,6 +48,6 @@ ANCOVA on post-training cognitive load, controlling for pre-test prior knowledge
 
 ## Related Claims
 - [In-service personnel using an adaptive microlearning system showed significantly greater learning adaptability than those using a conventional microlearning system](aml-greater-learning-adaptability-than-cml.md) — related
-- [Prior knowledge did not differ significantly between the AML and CML groups before the intervention](aml-cml-pretest-homogeneity-null.md) — related
+- Prior knowledge did not differ significantly between the AML and CML groups before the intervention — related
 - [ADA use shows a modest non-significant tendency toward increased intrinsic and extrinsic cognitive load, contrary to prior chatbot research](ada-cognitive-load-slightly-increased-non-significant.md) — related
 - [Learning with AI-generated explanations lowers both intrinsic and extrinsic cognitive load compared with textbook materials](ai-explanations-lower-cognitive-load.md) — related

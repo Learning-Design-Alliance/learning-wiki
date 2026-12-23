@@ -46,7 +46,7 @@ The review's OBJ4 analytical questions tracked evolution since Alsubait's review
 
 
 ## Related Claims
-- [Assessment remains the dominant purpose of educational AQG, mirroring pre-2014 findings](aqg-assessment-dominant-purpose.md) — related
+- Assessment remains the dominant purpose of educational AQG, mirroring pre-2014 findings — related
 - AQG evaluation suffers from insufficient and heterogeneous experimental reporting and metrics — related
 - [LLM-assigned difficulty labels fail to predict empirical item difficulty in classroom retrieval practice (ρ=0.06), as do co-generated Bloom levels (ρ=0.02)](llm-difficulty-labels-fail-to-predict-empirical-item-difficulty.md) — reports the opposite
 - [Feedback that answers three questions (Where am I going? How am I doing? Where to next?) improves learning](feedback-answers-three-questions-improves-learning.md) — related

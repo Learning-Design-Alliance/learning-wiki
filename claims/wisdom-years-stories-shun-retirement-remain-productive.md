@@ -47,4 +47,4 @@ Qualitative interview study of seven participants in their wisdom years, describ
 
 ## Related Claims
 - [Role models and aging-challenge management appear among the wisdom-years participants' strategies for sustained productivity](role-models-and-aging-offsets-in-wisdom-years.md) — related
-- [The wisdom-years participants span diverse domains including educational psychology, television news, collegiate coaching, philanthropy, playwriting, and adventure hiking](wisdom-years-participants-diverse-domains.md) — related
+- The wisdom-years participants span diverse domains including educational psychology, television news, collegiate coaching, philanthropy, playwriting, and adventure hiking — related

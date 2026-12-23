@@ -48,7 +48,7 @@ Survey analysis of the 2016 administration with 2014-2016 trend data (Figure III
 - [Elementary teachers view TPE more positively than middle school teachers, who in turn view it more positively than high school teachers](elementary-teachers-most-positive-about-tpe-by-school-level.md) — related
 - [Newer teachers (0-3 years) hold more positive views of TPE than veteran teachers (10+ years)](newer-teachers-more-positive-about-tpe-than-veterans.md) — related
 - [Principals are generally more positive about TPE than teachers, but perception gaps are narrowing](principal-teacher-perception-gap-narrowing.md) — a broader claim this one bears on
-- [Educators' positive perceptions of Maryland's TPE system increased year by year from 2013 to 2016 on every measure tracked](maryland-tpe-four-year-perception-gains.md) — a broader claim this one bears on
+- Educators' positive perceptions of Maryland's TPE system increased year by year from 2013 to 2016 on every measure tracked — a broader claim this one bears on
 - [Educators report that district and school support for TPE is more helpful than state support](school-district-support-valued-over-state-support-for-tpe.md) — related
 - [Educator perceptions of TPE become more positive with each year of implementation](tpe-perceptions-improve-with-experience.md) — a broader claim this one bears on
 - [Two-way, genuine district-teacher communication is associated with more effective TPE implementation](two-way-communication-supports-tpe-implementation.md) — related

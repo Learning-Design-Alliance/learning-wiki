@@ -24,6 +24,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Design limits** · Tang L 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` In the reverse boundary check, GenAI outputs for value-judgment tasks originally set as restricted showed an error rate of 31.4%, compared with 7.2% for similar tasks in the cautious-use zone. [→ Tang L 2026](#tang-l-2026)

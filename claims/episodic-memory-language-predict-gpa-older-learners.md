@@ -49,7 +49,7 @@ Hierarchical multiple linear regression on the full THBP sample (N = 329) predic
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Midlife engagement in cognitively stimulating non-specific activities predicts GPA in older learners](midlife-cognitive-activities-predict-gpa-older-learners.md) — related
-- [Working memory predicts GPA in the initial model but not the final full-sample model](working-memory-gpa-mixed-older-learners.md) — related
+- Midlife engagement in cognitively stimulating non-specific activities predicts GPA in older learners — related
+- Working memory predicts GPA in the initial model but not the final full-sample model — related
 - [Years of prior education significantly predict GPA in older learners](prior-education-predicts-gpa-older-learners.md) — related
 - [Full-scale IQ does not predict GPA in older learners](iq-not-predict-gpa-older-learners.md) — reports the opposite

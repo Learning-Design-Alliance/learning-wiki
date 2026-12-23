@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Abylkassymova A 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` Pearson correlation showed a statistically significant positive association between students' understanding of the geometry–STEM relationship (Q5) and interest in engineering design projects (Q7) (r = 0.73, p = 0.003). [→ Abylkassymova A 2026](#abylkassymova-a-2026)

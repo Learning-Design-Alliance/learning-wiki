@@ -86,6 +86,6 @@ The same subtheme reports that girls and high-functioning adults go "under the r
 ## Related Claims
 - Difficult communication between primary care, secondary care, patients and other stakeholders creates delays and confusion in the ADHD diagnostic process — related
 - Unclear, variable ADHD diagnosis pathways and scarce services, especially for adults, hinder UK primary care referral — related
-- [GPs in gatekeeper settings show little interest in becoming more involved in active ADHD care or shared care](gps-reluctant-shared-care-adhd.md) — related
+- GPs in gatekeeper settings show little interest in becoming more involved in active ADHD care or shared care — related
 - [GPs report low confidence in recognising ADHD and mislabel conduct and oppositional defiant symptoms as ADHD despite high accuracy on core symptoms](gp-low-confidence-adhd-recognition-mislabelling.md) — a narrower finding that bears on this claim
 - [Only a small minority of GPs had received formal ADHD training, and GPs commonly relied on media as an information source](gp-adhd-training-paucity-media-sources.md) — a narrower finding that bears on this claim

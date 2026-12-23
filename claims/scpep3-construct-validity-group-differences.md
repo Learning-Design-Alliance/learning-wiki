@@ -46,7 +46,7 @@ MANOVA comparing 554 children with ASD and 311 typically developing controls (ma
 
 
 ## Related Claims
-- [No significant gender differences in sCPEP-3 performance within the ASD group (multivariate F(13, 466) = 0.72, Wilks' Lambda = 0.98, p = .74)](scpep3-no-gender-differences-asd-group.md) — related
+- No significant gender differences in sCPEP-3 performance within the ASD group (multivariate F(13, 466) = 0.72, Wilks' Lambda = 0.98, p = .74) — related
 - [sCPEP-3 Performance Test scores are stable over time, with test-retest correlations from 0.73 to 0.98 in a subsample of 62 children with ASD](scpep3-test-retest-reliability.md) — related
 - [Independent raters score the sCPEP-3 Performance Test consistently, with mean and median polychoric correlation coefficients from 0.64 to 0.93 across subtests](scpep3-interrater-reliability.md) — related
 - [The sCPEP-3 subtests and composites show acceptable-to-good internal consistency in a mainland Chinese ASD sample, with Cronbach's alphas from 0.77 to 0.96 for Performance subtests and 0.94 to 0.98 for composites](scpep3-internal-consistency-mainland-china.md) — related

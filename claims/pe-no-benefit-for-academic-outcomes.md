@@ -64,6 +64,6 @@ Indirect/total effects table (Table 3): the indirect effect of PE via academic m
 
 
 ## Related Claims
-- [Perceived employability does not significantly predict academic motivation](perceived-employability-no-effect-on-motivation.md) — related
+- Perceived employability does not significantly predict academic motivation — related
 - [Intrinsic and extrinsic motivation each positively predict academic success, while amotivation shows no significant direct effect](motivation-predicts-academic-success-nursing-gpa.md) — related
 - [Basic psychological need satisfaction showed no significant direct effect on academic outcomes (β = 0.074, p = 0.054)](bpn-no-direct-effect-on-outcomes.md) — related

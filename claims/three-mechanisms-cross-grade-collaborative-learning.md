@@ -35,6 +35,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r1`–`r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hu W 2026: no comparison group · Hu W 2026 (2): no comparison group · Hu W 2026 (3): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Exemplary peer mentorship provided standardized knowledge transmission and behavioral guidance for undergraduates. [→ Hu W 2026](#hu-w-2026)

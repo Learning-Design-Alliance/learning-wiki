@@ -47,13 +47,13 @@ Independent-Samples T-test on pre-test means of the two intact classes (46 stude
 ## Related Claims
 - [The experimental class taught with OTIL lessons in Moodle scored significantly higher on the listening post-test than the control class](otil-moodle-significant-posttest-advantage.md) — related
 - [Experimental and control groups did not differ significantly in listening comprehension achievement before the intervention](iwb-study-pretest-equivalence.md) — related
-- [Before treatment, the experimental and control groups showed no significant difference in overall language proficiency](portfolio-idiom-study-pretest-proficiency-homogeneity.md) — related
+- Before treatment, the experimental and control groups showed no significant difference in overall language proficiency — related
 - [The two groups did not differ significantly in listening ability at pretest, supporting group homogeneity](pretest-homogeneity-listening-groups.md) — possibly the same claim (merge candidate)
-- [Experimental and control classes had equivalent pretest narrative writing scores before treatment](vak-study-pretest-equivalence-narrative-writing.md) — related
+- Experimental and control classes had equivalent pretest narrative writing scores before treatment — related
 - The treatment and control groups had equivalent vocabulary sizes at pre-test — related
-- [The experimental and comparison classes were equivalent in reading level before the experiment](pretest-equivalence-reading-classes.md) — related
+- The experimental and comparison classes were equivalent in reading level before the experiment — related
 - Initial physics ability differed between the two experimental groups before treatment — related
-- [Treatment and contrast groups showed no significant differences in listening ability before instruction](no-pretest-group-differences.md) — related
+- Treatment and contrast groups showed no significant differences in listening ability before instruction — related
 - [The two groups were equivalent on reading comprehension and DM knowledge before the intervention](dm-study-pretest-equivalence.md) — related
 - [Before treatment, the experimental and control groups showed no significant differences in self-efficacy or achievement](pbl-pretest-no-group-differences-jordan.md) — related
 - [The experimental and control groups did not differ significantly in paragraph writing before the intervention](no-pretest-difference-between-groups.md) — related

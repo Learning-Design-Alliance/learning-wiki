@@ -51,7 +51,7 @@ Retrospective cohort analysis of 349 admitted students. Pearson correlations com
 - [MCAT scores moderately correlate with NBME Pharmacology Subject Exam scores (r = 0.45)](mcat-moderate-correlation-nbme-pharmacology.md) — related
 - [MCAT scores and USGPA correlate with academic outcomes and alter LASSI correlations when controlled](mcat-usgpa-control-effects-on-lassi-correlations.md) — related
 - [Using ML-predicted MCAT scores would have changed 6.3% to 9.4% of admission decisions despite strong rank agreement](predicted-mcat-changes-admission-decisions.md) — related
-- [Baseline academic comparability of the two MD cohorts was established on MCAT scores, uGPA, and sGPA](md-cohorts-baseline-comparability.md) — related
+- Baseline academic comparability of the two MD cohorts was established on MCAT scores, uGPA, and sGPA — related
 - [Admission test scores (TMS and HAM-Nat) predict preclinical academic performance in German medical students, with correlations between 0.23 and 0.48 after range-restriction correction](tms-hamnat-predict-preclinical-performance.md) — related
 - [Compared with published evidence on other admissions tests, BMAT seems less useful than comparable tools such as UCAT, UMAT, MCAT and GAMSAT](bmat-less-useful-than-comparable-admissions-tests.md) — related
 - [Total pre-admission public performance score shows no linear correlation with overall first-OSCE results](total-performance-score-no-linear-correlation-osce.md) — related

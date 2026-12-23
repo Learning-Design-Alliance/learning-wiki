@@ -53,6 +53,6 @@ fMRI findings across age groups in social-cognitive regions. The authors "observ
 - [Reappraisal ability shows linear and quadratic relationships with age, while self-reported emotional reactivity shows no age differences](reappraisal-ability-linear-quadratic-age-development.md) — related
 - Instructed reappraisal success improves with age across ages 10-23, following linear and quadratic trends — related
 - [Mid-adolescents show attenuated right vlPFC response to rejection-themed words relative to adults](mid-adolescent-attenuated-vlpfc-rejection-stroop.md) — related
-- [The ventral anterior temporal lobe integrates facial identity with social and conceptual knowledge](ventral-atl-integrates-face-identity-semantic-knowledge.md) — related
+- The ventral anterior temporal lobe integrates facial identity with social and conceptual knowledge — related
 - [Negative word counting in stressed teachers engages reappraisal-related regions early, without amygdala activation, suggesting regulation of emotional responses](early-reappraisal-engagement-negative-words-teachers.md) — related
 - [Only about half of autistic adolescents could follow non-canonical-word-order instructions, suggesting routinization substitutes for prefrontal synthesis](routinization-non-canonical-word-order-limit.md) — related

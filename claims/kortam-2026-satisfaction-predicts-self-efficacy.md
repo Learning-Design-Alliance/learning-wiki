@@ -46,4 +46,4 @@ Simple linear regression in the 62-student experimental group tested whether the
 
 ## Related Claims
 - [The AI-supported digital ecosystems unit was associated with higher post-intervention interest in science, attitudes toward science, and science self-efficacy than non-AI instruction](kortam-2026-motivational-outcomes-gain.md) — related
-- [Within the experimental group, satisfaction with the unit was positively correlated with interest, attitudes, and science self-efficacy](kortam-2026-satisfaction-motivation-correlations.md) — related
+- Within the experimental group, satisfaction with the unit was positively correlated with interest, attitudes, and science self-efficacy — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yang Liu 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` No significant differences were observed between the VR and PC groups on the analogy, logical thinking, or creative thinking tests (p > 0.025 in the second test round). [→ Yang Liu 2026](#yang-liu-2026)

@@ -85,4 +85,4 @@ Alumni questionnaire self-assessed confidence ratings before and after the MSc. 
 ## Related Claims
 - [Immigrant graduates of a healthcare-aide training program described completing it as raising their confidence and self-esteem, which for some aided settlement and integration in Canada](program-completion-increased-confidence-autonomy-settlement.md) — related
 - [Most trainees reported the boot camp added to their knowledge, improved technical skills and increased confidence managing ENT on-call problems](ent-boot-camp-perceived-knowledge-skills-confidence.md) — related
-- [Of 62 physics students surveyed, 29 reported increased confidence in choosing physics as a major after participating in outreach](outreach-increased-major-confidence-29-of-62.md) — related
+- Of 62 physics students surveyed, 29 reported increased confidence in choosing physics as a major after participating in outreach — related

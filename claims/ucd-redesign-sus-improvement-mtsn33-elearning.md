@@ -53,5 +53,5 @@ Evaluation using the System Usability Scale compared the old e-learning system w
 - [After the Double Diamond redesign, the Digilib Unsri website prototype reached a webuse satisfaction score of 0.85, at the excellent usage level](digilib-unsri-redesign-satisfaction-085.md) — related
 - [Redesigning Platform 1 based on established design principles produced statistically significant improvements in all measured usability areas](redesign-improves-platform-usability-significantly.md) — related
 - [Older adults rated the KOKU digital programme with excellent usability and high acceptability](koku-high-usability-acceptability.md) — related
-- [Design approaches must adapt to the diverse needs of users and systems](adapt-design-diverse-user-system-needs.md) — a broader claim this one bears on
+- Design approaches must adapt to the diverse needs of users and systems — a broader claim this one bears on
 - [Design quality relates to user perception of products](design-quality-relates-user-perception.md) — related

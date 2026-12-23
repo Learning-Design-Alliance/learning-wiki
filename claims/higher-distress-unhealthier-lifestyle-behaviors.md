@@ -47,5 +47,5 @@ Baseline cross-sectional trend analysis (Cochran-Armitage and Jonckheere-Terpstr
 
 ## Related Claims
 - [The association between impaired mental health and poor academic performance disappears in students with low lifestyle-behavior risk scores](healthy-lifestyle-behaviors-buffer-mental-health-academic-risk.md) — related
-- [Unhealthy behaviors cluster: students with lower physical activity, irregular breakfast, and abnormal SDQ scores were more prone to frequent sweet eating](unhealthy-behavior-clustering-palestinian-students.md) — related
+- Unhealthy behaviors cluster: students with lower physical activity, irregular breakfast, and abnormal SDQ scores were more prone to frequent sweet eating — related
 - [Each one-point increase in K6 psychological distress score is associated with a small but significant increase in incident risk of poor academic performance](k6-per-point-increase-academic-risk.md) — related

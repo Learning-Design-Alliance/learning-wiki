@@ -47,4 +47,4 @@ Theoretical argument, not a measured result in this article: the decreasing corr
 
 ## Related Claims
 - [Gagne's original 1962 study observed that no child acquired a skill without all its subordinate skills](gagne-1962-no-skill-without-subordinates.md) — related
-- [The decline contradicts the hypothesis that educational attainment increasingly aligns with ability as educational opportunity broadens](broadened-opportunity-meritocratic-alignment-contradicted.md) — related
+- The decline contradicts the hypothesis that educational attainment increasingly aligns with ability as educational opportunity broadens — related

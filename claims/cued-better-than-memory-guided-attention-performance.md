@@ -46,4 +46,4 @@ Paired comparison of d′ across the two scanner tasks in the 62-child sample. T
 
 ## Related Claims
 - [Household income-to-needs is positively associated with performance on both cued and memory-guided attention tasks](inr-associated-with-attention-performance.md) — related
-- [Greater VVS activation during cued and memory-guided attention is associated with higher academic achievement in children aged 6–8](vvs-activation-associated-with-academic-achievement.md) — related
+- Greater VVS activation during cued and memory-guided attention is associated with higher academic achievement in children aged 6–8 — related

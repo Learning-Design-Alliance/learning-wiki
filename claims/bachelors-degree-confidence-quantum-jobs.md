@@ -46,8 +46,8 @@ Thematic coding of interviews and focus groups with the five-student cohort. Ree
 
 
 ## Related Claims
-- [Eleven of twelve interviewed students expressed unequivocal confidence they could succeed at their degree and finding a job, and both programs produced positive affective outcomes](positive-self-efficacy-both-quantum-programs.md) — reports the opposite
-- [Over 750 commercial quantum job vacancies were analyzed, of which 62 percent require a PhD degree](62-percent-quantum-vacancies-demand-phd.md) — related
+- Eleven of twelve interviewed students expressed unequivocal confidence they could succeed at their degree and finding a job, and both programs produced positive affective outcomes — reports the opposite
+- Over 750 commercial quantum job vacancies were analyzed, of which 62 percent require a PhD degree — related
 - [Preferred degree level depends strongly on the quantum job role, with PhDs for quantum-specific roles and more consensus about skills than about degrees](quantum-degree-requirements-vary-by-role.md) — related
-- [Bachelor's-degree job demand is stronger in US/Canada, with regional divergence in degree requirements](bachelors-demand-stronger-us-canada-quantum-jobs.md) — related
+- Bachelor's-degree job demand is stronger in US/Canada, with regional divergence in degree requirements — related
 - [After the course, students perceived the quantum industry as broader than quantum computing, aided by a non-computing project](quantum-industry-breadth-perception-shift.md) — related

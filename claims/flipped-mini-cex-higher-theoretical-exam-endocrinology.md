@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Langen Zhuang 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Third-year medical undergraduates taught with the integrated flipped classroom and Mini-CEX model scored significantly higher on the end-of-course theoretical examination than peers receiving conventional lectures (84.7 vs. 79.8, P < 0.001). [→ Langen Zhuang 2026](#langen-zhuang-2026)

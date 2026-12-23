@@ -45,7 +45,7 @@ Theoretical argument in the conclusions: the author reasons that students may re
 
 
 ## Related Claims
-- [Students most admired the Karagöz character (f = 10), followed by Hacivat (f = 6), in the performed plays](performing-arts-admired-characters-karagoz.md) — related
+- Students most admired the Karagöz character (f = 10), followed by Hacivat (f = 6), in the performed plays — related
 - [Admired peers' academic engagement also contributes to adolescents' own engagement over time](admired-peer-engagement-influence.md) — related
 - [The magnitude of social influence on engagement does not differ between close friend and admire networks](equal-influence-friends-admired-peers.md) — related
 - [Close friend and admire networks show similar structural features including reciprocity and cohesive peer group structures](network-structure-friends-admired-peers.md) — related

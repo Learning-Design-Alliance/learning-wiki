@@ -46,4 +46,4 @@ Implementation report from two terms of an engineering physics sequence: fall 19
 
 ## Related Claims
 - [Under extreme grade inflation the minimax and slope methods differ markedly, and the author finds slope-method results less troublesome](midterm-stress-test-slope-vs-minimax.md) — related
-- [Students reacted positively to ALPaCA objective-based grading in end-of-semester free-response surveys](alpaca-positive-student-survey-comments.md) — related
+- Students reacted positively to ALPaCA objective-based grading in end-of-semester free-response surveys — related

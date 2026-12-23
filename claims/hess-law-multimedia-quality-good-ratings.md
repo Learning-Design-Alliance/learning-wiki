@@ -65,7 +65,7 @@ Quality assessment in the field trial covering learning, content/material, and m
 
 ## Related Claims
 - [Multimedia based on multiple representations of Hess' Law produced a statistically significant increase from pre-test to post-test scores](hess-law-multimedia-significant-pre-post-gain.md) — related
-- [Pre-service science teachers reported feeling challenged and actively involved when learning Hess' Law through the multiple-representation multimedia](multirepresentation-multimedia-motivation-challenge.md) — related
-- [Most field-trial respondents reported being able to study Hess' Law independently without lecturer accompaniment](multirepresentation-multimedia-independent-study.md) — related
+- Pre-service science teachers reported feeling challenged and actively involved when learning Hess' Law through the multiple-representation multimedia — related
+- Most field-trial respondents reported being able to study Hess' Law independently without lecturer accompaniment — related
 - [The Ispring Suite 8 geometry media with Google SketchUp 3D effects was judged valid by media and material experts](ispring-sketchup-geometry-media-expert-validated.md) — a broader claim this one bears on
 - [Nine experts rated the PBL-based civic education teaching material eligible for learning, with an average final score of 92%](pbl-civic-expert-validation-92-percent.md) — a broader claim this one bears on

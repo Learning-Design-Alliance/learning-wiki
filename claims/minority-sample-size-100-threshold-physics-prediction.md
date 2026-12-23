@@ -48,4 +48,4 @@ Bootstrap analysis downsampling the training dataset while holding the test data
 ## Related Claims
 - [Random forest achieves the highest mean test accuracy (0.9590) of all models compared for predicting exam grade categories from physiological signals](random-forest-highest-accuracy-physiological-exam-prediction.md) — related
 - [Downsampling improved minority-outcome sensitivity but was not adopted by the optimized classifier, and upsampling was ineffective](resampling-effects-physics-grade-classifier.md) — related
-- [An optimized random forest classifier for physics grades used a 50% test-train split, no downsampling, and tuned decision thresholds](optimized-rf-classifier-physics-grades.md) — related
+- An optimized random forest classifier for physics grades used a 50% test-train split, no downsampling, and tuned decision thresholds — related

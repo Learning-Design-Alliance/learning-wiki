@@ -47,7 +47,7 @@ Multivariate regression of demographic characteristics on the three outcomes (n 
 ## Related Claims
 - [Intensive care knowledge positively correlates with satisfaction (r = 0.705) after escape room training](knowledge-satisfaction-correlation-escape-room.md) — related
 - [Intensive care knowledge scores rose from pre-test to post-test after escape room training among ICU new nurses, in one uncontrolled pre-post study](escape-room-intensive-care-knowledge-gains.md) — related
-- [A narrative review identifies four main outcome areas of VR, gamification, and escape rooms in medical and nursing education from 25 reviewed studies](vr-gamification-escape-rooms-four-outcome-areas-review.md) — a broader claim this one bears on
+- A narrative review identifies four main outcome areas of VR, gamification, and escape rooms in medical and nursing education from 25 reviewed studies — a broader claim this one bears on
 - [Gamification improves engagement and learning in diabetes education, with strongest results in board and escape games and smaller gains for digital games](gamification-board-escape-games-strongest.md) — a broader claim this one bears on
 - [Students most frequently named collaborative teamwork as the best aspect of escape room teaching, and suggested more briefing, smaller groups and more playing time](escape-room-teamwork-best-aspect.md) — related
 - [ICU new nurses were satisfied with escape room training and mostly willing to repeat it](escape-room-satisfaction-willingness-icu-new-nurses.md) — related

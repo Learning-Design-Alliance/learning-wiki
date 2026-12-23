@@ -65,11 +65,11 @@ Projection of national enrollment based on NCES data as reported in the brief: b
 
 
 ## Related Claims
-- [US public education could lose $11.5 billion in annual state revenues by 2030–31 as enrollment declines, with 40 states and DC projected to see further declines](enrollment-decline-11-5b-revenue-loss-2030-31.md) — related
-- [68 percent of K–12 districts experienced enrollment declines between 2018–19 and 2023–24 while still operating roughly the same number of schools](68-percent-districts-declining-enrollment-same-schools.md) — related
+- US public education could lose $11.5 billion in annual state revenues by 2030–31 as enrollment declines, with 40 states and DC projected to see further declines — related
+- 68 percent of K–12 districts experienced enrollment declines between 2018–19 and 2023–24 while still operating roughly the same number of schools — related
 - [Rainy day funds buffer education budgets during downturns, and the median state rainy day fund balance is projected to reach 14.4 percent of general fund expenditures by the end of fiscal year 2025](rainy-day-fund-median-14-4-percent-2025.md) — related
 - Fragile enrollment created a downward spiral linking enrollment loss to budget cuts and steeper financial decline — a narrower finding that bears on this claim
-- [Budget cuts reduced North Carolina's teaching force by 5 percent from 2009 to 2018 even as enrollment grew, with rural districts losing more than 20 percent of teachers in a single year and 1,621 unfilled vacancies in 2017-18](nc-teacher-workforce-cuts-vacancies-rural-turnover.md) — related
+- Budget cuts reduced North Carolina's teaching force by 5 percent from 2009 to 2018 even as enrollment grew, with rural districts losing more than 20 percent of teachers in a single year and 1,621 unfilled vacancies in 2017-18 — related
 - [Structural and fiscal conditions—including grade-3 class-size incentive cliffs and declining enrollment—jeopardize the bilingual teacher pipeline and program sustainability](structural-fiscal-risks-bilingual-pipeline-sustainability.md) — related
 - [As total enrollment shrinks, the shares of English Learners, students with disabilities, and low-income students are growing, concentrating higher-need populations in districts with less funding](rising-need-share-amid-shrinking-enrollment.md) — related
-- [Thirty-two states and DC guarantee base per-pupil funding, and state legislation can add year-to-year funding guarantees such as California's Proposition 98](guaranteed-funding-floors-32-states.md) — related
+- Thirty-two states and DC guarantee base per-pupil funding, and state legislation can add year-to-year funding guarantees such as California's Proposition 98 — related

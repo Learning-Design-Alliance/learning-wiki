@@ -47,5 +47,5 @@ Hierarchical multiple regression (Table 3, n = 385) with gender, age, and ethnic
 ## Related Claims
 - [Bedtime mobile phone use is significantly negatively correlated with academic performance in undergraduates](bmpu-negatively-correlated-academic-performance.md) — related
 - [Bedtime mobile phone use did not significantly predict attention or verbal memory](bmpu-null-cognitive-functioning.md) — related
-- [Nighttime sleep awakening frequency accounts for unique variance in future GPA beyond current GPA](awakening-frequency-unique-variance-future-gpa.md) — related
+- Nighttime sleep awakening frequency accounts for unique variance in future GPA beyond current GPA — related
 - [High mobile-phone-use students show lower academic performance than low- and medium-use students](high-mobile-use-lower-academic-performance.md) — related

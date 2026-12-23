@@ -45,5 +45,5 @@ Pearson correlation analysis of the experimental group's data (Table 11) in the 
 
 
 ## Related Claims
-- [In the control group, first and second website performance correlated with learning motivation but not with the other measures](control-group-work-correlates-motivation-only.md) — related
+- In the control group, first and second website performance correlated with learning motivation but not with the other measures — related
 - [Chatbot-guided feedback SRL produced a significant interaction between feedback method and website design performance over time, with the groups differing only on the second website](srl-cgf-website-design-progress-interaction.md) — related

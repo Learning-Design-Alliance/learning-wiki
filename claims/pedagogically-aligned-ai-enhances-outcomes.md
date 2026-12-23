@@ -69,5 +69,5 @@ The review contrasts naive AI with pedagogically aligned AI, attributing to [19,
 - [How a user engages with AI matters more than whether: structured, deliberate engagement can mitigate or reverse offloading effects](engagement-style-matters-more-than-whether.md) — related
 - [In an immediate post-test design, participants with an unrestricted chatbot achieved significantly higher learning deltas than participants with a Socratic chatbot (d = 0.80) or an EEG-adaptive exercise system (d = 0.85)](unrestricted-chatbot-higher-learning-delta-than-socratic-and-adaptive.md) — reports the opposite
 - [AI in VET is predominantly implemented through behaviorist or cognitively oriented instructional designs emphasizing drill-and-practice and adaptive feedback, while approaches fostering learner agency and critical reflection remain underrepresented](ai-vet-behaviorist-designs-learner-agency-underrepresented.md) — related
-- [Review finds a paradox between AI-focused and non-AI chatbot studies](ai-versus-non-ai-chatbot-studies-paradox.md) — related
+- Review finds a paradox between AI-focused and non-AI chatbot studies — related
 - [Cited meta-analyses report positive effects of chatbots and step-by-step tutoring on learning outcomes, indirectly supporting a Socratic chatbot model](meta-analyses-support-socratic-chatbot-model.md) — related

@@ -47,7 +47,7 @@ Qualitative pre/post assessment of 90 students across six semesters (Table 3) re
 ## Related Claims
 - [Students respond positively to e-mail exchanges, guest speaker interviews, and video projects aimed at cross-cultural awareness](positive-student-response-cross-cultural-activities.md) — related
 - [TV, specialized press, internet and astronomy museums are the most used channels for seeking astronomy information, with internet dominant among students](astronomy-information-sources-tv-internet.md) — related
-- [EFL university students report varied preferences for music, drawing, photography, acting, internet use, mobile-phone use, cooking and travelling while studying English](efl-students-report-varied-style-related-preferences.md) — related
+- EFL university students report varied preferences for music, drawing, photography, acting, internet use, mobile-phone use, cooking and travelling while studying English — related
 - [A student video project replaced the term paper in introductory Astronomy and has been completed by 356 students producing 140 videos since Fall 2008](video-project-replaces-term-paper-astronomy.md) — related
 - [Students perceive content-generation activities (web article search, video generation, self-assessment question generation) as more effective for learning SDG content than activities focused on reviewing peer materials.](content-generation-activities-perceived-more-effective-than-peer-review.md) — related
 - [Students at a Middle East College in Oman preferred assignment or project-based assessment over time-based assessment when assessments shifted online](oman-students-preferred-project-based-online-assessment.md) — related

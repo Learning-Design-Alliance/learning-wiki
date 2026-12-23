@@ -47,6 +47,6 @@ Overall conclusion of the quasi-experimental study comparing project-based learn
 
 ## Related Claims
 - [The study identifies well-structured project design, adequate teacher support, and cultivated self-directed learning awareness as core elements for effective PBL implementation](pbl-core-elements-postgraduate-implementation.md) — related
-- [Affordances of technology for collaborative learning are created through design to the extent that appropriate principles have been applied in an effective way](affordances-created-through-design-principles.md) — related
+- Affordances of technology for collaborative learning are created through design to the extent that appropriate principles have been applied in an effective way — related
 - [Computer-supported collaboration can promote important cognitive results among kindergarten students when properly structured](kindergarten-cscl-cognitive-results-structured.md) — related
 - [Project-based learning produced significantly higher collaboration skills than the 'doing a project' method in Design and Technology after a 7-week intervention](pbl-higher-collaboration-design-technology.md) — a narrower finding that bears on this claim

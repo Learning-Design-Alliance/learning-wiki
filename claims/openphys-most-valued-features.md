@@ -47,5 +47,5 @@ Feature-selection item from the structured feedback survey in which students cho
 ## Related Claims
 - [Medical students most valued OSCEai's on-demand data, self-paced learning, and realistic patient interactions](osceai-valued-features-survey.md) — related
 - [Students rated the platform highly usable and realistic, though only a minority gave realism the highest rating](openphys-ease-realism-ratings.md) — related
-- [All 37 respondents affirmed that OSCEai filled a gap in their medical training](osceai-fills-training-gap.md) — related
+- All 37 respondents affirmed that OSCEai filled a gap in their medical training — related
 - [Reported benefits of asynchronous e-learning include cost-effectiveness, self-paced learning, flexibility, and immediate feedback](asynchronous-elearning-benefits-nurses.md) — a broader claim this one bears on

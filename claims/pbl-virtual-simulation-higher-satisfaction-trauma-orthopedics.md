@@ -64,7 +64,7 @@ Same assessor-blinded RCT of 50 clinical medical students. Teaching effectivenes
 - [A significantly larger proportion of integrated-teaching trainees positively evaluate the teaching method (100% vs. 86.0%)](teaching-satisfaction-proportion-chi-square.md) — related
 - [PBL-trained kidney transplantation trainees perform better in multidisciplinary case discussions than traditionally trained trainees](pbl-better-multidisciplinary-discussion-performance.md) — related
 - [Live-video teaching significantly boosts students' self-evaluated learning outcomes across all five measured aspects](ltm-self-evaluated-learning-outcomes.md) — related
-- [OSCEai received an overall learning-tool rating of 4.62 and a recommendation likelihood of 4.78 out of 5](osceai-overall-reception-ratings.md) — related
+- OSCEai received an overall learning-tool rating of 4.62 and a recommendation likelihood of 4.78 out of 5 — related
 - [Students taught with PBL combined with 3D-VRT rated teaching methods higher than students taught traditionally](pbl-3d-vrt-higher-student-teaching-evaluations.md) — related
 - [Intervention students report higher educational satisfaction than controls after structured reflective sessions](reflective-sessions-increase-satisfaction.md) — related
 - [Both groups report similarly high satisfaction with the simulation training, with session duration rated lowest](high-satisfaction-similar-groups-duration-lowest.md) — reports the opposite
@@ -86,7 +86,7 @@ Same assessor-blinded RCT of 50 clinical medical students. Teaching effectivenes
 - [Debridement operation time was significantly shorter for students taught with the virtual simulation platform than with a MOOC](virtual-simulation-shorter-debridement-operation-time.md) — related
 - [A larger share of the combined-method group reported improved independent learning ability (88.46% vs 65.68%) and improved learning enthusiasm (89.42% vs 76.47%)](cbl-clinical-pathway-independent-learning-enthusiasm.md) — related
 - [Undergraduate medical students receiving integrated PBL combined with LBC scored significantly higher than LBC-only students in most clinical examinations (all P < .01)](integrated-pbl-lbc-higher-clinical-exam-scores.md) — related
-- [Most experimental-group students liked the blended design and found it fun, but minorities reported virtual simulation training and the PAL app were not helpful](positive-student-attitudes-smart-classroom-design.md) — related
+- Most experimental-group students liked the blended design and found it fun, but minorities reported virtual simulation training and the PAL app were not helpful — related
 - [Students report high satisfaction with both interactive video and traditional demonstration approaches](high-satisfaction-both-video-and-demonstration.md) — related
 - [Domain-level satisfaction differs between PBL and LBL students, with the largest gaps in skill development and supervision and feedback](domain-level-satisfaction-pbl-lbl-gaps.md) — related
 - [Hands-on trainees reported significantly higher satisfaction with their training method than online trainees, despite equivalent performance](hands-on-higher-satisfaction-ocular-pocus.md) — related
@@ -110,7 +110,7 @@ Same assessor-blinded RCT of 50 clinical medical students. Teaching effectivenes
 - [Intervention-group students reported greater learner satisfaction than control-group students, with a large standardized difference](illness-script-higher-learner-satisfaction.md) — related
 - [PBL combined with skeletal simulation training yields higher teaching evaluation (satisfaction) scores than conventional PBL among orthopedic interns](pbl-skeletal-simulation-higher-teaching-evaluation.md) — related
 - [Teaching satisfaction was much higher with AI-enabled supervised case-based teaching, but the authors treat this as descriptive and hypothesis-generating](teaching-satisfaction-higher-ai-case-teaching-descriptive.md) — related
-- [CBL combined with scenario simulation showed favourable short-term acceptability among intervention-group interns](cbl-ss-favourable-short-term-acceptability.md) — related
+- CBL combined with scenario simulation showed favourable short-term acceptability among intervention-group interns — related
 - [PBL combined with skeletal simulation training yields higher comprehensive teaching assessment scores than conventional PBL among orthopedic interns](pbl-skeletal-simulation-higher-teaching-assessment.md) — related
 - [AI-based learning produced higher assessment scores than traditional-resource-based learning among undergraduate medical students](ai-based-learning-higher-scores-than-traditional-resources.md) — related
 - [A larger share of blended-arm students scored 4 or higher and achieved full marks (88.7% vs. 61.9%; exploratory chi-square 18.71, p < 0.001)](high-mcq-score-proportions-blended-arm.md) — related

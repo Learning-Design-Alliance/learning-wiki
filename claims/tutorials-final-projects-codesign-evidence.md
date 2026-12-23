@@ -45,5 +45,5 @@ The authors present two additional pieces of anecdotal evidence from the course:
 
 
 ## Related Claims
-- [Over two-thirds of about 30 EECS students in the course reported that the interactive tutorials deepened their understanding of color science](colorvis-majority-report-deepened-understanding.md) — related
-- [After-class reflection in an online discussion forum and group project work supplemented the flipped cycle](after-class-reflection-and-group-projects.md) — related
+- Over two-thirds of about 30 EECS students in the course reported that the interactive tutorials deepened their understanding of color science — related
+- After-class reflection in an online discussion forum and group project work supplemented the flipped cycle — related

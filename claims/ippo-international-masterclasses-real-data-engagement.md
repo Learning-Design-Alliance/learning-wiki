@@ -50,5 +50,5 @@ The article reports the growth of the annual International Masterclasses campaig
 - [International Masterclasses grew to 213 masterclasses in 75 countries for some 13,000 students by 2016, up from 72 masterclasses in 18 countries for some 3,000 students in 2005](masterclasses-growth-2005-2016.md) — related
 - [International Masterclasses reach over 10,000 high school students per year with authentic experiment data and international videoconferences](imc-reaches-10000-students-yearly.md) — related
 - [International Masterclasses reached over 10,000 students in 50 countries in the 2017 season](imc-2017-scale-10000-students-50-countries.md) — related
-- [IPPOG's three pillar activities have engaged over 200,000 students and teachers to date](ippo-three-activities-engaged-over-200000.md) — related
-- [The International Masterclasses programme engages more than 13,000 high school students per year in 60 countries in analysing real LHC data](international-masterclasses-scale-reach.md) — possibly the same claim (merge candidate)
+- IPPOG's three pillar activities have engaged over 200,000 students and teachers to date — related
+- The International Masterclasses programme engages more than 13,000 high school students per year in 60 countries in analysing real LHC data — possibly the same claim (merge candidate)

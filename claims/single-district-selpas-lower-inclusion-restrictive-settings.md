@@ -45,8 +45,8 @@ Descriptive SELPA-level comparison (N = 42 single-district, N = 83 multidistrict
 
 
 ## Related Claims
-- [No meaningful differences in academic outcomes (graduation, dropout, ELA/math/alternative assessment proficiency) exist between single- and multidistrict SELPAs or between SELPA compositions](selpa-configuration-no-academic-outcome-differences.md) — related
+- No meaningful differences in academic outcomes (graduation, dropout, ELA/math/alternative assessment proficiency) exist between single- and multidistrict SELPAs or between SELPA compositions — related
 - [Multidistrict SELPAs without a large district received higher per pupil special education funding and had higher preK and K–12 inclusion rates than those with a large district](multidistrict-selpas-without-large-district-higher-funding-inclusion.md) — related
 - [Among small districts in multidistrict SELPAs, membership in a SELPA without a large district was associated with higher preK inclusion but lower K–12 inclusion](small-districts-mixed-inclusion-by-selpa-composition.md) — related
-- [No meaningful differences in characteristics, inclusion, or academic outcomes among midsized districts in SELPAs with versus without a large district](midsized-districts-no-selpa-composition-differences.md) — related
+- No meaningful differences in characteristics, inclusion, or academic outcomes among midsized districts in SELPAs with versus without a large district — related
 - [Inclusion of students with disabilities often falls short because efforts start from a place of exclusion, making students guests who must earn access](disability-inclusion-starts-from-exclusion.md) — related

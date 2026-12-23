@@ -47,14 +47,14 @@ Self-developed satisfaction questionnaire administered only in the experimental 
 ## Related Claims
 - [AI-enabled personalized teaching produced higher theoretical examination scores than conventional teaching in cardiovascular surgery trainees](ai-personalized-teaching-higher-theoretical-exam-scores.md) — related
 - [Teachers rate LearnLens positively across usability, relevance, and accuracy, with all nine Likert items averaging at least 4.1/5](learnlens-teacher-satisfaction-4-1-of-5.md) — related
-- [First-year students report coexisting high approval of AI-enabled courses and high self-reported psychological strain, with strain indicators endorsed by more than two-thirds of the sample](high-support-high-strain-coexistence-first-years.md) — related
+- First-year students report coexisting high approval of AI-enabled courses and high self-reported psychological strain, with strain indicators endorsed by more than two-thirds of the sample — related
 - [In an 18-participant user study, the system received a 4.00/5 overall recommendation, with hallucination resistance rated 4.44/5 and highest ratings for ease of starting a conversation (4.39/5) and response relevance and accuracy (4.06/5)](user-study-18-participants-recommendation-4-of-5.md) — related
 - [Students rate clinical reasoning skills and overall satisfaction highest among self-reported outcomes](cataract-vsim-highest-rated-outcomes.md) — related
 - [Course participants reported high satisfaction (95.5%) and perceived clinical impact (97.7%), but nearly half reported a high or moderately high learning burden](tripartite-course-satisfaction-burden-survey.md) — related
 - [AI-assisted trainees rated learning engagement and responsiveness to questions significantly higher, but learning interest and satisfaction did not differ significantly](deepseek-assistant-satisfaction-engagement-higher-interest-not.md) — related
-- [Mean Likert ratings across engagement, collaboration, conceptual understanding, and satisfaction criteria were approximately 4.00 on the 5-point scale](mhw-tbl-mean-likert-4.md) — related
+- Mean Likert ratings across engagement, collaboration, conceptual understanding, and satisfaction criteria were approximately 4.00 on the 5-point scale — related
 - [Trainee satisfaction, goal achievement, and technical-application ratings ranked the ChatGPT group highest, followed by the template group, then the traditional group](chatgpt-group-highest-satisfaction-ratings.md) — related
 - [Participants report high engagement and satisfaction with the course but mixed technical experiences](sci-pa-elearning-engagement-satisfaction-technical-issues.md) — related
-- [Most experimental-group students reported agreement with, interest in, and engagement from the flipped classroom plus web-based learning system](student-perceptions-flipped-anatomy-web-system.md) — related
-- [Students reported overall high satisfaction with the application (2.84, S.D. 0.13), with enjoyment rated highest](place-value-app-student-satisfaction-high.md) — related
-- [Learners report high satisfaction with the VR system, highest for cognitive ease of use and user satisfaction](vr-relativity-system-high-satisfaction.md) — related
+- Most experimental-group students reported agreement with, interest in, and engagement from the flipped classroom plus web-based learning system — related
+- Students reported overall high satisfaction with the application (2.84, S.D. 0.13), with enjoyment rated highest — related
+- Learners report high satisfaction with the VR system, highest for cognitive ease of use and user satisfaction — related

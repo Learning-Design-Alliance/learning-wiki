@@ -69,6 +69,6 @@ Coding of five lesson-sharing reflections (prompts on what made lessons inquiry-
 
 ## Related Claims
 
-- [Between two survey administrations, teachers' references to Communicate and Explain rose about five-fold while Evidence references decreased from 13 to 11](inquiry-survey-administration-shifts.md) — related
+- Between two survey administrations, teachers' references to Communicate and Explain rose about five-fold while Evidence references decreased from 13 to 11 — related
 - [Teachers negotiating the meaning of \"inquiry\" through lesson-sharing moved through four phases to a shared definition: socially constructing evidence-based meaning of phenomena through intentionally sequenced events](four-phases-inquiry-meaning-negotiation.md) — related
 - [The event's contribution to a clearer understanding of what research is rose from 21% of participants in 2010 to 56% in 2015](ern-clearer-understanding-increase.md) — related

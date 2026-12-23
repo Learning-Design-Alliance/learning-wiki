@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Shahzad Ahmed 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Bonferroni-adjusted within-group comparisons showed significant pre-test to post-test gains in both groups (larger effect in VR: Cohen's dz = 1.20 vs 0.66) and significant post-test to retention declines in both (1.25 points in VR vs 0.57 in traditional). [→ Shahzad Ahmed 2026](#shahzad-ahmed-2026)

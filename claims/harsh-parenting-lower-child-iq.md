@@ -48,4 +48,4 @@ Secondary analysis contrasting the parenting–IQ association in the school-achi
 - [Family routines in early and mid-childhood partially mediate the association between parental education and child school achievement, independently of child intelligence](family-routines-mediation-school-achievement.md) — related
 - [Harsh parenting and corporal punishment did not mediate the association between parental education and child school achievement](no-harsh-parenting-mediation-achievement.md) — related
 - [No sequential (joint) mediation through early parenting and later child intelligence, or early intelligence and later parenting, was found](no-sequential-mediation-parenting-iq.md) — related
-- [Child intelligence partially mediates the association between parental education and child school achievement, accounting for about 42% of it](child-iq-mediation-parental-education-achievement.md) — related
+- Child intelligence partially mediates the association between parental education and child school achievement, accounting for about 42% of it — related

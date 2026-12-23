@@ -66,7 +66,7 @@ The review reports a cross-sectional study of first-year medical students at Sau
 ## Related Claims
 - [Postgraduate dental students rated both the Anatomage and SECTRA virtual dissection tables as very useful and user-friendly with very satisfying digital image quality, with no statistically significant difference between the two tables](vdt-usefulness-user-friendliness-ratings.md) — related
 - [A statistically significant majority of postgraduate dental students reported improved clinical confidence (67%) and satisfaction with the VDT lecture (96%)](vdt-clinical-confidence-lecture-satisfaction.md) — related
-- [In open-ended feedback, 83% of postgraduate dental students stated they had no further suggestions and were satisfied with the VDT sessions](vdt-open-ended-feedback-no-suggestions.md) — related
+- In open-ended feedback, 83% of postgraduate dental students stated they had no further suggestions and were satisfied with the VDT sessions — related
 - [Remote Anatomage Teaching via a smart digital podium is technically feasible for large-group anatomy lectures without interruption](rat-technically-feasible-large-group-lectures.md) — related
 - [Students overwhelmingly favored a hybrid approach combining VDTs with cadaveric dissection over full replacement](students-favor-hybrid-vdt-cadaver-approach.md) — related
 - [Perceived VDT utility did not always correspond to measurable academic advantage](perceived-utility-not-always-academic-advantage.md) — related

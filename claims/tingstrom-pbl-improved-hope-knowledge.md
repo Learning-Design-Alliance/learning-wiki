@@ -46,6 +46,6 @@ The article reports this second-hand, citing Tingström's prior PBL study after 
 
 ## Related Claims
 - [A 1-year PBL intervention significantly increased patient empowerment (SWE-CES) at 3 and 5 years in the PBL group, which did not change significantly over time in the control group](pbl-increased-patient-empowerment-5-year-chd.md) — related
-- [COR-PRIM is designed to test whether one year of PBL patient education improves beliefs, self-efficacy and empowerment to change self-care more than home-sent patient information](cor-prim-hypothesis-pbl-vs-home-sent-info.md) — related
+- COR-PRIM is designed to test whether one year of PBL patient education improves beliefs, self-efficacy and empowerment to change self-care more than home-sent patient information — related
 - [The PBL group's self-rated health (EQ-VAS) increased significantly at 1, 3 and 5 years compared with baseline, with no significant changes in the control group](pbl-improved-self-rated-health-eqvas.md) — related
 - [After the futures-and-quantum-computing course, upper-secondary students reported a more optimistic or hopeful outlook on the future](course-fostered-optimistic-futures-outlook.md) — related

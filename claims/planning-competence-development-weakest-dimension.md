@@ -46,6 +46,6 @@ Survey results (Table 2, N=116): in this dimension 38.8% of managers rated their
 
 
 ## Related Claims
-- [Health and social care managers rate their total self‐assessed competence in knowledge management as good](managers-total-km-competence-rated-good.md) — related
-- [Managing a culture of competence is the highest‐rated KM competence dimension](managing-culture-of-competence-highest-rated.md) — related
+- Health and social care managers rate their total self‐assessed competence in knowledge management as good — related
+- Managing a culture of competence is the highest‐rated KM competence dimension — related
 - [Healthcare setting, number of units managed and number of direct staff are significantly associated with competence in planning competence development and cooperation](background-variables-associated-planning-competence.md) — related

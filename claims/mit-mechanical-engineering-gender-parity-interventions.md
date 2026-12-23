@@ -48,8 +48,8 @@ The article reports that MIT's mechanical engineering program achieved 49.5% wom
 - [Gender](../learner-variables/gender.md) — outcome: the gap was measured as an outcome of the instruction studied
 
 ## Related Claims
-- [MIT mechanical engineering course gender composition improved from a mean of 26% women in 1996 to 43% women in 2016 after intervention programs and curriculum modernization](mit-mech-eng-course-composition-change.md) — possibly the same claim (merge candidate)
-- [MIT physics courses reached gender parity only in the first two introductory courses, while upper-level courses held a mean of 20% women in 1996 and 22% in 2016](mit-physics-upper-courses-remain-unequal.md) — related
+- MIT mechanical engineering course gender composition improved from a mean of 26% women in 1996 to 43% women in 2016 after intervention programs and curriculum modernization — possibly the same claim (merge candidate)
+- MIT physics courses reached gender parity only in the first two introductory courses, while upper-level courses held a mean of 20% women in 1996 and 22% in 2016 — related
 - [Women admitted to MIT with lower SAT math scores perform as well as men in freshman math classes](mit-lower-sat-math-scores-equal-performance.md) — related
 - [Male students recommend hiring male physics professors more strongly than female professors, and hiring recommendations track overall evaluations](male-students-hiring-recommendation-bias.md) — related
 - [Women score lower than men in high-stakes final exams across advanced undergraduate STEM courses, with mean differences of 2.5 to ~7 points on a 100-point scale](gender-gap-high-stakes-exams-advanced-stem.md) — related

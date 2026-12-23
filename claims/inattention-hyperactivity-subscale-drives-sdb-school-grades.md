@@ -51,8 +51,8 @@ Subscale analysis using hierarchical regressions of snoring, daytime sleepiness,
 - [SDB severity is associated with lower school grade point average and natural/social science grades in children with overweight/obesity](sdb-severity-lower-school-grades-overweight-obese-children.md) — a broader claim this one bears on
 - [Inattention symptoms, but not hyperactivity-impulsivity symptoms, predict academic performance and academic adjustment in South African first-year undergraduates](inattention-not-hyperactivity-predicts-academic-success.md) — related
 - [Teacher-rated hyperactive/impulsive behavior did not predict any first-grade academic outcomes in children with low number sense](hyperactivity-impulsivity-no-prediction-academic-outcomes.md) — related
-- [Hyperactivity–impulsivity predicts achievement only in some subsectors and does not contribute to explaining overall academic achievement in primary school](hyperactivity-selective-achievement-predictor.md) — related
+- Hyperactivity–impulsivity predicts achievement only in some subsectors and does not contribute to explaining overall academic achievement in primary school — related
 - [Inattention mediates the association between daytime sleepiness and reading and mathematics in Grade 3](inattention-mediation-sleep-achievement.md) — related
 - [Teacher-rated behavioral inattention was not uniquely predictive of any grade 1 math outcome despite significant zero-order correlations](behavioral-inattention-not-unique-predictor.md) — related
-- [SDB severity is not associated with standardized-test academic performance in children with overweight/obesity](sdb-severity-not-associated-standardized-test-academic-performance.md) — related
+- SDB severity is not associated with standardized-test academic performance in children with overweight/obesity — related
 - [Snoring and daytime sleepiness subscales show no significant association with academic performance or brain volumes](snoring-sleepiness-subscale-null-academic-brain.md) — related

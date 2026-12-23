@@ -47,8 +47,8 @@ Descriptive survey analysis of the AI allowability items in the 2023-24 six-scho
 ## Related Claims
 - [The most common reported AI chatbot use for school tasks is explaining concepts (81.63%), followed by idea generation (68.65%) and text summarization (59.21%)](ai-chatbot-school-task-use-concept-explanation-most-common.md) — related
 - [Most students favour allowing ChatGPT in assessments if tasks require original thinking or guidance is provided](students-favor-guided-chatgpt-allowed-assessments.md) — related
-- [Students see obtaining explanations for their doubts as ChatGPT's most useful role in learning computer science](students-rate-explanations-as-chatgpt-most-useful-learning-role.md) — related
+- Students see obtaining explanations for their doubts as ChatGPT's most useful role in learning computer science — related
 - [Random assignment to AI access produces a strong first stage: about 70 percent of treated students use AI, most often to explain concepts](genai-first-stage-usage-patterns.md) — related
 - [More than 90% of students report knowing about or having used an AI chatbot, a substantial increase in exposure compared to the prior year](ai-chatbot-exposure-over-90-percent-second-year.md) — related
-- [Students regard reduced critical thinking and originality as the biggest threat of ChatGPT use in academia](students-see-reduced-critical-thinking-as-biggest-chatgpt-threat.md) — related
-- [University students largely oppose whole-essay ChatGPT use and demand institutional AI policies](student-ethical-boundaries-chatgpt-essays.md) — related
+- Students regard reduced critical thinking and originality as the biggest threat of ChatGPT use in academia — related
+- University students largely oppose whole-essay ChatGPT use and demand institutional AI policies — related

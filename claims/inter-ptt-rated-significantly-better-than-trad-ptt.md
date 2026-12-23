@@ -46,5 +46,5 @@ Quasi-experimental cohort comparison of post-training evaluation questionnaires 
 
 ## Related Claims
 - [Follow-up survey confirmed most positive aspects of Inter-PTT, which performed significantly better in all categories except interdisciplinarity](follow-up-confirms-inter-ptt-benefits.md) — related
-- [Increasing the proportion of interactive teaching units in PBL tutor training from 25% to 62.5% was a key design change](interactive-teaching-units-increased-to-62-percent.md) — related
+- Increasing the proportion of interactive teaching units in PBL tutor training from 25% to 62.5% was a key design change — related
 - [Joint interdisciplinary training of clinicians and non-clinicians succeeded during PTT, but the interdisciplinary effect was not detectable in later PBL practice](interdisciplinary-effect-not-detectable-in-follow-up.md) — related

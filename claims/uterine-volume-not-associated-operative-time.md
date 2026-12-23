@@ -65,5 +65,5 @@ Group comparison of mean uterine volume in the chart review: 217.8 cm3 (I-1) ver
 
 ## Related Claims
 - [Total laparoscopic hysterectomy operative time was significantly shorter for residents trained after SLSST implementation than before it](slsst-shortens-tlh-operative-time.md) — related
-- [Operative time was associated with baseline uterus disease, hospital stay over 2 days, endometriosis, and intraoperative complications](operative-time-associated-case-factors.md) — related
+- Operative time was associated with baseline uterus disease, hospital stay over 2 days, endometriosis, and intraoperative complications — related
 - [Resident workload is predicted by PGY level, sleep, operative time, case number, and pre-procedure anxiety in both simulated and live robotic bariatric surgery](workload-regression-predictors-pgy-sleep-time-stai.md) — related

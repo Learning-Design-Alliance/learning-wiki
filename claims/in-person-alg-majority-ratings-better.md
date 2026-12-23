@@ -49,6 +49,6 @@ Descriptive percentages from the questionnaire of Classes 2023 and 2024 students
 - [Chi-square analysis finds no significant difference between virtual and in-person ALG cohorts on education, participation, or teamwork](no-significant-difference-virtual-in-person-alg-cohorts.md) — related
 - [Virtual ALG was rated better for work-life balance: 71.1% did not indicate better work-life balance during in-person ALG](virtual-alg-better-work-life-balance.md) — related
 - [Students preferred a hybrid ALG model (50.4%) over fully in-person (40.4%) or fully virtual (9.2%), with no significant difference across groups](hybrid-alg-preference-plurality.md) — related
-- [Inductive coding of open-ended responses yielded four themes: virtual format issues, work-life balance, influential group dynamics, and improved connection in-person](alg-qualitative-four-themes.md) — related
-- [Comparison of Class 2025 with Classes 2023 and 2024 showed no significant differences in any survey responses](no-significant-difference-class2025-vs-2023-2024.md) — related
+- Inductive coding of open-ended responses yielded four themes: virtual format issues, work-life balance, influential group dynamics, and improved connection in-person — related
+- Comparison of Class 2025 with Classes 2023 and 2024 showed no significant differences in any survey responses — related
 - [Shared purpose and camaraderie between peer tutors and students fostered close, personalised relationships in PAL](pal-camaraderie-shared-purpose.md) — related

@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Deefallah Alshorman 2026: groups were assigned but students were analysed as independent · Deefallah Alshorman 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` In a quasi-experiment with two intact sixth-grade classes (n = 46), the VR group's adjusted mean post-test achievement was 88.27 versus 67.13 for the control group, F(1, 43) = 86.96, p < 0.001, partial η² = 0.67. [→ Deefallah Alshorman 2026](#deefallah-alshorman-2026)

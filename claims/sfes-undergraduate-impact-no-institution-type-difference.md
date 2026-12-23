@@ -43,9 +43,9 @@ Interview study analysis of reported undergraduate science education impacts dis
 
 
 ## Related Claims
-- [Contributing to academic assessment is the fourth most prevalent SFES impact theme (20%), with institution-type patterning](sfes-academic-assessment-impact.md) — reports the opposite
-- [Changing curriculum is the second most prevalent SFES impact theme in undergraduate science education (40%)](sfes-changing-curriculum-impact.md) — a narrower finding that bears on this claim
-- [SFES impacts in undergraduate science education are dispersed across individuals, with most reporting at least two themes](sfes-impacts-dispersed-across-individuals.md) — related
+- Contributing to academic assessment is the fourth most prevalent SFES impact theme (20%), with institution-type patterning — reports the opposite
+- Changing curriculum is the second most prevalent SFES impact theme in undergraduate science education (40%) — a narrower finding that bears on this claim
+- SFES impacts in undergraduate science education are dispersed across individuals, with most reporting at least two themes — related
 - [The most prevalent reported SFES impact in undergraduate science education is influencing the teaching practices of departmental colleagues (62%)](sfes-influencing-faculty-teaching-practice.md) — related
-- [Most interviewed U.S. SFES (82%) report professional impacts in undergraduate science education, more than in research in science education or K-12 science education](sfes-most-report-undergraduate-impact.md) — a broader claim this one bears on
-- [Supporting teaching assistants is the third most prevalent SFES impact theme (26%), introducing TAs to effective pedagogy](sfes-supporting-teaching-assistants.md) — related
+- Most interviewed U.S. SFES (82%) report professional impacts in undergraduate science education, more than in research in science education or K-12 science education — a broader claim this one bears on
+- Supporting teaching assistants is the third most prevalent SFES impact theme (26%), introducing TAs to effective pedagogy — related

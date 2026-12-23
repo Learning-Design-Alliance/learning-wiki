@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Joel Espejo-Álvarez 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i2` The experimental group significantly improved in raw Catalan NDW from pre- to post-intervention with a medium effect size that is uncertain (CI crosses zero), while the control group did not improve. [→ Joel Espejo-Álvarez 2026](#joel-espejo-alvarez-2026)

@@ -47,9 +47,9 @@ Post-experimental semi-structured interviews with the experimental group followi
 ## Related Claims
 - [AI-generated feedback significantly improves counselors' responses to client resistance in a controlled experiment](ai-feedback-improves-counselor-responses-experiment.md) — related
 - [The FACTRIA-aware chatbot received good usability ratings (SUS 70.84) and high usefulness ratings from most of the 11 stakeholders](factria-chatbot-usability-sus-70-84.md) — related
-- [Qualitative interviews identify five themes: learning interest, self-directed learning, communication and humanistic care, clinical thinking, and improvement suggestions](boppps-virtual-simulation-qualitative-themes.md) — related
+- Qualitative interviews identify five themes: learning interest, self-directed learning, communication and humanistic care, clinical thinking, and improvement suggestions — related
 - [Making trustworthiness metrics and visualizations explicit increased inter-rater reliability among learning engineers evaluating LLM responses](trustworthiness-metrics-visualizations-increase-expert-agreement.md) — related
 - [Students found AI effective for ideation and formatting but unreliable for practical experimental details](ai-effective-ideation-unreliable-practical-details.md) — related
 - [Students' main AI challenges are content reliability and depth, and most expect AI to serve as tutor, creative partner, and critical thinking partner rather than mere content generator](student-critical-ai-role-expectations.md) — related
-- [Interviewed students reported chatbots helped refine research questions, summarise studies, suggest ideas and propose methodological strategies](chatbot-supports-research-question-refinement-interviews.md) — related
+- Interviewed students reported chatbots helped refine research questions, summarise studies, suggest ideas and propose methodological strategies — related
 - [Two external raters rated LLM-generated news main points around 3.5-3.8 of 5 on readability, completeness, relevance, precision, and trustworthiness](conewsreader-summarizer-usability-ratings.md) — related

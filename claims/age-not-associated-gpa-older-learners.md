@@ -45,6 +45,6 @@ In the final hierarchical regression (N = 329), age entered as a secondary predi
 
 
 ## Related Claims
-- [Midlife engagement in cognitively stimulating non-specific activities predicts GPA in older learners](midlife-cognitive-activities-predict-gpa-older-learners.md) — related
+- Midlife engagement in cognitively stimulating non-specific activities predicts GPA in older learners — related
 - [Years of prior education significantly predict GPA in older learners](prior-education-predicts-gpa-older-learners.md) — related
-- [Working memory predicts GPA in the initial model but not the final full-sample model](working-memory-gpa-mixed-older-learners.md) — related
+- Working memory predicts GPA in the initial model but not the final full-sample model — related

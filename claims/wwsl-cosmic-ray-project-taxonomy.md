@@ -45,7 +45,7 @@ A descriptive taxonomy from the examples section: the setup uses two scintillati
 
 
 ## Related Claims
-- [Learners measured real cosmic-ray muons with a portable detector and reenacted a particle collision](muon-detector-measurement-activity.md) — related
+- Learners measured real cosmic-ray muons with a portable detector and reenacted a particle collision — related
 - [About ten ASP students gained hands-on experience assembling and taking data with a QuarkNet cosmic ray detector and trying Cosmic Watch detectors](asp2022-cosmic-ray-workshop-hands-on.md) — related
 - [In the QuarkNet/Grid e-Lab case study, high school students gather and upload cosmic ray data, analyze it with grid techniques, and share results as online posters](quarknet-elab-authentic-research.md) — related
 - [Particle-card sorting and marble-collision statistics activities introduced elementary particles and indirect measurement](particle-card-sorting-marble-statistics.md) — related

@@ -45,4 +45,4 @@ Survey results summarized in Figure 1 on usefulness of the iPad for teaching/lea
 
 
 ## Related Claims
-- [An overwhelming majority (82 percent) of students who used iPads as e-readers would recommend them, citing e-reader features such as adjustable font, dictionary and pronunciation of unknown text](students-recommend-ipad-ereaders.md) — related
+- An overwhelming majority (82 percent) of students who used iPads as e-readers would recommend them, citing e-reader features such as adjustable font, dictionary and pronunciation of unknown text — related

@@ -76,7 +76,7 @@ Narrative review attributing this to Zhang et al.'s study in which students were
 - [Simulation training is reported as the most effective way to train surgeons' non-technical skills](simulation-most-effective-nts-training-review.md) — related
 - [First-year medical students with enhanced medical improv training scored significantly higher on ECRS-rated OSCE communication than students with no medical improv](enhanced-medical-improv-higher-ecrs-osce-scores.md) — a narrower finding that bears on this claim
 - [Integrated training (simulation plus critical thinking strategies) yields higher OSCE performance than simulation-only training in nursing students](integrated-training-higher-osce-performance.md) — related
-- [Experimental group outperformed control group at specific individual OSCE stations](osce-station-level-differences.md) — a narrower finding that bears on this claim
+- Experimental group outperformed control group at specific individual OSCE stations — a narrower finding that bears on this claim
 - [Training on standardized patients yields a small but statistically significant improvement in OSCE scores compared with traditional seminars](standardized-patients-small-osce-improvement.md) — related
 - [Full hands-on participants rated the educational environment higher than lecture-only observers on the DREEM (P=0.038)](abcs3-full-participants-higher-dreem-than-observers.md) — related
 - [Didactic lectures produced greater knowledge gain than asynchronous computer-based modules for novice learners in an acute care course](didactic-beats-asynchronous-knowledge-gain-novices.md) — related

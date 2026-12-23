@@ -48,5 +48,5 @@ LDSC analysis of GWAS summary statistics for dyslexia (N = 51,800 cases, 1,087,0
 - [Learning Disabilities and Developmental Differences](../learner-variables/learning-disabilities.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [The common factor shows significant genetic correlations with six psychiatric disorders and six behavioral traits, strongest with PTSD (rg = -0.47) and educational attainment (rg = 0.74)](cg-genetic-correlations-psychiatric-behavioral.md) — related
+- The common factor shows significant genetic correlations with six psychiatric disorders and six behavioral traits, strongest with PTSD (rg = -0.47) and educational attainment (rg = 0.74) — related
 - [Concordant and discordant dyslexia partitions show opposite genetic covariance patterns with cognitive and psychiatric traits](dyslexia-partition-genetic-covariance.md) — related

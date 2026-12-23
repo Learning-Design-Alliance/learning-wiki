@@ -48,7 +48,7 @@ Author conclusion across the continuous evaluation of three pupil generations, u
 ## Related Claims
 - [After four years in the specialized physics curriculum, 'physicists' pupils substantially outperform 'mathematicians' and standard-class pupils on physics tests of increasing complexity](physicists-class-outperforms-on-physics-tests.md) — related
 - [First-grade gifted 'physicists' pupils overwhelmingly reach the highest PISA science proficiency levels, unlike their grammar-school counterparts](gifted-first-graders-top-pisa-levels.md) — related
-- [Serbia's whole PISA 2006 sample scored 436 against the OECD mean of 500, equivalent to losing about one and a half school years](serbia-pisa-below-oecd-average.md) — related
+- Serbia's whole PISA 2006 sample scored 436 against the OECD mean of 500, equivalent to losing about one and a half school years — related
 - [In an independent external evaluation, special physics class students scored significantly higher on a science knowledge test than grammar school students and at least 22% higher on physics tasks than both control groups](external-evaluation-knowledge-test-advantage.md) — related
 - [After four years in a selected special physics class, pupils scored higher on physics tests than selected mathematicians, about double the mathematicians' score on one test](four-years-special-curriculum-doubled-physics-score.md) — related
 - [Special physics class pupils show significantly better physics problem-solving abilities than standard and special math classes in the same city](special-physics-class-better-problem-solving-nis.md) — related

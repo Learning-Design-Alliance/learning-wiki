@@ -48,6 +48,6 @@ ANOVA on the four-item intention-to-foster-performance scale in the 413-teacher 
 - [Remembering an SLN or LD label in a student description increases teachers' belief that the diagnosis is correct](labels-increase-acceptance-of-diagnosis.md) — related
 - [SLN and LD labels do not change teachers' explicit stereotypes of warmth and competence for a labeled student](labels-no-stereotype-change.md) — related
 - [Remembering the LD label roughly doubles teachers' recommendations of the student to a special school](ld-label-special-school-track-recommendation.md) — related
-- [General and special education teachers differ in paternalistic emotions and some performance expectations regardless of label](profession-differences-emotions-expectations.md) — related
+- General and special education teachers differ in paternalistic emotions and some performance expectations regardless of label — related
 - [Remembering the LD label lowers teachers' long-term performance expectations (graduation level and university likelihood)](ld-label-lowers-long-term-expectations.md) — related
 - [The article's theoretical model holds that labels affect expectations only when teachers perceive, remember, and accept the diagnosis as accurate](label-acceptance-precedes-stereotype-link.md) — a broader claim this one bears on

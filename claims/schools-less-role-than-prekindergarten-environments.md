@@ -57,5 +57,5 @@ Authors' interpretation of the seasonal analysis results, stated in the abstract
 - [Controlling for school poverty greatly reduces but does not eliminate racial/ethnic gaps at kindergarten entry](school-poverty-controls-reduce-racial-entry-gaps.md) — related
 - [The study frames schooling as a candidate explanation for the development of racial and ethnic inequalities in academic skills](schooling-role-racial-ethnic-inequality-development.md) — related
 - [A seasonal analysis of roughly 2 million students examines racial/ethnic disparities in learning from kindergarten through eighth grade](seasonal-analysis-2m-students-racial-ethnic-disparities-k-8.md) — related
-- [The seasonal analysis of racial/ethnic disparities spans kindergarten through eighth grade](seasonal-disparities-analysis-span-kindergarten-eighth-grade.md) — related
+- The seasonal analysis of racial/ethnic disparities spans kindergarten through eighth grade — related
 - [Racial/ethnic score gaps are present at the start of kindergarten and mostly shrink over the next two to three years, with inconsistent seasonality](racial-ethnic-gaps-shrink-mostly-after-kindergarten.md) — related

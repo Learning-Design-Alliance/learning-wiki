@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ma X 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` The intervention class had a higher CPR performance score than the control class (mean difference 1.95 points, Hedges' g = 0.54). [→ Ma X 2026](#ma-x-2026)
@@ -47,4 +48,4 @@ Post-course Welch's t test comparison of individual CPR assessments in the two-c
 - [A multiview pose-estimation deep learning model assesses overall CPR performance quality with mean absolute error comparable to expert human raters, with margins typically below 1 point on a 4-point item scale.](aqa-stgcn-mae-comparable-to-expert-raters.md) — related
 - [Medical imaging interns receiving the SPOC-based blended package achieve higher department-specific end-of-rotation examination scores than controls, with a more modest absolute difference](spoc-blended-package-higher-end-of-rotation-exam.md) — related
 - [CDIO-guided progressive case-based gamified teaching is associated with higher baseline-adjusted learning-engagement scores than conventional teaching](cdio-gamified-higher-learning-engagement-nursing.md) — related
-- [CDIO-guided progressive case-based gamified teaching is associated with higher post-course self-directed learning scores than conventional teaching](cdio-gamified-higher-self-directed-learning-nursing.md) — related
+- [CDIO-guided progressive case-based gamified teaching is associated with higher self-reported self-directed learning after the course than conventional teaching](cdio-gamified-higher-self-directed-learning-nursing.md) — related

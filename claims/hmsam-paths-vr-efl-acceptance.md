@@ -69,4 +69,4 @@ Same PLS-SEM analysis of Study 1; the paths from joy and control to focused imme
 - [Immersion created by VR positively predicts EFL learners' behavioral intention to use VR-based language learning](immersion-predicts-vr-behavioral-intention.md) — related
 - [Curiosity is not a significant predictor of EFL learners' immersion in VR-based language learning](curiosity-not-predictor-of-immersion.md) — related
 - [Perceived usefulness and perceived ease of use are direct significant predictors of intention to use mobile library applications](pu-peou-predict-intention-mobile-library-apps.md) — related
-- [Chinese college EFL learners held strongly favorable attitudes toward a multimedia vocabulary application, with more than 80% reacting positively](multimedia-vocabulary-app-favorable-attitudes.md) — related
+- Chinese college EFL learners held strongly favorable attitudes toward a multimedia vocabulary application, with more than 80% reacting positively — related

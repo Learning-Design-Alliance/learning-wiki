@@ -64,4 +64,4 @@ Multi-answer survey item on subspecialties most negatively affected (Fig. 2). "C
 
 ## Related Claims
 - [Panel ratings track item difficulty strongly in five dental disciplines but weakly in prosthodontics and moderately in orofacial medicine](angoff-rating-item-difficulty-discipline-variation.md) — related
-- [Most dental students reported missing educational experiences as a result of the COVID-19 lockdown](students-missed-educational-experiences-lockdown.md) — a broader claim this one bears on
+- Most dental students reported missing educational experiences as a result of the COVID-19 lockdown — a broader claim this one bears on

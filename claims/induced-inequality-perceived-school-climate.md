@@ -69,4 +69,4 @@ Same experiment, perceived cooperativeness outcome; consistent with Hypothesis 1
 - [Experimentally induced income inequality increases competitiveness orientation and favors instrumental over intrinsic cooperativeness](induced-inequality-orientations-experiment.md) — related
 - [National income inequality is associated with a stronger student orientation toward competitiveness (PISA 2003 and 2000)](income-inequality-competitiveness-orientation.md) — related
 - [Contrary to the preregistered hypothesis, national income inequality is associated with a stronger (not weaker) student orientation toward cooperativeness](income-inequality-positive-cooperativeness-orientation.md) — reports the opposite
-- [The manuscript reports that income inequality fosters competitiveness at school, as stated in its title.](income-inequality-fosters-competitiveness-at-school.md) — a broader claim this one bears on
+- The manuscript reports that income inequality fosters competitiveness at school, as stated in its title. — a broader claim this one bears on

@@ -46,6 +46,6 @@ Content analysis of call logs from 154 technology training calls in the trial; T
 
 ## Related Claims
 - [Internet access quality was a common material-access challenge, especially for rural mentees relying on cellular data](internet-quality-barrier-rural-mentees.md) — related
-- [Few New York charter teachers reported technology challenges during the remote transition (66% of schools said under a quarter of teachers did), with attention and engagement the more common difficulties](teacher-remote-challenges-attention-not-technology.md) — related
+- Few New York charter teachers reported technology challenges during the remote transition (66% of schools said under a quarter of teachers did), with attention and engagement the more common difficulties — related
 - [Trails were only partially successful technologically due to device and network problems](trails-partially-successful-technologically.md) — related
 - [Human technology support reached all mentees and 46.2% of mentors and helped close hemodialysis patients' digital divides in a patient-facing digital intervention](technology-support-closed-hemodialysis-digital-divides.md) — a broader claim this one bears on

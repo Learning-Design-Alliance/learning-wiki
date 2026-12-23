@@ -51,6 +51,6 @@ Cross-sectional questionnaire study of physicians in didactics training at TUM U
 - [Physicians who previously completed didactics training rated themselves significantly more self-efficacious in teaching](didactics-training-higher-teaching-self-efficacy.md) — related
 - [Physicians' teaching experience correlates positively with their teaching-related self-efficacy (ρ=0.186)](teaching-experience-self-efficacy-physicians.md) — related
 - [Physicians' teaching-related self-efficacy correlates positively with their job motivation (r=0.278)](teaching-self-efficacy-job-motivation-physicians.md) — related
-- [Physicians' teaching-related self-efficacy did not correlate significantly with emotional exhaustion](teaching-self-efficacy-emotional-exhaustion-null.md) — related
+- Physicians' teaching-related self-efficacy did not correlate significantly with emotional exhaustion — related
 - [Teaching self-efficacy positively predicts perceived teacher competence and job satisfaction](self-efficacy-predicts-competence-satisfaction.md) — related
 - [Teacher engagement outcomes in HPE cluster around personal satisfaction, teaching practices, and teacher well-being, with cognitive engagement sometimes higher than emotional or social engagement](hpe-teacher-engagement-outcomes-cognitive-skew.md) — related

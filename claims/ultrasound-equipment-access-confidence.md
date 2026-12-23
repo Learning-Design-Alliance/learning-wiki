@@ -67,7 +67,7 @@ Null finding from the same participant sample comparing residency institution ty
 - [Access](../learner-variables/access.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [A majority of trainees reported anxiety about performing vascular access without ultrasound, and most acknowledged the importance of landmark-based skills](trainee-anxiety-and-landmark-importance-perceptions.md) — related
+- A majority of trainees reported anxiety about performing vascular access without ultrasound, and most acknowledged the importance of landmark-based skills — related
 - [LIC-LMIC participants had substantially less access to prior ultrasound training than HIC-UMIC participants (37.5% vs 62.1% course attendance, p = 0.002)](ultrasound-training-access-gap-income.md) — related
 - [Physicians called for standardized CVC training protocols across programs and reliable access to high-quality training resources](physicians-call-for-standardized-cvc-protocols-and-resources.md) — related
 - [Cadaveric ultrasound-guided injection workshops significantly increase physicians' self-reported confidence for hip, knee, and ankle injections, with the largest gain for hip injections](cadaveric-workshop-confidence-gains-three-joints.md) — related

@@ -73,7 +73,7 @@ Qualitative thematic analysis of 30-minute semi-structured interviews with 10 ra
 - [A review of 17 e-learning course-design studies identified four major design themes: course structure, content presentation, collaboration and interaction, and timely feedback](lister-four-elearning-design-themes.md) — related
 - Teachers in the project increased expertise and improved internal motivation through self-reflection and consultations. — related
 - ESL learners trained in metacognitive strategies hold more positive views of the strategies' effectiveness than untrained peers — related
-- [Qualitative interviews identify five themes: learning interest, self-directed learning, communication and humanistic care, clinical thinking, and improvement suggestions](boppps-virtual-simulation-qualitative-themes.md) — related
+- Qualitative interviews identify five themes: learning interest, self-directed learning, communication and humanistic care, clinical thinking, and improvement suggestions — related
 - [Qualitative content analysis of student interviews identified five themes: novelty, engagement, critical awareness of child health determinants, deeper learning through visual contextualization, and practical barriers](photovoice-tbl-five-themes.md) — related
 - [Embedded reflective writing in e-learning fostered metacognitive engagement and transformative learning beyond formal objectives](reflective-writing-elearning-metacognitive-transformative.md) — related
 - [Qualitative analysis of interviews (n=24) and a focus group (n=5) yielded six themes, with educational benefit as the central concept, valued features of self-review and peer learning, and concerns about misinformation and technical limitations](medifeeding-qualitative-six-themes.md) — related
@@ -93,8 +93,8 @@ Qualitative thematic analysis of 30-minute semi-structured interviews with 10 ra
 - [The intervention fostered reflective skills in students and prompted self-reflection by their teachers](sel-pe-reflection-students-teachers.md) — a narrower finding that bears on this claim
 - [AI use raised ethical dilemmas about empathy and academic integrity while fostering metacognitive reflection through fact-checking](ai-ethics-dilemmas-metacognitive-fact-checking.md) — related
 - [Focus groups revealed four themes: greater instructional confidence, professional identity and commitment, real-world teaching challenges, and collaborative reflection](cop-ls-qualitative-confidence-themes.md) — related
-- [Pre-service teachers' perceptions of GAI in instructional training are dual-edged: two-thirds intend to continue use while one-third is reluctant](gai-interviews-dual-edged-perceptions.md) — related
-- [Interview themes also included challenges and limitations and the perceived value of gamification in language learning](interview-themes-challenges-and-gamification-value.md) — related
+- Pre-service teachers' perceptions of GAI in instructional training are dual-edged: two-thirds intend to continue use while one-third is reluctant — related
+- Interview themes also included challenges and limitations and the perceived value of gamification in language learning — related
 - [Hands-on AI tasks enhanced pre-service teachers' technical skills and growing sense of confidence](hands-on-ai-tasks-build-pst-confidence.md) — related
 - [Experimental-group students reported improved efficiency, reduced stress and stronger engagement with the integrated model](mcd-pbl-student-feedback-benefits.md) — related
 - [Metaverse-enhanced learning produced 110% more peer interactions and higher quality group projects](metaverse-110-percent-more-peer-interactions.md) — related

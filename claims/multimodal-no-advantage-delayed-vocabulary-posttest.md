@@ -43,7 +43,7 @@ Delayed post-test one week later on the same 60 participants; delayed scores wer
 
 
 ## Related Claims
-- [Multimodal and monomodal groups showed no significant baseline difference in English proficiency](multimodal-monomodal-equivalent-english-proficiency-baseline.md) — related
+- Multimodal and monomodal groups showed no significant baseline difference in English proficiency — related
 - [Multimodal input showed no significant advantage over monomodal input on the immediate vocabulary meaning post-test](multimodal-no-advantage-immediate-vocabulary-posttest.md) — related
 - [Vocabulary meaning scores declined significantly from immediate to delayed post-test in both input groups](vocabulary-meaning-declines-week-both-input-modes.md) — related
 - [Multimedia glosses improve EFL students' vocabulary retention two weeks after treatment relative to no glosses](multimedia-glosses-improve-efl-vocabulary-retention.md) — reports the opposite

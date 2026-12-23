@@ -48,4 +48,4 @@ Focus-group interview theme from emergent coding. One interviewee from a small i
 - [Physics REU attendees report benefits aligned with NSF goals: skills, enculturation into academia, and knowledge not received at their home institutions](reu-benefits-skills-enculturation-knowledge.md) — related
 - [Most mentees left the remote REU with clearer career goals and better understanding of research work](remote-reu-career-clarity-gains.md) — related
 - [Outcomes of remote REU programs were reported as not far from the generally accepted benefits of in-person undergraduate research experiences](remote-reu-outcomes-comparable-to-in-person.md) — related
-- [Almost every remote REU mentee described achieving their goals and most intended to apply to graduate programs](remote-reu-goal-attainment-graduate-school-intentions.md) — related
+- Almost every remote REU mentee described achieving their goals and most intended to apply to graduate programs — related

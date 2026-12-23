@@ -45,7 +45,7 @@ Cost comparison of publisher prices paid in January 2010 (Table 8), assuming CM 
 
 
 ## Related Claims
-- [Control schools faced severe textbook shortages: only two of 22 audited schools had sufficient Grade 6 mathematics textbooks and around half had no copies](gauteng-control-schools-textbook-shortage.md) — related
+- Control schools faced severe textbook shortages: only two of 22 audited schools had sufficient Grade 6 mathematics textbooks and around half had no copies — related
 - [Both workbook and textbook groups made statistically significant pre-to-post gains larger than most South African interventions typically achieve](learner-materials-significant-gains-both-groups.md) — related
 - [Grade 6 learners show no significant difference in mathematics gains whether using a customised workbook or a conventional textbook](workbook-vs-textbook-no-significant-gain-difference.md) — related
 - [A larger share of the textbook (CM) group achieved 79% or more curriculum coverage than the workbook (PM) group](cm-group-higher-coverage-rate.md) — related

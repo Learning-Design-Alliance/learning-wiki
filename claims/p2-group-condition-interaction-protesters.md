@@ -68,5 +68,5 @@ Post-hoc comparison within the Non-Protest group of the same ERP analysis. The a
 - [Children's third-party intervention is not associated with impulsivity or inhibitory control over negative emotion indexed by frontal N2](intervention-not-impulsivity-n2.md) — related
 - [Non-protesters show reduced central LPP to harming versus helping scenes, with a significant Group × Condition interaction](lpp-group-condition-interaction-protesters.md) — related
 - [Central P2 difference between harm and help conditions predicts children's protest behaviour, while LPP difference does not after controlling for P2](p2-diff-predicts-protest-sem.md) — related
-- [Parents' perpetrator justice sensitivity is positively associated with their child's central P2 difference, while parental cognitive empathy is not](parental-justice-sensitivity-p2-diff.md) — related
+- Parents' perpetrator justice sensitivity is positively associated with their child's central P2 difference, while parental cognitive empathy is not — related
 - [In a live transgression experiment, 34.8% of preschoolers protested to the adult wrongdoer and 56.6% reported the transgression, with protest and report significantly correlated](protest-report-behaviour-percentages.md) — related

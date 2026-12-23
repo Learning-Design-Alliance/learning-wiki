@@ -46,4 +46,3 @@ January 2012 baseline analysis of 2335 pupils in 117 schools designed to test fo
 
 ## Related Claims
 
-- [Before implementation, treatment students performed significantly below control students on the standardized reading test](core5-treatment-pretest-disadvantage.md)

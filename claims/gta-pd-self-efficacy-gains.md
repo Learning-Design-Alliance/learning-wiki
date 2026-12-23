@@ -49,4 +49,4 @@ Pretest–posttest repeated-measures ANOVA of 58 GTAs across three universities 
 - [Pedagogical knowledge rose significantly from pretest to posttest after GTA workshops in a single-group pre-post study with no comparison group (d = 0.47), with statistically indistinguishable change across institutions](gta-pedagogical-knowledge-gains.md) — related
 - [Self-efficacy gains from GTA PD differed by institution, with University C showing d = 0.68 and University B almost no change](self-efficacy-gains-institution-interaction.md) — reports the opposite
 - [GTA-to-GTA variation in instructional quality is moderate to large, exceeding institutional differences in student ratings](gta-random-effects-instructional-variation.md) — related
-- [Undergraduate students rate ST-trained GTAs favorably on all teaching dimensions, with only small institution-to-institution rating differences](student-ratings-gta-instruction-favorable.md) — related
+- Undergraduate students rate ST-trained GTAs favorably on all teaching dimensions, with only small institution-to-institution rating differences — related

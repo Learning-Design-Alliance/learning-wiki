@@ -48,7 +48,7 @@ Primary outcome in the randomized controlled trial, rated by classroom teachers 
 ## Related Claims
 - [Mixed ANOVA shows significant Group × Time interactions for the primary outcomes in the randomized controlled trial](soroban-intervention-group-time-interaction-primary-outcomes.md) — possibly the same claim (merge candidate)
 - [The intervention reduces emotional symptoms (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-emotional-symptoms-sdq.md) — related
-- [A 12-week motor-games plus soroban abacus intervention improves self-regulation in first-cycle primary school children](soroban-motor-games-intervention-improves-self-regulation.md) — related
+- [First-cycle primary school children reported better self-regulation after a 12-week motor-games plus soroban abacus intervention than controls did](soroban-motor-games-intervention-improves-self-regulation.md) — related
 - [The intervention produces significant changes in lability/negativity with significant between-group differences at post-intervention](soroban-intervention-lability-negativity-changes.md) — related
 - [MBIs show mixed effects on young children's emotion regulation, with significant pre/post gains but small between-group effects in some studies](mbi-mixed-effects-emotion-regulation-young-children.md) — related
 - [The intervention reduces hyperactivity/inattention (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-hyperactivity-inattention-sdq.md) — related

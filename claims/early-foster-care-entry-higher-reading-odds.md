@@ -45,7 +45,7 @@ Logistic regression on linked Wisconsin administrative data for 8,795 children r
 
 
 ## Related Claims
-- [Reading and absenteeism associations persist when the comparison group is restricted to children receiving in-home CPS case services](foster-care-reading-services-subsample.md) — related
+- Reading and absenteeism associations persist when the comparison group is restricted to children receiving in-home CPS case services — related
 - [Academic benefits of early foster care placement are concentrated among Black children, who show higher reading and math odds and lower absenteeism](foster-care-benefits-concentrated-black-children.md) — related
 - [Foster care entry at any point before age 5 is associated with lower odds of grade 3 chronic absenteeism](foster-care-entry-lower-chronic-absenteeism.md) — related
-- [Large racial disparities in grade 3 academic outcomes exist within this CPS-involved infant cohort](racial-disparities-cps-cohort-outcomes.md) — related
+- Large racial disparities in grade 3 academic outcomes exist within this CPS-involved infant cohort — related

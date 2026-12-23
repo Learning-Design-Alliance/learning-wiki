@@ -45,5 +45,5 @@ Descriptive survey result from the 40 participating degree programmes. The artic
 
 
 ## Related Claims
-- [By 2013, all surveyed medical degree programmes in German-speaking Europe taught communicative competencies](dach-all-programmes-teach-communication.md) — related
+- By 2013, all surveyed medical degree programmes in German-speaking Europe taught communicative competencies — related
 - [ePortfolio produced more powerful outcomes when faculty and staff received extended intensive professional development than brief training or none](intensive-professional-development-stronger-epportfolio-outcomes.md) — related

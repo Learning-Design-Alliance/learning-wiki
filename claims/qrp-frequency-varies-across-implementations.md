@@ -46,4 +46,4 @@ Comparison of the two semesters at Institution C using Fisher's exact test, whic
 
 ## Related Claims
 - [About 30% of student groups in an experimentation-focused intro physics lab recorded questionable research practices in their lab notes](thirty-percent-groups-questionable-research-practices.md) — related
-- [Verification of failing learning activities differed significantly depending on the hospital and clinical practices unit where students trained](activity-verification-varies-by-hospital-unit.md) — related
+- Verification of failing learning activities differed significantly depending on the hospital and clinical practices unit where students trained — related

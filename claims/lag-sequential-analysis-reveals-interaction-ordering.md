@@ -53,7 +53,7 @@ In an illustrative study of students in India, Manu Kapur applied Lag-sequential
 - [T-pattern analysis detected temporal-structure differences between children with specific language disorder and typically developing children that frequency and sequential lag analyses did not](t-pattern-analysis-detects-group-differences-sli.md) — related
 - [High CT students used the AICA for code understanding and debugging while low CT students used it for direct answer retrieval](ct-groups-differ-aica-behavioral-patterns.md) — related
 - [T-pattern analysis reveals qualitative differences in six-year-olds' self-directed speech between typically developing children and peers with SLI that lag sequential and other methods do not detect](t-pattern-detects-sli-self-directed-speech-differences.md) — related
-- [The editors identify sequentiality of CSCL discourse — how one action takes up a previous action in online interaction — as a central, under-theorized problem](sequentiality-central-problem-cscl-discourse.md) — related
+- The editors identify sequentiality of CSCL discourse — how one action takes up a previous action in online interaction — as a central, under-theorized problem — related
 - Documented CSCL empirical corpus 2005–2009 relies mostly on questionnaires and code-and-count, not post-cognitive group-process approaches — related
 - Multimodal data collection is increasingly common but analyses rarely align data streams temporally — related
 - [Hidden semi-Markov model analysis of mathematical problem-solving yields brain-processing stages matching rationally expected problem-solving steps](hidden-semi-markov-stages-confirm-problem-solving-steps.md) — related

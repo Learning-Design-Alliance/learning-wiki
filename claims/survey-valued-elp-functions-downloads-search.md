@@ -45,5 +45,5 @@ Small voluntary online surveys at the end of each study period (12 of 68 non-pan
 
 
 ## Related Claims
-- [Reads and downloads per user per day approximately doubled during the lockdown period, with a statistically significant difference for reads (p = 0.0059)](reads-per-user-day-doubled-lockdown.md) — related
+- Reads and downloads per user per day approximately doubled during the lockdown period, with a statistically significant difference for reads (p = 0.0059) — related
 - [A majority of students in both cohorts either did not register at the platform or were nonusers (84% non-pandemic, 47% pandemic)](high-nonuse-elp-both-cohorts.md) — related

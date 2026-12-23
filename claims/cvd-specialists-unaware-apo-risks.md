@@ -47,7 +47,7 @@ Narrative review citing prior studies of physician knowledge. The review reports
 
 ## Related Claims
 - [Most CVD fellowship training programs do not provide extensive exposure to cardio-obstetrics despite ACGME requiring competence in heart disease in pregnancy](cvd-fellowships-lack-cardio-obstetrics-exposure.md) — related
-- [Internists document preeclampsia history far less often than traditional CVD risk factors at well-woman visits](preeclampsia-history-asked-less-than-traditional-risk-factors.md) — a narrower finding that bears on this claim
+- Internists document preeclampsia history far less often than traditional CVD risk factors at well-woman visits — a narrower finding that bears on this claim
 - [Only 69% of providers who received the educational slides by email opened them](email-slide-engagement-69-percent-opened.md) — related
 - [No provider gender difference in asking about preeclampsia history](no-provider-gender-difference-preeclampsia-inquiry.md) — related
 - [In-person and emailed provider education interventions did not significantly change preeclampsia screening documentation](provider-education-no-change-preeclampsia-screening.md) — related

@@ -45,7 +45,7 @@ Cross-sectional online survey of 105 FMSo residents out of 1,060 (9.9% response 
 
 
 ## Related Claims
-- [68.6% of residents at FMSo report teaching weekly, but most spend only 1–5 hours and a quarter report zero teaching hours](fmso-residents-weekly-teaching-hours.md) — related
+- 68.6% of residents at FMSo report teaching weekly, but most spend only 1–5 hours and a quarter report zero teaching hours — related
 - [A notable feedback gap exists: many FMSo residents receive no feedback on their teaching from supervisors or learners](fmso-residents-teaching-feedback-gap.md) — related
 - [Residency year is the only independent predictor of residents' contribution to teaching at FMSo](residency-year-predictor-teaching-contribution.md) — related
 - [FMSo residents frequently teach clinical examination and diagnosis skills but place less emphasis on professionalism, empathy, and family communication](residents-teach-clinical-skills-not-professionalism.md) — related

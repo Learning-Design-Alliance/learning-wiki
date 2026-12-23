@@ -47,4 +47,4 @@ Questionnaire study of 86 residents at four hospitals; 97% agreed on the importa
 ## Related Claims
 - [Residents with more autonomous relative motivation are more likely to participate in non-obligatory e-learning on antibiotic prescribing (adjusted OR 2.6 per 10-point RAM increase)](autonomous-motivation-predicts-elearning-participation.md) — related
 - [Students lack knowledge of and confidence in appropriate antimicrobial prescribing, and most want more training in rational antibiotic selection](students-lack-antimicrobial-prescribing-competence.md) — related
-- [Two thirds of participants wanted additional book clubs during residency, but fewer than half planned to read another professional development book within 12 months](book-club-future-intentions.md) — related
+- Two thirds of participants wanted additional book clubs during residency, but fewer than half planned to read another professional development book within 12 months — related

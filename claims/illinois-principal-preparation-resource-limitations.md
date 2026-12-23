@@ -46,8 +46,8 @@ Challenge reported in the I-PREP statewide scan. Respondents reported that distr
 
 ## Related Claims
 - [Illinois' shift to selective, principal-specific preparation programs caused substantial but anticipated enrollment declines](illinois-principal-preparation-enrollment-declines.md) — related
-- [A widespread concern is that lower enrollment will constrict the principal pipeline and lead to shortages of qualified candidates](illinois-principal-preparation-pipeline-shortage-concern.md) — related
-- [Reduced enrollments affected nearly all redesigned principal preparation programs, with uneven recovery across programs](illinois-principal-preparation-reduced-enrollments.md) — related
+- A widespread concern is that lower enrollment will constrict the principal pipeline and lead to shortages of qualified candidates — related
+- Reduced enrollments affected nearly all redesigned principal preparation programs, with uneven recovery across programs — related
 - [The increased number and specificity of policy requirements challenged implementation flexibility, with some viewing the policy as one-size-fits-all](illinois-principal-preparation-requirements-inflexibility.md) — related
 - [Respondents identified five main areas of benefit from the redesigned principal preparation policy, including more rigorous selection and a more extensive competency-based internship](illinois-principal-preparation-five-benefit-areas.md) — related
 - [Program representatives and statewide stakeholders were largely positive about the goals of Illinois' redesigned principal preparation policy](illinois-principal-preparation-stakeholders-positive-policy-goals.md) — related

@@ -58,7 +58,7 @@ Inductive thematic analysis of free-text post-simulation questionnaire responses
 - [Structured debriefing after simulation sessions enhances learning outcomes and improves clinical performance](structured-debriefing-enhances-sbt-outcomes.md) — related
 - [International SBL trainers perceive their primary role as facilitators and consider structuring sessions, facilitating group learning, and stimulating reflection crucial themes](sbl-trainers-perceive-facilitator-role-three-themes.md) — related
 - [Thematic analysis of debrief responses revealed six themes: communication, quality of care, team function and dynamics, resource allocation, preparation and response, and support](six-themes-clinical-debriefing-thematic-analysis.md) — related
-- [Students rate debriefing feedback as easy to understand, relevant, and constructive, and generally feel positive about debriefing](debriefing-feedback-clear-relevant-constructive.md) — related
+- Students rate debriefing feedback as easy to understand, relevant, and constructive, and generally feel positive about debriefing — related
 - [Facilitator questioning during debriefing is perceived as mostly open-ended and encouraging of self-reflection, though perceptions are mixed](open-ended-questioning-perceived-mixed.md) — related
 - [Students' open-ended feedback centered on the high-yield nature of the faculty debrief and on linking basic science concepts to PIDD presentation](debrief-high-yield-student-comments.md) — related
 - [Qualitative content analysis of students' open responses identified five dimensions: operational aspects, emotional aspects, facilitation, debriefing development, and areas of improvement](maes-qualitative-five-dimensions.md) — related
@@ -66,7 +66,7 @@ Inductive thematic analysis of free-text post-simulation questionnaire responses
 - [Feedback is a prerequisite for all identified aspects of deliberate practice and plays a facilitative role in developing practice habits.](feedback-prerequisite-deliberate-practice.md) — related
 - [Students in the CT-based capstone course reported high satisfaction, with choice, learning, structure, and examples as the best elements](student-feedback-choice-learning-structure.md) — related
 - [Open-ended student feedback on SIREN yielded four major themes: hands-on learning, collaboration and mentorship, program structure, and personal growth](siren-qualitative-four-themes.md) — related
-- [Nurses valued the simulation most for its relevance to practice, instructional strategies, and fostering problem solving](web-simulation-valued-themes.md) — related
+- Nurses valued the simulation most for its relevance to practice, instructional strategies, and fostering problem solving — related
 - [Students' open-ended feedback named familiarizing with the clinical fields and excellent instructors as major strengths, and short duration and the high population of participants in each group as the major weakness](ece-qualitative-strengths-and-weaknesses.md) — related
 - [Focus group analysis indicated the course improved students' understanding of informatics and digital health, its benefits in clinical practice, and the role of healthcare professionals in informatics](focus-groups-improved-understanding-informatics-digital-health.md) — related
 - [Thematic analysis of student free-text comments yields four themes, with the TEM's unrealistic tooth-bone attachment the most reported difficulty](tem-fidelity-and-four-comment-themes.md) — related

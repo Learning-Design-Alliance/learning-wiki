@@ -67,5 +67,5 @@ Null result from the same trial's diagnosis and differentiation assessment: "no 
 - [VSP training produced significantly greater improvement in physical and auxiliary examination ability than traditional teaching](cl-vsp-greater-physical-auxiliary-exam-gains.md) — related
 - [VSP training produced significantly greater improvement in theoretical knowledge scores than traditional case-based teaching](cl-vsp-greater-theoretical-knowledge-gains.md) — related
 - [VSP training produced significantly greater improvement in total virtual clinical reasoning training system test scores than traditional teaching](cl-vsp-greater-vsp-system-total-score-gains.md) — related
-- [Most VSP-trained students reported the training benefited history collection, condition analysis, diagnosis, treatment, and clinical thinking abilities](cl-vsp-student-satisfaction-clinical-thinking.md) — related
+- Most VSP-trained students reported the training benefited history collection, condition analysis, diagnosis, treatment, and clinical thinking abilities — related
 - [VSP training produced significantly greater improvement in treatment-plan abilities, including medication management and nonpharmacological treatment, than traditional teaching](cl-vsp-treatment-planning-gains.md) — related

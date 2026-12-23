@@ -52,6 +52,6 @@ Narrative discussion attributing this null finding to Sumanasekera et al.; the a
 - [Studying worked examples between two rounds of a computer puzzle game produced significantly greater knowledge map improvement than no worked examples for adult players](worked-examples-improve-knowledge-map-content-understanding-in-a-puzzle-game.md) — related
 - [Worked-example gains in a puzzle game remained small relative to expert performance, with the worked example group learning only 2.7% of experts' knowledge-map knowledge](worked-example-gains-in-a-puzzle-game-remain-small-relative-to-expert-knowledge-maps.md) — related
 - [When relevant knowledge can be drawn upon, age trends in performance can reverse, with older adults outperforming younger adults on crossword puzzles](knowledge-relevance-reverses-age-trends.md) — related
-- [JCC faculty used crossword puzzles and forums on the college's EMES electronic platform, and rated the language labs satisfactory](jcc-faculty-emes-crossword-forum-language-labs.md) — related
+- JCC faculty used crossword puzzles and forums on the college's EMES electronic platform, and rated the language labs satisfactory — related
 - [Perceived difficulty of online question types differed, with puzzle questions rated significantly more difficult than other formats](pharmacotrophy-question-difficulty-puzzles.md) — related
 - [Crossword puzzle game-based learning improves comprehension, keyword recall and learning attitude in dental materials science](crossword-puzzle-game-based-dental-materials.md) — reports the opposite

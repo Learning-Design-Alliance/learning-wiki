@@ -47,5 +47,5 @@ Same LOOCV predictive-modeling analysis on 130 children; the multiplication mode
 ## Related Claims
 - [In children and adolescents, arithmetic skill is positively related to gray matter volume in the left inferior frontal gyrus and left middle temporal gyrus](arithmetic-skill-left-ifg-mtg-gray-matter-volume.md) — related
 - [Gray matter volume of widespread cortical regions significantly predicts children's subtraction skill in a cross-validated model](gmv-predicts-subtraction-children.md) — related
-- [A GMV-based model significantly predicts visuospatial working memory, with brain-region overlap with the arithmetic models](gmv-predicts-visuospatial-wm.md) — related
+- A GMV-based model significantly predicts visuospatial working memory, with brain-region overlap with the arithmetic models — related
 - [Bayesian analyses provide evidence that arithmetic skill does not relate to gray matter volume in the left angular gyrus, intraparietal sulcus, or hippocampus](no-gmv-arithmetic-relation-parietal-hippocampus.md) — related

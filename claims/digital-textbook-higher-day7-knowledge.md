@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Chang Lu 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` Seven days after instruction, the digital-textbook group had higher absolute knowledge scores than the printed-materials group, r = 0.424. [→ Chang Lu 2026](#chang-lu-2026)

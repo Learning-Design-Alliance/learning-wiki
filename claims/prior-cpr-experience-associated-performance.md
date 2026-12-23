@@ -72,5 +72,5 @@ Same manikin study comparing students who had administered real-life compression
 - [Prior experience observing or assisting neurosurgical cases did not predict the extent of mOSATS improvement at the workshop](prior-experience-does-not-predict-simulation-improvement.md) — related
 - [A 2-hour BLS and AED course with an interactive lecture and practical workshop significantly improved schoolchildren's knowledge, with the largest gain on how basic life support is correctly performed (r = 0,71 in Study 1)](bls-aed-course-improves-schoolchildren-knowledge.md) — related
 - [Previous attendance at a BLS or AED course had no significant effect on knowledge test scores, and the test is applicable regardless of baseline knowledge](prior-bls-course-no-effect-on-test-score.md) — related
-- [Most Kenyan university midwifery educators had no recent hands-on basic EmONC training before the workshop](educators-lacked-recent-emonc-training.md) — related
+- Most Kenyan university midwifery educators had no recent hands-on basic EmONC training before the workshop — related
 - [Previous postgraduate BLS/ALS training was associated with higher baseline compression scores but not with larger training gains](prior-bls-training-higher-baseline-not-greater-gains.md) — related

@@ -45,6 +45,6 @@ Ratings of usefulness for 13 teaching resources by 50 responding curriculum dean
 
 
 ## Related Claims
-- [Reported coverage of evolutionary medicine topics in North American medical schools increased between 2003 and 2013, though the size of the increase is uncertain](evolution-coverage-increase-2003-2013.md) — related
+- Reported coverage of evolutionary medicine topics in North American medical schools increased between 2003 and 2013, though the size of the increase is uncertain — related
 - [Deans cite limited resources, especially faculty expertise, as the major barrier to teaching more evolution, with foundational and patient-care benefits cited as benefits](barriers-benefits-evolution-education-qualitative.md) — related
 - [Nearly half of responding curriculum deans anticipated controversy if evolution content were added to their medical school curriculum](anticipated-controversy-adding-evolution.md) — related

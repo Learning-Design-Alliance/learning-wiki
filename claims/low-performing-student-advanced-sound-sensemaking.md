@@ -45,6 +45,6 @@ Qualitative case analysis of Student 2's exam response (Figure 3). The authors i
 
 
 ## Related Claims
-- [A mid-performing student independently combined two separate textbook visual representations of sound and reproduced them without prompt](student-combined-textbook-sound-representations.md) — related
+- A mid-performing student independently combined two separate textbook visual representations of sound and reproduced them without prompt — related
 - [A sixth-grade student's depiction of the decibel scale's factor-ten increase, absent from textbook and instruction, suggests cognitive transfer from mathematics class](decibel-scale-cognitive-transfer-math-class.md) — related
 - [Multimodal, culturally grounded formative assessment supports engagement and agency](multimodal-culturally-grounded-assessment-supports-engagement-and-agency.md) — a broader claim this one bears on

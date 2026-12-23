@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Innocent Akpage 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` In a quasi-experiment with intact SHS classes, the GeoGebra® group scored significantly higher on the post-test Circle Theorem Achievement Test than the conventional-instruction group (U = 106.50, Z = −4.668, p < .001, r = 0.61). [→ Innocent Akpage 2026](#innocent-akpage-2026)

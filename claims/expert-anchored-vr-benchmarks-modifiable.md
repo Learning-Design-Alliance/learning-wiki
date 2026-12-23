@@ -70,4 +70,4 @@ The review reports Noureldin et al.'s norm-referenced method, in which experts p
 - [Novices achieve significantly lower rubric scores than intermediate and expert providers in simulated WFWB collection and transfusion](novices-lower-rubric-scores-wfwb-simulation.md) — related
 - [Simulator-based assessment instruments distinguish beginners from experts but not intermediate-level trainees](bstat-bset-assessment-distinguish-levels.md) — related
 - [HFPS assessment scores showed moderate-to-strong concurrent criteria validity distinguishing early trainees from faculty, but predictive validity was low and discrimination between training levels was inconsistent](hfps-concurrent-validity-predictive-low.md) — related
-- [Objective construct validity studies of endourological simulators show large variation in methods, participants, and outcome parameters, with time used in all studies](construct-validity-parameter-variation-endourological.md) — related
+- Objective construct validity studies of endourological simulators show large variation in methods, participants, and outcome parameters, with time used in all studies — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Anke Braunstein 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Variant 4 consistently received the highest ratings on all three perception scales (authenticity M = 3.41, enjoyment M = 3.73, social presence M = 3.52). [→ Anke Braunstein 2026](#anke-braunstein-2026)

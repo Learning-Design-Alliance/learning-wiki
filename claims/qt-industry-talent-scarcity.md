@@ -46,7 +46,7 @@ Qualitative content analysis of 34 semi-structured interviews with European quan
 
 
 ## Related Claims
-- [Quantum companies report difficulty hiring quantum information theorists with application understanding (33%), engineers with analog electronics experience (29%), and experienced senior-level employees (19%)](quantum-workforce-hiring-gaps.md) — a narrower finding that bears on this claim
+- Quantum companies report difficulty hiring quantum information theorists with application understanding (33%), engineers with analog electronics experience (29%), and experienced senior-level employees (19%) — a narrower finding that bears on this claim
 - [A mismatch exists between higher education's response to quantum workforce demand and what industry requests: only 14% of companies mentioned master's degrees while many institutions are considering them, and 52% requested short on-demand courses](masters-degree-vs-industry-short-course-demand.md) — related
 - [The article argues a master's-level industry-focused quantum curriculum is more economical than hiring PhDs to resolve the quantum talent shortage](masters-level-quantum-curriculum-addresses-talent-shortage.md) — related
 - [Quantum technology systems engineering is a major industrial readiness gap with almost no university programs offering the skill set](qt-systems-engineering-gap.md) — a narrower finding that bears on this claim

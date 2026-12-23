@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Afsharimehr A 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` In a second multiple regression (N = 179), attitude (β = 0.401, p < 0.001), perceived behavioral control (β = 0.211, p = 0.002), and behavior-related student identity linkage (β = 0.121, p = 0.040) significantly predicted subjective behavioral intention (R2 = 0.608), while previous-semester participation frequency (p = 0.203) and descriptive norms (p = 0.231) did not. [→ Afsharimehr A 2026](#afsharimehr-a-2026)

@@ -46,6 +46,6 @@ Item-level comparison of the lowest 10 mean VAS scores from managers in the cros
 
 
 ## Related Claims
-- [Both nurses and charge nurses rated overall nurse competence as excellent](both-rater-groups-rate-competence-excellent.md) — related
+- Both nurses and charge nurses rated overall nurse competence as excellent — related
 - [Manager development training courses face challenges including theory-orientation, unknown effectiveness, and inadequate content](development-course-effectiveness-unknown-challenges.md) — related
 - [Nurses rate their own competence higher than charge nurses rate their competence (total VAS 85.81 vs 82.40)](nurse-self-competency-higher-than-charge-nurse-assessment.md) — related

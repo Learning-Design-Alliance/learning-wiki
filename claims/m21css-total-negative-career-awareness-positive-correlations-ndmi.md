@@ -87,5 +87,5 @@ Same correlation matrix. Entrepreneurship and innovation skills showed "a statis
 
 ## Related Claims
 - [Critical thinking showed a negative bivariate correlation with clinical decision-making but a strong positive independent predictive effect in the regression model](ctpps-negative-bivariate-positive-regression-predictor.md) — related
-- [Generation Z nursing students self-reported 21st-century skills at a good level and a quasi-rational clinical decision-making profile](genz-nursing-good-21cs-skills-quasi-rational-profile.md) — related
+- Generation Z nursing students self-reported 21st-century skills at a good level and a quasi-rational clinical decision-making profile — related
 - [21st-century skill sub-dimensions explained 52.4% of the variance in clinical decision-making, with career awareness the strongest independent positive predictor and social responsibility/leadership non-significant](m21css-subdimensions-explain-52-percent-decision-making-variance.md) — related

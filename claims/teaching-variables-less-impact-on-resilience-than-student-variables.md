@@ -51,4 +51,4 @@ Overall comparison across the second-iteration multilevel logistic models fitted
 - [Teaching using comprehension and reflective reading techniques predicts greater likelihood of resilience than routine, systematic, repetitive reading practices](comprehension-reflective-teaching-beats-routine-practices-for-resilience.md) — related
 - [Teacher participation in complementary training in reading theory, evaluation, and corrective reading is positively linked to student academic resilience](complementary-teacher-training-linked-to-resilience.md) — related
 - [A strong sense of belonging to the school raises the likelihood of academic resilience, by up to 40 percentage points](school-belonging-raises-resilience-up-to-40-points.md) — related
-- [Proportions of academically resilient students vary greatly across EU countries, from 5.96% (Belgium French) to 42.22% (Poland)](resilience-proportions-vary-greatly-across-eu-countries.md) — related
+- Proportions of academically resilient students vary greatly across EU countries, from 5.96% (Belgium French) to 42.22% (Poland) — related

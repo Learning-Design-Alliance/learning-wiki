@@ -46,4 +46,4 @@ End-of-semester questionnaire data from both course iterations, with response ra
 
 ## Related Claims
 - [In two iterations of an LBCG physics course, all students remained enrolled and core assignment completion was high, with all missed core assignments in iteration two attributable largely to one student](lbcg-high-core-completion-two-iterations.md) — related
-- [Students reacted positively to ALPaCA objective-based grading in end-of-semester free-response surveys](alpaca-positive-student-survey-comments.md) — related
+- Students reacted positively to ALPaCA objective-based grading in end-of-semester free-response surveys — related

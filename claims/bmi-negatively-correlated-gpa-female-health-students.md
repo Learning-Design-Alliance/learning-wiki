@@ -47,5 +47,5 @@ Cross-sectional online questionnaire study of 379 female KKU health-college stud
 ## Related Claims
 - [Physical activity and sleep quality independently predict GPA after adjusting for age and BMI, whereas BMI does not](pa-sleep-independent-gpa-predictors-regression.md) — reports the opposite
 - [Students without chronic disease had significantly higher academic performance (p = 0.000) and lower BMI (p = 0.026) than students with chronic illness.](chronic-disease-lower-gpa-higher-bmi.md) — related
-- [Students with high GPA had significantly lower BMI than students with low GPA (t = 8.956, p = 0.000, η2 = −0.175).](high-gpa-students-lower-bmi.md) — possibly the same claim (merge candidate)
+- Students with high GPA had significantly lower BMI than students with low GPA (t = 8.956, p = 0.000, η2 = −0.175). — possibly the same claim (merge candidate)
 - [Academic achievement and executive functioning correlate positively with gender, serotonin and physical activity score, and negatively with age, BMI and salivary cortisol](achievement-correlates-gender-serotonin-pa-negative-age-bmi-cortisol.md) — related

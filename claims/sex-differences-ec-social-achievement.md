@@ -55,18 +55,18 @@ T tests in the longitudinal sample (N=214 at T1) showed girls higher on all thre
 - [Gender moderates the link between educational processes and children's social–emotional competence, with stronger associations for girls than boys](gender-moderates-educational-processes-to-social-emotional-competence-link.md) — related
 - [Gender moderates the direct effect of parental beliefs and interests on children's social–emotional competence but not the direct effect of structural family characteristics](gender-moderates-direct-effect-of-parental-beliefs-not-structural-characteristics.md) — related
 - [Teacher-rated grades show girls rated slightly higher than boys, but gender is unrelated to test performance](gender-grades-not-test-performance.md) — related
-- [Boys show greater fitness and physical activity than girls, but academic achievement does not differ by sex in this sample](sex-differences-fitness-activity-not-achievement.md) — reports the opposite
+- Boys show greater fitness and physical activity than girls, but academic achievement does not differ by sex in this sample — reports the opposite
 - [Effortful control predicts social functioning, which predicts achievement, controlling for SES, age, and sex](ec-social-functioning-path-covariates.md) — related
 - [Boys received significantly more process praise than girls, despite equal overall praise](boys-more-process-praise-than-girls.md) — reports the opposite
 - [Boys scored significantly higher than girls on IQ in the sample (p=.001)](sex-difference-iq-boys-higher-sample.md) — related
-- [Gender was not significantly correlated with social–emotional competence in this sample, though it functioned as a moderator](no-zero-order-gender-difference-in-preschoolers-social-emotional-competence.md) — related
+- Gender was not significantly correlated with social–emotional competence in this sample, though it functioned as a moderator — related
 - [Studies reporting age and gender differences in student engagement unanimously show higher engagement for girls and younger students](girls-younger-students-higher-engagement.md) — related
 - [Boys outperform girls on the final two-digit number test in this sample](gender-gap-final-math-test-first-graders.md) — related
 - [Family SES, gender and birth month each independently predict pre-academic abilities in French preschoolers at age 3](ses-gender-birth-month-independently-predict-preacademic-abilities.md) — related
 - [Gender moderates only the path from prior academic performance to later behavioral control, which is significant for boys but not girls](gender-moderates-performance-to-control-path.md) — related
-- [Gender significantly predicts academic performance: boys score higher on cognitive aptitudes, girls higher on emotional aptitudes and GPA at all three timepoints, and gender explains 8.85% of T3 GPA variance](gender-differences-aptitudes-and-gpa.md) — a narrower finding that bears on this claim
+- Gender significantly predicts academic performance: boys score higher on cognitive aptitudes, girls higher on emotional aptitudes and GPA at all three timepoints, and gender explains 8.85% of T3 GPA variance — a narrower finding that bears on this claim
 - [Boys and girls showed no significant differences in GPA or any motor competence or fitness measure](no-gender-differences-gpa-motor-fitness.md) — reports the opposite
-- [Girls outperform boys in academic achievement and executive functioning across all three physical activity groups in this sample](girls-outperform-boys-all-pa-groups.md) — related
+- Girls outperform boys in academic achievement and executive functioning across all three physical activity groups in this sample — related
 - [Transition-path groups did not differ in gender composition or age distribution](no-gender-age-differences-transition-paths.md) — related
 - [Baseline scores, older age, and male gender predicted post-intervention motor competence](baseline-age-gender-predict-post-motor-competence.md) — related
 - [Hispanic children scored significantly lower than non-Hispanic children on post-intervention 12-skills, while boys and girls were not differentially impacted](all4kids-ethnicity-gap-no-sex-difference.md) — related

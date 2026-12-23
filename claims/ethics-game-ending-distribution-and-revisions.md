@@ -65,5 +65,5 @@ Open-ended student comments on the post-test questionnaire; the article reports 
 
 
 ## Related Claims
-- [GPT4-coded sentiment of students' open-ended general feedback about the intervention was overwhelmingly positive](positive-sentiment-open-ended-feedback.md) — related
+- GPT4-coded sentiment of students' open-ended general feedback about the intervention was overwhelmingly positive — related
 - [University students' software engineering ethics knowledge scores rose from pre-test to post-test after playing the Ethics Game, in one uncontrolled pre-post study](ethics-game-improves-se-ethics-knowledge.md) — related

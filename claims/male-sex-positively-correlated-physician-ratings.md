@@ -51,6 +51,6 @@ Multiple linear regression of questionnaire ratings from 124 second-year medical
 - [Male physicians report higher achalasia knowledge and diagnostic recognition, while female physicians report more self-perceived deficiencies](gender-differences-achalasia-knowledge-turkiye.md) — related
 - [Male students outperform female students across all four competence domains in self-rated emergency response competence](sex-difference-competence-males-higher.md) — related
 - [Female participants significantly outperformed male participants in total scores, specimen preparation, and microscopic examination](sex-differences-competency-hainan.md) — related
-- [Male sex, non–US medical school graduation, and DO degree are associated with higher adjusted antibiotic prescribing rates](physician-factors-higher-antibiotic-prescribing.md) — related
+- Male sex, non–US medical school graduation, and DO degree are associated with higher adjusted antibiotic prescribing rates — related
 - [Female physicians rate all six competency domains higher than male physicians](female-physicians-higher-competency-domain-scores.md) — related
 - [Physical characteristics may alter medical students' ratings of physicians, consistent with impression-formation theory](physical-characteristics-alter-student-ratings.md) — a broader claim this one bears on

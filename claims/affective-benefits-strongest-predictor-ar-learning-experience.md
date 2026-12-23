@@ -47,7 +47,7 @@ Structural equation modelling of survey responses from 325 undergraduates at fou
 ## Related Claims
 - [Cognitive benefits attained from AR learning applications positively influence students' e-learning experience](cognitive-benefits-predict-ar-learning-experience.md) — related
 - [Personal integrative benefits positively influence students' e-learning experience with AR learning applications](personal-integrative-benefits-predict-ar-learning-experience.md) — related
-- [Prior research identifies motivational, cognitive, affective, contextual, and ethical factors influencing GenAI adoption among instructors and students](genai-adoption-influencing-factors-review.md) — related
+- Prior research identifies motivational, cognitive, affective, contextual, and ethical factors influencing GenAI adoption among instructors and students — related
 - [Students' e-learning experience with AR learning applications strongly predicts their e-learning performance](ar-experience-predicts-elearning-performance.md) — related
 - [Social integrative benefits do not significantly predict students' e-learning experience with AR learning applications](social-integrative-benefits-null-ar-learning-experience.md) — related
 - [Telepresence positively influences students' e-learning experience with AR learning applications](telepresence-predicts-ar-learning-experience.md) — related

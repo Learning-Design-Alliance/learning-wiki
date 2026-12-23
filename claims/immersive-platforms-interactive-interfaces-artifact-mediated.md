@@ -65,7 +65,7 @@ Findings on artifact-mediated interaction; learners expected interfaces encompas
 
 ## Related Claims
 - [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — reports the opposite
-- [LLM capabilities enabled family education systems across conversational, embodied, and spatial interface forms to generate support from the context of an unfolding interaction](llm-generated-support-unfolding-interaction.md) — related
+- LLM capabilities enabled family education systems across conversational, embodied, and spatial interface forms to generate support from the context of an unfolding interaction — related
 - [Immersive technologies are rarely adopted in robotics GBL/gamification but studies using them report heightened engagement, improved spatial reasoning, and enhanced perceived realism](immersive-tech-underused-positive-outcomes-robotics.md) — related
 - [Agent realism, particularly behavioral realism, should be a crucial predictor of social presence in immersive agent-centered learning environments](agent-realism-predicts-social-presence-xr.md) — related
 - [Immersive media environments enable higher visual and behavioral realism of pedagogical agents than non-immersive formats](xr-higher-agent-realism-than-non-immersive.md) — related
@@ -74,4 +74,4 @@ Findings on artifact-mediated interaction; learners expected interfaces encompas
 - [The authors attribute the blended group's advantage to enhanced interaction, flexibility, and opportunities for continuous improvement](blended-advantage-attributed-interaction-flexibility.md) — related
 - [Students reported that D-VSim provided multi-sensory (visual and auditory) immersive opportunities for repeated activity, while the authors caution gamification can undermine motivation](dvsim-multisensory-immersion-gamification-caveat.md) — related
 - [The authors expect the immersive interactive learning setting to significantly improve learning outcomes, pending rigorous user studies](immersive-qc-learning-outcome-expectation.md) — related
-- [AI-enhanced VR platforms offer immersive learning environments in three-dimensional space](ai-enhanced-vr-platforms-offer-immersive-learning-environments.md) — related
+- AI-enhanced VR platforms offer immersive learning environments in three-dimensional space — related

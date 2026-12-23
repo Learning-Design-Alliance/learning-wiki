@@ -44,7 +44,7 @@ Within-group related-samples t tests on mean academic performance in both groups
 
 ## Related Claims
 - [Experimental-group semester grades rose while control-group grades declined over the semester, with a significant between-group post-test difference](3d-simulation-semester-grade-gains.md) — possibly the same claim (merge candidate)
-- [Both experimental and control groups improved significantly from pretest to posttest over the four-month period](both-groups-significant-pretest-posttest-gains.md) — reports the opposite
+- Both experimental and control groups improved significantly from pretest to posttest over the four-month period — reports the opposite
 - [Traditional classroom teaching showed no significant improvement in students' critical thinking ability over the same period](traditional-teaching-no-critical-thinking-gain.md) — related
 - [Both the GenAI-permitted and control groups improved significantly in instructional design performance and AI readiness over the course, but not in SRL or critical thinking](within-group-gains-design-and-ai-readiness-only.md) — related
 - [The experimental group's anxiety control changed significantly from pre- to post-treatment while the control group's did not](anxiety-control-change-within-groups.md) — related

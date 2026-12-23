@@ -56,7 +56,7 @@ The review's plain language summary states "the study's findings are consistent 
 - [Several candidate moderators show no reliable effects: retention interval, test type, presentation mode, and publication status](interleaving-null-moderators-retention-test-presentation.md) — related
 - [SBLE presence is unrelated to learning outcomes including achievement, proficiency, and attendance](sble-unrelated-learning-outcomes.md) — related
 - [Sample characteristics (immigrant/minority status, L2 status, age) show no significant moderator effects, and several program and delivery features are also nonsignificant](flp-nonsignificant-moderators.md) — related
-- [No coded study characteristics moderated the emotion–political learning associations in Bayesian regularized meta-analysis](no-moderators-emotion-political-learning.md) — related
+- No coded study characteristics moderated the emotion–political learning associations in Bayesian regularized meta-analysis — related
 - [Most study characteristics (publication year, mean age, sampling, target language, L2 major, proficiency, measure, mode) do not significantly moderate the gender gap](non-significant-moderators-l2-gender-gap.md) — related
 - [Math age, study design, and sample type did not significantly moderate the RAN–mathematics relationship](ran-math-null-moderators-age-design-sample.md) — related
 - Descriptively, newer studies and studies with primary-secondary and high school samples show larger effect size averages, though moderator tests are nonsignificant — related

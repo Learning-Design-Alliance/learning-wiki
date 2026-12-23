@@ -47,7 +47,7 @@ Authors' discussion of the retrospective cohort findings: the class that was "mi
 ## Related Claims
 - [Post-COVID community rotation scores for diagnosis and treatment planning declined significantly for both students and faculty evaluations](covid-decline-diagnosis-treatment-planning-dental-rotations.md) — related
 - [The Class of 2024, whose preclinical training used only plastic models but whose third- and fourth-year clinical training was uninterrupted, achieved the best results (43.0% adequate)](class-2024-uninterrupted-clinical-training-highest-adequacy.md) — related
-- [Reasons for inadequate root canal treatments did not differ significantly across graduation years](inadequacy-reasons-not-different-across-graduation-years.md) — related
+- Reasons for inadequate root canal treatments did not differ significantly across graduation years — related
 - [The pre-pandemic Class of 2019 control did not perform best: the highest adequacy was observed in the Class of 2024 and the lowest in the Class of 2022](pre-pandemic-control-did-not-outperform-pandemic-cohorts.md) — a broader claim this one bears on
-- [Overfilling-related inadequacy was most frequent in the Class of 2022 (30.3%) and underfilling-related inadequacy in the Class of 2024 (27.4%)](inadequacy-reason-distribution-across-graduation-years.md) — a narrower finding that bears on this claim
+- Overfilling-related inadequacy was most frequent in the Class of 2022 (30.3%) and underfilling-related inadequacy in the Class of 2024 (27.4%) — a narrower finding that bears on this claim
 - [Adequacy of root canal treatments differed statistically significantly across graduation years (p = 0.049, Cramér's V = 0.156)](rct-adequacy-differs-across-graduation-cohorts.md) — a broader claim this one bears on

@@ -46,8 +46,8 @@ Global survey of QT master's programs, verified with program coordinators or rep
 
 
 ## Related Claims
-- [The proportion of QT master's programs run by Joint Faculties almost doubled from 2019, from 22.7% of programs established up to and including 2019 to 39.5% of those existing up to and including 2024](qt-masters-joint-faculties-increase.md) — related
-- [QT master's programs are geographically concentrated in Europe (41 programs), with France and Germany hosting the most (9 each), and 32 programs across the United States, United Kingdom, Australia and Canada](qt-masters-geographical-distribution.md) — related
-- [QURECA identified 40 universities worldwide offering quantum-focused master's degrees, concentrated in North America and Europe](40-universities-quantum-masters-programs.md) — related
+- The proportion of QT master's programs run by Joint Faculties almost doubled from 2019, from 22.7% of programs established up to and including 2019 to 39.5% of those existing up to and including 2024 — related
+- QT master's programs are geographically concentrated in Europe (41 programs), with France and Germany hosting the most (9 each), and 32 programs across the United States, United Kingdom, Australia and Canada — related
+- QURECA identified 40 universities worldwide offering quantum-focused master's degrees, concentrated in North America and Europe — related
 - [An increasing trend toward industry internships in QT master's programs: none offered industry internships before 2019, while greater than 50% of newly launched programs did so as of 2020](qt-masters-industry-internship-trend.md) — related
 - [Program organisers intend QT master's graduates predominantly for industry careers: 82.3% of indicated career outcomes refer to industry versus 17.6% to academic paths](qt-masters-career-outcomes-industry-82-percent.md) — related

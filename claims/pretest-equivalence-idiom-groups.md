@@ -48,6 +48,6 @@ Baseline t-test on the 30-item multiple-choice idiom pre-test for the two groups
 - [Experimental and control groups were homogeneous in idiom knowledge before treatment](idiom-drawing-groups-homogeneous-pretest.md) — possibly the same claim (merge candidate)
 - [Providing lower-intermediate L2 learners with supplementary readings (short stories containing idioms) produces a statistically significant post-test advantage in conceptual fluency over idiom instruction alone](supplementary-readings-improve-conceptual-fluency.md) — related
 - The treatment and control groups had equivalent vocabulary sizes at pre-test — related
-- [The two groups did not differ significantly in writing quality before the treatment](pretest-equivalence-peer-comment-groups.md) — related
-- [Before treatment, the experimental and control groups showed no significant difference in overall language proficiency](portfolio-idiom-study-pretest-proficiency-homogeneity.md) — related
+- The two groups did not differ significantly in writing quality before the treatment — related
+- Before treatment, the experimental and control groups showed no significant difference in overall language proficiency — related
 - The control and experimental groups showed no significant difference in vocabulary knowledge at pre-test — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Talabani RM 2026: the comparison group also received the intervention (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Among 88 intervention-group respondents, most reported the new model useful, better engagement than traditional lecture, and preference for the question-based model over the traditional model. [→ Talabani RM 2026](#talabani-rm-2026)

@@ -45,7 +45,7 @@ Mixed 2×2 ANOVA on diagnostic performance (percentage correct) in an fMRI study
 
 
 ## Related Claims
-- [Post-hoc group differences in FFA activation were mostly non-significant, except a significant laypeople-versus-residents difference in the right FFA on short runs for correctly diagnosed trials (d = 0.71)](ffa-posthoc-correct-trials-right-ffa-significant.md) — related
-- [Right FFA activation level does not correlate significantly with diagnostic performance in radiologists in training](no-ffa-diagnostic-performance-correlation.md) — related
+- Post-hoc group differences in FFA activation were mostly non-significant, except a significant laypeople-versus-residents difference in the right FFA on short runs for correctly diagnosed trials (d = 0.71) — related
+- Right FFA activation level does not correlate significantly with diagnostic performance in radiologists in training — related
 - [Radiologists outperform radiographers and psychology students in detecting enlarged lymph nodes in dynamic CT videos](radiologists-outperform-in-eln-detection.md) — related
 - [Radiologists and radiographers detect salient visceral abnormalities equally well, both outperforming naïve students](salient-abnormality-detection-experts-semiexperts.md) — related

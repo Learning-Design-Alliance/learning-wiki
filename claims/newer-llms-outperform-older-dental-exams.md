@@ -46,7 +46,7 @@ The review reports, citing Danesh et al, that in a study evaluating ChatGPT-3.5 
 
 
 ## Related Claims
-- [LLMs have been applied across seven distinct domains in dental education, with dental examinations the most frequent (n = 24)](llm-seven-application-domains-dental-education.md) — related
+- LLMs have been applied across seven distinct domains in dental education, with dental examinations the most frequent (n = 24) — related
 - [Direct comparisons confirm ChatGPT-4 significantly outperformed earlier versions and some competitor models on dental examination questions](chatgpt4-outperforms-earlier-versions-dental-questions.md) — possibly the same claim (merge candidate)
 - [Newer OpenAI LLM versions achieve significantly higher pooled accuracy on biomedical MCQs than earlier versions (GPT‐4o–o1: 90%; GPT‐4: 82%; GPT‐3/3.5: 59%)](openai-llm-accuracy-improves-across-versions-biomedical-mcq.md) — a broader claim this one bears on
 - [GPT‐4 through o1 models achieve pooled accuracy of 87% in the anatomical sciences and ≥83% in five of six biomedical disciplines, consistently above older versions](gpt4-o1-discipline-pooled-accuracy-biomedical.md) — a broader claim this one bears on

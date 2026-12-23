@@ -47,6 +47,6 @@ Authors' interpretation in the discussion of the base-case results: the advantag
 ## Related Claims
 - [Cost-effectiveness acceptability curves show a higher probability of cost-effectiveness for GTA teaching at 60% and 70% competence thresholds than at the 50% threshold](ceac-higher-probability-cost-effective-higher-thresholds.md) — related
 - [GTA teaching costs more per student than manikin teaching, with incremental costs of £640.20 per additional competent student at pass level and £274.37 at merit and distinction levels](gta-teaching-higher-cost-per-competent-student.md) — related
-- [Long-term outcomes of GTA teaching (junior-doctor proficiency, patient safety, patient satisfaction) were not measured, and no predefined cost-effectiveness threshold exists for educational outcomes](gta-cost-effectiveness-long-term-outcomes-unmeasured.md) — related
+- Long-term outcomes of GTA teaching (junior-doctor proficiency, patient safety, patient satisfaction) were not measured, and no predefined cost-effectiveness threshold exists for educational outcomes — related
 - [GTA-led teaching produces more final-year medical students competent in pelvic examination than manikin teaching at pass, merit and distinction thresholds](gta-teaching-more-competent-students-than-manikin.md) — related
 - [Video and bedside teaching groups did not differ significantly in pass/fail or distinction rates on the clinical examination](video-bedside-pass-distinction-rates-nonsignificant.md) — related

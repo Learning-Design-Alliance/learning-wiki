@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Pablo Delgado-Sastre 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` Across all groups, attitudes towards inclusion improved significantly from pre-test to post-test in both the general (ηp² = 0.243) and specific (ηp² = 0.097) dimensions. [→ Pablo Delgado-Sastre 2026](#pablo-delgado-sastre-2026)

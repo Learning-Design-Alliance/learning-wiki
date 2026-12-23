@@ -46,8 +46,8 @@ Mann-Whitney U comparison of TCI scores between elite (n = 37) and general (n = 
 
 
 ## Related Claims
-- [Serious app use time correlates with novelty seeking, reward dependence, and self-transcendence, with the pattern stronger in the elite group](serious-app-time-tci-correlations.md) — related
-- [TCI traits and serious app use time predict elite student group membership in hierarchical logistic regression](tci-serious-apps-predict-elite-group.md) — related
+- Serious app use time correlates with novelty seeking, reward dependence, and self-transcendence, with the pattern stronger in the elite group — related
+- TCI traits and serious app use time predict elite student group membership in hierarchical logistic regression — related
 - [Path analysis links TCI traits to serious app use and serious app use to both theoretical and sports performance](path-analysis-tci-serious-app-performance.md) — related
 - [Trait-level constructs such as novelty seeking, need for cognition, and vocational interests can be modeled as generalized reward values of knowledge formed through reward-learning generalization](trait-curiosity-generalized-reward-value.md) — related
 - [Elite athletes attain lower grades than controls in all general subjects and in most specific subjects](elite-athletes-lower-grades-most-subjects.md) — related

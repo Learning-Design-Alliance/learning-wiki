@@ -46,8 +46,8 @@ Analysis combining 2017-18 CRDC with the Common Core of Data, comparing top and 
 
 
 ## Related Claims
-- [Florida shows more equitable advanced course offerings between high- and low-poverty schools, attributed by others to statewide opportunity efforts begun in the early 2000s](florida-equitable-advanced-course-offerings.md) — related
-- [U.S. high schools with high enrollments of students from low-income families are less likely to offer advanced science courses than low-poverty schools](high-poverty-schools-offer-fewer-advanced-science-courses.md) — related
+- Florida shows more equitable advanced course offerings between high- and low-poverty schools, attributed by others to statewide opportunity efforts begun in the early 2000s — related
+- U.S. high schools with high enrollments of students from low-income families are less likely to offer advanced science courses than low-poverty schools — related
 - [U.S. high schools with high student of color enrollment are less likely to offer advanced mathematics courses than schools with low student of color enrollment](high-student-of-color-schools-offer-fewer-advanced-math-courses.md) — related
 - [State-level disparities in advanced course access are large, with New York showing a 54-percentage-point Calculus gap between low- and high-student-of-color-enrollment schools](state-disparities-advanced-course-access-new-york.md) — related
 - [U.S. high schools with high student of color enrollment are less likely to offer advanced science courses than schools with low student of color enrollment](high-student-of-color-schools-offer-fewer-advanced-science-courses.md) — related

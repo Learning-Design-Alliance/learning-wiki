@@ -48,5 +48,5 @@ Open-ended responses from the 163 respondents who opposed CSA were categorized b
 - [Interdisciplinary studio collaboration produced challenges including uneven workloads, vocabulary barriers, and difficulty giving cross-disciplinary feedback](interdisciplinary-collab-challenges-workload-vocabulary-feedback.md) — related
 - [53% of experimental students considered themselves sufficient at describing terms, most often citing ability of expressing](orchetaboo-self-sufficiency-expressing.md) — related
 - [Free-text comments raised fairness concerns about pairing with a weaker partner and technical and organizational issues with the digital format](whisper-exam-fairness-and-digital-format-criticisms.md) — related
-- [Most non-opposing respondents favored introducing CSA in 2025, and preferred timing was associated with perceived need](csa-preferred-introduction-timing-2025.md) — related
+- Most non-opposing respondents favored introducing CSA in 2025, and preferred timing was associated with perceived need — related
 - [Most surveyed Doctors of Korean Medicine (81.9%) agree that a clinical skills assessment should be introduced in the national licensure examination](dkm-survey-819-agree-csa-necessary.md) — related

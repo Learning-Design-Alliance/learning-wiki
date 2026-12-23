@@ -45,7 +45,7 @@ Descriptive trends shown in the boxplots of Figs 2-4 for automatically coded TNW
 
 
 ## Related Claims
-- [Children's CDS exposure shows no significant differences across most measures within a day or over time, except focal child TNW and NDW between morning and afternoon](cds-stability-day-and-term.md) — related
+- Children's CDS exposure shows no significant differences across most measures within a day or over time, except focal child TNW and NDW between morning and afternoon — related
 - [Ordinary least products calibration of ASR output lowers error in CDS measures, with adult word counts comparable to LENA-level performance](olp-calibration-cds-measures.md) — related
 - [ASR accuracy for children's speech improves with child age (r = -0.44 between age and word-count error)](asr-child-speech-improves-with-age.md) — related
 - [Late-afternoon memory work shows relative inefficiency of about 5-6 per cent compared with early-morning work in 13-year-old boys](afternoon-memory-fatigue-five-six-percent.md) — related

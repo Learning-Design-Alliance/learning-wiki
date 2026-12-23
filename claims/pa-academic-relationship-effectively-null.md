@@ -53,7 +53,7 @@ Concluding statement of the prospective COMPASS analysis (N = 9,898 linked cases
 - [In-classroom physical activity breaks show no significant effect on primary school children's reading performance](icpab-no-effect-reading.md) — related
 - [Light and moderate physical activity and sedentary behavior show no significant relationship with any creativity component or overall creativity](light-moderate-sedentary-no-creativity-relationship.md) — related
 - [Physically active classrooms produce a small improvement in academic performance compared with traditional sedentary classrooms](active-classrooms-small-academic-gain.md) — reports the opposite
-- [Physical activity and fast-food consumption show no significant direct or brain-mediated association with adolescent academic achievement](no-brain-mediated-link-activity-fastfood-grades.md) — possibly the same claim (merge candidate)
-- [The MVPA–academic performance association is modified by BMI z-score, though neither stratified association reaches significance](mvpa-bmi-interaction-gcse.md) — related
+- Physical activity and fast-food consumption show no significant direct or brain-mediated association with adolescent academic achievement — possibly the same claim (merge candidate)
+- The MVPA–academic performance association is modified by BMI z-score, though neither stratified association reaches significance — related
 - [Moderate-to-vigorous physical activity shows no significant association with academic performance in this sample](physical-activity-no-association-academic-performance.md) — a narrower finding that bears on this claim
 - [Physical activity is positively associated with academic performance in adolescents, with eleven studies positive, four null, and one negative](pa-academic-performance-adolescents-majority-positive.md) — reports the opposite

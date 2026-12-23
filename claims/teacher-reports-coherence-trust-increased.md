@@ -65,7 +65,7 @@ The article describes Figure 1, UChicago Consortium trend data on two indicators
 - [Schools with many unrelated and unsustained initiatives show smaller gains than schools with coherent programs](instructional-program-coherence-smaller-gains.md) — related
 - Strong instructional program coherence is uncommon among Chicago elementary schools — related
 - [Survey data came primarily from teacher and student surveys conducted in 1994, with school counts varying by measure and wave](survey-waves-1994-primary-school-counts-vary.md) — related
-- [High school teachers are substantially less positive than elementary school teachers about recent changes, reform impact, and local school leadership](high-school-teachers-less-positive-than-elementary.md) — reports the opposite
+- High school teachers are substantially less positive than elementary school teachers about recent changes, reform impact, and local school leadership — reports the opposite
 - [Within schools, principal leadership relates to individual teachers' instruction through multiple pathways, with the strongest via program quality (professional development and coherence)](leadership-instruction-within-schools-program-quality.md) — related
 - [A district case study identifies practices and conditions of a coherent instructional system for reading and science improvement and where it had the most impact](coherent-instructional-system-case-study-impact.md) — related
 - [TTI had no statistically significant impacts on school climate, collaboration, or how students were assigned to teachers](tti-no-significant-impacts-collaboration-student-assignment.md) — related

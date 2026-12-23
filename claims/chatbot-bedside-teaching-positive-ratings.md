@@ -49,7 +49,7 @@ Questionnaire survey of 45 of 70 students (24 HKU, 21 NUS) after joint virtual b
 - [Student teachers report high satisfaction with virtual exchange](student-teachers-satisfied-with-virtual-exchange.md) — related
 - [Students rated course content (68.6% substantial) and teaching quality (64.5% satisfied) more positively than method diversity (52.8%) and encouragement to participate (50.0%)](content-rated-above-interactive-teaching-dimensions.md) — related
 - [Most students express positive attitudes and willingness toward virtual simulation training, but a substantial minority doubt it can match real clinical practice](student-attitudes-virtual-simulation-survey.md) — related
-- [Students reported positive perceptions of the e-LbC session, with 90% agreeing it improves future clinical reasoning and 62% satisfied overall](elbc-positive-student-perceptions.md) — related
+- Students reported positive perceptions of the e-LbC session, with 90% agreeing it improves future clinical reasoning and 62% satisfied overall — related
 - [Lack of interpersonal engagement, interaction and collaboration, plus reduced social contact and isolation (45%), negatively impacted many students' online learning experience](lost-interaction-community-lockdown.md) — related
 - [Most teachers favored FSP-TCM: 83% were willing to continue using it and 91.66% agreed it supplements bedside teaching and reduces costs](teachers-favor-fsp-tcm-continuation.md) — related
-- [Most online ligation students were first-time learners, and 73% reported high satisfaction with the online practice](first-time-learners-high-satisfaction-online-ligation.md) — related
+- Most online ligation students were first-time learners, and 73% reported high satisfaction with the online practice — related

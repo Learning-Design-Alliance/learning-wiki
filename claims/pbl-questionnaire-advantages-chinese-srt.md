@@ -123,8 +123,8 @@ Meta-analysis of questionnaire surveys (yes/no items, pooled as odds ratios) fro
 - [Satisfied and unsatisfied students did not differ significantly in self-perceived skill ratings in either teaching group](no-satisfaction-skill-rating-difference-satisfied-unsatisfied.md) — related
 - [Students rated learning motivation, understanding, interaction, and clinical skills significantly higher in the PBL–CBL group than in the traditional group](pbl-cbl-higher-survey-ratings-than-lecture.md) — related
 - [AI-enabled supervised case-based teaching is associated with higher theory, technical-skill and clinical-reasoning domain scores than lecture-based learning](ai-supervised-case-teaching-higher-domain-scores.md) — related
-- [Teachers express support for improved PBL, with over 83.3% reporting improved clinical teaching quality and student autonomous learning](faculty-support-improved-pbl.md) — related
-- [Residents report generally positive perceptions of improved PBL, especially theoretical understanding and clinical skills](resident-positive-perceptions-improved-pbl.md) — a narrower finding that bears on this claim
+- Teachers express support for improved PBL, with over 83.3% reporting improved clinical teaching quality and student autonomous learning — related
+- Residents report generally positive perceptions of improved PBL, especially theoretical understanding and clinical skills — a narrower finding that bears on this claim
 - [Mastery-based instruction and a multimodal problem-oriented teaching strategy outperformed standard formats](cognitive-enrichment-pocus-formats-superior.md) — related
 - [Combined holography-CBL teaching outperformed CBL-only teaching on teaching satisfaction, self-directed learning ability, and seven further post-training competency ratings](holography-cbl-higher-satisfaction-self-directed-learning.md) — related
 - [Instructor-rated learning performance differed among the three groups in course engagement, teamwork collaboration, problem-solving ability, and overall performance](mdtbl-instructor-rated-engagement-teamwork-problem-solving-differences.md) — related
@@ -132,4 +132,4 @@ Meta-analysis of questionnaire surveys (yes/no items, pooled as odds ratios) fro
 - [Intervention students reported higher scores than controls across all four questionnaire domains, though unblinded self-report limits interpretation](boppps-peer-instruction-more-positive-learning-experience.md) — related
 - [Students in the DMG-STEM PBL group report higher overall learning motivation than students in conventional STEM PBL](dmg-stem-pbl-higher-learning-motivation.md) — related
 - [Teaching satisfaction was significantly higher under the PBL-CBL-RISE model across all seven evaluated aspects](pbl-cbl-rise-higher-teaching-satisfaction.md) — related
-- [Undergraduates in the intervention group self-reported prominent improvements in literature retrieval (88.1%) and problem-solving (85.7%), as single-group descriptive outcomes](undergraduates-self-reported-competency-gains-collaborative.md) — related
+- Undergraduates in the intervention group self-reported prominent improvements in literature retrieval (88.1%) and problem-solving (85.7%), as single-group descriptive outcomes — related

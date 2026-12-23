@@ -45,7 +45,7 @@ Inductive content analysis of reflective summaries at post-training and 3-month 
 
 
 ## Related Claims
-- [Participants across the four delivery modes used different terminology to describe their training experiences](mode-specific-terminology-training-experiences.md) — related
+- Participants across the four delivery modes used different terminology to describe their training experiences — related
 - [Web-based and face-to-face delivery of a falls-prevention exercise prescription course produced no statistically significant difference in participant satisfaction with content relevance or with facilitation and support](web-face-to-face-cpd-satisfaction-equivalent.md) — related
 - [Focus groups identified student preference for blended-learning EBM delivery because it linked theory to bedside practice](focus-groups-prefer-blended-ebm-theory-practice-link.md) — related
 - [No statistically significant difference in self-rated confidence or knowledge outcomes across face-to-face, videoconference, online and blended training modes](four-modes-comparable-training-outcomes.md) — related

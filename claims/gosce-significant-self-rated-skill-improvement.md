@@ -46,7 +46,7 @@ Retrospective pre-post self-assessment by 41 research staff using 3- and 4-point
 
 ## Related Claims
 - [The GOSCE costs less than individual OSCEs for the same number of research staff](gosce-lower-cost-than-individual-osces.md) — related
-- [Research staff rate the recruitment GOSCE as highly acceptable, with nearly all reporting it taught them something new and provided valuable feedback](gosce-recruitment-training-acceptable-to-research-staff.md) — related
+- Research staff rate the recruitment GOSCE as highly acceptable, with nearly all reporting it taught them something new and provided valuable feedback — related
 - [Standardized participant checklist ratings show wide variation in research staff communication skills, distinguishing higher and lower performers](gosce-checklist-differentiates-communication-skills.md) — related
 - [Physiotherapists' self-reported confidence in supporting patient behaviour change rose from pre-training to post-training and remained higher at 6-month follow-up in one uncontrolled pre-post study](mecc-hcs-increased-physiotherapist-confidence.md) — related
 - [Self-rated perceived work self-efficacy scores for relational readiness rose from pre-test to post-test after communication training, in one uncontrolled pre-post study](training-improved-relational-readiness-at-work.md) — related

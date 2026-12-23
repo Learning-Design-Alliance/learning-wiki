@@ -45,7 +45,7 @@ Analysis of the students' forma mentis network shows anxiety, a target word not 
 
 
 ## Related Claims
-- [Both students' and researchers' forma mentis networks show a small-world structure distributing connectivity mainly through hubs rather than clustering](fmn-small-world-hub-structure.md) — related
+- Both students' and researchers' forma mentis networks show a small-world structure distributing connectivity mainly through hubs rather than clustering — related
 - [Students hold a mixed stance toward teachers, combining appreciation of mentoring and knowledge transmission with negative associations around testing and grading](students-mixed-teacher-stance-testing-grading.md) — a broader claim this one bears on
 - [Italian high school students perceive school as a negative concept surrounded by a mostly negative emotional aura, while researchers perceive school positively](students-negative-aura-school-researchers-positive.md) — related
 - [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28) in a meta-analysis of correlations from 223 studies](math-anxiety-degrades-performance.md) — related

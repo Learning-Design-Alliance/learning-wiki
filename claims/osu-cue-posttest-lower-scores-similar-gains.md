@@ -66,5 +66,5 @@ Paired pre/post analysis for the N = 24 OSU students taking both tests, using Ha
 ## Related Claims
 - [The overall per-question CUE score pattern is similar across OSU's radically reformed curriculum and CU's curriculum](cue-score-pattern-similar-across-curricula.md) — related
 - [OSU students showed normalized CUE gains of 33% similar to gains at CU and other PER-based courses](osu-cue-normalized-gain-similar-to-cu.md) — related
-- [OSU students scored on average 36.5±2.4% on the CUE post-test, lower than the 47.8±1.9% reported at CU](osu-cue-post-test-mean-lower-than-cu.md) — possibly the same claim (merge candidate)
+- OSU students scored on average 36.5±2.4% on the CUE post-test, lower than the 47.8±1.9% reported at CU — possibly the same claim (merge candidate)
 - [OSU students scored over 50% lower on a separation-of-variables question (Q1) and almost 40% lower on a boundary-conditions question (Q15) than CU students, revealing curriculum gaps](cue-reveals-osu-separation-variables-boundary-condition-gaps.md) — related

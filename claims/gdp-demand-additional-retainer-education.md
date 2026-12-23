@@ -47,5 +47,5 @@ Survey competence section among the 236 GDPs. The printed percentages are 57.4% 
 
 ## Related Claims
 - [Dentists who work more clinical hours feel more competent repairing bonded retainers, yet over a quarter feel insufficiently competent in repairing or placing them](clinical-hours-linked-to-bonded-retainer-competence.md) — related
-- [Most Dutch dentists are aware of unintentionally active bonded retainers and would refer affected patients to an orthodontic practitioner](dutch-gdp-awareness-unintentionally-active-retainers.md) — related
+- Most Dutch dentists are aware of unintentionally active bonded retainers and would refer affected patients to an orthodontic practitioner — related
 - [Dentists want information from orthodontic practitioners about the retention phase but report receiving it far less often than desired](retention-phase-communication-gap-dentists.md) — related

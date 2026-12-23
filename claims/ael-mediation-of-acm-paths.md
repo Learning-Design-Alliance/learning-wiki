@@ -63,7 +63,7 @@ Mediation hypothesis test (H9) with 2000 bc-bootstraps on the 308-respondent sur
 
 
 ## Related Claims
-- [Sustainable learning did not significantly mediate the motivation–well-being path (β = 0.027, p = 0.070)](susl-mediation-null-acm-mw.md) — related
+- Sustainable learning did not significantly mediate the motivation–well-being path (β = 0.027, p = 0.070) — related
 - [Innovative teaching moderates motivation–well-being and motivation–sustainable-learning paths but not sustainable-learning–well-being](innot-moderation-mixed.md) — related
 - [Sustainable learning significantly and positively predicts mental well-being (β = 0.132)](susl-positive-predicts-mental-wellbeing.md) — related
 - [Academic motivation significantly and positively predicts sustainable learning (β = 0.205)](acm-positive-predicts-sustainable-learning.md) — related

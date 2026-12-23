@@ -45,6 +45,6 @@ After-intervention statistical analysis of the extra-curricular education variab
 
 
 ## Related Claims
-- [Heckman two-step estimates found statistically insignificant Mills ratio coefficients in all three specifications in pretest–posttest gain score regressions based on camp attendance, in one group with no comparison group](no-selection-bias-camp-attendance.md) — related
+- Heckman two-step estimates found statistically insignificant Mills ratio coefficients in all three specifications in pretest–posttest gain score regressions based on camp attendance, in one group with no comparison group — related
 - [Post-hoc subgroup analysis suggests task-relevant active math improves math scores while extra physical education alone does not, and combining both is most beneficial](task-relevant-versus-general-pa-math.md) — related
 - [Inadequate responders were more likely to have identified disabilities and limited English proficiency than adequate responders or typical readers](inadequate-responders-demographic-disproportionality.md) — related

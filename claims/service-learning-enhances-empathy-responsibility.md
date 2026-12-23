@@ -48,6 +48,6 @@ Course feedback via four dichotomous items completed by 93 of 99 students; the a
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Most students endorse the service learning model and would recommend it for future students](service-learning-student-endorsement-recommendation.md) — related
+- Most students endorse the service learning model and would recommend it for future students — related
 - [Students perceive that interacting with others in experiential learning fosters empathy and a sense of community by enhancing perspective-taking (beauty)](students-interaction-empathy-perspective-taking.md) — related
 - Buddy Leaders reported consolidation of their own learning, developing networks, and improved team and leadership skills as benefits of leading SBS groups — related

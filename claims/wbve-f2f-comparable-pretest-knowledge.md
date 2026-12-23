@@ -47,5 +47,5 @@ Baseline knowledge comparison from the same trial's Results. Pretest means were 
 ## Related Claims
 - [Baseline characteristics and baseline outcome scores did not differ significantly between the experimental and comparison groups](snpcohs-baseline-equivalence-no-significant-differences.md) — a broader claim this one bears on
 - [Virtual and F2F teaching groups showed no significant baseline differences in characteristics or prior laparoscopic experience](no-baseline-differences-groups.md) — a broader claim this one bears on
-- [The VR and 2D video groups did not differ significantly in baseline knowledge before the intervention](vr-and-video-groups-equivalent-baseline-knowledge.md) — related
+- The VR and 2D video groups did not differ significantly in baseline knowledge before the intervention — related
 - [WBVE-delivered TBL produced postclass anesthesia knowledge similar to F2F delivery in a cluster-randomized trial (mean difference 0.88, P=.12)](wbve-tbl-knowledge-equivalent-f2f.md) — related

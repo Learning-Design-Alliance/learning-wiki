@@ -50,4 +50,4 @@ Phase 1 consensus conference: the same 173 mentors rated each competency's signi
 ## Related Claims
 - [Mentors perceive trainees' acquisition of psychological safety competencies during clinical internships as moderate to low, with skills weakest](mentor-rated-psychological-safety-competency-acquisition-moderate-low.md) — related
 - [The lowest-acquired psychological safety competencies concern assertively warning professionals about unsafe behavior, managing their negative reaction, and supporting second victims](lowest-acquired-competencies-warning-and-second-victim-support.md) — a narrower finding that bears on this claim
-- [Institutional interventions to promote psychological safety competencies are rated as barely implemented yet highly significant](institutional-interventions-low-implementation-high-significance.md) — related
+- Institutional interventions to promote psychological safety competencies are rated as barely implemented yet highly significant — related

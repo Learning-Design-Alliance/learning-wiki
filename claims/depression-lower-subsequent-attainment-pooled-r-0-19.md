@@ -47,7 +47,7 @@ Random-effects meta-analysis of 22 longitudinal studies pooling correlation coef
 ## Related Claims
 - [The negative depression–attainment association persists after adjustment for confounders, including prior attainment](depression-attainment-robust-to-confounder-adjustment.md) — related
 - [No statistically significant effect modifiers of the depression–attainment association were identified; gender and ethnicity findings were inconclusive](no-significant-effect-modifiers-depression-attainment.md) — related
-- [Child IQ shows a strong positive association with academic achievement and a small inverse association with depressive symptoms in both sexes](child-iq-achievement-and-depression.md) — related
+- Child IQ shows a strong positive association with academic achievement and a small inverse association with depressive symptoms in both sexes — related
 - [All measured health conditions are associated with greater school absence at 14–16, and depressive symptoms at 10 show a considerably stronger association with GCSEs than at 13 (ALSPAC cohort)](health-school-absence-and-depression-timing-alspac.md) — a narrower finding that bears on this claim
 - [In multivariate-adjusted phenotypic models, all measured child/adolescent health conditions except migraine and asthma are associated with poorer GCSE attainment at 16 (ALSPAC cohort)](phenotypic-health-gcse-associations-alspac.md) — a narrower finding that bears on this claim
-- [Depressive symptoms and academic achievement are negatively associated across adolescence, with a stronger overall association in boys than in girls](depression-achievement-negative-association-stronger-boys.md) — related
+- Depressive symptoms and academic achievement are negatively associated across adolescence, with a stronger overall association in boys than in girls — related

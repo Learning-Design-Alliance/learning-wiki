@@ -48,4 +48,4 @@ A prospective correlational study by Fredrickson and Joiner assessed positive an
 - [Study demands lead to exhaustion and self-undermining behaviors, instigating a loss spiral](self-undermining-loss-spiral-students.md) — related
 - [Emotion-focused coping strategies positively predict negative achievement emotions, while problem-focused coping strategies predict no type of emotion](emotion-focused-coping-predicts-negative-emotions.md) — related
 - [School meditation programmes foster small improvements in well-being, more consistently reducing negative outcomes than promoting positive ones](meditation-small-wellbeing-gains-negative-outcomes.md) — related
-- [Active, problem-focused behavioral coping is associated with greater psychological resilience, frustration tolerance, and emotional well-being in referees](referee-behavioral-coping-resilience-association.md) — related
+- Active, problem-focused behavioral coping is associated with greater psychological resilience, frustration tolerance, and emotional well-being in referees — related

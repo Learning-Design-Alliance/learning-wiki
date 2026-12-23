@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Cuartas-Álvarez T 2026: the intervention came bundled with another change · Cuartas-Álvarez T 2026 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Improvement was concentrated in items mapping onto SIRATTE domains rehearsed during the simulation (Q6: 10.1%→53.1%; Q9: 7.6%→40.6%). [→ Cuartas-Álvarez T 2026](#cuartas-alvarez-t-2026)

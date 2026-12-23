@@ -47,4 +47,4 @@ Cross-sectional questionnaire study; Table 5 reports 274 (69.0%) Bulgarian stude
 ## Related Claims
 - [Bulgarian students more frequently preferred oral examinations while international students preferred practical and test-based assessments, and staff predominantly favored test-based examinations](assessment-format-preferences-differ-by-group.md) — related
 - [Bulgarian students more frequently reported that preparation provided was sufficient for examinations compared with international students](bulgarian-students-report-sufficient-preparation-more-often.md) — related
-- [Approximately half of students reported attending all lectures, with attendance of dental-discipline lectures more common among international students](dental-lecture-attendance-half-report-full-attendance.md) — related
+- Approximately half of students reported attending all lectures, with attendance of dental-discipline lectures more common among international students — related

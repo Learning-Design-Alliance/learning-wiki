@@ -47,5 +47,5 @@ Correlational analysis of the primary school sample (n = 1754) reported in Resul
 ## Related Claims
 - [Self-reported attention problems are the only externalizing-symptom predictor present in all regression models of overall and subsector academic achievement in both primary and secondary school](attention-problems-predictor-all-achievement-models.md) — related
 - [Defiant behavior predicts overall academic achievement at both school levels but only some subsector models](defiant-behavior-overall-achievement-predictor.md) — related
-- [Hyperactivity–impulsivity predicts achievement only in some subsectors and does not contribute to explaining overall academic achievement in primary school](hyperactivity-selective-achievement-predictor.md) — reports the opposite
+- Hyperactivity–impulsivity predicts achievement only in some subsectors and does not contribute to explaining overall academic achievement in primary school — reports the opposite
 - [Only the inattention symptom dimension significantly predicts lower final GPA; hyperactivity and impulsivity dimensions are not significant predictors](inattention-dimension-only-significant-predictor-final-gpa.md) — reports the opposite

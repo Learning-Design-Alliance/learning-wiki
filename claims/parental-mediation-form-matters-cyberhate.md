@@ -46,5 +46,5 @@ In the cross-national SEM of 6,829 adolescents, "Instructive parental mediation 
 
 ## Related Claims
 - [Witnessing cyberhate is positively associated with cyberhate victimization among adolescents](witnessing-cyberhate-predicts-victimization.md) — related
-- [The RAT model explains more variance in religious-related than ethnic-related cyberhate victimization](rat-model-variance-religious-ethnic-cyberhate.md) — a broader claim this one bears on
+- The RAT model explains more variance in religious-related than ethnic-related cyberhate victimization — a broader claim this one bears on
 - [The most common form of cyberhate victimization is being made jokes about because of religious affiliation or ethnic group](jokes-most-common-cyberhate-form.md) — related

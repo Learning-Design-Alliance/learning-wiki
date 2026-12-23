@@ -46,6 +46,6 @@ Independent-samples t-tests comparing temporally separated cohorts (2019–2022 
 
 ## Related Claims
 - [LLM-chatbot students reported higher engagement and conversational satisfaction but judged the system more critically on usability than decision-tree-chatbot students](llm-chatbot-engagement-critical-usability.md) — related
-- [Students in both chatbot cohorts evaluated the chatbots positively, with over 90% recommending their use in other courses](chatbot-positive-perceptions-high-recommendation.md) — related
+- Students in both chatbot cohorts evaluated the chatbots positively, with over 90% recommending their use in other courses — related
 - [In the LLM-chatbot cohort, both experimental and control groups improved significantly over time, but post-test outcomes did not differ between groups](llm-chatbot-no-posttest-difference-both-groups-improved.md) — related
 - [Decision-tree chatbot support produced no statistically significant improvement in Excel test performance compared with traditional instruction](decision-tree-chatbot-no-significant-achievement-gain.md) — related

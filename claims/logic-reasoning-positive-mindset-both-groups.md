@@ -69,5 +69,5 @@ Same reconstruction: "Such positivity was also found in the reconstructed mindse
 - [Students perceived \"data\" negatively as statistics-linked while \"code\" and \"computer science\" were distinctly perceived as neutral](students-data-negative-code-computer-science-neutral.md) — related
 - [Students framed \"simulation\" as exams and quizzes eliciting test anxiety, with no association to data or computer experiments](students-simulation-exam-frame-no-data-link.md) — related
 - [Italian high school students perceive school as a negative concept surrounded by a mostly negative emotional aura, while researchers perceive school positively](students-negative-aura-school-researchers-positive.md) — related
-- [Both students' and researchers' forma mentis networks show a small-world structure distributing connectivity mainly through hubs rather than clustering](fmn-small-world-hub-structure.md) — related
+- Both students' and researchers' forma mentis networks show a small-world structure distributing connectivity mainly through hubs rather than clustering — related
 - [LLM digital shadows reproduce the human pattern of positive science perceptions anchored in negative mathematics associations](llm-shadows-reproduce-negative-math-semantic-bias.md) — a broader claim this one bears on

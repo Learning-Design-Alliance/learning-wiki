@@ -47,7 +47,7 @@ Cross-sectional online survey of 2221 licensed DKMs (8.7% of approximately 25,50
 ## Related Claims
 - [Agreement with introducing CSA varies by age and years since licensure, with DKMs younger than 40 or licensed under 10 years more likely to agree](csa-agreement-varies-age-licensure-years.md) — related
 - [Surveyed DKMs prioritize patient care, clinical skills, and completion of the medical record as the competencies a CSA should assess](csa-competency-priorities-patient-care-top.md) — related
-- [Most non-opposing respondents favored introducing CSA in 2025, and preferred timing was associated with perceived need](csa-preferred-introduction-timing-2025.md) — a narrower finding that bears on this claim
+- Most non-opposing respondents favored introducing CSA in 2025, and preferred timing was associated with perceived need — a narrower finding that bears on this claim
 - [Acupuncture was the most common procedural skills test topic, and tongue and pulse diagnoses were prioritized by primary-clinic DKMs while public-institution DKMs deemed most examinations necessary](procedural-skills-acupuncture-tongue-pulse-priorities.md) — related
 - [Headache, lower back pain, chronic abdominal pain, dizziness, and tingling/paresthesia were the most requested patient encounter test topics, with priorities varying by training and institution](patient-encounter-topics-headache-top.md) — related
 - [Opponents of CSA raised eleven categories of concerns, including sufficiency of the written exam, scoring-rubric difficulty, and academic workload](csa-opposition-eleven-concern-categories.md) — related

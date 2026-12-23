@@ -47,4 +47,4 @@ Skill-level generalization probes (Table 7) using a novel setting (university fo
 ## Related Claims
 - [Acquired earthquake safety responding was maintained at 2-, 4-, and 8-week follow-up probes, with one score of 4 at 4 weeks](earthquake-skill-maintenance-8-weeks-asd.md) — related
 - [All three participants met the mastery criterion (three consecutive maximum scores) within six to seven daily probes and reached maximum score after three to four instructional sessions](rapid-acquisition-earthquake-chain-asd-mastery.md) — related
-- [Mothers of participants reported perceived necessity, observed behavioral change at home, and willingness to recommend the instruction, and children affirmed its usefulness](social-validity-earthquake-training-mothers-asd.md) — related
+- Mothers of participants reported perceived necessity, observed behavioral change at home, and willingness to recommend the instruction, and children affirmed its usefulness — related

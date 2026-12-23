@@ -49,4 +49,4 @@ The article's abstract reports the headline result of a lexical priming experime
 
 ## Related Claims
 - [The authors argue that lexical representation and processing relies less on morphosyntactic information in a nonnative than in a native language](less-morphosyntactic-reliance-in-nonnative-lexicon.md) — related
-- [Little is known about word-based morphosyntax and its lexical representation and processing in late bilinguals, as prior work focused on affix-based phenomena](word-based-morphosyntax-late-bilinguals-understudied.md) — a broader claim this one bears on
+- Little is known about word-based morphosyntax and its lexical representation and processing in late bilinguals, as prior work focused on affix-based phenomena — a broader claim this one bears on

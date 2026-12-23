@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Phase One online dialogic seminars significantly improved holistic care competence and therapeutic relationship skills from T1 to T2 (N=337)
-description: Phase One online dialogic seminars significantly improved holistic care competence and therapeutic relationship skills from T1 to T2 (N=337)
+title: "Self-reported holistic care competence and therapeutic relationship skills rose from T1 to T2 after online dialogic seminars, in one group with no comparison group (N=337)"
+description: "Self-reported holistic care competence and therapeutic relationship skills rose from T1 to T2 after online dialogic seminars, in one group with no comparison group (N=337)"
 id: dialogic-seminars-improved-hcci-and-blri-t1-t2
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Phase One online dialogic seminars significantly improved holistic care competence and therapeutic relationship skills from T1 to T2 (N=337)
+# Self-reported holistic care competence and therapeutic relationship skills rose from T1 to T2 after online dialogic seminars, in one group with no comparison group (N=337)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Statistically significant improvements in both holistic care competence and therapeutic relationship skills occurred between T1 and T2 in Phase One. [→ Liao F 2026](#liao-f-2026)
+`q2 i?` Statistically significant improvements in both holistic care competence and therapeutic relationship skills occurred between T1 and T2 in Phase One (self-reported). [→ Liao F 2026](#liao-f-2026)
 
 ## Evidence
 
@@ -48,9 +48,9 @@ Quasi-experimental single-group Phase One analysis of online dialogic seminars, 
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Therapeutic relationship skills improved primarily during Phase One, with no additional statistically significant gain after the simulation phase](relational-skills-gain-phase-one-only.md) — a narrower finding that bears on this claim
-- [In Phase Two (n=34), holistic care competence improved significantly across T1, T2, and T3, with medium-to-large T1-to-T3 effect sizes (d = 0.81–1.07)](phase-two-ancova-hcci-cumulative-gains.md) — related
+- [Self-reported therapeutic relationship skills rose primarily during Phase One, with no additional statistically significant gain after the simulation phase](relational-skills-gain-phase-one-only.md) — a narrower finding that bears on this claim
+- [In Phase Two (n=34), self-reported holistic care competence rose across T1, T2, and T3, with medium-to-large T1-to-T3 effect sizes (d = 0.81–1.07) and no comparison group](phase-two-ancova-hcci-cumulative-gains.md) — related
 - [Holistic care competence scores rose from pre-test to post-test across all four dimensions in one uncontrolled pre-post study](baseline-relational-skills-predict-learning-gains.md) — related
 - [Baseline holistic care competence and therapeutic relationship skills differed significantly by years of experience (the >20-year group scored highest), with no significant differences by profession type](experience-graded-baseline-competence-no-profession-differences.md) — related
-- [Baseline holistic care competence, not years of experience, was the strongest predictor of learning gains, attributed to ceiling effects](baseline-competence-strongest-gain-predictor-ceiling.md) — related
-- [Experienced professionals showed significantly lower spiritual-dimension learning gains than less experienced colleagues (d = −0.23), with the weakest experience gradient for the social dimension](spiritual-gains-experience-gradient.md) — related
+- [Baseline self-reported holistic care competence, not years of experience, was the strongest predictor of self-reported gains, which the authors attribute to ceiling effects](baseline-competence-strongest-gain-predictor-ceiling.md) — related
+- [Experienced professionals reported significantly smaller spiritual-dimension gains than less experienced colleagues (d = −0.23), with the weakest experience gradient for the social dimension](spiritual-gains-experience-gradient.md) — related

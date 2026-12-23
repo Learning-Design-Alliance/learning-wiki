@@ -50,7 +50,7 @@ Nationwide observational cohort matching three years of Ministry of Education fi
 ## Related Claims
 - [A recency effect: being highly aerobically fit in the final year of junior high is more strongly associated with exam scores than being highly fit in year 1 or 2](recency-aerobic-fitness-final-year-exam-scores.md) — related
 - [The final-year fitness advantage equals the two-year advantage in language-based subjects: F3 students were not significantly different from 2F students in language, foreign language and social science](f3-not-inferior-to-2f-language-subjects.md) — related
-- [Sex, BMI and urbanization correlate with fitness patterns and with exam scores, justifying their use as ANCOVA covariates](demographics-correlate-fitness-patterns-and-exam-scores.md) — related
+- Sex, BMI and urbanization correlate with fitness patterns and with exam scores, justifying their use as ANCOVA covariates — related
 - [The fitness–achievement association is subject-dependent: stronger for math, science and social science than for language and foreign language](subject-dependent-fitness-achievement-association.md) — related
 - [Fitness associations with academic achievement are attenuated or disappear after adjustment for BMI and cardiorespiratory fitness, indicating inter-dependence](fitness-academic-associations-interdependent-bmi-crf.md) — related
 - [In adolescents, physical fitness components except balance are positively associated with academic achievement, with aerobic endurance the strongest (r=0.49)](pf-components-associated-adolescent-academic-achievement.md) — related

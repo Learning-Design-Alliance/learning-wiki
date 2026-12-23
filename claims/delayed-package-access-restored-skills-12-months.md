@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Matovelo D 2026: the comparison group also received the intervention; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` At 12 months (T4), Cluster A and Cluster B performed similarly on all OSCEs, with aggregate scores of 90% and 89% respectively, higher than at T2. [→ Matovelo D 2026](#matovelo-d-2026)

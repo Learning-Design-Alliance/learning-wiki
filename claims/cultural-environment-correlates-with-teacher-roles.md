@@ -49,7 +49,7 @@ Correlational analysis (Table 7, Pearson correlations) across the combined Chine
 - [Chinese university teachers stress the expert, authority and model teacher roles to a larger extent than Flemish teachers, with no group difference in facilitator or delegator roles](chinese-teachers-stress-expert-authority-model-roles-more.md)
 - [Teachers' adoption of online collaborative learning is associated with constructivist beliefs, facilitator/delegator roles, perceived need for innovation, and institutional conditions](teacher-and-contextual-variables-related-to-innovation-adoption.md)
 - [Student-centered philosophies correlate with personal, facilitator and delegator teaching styles](student-centered-philosophies-correlate-student-centered-styles.md)
-- [Flemish faculty adopt e-learning and online collaborative learning at higher rates than Chinese faculty (about 95% vs 30% e-learning; 27% vs 8% online collaboration)](flemish-faculty-adopt-e-learning-more-than-chinese.md) — related
+- Flemish faculty adopt e-learning and online collaborative learning at higher rates than Chinese faculty (about 95% vs 30% e-learning; 27% vs 8% online collaboration) — related
 - [Chinese teachers emphasize competition among students more than Flemish teachers, while perceived power distance and collaboration are similar across the two groups](chinese-teachers-emphasize-competition-more.md) — related
 - [Only competitive learning style correlated significantly with achievement, and only in the online group](competitive-style-correlation-online-only.md) — related
-- [Senior academic rank is associated with higher expert and delegator style scores (coefficients 0.217 and 0.175)](senior-rank-expert-delegator-styles.md) — related
+- Senior academic rank is associated with higher expert and delegator style scores (coefficients 0.217 and 0.175) — related

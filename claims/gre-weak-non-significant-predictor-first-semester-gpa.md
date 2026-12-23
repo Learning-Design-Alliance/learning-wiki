@@ -45,11 +45,11 @@ Pearson correlation analysis of 37 IMSD trainees relating first-semester Ph.D. G
 
 
 ## Related Claims
-- [UR trainees trained at PWIs had significantly higher first-semester Ph.D. GPAs and GRE scores than UR trainees from HBCUs, but undergraduate GPA did not differ](hbcu-pwi-admission-measure-differences.md) — related
+- UR trainees trained at PWIs had significantly higher first-semester Ph.D. GPAs and GRE scores than UR trainees from HBCUs, but undergraduate GPA did not differ — related
 - [Among PWI-trained IMSD graduates, lower GRE quantitative scores correlated with more first-authored publications, and higher first-semester GPA correlated with more first-authored publications](pwi-graduate-correlations-gre-quantitative-publications.md) — related
-- [Among HBCU-trained IMSD graduates, lower GRE verbal scores correlated with higher final graduate GPA, and higher publication counts correlated with first-authored publications and post-doctoral fellowships](hbcu-graduate-correlations-gre-verbal-final-gpa.md) — related
+- Among HBCU-trained IMSD graduates, lower GRE verbal scores correlated with higher final graduate GPA, and higher publication counts correlated with first-authored publications and post-doctoral fellowships — related
 - [GRE verbal and quantitative scores correlated with course average, first-year graduate GPA, and exit exam scores in a medical physics graduate cohort](gre-quantitative-verbal-correlated-coursework-outcomes.md) — related
-- [Faculty rating correlated with undergraduate country (US/Canada rated higher) but not with other performance metrics; domestic students scored higher on GRE analytical writing while nondomestic students scored higher on quantitative](undergraduate-country-faculty-rating-language-skills.md) — related
+- Faculty rating correlated with undergraduate country (US/Canada rated higher) but not with other performance metrics; domestic students scored higher on GRE analytical writing while nondomestic students scored higher on quantitative — related
 - [GRE Quantitative and Verbal scores moderately predict first-semester grades in biomedical graduate coursework](gre-moderately-predict-first-semester-grades.md) — reports the opposite
 - [GRE subtest scores do not predict graduating with a Ph.D. among biomedical graduate students after controlling for other admissions criteria](gre-no-predict-phd-completion.md) — related
 - [GRE scores do not predict research productivity (presentations, first-author publications, grants/fellowships) or program progress measures](gre-no-predict-research-productivity.md) — related

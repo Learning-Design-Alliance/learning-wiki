@@ -50,4 +50,4 @@ Descriptive mean-rank analysis of post-intervention My Class Inventory items in 
 - [Students in the gamified physics class cooperated with each other and competed more than control-group students](gamified-group-cooperated-and-competed-more.md) — related
 - [Watching funny videos before study makes elementary students feel significantly more positive (happier, more content) and less frustrated and bored before learning than watching neutral videos.](funny-videos-induce-positive-pre-learning-emotions.md) — related
 - [Students showed a very positive attitude toward the exergame, driven by novelty, fun, music and their affinity with technology](student-positive-attitude-exergame-affinity.md) — related
-- [Students expressed satisfaction, engagement and motivation with all three systems, with final average assessments of 4.28, 4.61 and 4.47 out of 5.](students-satisfied-gamified-crs-anatomy.md) — related
+- Students expressed satisfaction, engagement and motivation with all three systems, with final average assessments of 4.28, 4.61 and 4.47 out of 5. — related

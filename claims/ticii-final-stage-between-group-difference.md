@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Khayitov U 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i2` The control and experimental groups differed significantly in final AI competence-level distributions (χ2 = 31.124, p < .001, effect size Cramér's V = 0.332), favoring the TICII-informed intervention. [→ Khayitov U 2026](#khayitov-u-2026)

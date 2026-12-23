@@ -66,4 +66,4 @@ Same paired-samples analysis of pretest and posttest ASD scores; the article rep
 ## Related Claims
 - [Within the experimental group, POESPBEE produced significant gains in attitudes and behaviors that were maintained at follow-up, with large within-group effect sizes](poespbee-within-group-gains-maintained-followup.md) — related
 - [No significant differences in attitudes towards sustainable development by gender before or after the service-learning project](no-gender-differences-asd-sl.md) — related
-- [Several attitude items in the Society and Education dimensions showed effect sizes smaller than the article's average-effect value of d = 0.5](society-education-items-below-medium-effect.md) — related
+- Several attitude items in the Society and Education dimensions showed effect sizes smaller than the article's average-effect value of d = 0.5 — related

@@ -47,7 +47,7 @@ Multivariable linear regression and interaction analyses in the quasi-experiment
 ## Related Claims
 - [Mental imagery benefit on first-puncture success persists after adjustment for prior PVC experience, with no significant interaction by experience level](mental-imagery-adjusted-experience-pvc.md) — related
 - [The association between tachypnea detection and correct video answers varies by postgraduate year and age but not by sex](tachypnea-answer-interactions-pgy-age-sex.md) — reports the opposite
-- [Subgroup analysis finds no interaction between intervention and subgroup, though benefit appears uneven across sex and handedness](sa-training-subgroup-no-interaction.md) — related
+- Subgroup analysis finds no interaction between intervention and subgroup, though benefit appears uneven across sex and handedness — related
 - [Exploratory analyses suggest moderation by prior understanding: the prior understanding × treatment condition interaction only tended toward significance, and for students with low pretest scores the control group proved less inclusive](prior-understanding-moderates-condition-effects-exploratory.md) — related
 - [Prior real or simulated arthroscopy experience, handedness, sports activity and video-game experience do not correlate with training improvement or final scores](no-demographic-predictors-of-simulator-training-gains.md) — related
 - [Knowledge gains from AI-enhanced videos were consistent across all five pediatric surgery topics, with no single topic disproportionately driving the overall effect](ai-enhanced-knowledge-gains-consistent-across-topics.md) — related

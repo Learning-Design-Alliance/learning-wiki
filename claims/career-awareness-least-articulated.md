@@ -46,7 +46,7 @@ Discretization-based aggregate analysis extending the technical skill framework 
 
 
 ## Related Claims
-- [Formal applied learning in U.S. quantum master's programs is unevenly embedded: 33.3% of programs require industry internships, 33.3% emphasize research laboratory experiences, 6.7% offer capstone projects, and 26.7% articulate no formal applied learning component.](applied-learning-uneven-quantum-masters.md) — related
+- Formal applied learning in U.S. quantum master's programs is unevenly embedded: 33.3% of programs require industry internships, 33.3% emphasize research laboratory experiences, 6.7% offer capstone projects, and 26.7% articulate no formal applied learning component. — related
 - [A mismatch exists between higher education's response to quantum workforce demand and what industry requests: only 14% of companies mentioned master's degrees while many institutions are considering them, and 52% requested short on-demand courses](masters-degree-vs-industry-short-course-demand.md) — related
 - [Students across both programs strongly appreciated face-to-face events with quantum professionals and the communities built within their programs](face-to-face-industry-engagement-appreciation.md) — related
 - [The linear PhD-only path will not be the only route to quantum careers; multiple entry points are needed](multiple-entry-points-quantum-careers.md) — related

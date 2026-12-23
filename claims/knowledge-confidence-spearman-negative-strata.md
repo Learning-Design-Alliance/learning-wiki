@@ -46,7 +46,7 @@ Group-level correlation across six strata plotted in Fig. 3 of the cross-section
 
 ## Related Claims
 - [Self-reported perceived quality is largely decoupled from quiz performance in AI-generated educational interactive fiction](if-quality-ratings-decoupled-from-quiz-performance.md) — related
-- [The negative AI-difficulty–performance correlation is stable across exposure-discount values 0 to 0.40, and is strongest with no adjustment](exposure-discount-sensitivity-stable-correlation.md) — related
+- The negative AI-difficulty–performance correlation is stable across exposure-discount values 0 to 0.40, and is strongest with no adjustment — related
 - [Among students, longer AI-use experience is monotonically associated with higher perceived usefulness (Spearman's r = 0.327), though self-selection may explain part of the pattern](experience-usefulness-association-students.md) — related
 - [Perceived tool quality was perfectly rank-associated with panel-rated presentation score among the four GenARch teams (exploratory)](genarch-wblt-quality-presentation-correlation-exploratory.md) — related
 - [Trained professionals were more than ten times as likely to meet the PHTLS certification threshold](phtls-certification-pass-rate-difference.md) — related

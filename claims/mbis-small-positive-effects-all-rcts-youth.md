@@ -87,7 +87,7 @@ Random effects meta-analysis of 33 RCTs including 3,666 children and adolescents
 - [Brief mindfulness meditation does not significantly change alerting or orienting network efficiency](bmm-no-alerting-orienting-effects.md) — related
 - [Large-scale RCTs show school mindfulness training does not benefit overall well-being or social-emotional functioning and can harm those most at risk](mindfulness-rcts-no-benefit-possible-harm.md) — reports the opposite
 - [Isolated school mindfulness programs show mixed results, with one multi-site trial showing no improvement and increased anxiety in some subgroups](school-mindfulness-mixed-results.md) — reports the opposite
-- [Many students reported stress, anxiety and related wellbeing challenges while studying online, with over 50% of respondents naming stress or anxiety as key challenges](stress-anxiety-over-half-lockdown-students.md) — related
+- Many students reported stress, anxiety and related wellbeing challenges while studying online, with over 50% of respondents naming stress or anxiety as key challenges — related
 - [PP interventions reduce language learning anxiety](pp-interventions-reduce-language-anxiety.md) — a narrower finding that bears on this claim
 - [Interventions also produce a small pooled effect on academic emotion regulation itself (d = 0.14)](academic-emotion-intervention-pooled-effect-emotion.md) — related
 - [Mental training methods for surgical stress management show positive effects on stress experience and technical performance](mental-training-positive-effects-surgical-stress.md) — related
@@ -108,7 +108,7 @@ Random effects meta-analysis of 33 RCTs including 3,666 children and adolescents
 - [Whole school interventions yield small but statistically significant post-intervention improvements in social and emotional adjustment, behavioural adjustment, and internalising symptoms](whole-school-small-significant-sel-effects.md) — related
 - [Participant age moderates effects, with youths showing smaller quasi-experimental effects than young adults and adults](age-moderates-video-game-effects.md) — related
 - [Meditation effects on youth depression were inconsistent: 1 of 3 studies showed significant reductions while 2 null studies had low baseline depression scores](sitting-meditation-youth-depression-mixed.md) — a narrower finding that bears on this claim
-- [Youth meditation effect sizes are slightly smaller than those reported in adult samples, with both typically yielding small-to-medium effects](youth-meditation-effects-smaller-than-adults.md) — related
+- Youth meditation effect sizes are slightly smaller than those reported in adult samples, with both typically yielding small-to-medium effects — related
 - [Classroom mindfulness meditation and a matched active control produced equally large reductions in sixth-graders' internalizing, externalizing, and attention problems](mindfulness-rct-ysr-improvements-both-groups.md) — a narrower finding that bears on this claim
 - [Mindfulness training did not increase self-reported mindfulness (CAMS-R) in meditators or controls](mindfulness-training-no-cams-r-change.md) — reports the opposite
 - [Post-intervention, the experimental group showed positive changes across all key parameters, with the most pronounced growth in cognitive interest and learning-behavioral engagement and more moderate executive regulation dynamics](constructive-play-intervention-positive-changes-experimental-group.md) — related

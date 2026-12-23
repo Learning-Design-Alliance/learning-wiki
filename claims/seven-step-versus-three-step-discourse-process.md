@@ -66,4 +66,4 @@ Discussion-section summary contrasting the two groups' discourse processes. The 
 ## Related Claims
 - [Treatment groups showed consistent rank-order patterns across discourse categories while control groups varied drastically](treatment-groups-consistent-rank-orders-control-varied.md) — related
 - [Meta-procedural requests are prominent in student discourse with a Socratic AI tutor: Next Step Guidance is the second-most common discourse move despite the tutor being designed not to direct students](meta-procedural-requests-socratic-ai-tutor.md) — related
-- [Treatment group participants overwhelmingly supported educational technology in schools and backed their positions with explicit examples](treatment-group-supported-technology-with-examples.md) — related
+- Treatment group participants overwhelmingly supported educational technology in schools and backed their positions with explicit examples — related

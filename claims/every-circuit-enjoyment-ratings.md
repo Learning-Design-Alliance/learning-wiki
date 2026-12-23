@@ -57,4 +57,4 @@ Post-lesson survey of the 9 experimental-group students rating enjoyment of the 
 - [Both competitive and collaborative MAR game modes are highly enjoyable and easy to use for primary school children, with no significant differences between modes](mar-modes-enjoyment-ease-no-difference.md) — related
 - [The game sessions showed high attendance, engagement, and enjoyment, with no differences among conditions](board-game-high-engagement-enjoyment-attendance.md) — related
 - [Students prefer the lowly scaffolded, strategy-free tutoring system for usability and enjoyment](students-prefer-low-scaffolded-strategy-free-tutor.md) — related
-- [77.78% of experimental-group students reported that Every Circuit helped them better understand the circuits topic](every-circuit-self-reported-understanding.md) — related
+- 77.78% of experimental-group students reported that Every Circuit helped them better understand the circuits topic — related

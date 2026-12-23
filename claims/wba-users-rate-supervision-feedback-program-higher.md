@@ -45,7 +45,7 @@ Cross-sectional national anonymous electronic survey of 108 supervising trainers
 
 
 ## Related Claims
-- [Most South African specialist trainers and trainees report educational gaps, with a recurrent theme of lack of supervision](specialist-training-educational-gaps-south-africa.md) — related
+- Most South African specialist trainers and trainees report educational gaps, with a recurrent theme of lack of supervision — related
 - [WBAs partially or sufficiently enhanced feedback and provided actionable steps to improve competency in South African specialist training](wba-actionable-feedback-competency.md) — related
 - [WBA users rate the program's assessment of all five AfriMEDS trainee roles significantly higher than WBA non-users](wba-users-rate-afrimeds-roles-higher.md) — related
 - [Consultant trainers rate their own supervision and feedback quality significantly higher than trainees do](trainers-rate-own-supervision-higher-than-trainees.md) — related

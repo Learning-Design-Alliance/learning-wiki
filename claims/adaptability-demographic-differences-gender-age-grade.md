@@ -45,7 +45,7 @@ t-test and analysis of variance of academic adaptability across demographic vari
 
 
 ## Related Claims
-- [Demographic covariates (gender, age, birthplace, student cadre status, voluntary career choice) show no significant association with theoretical, practical, SRSSDL or CTDI-CV outcomes](demographics-not-associated-with-ltc-training-outcomes.md) — related
-- [Competence-area ratings did not differ significantly by gender, training level or place of practice](og-competence-no-demographic-differences.md) — related
+- Demographic covariates (gender, age, birthplace, student cadre status, voluntary career choice) show no significant association with theoretical, practical, SRSSDL or CTDI-CV outcomes — related
+- Competence-area ratings did not differ significantly by gender, training level or place of practice — related
 - Pre-intervention multiculturalism perceptions do not differ by gender, age, region of birth, or graduation type — related
-- [Chinese medical students report middle-level adaptability, immersion, and performance and low-level burnout](chinese-medical-students-descriptive-levels-adaptability-burnout.md) — related
+- Chinese medical students report middle-level adaptability, immersion, and performance and low-level burnout — related

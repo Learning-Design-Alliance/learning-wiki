@@ -49,5 +49,5 @@ Quantitative phase of a mixed-methods study: 138 freshman primary school teacher
 
 ## Related Claims
 - [Teacher candidates with high problem-solving success levels differ significantly on the understanding-the-problem and importance-of-mathematics belief sub-dimensions](high-success-candidates-differ-understanding-importance-subdimensions.md) — related
-- [The study examined problem-solving beliefs and success through the variables of mathematical success and gender using a mixed-methods design](mixed-methods-beliefs-success-gender-design.md) — related
+- The study examined problem-solving beliefs and success through the variables of mathematical success and gender using a mixed-methods design — related
 - [Interviewed teacher candidates with low and high problem-solving success levels expressed similar ideas about problem solving](qualitative-ideas-similar-low-high-success.md) — related

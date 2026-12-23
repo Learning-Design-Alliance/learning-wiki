@@ -68,5 +68,5 @@ Peer assessment in which 3 teachers each rated two peers, giving six assessments
 - [Students perceived the character-education simulation positively (mean 3.22)](students-perceive-character-simulation-positively.md) — related
 - [Participants rated the EBP course highly on materials, methods, relevance, clarity and applicability, with course duration rated lowest](ebp-course-high-satisfaction-ratings.md) — related
 - [Older adults rated the KOKU digital programme with excellent usability and high acceptability](koku-high-usability-acceptability.md) — related
-- [CS students generally rate their career fair experience positively, with most rating it Good or higher](cs-career-fair-experience-positive-ratings.md) — related
+- CS students generally rate their career fair experience positively, with most rating it Good or higher — related
 - [Independent teacher ratings verified student-reported improvements, with engagement and confidence rated very high](teacher-ratings-verify-engagement-confidence-gains.md) — related

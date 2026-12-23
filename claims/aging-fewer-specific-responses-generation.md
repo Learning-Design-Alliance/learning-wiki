@@ -48,7 +48,7 @@ Mixed-design ANOVA on generation responses in the memory experiment showed young
 - [Older adults produced more non-specific responses than younger adults only in the memory experiment, not in problem solving](age-nonspecific-responses-memory-only.md) — related
 - [Older adults produce fewer internal details than younger adults during elaboration across both experiments](aging-fewer-internal-details-elaboration.md) — related
 - [Generation and elaboration specificity correlate for autobiographical memory but not for problem solving in both age groups](generation-elaboration-correlation-memory-only.md) — related
-- [Specificity measures correlate more strongly across tasks for older adults than younger adults, suggesting semantic strategy reliance](specificity-correlations-stronger-older-adults.md) — related
+- Specificity measures correlate more strongly across tasks for older adults than younger adults, suggesting semantic strategy reliance — related
 - [Older adults manifest more than twice as many user difficulties as younger users in ICT contexts](older-adults-twice-user-difficulties-ict.md) — related
 - [Older adults produced more external details than younger adults only in the memory experiment, not in problem solving](age-external-details-memory-only.md) — related
 - [Older adults describe less effective problem-solving solutions, producing fewer relevant steps than younger adults](aging-fewer-relevant-steps-meps.md) — related

@@ -67,4 +67,4 @@ Same posttest experimental map: Level 3 introduced VOLTAGE, which students 'asso
 - [Stem Approach Reduced Alternative Conceptions Posttest](stem-approach-reduced-alternative-conceptions-posttest.md)
 - [In the control group the stimulus word RESISTANCE appeared only at frequencies below 80 (Level 5) at posttest, while the experimental map reached four levels](control-group-resistance-level5-posttest.md) — related
 - [After the STEM approach, the experimental group's cognitive-structure map included more different response words (22 vs 18) and only 19% similarity with the control group's map](stem-approach-more-complex-posttest-cognitive-maps.md) — related
-- [Before instruction, the two groups' cognitive structures were nearly identical, dominated by daily-life associations, with about 60% of associations being alternative conceptions](pretest-shared-daily-life-alternative-conceptions.md) — related
+- Before instruction, the two groups' cognitive structures were nearly identical, dominated by daily-life associations, with about 60% of associations being alternative conceptions — related

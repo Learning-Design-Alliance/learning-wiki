@@ -47,6 +47,6 @@ Diagnostic accuracy analysis in the five-group observational eye-tracking study:
 ## Related Claims
 - [Attendings fixate a significantly greater percentage of the fundus image area than PGY2 residents, with coverage increasing across experience levels](attendings-greater-image-area-fixated.md) — related
 - [Attending ophthalmologists show significantly shorter fixation durations than PGY2 residents when reading fundus images](attendings-shorter-fixation-durations-fundus-reading.md) — related
-- [Blink rate decreases with ophthalmology experience, though PGY4 residents show a higher blink rate than PGY3s](blink-rate-decreases-with-experience-pgy4-anomaly.md) — related
+- Blink rate decreases with ophthalmology experience, though PGY4 residents show a higher blink rate than PGY3s — related
 - [Average saccade length decreases progressively with ophthalmology experience, with attendings' saccades significantly shorter than PGY2s'](saccade-length-decreases-with-experience.md) — related
 - [Qualitative heat-map analysis shows junior residents scan sporadically before reaching the pathology while attendings show an initial focus on inflammatory regions followed by systematic peripheral examination](expert-global-focal-gaze-pattern-fundus.md) — related

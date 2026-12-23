@@ -45,7 +45,7 @@ Correlation analysis in the 340-student cohort for the contribution-to-discussio
 
 
 ## Related Claims
-- [Cooperative attitude scores correlate across school years (rs = 0.225) and with paper test scores in both settings](cooperative-attitude-correlates-across-years-and-achievement.md) — related
+- Cooperative attitude scores correlate across school years (rs = 0.225) and with paper test scores in both settings — related
 - [PBL peer evaluation scores for degree of prior learning correlate most strongly with paper test scores (rs = 0.551), the strongest relationship among the domains](prior-learning-pbl-strongest-correlation-achievement.md) — related
 - [Peer evaluation scores for degree of prior learning in first-year book review sessions correlate with those in preclinical PBL sessions (rs = 0.355)](prior-learning-peer-evaluation-correlates-across-years.md) — related
 - [Peer evaluation scores in all three domains were significantly higher in PBL sessions than in first-year book review sessions](pbl-peer-evaluation-scores-higher-than-book-review.md) — related

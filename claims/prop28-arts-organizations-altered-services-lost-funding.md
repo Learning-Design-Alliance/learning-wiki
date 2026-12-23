@@ -45,9 +45,9 @@ Open-ended survey responses coded by the research team. Respondents described sh
 
 
 ## Related Claims
-- [The Prop 28 AMS requirement to spend 80% of funds on staffing has negatively impacted community arts organizations, including two preparing to close](prop28-80-percent-staffing-requirement-harmed-arts-organizations.md) — a broader claim this one bears on
-- [Many community arts organizations anticipate losing work because Prop 28 AMS spending parameters keep funding within schools and districts](prop28-organizations-anticipate-losing-work.md) — related
+- The Prop 28 AMS requirement to spend 80% of funds on staffing has negatively impacted community arts organizations, including two preparing to close — a broader claim this one bears on
+- Many community arts organizations anticipate losing work because Prop 28 AMS spending parameters keep funding within schools and districts — related
 - [Confusion about allowable Prop 28 AMS expenses at school and district levels has reduced funding directed to community arts organizations](prop28-confusion-reduced-funding-to-arts-organizations.md) — related
 - [Community arts organizations expect to expand or shift services, including moving programming outside the school day and supporting fund use](prop28-organizations-expect-to-expand-or-shift-services.md) — related
-- [Prop 28 AMS had not yet impacted most community arts organizations at the time of the study](prop28-yet-to-impact-most-arts-organizations.md) — related
-- [The majority of surveyed arts organizations foresee Prop 28 AMS expanding student access to the arts](prop28-organizations-foresee-expanded-student-access.md) — related
+- Prop 28 AMS had not yet impacted most community arts organizations at the time of the study — related
+- The majority of surveyed arts organizations foresee Prop 28 AMS expanding student access to the arts — related

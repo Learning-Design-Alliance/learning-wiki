@@ -46,5 +46,5 @@ Item analysis reported in Results (Table 3, N = 279). The article states the thr
 
 ## Related Claims
 - [Expert content review using the Davis method removed five draft items with content validity indices below 0.80](scas-content-validity-davis-cvi-item-removal.md) — related
-- [Four items failed to reach consensus in round one and were reformulated or excluded](iafee-ecs-round-one-nonconsensus-items-excluded.md) — related
-- [Item discrimination screening removed eight items using a critical-ratio criterion above 3](critical-ratio-item-discrimination-screening.md) — related
+- Four items failed to reach consensus in round one and were reformulated or excluded — related
+- Item discrimination screening removed eight items using a critical-ratio criterion above 3 — related

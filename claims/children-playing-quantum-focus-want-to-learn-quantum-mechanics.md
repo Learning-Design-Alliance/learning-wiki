@@ -45,7 +45,7 @@ Anecdotal, uncontrolled trial reported in the introduction: the author tried the
 
 
 ## Related Claims
-- [Students reported above-average interest/enjoyment after playing Quantum Dreams, but did not perceive it as feeling like other good games](imi-scores-quantum-dreams-play-session.md) — related
+- Students reported above-average interest/enjoyment after playing Quantum Dreams, but did not perceive it as feeling like other good games — related
 - [Focus group study found students appreciated, engaged with, and learned from VGS and wanted more experiences](focus-group-students-engaged-learned-vgs.md) — related
 - [Students report high enjoyment and perceived usefulness of the quantum mechanics game after a class test](entangle-game-high-acceptance-survey.md) — related
 - [Scaffolded play in Quantum Odyssey enables learners to intuitively work with established QIS topics without prior mathematics or physics exposure](visual-intuition-without-mathematics-quantum-concepts.md) — related

@@ -48,6 +48,6 @@ Coefficient row from the full-sample OLS regression in Table 4 (7,218 CEPS stude
 - [BMI mediates the relationship between sleep duration and academic performance, accounting for 11.18% of the total effect](bmi-mediation-sleep-academic-performance.md) — related
 - [Academic achievement and executive functioning correlate positively with gender, serotonin and physical activity score, and negatively with age, BMI and salivary cortisol](achievement-correlates-gender-serotonin-pa-negative-age-bmi-cortisol.md) — related
 - [Changes in physical activity, BMI, smoking, and alcohol status were not significantly associated with changes in academic achievement over 12 months](pa-bmi-smoking-alcohol-change-null-achievement.md) — related
-- [Body mass index was negatively associated with GPA scores in children](bmi-negatively-associated-gpa.md) — related
+- Body mass index was negatively associated with GPA scores in children — related
 - [Fitness associations with academic achievement are attenuated or disappear after adjustment for BMI and cardiorespiratory fitness, indicating inter-dependence](fitness-academic-associations-interdependent-bmi-crf.md) — related
-- [Meeting sleep guidelines is positively associated, and higher BMI negatively associated, with better academic performance in adolescents](sleep-guidelines-positive-bmi-negative-grades.md) — possibly the same claim (merge candidate)
+- Meeting sleep guidelines is positively associated, and higher BMI negatively associated, with better academic performance in adolescents — possibly the same claim (merge candidate)

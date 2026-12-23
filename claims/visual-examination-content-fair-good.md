@@ -47,4 +47,4 @@ Content evaluation of the 22 included websites with the V instrument, scoring pr
 ## Related Claims
 - [HCP-addressed websites on oral cancer screening show high overall reliability, with a mean DISCERN overall rating of 4.18±1.05 indicating minimal shortcomings](oral-cancer-screening-websites-high-discern-quality.md) — related
 - [Content updating across oral cancer screening websites is very variable, ranging from 81% updated for visual examination to 18.2% for molecular biomarkers](oral-cancer-website-content-updating-variable.md) — related
-- [Included oral cancer screening websites are mostly government or nonprofit affiliated, with low specialization: only 5 (22.7%) exclusively about oral cancer screening](website-affiliation-and-specialization-profile.md) — related
+- Included oral cancer screening websites are mostly government or nonprofit affiliated, with low specialization: only 5 (22.7%) exclusively about oral cancer screening — related

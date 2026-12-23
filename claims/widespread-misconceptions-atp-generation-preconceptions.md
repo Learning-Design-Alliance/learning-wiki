@@ -47,7 +47,7 @@ Pretest administration of the Oxidative Phosphorylation Concept Test to sixty B.
 
 
 ## Related Claims
-- [Misconception rate increased hierarchically from item 1 to item 15 of the concept test, tracked by Euclidean distance between item responses](hierarchical-growth-misconception-euclidean-distance.md) — related
+- Misconception rate increased hierarchically from item 1 to item 15 of the concept test, tracked by Euclidean distance between item responses — related
 - [Students taught with the animation model significantly outperformed traditionally taught control students on the ATP generation post-test](animation-outperformed-traditional-instruction-atp-achievement.md) — related
 - [Children's apparently inconsistent answers about the earth's shape are largely explained by consistent use of alternative mental models](childrens-inconsistent-earth-answers-reflect-coherent-mental-models.md) — a broader claim this one bears on
 - [Multimedia-learning misconceptions are highly prevalent among student teachers, with the learning-styles misconception endorsed most commonly (84%)](multimedia-misconceptions-prevalent-student-teachers.md) — related

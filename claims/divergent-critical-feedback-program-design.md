@@ -66,4 +66,4 @@ Interview analysis of six QRX students' critical feedback; the article reports "
 ## Related Claims
 - [QRX students framed program benefits in terms of career exploration, skill-building, and professional networking, while Quantum Scholars students framed them as academic or intellectual enrichment](divergent-benefit-framing-qrx-quantum-scholars.md) — related
 - [Students across both programs strongly appreciated face-to-face events with quantum professionals and the communities built within their programs](face-to-face-industry-engagement-appreciation.md) — related
-- [All six Quantum Scholars participants intended to continue into graduate study, while QRX participants' post-program dispositions toward graduate study were more varied and employment-focused](divergent-postprogram-trajectories-graduate-study.md) — related
+- All six Quantum Scholars participants intended to continue into graduate study, while QRX participants' post-program dispositions toward graduate study were more varied and employment-focused — related

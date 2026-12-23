@@ -48,7 +48,7 @@ The same Figure 5 results comparison across outcome domains prints HRV d = 1.13 
 ## Related Claims
 - [An adaptive COVID-19 simulation intervention increased heart rate variability (reduced physiologic stress) in emergency physicians during clinical shifts immediately following the intervention](adaptive-simulation-reduced-physiologic-stress-hrv.md) — related
 - [A 16-week escape room-based physical activity intervention significantly increases heart rate variability in adolescents](escape-room-pa-increases-hrv-adolescents.md) — related
-- [No significant between-group differences in heart rate, HF or LF/HF during the break phase, or in heart rate during patient assessment](no-hrv-difference-break-phase-and-hr-assessment.md) — related
+- No significant between-group differences in heart rate, HF or LF/HF during the break phase, or in heart rate during patient assessment — related
 - [The LF/HF heart rate variability ratio increases significantly when surgeons perform or train under stressful situations](lf-hf-ratio-increases-under-surgical-stress.md) — related
 - [Expert and beginner neurointerventionalists differ in HRV metrics during simulated cerebral angiographies, with experts showing decreased short-term HRV](experts-show-decreased-hrv-during-simulated-neuroangiography.md) — related
 - [Heart rate and heart rate variability analysis is the most used physiological stress monitoring tool in surgical educational environments](hr-hrv-most-used-surgical-stress-monitoring.md) — related

@@ -46,7 +46,7 @@ Videotaped-lesson fidelity coding (7-item procedural measure, inter-rater reliab
 
 
 ## Related Claims
-- [Students with MD-PS and their teachers reported positive perceptions of the SBI intervention's diagrams and problem-solving procedures](sbi-acceptability-ratings-students-teachers.md) — related
+- Students with MD-PS and their teachers reported positive perceptions of the SBI intervention's diagrams and problem-solving procedures — related
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](wide-variability-foi-early-language-curricula.md) — a broader claim this one bears on
 - [Treatment classrooms used technology far more intensively than control classrooms, whose technology use remained supplemental](rm-cc5-treatment-higher-technology-use.md) — related
 - [Schema-based instruction improves immediate proportional problem-solving performance of seventh graders with mathematics problem-solving difficulties](sbi-improves-pps-posttest-mdps.md) — related

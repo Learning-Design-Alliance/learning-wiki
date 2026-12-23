@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yan D 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` The recommendation-first misleading-recommendation condition scored below the no-AI group (OR = 0.577, p < 0.001); the independent-first misleading condition did not differ significantly from no AI (OR = 1.125, p = 0.380). [→ Yan D 2026](#yan-d-2026)

@@ -46,7 +46,7 @@ Descriptive classical-test-theory analysis of the custom seven-item 0–7 Likert
 
 
 ## Related Claims
-- [Healthcare professionals perceive AR smart glasses with real-time remote guidance as generally usable and acceptable in simulated pediatric bladder catheterization](ar-smart-glasses-favorable-usability-simulated-catheterization.md) — related
+- Healthcare professionals perceive AR smart glasses with real-time remote guidance as generally usable and acceptable in simulated pediatric bladder catheterization — related
 - [A high Cronbach's alpha across items measuring distinct knowledge aspects indicates the test is not working as intended](high-alpha-indicates-domain-knowledge-test-failure.md) — a broader claim this one bears on
 - [The post-study survey instrument showed high internal consistency (alpha = 0.90)](cyberagents-survey-alpha-090.md) — related
 - [The 9-item questionnaire showed very high internal consistency (Cronbach's Alpha 0.97)](videogame-questionnaire-cronbach-alpha-097.md) — related

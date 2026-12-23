@@ -45,4 +45,4 @@ The article reports, citing Nuerk et al. (2001), the unit-decade compatibility e
 
 
 ## Related Claims
-- [Multi-digit comparison shows conflict-monitoring signatures: the proportion of incompatible trials and the presence of unit-decisive fillers modulate the unit-decade compatibility effect](conflict-monitoring-signatures-multidigit-comparison.md) — related
+- Multi-digit comparison shows conflict-monitoring signatures: the proportion of incompatible trials and the presence of unit-decisive fillers modulate the unit-decade compatibility effect — related

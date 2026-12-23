@@ -47,4 +47,4 @@ Sensitivity analysis of the same retrospective dataset including random-intercep
 - [PBE impact estimates are robust across alternative model specifications, with TEL effect sizes ranging from 0.17 to 0.42](pbe-impact-robustness-sensitivity.md) — related
 - [All 4 principal between-group comparisons remain statistically significant after exploratory Holm correction, and bootstrap confidence intervals are consistent with conventional estimates](spoc-blended-package-sensitivity-analyses-robust.md) — related
 - [The narrative advantage is robust to leave-one-out sensitivity analyses at the effect-size and study levels](narrative-advantage-robust-sensitivity-analyses.md) — related
-- [Sensitivity analyses were consistent for clinical skills and critical-thinking disposition total score but not fully consistent for clinical theory or emergency competence total score](cbl-ss-sensitivity-analyses-mixed.md) — related
+- Sensitivity analyses were consistent for clinical skills and critical-thinking disposition total score but not fully consistent for clinical theory or emergency competence total score — related

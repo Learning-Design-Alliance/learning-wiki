@@ -45,7 +45,7 @@ From the promising-practice box on empathy exercises in the interview study: at 
 
 
 ## Related Claims
-- [Education leaders believe continuous improvement, when done well, can unearth issues of equity and reveal root causes of inequities in education systems](ci-done-well-unearths-equity-issues.md) — a broader claim this one bears on
+- Education leaders believe continuous improvement, when done well, can unearth issues of equity and reveal root causes of inequities in education systems — a broader claim this one bears on
 - Student voices provided insights into factors that may impact participation in CS programs in Iowa City — a narrower finding that bears on this claim
 - Individual biases and narratives influence how systems are investigated in continuous improvement, potentially leading projects to address symptoms rather than root causes — related
 - [Commissioned evaluations found 21CSLA offerings influenced participants' knowledge, skills, and practices related to evidence-based practices, continuous improvement, and equity](21csla-evaluations-influenced-knowledge-practices.md) — related

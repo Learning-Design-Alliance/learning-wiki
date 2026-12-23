@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Design limits** · Rina Ari Rohmah 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Expert validation percentages ranged from 82.50% to 100% across content, media, and language domains. [→ Rina Ari Rohmah 2026](#rina-ari-rohmah-2026)

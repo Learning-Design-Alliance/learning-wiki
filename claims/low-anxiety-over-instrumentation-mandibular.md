@@ -50,5 +50,5 @@ Chi-square comparison of apex accuracy categories between anxiety groups during 
 
 ## Related Claims
 - [Preoperative state anxiety shows no significant effect on root canal treatment performance scores or procedure duration in simulation-based endodontic training on extracted molars](anxiety-no-effect-endodontic-simulation-performance.md) — related
-- [Female students are overrepresented in the high-anxiety group for mandibular procedures, but gender is not associated with performance differences](female-overrepresentation-high-anxiety-mandibular.md) — related
-- [Instrument separation shows a non-significant trend toward clustering among high-anxiety students in the mandibular exercise only](instrument-separation-high-anxiety-trend.md) — related
+- Female students are overrepresented in the high-anxiety group for mandibular procedures, but gender is not associated with performance differences — related
+- Instrument separation shows a non-significant trend toward clustering among high-anxiety students in the mandibular exercise only — related

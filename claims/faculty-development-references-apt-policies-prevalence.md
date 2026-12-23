@@ -47,6 +47,6 @@ Automated document analysis of publicly available APT-related policy documents f
 
 
 ## Related Claims
-- [Physical Therapy programs show the lowest faculty development prevalence (11.0%) despite accreditation standards explicitly requiring regular participation in professional development](accreditation-apt-policy-misalignment-physical-therapy.md) — possibly the same claim (merge candidate)
+- Physical Therapy programs show the lowest faculty development prevalence (11.0%) despite accreditation standards explicitly requiring regular participation in professional development — possibly the same claim (merge candidate)
 - [Faculty development references in APT policies cluster in General Terminology (41.4%) and Process/Requirement (41.5%) domains, while Assessment Criteria (13.0%) and Formal Structure (4.1%) are rare](faculty-development-thematic-domain-distribution.md) — a narrower finding that bears on this claim
 - [An Input/Output Paradox exists in health professions APT systems: teaching effectiveness is rigorously assessed while the developmental activities supporting it are inconsistently required or rewarded](input-output-paradox-faculty-evaluation.md) — related

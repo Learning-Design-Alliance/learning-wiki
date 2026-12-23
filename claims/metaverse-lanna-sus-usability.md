@@ -45,7 +45,7 @@ SUS questionnaire administered in the single-group quasi-experiment (N = 36). Th
 
 
 ## Related Claims
-- [Qualitative feedback indicated high cultural appreciation, with 77% of participants reporting better understanding of Lanna Dance's cultural context](metaverse-lanna-cultural-appreciation.md) — related
+- Qualitative feedback indicated high cultural appreciation, with 77% of participants reporting better understanding of Lanna Dance's cultural context — related
 - [In one single-group pre-post study, self-reported intrinsic motivation scores rose from pre-test to post-test across perceived competence, interest, and effort after Metaverse-based Lanna Dance learning](metaverse-lanna-intrinsic-motivation.md) — related
 - [A single-session Metaverse-based Lanna Dance learning environment significantly improved participants' knowledge acquisition](metaverse-lanna-knowledge-gains.md) — related
 - [Learners rated the e-GAL reference implementation Acceptable and Good with a median and mean SUS score of 75](sus-75-acceptable-gesture-platform.md) — related

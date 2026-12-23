@@ -47,4 +47,4 @@ Sentiment analysis of 167 written reflections using the DistilBERT model, with d
 ## Related Claims
 - [Disciplinary background moderates ChatGPT effects on engagement: non-STEM students were more engaged without ChatGPT, STEM students showed no difference](chatgpt-discipline-interaction-engagement.md) — related
 - [Sentiment toward GenAI in the course was 86% positive overall, while ethical concerns generated 62% negative sentiment](genai-sentiment-86-positive-62-negative-ethics.md) — related
-- [90% of open-ended survey responses about the ChatGPT activity were neutral in sentiment, with 2% positive and 8% negative](open-ended-responses-mostly-neutral-sentiment.md) — related
+- 90% of open-ended survey responses about the ChatGPT activity were neutral in sentiment, with 2% positive and 8% negative — related

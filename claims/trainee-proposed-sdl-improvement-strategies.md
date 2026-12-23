@@ -53,7 +53,7 @@ Focus group theme on potential improvement strategies. Participants suggested st
 - [Supportive organizational cultures enhance self-directed learning practices among healthcare professionals, whereas restrictive policies hinder them](organizational-culture-enhances-sdl-hcp.md) — related
 - [Educators face challenges at the student level, teacher level, and institutional level](makerspace-three-level-challenges.md) — related
 - [Family encouragement, educational atmosphere and support are reported facilitators of trainees' SDL](family-factors-facilitate-sdl.md) — related
-- [All participating trainees acknowledged the importance of SDL while most rated their own SDL competence as lacking](trainees-value-sdl-but-rate-competence-low.md) — related
+- All participating trainees acknowledged the importance of SDL while most rated their own SDL competence as lacking — related
 - [HCPs want interactive components and personal exchange in e-learning to enhance knowledge-practice transfer](interactive-components-knowledge-practice-transfer.md) — related
 - [Trainees reported a favorable institutional atmosphere for EBM implementation](favorable-institutional-atmosphere-ebm.md) — related
 - [Learning-by-teaching effect: participants described applying teaching strategies from the SAT program to improve their own learning behaviours](sat-learning-by-teaching-strategy-transfer.md) — related

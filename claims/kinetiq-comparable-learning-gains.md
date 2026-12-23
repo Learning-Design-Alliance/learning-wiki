@@ -48,4 +48,4 @@ A brief pre- and post-assessment of 10 data literacy items was administered acro
 ## Related Claims
 - [Embodied micro-movement interaction (Kinetiq) produces significantly higher affective valence during data literacy practice than conventional click-based platforms IXL and Khan Academy](kinetiq-higher-affective-valence-than-click-platforms.md) — related
 - [Participants prefer Kinetiq over Khan Academy and report stronger motivation to return to it than to either comparison platform](kinetiq-preference-and-return-motivation.md) — related
-- [Happiness scores rose from before to after Kinetiq use in one group with no comparison group](kinetiq-happiness-increase-pre-post.md) — related
+- Happiness scores rose from before to after Kinetiq use in one group with no comparison group — related

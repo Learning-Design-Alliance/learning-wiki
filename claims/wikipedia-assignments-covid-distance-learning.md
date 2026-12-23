@@ -48,4 +48,4 @@ Follow-up questionnaire sent in May 2022 to 169 original participants; 52 (31%) 
 - [K-8 teachers responding to the sudden 2020 shift to distance learning engaged in three of the core practices of adaptive experts](covid-distance-teaching-three-adaptive-expert-practices.md) — related
 - [Training providers and instructors faced logistical challenges moving in-person apprenticeship training online but adapted quickly](providers-adapted-in-person-training-online.md) — related
 - [Most surveyed teachers planned to transfer what they learned during pandemic distance teaching to adapt future in-person teaching](teachers-plan-transfer-distance-learning-lessons-in-person.md) — related
-- [The Covid-19 pandemic increased the design workload of university teachers as they migrated teaching online](pandemic-increased-design-workload-online-migration.md) — reports the opposite
+- The Covid-19 pandemic increased the design workload of university teachers as they migrated teaching online — reports the opposite

@@ -72,7 +72,7 @@ Quasi-experiment in Moroccan public schools with 109 secondary students in three
 - Students perceived advantages of e-learning for quality of educational life, including flexibility, economic savings, time savings and improved didactic continuity through recorded content — related
 - [Prior e-learning platforms in the reviewed literature were reported as difficult to learn and non-flexible, motivating a Nigeria-specific system](blackboard-reported-non-flexible-hard-to-learn.md) — related
 - [Secondary-school students in an optional physics class learned to use Edaq530 with ease and were motivated to devise their own experiments](edaq530-student-class-creativity.md) — related
-- [Students reported that the computer models enabled self-directed inquiry learning at a suitable pace](ejs-simulations-enable-self-directed-inquiry.md) — related
+- Students reported that the computer models enabled self-directed inquiry learning at a suitable pace — related
 - [Learners appreciated pace control and topic repetition in a technology-enhanced language learning program](pace-flexibility-appreciated-language-learning-study.md) — related
 - [Students reported positive feedback on differentiated calculus instruction across content, methods, motivation, and learning experience](student-feedback-positive-differentiated-calculus.md) — related
 - [Personalized learning guidance based on interest direction showed a better trend in students' learning needs, and customized content enhanced learning experience and performance](personalized-guidance-learning-needs-better-trend.md) — related

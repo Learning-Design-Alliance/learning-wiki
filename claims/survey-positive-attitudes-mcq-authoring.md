@@ -68,7 +68,7 @@ Self-reported perceived benefits from the same anonymous survey of the 11 experi
 ## Related Claims
 - [Authoring MCQs was not detrimental to problem-solving performance: problem-solving and global scores were higher but not significantly different](mcq-authoring-problem-solving-not-significant.md) — related
 - [Students expressed highly positive feedback toward the game-based learning approach across knowledge, attitude, habit, and viewpoint aspects](positive-student-feedback-game-based-nutrition.md) — related
-- [Nursing students held positive attitudes toward mind mapping as a teaching method (average survey score 4.13 ± 0.73)](positive-attitudes-mind-mapping-teaching-nursing.md) — related
+- Nursing students held positive attitudes toward mind mapping as a teaching method (average survey score 4.13 ± 0.73) — related
 - [Self-rated perceived benefits of TBL rose significantly from pre-test to post-test on all items except two teamwork-value items that were highly rated at both time points, in one group with no comparison group](tbl-benefits-improved-except-teamwork-value-items.md) — related
 - Experimental-group students expressed positive attitudes toward gamification, accepting the technique at a high level overall — related
 - [Students held positive attitudes toward the DGE, rating it helpful for learning limit concepts (3.73/5) and interesting (4.4/5)](positive-student-attitudes-toward-dge-limit-activities.md) — related

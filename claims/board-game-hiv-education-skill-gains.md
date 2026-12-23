@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The board game group showed a greater post-intervention improvement in HIV prevention skills than the lecture group (MD = 2.84, Cohen's d = 0.84)"
-description: "The board game group showed a greater post-intervention improvement in HIV prevention skills than the lecture group (MD = 2.84, Cohen's d = 0.84)"
+title: "The board game group rated their HIV prevention skills higher after the intervention than the lecture group did (MD = 2.84, Cohen's d = 0.84)"
+description: "The board game group rated their HIV prevention skills higher after the intervention than the lecture group did (MD = 2.84, Cohen's d = 0.84)"
 id: board-game-hiv-education-skill-gains
 status: review
 generated:
@@ -18,14 +18,15 @@ sources:
     rigour: 2
 ---
 
-# The board game group showed a greater post-intervention improvement in HIV prevention skills than the lecture group (MD = 2.84, Cohen's d = 0.84)
+# The board game group rated their HIV prevention skills higher after the intervention than the lecture group did (MD = 2.84, Cohen's d = 0.84)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Guo J 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i3` Post-intervention skills scores were higher in the board game group (16.29 ± 3.35) than the lecture group (13.45 ± 3.41), with a printed mean difference of 2.84 and Cohen's d = 0.84. [→ Guo J 2026](#guo-j-2026)
+`q2 i3` Post-intervention skills scores were higher in the board game group (16.29 ± 3.35) than the lecture group (13.45 ± 3.41), with a printed mean difference of 2.84 and Cohen's d = 0.84 (self-reported). [→ Guo J 2026](#guo-j-2026)
 
 ## Evidence
 

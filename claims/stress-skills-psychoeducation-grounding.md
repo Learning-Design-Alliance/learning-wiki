@@ -51,4 +51,4 @@ Theme 2 of the thematic analysis of 110 usable postcourse narratives; students d
 - [Mental training methods for surgical stress management show positive effects on stress experience and technical performance](mental-training-positive-effects-surgical-stress.md) — a broader claim this one bears on
 - [Prolonged or overwhelming stress disrupts self-regulation development by physically changing brain wiring toward emotional reactivity](toxic-stress-disrupts-self-regulation-development.md) — related
 - [Cognition is a transient phenomenon created by the functioning of distributed components of the nervous system](cognition-transient-distributed-functioning.md) — related
-- [Referees use cognitive coping techniques of self-monitoring, cognitive reappraisal, and self-talk to manage competitive stress](referee-cognitive-coping-techniques.md) — related
+- Referees use cognitive coping techniques of self-monitoring, cognitive reappraisal, and self-talk to manage competitive stress — related

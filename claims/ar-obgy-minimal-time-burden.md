@@ -45,5 +45,5 @@ Self-reported usage-duration questionnaire items from 285 students; the article 
 
 
 ## Related Claims
-- [AR-assisted learning mode was accepted by 99.30% of OBGY students in a single-group questionnaire study](ar-obgy-99-percent-acceptance.md) — related
+- AR-assisted learning mode was accepted by 99.30% of OBGY students in a single-group questionnaire study — related
 - [No significant difference in satisfaction between AR-assisted and traditional teaching for anatomy and delivery sections](ar-obgy-satisfaction-no-difference.md) — related

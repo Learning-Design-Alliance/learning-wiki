@@ -51,4 +51,4 @@ Qualitative narrative analysis of open-ended feedback surveys from NITARP educat
 - [NITARP forges lasting links to the astronomy research community, with self-funded alumni returning to AAS meetings in numbers comparable to each class size](nitarp-alumni-return-to-aas.md) — related
 - [Positioning personal experience as an epistemic resource supports expansion from inward to outward critical orientations](positioning-personal-experience-as-epistemic-resource-supports-critical-orientation-expansion.md) — related
 - [NITARP and its Spitzer predecessor reached thousands of students and influenced over 100 students to pursue science careers](nitarp-spitzer-reach-and-career-influence.md) — related
-- [At least 60% of NITARP educators express a desire to include richer, more authentic science activities in their classrooms](nitarp-desire-authentic-classroom-science.md) — related
+- At least 60% of NITARP educators express a desire to include richer, more authentic science activities in their classrooms — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zhu S 2024: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` After the intervention, the observation group (game simulation) scored higher than the control group (video-based online course) on the TCCC knowledge test. [→ Zhu S 2024](#zhu-s-2024)

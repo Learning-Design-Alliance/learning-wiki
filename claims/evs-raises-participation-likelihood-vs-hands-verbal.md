@@ -45,12 +45,12 @@ Main questionnaire item asking students to compare their likelihood of respondin
 
 
 ## Related Claims
-- [88% of engineering students consider EVS appropriate for teaching Mathematics despite the difficulty of writing suitable questions](evs-appropriate-for-mathematics-teaching.md) — related
+- 88% of engineering students consider EVS appropriate for teaching Mathematics despite the difficulty of writing suitable questions — related
 - [Even students who do not view handsets as useful report being more likely to participate in classes where handsets are used](evs-participation-among-sceptical-students.md) — related
 - [Response cards markedly increase student responding and quiz scores compared with hand raising](response-cards-increase-responding-and-quiz-scores.md) — related
 - [Around 80% of engineering students found EVS handsets useful or very useful for their Mathematics learning](evs-students-rate-handsets-useful.md) — related
 - [Response cards improve academic achievement and student responding compared with traditional hand raising](response-cards-improve-outcomes-vs-hand-raising.md) — related
 - [Hiding residents' answers until all had responded encouraged participation by all residents, in contrast to traditional lectures where only one or two students respond](hidden-answers-encourage-all-participation.md) — related
 - [Classroom response systems, employed wisely, can transform one-way lectures into dynamic discussions even in very large classes](classroom-response-systems-transform-lecture.md) — related
-- [Students responded positively to the electronic voting system, with a majority reporting increased enjoyment and encouraged participation](evs-positive-student-response.md) — related
+- Students responded positively to the electronic voting system, with a majority reporting increased enjoyment and encouraged participation — related
 - [Lecturers found EVS lectures difficult to prepare but reported that EVS encouraged student participation and helped identify where students were having difficulty](lecturers-report-evs-preparation-burden-and-participation-benefits.md) — related

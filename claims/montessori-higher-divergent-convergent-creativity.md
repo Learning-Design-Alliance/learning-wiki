@@ -72,4 +72,4 @@ Independent t test on EPoC convergent creativity scores for the same sample. The
 - [Children admitted by random lottery to high-fidelity Montessori schools performed better or the same as waitlisted controls on academic, executive function, and social measures, never worse](montessori-lottery-studies-better-or-same-outcomes.md) — related
 - [Creative skills, not executive functions, significantly mediate the effect of school system on academic outcomes in Montessori children](creativity-mediation-academic-outcomes.md) — related
 - [Montessori schoolchildren show higher convergent and divergent creativity than traditionally schooled peers at both kindergarten and elementary age](montessori-higher-creativity-both-ages.md) — possibly the same claim (merge candidate)
-- [Higher modularity in cognitive networks relates to rigidity in autism, constrained lexical retrieval, and lower creative ability](modularity-cognitive-networks-clinical-creativity.md) — related
+- Higher modularity in cognitive networks relates to rigidity in autism, constrained lexical retrieval, and lower creative ability — related

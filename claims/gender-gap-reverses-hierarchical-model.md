@@ -47,9 +47,9 @@ Best hierarchical model result. The AME shows "female students have a 7% higher 
 ## Related Claims
 - [Black and Asian students have significantly lower odds of achieving a first-class STEM degree than White students after multivariate adjustment](black-asian-lower-odds-first-class-stem-degrees.md) — related
 - [Students on 4-year STEM programmes have much higher odds of a first-class degree than those on 3-year programmes, even controlling for Tariff score](four-year-programmes-higher-first-class-odds.md) — related
-- [Univariate analysis shows significant first-class degree gaps by ethnicity, gender, disability, SES, parental education, school type and duration](univariate-awarding-gaps-first-class.md) — related
+- Univariate analysis shows significant first-class degree gaps by ethnicity, gender, disability, SES, parental education, school type and duration — related
 - Female at-risk students had higher odds of passing than male students, but the gender effect became insignificant when advising was included in the model — related
 - [Gender differences in first-attempt pass rates run in opposite directions for written versus clinical postgraduate medical examinations](gender-pass-odds-opposite-written-clinical.md) — related
 - [Male medical students report higher confidence in anatomy knowledge than female students](male-gender-anatomy-confidence.md) — reports the opposite
 - [Multivariable regression confirms gender and university as independent predictors of knowledge score](regression-gender-university-predictors-knowledge-syria.md) — related
-- [The gender association with distress reverses direction after adjustment: females show higher unadjusted severe distress but lower adjusted odds](gender-distress-direction-reversal-after-adjustment.md) — related
+- The gender association with distress reverses direction after adjustment: females show higher unadjusted severe distress but lower adjusted odds — related

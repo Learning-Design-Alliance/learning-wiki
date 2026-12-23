@@ -45,6 +45,6 @@ Authors' stated limitation in the Study limitations section: only a few studies 
 
 
 ## Related Claims
-- [The academic performance coefficient of medical students is negatively correlated with the intensity of tobacco, alcohol, cannabis and hypnotic/sedative use](academic-performance-negatively-correlated-substance-use-intensity-trait-anxiety.md) — related
+- The academic performance coefficient of medical students is negatively correlated with the intensity of tobacco, alcohol, cannabis and hypnotic/sedative use — related
 - [Sleep satisfaction, sleep quality and alcohol consumption frequency show no association or tendency with GPA in low-performing university students of either sex](sleep-quality-no-gpa-association-low-performers.md) — related
 - [Avoiding tobacco, alcohol, and khat use during university is associated with better academic performance](substance-avoidance-associated-better-performance.md) — related

@@ -45,7 +45,7 @@ Qualitative analysis of fall 2023 interviews with 36 district leaders, school le
 
 
 ## Related Claims
-- [Most Alaska schools surveyed demonstrated an emerging (middle) level of implementation of trauma-engaged practices](alaska-schools-mostly-emerging-trauma-engaged-implementation.md) — related
+- Most Alaska schools surveyed demonstrated an emerging (middle) level of implementation of trauma-engaged practices — related
 - [Trauma-engaged practices performable by individual educators were implemented more than practices requiring school- or district-level coordination](individual-educator-practices-implemented-more-than-systems-practices.md) — related
 - [Four implementation themes emerged from UK process evaluations: intervention format, policy consistency, staff buy-in, and perceived effectiveness](four-implementation-themes-exclusion-interventions.md) — related
 - [Interview respondents identify collaborative relationships, trust in evidence and its users, clarity on research types, and supportive leadership as facilitators of evidence use](interview-facilitators-evidence-use.md) — related
@@ -53,7 +53,7 @@ Qualitative analysis of fall 2023 interviews with 36 district leaders, school le
 - [Teachers whose leaders prioritized at least one organizational capacity lever reported greater confidence and satisfaction with Skyline materials](leader-investment-lever-teacher-confidence-satisfaction-skyline.md) — a narrower finding that bears on this claim
 - [Pre-K teachers implemented PKTP's common classroom practices more consistently than kindergarten teachers, with dramatic play and trauma-sensitive practices least frequent among kindergarten teachers](pktp-practice-implementation-grade-differences.md) — related
 - [Core Teams identified communication challenges, school and district leadership turnover, and teacher burnout as barriers that influenced solution success](inclusive-innovation-implementation-barriers.md) — related
-- [El Segundo Unified secured board funding for middle and high school wellness centers after observing Melbourne school wellness centers amid rising mental health needs](el-segundo-wellness-center-funding.md) — a narrower finding that bears on this claim
+- El Segundo Unified secured board funding for middle and high school wellness centers after observing Melbourne school wellness centers amid rising mental health needs — a narrower finding that bears on this claim
 - [Deeper co-leadership emerges when staff support lets partners progressively take on responsibility, but recedes when staff carry the process](calibrated-support-co-leadership.md) — related
 - [Equity commitments in technology adoption face ongoing constraints from infrastructure, funding, and organizational capacity](equity-commitments-constrained-infrastructure-capacity.md) — related
 - [LEAs most frequently used short-term behavioral health funds to expand internal staffing and direct services rather than partnerships and structural investments](short-term-funds-favor-internal-staffing.md) — related
@@ -73,13 +73,13 @@ Qualitative analysis of fall 2023 interviews with 36 district leaders, school le
 - [Disconnected educator data systems are a common implementation challenge; a unified talent data system can generate prioritization insights](unified-talent-data-system-generates-prioritization-insights.md) — related
 - [Centralized district management of partnerships enabled community schools to deliver programs and services without the burden of managing partnerships](centralized-partnership-management-frees-schools.md) — related
 - [School leaders allocated resources to expand organizational capacity around adoption and implementation of the Skyline ELA curriculum in grades K-2](leaders-allocated-resources-expand-organizational-capacity-skyline.md) — related
-- [Philanthropic organizations support basic science by funding scientists, building research capacity, and training new generations of scientists](philanthropies-support-science-through-capacity-and-training.md) — related
+- Philanthropic organizations support basic science by funding scientists, building research capacity, and training new generations of scientists — related
 - [Purposeful school partnerships, particularly among two or more schools located in the same building, spurred collaboration when leaders were invested in all students in the building](co-located-partnerships-spur-collaboration-when-leaders-invested-in-all-students.md) — related
 - [Implementation of co-regulation strategies was shaped by classroom context, facilitator experience and mindset, and varied in ease across strategies](co-regulation-implementation-factors-context-experience-strategy-ease.md) — related
 - [Transition Leaders play a central role in coordinating collaboration between schools and stakeholders, but their effectiveness depends on sufficient flexibility and resources](transition-leaders-coordinate-collaboration.md) — related
 - [Educators face challenges at the student level, teacher level, and institutional level](makerspace-three-level-challenges.md) — related
 - [Organisational readiness for adaptive learning is a multi-faceted construct operationalised through technological, individual, and leadership readiness](organisational-readiness-three-facets.md) — related
-- [Qualitative findings across four studies describe improved leadership knowledge, skills, beliefs, attitudes, and stakeholder engagement](qualitative-improvements-leadership-competencies.md) — related
+- Qualitative findings across four studies describe improved leadership knowledge, skills, beliefs, attitudes, and stakeholder engagement — related
 - [Barriers to mentoring as a KT intervention included staff resistance and shortage, lack of time, lack of knowledge and skills, and inadequate guidance from mentors; enablers included leadership support, staff involvement, and available mentors](mentoring-kt-barriers-and-enablers.md) — related
 - Nearly a quarter of schools failed to deliver the intervention, and successful implementation required senior-leader support, dedicated space, staff time and a timetabled slot — related
 - Staff views of the interventions were more positive in schools with experienced TAs, senior staff support, and a dedicated delivery space. — related
@@ -97,7 +97,7 @@ Qualitative analysis of fall 2023 interviews with 36 district leaders, school le
 - [Time constraints were the main barrier to the intervention, while facilitator feedback and hospital leadership commitment sustained provider motivation](eenc-time-barrier-feedback-leadership-enablers.md) — related
 - [Senior managers' lack of belief in assessment is the most important cultural challenge to Assessment Center implementation](senior-manager-disbelief-top-cultural-ac-challenge.md) — related
 - [Connectedness with stakeholders acts as a catalyst enabling the factors that sustain teacher motivation](connectedness-catalyst-sustaining-teacher-motivation.md) — related
-- [Institutional interventions to promote psychological safety competencies are rated as barely implemented yet highly significant](institutional-interventions-low-implementation-high-significance.md) — related
+- Institutional interventions to promote psychological safety competencies are rated as barely implemented yet highly significant — related
 - [Leadership is reported as a crucial factor in both barriers to and enablers of ED simulation programmes](leadership-crucial-ed-sbt.md) — related
 - [Involvement of stakeholders nationally enhanced programme acceptance, clinician buy-in and funding sustainability](stakeholder-involvement-buy-in-sustainability.md) — related
 - [Sustained PAL implementation depends on whole-school buy-in, senior leadership support and is shaped by external policy and parent factors](whole-school-leadership-external-factors-pal.md) — related
@@ -111,9 +111,9 @@ Qualitative analysis of fall 2023 interviews with 36 district leaders, school le
 - [It is difficult to change what science teachers do in their classrooms; multiple barriers impede adoption of HPS in science teaching](barriers-to-teacher-adoption-of-hps.md) — related
 - [The 4-H Study of Positive Youth Development found structured out-of-school time, leadership experiences, and adult mentoring play a vital role in youth success](4h-study-out-of-school-time-mentoring-vital.md) — related
 - [The representation matters facilitator persona needs autonomy support: funding, institutional buy-in, and infrastructure for informal physics](tracy-representation-matters-needs.md) — related
-- [Experts identified workload, training and cost as key barriers, and funding, clear policy documents and regulatory requirements as key enablers, for implementing ECEC physical activity policy](ecec-physical-activity-barriers-enablers.md) — related
+- Experts identified workload, training and cost as key barriers, and funding, clear policy documents and regulatory requirements as key enablers, for implementing ECEC physical activity policy — related
 - Approximately 18% of organizations ever recognized by the CDC had voluntarily discontinued participation in the DPRP, citing changed priorities, staffing turnover, and lack of funding — related
-- [The Thrive protocol hypothesises the intervention will build the capacity of the family day care organisation, assessed by an audit of organisational structure, workforce development, resource allocation and leadership.](thrive-hypothesised-build-organisational-capacity.md) — related
+- The Thrive protocol hypothesises the intervention will build the capacity of the family day care organisation, assessed by an audit of organisational structure, workforce development, resource allocation and leadership. — related
 - [Senior leaders' understanding of and commitment to mentoring enhances potential MTED effects, while lack of commitment impedes them](senior-leader-support-enhances-mted-effects.md) — related
 - [Leaders providing individualized support and facilitation (time, money, resources) enhances sustainability of educational innovations](leader-individualized-support-facilitation-sustainability.md) — related
 - [Individual stakeholder attitudes and trust among staff influence sustainability of educational innovations](teacher-attitudes-trust-sustainability.md) — related

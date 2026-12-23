@@ -50,5 +50,5 @@ Descriptive analysis of a 13-item five-point Likert Program Satisfaction Survey 
 - [Students rated the 2-day mCLEIMS course very highly, with global satisfaction of 4.93 on a 5-point scale and item scores from 4.79 to 4.96](mcleims-high-satisfaction-ratings.md) — related
 - [Attendees rate the streamlined train-the-trainer workshop highly satisfactory](ft-workshop-satisfaction-ratings.md) — related
 - [Across all survey items, learners rated the CME modules highly, with median Likert scores of 4 and means above 4.0 for content quality, clarity, motivation, competence, and perceived educational value](espe-cme-high-likert-satisfaction.md) — related
-- [Participants reported high satisfaction with the micro-feedback workshop, rating all 22 workshop feedback items at 4 or higher on a 5-point scale](workshop-high-satisfaction-kirkpatrick-level-1.md) — related
+- Participants reported high satisfaction with the micro-feedback workshop, rating all 22 workshop feedback items at 4 or higher on a 5-point scale — related
 - [Students rated the gamified board game very positively, with all survey items averaging above 4.21 out of 5](board-game-survey-items-above-4-21.md) — related

@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Wang X 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` After controlling for pretest scores, the teacher-guided GenAI use group achieved significantly higher adjusted posttest GenAI literacy than the traditional instruction group (p < .001) and the self-directed group (p = .004), with a significant overall effect of instructional condition (partial η2 = .17). [→ Wang X 2026](#wang-x-2026)

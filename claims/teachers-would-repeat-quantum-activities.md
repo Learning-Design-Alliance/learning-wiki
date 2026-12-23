@@ -45,6 +45,6 @@ Results for Statement 12 of the 12-item Likert-scale portion of the teacher surv
 
 
 ## Related Claims
-- [Only about a quarter of teachers observed student interest in quantum-related careers after the activities, with most responses neutral](modest-career-interest-after-activities.md) — related
-- [Teachers reported little need for extra preparation time or implementation support for the quantum activities](low-perceived-prep-and-support-need.md) — related
+- Only about a quarter of teachers observed student interest in quantum-related careers after the activities, with most responses neutral — related
+- Teachers reported little need for extra preparation time or implementation support for the quantum activities — related
 - [Approximately two-thirds of surveyed teachers conducted QuanTime activities in their classes, with the rest choosing other quantum-related activities](two-thirds-teachers-chose-quantime.md) — related

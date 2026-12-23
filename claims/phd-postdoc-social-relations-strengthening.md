@@ -47,9 +47,9 @@ The author's account of his own developmental journey, analysed on the specialis
 
 ## Related Claims
 - [Specialisation-plane analysis shows knowledge-code dominance in theoretical physics with a distinct code shift from undergraduate student to expert](knowledge-code-dominance-code-shift.md) — related
-- [The supervisor plays the primary role in facilitating first collaborative connections, while publications and postdoctoral fellowships signal legitimacy and build networks](supervisor-facilitates-recognition-and-networks.md) — a narrower finding that bears on this claim
+- The supervisor plays the primary role in facilitating first collaborative connections, while publications and postdoctoral fellowships signal legitimacy and build networks — a narrower finding that bears on this claim
 - [Students who gained undergraduate research experience shifted toward research-centered perceptions of being a physicist](undergraduate-research-shifts-perceptions-toward-research.md) — related
-- [Students' perceptions of being a physicist cluster around research, mindset differences, and exclusivity of accomplishments](three-themes-research-mindset-exclusivity.md) — related
-- [Most reinterviewed students shifted their perception category over three to six semesters](five-of-seven-students-transitioned-perception-categories.md) — related
+- Students' perceptions of being a physicist cluster around research, mindset differences, and exclusivity of accomplishments — related
+- Most reinterviewed students shifted their perception category over three to six semesters — related
 - [Purist insights dominate physics assessments at all levels except PhD, where a situational shift appears](purist-dominance-shift-situational-phd.md) — related
 - [Postdoctoral scholars construct their scientific identities through two discourses: bench scientist and principal investigator (PI).](postdocs-two-discourses-bench-scientist-pi.md) — related

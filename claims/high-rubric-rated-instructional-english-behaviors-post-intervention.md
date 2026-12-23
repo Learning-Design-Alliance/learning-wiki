@@ -46,5 +46,5 @@ Descriptive behavioral assessment of the same 60 participants after training, us
 
 
 ## Related Claims
-- [Participants reported high satisfaction with and perceived effectiveness of the outcome-based training curriculum](high-learner-satisfaction-outcome-based-curriculum.md) — related
+- Participants reported high satisfaction with and perceived effectiveness of the outcome-based training curriculum — related
 - [Nurse managers reported moderate overall leadership competency, with relational skills strongest and financial management weakest](saudi-nurse-manager-competency-profile.md) — related

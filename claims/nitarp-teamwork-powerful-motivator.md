@@ -56,4 +56,4 @@ Qualitative coding of open-ended survey responses; the paper states the importan
 - [Game-structured forced collaboration prevented free riding and made continuous information sharing the most important learning outcome](forced-collaboration-prevents-free-riding.md) — related
 - [All interviewed interns reported developing teamwork skills as a benefit of the simulation-with-CBL training, which used role rotation](role-rotation-teamwork-central-benefit-simulation-cbl.md) — related
 - [Student-focused language is the most common encoded motivation theme in NITARP surveys, with team second](students-most-common-encoded-motivation-word.md) — related
-- [At least 60% of NITARP educators express a desire to include richer, more authentic science activities in their classrooms](nitarp-desire-authentic-classroom-science.md) — related
+- At least 60% of NITARP educators express a desire to include richer, more authentic science activities in their classrooms — related

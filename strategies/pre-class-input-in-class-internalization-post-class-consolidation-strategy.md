@@ -47,7 +47,7 @@ The article describes its intervention as a "pre-class input—in-class internal
 - [Blended learning is associated with higher theoretical examination, daily performance, case report presentation, and total assessment scores in nursing interns](../claims/blended-learning-assessment-scores-nursing.md) [+W]
 - [Blended learning is associated with a slight increase in total critical thinking tendency, with open-mindedness the only subscale remaining significant after Holm correction](../claims/blended-learning-critical-thinking-tendency-open-mindedness.md) [+W]
 - [Blended learning produced no significant difference in practical skills scores or teaching satisfaction versus traditional teaching](../claims/blended-learning-no-difference-practical-skills-satisfaction.md) [-W]
-- [Blended online-offline teaching is associated with higher self-directed learning ability in nursing interns (Cohen's d = 0.46)](../claims/blended-learning-self-directed-learning-nursing-interns.md) [+W]
+- [Blended online-offline teaching is associated with higher self-reported self-directed learning ability in nursing interns (Cohen's d = 0.46)](../claims/blended-learning-self-directed-learning-nursing-interns.md) [+W]
 - [Interns in the flipped classroom group report high acceptance of online pre-class videos and offline interactive sessions](../claims/fc-questionnaire-high-acceptance-interns.md) [+W]
 
 ## Related Strategies

@@ -65,5 +65,5 @@ Sec. 5 Lessons Learned reports the pre-school coding bootcamp as a modification 
 
 ## Related Claims
 - [A hands-on, team-based school format tackling realistic research problems has been sustained as LSSDS's constant teaching style for ten editions](lssds-hands-on-team-research-school-format.md) — related
-- [LSSDS legacy includes alumni returning as TAs and faculty, and observing proposals and scientific publications enabled by the school](lssds-legacy-alumni-outcomes.md) — related
+- LSSDS legacy includes alumni returning as TAs and faculty, and observing proposals and scientific publications enabled by the school — related
 - [Some LSSDS group projects have resulted in successful observing proposals, continued collaboration, and student-led replications of parts of the school.](lssds-project-outcomes-proposals-collaborations.md) — related

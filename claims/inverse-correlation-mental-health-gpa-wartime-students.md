@@ -62,19 +62,19 @@ Pearson correlation analysis of GPA (n = 1,304) against DASS-21 and IES-R scores
 - [Depression and anxiety are prevalent among medical students and generally negatively associated with academic performance, though findings are mixed](depression-anxiety-negative-academic-performance-medical-students.md) — related
 - [Positive emotions and motivation are positively associated with medical students' academic achievement, while negative emotions show small negative correlations](positive-emotions-motivation-academic-achievement-medical-students.md) — related
 - [Test anxiety was not significantly correlated with OSCE scores or GPA in one study of medical students](test-anxiety-null-osce-gpa-medical-students.md) — reports the opposite
-- [Age, suspension history, and later academic year correlate negatively with dental students' GPA](age-suspension-year-negative-correlation-dental-gpa.md) — related
+- Age, suspension history, and later academic year correlate negatively with dental students' GPA — related
 - [Students' GPA is negatively associated with their psychosocial needs, except financial needs](gpa-negatively-associated-psychosocial-needs.md) — related
 - [Psychological health scores are inversely related to GPA among medical students in online learning (β = −0.21, p = 0.004)](psychological-health-inverse-gpa-medical-students.md) — related
 - [First-year and sixth-year GPA were very highly correlated (r=0.745)](first-year-and-sixth-year-gpa-highly-correlated.md) — related
 - [Psychological stress response is negatively correlated with confidence levels, with no association between stress response and performance score](psychological-stress-negatively-correlated-with-confidence-no-performance-association.md) — reports the opposite
 - [Higher perceived stress is associated with lower e-learning satisfaction in university students](stress-inversely-associated-e-learning-satisfaction.md) — related
-- [Self-reported anxiety and positive affect did not significantly predict NAPLAN scores, though anxiety may have a small non-significant positive effect when depression is held fixed](anxiety-positive-affect-null-naplan.md) — related
+- Self-reported anxiety and positive affect did not significantly predict NAPLAN scores, though anxiety may have a small non-significant positive effect when depression is held fixed — related
 - [Satisfaction with own academic performance is lower in clinical-cycle students and in students with lower GPAs](satisfaction-own-performance-clinical-cycle-lower-gpa.md) — related
 - [Perceived stress correlates negatively with GPA only in clinical medical students, suggesting a cumulative effect of preclinical stress](stress-gpa-negative-correlation-only-clinical-students.md) — related
 - [Peer victimization is strongly positively associated with adolescent depressive symptoms and negatively associated with academic achievement in both sexes](peer-victimization-depression-and-achievement.md) — related
 - [Increased perceived stress correlated negatively with results in the most challenging exam, physiology](stress-inversely-related-physiology-exam.md) — a narrower finding that bears on this claim
 - [Among university students, lower depression and loneliness scores and higher social satisfaction scores are associated with higher academic achievement](emotional-functioning-correlates-academic-achievement.md) — a broader claim this one bears on
-- [Trait anxiety correlates with over-commitment and inversely with alternating-category verbal fluency](trait-anxiety-overcommitment-verbal-fluency.md) — related
+- Trait anxiety correlates with over-commitment and inversely with alternating-category verbal fluency — related
 - [Direct academic outcomes were less informative than performance-related LMS behavior: elevated depression and anxiety were not associated with clear academic decline and were even marginally related to higher project scores, but correlated with differences in assessment-page navigation](performance-navigation-over-grades.md) — reports the opposite
 - [Depression shows a significant negative direct association with academic performance (GPA)](depression-negative-direct-association-gpa.md) — related
 - [First-year students in the low-stable and decreasing depressive symptom trajectory groups earn higher spring-term GPA than the increasing and high-stable groups](depression-trajectories-spring-gpa-first-year.md) — related

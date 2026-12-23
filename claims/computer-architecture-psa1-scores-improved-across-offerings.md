@@ -46,4 +46,4 @@ Descriptive trend analysis of PSA1 averages across multiple offerings for Comput
 
 
 ## Related Claims
-- [In Operating Systems, a high PSA1 average (72.4) was followed by a slight PSA2 dip, attributed to reduced perceived urgency](operating-systems-psa2-dip-after-high-psa1.md) — related
+- In Operating Systems, a high PSA1 average (72.4) was followed by a slight PSA2 dip, attributed to reduced perceived urgency — related

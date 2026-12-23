@@ -68,6 +68,6 @@ The chapter reports, citing Kizilcec et al. (2017), an intervention study in whi
 - [Belonging Interventions Improve Outcomes](belonging-interventions-improve-outcomes.md) — a broader claim this one bears on
 - [The openness of a free MOOC does not guarantee equitable access: YWYL enrollment skewed toward developed countries because unrestricted high-speed internet is a necessity](mooc-openness-does-not-guarantee-equitable-access.md) — related
 - [Difficulty accessing technology and internet connection issues are barriers to completing MOOCs, especially in developing countries](mooc-technology-access-barrier.md) — related
-- [YWYL MOOC students are predominantly male, young, educated in STEM, and from developed countries, with most reporting little programming experience](ywyl-mooc-student-background-demographics.md) — related
+- YWYL MOOC students are predominantly male, young, educated in STEM, and from developed countries, with most reporting little programming experience — related
 - [Brief social-belonging interventions improve academic outcomes and well-being, especially for students facing identity threat, but risk being used to fix students rather than structures](social-belonging-intervention-improves-outcomes-but-misuse-risk.md) — a broader claim this one bears on
 - [A large-scale replication of self-affirmation writing exercises found no evidence of treatment benefits for potentially threatened students in the new cohort 2 study.](cohort-2-self-affirmation-null-replication.md) — related

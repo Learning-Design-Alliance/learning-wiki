@@ -45,7 +45,7 @@ Descriptive analysis of the Phase 2 staff survey across 12 schools, reported in 
 
 
 ## Related Claims
-- [Problem- and enquiry-based learning pedagogies were used for the majority of compulsory intellectual disability units, with enquiry-based learning the only pedagogy reported for elective units](pbl-ebl-pedagogy-id-units-audit.md) — related
+- Problem- and enquiry-based learning pedagogies were used for the majority of compulsory intellectual disability units, with enquiry-based learning the only pedagogy reported for elective units — related
 - [Australian medical schools vary considerably in the teaching methods used for intellectual disability content, with lectures the most frequent method for compulsory units](id-content-teaching-method-variability-australian-medical-schools.md) — related
 - [Intellectual disability units are taught mostly by medical practitioners, but a substantial share involve staff from multiple professional backgrounds and appointment types](id-educator-backgrounds-and-appointments-audit.md) — related
 - [A majority of schools involved people with intellectual disability in designing and teaching content, but the extent of involvement was inconsistent](inclusive-teaching-people-with-id-audit.md) — related

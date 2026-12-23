@@ -61,6 +61,6 @@ Same student survey (n = 169): students "did not believe that ChatGPT could repl
 
 ## Related Claims
 - [Pre-service teachers anticipated ChatGPT would support questioning (16/29), individualized learning support (9/29), formative evaluation (8/29), critical thinking (5/29), and digital literacy (4/29)](anticipated-benefits-chatgpt-science-learning.md) — related
-- [Undergraduate students on a BSc programme found the virtual microscope easy to use and enjoyable despite finding histology subject matter difficult.](vm-easy-enjoyable-despite-difficult-subject.md) — related
+- Undergraduate students on a BSc programme found the virtual microscope easy to use and enjoyable despite finding histology subject matter difficult. — related
 - [Students favour video-recorded experiments as a supplementary tool for pre-lab preparation rather than as a replacement for the real exercise](video-favoured-for-prelab-preparation-not-replacement.md) — related
 - [Easy access to AI-generated answers may reduce learners' motivation to engage deeply with material](ai-over-reliance-reduces-deep-engagement.md) — related

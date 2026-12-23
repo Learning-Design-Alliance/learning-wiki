@@ -74,10 +74,10 @@ Cross-sectional multimodal study of 62 medical residents in 19 teams completing 
 - [SSRL 'Facilitation' codes differ between the 'Beginning' and both the 'Escalation' and 'Peak' segments of medical simulations](facilitation-codes-differ-across-segments.md) — related
 - [SRL 'Execution' strategy codes differ between the 'Beginning' and both the 'Escalation' and 'Peak' segments of medical simulations](execution-codes-differ-across-segments.md) — related
 - [SRL 'Evaluation' strategy codes differ between the 'Beginning' and 'Peak' segments of medical simulations](evaluation-codes-differ-beginning-peak.md) — related
-- [In case examples, leaders and team members showed markedly different average peaks-per-segment EDA values during the same simulation segments](leader-team-member-eda-divergence-case-examples.md) — related
+- In case examples, leaders and team members showed markedly different average peaks-per-segment EDA values during the same simulation segments — related
 - [Two distinct group deliberation patterns emerge in response to regulation triggers: the Plan and Implementation Approach (PIA) and the Trials and Failure Approach (TFA)](pia-tfa-deliberation-patterns-ssrl.md) — related
 - [Most groups maintain stable deliberation patterns across triggering events and fail to adapt to emerging regulatory needs](groups-stable-deliberation-patterns-fail-adapt.md) — related
-- [In the beginning-segment Lasso model, participant role accounted for 15% of the final prediction model](participant-role-15-percent-beginning-model.md) — a narrower finding that bears on this claim
+- In the beginning-segment Lasso model, participant role accounted for 15% of the final prediction model — a narrower finding that bears on this claim
 - [In medical simulation training, socially shared regulation relates to subsequent emotional stabilization, with electrodermal activity modeled as a dependent variable](socially-shared-regulation-emotional-stabilization-eda.md) — possibly the same claim (merge candidate)
 - [Lecture-based learning events show a clearer decline in EDA across within-event segments than flipped learning events](lecture-based-events-clearer-eda-decline-across-segments.md) — related
 - [Electrodermal activity during learning events shows no robust association with post-event emotional valence](eda-not-robustly-associated-with-post-event-valence.md) — related

@@ -45,10 +45,10 @@ Discussion section, narrative review of the IRIS (Identification and Referral to
 
 
 ## Related Claims
-- [GPs hold favourable attitudes towards asking about IPV/FV but only one quarter believe patients can make appropriate choices, with registrars more likely to agree](gp-attitudes-favourable-low-patient-autonomy-belief.md) — related
+- GPs hold favourable attitudes towards asking about IPV/FV but only one quarter believe patients can make appropriate choices, with registrars more likely to agree — related
 - [Postgraduate IPV/FV training is associated with higher GP confidence in risk assessment, sign identification and safety planning, but not referral confidence](pgt-training-higher-gp-confidence-ipfv.md) — related
 - [Regional and rural GPs report lowest confidence in safety planning and referrals, with half or fewer confident in identifying IPV/FV by history, signs and symptoms](rural-gp-low-confidence-safety-planning-referrals.md) — related
 - [La Virgen team engaged staff in active IPV response, established coordination, internal learning processes and referral systems](la-virgen-four-ipv-outcomes.md) — related
-- [Interviewed coordinators identify limited resources, poor quality of services, insufficient training and lack of protocols as barriers to maternal sepsis identification and management](qualitative-barriers-sepsis-identification.md) — related
+- Interviewed coordinators identify limited resources, poor quality of services, insufficient training and lack of protocols as barriers to maternal sepsis identification and management — related
 - [Inconsistent terminology across agencies and restrictive data-sharing rules are central barriers to identifying and serving highly mobile youth in both states](terminology-and-data-sharing-barriers-hmy.md) — related
-- [Regional policy legitimated and recognised committed professionals' work rather than causing their IPV response](policy-legitimises-committed-professionals.md) — related
+- Regional policy legitimated and recognised committed professionals' work rather than causing their IPV response — related

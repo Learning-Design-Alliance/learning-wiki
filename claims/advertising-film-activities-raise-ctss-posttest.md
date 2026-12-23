@@ -43,9 +43,9 @@ Paired Samples T-Test on the experimental group (n = 22) in a quasi-experimental
 
 
 ## Related Claims
-- [Control-group students following the standard textbook curriculum showed no significant pretest-to-posttest change in critical thinking skills](control-group-no-ctss-gain.md) — related
+- [Control-group students following the standard textbook curriculum showed no significant pretest-to-posttest change in self-rated critical thinking](control-group-no-ctss-gain.md) — related
 - [Experimental and control groups were statistically equivalent on critical thinking skills at pretest](ctss-pretest-equivalence-groups.md) — related
 - [In the experimental group, critical thinking scores did not significantly change from posttest to follow-up](ctss-gains-sustained-at-follow-up.md) — a narrower finding that bears on this claim
-- [Student interviews reported increased interest, participation, confidence, and perceived critical thinking gains across subjects](interviews-report-engagement-and-transfer.md) — related
-- [A structured 12-week program using 12 selected advertising films was implemented in weekly 2-hour sessions](advertising-film-activity-program-element.md) — related
+- Student interviews reported increased interest, participation, confidence, and perceived critical thinking gains across subjects — related
+- A structured 12-week program using 12 selected advertising films was implemented in weekly 2-hour sessions — related
 - [Classroom observations indicated that advertising film activities promoted participation and skills such as analysis, synthesis, and evaluation](observations-show-engagement-and-critical-thinking.md) — related

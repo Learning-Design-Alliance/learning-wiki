@@ -45,9 +45,9 @@ Multinomial logistic regression on the 2009-nurse cross-sectional survey, with s
 
 
 ## Related Claims
-- [Nurses in departments where GI-POCUS examinations are billable report higher proficiency than those in nonbillable settings](billability-associated-with-gi-pocus-proficiency.md) — related
+- Nurses in departments where GI-POCUS examinations are billable report higher proficiency than those in nonbillable settings — related
 - [Documenting GI-POCUS findings in nursing charts and proficiency in probe operation independently distinguish good from poor proficiency](documentation-and-probe-skill-predict-gi-pocus-proficiency.md) — related
 - [ICU nurses apply GI-POCUS mainly to routine enteral nutrition tasks while recognition of complex pathology and image findings lags far behind](gi-pocus-application-stratified-routine-versus-complex.md) — related
-- [Only a minority of Chinese ICU nurses rate their GI-POCUS proficiency as good, with most rating it poor](icu-nurses-gi-pocus-proficiency-low.md) — related
-- [Nurses perceiving higher diagnostic sensitivity of GI-POCUS are significantly more likely to report good than poor proficiency](perceived-diagnostic-sensitivity-predicts-gi-pocus-proficiency.md) — related
+- Only a minority of Chinese ICU nurses rate their GI-POCUS proficiency as good, with most rating it poor — related
+- Nurses perceiving higher diagnostic sensitivity of GI-POCUS are significantly more likely to report good than poor proficiency — related
 - [Training participation predicts progression from poor to general GI-POCUS proficiency but not from general to good](training-predicts-early-but-not-advanced-gi-pocus-proficiency.md) — related

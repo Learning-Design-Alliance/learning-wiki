@@ -46,5 +46,5 @@ Descriptive analysis of pre- to post-test standardized difference scores in the 
 
 
 ## Related Claims
-- [Educational-attainment polygenic score associations with pre-test, post-test, and pre-to-post change scores on individual cognitive tasks are small and mostly nonsignificant after multiple-testing correction](eapgs-regression-task-scores-nonsignificant.md) — related
-- [A polygenic-score study of learning over 100 days of practice in 131 adults was too small to draw meaningful conclusions about genetic effects on baseline performance and learning](pgs-learning-cogito-underpowered.md) — related
+- Educational-attainment polygenic score associations with pre-test, post-test, and pre-to-post change scores on individual cognitive tasks are small and mostly nonsignificant after multiple-testing correction — related
+- A polygenic-score study of learning over 100 days of practice in 131 adults was too small to draw meaningful conclusions about genetic effects on baseline performance and learning — related

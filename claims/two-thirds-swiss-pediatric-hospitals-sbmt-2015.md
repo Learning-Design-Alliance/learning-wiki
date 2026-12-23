@@ -50,4 +50,4 @@ National survey of medical education representatives of all 31 FMH-recognized Sw
 - [Swiss pediatric SBMT is predominantly in-situ based, with most units conducting training in the actual clinical environment](swiss-pediatric-sbmt-predominantly-in-situ.md) — related
 - [Swiss pediatric SBMT prioritizes both technical skills and non-technical skills, with communication, leadership and role clarity as top priorities](sbmt-technical-and-nontechnical-skill-priorities.md) — related
 - [High staff SBMT involvement is associated with French-speaking Switzerland, low-technology equipment and less instructor protected time, while low involvement units use high-technology equipment and more protected instructor time](high-vs-low-staff-involvement-sbmt-differences.md) — related
-- [Italian paediatric residents receive very little simulation-based medical training, with 88% reporting under 5 hours in the 2015–2016 academic year](italian-paediatric-residents-low-sbmt-exposure.md) — related
+- Italian paediatric residents receive very little simulation-based medical training, with 88% reporting under 5 hours in the 2015–2016 academic year — related

@@ -49,7 +49,7 @@ Observational analysis of 2000-2004 University of Oregon student records, plotte
 - [Binomial upper-bound analysis: probability of graduate-school-level success is negligible at 95% confidence for SAT-M below 600](binomial-upper-bound-success-negligible-below-600.md) — possibly the same claim (merge candidate)
 - [Mathematics and physics show modest evidence of a cognitive threshold: no student with SAT-M below roughly 600 attained GPA above 3.5](cognitive-threshold-math-physics-satm-600.md) — possibly the same claim (merge candidate)
 - [A roughly equally weighted combination of SAT and high school GPA (in SD units) best predicts upper division GPA](equal-weight-sat-hsgpa-best-predictor.md) — related
-- [Clark Honors College students average upper GPA 3.7 versus 3.2 overall, suggesting elite-university grades of B+/A- are not unreasonable grade inflation](honors-college-grade-inflation-estimate.md) — related
+- Clark Honors College students average upper GPA 3.7 versus 3.2 overall, suggesting elite-university grades of B+/A- are not unreasonable grade inflation — related
 - [Average grades in the calculus-based physics course 25X show an almost identical threshold at SAT-M just below 600](phys-25x-threshold-sat-m-600.md) — related
 - [SAT scores predict upper division in-major GPA with correlations of roughly 0.35 to 0.5 across majors at a broad-range state university](sat-predicts-upper-division-gpa-035-05.md) — a broader claim this one bears on
 - [A 50 percent or greater chance of graduate-school-level success in Physics or Mathematics requires SAT-M well above 700](sat-m-above-700-fifty-percent-success-chance.md) — related

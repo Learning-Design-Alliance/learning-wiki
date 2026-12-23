@@ -45,7 +45,7 @@ Educator focus group discussion in the thematic analysis. An intervention-colleg
 
 
 ## Related Claims
-- [Educators, mentors and students viewed the EmONC-enhanced pre-service curriculum as relevant and valuable for improving midwifery practice](emonc-curriculum-relevance-kenya-preservice.md) — related
+- Educators, mentors and students viewed the EmONC-enhanced pre-service curriculum as relevant and valuable for improving midwifery practice — related
 - [Reduced curriculum duration constrained EmONC delivery, with colleges adopting blocked EmONC weeks or topic-integrated skills teaching](emonc-delivery-time-constraints-kenya.md) — related
 - [Inadequate comprehensive EmONC hospitals and limited hands-on participation constrained clinical placement learning](inadequate-clinical-placement-support-emonc.md) — related
 - [Participants report that SBE can expose students to rare clinical conditions and skills they may not encounter in Malawian clinical placements](sbe-rare-conditions-exposure.md) — related

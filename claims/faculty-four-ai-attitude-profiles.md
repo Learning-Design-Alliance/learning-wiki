@@ -51,7 +51,7 @@ The review reports, citing Mah and Groß (2024), that faculty views range "from 
 - [Chatbot integration in a smart classroom is expected by the authors to increase learner engagement and academic achievement](chatbot-engagement-achievement-expectation.md) — related
 - [Interview data link cluster differences in AI-TPACK integration to distinct profiles of AI-TK, technical self-efficacy, pedagogical beliefs, and support-dependence](cognitive-affective-profiles-explain-design-behaviors.md) — related
 - [Optimistic Advocates view ChatGPT as a time-saving tool for storyboarding, content editing, and differentiating learning experiences](optimistic-advocates-time-saving-storyboarding-editing.md) — a narrower finding that bears on this claim
-- [Q methodology reveals three distinct instructional-designer perception factors toward ChatGPT integration: Pessimistic Evaluators, Optimistic Advocates, and Wary Thinkers](q-methodology-three-id-chatgpt-perception-factors.md) — related
+- Q methodology reveals three distinct instructional-designer perception factors toward ChatGPT integration: Pessimistic Evaluators, Optimistic Advocates, and Wary Thinkers — related
 - [Students' attitudes toward AI shaped distinct preferences for how their AI interaction should be represented in usage reports](ai-attitudes-shape-report-preferences.md) — related
 - [The article advocates a shift to an interdisciplinary socio-technical approach to AI literacy as a pathway to broaden participation in AI](socio-technical-shift-broadens-participation-in-ai.md) — related
 - [STEM faculty show cautious adoption of genAI for teaching, mostly for preparing materials rather than student-facing tasks](faculty-cautious-genai-teaching-adoption.md) — related

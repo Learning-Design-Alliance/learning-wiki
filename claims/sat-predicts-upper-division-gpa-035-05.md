@@ -47,11 +47,11 @@ Observational analysis of 4,420 University of Oregon students' records plotted a
 ## Related Claims
 - [ASTR122 total scores correlate with combined SAT score (R=0.49) and with overall college GPA (Pearson r = 0.65)](astronomy-course-score-correlates-sat-and-gpa.md) — related
 - [A roughly equally weighted combination of SAT and high school GPA (in SD units) best predicts upper division GPA](equal-weight-sat-hsgpa-best-predictor.md) — a broader claim this one bears on
-- [Clark Honors College students average upper GPA 3.7 versus 3.2 overall, suggesting elite-university grades of B+/A- are not unreasonable grade inflation](honors-college-grade-inflation-estimate.md) — related
+- Clark Honors College students average upper GPA 3.7 versus 3.2 overall, suggesting elite-university grades of B+/A- are not unreasonable grade inflation — related
 - [SAT distributions of graduates and non-graduates are identical, while low high school GPA predicts non-graduation](hsgpa-not-sat-predicts-graduation.md) — related
 - [No Physics or Mathematics graduate below SAT-M ~600 attained an upper-division GPA above 3.5, a threshold not seen in other majors](sat-m-600-threshold-physics-math-upper-gpa.md) — a narrower finding that bears on this claim
 - [Mathematics and physics show modest evidence of a cognitive threshold: no student with SAT-M below roughly 600 attained GPA above 3.5](cognitive-threshold-math-physics-satm-600.md) — related
-- [SAT and GRE scores correlate at roughly 0.75, consistent with both measuring a stable trait](sat-gre-correlation-075.md) — related
+- SAT and GRE scores correlate at roughly 0.75, consistent with both measuring a stable trait — related
 - [Average grades in the calculus-based physics course 25X show an almost identical threshold at SAT-M just below 600](phys-25x-threshold-sat-m-600.md) — related
 - [Grades in the calculus-based physics course correlate 0.75 with upper-division Physics GPA, with slightly higher grades in 25X](phys-25x-upper-division-correlation-075.md) — related
 - [PER research subjects are better prepared mathematically than the overall population of introductory physics students](per-subjects-stronger-math-preparation.md) — related

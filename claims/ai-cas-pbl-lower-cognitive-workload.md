@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Meng Sheng 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` The AI-CAS-PBL group reported significantly lower NASA-TLX perceived cognitive workload than the conventional PBL group (Cohen's d = −0.657). [→ Meng Sheng 2026](#meng-sheng-2026)

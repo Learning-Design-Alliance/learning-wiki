@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Tang L 2026: the intervention came bundled with another change (structured GenAI access, preset boundary rules, and scaffolded instructional support) (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` All twelve interaction coefficients were positive, consistent with larger pre-post gains in the experimental group, and problem-solving coefficients rose monotonically across courses (0.412, 0.478, 0.527, 0.589). [→ Tang L 2026](#tang-l-2026)

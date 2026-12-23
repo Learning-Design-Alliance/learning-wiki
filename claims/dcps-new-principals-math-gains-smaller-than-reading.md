@@ -46,7 +46,7 @@ Key findings summary of the DCPS principal-replacement analysis. The brief state
 
 
 ## Related Claims
-- [In the 2008-2009 school year, 39 percent of DCPS principals (51 individuals) did not return, as part of Chancellor Rhee's replacement reforms following mayoral control](dcps-39-percent-principals-did-not-return-2008-09.md) — related
+- In the 2008-2009 school year, 39 percent of DCPS principals (51 individuals) did not return, as part of Chancellor Rhee's replacement reforms following mayoral control — related
 - [For DCPS students in grades 6 to 8, achievement gains under new principals were larger and statistically significant in both math and reading](dcps-grades-6-8-gains-significant-both-subjects.md) — related
 - [It took three years for new DCPS principals to achieve measurable achievement gains, with no evidence of even temporary declines](dcps-principal-gains-took-three-years-no-declines.md) — related
 - [Achievement gains under new principals were larger and happened faster in DCPS middle schools than in elementary schools](dcps-principal-gains-larger-faster-middle-schools.md) — related

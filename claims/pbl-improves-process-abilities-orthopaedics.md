@@ -155,5 +155,5 @@ Meta-analysis of 8 RCTs (n=592), low heterogeneity (I2 =21%). Pooled odds ratio 
 - [Prevailing opinion among SCRUM pilot-group respondents was that communication skills (82%), teamwork skills (77%) and presentation skills (73%) improved after completing the course.](scrum-pilot-perceived-soft-skill-improvements.md) — related
 - [Across 82 studies and 201 outcomes, meta-analytic findings favor problem-based learning with a small pooled effect (d = 0.13)](pbl-meta-analysis-small-positive-effect-82-studies.md) — a broader claim this one bears on
 - [CBL improves medical students' clinical skills scores more than LBL (pooled SMD 1.24, 5 RCTs)](cbl-improves-clinical-skills-smd-1-24.md) — related
-- [Residents report generally positive perceptions of improved PBL, especially theoretical understanding and clinical skills](resident-positive-perceptions-improved-pbl.md) — related
+- Residents report generally positive perceptions of improved PBL, especially theoretical understanding and clinical skills — related
 - [Students in CBL conditions report higher perceived improvement in clinical skills and knowledge acquisition than LBL students](cbl-self-evaluations-favor-cbl.md) — related

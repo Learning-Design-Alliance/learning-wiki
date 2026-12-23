@@ -76,6 +76,6 @@ Focus group vignette in which teachers described difficulty fitting OpenSciEd wo
 - [A needs assessment with 14 teachers yielded eight main design issues for the BE COOL! learning environment, from curriculum fit to teacher monitoring and a teacher manual](teacher-needs-assessment-eight-issues.md) — related
 - [The main challenge of Wikipedia assignments is the MediaWiki learning curve, making them time-consuming](wikipedia-assignment-mediawiki-learning-curve-challenge.md) — a narrower finding that bears on this claim
 - [Assessment and feedback strategies enable constructive ongoing feedback to improve learning and academic growth](assessment-feedback-strategies-improve-learning.md) — related
-- [SDL is implemented through two main categories: theoretical (knowledge-focused) and practical (hands-on procedural) approaches](sdl-two-categories-theoretical-practical.md) — related
+- SDL is implemented through two main categories: theoretical (knowledge-focused) and practical (hands-on procedural) approaches — related
 - Teacher educators implemented the e-assessments formatively and reported new procedures, materials and tools as outcomes of the interventions — related
 - [The review reports challenges of constructivism: time consumption, assessment difficulty, and content-coverage concerns requiring balance with direct instruction](constructivism-implementation-challenges.md) — related

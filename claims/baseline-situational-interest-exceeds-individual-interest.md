@@ -24,6 +24,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2031: baselines and conditions change
+> **Design limits** · Auyezova A 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Baseline diagnosis of the 180-child cohort found overall cognitive interest in the medium range with internal structure uneven, situational interest noticeably stronger than individual interest. [→ Auyezova A 2026](#auyezova-a-2026)

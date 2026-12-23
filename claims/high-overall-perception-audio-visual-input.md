@@ -48,5 +48,5 @@ Ten-item five-point Likert perception questionnaire administered with the post-t
 ## Related Claims
 - [Audio-visual input significantly improved Thai EFL primary school students' production of form-meaning links](audio-visual-input-productive-form-meaning-gain.md) — related
 - [Thai EFL primary school students' reception test scores for form-meaning links rose significantly from pre-test to post-test after audio-visual input, in one single-group pre-post study](audio-visual-input-receptive-form-meaning-gain.md) — related
-- [Learning new vocabulary was the highest-rated perception item and improving recognition and recall the lowest-rated item](perception-item-ranking-audio-visual-input.md) — a narrower finding that bears on this claim
-- [Open-ended responses showed participants perceived audio-visual input as attractive, pleasurable and helpful for memorizing vocabulary](qualitative-perceptions-audio-visual-input.md) — related
+- Learning new vocabulary was the highest-rated perception item and improving recognition and recall the lowest-rated item — a narrower finding that bears on this claim
+- Open-ended responses showed participants perceived audio-visual input as attractive, pleasurable and helpful for memorizing vocabulary — related

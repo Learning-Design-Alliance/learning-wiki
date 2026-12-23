@@ -49,5 +49,5 @@ A 2x5 repeated measures ANOVA with group status (PST-PC vs Control) as between-s
 - [The main effect of group on overall IGT scores was non-significant](non-significant-main-effect-group-igt-overall.md) — related
 - [PST-PC participants significantly outperformed controls in advantageous decision-making during the last 20% of IGT trials](pstpc-outperformed-control-last-20-percent-igt.md) — related
 - [The last-block contrast showed a statistically significant difference between groups in advantageous versus disadvantageous selections, t(18) = −3.02, p = 0.007, d = 1.35](last-block-contrast-significant-d-1-35.md) — related
-- [No significant group differences on Iowa Gambling Task block trends, overall trend, or Decks B, C, and D choices](igt-null-results-blocks-and-decks-bcd.md) — related
+- No significant group differences on Iowa Gambling Task block trends, overall trend, or Decks B, C, and D choices — related
 - [Training group and trial block interacted in producing linear estimation patterns, indicating different rates of learning across feedback conditions](group-by-block-interaction-linear-fit.md) — related

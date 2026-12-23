@@ -41,6 +41,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · D. Punja and A. Tomar 2026 (2): groups were assigned but students were analysed as independent · D. Punja and A. Tomar 2026 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` A significant main effect of Session indicated a difference in performance between the CNS and Endocrinology sessions (F(1, 224) = 10.78, p = .001, η2G = .017). [→ D. Punja and A. Tomar 2026](#d-punja-and-a-tomar-2026)

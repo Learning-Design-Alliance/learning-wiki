@@ -46,8 +46,8 @@ Survey preference question analyzed by chi-square across Classes 2023–2025 wit
 
 ## Related Claims
 - [Chi-square analysis finds no significant difference between virtual and in-person ALG cohorts on education, participation, or teamwork](no-significant-difference-virtual-in-person-alg-cohorts.md) — related
-- [Inductive coding of open-ended responses yielded four themes: virtual format issues, work-life balance, influential group dynamics, and improved connection in-person](alg-qualitative-four-themes.md) — related
+- Inductive coding of open-ended responses yielded four themes: virtual format issues, work-life balance, influential group dynamics, and improved connection in-person — related
 - [Students who experienced both formats mostly rated in-person ALG better for education, participation, camaraderie, teamwork, confidence, and faculty relationships](in-person-alg-majority-ratings-better.md) — related
-- [Comparison of Class 2025 with Classes 2023 and 2024 showed no significant differences in any survey responses](no-significant-difference-class2025-vs-2023-2024.md) — related
+- Comparison of Class 2025 with Classes 2023 and 2024 showed no significant differences in any survey responses — related
 - [Virtual ALG was rated better for work-life balance: 71.1% did not indicate better work-life balance during in-person ALG](virtual-alg-better-work-life-balance.md) — related
 - [Students who started ALG virtually (Class of 2024) were significantly more confident contributing in person than students who started in person (Class of 2023)](virtual-first-cohort-more-confident-in-person.md) — related

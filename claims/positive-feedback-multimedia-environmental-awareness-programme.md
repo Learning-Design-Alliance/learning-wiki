@@ -46,5 +46,5 @@ Descriptive analysis of the Part I yes/no feedback questionnaire completed by 20
 
 ## Related Claims
 - [Usability evaluations of e-learning interventions in undergraduate clinical medicine uniformly reported positive feedback, with simple intuitive interactive design identified as key](elearning-usability-evaluations-all-positive.md) — a broader claim this one bears on
-- [Experimental-group participants responded positively to the Digital Kitchen session: all reported enjoying it and learning new words, and most could follow the instructions](digital-kitchen-positive-participant-feedback.md) — related
+- Experimental-group participants responded positively to the Digital Kitchen session: all reported enjoying it and learning new words, and most could follow the instructions — related
 - In interviews, 100% of experimental students said AR gave better understanding and 72% valued working with tablets, while 8% cited technical problems — related

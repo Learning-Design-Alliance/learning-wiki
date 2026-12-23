@@ -66,13 +66,13 @@ Same univariate ACE model-fitting analysis, comparing the humanities composite w
 
 ## Related Claims
 - [Educational achievement is highly heritable across school years and subjects, with twin heritability around 60% and SNP heritability around 30%](educational-achievement-heritability-60-percent-twin-30-snp.md) — a broader claim this one bears on
-- [Educational achievement is highly heritable, and the common environmental variance is attributable to SES effects](ea-heritable-common-env-variance-attributable-to-ses.md) — related
+- Educational achievement is highly heritable, and the common environmental variance is attributable to SES effects — related
 - [GPAΔ is strikingly highly heritable (85%), exceeding the heritability of achievement itself (67%)](gpad-heritability-85-percent-exceeds-achievement.md) — related
 - [The best-fitting NTFD model estimates heritability of educational attainment at 51% and total shared environmental influence at 26%, disaggregated into twin-specific (16%) and sibling-shared (10%) components](ntfd-best-fit-aste-51-26.md) — related
 - [Twin-specific shared environments account for a substantial portion of CTD shared-environment estimates for educational attainment and cannot be interpreted as between-family environmental differences](twin-specific-environments-not-between-family.md) — related
 - [A Classical Twin Design model of educational attainment in the TwinLife sample estimates shared environmental influence at 43% and additive genetic influence at 34%](ctd-ea-ace-twinlife-43-c.md) — related
 - [Age-to-age change in achievement is largely explained by non-shared environmental factors, while genetic and shared environmental influences are stable](genetic-stability-environmental-change-achievement.md) — related
-- [Genetic and environmental variance components of educational achievement decrease with increasing parental SES](genetic-environmental-variance-decrease-with-ses.md) — related
+- Genetic and environmental variance components of educational achievement decrease with increasing parental SES — related
 - [Choice of specific A-level subjects is more heritable (50–80%) and less influenced by shared environment (0–23%) than the choice to continue at A-level](subject-choice-more-heritable-than-continuation.md) — related
 - [Shared environmental influence is substantial for university enrolment (36%) but non-significant for university achievement, where heritability falls to 46%](shared-environment-university-enrolment.md) — related
 - [Additive genetic influences account for 46-57% of the variance in university entrance exam achievement, university enrolment, university quality and university achievement](twin-heritability-university-success-variables.md) — related

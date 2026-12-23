@@ -51,4 +51,4 @@ Review of the LHW curriculum and training materials, reported in the Results sec
 - [LHWs do not carry blood pressure devices or antihypertensive medications and refer women with suspected hypertension to the nearest public facility](lhw-no-bp-device-refer-hypertension.md) — a narrower finding that bears on this claim
 - [The large majority of LHWs report that families accept their health advice or referrals, indicating high community acceptability of LHW-delivered maternal care](lhw-community-acceptability-referrals.md) — related
 - [LHW supervisors recognize the need for increased training on pre-eclampsia and eclampsia focused on identifying women at high risk, while very few traditional birth attendants perceive such a need](lhw-supervisors-training-need-pre-eclampsia.md) — related
-- [Communities recognise LHWs mainly as polio vaccinators, compromising recognition of their broader MNCH role](lhws-perceived-as-polio-workers.md) — related
+- Communities recognise LHWs mainly as polio vaccinators, compromising recognition of their broader MNCH role — related

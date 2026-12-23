@@ -48,7 +48,7 @@ Exploratory Pearson correlation analyses conducted separately within each group 
 - [Critical Thinking](../learner-variables/critical-thinking.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Sensitivity analyses were consistent for clinical skills and critical-thinking disposition total score but not fully consistent for clinical theory or emergency competence total score](cbl-ss-sensitivity-analyses-mixed.md) — related
+- Sensitivity analyses were consistent for clinical skills and critical-thinking disposition total score but not fully consistent for clinical theory or emergency competence total score — related
 - [Emergency competence differences after CBL-SS were domain-specific: emergency response, communication and personal characteristics/attitude remained significant after FDR correction](cbl-ss-emergency-competence-domain-specific.md) — related
 - [Weak, non-significant correlations between critical and creative thinking skills and dispositions in both cooperative methods](weak-nonsignificant-cct-ctds-correlations.md) — related
 - [Critical thinking disposition and self-directed learning ability are not independently associated with theory examination scores in nursing interns after covariate adjustment](ct-sdl-not-associated-theory-exam-nursing-interns.md) — related

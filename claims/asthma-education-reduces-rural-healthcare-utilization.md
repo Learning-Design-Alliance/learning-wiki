@@ -46,5 +46,5 @@ Prospective pre/post survey of 102 rural pediatric asthma patients and caregiver
 
 ## Related Claims
 - [Caregiver asthma knowledge, trigger awareness, attack-sign identification, management confidence, action-plan understanding, peak-flow knowledge, and perceived control all rose significantly from before to after the education program, in one uncontrolled pre-post study](caregiver-knowledge-gains-after-asthma-education.md) — related
-- [In this rural county sample, asthma posed a marked burden: asthma was the primary cause of school absences and two mortalities in Ector County schools in 2014–2015](ecton-county-asthma-school-absence-burden.md) — related
-- [Asthma severity distribution differed by age group in the rural sample, with younger children more often classified as persistent, while severity did not differ by sex](asthma-severity-varies-by-age-group-not-sex.md) — related
+- In this rural county sample, asthma posed a marked burden: asthma was the primary cause of school absences and two mortalities in Ector County schools in 2014–2015 — related
+- Asthma severity distribution differed by age group in the rural sample, with younger children more often classified as persistent, while severity did not differ by sex — related

@@ -45,7 +45,7 @@ Hierarchical cluster analysis (Ward's Method) of sorting and rating data in the 
 
 
 ## Related Claims
-- [Stakeholders rate forty of one hundred brainstormed statements as highly relevant for inclusive and effective NbSP course design for allied health professionals](forty-of-100-statements-highly-relevant-nbsp-teaching.md) — related
+- Stakeholders rate forty of one hundred brainstormed statements as highly relevant for inclusive and effective NbSP course design for allied health professionals — related
 - [Online Group Concept Mapping study attrition of 26.32% overall aligns with reported online GCM attrition literature](gcm-attrition-rates-nbsp-study.md) — related
 - [Go Zone quadrant 4 priorities center on experiencing and connecting with nature, widening participation, and reflective learning about nature connection](go-zone-quadrant4-nature-connection-priorities.md) — a narrower finding that bears on this claim
 - [Importance and feasibility ratings of NbSP teaching actions show high agreement (Pearson r = 0.93) among stakeholders](importance-feasibility-congruence-r-093-nbsp.md) — related

@@ -48,4 +48,4 @@ Multilevel Model 2 of the NEPS SC3 sample (n = 5196 students) added z-standardiz
 - [High-performing students placed in higher-performing classes report lower life satisfaction than high-performing students in lower-performing classes (cross-level interaction)](high-performers-high-performing-classes-lower-life-satisfaction.md) — related
 - [Class-level average school performance shows no significant association with students' life satisfaction, independent of individual performance (no BFLPE for life satisfaction)](no-bflpe-class-average-performance-life-satisfaction.md) — related
 - [No significant associations between GPA and relationship status, parental status, academic year, residence, self-esteem, competence, well-being, or life satisfaction](null-associations-gpa-demographic-psychosocial.md) — reports the opposite
-- [Self-esteem is positively associated with academic performance in Indian adolescents, while life satisfaction is not](self-esteem-predicts-academic-performance-indian-adolescents.md) — related
+- Self-esteem is positively associated with academic performance in Indian adolescents, while life satisfaction is not — related

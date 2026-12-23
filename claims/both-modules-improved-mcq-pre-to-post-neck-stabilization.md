@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jeevan Pereira · Adam Zaneen · S B Kaushik · Rashmi Jain 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Within-group paired t-tests showed statistically significant MCQ improvement for both the mannequin group and the role-play group (p = 0.001). [→ Jeevan Pereira · Adam Zaneen · S B Kaushik · Rashmi Jain 2026](#jeevan-pereira-adam-zaneen-s-b-kaushik-rashmi-jain-2026)
@@ -50,4 +51,4 @@ Quasi-experimental education intervention at a single orthopaedics department, a
 - [Fourth-year medical students' OSCE tobacco-cessation counseling scores rose significantly from baseline to post-intervention within both the SP and peer role-play groups](sp-and-role-play-modules-increase-osce-counseling-scores.md) — related
 - [High-fidelity simulation training produced larger immediate MCQ knowledge gains than interactive video-case training for acute asthma management in final-year medical students](hfs-larger-mcq-gains-than-ivc-acute-asthma.md) — related
 - [Scores in both the feedback-integrated reflection and reflection-alone groups were significantly higher at post-test than at pre-test](within-group-significant-improvement-both-groups.md) — related
-- [The two training groups did not differ significantly in pre-test MCQ scores](no-pre-test-mcq-group-difference.md) — related
+- The two training groups did not differ significantly in pre-test MCQ scores — related

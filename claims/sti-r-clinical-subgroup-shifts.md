@@ -68,7 +68,7 @@ Pre- to post-teaching consistency of subgroup membership. "Most children in the 
 - [Mediated children made significantly fewer impulsive insertions and showed higher efficiency than practice-only controls at post-teaching and transfer](sti-r-nins-effin-improvement.md) — related
 - [A short mediation phase within dynamic assessment produced a significant Treatment X Time interaction on the STI-R self-regulation, planning and efficiency measures](sti-r-treatment-time-interaction.md) — related
 - [Self-regulation moderated math gains — only low-self-regulation children improved after mediation — and insertion count significantly predicted math scores while measurements did not](nins-predicts-math-low-sr-gains.md) — related
-- [Teacher-rated hyperactivity-inattention remained stable in both groups, though intervention children with initially higher levels tended to improve](la-classe-enchantee-hyperactivity-stable-subgroup-improvement.md) — related
+- Teacher-rated hyperactivity-inattention remained stable in both groups, though intervention children with initially higher levels tended to improve — related
 - [K-Means clustering of LIME feature-importance profiles identifies 2 responder and 4 non-responder subgroups within binary intervention-response classes](lime-clustering-dyslexia-subgroups.md) — related
 - [NAT significantly reduced homeroom teacher-rated inattention and hyperactivity/impulsivity relative to control](nat-teacher-rated-symptoms-improvement.md) — related
 - [Behavioral classroom management improves teacher-rated ADHD symptoms (SMD = 0.66) and teacher-rated impairment (SMD = 0.72) in children with ADHD](behavioral-classroom-management-teacher-ratings-066-072.md) — related

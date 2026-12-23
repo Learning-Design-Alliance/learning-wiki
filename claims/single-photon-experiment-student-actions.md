@@ -65,8 +65,8 @@ Course-type comparison within the same survey (Fig. 3, left panel): "One distinc
 
 ## Related Claims
 - [Instructors rank student excitement about physics and 'seeing' quantum mechanics in real life as the top goals for the single-photon experiments](instructor-goals-excitement-see-quantum.md) — related
-- [Five single-photon experiments dominate use, each appearing in 14 or more surveyed courses](five-most-common-single-photon-experiments.md) — related
-- [Single-photon experiments are used mainly in beyond-first-year lab courses and upper-level quantum mechanics courses](single-photon-experiments-course-types-survey.md) — related
+- Five single-photon experiments dominate use, each appearing in 14 or more surveyed courses — related
+- Single-photon experiments are used mainly in beyond-first-year lab courses and upper-level quantum mechanics courses — related
 - [Students overgeneralize classical optics of light beams to single photons, treating a single photon incident on a polarizer as partly transmitted and partly absorbed](single-photon-polarizer-classical-overgeneralization.md) — related
 - [Think-aloud interviews with 15 upper-level undergraduate and graduate students identified common difficulties with single-photon MZI concepts](think-aloud-interviews-mzi-common-difficulties.md) — related
 - [Students struggle with wave-particle duality of single photons, treating a photon as a point particle or as split into two photons after BS1](students-treat-single-photon-as-point-particle-mzi.md) — related

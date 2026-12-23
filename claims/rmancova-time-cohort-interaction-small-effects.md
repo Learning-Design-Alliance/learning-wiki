@@ -50,4 +50,4 @@ RM-ANCOVA with cumulative pre-intervention academic averages as covariate. The a
 - An additional hour per day in Head Start increases applied math problem (WJ) scores by .046 SD, with a significant age-cohort difference — related
 - [Student submissions matched the LLM-generated reference bank more often in later cohorts, with 2025 incidence 1.76–2.12 times the 2021 rate, persisting among full-pass submissions](student-llm-match-incidence-rose-across-cohorts.md) — related
 - [Perceived stress increased significantly across the year for the traditional assessment cohort but not for the progress testing cohort](pt-reduced-stress-traditional-increase.md) — related
-- [The two cohorts differed significantly in age, years in practice, and performance scores, but not in HRV or self-reported stress](cohort-differences-age-experience-performance.md) — related
+- The two cohorts differed significantly in age, years in practice, and performance scores, but not in HRV or self-reported stress — related

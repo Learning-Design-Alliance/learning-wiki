@@ -45,7 +45,7 @@ Baseline comparison of sex, age, entry-level theory, practical skills, and clini
 
 
 ## Related Claims
-- [Groups were comparable on most descriptive variables but differed on residence and voluntary choice of department](baseline-differences-residence-voluntary-choice.md) — related
+- Groups were comparable on most descriptive variables but differed on residence and voluntary choice of department — related
 - [BOPPPS/FC-CBL group achieves significantly higher practical skills scores than LBL group](boppps-fc-cbl-higher-practical-skills-than-lbl.md) — related
 - [BOPPPS/FC-CBL group achieves significantly higher theory test scores than LBL group in general practice residency training](boppps-fc-cbl-higher-theory-test-scores-than-lbl.md) — related
 - [BOPPPS/FC-CBL group achieves significantly higher clinical case evaluation scores than LBL group](boppps-fc-cbl-higher-clinical-case-scores-than-lbl.md) — related

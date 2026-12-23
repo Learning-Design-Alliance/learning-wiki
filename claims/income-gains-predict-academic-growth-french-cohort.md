@@ -51,7 +51,7 @@ Latent change score model in a nationally representative French cohort of 14,502
 ## Related Claims
 - [Within-family income gains predict increases in cognitive stimulation, indicating cognitive stimulation is malleable rather than a stable between-family difference](income-gains-predict-cognitive-stimulation-increase.md) — related
 - [Increases in cognitive stimulation predict relative academic growth from Grade 1 to Grade 5](cognitive-stimulation-change-predicts-academic-growth.md) — related
-- [Income change patterns vary by initial income level: increases are most prevalent among lower-income households and stability among higher-income households](income-change-patterns-vary-by-initial-income.md) — related
+- Income change patterns vary by initial income level: increases are most prevalent among lower-income households and stability among higher-income households — related
 - [Household income significantly predicted higher private educational expenditure one year later in Korean adolescents](income-predicts-private-educational-expenditure-korea.md) — related
 - [Change in cognitive stimulation partially mediates the association between income gains and academic achievement gains, with a small indirect effect](cognitive-stimulation-partially-mediate-income-achievement.md) — related
 - [Both private educational expenditure and parent–child communication positively predicted later perceived academic performance](investments-predict-academic-performance-korea.md) — related

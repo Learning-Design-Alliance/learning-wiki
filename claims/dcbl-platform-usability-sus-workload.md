@@ -81,4 +81,4 @@ Two-item NASA-TLX workload assessment in the same study. The authors conclude th
 - [vIS receives a higher average SUS usability score (76) than 2D video (72) and text manual (62)](vis-sus-score-76-higher-than-comparisons.md) — related
 - [SUS scores that remain marginal can still accompany a statistically significant difference between two system versions](marginal-sus-significant-difference-caveat.md) — related
 - [Redesigning an online learning platform significantly increased overall System Usability Scale scores from 42 to 78](redesign-sus-42-to-78.md) — related
-- [Web analytics of Platform 1 over one year revealed a 72.64% bounce rate and average engagement under 39 seconds, exceeding usability concerns](web-analytics-high-bounce-rate-design-platform.md) — related
+- Web analytics of Platform 1 over one year revealed a 72.64% bounce rate and average engagement under 39 seconds, exceeding usability concerns — related

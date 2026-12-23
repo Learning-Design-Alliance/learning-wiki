@@ -49,4 +49,4 @@ Logistic regression on the 1976-participant survey; the PTSD term did not reach 
 - [Bereavement experience predicted probable PTSD among Tibetan adolescent survivors five years after the Yushu earthquake](yushu-bereavement-predicts-ptsd.md) — related
 - [Five years after the 2010 Yushu earthquake, 30.7% of Tibetan adolescent survivors had poor school adaptation](yushu-poor-school-adaptation-30-7-percent.md) — related
 - [Bereavement and burial under a collapsed building predicted poor school adaptation, while being female, senior, or participating in reconstruction predicted better adaptation](yushu-school-maladaptation-predictors.md) — related
-- [PTSD symptomatology was not significantly related to school functioning in the exploratory girls-only subsample](ptsd-symptoms-not-related-school-functioning-girls-subs.md) — related
+- PTSD symptomatology was not significantly related to school functioning in the exploratory girls-only subsample — related

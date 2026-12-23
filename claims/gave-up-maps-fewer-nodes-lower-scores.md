@@ -64,5 +64,5 @@ Descriptive analysis of all completed maps in the same log dataset. The article 
 
 
 ## Related Claims
-- [Differences between first-attempt correct (C) and correct-after-multiple-attempts (W) maps were small and mostly non-significant](c-vs-w-groups-mostly-nonsignificant.md) — related
+- Differences between first-attempt correct (C) and correct-after-multiple-attempts (W) maps were small and mostly non-significant — related
 - [AI assistance reduces persistence: persistence costs concentrate among learners who used AI for direct solutions, not hints](ai-assistance-persistence-costs-direct-solutions.md) — a broader claim this one bears on

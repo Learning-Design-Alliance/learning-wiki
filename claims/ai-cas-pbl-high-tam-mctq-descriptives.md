@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Meng Sheng 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` In the AI-CAS-PBL group, TAM perceived usefulness (4.69 ± 0.81) and perceived ease of use (4.70 ± 0.83) were high, and the modified MCTQ mean was 3.65 ± 0.47, indicating generally positive perceptions. [→ Meng Sheng 2026](#meng-sheng-2026)

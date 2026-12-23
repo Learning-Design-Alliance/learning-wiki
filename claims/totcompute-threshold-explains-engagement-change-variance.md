@@ -71,5 +71,5 @@ The review reports, citing Ghergulescu and Muntean (2016), an experimental case 
 ## Related Claims
 
 - [TimeOnTask threshold values are highly task-dependent, making manual setting laborious](timeontask-thresholds-task-dependent.md) — related
-- [The integrated model explains substantial variance in student engagement (R² = 0.700) in GenAI-supported learning](integrated-model-explains-engagement-variance-r2-700.md) — related
+- The integrated model explains substantial variance in student engagement (R² = 0.700) in GenAI-supported learning — related
 - [Machine learning on pre-pandemic platform click data explains up to 77% of the variance in academic resilience](ml-platform-data-explains-resilience-variance.md) — related

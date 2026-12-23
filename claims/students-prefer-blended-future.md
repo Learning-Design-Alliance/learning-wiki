@@ -47,11 +47,11 @@ Same survey (N = 2520) on future preferences after experiencing e-learning. "the
 ## Related Claims
 - [Croatian health sciences students rated their satisfaction with exclusive COVID-19 e-learning at 3.7 out of 5 on average, with 39.6% finding it better and 24.9% worse than classic learning](croatian-health-students-satisfaction-e-learning-3-7.md) — related
 - [Most Croatian health sciences students reported motivation and attendance for exclusive e-learning equal to classroom lessons](e-learning-motivation-attendance-equal-classroom.md) — related
-- [Nearly half of Croatian health sciences students feared the lack of practical education during e-learning could not be compensated, and a majority feared permanent consequences for job preparedness](fear-uncompensated-practical-education-loss.md) — related
+- Nearly half of Croatian health sciences students feared the lack of practical education during e-learning could not be compensated, and a majority feared permanent consequences for job preparedness — related
 - [Most students preferred combined peer and AI feedback over either source alone, and rated peer and ChatGPT feedback as similarly useful](students-prefer-combined-peer-and-ai-feedback.md) — related
 - [A majority of students (53.1%) preferred a combination of AI and expert feedback over either source alone](majority-prefer-combined-ai-expert-feedback.md) — related
 - [After PAIRR, most students prefer combined peer and AI feedback over either source alone](pairr-builds-confidence-in-ai-while-affirming-human-feedback.md) — related
 - [First-year EAP students prefer a hybrid feedback model combining AI-generated comments with instructor feedback over either source alone](students-prefer-hybrid-ai-instructor-feedback.md) — related
 - [Students overwhelmingly favored a hybrid approach combining VDTs with cadaveric dissection over full replacement](students-favor-hybrid-vdt-cadaver-approach.md) — related
-- [Among students who had defined a final/diploma thesis topic, a majority feared pandemic disruptions would prevent completing the thesis within the planned time](thesis-completion-delay-fear-pandemic.md) — related
+- Among students who had defined a final/diploma thesis topic, a majority feared pandemic disruptions would prevent completing the thesis within the planned time — related
 - [Only 18% of the 1011 students chose to follow lectures exclusively online in the binding ex ante survey AS2](eighteen-percent-students-chose-exclusively-online-as2.md) — related

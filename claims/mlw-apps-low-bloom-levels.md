@@ -45,7 +45,7 @@ Activity classification of the 71 apps by Bloom's taxonomy shows low-level activ
 
 
 ## Related Claims
-- [Apps were mainly Content Learning Apps, with Learning Skills Apps second and Informational Management Apps rare](app-purpose-taxonomy-cla-dominant.md) — related
+- Apps were mainly Content Learning Apps, with Learning Skills Apps second and Informational Management Apps rare — related
 - [Teacher-created m-learning apps were used mainly in formal, university, classroom-based contexts over short periods](mlw-apps-formal-university-classroom-contexts.md) — related
 - [Examination questions at one Pakistani agricultural university concentrated at the lower cognitive levels of Bloom's Taxonomy, dominated by comprehension and knowledge](exam-questions-concentrate-lower-bloom-levels.md) — related
 - [Exercise use by Bloom's taxonomy level differs by subject: languages emphasize remember/understand, societal subjects analyze/evaluate, science shows little use of higher levels](bloom-level-use-varies-by-subject.md) — related

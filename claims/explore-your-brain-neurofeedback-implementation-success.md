@@ -69,4 +69,4 @@ Correlational check within the same intervention group after lesson 3, relating 
 - [In a randomized three-arm trial, medication but not physical exercise or neurofeedback was related to improved response inhibition and reduced theta power in children with ADHD](medication-not-exercise-improved-response-inhibition-janssen.md) — related
 - [Teacher-initiated activities also increased theta power and decreased beta and gamma power, converging with the alpha-based inference of lower wakefulness and attention](theta-beta-gamma-convergent-evidence.md) — related
 - [Sleep restriction lowers tonic arousal (raises EEG theta power) in a simulated classroom, with a medium effect](sleep-restriction-lowers-tonic-arousal-classroom.md) — related
-- [The program was associated with a greater reduction in resting Fz theta/beta ratio than no intervention, as an exploratory neurophysiological outcome](program-reduces-resting-fz-theta-beta-ratio.md) — related
+- The program was associated with a greater reduction in resting Fz theta/beta ratio than no intervention, as an exploratory neurophysiological outcome — related

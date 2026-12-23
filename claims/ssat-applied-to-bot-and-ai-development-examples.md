@@ -49,6 +49,6 @@ The article's own framing of its contribution: it discusses "the examples of BOT
 - [Participants preferred typing over speech as input modality when conversing with the Feynman Bot, contrary to the authors' hypothesis](feynman-bot-typing-preference.md) — a narrower finding that bears on this claim
 - [Self-regulated learners who discussed lecture material with the Feynman Bot achieved higher mean learning gains than passive learners studying the same material for the same time](feynman-bot-higher-learning-gain.md) — a narrower finding that bears on this claim
 - [A majority of Feynman Bot users reported feeling comfortable enough with the material to teach it to new learners, and over 80% preferred the bot over rewatching or rereading](feynman-bot-comfort-and-preference.md) — a narrower finding that bears on this claim
-- [Technological functions of pedagogical agents are organised into embodiment, functional type, and five feature categories](agent-technological-functions-taxonomy.md) — related
+- Technological functions of pedagogical agents are organised into embodiment, functional type, and five feature categories — related
 - [Instructors authoring AI tutoring chatbots in a MOOC almost never systematically tested their bots before deploying them to students](teachers-rarely-test-ai-tutor-bots-before-publication.md) — related
 - [A student-facing chatbot was pulled after it reinforced a student's self-deprecating views about math, illustrating substantial risk of direct AI engagement with students](student-facing-chatbot-toxicity-risk.md) — related

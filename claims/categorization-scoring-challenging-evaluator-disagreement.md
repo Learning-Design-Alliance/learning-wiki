@@ -49,4 +49,4 @@ Observation from the scoring procedure in which three faculty members evaluated 
 - [Faculty categorizations of quantum mechanics problems were diverse, unlike their highly uniform categorizations of introductory physics problems](faculty-qm-categories-diverse-unlike-introductory.md) — related
 - [Trained scorers applied the historical thinking skills rubrics with good overall inter-rater consistency](hts-rubrics-good-inter-rater-consistency.md) — related
 - [Faculty attendings disagree substantially about what a student should do in a standardized professionalism dilemma, with no right answer endorsed by all](faculty-disagree-professionalism-dilemma.md) — related
-- [The faculty member who had never taught quantum mechanics performed slightly better on average than the faculty evaluators, though not statistically significant](non-qm-faculty-slightly-better-not-significant.md) — related
+- The faculty member who had never taught quantum mechanics performed slightly better on average than the faculty evaluators, though not statistically significant — related

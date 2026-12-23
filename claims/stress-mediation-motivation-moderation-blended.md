@@ -70,7 +70,7 @@ Moderated mediation analysis (Figure 10) of the survey data found workload incre
 - [School engagement mediates the relationship between stressful life events and psychological distress](school-engagement-mediation-sles-distress.md) — related
 - [Higher extracurricular physical activity correlates with lower psychological distress, better cognitive ability, and better academic performance at follow-up](correlations-activity-distress-cognition-academics.md) — related
 - [Self-esteem significantly mediates the association between psychological distress and grade repetition among Black adolescents](self-esteem-mediates-distress-grade-repetition.md) — related
-- [Psychological distress shows no significant total or mediated association with suspensions among Black adolescents](no-significant-distress-suspension-mediation.md) — related
+- Psychological distress shows no significant total or mediated association with suspensions among Black adolescents — related
 - [Mental health does not significantly mediate the association between extracurricular physical activity and later academic performance in adolescents with high BMI](mental-health-no-standalone-mediation.md) — related
 - [Increased stress and workload are negatively associated with academic performance in postgraduate blended learning](stress-workload-undermine-blended-performance.md) — a narrower finding that bears on this claim
 - [Childhood stress is inversely related to academic achievement, with learning strategies and motivation buffering its effects, per the review's report](childhood-stress-negatively-related-to-achievement.md) — a broader claim this one bears on

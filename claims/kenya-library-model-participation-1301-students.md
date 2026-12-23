@@ -46,6 +46,6 @@ Program-level participation report for 2021 across the cooperating Kenyan commun
 
 
 ## Related Claims
-- [Adoption of the library program was initially slow and then increased dramatically through 2020 into 2021](library-model-adoption-slow-then-dramatic.md) — related
+- Adoption of the library program was initially slow and then increased dramatically through 2020 into 2021 — related
 - [Tablet-based mathematics education can be extended into libraries in low-income regions under specific conditions](tablet-education-feasible-in-low-income-libraries.md) — a broader claim this one bears on
 - [One month into the Kenyan library project, students had begun completing KCSE drill sets](kenyan-library-kcse-drill-progress.md) — related

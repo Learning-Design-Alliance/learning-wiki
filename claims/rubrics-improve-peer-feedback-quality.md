@@ -105,4 +105,4 @@ In a MOOC writing course, the study compared students given "guided rubric" trai
 - [Tier 2 assessment tasks are non-standardizable by design, so closing the assessment gap requires trained professional judgment applied repeatedly rather than rubrics alone](tier2-assessment-nonstandardizable.md) — related
 - [Peer rating accuracy in interpreting varies by directionality, rating domain, rater experience, and interpretation quality](peer-rating-accuracy-varies-direction-domain-experience.md) — related
 - [Learning platform and setting conditions influence online peer feedback processes and outcomes](platform-and-setting-influence-peer-feedback.md) — related
-- [The impact of different peer feedback contents on feedback perceptions and revision efficiency is hardly studied despite feedback content being a core component of peer assessment](peer-feedback-content-impact-hardly-studied.md) — related
+- The impact of different peer feedback contents on feedback perceptions and revision efficiency is hardly studied despite feedback content being a core component of peer assessment — related

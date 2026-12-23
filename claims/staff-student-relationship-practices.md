@@ -48,7 +48,7 @@ Theme 3, from ECA staff focus groups; practices also included communicating abou
 - [Social Supports](../learner-variables/social-supports.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Students report vastly different learning experiences across clinical departments, with two exemplar areas emerging clearly in a survey vote](exemplar-survey-two-ecas-emerge.md) — related
+- Students report vastly different learning experiences across clinical departments, with two exemplar areas emerging clearly in a survey vote — related
 - [Daily and ongoing welcome practices are foundational to student learning in exemplar clinical environments](ongoing-welcome-foundational-clinical-learning.md) — related
 - [Clinical teachers function as mentors and professional exemplars whose modelled conduct transmits empathy, professionalism and clinical reasoning to students](clinical-teachers-as-mentors-and-exemplars.md) — related
 - [Approximately half of students' supportive comments concerned teachers' values, and staff consciously enacted values such as caring to aid learning](teacher-values-support-student-learning.md) — related

@@ -47,4 +47,3 @@ Comparison of the sixteen students in Table V (eight poorest, eight best by clas
 ## Related Claims
 
 - [Standardized group test scores correlate weakly and variably with freshman class averages, ranging from 0 to .25](group-tests-low-variable-correlations-class-average.md) — related
-- [Students in different course groups (B.A., Education, Art and Music) differed in aesthetic judgment types and in test-class-average correlations](course-groups-differ-aesthetic-judgments-test-correlations.md)

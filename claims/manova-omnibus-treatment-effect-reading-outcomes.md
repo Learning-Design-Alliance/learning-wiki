@@ -47,7 +47,7 @@ Between-groups MANOVA with eight reading outcome measures, treatment status as t
 ## Related Claims
 - [Treatment condition had an overall multivariate effect on physics learning outcomes (MANOVA p=0.009)](manova-overall-treatment-effect-n-coding-study.md) — related
 - [The multivariate effect of pretesting group on final test scores and five motivational dimensions is marginally significant, accounting for 13.1% of variance](study3-manova-marginal-omnibus.md) — related
-- [A significant multivariate group effect emerged on post-test cognitive and affective variables after groups were confirmed equivalent at pre-test](manova-multivariate-group-effect-post-test-support-conditions.md) — related
+- A significant multivariate group effect emerged on post-test cognitive and affective variables after groups were confirmed equivalent at pre-test — related
 - [Visualization format has a large multivariate and univariate effect on identifying motions and spatial arrangements](manova-omnibus-visualization-format-effect.md) — related
 - [The multivariate omnibus test shows significant cognitive profile differences across the four reader groups](omnibus-cognitive-profile-differences-four-groups.md) — related
 - [Treatment condition interacted with time: the paired session had a powerful, stable impact on children's rule use](time-condition-interaction-rule-use.md) — related

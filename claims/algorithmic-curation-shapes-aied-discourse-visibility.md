@@ -51,8 +51,8 @@ The authors' interpretive discussion (not a tested result) linking topic distrib
 - Discourse on AI in education peaked sharply in 2023 with the rise of generative AI tools such as ChatGPT before declining in 2024 — related
 - Healthcare dominates citation impact in practice-based AI ethics research, while education contributes disproportionately to interpretive debates despite fewer publications — related
 - ChatGPT research in programming education prioritizes classroom practice and learner interaction, with limited attention to assessment design and governance — related
-- [University AI policy themes fall into three main categories: usage and education, technology and tools, and governance and potential risks](university-ai-policy-three-theme-categories.md) — related
-- [The marginality of Generator, Reimaginator, and Synthesizer entanglements reflects institutional accommodation of individualistic competence expectations rather than technological limitation](entanglement-distribution-reflects-institutional-accommodation.md) — related
+- University AI policy themes fall into three main categories: usage and education, technology and tools, and governance and potential risks — related
+- The marginality of Generator, Reimaginator, and Synthesizer entanglements reflects institutional accommodation of individualistic competence expectations rather than technological limitation — related
 - AIED 2024 shows educators as prominent stakeholders, with more papers in the middle of the end-user axis — related
 - [Expert participants produced predominantly optimistic scenarios with limited discussion of tensions, limits, or unintended consequences](optimistic-scenario-bias-limitation.md) — related
 - [Constructive engagement is ecologically organized: amplified by explicit learning-oriented framing, higher in coding than writing, and more visible in sustained exchanges](constructive-engagement-contextual-organization.md) — related
@@ -60,4 +60,4 @@ The authors' interpretive discussion (not a tested result) linking topic distrib
 - [The AIED community shows two blind spots: disengagement from responsible AI debates and persistent focus on dominant learners under a deficit model.](aied-blind-spots-responsible-ai-dominant-learners.md) — related
 - [Optimistic Advocates view ChatGPT as a time-saving tool for storyboarding, content editing, and differentiating learning experiences](optimistic-advocates-time-saving-storyboarding-editing.md) — related
 - [Assessment tools may disproportionately favour technical skills because they are easier to measure, contributing to underrepresentation of relational competencies](assessment-tools-favour-measurable-technical-skills.md) — related
-- [Twitter users' concerns about ChatGPT in education converge on five frequently discussed categories: academic integrity, impact on learning outcomes and skill development, limitation of capabilities, policy and social concerns, and workforce challenges](chatgpt-education-five-concern-categories.md) — related
+- Twitter users' concerns about ChatGPT in education converge on five frequently discussed categories: academic integrity, impact on learning outcomes and skill development, limitation of capabilities, policy and social concerns, and workforce challenges — related

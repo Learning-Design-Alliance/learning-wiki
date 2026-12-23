@@ -66,5 +66,5 @@ Same modeling study: the context-augmented model added average interaction time,
 
 ## Related Claims
 - [Rf Svm Also Fail Beat Chance Lab Performance](rf-svm-also-fail-beat-chance-lab-performance.md)
-- [Linear regression on continuous laboratory grades fit poorly (R2 = 0.056), motivating the binary median-split classification outcome](linear-regression-poor-fit-lab-grades-median-split.md) — related
+- Linear regression on continuous laboratory grades fit poorly (R2 = 0.056), motivating the binary median-split classification outcome — related
 - [The authors attribute their null result to the complexity of laboratory assessments and their distance in time from the videos, contrasting prior predictive results for end-of-video quizzes](assessment-complexity-explains-null-vs-quiz-prediction.md) — related

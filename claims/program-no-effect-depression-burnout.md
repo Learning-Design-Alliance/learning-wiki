@@ -48,5 +48,5 @@ Pre-post Wilcoxon comparisons in the pilot: intervention-group depression change
 - [The intervention did not affect school burnout symptoms; both conditions reported increased burnout from pre to 1-year follow-up.](explore-your-brain-no-burnout-effect.md) — related
 - [Exhaustion relates positively to depression and negatively to life satisfaction; engagement relates positively to life satisfaction; neither relates to academic achievement](burnout-engagement-outcomes-achievement-null.md) — related
 - [Depressive symptomatology is significantly inversely correlated with students' overall evaluation of the distance education experience](depression-negatively-correlated-de-evaluation.md) — related
-- [Lower academic achievement predicts higher later depressive symptoms in girls around the later stages of compulsory education, and poor results at age 16 predict later depressive symptoms in both sexes](low-achievement-predicts-depression-girls-and-age-16-both-sexes.md) — related
+- Lower academic achievement predicts higher later depressive symptoms in girls around the later stages of compulsory education, and poor results at age 16 predict later depressive symptoms in both sexes — related
 - [Depressive symptoms are negatively related to GPA among college students](depressive-symptoms-negatively-related-to-gpa.md) — related

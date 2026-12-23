@@ -46,5 +46,5 @@ Exploratory Bayesian independent t-tests in the same experiment, controlling for
 
 ## Related Claims
 - [Scaffolding behaviour (pointing or demonstration) did not reduce dogs' perseveration errors in an A-not-B detour task](dogs-insensitive-scaffolding-a-not-b.md) — related
-- [Dogs in all conditions were more likely than chance to commit the perseveration error on the first test trial](dogs-perseveration-error-first-trial-above-chance.md) — related
-- [Dogs learned to inhibit the perseveration error across the four test trials regardless of condition](dogs-learned-inhibit-error-across-trials.md) — related
+- Dogs in all conditions were more likely than chance to commit the perseveration error on the first test trial — related
+- Dogs learned to inhibit the perseveration error across the four test trials regardless of condition — related

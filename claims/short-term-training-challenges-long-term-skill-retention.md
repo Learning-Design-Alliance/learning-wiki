@@ -68,7 +68,7 @@ This is the protocol's discussion-section synthesis (authors' interpretation) of
 - [Evidence for bootcamp benefits is limited by absent control groups, self-reported subjective measures and lack of long-term follow-up](bootcamp-evidence-limits-no-control-no-followup.md) — possibly the same claim (merge candidate)
 - [Participant feedback was uniformly positive and a six-month survey provides weak evidence of skill retention and long-term impact](participant-feedback-and-six-month-retention-survey.md) — a narrower finding that bears on this claim
 - [Whether RCDP skill gains transfer to real clinical care and are retained over time remains untested](rcdp-transfer-and-retention-untested.md) — a narrower finding that bears on this claim
-- [Open questions remain on whether VGS improves clinical practice or can replace clinical hours](vgs-clinical-practice-effectiveness-unknown.md) — related
+- Open questions remain on whether VGS improves clinical practice or can replace clinical hours — related
 - [The authors state that long-term retention of skills is better when learned and repeatedly trained over a longer time frame, making the compact two-day format a limitation](longer-timeframe-better-skill-retention.md) — possibly the same claim (merge candidate)
 - [Simulation training effects on board communication were smaller than typical simulation effects in clinical settings, possibly due to self-assessed outcomes and brief dosage](simulation-effect-smaller-than-clinical-meta-analyses.md) — related
 - [Retention was subtopic-dependent: participants retained minimum competency only in indications/contraindications short- and long-term, and in adverse events long-term](highflow-retention-varied-by-subtopic.md) — related

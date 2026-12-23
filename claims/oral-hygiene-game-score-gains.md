@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ing-Chau Chang 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` In Oral Hygiene Battle, week 4 scores were significantly higher than week 1 scores (t59=−9.27, P<.001); in Little Monster Adventure the slight upward trend did not reach significance (t59=−1.45, P=.16). [→ Ing-Chau Chang 2026](#ing-chau-chang-2026)

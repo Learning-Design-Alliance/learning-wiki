@@ -46,7 +46,7 @@ The article reports second-hand figures, citing Meyer (2012), that "the dropout 
 
 
 ## Related Claims
-- [Coursera leads global MOOC enrolment with 35%, followed by edX with 18%](coursera-leads-mooc-enrolment-35-percent.md) — related
+- Coursera leads global MOOC enrolment with 35%, followed by edX with 18% — related
 - [Healthcare MOOCs reach massive, multinational audiences but suffer very high dropout rates, several exceeding 90%](mooc-healthcare-massive-audience-high-dropout.md) — related
 - [A discussion article on music education asserts that MOOC completion is typically under 10% and that embodied musical learning resists short video lectures and self-graded quizzes](moocs-low-completion-embodied-music-learning.md) — related
 - [KSX participation is associated with substantially higher MOOC completion rates (64.9% vs 6.4%), persisting after propensity score matching](ksx-participation-higher-mooc-completion.md) — reports the opposite

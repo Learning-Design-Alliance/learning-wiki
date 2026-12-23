@@ -45,5 +45,5 @@ In the pre-post experiment, an experimenter presented as an external teacher car
 
 
 ## Related Claims
-- [This study is the first experimental attempt in which error-related teaching strategies have been directly manipulated to identify their causal impact on primary school pupils' perceived error climate](first-experimental-manipulation-of-error-handling-strategies.md) — related
+- This study is the first experimental attempt in which error-related teaching strategies have been directly manipulated to identify their causal impact on primary school pupils' perceived error climate — related
 - [Trained teachers appeared more error friendly and used more error handling strategies in plenary feedback discussions after the training](trained-teachers-more-error-friendly.md) — related

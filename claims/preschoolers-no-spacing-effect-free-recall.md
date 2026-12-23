@@ -68,7 +68,7 @@ In Experiment 2's planned comparisons on 18 nursery-school children, repetition 
 - [First-grade children show the typical spacing effect in free recall with the same picture procedures](first-graders-spacing-effect-free-recall.md) — related
 - [Grade level and repetition spacing interact significantly in children's free recall](grade-by-spacing-interaction-free-recall.md) — related
 - [Preschool children benefit from repetition in free recall, recalling repeated pictures better than once-presented ones](preschoolers-benefit-from-repetition-free-recall.md) — related
-- [A rehearsal-based deficient-processing account cannot explain the developmental emergence of the spacing effect](rehearsal-account-inconsistent-with-developmental-spacing-pattern.md) — related
+- A rehearsal-based deficient-processing account cannot explain the developmental emergence of the spacing effect — related
 - [Spaced Retrieval Improves Retention](spaced-retrieval-improves-retention.md) — a broader claim this one bears on
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — a broader claim this one bears on
 - [Distributed presentations are recalled better than massed presentations in free recall (the spacing effect), and requiring likelihood ratings did not significantly alter this effect](spacing-effect-free-recall-dp-beats-mp.md) — reports the opposite

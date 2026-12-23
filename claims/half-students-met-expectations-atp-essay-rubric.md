@@ -46,7 +46,7 @@ Rubric-based evaluation of exam responses in the first year of the course, with 
 
 
 ## Related Claims
-- [On the capstone essay question, nearly half of the 19 students discussed both the forming and the breaking of bonds in ATP hydrolysis](essay-nearly-half-discussed-bond-forming-and-breaking.md) — possibly the same claim (merge candidate)
+- On the capstone essay question, nearly half of the 19 students discussed both the forming and the breaking of bonds in ATP hydrolysis — possibly the same claim (merge candidate)
 - [Given appropriate supports, a substantial portion of the class reconciled the differing disciplinary perspectives on ATP bond energy, even if they might not have done so spontaneously](reconciliation-with-appropriate-supports-capstone.md) — a broader claim this one bears on
 - [Students in the thread produce interdisciplinary reconciliation of ATP hydrolysis energy, leveraging physics concepts to explain a biochemical scenario.](atp-essay-interdisciplinary-reconciliation-outcomes.md) — related
 - [An interviewed student held the pictures that bond breaking in ATP releases energy and that bond forming releases energy simultaneously, and had not fully reconciled them](wylie-holds-conflicting-bond-energy-pictures-simultaneously.md) — related

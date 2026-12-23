@@ -47,5 +47,5 @@ Analytical theme from the thematic synthesis (Table 3: experience n = 14, limits
 
 ## Related Claims
 - [Medical students develop coping adaptations — cynicism, desensitisation, and professional distancing — that reduce their ability to empathise with patients](acquired-adaptations-reduce-empathy.md) — related
-- [US and Canadian graduate-entry students did not report that life experience and personal maturation impacted their ability to empathise, a noted source of heterogeneity](graduate-entry-life-experience-heterogeneity.md) — related
+- US and Canadian graduate-entry students did not report that life experience and personal maturation impacted their ability to empathise, a noted source of heterogeneity — related
 - [Exposure to increased patient and social complexity is reported by medical students as a barrier to empathy, though it promotes empathy in some students](patient-complexity-barrier-medical-student-empathy.md) — related

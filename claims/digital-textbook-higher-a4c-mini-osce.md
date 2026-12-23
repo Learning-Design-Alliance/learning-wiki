@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Chang Lu 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` The digital-textbook group outperformed the printed-materials group on assessor-blinded A4C image interpretation (mini-OSCE), r = 0.435. [→ Chang Lu 2026](#chang-lu-2026)

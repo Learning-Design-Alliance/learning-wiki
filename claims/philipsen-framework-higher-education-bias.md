@@ -53,7 +53,7 @@ Conclusion-section reflection from applying the framework to school-teacher supp
 - The meta-aggregative review lacks an explicitly critical framework and under-addresses equity — related
 - [The COVID-19 mandated shift to digital teaching created learning and performance contexts so different that the Philipsen et al. TPD-for-OBL framework's applicability may be limited](covid-context-limits-tpd-ob-framework.md) — related
 - Few existing studies distinguished generalized teacher PD from teacher PD for online and blended learning — related
-- [Seven responses to Philipsen et al.'s study offer valuable ideas and guidelines for developing TPD for OBL in times of crisis](seven-responses-apply-tpd-obl-framework-in-crisis.md) — related
+- Seven responses to Philipsen et al.'s study offer valuable ideas and guidelines for developing TPD for OBL in times of crisis — related
 - The response discusses limitations of the Philipsen et al. (2019) review and suggestions for future research — a broader claim this one bears on
 - [Lack of online-teaching training constrains teachers' ability to apply the framework, per cited literature](teacher-online-training-gap-constrains-framework.md) — related
 - [The Philipsen et al. TPD review findings apply to guiding teacher professional development for education recovery and resilient education systems, per this response](framework-guidance-recovery-resilient-education.md) — related

@@ -45,10 +45,10 @@ End-of-semester dichotomous (yes/no) preference questions in the satisfaction su
 
 
 ## Related Claims
-- [In the active learning pharmaceutical care course no student failed and the overall average grade was 7.97 (SD 0.59) on a 0–10 scale](active-learning-course-overall-grades.md) — related
+- In the active learning pharmaceutical care course no student failed and the overall average grade was 7.97 (SD 0.59) on a 0–10 scale — related
 - [Students' self-rated competency on all 25 evaluated competencies rose significantly from pre-test to post-test in a pharmaceutical care course using active learning methods, in one uncontrolled pre-post study](active-learning-pharmaceutical-care-competency-gains.md) — related
 - [Student performance on the virtual patient assessment was statistically superior to the other three evaluation methods in the active learning pharmaceutical care course](virtual-patient-assessment-superior-scores.md) — related
-- [Most students endorse the service learning model and would recommend it for future students](service-learning-student-endorsement-recommendation.md) — related
+- Most students endorse the service learning model and would recommend it for future students — related
 - [A majority of community college students in first-time CREATE courses preferred CREATE to other teaching methods they had experienced](cc-create-student-preference-over-lecture.md) — related
 - [Experimental-group students reported enjoying learning Newton's Laws through game-based projects and wanted the method used in other lessons](pbl-game-student-enjoyment-interviews.md) — related
 - Team-teaching students reported substantially higher rates of note supervision, class participation, work coverage, teacher supervision, and perceived improvement than traditional-method students — related

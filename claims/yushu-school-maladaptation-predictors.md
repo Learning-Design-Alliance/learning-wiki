@@ -49,6 +49,6 @@ Multivariate logistic regression on the 1976-participant survey with ASAS as dep
 - [Bereavement experience predicted probable PTSD among Tibetan adolescent survivors five years after the Yushu earthquake](yushu-bereavement-predicts-ptsd.md) — related
 - [Five years after the 2010 Yushu earthquake, 30.7% of Tibetan adolescent survivors had poor school adaptation](yushu-poor-school-adaptation-30-7-percent.md) — related
 - [PTSD symptoms showed only weak evidence of an association with overall school maladaptation](yushu-ptsd-school-maladaptation-weak-association.md) — related
-- [Female sex is associated with higher academic scores in linear regression but not with poor performance in multivariable analysis](female-sex-mixed-academic-performance-association.md) — related
-- [Fourth-year students had lower odds of poor sleep quality than second-year students](fourth-year-lower-odds-poor-sleep-quality.md) — related
+- Female sex is associated with higher academic scores in linear regression but not with poor performance in multivariable analysis — related
+- Fourth-year students had lower odds of poor sleep quality than second-year students — related
 - [Universities affected by earthquakes and hurricanes used e-learning tools to continue teaching after disasters](disaster-case-studies-elearning-continuity.md) — related

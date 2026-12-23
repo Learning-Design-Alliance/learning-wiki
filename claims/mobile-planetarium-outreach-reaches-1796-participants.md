@@ -46,11 +46,11 @@ Observational participation record of the 2015 outreach program. The article rep
 
 ## Related Claims
 - [In its first six months of operation the UW mobile planetarium gave shows to over 1500 people, and 150 high school students created and presented their own astronomy projects in the dome at their school](uw-mobile-planetarium-six-month-reach.md) — related
-- [Before the mobile project, no Seattle Public High School reserved UW planetarium shows even though the program served on average 1,000 students a year and every SPHS lay within 10 miles of the planetarium](sphs-planetarium-reservation-gap.md) — related
+- Before the mobile project, no Seattle Public High School reserved UW planetarium shows even though the program served on average 1,000 students a year and every SPHS lay within 10 miles of the planetarium — related
 - [The UM-D, HFC and FAAC partnership delivers large-scale annual K-12 and public astronomy outreach, with of order a thousand schoolchildren per year at the planetarium](umd-hfc-faac-outreach-partnership-impact.md) — related
 - [Before-and-after Astronomy Questionnaire responses showed almost all students left with heightened scientific curiosity and desire to learn more](pre-post-questionnaire-curiosity-gains.md) — related
 - [Pairing accurate scientific explanations with astonishing astronomical images is validated as an effective outreach and educational tool](astrophotography-explanations-with-images-effective.md) — related
 - [Festival outreach reaches tens of thousands of people who would not normally seek out science](festival-outreach-reaches-non-science-seeking-audiences.md) — related
 - [The nox-minima website generated over 800 dome images accessed over 1,500 times from 35 countries since July 2024](nox-minima-website-usage.md) — related
-- [Captain Einstein has been viewed by more than 2500 festival visitors with generally very positive response, attracting a wide range of backgrounds](captain-einstein-festival-outreach-2500-visitors.md) — related
+- Captain Einstein has been viewed by more than 2500 festival visitors with generally very positive response, attracting a wide range of backgrounds — related
 - The Gravity-Universe after Einstein exhibition, co-organized with the Italian Space Agency at MAXXI in 2018, attracted more than 150,000 visitors — related

@@ -56,4 +56,4 @@ Analysis of covariance on the primary outcome in a multicenter quasi-experimenta
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — a broader claim this one bears on
 - [Nurse anesthesia students taught with the BOPPPS model outperform traditionally taught peers on post-test knowledge and clinical skills in pre-anesthesia care](boppps-posttest-knowledge-skills-superiority.md) — related
 - [CDIO-guided progressive case-based gamified teaching is associated with higher baseline-adjusted learning-engagement scores than conventional teaching](cdio-gamified-higher-learning-engagement-nursing.md) — related
-- [CDIO-guided progressive case-based gamified teaching is associated with higher post-course self-directed learning scores than conventional teaching](cdio-gamified-higher-self-directed-learning-nursing.md) — related
+- [CDIO-guided progressive case-based gamified teaching is associated with higher self-reported self-directed learning after the course than conventional teaching](cdio-gamified-higher-self-directed-learning-nursing.md) — related

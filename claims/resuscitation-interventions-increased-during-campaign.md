@@ -50,6 +50,6 @@ Descriptive comparison of resuscitation practices across the four study periods 
 - [Median time from birth to first ventilation decreased from 101 to 55 seconds during the intervention, then increased to 67 and 85 seconds in the postintervention years](time-to-first-ventilation-halved-during-campaign.md) — related
 - [Presence of trained providers and other early resuscitation steps at birth rose from pre-training to post-training after HBB training, except stimulation, in one uncontrolled pre-post study](hbb-training-increases-early-resuscitation-process-indicators.md) — related
 - [The proclivity to perform suction first delays ventilation during neonatal resuscitation, and suction is rarely clinically indicated](suction-first-delays-ventilation-air-air-air.md) — related
-- [Mechanically ventilated patients and DRG coefficients decreased sequentially after the intervention](ventilation-and-drg-decreased-post-intervention.md) — related
-- [Second edition scientific revisions: drying and stimulating babies born through meconium-stained fluid without suctioning, and initiating ventilation before cutting the cord](hbb2-scientific-revisions-suctioning-cord-clamping.md) — related
+- Mechanically ventilated patients and DRG coefficients decreased sequentially after the intervention — related
+- Second edition scientific revisions: drying and stimulating babies born through meconium-stained fluid without suctioning, and initiating ventilation before cutting the cord — related
 - [Effective bag-and-mask ventilation skill among birth attendants rose from very low baseline to near-universal passing after initial HBB training, in a single-group pre-post study](hbb-initial-training-raises-bmv-skills.md) — related

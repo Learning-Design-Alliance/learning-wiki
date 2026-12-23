@@ -46,4 +46,4 @@ Anonymous end-of-semester web survey with three open questions; "A majority of s
 
 ## Related Claims
 - [Teaching skills of GP trainees are often regarded as personality traits rather than learnable competences, though some GPs see didactic training as helpful](teaching-skills-seen-as-personality-traits.md) — related
-- [Students perceived the future as more unpredictable after the course, often finding the openness liberating rather than distressing](course-future-perceived-more-unpredictable.md) — related
+- Students perceived the future as more unpredictable after the course, often finding the openness liberating rather than distressing — related

@@ -64,5 +64,5 @@ Comparison of item MS1 between post-lecture students and professionals; 'the int
 
 
 ## Related Claims
-- [After a lecture on game development, students' own ratings of how much their knowledge of the process and the industry had grown were significantly above zero, on one post-lecture survey with no comparison group](lecture-increased-self-reported-gamedev-knowledge.md) — related
+- After a lecture on game development, students' own ratings of how much their knowledge of the process and the industry had grown were significantly above zero, on one post-lecture survey with no comparison group — related
 - [Misconception reduction was uncorrelated with changes in career motivation and with the number of lectures attended](misconception-reduction-uncorrelated-with-motivation-and-attendance.md) — related

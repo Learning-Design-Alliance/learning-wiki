@@ -48,5 +48,5 @@ Complete-case repeated-measures ANOVA (n = 94) on the exploratory EGCUS outcome 
 ## Related Claims
 - [Self-efficacy in clinical performance showed a statistically significant group-by-time interaction favoring the hybrid simulation training group](hybrid-sim-self-efficacy-interaction.md) — related
 - [Group×time interactions were significant for all four outcomes in two-way repeated measures ANOVA](snpcohs-group-time-interaction-significant.md) — related
-- [In Phase Two (n=34), holistic care competence improved significantly across T1, T2, and T3, with medium-to-large T1-to-T3 effect sizes (d = 0.81–1.07)](phase-two-ancova-hcci-cumulative-gains.md) — related
+- [In Phase Two (n=34), self-reported holistic care competence rose across T1, T2, and T3, with medium-to-large T1-to-T3 effect sizes (d = 0.81–1.07) and no comparison group](phase-two-ancova-hcci-cumulative-gains.md) — related
 - [Students' perceived usability of the game declined significantly across lessons while focused attention, aesthetics, and satisfaction remained stable](gbl-perceived-usability-declined-across-lessons.md) — related

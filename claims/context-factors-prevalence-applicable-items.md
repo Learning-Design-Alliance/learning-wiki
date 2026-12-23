@@ -47,6 +47,6 @@ Observational analysis of the 40-consultation sample found "the mean number of C
 
 ## Related Claims
 - [Real-life GP consultations contain 19 identifiable context factors that may explain why GPs score low on generic communication assessment yet perform adequately](19-context-factors-explain-gp-communication-deviation.md) — related
-- [All previously identified context factors of GP consultations were observed again in the new sample, spanning doctor-, patient- and consultation-related categories](context-factors-confirmed-in-new-sample.md) — related
+- All previously identified context factors of GP consultations were observed again in the new sample, spanning doctor-, patient- and consultation-related categories — related
 - [Ten of thirteen MAAS-Global item scores rose significantly from standard to context-specific rating in one uncontrolled pre-post study; item 7 (Closure) fell significantly and items 2 and 6 showed no significant change](item-level-score-changes-context-specific-rating.md) — related
 - [The mean overall GP communication score rose from standard to context-specific MAAS-Global rating in one uncontrolled pre-post study; the increase was statistically significant and had a large effect size](context-specific-rating-raises-maas-global-overall-score.md) — related

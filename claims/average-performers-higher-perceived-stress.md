@@ -49,9 +49,9 @@ Independent t-test of PSS scores between 54 Excellent and 48 Average performers.
 
 ## Related Claims
 - [Evening chronotypes report higher perceived stress than Morning chronotypes among first-year medical students](evening-chronotype-higher-perceived-stress.md) — related
-- [Average performers take much longer to fall asleep than Excellent performers](average-performers-longer-sleep-latency.md) — related
+- Average performers take much longer to fall asleep than Excellent performers — related
 - [Excellent performers keep earlier weekday and weekend sleep schedules than Average performers](excellent-performers-earlier-sleep-schedules.md) — related
 - [Greater perceived stress is associated with greater emotion dysregulation in teachers](stress-correlates-emotion-dysregulation-teachers.md) — related
-- [No statistically significant gender differences in academic performance, perceived stress, or chronotype in this sample](no-gender-differences-chronotype-stress-performance.md) — related
+- No statistically significant gender differences in academic performance, perceived stress, or chronotype in this sample — related
 - [Perceived stress was negatively associated with final course grade (P < 0.05) but unrelated to either assignment grade measure](perceived-stress-negative-final-grade.md) — related
 - [Higher perceived stress and higher hair cortisol were each associated with lower Year-1 performance](stress-measures-associated-lower-performance.md) — related

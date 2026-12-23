@@ -47,7 +47,7 @@ Second retrospective chart review using the same inclusion criteria and data col
 
 ## Related Claims
 - [No provider gender difference in asking about preeclampsia history](no-provider-gender-difference-preeclampsia-inquiry.md) — related
-- [Internists document preeclampsia history far less often than traditional CVD risk factors at well-woman visits](preeclampsia-history-asked-less-than-traditional-risk-factors.md) — related
+- Internists document preeclampsia history far less often than traditional CVD risk factors at well-woman visits — related
 - [Only 69% of providers who received the educational slides by email opened them](email-slide-engagement-69-percent-opened.md) — related
 - [A context-relevant safe anesthesia checklist developed with East African professionals increased completion of critical actions in simulated preeclampsia and PPH care](east-africa-checklist-critical-actions-increase.md) — related
 - [Exploratory post hoc subgroup analysis suggests the postpartum haemorrhage e-learning module outperformed the preeclampsia module](pph-elearning-outperformed-pe-explorative.md) — related

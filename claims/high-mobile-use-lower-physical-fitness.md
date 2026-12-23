@@ -46,5 +46,5 @@ Two-way ANOVA of Eurofit battery marks (0–10, rated by age and gender) in 501 
 
 ## Related Claims
 - [Gender-by-mobile-use interaction on physical fitness: gender differences vanish in the high-use group](gender-fitness-differences-vanish-high-mobile-use.md) — related
-- [Intergroup fitness differences appear in boys but not girls](fitness-mobile-use-differences-boys-only.md) — related
+- Intergroup fitness differences appear in boys but not girls — related
 - [High mobile-phone-use students show lower academic performance than low- and medium-use students](high-mobile-use-lower-academic-performance.md) — related

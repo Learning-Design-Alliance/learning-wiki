@@ -46,6 +46,6 @@ The review reports this comparison from the OMP test-performance studies, attrib
 
 ## Related Claims
 - [Regular one-minute paper completion is associated with statistically significantly superior performance on assessments containing subjective elements](omp-completion-improves-subjective-test-performance.md) — related
-- [Students generally perceive the one-minute paper favourably in both small-group and lecture settings](students-perceive-omp-favourably.md) — related
+- Students generally perceive the one-minute paper favourably in both small-group and lecture settings — related
 - [One-minute paper completion increased multiple-choice test performance by a statistically significant 6.6 percent relative to the mean score](omp-increases-multiple-choice-performance.md) — related
 - [The one-minute paper is rarely used in UK and US higher education, chiefly due to lack of awareness and perceived analysis time cost](omp-rarely-used-barriers-awareness-time.md) — related

@@ -48,8 +48,8 @@ Descriptive statement from the report's own abstract page identifying the scope 
 ## Related Claims
 - [After one year of SMART® intervention, only the fluency outcome was statistically significant, while alphabetics and comprehension effects were not](smart-one-year-interim-mixed-significance.md) — related
 - [SMART® tutoring produced statistically significant positive effects on oral reading fluency on both first- and second-grade passages](smart-significant-oral-reading-fluency-effects.md) — related
-- [The PROMISE evaluation measured impacts on service receipt, education, employment, expectations, health insurance, income, self-determination, and public assistance at 18 months after enrollment](promise-impact-measured-18-months-multi-domain.md) — related
-- [The PROMISE interim evaluation measured impacts on primary outcomes at 18 months after enrollment](promise-impacts-measured-18-months.md) — related
+- The PROMISE evaluation measured impacts on service receipt, education, employment, expectations, health insurance, income, self-determination, and public assistance at 18 months after enrollment — related
+- The PROMISE interim evaluation measured impacts on primary outcomes at 18 months after enrollment — related
 - [The PROMISE interim report estimated impacts across seven outcome domains for youth and families](promise-interim-impact-outcome-domains.md) — related
 - Primary-outcome impacts in the PROMISE evaluation were measured at an 18-month follow-up point — related
 - [During its first three years of operation, the Kauffman School had substantial positive and statistically significant impacts on student achievement in mathematics, reading, and science](kauffman-school-positive-achievement-impacts-three-subjects.md) — related

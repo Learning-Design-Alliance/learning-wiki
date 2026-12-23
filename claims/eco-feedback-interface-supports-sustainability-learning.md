@@ -49,10 +49,9 @@ Reflexive thematic analysis (Braun and Clarke's approach) of open-ended survey r
 
 - [Concrete, outcome-oriented eco-feedback visualizations with real-world analogies are rated more favorably than abstract metrics](concrete-eco-feedback-visualizations-preferred-over-abstract.md) — related
 - [Recognizing carbon-saving impacts increases the likelihood of selecting eco modes in LLM interactions](carbon-saving-recognition-increases-eco-mode-selection.md) — related
-- [Most participants expressed reluctance to adopt an eco-feedback LLM for regular use, with nearly two-thirds reporting some degree of unwillingness](low-stated-long-term-adoption-of-eco-feedback-llm.md) — related
+- Most participants expressed reluctance to adopt an eco-feedback LLM for regular use, with nearly two-thirds reporting some degree of unwillingness — related
 - [Self-hosted open-weight LLMs offer privacy, reproducibility, and environmental advantages over commercial LLM interfaces in educational ITSs](self-hosted-llm-advantages-education.md) — related
 - [Control-group students identified the three sustainability pillars but confined self-reported application largely to environmental considerations](control-environmental-reductionist-knowledge.md) — related
-- [The review reports that training a single deep learning model may have a carbon footprint comparable to several automobiles over their lifespan](deep-learning-training-carbon-footprint-comparable-automobiles.md)
 - [Eco-mode selection in an LLM interface declines sharply as response latency increases, dropping from about 45% of interactions in eco mode 1 to below 5% in eco mode 5](eco-mode-selection-declines-with-latency.md) — related
 - [Stronger eco-mindedness raises initial eco-mode preference, but this advantage diminishes as response latency increases](eco-mindedness-raises-baseline-eco-preference-limited-by-latency.md) — related
 - Environmentally friendly behaviors increased far more in the visual-materials group (about 65%) than in the control group (about 4%) — related

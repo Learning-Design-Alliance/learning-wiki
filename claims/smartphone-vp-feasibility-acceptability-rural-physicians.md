@@ -64,5 +64,5 @@ Acceptability results from the same feasibility study, reported in the Introduct
 
 
 ## Related Claims
-- [By August 15, 2026, all 18 township health centers were randomized and 216 physicians had completed baseline assessment, split 121 intervention and 95 control](lintao-cluster-rct-enrollment-216-physicians.md) — related
+- By August 15, 2026, all 18 township health centers were randomized and 216 physicians had completed baseline assessment, split 121 intervention and 95 control — related
 - [The trial hypothesizes that primary health care physicians trained with the smartphone-based virtual patient will show better diagnosis and treatment competence at T1 than a waitlist control group](smartphone-vp-expected-higher-competence.md) — related

@@ -46,7 +46,7 @@ The article reports, citing Sowell (1989), a meta-analysis of 60 research studie
 
 ## Related Claims
 - [Tenth-grade students in a PBL environment enriched with virtual manipulatives significantly outperformed students in a traditional PBL environment on an achievement test in Polynomials and Quadratic Equations](vm-enriched-pbl-outperformed-traditional-pbl-achievement.md) — a narrower finding that bears on this claim
-- [Both groups showed statistically significant improvements in attitudes toward mathematics from pre-test to post-test](both-groups-attitude-gains-significant.md) — related
+- Both groups showed statistically significant improvements in attitudes toward mathematics from pre-test to post-test — related
 - [Attitudes toward mathematics did not differ significantly between the VM-enriched ePBL group and the traditional PBL group after the intervention](vm-enriched-pbl-no-attitude-difference.md) — related
 - [Both the VM-enriched ePBL group and the traditional PBL group showed statistically significant achievement gains from pre-test to post-test](both-pbl-groups-significant-achievement-gains.md) — related
 - [Manipulatives Improve Math Learning](manipulatives-improve-math-learning.md) — related

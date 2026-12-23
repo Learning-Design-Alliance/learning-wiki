@@ -48,7 +48,7 @@ Wilcoxon two-sample comparisons (Table 6) between collaborating (n = 183) and no
 - [Collaboration](../learner-variables/collaboration.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Interprofessional collaboration in MSS care is limited, particularly in malnutrition care, where 65% of PTs report little-to-no cooperation](limited-interprofessional-collaboration-mss.md) — related
+- Interprofessional collaboration in MSS care is limited, particularly in malnutrition care, where 65% of PTs report little-to-no cooperation — related
 - [MSS knowledge, skills, and attitudes correlate positively with each other and with malnutrition interprofessional collaboration](mss-competency-correlations.md) — related
 - [PTs with prior MSS familiarity had significantly higher knowledge, skills, attitudes and beliefs, and interprofessional collaboration than those without](mss-familiarity-higher-competency.md) — related
 - [Israeli PTs show moderate MSS knowledge (69.6 ± 13.3/100) but low screening and treatment skills (30.7 ± 19.9/100)](pt-moderate-knowledge-low-mss-skills.md) — related

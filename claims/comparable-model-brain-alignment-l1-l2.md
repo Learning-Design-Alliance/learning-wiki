@@ -47,8 +47,8 @@ Participant-specific ridge-regression encoding models built from the eighth laye
 
 ## Related Claims
 - [Reading accuracy correlates positively with model-brain alignment in language ROIs, and alignment in left PTG and AG predicts out-of-sample reading accuracy](alignment-predicts-reading-accuracy-language-rois.md) — related
-- [Contextual embeddings uniquely contribute to model-brain alignment in frontoparietal and frontotemporal regions for both L1 and L2 readers](unique-contextual-embedding-contribution-both-groups.md) — a narrower finding that bears on this claim
-- [Univariate brain activation differs between L1 and L2 readers even though model-brain alignment is comparable](univariate-activation-differs-despite-comparable-alignment.md) — related
+- Contextual embeddings uniquely contribute to model-brain alignment in frontoparietal and frontotemporal regions for both L1 and L2 readers — a narrower finding that bears on this claim
+- Univariate brain activation differs between L1 and L2 readers even though model-brain alignment is comparable — related
 - [Linguistic abilities shape model-brain alignment in both groups, whereas attentional abilities predict alignment only for L2 readers](expertise-attention-divergent-effects-alignment.md) — related
 - [Language dominance interacts with vocabulary size and alerting ability in predicting model-brain alignment in L2 readers](language-dominance-interacts-expertise-l2-alignment.md) — related
 - [L1 and L2 readers achieve comparable reading comprehension accuracy, though L2 readers read more slowly with more fixations](l2-comparable-accuracy-longer-reading-time.md) — related

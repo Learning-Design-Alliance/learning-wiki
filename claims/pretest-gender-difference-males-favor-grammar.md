@@ -53,11 +53,11 @@ T-test comparing pre-test scores by gender across the whole sample (males n = 12
 - Sex does not significantly influence gain in learning Voice in English Grammar in the CIM and CAI groups — related
 - In a quasi-experiment on giving students prior topics and instructional objectives, Literature-in-English achievement did not differ significantly by gender in an ANCOVA across treatment and control students — related
 - Gender was a statistically significant source of variance in passive-voice post-test achievement — related
-- [No statistical gender difference appeared in pre-test or comparison scores in either control group](no-gender-difference-vocabulary-test-controls.md) — reports the opposite
+- No statistical gender difference appeared in pre-test or comparison scores in either control group — reports the opposite
 - Male and female groups differed significantly on the pretest before the intervention, with females scoring higher — reports the opposite
 - Post-achievement differed significantly by gender in favor of males — related
 - Access and public school students showed no significant difference in English scores before treatment — related
 - [Male students scored significantly higher than female students in spatial and intrapersonal intelligence](gender-differences-spatial-intrapersonal.md) — related
-- [Male and female students were statistically equivalent on English performance and psychological variables at pre-test](pretest-gender-equivalence-baseline.md) — reports the opposite
+- Male and female students were statistically equivalent on English performance and psychological variables at pre-test — reports the opposite
 - [No overall gender differences in belonging or sportspersonship development, with a small sportspersonship increase favoring male students](gender-no-overall-difference-tcg-outcomes.md) — related
 - [TmL scores of engineering candidates did not differ significantly by gender before or after the intervention](no-gender-difference-tml-engineering-candidates.md) — related

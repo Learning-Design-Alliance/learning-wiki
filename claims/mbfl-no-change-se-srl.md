@@ -45,7 +45,7 @@ Paired-samples t-test comparing pre-test and post-test questionnaire scores of t
 
 
 ## Related Claims
-- [Flipped and traditional groups showed no significant pre-test differences in self-regulated learning or social connectedness before the intervention](flipped-vs-traditional-pretest-equivalence-2019.md) — related
+- Flipped and traditional groups showed no significant pre-test differences in self-regulated learning or social connectedness before the intervention — related
 - [Self-efficacy and knowledge rose from pre-test to post-test within the full sample, with the knowledge change significant and self-efficacy change also significant overall](full-sample-pre-post-increases-haematology.md) — related
 - [In a 10-week haematology course, the flipped learning group showed a significantly greater increase in self-efficacy than the traditional lecture group](flipped-learning-self-efficacy-increase-haematology.md) — related
 - [Personalized SRL email interventions increased post-course self-regulation scores relative to control in a MOOC, while the general intervention did not](personalized-srl-interventions-raised-srl-scores-mooc.md) — related

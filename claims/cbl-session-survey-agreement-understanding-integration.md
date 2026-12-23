@@ -45,6 +45,6 @@ Postsession survey (5-point Likert items plus free responses) completed by 30 of
 
 
 ## Related Claims
-- [Students largely agree that the moderator's approach and style affects the CBL session outcome (76.6% agreement)](cbl-moderator-style-perceived-influence.md) — related
-- [Students in both cohorts responded positively to the XR-CBL modules, with CO 2025 reporting higher satisfaction and perceived learning gains than CO 2024 despite identical module delivery](xr-cbl-positive-perceptions-cohort-difference.md) — related
+- Students largely agree that the moderator's approach and style affects the CBL session outcome (76.6% agreement) — related
+- Students in both cohorts responded positively to the XR-CBL modules, with CO 2025 reporting higher satisfaction and perceived learning gains than CO 2024 despite identical module delivery — related
 - [Thematic analysis of open-ended feedback found students valued interactive 3D models, concise case presentation, and clinical context, while requesting labeled structures, step-by-step platform guidance, videos, technical fixes, and embedded quizzes](xr-cbl-feedback-thematic-analysis.md) — related

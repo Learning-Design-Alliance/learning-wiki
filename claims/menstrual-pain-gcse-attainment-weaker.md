@@ -64,7 +64,7 @@ Logistic regression for the binary attainment outcome in the same cohort. The di
 
 
 ## Related Claims
-- [Complete-case sensitivity analyses attenuated some associations, with no evidence for pain and achieving five A*-C grades](complete-case-attenuation-menstrual-attainment.md) — related
+- Complete-case sensitivity analyses attenuated some associations, with no evidence for pain and achieving five A*-C grades — related
 - [Heavy or prolonged menstrual bleeding is associated with lower GCSE scores and lower odds of achieving five standard passes](heavy-menstrual-bleeding-gcse-attainment.md) — related
 - [Heavy or prolonged menstrual bleeding in adolescence is associated with more school absence, including persistent absence of 10% or more](heavy-menstrual-bleeding-school-absence-alspac.md) — related
 - [Severe menstrual pain in adolescence is associated with more school absence, including persistent absence](menstrual-pain-school-absence-alspac.md) — related

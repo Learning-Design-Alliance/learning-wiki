@@ -47,9 +47,9 @@ Sensitivity analyses in TEDS repeated mediation models including general cogniti
 ## Related Claims
 - [Emotional and behavioural functioning shows small, developmentally stable mediation effects on polygenic score associations with academic achievement](emotional-behavioural-functioning-small-stable-mediation.md) — related
 - [Within-family analyses show non-cognitive skills mediate polygenic score associations with academic achievement beyond shared familial factors, accounting for up to 83% of total mediation](within-family-mediation-noncognitive-skills-83-percent.md) — related
-- [Direct and indirect Reading-PGS effects remain largely after controlling for educational-attainment and cognitive-ability polygenic scores](reading-pgs-effects-specific-to-reading-not-education-iq.md) — related
+- Direct and indirect Reading-PGS effects remain largely after controlling for educational-attainment and cognitive-ability polygenic scores — related
 - [Education-specific non-cognitive skills mediate polygenic score associations with academic achievement, with effects increasing across compulsory education](noncognitive-skills-mediate-pgs-achievement-developmentally-increasing.md) — related
 - [No direct association between polygenic scores for externalizing or neurodevelopmental problems and academic achievement after adjustment for educational-attainment PGS and cognitive abilities](no-direct-pgs-effect-academic-achievement.md) — related
 - [Beyond SES, other family environments such as harsh parenting and chaos and the supportive home environment remain significant mediators of PGS effects, albeit attenuated, in two-mediator models](non-ses-environments-remain-significant-mediators.md) — related
-- [Family environments mediate noncognitive polygenic score effects on achievement more strongly than cognitive polygenic score effects](noncognitive-pgs-stronger-environmental-mediation.md) — related
+- Family environments mediate noncognitive polygenic score effects on achievement more strongly than cognitive polygenic score effects — related
 - [Non-cognitive skills predict academic achievement beyond cognitive ability at every stage of compulsory education, with self-reported prediction increasing from β = 0.10 at age 9 to β = 0.58 at age 16](ncs-predict-achievement-beyond-cognition.md) — related

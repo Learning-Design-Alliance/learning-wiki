@@ -46,4 +46,4 @@ Descriptive analysis of an online Resistance to Change Scale survey of teachers 
 
 
 ## Related Claims
-- [Treatment-group pre-service teachers held positive attitudes toward peer instruction, with questionnaire item means ranging from 3.4000 to 4.5500](positive-attitudes-toward-peer-instruction-treatment-group.md) — related
+- Treatment-group pre-service teachers held positive attitudes toward peer instruction, with questionnaire item means ranging from 3.4000 to 4.5500 — related

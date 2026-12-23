@@ -45,6 +45,6 @@ Narrative review section attributing this finding to the cited Ghana study of 16
 
 
 ## Related Claims
-- [ChatGPT is the most frequently used AI tool among Ghanaian pre-service science teachers, with 69% reporting frequent use](chatgpt-most-used-ai-tool-ghanaian-pre-service-science-teachers.md) — related
+- ChatGPT is the most frequently used AI tool among Ghanaian pre-service science teachers, with 69% reporting frequent use — related
 - [Educators use AI tools mainly for personalized learning and language support and frequently use generative AI for lesson planning](educators-ai-use-personalization-lesson-planning.md) — related
 - [Ghanaian pre-service science teachers use AI mainly for research and content delivery rather than assessment or student engagement](ai-used-for-research-not-assessment-pre-service-teachers.md) — a narrower finding that bears on this claim

@@ -53,7 +53,6 @@ Perception-based findings from interviews and site visits conducted for the dist
 - [Inquiry environments are hard to scale because they are ambitious learning activity systems requiring changes in roles, participation, and system coherence](inquiry-environments-ambitious-systems-hard-to-scale.md) — related
 - [Colorado uses a local-first, state-supported model in which districts and local providers initiate cross-sector work and state policy scales successful innovations](colorado-local-first-state-supported-model.md) — related
 - [CSCL initiatives have produced sustainable educational change at classroom, school, and school-system levels](cscl-sustainable-change-three-levels.md) — reports the opposite
-- [Most respondents found grant training useful, applied the information in their school, and shared it with others](grant-training-useful-applied-shared.md)
 - [Early implementation of the Kauffman Campuses grants was documented through a cross-site analysis of 2005 site visits and a spring 2006 faculty survey](kauffman-campuses-early-implementation-cross-site-analysis.md) — related
 - Bureaus for educational research within school systems provide a continuous survey whose influence is more salutary and lasting than a transient external survey — related
 - [Collaboration and knowledge sharing within and beyond the school foster sustainability of educational innovations](collaboration-knowledge-sharing-sustain-innovations.md) — related

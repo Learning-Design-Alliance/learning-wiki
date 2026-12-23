@@ -45,7 +45,7 @@ Paired-sample t-tests on each group's pretest and posttest scores found p < 0.05
 
 
 ## Related Claims
-- [GIL and PBL groups did not differ significantly in pretest explanatory writing scores](gil-pbl-pretest-equivalence-explanatory-writing.md) — related
+- GIL and PBL groups did not differ significantly in pretest explanatory writing scores — related
 - [The GIL and PBL models produced a statistically significant difference in fifth-graders' explanatory writing skill improvement (one-way ANOVA)](gil-pbl-significant-difference-explanatory-writing-improvement.md) — related
 - [GIL students' posttest explanatory writing mean (71.14) exceeded the PBL group's (64.31)](gil-posttest-mean-exceeds-pbl-explanatory-writing.md) — related
 - [Both the VM-enriched ePBL group and the traditional PBL group showed statistically significant achievement gains from pre-test to post-test](both-pbl-groups-significant-achievement-gains.md) — related

@@ -69,7 +69,7 @@ Analysis of Stanford 9 percentile ranks against fixed 1995 norms for nearly all 
 - [All six CPS age cohorts saw a slight 2001 decline in math scores of less than one month, which a Rasch-score re-analysis suggests reflects an actual drop in learning rather than test-form effects](2001-math-decline-confirmed-by-rasch-analysis.md) — related
 - [ITBS test form progression systematically influences eighth-grade math gain scores, with Form L-to-M years showing the largest gains and Form K-to-L years the smallest](itbs-test-form-effects-on-eighth-grade-math-gains.md) — related
 - [CPS elementary school productivity improvements stalled after 1997, with no evidence of significant productivity growth since then](cps-productivity-improvements-stalled-after-1997.md) — related
-- [In fifth-grade mathematics, ITBS scores declined while ISAT scores rose, a statistically significant difference in opposing trends](fifth-grade-math-opposing-trends-significant.md) — related
+- In fifth-grade mathematics, ITBS scores declined while ISAT scores rose, a statistically significant difference in opposing trends — related
 - [Computation skills declined after state standards and textbooks de-emphasized memorization and practice in computational problem solving](k12-standards-deemphasizing-computation-preceded-skill-decline.md) — a broader claim this one bears on
 - [US states whose standards re-emphasized arithmetic automaticity scored highest among TIMSS-reporting states on the 2011 8th-grade number subtest](timss-automaticity-standards-states-number-subtest.md) — related
-- [U.S. eighth graders averaged below the 23-country average on the 1999 TIMSS-R mathematics and science assessment](1999-timss-r-us-below-23-country-average.md) — related
+- U.S. eighth graders averaged below the 23-country average on the 1999 TIMSS-R mathematics and science assessment — related

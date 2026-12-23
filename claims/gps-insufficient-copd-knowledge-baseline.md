@@ -46,11 +46,11 @@ Baseline questionnaire of the PRIMAIR study: 250 of 280 GPs (89%) at 34 PHCCs an
 
 
 ## Related Claims
-- [GP COPD scores differ by PHCC, tending to be low in socially deprived areas and at privately owned PHCCs](copd-scores-low-deprived-private-phccs.md) — related
-- [Presence of a nurse-led asthma/COPD clinic at the PHCC does not correlate with better GP COPD scores, and is associated with worse exacerbation follow-up scores](nurse-led-clinic-no-better-gp-copd-scores.md) — related
+- GP COPD scores differ by PHCC, tending to be low in socially deprived areas and at privately owned PHCCs — related
+- Presence of a nurse-led asthma/COPD clinic at the PHCC does not correlate with better GP COPD scores, and is associated with worse exacerbation follow-up scores — related
 - [Spirometry interpretation is the weakest COPD skill area among Swedish GPs, with only 23% answering correctly](spirometry-interpretation-weakest-gp-skill.md) — a narrower finding that bears on this claim
 - [GPs' use of interprofessional interventions and pulmonary rehabilitation referrals is low, with only 28% receiving full points](low-gp-use-interprofessional-interventions-copd.md) — a narrower finding that bears on this claim
-- [After adjustment for age and years in the profession, female GPs scored significantly higher than male GPs on three of the 13 questions](female-gps-higher-copd-scores-three-questions.md) — related
+- After adjustment for age and years in the profession, female GPs scored significantly higher than male GPs on three of the 13 questions — related
 - [GPs frequently choose incorrect corticosteroid treatment for COPD, omitting oral steroids in exacerbations and over-selecting ICS in maintenance therapy](gp-incorrect-corticosteroid-choices-copd.md) — a narrower finding that bears on this claim
 - [An educational program combining training events and clinical audit increased the proportion of COPD patients with a registered lifetime spirometry test in Sicilian general practice](copd-education-program-increased-spirometry-registration.md) — related
 - [On some COPD management vignette items CME participants and nonparticipants did not differ significantly, including guideline-recommended pharmacotherapy selection and GOLD severity staging](cme-copd-null-pharmacotherapy-staging-items.md) — related

@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Auyezova A 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Within the experimental group, pre-post comparison showed positive changes across all key parameters after the 12-week constructive-play intervention, with strongest growth in cognitive interest and learning-behavioral engagement and moderate executive regulation dynamics. [→ Auyezova A 2026](#auyezova-a-2026)

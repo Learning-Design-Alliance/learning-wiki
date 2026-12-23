@@ -67,7 +67,7 @@ Open-ended survey responses on sepsis management, coded by TDF domain. Barriers 
 ## Related Claims
 - [Only about half of ICU nurses find it easy to identify priority sepsis interventions by order urgency](difficulty-prioritizing-sepsis-orders.md) — related
 - [ICU nurses report targeted knowledge gaps in sepsis risk factors, screening tools, and infection-prevention strategies](icu-nurse-sepsis-knowledge-gaps.md) — related
-- [Most ICU nurses believe early sepsis detection saves lives and that their care can improve sepsis outcomes](icu-nurses-believe-early-sepsis-detection-saves-lives.md) — related
+- Most ICU nurses believe early sepsis detection saves lives and that their care can improve sepsis outcomes — related
 - [Recurring barriers and facilitators to sepsis recognition and management cluster in the TDF domains Knowledge, Skills, Environmental Context and Resources, and Social Influences](tdf-sepsis-barriers-facilitators.md) — a broader claim this one bears on
 - [Specific knowledge gaps persist: only about half of nurses correctly identified sepsis blood-sampling procedure and the most common nosocomial infection](nurse-knowledge-gaps-sepsis-sampling-and-uti.md) — related
 - [Registered nurses show moderate sepsis knowledge with major gaps in early clinical sign recognition and septic shock management](nurse-sepsis-knowledge-gaps-eastern-china.md) — related

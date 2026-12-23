@@ -48,5 +48,5 @@ In the same questionnaire study, trainees named environmental problems and the p
 ## Related Claims
 - [84% of trainee teachers recognize the utility of physics for environmentally responsible decision-making on climate change](84-percent-physics-climate-decisions.md) — related
 - [Secondary-school completers show persistent difficulties with basic physics concepts in mechanics, thermal phenomena and geometric optics on ENEM 2009–2014 items](enem-persistent-physics-concept-difficulties.md) — related
-- [ENEM 2009-2011 Physics content distribution privileges electromagnetism, waves and thermal physics over mechanics](enem-physics-content-distribution-skewed.md) — related
+- ENEM 2009-2011 Physics content distribution privileges electromagnetism, waves and thermal physics over mechanics — related
 - [53% of trainee teachers recognize and exemplify, with argument, the contribution of physics methods to environmental studies](53-percent-physics-methods-environmental-studies.md) — related

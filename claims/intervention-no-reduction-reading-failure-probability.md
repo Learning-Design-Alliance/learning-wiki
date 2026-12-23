@@ -47,4 +47,4 @@ Analysis of posterior predicted probability of reading failure at the end of fou
 ## Related Claims
 - [A Bayesian inference model positively predicted participants' judgmental posterior probabilities in Experiment 1, outperforming a frequency-tracking baseline under a rigorous test](bayesian-model-predicts-norm-judgments.md) — related
 - [In Experiment 1, posterior probabilities of norm existence increased with the number of norm-consistent behaviors while priors did not differ across conditions](posterior-probabilities-increase-with-norm-consistent-behaviors.md) — related
-- [In Experiment 3, norm and desire posterior probabilities followed distinct patterns, and the Independent Effect model best predicted judgments, indicating norm inference is independent of desire inference](norm-inference-independent-of-desire-inference.md) — related
+- In Experiment 3, norm and desire posterior probabilities followed distinct patterns, and the Independent Effect model best predicted judgments, indicating norm inference is independent of desire inference — related

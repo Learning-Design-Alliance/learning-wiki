@@ -45,7 +45,7 @@ Quasi-experimental single-group study of 116 nursing students; difficulty and di
 
 
 ## Related Claims
-- [Correct-answer proportions for the four Kahoot! questions were higher in the final exam than in the quiz, though not significantly](kahoot-vs-final-exam-correct-answers.md) — related
+- Correct-answer proportions for the four Kahoot! questions were higher in the final exam than in the quiz, though not significantly — related
 - [Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% over a multi-week course](classroom-pretesting-exam-gains.md) — a broader claim this one bears on
 - [A course section that reviewed with Kahoot no-stakes quizzes differed significantly in high-stakes multiple-choice exam scores from a section that reviewed with a study guide and lecture, a difference the authors report as improvement without printing group means](kahoot-testing-effect-higher-exam-scores.md) — related
 - [Adding Kahoot and TikTok to traditional teaching raised final exam scores by 12.9% in a radiation oncology course for third-year medical students](kahoot-tiktok-raised-radiotherapy-exam-scores.md) — related

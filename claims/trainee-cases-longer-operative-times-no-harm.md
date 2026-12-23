@@ -54,13 +54,13 @@ Propensity-matched comparison of operative times in the national AVR cohort; the
 - [In an emergency-surgery subgroup, autonomous resident-led cases achieved outcomes comparable to matched consultant-led emergency cases](resident-led-emergency-surgery-comparable-outcomes.md) — related
 - [In-hospital mortality, complications and postoperative hospitalization were similar between resident-led and consultant-led matched cases](resident-led-in-hospital-outcomes-similar.md) — related
 - [Trainee-performed laparoscopic pyloromyotomy takes modestly longer than specialist-performed cases (median +5 minutes)](trainee-lp-longer-operative-time.md) — a narrower finding that bears on this claim
-- [Posterior tibial slope medians differed significantly between trainees and consultants, yet both groups' values fell within the optimum range](posterior-slope-medians-differ-within-optimum-range.md) — related
+- Posterior tibial slope medians differed significantly between trainees and consultants, yet both groups' values fell within the optimum range — related
 - [The local surgical team had significantly longer total operation, aortic cross-clamping, and cardiopulmonary bypass times than international missions](local-team-longer-operative-times-than-missions.md) — related
 - [Median operative duration of TT cases was 65 minutes, comparable to published attending-supervised and consultant times](tt-operative-duration-65-minutes.md) — related
 - [The feedback group takes significantly longer total operative time than the control group](feedback-group-longer-operative-time.md) — related
 - [The review reports that trainee participation in thyroid and parathyroid surgery was not associated with increased complication rates, though operative time was longer](trainee-participation-no-complication-increase.md) — related
 - [Trainee involvement increased mean operating time by approximately 10 minutes, with the difference confined to easier grade I-II cases](trainee-operating-time-10-minute-increase.md) — related
-- [Postoperative hemorrhage rates are similar for trainees and consultants after sutureless thyroid surgery](trainee-consultant-postoperative-hemorrhage-similar.md) — related
+- Postoperative hemorrhage rates are similar for trainees and consultants after sutureless thyroid surgery — related
 - [Residents required equal or longer operative times than attending surgeons, significantly so for BCS with SLNB in the MSL and WGL techniques](resident-longer-operative-times-bcs.md) — related
 - [Meta-analysis found significantly lower major postoperative morbidity after resident-performed loop ileostomy reversal (OR = 0.66)](meta-analysis-resident-ileostomy-lower-major-morbidity.md) — related
 - [After propensity matching, trainee primary operator CABG cases had longer bypass and cross-clamp times but were not associated with higher in-hospital mortality, dialysis, or return to theatre](trainee-cabg-matched-outcomes-longer-times-no-worse-mortality.md) — related

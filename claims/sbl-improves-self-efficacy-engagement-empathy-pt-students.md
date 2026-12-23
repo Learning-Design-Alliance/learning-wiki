@@ -46,7 +46,7 @@ Quasi-experimental pre-post comparison of 409 physiotherapy students using Mann�
 
 ## Related Claims
 - [Aging simulation suit improves the Perspective Taking and Compassionate Care subscales of clinical empathy but not Standing in the Patient's Shoes](aging-suit-perspective-taking-compassionate-care.md) — a narrower finding that bears on this claim
-- [A total of 1,441 students completed the four-year SBEP and 80% of physiotherapy faculty were trained in simulation methodology](sbep-reached-1441-students-80-faculty-trained.md) — related
+- A total of 1,441 students completed the four-year SBEP and 80% of physiotherapy faculty were trained in simulation methodology — related
 - [Second-year physiotherapy students showed statistically significant decreases in engagement (dedication, absorption, total) and empathy (perspective taking) after simulation-based learning, unlike third- and fourth-year students](sbl-decreases-engagement-empathy-second-year-students.md) — reports the opposite
 - [Third- and fourth-year physiotherapy students showed consistent significant improvements across most self-efficacy, engagement, and empathy dimensions after simulation-based learning, with effect sizes approaching medium magnitude in fourth-year students](sbl-improves-outcomes-advanced-year-students.md) — a narrower finding that bears on this claim
 - [Both groups' JSPE-HPS scores increased over time, suggesting a general effect of theoretical empathy education](jspe-time-effect-both-groups.md) — related

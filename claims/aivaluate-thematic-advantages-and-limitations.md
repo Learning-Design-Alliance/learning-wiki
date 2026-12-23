@@ -53,10 +53,10 @@ Reflexive thematic analysis (Braun & Clarke) of open-response reflections collec
 - [Students and staff co-designed evaluation criteria, and resultant challenges were explored through dialogue, interview, and thematic analysis](co-designed-evaluation-criteria-challenges-thematic-analysis.md) — related
 - [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — related
 - [Post-interaction reflections reveal four preference themes: AI as formative learning aid, preference for human authority, conditional acceptance, and skepticism about educational impact](four-themes-post-evaluation-ai-reflections.md) — related
-- [Culturally and religiously grounded educational contexts function as sensitivity amplifiers revealing conditional dynamics of AI integration](value-based-contexts-sensitivity-amplifiers.md) — related
+- Culturally and religiously grounded educational contexts function as sensitivity amplifiers revealing conditional dynamics of AI integration — related
 - [EFL learners perceive AI-mediated instruction as engaging, personalized, anxiety-reducing, and empowering for autonomous learning](learner-perceptions-ai-engagement-personalization.md) — related
 - [Students who preferred human tutor feedback cited face-to-face interaction, engagement, follow-up questions, and speaking practice](human-feedback-preference-face-to-face-reasons.md) — related
-- [Students' primary concerns about AI videos are inaccurate information, reduced interaction with educators, and diminished educational value](student-concerns-ai-videos-quality-interaction-value.md) — related
+- Students' primary concerns about AI videos are inaccurate information, reduced interaction with educators, and diminished educational value — related
 - [Students in both groups valued the AI speaking app for autonomous practice, and AI-GFCA students reported reduced anxiety and more peer interaction](interview-positive-learning-experience.md) — related
 - [Students spoke of the digital tutor as if it were a human being, suggesting it was perceived as a social actor in line with the CASA principle](tutor-perceived-as-social-actor.md) — related
 - [Reported benefits of asynchronous e-learning include cost-effectiveness, self-paced learning, flexibility, and immediate feedback](asynchronous-elearning-benefits-nurses.md) — related
@@ -83,7 +83,7 @@ Reflexive thematic analysis (Braun & Clarke) of open-response reflections collec
 - [Contemporary students' main science-related values are social presence, simplicity, multitasking, accessibility of learning instruments, and reduced power distance with educators](ngss-student-science-related-values-thematic-review.md) — related
 - [Learners are more likely to accept an online course they perceive as advantageous, technically easy, and compatible with their values](online-course-acceptance-advantage-ease-compatibility.md) — related
 - [Students expressed positive motivation for e-learning despite access challenges, while noting it lacked teacher interaction](positive-motivation-elearning-zambia-students.md) — related
-- [Interview themes also included challenges and limitations and the perceived value of gamification in language learning](interview-themes-challenges-and-gamification-value.md) — related
+- Interview themes also included challenges and limitations and the perceived value of gamification in language learning — related
 - [Extensive reliance on self-paced AI tools was perceived to reduce peer interaction opportunities in ESL classrooms](self-paced-ai-reduces-peer-interaction-esl.md) — related
 - [Engineering students responded more strongly to structured AI feedback items while language students responded better on reflective items, though the article attributes this partly to measurement bias](faculty-differential-response-structured-reflective-items.md) — related
 - [Teachers issued significantly higher grades to students in AIvaluate-supported oral PBAs than in face-to-face assessments (p = 0.033)](aivaluate-higher-grades-pba.md) — related

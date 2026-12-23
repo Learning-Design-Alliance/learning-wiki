@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Khalfan Ali Khamis 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` By attitude domain, 80.0% (n = 53/66) of the hybrid group showed positive attitude toward the need for a special approach for assessment of older adults, the highest level among the groups. [→ Khalfan Ali Khamis 2026](#khalfan-ali-khamis-2026)

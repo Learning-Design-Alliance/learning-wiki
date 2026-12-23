@@ -64,8 +64,8 @@ The results section reports that across faculty, postgraduates, and undergraduat
 
 
 ## Related Claims
-- [During India's COVID-19 lockdown, 79.9% of surveyed medical students and faculty actively attended online classes and webinars](lockdown-online-class-attendance-79-9-percent.md) — related
+- During India's COVID-19 lockdown, 79.9% of surveyed medical students and faculty actively attended online classes and webinars — related
 - [Undergraduate nursing students perceived the QVP as clear, well-constructed, and easy to understand](qvp-perceived-clear-well-constructed-nursing-students.md) — related
-- [Undergraduate students on a BSc programme found the virtual microscope easy to use and enjoyable despite finding histology subject matter difficult.](vm-easy-enjoyable-despite-difficult-subject.md) — related
+- Undergraduate students on a BSc programme found the virtual microscope easy to use and enjoyable despite finding histology subject matter difficult. — related
 - [The article asserts that students prefer self-directed learning because it improves understanding of the subject and helps clear doubts, without reporting preference data](asserted-student-preference-for-sdl-understanding.md) — related
 - [Preliminary survey found VEGA's cases, items, and feedback easy to understand, with all ratings between 3 and 4 on a 4-point scale](vega-preliminary-survey-comprehensibility.md) — related

@@ -50,7 +50,7 @@ Random-effects meta-analyses of individual burnout symptoms across the included 
 - [The burnout–dropout intentions association is moderated by burnout dimension, being highest for cynicism](burnout-dimension-moderates-dropout-intentions.md) — related
 - [Over a quarter of Hail University medical students report high overall burnout, with high emotional exhaustion in 79.4%, high cynicism in 61.0%, and low professional efficacy in 37.6%](hail-medical-students-burnout-prevalence.md) — related
 - [Excessive study behaviour mediates the relationship between academic self-esteem contingency and exhaustion in university students](excessive-study-behaviour-mediates-self-esteem-contingency-exhaustion.md) — related
-- [Parental academic negative conditional regard at school age is indirectly associated with exhaustion at university via self-esteem contingency and excessive study behaviour](parental-negative-conditional-regard-exhaustion-serial-mediation.md) — related
+- Parental academic negative conditional regard at school age is indirectly associated with exhaustion at university via self-esteem contingency and excessive study behaviour — related
 - [Reduced efficacy shows the largest negative correlation with academic achievement (rc+ = −.39)](reduced-efficacy-largest-negative-achievement.md) — related
 - [Higher cynicism and low professional efficacy cluster among students with the lowest GPAs, with the best outcomes in the GPA 3.51–4.00 group](low-gpa-cynicism-low-efficacy.md) — related
 - [Pooled effect sizes for all outcome variables ranged between .34 and .68, described as relatively strong](pooled-effect-sizes-034-to-068.md) — reports the opposite

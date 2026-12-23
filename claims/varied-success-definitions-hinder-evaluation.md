@@ -55,6 +55,6 @@ Qualitative analysis found that while all districts intended to use pilot data t
 - [No readily accessible sources of rigorous evidence exist for most ed-tech products](no-rigorous-evidence-ed-tech-products.md) — related
 - [Districts face validity, reliability, comparability, and accountability-tension challenges in assessing future-ready skills](pog-assessment-validity-reliability-challenges.md) — related
 - [The VCP rubric was difficult for teams to use because it lacked standardized calibration and its process and content categories were unclear](vcp-rubric-lacked-calibration-and-clarity.md) — related
-- [District teams struggled to produce rigorous, reliable evidence for assessing their improvement work](districts-struggled-with-evidence-rigor.md) — related
+- District teams struggled to produce rigorous, reliable evidence for assessing their improvement work — related
 - [Screening assessments vary in design, administration, and risk definitions such that there is no truly common definition of risk across assessments](no-common-definition-of-risk-across-screeners.md) — related
-- [ACE measurement varies substantially across studies, complicating cross-study comparability](ace-measurement-variability-limits-comparability.md) — related
+- ACE measurement varies substantially across studies, complicating cross-study comparability — related

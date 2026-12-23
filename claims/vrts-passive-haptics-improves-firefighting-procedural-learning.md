@@ -38,7 +38,7 @@ Calandra, D., De Lorenzis, F., Cannavò, A., & Lamberti, F. (2022). Immersive vi
 
 `q3 · i?` · `causal · r2`
 
-User study in an existing forest firefighting course with 45 trainees randomly assigned to three groups of 15 (video-only, video plus real-world practice, video plus VRTS). The article reports that the additional use of the devised VRTS "improved the trainees' procedural learning" as well as motivation and perceived quality; no effect sizes are printed in the available text.
+User study in an existing forest firefighting course with 45 trainees, recruited at random and allocated blindly (the text read does not say the allocation was random) to three groups of 15 (video-only, video plus real-world practice, video plus VRTS). The article reports that the additional use of the devised VRTS "improved the trainees' procedural learning" as well as motivation and perceived quality; no effect sizes are printed in the available text.
 
 > "Experimental results showed that the additional use of the devised VRTS improved the trainees' procedural learning, as well as their motivation and perceived quality of the overall learning experience."
 

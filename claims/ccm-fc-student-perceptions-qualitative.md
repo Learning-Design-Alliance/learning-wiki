@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Tao 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Post-test qualitative feedback indicates most students found the approach helpful for understanding, organizing, and reviewing content, with some reporting practical and collaborative challenges. [→ Tao 2026](#tao-2026)

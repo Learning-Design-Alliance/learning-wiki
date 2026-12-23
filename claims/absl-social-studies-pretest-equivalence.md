@@ -48,20 +48,20 @@ Pre-test equivalence check on the same 94-student quasi-experiment. Pre-test mea
 ## Related Claims
 - The three groups were equivalent on EPT pre-test scores before the intervention — related
 - [A one-way ANOVA found no significant difference in writing proficiency among the five pre-test groups](pretest-anova-five-groups-no-difference.md) — related
-- [The four groups were homogeneous in general English proficiency before treatment (placement-test ANOVA sig .881)](groups-homogeneous-placement-test.md) — related
-- [The experimental and control groups were homogeneous in English proficiency before the intervention](celt-homogeneity-portfolio-writing-study.md) — related
-- [Before treatment, the experimental and control groups showed no significant difference in overall language proficiency](portfolio-idiom-study-pretest-proficiency-homogeneity.md) — related
+- The four groups were homogeneous in general English proficiency before treatment (placement-test ANOVA sig .881) — related
+- The experimental and control groups were homogeneous in English proficiency before the intervention — related
+- Before treatment, the experimental and control groups showed no significant difference in overall language proficiency — related
 - [One-way ANOVAs found no differences among the ASR, Non-ASR and Control groups on pretest or posttest in either /y/ production or perception](anova-no-group-differences-pre-post.md) — related
-- [Male and female experimental and control students were homogeneous in reading comprehension before the treatment](pretest-homogeneity-blog-reading-study.md) — related
-- [Pre-test comparison showed no significant difference between experimental and control groups before implementation](pretest-no-difference-groups.md) — related
+- Male and female experimental and control students were homogeneous in reading comprehension before the treatment — related
+- Pre-test comparison showed no significant difference between experimental and control groups before implementation — related
 - Access and public school students showed no significant difference in English scores before treatment — related
 - Experimental and control groups were statistically equivalent on solid geometry achievement before treatment — related
 - [Treatment and comparison groups showed no prior differences in physics and chemistry achievement before the intervention](absi-groups-equivalent-prior-achievement.md) — related
-- [The three groups were homogeneous in general proficiency and collocation knowledge before treatment](groups-homogeneous-at-pretest.md) — related
+- The three groups were homogeneous in general proficiency and collocation knowledge before treatment — related
 - Experimental and control groups showed no significant difference in English achievement before the intervention. — related
 - [Experimental and control groups of pre-school children did not differ in pattern recognition skills at pre-test](preschool-pattern-groups-equivalent-at-pretest.md) — related
-- [Baseline academic achievement was homogeneous between the flipped and semi-traditional groups before the experiment](baseline-gpa-homogeneous-groups.md) — related
-- [AR and non-AR groups had equivalent spatial visualization skills before the workshops (PVRT pre-test, p = 0.8)](pvrt-pretest-groups-equivalent-baseline.md) — related
+- Baseline academic achievement was homogeneous between the flipped and semi-traditional groups before the experiment — related
+- AR and non-AR groups had equivalent spatial visualization skills before the workshops (PVRT pre-test, p = 0.8) — related
 - [Experimental and control groups were statistically equivalent on the pre-test before the flipped classroom treatment](pretest-equivalence-flipped-groups.md) — related
 - [Internal and external locus of control groups were statistically equivalent on the achievement pretest before the flipped learning treatment](flipped-pretest-homogeneity-internal-external.md) — related
 - [Before treatment, the three groups did not differ significantly in receptive knowledge of the 361 target academic words](pretest-equivalence-three-vocabulary-groups.md) — related

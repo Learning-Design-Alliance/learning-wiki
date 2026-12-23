@@ -47,5 +47,5 @@ Investigation of ELM-ART's problem solving support comparing performance in fina
 
 ## Related Claims
 - [Being Web-based contributed to ELM-ART's educational effectiveness: it surpassed its locally available predecessor ELM-PE despite a smaller episodic learner model](web-based-access-boosted-elm-art-effectiveness.md) — related
-- [ELM-ART served more than 20,000 users over more than 15 years, with more than 1000 completing the whole course](elm-art-usage-longevity-figures.md) — related
+- ELM-ART served more than 20,000 users over more than 15 years, with more than 1000 completing the whole course — related
 - [Learning the first steps of programming recursive LISP functions was easier and faster with ELM-PE's cognitive diagnosis and feedback than with the same environment without that help](elm-pe-diagnosis-feedback-easier-faster-lisp.md) — related

@@ -45,7 +45,7 @@ Discussion of the multilevel results in the N = 328 longitudinal sample: a "sign
 
 
 ## Related Claims
-- [The study is the first to examine whether the teacher-child relationship moderates the link between peer rejection and language competence](first-study-teacher-relationship-moderates-peer-rejection-language.md) — related
+- The study is the first to examine whether the teacher-child relationship moderates the link between peer rejection and language competence — related
 - [Peer rejection is negatively related to later language competence only for children with above-median teacher-child conflict, not below-median conflict](peer-rejection-language-link-only-above-median-conflict.md) — related
 - [Peer rejection is negatively related to later language competence only for children with below-median teacher-child closeness, not above-median closeness](peer-rejection-language-link-only-below-median-closeness.md) — related
 - [The interaction of peer rejection and teacher-child closeness/conflict significantly predicts later language competence in multilevel models](peer-rejection-teacher-relationship-interaction-language.md) — related

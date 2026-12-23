@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Naji Kortam and Khozama Khalil NasrAldeen 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` In the multiple regression, climate-change perceptions were the only significant predictor of constructive hope (β = 0.92, p < 0.001); SFL knowledge and attitudes did not contribute significantly. [→ Naji Kortam and Khozama Khalil NasrAldeen 2026](#naji-kortam-and-khozama-khalil-nasraldeen-2026)

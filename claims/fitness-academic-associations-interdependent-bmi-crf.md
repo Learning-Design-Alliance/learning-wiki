@@ -50,7 +50,7 @@ Cross-sectional regression (Model 2) in 106 children with overweight/obesity. Re
 - [Muscular fitness shows no association with academic performance in primary school children](muscular-fitness-no-academic-association.md) — related
 - [Field-based cardiorespiratory fitness is positively associated with writing and written expression skills in children with overweight/obesity](crf-associated-writing-skills-overweight-obese-children.md) — reports the opposite
 - [Speed-agility fitness is associated with writing and written expression skills in children with overweight/obesity](speed-agility-associated-writing-skills.md) — reports the opposite
-- [Boys show greater fitness and physical activity than girls, but academic achievement does not differ by sex in this sample](sex-differences-fitness-activity-not-achievement.md) — related
+- Boys show greater fitness and physical activity than girls, but academic achievement does not differ by sex in this sample — related
 - [Objectively measured physical activity shows no significant association with academic achievement in children with overweight/obesity](physical-activity-no-association-academic-achievement.md) — related
 - [Laboratory-based lower-limb muscular strength (1-RM leg press) is associated with mathematics skills and persists after adjustment for BMI and cardiorespiratory fitness](leg-press-mathematics-association-persists-adjustment.md) — reports the opposite
 - [Higher muscular fitness is associated with better cognition and academic achievement in school-aged youth](muscular-fitness-associated-cognition-academic-achievement.md) — related
@@ -59,9 +59,9 @@ Cross-sectional regression (Model 2) in 106 children with overweight/obesity. Re
 - [Sex, body mass index, muscle strength, cardiorespiratory function, inhibition, working memory, and shifting are key factors collaboratively influencing primary school students' academic achievement, with shifting rated most important by most algorithms](ef-fitness-demographics-key-factors-academic-achievement.md) — related
 - [A 12-week classroom-based physical activity break program with nutritional education reduces BMI in adolescents, with the percentage of overweight children falling from 46% to 28% in the experimental group](active-breaks-reduce-bmi-adolescents.md) — related
 - [BMI and aerobic fitness were eliminated from the regression models and showed no effect on mathematics scores](bmi-aerobic-fitness-no-math-effect.md) — related
-- [Cardiorespiratory fitness is positively associated with mathematics grades in children aged 8–12](crf-associated-math-grades-children.md) — related
+- Cardiorespiratory fitness is positively associated with mathematics grades in children aged 8–12 — related
 - [Changes in physical activity, BMI, smoking, and alcohol status were not significantly associated with changes in academic achievement over 12 months](pa-bmi-smoking-alcohol-change-null-achievement.md) — related
-- [Body mass index was negatively associated with GPA scores in children](bmi-negatively-associated-gpa.md) — related
+- Body mass index was negatively associated with GPA scores in children — related
 - [Adding physical fitness measures did not significantly enhance GPA prediction beyond motor competence, age, and BMI](fitness-block-did-not-enhance-gpa-prediction.md) — related
 - [Aerobic fitness (Yo-Yo IR1) is positively correlated with mathematics and science GPA in schoolchild handball players](aerobic-fitness-yoyo-positively-correlated-academic-gpa.md) — related
 - [Cardiorespiratory fitness is positively associated with general intelligence in adolescents on both the D48 and Raven tests, adjusting for sex and age](crf-associated-with-intelligence-adolescents.md) — related
@@ -79,7 +79,7 @@ Cross-sectional regression (Model 2) in 106 children with overweight/obesity. Re
 - [BMI is negatively associated with adolescent students' academic performance (β = -0.117, p < 0.01)](bmi-negative-association-academic-performance.md) — related
 - [Chances of achieving the highest academic level rose by 165% in mathematics and 484% in Slovak language for fit normal-weight boys versus unfit boys with obesity](chance-increase-165-484-percent-fit-normal-boys.md) — related
 - [Fit, normal-weight boys have significantly higher odds of top academic achievement than unfit boys with obesity](fit-normal-boys-higher-odds-than-unfit-obese-boys.md) — related
-- [Unfit boys with obesity and unfit overweight girls have significantly lower odds of high academic achievement than fit, normal-weight peers](unfit-obese-boys-overweight-girls-lower-odds.md) — related
+- Unfit boys with obesity and unfit overweight girls have significantly lower odds of high academic achievement than fit, normal-weight peers — related
 - [Higher physical activity and fitness are linked to better cognition and academic achievement in children in some but not all studies, with possibly stronger effects in children with ADHD, low fitness, or overweight](physical-activity-cognition-children-mixed.md) — related
 - [The fitness-academic performance relationship was strongest for aerobic fitness and weakest for muscular strength and flexibility](aerobic-fitness-strongest-relationship.md) — related
 - [Students high-fit in muscular strength in both years outperformed other strength-change groups on the exam](muscular-strength-hh-outperforms-exam.md) — related

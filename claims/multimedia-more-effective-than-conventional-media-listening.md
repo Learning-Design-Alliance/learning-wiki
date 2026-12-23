@@ -54,7 +54,7 @@ Quasi-experimental classroom study with three experimental and three control cla
 - Percentage scores on all eight tested communicative skills were higher after the Interactive Multimedia Package than after conventional method — related
 - Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement — a broader claim this one bears on
 - [Mobile learning applications improve undergraduate academic achievement compared with traditional lecture-based instruction](mobile-learning-improves-achievement-quasi-experiment.md) — related
-- [Experimental and control groups did not differ significantly on the listening pretest](listening-pretest-groups-equivalent.md) — related
+- Experimental and control groups did not differ significantly on the listening pretest — related
 - [In a static group comparison, classes taught with the media achieved higher geometry scores than control classes](media-experiment-beat-control-geometry-achievement.md) — related
 - [Cooperative learning produced significantly higher posttest listening scores than traditional teaching in this study](cl-posttest-higher-than-traditional-listening.md) — related
 - [EFL learners taught with dictogloss tasks significantly outperform learners taught with dicto-phrase tasks on listening comprehension posttests](dictogloss-outperforms-dicto-phrase-listening.md) — related

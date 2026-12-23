@@ -50,4 +50,4 @@ Before-after attitude comparison in the Results section, reported with Fig. 1. T
 - [Before the intervention, most dental students lacked knowledge of correct post-injury response and PEP awareness rose from 40.2% to 92%](pep-knowledge-low-before-intervention-40-to-92.md) — related
 - [60.7% of dental students who experienced sharp object injuries did not report them, most commonly because the injury was perceived as minor (44.1%)](majority-injuries-unreported-perceived-minor.md) — related
 - [Four of five attitude dimensions rose significantly from pre-test to post-test, but the responsibility dimension did not change significantly, in one single-group pre-test–post-test study](responsibility-attitude-dimension-unchanged.md) — related
-- [No significant difference was found in the occurrence of sharp object injuries between male and female dental students](no-sex-difference-sharp-object-injuries.md) — related
+- No significant difference was found in the occurrence of sharp object injuries between male and female dental students — related

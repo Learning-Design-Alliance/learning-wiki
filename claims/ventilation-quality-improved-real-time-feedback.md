@@ -70,5 +70,5 @@ Same cross-over ventilation comparison; expiratory tidal volumes in the complian
 - [In hidden-first participants ventilating a preterm manikin, visible RFM feedback significantly increased the proportion of breaths with leak≤30%](visible-rfm-feedback-increases-low-leak-breaths-preterm.md) — related
 - [In hidden-first participants ventilating a term manikin, visible RFM feedback significantly increased mean expired tidal volume](visible-rfm-feedback-increases-mean-vte-term-manikin.md) — related
 - [Participants who first trained with visible RFM feedback maintained high ventilation performance after feedback removal, suggesting a carry-over learning effect](rfm-carryover-learning-effect-after-feedback-removal.md) — related
-- [Affinity-propagation clustering showed ventilation performance patterns were determined by ventilation behaviour rather than professional role](clustering-performance-by-behaviour-not-role.md) — related
+- Affinity-propagation clustering showed ventilation performance patterns were determined by ventilation behaviour rather than professional role — related
 - [Real-time feedback training does not improve ventilation quality; both groups fail the 500–600 mL tidal volume target](real-time-feedback-no-ventilation-improvement.md) — reports the opposite

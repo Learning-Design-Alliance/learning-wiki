@@ -50,4 +50,4 @@ Statistical test comparing the ATTs of the low‐SES and high‐SES subgroup pro
 ## Related Claims
 - [Low Ses Track Effect Att 0269](low-ses-track-effect-att-0269.md)
 - [Comparable students attending non‐academic track schools show significantly lower seventh‐grade math competence than peers at academic track schools (ATT = 0.272)](att-0272-academic-track-math-advantage.md) — related
-- [Before tracking, students who subsequently transferred to academic track schools already performed significantly better on the fourth‐grade math competence test](academic-track-better-grade4-math-before-tracking.md) — related
+- Before tracking, students who subsequently transferred to academic track schools already performed significantly better on the fourth‐grade math competence test — related

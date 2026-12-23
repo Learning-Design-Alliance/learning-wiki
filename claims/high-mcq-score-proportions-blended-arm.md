@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Talabani RM 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` At the student level, 88.7% of blended-arm students versus 61.9% of traditional-arm students scored 4 or higher out of 5, with full marks in 43.3% versus 34.0% (exploratory unadjusted chi-square 18.71, p < 0.001). [→ Talabani RM 2026](#talabani-rm-2026)

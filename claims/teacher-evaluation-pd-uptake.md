@@ -47,7 +47,7 @@ Self-report evaluation questionnaire (15 items, five-point Likert scale) complet
 
 ## Related Claims
 - [Teacher PD on differentiated instruction produced a small significant positive effect on mathematics achievement growth in Year 1 (β = 0.15, p = .007)](pd-differentiation-year1-positive-growth-effect.md) — related
-- [Teachers participating in the micro-credential collaborative reported positive receptivity, with 84 percent agreeing micro-credentials were significant to their computational thinking learning](micro-credential-teacher-receptivity-positive.md) — related
+- Teachers participating in the micro-credential collaborative reported positive receptivity, with 84 percent agreeing micro-credentials were significant to their computational thinking learning — related
 - [Computational thinking professional development was the most-cited support for integrating computational thinking into lessons, cited by 54 percent of teachers](ct-pd-top-integration-support-54-percent.md) — related
 - [Collaborative planning time with colleagues was the top support cited by teachers earning micro-credentials, cited by 74 percent of respondents](collaborative-planning-time-top-micro-credential-support.md) — related
 - [The Math Solutions video-based PD program showed limited impact on teacher knowledge and no impact on instructional practice or student achievement](math-solutions-pd-limited-impact.md) — related

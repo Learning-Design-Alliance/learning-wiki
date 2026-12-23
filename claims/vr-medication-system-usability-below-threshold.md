@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Design limits** · Nguyen TPL 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` The mean System Usability Scale score of 61.48 (SD = 9.26) fell below the commonly cited acceptability threshold of 68, indicating perceived usability was functional but not optimally usable. [→ Nguyen TPL 2026](#nguyen-tpl-2026)

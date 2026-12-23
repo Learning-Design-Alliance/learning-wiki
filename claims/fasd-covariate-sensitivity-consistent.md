@@ -45,7 +45,7 @@ Sensitivity analysis in the cluster randomized trial; the article states an inte
 ## Related Claims
 - [An 8-week teacher-delivered Alert Program intervention produced no significant change in children's teacher-rated disruptive behavior frequency (SESBI Intensity Scale) in remote Aboriginal community schools](alert-program-no-effect-sesbi-intensity.md) — related
 - [The intervention effects on mathematics are robust across model specifications and did not differ between RCT and COVID-affected implementation contexts](math-effects-robust-across-rct-and-covid-contexts.md) — related
-- [Post hoc analyses excluding post-term births after GA 41+6 from the term reference group and removing delivery complications, breech presentation, and cesarean section from adjusted models changed the results very little](post-hoc-analyses-robustness.md) — related
+- Post hoc analyses excluding post-term births after GA 41+6 from the term reference group and removing delivery complications, breech presentation, and cesarean section from adjusted models changed the results very little — related
 - [A sensitivity analysis excluding not-applicable answers (e.g., image-based items) yielded results similar to the main accuracy comparison](cineca-accuracy-sensitivity-analysis-similar-results.md) — related
 - [Sensitivity analyses restricting to students assessed in all 15 terms reproduced the full-sample between-group comparisons](sensitivity-15-term-subsample-same-comparisons.md) — related
 - [The teaching quality advantage remained significant after covariate adjustment, intention-to-treat, and mixed-effects sensitivity analyses](patient-in-classroom-sensitivity-analyses.md) — related

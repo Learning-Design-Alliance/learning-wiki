@@ -48,4 +48,4 @@ Postintervention between-group comparison in a registered, parallel randomized c
 - [NIVR simulation training and conventional training produced no significant difference in OSCE drill scores](nivr-isolation-training-no-drill-score-difference.md) — related
 - [VR-supplemented and purely conventional training produce no significant difference on the Standard Lumbar Puncture Rating Score or total procedure time](vr-lp-training-rating-score-and-time-null.md) — related
 - [The intervention group receiving lecture plus clinical simulation showed greater cognitive-performance improvement (67.8%) than the control group receiving lecture plus routine training (57.4%), a statistically significant intergroup difference](pph-simulation-outperforms-lecture-intergroup.md) — reports the opposite
-- [The post-training between-group difference approached but did not reach conventional statistical significance (P = 0.06)](between-group-post-difference-not-significant.md) — related
+- The post-training between-group difference approached but did not reach conventional statistical significance (P = 0.06) — related

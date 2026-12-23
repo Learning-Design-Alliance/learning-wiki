@@ -47,6 +47,6 @@ Cross-sectional study of 436 primary school children in Debre Markos Town using 
 
 ## Related Claims
 - [Undernutrition burden was high among the sampled urban primary school children, with wasting at 34.0%, underweight at 24.0%, stunting at 23.8% and overweight at 4.3%](malnutrition-prevalence-urban-primary-schools-northern-ethiopia.md) — related
-- [Stunting prevalence was 26.6% and thinness 28.9% among school-age children in the study districts](stunting-thinness-prevalence-pastoral-ethiopia.md) — related
+- Stunting prevalence was 26.6% and thinness 28.9% among school-age children in the study districts — related
 - Stunting prevalence was significantly higher in male than female primary school children in the study sample — related
 - [Children with any kind of undernutrition had significantly lower average subject scores than other children](undernutrition-mean-score-difference-all-subjects.md) — related

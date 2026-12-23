@@ -45,7 +45,7 @@ Narrative review synthesizing studies from Pubmed, Scopus, Web of Science, and S
 
 
 ## Related Claims
-- [Sports and healthcare dominate the application domains of ILE-based psychomotor training](ile-psychomotor-domains-sports-healthcare-lead.md) — related
+- Sports and healthcare dominate the application domains of ILE-based psychomotor training — related
 - [Rationales for using EMME differ systematically by task domain: sports studies emphasize quiet-eye strategy, medical studies strategy plus attention guidance, and STEM studies more often social mechanisms](emme-domain-rationale-patterns.md) — related
 - [AR could add information to improve the audience experience in sport](ar-additional-information-improves-audience-experience.md) — related
 - [ITS for psychomotor skills cluster in medicine, with sport second and other domains marginal](its-domain-distribution-medicine.md) — related

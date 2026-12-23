@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Surajit Kizhur Suresh 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Preclinical BDS students randomized to gamified cellular device mirror training showed statistically significant reductions in percentage error for molar average, premolar right, molar right, and molar left error parameters versus controls. [→ Surajit Kizhur Suresh 2026](#surajit-kizhur-suresh-2026)

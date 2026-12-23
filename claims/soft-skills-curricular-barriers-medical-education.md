@@ -94,7 +94,7 @@ The review's second barrier category states institutions "may lack the necessary
 - [The top five global challenges to IVE implementation were time and effort to develop VE, technology incompatibility, lack of incentives, political regulation, and lack of processes for curricular change](ive-top-five-global-implementation-challenges.md) — related
 - [Midwifery faculty shortage and heavy workload hindered skills teaching, student supervision and mentoring](midwifery-faculty-shortage-workload-barrier.md) — related
 - [Preschool educators face implementation challenges including misalignment between home and preschool values, cultural diversity, administrative burdens, and a lack of professional development](ve-implementation-challenges-preschool-educators.md) — related
-- [Most students report positive attitudes toward STEM-based instruction for soft-skills development](student-positive-perceptions-stem-soft-skills.md) — related
+- Most students report positive attitudes toward STEM-based instruction for soft-skills development — related
 - [Adoption of active methodologies faces workload, large-class, schedule, and assessment-alignment barriers, and effective implementation depends on teacher training and ongoing support](active-methodologies-barriers-and-teacher-training.md) — related
 - [Barriers to GbL integration are primarily institutional while enablers are primarily individual](institutional-barriers-individual-enablers-gbl.md) — related
-- [Nursing undergraduate students perceive socio-emotional skills as secondary to academic content in their education](ses-viewed-secondary-nursing-curricula.md) — related
+- Nursing undergraduate students perceive socio-emotional skills as secondary to academic content in their education — related

@@ -65,7 +65,7 @@ Trend analysis of teacher reports on assigning technology to students (Chapter 3
 
 ## Related Claims
 
-- [CPS principals' overall use of technology in their work rose dramatically between 2001 and 2005](cps-principals-technology-use-rose-dramatically-2001-2005.md) — related
+- CPS principals' overall use of technology in their work rose dramatically between 2001 and 2005 — related
 - Only about half of CPS students use technology at least weekly for school, and 20 to 30 percent rarely or never do — related
 - [Schools where principals reported fewer technology barriers had higher student access and use and higher teacher access, use, assignments, and professional development](principal-barrier-reports-track-teacher-student-technology.md) — related
 - [Only 20 percent of U.S. teachers felt well prepared to integrate educational technology into classroom instruction (1998)](only-20-percent-teachers-prepared-integrate-technology.md) — related
@@ -73,4 +73,4 @@ Trend analysis of teacher reports on assigning technology to students (Chapter 3
 - [Teachers had abundant student data but most needed help translating data into instructional steps](teachers-need-help-translating-data-to-instruction.md)
 - [Survey snapshots and trend graphs track school development measure responses from 1994 to 2003](survey-response-trends-1994-2003-report-format.md) — related
 - [Student choice about learning content and path was limited: most teachers did not report high levels of student choice, and two-thirds to three-quarters of students reported sometimes, rarely, or never choosing](pl-student-choice-limited-teacher-driven.md) — related
-- [Principals' email communication with teachers and parents expanded substantially by 2005, though most elementary principals still never emailed parents](principals-email-teachers-parents-expanded-2005.md) — related
+- Principals' email communication with teachers and parents expanded substantially by 2005, though most elementary principals still never emailed parents — related

@@ -45,5 +45,5 @@ Comparison of case analysis means in the class of 2010: internal medicine period
 
 
 ## Related Claims
-- [PE and internal punctures scores differed significantly across the diagnostic, internal medicine and internship periods in the integrated cohort](pe-punctures-scores-vary-by-period.md) — related
+- PE and internal punctures scores differed significantly across the diagnostic, internal medicine and internship periods in the integrated cohort — related
 - [The effect of cooperative learning on mathematics achievement does not differ significantly by implementation period](implementation-period-moderator-not-significant.md) — related

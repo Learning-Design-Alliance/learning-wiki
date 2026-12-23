@@ -45,6 +45,6 @@ The Task*Session*Sequence interaction in the mixed ANOVA (F(1, 83) = 365, p < 0.
 
 
 ## Related Claims
-- [The increase in dual-task costs for the practiced sequence correlates positively with sequence learning and explicit sequence knowledge measures](dual-task-cost-increase-correlates-with-learning.md) — related
+- The increase in dual-task costs for the practiced sequence correlates positively with sequence learning and explicit sequence knowledge measures — related
 - [Practicing a fixed motor sequence produces sequence-specific learning, with significantly shorter reaction times for the practiced than the control sequence after training](srtt-sequence-specific-learning-practice-vs-control.md) — related
 - [Anticipatory cues during practice do not affect reaction times or dual-task costs, and may hinder developing an explicit visual sequence representation](anticipatory-cues-no-effect-rt-dual-task.md) — related

@@ -51,7 +51,7 @@ Meta-regression of 239 estimates comparing the 2021 assessment-timing moderator 
 - [Students in The Netherlands lost on average 3.16 percentile points (0.08 SD) in achievement during the 8-week COVID-19 lockdown](dutch-lockdown-learning-loss-3-percentile-points.md) — related
 - [COVID-19-related school closures in spring 2020 had a negative overall effect on student achievement (median −0.08 SD across eleven studies)](covid-school-closures-negative-achievement-effect.md) — related
 - [Average fall 2021 math scores in Grades 3–8 were .20–.27 SD lower than same-grade peers' fall 2019 scores](covid-math-decline-020-027-sd-grades-3-8.md) — related
-- [Observed COVID-19 achievement declines were more substantial than declines during other recent disruptions such as natural disasters](covid-declines-exceed-natural-disaster-declines.md) — related
+- Observed COVID-19 achievement declines were more substantial than declines during other recent disruptions such as natural disasters — related
 - [First graders who missed kindergarten during COVID closures showed the greatest school-readiness loss in basic counting and numeracy skills against pre-pandemic cohorts: d = -0.16 after three months of closures and d = -0.23 for the cohort entering school a year later](kindergarten-closure-numeracy-loss.md) — related
 - [The COVID cohort scored significantly lower than the control cohort across the whole study duration](covid-cohort-lower-overall-reading-fluency-group-effect.md) — related
 - [Learning losses increase with the length of school closures, from 9–12% SD in shortest-closure countries to 17–23% SD in longest-closure countries](losses-increase-with-closure-length.md) — related
@@ -59,5 +59,5 @@ Meta-regression of 239 estimates comparing the 2021 assessment-timing moderator 
 - [Post-COVID girls completed 0.08–0.1 fewer years of schooling than matched pre-COVID girls, with no difference in out-of-school rates](post-covid-girls-schooling-attainment-loss.md) — related
 - [Post-COVID 15–17-year-old girls in India had 1.5–1.6% lower reading ability than matched pre-COVID girls](post-covid-girls-literacy-loss-india.md) — related
 - [The COVID-19 school closures in the Netherlands produced declines in learning gains in reading, spelling and math for almost 300,000 primary students](covid-dutch-primary-learning-gain-declines-three-domains.md) — related
-- [Bachelor enrollments in physics at German universities declined 15% in the three years following the onset of the COVID-19 pandemic](germany-physics-enrollment-decline-15-percent-covid.md) — related
+- Bachelor enrollments in physics at German universities declined 15% in the three years following the onset of the COVID-19 pandemic — related
 - [COVID-19 confinement had a significant positive effect on students' assessment performance in higher education](covid-confinement-positive-performance-effect.md) — reports the opposite

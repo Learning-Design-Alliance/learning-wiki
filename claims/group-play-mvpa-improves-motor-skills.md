@@ -44,7 +44,7 @@ Repeated measures ANOVAs on six motor skill tests in the pilot cluster RCT; the 
 
 
 ## Related Claims
-- [Standing broad jump and body flexion showed no significant intervention effect](no-intervention-effect-standing-broad-jump-body-flexion.md) — possibly the same claim (merge candidate)
+- Standing broad jump and body flexion showed no significant intervention effect — possibly the same claim (merge candidate)
 - [Daily physical activity alone improved pre-school children's running, long jump and vertical jump but not stopping, throwing or catching](daily-physical-activity-limited-motor-gains.md) — related
 - [Twelve weeks of structured game education significantly improved pre-school children's running, ball throwing, ball catching, long jump and vertical jump, but not stopping](game-education-improves-preschool-motor-skills.md) — related
 - [A nine-month structured multisport program produced significant group-by-time interaction effects for the 4 × 10 m shuttle run, standing long jump, sit-ups, bent-arm hang, grip strength, and sit and reach tests in preschool children](multisport-program-fitness-interaction-effects-preschool.md) — related

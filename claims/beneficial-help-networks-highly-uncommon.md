@@ -49,6 +49,6 @@ Descriptive analysis of 54 classroom networks using a scatterplot and K-means cl
 - [Classroom help networks vary widely across classrooms, making it difficult to identify a typical classroom network structure](help-networks-vary-widely-no-typical-classroom.md) — related
 - [Density, proportion of isolates, and segmentation of classroom help networks show no significant association with academic achievement](density-isolates-segmentation-null-achievement.md) — related
 - [Segmentation and inequality in classroom help networks are negatively correlated, contrary to theoretical expectations](segmentation-inequality-negative-correlation.md) — related
-- [Classrooms differ in network density and centrality, indicators of social cohesion](classroom-density-centrality-variation.md) — related
+- Classrooms differ in network density and centrality, indicators of social cohesion — related
 - [Higher inequality in the distribution of help relations in a classroom is associated with lower academic achievement](classroom-help-inequality-lower-achievement.md) — related
 - [Evidence that classroom network structure relates to course outcomes under interactive pedagogies is mixed](mixed-evidence-network-density-course-outcomes.md) — a broader claim this one bears on

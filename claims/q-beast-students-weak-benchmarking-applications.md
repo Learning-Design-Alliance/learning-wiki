@@ -46,6 +46,6 @@ Self-assessment survey (Figure 3B) administered after the first Q-BEAST iteratio
 
 
 ## Related Claims
-- [Half of detailed-survey respondents rated themselves as beginners, and quantum machine learning was the most popular topic (20 of 28 votes)](qucs-knowledge-levels-and-topic-interest.md) — related
+- Half of detailed-survey respondents rated themselves as beginners, and quantum machine learning was the most popular topic (20 of 28 votes) — related
 - [A core set of QISE topics — including qubits, entanglement, superposition, quantum gates, key algorithms, measurement, circuit diagrams, teleportation, the Bloch sphere, and foundational math — is covered in at least 80% of surveyed introductory QISE courses](core-qise-topics-covered-in-80-percent-of-intro-courses.md) — related
 - [No canonical introductory QIS course emerges: instructors craft each course differently, balancing accessibility against academic rigor, with learning goals ranging from fundamental physics to quantum programming](no-canonical-intro-qis-course.md) — related

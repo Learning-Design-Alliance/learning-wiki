@@ -45,6 +45,6 @@ Bayesian proportion tests on intertemporal choice in the five-week RCT. Strategi
 
 
 ## Related Claims
-- [Students in all three treatment conditions selected the delayed payment more often than chance](all-arms-delayed-payment-above-chance.md) — related
+- Students in all three treatment conditions selected the delayed payment more often than chance — related
 - [Only explicit financial education increased declarative financial knowledge in a five-week randomized trial](financial-education-only-arm-increased-financial-knowledge.md) — related
 - [No statistically meaningful difference in optimal intertemporal choice between explicit financial education and analytical methods](no-difference-financial-education-analytical-methods-intertemporal.md) — related

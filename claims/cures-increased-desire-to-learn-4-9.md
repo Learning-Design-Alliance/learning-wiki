@@ -45,4 +45,4 @@ End-of-course student evaluation in the same 21-student section. The article rep
 
 
 ## Related Claims
-- [Students expressed satisfaction, engagement and motivation with all three systems, with final average assessments of 4.28, 4.61 and 4.47 out of 5.](students-satisfied-gamified-crs-anatomy.md) — related
+- Students expressed satisfaction, engagement and motivation with all three systems, with final average assessments of 4.28, 4.61 and 4.47 out of 5. — related

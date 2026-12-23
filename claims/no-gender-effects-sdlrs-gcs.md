@@ -48,6 +48,6 @@ Mixed-model ANOVA with gender as a between-subject factor and year as a within-s
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [Group cohesion scores increase significantly as medical students progress through school years](gcs-increases-across-school-years.md) — related
+- Group cohesion scores increase significantly as medical students progress through school years — related
 - [Male students report slightly higher SDL-R than female students, with small effect sizes and no difference in interpersonal communication](sex-differences-sdlr-small-effect-sizes.md) — reports the opposite
 - [Medical students' self-directed learning readiness increases significantly one year after admission and then remains stable through the third year](sdlrs-increases-year-one-then-stable.md) — related

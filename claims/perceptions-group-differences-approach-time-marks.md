@@ -69,6 +69,6 @@ The discussion reports the log-data learning-time contrast between perception gr
 - [Students adopting a preparation-oriented log-data approach earned significantly higher course marks and spent more online time than assessment-oriented students](preparation-oriented-approach-higher-marks.md) — related
 - [Self-reported data identify two clusters of students in a flipped classroom, one using a deep approach more frequently and one using a surface approach more frequently](self-report-deep-surface-clusters-flipped-classroom.md) — related
 - [Intervention students spent about 2 more hours in the course than controls, without higher perceived stress](intervention-cost-two-extra-hours-no-stress-increase.md) — related
-- [Participants with higher perception scores achieved better knowledge scores (one-way ANOVA across four PS groups, p < 0.001)](perception-score-linked-to-knowledge-score.md) — related
+- Participants with higher perception scores achieved better knowledge scores (one-way ANOVA across four PS groups, p < 0.001) — related
 - [Students' perception of learning and academic self-perception are associated with deeper approaches and reduced surface approaches, while perception of teachers shows little or no influence](perception-of-learning-and-academic-self-perception-predict-approaches.md) — related
 - [Agent-accompanied students spent more study time and scored better on self-evaluation exercises in the virtual world](embodied-agents-increase-study-time-and-exercise-scores.md) — related

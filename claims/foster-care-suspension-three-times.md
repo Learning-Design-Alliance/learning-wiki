@@ -46,10 +46,10 @@ Analysis of CDE CALPADS suspension data, 2014–15 through 2022–23, across fou
 
 
 ## Related Claims
-- [Academic achievement of students in foster care improved before the pandemic but lost all gains afterward, with only 19 percent meeting ELA standards in 2022–23](foster-care-achievement-pandemic-reversal.md) — related
-- [The number of California students in foster care declined by over 13,000 on Census Day between 2014–15 and 2022–23, with enrollment concentrated in a small number of districts](foster-care-enrollment-declined-concentrated.md) — related
-- [Students in foster care were consistently more likely than other high-need groups to attend a low-performing school](foster-care-low-performing-school-attendance.md) — related
-- [School stability for students in foster care improved from 62 percent to 66 percent but remained far below the roughly 90 percent rate of other groups](foster-care-school-stability-lower.md) — related
-- [Students in foster care were increasingly identified with disabilities, reaching nearly one in three by 2022–23 and far exceeding other high-need groups](foster-care-disability-identification-increased.md) — related
-- [Chronic absence among students in foster care peaked after the pandemic, with nearly half chronically absent in 2021–22](foster-care-chronic-absence-peaked.md) — related
+- Academic achievement of students in foster care improved before the pandemic but lost all gains afterward, with only 19 percent meeting ELA standards in 2022–23 — related
+- The number of California students in foster care declined by over 13,000 on Census Day between 2014–15 and 2022–23, with enrollment concentrated in a small number of districts — related
+- Students in foster care were consistently more likely than other high-need groups to attend a low-performing school — related
+- School stability for students in foster care improved from 62 percent to 66 percent but remained far below the roughly 90 percent rate of other groups — related
+- Students in foster care were increasingly identified with disabilities, reaching nearly one in three by 2022–23 and far exceeding other high-need groups — related
+- Chronic absence among students in foster care peaked after the pandemic, with nearly half chronically absent in 2021–22 — related
 - [Students in foster care are more than twice as likely to be chronically absent and more than four times as likely to be suspended as non-foster students](foster-care-absenteeism-suspension-rates.md) — related

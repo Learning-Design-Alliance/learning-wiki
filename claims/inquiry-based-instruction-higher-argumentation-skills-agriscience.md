@@ -71,4 +71,4 @@ Post-treatment argumentation scores measured with Schen's (2007) rubric in the q
 - [Argumentation-infused modules produced better team sales scenario performance but no advantage on individual sales call or overall team score](argumentation-infusion-team-sales-scenario-advantage-only.md) — related
 - [Students taught with argumentation-infused modules scored significantly lower on content knowledge achievement than controls](argumentation-infusion-lower-content-knowledge-achievement.md) — related
 - [Both module types increased content knowledge and argumentation skill with no significant between-group differences favoring argumentation infusion](cde-modules-increase-content-knowledge-and-argumentation-skill-regardless-of-infusion.md) — related
-- [Demographic variables showed low to negligible relationships with content knowledge and argumentation skill](demographics-low-negligible-relationships-cde-outcomes.md) — related
+- Demographic variables showed low to negligible relationships with content knowledge and argumentation skill — related

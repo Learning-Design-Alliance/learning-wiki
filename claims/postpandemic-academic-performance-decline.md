@@ -67,4 +67,4 @@ Observational contrast in voluntary complementary activities: "88.1%" of prepand
 ## Related Claims
 - [Prepandemic students significantly outperformed postpandemic students at OSCE station 1, associated by the authors with reduced in-person practical training](station1-osce-decline-postpandemic.md) — related
 - [Course grades of students in grades 4-8 declined during remote and hybrid learning relative to pre-pandemic years](cps-grades-4-8-declined-remote-learning.md) — related
-- [Logistic regression identified access score, final exam knowledge score, final skill score and OSCE score as associated with cohort, but not anxiety measures](regression-factors-pandemic-cohort.md) — related
+- Logistic regression identified access score, final exam knowledge score, final skill score and OSCE score as associated with cohort, but not anxiety measures — related

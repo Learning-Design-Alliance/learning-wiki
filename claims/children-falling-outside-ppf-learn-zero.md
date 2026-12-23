@@ -49,6 +49,6 @@ Mechanism reported for the unmitigated one-third-loss scenario in the PPF simula
 - [A larger shock halving grade 3 learning leaves the cohort 1.5 years behind by grade 10, with more than 80 percent of in-school children learning nothing](grade-3-half-shock-1-5-year-loss.md) — related
 - [In the calibrated simulation, a shock reducing grade 3 learning by one-third leaves the cohort a full year of learning behind the no-shock counterfactual by grade 10](grade-3-one-third-shock-full-year-grade-10-loss.md) — related
 - [Remediation combined with long-term reorientation of instruction to children's learning levels fully mitigates the shock and surpasses the no-shock counterfactual by more than a year of learning](remediation-plus-reorientation-surpasses-counterfactual.md) — related
-- [The unmitigated shock reduces the share of the grade 3 cohort reaching SDG minimum proficiency in mathematics by grade 10 from 7 percent to 3 percent](shock-reduces-sdg-minimum-proficiency-7-to-3-percent.md) — related
+- The unmitigated shock reduces the share of the grade 3 cohort reaching SDG minimum proficiency in mathematics by grade 10 from 7 percent to 3 percent — related
 - [Short-term remediation covering missed grade 3 material in grade 4 halves the long-term loss, but leaves the cohort 0.55 years behind the no-shock counterfactual](short-term-remediation-halves-long-term-loss.md) — related
 - [Over a third of learning-outcome studies show a mismatch between task difficulty and learner proficiency](over-third-studies-task-proficiency-mismatch.md) — related

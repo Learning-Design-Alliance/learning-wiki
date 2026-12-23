@@ -44,7 +44,7 @@ Descriptive result from Table 1 statistics of the pretest-posttest study of 341 
 
 ## Related Claims
 - [Pragmatic skills showed the largest increase in the percentage of children at the high proficiency level (+10.6 points), while several other dimensions and the global score decreased at the high level](high-level-redistribution-pragmatic-skills.md) — related
-- [Relative dispersion of scores fell sharply (coefficient of variation from 21.7% to 10.2%) and pre-post score correlation was practically null](dispersion-reduction-null-prepost-correlation.md) — related
+- Relative dispersion of scores fell sharply (coefficient of variation from 21.7% to 10.2%) and pre-post score correlation was practically null — related
 - [Standard clinical training reduced variability of competency scores more than traditional training, suggesting homogenization of new graduate nurses' competencies](standard-training-reduces-competency-score-variability.md) — related
 - [Provider care variation decreased across serial cases, with a 37.0% relative standard deviation reduction in the diabetes cases](qualityiq-reduces-care-variation-diabetes.md) — related
 - [Differentiated instruction reduced the experimental group's score standard deviation (6.30 to 4.73) while the control group's stayed nearly unchanged (6.44 to 6.47)](di-reduced-classroom-diversity-sd.md) — related

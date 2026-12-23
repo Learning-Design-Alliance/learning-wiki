@@ -66,4 +66,4 @@ Appendix reports survey details: "8% of the faculty indicated they teach data sc
 
 ## Related Claims
 - [Faculty who teach data science in advanced physics courses do so mainly via projects and homework, emphasizing experimental design, data manipulation, statistics, and visualization](faculty-data-science-delivery-advanced-courses.md) — related
-- [Only about a quarter of departments report teaching computation in formal introductory or advanced coursework](computation-formal-coursework-quarter-of-departments.md) — related
+- Only about a quarter of departments report teaching computation in formal introductory or advanced coursework — related

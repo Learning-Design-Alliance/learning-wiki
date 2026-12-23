@@ -47,6 +47,6 @@ Pearson correlation analysis in the 537-child cross-sectional survey. The author
 
 ## Related Claims
 - [Screen time is not significantly associated with white matter microstructure (FA, MD) in 10-year-olds, while sports participation is positively associated with FA](screen-time-null-white-matter-children.md) — related
-- [School children's weekly screen time is positively correlated with their BMI (r = 0.522)](screen-time-positively-correlated-bmi-indian-children.md) — related
+- School children's weekly screen time is positively correlated with their BMI (r = 0.522) — related
 - [The game was equally engaging across children's age and sex, with no significant relationship between number of sessions played and age or sex](trackfx-engagement-age-sex-null.md) — related
 - [Children in this sample averaged more than 3 hours of screen time per day, about three times recommended limits](children-exceed-3-hours-daily-screen-time.md) — related

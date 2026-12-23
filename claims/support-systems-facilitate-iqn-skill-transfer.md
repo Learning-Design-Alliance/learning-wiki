@@ -65,7 +65,7 @@ Skill transfer strategies were coded 9 times (17% of n = 53); managers recommend
 
 ## Related Claims
 - [IQN attrition is attributed to personal and circumstantial factors and to lack of recognition and skill underutilisation, with structured support seen as mitigating it](iqn-attrition-linked-to-underutilisation-and-circumstances.md) — related
-- [Most recruiting managers (34/37; 91.9%) believe IQNs' specialty skills can be effectively transferred to the Australian healthcare context with appropriate support and time](managers-believe-iqn-specialty-skills-transferable-with-support.md) — a narrower finding that bears on this claim
+- Most recruiting managers (34/37; 91.9%) believe IQNs' specialty skills can be effectively transferred to the Australian healthcare context with appropriate support and time — a narrower finding that bears on this claim
 - [Hospitals lack formal specialty skill transfer models for IQNs, relying instead on informal, ad hoc support](no-formal-iqn-transfer-model-informal-support.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
 - [Nurses' competence in optimising evidence transfer comprises training and skill development, mentorship and supportive leadership, research understanding and confidence, resource sharing and peer support, and access to reputable sources and time constraints](nurses-ebhc-competence-evidence-transfer-sf3.md) — related

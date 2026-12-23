@@ -47,7 +47,7 @@ Dynamic Bayesian LME analysis of longitudinal wearable-EEG hyperscanning data fr
 ## Related Claims
 - [Dynamic coupling-improvement effects are grade-dependent, significant in junior but not senior students](coupling-dynamic-effects-junior-subsample.md) — related
 - [Coupling effects are limited to contiguous waves and do not generalize across subjects](coupling-effects-contiguous-subject-specific.md) — reports the opposite
-- [Outcome-related inter-brain coupling is frequency-specific: theta for Math and alpha for Chinese, with no significant correlations in the beta bands](frequency-specificity-interbrain-coupling.md) — related
-- [Peer-based inter-brain coupling predicts math improvement only via class-average coupling and shows subject-specific static patterns](peer-coupling-subject-specific-prediction.md) — related
+- Outcome-related inter-brain coupling is frequency-specific: theta for Math and alpha for Chinese, with no significant correlations in the beta bands — related
+- Peer-based inter-brain coupling predicts math improvement only via class-average coupling and shows subject-specific static patterns — related
 - [Static same-wave student-teacher inter-brain coupling is negatively associated with concurrent math performance](static-coupling-negative-math-association.md) — related
 - [The coupling-performance relationship differs across baseline achievement groups](coupling-effects-vary-by-achievement-group.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yang 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` The cluster with moderate manufacturing and AM familiarity and the least conceptual PBF knowledge achieved the highest average pre-learning scores, while clusters with misaligned familiarity scored lower. [→ Yang 2026](#yang-2026)

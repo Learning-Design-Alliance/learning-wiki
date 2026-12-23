@@ -46,8 +46,8 @@ Secondhand report: the article attributes this to Dawoud and colleagues, in whic
 
 ## Related Claims
 - [Kidney biopsy should be an integral part of nephrology fellowship training, performed under tutor supervision, to enable wider diffusion of the technique](biopsy-integral-part-fellow-training-supervised.md) — related
-- [Kidney biopsy complications occur in 18.7% of patients, with only 1.2% major complications, in a mid-sized hospital](kidney-biopsy-18-7-percent-complications-1-2-major.md) — related
-- [Hypertension, including severe controlled hypertension, was not associated with higher biopsy complication risk; complications were more common in normotensive patients](hypertension-not-biopsy-complication-risk-factor.md) — related
-- [More severe renal function impairment (creatinine ≥ 2 mg/dl) was not associated with increased biopsy complications](renal-impairment-not-associated-with-biopsy-complications.md) — related
+- Kidney biopsy complications occur in 18.7% of patients, with only 1.2% major complications, in a mid-sized hospital — related
+- Hypertension, including severe controlled hypertension, was not associated with higher biopsy complication risk; complications were more common in normotensive patients — related
+- More severe renal function impairment (creatinine ≥ 2 mg/dl) was not associated with increased biopsy complications — related
 - [Expanding biopsy-performing personnel to include nephrology fellows under tutor supervision was not associated with increased complication rates or severity](trainee-involvement-no-complication-increase.md) — related
-- [Female patients had a significantly higher complication rate than male patients after kidney biopsy](female-sex-higher-biopsy-complication-risk.md) — related
+- Female patients had a significantly higher complication rate than male patients after kidney biopsy — related

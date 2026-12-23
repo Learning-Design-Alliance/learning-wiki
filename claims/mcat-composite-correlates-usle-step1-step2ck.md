@@ -45,9 +45,9 @@ Correlational analysis of MCAT composite scores and USMLE scores from five gradu
 
 
 ## Related Claims
-- [Demographic and institutional factors correlated with institutional USMLE scores in bivariate analysis but were not significant after controlling for GPA and MCAT](institutional-factors-nonsignificant-controlling-gpa-mcat.md) — related
+- Demographic and institutional factors correlated with institutional USMLE scores in bivariate analysis but were not significant after controlling for GPA and MCAT — related
 - [Correlations between individual students' MCAT and Step 1 scores were low (averaging 0.17)](low-mcat-step1-correlation-msm.md) — related
-- [MCAT scores show the strongest correlation with USMLE Step 1 scores among nine institutional variables](mcat-strongest-correlate-usle-step1.md) — related
+- MCAT scores show the strongest correlation with USMLE Step 1 scores among nine institutional variables — related
 - [Institutional mean GPA and MCAT strongly predict institutional mean USMLE Step 1 (adjusted R² 72%) and Step 2 CK (adjusted R² 41%) scores](gpa-mcat-predict-institutional-usmse-performance.md) — related
-- [Institutional GPA added incremental validity over MCAT alone for predicting institutional USMLE scores (ΔR² 2% for Step 1, 4% for Step 2 CK)](gpa-incremental-validity-over-mcat-usmle.md) — related
-- [Seven institutional variables correlate significantly with both Step 1 and Step 2 scores, while total enrollment does not](institutional-variables-correlate-usle-scores.md) — related
+- Institutional GPA added incremental validity over MCAT alone for predicting institutional USMLE scores (ΔR² 2% for Step 1, 4% for Step 2 CK) — related
+- Seven institutional variables correlate significantly with both Step 1 and Step 2 scores, while total enrollment does not — related

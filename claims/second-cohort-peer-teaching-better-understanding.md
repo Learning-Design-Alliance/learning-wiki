@@ -45,4 +45,4 @@ Author's experience report of the second cohort in school year 2011.2012, ten st
 
 
 ## Related Claims
-- [E-modules were developed for the more difficult skills, suggesting the observed improvement may underestimate the true effect](e-modules-developed-for-difficult-stations.md) — related
+- E-modules were developed for the more difficult skills, suggesting the observed improvement may underestimate the true effect — related

@@ -49,5 +49,5 @@ Qualitative analysis of interview transcripts; the authors report that, "In addi
 - [The review reports that a Japanese interview study of 10 physicians underscored the family physician's role in coordinating multidisciplinary teams, transforming fragmented care into more integrated models](family-physician-team-coordination-japan-interviews.md) — related
 - [Urban general practitioners face fragmented care in which patient information is dispersed and responsibility for care is unclear](urban-fragmented-care-context.md) — related
 - [Ten themes of competencies characteristic of urban general practitioners were extracted from interviews with 10 Japanese general practitioners](ten-urban-gp-competency-themes.md) — related
-- [Non-urban general practitioners are characterized by providing a broad scope of care and effective utilization of limited medical resources, in contrast to urban practitioners](non-urban-gp-broad-scope-limited-resources.md) — related
+- Non-urban general practitioners are characterized by providing a broad scope of care and effective utilization of limited medical resources, in contrast to urban practitioners — related
 - [IPE helped primary health care practitioners resolve complex issues with clients and utilize other resources](ipe-helped-practitioners-resolve-complex-issues-utilize-resources.md) — related

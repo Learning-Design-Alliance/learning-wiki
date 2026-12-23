@@ -48,6 +48,6 @@ Numerical evaluation of the ridge model on the held-out U.S. test set (Ntest = 1
 ## Related Claims
 - [A machine learning model using 105 predictors predicts next-year standardized math achievement with out-of-sample prediction R-squared of .70–.78](ml-model-predicts-next-year-math-achievement-r2-70-78.md) — related
 - [In forward-selection regression, Reading is the most significant TEAS predictor of Fundamentals scores, and the four areas together account for approximately 19% of variance](reading-strongest-teas-regression-predictor-19-percent-variance.md) — related
-- [Regression models explain 23.7% of overall achievement variance in primary school and 17.1% in secondary school](regression-variance-primary-secondary-achievement.md) — related
+- Regression models explain 23.7% of overall achievement variance in primary school and 17.1% in secondary school — related
 - [An ML ensemble model predicts MCAT scores with limited accuracy, explaining 36% of variance](ml-mcat-prediction-limited-accuracy.md) — related
 - [In auxiliary Texas school data, a random forest with all predictors predicts math TAKS passing rates better than OLS with the pretest alone](rf-all-predictors-beats-pretest-auxiliary.md) — related

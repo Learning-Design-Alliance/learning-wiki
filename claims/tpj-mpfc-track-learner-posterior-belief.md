@@ -66,4 +66,4 @@ Bayesian model selection comparing a control GLM tracking number of examples (GL
 - [Evidence for neural correlates of learners' belief updating is mixed: no region correlated positively with belief update, and several mentalizing regions correlated negatively](belief-update-neural-evidence-mixed-negative.md) — related
 - [Teachers' trial-by-trial predictions about learners' performance track the actual performance of an independent sample of learners](teacher-predictions-track-independent-learner-performance.md) — related
 - [Teachers' example selections are best explained by a model that maximizes a literal learner's posterior belief while weighting the teacher's movement costs and preferences](teachers-select-examples-maximizing-literal-learner-belief.md) — related
-- [Mentalizing-network regions (TPJ, STS, dmPFC, MTG) signal social prediction errors beyond ToM tasks](mentalizing-network-social-prediction-error.md) — related
+- Mentalizing-network regions (TPJ, STS, dmPFC, MTG) signal social prediction errors beyond ToM tasks — related

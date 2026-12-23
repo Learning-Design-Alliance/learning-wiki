@@ -49,7 +49,7 @@ Correlational analysis from a study of math curricula reported in this NCEE issu
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [The study analyzed data from classrooms using math curricula to correlate instructional practices with student achievement, and its technical appendix documents the data, curricula, and methods.](math-curricula-study-practices-achievement-correlations-technical-appendix.md) — related
+- The study analyzed data from classrooms using math curricula to correlate instructional practices with student achievement, and its technical appendix documents the data, curricula, and methods. — related
 - [Using more representations of mathematical ideas is associated with increased student math achievement](more-representations-mathematical-ideas-higher-achievement.md) — related
 - [Asking the class to agree with a student's answer and directing students to help one another are associated with higher math achievement](class-agreement-and-peer-help-higher-achievement.md) — related
 - [Three student-centered practices were associated with lower 2nd-grade math achievement](student-centered-practices-lower-second-grade-achievement.md) — related

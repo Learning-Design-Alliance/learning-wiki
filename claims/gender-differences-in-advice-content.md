@@ -46,7 +46,7 @@ Covariate analysis in the regression models for research question 1 (N = 70). Th
 
 
 ## Related Claims
-- [Academics' advice focused mainly on resource management (34% of advice), with surface and deep strategies together under 30%](advice-dominated-by-resource-management.md) — related
+- Academics' advice focused mainly on resource management (34% of advice), with surface and deep strategies together under 30% — related
 - [Men show significantly lower autonomous regulation than women among adult learners](gender-difference-autonomous-regulation-adults.md) — related
 - [Learning strategies relate to test anxiety: persistence positively, environmental structuring negatively, time management not significantly, and women report higher test anxiety](learning-strategies-test-anxiety-effects.md) — related
 - [Soft-discipline academics give reasons for self-learning containing fewer external motivators than hard-discipline academics](soft-discipline-fewer-external-motivators.md) — related

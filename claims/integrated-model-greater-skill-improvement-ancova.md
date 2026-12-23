@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Guangfu Di 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` ANCOVA adjusting for pre-training scores showed the integrated group improved significantly more than the conventional group in practical microsurgical skill (partial η² = 0.19). [→ Guangfu Di 2026](#guangfu-di-2026)
@@ -45,7 +46,7 @@ Prospective non-randomized historical cohort comparison of two consecutive cohor
 
 
 ## Related Claims
-- [ANCOVA showed a significant training-group effect on post-test practical teaching skills controlling for pre-test skill (partial η² = 0.278)](ancova-training-effect-skills-vr-ece.md) — related
+- ANCOVA showed a significant training-group effect on post-test practical teaching skills controlling for pre-test skill (partial η² = 0.278) — related
 - [Both cohorts had significantly higher practical microsurgical skill scores at post-training than at baseline](both-cohorts-improved-practical-skills.md) — related
 - [BOPPPS-CBL instruction is associated with significantly higher adjusted post-test knowledge scores than lecture-based learning in undergraduate HAI education](boppps-cbl-higher-adjusted-posttest-hai-knowledge.md) — related
 - [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related

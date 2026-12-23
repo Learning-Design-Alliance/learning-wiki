@@ -47,6 +47,6 @@ Measured-variable path analysis of the NSAL-A cross-sectional survey (n = 1,170 
 ## Related Claims
 - [School bonding significantly mediates the association between psychological distress and grades and expulsions among Black adolescents](school-bonding-mediates-distress-grades-expulsions.md) — related
 - [Self-esteem significantly mediates the association between psychological distress and grade repetition among Black adolescents](self-esteem-mediates-distress-grade-repetition.md) — related
-- [Psychological distress shows no significant total or mediated association with suspensions among Black adolescents](no-significant-distress-suspension-mediation.md) — related
-- [Mastery and educational aspirations were not significant mediators of psychological distress and educational outcomes](mastery-aspirations-not-significant-mediators.md) — reports the opposite
+- Psychological distress shows no significant total or mediated association with suspensions among Black adolescents — related
+- Mastery and educational aspirations were not significant mediators of psychological distress and educational outcomes — reports the opposite
 - [Parent and peer support are differentially associated with specific developmental assets among Black adolescents](parent-peer-support-asset-associations.md) — related

@@ -46,7 +46,7 @@ Group simple effects analysis of questionnaire scores reported the "STEAM teachi
 
 ## Related Claims
 - [Attention was significantly higher in the STEAM instruction group at mid-test and post-test](steam-shaolin-attention-higher.md) — related
-- [Interviewed STEAM-group students reported positive perceptions of the integrated curriculum](steam-shaolin-interview-perceptions.md) — related
+- Interviewed STEAM-group students reported positive perceptions of the integrated curriculum — related
 - [Learning motivation was significantly higher in the STEAM teaching group at mid-test and post-test](steam-shaolin-motivation-higher.md) — related
 - [Independent learning intention rose across tests in the STEAM group and exceeded the conventional group at mid-test and post-test](steam-shaolin-independent-intention-higher.md) — related
 - [Disturbing emotions decreased faster in the STEAM group, with a significant between-group difference at post-test](steam-shaolin-disturbing-emotions-decline.md) — related

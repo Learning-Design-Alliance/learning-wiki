@@ -47,6 +47,6 @@ Cross-class survey comparison of 44 anesthesiology residents (17 PGY-2, 13 PGY-3
 ## Related Claims
 - [PGY-3 residents trained one year earlier were more likely than untrained senior residents to reject the misconception that hospital policy allows automatic perioperative DNR suspension](dnr-simulation-corrects-automatic-suspension-misconception.md) — related
 - [Knowledge gained from the standardized-patient DNR encounter was retained by PGY-3 residents approximately one year after training](dnr-simulation-one-year-retention.md) — related
-- [Only trained residents reported having received prior training on perioperative DNR management, consistent with the simulation being its source](dnr-simulation-prior-training-report.md) — related
+- Only trained residents reported having received prior training on perioperative DNR management, consistent with the simulation being its source — related
 - [Trained PGY-3 residents reported greater awareness of institutional DNR policies and of proper documentation pathways than PGY-2 and PGY-4 residents](dnr-simulation-institutional-policy-documentation-awareness.md) — related
-- [Resident classes did not differ on survey items the training did not cover, including intraoperative arrest survival and DNR prevalence, and showed uncertainty on reinstating DNR intraoperatively](dnr-simulation-null-and-uncovered-items.md) — related
+- Resident classes did not differ on survey items the training did not cover, including intraoperative arrest survival and DNR prevalence, and showed uncertainty on reinstating DNR intraoperatively — related

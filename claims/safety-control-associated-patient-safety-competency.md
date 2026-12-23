@@ -50,4 +50,4 @@ Correlation and SEM results from the survey of 165 Korean clinical nurses: safet
 ## Related Claims
 - [Perception of patient safety culture is positively associated with safety control and patient safety competency](safety-culture-perception-associated-control-and-competency.md) — related
 - [Safety education does not directly influence patient safety competency or safety control](safety-education-no-direct-effect-competency-control.md) — related
-- [The hypothesized SEM explained 38% of variance in nurses' patient safety competency with good model fit](sem-explained-38-percent-competency-variance.md) — related
+- The hypothesized SEM explained 38% of variance in nurses' patient safety competency with good model fit — related

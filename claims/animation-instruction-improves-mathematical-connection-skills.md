@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kuzu O and Taşdelen Z 2026: the intervention came bundled with another change · Kuzu O and Taşdelen Z 2026 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` After adjusting for pretest scores, the animation-supported experimental group scored significantly higher than the control group on posttest mathematical connection skills, with a large effect size (η² = .360). [→ Kuzu O and Taşdelen Z 2026](#kuzu-o-and-tasdelen-z-2026)

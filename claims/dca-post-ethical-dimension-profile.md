@@ -46,7 +46,7 @@ Descriptive Instant DCA indicator percentages for the ethical dimension in the o
 
 ## Related Claims
 - [Privacy concerns and trust in technology contributed to user interactions by 25% and 31% respectively](privacy-trust-contribute-user-interactions-25-31-percent.md) — related
-- [Reviewed studies identify data privacy, algorithmic bias, unequal access, and epistemic trust as central ethical concerns in educational AI](ai-education-ethical-governance-concerns.md) — related
+- Reviewed studies identify data privacy, algorithmic bias, unequal access, and epistemic trust as central ethical concerns in educational AI — related
 - [Awareness of institutional GenAI regulations does not automatically translate into clarity about rule-compliant use](awareness-does-not-yield-rule-compliance-clarity.md) — related
 - [Post-test Instant DCA profiles show sufficient technological expertise on interface identification (59%) and technical problem solving (52%) but very low technological understanding (26%)](dca-post-technological-dimension-profile.md) — related
 - [A 60-hour e-learning activity programme significantly increased pre-service teachers' Instant DCA scores on the technological, cognitive and ethical dimensions](elearning-activities-increase-dca-digital-competence.md) — related

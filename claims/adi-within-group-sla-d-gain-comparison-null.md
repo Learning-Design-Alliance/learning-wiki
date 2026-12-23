@@ -58,7 +58,7 @@ Paired-samples t-tests on pre- and post-SLA-D scores reported in the Results. Th
 - [Paired-samples t-tests show a significant mean-score gain from pre- to post-test in the VHPI group but not in the conventional-instruction group](vhpi-significant-mean-score-gain-paired-ttest.md) — related
 - [Differences between the paired experimental groups and between the paired control groups are not statistically significant on achievement or retention tests](synectics-groups-homogeneous-no-within-condition-differences.md) — related
 - The experimental group's text production improved significantly from pre-test to post-test — related
-- [T-test found a statistically significant difference between groups (t = -13.203, df = 242, p = 0.000)](ttest-significant-ict-effect-scientific-literacy.md) — related
+- T-test found a statistically significant difference between groups (t = -13.203, df = 242, p = 0.000) — related
 - [The formative-assessment group improved significantly from pre-test to post-test while the control group did not](formative-group-pre-post-gain-significant-control-not.md) — related
 - The extraordinary life forms subscale showed no significant pre-test to post-test decrease (d = .03). — related
 - [Students using CodeTutor showed statistically significant score improvement from pre-test to final scores, while the control group did not](codetutor-significant-score-improvement.md) — related

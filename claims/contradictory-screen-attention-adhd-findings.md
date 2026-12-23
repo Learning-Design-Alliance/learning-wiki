@@ -49,4 +49,4 @@ The review reports, citing Konok & Szóke (2022), a longitudinal study finding n
 
 ## Related Claims
 - [Total childhood ADHD symptoms predict longer adolescent SSRT, but neither symptom domain shows specificity and early precursors do not predict SSRT](ssrt-predicted-by-total-childhood-adhd-symptoms-only.md) — related
-- [A widened attentional focus of the kind associated with ADHD has been postulated to accompany enhanced creative ability](widened-attentional-focus-postulated-creativity-link.md) — related
+- A widened attentional focus of the kind associated with ADHD has been postulated to accompany enhanced creative ability — related

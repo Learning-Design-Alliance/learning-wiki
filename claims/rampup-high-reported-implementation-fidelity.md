@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Haiwen Chu 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Daily implementation logs across 16 sections at six campuses showed well over 80% of activities reported as "implemented, as written" by teachers. [→ Haiwen Chu 2026](#haiwen-chu-2026)

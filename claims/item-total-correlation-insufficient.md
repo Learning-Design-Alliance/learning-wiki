@@ -48,4 +48,4 @@ Conclusion of the comparison section, grounded in the real-test example: Item 25
 ## Related Claims
 - [The proposed method identifies unfair items with positive item-total correlations that the traditional method misses, supported by expert judgments](method-finds-unfair-items-positive-correlation.md) — possibly the same claim (merge candidate)
 - [Deleting identified unfair items brings fair-item points closer to the ideal line, halving the sum of positive distances](unfair-item-deletion-halves-positive-distances.md) — related
-- [Teaching influences which items are identified as unfair: three lecturer groups agree on items 5, 25, and 28 but differ on others](teaching-influences-unfair-item-identification.md) — related
+- Teaching influences which items are identified as unfair: three lecturer groups agree on items 5, 25, and 28 but differ on others — related

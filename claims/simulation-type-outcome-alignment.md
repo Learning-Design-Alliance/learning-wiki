@@ -51,7 +51,7 @@ The review's cross-study synthesis of the included literature found modality–o
 - [Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — related
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related
 - [Virtual reality was particularly effective for procedural skill development and knowledge retention in paediatric undergraduate training](vr-effective-procedural-skills-retention.md) — related
-- [Very high majorities of students rated high-fidelity simulation as enhancing learning, clinical reasoning, decision-making, and value](coffey-hfs-student-ratings.md) — related
+- Very high majorities of students rated high-fidelity simulation as enhancing learning, clinical reasoning, decision-making, and value — related
 - High-fidelity simulation is the most commonly used simulation type in studies of critical thinking — related
 - [The included studies do not reflect which intervention is better or which favours the acquisition and retention of knowledge more effectively.](studies-do-not-reflect-which-intervention-is-better.md) — reports the opposite
 - [The review's authors interpret structured pre-briefing as supporting nursing students' metacognition, clinical judgment, and meaningful simulation learning](structured-pre-briefing-supports-clinical-judgment.md) — related
@@ -68,4 +68,4 @@ The review's cross-study synthesis of the included literature found modality–o
 - [HMD-based VR training can foster empathy and increase surgical self-confidence](hmd-attitude-empathy-self-confidence.md) — a narrower finding that bears on this claim
 - [Clinical simulation improves student nurses' self-confidence in carrying out clinical tasks, per most studies in the review](simulation-improves-confidence-clinical-tasks.md) — related
 - [High-fidelity simulation is associated with improvements in self-confidence, self-efficacy, empathy and related affective outcomes in pediatric emergency training](hfs-affective-outcomes-narrative-synthesis.md) — related
-- [VR training increased reflective thinking and decision-making more than traditional training in ECE trainees](vr-training-reflective-thinking-gain.md) — a narrower finding that bears on this claim
+- VR training increased reflective thinking and decision-making more than traditional training in ECE trainees — a narrower finding that bears on this claim

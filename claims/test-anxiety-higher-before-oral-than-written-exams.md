@@ -51,6 +51,6 @@ Longitudinal repeated-measures assessment in 48 completing second-year medical s
 ## Related Claims
 - [Sympathetic stress parameters parallel self-reported test anxiety, with salivary cortisol rising before both exams](sympathetic-parameters-parallel-self-reported-test-anxiety.md) — related
 - [Oral assessments can induce more anxiety than written ones, yet many students still prefer them](oral-assessments-anxiety-but-preferred.md) — possibly the same claim (merge candidate)
-- [Test anxiety does not correlate with depressiveness in early-year medical students](test-anxiety-uncorrelated-with-depressiveness.md) — related
+- Test anxiety does not correlate with depressiveness in early-year medical students — related
 - [State anxiety measured before the OSCE decreased after completing the test in both cohorts, suggesting exam-related rather than persistent anxiety](state-anxiety-decreases-after-osce.md) — related
 - [Test anxiety does not correlate with previous or impending academic performance in medical school](test-anxiety-uncorrelated-with-academic-performance.md) — related

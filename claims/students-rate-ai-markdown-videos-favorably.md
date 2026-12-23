@@ -49,14 +49,14 @@ Descriptive post-test survey of 170 computing students at two U.S. institutions 
 - [Students oppose preferring AI videos over instructor-recorded videos and distrust AI video information as much as human-presented information](students-oppose-ai-videos-replacing-instructors.md) — related
 - [Only half of students could clearly tell the AI-generated videos were AI-generated, the item with the highest variance](half-students-could-not-detect-ai-videos.md) — related
 - [Students rated the manual annotation activity as more effective than traditional lectures for understanding bias and reported increased motivation](annotation-more-effective-than-lectures-for-bias.md) — related
-- [Student ratings of the AI-generated materials ranged from an average of 8.5 to 9.9 out of 10 across validated modules, based on over 600 voluntary anonymous evaluations.](student-ratings-8-5-to-9-9-generated-materials.md) — related
+- Student ratings of the AI-generated materials ranged from an average of 8.5 to 9.9 out of 10 across validated modules, based on over 600 voluntary anonymous evaluations. — related
 - [Human-made teaching videos produce a statistically significant but small advantage over AI-generated videos in participants' learning experience ratings](human-made-videos-small-advantage-learning-experience.md) — related
 - [Students who used the module reported positive perceptions and supported its curricular implementation with modifications](student-perceptions-online-caries-module.md) — related
 - [Participants rated video-based instruction as significantly more helpful than presentation-based instruction](video-rated-more-helpful-than-presentation.md) — related
 - [Treatment-group students rated Osmosis above the textbook for information retention, concept learning, and test-score improvement](osmosis-rated-above-textbook-perceptions.md) — related
 - [Students rate the smartphone video learning materials positively, but about half report videos freezing](student-questionnaire-video-freezing-issue.md) — related
 - [Over 98% of students in the video feedback group were satisfied with the smartphone-based video feedback teaching method](high-student-satisfaction-smartphone-video-feedback.md) — related
-- [Students strongly accept instructional videos as supplementary learning material and desire more of them](high-acceptance-instructional-videos-medical-students.md) — related
+- Students strongly accept instructional videos as supplementary learning material and desire more of them — related
 - [Students perceived the mathcast videos as more understandable and helpful as the semester progressed](mathcast-perceived-helpfulness-increased.md) — related
 - [Students rated the microlearning videos, Moodle exercise format, and online availability of material positively, with all mean ratings above 3.8 on a 1-to-5 scale and online material availability highest at 4.47](student-feedback-positive-online-physics-materials.md) — related
 - [Participants rated the educational materials favorably, with about a third reporting the information was confusing](participant-feedback-material-ratings.md) — related

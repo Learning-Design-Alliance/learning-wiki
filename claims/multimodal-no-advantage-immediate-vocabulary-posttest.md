@@ -44,7 +44,7 @@ Immediate post-test (Chinese translation of eight target words within 2 min) for
 
 
 ## Related Claims
-- [Multimodal and monomodal groups showed no significant baseline difference in English proficiency](multimodal-monomodal-equivalent-english-proficiency-baseline.md) — related
+- Multimodal and monomodal groups showed no significant baseline difference in English proficiency — related
 - [Multimodal input showed no significant advantage over monomodal input on the one-week delayed vocabulary post-test](multimodal-no-advantage-delayed-vocabulary-posttest.md) — related
 - [Vocabulary meaning scores declined significantly from immediate to delayed post-test in both input groups](vocabulary-meaning-declines-week-both-input-modes.md) — related
 - [Junior high EFL students held both positive and negative attitudes toward multimodal input in vocabulary learning](efl-students-mixed-attitudes-multimodal-input.md) — related

@@ -48,4 +48,4 @@ Custom questionnaire ratings on visual analog scales (0-100) from all study part
 ## Related Claims
 - [Students using ChatGPT scored significantly worse on physics exercises than students using a search engine](chatgpt-condition-lower-physics-scores-than-search-engine.md) — related
 - [ChatGPT interactions during case-based learning were superficial and short, used like a search engine rather than a dialogic tutor](chatgpt-used-like-google-not-tutor.md) — related
-- [In the ChatGPT condition, main test score correlated with pretest score (τ=.37, p=.02), while in the search engine condition it correlated with self-assessed physics knowledge (τ=.27, p=.03)](score-correlations-differ-by-condition.md) — related
+- In the ChatGPT condition, main test score correlated with pretest score (τ=.37, p=.02), while in the search engine condition it correlated with self-assessed physics knowledge (τ=.27, p=.03) — related

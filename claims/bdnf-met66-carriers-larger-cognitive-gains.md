@@ -48,5 +48,5 @@ Separate Bayesian repeated measures ANOVAs on a subsample with BDNF polymorphism
 - [A 6-week high-intensity training regimen improves working memory in children more than an active control](hit-improves-working-memory-children.md) — a broader claim this one bears on
 - [A 6-week high-intensity training regimen improves cognitive control in children more than an active control matched for enjoyment and motivation](hit-improves-cognitive-control-children.md) — a broader claim this one bears on
 - [Change in resting heart rate predicts cognitive control gains but not working memory gains in the HIT group, and baseline fitness does not predict gains](heart-rate-change-predicts-cognitive-control-gains-only.md) — related
-- [BDNF Val66Met genotype is associated with behavioral learning curves: Met-allele carriers show higher learning gain and, per the authors, less efficient early learning](bdnf-val66met-behavioral-learning-gain.md) — related
-- [In the practiced condition, 23 brain parcels showed genotype differences in exponential model fit, mostly favoring the Met group and concentrated in frontal and striatal regions](bdnf-genotype-brain-model-fit-frontal-striatal-parcels.md) — related
+- BDNF Val66Met genotype is associated with behavioral learning curves: Met-allele carriers show higher learning gain and, per the authors, less efficient early learning — related
+- In the practiced condition, 23 brain parcels showed genotype differences in exponential model fit, mostly favoring the Met group and concentrated in frontal and striatal regions — related

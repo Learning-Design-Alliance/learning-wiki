@@ -46,5 +46,5 @@ Author's retrospective report on the 1999/2000 course and workshop at Chalmers U
 
 
 ## Related Claims
-- [The OpenHPI quantum MOOCs attracted a heterogeneous audience biased toward male IT professionals with university degrees, but also reached hundreds to thousands of participants outside that profile.](openhpi-quantum-mooc-audience-heterogeneous-it-biased.md) — related
+- The OpenHPI quantum MOOCs attracted a heterogeneous audience biased toward male IT professionals with university degrees, but also reached hundreds to thousands of participants outside that profile. — related
 - [The UDMOOC reaches a learner demographic unlike typical MOOC cohorts, with a 42% completion rate](udmooc-reaches-underserved-demographics-42-percent-completion.md) — related

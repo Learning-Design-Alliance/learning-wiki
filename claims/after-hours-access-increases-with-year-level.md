@@ -66,5 +66,5 @@ Post hoc Pearson correlation between increasing year level (1-4) and proportion 
 ## Related Claims
 - [Health professional students' use of an online learning repository peaks at times of increased academic need such as examinations](repository-usage-peaks-exam-periods.md) — related
 - [Most asynchronous training (81.0%) occurred outside traditional Monday–Friday 9AM–5PM work hours](training-occurred-outside-work-hours.md) — related
-- [Average repository session length increases with year level, ranging from about 47 to 60 minutes](session-length-increases-with-year-level.md) — related
+- Average repository session length increases with year level, ranging from about 47 to 60 minutes — related
 - [Students preferred the online repository to other sources of learning material primarily because of its efficiency of access](students-prefer-repository-for-efficiency.md) — related

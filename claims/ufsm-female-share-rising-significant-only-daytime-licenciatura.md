@@ -67,4 +67,4 @@ The same correlation analysis applied to master's and doctorate graduates (Fig. 
 ## Related Claims
 - [Female participation at UFSM increases from undergraduate to graduate physics courses, contrary to the national average trend](ufsm-female-participation-increases-undergrad-to-grad.md) — related
 - [Female UFSM physics graduate percentages exceed Brazilian national averages in all courses and time windows, reaching 50% in daytime licenciatura and master's over the last five years](ufsm-female-percentages-above-national-50-percent-last-five-years.md) — related
-- [UFSM undergraduate physics graduation rates are roughly constant at 7.6, 7.3 and 6.5 graduates per year, and fewer than 30% of entrants complete the degree](ufsm-physics-graduation-rates-below-30-percent-completion.md) — related
+- UFSM undergraduate physics graduation rates are roughly constant at 7.6, 7.3 and 6.5 graduates per year, and fewer than 30% of entrants complete the degree — related

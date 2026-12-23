@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zhongshan Wang 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` The communication and informed consent dimension showed the lowest experimental-group score (4.0 ± 0.3) at end of rotation, yet remained significantly higher than the control group's corresponding score (2.9 ± 0.5, P < 0.001). [→ Zhongshan Wang 2026](#zhongshan-wang-2026)

@@ -47,8 +47,8 @@ The abstract enumerates the outcome domains covered by the interim impact report
 ## Related Claims
 - [The first-year APS Turnaround Strategy evaluation reports implementation and impact findings focused on High Impact Tutoring and PBS operation of Thomasville Heights Elementary](aps-turnaround-first-year-report-scope.md) — related
 - [The PROMISE evaluation estimated program impacts on service receipt, education, employment, and related outcomes at 18 months after enrollment](promise-impact-estimates-18-months.md) — related
-- [The PROMISE evaluation measured impacts on service receipt, education, employment, expectations, health insurance, income, self-determination, and public assistance at 18 months after enrollment](promise-impact-measured-18-months-multi-domain.md) — possibly the same claim (merge candidate)
-- [The PROMISE interim evaluation measured impacts on primary outcomes at 18 months after enrollment](promise-impacts-measured-18-months.md) — a narrower finding that bears on this claim
+- The PROMISE evaluation measured impacts on service receipt, education, employment, expectations, health insurance, income, self-determination, and public assistance at 18 months after enrollment — possibly the same claim (merge candidate)
+- The PROMISE interim evaluation measured impacts on primary outcomes at 18 months after enrollment — a narrower finding that bears on this claim
 - Primary-outcome impacts in the PROMISE evaluation were measured at an 18-month follow-up point — a broader claim this one bears on
 - [PROMISE treatment and control group youth enrolled in education and training at similar rates five years after random assignment](promise-similar-education-enrollment-treatment-control.md) — related
 - [PROMISE youth experienced worse education and employment outcomes than ACS youth with and without disabilities](promise-youth-worse-outcomes-than-acs-peers.md) — related

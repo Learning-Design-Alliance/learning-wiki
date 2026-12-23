@@ -45,9 +45,9 @@ Bridge expected influence analysis (networktools bridge function) of the same tw
 
 
 ## Related Claims
-- [Skipping breakfast is associated with low academic performance in univariate analysis but not after adjustment for other lifestyle factors](breakfast-skipping-null-after-adjustment-academic-performance.md) — related
+- Skipping breakfast is associated with low academic performance in univariate analysis but not after adjustment for other lifestyle factors — related
 - [Breakfast skipping is associated with poor academic performance among Ethiopian students (pooled effect size 3.47)](breakfast-skipping-poor-academic-performance-ethiopia.md) — related
-- [Breakfast eating frequency is significantly associated with academic performance among Chinese medical and dental students](breakfast-frequency-academic-performance-medical-dental.md) — related
+- Breakfast eating frequency is significantly associated with academic performance among Chinese medical and dental students — related
 - [Introjected regulation is the most central node in university students' AI motivational system](introjected-regulation-central-ai-motivation.md) — related
 - [Breakfast skipping is associated with higher odds of poor Mathematics performance](breakfast-skipping-poor-mathematics-performance.md) — related
 - [Regular breakfast consumption is associated with increased odds of high academic achievement in Norwegian adolescent girls and boys, most strongly in girls](regular-breakfast-associated-high-academic-achievement-norwegian-adolescents.md) — related

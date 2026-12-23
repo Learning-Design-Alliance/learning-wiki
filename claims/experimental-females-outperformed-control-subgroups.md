@@ -45,7 +45,7 @@ Post-hoc multiple comparisons on the ANOVA of the 30 learners' posttest DCT scor
 
 
 ## Related Claims
-- [Posttest scores differed significantly across the four gender-by-instruction subgroups in a one-way ANOVA](anova-four-subgroups-thanking-significant.md) — related
+- Posttest scores differed significantly across the four gender-by-instruction subgroups in a one-way ANOVA — related
 - [Collaborative joint reading through a teacher's blog produces significantly larger reading comprehension gains than individual reading of the same stories on paper](blog-joint-reading-improves-reading-comprehension-gains.md) — a broader claim this one bears on
 - [Post-treatment gain-score differences were concentrated between male control students and blog-group students, while within-condition gender contrasts were not significant](scheffe-gain-pairwise-blog-reading.md) — related
 - [Explicit instruction of the speech act of thanking produced significantly higher DCT performance than implicit instruction among Iranian intermediate EFL learners](explicit-instruction-thanking-outperforms-implicit-iranian-efl.md) — a broader claim this one bears on

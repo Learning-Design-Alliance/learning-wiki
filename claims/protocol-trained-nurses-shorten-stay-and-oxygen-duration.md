@@ -47,4 +47,4 @@ Comparison of 55 control and 50 study patients in the quasi-experimental study; 
 ## Related Claims
 - [Patients in the intervention group have fewer oxygen-therapy complications, with 62% having no complications versus 10.9% in the control group](protocol-intervention-reduces-oxygen-complications.md) — related
 - [Healthcare professionals at a Somali tertiary hospital show predominantly poor knowledge of oxygen therapy technical parameters for non-intubated patients](poor-ot-knowledge-somalia-tertiary-hospital.md) — related
-- [Guideline and protocol use for oxygen therapy was limited and similar across professional groups](limited-guideline-use-similar-across-groups.md) — related
+- Guideline and protocol use for oxygen therapy was limited and similar across professional groups — related

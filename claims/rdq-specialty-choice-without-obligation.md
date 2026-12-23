@@ -45,6 +45,6 @@ Descriptive survey item among RDQ students in the Bavarian cross-sectional surve
 
 
 ## Related Claims
-- [Intentions to circumvent or withdraw from contractual rural service obligations are low, and social stigma is low, though some Non-RDQ students perceive the quota as unfair](rdq-low-circumvention-low-stigma-nonrdq-fairness-concerns.md) — related
-- [RDQ students in Bavaria express positive attitudes toward rural general practice, including interest independent of the contractual obligation](rdq-students-positive-attitudes-rural-general-practice.md) — related
+- Intentions to circumvent or withdraw from contractual rural service obligations are low, and social stigma is low, though some Non-RDQ students perceive the quota as unfair — related
+- RDQ students in Bavaria express positive attitudes toward rural general practice, including interest independent of the contractual obligation — related
 - [Stress from quota obligations is highest for uncertainty about future working regions and the ten-year commitment, while specialty and rural placement restrictions are less burdensome](rdq-stress-uncertainty-regions-ten-year-commitment.md) — related

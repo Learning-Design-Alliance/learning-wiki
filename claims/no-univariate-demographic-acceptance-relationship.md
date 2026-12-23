@@ -48,10 +48,10 @@ Univariate analysis of the 185-nurse survey using independent t-tests for dichot
 - [In multivariate regression, head nurses and nurses with previous QR-code experience scored significantly higher on acceptance, though characteristics explained only 6.1% of variance](head-nurse-prior-qr-use-higher-acceptance.md) — related
 - [No consistent significant differences in competency or caring scores across socio-demographic characteristics in univariate analyses](no-consistent-univariate-demographic-differences.md) — related
 - [No significant relationships were found between demographic co-variates and interprofessional socialisation scores](no-significant-covariate-relationships-with-is-scores.md) — related
-- [No significant baseline differences in engagement, positive emotions, or academic emotions by most demographic variables](no-demographic-differences-baseline-nursing-engagement-emotions.md) — related
+- No significant baseline differences in engagement, positive emotions, or academic emotions by most demographic variables — related
 - [NM competence shows no statistically significant differences by gender, age, department, years of work, education or title](no-nm-competence-differences-demographics.md) — related
-- [Demographic covariates (gender, age, birthplace, student cadre status, voluntary career choice) show no significant association with theoretical, practical, SRSSDL or CTDI-CV outcomes](demographics-not-associated-with-ltc-training-outcomes.md) — related
-- [Nurses' acceptance of QR codes as a workplace microlearning tool was at a moderate level (M = 66.08, SD = 16.62)](qr-code-microlearning-moderate-acceptance-nurses.md) — related
+- Demographic covariates (gender, age, birthplace, student cadre status, voluntary career choice) show no significant association with theoretical, practical, SRSSDL or CTDI-CV outcomes — related
+- Nurses' acceptance of QR codes as a workplace microlearning tool was at a moderate level (M = 66.08, SD = 16.62) — related
 - [No significant statistical correlation was found between nursing students’ mean empathy scores and demographic and academic variables](no-demographic-correlation-empathy-scores.md) — related
 - [Knowledge scores at two months differed significantly by gender, with no significant relationship between personal characteristics and knowledge before or immediately after the program](gender-knowledge-two-month-difference.md) — related
 - [Knowledge improvement from microlearning showed no significant association with demographic variables in this sample](no-demographic-association-knowledge-gain.md) — related

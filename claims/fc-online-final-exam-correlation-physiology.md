@@ -48,6 +48,6 @@ Pearson correlation analysis across the two teaching groups in the randomized co
 - [Classroom performance scores correlated with final scores in the RFPETM group (R2 = 0.6823, P < .01) but not in the TPETM group](classroom-performance-final-score-correlation-rfpetm-only.md) — related
 - [Students' online activity score on the mobile app showed a weak but significantly positive correlation with their final examination score](online-score-weak-positive-correlation-final-exam.md) — related
 - [Formative scores correlated weakly positively with summative scores (r = 0.29, p < 0.01)](formative-summative-weak-correlation.md) — related
-- [In the flipped group after the experiment, critical thinking correlated with final class grades](critical-thinking-grades-flipped-after.md) — related
-- [In the flipped group after the experiment, perception of learning correlated with final survey scores and final grades](perception-learning-grades-flipped-after.md) — related
-- [Teamwork correlated with grades in the flipped group before the experiment but not after, and never converged in canonical analysis](teamwork-grades-correlation-flipped-group.md) — related
+- In the flipped group after the experiment, critical thinking correlated with final class grades — related
+- In the flipped group after the experiment, perception of learning correlated with final survey scores and final grades — related
+- Teamwork correlated with grades in the flipped group before the experiment but not after, and never converged in canonical analysis — related

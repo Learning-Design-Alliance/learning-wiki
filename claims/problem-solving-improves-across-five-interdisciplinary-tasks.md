@@ -46,4 +46,4 @@ Multiple-case observational study in which nine groups of 47 grade-9 students co
 
 ## Related Claims
 - [Only planning and execution showed a gradual upward trend across the five tasks, while understanding and representation fluctuated and evaluation and reflection developed more slowly](differential-growth-of-p1-p2-p3-problem-solving-processes.md) — related
-- [Problem-solving level changes differed across student groups, with Group 1's understanding-and-representation scores showing a significant decline from Task 3 to Task 4 while Groups 2 and 3 changed less significantly](group-level-p1-fluctuation-across-tasks.md) — a narrower finding that bears on this claim
+- Problem-solving level changes differed across student groups, with Group 1's understanding-and-representation scores showing a significant decline from Task 3 to Task 4 while Groups 2 and 3 changed less significantly — a narrower finding that bears on this claim

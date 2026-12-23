@@ -65,4 +65,4 @@ Analysis of a bimonthly small-group meeting four months before episode 2, in whi
 
 ## Related Claims
 - [In a year-1 key-drop lesson, Mr. S primarily attended and responded to the causal factors within students' ideas](causal-factors-foregrounding-year1.md) — related
-- [In a year-2 enactment of the same lesson, Mr. S primarily attended and responded to students' causal stories explaining their predictions](causal-stories-foregrounding-year2.md) — related
+- In a year-2 enactment of the same lesson, Mr. S primarily attended and responded to students' causal stories explaining their predictions — related

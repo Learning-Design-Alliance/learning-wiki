@@ -46,6 +46,6 @@ Third study comparing art and design students with students from unrelated major
 
 ## Related Claims
 - [Design majors outperform matched non-design majors on visual artistic creativity task performance, with medium to large effect sizes](design-majors-higher-visual-artistic-creativity.md) — related
-- [Design majors show reduced functional connectivity in task-relevant circuits during visual artistic tasks, consistent with neural efficiency](design-majors-reduced-connectivity-neural-efficiency.md) — related
-- [Design majors spend more time in an efficient brain-network state and switch between states more flexibly during art design idea generation](design-majors-dynamic-network-efficiency-flexibility.md) — related
-- [Design majors show greater right dorsolateral prefrontal activation during early idea generation, while non-design peers rely more on sensory, visual, and motor regions](design-training-dlpfc-vs-sensory-activation.md) — related
+- Design majors show reduced functional connectivity in task-relevant circuits during visual artistic tasks, consistent with neural efficiency — related
+- Design majors spend more time in an efficient brain-network state and switch between states more flexibly during art design idea generation — related
+- Design majors show greater right dorsolateral prefrontal activation during early idea generation, while non-design peers rely more on sensory, visual, and motor regions — related

@@ -67,4 +67,4 @@ The three-way interaction of condition × number × age group was not significan
 - [Adults show larger left IFG/MFG condition effects (AU relative to baseline) than adolescents, indicating adolescents do not yet recruit left lateral PFC at an adult level for creative thinking](adolescents-immature-left-lateral-pfc-recruitment.md) — related
 - [Adults outperform adolescents on fluency measures of divergent thinking (scanner AU-score, verbal fluency, and AUT-brick fluency), but not on originality or flexibility](adults-outperform-adolescents-fluency-not-originality.md) — related
 - [AU and OC conditions show distinct correlation patterns with external creativity and fluency measures, supporting their differentiation as divergent thinking versus verbal ability conditions](au-oc-conditions-distinct-correlation-patterns.md) — related
-- [Divergent thinking performance (AU-score) positively correlates with left IFG/MFG activation for AU relative to OC trials](au-performance-correlates-left-ifg-mfg-activation.md) — related
+- Divergent thinking performance (AU-score) positively correlates with left IFG/MFG activation for AU relative to OC trials — related

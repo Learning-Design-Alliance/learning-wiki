@@ -47,4 +47,4 @@ Learner-satisfaction Likert questionnaire completed by all 40 experiential educa
 ## Related Claims
 - [Reading contiguous whole-case scans with reconstruction methods improves students' comprehensive understanding of anatomy, per the authors' interpretation](contiguous-scan-anatomy-understanding.md) — related
 - [Experiential PACS-based education increases student self-assessed familiarity with CT reading skills and self-confidence for clinical work](pacs-experiential-self-assessed-confidence.md) — related
-- [Most students rated the PAC education as helpful for discharge planning, with lectures and case examples rated most helpful](students-rated-pac-education-helpful.md) — related
+- Most students rated the PAC education as helpful for discharge planning, with lectures and case examples rated most helpful — related

@@ -68,5 +68,5 @@ RM-ANOVA on heart rate as physiological anxiety indicator across three sessions 
 - [Repeated brief VR exposures reduced state anxiety during the first two practice sessions.](vr-practice-sessions-reduce-state-anxiety.md) — related
 - [Three sessions of public-speaking practice, in VR or alone in a classroom, significantly reduce high-school students' self-assessed anxiety at post-training](vr-or-classroom-practice-reduces-speaking-anxiety.md) — related
 - [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — a broader claim this one bears on
-- [The system integrates VRET with biofeedback therapy to externalize shy users' emotional states into visible multimodal feedback](vret-biofeedback-integration-externalize-emotions.md) — related
+- The system integrates VRET with biofeedback therapy to externalize shy users' emotional states into visible multimodal feedback — related
 - [The six-session VR training reduced perceived stress after training relative to untreated baselines](vr-biofeedback-game-reduces-perceived-stress.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Innocent Akpage 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q1 i?` The most frequently reported challenge was limited ICT skills (f = 6), alongside difficulty operating the software (f = 4), inadequate device access (f = 5) and technical problems (f = 3), but participants emphasized the difficulties were largely transitional. [→ Innocent Akpage 2026](#innocent-akpage-2026)

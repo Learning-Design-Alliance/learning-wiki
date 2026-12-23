@@ -72,4 +72,4 @@ The review reports, citing the Cattuzzo et al. systematic review, that associati
 - [Active travel to school is positively associated with cardiorespiratory fitness in youth, with four of five studies reporting a positive association](ats-cardiorespiratory-fitness-positive.md) — related
 - [Changes in muscular fitness are positively associated with changes in academic achievement (GPA) over 2 years.](muscular-fitness-change-gpa-association.md) — related
 - [Eduball and traditional PE produced comparable gains in cardiorespiratory endurance and agility, with no post-test between-group differences](no-between-group-difference-shuttle-run-eduball.md) — related
-- [Cardiorespiratory endurance correlates most broadly with preschoolers' self-concept, while anthropometric indices correlate with none](cardiorespiratory-fitness-correlates-self-concept-preschool.md) — related
+- Cardiorespiratory endurance correlates most broadly with preschoolers' self-concept, while anthropometric indices correlate with none — related

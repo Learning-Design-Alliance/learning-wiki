@@ -65,7 +65,7 @@ Qualitative analysis of open-ended satisfaction items. Students also noted "inte
 
 ## Related Claims
 - [In the same RCT, PBL combined with virtual simulation received significantly higher student evaluations of teaching effectiveness (17.72 ± 1.24 vs. 12.72 ± 1.02, p < 0.01) and teaching satisfaction (86.96 ± 6.46 vs. 70.24 ± 8.71, p < 0.05)](pbl-virtual-simulation-higher-satisfaction-trauma-orthopedics.md) — reports the opposite
-- [Most experimental-group students liked the blended design and found it fun, but minorities reported virtual simulation training and the PAL app were not helpful](positive-student-attitudes-smart-classroom-design.md) — related
+- Most experimental-group students liked the blended design and found it fun, but minorities reported virtual simulation training and the PAL app were not helpful — related
 - [The ARCS + BOPPPS blended learning model achieves higher attainment rates for knowledge, skills, and professionalism objectives and greater overall teaching satisfaction](arcs-boppps-blended-model-higher-objective-attainment-and-satisfaction.md) — reports the opposite
 - [Interns in the ChatGPT-supported arm reported higher self-reported mastery and teaching satisfaction than control-arm interns](chatgpt-arm-higher-mastery-and-satisfaction.md) — reports the opposite
 - [Students showed high satisfaction with and acceptance of the blended learning concept and NESTOR](high-student-acceptance-blended-learning-nestor.md) — related

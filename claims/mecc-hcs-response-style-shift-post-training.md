@@ -45,6 +45,6 @@ Pre-post comparison of typed responses to four patient statements (n participant
 
 
 ## Related Claims
-- [Physiotherapists rated MECC HCS training highly valuable and found the intervention acceptable across all Theoretical Framework of Acceptability constructs](mecc-hcs-acceptability-tfa.md) — related
+- Physiotherapists rated MECC HCS training highly valuable and found the intervention acceptable across all Theoretical Framework of Acceptability constructs — related
 - [At 6-month follow-up, MECC HCS-trained physiotherapists used significantly more open discovery questions than untrained treatment-as-usual physiotherapists](mecc-hcs-trained-vs-tau-odq-6month.md) — related
 - [At 6- to 12-week follow-up physiotherapists were highly competent in three HCS but showed lower competence in SMARTER goal-setting](mecc-hcs-smarter-goal-setting-lower-competence.md) — related

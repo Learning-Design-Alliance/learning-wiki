@@ -47,7 +47,7 @@ Preliminary analysis of the IQWs satisfaction questionnaire (564 responses) show
 ## Related Claims
 - [Module benefit held for both male and female students, with no treatment × gender interaction](module-benefit-gender-uniform.md) — related
 - [Male and female students give very similar answers about the Masterclass activities themselves, differing mainly on interest in physics outside school](masterclass-satisfaction-similar-across-gender.md) — related
-- [Female students answered correctly less often than males, with statistically significant differences on questions A3, A5, B1 and B2](gender-gap-radiation-knowledge-greek-students.md) — related
+- Female students answered correctly less often than males, with statistically significant differences on questions A3, A5, B1 and B2 — related
 - [Mean FCI scores differ significantly between male and female students at a moderate magnitude favoring male students (g = 0.61) across international PER studies](fci-gender-gap-moderate-favoring-males.md) — related
 - [When conditioned on interest in physics outside school, male and female students' answers about wanting to be a scientist become very similar](masterclass-career-gap-conditional-on-physics-interest.md) — related
 - [In-person quantum outreach activities scored higher than online conferences in visitor satisfaction ratings](in-person-outreach-scored-better-than-online.md) — related

@@ -55,9 +55,9 @@ Moderator analyses accompanying three separate meta-analyses (intervention–ach
 - [Writing intervention effects for US ELL students do not vary significantly by study quality indicators, participant characteristics, or intervention characteristics](no-significant-moderators-ell-writing-effects.md) — a narrower finding that bears on this claim
 - [Publication bias is unlikely to explain the consistency of SRL intervention effect sizes](srl-meta-analysis-no-publication-bias.md) — related
 - [Effects of educational technology literacy interventions differ according to characteristics of the interventions and participants](edtech-effects-differ-by-intervention-participant-characteristics.md) — reports the opposite
-- [No coded study characteristics moderated the emotion–political learning associations in Bayesian regularized meta-analysis](no-moderators-emotion-political-learning.md) — related
+- No coded study characteristics moderated the emotion–political learning associations in Bayesian regularized meta-analysis — related
 - [No study or participant characteristic (publication type, research design, sample size, grade level, reading difficulties) significantly moderated effects of technology-delivered literacy instruction](no-study-participant-moderators.md) — related
 - No moderator variable (intervention type, group size, grade level, implementer, hours of intervention) significantly explained variance in intervention effects, though moderator analyses were underpowered. — related
-- [Absolute score changes did not differ significantly by most participant characteristics or e-learning use parameters, though two subgroup differences were significant.](mali-elearning-subgroup-changes-mixed.md) — related
+- Absolute score changes did not differ significantly by most participant characteristics or e-learning use parameters, though two subgroup differences were significant. — related
 - [No moderator (intervention type, group size, grade level, implementer, or hours) significantly explained variance in Tier 2 intervention effects](tier2-moderators-not-significant.md) — related
 - [No moderator variable (intervention type, group size, grade level, implementer, or hours of intervention) significantly explained variance in Tier 2 intervention effects, though statistical power was limited](tier2-moderator-analyses-null-findings.md) — related

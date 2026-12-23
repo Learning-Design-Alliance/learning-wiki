@@ -24,6 +24,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2031: baselines and conditions change
+> **Design limits** · Gutiérrez-Cabezudo I 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` The items "I am used to using VR in class" and "I have used VR before to learn history" received 100% of responses in the strongly disagree category, and only 50.4% agreed or strongly agreed they regularly use VR tools. [→ Gutiérrez-Cabezudo I 2026](#gutierrez-cabezudo-i-2026)

@@ -49,8 +49,8 @@ Attrition analysis of the 637 baseline participants (336 treatment, 301 control)
 - [Employees with higher initial psychological distress and lower support-seeking were more likely to drop out of the computer-based stress management program](higher-distress-noncompleters-dropout.md) — related
 - [Students with first-year GPA below 7 have significantly higher odds of dropping out of the extracurricular research programme than students with GPA ≥7](lower-gpa-higher-erp-dropout-odds.md) — related
 - [Dropouts reported higher learning needs, lower knowledge scores, and more skeptical attitudes toward blended learning than completers](dropout-profile-higher-needs-lower-blended-expectations.md) — related
-- [T1 dropout was largely non-selective: gender, age and patient experience were not significantly associated with dropout, though T1 participants had slightly higher T0 self-assessments on three items](t1-dropout-largely-non-selective.md) — related
-- [Treatment and control groups were statistically equivalent at baseline on math scores, gender, and age](rori-study-baseline-equivalence.md) — related
+- T1 dropout was largely non-selective: gender, age and patient experience were not significantly associated with dropout, though T1 participants had slightly higher T0 self-assessments on three items — related
+- Treatment and control groups were statistically equivalent at baseline on math scores, gender, and age — related
 - [Endline examination scores were predicted by female gender, younger age, and higher baseline scores, and by daily-question accuracy but not group allocation or years of experience](mcme-endline-score-predictors-regression.md) — related
 - [Dropout was unequally distributed across the four groups, with the essay-task groups losing the most participants](unequal-dropout-essay-task-groups.md) — related
 - [Children with higher ADHD severity scores were more likely to drop out of the serious game trial](higher-adhd-severity-predicts-dropout-serious-game-trial.md) — related

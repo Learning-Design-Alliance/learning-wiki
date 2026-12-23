@@ -47,7 +47,7 @@ Post-session survey in the same single-group quasi-experiment using a 24-item le
 
 ## Related Claims
 - [Nurses report very high satisfaction with the BOPPPS-plus-simulation training course, with objectives and assessment criteria rated lowest](high-satisfaction-boppps-simulation-training.md) — related
-- [Senior nursing students report above-average satisfaction with the online learning method](high-satisfaction-online-learning-method-nursing.md) — related
+- Senior nursing students report above-average satisfaction with the online learning method — related
 - [Student and faculty satisfaction with PBL sessions after the intervention averaged 4.8 and 4.1 respectively on a five-point scale](pbl-intervention-satisfaction-ratings.md) — related
 - [Most nurses expressed satisfaction with the AMS course content and its relevance to everyday practice](nursing-ams-course-satisfaction-relevance.md) — related
 - [Nursing students rate support, objectives and information, and fidelity as the highest-rated simulation design dimensions](jordan-students-rate-support-objectives-fidelity-highest-sds.md) — related

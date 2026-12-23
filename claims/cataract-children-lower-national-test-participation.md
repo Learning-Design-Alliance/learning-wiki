@@ -48,4 +48,4 @@ Nationwide registry-based cohort comparison of test availability. A national tes
 - [Children with cataract score significantly lower in pooled mathematics tests after adjustment for confounders](cataract-children-lower-pooled-mathematics-scores.md) — related
 - [The lower pooled mathematics scores are driven by children operated for bilateral cataract](bilateral-cataract-surgery-drives-mathematics-deficit.md) — related
 - [Cataract children without test scores had more somatic disease, neurodevelopmental disorders and bilateral surgery](cataract-nonparticipants-more-comorbidity-bilateral-surgery.md) — related
-- [Socioeconomic differences between cataract and control groups did not explain the mathematics score difference](socioeconomic-differences-do-not-explain-mathematics-gap.md) — related
+- Socioeconomic differences between cataract and control groups did not explain the mathematics score difference — related

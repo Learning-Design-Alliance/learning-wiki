@@ -45,13 +45,13 @@ Narrative review synthesis of studies on adversity intensity. The review reports
 
 
 ## Related Claims
-- [Early life stress produces structural and functional alterations in prefrontal-hippocampal-amygdala circuits in animals and humans, with reduced hippocampal volume among the most reliable human findings](els-pfc-hippocampus-amygdala-alterations.md) — related
+- Early life stress produces structural and functional alterations in prefrontal-hippocampal-amygdala circuits in animals and humans, with reduced hippocampal volume among the most reliable human findings — related
 - [Children's perception and interpretation of stressors, rather than event type alone, shapes neurobiological stress responses](perception-interpretation-shapes-stress-response.md) — related
-- [Threat and deprivation show overlapping effects on PFC-amygdala connectivity and hippocampal volume](threat-deprivation-shared-neural-effects.md) — related
-- [Chronic HPA axis activation via CRH and glucocorticoids is proposed to partially mediate the neural effects of early life stress](hpa-crh-glucocorticoid-partial-mediation.md) — related
+- Threat and deprivation show overlapping effects on PFC-amygdala connectivity and hippocampal volume — related
+- Chronic HPA axis activation via CRH and glucocorticoids is proposed to partially mediate the neural effects of early life stress — related
 - [Hippocampal volume relates to episodic memory differently across development: adults show head/body associations, children show tail associations](developmental-dissociation-hippocampal-volume-episodic-memory.md) — related
-- [Early life stress disrupts dopaminergic reward circuitry in animals and humans, with altered reward learning and links to depressive and anxiety symptoms](els-dopaminergic-reward-disruption.md) — related
-- [Unpredictability and lack of contingent caregiver responding in childhood is associated with increased adolescent externalizing behaviors and altered prefrontal-hippocampal-amygdala circuits](environmental-unpredictability-externalizing-circuits.md) — related
+- Early life stress disrupts dopaminergic reward circuitry in animals and humans, with altered reward learning and links to depressive and anxiety symptoms — related
+- Unpredictability and lack of contingent caregiver responding in childhood is associated with increased adolescent externalizing behaviors and altered prefrontal-hippocampal-amygdala circuits — related
 - [The probability of school failure increases as a function of the timing and length of children's exposure to relational adversity](cumulative-relational-adversity-school-failure.md) — related
 - [Lower SES adolescents show greater stress-related increase in serotonin transporter gene methylation, associated with greater amygdala reactivity and depression symptoms](ses-linked-methylation-amygdala-reactivity-depression.md) — related
 - [Parenting quality and life stress fully mediate the relationship between SES and children's hippocampal volume](stress-parenting-mediate-ses-hippocampal-volume.md) — related
@@ -59,8 +59,8 @@ Narrative review synthesis of studies on adversity intensity. The review reports
 - [Children exposed to early adversity are at increased risk for a broad range of developmental difficulties affecting both cognitive and emotional adjustment](early-adversity-increases-developmental-risk-cognitive-emotional.md) — a broader claim this one bears on
 - [Parental presence and support buffer children's neurobiological stress responses, mitigating adversity effects when support is high](parental-presence-support-buffers-stress.md) — related
 - [Lower-SES adolescents have smaller hippocampal and DLPFC volumes but do not differ in caudate volumes](ses-hippocampus-dlpfc-not-caudate-volumes.md) — related
-- [Threat-related psychopathology associations appear more consistently mediated by stress response systems than deprivation-related ones](threat-mediated-stress-response-deprivation-less-so.md) — related
+- Threat-related psychopathology associations appear more consistently mediated by stress response systems than deprivation-related ones — related
 - [Cumulative stress predicts adult outcomes beyond specific stressor types in longitudinal studies](cumulative-adversity-predicts-adult-depression-cortisol.md) — related
 - [Poverty predicts children's cortisol and executive function, partially mediated by parental sensitive caregiving](poverty-cortisol-executive-function-mediation.md) — related
 - [Each additional period of exposure to social and economic adversity accumulates to produce greater effects on educational and cognitive outcomes, though effects may plateau at a threshold](accumulation-of-exposure-periods-increases-effect.md) — related
-- [Variations in maternal care causally alter DNA methylation at the glucocorticoid receptor promoter with lasting effects on stress reactivity, as the review reports from Meaney and colleagues](maternal-care-dna-methylation-stress-reactivity.md) — related
+- Variations in maternal care causally alter DNA methylation at the glucocorticoid receptor promoter with lasting effects on stress reactivity, as the review reports from Meaney and colleagues — related

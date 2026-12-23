@@ -45,10 +45,10 @@ Group by time repeated-measures ANOVAs on antisaccade and flanker performance va
 
 
 ## Related Claims
-- [Change in brain activation was largely uncorrelated with change in health, cognition, and task performance, except one parietal-activation correlation with antisaccade error latency](activation-change-correlations-minimal.md) — related
+- Change in brain activation was largely uncorrelated with change in health, cognition, and task performance, except one parietal-activation correlation with antisaccade error latency — related
 - [Overweight children assigned to 8-month aerobic exercise show decreased antisaccade-task brain activation over time relative to an attention control group](exercise-decreases-antisaccade-activation-overweight-children.md) — related
 - [In the flanker incongruent vs. congruent contrast, the exercise group showed increased activation relative to controls, but interactions did not survive adjustment for pretest activation](exercise-increases-flanker-incongruent-congruent-activation-mixed.md) — related
 - [Overweight children assigned to aerobic exercise show increased flanker-task activation in the incongruent vs. fixation contrast relative to controls, surviving pretest adjustment only in left STG/insula](exercise-increases-flanker-incongruent-activation.md) — related
-- [Exercise altered brain activation during antisaccade performance: increased bilateral prefrontal and decreased bilateral posterior parietal activity versus controls](exercise-alters-prefrontal-parietal-activation-antisaccade.md) — related
+- Exercise altered brain activation during antisaccade performance: increased bilateral prefrontal and decreased bilateral posterior parietal activity versus controls — related
 - [The physical activity group showed within-group improvements in flanker speed and accuracy, while the wait-list control group showed no significant accuracy changes](pa-group-within-group-flanker-performance-improvements.md) — related
 - [The intervention improved Stroop and flanker accuracy but not reaction speed, which improved in both groups](stroop-flanker-accuracy-improved-speed-did-not.md) — related

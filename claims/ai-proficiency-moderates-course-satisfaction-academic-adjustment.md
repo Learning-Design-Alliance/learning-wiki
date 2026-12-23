@@ -45,8 +45,8 @@ A simple moderation model (PROCESS Model 1) estimated in the 551-student cross-s
 
 
 ## Related Claims
-- [AI usage pressure attenuates the indirect association of course development satisfaction with psychological adjustment through AI proficiency (moderated mediation index = −0.051)](ai-usage-pressure-attenuates-indirect-association.md) — related
-- [Course development satisfaction is positively associated with first-year students' emotional management, stress coping, and academic adjustment in cross-sectional self-report data](course-development-satisfaction-positive-adjustment-association.md) — related
-- [AI proficiency partially mediates the association between course development satisfaction and self-reported psychological adjustment (indirect effect = 0.124)](ai-proficiency-partial-mediation-adjustment.md) — related
+- AI usage pressure attenuates the indirect association of course development satisfaction with psychological adjustment through AI proficiency (moderated mediation index = −0.051) — related
+- Course development satisfaction is positively associated with first-year students' emotional management, stress coping, and academic adjustment in cross-sectional self-report data — related
+- AI proficiency partially mediates the association between course development satisfaction and self-reported psychological adjustment (indirect effect = 0.124) — related
 - [AI proficiency is positively associated with self-reported psychological adjustment after controlling for course development satisfaction](ai-proficiency-positive-adjustment-association.md) — related
 - [Course development satisfaction and AI proficiency add incremental explained variance beyond demographics, with the largest contribution to academic adjustment (R2 = 0.240)](hierarchical-regression-incremental-variance-academic-adjustment.md) — related

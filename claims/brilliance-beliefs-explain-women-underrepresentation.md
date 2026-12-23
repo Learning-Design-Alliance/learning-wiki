@@ -46,7 +46,7 @@ The review attributes this to Leslie et al. and related work (refs 4-6): expecta
 
 ## Related Claims
 - [Perceived biased treatment linked to brilliance-oriented FABs explains a substantial portion of the gender gap in entry into brilliance-oriented fields](biased-treatment-explains-gender-gap-entry.md) — related
-- [Intersectional brilliance stereotypes show mixed patterns, supporting both intersectional invisibility and double jeopardy accounts](intersectional-brilliance-stereotypes-mixed.md) — related
+- Intersectional brilliance stereotypes show mixed patterns, supporting both intersectional invisibility and double jeopardy accounts — related
 - [Field-specific ability beliefs are consensual cultural beliefs, acquired by early elementary school, that associate brilliance with fields like math more than language fields](fabs-consensual-early-acquired.md) — a broader claim this one bears on
 - [Theorists report perseverance and endurance matter more for success in theoretical physics than innate brilliance](perseverance-over-brilliance-theory-careers.md) — reports the opposite
 - [Minorities in brilliance-oriented disciplines experience higher levels of imposterism with negative career consequences](imposterism-in-brilliance-disciplines.md) — related

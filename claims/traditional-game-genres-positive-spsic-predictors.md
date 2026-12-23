@@ -48,7 +48,7 @@ Multiple regression with traditional game genres predicting SPSIC scores (R=.344
 - [Action and role-playing videogames are most preferred and simulation and puzzle least preferred in both cultures, with culture-specific traditional game preferences](game-genre-preferences-cross-cultural-patterns.md) — related
 - [Action-adventure videogames negatively predict social problem-solving scores while simulation, puzzle, serious and educational videogames predict positively](videogame-genre-spsic-regression-predictors.md) — related
 - [Students in Playworks schools reported better behavior and attention in class after sports, games, and play](playworks-students-reported-better-behavior-attention-after-play.md) — related
-- [British children spend more daily time on videogames while Turkish children spend more on traditional games](cross-cultural-game-time-differences-children.md) — related
+- British children spend more daily time on videogames while Turkish children spend more on traditional games — related
 - [Teaching Games for Understanding improves tactical decision-making more than traditional physical education instruction.](teaching-games-for-understanding-improves-tactical-decision-making.md) — related
 - [Girls' social problem-solving scores exceed boys' overall and in the Turkish sample but not in the British sample](girls-higher-spsic-turkish-not-british.md) — related
 - [Surgical technology students' cognitive function scores in the scrub technologist role rose from pre-test to post-test after playing the CABG surgery puzzle game, in one uncontrolled pre-post study](cabg-puzzle-game-improved-cognitive-function.md) — related

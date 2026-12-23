@@ -45,6 +45,6 @@ Descriptive simulation-based assessment of seven physicians after the four-step 
 
 
 ## Related Claims
-- [In simulated prehospital cardiac arrest, teams established REBOA in a median of 8.5 minutes and inflated the balloon a median of 12.0 minutes after scene arrival](reboa-procedure-time-simulation-8-5-min.md) — related
+- In simulated prehospital cardiac arrest, teams established REBOA in a median of 8.5 minutes and inflated the balloon a median of 12.0 minutes after scene arrival — related
 - [Simultaneous REBOA performance did not interfere with ACLS quality in simulated cardiac arrest resuscitation](reboa-did-not-interfere-acls-quality.md) — related
 - [Technical performance during the simulated cardiac arrest was low, with a mean of 16 of 42 points](technical-performance-16-of-42-points-during-simulation.md) — related

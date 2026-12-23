@@ -45,4 +45,4 @@ The author's reflective report on student responses across the taught courses (t
 
 
 ## Related Claims
-- [Students' stated reasons for taking the introductory astronomy course were predominantly interest-based (95%), not utilitarian](interest-dominant-motivation-astronomy-course.md) — related
+- Students' stated reasons for taking the introductory astronomy course were predominantly interest-based (95%), not utilitarian — related

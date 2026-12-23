@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ing-Chau Chang 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i2` After adjusting for pretest scores, the experimental group's adjusted posttest total physical motor score (4.33) was significantly higher than the control group's (4.02), with ηp² = 0.12. [→ Ing-Chau Chang 2026](#ing-chau-chang-2026)

@@ -47,8 +47,8 @@ Retrospective case-control study of 80 elective resident-performed cholecystecto
 ## Related Claims
 - [No complications occurred in either the resident-performed SILS or resident-performed traditional LC groups.](no-complications-resident-performed-sils-or-lc.md) — related
 - [Resident mean operative time for SILS appendectomy (73 min) was longer than attending operative times (35 to 55 min)](resident-operative-time-longer-than-attending-sils.md) — related
-- [SILS patients were significantly younger than traditional LC patients (median 31.0 vs 46.5 years).](sils-patients-younger-than-traditional-lc.md) — related
-- [Mean hospital length of stay did not differ between resident-performed SILS and traditional LC groups.](resident-sils-length-of-stay-similar-traditional-lc.md) — related
+- SILS patients were significantly younger than traditional LC patients (median 31.0 vs 46.5 years). — related
+- Mean hospital length of stay did not differ between resident-performed SILS and traditional LC groups. — related
 - [SILS procedures were performed by more senior residents, with a mean PGY level of 4.85 versus 3.35 for traditional LC.](sils-performed-by-more-senior-residents-pgy.md) — related
 - [The feedback group takes significantly longer total operative time than the control group](feedback-group-longer-operative-time.md) — related
 - [Resident-led femoral IMN takes longer but shows no difference in revision rates or hospital stay](resident-imn-longer-operative-time-similar-revision-stay.md) — related

@@ -65,5 +65,5 @@ Chi-squared difference test with equality constraints imposed on the three indir
 
 ## Related Claims
 - [Grade 1 participation in music/dance, library and sports each contributed to academic achievement in Grade 1 and to its improvement over time through Grade 5](eca-grade1-predicts-academic-gains-primary-school.md) — related
-- [Family SES showed positive correlations with Grade 1 participation in music/dance, library and sports](ses-gradient-eca-participation-french-children.md) — related
+- Family SES showed positive correlations with Grade 1 participation in music/dance, library and sports — related
 - [Sports and music/dance activities showed stronger effects on academic change than library activities](sports-music-stronger-than-library-academic-change.md) — related

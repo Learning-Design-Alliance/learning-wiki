@@ -51,6 +51,6 @@ Interview study of 35 lab instructors (19 optics, 16 electronics), whose courses
 - [About two-thirds of instructors listed three or more modeling subtasks as important](two-thirds-three-or-more-subtasks.md) — related
 - [Four instructors said engaging students in iteration was not a goal of their activities, with three citing a tension between activity coverage and depth](some-instructors-not-goal-iteration-breadth-depth-tension.md) — related
 - [No assessments of students' modeling ability exist for upper-division physics labs](no-upper-division-modeling-assessments.md) — related
-- [Photodiodes and op-amps are common apparatus in optics and electronics labs, making them candidate assessment contexts](photodiodes-op-amps-common-contexts.md) — related
+- Photodiodes and op-amps are common apparatus in optics and electronics labs, making them candidate assessment contexts — related
 - [Modeling is taken up differently in optics than in electronics lab courses, particularly for the comparisons subtask](domain-differences-optics-electronics-modeling.md) — a narrower finding that bears on this claim
 - [Some students who cannot immediately propose a cause for an observed discrepancy converge on one post hoc through continuous, iterative measurements and revisions](iterative-measure-revise-post-hoc-cause-pathway.md) — related

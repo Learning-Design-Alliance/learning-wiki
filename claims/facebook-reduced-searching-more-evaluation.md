@@ -47,4 +47,4 @@ Behavioral-pattern analysis of the experimental group's Facebook logs plus stude
 ## Related Claims
 - [Using Facebook helped experimental students distinguish facts from opinions and observe information more carefully (S4-2, S4-4)](facebook-helps-distinguish-facts-opinions.md) — related
 - [GMO-related information-seeking and discussion behavior rose from before to after the SLP and remained elevated through the end of the semester in one group with no comparison group (e.g., conversations Z = −3.55, p = 0.0001)](gmo-information-seeking-behavior-increased-post-slp.md) — related
-- [The Bidea^ dimension was the most frequent (45.87% of total discourse), with Bfact^ dominant in Grade 5 Science and Bopinion^ dominant in Grade 10 Liberal Studies](idea-dimension-most-frequent-fact-vs-opinion.md) — related
+- The Bidea^ dimension was the most frequent (45.87% of total discourse), with Bfact^ dominant in Grade 5 Science and Bopinion^ dominant in Grade 10 Liberal Studies — related

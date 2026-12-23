@@ -58,20 +58,20 @@ Post-intervention five-point Likert questionnaire completed by all 56 FC partici
 - [Students across all groups reported high satisfaction with the module, with no statistically significant group differences in satisfaction or self-reported mastery](high-satisfaction-no-group-differences-perceptions.md) — related
 - [First-year surgery residents were highly satisfied with the homemade CVCD TIVAP simulator, with a mean overall rating of 8.7 of 10 (n = 28)](residents-high-satisfaction-homemade-tivap-simulator.md) — related
 - [Students in the flipped histology course reported positive experiences, high ratings of stimulation and engagement, and unanimous willingness to take further flipped courses](positive-student-experience-flipped-histology.md) — related
-- [Trainees perceived the flipped classroom combined with BOPPPS model as scientific and worthy of promotion](flipped-boppps-trainee-perceptions-positive.md) — related
+- Trainees perceived the flipped classroom combined with BOPPPS model as scientific and worthy of promotion — related
 - [Students in both the flipped classroom and jigsaw groups reported high satisfaction and preferred these active methods over lecture-based teaching](high-satisfaction-fc-and-jigsaw.md) — related
 - [EIL raises students' active-learning ratings without increasing their perceived academic burden](eil-active-learning-no-added-burden.md) — related
 - [FC-TBL students expressed high satisfaction, with about 78% reporting sparked interest and over 74% willing to choose the model again](fc-tbl-high-satisfaction.md) — related
 - [Residents in the intervention group reported reduced residency examination pressure compared with the control group](peyton-flipped-reduced-exam-pressure.md) — related
 - [Course satisfaction reached 96.1%, with over 80% agreeing the course stimulated interest and initiative](oamas-teaching-satisfaction-96.md) — related
-- [More than 80% of flipped classroom students were satisfied and none disagreed about using the model](fcm-high-satisfaction-medical-students.md) — related
+- More than 80% of flipped classroom students were satisfied and none disagreed about using the model — related
 - [Residents reported high satisfaction with the COVID-19-adapted simulation activity](high-satisfaction-covid-simulation.md) — related
 - [Residents who prepared and gave supervised video lectures all reported learning a lot from it, and most advisors valued teaching a colleague](resident-presentation-preparation-benefits.md) — related
 - [Students reported higher pre-class burden with FC+CBL but no increase in in-class pressure relative to LBC](fc-cbl-pre-class-burden-not-in-class-pressure.md) — related
 - [Interns in the flipped classroom group report high acceptance of online pre-class videos and offline interactive sessions](fc-questionnaire-high-acceptance-interns.md) — related
-- [Most experimental-group students reported agreement with, interest in, and engagement from the flipped classroom plus web-based learning system](student-perceptions-flipped-anatomy-web-system.md) — related
+- Most experimental-group students reported agreement with, interest in, and engagement from the flipped classroom plus web-based learning system — related
 - [Over 98% of students in the video feedback group were satisfied with the smartphone-based video feedback teaching method](high-student-satisfaction-smartphone-video-feedback.md) — related
-- [Student perceptions of the NextGenU/flipped classroom model were highly favorable, with 82% preferring a flipped course and all students comfortable with self-directed online learning](flipped-model-favorable-student-perceptions.md) — related
+- Student perceptions of the NextGenU/flipped classroom model were highly favorable, with 82% preferring a flipped course and all students comfortable with self-directed online learning — related
 - [Students perceived improvements in academic reading, writing, presentation, collaboration, and digital literacy skills after the immersive flipped course](immersive-flipped-perceived-learning-outcomes.md) — related
 - [Most survey respondents reported increased preparation demands, but fewer than half endorsed the flipped classroom as a useful overall strategy](flipped-classroom-survey-preparation-and-endorsement.md) — related
 - [The micro-video flipped classroom model imposes substantially increased preparation time and pressure on both teachers and students](micro-video-flipped-classroom-preparation-burden.md) — related

@@ -66,5 +66,5 @@ SRD analysis in the Results section shows for the offline group the values "clus
 
 ## Related Claims
 - [In a randomized course experiment with merged final-exam groups, the AI-permitted group scored slightly but significantly higher than the offline group on the offline true-or-false paper test, so Hypothesis 1 was not supported.](paper-test-significant-advantage-ai-group.md) — related
-- [Linear regression of midterm and final exam scores on paper-test scores explained little variance, corroborating the SRD finding, with variance inflation factors close to 1.](regression-low-variance-explained-true-or-false.md) — related
+- Linear regression of midterm and final exam scores on paper-test scores explained little variance, corroborating the SRD finding, with variance inflation factors close to 1. — related
 - [The AI-permitted group outperformed the offline group on both midterms, but on the final exam the offline group outperformed the AI group with no statistically significant difference.](ai-group-midterm-outperformance-final-null.md) — related

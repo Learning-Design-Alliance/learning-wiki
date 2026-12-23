@@ -46,5 +46,5 @@ Robust mixed-effects analysis of the inverse temperature parameter from the best
 
 ## Related Claims
 - [Observing a peer's choices and outcomes improves probabilistic learning performance relative to individual learning in both children and young adults](observing-peer-outcomes-improves-probabilistic-learning.md) — related
-- [A reinforcement learning model with separate surprise and uncertainty learning-rate parameters per condition best fits gambling behavior, though individual parameter estimates did not reach significance](rl-model-separate-surprise-uncertainty-el-ol.md) — related
+- A reinforcement learning model with separate surprise and uncertainty learning-rate parameters per condition best fits gambling behavior, though individual parameter estimates did not reach significance — related
 - [Learning rates are higher for positive than negative outcomes in both conditions and age groups, with no condition or age differences](learning-rates-positive-bias-observational.md) — related

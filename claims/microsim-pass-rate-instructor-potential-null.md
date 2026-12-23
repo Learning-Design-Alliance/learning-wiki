@@ -47,4 +47,4 @@ In the randomised trial, pass/fail decisions were made by paired instructors usi
 ## Related Claims
 - [Distributing the Microsim e-learning programme before an ALS course did not improve performance during cardiac arrest simulation testing](microsim-precourse-no-castest-improvement.md) — related
 - [Pre-course Microsim did not change pre- or post-course multiple choice exam scores compared with standard preparation](microsim-precourse-mcq-no-difference.md) — related
-- [Participants evaluated the Microsim pre-course programme favourably, with 79% willing to recommend it to colleagues](microsim-favourable-user-evaluation.md) — related
+- Participants evaluated the Microsim pre-course programme favourably, with 79% willing to recommend it to colleagues — related

@@ -66,8 +66,8 @@ Authors' interpretation in the Discussion section, based on their qualitative co
 
 ## Related Claims
 - [Across 42 QISE industry roles, quantum requirements span the full expertise spectrum, including seven roles requiring no quantum expertise](qise-roles-distributed-across-expertise-levels.md) — related
-- [Quantum companies report difficulty hiring quantum information theorists with application understanding (33%), engineers with analog electronics experience (29%), and experienced senior-level employees (19%)](quantum-workforce-hiring-gaps.md) — related
-- [Higher education feeds the quantum industry mainly through physics degrees, with most companies reporting at least one physics Ph.D. employee who often moves into engineering roles](physics-phd-dominant-quantum-workforce-pipeline.md) — related
+- Quantum companies report difficulty hiring quantum information theorists with application understanding (33%), engineers with analog electronics experience (29%), and experienced senior-level employees (19%) — related
+- Higher education feeds the quantum industry mainly through physics degrees, with most companies reporting at least one physics Ph.D. employee who often moves into engineering roles — related
 - [Deep knowledge of quantum information science theory is not a necessary or sufficient requirement to work in the quantum industry; classical physics and engineering skills are highly valued](classical-skills-valued-over-deep-qis-theory.md) — related
 - [The interview sample leaned toward the quantum expert end, so KSAs used by lower-expertise employees may be underrepresented](sample-skewed-toward-quantum-experts.md) — related
 - [Tasks in the experimental and theory-and-knowledge-of-experiment categories span multiple quantum proficiency levels, while theory-only tasks are largely performed by experts](task-categories-span-proficiency-levels.md) — related

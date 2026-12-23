@@ -46,7 +46,7 @@ Topic-level analysis of the platform quiz grades for the pilot cohort. "Students
 
 ## Related Claims
 - [Students engaged more with AI and Ethics and foundational topics and less with deep learning and large language model topics](engagement-higher-ethics-foundational-topics.md) — related
-- [The cohort scored a mean quiz grade of 78.0 ± 12.4 out of 100](quiz-mean-grade-78-out-of-100.md) — related
+- The cohort scored a mean quiz grade of 78.0 ± 12.4 out of 100 — related
 - [LLM accuracy varied sharply by histology topic: perfect in foundational areas and lowest in Muscle (76.0%)](histology-topic-difficulty-llm-performance.md) — related
 - [LLM accuracy on the EUS varies by subject area, with pharmacy legislation/ethics lowest (DeepSeek-R1 at 20%)](eus-subject-area-accuracy-variation.md) — related
 - [LLM accuracy varied by subject area, with oral pathology (94%) and salivary gland diseases (91.8%) highest and radiological anatomy (67.3%) lowest; only Copilot showed a statistically significant across-subject difference](subject-area-accuracy-variation-dus-llms.md) — related

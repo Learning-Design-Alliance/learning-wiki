@@ -46,4 +46,4 @@ Descriptive analysis of closed-ended Likert survey items completed by 35 of 153 
 
 ## Related Claims
 - [Narrative feedback in undergraduate EPA observations at one Canadian institution was moderate to high quality, with a mean EFeCT score of 4.3 and 59% of observations meeting all criteria](epa-narrative-feedback-moderate-to-high-quality-efect.md) — related
-- [Students hold mixed perceptions of whether EPA observations support clinical development](mixed-student-perceptions-epa-clinical-development.md) — related
+- Students hold mixed perceptions of whether EPA observations support clinical development — related

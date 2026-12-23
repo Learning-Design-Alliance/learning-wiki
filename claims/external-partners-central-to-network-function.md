@@ -52,5 +52,5 @@ Findings from the 1997 Principal Survey of implementation-network schools. The s
 - [In selected Chicago schools, external partners sparked documented improvements in instruction, parent involvement, or school climate](partners-sparked-positive-changes-despite-limited-influence.md) — related
 - [Networking opportunities were the most valued feature of the network, with 20 of 24 interviewed teachers crediting them as playing the greatest role in changing their instruction](networking-opportunities-greatest-instructional-influence.md) — related
 - [Network participation faced challenges of teacher time, resources, and fragmentation, with about 40 percent of principals reporting few useful resources](network-participation-time-resource-challenges.md) — related
-- [External partners' influence is necessarily limited by their minor role in schools' attention and activity](partner-influence-limited-by-minor-role-in-schools.md) — reports the opposite
+- External partners' influence is necessarily limited by their minor role in schools' attention and activity — reports the opposite
 - [Annenberg external partners were organizationally diverse, and a majority focused their work on curriculum and instruction](annenberg-partner-composition-and-foci.md) — related

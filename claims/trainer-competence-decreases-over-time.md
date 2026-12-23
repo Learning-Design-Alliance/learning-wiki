@@ -48,4 +48,4 @@ Cross-sectional survey analysis of 59 trainers using Spearman correlation betwee
 ## Related Claims
 - [OH physicians rate individual employee-level mental health skills (work ability evaluation, return-to-work, vocational rehabilitation) higher than workplace-level proactive competencies](individual-level-skills-rated-higher-than-workplace-level.md) — related
 - [OH trainer physicians self-assess their mental health competence higher than trainee physicians, though the difference is not statistically significant](oh-trainers-rate-mental-health-competence-higher-than-trainees.md) — related
-- [Trainee physicians' self-assessed mental health competence shows no statistically significant association with time in training, though perceived competence appears to decrease after 7 years](trainee-competence-time-trend-dips-after-seven-years.md) — related
+- Trainee physicians' self-assessed mental health competence shows no statistically significant association with time in training, though perceived competence appears to decrease after 7 years — related

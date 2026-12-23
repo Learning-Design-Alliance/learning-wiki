@@ -66,6 +66,6 @@ First-person narrative account of a ninth-year science and social studies unit p
 ## Related Claims
 - [The Akamai Internship Program maintains an 83% retention rate across 144 participants from underrepresented groups](akamai-program-retention-diversity.md) — related
 - [Early research involvement integrated a former student into the physics community and supported her path to a research career](fp-vignette-community-and-career-integration.md) — possibly the same claim (merge candidate)
-- [Annual student feedback reports at least 70% felt more confident and enthusiastic about pursuing a STEM career](p4p-70-percent-confidence-enthusiasm.md) — a broader claim this one bears on
+- Annual student feedback reports at least 70% felt more confident and enthusiastic about pursuing a STEM career — a broader claim this one bears on
 - [A cited longitudinal study found astronomy REU participation had relatively little impact on women's pursuit of astronomy, attributed to prior mentor relationships](reu-limited-long-term-impact-slater-2010.md) — reports the opposite
 - [Having a mentor other than one's advisor during graduate school did not affect whether one was working in astronomy or physics after earning a PhD and completing any postdocs](extra-mentor-no-effect-on-retention.md) — related

@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Awangharun S 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q1 i?` Thematic analysis of semi-structured interviews found strong agreement that both module versions were useful for teaching and learning WPMV, including scenario-based activities supporting critical thinking, decision making and judgment skills. [→ Awangharun S 2026](#awangharun-s-2026)

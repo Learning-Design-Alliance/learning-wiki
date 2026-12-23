@@ -49,7 +49,7 @@ Between-phase comparison of perioperative outcomes (Table 3) in the retrospectiv
 - [Postoperative outcome learning curves (length of stay, major complications) stabilise around case 30, earlier than the telemetry proficiency threshold, and blood loss shows no temporal trend](postoperative-outcome-curves-stabilise-case-30.md) — related
 - [Median procedure time fell significantly across the three learning-curve stages, from 275 minutes in the preliminary stage to 178.5 minutes in the proficient stage](laspme-procedure-time-decreases-across-stages.md) — related
 - [Intraoperative bleeding volume decreased significantly from the preliminary stage to the transition and proficient stages of LASPME](laspme-bleeding-volume-decreases-across-stages.md) — related
-- [Median hospital length of stay was longer in the intervention group than the control group (19 vs. 13 days)](longer-los-intervention-group.md) — related
+- Median hospital length of stay was longer in the intervention group than the control group (19 vs. 13 days) — related
 - [The LASPME learning curve divides into three proficiency stages, with the preliminary stage ending around the 91st procedure and proficiency reached around the 125th](laspme-three-stage-learning-curve-91-125.md) — related
 - [Lymph node dissection quality improved across learning-curve stages, with total, mediastinal, and RLN lymph node counts and RLN harvest rate rising by the proficient stage](laspme-lymph-node-harvest-improves-across-stages.md) — related
 - [Vocal cord palsy remained frequent even in the proficient stage, at 19.0%, despite overall learning-curve improvement](laspme-vocal-cord-palsy-persists-in-proficient-stage.md) — related

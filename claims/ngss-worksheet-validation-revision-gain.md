@@ -48,4 +48,4 @@ Validator assessment of the NGSS-oriented worksheet by expert lecturers and scie
 - [The developing-and-using-models skill observation sheet was validated as feasible after two revision stages](models-skill-observation-sheet-validation.md) — related
 - [Two-stage expert validation raised the NGSS-oriented lesson plan assessment from 3.65 to 3.82, deeming it feasible](ngss-lesson-plan-two-stage-validation.md) — related
 - [Grade 8 students using NGSS-oriented learning tools scored higher on developing-and-using-models skill than students using the teacher's learning tools](ngss-tools-higher-developing-using-models-skill.md) — related
-- [Preliminary field testing with nine students of mixed ability rated the NGSS worksheet 3.22, indicating it could be understood across ability levels](ngss-worksheet-preliminary-field-test-mixed-ability.md) — related
+- Preliminary field testing with nine students of mixed ability rated the NGSS worksheet 3.22, indicating it could be understood across ability levels — related

@@ -48,7 +48,7 @@ Qualitative descriptive study comparing perceptions across three managerial leve
 ## Related Claims
 - [Personality, managerial skills, and work ethics are the most frequently cited competency domains for healthcare middle managers](personality-managerial-skills-work-ethics-most-cited-middle-manager-competencies.md) — related
 - [Stakeholder groups differ in their conceptions of a good doctor, with patients emphasizing communication and doctors medical skills](stakeholder-differences-good-doctor-concept.md) — related
-- [Experts' AHP priorities cluster into three groups differing by seniority and LA expertise](expert-priority-clusters-seniority-la-expertise.md) — related
+- Experts' AHP priorities cluster into three groups differing by seniority and LA expertise — related
 - [Intrapersonal and interpersonal competencies are widely represented across curricula whereas organizational-level competencies appear in relatively few studies](mlm-organizational-competencies-underrepresented.md) — related
 - [Personality is identified as the most essential personal trait for successful middle managers, cited by 67% of respondents](personality-most-essential-personal-trait-middle-managers.md) — related
 - [Patient safety and handling of errors and complications are the most emphasized Manager/Leader topics in surgical curricula, while time management, career planning and leadership are not addressed](surgery-manager-error-emphasis-leadership-gap.md) — related

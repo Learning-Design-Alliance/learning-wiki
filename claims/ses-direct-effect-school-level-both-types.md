@@ -65,5 +65,5 @@ The same school‐level models yielded 'effect sizes of 0.19 for both types of r
 
 ## Related Claims
 - [Students' SES is significantly positively related to both test‐based and judgement‐based track recommendations even after controlling for prior performance, with a small impact that does not differ between the two types](ses-positively-predicts-both-track-recommendation-types.md) — related
-- [Students' prior performance correlates highly with both track recommendation types, while SES correlates only weakly to moderately](track-recommendation-correlations-prior-performance-ses.md) — related
+- Students' prior performance correlates highly with both track recommendation types, while SES correlates only weakly to moderately — related
 - [At school level, SES has significant positive indirect effects through prior performance for both recommendation types, but the mathematics indirect effect is not significant for test‐based recommendations](ses-indirect-effect-school-level.md) — related

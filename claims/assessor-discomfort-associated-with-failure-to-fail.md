@@ -45,7 +45,7 @@ Survey comparison of mean PADS scores between self-reported failure-to-fail and 
 
 
 ## Related Claims
-- [No significant associations between assessor demographics and self-reported discomfort or MUM behaviours](no-demographic-associations-with-discomfort-or-mum.md) — related
+- No significant associations between assessor demographics and self-reported discomfort or MUM behaviours — related
 - [Discomfort varies widely across assessment situations, peaking for warning a poorly performing trainee of possible removal from the program](discomfort-varies-across-assessment-situations-peaking-at-removal-warning.md) — related
 - [A minority of dermatology assessors self-report failure to fail (12.5%) or grade inflation (18%) in the previous 12 months](dermatology-assessors-self-report-failure-to-fail-and-grade-inflation.md) — related
 - [Assessors delivering negative feedback report minimal MUM behaviours except sugarcoating by emphasising positives (81.8%)](mum-behaviours-minimal-except-emphasising-positives.md) — related

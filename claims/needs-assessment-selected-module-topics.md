@@ -47,5 +47,5 @@ Needs assessment survey conducted in December 2020 via Qualtrics, asking residen
 ## Related Claims
 - [Module completion varied across the four modules, from 73% for OSA to 100% for asthma](variable-module-completion-rates.md) — related
 - [Average posttest scores improved across all four pediatric pulmonary e-learning modules, with gains ranging from 9% to 21%](posttest-gains-across-four-pulmonary-modules.md) — related
-- [The obstructive sleep apnea module showed the largest score improvement (21%) and the chronic cough module the smallest (9%)](osa-largest-chronic-cough-smallest-gain.md) — related
+- The obstructive sleep apnea module showed the largest score improvement (21%) and the chronic cough module the smallest (9%) — related
 - [Score improvement varied by training level: second-year residents improved most while third-year residents scored highest and improved least](training-level-differences-module-gains.md) — related

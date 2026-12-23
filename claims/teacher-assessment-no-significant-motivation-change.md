@@ -45,5 +45,5 @@ Paired-sample t-test for the 30-learner teacher-assessment control group (Table 
 
 
 ## Related Claims
-- [The self-assessment and teacher-assessment groups did not differ significantly in motivation at pre-test](no-pre-test-motivation-difference-between-groups.md) — related
+- The self-assessment and teacher-assessment groups did not differ significantly in motivation at pre-test — related
 - [Self-assessment produced a statistically significant pre-to-post change in Iranian EFL learners' academic motivation](self-assessment-significant-pre-post-motivation-change.md) — related

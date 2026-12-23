@@ -47,6 +47,6 @@ Post-test independent sample t-test of UWES-9S scores in the same quasi-experime
 
 ## Related Claims
 - [Online PBL tutoring with academic supervision raised vigor among master's students relative to standard online courses (EC M = 23.18 vs CC M = 19.76)](pbl-tutoring-online-raised-vigor-masters.md) — related
-- [Among master's students, age correlated significantly with vigor (r = 0.281) and dedication (r = 0.247), but not with absorption](age-correlated-vigor-dedication-masters.md) — related
+- Among master's students, age correlated significantly with vigor (r = 0.281) and dedication (r = 0.247), but not with absorption — related
 - [Online PBL students reported a stronger sense of connectedness than traditional online students on the Classroom Community Scale](online-pbl-connectedness-higher.md) — related
 - [Learning engagement (UWES-S) did not differ between VR and video instruction, with only a nonsignificant absorption trend favoring VR](uwes-engagement-null-vr-video-older-adults.md) — related

@@ -63,4 +63,4 @@ Two-way between-groups ANOVA on post-test scores with gender and condition; "no 
 - [No consistent GROUP × TIME interactions emerged, indicating all learner groups improved or stabilized at similar rates](no-consistent-group-time-interaction.md) — related
 - [Game-based VR teaching showed gender-differential effects on physics self-concept: significant three-way interaction of measurement points, group, and gender](vr-self-concept-three-way-gender-interaction.md) — related
 - [Game-based VR teaching showed gender-differential effects on interest in physics: significant three-way interaction of measurement points, group, and gender](vr-interest-three-way-gender-interaction.md) — related
-- [Sex had a significant main effect on all three assessment scores, with no sex-by-modality interaction](emt-sex-advantage-no-modality-interaction.md) — reports the opposite
+- Sex had a significant main effect on all three assessment scores, with no sex-by-modality interaction — reports the opposite

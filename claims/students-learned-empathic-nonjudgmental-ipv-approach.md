@@ -46,4 +46,4 @@ Qualitative content analysis of the six coloured-card debriefing questions, skil
 
 ## Related Claims
 - [Students reported gaining non-technical skills (active listening, communication, empathy, trust-building) from simulated GBV video consultations](gbv-simulation-non-technical-skills.md) — related
-- [Dietetic supervised practice directors most frequently rate 'perform effectively in an interprofessional team' and 'discuss obesity in a non-judgmental manner' as very important competencies](directors-rate-teamwork-and-nonjudgmental-discussion-most-important.md) — related
+- Dietetic supervised practice directors most frequently rate 'perform effectively in an interprofessional team' and 'discuss obesity in a non-judgmental manner' as very important competencies — related

@@ -45,6 +45,6 @@ Nationwide survey of simulation center employees rating knowledge areas; the art
 
 
 ## Related Claims
-- [Involvement, willingness to work, helpfulness/proactivity, trustworthiness, and reliability are the most valued personal attributes of simulation technicians](top-attributes-simulation-technician-poland.md) — related
+- Involvement, willingness to work, helpfulness/proactivity, trustworthiness, and reliability are the most valued personal attributes of simulation technicians — related
 - [Managers report training gaps in didactic knowledge, IT competencies, and audiovisual systems](manager-reported-training-gaps.md) — related
 - [Educators confirmed the ecological validity of the physiological findings and identified scenario discrepancy and practical utility themes](educators-confirm-ecological-validity-physiological-findings.md) — related

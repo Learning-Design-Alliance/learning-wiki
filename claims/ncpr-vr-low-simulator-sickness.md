@@ -79,7 +79,7 @@ Safety outcome from the feasibility study (n = 32), with SSQ administered before
 - [Motion sickness symptoms experienced during IVR lessons show no significant link to domain-specific posttest performance](motion-sickness-no-link-posttest.md) — related
 - [Simulator sickness onset tracked fast camera movement, beginning in the 4th minute and peaking in the 8th minute of the 360° video](ss-onset-tracks-fast-movement.md) — related
 - [Cybersickness decreased significantly over time for novice firefighters but not for experts, and individual susceptibility to cybersickness varied widely, with one participant terminating participation](vr-cybersickness-novice-decrease-expert-increase.md) — related
-- [Patients with M-NCD report moderate-to-high satisfaction with non-immersive VRT and report no adverse events](vrt-satisfaction-moderate-high-mncd.md) — related
+- Patients with M-NCD report moderate-to-high satisfaction with non-immersive VRT and report no adverse events — related
 - [Cybersickness in the simulator is low and acceptable across all three circuits](cybersickness-low-acceptable-simulator.md) — related
 - [Immersive VR treadmill training shows no heart-rate increase, low simulator sickness, and high usability (SUS ≈ 83) in both groups](immersive-vr-low-side-effects-high-usability.md) — related
 - [Median SSQ Total Severity after VR exposure remained below the problematical threshold (TS < 20) for all three groups](median-ts-below-concern-threshold.md) — related

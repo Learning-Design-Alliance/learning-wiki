@@ -46,5 +46,5 @@ Descriptive analysis of the October Supplement to the Current Population Surveys
 
 ## Related Claims
 - [Combined enrollment in TK, CSPP, and Head Start raised California's coverage of all 4-year-olds from about 34% in 2019–20 to 50% in 2023–24](california-public-prek-coverage-rose-34-to-50-percent.md) — related
-- [Including subsidized child care, California enrolled about 37% of all 4-year-olds in publicly funded early childhood programs in 2019–20 and 55% in 2023–24](california-prek-coverage-55-percent-with-subsidized-child-care.md) — related
+- Including subsidized child care, California enrolled about 37% of all 4-year-olds in publicly funded early childhood programs in 2019–20 and 55% in 2023–24 — related
 - [Many U.S. children lack access to early learning programs: only 54% of 3- and 4-year-olds attend any preschool and 35% of eligible children participate in Head Start](ece-access-gaps-preschool-head-start-participation.md) — a broader claim this one bears on

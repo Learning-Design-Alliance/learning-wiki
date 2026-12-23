@@ -55,7 +55,7 @@ Multiple linear regression models (Model 2) on exam scores from three courses fo
 - [Students who scored higher on first attempts were less likely to retake exams, and participation differed by social identity and by whether retakes were offered outside of class time](retake-participation-demographic-differences.md) — related
 - [Students who worked a job, especially more than 20 h a week, were less likely to retake exams even when retakes were offered during class time or online](working-students-less-likely-retake.md) — related
 - [Optional exam retakes significantly improved student exam scores in all three courses](retakes-improve-scores.md) — reports the opposite
-- [Students overwhelmingly liked optional exam retakes and perceived them as helping their learning, with most retakers reporting substantial study effort](retakes-popular-perceived-learning-benefit.md) — related
+- Students overwhelmingly liked optional exam retakes and perceived them as helping their learning, with most retakers reporting substantial study effort — related
 - [Most students reported that having a retake opportunity reduced their anxiety on the initial exam, similarly across social identities, though about half felt anxious while retaking](retakes-reduce-initial-exam-anxiety.md) — related
 - [International students earned significantly fewer exam points than the reference category in the regression model](international-students-lower-exam-points.md) — related
 - [Retesting does not reduce White–Black subgroup differences even with repeated exposure](retesting-does-not-reduce-subgroup-differences.md) — reports the opposite

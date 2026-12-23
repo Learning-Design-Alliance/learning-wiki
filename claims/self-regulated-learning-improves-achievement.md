@@ -347,7 +347,7 @@ Open questions that evidence entries should address include: which strategy fami
 - Self-regulation and teacher-mediated interventions improve mathematics skills for students with EBD — a narrower finding that bears on this claim
 - [Implicit theories predict distinct self-regulatory processes, which in turn predict goal achievement](implicit-theories-predict-processes-predict-achievement.md) — a narrower finding that bears on this claim
 - [Growth mindset is positively associated with SRL strategies across all three phases of Zimmerman's cycle, with pooled correlations of r = 0.55 (forethought), r = 0.49 (performance), and r = 0.52 (self-reflection)](growth-mindset-positive-across-srl-phases.md) — related
-- [Metacognition is the sole regulatory-learning theme, framed as self-assessment and self-regulation practices that equitize learning opportunities](metacognition-regulatory-theme-ei-classrooms.md) — related
+- Metacognition is the sole regulatory-learning theme, framed as self-assessment and self-regulation practices that equitize learning opportunities — related
 - [Studying with chatbots was associated with more effective learning strategies, greater goal-setting awareness, engagement, self-efficacy and some SRL skill transfer](chatbots-positive-srl-process-outcomes.md) — a narrower finding that bears on this claim
 - [The authors conclude that reflection by itself may not suffice for helping students learn a complex writing task](reflection-alone-insufficient-complex-writing.md) — related
 - [Effects of active methodologies are design-dependent, with stronger gains under authentic tasks, explicit scaffolding, and aligned assessment, and a documented risk of cognitive overload](active-methodologies-design-dependent-effects.md) — related

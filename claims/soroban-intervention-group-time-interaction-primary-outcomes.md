@@ -46,6 +46,6 @@ Mixed ANOVA (group × time) in the randomized controlled trial summarized in Tab
 - [Repeated-measures ANOVA shows significant time, group, and time × group interaction effects on emotional regulation and cognitive outcomes](time-group-interaction-picture-book-outcomes.md) — possibly the same claim (merge candidate)
 - [The combined intervention improves teacher-rated emotional regulation in young primary school children](soroban-motor-games-intervention-improves-emotional-regulation.md) — possibly the same claim (merge candidate)
 - [Mixed-design ANOVA on FCT acquisition shows large main effects of time and treatment and a large time-by-group interaction favoring differential change](vr-fct-anova-interaction-effect.md) — related
-- [In linear mixed-effects models, the GROUP × TIME interaction was not significant for most outcomes, indicating similar temporal patterns of change](lmm-group-time-interaction-not-significant.md) — related
+- In linear mixed-effects models, the GROUP × TIME interaction was not significant for most outcomes, indicating similar temporal patterns of change — related
 - [A 12-week traditional culture picture book intervention improves preschool children's emotional regulation indicators versus routine teaching](picture-book-intervention-improves-emotion-regulation.md) — related
 - [The intervention's effect on psychological resilience significantly interacted with group membership, indicating effectiveness varied between the CBGC and control groups](cbgc-resilience-intervention-group-interaction.md) — related

@@ -46,7 +46,7 @@ fMRI experiment in healthy volunteers (n=40) during a pain reversal-learning tas
 
 ## Related Claims
 - [A rostroventral medulla brainstem cluster and lateral prefrontal regions maintain responses to originally paired contingencies despite reversals, driven mostly by non-reversal in Uninstructed participants](rvm-maintains-initial-contingencies.md) — related
-- [Heat-evoked skin conductance responses to medium heat track current cue contingencies and reverse without differing by group, but the analysis is limited by a small usable subsample](scr-cue-effects-reverse-no-group-difference.md) — related
+- Heat-evoked skin conductance responses to medium heat track current cue contingencies and reverse without differing by group, but the analysis is limited by a small usable subsample — related
 - [Prefrontal regions (VMPFC/OFC, DLPFC, DMPFC, sgACC) negatively mediate current cue effects on subjective pain, with no group moderation of mediation paths](prefrontal-negative-mediation-of-cue-effects-on-pain.md) — related
 - [Predictive cues raise reported pain to identical medium heat before reversal in both instructed and uninstructed participants, with larger effects in the Instructed Group](predictive-cues-raise-pain-before-reversal-both-groups.md) — related
 - [Cue effects on pain reverse as contingencies change in both groups, with reversals larger in the Instructed Group but group differences not practically meaningful](cue-pain-effects-reverse-both-groups.md) — related

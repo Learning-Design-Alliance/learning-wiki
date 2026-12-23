@@ -46,4 +46,4 @@ Structural equation modeling in the ABCD sample (N = 4745) tested whether residu
 
 ## Related Claims
 - [Lower parental education and greater neighborhood disadvantage are associated with greater increases in sensorimotor-hand connectivity, and lower parental education with lower decreases in sensorimotor-mouth connectivity](parent-education-sensorimotor-connectivity-change.md) — related
-- [Within-network functional connectivity increases in most brain networks from age 10 to 12 but decreases in the retrosplenial temporal, salience, and ventral attention networks](within-network-connectivity-normative-increase-most-networks.md) — related
+- Within-network functional connectivity increases in most brain networks from age 10 to 12 but decreases in the retrosplenial temporal, salience, and ventral attention networks — related

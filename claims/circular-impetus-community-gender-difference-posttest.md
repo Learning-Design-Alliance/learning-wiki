@@ -64,7 +64,7 @@ Gender comparison of post-test selection rates for the common incorrect-answer c
 
 
 ## Related Claims
-- [Most FCI incorrect-answer groups were shared across gender (6 pretest and 8 post-test groups), and instruction changed the gendered group structure: two male-only pretest groups disappeared while three post-test groups were new](fci-incorrect-groups-gender-stability-pre-post.md) — related
+- Most FCI incorrect-answer groups were shared across gender (6 pretest and 8 post-test groups), and instruction changed the gendered group structure: two male-only pretest groups disappeared while three post-test groups were new — related
 - [Differences in the structure of men's and women's FCI misconceptions cannot explain the reported gender differences, because the incorrect-answer groups had little relation to the gender-unfair items](misconception-structure-not-explain-fci-gender-gap.md) — related
 - [In the aggregate national E-CLASS data, women score significantly lower than men on overall scores both pre- and postinstruction, with a moderate effect size](eclass-aggregate-gender-gap-women-lower.md) — related
 - [Visual imagery strength modulates the circular-motion misconception: a three half-turn tube image induces the impetus belief more strongly than a one half-turn tube](visual-imagery-strength-circular-motion-misconception.md) — related

@@ -49,7 +49,7 @@ Observational regression analysis (Section 3.1) in a 5-day prospective study of 
 
 ## Related Claims
 - [Gender moderates the effect of physical activity on interference task performance, with benefits observed for females but not males](gender-moderates-activity-msit-effect.md) — related
-- [Physical activity and fast-food consumption show no significant direct or brain-mediated association with adolescent academic achievement](no-brain-mediated-link-activity-fastfood-grades.md) — reports the opposite
-- [Higher physical activity predicts greater task-related oxygenation in the right dlPFC but not other prefrontal regions](physical-activity-predicts-right-dlpfc-activation.md) — related
-- [More frequent fast-food consumption predicts worse interference task performance in adolescents](fast-food-consumption-predicts-worse-msit-accuracy.md) — related
-- [BMI moderates the indirect effect of physical activity on grades through interference-task reaction time variability](bmi-moderates-activity-msit-sd-mediation.md) — related
+- Physical activity and fast-food consumption show no significant direct or brain-mediated association with adolescent academic achievement — reports the opposite
+- Higher physical activity predicts greater task-related oxygenation in the right dlPFC but not other prefrontal regions — related
+- More frequent fast-food consumption predicts worse interference task performance in adolescents — related
+- BMI moderates the indirect effect of physical activity on grades through interference-task reaction time variability — related

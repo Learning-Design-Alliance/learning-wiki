@@ -45,7 +45,7 @@ Descriptive statistics from the survey of 927 students grouped by year of study.
 
 
 ## Related Claims
-- [EFL students across all years of study prefer having grammar included as part of their lessons and course books](efl-students-prefer-grammar-in-lessons-and-coursebooks.md) — related
+- EFL students across all years of study prefer having grammar included as part of their lessons and course books — related
 - [Preferred instruction type shifted by year: Prep School, freshman and sophomore students preferred implicit instruction while junior and senior students preferred meaning-focused instruction](year-of-study-shifts-preferred-grammar-instruction.md) — related
 - [All student groups preferred explicit over implicit grammar instruction](efl-students-prefer-explicit-over-implicit-grammar-instruction.md) — related
 - [All student groups preferred deductive over inductive grammar instruction](efl-students-prefer-deductive-over-inductive-grammar-instruction.md) — related

@@ -47,7 +47,7 @@ Probabilistic sensitivity analysis using two-dimensional bootstrapping to genera
 ## Related Claims
 - [GTA teaching costs more per student than manikin teaching, with incremental costs of £640.20 per additional competent student at pass level and £274.37 at merit and distinction levels](gta-teaching-higher-cost-per-competent-student.md) — related
 - [GTA-led teaching produces more final-year medical students competent in pelvic examination than manikin teaching at pass, merit and distinction thresholds](gta-teaching-more-competent-students-than-manikin.md) — related
-- [Long-term outcomes of GTA teaching (junior-doctor proficiency, patient safety, patient satisfaction) were not measured, and no predefined cost-effectiveness threshold exists for educational outcomes](gta-cost-effectiveness-long-term-outcomes-unmeasured.md) — related
+- Long-term outcomes of GTA teaching (junior-doctor proficiency, patient safety, patient satisfaction) were not measured, and no predefined cost-effectiveness threshold exists for educational outcomes — related
 - [The economic advantage of GTA teaching is less pronounced for basic pass-level competency, where nearly one in four students in both groups failed the minimum threshold](gta-advantage-less-pronounced-pass-level.md) — related
 - [Financial demands are a key barrier to GTA implementation, but cost-effectiveness improves when faculty involvement is reduced and value is assessed over a career trajectory](gta-financial-barriers-cost-effectiveness.md) — related
 - [Cost-effectiveness acceptability curves identify willingness-to-pay thresholds above which combined VR and wet laboratory training has the highest probability of cost-effectiveness](wtp-thresholds-combined-training-cost-effective.md) — related

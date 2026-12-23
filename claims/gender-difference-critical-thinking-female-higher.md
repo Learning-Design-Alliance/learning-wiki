@@ -52,5 +52,5 @@ ANCOVA result from the quasi-experimental study (n=96): "Gender 1 35,519 5,969 0
 - [Female participants significantly outperformed male participants in total scores, specimen preparation, and microscopic examination](sex-differences-competency-hainan.md) — related
 - [Learning model significantly affects junior high students' critical thinking skills, with DSI combined with mind map producing the highest scores](dsi-mind-map-highest-critical-thinking.md) — related
 - [Gender is not a significant factor in EFL learners' reading comprehension gains from debate instruction](gender-no-effect-reading-comprehension-debate.md) — related
-- [Males in the program scored higher than females on being well-mannered, friendly and tidy](gender-difference-well-mannered-factor.md) — related
+- Males in the program scored higher than females on being well-mannered, friendly and tidy — related
 - [No significant interaction between learning model and gender on critical thinking skills](no-model-gender-interaction-critical-thinking.md) — related

@@ -52,7 +52,7 @@ Comparison of mean self-regulation by number of healthy lifestyle habits met (PA
 - [Physical activity is positively correlated with self-regulation in Chilean children aged 8–12](physical-activity-positively-correlated-self-regulation-children.md) — related
 - [Screen time is negatively correlated with self-regulation in Chilean children](screen-time-negatively-correlated-self-regulation-children.md) — related
 - [Lower BMI, higher healthy diet score, and better sleep quality are associated with high language performance in girls but not boys](bmi-diet-sleep-quality-girls-language-performance.md) — related
-- [School children's weekly screen time is positively correlated with their BMI (r = 0.522)](screen-time-positively-correlated-bmi-indian-children.md) — related
+- School children's weekly screen time is positively correlated with their BMI (r = 0.522) — related
 - [Mediterranean diet adherence is positively but weakly correlated with elaboration strategies, organizational strategies, critical thinking, self-regulation, time and study habits, self-regulation of effort and intrinsically oriented goals](md-adherence-learning-strategies-correlations.md) — a narrower finding that bears on this claim
 - [Better adherence to diet quality indices such as the Baltic Sea Diet Score, DASH score, and Healthy Eating Index is associated with better cognition and academic achievement in children, though not all indices show associations](diet-quality-indices-cognition-children.md) — related
 - [Across all analyzed lifestyle habits, students maintaining a healthier lifestyle obtained better academic results in this sample](overall-healthy-lifestyle-associated-academic-performance.md) — related

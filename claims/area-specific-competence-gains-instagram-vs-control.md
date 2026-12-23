@@ -54,4 +54,4 @@ Concluding summary of the quasi-experimental pretest–post-test study: "communi
 - [Gamified collaborative virtual dance produces higher posttest digital competence than face-to-face dance in university students infected with Covid-19](gamified-virtual-dance-improves-digital-competences-posttest.md) — a broader claim this one bears on
 - [Both the experimental and control groups showed significant intragroup score gains from pretest to post-test](intragroup-digital-competence-gains-both-groups.md) — related
 - [Kazakhstani master's students' self-reported digital competence rose across all dimensions (η2 = 0.46) after a 14-week technology-enhanced educational model, most in content creation and problem-solving](quasi-experimental-dc-gains-eta2-046.md) — reports the opposite
-- [Across all four assessed competency domains, the experimental group showed substantial pre-to-post gains relative to the control condition](digital-age-module-gains-across-four-domains.md) — related
+- [Pre-service teachers given a digital-age teaching module rated their competence higher than controls in all four assessed domains](digital-age-module-gains-across-four-domains.md) — related

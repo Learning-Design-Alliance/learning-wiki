@@ -64,6 +64,6 @@ Survey ratings for the entanglement goal across the five most common experiments
 
 
 ## Related Claims
-- [Five single-photon experiments dominate use, each appearing in 14 or more surveyed courses](five-most-common-single-photon-experiments.md) — related
+- Five single-photon experiments dominate use, each appearing in 14 or more surveyed courses — related
 - [Instructors rank student excitement about physics and 'seeing' quantum mechanics in real life as the top goals for the single-photon experiments](instructor-goals-excitement-see-quantum.md) — related
 - [Instructors most often named quantum information, entanglement, the EPR paradox and Bell inequality as contemporary topics, but reported limited course time](qm-contemporary-topics-limited-course-time.md) — related

@@ -45,6 +45,6 @@ Qualitative coding of video and fieldnote data across the four groups. The artic
 
 
 ## Related Claims
-- [Students exhibited the five growth mindset practices in 231 instances across four case-study groups](231-growth-mindset-instances-four-groups.md) — a broader claim this one bears on
+- Students exhibited the five growth mindset practices in 231 instances across four case-study groups — a broader claim this one bears on
 - [Explicitly unfolding higher-order contributions into lower-order concept elements produces deeper conceptual learning opportunities than jumping directly to procedure](unfolding-knowledge-elements-produces-deeper-conceptual-learning-opportunities.md) — related
 - [Comparing their decisions with other teachers' reflections led a majority (70% to 80%) of pre-service teachers to modify or entirely re-invent their responses to classroom challenges](video-comparative-reflection-response-modification.md) — related

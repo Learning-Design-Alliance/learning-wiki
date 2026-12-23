@@ -46,13 +46,13 @@ Editorial analysis (critical essay, no empirical dataset reported) countering th
 
 ## Related Claims
 - [AI in adult education risks reinforcing existing inequalities via the digital divide, particularly for rural, low-income, and marginalized learners](ai-digital-divide-reinforces-inequality.md) — a narrower finding that bears on this claim
-- [The editorial argues AI will not have a negligible impact on the job market: automation driven by GAI is reshaping work and deepening economic disparities](gai-automation-reshaping-work-deepening-disparities.md) — a narrower finding that bears on this claim
+- The editorial argues AI will not have a negligible impact on the job market: automation driven by GAI is reshaping work and deepening economic disparities — a narrower finding that bears on this claim
 - [Without attention, educational innovations tend to exacerbate rather than reduce learning gaps between well-off and lower-resourced individuals](educational-innovations-exacerbate-learning-gaps-without-attention.md) — a narrower finding that bears on this claim
 - [Equitable access emerged as a prominent governance theme, with one-third of panelists explicitly mentioning equity or inclusion](genai-equitable-access-governance-theme.md) — related
-- [AI is not an inherently autonomous, intelligent, or objective entity but a product of human ingenuity dependent on exploitative labour and data extraction](ai-not-autonomous-objective-human-product.md) — a narrower finding that bears on this claim
+- AI is not an inherently autonomous, intelligent, or objective entity but a product of human ingenuity dependent on exploitative labour and data extraction — a narrower finding that bears on this claim
 - [Advanced technology's hyperinteractivity can intensify social inequality in education](hyperinteractivity-can-intensify-inequality.md) — related
 - [Do-it-yourself digital learning alone can exacerbate digital inequalities because learners hit a wall requiring direct guided instruction](diy-digital-learning-hits-wall.md) — related
-- [AI's democratizing capacity is structurally contradictory: it amplifies existing capabilities rather than closing gaps between users](ai-democratization-contradiction-multiplier.md) — a narrower finding that bears on this claim
+- AI's democratizing capacity is structurally contradictory: it amplifies existing capabilities rather than closing gaps between users — a narrower finding that bears on this claim
 - [Infrastructure inequities — chronic bandwidth limitations, power outages, and device incompatibility — severely disrupt proctored assessments and exacerbate educational disadvantages in low-resource settings](infrastructure-inequities-disrupt-proctored-assessments.md) — related
 - [The skills required in a world powered by ChatGPT and related technologies will be different from those demanded previously](chatgpt-era-skills-reorganisation.md) — related
 - [The editorial reports the squib's argument that ambitious learning practices can empower students, support shared meaning-making, and potentially disrupt social inequality](ambitious-learning-practices-argument.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Okuyemi KS 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i1` Among faculty with prior research proposals, extended dose outperformed regular dose on R01-like success (OR = 3.13, P = .017) and any national success (OR = 2.08, P = .032). [→ Okuyemi KS 2026](#okuyemi-ks-2026)
@@ -46,7 +47,7 @@ Simple-effects moderator analysis from adjusted multivariable models in the rand
 
 ## Related Claims
 - [Extended coaching duration did not significantly improve faculty award outcomes after covariate adjustment, despite positive unadjusted associations](extended-coaching-duration-null-after-adjustment.md) — reports the opposite
-- [Faculty success rates in the coaching program exceeded national NIH benchmarks for R01-equivalent and K awards](faculty-success-exceeds-nih-benchmarks.md) — related
+- Faculty success rates in the coaching program exceeded national NIH benchmarks for R01-equivalent and K awards — related
 - [Structured scientific advisor engagement, but not extended coaching dose, doubled faculty success odds among submitters of national proposals](structured-sa-engagement-faculty-success-rates.md) — reports the opposite
 - [Structured scientific advisor engagement benefited URM faculty substantially more than non-URM faculty for R01-like awards and success rates](structured-sa-urm-moderator.md) — related
 - [Grant submission rates did not differ by coaching arm, and were higher for faculty (73%) than postdocs (58%)](submission-rates-no-arm-differences.md) — related

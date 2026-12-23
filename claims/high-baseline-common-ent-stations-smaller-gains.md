@@ -50,4 +50,4 @@ Authors' interpretation of Table 3 data (n=29): trainees' high baselines for com
 - [Station checklists identified performance gaps in all four stations despite orientation education and inpatient practice, enabling targeted actionable feedback](osce-checklists-identified-performance-gaps-all-stations.md) — related
 - [Resident confidence is high for procedures with non-OSA indications (tracheotomy 77.3%, tonsillectomy 75.8%, septoplasty 56.1%) and very low for OSA-specific procedures (tongue base suspension 1.5%, TAP 3.0%, LAUP 6.1%)](surgical-confidence-varies-by-procedure-osla-specificity.md) — related
 - [Ward round checklists have received less enthusiasm than OR checklists despite 53–70% of surgical errors occurring outside the OR](ward-round-checklist-low-uptake-despite-errors.md) — related
-- [Independent surgeons reported higher confidence than trainees, with differences persisting at 6 months only for tracheostomy](surgeons-higher-confidence-than-trainees-ohns-simulation.md) — related
+- Independent surgeons reported higher confidence than trainees, with differences persisting at 6 months only for tracheostomy — related

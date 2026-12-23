@@ -52,4 +52,4 @@ Mann–Whitney U comparison of open-mindedness between genders in the 493-studen
 - [Female physiotherapy students achieve higher GPAs than male students](female-students-higher-gpa-physiotherapy.md) — related
 - [Female students achieved higher observed communication scores than male students in both years](female-students-higher-communication-ratings.md) — related
 - [Sample 1 female students earned somewhat higher course grades than male students despite lower FCI scores](fci-female-course-grades-higher.md) — related
-- [University students in the sample show medium–low open-mindedness](university-students-medium-low-open-mindedness.md) — related
+- University students in the sample show medium–low open-mindedness — related

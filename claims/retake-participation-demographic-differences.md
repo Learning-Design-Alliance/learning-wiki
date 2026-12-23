@@ -54,4 +54,4 @@ Logistic regression analysis of gradebook and demographic data from three introd
 - [Students who worked a job, especially more than 20 h a week, were less likely to retake exams even when retakes were offered during class time or online](working-students-less-likely-retake.md) — related
 - [Racial/ethnic and socioeconomic score disparities increased from before to after optional exam retakes in one group with no comparison group; differences in participation were also reported](retakes-exacerbate-score-disparities.md) — related
 - [Optional exam retakes significantly improved student exam scores in all three courses](retakes-improve-scores.md) — related
-- [Students overwhelmingly liked optional exam retakes and perceived them as helping their learning, with most retakers reporting substantial study effort](retakes-popular-perceived-learning-benefit.md) — related
+- Students overwhelmingly liked optional exam retakes and perceived them as helping their learning, with most retakers reporting substantial study effort — related

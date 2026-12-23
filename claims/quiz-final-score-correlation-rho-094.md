@@ -45,8 +45,8 @@ Spearman correlation analysis in the intervention cohort between first-attempt q
 
 
 ## Related Claims
-- [Critical thinking performance in the Kakuma intervention cohort showed a bimodal distribution on the oral exam's clinical application question](critical-thinking-bimodal-distribution-kakuma.md) — related
+- Critical thinking performance in the Kakuma intervention cohort showed a bimodal distribution on the oral exam's clinical application question — related
 - [The Kakuma intervention cohort scored significantly higher than the Dadaab control cohort on written, oral, and total module 1 scores](kakuma-intervention-outperformed-dadaab-posttest.md) — related
-- [Final score in the Kakuma intervention group was predicted by written exam time, previous medical experience, and gender (adjusted R² = 0.87)](regression-final-score-intervention-predictors.md) — related
-- [On 25 reused identical quiz questions, the Dadaab control cohort outperformed the Kakuma intervention cohort on more items than the reverse](reused-quiz-questions-control-advantage-mixed.md) — related
+- Final score in the Kakuma intervention group was predicted by written exam time, previous medical experience, and gender (adjusted R² = 0.87) — related
+- On 25 reused identical quiz questions, the Dadaab control cohort outperformed the Kakuma intervention cohort on more items than the reverse — related
 - [Library homework scores correlate strongly with midterm and final exam scores for both distance and in-class learners](geas-homework-correlates-with-exams.md) — related

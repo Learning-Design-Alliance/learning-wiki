@@ -46,4 +46,4 @@ Síntese qualitativa da análise de conteúdo dos seis artigos do corpus. O resu
 
 ## Related Claims
 - [A avaliação da aprendizagem em ambientes de Realidade Virtual na Educação Básica permanece pouco delimitada, havendo por vezes confusão entre engajamento e evidências de aprendizagem](avaliacao-aprendizagem-rv-pouco-delimitada.md) — related
-- [Os estudos revisados incluem comparações entre modelos tradicionais e imersivos de avaliação da aprendizagem](comparacoes-modelos-tradicionais-imersivos-avaliacao.md) — related
+- Os estudos revisados incluem comparações entre modelos tradicionais e imersivos de avaliação da aprendizagem — related

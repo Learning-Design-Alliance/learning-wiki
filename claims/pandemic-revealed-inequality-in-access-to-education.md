@@ -49,7 +49,7 @@ The author's editorial assertion in the introduction of this commentary, offered
 - [Access](../learner-variables/access.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Little research has examined minority students' use of online learning resources, per Kuo and Belland (2016)](little-study-of-minority-students-online-learning.md) — related
+- Little research has examined minority students' use of online learning resources, per Kuo and Belland (2016) — related
 - [Hispanic and low-income students reported more challenges and technology problems after the shift online than non-Hispanic White and higher-income peers; rural students did not differ](equity-gaps-online-transition-challenges.md) — a narrower finding that bears on this claim
 - [Four or more major challenges were more prevalent among women, Hispanic and minoritized students, and lower-income students](major-challenges-more-prevalent-women-minoritized-low-income.md) — a narrower finding that bears on this claim
 - [Schools that had previously invested in technology and professional development for digital learning responded more quickly to the shift to online teaching during COVID-19 closures](prior-digital-investment-greater-ert-capacity.md) — related

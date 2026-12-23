@@ -47,7 +47,7 @@ Quantitative analysis of EPAA e-form data from the pilot across eleven medical u
 ## Related Claims
 - [EPA assessment activity varied substantially across individual units, even within the same specialty](epa-activity-varies-substantially-across-units.md) — related
 - [EPA assessment frequency varied by type, with EPA1 most frequent and EPA2 least frequent](epa-assessment-frequency-varies-by-type.md) — related
-- [Registrar assessors conducted the majority of EPAAs, but consultant predominance occurred in Emergency](registrar-assessors-majority-epaas-consultant-emergency.md) — related
+- Registrar assessors conducted the majority of EPAAs, but consultant predominance occurred in Emergency — related
 - [The educational value of EPAAs depended primarily on the quality of the feedback discussion](epaa-educational-value-depends-on-feedback-quality.md) — related
 - [Entrustability ratings were positively skewed under both the AMC 3-point scale and the modified Ottawa-scale, particularly with registrar assessors](entrustability-ratings-positively-skewed-both-scales.md) — related
 - [The dominant barrier to EPAAs was high workload, and most interns could not easily fit EPAAs into their day](high-workload-dominant-barrier-to-epaas.md) — related

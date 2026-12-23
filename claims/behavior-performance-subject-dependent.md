@@ -45,6 +45,6 @@ Cross-cluster comparison from the first WNMF experiment on Clio Online weekly ac
 
 
 ## Related Claims
-- [Average weekly time spent in the system increased from 15 minutes to 45 minutes for languages and 25 minutes for societal and science subjects over the study period](weekly-system-time-increase-2015-2017.md) — related
+- Average weekly time spent in the system increased from 15 minutes to 45 minutes for languages and 25 minutes for societal and science subjects over the study period — related
 - [Higher performance is associated with longer average sessions in the clusters where reading dominates](session-length-performance-association.md) — related
 - [In Clio Online log data, students working mostly with language subjects show high performance when they spend time taking quizzes and work during school hours](quiz-taking-school-hours-language-performance.md) — related

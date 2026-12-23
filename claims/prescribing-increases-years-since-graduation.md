@@ -46,6 +46,6 @@ Longitudinal physician-year analysis within the fully adjusted mixed-effects mod
 
 ## Related Claims
 - [Higher program-standardized residency competency ratings are associated with lower annual antibiotic prescribing rates in early primary care practice](competency-ratings-lower-antibiotic-prescribing.md) — related
-- [Male sex, non–US medical school graduation, and DO degree are associated with higher adjusted antibiotic prescribing rates](physician-factors-higher-antibiotic-prescribing.md) — related
+- Male sex, non–US medical school graduation, and DO degree are associated with higher adjusted antibiotic prescribing rates — related
 - [Residency program and practice-state prescribing levels are additively associated with early-career antibiotic prescribing](program-and-state-prescribing-additive.md) — related
 - [Residency programs account for more prescribing variance than individual competency ratings, but competency ratings improve model fit](variance-components-program-vs-competency.md) — related

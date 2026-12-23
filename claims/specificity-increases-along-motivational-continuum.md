@@ -45,6 +45,6 @@ Variance-partitioning results across the seven regulation types (Table 2) show s
 
 
 ## Related Claims
-- [Item-level shared variance, not contextual variance, explains why controlled motivation appears less situational](item-level-variance-explains-controlled-motivation-contextuality.md) — related
+- Item-level shared variance, not contextual variance, explains why controlled motivation appears less situational — related
 - [Psychological needs correlate more strongly with more self-determined motivation types, from intrinsic motivation down to near-zero with external regulation](needs-gradient-correlations-motivation-types.md) — related
 - [Intrinsic motivation was strongly associated with identified regulation, and introjected regulation with external regulation, in the AI motivational network](ai-motivation-network-strong-edges.md) — related

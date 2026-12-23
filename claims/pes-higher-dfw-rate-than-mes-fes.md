@@ -48,4 +48,4 @@ Descriptive DFW rate analysis across enrollment strategy clusters from UCF recor
 - [FES students have the highest GPA, followed by MES, then PES, for both FTIC and transfer students](fes-highest-gpa-followed-by-mes-then-pes.md) — related
 - [FES students have the highest graduation rate, with MES students showing graduation rates close to FES for transfer students](fes-highest-graduation-rate-mes-close-for-transfer.md) — related
 - [Switching from FES to PES is associated with increased dropout probability and decreased GPA](switching-fes-to-pes-increases-dropout-decreases-gpa.md) — related
-- [PES students come from families with lower income levels compared to FES and MES students](pes-students-lower-family-income.md) — related
+- PES students come from families with lower income levels compared to FES and MES students — related

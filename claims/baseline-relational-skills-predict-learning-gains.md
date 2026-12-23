@@ -48,7 +48,7 @@ Regression analysis of predictors of learning gains (T2–T1) for each holistic 
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Baseline holistic care competence, not years of experience, was the strongest predictor of learning gains, attributed to ceiling effects](baseline-competence-strongest-gain-predictor-ceiling.md) — related
+- [Baseline self-reported holistic care competence, not years of experience, was the strongest predictor of self-reported gains, which the authors attribute to ceiling effects](baseline-competence-strongest-gain-predictor-ceiling.md) — related
 - [Baseline holistic care competence and therapeutic relationship skills differed significantly by years of experience (the >20-year group scored highest), with no significant differences by profession type](experience-graded-baseline-competence-no-profession-differences.md) — related
-- [Therapeutic relationship skills improved primarily during Phase One, with no additional statistically significant gain after the simulation phase](relational-skills-gain-phase-one-only.md) — related
-- [Phase One online dialogic seminars significantly improved holistic care competence and therapeutic relationship skills from T1 to T2 (N=337)](dialogic-seminars-improved-hcci-and-blri-t1-t2.md) — related
+- [Self-reported therapeutic relationship skills rose primarily during Phase One, with no additional statistically significant gain after the simulation phase](relational-skills-gain-phase-one-only.md) — related
+- [Self-reported holistic care competence and therapeutic relationship skills rose from T1 to T2 after online dialogic seminars, in one group with no comparison group (N=337)](dialogic-seminars-improved-hcci-and-blri-t1-t2.md) — related

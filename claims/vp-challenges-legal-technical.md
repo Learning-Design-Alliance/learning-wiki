@@ -46,7 +46,7 @@ Qualitative content analysis of VP descriptions. The Challenges subcategory repo
 
 ## Related Claims
 - [Infrastructure and access constraints were reported in 18 of 54 studies (33%) as the second higher-order technical limitation category](infrastructure-access-constraints-ai-efl.md) — a narrower finding that bears on this claim
-- [Teachers are described mainly as creators of virtual patients, facing time, resource, technical and legal demands](vp-teacher-category-creator-role.md) — related
+- Teachers are described mainly as creators of virtual patients, facing time, resource, technical and legal demands — related
 - [Technical difficulties were the most frequently reported implementation limitation, mentioned in ten of the thirteen studies](pepper-technical-difficulties-most-reported-limitation.md) — related
 - [Technical issues (login scanning, internet connectivity, projector setup, and glitches) frustrated students and created a significant barrier to playlist implementation](technical-issues-barrier-playlist-implementation.md) — related
 - [During spring 2020 remote instruction, internet connectivity and hardware/software problems interfered with course participation for large shares of undergraduates](remote-covid-technology-access-problems-widespread.md) — related

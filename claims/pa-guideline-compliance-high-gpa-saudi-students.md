@@ -65,7 +65,7 @@ Chi-square analysis in the same cross-sectional sample reports the printed odds 
 
 ## Related Claims
 - [More than half of surveyed Saudi university students report low physical activity (53%) and do not meet WHO activity recommendations](low-physical-activity-majority-saudi-students.md) — related
-- [Enrolment in a medical specialty significantly predicts higher GPA among Saudi university students](medical-specialty-higher-gpa.md) — related
+- Enrolment in a medical specialty significantly predicts higher GPA among Saudi university students — related
 - [Children and adolescents who meet the WHO PA guideline are more likely to report above-average academic achievement than those who do not](mvpa-meeting-guidelines-above-average-achievement.md) — a broader claim this one bears on
 - [Higher physical activity is strongly positively correlated with GPA while worse sleep quality is moderately negatively correlated](pa-sleep-gpa-bivariate-correlations.md) — related
 - [Meeting the PA guideline is associated with above-average achievement in both genders, but with no academic burden only in girls](mvpa-achievement-burden-gender-moderation.md) — related

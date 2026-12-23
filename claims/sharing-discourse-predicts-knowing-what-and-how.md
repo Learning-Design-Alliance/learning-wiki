@@ -47,5 +47,5 @@ Stepwise regression analyses (Tables 6 and 7) for the 32 participants; Table 7 M
 ## Related Claims
 - [Integration-oriented discourse predicted knowing-why, explaining 48.3% of variance, with sharing-oriented adding 12.1%](integration-discourse-predicts-knowing-why.md) — related
 - [Grade 5 Science students predominantly engaged in fact-oriented, repetitive, and cumulative discourse, suggesting difficulty sustaining conversational exchanges online](grade5-fact-oriented-repetitive-cumulative-discourse.md) — related
-- [The Bidea^ dimension was the most frequent (45.87% of total discourse), with Bfact^ dominant in Grade 5 Science and Bopinion^ dominant in Grade 10 Liberal Studies](idea-dimension-most-frequent-fact-vs-opinion.md) — related
+- The Bidea^ dimension was the most frequent (45.87% of total discourse), with Bfact^ dominant in Grade 5 Science and Bopinion^ dominant in Grade 10 Liberal Studies — related
 - [Sharing-oriented discourse was necessary but not sufficient for developing sense of promisingness](sharing-necessary-not-sufficient-promisingness.md) — related

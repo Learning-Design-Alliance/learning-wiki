@@ -48,7 +48,7 @@ Closed-response survey of 57 companies; important skills defined by consensus as
 
 ## Related Claims
 - [Preferred degree level depends strongly on the quantum job role, with PhDs for quantum-specific roles and more consensus about skills than about degrees](quantum-degree-requirements-vary-by-role.md) — a narrower finding that bears on this claim
-- [Higher education feeds the quantum industry mainly through physics degrees, with most companies reporting at least one physics Ph.D. employee who often moves into engineering roles](physics-phd-dominant-quantum-workforce-pipeline.md) — related
+- Higher education feeds the quantum industry mainly through physics degrees, with most companies reporting at least one physics Ph.D. employee who often moves into engineering roles — related
 - [Coding skills and statistical data-analysis experience are the most widely valued skills across the quantum industry, with laboratory experience, electronics, troubleshooting, materials knowledge, and quantum algorithms also frequently cited](quantum-industry-coding-data-analysis-skills-valued.md) — possibly the same claim (merge candidate)
 - [Industry leaders identified foundational skills — linear algebra, programming and software engineering, lab skills, statistics, and introductory quantum information — plus teamwork and communication as workforce essentials](industrial-skill-needs-for-qise-workforce.md) — related
 - [The review reports that academic degrees alone cannot provide the job-ready skills the quantum industry desires, and that industry experience and up-skilling should be utilized.](degrees-insufficient-quantum-job-ready-skills.md) — related

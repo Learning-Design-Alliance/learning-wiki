@@ -67,7 +67,7 @@ Bivariate scatterplot analysis shown in Fig 1 found no significant correlations 
 ## Related Claims
 - [GRE Quantitative and Verbal scores moderately predict first-semester grades in biomedical graduate coursework](gre-moderately-predict-first-semester-grades.md) — related
 - [GRE subtest scores do not predict graduating with a Ph.D. among biomedical graduate students after controlling for other admissions criteria](gre-no-predict-phd-completion.md) — related
-- [Among HBCU-trained IMSD graduates, lower GRE verbal scores correlated with higher final graduate GPA, and higher publication counts correlated with first-authored publications and post-doctoral fellowships](hbcu-graduate-correlations-gre-verbal-final-gpa.md) — related
+- Among HBCU-trained IMSD graduates, lower GRE verbal scores correlated with higher final graduate GPA, and higher publication counts correlated with first-authored publications and post-doctoral fellowships — related
 - [Among PWI-trained IMSD graduates, lower GRE quantitative scores correlated with more first-authored publications, and higher first-semester GPA correlated with more first-authored publications](pwi-graduate-correlations-gre-quantitative-publications.md) — related
 - [GRE scores and undergraduate GPA showed weak, non-significant associations with first-semester Ph.D. GPA among UR trainees](gre-weak-non-significant-predictor-first-semester-gpa.md) — related
 - [GRE Verbal is the only GRE subtest to predict graduate GPA after controlling for other admissions variables](gre-verbal-weakly-predicts-graduate-gpa.md) — reports the opposite

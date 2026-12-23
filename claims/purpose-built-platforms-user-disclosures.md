@@ -64,5 +64,5 @@ Management analysis of edit-right accreditation across the included wikis, repor
 
 
 ## Related Claims
-- [Among 25 medical wikis dedicated to clinical practice, 11 aimed at building an encyclopedia, five a textbook, three lessons, two oncology protocols, one a single article, and three at reporting clinical cases](25-medical-wikis-purposes-distribution.md) — related
+- Among 25 medical wikis dedicated to clinical practice, 11 aimed at building an encyclopedia, five a textbook, three lessons, two oncology protocols, one a single article, and three at reporting clinical cases — related
 - [The highest page revision and discussion levels were observed in a small wiki reserved to a closed community, suggesting strong user commitment can overcome volunteering limitations](closed-community-high-revision-levels.md) — related

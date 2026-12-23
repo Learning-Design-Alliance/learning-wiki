@@ -45,7 +45,7 @@ A clinical instructor in the FGD/interview data recounted spending "our entire c
 
 
 ## Related Claims
-- [Students perceive that frequent use of SBE would sharpen lecturers' and clinical instructors' own clinical skills and knowledge](sbe-improves-educator-skill-mastery.md) — related
+- Students perceive that frequent use of SBE would sharpen lecturers' and clinical instructors' own clinical skills and knowledge — related
 - [Lecturers and clinical instructors perceive SBE as a gap-filler that relieves overloaded curricula and congested clinical sites in Malawian nursing and midwifery education](sbe-gap-filler-overloaded-curricula-malawi.md) — related
 - [Clinical instructors perceive SBE as developing multidisciplinary teamwork and communication skills currently missing in Malawian nursing and midwifery education](sbe-multidisciplinary-teamwork-skills.md) — related
 - [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related

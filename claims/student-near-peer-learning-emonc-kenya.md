@@ -65,7 +65,7 @@ Educator focus group discussion on feedback. A control-college educator describe
 
 ## Related Claims
 - [Students found peer feedback more honest, constructive and easier to receive than lecturer feedback, though some questioned same-level peers' credibility](peer-feedback-honest-constructive-credibility-caution.md) — related
-- [Students rated near-peer lectures and small-group seminars highly on relevance, delivery and tutor knowledge](near-peer-lecture-seminar-feedback-ratings.md) — related
+- Students rated near-peer lectures and small-group seminars highly on relevance, delivery and tutor knowledge — related
 - [All surveyed students perceive the near-peer tutorial as superior to lectures, textbooks, or videos for learning musculoskeletal examination](near-peer-tutorial-superior-to-traditional-resources.md) — related
-- [Educators, mentors and students viewed the EmONC-enhanced pre-service curriculum as relevant and valuable for improving midwifery practice](emonc-curriculum-relevance-kenya-preservice.md) — related
+- Educators, mentors and students viewed the EmONC-enhanced pre-service curriculum as relevant and valuable for improving midwifery practice — related
 - [Near-peer course participants received substantially higher OSCE grades, with 18 of 25 earning 'very good' versus none in the control group](near-peer-higher-osce-grades.md) — related

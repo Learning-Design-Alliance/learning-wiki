@@ -45,5 +45,5 @@ Multi-group invariance testing (Table 4) across the 32-country sample: the scala
 
 
 ## Related Claims
-- [Allowing cross-loadings in ESEM did not change the correlations between TSES dimensions and external constructs](cross-loadings-no-effect-external-relations.md) — related
+- Allowing cross-loadings in ESEM did not change the correlations between TSES dimensions and external constructs — related
 - [Multigroup CFA supports configural and loading invariance across gender groups, but scalar and strict invariance could not be evaluated conclusively](multigroup-cfa-gender-invariance-partial.md) — related

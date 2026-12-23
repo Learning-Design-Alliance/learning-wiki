@@ -45,7 +45,7 @@ Six-month follow-up of all 100 patients using IPSS questionnaire, uroflowmetry, 
 
 
 ## Related Claims
-- [Adenoma volume, not accumulating surgical experience, linearly predicts ThuLEP laser emission time](adenoma-volume-linear-predictor-laser-emission-time.md) — related
+- Adenoma volume, not accumulating surgical experience, linearly predicts ThuLEP laser emission time — related
 - [Most ThuLEP complications during the learning phase occur during morcellation, not enucleation](thulep-complications-during-morcellation.md) — related
 - [Laser-naive urologists with endoscopic experience can learn ThuLEP without tutoring when aided by a simulator](thulep-feasible-without-tutoring-simulator-aided.md) — related
 - [About 30 cases are sufficient for an endoscopically experienced urological surgeon to complete the ThuLEP learning curve without tutoring](thulep-learning-curve-30-cases-without-tutoring.md) — related

@@ -73,7 +73,7 @@ Survey item on current institutional infrastructure in the same sample: "Only 16
 - [83% of respondents agreed that more robotic training is required before the completion of training](83-percent-respondents-more-robotic-training-required.md) — related
 - [Diagnostic endoscopy is universally required with a median of 300 gastroscopies and 200 colonoscopies, while advanced procedures (EUS 40.5%, ERCP 69.0%) and simulation‐based endoscopy training (16%) are less consistently included](endoscopy-requirements-300-gastroscopies-200-colonoscopies.md) — related
 - [Institutional RT training structures are inconsistent, with simulation facilities present in only 61.17% of departments and high-risk low-volume competencies incorporated in 54.37%](inconsistent-institutional-rt-training-structures.md) — related
-- [A quarter of surveyed surgeons trained at centers where VRS is a mandatory prerequisite for patient access, and a majority favor a surgical license](vrs-surgical-license-mandatory-patient-access.md) — related
+- A quarter of surveyed surgeons trained at centers where VRS is a mandatory prerequisite for patient access, and a majority favor a surgical license — related
 - [Most early-career bariatric surgeons want formal endoscopy training but most have never attended a formal upper endoscopy course](endoscopy-course-interest-participation-gap.md) — related
 - [Simulators were not integrated into surgical specialist training in 81.8% of clinics, though 94% favored future integration](simulator-training-rarely-integrated-into-surgical-training.md) — related
 - [All surveyed residents wanted more expert-made videos of specific surgical techniques in their training](residents-want-more-expert-technique-videos.md) — related

@@ -48,4 +48,4 @@ Bivariate meta-regressions with program characteristics interacted with gender, 
 - [Boys benefit significantly more than girls from ECE programs on other school outcomes such as grade retention and special education classification](boys-benefit-more-school-progress-outcomes.md) — related
 - [Behavior-focused program goals, post-1976 program start, and less fadeout over time favor boys' other school outcomes, while boys' cognitive/achievement impacts decline less over time than girls'](program-era-goals-and-fadeout-moderate-gender-impacts.md) — related
 - [The gendered pattern favoring girls in Anderson's three model programs does not hold in other ECE evaluations](anderson-girls-advantage-not-replicated-beyond-three-programs.md) — related
-- [California's ECE programs vary widely in teacher qualifications, staff-to-child ratios, and curriculum requirements, creating programs of varying quality](california-ece-quality-standards-inconsistent-three-aspects.md) — related
+- California's ECE programs vary widely in teacher qualifications, staff-to-child ratios, and curriculum requirements, creating programs of varying quality — related

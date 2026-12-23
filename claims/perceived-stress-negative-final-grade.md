@@ -65,5 +65,5 @@ Pearson correlations of PSS scores with both self-assessed and instructor-assess
 
 ## Related Claims
 - [Average performers report higher perceived stress than Excellent performers](average-performers-higher-perceived-stress.md) — related
-- [No statistically significant gender differences in academic performance, perceived stress, or chronotype in this sample](no-gender-differences-chronotype-stress-performance.md) — related
+- No statistically significant gender differences in academic performance, perceived stress, or chronotype in this sample — related
 - [While working on the assignment, positive learning-related emotions (enjoyment, hope, pride) were negatively correlated with perceived stress, and anger, anxiety, shame and hopelessness were positively correlated (P < 0.05), with no relationship for boredom](stress-emotion-correlations-assignment.md) — related

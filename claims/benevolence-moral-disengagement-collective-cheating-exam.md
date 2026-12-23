@@ -64,7 +64,7 @@ Because Study 2 had a small sample, the authors ran two Monte-Carlo simulations 
 
 
 ## Related Claims
-- [Valuing both dependable friendship (benevolence-dependability) and power and influence predicts acceptance of collective cheating](benevolence-dependability-plus-power-predicts-collective-cheating.md) — related
+- Valuing both dependable friendship (benevolence-dependability) and power and influence predicts acceptance of collective cheating — related
 - [The benevolence effect is specific to collective cheating: it does not extend to individual cheating attitudes or to universalism values](benevolence-effect-specific-to-collective-not-individual-cheating.md) — related
 - [The benevolence-driven moral disengagement effect is strongest for group collectively copying off out-group students compared with individual copying](group-copying-drives-benevolence-disengagement.md) — possibly the same claim (merge candidate)
 - [Adherence to benevolence values positively predicts attitudes toward collective cheating when a competitive society is portrayed, but not in control or cooperative-society conditions](benevolence-predicts-collective-cheating-attitudes-competitive-society.md) — related

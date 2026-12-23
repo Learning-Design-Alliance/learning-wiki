@@ -46,8 +46,8 @@ First-time 2016 survey questions asked the extent to which standards-related PD 
 
 ## Related Claims
 - [Despite very different district implementation strategies for ELA and math, 2016 survey responses showed few differences between teachers responsible for each set of standards](ccss-few-ela-math-response-group-differences.md) — related
-- [Elementary teachers were much more likely than high school teachers to report the CCSS would have a great deal of impact on teaching and learning in 2016](ccss-elementary-teachers-greater-impact-beliefs.md) — related
-- [Teachers reported feeling more familiar with and more prepared to teach the CCSS in 2016 than in 2015, with elementary and ELA-group teachers higher than high school and math-group teachers](ccss-preparedness-increased-2016.md) — related
+- Elementary teachers were much more likely than high school teachers to report the CCSS would have a great deal of impact on teaching and learning in 2016 — related
+- Teachers reported feeling more familiar with and more prepared to teach the CCSS in 2016 than in 2015, with elementary and ELA-group teachers higher than high school and math-group teachers — related
 - [In elementary grades, students in schools with extensive standards-related professional development reported significantly larger improvements in academic demand, rigor, instructional clarity, and teacher support than students in schools with limited professional development](extensive-pd-larger-instructional-improvements-elementary.md) — related
 - [Teachers in 2016 were far less likely than administrators in 2015 to report that unaligned assessments, insufficient collaboration time, or inadequate PD were major barriers to CCSS implementation](ccss-teachers-report-fewer-barriers-than-administrators.md) — related
 - Teachers reporting better professional development and curricular coherence have better instructional practices than other teachers in their school — related
@@ -56,7 +56,7 @@ First-time 2016 survey questions asked the extent to which standards-related PD 
 - [Most field-test teachers report curriculum-based professional learning prepared them for distinctive OpenSciEd pedagogy, with mixed results on standards beliefs](pd-prepares-storyline-pedagogy-implementation.md) — related
 - Most coaches rate their professional development as effective, and administrators describe it as tailored, timely, and multi-year — related
 - [Selecting a few focal Standards for Mathematical Practice at a time was more productive for teacher PD than studying all SMPs simultaneously](focal-smps-deep-study-more-productive.md) — related
-- [Most ILC workshop participants report that the experience influenced their curriculum, instruction, assessments, engagement, and student learning to a great extent](ilc-participants-report-practice-influence.md) — related
+- Most ILC workshop participants report that the experience influenced their curriculum, instruction, assessments, engagement, and student learning to a great extent — related
 - [Math course passing rates improved significantly more in elementary schools with extensive professional development, while course grades improved at similar rates across PD levels](pass-rates-improved-extensive-pd-elementary.md) — related
 - [Around half of teachers reported meeting in grade-level teams at least weekly and observing colleagues' classrooms at least quarterly to implement the CCSS](ccss-teacher-collaboration-grade-level-teams-observations.md) — related
 - [Professional development workshops and instructional support interventions positively impact teachers' performance in standard assessments](pdp-workshops-isi-positive-impact-standard-assessments.md) — related

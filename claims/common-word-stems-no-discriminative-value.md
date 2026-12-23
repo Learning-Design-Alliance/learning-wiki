@@ -48,4 +48,4 @@ Analysis of word stems appearing in more than 10% of main-data definitions but n
 - [A Naïve Bayes classifier distinguishes free-text definitions of curiosity and interest at above-chance accuracy on unseen data](naive-bayes-classifies-curiosity-interest-definitions.md) — related
 - [The non-expert-trained classifier also distinguishes expert definitions of curiosity and interest above chance](classifier-generalises-to-expert-definitions.md) — related
 - [Participants' ratings of how similar curiosity and interest are did not predict classifier accuracy](similarity-rating-no-effect-classifier-accuracy.md) — related
-- [Evidence for curiosity as an aversive state is inconclusive; an incentive-salience (liking/wanting) account offers a more parsimonious explanation](curiosity-aversive-state-inconclusive-wanting-liking.md) — related
+- Evidence for curiosity as an aversive state is inconclusive; an incentive-salience (liking/wanting) account offers a more parsimonious explanation — related

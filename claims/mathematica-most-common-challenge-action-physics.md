@@ -45,5 +45,5 @@ Multi-select item on the 93-student end-of-module survey listed five non-exclusi
 
 
 ## Related Claims
-- [Students most commonly chose a new perspective on physics and seeing links between areas of physics as what they enjoyed most](action-physics-enjoyment-new-perspective-and-links.md) — related
-- [96% of first-year students endorsed including action physics in Physics 2 the following year](survey-96-percent-endorse-action-physics-inclusion.md) — related
+- Students most commonly chose a new perspective on physics and seeing links between areas of physics as what they enjoyed most — related
+- 96% of first-year students endorsed including action physics in Physics 2 the following year — related

@@ -48,4 +48,4 @@ School-level comparison from the 4,990-school national dataset; school climate w
 - [PSPA was positively associated with improved maths achievement in low-SES schools and improved reading achievement in low- and middle-SES schools](pspa-associated-improvement-low-middle-ses.md) — related
 - [Schools that promoted physical activity in 2018 reported greater improvements in reading and maths scores from 2017 to 2018 than schools that did not](pspa-schools-greater-academic-delta-changes.md) — related
 - [Among low-SES schools, those promoting physical activity showed larger reading and maths gains than non-promoting low-SES schools](low-ses-pspa-larger-delta-gains.md) — related
-- [PSPA partially mediated the relationship between schools' SES and school climate, with a larger mediated proportion than for academic achievement](pspa-partial-mediation-school-climate.md) — related
+- PSPA partially mediated the relationship between schools' SES and school climate, with a larger mediated proportion than for academic achievement — related

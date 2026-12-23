@@ -48,5 +48,5 @@ Secondary sex-stratified regression analysis in ALSPAC (5748 children with DAWBA
 - [Gender](../learner-variables/gender.md) — moderator: an instructional effect differs by group
 
 ## Related Claims
-- [Polygenic risk scores for educational attainment positively predict academic achievement in both sexes, while the PRS for depression negatively predicts achievement in girls](prs-education-predicts-achievement-depression-prs-girls.md) — related
+- Polygenic risk scores for educational attainment positively predict academic achievement in both sexes, while the PRS for depression negatively predicts achievement in girls — related
 - [ACE-outcome associations did not differ between girls and boys](no-gender-differences-ace-associations.md) — related

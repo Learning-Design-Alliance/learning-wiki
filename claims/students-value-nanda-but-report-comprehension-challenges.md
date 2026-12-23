@@ -47,5 +47,5 @@ In the thematic analysis of student interviews, the fourth theme captured percep
 ## Related Claims
 - [Nursing students rely on a narrow set of familiar NANDA-I diagnoses and report insufficient exposure to diverse taxonomy domains](students-rely-on-limited-nanda-diagnosis-set.md) — related
 - [Hispanic adults preferred clear, friendly, direct, and nonjudgmental communication for lung cancer screening shared decision-making](hispanic-adults-prefer-clear-friendly-sdm-communication.md) — related
-- [Culturally and religiously grounded educational contexts function as sensitivity amplifiers revealing conditional dynamics of AI integration](value-based-contexts-sensitivity-amplifiers.md) — related
+- Culturally and religiously grounded educational contexts function as sensitivity amplifiers revealing conditional dynamics of AI integration — related
 - [Nursing students perceive theoretical instruction on NANDA-I diagnoses as adequate but report insufficient opportunities to apply diagnoses in clinical settings](students-perceive-clinical-training-nanda-insufficient.md) — related

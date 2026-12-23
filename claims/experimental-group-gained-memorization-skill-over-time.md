@@ -51,6 +51,6 @@ Wilcoxon signed-rank tests: experimental group showed significant pre-post diffe
 - [Control-group students taught with the current curriculum showed no significant change in classroom engagement from pre-test to post-test](control-group-no-engagement-change.md) — related
 - Control-group pre-K children showed no statistically significant change on either measure over the ten-week period — related
 - Both experimental and control groups improved their proportional reasoning scores from pretest to posttest — related
-- [Both the flipped-learning group and the lecture-based control group showed statistically significant within-group gains from pre-test to post-test](within-group-significant-gains-both-groups.md) — related
-- [Both experimental and control students showed significant pre-to-post gains on the Newton's Laws achievement test](both-groups-significant-pre-post-gains.md) — related
+- Both the flipped-learning group and the lecture-based control group showed statistically significant within-group gains from pre-test to post-test — related
+- Both experimental and control students showed significant pre-to-post gains on the Newton's Laws achievement test — related
 - [Visual memorization techniques improved structural understanding of invention themes](visual-memorization-improves-structural-understanding.md) — related

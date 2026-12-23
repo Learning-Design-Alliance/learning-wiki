@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kuzu O and Taşdelen Z 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` In the control group, statistically significant improvements were very large only for connection among concepts (d = 1.38) and different learning domains (d = 1.29), with no statistically significant differences in the other dimensions and components. [→ Kuzu O and Taşdelen Z 2026](#kuzu-o-and-tasdelen-z-2026)

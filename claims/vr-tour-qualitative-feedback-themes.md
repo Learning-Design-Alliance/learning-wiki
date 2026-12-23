@@ -50,5 +50,5 @@ A concise qualitative feedback questionnaire distributed to the experimental gro
 - [The vast majority of nursing students report positive emotional experiences in virtual simulation teaching, including excitement, reduced psychological burden, and boosted confidence](vs-positive-emotional-experiences.md) — related
 - [Qualitative feedback identifies novelty, immersion and helpful spatial visualisation in MR, but distraction, overwhelm and unhelpfulness for nominal learning](qualitative-themes-mr-novelty-distraction.md) — related
 - [Qualitative findings indicate SVVR immersion enhanced engagement, concentration, perceived realism, patient assessment, clinical decision-making, and interdisciplinary collaboration](qualitative-immersion-enhanced-engagement-realism.md) — related
-- [Most MR-group interns rated the MR glasses positively for confidence, accuracy and spatial understanding, reported only as acceptability](mr-acceptability-intern-ratings.md) — related
+- Most MR-group interns rated the MR glasses positively for confidence, accuracy and spatial understanding, reported only as acceptability — related
 - [Participants rated immersive VR training as more engaging and confidence-building than video training](vr-bess-higher-engagement-confidence.md) — related

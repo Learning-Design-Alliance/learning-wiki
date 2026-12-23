@@ -49,7 +49,7 @@ Regression results with treatment-by-background interactions (Tables 5-12) estim
 - [Socioeconomic Status](../learner-variables/socioeconomic-status.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [Income-related differences in COVID-19 learning losses were estimated net of parental education via additional interaction controls](covid-income-effects-net-of-parental-education.md) — a narrower finding that bears on this claim
+- Income-related differences in COVID-19 learning losses were estimated net of parental education via additional interaction controls — a narrower finding that bears on this claim
 - [The pandemic's adverse effects on track recommendation and seventh-grade enrollment were largest for socioeconomically disadvantaged students, enlarging existing inequalities](pandemic-tracking-effects-largest-disadvantaged.md) — possibly the same claim (merge candidate)
 - [Pandemic-era emergency online learning produced mixed educational results that exacerbated existing inequities](pandemic-online-learning-exacerbated-inequities.md) — possibly the same claim (merge candidate)
 - Children with poorer parents suffer more, and children of high school educated parents experience the largest welfare losses — related

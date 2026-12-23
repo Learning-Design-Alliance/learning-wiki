@@ -47,4 +47,4 @@ The author's contrarian argument, supported by examples such as mandated curricu
 
 ## Related Claims
 - [Belonging-related theories are underutilized in educational practice, partly because translating theoretical concepts into implementable strategies is difficult](belonging-theory-practice-gap.md) — related
-- [GenAI support is distributed across four interlocking units: teaching and learning centers, libraries, IT/security units, and academic integrity offices](four-unit-genai-support-ecosystem.md) — related
+- GenAI support is distributed across four interlocking units: teaching and learning centers, libraries, IT/security units, and academic integrity offices — related

@@ -46,10 +46,10 @@ The phenomenographic analysis identified the Broader Context family, discussed b
 
 
 ## Related Claims
-- [Program directors' motivation for improving evaluation of CanMEDS roles is accreditation driven](accreditation-driven-evaluation-motivation.md) — related
+- Program directors' motivation for improving evaluation of CanMEDS roles is accreditation driven — related
 - [EO 1110 created a sense of urgency that catalyzed cross-departmental curriculum redesign, though campus stakeholders wanted earlier engagement building on local expertise](eo1110-urgency-catalyzed-cross-departmental-redesign.md) — related
 - [Physics faculty perceive four families of needs around research-based assessments: practical needs, limited measure, want help, and broader context.](four-needs-families-research-based-assessment-physics.md) — related
-- [Faculty role (department head versus faculty member) shapes assessment perceptions more than school size, with department heads dominating broader-context discussions.](role-and-institution-size-shape-assessment-perceptions.md) — related
+- Faculty role (department head versus faculty member) shapes assessment perceptions more than school size, with department heads dominating broader-context discussions. — related
 - [Half of faculty would make no change to their most recent mentoring experience and want departmental funding, skill-building, and networking support rather than interference in mentoring](faculty-mentoring-autonomy-constraint.md) — related
 - [The redesigned programme was fully validated by IOP accreditation in 2023, with the panel highlighting the redesign as good practice](iop-accreditation-validated-redesign.md) — related
-- [Physical Therapy programs show the lowest faculty development prevalence (11.0%) despite accreditation standards explicitly requiring regular participation in professional development](accreditation-apt-policy-misalignment-physical-therapy.md) — related
+- Physical Therapy programs show the lowest faculty development prevalence (11.0%) despite accreditation standards explicitly requiring regular participation in professional development — related

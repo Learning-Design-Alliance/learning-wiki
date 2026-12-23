@@ -53,4 +53,4 @@ K-means clustering (K=3) on nine ability dimensions found core competencies show
 - [Oncology nurses fall into three distinct latent profiles of palliative care core competency: low (27%), moderate (45%), and high (28%).](three-latent-profiles-palliative-care-competency-oncology-nurses.md) — related
 - [K-means clustering of K–8 students' platform trace data yields seven distinct engagement profiles](seven-engagement-profiles-k8-elearning.md) — related
 - [Young new farmers show high acceptance and proficiency with digital technologies and platforms.](young-new-farmers-digital-technology-acceptance.md) — related
-- [Young new farmers in Guangdong Province exhibit strong professional identity and positive career expectations.](young-new-farmers-strong-professional-identity.md) — related
+- Young new farmers in Guangdong Province exhibit strong professional identity and positive career expectations. — related

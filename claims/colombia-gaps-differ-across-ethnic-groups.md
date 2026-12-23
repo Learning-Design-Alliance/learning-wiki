@@ -49,7 +49,7 @@ Multiple-ethnic-group total-effect model fitted to the 2011 SABER 11 census data
 - [Race and Ethnicity](../learner-variables/race-and-ethnicity.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [For the White-Afrocolombian gap, Approach 3 attributes 83.9% to segregation via differential exposure to the same-group contextual effect and 10.6% to segregation via differential student intake](afrocolombian-gap-approach-3-components.md) — related
+- For the White-Afrocolombian gap, Approach 3 attributes 83.9% to segregation via differential exposure to the same-group contextual effect and 10.6% to segregation via differential student intake — related
 - [Within Colombian schools, Afrocolombian, Indigenous and other minority students score 0.09, 0.11 and 0.03 SD lower than White peers, while a ten percentage-point rise in a group's school share is linked to drops of 0.71, 0.67 and 0.17 SD](colombia-within-school-gaps-and-contextual-effects-by-group.md) — related
 - [In Colombian 2011 SABER 11 maths data, the White-minority achievement gap is 0.46 SD and the within-school component is only 15.7% under Approach 1](colombia-saber11-gap-within-school-15-7-percent.md) — related
 - [Extending the decomposition to districts shows district segregation contributes as much to the Colombian gap as school segregation](district-segregation-components-colombia-gap-decomposition.md) — related

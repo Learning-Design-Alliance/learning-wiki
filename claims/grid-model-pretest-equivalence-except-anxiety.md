@@ -67,12 +67,12 @@ ANOVA of pre-test MSLQ scores (Table 5; test anxiety F = 3,466, p = ,021). Posth
 - [Baseline anxiety and self-efficacy did not differ between the intervention and control groups before the intervention](sps-cbl-baseline-equivalence-observed.md) — related
 - [Self-directed learning subscale scores—self-monitoring, motivation, self-control, and self-confidence—rose significantly from pre-test to post-test in one group with no comparison group after collaborative learning, with all pre-post effect sizes classified as large](collaborative-learning-raises-all-four-sdl-subscales.md) — related
 - [Experimental and control groups did not differ significantly in test anxiety at pretest](cbt-music-groups-equivalent-at-pretest.md) — reports the opposite
-- [Control and implementation groups were largely equivalent at pre-test on ethical reasoning, with one exception](cl-pretest-equivalence-control-implementation-groups.md) — related
+- Control and implementation groups were largely equivalent at pre-test on ethical reasoning, with one exception — related
 - [Neither intervention changed self-efficacy, motivation or anxiety relative to control, though all groups increased perceived competence over time](imi-outcomes-unchanged-perceived-competence-increase.md) — related
 - [Attentive-group participants reported higher motivation than non-attentive participants on the MSLQ subscales of intrinsic goal orientation, self-efficacy, and task value](attentive-group-higher-motivation-mslq.md) — related
 - [An education-themed movie significantly improves teacher candidates' intrinsic academic motivation, as reported in a quasi-experimental pre-test/post-test control group study](edu-themed-movie-intrinsic-motivation-significant.md) — related
 - [The formative assessment intervention raised students' self-efficacy regarding a forthcoming test](fa-intervention-raises-self-efficacy.md) — related
-- [Experimental and control groups were equivalent in geometry self-efficacy before the intervention, with no significant pre-test differences on any sub-dimension](pretest-equivalence-of-experimental-and-control-groups.md) — related
+- Experimental and control groups were equivalent in geometry self-efficacy before the intervention, with no significant pre-test differences on any sub-dimension — related
 - [Equivalence across goal orientations holds except for a mastery-orientation-by-setting interaction on self-efficacy](mastery-orientation-self-efficacy-interaction-setting.md) — related
 - [Self-efficacy rose from pre to post in the experimental group but not in the control group, and post-intervention self-efficacy differed between groups](microlearning-raises-nursing-self-efficacy.md) — related
 - [Experimental-group students showed higher perceived self-efficacy than controls for most intervention core ideas, with domain-dependent exceptions](experimental-vs-control-self-efficacy-comparison.md) — related

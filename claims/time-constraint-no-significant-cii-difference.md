@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zidani Y 2026: the intervention came bundled with another change · Zidani Y 2026 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` A Wilcoxon signed-rank test comparing Condition A (M = 4.195) and Condition B (M = 4.291) did not reach statistical significance (W = 8, Z = −1.40, p = 0.195), with a printed medium-to-large effect size (r = 0.495). [→ Zidani Y 2026](#zidani-y-2026)

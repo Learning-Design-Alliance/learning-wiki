@@ -64,9 +64,9 @@ Narrative synthesis in the training domain: the review reports that "evidence fo
 
 
 ## Related Claims
-- [Experiential knowledge from clinicians and patients is underrepresented in the obstetric emergency literature](experiential-knowledge-underrepresented-oe-literature.md) — related
+- Experiential knowledge from clinicians and patients is underrepresented in the obstetric emergency literature — related
 - [Workplace-based learning from real-patient encounters is sparse in the obstetric emergency literature and remains a significant gap](wpbl-real-patient-encounters-sparse-gap.md) — related
-- [Barriers to obstetric emergency knowledge-building are both structural and cultural, and inequalities permeate all domains driving inequities in outcomes](structural-cultural-barriers-inequities-oe-learning.md) — related
+- Barriers to obstetric emergency knowledge-building are both structural and cultural, and inequalities permeate all domains driving inequities in outcomes — related
 - [VR/AR implementation challenges fall on three fronts: learner distraction and discomfort, teacher classroom-management and design burdens, and school cost and infrastructure limits](vr-ar-challenges-learners-teachers-schools.md) — related
 - [Supervision is critical for applying obstetric emergency knowledge, with increased complications during periods of reduced oversight](supervision-critical-reduced-oversight-complications.md) — related
 - [Teachers identified cost, bulky headsets, Wi-Fi connectivity, and technical issues as key challenges to integrating VR into ML2 teaching](vr-challenges-cost-headsets-wifi.md) — related

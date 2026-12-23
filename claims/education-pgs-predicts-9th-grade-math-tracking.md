@@ -49,5 +49,5 @@ Ordered logistic regression of 9th-grade math course level on education-PGS in N
 - [Higher education polygenic scores predict persistence in mathematics coursetaking across four years of secondary school, robust to SES covariates, prior tracking, and school fixed effects](education-pgs-predicts-math-persistence.md) — related
 - [Education polygenic scores predict year-to-year math enrollment above and beyond prior-year math GPA, family SES, and school SES](education-pgs-predicts-enrollment-beyond-gpa.md) — related
 - [The education-PGS-by-school-SES interaction on 9th-grade math tracking was not statistically significant](pgs-school-ses-interaction-tracking-not-significant.md) — related
-- [Children in higher SES families have higher average polygenic scores for educational attainment](higher-pgs-mean-in-higher-ses-groups.md) — related
+- Children in higher SES families have higher average polygenic scores for educational attainment — related
 - [School SES and education-PGS each predicted completing Calculus without a significant interaction, and even top-2% polygenic-score students rarely took Calculus](calculus-completion-pgs-school-ses-no-interaction.md) — related

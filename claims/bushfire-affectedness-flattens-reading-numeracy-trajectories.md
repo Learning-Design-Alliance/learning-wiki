@@ -46,9 +46,9 @@ Multilevel random-slope analysis of 24,642 students' NAPLAN scores, controlling 
 
 ## Related Claims
 - [Standardized Year 3 to Year 5 slope weights for reading and numeracy decrease stepwise as bushfire affectedness level increases](slope-reduction-pattern-with-affectedness-level.md) — possibly the same claim (merge candidate)
-- [No significant bushfire-affectedness effect on Year 3 to Year 5 score progression in writing, spelling, or grammar](no-bushfire-effect-writing-spelling-grammar.md) — related
-- [NAPLAN domain scores rose significantly from Grade 3 to Grade 5 overall and within each affectedness region](grade3-to-grade5-naplan-gains-significant.md) — related
-- [Parents in high and medium bushfire-impact regions had significantly lower Year-12-or-equivalent education rates than in low-impact regions](parental-education-lower-in-high-impact-regions.md) — related
+- No significant bushfire-affectedness effect on Year 3 to Year 5 score progression in writing, spelling, or grammar — related
+- NAPLAN domain scores rose significantly from Grade 3 to Grade 5 overall and within each affectedness region — related
+- Parents in high and medium bushfire-impact regions had significantly lower Year-12-or-equivalent education rates than in low-impact regions — related
 - [Year level is a significant predictor of NAPLAN performance across all five academic domains, with Grade 5 students scoring higher than Grade 3](year-level-predicts-naplan-all-domains.md) — related
 - [The authors hypothesize that the observed reading and numeracy deficits may be cognitively mediated, directly or through PTSD development](cognitively-mediated-academic-deficits-hypothesis.md) — related
 - [NAPLAN implementation is associated with an uptrend in reading and numeracy scores among Australian primary school students](naplan-primary-reading-numeracy-uptrend.md) — related

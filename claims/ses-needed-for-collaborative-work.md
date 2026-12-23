@@ -46,7 +46,6 @@ Focus group thematic analysis findings. Students stated collaborative profession
 
 
 ## Related Claims
-- [Ses Influence Interprofessional Team Effectiveness](ses-influence-interprofessional-team-effectiveness.md)
 - [Students attribute socio-emotional skill development in interprofessional work to educational leaders who model emotionally intelligent behavior](educational-leaders-model-ses-development.md) — related
 - [Collaborative practice develops students' interprofessional communication competency, including conflict resolution and adapting language to patients](ipe-develops-communication-competency.md) — related
 - [Time constraints and intra-group conflicts were the major hindering factors reported in the collaborative writing activity](time-conflicts-hindered-collaborative-protocol-writing.md) — related
@@ -56,4 +55,4 @@ Focus group thematic analysis findings. Students stated collaborative profession
 - [Students perceived flipped learning group work as building communication confidence and collaborative understanding](fl-group-work-communication-confidence-nursing.md) — related
 - [Small-group training in the HMSS was associated with students strengthening communication skills and resolving team conflicts](hmss-small-group-conflict-resolution.md) — related
 - [Interns' written reflections highlight appreciation of the interactive format, teamwork and communication, and confidence building](qps-reflections-themes-engagement-confidence.md) — related
-- [Nursing undergraduate students perceive socio-emotional skills as secondary to academic content in their education](ses-viewed-secondary-nursing-curricula.md) — related
+- Nursing undergraduate students perceive socio-emotional skills as secondary to academic content in their education — related

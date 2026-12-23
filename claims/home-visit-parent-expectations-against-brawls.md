@@ -46,4 +46,4 @@ Post-test home-visit interviews with some respondents' homes, reported in the T 
 
 ## Related Claims
 - [Qualitative interviews found 20 adults (83.3%) stated the family's role is very significant in preventing brawl behavior](family-role-significant-qualitative-83-percent.md) — related
-- [Stricter family parenting is negatively correlated with adolescent brawl behavior (r = -0.616, p = .00000) in Indonesian senior high school students](strict-parenting-negatively-correlated-adolescent-brawls.md) — related
+- Stricter family parenting is negatively correlated with adolescent brawl behavior (r = -0.616, p = .00000) in Indonesian senior high school students — related

@@ -46,7 +46,7 @@ Opinion survey of n = 73 high-school juniors after playing the game; Table I pri
 
 ## Related Claims
 - [Most surveyed medical students perceived the pharmacology games as enjoyable and effective for understanding concepts](students-perceive-games-enjoyable-effective.md) — related
-- [Students reported above-average interest/enjoyment after playing Quantum Dreams, but did not perceive it as feeling like other good games](imi-scores-quantum-dreams-play-session.md) — related
+- Students reported above-average interest/enjoyment after playing Quantum Dreams, but did not perceive it as feeling like other good games — related
 - [A large majority of students perceived the gamified review activities as useful, motivating, and enjoyable](students-perceive-gamification-useful-motivating-enjoyable.md) — a broader claim this one bears on
 - [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [In a preliminary school test using the key-distribution slides, an important percent of students connected quantum entanglement with cryptography](students-connect-entanglement-cryptography.md) — related

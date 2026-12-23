@@ -84,4 +84,4 @@ Pre-course interpretive-prompt data (n = 48 respondents) shown in Fig. 2 on stud
 
 
 ## Related Claims
-- [Enrollment in the NYU responsible data science course grew from 18 registered and 3 auditing students in Spring 2019 to 46 registered and 4 auditing students in Spring 2020](rds-course-enrollment-growth.md) — related
+- Enrollment in the NYU responsible data science course grew from 18 registered and 3 auditing students in Spring 2019 to 46 registered and 4 auditing students in Spring 2020 — related

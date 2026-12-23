@@ -45,4 +45,4 @@ Correlation and regression analysis of three-year accumulated mean scores in the
 
 
 ## Related Claims
-- [Group cohesion scores increase significantly as medical students progress through school years](gcs-increases-across-school-years.md) — related
+- Group cohesion scores increase significantly as medical students progress through school years — related

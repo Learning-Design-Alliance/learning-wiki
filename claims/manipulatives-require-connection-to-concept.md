@@ -146,7 +146,7 @@ Open questions: how much guidance is optimal (over-guidance may trigger its own 
 - [Current evidence does not establish that embodied representations are necessary for semantic understanding](embodiment-necessity-not-established.md) — related
 - [Participants used a limited, polymorphic repertoire of materials, gestures and symbols whose meanings were context-derived](limited-polymorphic-repertoire-written-collaboration.md) — related
 - [Engaging whole-class teaching used simple communication, concrete and visual aids, and simple interactive activities](engaging-teaching-simple-concrete-interactive.md) — a narrower finding that bears on this claim
-- [Learning concepts such as multiplication are transphenomenal, spanning genetic structure, bodily activity, social interaction and cultural tools](transphenomenal-nature-of-learning-concepts.md) — related
+- Learning concepts such as multiplication are transphenomenal, spanning genetic structure, bodily activity, social interaction and cultural tools — related
 - [Gestures and bodily actions lighten cognitive load and extend mathematical ideas across group members during collaboration](gestures-material-scaffolding-collaboration.md) — related
 - [Concreteness fading may not be as broadly generalizable across mathematics and natural science domains as has been suggested](concreteness-fading-limited-domain-generalizability.md) — a narrower finding that bears on this claim
 - [Concreteness fading studies in mathematics show mixed transfer results, with some studies favoring fading and others favoring generic symbols or reversed sequences](math-concreteness-fading-mixed-transfer-results.md) — a narrower finding that bears on this claim
@@ -170,7 +170,7 @@ Open questions: how much guidance is optimal (over-guidance may trigger its own 
 - The assumption that observing functioning systems aids understanding was tested by comparing wiring-board manipulation with trainee-drawn schematics — a narrower finding that bears on this claim
 - [Instructor questioning combined with the AR app's virtual rows and columns supported students' shift to multiplicative reasoning](social-technological-scaffolding-synergy-area-reasoning.md) — a narrower finding that bears on this claim
 - [The authors interpret the higher Natural Sciences AR effect as arising because abstract natural-science concepts can be more easily concretized in AR than social-science concepts](ar-concretization-explanation-natural-sciences.md) — a narrower finding that bears on this claim
-- [The Pen and Palm model is a proposed, not yet validated, way to visualize enzyme-function theories using everyday objects](pen-and-palm-model-enzyme-visualization.md) — related
+- The Pen and Palm model is a proposed, not yet validated, way to visualize enzyme-function theories using everyday objects — related
 - [AR technologies may facilitate physics learning by providing complementary visualizations, optimizing cognitive load, allowing haptic learning, reducing task completion time and promoting collaborative inquiry](ar-facilitates-physics-learning-five-mechanisms.md) — related
 - [Students taught with MEAC produced work showing understanding of line and angle concepts, including manipulating figures to determine angles](meac-student-work-line-angle-understanding.md) — related
 - [Media scaffolding helped students investigate geometry properties, form mental concrete shapes, and complete geometry tasks](media-scaffolding-three-helps-geometry.md) — a narrower finding that bears on this claim

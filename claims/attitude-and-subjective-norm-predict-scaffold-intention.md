@@ -84,9 +84,9 @@ The same model showed self-efficacy ("β =−0.08, p = 0.54") and TPACK ("β =�
 
 ## Related Claims
 - [TPACK (β = 0.35) and attitude (β = 0.57) significantly predicted pre-service teachers' self-efficacy for using digital incremental scaffolds](tpack-and-attitude-predict-scaffold-self-efficacy.md) — related
-- [After training, attitude correlated strongly with self-efficacy (r = 0.64) while TPACK showed no significant correlation with behavioral intention (r = 0.14)](attitude-self-efficacy-correlation-tpack-intention-null.md) — related
+- After training, attitude correlated strongly with self-efficacy (r = 0.64) while TPACK showed no significant correlation with behavioral intention (r = 0.14) — related
 - [Teachers' attitudes toward GenAI tools significantly predict their behavioural intention to integrate them](attitude-predicts-intention-genai.md) — a broader claim this one bears on
-- [GenAI use is positively associated with attitude, subjective norm, perceived behavioral control, and behavioral intention toward GenAI-assisted learning](genai-use-positively-associated-tpb-constructs.md) — related
+- GenAI use is positively associated with attitude, subjective norm, perceived behavioral control, and behavioral intention toward GenAI-assisted learning — related
 - [Perceived usefulness and perceived ease of use of GenAI tools significantly predict teachers' attitudes and behavioural intention](usefulness-ease-predict-attitude-intention-genai.md) — related
 - [Pre-service teachers' self-rated attitudes toward digital incremental scaffolds rose from pre-test to post-test after online training, and their self-rated behavioral intention to use them rose, in one uncontrolled pre-post study (d = 0.86 and d = 0.80)](online-training-raises-pst-attitude-and-intention-digital-scaffolds.md) — related
 - [The online training significantly increased pre-service teachers' TPACK (d = 0.70) and subjective norm (d = 0.55), the latter with the smallest effect of the five constructs](online-training-raises-pst-tpack-and-subjective-norm.md) — related

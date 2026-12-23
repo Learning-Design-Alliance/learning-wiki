@@ -51,5 +51,5 @@ Model 1 of a hierarchical linear regression with hospital fixed effects, run on 
 - [Resilience mediates 49.06% of the total effect of work stress on competency among Chinese radiology residents](resilience-mediation-stress-competency-49-percent.md) — related
 - [Resilience is positively associated with competency among Chinese radiology residents](resilience-positive-competency-radiology-residents.md) — related
 - [Resilience and work stress are significantly associated with competency, with interpersonal and communication skills showing the strongest associations](stress-resilience-competency-correlations-ics-strongest.md) — related
-- [Work stress is negatively associated with resilience among Chinese radiology residents](work-stress-negative-resilience-radiology-residents.md) — related
+- Work stress is negatively associated with resilience among Chinese radiology residents — related
 - [Academic stress negatively predicts academic achievement among medical master's students](academic-stress-negative-predictor-medical-postgraduates.md) — related

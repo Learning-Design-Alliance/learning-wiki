@@ -46,5 +46,5 @@ Institutional experience report over six annual cohorts of the UCD MSc module; t
 
 
 ## Related Claims
-- [Across six years of launches, 9 balloons carried 17 satellites and all but 3 balloons were recovered](tuppersat-mission-recovery-record.md) — related
+- Across six years of launches, 9 balloons carried 17 satellites and all but 3 balloons were recovered — related
 - [The module works for students across a wide range of prior technical backgrounds, as shown by the differing CrabSat and DiscoSat approaches](tuppersat-works-across-technical-backgrounds.md) — related

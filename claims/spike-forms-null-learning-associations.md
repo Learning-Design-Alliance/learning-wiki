@@ -47,6 +47,6 @@ Null correlational findings from the same false-discovery-rate-controlled analys
 ## Related Claims
 - [The plateau visual form of the moment-by-moment learning curve is significantly negatively associated with all four measures of robust learning in a college genetics tutor](plateau-curve-form-negatively-associated-robust-learning.md) — related
 - [Transfer score was significantly predicted by the count of moment-by-moment learning curve forms, with separated multiple spikes negatively impacting transfer.](mbmlc-counts-predict-transfer.md) — reports the opposite
-- [Accuracy differs significantly across moment-by-moment learning curve forms, with immediate drop highest and a downward trend in attempt accuracy as curve complexity increases.](mbmlc-forms-accuracy-differences.md) — related
-- [Effort (unique problems and problem-solving attempts) does not differ between moment-by-moment learning curve forms.](mbmlc-forms-no-effort-differences.md) — related
+- Accuracy differs significantly across moment-by-moment learning curve forms, with immediate drop highest and a downward trend in attempt accuracy as curve complexity increases. — related
+- Effort (unique problems and problem-solving attempts) does not differ between moment-by-moment learning curve forms. — related
 - [The form of moment-by-moment learning curves depends on problem difficulty: immediate drops concentrate on easy problems, while spike forms become more frequent as difficulty increases.](mbmlc-forms-problem-difficulty-interaction.md) — related

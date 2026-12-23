@@ -54,7 +54,7 @@ Review synthesis of frequency-domain HRV findings; the LF/HF ratio was the most 
 - [Frequency-domain HRV variables (LF, HF, LF/HF) showed no significant differences across OSCE scenarios](osce-frequency-domain-hrv-no-differences.md) — a narrower finding that bears on this claim
 - [Most students raised their HRV during biofeedback-assisted mindfulness sessions, with immediate on-screen feedback of physiological change](students-raised-hrv-during-biofeedback-sessions.md) — related
 - [The PASAT stress task significantly increased cardiovascular activity on all measured variables in the student sample](pasat-increased-cardiovascular-activity.md) — related
-- [No significant between-group differences in heart rate, HF or LF/HF during the break phase, or in heart rate during patient assessment](no-hrv-difference-break-phase-and-hr-assessment.md) — related
+- No significant between-group differences in heart rate, HF or LF/HF during the break phase, or in heart rate during patient assessment — related
 - [Sympathetic stress marker (LF/HF) is significantly higher in peer simulation than individual simulation during the first patient assessment](peer-simulation-lfhf-increased-patient-assessment.md) — a narrower finding that bears on this claim
 - [Frequent simulation repetition lowers 24-hour sympathetic activity on simulation days: group × time interaction in LF/HF ratio favoring the 9-session group](repeated-simulation-lowers-24h-sympathetic-activity.md) — a narrower finding that bears on this claim
 - [Teaching induces only moderate physiological stress in tutors, with higher HPA activation in sonography tutors](tutor-physiological-stress-moderate-sonography-higher.md) — related
@@ -62,7 +62,7 @@ Review synthesis of frequency-domain HRV findings; the LF/HF ratio was the most 
 - [The AI-personalized group was associated with larger HRV improvement than standardized and control groups (HRV d = 1.13)](ai-personalized-hrv-improvement.md) — related
 - [Brief didactic BTSF mental skills training did not change EM residents' objective stress measures (HRV, heart rate) during a simulated resuscitation](hrv-hr-no-difference-btsf-em-residents.md) — related
 - [Physiological stress markers (SCL and nsSCR) increased significantly from baseline during VR emergency scenarios, peaking in the repetition phase](eda-stress-markers-elevated-vr-emergency-training.md) — related
-- [Teacher burnout is associated with higher sympathetic and lower parasympathetic activity but not heart rate variability](teacher-burnout-heart-function.md) — related
+- Teacher burnout is associated with higher sympathetic and lower parasympathetic activity but not heart rate variability — related
 - [Heart rate variability indexes (SDNN, RMSSD, LF/HF ratio) showed no statistically significant intra-group or inter-group differences during video learning](hrv-indexes-no-significant-differences.md) — related
-- [An elevated LF/HF ratio between the 5th and 10th minute seemed to be inversely associated with a high hedonic stimulation score after adjusting for video module](lfhf-ratio-inverse-hedonic-stimulation.md) — a narrower finding that bears on this claim
+- An elevated LF/HF ratio between the 5th and 10th minute seemed to be inversely associated with a high hedonic stimulation score after adjusting for video module — a narrower finding that bears on this claim
 - [CT produced the largest increases in HRV frequency-domain indices, with all three interventions exceeding control in police cadets](ct-greatest-hrv-frequency-domain-gains.md) — related

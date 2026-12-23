@@ -49,6 +49,6 @@ Cross-sectional SEM analysis of 207 undergraduate medical students using MLR est
 - [Nearly half of the medical students screened positive for psychological problems on the GHQ-12 during online learning](ghq12-psychological-problems-nearly-half.md) — related
 - [Academic achievement correlated inversely with depression, anxiety, stress, and hyperarousal, most strongly with stress (r = −0.632)](inverse-correlation-mental-health-gpa-wartime-students.md) — related
 - [Psychosocial factors (social networks, anxiety, depression) do not predict GPA in older learners](psychosocial-factors-not-predict-gpa-older-learners.md) — related
-- [The hypothesized structural model of environmental factors, psychological health, and GPA fit the data well](sem-model-fit-environmental-psychological-gpa.md) — related
+- The hypothesized structural model of environmental factors, psychological health, and GPA fit the data well — related
 - [In multiple regression, GPA was negatively associated with stress but positively associated with hyperarousal, anxiety, and depression, while intrusion and avoidance showed no significant influence](regression-stress-negative-hyperarousal-positive-gpa.md) — related
 - [There were no significant differences between surgical and internal medicine postgraduates in either mental health or academic performance during the pandemic](covid19-no-surgical-internal-differences-postgraduates.md) — related

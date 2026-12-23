@@ -46,7 +46,7 @@ Authors' inference from the combined content classification and performance anal
 
 
 ## Related Claims
-- [Brazilian high-school graduating students answer on average only about one third of Enem Natural Sciences items correctly, with the mean slowly decreasing from 2009 to 2014](enem-natural-sciences-one-third-correct-answers.md) — related
+- Brazilian high-school graduating students answer on average only about one third of Enem Natural Sciences items correctly, with the mean slowly decreasing from 2009 to 2014 — related
 - [ENEM 2009 percent correct is lower on quantitative Physics items than on qualitative ones](enem-2009-quantitative-items-lower-correct.md) — related
 - [ENEM 2009 percent correct is lower on Physics items requiring specific disciplinary knowledge](enem-2009-disciplinary-knowledge-items-lower-correct.md) — related
 - [Students in college physics courses perform poorly on conceptual questions while sometimes solving difficult multiple-step quantitative problems better](conceptual-questions-poor-quantitative-better.md) — related

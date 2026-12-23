@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jiyun Park & Gye Jeong Yeom 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` The experimental group's self-efficacy score improved by 0.92 ± 0.80 versus 0.42 ± 0.71 in the control group, a statistically significant between-group difference (t = 2.36, p=.022). [→ Jiyun Park & Gye Jeong Yeom 2026](#jiyun-park-gye-jeong-yeom-2026)

@@ -2,7 +2,7 @@
 
 Designs for a particular setting, course, population or product: what a design uses the general patterns for. A pattern is general across contexts; a design is not.
 
-**7275 entries** · 0 stable · 7275 in review · 0 drafts
+**7274 entries** · 0 stable · 7274 in review · 0 drafts
 
 ---
 
@@ -2484,7 +2484,6 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Four-task flipped-classroom task sequence: choose a tool, learn it, design a learning path, peer-share with explicit methodological remarks](four-task-flipped-mm-task-sequence.md) - The flipped classroom was operationalised by assigning each student a task chain: \"Choose a different MM tool\" (promoting cooperation), \"Learn to use the MM tool\" (requiring active learning), design a physics-lab lear...
 * [Four-task model of summer intervention: planning, financing, logistics/information, and anticipatory socialization](four-task-model-summer-intervention.md) - Figure 2 presents a model specifying the content of summer melt interventions, showing four major kinds of tasks required of college-intending graduates: postsecondary planning, financing, logistics/information, and a...
 * [Four-team role structure with a doubled eavesdropper team and seven sequenced tasks](four-team-role-structure-bb84-workshop.md) - The workshop organizes students into role-based teams that jointly operate and attack one shared QKD system.
-* [Four-theory conceptual framework for immersive VR teacher training in higher vocational ECE](vr-immersive-teacher-training-four-theory-framework.md) - The article proposes a framework integrating four learning theories to explain how immersive VR supports professional skill development: \"Experiential Learning Theory supports practice, reflection, and experimentation...
 * [Four-tool assessment system for clinical competence in \"Nursing Care in Welfare Processes\"](four-tool-clinical-assessment-system-nursing-welfare-processes.md) - The course evaluates second-year Nursing students through four instruments: the Guide of Evaluation of Clinical Practices (GEPC) with 30 sequenced learning activities verified by Reference Nurses at weeks 3, 5, 8, 11...
 * [Four-type negative feedback manipulation contrasted with a no-feedback comparison group](four-type-negative-feedback-manipulation-dative-study.md) - The study operationalizes negative feedback as four distinct types assigned between groups.
 * [Four-type probability-ordered classification of English conditionals](four-type-probability-ordered-conditionals.md) - A lesson-level classification presenting conditionals in order of high-to-low probability of the result-clause event: factual (probability = 100%), predictive (~50%), hypothetical (~10%), and counterfactual (0%).

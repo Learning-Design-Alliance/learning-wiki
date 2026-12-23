@@ -46,7 +46,7 @@ Qualitative theme on integrity of online teaching: staff reported extrinsic and 
 
 
 ## Related Claims
-- [Much of teachers' work beyond visible teaching sessions remains unrecognised in workload allocation and formal evaluation](invisible-teaching-labour-unrecognised-workload-models.md) — possibly the same claim (merge candidate)
+- Much of teachers' work beyond visible teaching sessions remains unrecognised in workload allocation and formal evaluation — possibly the same claim (merge candidate)
 - [Professional learning on emerging technologies is widely available but misaligned with faculty workload, time, and incentives](professional-learning-misaligned-faculty-workload.md) — related
 - [Unclear policy, workload pressure, and lack of mechanisms to monitor student AI use undermined staff confidence and perceived fairness during AIAS implementation](aias-implementation-facilitating-conditions.md) — related
 - [Common barriers to pressure injury prevention include staff shortages, high workload, limited resources, and insufficient institutional support.](systemic-barriers-pi-prevention.md) — related

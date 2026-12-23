@@ -49,5 +49,5 @@ Primary outcome analysis linking seven dormant randomised controlled trials to N
 - [Preterm and term infants randomised to LCPUFA supplemented formula scored significantly lower in mathematics and English at age 11 years than those given standard formula](lcpufa-formula-lower-age-11-scores.md) — related
 - [Modified formula groups showed no differences in the odds of receiving special educational needs support or of attaining five or more GCSEs at grade C or above](no-difference-sen-or-five-gcses-modified-formula.md) — related
 - [Iron supplementation during adolescence may improve school performance, with effects concentrated among anemic students](iron-supplementation-improves-school-performance-adolescents.md) — related
-- [No consistent associations are found between micronutrient intake and academic performance](no-consistent-nutrient-academic-performance-association.md) — related
+- No consistent associations are found between micronutrient intake and academic performance — related
 - [Iron status and anemia may be associated with school performance in some contexts among adolescents, but not in others](iron-anemia-school-performance-adolescents-mixed.md) — related

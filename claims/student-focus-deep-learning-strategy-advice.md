@@ -46,7 +46,7 @@ Regression analysis in the correlational part of the online study with 70 academ
 
 ## Related Claims
 - [Soft-discipline academics write longer email answers and advise more resource management strategies than hard-discipline academics](soft-discipline-longer-advice-resource-management.md) — related
-- [Academics' advice focused mainly on resource management (34% of advice), with surface and deep strategies together under 30%](advice-dominated-by-resource-management.md) — related
+- Academics' advice focused mainly on resource management (34% of advice), with surface and deep strategies together under 30% — related
 - [Student-focused reflection instructions before answering led academics to give less advice than teacher-focused instructions](student-focus-reflection-less-advice.md) — related
 - [Women academics mentioned fewer external motivators and more resource management strategies than men](gender-differences-in-advice-content.md) — related
 - [Soft-discipline academics give reasons for self-learning containing fewer external motivators than hard-discipline academics](soft-discipline-fewer-external-motivators.md) — related

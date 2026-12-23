@@ -48,4 +48,4 @@ Pre/post comparisons in the 12-week non-randomized controlled study (n = 90 scho
 - [A higher proportion of children gained verbal fluency (F1, F2) with athletics than with handball, and athletics exceeded controls on color-trails (S2) gains](athletics-verbal-fluency-gain-proportion-exceeds-handball.md) — related
 - [Both sports groups increased physical activity and aerobic fitness, with sport-specific gains in 10 × 5 m sprint and HGS (handball) and SLJ (athletics)](sport-specific-fitness-gains-handball-athletics.md) — related
 - [A gain of ≥0.50 PAQ-C points was associated with significant increases in several executive function sten scores, especially in the handball group](paq-c-gain-050-associated-ef-sten-increases.md) — related
-- [Low handgrip strength and WtHR > 0.5 before intervention were associated with loss or null change in the rings task (A) sten score after the sports intervention](low-hgs-whtr-over-05-risk-ef-loss-null-change.md) — related
+- Low handgrip strength and WtHR > 0.5 before intervention were associated with loss or null change in the rings task (A) sten score after the sports intervention — related

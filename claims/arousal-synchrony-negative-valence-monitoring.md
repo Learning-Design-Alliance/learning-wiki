@@ -77,10 +77,10 @@ GEE model predicting negative valence monitoring duration from physiological mea
 - [Programming with a human teammate produced significantly more positive and more arousing emotional change than programming with the AI teammate](human-teammate-more-positive-arousing-emotion.md) — related
 - [Incremental theories significantly predict goal monitoring: negatively with negative emotions (r = -.233) and positively with expectations (r = .157)](incremental-theories-predict-goal-monitoring.md) — related
 - [The frequency of arousal episodes during an exam significantly correlated with exam grade (r = 0.66, p = 0.02).](eda-arousal-episodes-exam-grade-correlation.md) — related
-- [Low arousal was the most dominant state during learning (on average 60%), with medium arousal in 24% and high arousal in 17%.](low-arousal-dominant-learning-state.md) — related
-- [A U-shaped EDA curve was found during physics tasks: arousal increased at the start, dropped during the first part, and increased again at the end.](u-shaped-eda-curve-physics-tasks.md) — related
+- Low arousal was the most dominant state during learning (on average 60%), with medium arousal in 24% and high arousal in 17%. — related
+- A U-shaped EDA curve was found during physics tasks: arousal increased at the start, dropped during the first part, and increased again at the end. — related
 - [Nine of fourteen studies found a significant relationship between physiological arousal as measured by EDA and learning outcomes, while three reported no significant relations.](nine-of-fourteen-eda-learning-outcome-significant.md) — related
 - [Correlations between performance metrics and arousal were not statistically significant, though participants with lower EDA arousal showed better performance improvements](lower-arousal-better-motor-improvement.md) — related
 - [Participants in the VR condition showed on average less physiological arousal during training than those in the physical condition](vr-training-lower-physiological-arousal.md) — related
 - [Controller interaction imposes lower cognitive load in pattern design, while natural interaction imposes lower cognitive load in craft process simulation](cognitive-load-flips-across-design-and-simulation-phases.md) — related
-- [Physiological arousal declined significantly across the lesson in both the personalized-learning and conventional-instruction classes](lesson-wide-eda-decline-classroom.md) — related
+- Physiological arousal declined significantly across the lesson in both the personalized-learning and conventional-instruction classes — related

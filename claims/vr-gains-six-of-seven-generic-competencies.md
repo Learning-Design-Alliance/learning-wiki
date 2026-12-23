@@ -1,7 +1,7 @@
 ---
 type: claim
-title: VR use was followed by significant pre-to-post gains in six of seven generic competency dimensions (r = 0.35–0.45)
-description: VR use was followed by significant pre-to-post gains in six of seven generic competency dimensions (r = 0.35–0.45)
+title: "Students' self-ratings rose significantly on six of seven generic competency dimensions after a term using VR, with no comparison group (r = 0.35–0.45)"
+description: "Students' self-ratings rose significantly on six of seven generic competency dimensions after a term using VR, with no comparison group (r = 0.35–0.45)"
 id: vr-gains-six-of-seven-generic-competencies
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# VR use was followed by significant pre-to-post gains in six of seven generic competency dimensions (r = 0.35–0.45)
+# Students' self-ratings rose significantly on six of seven generic competency dimensions after a term using VR, with no comparison group (r = 0.35–0.45)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Pre/post questionnaires showed statistically significant improvement in professional knowledge, decision-making, interpersonal skills, practical application, lifelong learning, and adaptability to change (Wilcoxon p-values 0.00111–0.0296; r = 0.35–0.45). [→ Augusto Cabrera-Duffaut 2026](#augusto-cabrera-duffaut-2026)
-`q3 i2` r-coefficient effect sizes ranged 0.35–0.45, with the largest gains in adaptability to change, followed by practical application of knowledge. [→ Augusto Cabrera-Duffaut 2026 (2)](#augusto-cabrera-duffaut-2026-2)
+`q3 i2` Pre/post questionnaires showed statistically significant improvement in professional knowledge, decision-making, interpersonal skills, practical application, lifelong learning, and adaptability to change (Wilcoxon p-values 0.00111–0.0296; r = 0.35–0.45) (self-reported). [→ Augusto Cabrera-Duffaut 2026](#augusto-cabrera-duffaut-2026)
+`q3 i2` r-coefficient effect sizes ranged 0.35–0.45, with the largest gains in adaptability to change, followed by practical application of knowledge (self-reported). [→ Augusto Cabrera-Duffaut 2026 (2)](#augusto-cabrera-duffaut-2026-2)
 
 ## Evidence
 

@@ -48,7 +48,7 @@ Satisfaction evaluation reported by the authors of the randomized controlled tri
 - [Achievement with VR teaching media on the human body organ system was higher than conventional learning](vr-achievement-higher-than-conventional.md) — related
 - [The authors report the VR media design makes learners interested and learn faster](vr-media-interest-and-faster-learning.md) — related
 - [In one group measured before and after, learning satisfaction and self-evaluation ratings were significantly higher after VR-based training than after conventional training](vr-training-higher-satisfaction-self-evaluation.md) — related
-- [Participants rated the simulation session highly on meeting learner expectations and practical organization (mean 9 of 10, SD 1)](dam-simulation-high-satisfaction-scores.md) — related
+- Participants rated the simulation session highly on meeting learner expectations and practical organization (mean 9 of 10, SD 1) — related
 - [Students valued VSP convenience but rated realism and feedback value below human standardized patients](vsp-student-feedback-convenience-high-realism-low.md) — related
 - [Experts and VR students rated the module highly for technology acceptance and satisfaction, and the knowledge test received maximal content validity](high-acceptance-satisfaction-validity-vr-module.md) — related
 - [Seventh graders learning wetland ecology with a cardboard VR 360° panoramic system achieved significantly higher post-test scores than peers using conventional multimedia teaching materials](cardboard-vr-wetland-higher-achievement.md) — related

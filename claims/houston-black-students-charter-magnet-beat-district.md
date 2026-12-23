@@ -45,8 +45,8 @@ Student subgroup analysis for Black students, 2018-19, rows comparing with Black
 
 
 ## Related Claims
-- [Houston charter school students outperformed Houston other district school students in both reading and math in 2018-19](houston-charter-beats-district-reading-and-math-2018-19.md) — a broader claim this one bears on
+- Houston charter school students outperformed Houston other district school students in both reading and math in 2018-19 — a broader claim this one bears on
 - [Houston magnet schools outperformed district schools in reading but not in math in 2018-19](houston-magnet-reading-advantage-not-math-2018-19.md) — a broader claim this one bears on
 - [Houston charter school ELL students outperformed district-school ELL students in both subjects, while magnet ELL students trailed](houston-ell-charter-advantage-magnet-trails.md) — related
-- [Houston students made significantly greater math growth than the state average in 2018-19, but reading growth was not significantly different](houston-overall-growth-2018-19-math-positive-reading-null.md) — related
+- Houston students made significantly greater math growth than the state average in 2018-19, but reading growth was not significantly different — related
 - [Students in poverty in Houston charter schools outperformed district-school students in poverty in both subjects](houston-poverty-charter-beats-district-both-subjects.md) — related

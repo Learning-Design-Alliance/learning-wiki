@@ -49,4 +49,4 @@ Direct-effects row of the PLS-SEM structural results (Table 3, n = 699): the SDI
 - [In the SEM model, learning strategies had the greatest direct effect on CGPA among the three SCCT variables](sem-learning-strategies-greatest-effect-cgpa.md) — related
 - [Academic motivation directly predicts cognitive engagement strategies in post-crisis learning](am-directly-predicts-ces-post-crisis.md) — related
 - [Student perceptions of autonomy support, structure, and involvement positively predict student self-determination, mediated by autonomy and competence need satisfaction](student-perceived-strategies-predict-sdi.md) — related
-- [Perceived employability does not significantly predict academic motivation](perceived-employability-no-effect-on-motivation.md) — related
+- Perceived employability does not significantly predict academic motivation — related

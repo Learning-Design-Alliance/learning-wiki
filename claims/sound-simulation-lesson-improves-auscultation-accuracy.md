@@ -45,7 +45,7 @@ Before-and-after comparison of a sound simulation lesson for 50 junior doctors i
 
 
 ## Related Claims
-- [The cardiac auscultation lab has run annually since 2016, reaching 549 second-year medical students in three cohorts](auscultation-lab-549-students-since-2016.md) — related
+- The cardiac auscultation lab has run annually since 2016, reaching 549 second-year medical students in three cohorts — related
 - [Cardiology rotation training is not associated with greater cardiac auscultation accuracy among junior doctors](cardiology-rotation-no-auscultation-advantage.md) — related
 - [Before the lesson, aortic stenosis was the easiest auscultation diagnosis and mitral stenosis the most challenging among junior doctors](pretest-auscultation-baseline-difficulty-pattern.md) — related
 - [Improvement after the sound simulation lesson was statistically significant for double gallop, mitral stenosis and pericardial friction rub but not for all pathologies](per-pathology-auscultation-gains-mixed.md) — a narrower finding that bears on this claim

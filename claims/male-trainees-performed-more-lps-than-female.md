@@ -45,5 +45,5 @@ Discussion-section interpretation of Table 2 data (LP counts by sex and promotio
 
 
 ## Related Claims
-- [Trainees performed most lumbar punctures in Pediatrics, followed by Neurology and the Emergency Department](lp-service-distribution-pediatrics-neurology-emergency.md) — related
+- Trainees performed most lumbar punctures in Pediatrics, followed by Neurology and the Emergency Department — related
 - [Among Nouakchott medical trainees surveyed in 2017, 13% had never performed a lumbar puncture, most often because they had low self-esteem](13-percent-trainees-never-performed-lp-low-self-esteem.md) — related

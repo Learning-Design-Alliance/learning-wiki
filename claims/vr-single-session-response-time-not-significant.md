@@ -45,4 +45,4 @@ Pre-post comparison in 11 patients using an iPad reaction test app, analyzed wit
 
 
 ## Related Claims
-- [A single VR session produced no change in finger tapping in either hand, and no significant right-left difference before or after training](vr-single-session-finger-tapping-no-change.md) — related
+- A single VR session produced no change in finger tapping in either hand, and no significant right-left difference before or after training — related

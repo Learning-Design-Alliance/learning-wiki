@@ -49,4 +49,4 @@ A further conclusion drawn from the S&EI surveys: "the respective attentive publ
 
 ## Related Claims
 - [Astronomy topics are among the most interesting science topics for young people](astronomy-topics-high-young-people-interest.md) — related
-- [About one third of Belgian respondents declare an interest in astronomy, with interest rising with cultural level, ecological concern and science background](belgium-astronomy-interest-one-third.md) — related
+- About one third of Belgian respondents declare an interest in astronomy, with interest rising with cultural level, ecological concern and science background — related

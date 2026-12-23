@@ -64,7 +64,7 @@ The same annotation states the cited article "shows how to use smartphone sensor
 
 
 ## Related Claims
-- [The article argues smartphone sensors are an accessible innovation but open questions remain about future learning gains](open-questions-mobile-sensor-learning-gains.md) — related
+- The article argues smartphone sensors are an accessible innovation but open questions remain about future learning gains — related
 - [Mobile sensors let students take hundreds or thousands of repeated measurements in seconds, transforming error-analysis teaching](sensors-enable-mass-repeated-measurements-error-analysis.md) — possibly the same claim (merge candidate)
 - [Accelerometer fluctuations of a mobile device laid on a table or hand-held follow a normal distribution](sensor-fluctuations-normal-distribution-table-handheld.md) — a narrower finding that bears on this claim
 - [Authors report that the smartphone-sensor home lab helps students understand statistical tools, and that students show more interest in it than in the traditional laboratory](didactic-advantages-smartphone-uncertainty-home-lab.md) — related

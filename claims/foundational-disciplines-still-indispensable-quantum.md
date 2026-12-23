@@ -47,5 +47,5 @@ Interview quote from a manager at company K in the thematic analysis of manager 
 
 ## Related Claims
 - [Industry leaders identified foundational skills — linear algebra, programming and software engineering, lab skills, statistics, and introductory quantum information — plus teamwork and communication as workforce essentials](industrial-skill-needs-for-qise-workforce.md) — related
-- [QISE degree programs are predominantly interdisciplinary, with physics, ECE, and computer science as primary contributors](qise-programs-interdisciplinary.md) — related
+- QISE degree programs are predominantly interdisciplinary, with physics, ECE, and computer science as primary contributors — related
 - [Quantum industry managers project a continued need for a workforce spanning a range of educational levels to support industry scaling](quantum-managers-project-range-educational-levels.md) — related

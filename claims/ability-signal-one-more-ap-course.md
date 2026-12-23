@@ -49,4 +49,4 @@ Regression discontinuity estimate of course-taking outcomes in the year after th
 - [A personalized ability signal increased the probability of participating in AP classes by 49 percentage points among surveyed students](ability-signal-increases-ap-participation-49-points.md) — related
 - [Survey data indicate the ability signal had informational value, leading students to revise self-assessed ability and AP plans consistent with Bayesian learning](ability-signal-informational-value-bayesian-updating.md) — related
 - [Students who were not surveyed for the study did not respond to the ability signal](non-surveyed-students-did-not-respond-to-signal.md) — related
-- [Most CTE students also participated in college-level coursework, though CTE students had slightly lower AP participation](cte-students-college-coursework-participation.md) — related
+- Most CTE students also participated in college-level coursework, though CTE students had slightly lower AP participation — related

@@ -45,6 +45,6 @@ Theoretical argument within the MOT's kinematical part (Section III.C): effectiv
 
 
 ## Related Claims
-- [The kinematical concept of effective teaching omits internal events that are important for the course and outcome of teaching](effective-teaching-omits-internal-events.md) — related
+- The kinematical concept of effective teaching omits internal events that are important for the course and outcome of teaching — related
 - [Communication about internal events depends on the student judging the teacher as helpful, and cannot be carried out by a predetermined curriculum](internal-event-communication-depends-on-trust.md) — related
 - [The model predicts that ineffective teaching based on one-way information transfer is fundamentally inadequate](one-way-information-transfer-rote-teaching-inadequate.md) — possibly the same claim (merge candidate)

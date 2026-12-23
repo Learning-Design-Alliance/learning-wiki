@@ -46,5 +46,5 @@ Design specification of reactive feedback rules. For example, high attention and
 
 
 ## Related Claims
-- [The system integrates VRET with biofeedback therapy to externalize shy users' emotional states into visible multimodal feedback](vret-biofeedback-integration-externalize-emotions.md) — related
+- The system integrates VRET with biofeedback therapy to externalize shy users' emotional states into visible multimodal feedback — related
 - [Three virtual interviewer agents with distinct Eysenck-based personality types (choleric, phlegmatic, sanguine) were designed with both expressive and reactive traits](eysenck-personality-virtual-interviewer-agents.md) — a broader claim this one bears on

@@ -65,5 +65,5 @@ Authors' interpretation of the Vincent-curve results: because the nonstationary 
 
 
 ## Related Claims
-- [Binomial goodness-of-fit tests on pre-last-error responses hold in nine of ten groups, with one highly significant exception](binomial-goodness-of-fit-tests.md) — reports the opposite
+- Binomial goodness-of-fit tests on pre-last-error responses hold in nine of ten groups, with one highly significant exception — reports the opposite
 - [Stationarity tests show no evidence of learning in responses prior to the last error across the experimental groups](stationarity-before-last-error-supported.md) — reports the opposite

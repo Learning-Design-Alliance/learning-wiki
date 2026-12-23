@@ -48,4 +48,4 @@ Authors' interpretation drawing on the Deep Field's wider enjoyment range (it wa
 - [Both BLV and sighted participants reported enjoying the astronomy sonifications, with no statistically significant group difference](sonification-enjoyment-both-groups.md) — related
 - [Adding sound to astronomical images enhanced the experience similarly for BLV and sighted participants](sound-enhances-experience-equally.md) — related
 - [In one single-group pre-post study, participants' conceptions of key aspects of space plasma physics changed from before to after listening to sonified space sounds, before they spoke to researchers](sonification-innately-communicates-space-science.md) — related
-- [New graphing/analysis/modeling interfaces were developed in Year 1 in response to educator feedback, including Gaia cross-matching to remove field stars and a sonification feature.](year1-interfaces-developed-from-educator-feedback.md) — related
+- New graphing/analysis/modeling interfaces were developed in Year 1 in response to educator feedback, including Gaia cross-matching to remove field stars and a sonification feature. — related

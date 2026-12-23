@@ -45,12 +45,12 @@ WestEd's calculations from a scan of publicly available district and state POGs,
 
 
 ## Related Claims
-- [POG development approaches vary across states, with about a dozen state education agencies leading standardized statewide frameworks and other states leaving development to individual districts](pog-development-approaches-vary-state-versus-district.md) — related
+- POG development approaches vary across states, with about a dozen state education agencies leading standardized statewide frameworks and other states leaving development to individual districts — related
 - [Student-focused digital literacy frameworks most frequently emphasize five DigComp-aligned element categories, led by information and data literacy](student-frameworks-five-digcomp-aligned-categories.md) — related
 - [Integrating POG assessments into traditional standardized-test-centered accountability systems is complex, and lack of a standardized framework can produce inconsistent measurement across regions](pog-assessment-integration-challenges.md) — related
 - [Districts use a wide variety of methods to assess Portrait of a Graduate skills, varying across contexts and grade levels](districts-use-varied-pog-assessment-methods.md) — related
 - [The authors assert that innovative assessment measures capture POG competencies more fully than traditional standardized tests](innovative-assessments-capture-pog-competencies.md) — related
 - [ID/ET professionals report that cross-disciplinary skills and dispositions are crucial and under-emphasized in existing competency lists](cross-disciplinary-skills-dispositions-underemphasized.md) — related
-- [Altınay and colleagues emphasize critical thinking, critical friendship, teamwork, and network-based collaboration for international standards](critical-friendship-teamwork-international-standards.md) — related
+- Altınay and colleagues emphasize critical thinking, critical friendship, teamwork, and network-based collaboration for international standards — related
 - [Students completing a SAP-codeveloped authentic assessment reported the greatest growth in scientific literacy (41.6%) and communication/knowledge translation (34.7%), with less reported growth in critical thinking (16.2%) and problem-solving (7.5%)](sap-authentic-assessment-skill-growth-sl-communication.md) — related
 - [Within the general scientific group applied mathematics competencies lead (38.3%), and within the common professional group critical thinking leads (28.2%)](applied-mathematics-and-critical-thinking-lead-groups.md) — related

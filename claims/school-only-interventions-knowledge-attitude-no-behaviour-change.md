@@ -53,8 +53,8 @@ Narrative comparison in Section 3.2.2 of models whose participants were limited 
 - [No school-based intervention model for students already using substances was found: all examined models were preventive or protective in approach](no-corrective-school-substance-model-exists.md) — related
 - [Cultural tailoring moderated intervention effectiveness in the kiR programme family, with culturally grounded adaptations producing more favourable attitudes and behaviours](cultural-adaptation-moderates-substance-prevention-effectiveness.md) — related
 - [Interventions that change educator behaviour to match standard global definitions of quality have delivered negligible effects on children's developmental outcomes](educator-behaviour-interventions-negligible-child-outcomes.md) — related
-- [Adolescent substance use is associated with low academic outcomes, delinquency, and risky sexual behaviors, per cited prior work](adolescent-substance-use-negative-consequences.md) — related
+- Adolescent substance use is associated with low academic outcomes, delinquency, and risky sexual behaviors, per cited prior work — related
 - [School-based substance use interventions with an explicit theoretical foundation are associated with more robust outcomes than atheorised models, which more often showed fluctuating outcomes](theory-grounded-substance-prevention-more-robust-outcomes.md) — related
-- [Health topics of school health-education interventions shifted over four decades and varied by region](health-topic-trends-over-decades.md) — related
+- Health topics of school health-education interventions shifted over four decades and varied by region — related
 - [A single-group pretest–posttest study found no significant effect of VSP training on attitudes toward individuals with substance abuse disorders but a significant increase in perceived competence](vsp-training-attitudes-null-competence-gain.md) — related
 - [Gamification-based training shifts male adolescents toward a significantly more negative attitude toward substances, sustained one month](gamification-training-negative-substance-attitude.md) — related

@@ -43,4 +43,4 @@ One-way ANOVA comparing cohorts (2020–21, 2021–22, 2022–23) on BGCQ scores
 
 
 ## Related Claims
-- [Post-test competence differences between faculties were significant only for some competences and small in size, while every faculty improved](ufv-mentoring-faculty-differences-small.md) — related
+- Post-test competence differences between faculties were significant only for some competences and small in size, while every faculty improved — related

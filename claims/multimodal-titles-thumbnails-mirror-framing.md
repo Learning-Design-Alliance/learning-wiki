@@ -45,7 +45,7 @@ Binary coding of title text and thumbnail features across 51 of 52 videos (one t
 
 
 ## Related Claims
-- [Educational YouTube videos about ChatGPT fall into three structurally distinct discourse groups: learning-oriented scaffolding (G1), skill-building retrieval practice (G2), and output/productivity orientation (G3)](three-chatgpt-youtube-discourse-groups.md) — related
+- Educational YouTube videos about ChatGPT fall into three structurally distinct discourse groups: learning-oriented scaffolding (G1), skill-building retrieval practice (G2), and output/productivity orientation (G3) — related
 - [Productivity-oriented ChatGPT videos achieved platform reach comparable to skill-oriented videos despite weaker learning-oriented framing](productivity-framing-comparable-reach.md) — related
 - [Learning-oriented video groups differ significantly from the productivity-oriented group on the primary ENA axis, with large effect sizes](ena-group-differences-large-effects.md) — related
 - [Viewers of learning-oriented content describe ChatGPT as a tutor or thinking partner, while viewers of output-oriented content raise over-reliance and cognitive-offloading concerns](viewer-comments-diverge-by-framing.md) — related

@@ -55,12 +55,12 @@ The article's review of recent sector frameworks (traffic light systems, the two
 - [GenAI-era assessment reform should move beyond defensive approaches focused primarily on preventing misconduct or detecting AI use](beyond-defensive-assessment-genai-era.md) — related
 - The University of Florida's AI Across the Curriculum framework lacks proficiency levels and guidance for non-technical disciplines — related
 - [GenAI-era ICT assessment reform requires a whole-of-institution transformation across seven sequential themes](genai-assessment-reform-sequential-seven-themes.md) — related
-- [Computing educators' interest in AI-era assessment adaptation was spread roughly evenly across seven strategies, dividing between redesigning what is assigned and redesigning how work is verified](flat-interest-across-seven-ai-assessment-strategies.md) — related
+- Computing educators' interest in AI-era assessment adaptation was spread roughly evenly across seven strategies, dividing between redesigning what is assigned and redesigning how work is verified — related
 - [Existing upskilling frameworks accelerate single stages and leave four gaps: fragmentation, missing verification, shallow default LLM pedagogy, and lack of external outcome measurement](four-gaps-existing-upskilling-frameworks.md) — related
 - [Assessment validity is a deeper problem than AI-output detection, and disallowed use clusters with time pressure and unclear expectations](assessment-validity-over-detection.md) — related
 - [Existing generative AI guidance in higher education focuses on policy and academic integrity rather than learning mechanisms](existing-ai-guidance-focuses-policy-integrity.md) — related
 - The article reports a relative lack of literature detailing practical approaches to GenAI-driven assessment redesign — a broader claim this one bears on
-- [Universities remaining at early AI-adoption stages risk reactive policies, fragmented practice, and misalignment between assessment and real-world practice](early-stage-ai-adoption-risks.md) — related
+- Universities remaining at early AI-adoption stages risk reactive policies, fragmented practice, and misalignment between assessment and real-world practice — related
 - [Existing digital citizenship and online safety frameworks were appraised as too broad and not addressing serious online risks](existing-frameworks-not-comprehensive-online-safety.md)
 - [Existing health equity frameworks often lack implementation guidance and treat equity as distributive rather than addressing how inequity is produced](equity-frameworks-lack-implementation-guidance.md) — a narrower finding that bears on this claim
 - The ITE-diversity literature is broad in focus but shallow in depth, with most papers describing teaching about or catering to diversity and few considering teaching for diversity — a narrower finding that bears on this claim

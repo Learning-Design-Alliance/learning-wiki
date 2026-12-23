@@ -64,7 +64,6 @@ Respondent-perception findings from interviews and site visits across grantee si
 - [Cross-sector education partnerships that overcome common challenges are characterized by shared goals, mutually reinforcing activities, and effective communication](cross-sector-partnership-success-characteristics.md) — related
 - [Community schools funding availability and consistency strongly impacts continued implementation progress in Roswell](funding-availability-constrains-community-school-progress.md) — related
 - [The coordinated school health approach saw scattered US adoption, hindered by pressures on administrators and lack of integration into School Improvement Plans](csh-scattered-adoption-barriers.md) — related
-- [Most respondents found grant training useful, applied the information in their school, and shared it with others](grant-training-useful-applied-shared.md)
 - [Early implementation of the Kauffman Campuses grants was documented through a cross-site analysis of 2005 site visits and a spring 2006 faculty survey](kauffman-campuses-early-implementation-cross-site-analysis.md) — related
 - [Several collaboration activities show promise in spreading effective practices, but overall progress in increasing collaboration has been limited](collaboration-progress-limited-despite-promise.md) — related
 - [Several collaboration activities show promise in spreading effective practices across schools and staff, but overall progress in increasing collaboration has been limited](district-charter-collaboration-progress-limited-despite-promising-activities.md) — related
@@ -76,5 +75,5 @@ Respondent-perception findings from interviews and site visits across grantee si
 - [United States case: a grassroots network sustained and scaled active-learning innovations through leadership and networks rather than research, but remained at second-order change](remake-learning-network-scaled-without-research.md) — related
 - The Children's University intervention was feasible to run with school-leader support, but seven schools withdrew citing performance-target pressures and limited time — related
 - [Staff perception of REACT as research rather than a clinical initiative impeded long-term uptake](react-perceived-as-research-impeded-uptake.md) — related
-- [Program leadership responded to shared findings by requesting follow-up meetings to discuss feasibility of prospective action items](program-leadership-collaborated-on-action-items.md) — related
+- Program leadership responded to shared findings by requesting follow-up meetings to discuss feasibility of prospective action items — related
 - [Volunteer-based EDI work proved hard to sustain: the planned MDN 'playbook' of EDI practices was abandoned for lack of time, and the network pivoted to monthly-meeting and Slack knowledge sharing](mdn-volunteer-burden-playbook-abandoned.md) — related

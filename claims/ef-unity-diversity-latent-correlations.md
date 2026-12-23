@@ -45,11 +45,11 @@ Confirmatory factor analysis results from a large twin sample (Friedman et al., 
 
 
 ## Related Claims
-- [Common EF predicts clinically and societally important behaviors: behavioral disinhibition correlates −.63 with Common EF](common-ef-predicts-behavioral-disinhibition.md) — related
+- Common EF predicts clinically and societally important behaviors: behavioral disinhibition correlates −.63 with Common EF — related
 - [Individual differences in EFs show developmental stability: age-17/age-23 latent correlations of .82 (Common EF), 1.00 (updating-specific), and .93 (shifting-specific)](ef-latent-stability-ages-17-23.md) — related
 - [Latent factors for updating, shifting, and inhibition show medium to large inter-correlations, and nested-factor studies find a robust general executive function dimension](ef-latent-factors-correlated-general-dimension.md) — possibly the same claim (merge candidate)
 - [Individual differences in EFs reflect substantial genetic contributions: task heritabilities of .25–.55 rise to over .75 at the latent-variable level](ef-latent-heritability-over-75.md) — related
 - [Creativity (divergent thinking ability) is predicted by both updating and inhibition, but not by shifting ability.](updating-and-inhibition-predict-creativity.md) — related
 - [Executive functions substantially account for the latent intelligence–creativity correlation, leaving a reduced but still positive residual of r = .34.](executive-functions-reduce-gf-creativity-correlation.md) — related
 - [Updating ability strongly predicts fluid intelligence, while shifting and inhibition do not significantly predict it.](updating-predicts-fluid-intelligence-not-shifting-inhibition.md) — related
-- [PBWM neural-network simulations replicate the behavioral unity/diversity pattern: goal-maintenance parameters affected all modeled EF tasks, whereas persistence parameters affected only shifting tasks](pbwm-simulations-replicate-unity-diversity.md) — a narrower finding that bears on this claim
+- PBWM neural-network simulations replicate the behavioral unity/diversity pattern: goal-maintenance parameters affected all modeled EF tasks, whereas persistence parameters affected only shifting tasks — a narrower finding that bears on this claim

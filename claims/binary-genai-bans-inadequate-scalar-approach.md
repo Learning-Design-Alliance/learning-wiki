@@ -50,4 +50,4 @@ Conceptual argument, not an empirical test: the authors, drawing on prior studie
 - [GenAI is argued to create an opportunity to move assessment away from sorting and ranking students toward recognising diverse ways of knowing](genai-opportunity-move-beyond-sorting-ranking.md) — related
 - [Digital literacy reduced to instrumental and technical training is inadequate; authentic digital literacy requires critical understanding of techno-media languages](digital-literacy-beyond-instrumental-training.md) — related
 - [Experts report that critical media literacy remains insufficiently integrated into curricula and that technology integration is often superficial, limited to devices and software without a critical approach](experts-superficial-technology-integration.md) — related
-- [The article argues that teacher digital competencies must be reconceptualised beyond person-centric views towards holistic, ecological conceptualisations](ecological-reframing-teacher-digital-competencies.md) — related
+- The article argues that teacher digital competencies must be reconceptualised beyond person-centric views towards holistic, ecological conceptualisations — related

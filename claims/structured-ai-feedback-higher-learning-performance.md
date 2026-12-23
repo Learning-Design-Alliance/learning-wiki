@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yin H 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Adjusted between-group differences were 3.92 points for Task 1 (p = 0.015), 5.15 for Task 2 (p < 0.001), 3.27 for Task 3 (p = 0.031), and 4.48 for the final grade (p < 0.001), remaining significant after FDR correction. [→ Yin H 2026](#yin-h-2026)

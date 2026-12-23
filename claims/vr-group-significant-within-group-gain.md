@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Shu-Ping Chang 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` The experimental group showed a statistically significant pre-to-post improvement on the Wilcoxon signed-rank test. [→ Shu-Ping Chang 2026](#shu-ping-chang-2026)
@@ -48,5 +49,5 @@ Within-group Wilcoxon signed-rank test for the 17 experimental students; mean sc
 - [Science process skills scores rose significantly from pre-test to post-test among students taught with GIBLEI, in one uncontrolled pre-post study](giblei-within-group-sps-gain-wilcoxon.md) — related
 - [Within the experimental group, physics scores rose from pretest to posttest, with a statistically significant change and a large effect; within the control group, the change was not statistically significant](within-group-prepost-physics-gains-mixed.md) — related
 - [The experimental group's achievement scores rose significantly from pre-test to post-test under the technology-supported program](experimental-group-significant-pretest-posttest-gain.md) — related
-- [Both experimental and control students showed significant pre-to-post gains on the Newton's Laws achievement test](both-groups-significant-pre-post-gains.md) — related
+- Both experimental and control students showed significant pre-to-post gains on the Newton's Laws achievement test — related
 - [Personalized quiz generation produced significant pretest-to-posttest gains within the experimental group, while the two groups did not differ significantly on the posttest](personalized-quiz-pre-post-gains-not-posttest-group-difference.md) — related

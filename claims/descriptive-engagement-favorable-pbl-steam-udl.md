@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jiménez-Gamboa D 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` The experimental group's overall engagement mean was 4.68 (SD = 0.69) versus 2.27 (SD = 1.00) in the control group, analyzed descriptively only with no effect size reported. [→ Jiménez-Gamboa D 2026](#jimenez-gamboa-d-2026)

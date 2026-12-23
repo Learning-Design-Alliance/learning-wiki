@@ -48,6 +48,6 @@ Six open-ended questions in the 2020 survey were analyzed by qualitative themati
 - [Educators face challenges at the student level, teacher level, and institutional level](makerspace-three-level-challenges.md) — related
 - [Thematic analysis of teacher interviews identifies barriers to implementation and factors for success](mast-implementation-barriers-success-factors.md) — related
 - [Interviewees identified leadership prioritization, staff buy-in, and investments in staffing, training, partnerships, and funding as facilitators of trauma-engaged implementation](leadership-buy-in-investments-facilitate-trauma-engaged-implementation.md) — related
-- [Six major challenge themes faced by K-12 teachers during early COVID-19 online teaching emerged from thematic analysis](k12-teacher-challenges-covid-online-themes.md) — related
+- Six major challenge themes faced by K-12 teachers during early COVID-19 online teaching emerged from thematic analysis — related
 - [Thematic analysis of open-ended responses identified four themes: enhanced skill development and safe learning environment, bridging theory with practice, barriers, and looking ahead](four-themes-sbl-oral-radiology-qualitative.md) — related
-- [Indian optometry education shifted from teacher-centric classroom teaching toward student-centric, competency-based e-learning between 2018 and 2020](shift-teacher-centric-to-competency-based-e-learning.md) — related
+- Indian optometry education shifted from teacher-centric classroom teaching toward student-centric, competency-based e-learning between 2018 and 2020 — related

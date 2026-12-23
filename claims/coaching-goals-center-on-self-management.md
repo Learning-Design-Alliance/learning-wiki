@@ -46,4 +46,4 @@ Categorization of goals school leaders indicated in the yearly intervention surv
 
 
 ## Related Claims
-- [School consultancy objectives concentrate on organizational development, followed by personnel management](consultancy-goals-center-on-organizational-development.md) — related
+- School consultancy objectives concentrate on organizational development, followed by personnel management — related

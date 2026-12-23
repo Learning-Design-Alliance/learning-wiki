@@ -46,7 +46,7 @@ Cross-sectional fMRI ROI analysis across children at Time 2, adolescents, and ad
 
 
 ## Related Claims
-- [The anterior hippocampus becomes functionally specialized for episodic memory around the transition to adolescence](anterior-hippocampus-functional-specialization-adolescence.md) — related
+- The anterior hippocampus becomes functionally specialized for episodic memory around the transition to adolescence — related
 - [Inter-problem multivoxel pattern stability in the hippocampus increases from childhood through adolescence into adulthood, reaching adult-like levels by adolescence](hippocampal-representation-stability-increases-development.md) — related
 - [Memory-based strategy use continues to increase from childhood through adolescence into adulthood](retrieval-development-through-adolescence-adulthood.md) — related
 - [Hippocampal engagement during arithmetic problem solving increases longitudinally in children while prefrontal-parietal engagement decreases](hippocampal-engagement-increases-prefrontal-parietal-decreases.md) — related
@@ -54,4 +54,4 @@ Cross-sectional fMRI ROI analysis across children at Time 2, adolescents, and ad
 - [Meaningful engagement with AI as a co-regulatory partner is more likely from middle childhood onwards](ai-co-regulation-middle-childhood-onwards.md) — a broader claim this one bears on
 - [Episodic memory improves during middle childhood while familiarity-based recognition reaches adult levels by age 8](episodic-memory-improves-middle-childhood-familiarity-age-invariant.md) — related
 - [Hippocampal volume relates to episodic memory differently across development: adults show head/body associations, children show tail associations](developmental-dissociation-hippocampal-volume-episodic-memory.md) — related
-- [In adults only, poorer math achievement is associated with greater hippocampal NRE sensitivity](adult-hippocampus-negative-nre-math-association.md) — related
+- In adults only, poorer math achievement is associated with greater hippocampal NRE sensitivity — related

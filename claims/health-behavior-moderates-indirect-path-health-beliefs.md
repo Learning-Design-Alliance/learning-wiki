@@ -49,6 +49,6 @@ PROCESS macro Model 7 moderated mediation analysis with 5,000 bootstrap samples 
 
 ## Related Claims
 - [Health behavior partially mediates the relationship between health education satisfaction and quality of life](health-behavior-mediation-satisfaction-quality-of-life.md) — related
-- [AI usage pressure attenuates the indirect association of course development satisfaction with psychological adjustment through AI proficiency (moderated mediation index = −0.051)](ai-usage-pressure-attenuates-indirect-association.md) — related
+- AI usage pressure attenuates the indirect association of course development satisfaction with psychological adjustment through AI proficiency (moderated mediation index = −0.051) — related
 - [The PBL-KAP-AI model improves health behaviors in breast cancer patients more than conventional health education](pbl-kap-ai-improves-health-behaviors.md) — related
 - [The PBL-KAP-AI spiral health education model improves quality of life in breast cancer patients more than conventional health education](pbl-kap-ai-improves-quality-of-life-breast-cancer.md) — related

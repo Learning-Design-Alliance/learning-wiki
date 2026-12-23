@@ -45,6 +45,6 @@ Exploratory Wilcoxon signed-rank comparison of median scores for 20 matched case
 
 
 ## Related Claims
-- [Ratings differed significantly across domains, with educational value rated significantly higher than the other three domains](educational-value-highest-domain-friedman.md) — related
+- Ratings differed significantly across domains, with educational value rated significantly higher than the other three domains — related
 - [Final evaluation panellists rated the LLM-based gastroenterology clinical simulator highly across all four domains, with educational value highest (mean 4.57)](llm-simulator-high-ratings-four-domains-pilot.md) — related
 - [During initial testing, issues were identified in 9 of 40 simulations, generally minor, and testers still rated the simulator favourably](initial-testing-minor-issues-9-of-40.md) — related

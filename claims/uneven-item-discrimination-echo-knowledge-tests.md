@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Design limits** · Chang Lu 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Item analysis found one pre-test item and two post-test items with negative corrected item–total correlations; raw Cronbach's α was 0.726 (pre-test), 0.729 (post-test), and 0.703 (day 7). [→ Chang Lu 2026](#chang-lu-2026)

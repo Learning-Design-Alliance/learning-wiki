@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kai Zhang 2025: no comparison group (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i3` Attitudes strongly predicted token-based engagement (β = 0.431), accounting for 18.6% of usage variance. [→ Kai Zhang 2025](#kai-zhang-2025)

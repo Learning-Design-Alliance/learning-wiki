@@ -45,7 +45,7 @@ Crossover simulation study; visible-first group performance in the hidden condit
 
 
 ## Related Claims
-- [Affinity-propagation clustering showed ventilation performance patterns were determined by ventilation behaviour rather than professional role](clustering-performance-by-behaviour-not-role.md) — related
+- Affinity-propagation clustering showed ventilation performance patterns were determined by ventilation behaviour rather than professional role — related
 - [In hidden-first participants ventilating a preterm manikin, visible RFM feedback significantly increased the proportion of breaths with leak≤30%](visible-rfm-feedback-increases-low-leak-breaths-preterm.md) — related
 - [In hidden-first participants ventilating a preterm manikin, visible RFM feedback significantly reduced breath-to-breath variability in tidal volume and mask leak](visible-rfm-feedback-reduces-ventilation-variability-preterm.md) — related
 - [Most ventilation adjustments occurred when RFM feedback was visible, suggesting real-time feedback prompted corrective action](ventilation-adjustments-occur-under-visible-rfm-feedback.md) — related

@@ -48,5 +48,5 @@ The review's synthesis of 25 studies on e-learning platform usability at tertiar
 - [A systematic review of 25 articles from ERIC and Google Scholar identified common issues and successes in e-learning platform usability at tertiary institutions](systematic-review-25-usability-studies-tertiary.md) — related
 - [Heuristic evaluation identifies interactive learning, assessment and feedback, and quality of learning content as areas needing improvement in the e-learning system](nigerian-elearning-weaknesses-interactive-assessment-feedback.md) — a narrower finding that bears on this claim
 - [The authors conclude that a usability test using the Nielsen's Attributes of Usability model can be applied to find the quality level of a website](nau-model-applicable-website-quality-level.md) — related
-- [Design approaches must adapt to the diverse needs of users and systems](adapt-design-diverse-user-system-needs.md) — related
+- Design approaches must adapt to the diverse needs of users and systems — related
 - [A systematic review of recently published works identified guidelines and principles for designing digital interfaces for children in creative educational contexts](systematic-review-children-interface-design-guidelines-creative-contexts.md) — related

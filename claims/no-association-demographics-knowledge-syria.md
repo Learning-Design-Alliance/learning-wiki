@@ -50,7 +50,7 @@ Chi-square tests across 500 participants found no significant association for an
 - [Syrian medical students show low overall theoretical knowledge of clinical and surgical skills](syrian-medical-students-low-clinical-surgical-knowledge.md) — related
 - [No statistically significant associations between overall VHV competency classification and any demographic or occupational variable examined](vhv-competency-not-differentiated-by-demographics.md) — related
 - [Gender and marital status are significantly associated with AMS knowledge scores, and marital status with attitude scores, among clinical dental students in southern Nigeria](gender-marital-status-associated-ams-knowledge-dental-students.md) — reports the opposite
-- [Academic success shows no statistically significant association with gender, marital status, GPA, academic year, residence status, or income adequacy](demographics-null-associations-academic-success.md) — related
+- Academic success shows no statistically significant association with gender, marital status, GPA, academic year, residence status, or income adequacy — related
 - [No statistically significant differences in nomophobia scores across academic level, residential status, marital status, college, or student habits](no-sociodemographic-differences-nomophobia-scores.md) — related
 - [No significant correlation between demographic variables and clinical skills scores](no-demographic-correlation-clinical-skills.md) — related
 - [No significant statistical correlation was found between nursing students’ mean empathy scores and demographic and academic variables](no-demographic-correlation-empathy-scores.md) — related

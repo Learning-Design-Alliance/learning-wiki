@@ -47,4 +47,4 @@ Authors' interpretation in the general discussion, drawing on the ANCOVA result 
 ## Related Claims
 - [Second-year students' prior PBL experience may reduce reliance on worksheet scaffolds](prior-pbl-experience-reduces-worksheet-reliance.md) — related
 - [Integrating hard scaffolds such as worksheets into PBL may reduce students' feelings of choice and autonomy](worksheets-may-reduce-autonomy-in-pbl.md) — related
-- [A special-issue study applied a microanalytical approach to determine which tutor-related behaviors most affect students' knowledge construction and when during PBL](tutor-behaviors-knowledge-construction-microanalytic-study.md) — related
+- A special-issue study applied a microanalytical approach to determine which tutor-related behaviors most affect students' knowledge construction and when during PBL — related

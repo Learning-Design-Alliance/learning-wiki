@@ -50,7 +50,7 @@ Descriptive comparison of usage counts by gender from the same February 2025 log
 ## Related Claims
 - [AI dependency differs by AI usage frequency and academic year but not gender](ai-dependency-group-differences-usage-frequency-year.md) — related
 - [A substantial proportion of distance students (44,035 of 76,485) used the AI-based learning assistant Syntea during one observation month](syntea-substantial-adoption-distance-students.md) — related
-- [Syntea usage is slightly higher among Bachelor's (58.17%) than Master's students (54.25%), possibly reflecting program structure rather than acceptance](syntea-usage-bachelor-master-difference.md) — related
+- Syntea usage is slightly higher among Bachelor's (58.17%) than Master's students (54.25%), possibly reflecting program structure rather than acceptance — related
 - [No significant differential treatment effects by prior (Grade 4) achievement level or gender; the Grade 4 Level 3 subgroup difference was marginal (p = .053)](rm-cc5-no-differential-effects-prior-achievement-gender.md) — related
 - [Full-time students use Syntea slightly more than part-time students (59.49% vs 55.71%)](syntea-usage-study-mode-difference.md) — related
 - [Female students are significantly more likely than male students to use AI for schoolwork and to seek advice from AI tools](females-more-ai-schoolwork-and-advice-use.md) — related

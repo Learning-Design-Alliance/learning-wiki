@@ -48,4 +48,4 @@ Theoretical argument (modus tollens) resting on the meta-analytic null far-trans
 - [Between-studies variability in cognitive-training far-transfer effects is artifactual, not true heterogeneity](far-transfer-variability-artifactual.md) — related
 - [Brain games produce statistically significant cognitive performance gains in older adults, but gains are modest and do not detect improvements over control tasks or produce far transfer](brain-gains-modest-no-far-transfer.md) — related
 - [Presenting multiple cases from different perspectives supports transfer in ill-structured domains](cognitive-flexibility-theory-multiple-cases.md) — related
-- [Retrograde intervention experiments—reversing LTP or depotentiating learning-strengthened synapses—cause memory loss, lending strong support to the synaptic plasticity and memory hypothesis](retrograde-intervention-supports-spm-hypothesis.md) — related
+- Retrograde intervention experiments—reversing LTP or depotentiating learning-strengthened synapses—cause memory loss, lending strong support to the synaptic plasticity and memory hypothesis — related

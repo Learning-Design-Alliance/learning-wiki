@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Okuyemi KS 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Submission of at least 1 national proposal within 24 months did not differ significantly across the four experimental arms. [→ Okuyemi KS 2026](#okuyemi-ks-2026)
@@ -69,4 +70,4 @@ Descriptive comparison of submission percentages across study arms in the trial,
 - [Extended coaching duration did not significantly improve faculty award outcomes after covariate adjustment, despite positive unadjusted associations](extended-coaching-duration-null-after-adjustment.md) — related
 - [Structured scientific advisor engagement, but not extended coaching dose, doubled faculty success odds among submitters of national proposals](structured-sa-engagement-faculty-success-rates.md) — related
 - [Extended coaching dose benefited faculty with prior research grant submissions but not those without](extended-dose-prior-submission-moderator.md) — related
-- [Faculty success rates in the coaching program exceeded national NIH benchmarks for R01-equivalent and K awards](faculty-success-exceeds-nih-benchmarks.md) — related
+- Faculty success rates in the coaching program exceeded national NIH benchmarks for R01-equivalent and K awards — related

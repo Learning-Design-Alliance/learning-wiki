@@ -47,5 +47,5 @@ SES-stratified comparison of 2017–2018 delta changes reported in the results t
 ## Related Claims
 - [Schools that promoted physical activity in 2018 reported greater improvements in reading and maths scores from 2017 to 2018 than schools that did not](pspa-schools-greater-academic-delta-changes.md) — related
 - [PSPA was positively associated with improved maths achievement in low-SES schools and improved reading achievement in low- and middle-SES schools](pspa-associated-improvement-low-middle-ses.md) — related
-- [PSPA partially mediated the relationship between schools' SES and school climate, with a larger mediated proportion than for academic achievement](pspa-partial-mediation-school-climate.md) — related
+- PSPA partially mediated the relationship between schools' SES and school climate, with a larger mediated proportion than for academic achievement — related
 - [Schools that promoted physical activity reported better school climate than schools that did not](pspa-schools-better-school-climate.md) — related

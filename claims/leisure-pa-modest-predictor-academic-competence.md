@@ -45,7 +45,7 @@ Cross-sectional survey of 1520 Slovenian students in grades 4–6; teachers rate
 
 
 ## Related Claims
-- [Fully adjusted regression models explain over 80% of variance in overall academic competence, with confounding variables greatly increasing prediction beyond PA alone](adjusted-models-explain-over-80-percent-academic-competence.md) — possibly the same claim (merge candidate)
+- Fully adjusted regression models explain over 80% of variance in overall academic competence, with confounding variables greatly increasing prediction beyond PA alone — possibly the same claim (merge candidate)
 - [Gender-specific PA characteristics predict academic competence: PA frequency for girls and sports club participation for boys](gender-specific-pa-predictors-academic-competence.md) — related
 - [High leisure time physical activity and active commuting to school are each associated with increased odds of high academic achievement in both girls and boys](physical-activity-active-commuting-associated-achievement-adolescents.md) — related
 - [Intensity of daily PA strongly predicts boys' reading competence in adjusted models](pa-intensity-predicts-boys-reading-competence.md) — related

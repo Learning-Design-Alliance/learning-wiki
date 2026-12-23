@@ -45,7 +45,7 @@ Adjusted ordinal logistic regression in 391 students; Table 5 reports graded ORs
 
 
 ## Related Claims
-- [The gender association with distress reverses direction after adjustment: females show higher unadjusted severe distress but lower adjusted odds](gender-distress-direction-reversal-after-adjustment.md) — related
+- The gender association with distress reverses direction after adjustment: females show higher unadjusted severe distress but lower adjusted odds — related
 - [Lower motivation shows a strong graded adjusted association with higher psychological distress severity among Palestinian medical students](low-motivation-graded-adjusted-distress-association.md) — related
 - [Lack of moral support and living alone are associated with higher adjusted odds of psychological distress severity among Palestinian medical students](moral-support-living-arrangement-adjusted-distress.md) — related
 - [Psychological distress is common among Palestinian undergraduate medical students, with a mean GHQ-12 score of 15.63 and 66.0% above the study-defined normal/minimal band](palestinian-medical-students-high-distress-burden.md) — related

@@ -45,7 +45,7 @@ Post-training comparison across the seven dimensions of the Critical Thinking Ab
 
 
 ## Related Claims
-- [Baseline characteristics did not differ significantly between the TA+CBL and CBL-only groups before the teaching rounds](ta-cbl-baseline-equivalence.md) — related
+- Baseline characteristics did not differ significantly between the TA+CBL and CBL-only groups before the teaching rounds — related
 - [CCTDI subscale improvements favour non-traditional methods on six of seven dispositions, with maturity not reaching significance](cctdi-subscales-favour-non-traditional-methods.md) — possibly the same claim (merge candidate)
 - [In the same RCT, the experimental group scored higher than the control group on all seven dimensions of critical thinking ability (all P < 0.05)](pbl-virtual-simulation-critical-thinking-all-dimensions-trauma-orthopedics.md) — reports the opposite
 - [\"Learning, Thinking & Conveying\" training with experiential learning improves critical thinking disposition in 5 of 7 CTDI-CV dimensions but not systematicity or cognitive maturity](ltc-training-improves-ctdi-cv-critical-thinking-partially.md) — related

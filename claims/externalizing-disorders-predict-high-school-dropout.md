@@ -48,4 +48,4 @@ Review synthesis based on the National Comorbidity Survey in the US with statist
 ## Related Claims
 - [Mood and anxiety disorders are significant but weaker predictors of school dropout than externalizing disorders and substance use](internalizing-disorders-weaker-predictors-of-dropout.md) — related
 - [School dropout increases risk of subsequent substance use and substance use disorders](school-dropout-predicts-substance-use.md) — related
-- [Early cannabis use is a strong predictor of secondary school dropout, with stronger effects when use begins early in life](early-cannabis-use-predicts-secondary-school-dropout.md) — related
+- Early cannabis use is a strong predictor of secondary school dropout, with stronger effects when use begins early in life — related

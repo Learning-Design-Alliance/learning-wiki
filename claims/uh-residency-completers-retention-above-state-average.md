@@ -48,8 +48,8 @@ Report analysis of retention metrics for the UH residency, comparing "93% stayed
 ## Related Claims
 - [Residency completers are retained at higher rates than other new teachers in the same districts](residency-graduates-higher-retention.md) — related
 - [Well-prepared and well-mentored teachers stay in teaching at more than twice the rate of unprepared entrants, and teacher residency programs typically retain more than 80% over five years](teacher-preparation-mentoring-retention.md) — a broader claim this one bears on
-- [Most residents from the first TRGP cohort were still teaching three years later](trgp-residents-retained-88-percent.md) — related
-- [Residency graduates show high retention rates of roughly 80-90% after three years and 70-80% after five years](residency-graduates-high-retention-rates.md) — related
+- Most residents from the first TRGP cohort were still teaching three years later — related
+- Residency graduates show high retention rates of roughly 80-90% after three years and 70-80% after five years — related
 - [Teacher residency program graduates are more racially diverse than other new teachers and much more likely to stay in teaching, especially in sponsoring high-need districts](teacher-residencies-retain-diverse-candidates.md) — related
 - [Novice TRP teachers' district retention rates are roughly the same as those of teachers entering through other preparation programs](trp-retention-similar-to-other-routes.md) — related
-- [UCLA-CS reports high teacher retention and above-district student and parent satisfaction alongside its academic outcomes](ucla-cs-teacher-retention-and-satisfaction.md) — related
+- UCLA-CS reports high teacher retention and above-district student and parent satisfaction alongside its academic outcomes — related

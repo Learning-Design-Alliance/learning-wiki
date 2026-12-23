@@ -45,6 +45,6 @@ Pearson correlation analysis of year 1 vs year 2 CI % scores for 3 consecutive c
 
 
 ## Related Claims
-- [CI % score distributions are negatively skewed with peaks around 90% in both years, suggesting medical students are a highly conscientious group](ci-percent-negatively-skewed-high-distributions.md) — related
+- CI % score distributions are negatively skewed with peaks around 90% in both years, suggesting medical students are a highly conscientious group — related
 - [Conscientiousness Index % scores show no significant change from year 1 to year 2 of medical school in combined cohorts](ci-percent-no-change-year1-to-year2.md) — related
 - [The Conscientiousness Index is stable between years 1 and 2 of medical school, and its first decile differs from all other deciles](ci-stable-across-years-first-decile-distinct.md) — possibly the same claim (merge candidate)

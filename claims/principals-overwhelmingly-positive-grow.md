@@ -46,4 +46,4 @@ Survey of 282 CPS elementary principals asking a bank of Grow questions; the bri
 
 
 ## Related Claims
-- [A majority of grade 4-8 Chicago teachers used Grow resources in year one, and slightly more than half found the components beneficial](majority-teachers-used-grow-resources-year-one.md) — related
+- A majority of grade 4-8 Chicago teachers used Grow resources in year one, and slightly more than half found the components beneficial — related

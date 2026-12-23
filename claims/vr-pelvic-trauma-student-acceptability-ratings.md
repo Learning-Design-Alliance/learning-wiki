@@ -75,11 +75,11 @@ Descriptive questionnaire results in the same pilot; Table 2 prints Q3 means of 
 - [Student perception of the simulated patient cases was overwhelmingly positive, with 96.70% agreeing the cases developed clinical skills](simulated-cases-positive-perceptions.md) — related
 - [The VR trauma simulation is well accepted by medical students, with good usability, moderate immersion, balanced workload, and high satisfaction and technology acceptance.](vr-trauma-simulation-well-accepted.md) — related
 - [Pilot nurses gave the tested scenarios a total Educational Practices Questionnaire agreement score of 4.96 (SD=0.08) and importance score of 4.56 (SD=0.07)](epq-total-scores-pilot-nurses.md) — related
-- [Trainees rate the simulation experience highly and overwhelmingly agree simulation training is essential in cardiovascular fellowship](high-trainee-satisfaction-with-simulation-training.md) — related
+- Trainees rate the simulation experience highly and overwhelmingly agree simulation training is essential in cardiovascular fellowship — related
 - Experimental-group students rated the simulation course as improving enthusiasm, practical operation ability, and teamwork, with weaker gains in doctor-patient communication — related
 - [Qualitative responses indicated all participants had positive experiences, perceiving the simulation as realistic, and several reported feeling present in the scenario.](360-video-realism-presence-qualitative.md) — related
 - [Students rate virtual patient cases as a rewarding learning experience that prepares them for real patients, but only partially experience authentic clinical decision-making](vp-design-evaluation-student-ratings.md) — related
-- [Italian paediatric residents show very high interest in SBMT and perceive benefits for decision-making, technical skills and non-technical skills](residents-high-interest-perceived-sbmt-benefits.md) — related
+- Italian paediatric residents show very high interest in SBMT and perceive benefits for decision-making, technical skills and non-technical skills — related
 - [All users who completed the virtual fire experience judged that their real-fire decision-making would have been very similar or identical](vr-fire-decisions-perceived-transfer.md) — related
 - [Participants strongly agreed that the cases enhanced thinking and learning and highly expected the course to change their professional behavior](tbl-cpd-high-acceptance-cases-enhanced-learning.md) — related
 - [Both groups rated the topic as highly meaningful in real life (situational interest-value), with no significant difference between simulation and control conditions](si-value-high-both-groups-no-difference.md) — related

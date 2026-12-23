@@ -47,5 +47,5 @@ Randomized trial of 23 university students assigned to VR (n=12) or chatbot (n=1
 ## Related Claims
 - [At posttest, chatbot-trained participants significantly outperformed VR-trained participants on the text-based probe of FCT implementation](chatbot-outperformed-vr-on-tbp.md) — related
 - [The pattern of FCT skill transfer from pretest to posttest differs by training modality and probe modality (significant three-way interaction)](fct-transfer-three-way-interaction.md) — related
-- [Participants report positive perceptions of the AI-integrated VR FCT training experience](vr-fct-training-positive-social-validity.md) — related
+- Participants report positive perceptions of the AI-integrated VR FCT training experience — related
 - [Interaction with a VR learning object produces significant knowledge acquisition in university students, regardless of modality](vr-learning-object-significant-knowledge-gains.md) — related

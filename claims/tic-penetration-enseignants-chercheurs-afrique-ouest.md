@@ -46,4 +46,4 @@ Mokhtar Ben Henda. (2024). TICE & normalisation, pour une rénovation universita
 
 
 ## Related Claims
-- [La demande sociale pour l'enseignement supérieur en Afrique francophone va plus que doubler d'ici 2015 (facteur 2,6 entre 2004 et 2015)](demande-sociale-enseignement-superieur-double-2015.md) — related
+- La demande sociale pour l'enseignement supérieur en Afrique francophone va plus que doubler d'ici 2015 (facteur 2,6 entre 2004 et 2015) — related

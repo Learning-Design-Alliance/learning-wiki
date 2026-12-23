@@ -47,7 +47,6 @@ Systematic review assessment of 11 included interventions using Kirkpatrick's hi
 
 ## Related Claims
 
-- [All five pre-defined-curriculum WhatsApp studies assessed Kirkpatrick level 2 knowledge outcomes, while a majority of remaining studies reported only level 1 attitudes](curriculum-whatsapp-studies-kirkpatrick-level-2.md)
 - [Outcome evaluation of research education programs concentrated at lower levels of the modified Kirkpatrick typology, with few objective or organisational outcomes](research-education-evaluation-lower-kirkpatrick-levels.md)
 - [Reviewed peer-tutoring simulation studies mostly reached only Kirkpatrick Level 2, with no assessment of behavior change or clinical-practice results](kirkpatrick-level2-ceiling-peer-tutoring-sbe.md)
 - [Cultural competence in Family Medicine is largely agreed to be gained informally, and a large U.S. survey found most residency programs identify it as part of the informal curriculum](cultural-competence-learned-informally-fm.md) — related

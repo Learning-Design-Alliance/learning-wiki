@@ -65,4 +65,4 @@ The author argues the scale objection to independent optics departments is refut
 
 ## Related Claims
 - [The article argues a master's-level industry-focused quantum curriculum is more economical than hiring PhDs to resolve the quantum talent shortage](masters-level-quantum-curriculum-addresses-talent-shortage.md) — related
-- [US PhD enrollment capacity is determined almost entirely by professors' available funding, while lack of financial support is one reason Japan has significantly fewer PhD students](funding-determines-phd-enrollment-us-japan.md) — related
+- US PhD enrollment capacity is determined almost entirely by professors' available funding, while lack of financial support is one reason Japan has significantly fewer PhD students — related

@@ -65,7 +65,7 @@ Thematic analysis of open-ended responses; 17 (49%) perceived a positive overall
 
 ## Related Claims
 - [scGY participants rank the structured clinical gap year as more valuable than shadowing or volunteering for pre-clinical preparation](scgy-ranked-above-shadowing-volunteering.md) — related
-- [Most scGY participants believe completing a structured clinical gap year reduces burnout during professional school](scgy-perceived-burnout-reduction.md) — related
+- Most scGY participants believe completing a structured clinical gap year reduces burnout during professional school — related
 - [Post-program surveys show most students felt more likely to pursue STEM, more comfortable in university labs, and found the program appropriately challenging](discovery-survey-attitudes-comfort-pursuit.md) — related
 - [Individuals involved in technology exposure and exploration programs are more likely to pursue or enroll in technology-related education and training](exposure-programs-increase-tech-pursuit.md) — a broader claim this one bears on
 - [scGY participants who matriculated into professional school self-report feeling more or much more prepared than peers who did not complete a gap year](scgy-self-reported-preparedness-vs-peers.md) — related

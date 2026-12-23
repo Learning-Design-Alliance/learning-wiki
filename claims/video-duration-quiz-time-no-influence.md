@@ -45,5 +45,5 @@ Analysis of quiz scores (Table 2) against video durations and questionnaire time
 
 
 ## Related Claims
-- [Baseline characteristics including age, sex, previous experience, and resident versus intern status did not significantly influence clinical intubation time](baseline-characteristics-not-influence-intubation-time.md) — related
+- Baseline characteristics including age, sex, previous experience, and resident versus intern status did not significantly influence clinical intubation time — related
 - [Students split evenly on optimal podcast length: 49% found 3 minutes optimal while an equal proportion preferred 5 minutes](podcast-length-split-three-versus-five-minutes.md) — related

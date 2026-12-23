@@ -48,7 +48,7 @@ Table 5 reports IMR concentrated in less successful groups: 21.3% (high school) 
 ## Related Claims
 - [MOR comprised the majority of social MR turns in both less and more successful outcome groups in Finnish senior high school science](mor-majority-finnish-high-school.md) — related
 - [MR of less successful outcome groups focused more on low-level cognitive activity in Finnish high school and Australian veterinary contexts](low-focus-mr-less-successful-two-contexts.md) — related
-- [SSMR comprised the majority of social MR turns in both less and more successful outcome groups in Australian university veterinary science and American university engineering contexts](ssmr-majority-university-veterinary-engineering.md) — related
+- SSMR comprised the majority of social MR turns in both less and more successful outcome groups in Australian university veterinary science and American university engineering contexts — related
 - [American university engineering students showed the opposite foci pattern: the less successful group manifested more high-level MR than the more successful group](opposite-foci-pattern-engineering.md) — related
 - [Script-supported groups mainly engaged in accepted intra-group metacognitive interaction, with co-constructed interaction infrequent and highly variable between groups](accepted-interaction-dominant-co-construction-rare.md) — related
 - [VMSR occurred at low levels across all groups and contexts](vmsr-low-across-contexts.md) — related

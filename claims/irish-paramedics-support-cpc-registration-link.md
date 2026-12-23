@@ -45,7 +45,7 @@ National anonymous online survey of all registered Irish paramedics and APs (n=1
 
 
 ## Related Claims
-- [95% of surveyed Irish EMTs agree that evidence of CPC should be a condition for EMT registration](emts-support-cpc-registration-link.md) — related
+- 95% of surveyed Irish EMTs agree that evidence of CPC should be a condition for EMT registration — related
 - [Irish pre-hospital practitioners view registration and CPC as personally and professionally important and support linking CPC to registration](prehospital-practitioners-support-cpc-registration-link.md) — a broader claim this one bears on
 - [A majority (77%) of Irish paramedics and APs favour a mixed mandatory/voluntary CPC model with minimum standards including evidence of patient care](mixed-mandatory-voluntary-cpc-model-supported.md) — related
 - [A majority of respondents support organisational input into CPC composition and audit, with 79% wanting employer input](organisational-input-and-audit-of-cpc-supported.md) — related

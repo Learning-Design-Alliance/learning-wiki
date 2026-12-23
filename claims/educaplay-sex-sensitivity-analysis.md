@@ -56,6 +56,6 @@ Exploratory sensitivity analysis of the primary ANCOVA model in the quasi-experi
 - [Perceived stress increased in the EducaPlay condition while decreasing in the traditional condition](educaplay-perceived-stress-increase.md) — related
 - [When prior attainment (EPM) is added to the model, only male sex and higher medical school performance remain associated with passing MRCP Part 1; the minority-ethnic and gateway-programme effects are no longer significant](mrcp-part1-model2-prior-attainment-adjustment.md) — related
 - [Math SAT/ACT scores explain most URM and FG gaps while CI pre-scores explain the gender gap, showing the two preparation measures have different explanatory power](differential-explanatory-power-prep-measures.md) — related
-- [Pubertal development and female sex are each positively associated with reversal learning performance](puberty-and-female-sex-associated-with-reversal-learning.md) — related
+- Pubertal development and female sex are each positively associated with reversal learning performance — related
 - [Satisfaction with the assessment increased in the EducaPlay condition and decreased in the traditional condition](educaplay-satisfaction-increase.md) — related
 - [Exploratory regression models show low explanatory power, with sex, age, education years and undergraduate type not predicting knowledge or SEEQ change overall](regression-low-r2-no-predictors-hematology-rotation.md) — related

@@ -67,7 +67,7 @@ This is methodologically careful naturalistic research (q2-q3: peer-reviewed, sy
 - [Bennett et al.'s study engaged a diverse cross-section of university teachers across disciplines and modalities, yet reported common shared design practices](diverse-cohort-common-shared-design-practices.md) — related
 - [In one physicist–biologist collaboration, extended, frequent conversation surfaced tacit disciplinary assumptions about content, epistemology, and competencies that, the authors conclude, surveys or occasional discussion do not reveal.](sustained-cross-disciplinary-dialogue-surfaces-tacit-assumptions.md) — related
 - [The estimation epistemic game consists of six basic moves from problematize to evaluation](e-e-game-six-basic-moves.md) — related
-- [The article claims its collaborative-writing rules originate from the authors' own frustrating and stressful experiences rather than from systematic study](rules-originate-from-authors-experience.md) — related
+- The article claims its collaborative-writing rules originate from the authors' own frustrating and stressful experiences rather than from systematic study — related
 - [Cross-field application of disciplinary knowledge is only explicitly emphasised from second year and foregrounded only in higher degrees](cross-field-application-timing-finding.md) — related
 - [The diverse perspectives of others profoundly enrich the problem-solving process, while collaboration poses its own challenges](diverse-perspectives-enrich-problem-solving.md) — related
 - [Disciplinary egocentrism hinders student-centric approaches in undergraduate education](disciplinary-egocentrism-undergraduate-barrier.md) — related

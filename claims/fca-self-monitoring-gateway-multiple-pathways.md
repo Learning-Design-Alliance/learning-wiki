@@ -69,9 +69,9 @@ Third key FCA finding, printed in the Formal Concept Analysis section. The latti
 ## Related Claims
 - [Metacognitive development exhibits equifinality: multiple viable trajectories challenge linear developmental models](equifinality-metacognitive-trajectories.md) — possibly the same claim (merge candidate)
 - [Three internal arrangements of Processes and Structures (P→S, S→P, P⇄S) form the basis of scenario differentiation](three-internal-arrangements-monitoring-control.md) — related
-- [Combinatorial enumeration yields 216 scenarios, filtered to 24 priority scenarios across three developmental tiers](216-scenarios-filtered-to-24-priority.md) — related
+- Combinatorial enumeration yields 216 scenarios, filtered to 24 priority scenarios across three developmental tiers — related
 - [Feedback topology matters differentially across development: novices use simpler external topologies while experts use richer connectivity](feedback-topology-differential-across-development.md) — related
-- [Focal scenario analysis reveals that no existing theory explains coordination of multiple monitoring sources](monitoring-multiplicity-theoretical-gap.md) — related
+- Focal scenario analysis reveals that no existing theory explains coordination of multiple monitoring sources — related
 - [Multiple sufficient configurations lead to high AI literacy performance (equifinality)](fsqca-multiple-pathways-high-ai-literacy.md) — related
 - [AI literacy priorities manifest as developmentally distinct pedagogical patterns across educational phases](developmentally-distinct-ai-literacy-patterns-by-phase.md) — related
 - [Higher levels of student involvement in self-monitoring lead to stronger intervention effects (preliminary evidence)](student-involvement-stronger-effects.md) — related

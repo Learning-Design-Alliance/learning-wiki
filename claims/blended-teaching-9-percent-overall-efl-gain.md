@@ -45,7 +45,7 @@ Multiple linear regression (Equation 1) on 676 learners’ CET6 scores, controll
 
 
 ## Related Claims
-- [Before the intervention, the blended and traditional groups showed no statistically significant difference in CET4 scores](baseline-equivalence-cet4-blended-efl-cohort.md) — related
+- Before the intervention, the blended and traditional groups showed no statistically significant difference in CET4 scores — related
 - [Blended Blackboard CMC instruction using discussion boards, blogs and wikis significantly improves integrated reading/writing performance in EFL college students](blackboard-cmc-improves-integrated-reading-writing.md) — a narrower finding that bears on this claim
 - [In a graduate public health course, shifting to a blended learning format significantly raised the overall course point total (d = 0.57) relative to a traditional format, controlling for prior GPA](blended-learning-raises-course-point-total-d-0-57.md) — related
 - [Blog-integrated writing instruction produced greater writing-score gains than traditional in-class process-oriented instruction in Chinese tertiary EFL classes](blog-integrated-writing-instruction-better-performance.md) — a narrower finding that bears on this claim

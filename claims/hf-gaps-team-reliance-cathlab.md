@@ -46,8 +46,8 @@ Likert-scale survey items on non-technical/human factors in PCI complication man
 
 
 ## Related Claims
-- [Almost half of surveyed cathlabs do not complete a morning safety brief or operative checklist](cathlab-safety-brief-checklist-noncompletion.md) — related
-- [Type 3 and 5 coronary perforations carry markedly higher life-threatening injury and mortality than other PCI complications in operator reports](coronary-perforation-highest-severity-mortality.md) — related
+- Almost half of surveyed cathlabs do not complete a morning safety brief or operative checklist — related
+- Type 3 and 5 coronary perforations carry markedly higher life-threatening injury and mortality than other PCI complications in operator reports — related
 - [Self-rated operator confidence in managing distal coronary perforation and stent loss rose from before to immediately after structured simulation-based learning, in one uncontrolled pre-post study](sbl-improves-operator-confidence-pci-complications.md) — related
 - [Only a minority of PCI operators have prior SBL experience or human factors training](low-prior-sbl-and-hft-exposure-cardiologists.md) — related
-- [Access to emergency bailout equipment varies among PCI operators, with reduced availability of coronary snares, aortic snares, and coronary coils](pci-bailout-equipment-access-varies-snares-coils.md) — related
+- Access to emergency bailout equipment varies among PCI operators, with reduced availability of coronary snares, aortic snares, and coronary coils — related

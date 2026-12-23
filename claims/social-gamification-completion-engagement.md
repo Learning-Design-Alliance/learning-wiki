@@ -64,6 +64,6 @@ Evaluation of new teaching methods with the gamification technique at AGH Univer
 
 
 ## Related Claims
-- [Students expressed satisfaction, engagement and motivation with all three systems, with final average assessments of 4.28, 4.61 and 4.47 out of 5.](students-satisfied-gamified-crs-anatomy.md) — related
+- Students expressed satisfaction, engagement and motivation with all three systems, with final average assessments of 4.28, 4.61 and 4.47 out of 5. — related
 - [A completion-rate proxy indicated 80.4% of students were highly or fully engaged during the bootcamp](completion-rate-80-4-percent-highly-fully-engaged.md) — related
 - [Introducing Level Up! increased pre-lecture quiz completion across cohorts of the same course between years (95% CI for mean difference (−0.53, −0.37))](level-up-between-year-engagement-increase.md) — related

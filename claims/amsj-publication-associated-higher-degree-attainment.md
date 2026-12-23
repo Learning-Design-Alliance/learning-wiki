@@ -48,9 +48,9 @@ Matched-cohort univariate conditional logistic analysis of AMSJ authors versus c
 ## Related Claims
 - [Publication in the Australian Medical Student Journal is associated with future PubMed-indexed publications (OR 3.43)](amsj-publication-associated-future-pubmed-publications.md) — related
 - [BMedSc(Hons) graduates are more likely than matched controls to complete a higher academic degree after graduation](bmedschons-higher-degree-completion.md) — related
-- [The Australian findings replicate the New Zealand MSJ association for publications and higher degrees, but not for PhDs or faculty positions](amsj-replicates-nzmsj-academic-success-partially.md) — possibly the same claim (merge candidate)
+- The Australian findings replicate the New Zealand MSJ association for publications and higher degrees, but not for PhDs or faculty positions — possibly the same claim (merge candidate)
 - [AMSJ publication remains independently predictive of future PubMed-indexed publication after adjustment for higher degree and faculty position (OR 2.56)](amsj-publication-independently-predictive-pubmed-multivariable.md) — related
-- [AMSJ authors were significantly more likely to enter surgical training, with no association for GP/emergency or physician training](amsj-publication-associated-surgical-training.md) — related
-- [No significant association was found between AMSJ publication and future faculty position attainment](amsj-publication-no-association-faculty-position.md) — related
+- AMSJ authors were significantly more likely to enter surgical training, with no association for GP/emergency or physician training — related
+- No significant association was found between AMSJ publication and future faculty position attainment — related
 - [About one third of SPT graduates obtain PhD degrees after graduation](spt-graduate-phd-outcomes.md) — related
 - [NZMSJ student authors are significantly more likely to complete higher academic degrees, including PhDs, than matched controls](nzmsj-publication-associated-higher-degrees.md) — related

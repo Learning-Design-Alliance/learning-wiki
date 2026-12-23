@@ -45,7 +45,7 @@ The authors' viewpoint argument for the reduced cost aim. The body text adds awa
 
 
 ## Related Claims
-- [AI-driven reforms frequently operate through an efficiency–sustainability substitution mechanism that redefines sustainability as operational performance](efficiency-sustainability-substitution-mechanism.md) — related
+- AI-driven reforms frequently operate through an efficiency–sustainability substitution mechanism that redefines sustainability as operational performance — related
 - [A goal gap misaligns the measurable-performance aims promoted by current technologies with education's broader developmental aims](goal-gap-performance-vs-development.md) — related
 - [Control-group students identified the three sustainability pillars but confined self-reported application largely to environmental considerations](control-environmental-reductionist-knowledge.md) — related
 - [One included study reported a 13.2% per-student cost reduction with CBL versus TL, but cost-efficiency was not consistently reported](cbl-cost-reduction-13-2-percent-single-study.md) — a narrower finding that bears on this claim

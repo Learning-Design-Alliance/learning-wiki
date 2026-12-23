@@ -88,6 +88,6 @@ Dimension-level correlations from Table 2. Interpersonal and communication skill
 ## Related Claims
 - [Resilience mediates 49.06% of the total effect of work stress on competency among Chinese radiology residents](resilience-mediation-stress-competency-49-percent.md) — related
 - [Resilience is positively associated with competency among Chinese radiology residents](resilience-positive-competency-radiology-residents.md) — related
-- [Work stress is negatively associated with resilience among Chinese radiology residents](work-stress-negative-resilience-radiology-residents.md) — related
+- Work stress is negatively associated with resilience among Chinese radiology residents — related
 - [Work stress is negatively associated with competency among Chinese radiology residents](work-stress-negative-competency-radiology-residents.md) — related
 - [In one single-group pre-test–post-test study with no comparison group, resilience in handover had the strongest observed association with self-rated perceived competency (β = 0.376) and the strongest correlation with it (r = 0.920)](resilience-strongest-predictor-of-handover-competency.md) — related

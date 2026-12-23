@@ -50,7 +50,7 @@ Latent profile analysis was applied to z-scored, residualized scores from 264 tw
 - [No group of high-performing children also showed high math anxiety in this sample](no-high-performers-with-high-anxiety.md) — a narrower finding that bears on this claim
 - [The relation between low numerosity and low math achievement is inconsistent across struggling profiles](numerosity-achievement-link-inconsistent-profiles.md) — a narrower finding that bears on this claim
 - [Latent profile analysis of kindergarten pre-reading measures yields six distinct performance profiles, including PA risk, RAN risk, and double-deficit risk groups](six-latent-prereading-profiles-kindergarten.md) — related
-- [Latent profile analysis of four learning-related achievement emotions yields a five-class solution: four academic-control gradient profiles plus a distinct high-boredom profile](five-latent-emotion-profiles-lpa.md) — related
+- Latent profile analysis of four learning-related achievement emotions yields a five-class solution: four academic-control gradient profiles plus a distinct high-boredom profile — related
 - [Latent profile analysis of 2015 PISA data identifies four collaborative problem-solver profiles among Chinese 15-year-old students](four-collaborative-problem-solver-profiles-pisa.md) — related
 - [Hong Kong fourth graders' OMR self-efficacy and emotions form three distinct motivational-emotional profiles: positive, moderate, and ambivalent](three-omr-motivational-emotional-profiles-grade4.md) — related
 - [Children in the Accuracy instruction profile have lower initial math achievement than children in the General profile](accuracy-profile-lower-math-achievement.md) — related

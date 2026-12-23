@@ -45,10 +45,10 @@ Sub-group comparisons of total OSCE score among the 214 participants: the female
 
 
 ## Related Claims
-- [No significant sex differences in ComCare ratings, and no final-year advancement differences except one item rated lower late in the final year](comcare-no-sex-differences-one-advancement-item-lower.md) — related
+- No significant sex differences in ComCare ratings, and no final-year advancement differences except one item rated lower late in the final year — related
 - [Sex differences in OSCE outcome appear in univariate analysis but are not significant in the path model, and SSC mitigates them](ssc-mitigates-sex-differences-osce.md) — related
 - [No statistically significant gender differences in perceived learning outcomes across any dimension among higher vocational students](no-gender-differences-perceived-learning-outcomes-vocational.md) — related
 - [Male students reported higher confidence than female students despite no performance difference](male-students-report-higher-confidence-no-performance-difference.md) — related
-- [Female final-year nursing students scored higher than male students on both competence and (reversed) error tendency (Partial η² = 0.143)](gender-differences-competence-error-tendency.md) — reports the opposite
+- Female final-year nursing students scored higher than male students on both competence and (reversed) error tendency (Partial η² = 0.143) — reports the opposite
 - [Males scored significantly lower than females on skills scores one year after implementation, independent of other factors](males-lower-one-year-skill-scores.md) — reports the opposite
 - [Female graduating medical students had significantly higher clinical competence scores than male students](female-medical-students-higher-competence-ethiopia.md) — reports the opposite

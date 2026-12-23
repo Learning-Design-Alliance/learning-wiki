@@ -45,5 +45,5 @@ Correlational analysis across the 400-student comparative sample of four schools
 
 
 ## Related Claims
-- [School type is significantly correlated with the learning methods used: active methods cluster in the private school and the dogmatic method in the three public schools](school-type-correlates-with-learning-methods.md) — related
+- School type is significantly correlated with the learning methods used: active methods cluster in the private school and the dogmatic method in the three public schools — related
 - [Textbook use is negatively correlated with school performance while diversification of teaching aids characterizes higher-performing schools](textbook-only-teaching-indicator-less-effective-learning.md) — related

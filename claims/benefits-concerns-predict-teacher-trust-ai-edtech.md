@@ -47,6 +47,6 @@ Cross-sectional survey regression (Model 1) of 508 K-12 teachers in six countrie
 ## Related Claims
 - [AI-EdTech self-efficacy and AI understanding no longer predict trust once perceived benefits and concerns are accounted for, suggesting mediation](self-efficacy-trust-mediated-by-benefits-concerns.md) — related
 - [Teachers with higher AI-EdTech self-efficacy and AI understanding perceive more benefits and fewer concerns about AI-EdTech](self-efficacy-understanding-predict-benefits-concerns.md) — related
-- [The dual-appraisal model explains 42.7% of variance in trust in AI and 45.9% of variance in GenAI dependence](dual-appraisal-model-explained-variance-trust-dependence.md) — related
+- The dual-appraisal model explains 42.7% of variance in trust in AI and 45.9% of variance in GenAI dependence — related
 - [Individual cultural values predict teachers' trust in AI-EdTech above and beyond perceived benefits and concerns](cultural-values-predict-teacher-trust-ai-edtech.md) — related
 - [No demographic differences emerged in teachers' perceived benefits, concerns, or trust in AI-EdTech by age, gender, education, or subject](no-demographic-differences-teacher-trust-ai.md) — related

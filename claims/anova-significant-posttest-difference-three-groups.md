@@ -46,7 +46,7 @@ Omnibus ANOVA on posttest scores of three intact groups (30 subjects each) of in
 
 ## Related Claims
 - [All three strategies (learner-constructed CM, fill in the map CM, and summarizing) produced significant pre-to-post gains in reading comprehension](all-three-strategies-significant-pre-post-gains.md) — related
-- [The four groups were homogeneous in general English proficiency before treatment (placement-test ANOVA sig .881)](groups-homogeneous-placement-test.md) — related
+- The four groups were homogeneous in general English proficiency before treatment (placement-test ANOVA sig .881) — related
 - [There is no interaction between reading strategy and English proficiency in academic content-area reading comprehension](no-interaction-reading-strategy-english-proficiency.md) — related
 - [A one-way ANOVA on the same data verified the t-test finding that the experimental group outperformed the control group on total marks](anova-verifies-prw-total-score-advantage.md) — related
 - [Experimental group's reading scores improved significantly from pretest to posttest under genre-based instruction](gbi-pre-post-gain-experimental-group.md) — related

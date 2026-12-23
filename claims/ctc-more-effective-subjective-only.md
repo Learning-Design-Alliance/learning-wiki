@@ -66,4 +66,4 @@ Interaction test on objective-section scores in the same analysis (Table 2). The
 ## Related Claims
 - [Both interventions significantly improved students' objective-section understanding of variable measurements](both-interventions-improved-objective-understanding.md) — related
 - [Both 'group quiz' and 'challenge the challenger' interventions significantly improved students' subjective-section understanding of variable measurements](both-interventions-improved-subjective-understanding.md) — related
-- [The two intervention groups were not homogeneous on the subjective-section pre-test, with 'challenge the challenger' scoring lower](subjective-pretest-non-equivalence.md) — related
+- The two intervention groups were not homogeneous on the subjective-section pre-test, with 'challenge the challenger' scoring lower — related

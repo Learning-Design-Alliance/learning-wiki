@@ -48,7 +48,7 @@ The brief's summary of its comparison of spring 2021 MAP Growth achievement for 
 ## Related Claims
 - [On average, students across most grades made reading and math gains during the 2020-21 pandemic-affected school year](covid-2020-21-average-gains-most-grades.md) — related
 - [Reading and math gains during 2020-21 were diminished compared to pre-pandemic trends, especially in the latter half of the school year](covid-2020-21-diminished-gains-latter-half-year.md) — related
-- [End-of-2021-22 student achievement remained lower than a typical year, with larger declines in math (5 to 10 percentile points) than reading (2 to 4 percentile points)](spring-2022-achievement-below-typical-math-declines-larger.md) — related
+- End-of-2021-22 student achievement remained lower than a typical year, with larger declines in math (5 to 10 percentile points) than reading (2 to 4 percentile points) — related
 - [Average fall 2021 math scores in Grades 3–8 were .20–.27 SD lower than same-grade peers' fall 2019 scores](covid-math-decline-020-027-sd-grades-3-8.md) — related
 - [Math growth in 2020-2021 was more variable than in prior years, with much of the gains among initially high-performing students](math-growth-more-variable-high-performers-pulled-ahead.md) — related
 - [In almost all grades, most students made some learning gains in both reading and math since the COVID-19 pandemic started](most-students-still-made-gains-reading-math-covid.md) — related
@@ -61,5 +61,5 @@ The brief's summary of its comparison of spring 2021 MAP Growth achievement for 
 - [Fall 2020 math achievement was 5 to 10 percentile points lower than pre-COVID-19 performance by same-grade students](fall-2020-math-achievement-5-10-percentile-points-lower.md) — related
 - [Average fall 2021 reading scores in Grades 3–8 were .09–.18 SD lower than same-grade peers' fall 2019 scores](covid-reading-decline-009-018-sd-grades-3-8.md) — related
 - [Students showed lower math growth in fall 2020 across grades 3-8 relative to peers in the previous, more typical year](fall-2020-lower-math-growth-grades-3-8.md) — related
-- [Odds of a first-class STEM degree rose from 2015/16 and peaked in 2020/21 during COVID-19, while mean Tariff scores declined, suggesting possible grade inflation](first-class-odds-rose-peak-2020-21-grade-inflation.md) — related
+- Odds of a first-class STEM degree rose from 2015/16 and peaked in 2020/21 during COVID-19, while mean Tariff scores declined, suggesting possible grade inflation — related
 - [Mathematics declines were larger than reading declines in this subgroup, reaching −0.48 to −0.77 SDs below pre-pandemic performance by fall 2021](pandemic-math-loss-larger-than-reading-comorbid.md) — a narrower finding that bears on this claim

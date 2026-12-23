@@ -47,5 +47,5 @@ Authors' interpretive summary in the Discussion of omissions documented in the R
 ## Related Claims
 - [The 2017 CCE-A graduate competency standards are considerably smaller than the 2009 standards, with roughly one-third the words, half the competencies and almost four times fewer performance criteria](2017-ccea-standards-over-three-times-smaller.md) — related
 - [The 2017 CCE-A graduate competencies add 18 criteria aligned with contemporary patient-centred healthcare, including boundaries, sexual orientation, self-management and red flags](ccea-2017-18-additions-patient-centred-care.md) — related
-- [Key-word frequency shifts between the 2009 and 2017 CCE-A standards indicate a move toward contemporary mainstream healthcare language, including increases in evidence-based, patient-centred and collaboration terms](ccea-word-frequency-shifts-mainstream-language.md) — related
+- Key-word frequency shifts between the 2009 and 2017 CCE-A standards indicate a move toward contemporary mainstream healthcare language, including increases in evidence-based, patient-centred and collaboration terms — related
 - [Both the 2009 and 2017 CCE-A competency standards remain silent on a definition of chiropractic and on vitalism and subluxation](ccea-standards-silent-vitalism-definition.md) — related

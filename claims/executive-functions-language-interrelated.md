@@ -50,6 +50,6 @@ Theoretical argument in the introduction of this opinion article, synthesizing c
 ## Related Claims
 - [Non-linguistic cognitive training could be expected to boost language learning and linguistic skills](cognitive-training-could-boost-language-learning.md) — a narrower finding that bears on this claim
 - [Activation changes non-monotonically over three readings of technical passages, consistent with a shift from semantic to executive processing](repetition-activation-inverted-u.md) — related
-- [Selective attention processes are hypothesized to relate to language, literacy, and mathematics, three domains important to early academic skills](selective-attention-links-language-literacy-mathematics.md) — related
+- Selective attention processes are hypothesized to relate to language, literacy, and mathematics, three domains important to early academic skills — related
 - [The central executive coordinates WM subsystems and supports higher-level language-learning functions such as attention switching and strategy switching](central-executive-coordinates-language-learning-functions.md) — a narrower finding that bears on this claim
 - [The phonological loop plays a significant role in vocabulary acquisition and second language learning](phonological-loop-vocabulary-acquisition-l2.md) — a narrower finding that bears on this claim

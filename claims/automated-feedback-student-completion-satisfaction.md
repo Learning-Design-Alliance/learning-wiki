@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Demszky et al. 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` Checking the feedback increased students’ completion of the second assignment by 6.6% (p < 0.10), with no significant change for the third assignment. [→ Demszky et al. 2023](#demszky-et-al-2023)

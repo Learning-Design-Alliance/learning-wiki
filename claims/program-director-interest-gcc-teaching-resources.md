@@ -48,6 +48,6 @@ Survey of program directors' interest in curricular expansion found most "intere
 ## Related Claims
 - [Formal goals of care conversation teaching is incorporated into 63% of responding residency programs, most commonly didactic lectures](gcc-formal-teaching-63-percent-programs.md) — related
 - [Thematic analysis of program director comments yields four themes, with many directors identifying formal goals of care teaching as a curricular gap](gcc-teaching-themes-program-director-survey.md) — related
-- [Program directors believe most clinical faculty are at least somewhat prepared to teach goals of care conversations](program-directors-faculty-preparedness-perceptions-gcc.md) — related
+- Program directors believe most clinical faculty are at least somewhat prepared to teach goals of care conversations — related
 - [Seventy-three percent of responding programs assess goals of care conversation skills, most commonly through direct observation and feedback](gcc-skills-assessed-73-percent-programs.md) — related
 - [Informal goals of care conversation teaching occurs in 86% of programs, involving discussion, direct observation and role modeling in the clinical setting](gcc-informal-clinical-teaching-86-percent.md) — related

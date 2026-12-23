@@ -45,9 +45,9 @@ Anonymous surveys at the end of the 2013–2014 course editions, with 30 questio
 
 
 ## Related Claims
-- [Residents rated the simulation session highly (4.29 presentation, 4.41 content) and gave positive qualitative feedback](residents-rate-defibrillator-simulation-highly.md) — related
+- Residents rated the simulation session highly (4.29 presentation, 4.41 content) and gave positive qualitative feedback — related
 - [Residents reported very high satisfaction with the team-based simulation course (96.3 ± 3.7 of 100)](high-resident-satisfaction-simulation.md) — related
 - [Participants rated the one-day workshop highly, with overall satisfaction averaging 4.78 out of 5](pa-workshop-satisfaction-478-of-5.md) — related
-- [Students were highly satisfied with the FC-EBM course, rating every surveyed aspect above 4 on a 5-point scale](fc-ebm-student-satisfaction-above-four.md) — related
+- Students were highly satisfied with the FC-EBM course, rating every surveyed aspect above 4 on a 5-point scale — related
 - [Most students in a redesigned project-based physics lab reported satisfaction with their team's project achievements](project-lab-majority-satisfaction.md) — related
 - [Students rate the project component of the sustainable physics course very positively](high-student-ratings-project-component.md) — related

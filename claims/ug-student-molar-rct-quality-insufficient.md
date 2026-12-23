@@ -47,7 +47,7 @@ Observational radiographic assessment of 213 post-obturation radiographs of mola
 
 ## Related Claims
 - [The most common procedural errors in student molar RCT were underextension of obturation (48.4%), insufficient obturation (45.5%) and improper coronal seal (35.2%), with no significant difference between instrumentation techniques](common-procedural-errors-underextension-insufficient-obturation.md) — related
-- [There was no statistically significant difference in RCT quality or error prevalence between maxillary and mandibular molars](no-arch-difference-rct-quality-errors.md) — related
+- There was no statistically significant difference in RCT quality or error prevalence between maxillary and mandibular molars — related
 - [Rotary instrumentation enabled undergraduate students to complete molar RCT in fewer visits than manual instrumentation](rotary-fewer-visits-than-manual.md) — related
 - [Rotary instrumentation resulted in more sufficient molar RCTs than manual instrumentation when used by undergraduate students](rotary-more-sufficient-treatments-than-manual.md) — related
 - [Anterior and pre‐molar teeth show higher student treatment success rates (82.2% and 79.4%) than molars (68.7%)](student-rct-tooth-type-success-gradient.md) — related

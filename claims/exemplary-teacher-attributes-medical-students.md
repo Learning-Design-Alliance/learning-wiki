@@ -69,6 +69,6 @@ Students were asked to describe attributes of teachers who fell short in perform
 - [Medical students prioritize medical competence over teaching competence](students-prioritize-medical-competence.md) — related
 - [High school and normal school pupils rank kindness, fairness, sociability, sense of humor, good temper, ability to discipline, neatness, patience, adequate preparation, and ability to impart information as the ten most important teacher qualities.](pupils-rank-social-virtues-top-teacher-qualities.md) — related
 - [Graduating medical students' strongest motivations for a teaching career are contributing to the future of medicine and self-centered motivations such as passion](motivations-teaching-career-medical-students.md) — related
-- [Teaching is the second most prevalent aspiring professional role among graduating medical students, chosen by 59% after the clinical role (90%)](teaching-second-aspiring-role-medical-students.md) — related
+- Teaching is the second most prevalent aspiring professional role among graduating medical students, chosen by 59% after the clinical role (90%) — related
 - [Teachers overwhelmingly rank inspiring student enthusiasm for learning as the most important characteristic for earning professional respect](inspiring-enthusiasm-top-teacher-value.md) — related
 - [Trainees rate patience, good communication, supervision and enthusiasm as the most important attributes of a good ophthalmic surgical trainer](good-surgical-trainer-attributes-ssa.md) — related

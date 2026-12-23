@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zhongshan Wang 2026: the intervention came bundled with another change · Zhongshan Wang 2026 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` End-of-rotation DOPS score was 4.3 ± 0.2 vs. 3.2 ± 0.4 (t = 10.564, P < 0.001, d = 3.34). [→ Zhongshan Wang 2026](#zhongshan-wang-2026)

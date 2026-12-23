@@ -45,6 +45,6 @@ Qualitative content analysis of learning diaries kept by experimental-group stud
 
 
 ## Related Claims
-- [Fear of failure was the most frequently reported barrier to learning among experimental-group master's students (63.26%)](fear-of-failure-top-learning-barrier-masters.md) — related
+- Fear of failure was the most frequently reported barrier to learning among experimental-group master's students (63.26%) — related
 - [Diary keeping has no significant effect on cognitive strategies such as rehearsal, elaboration, organization, and critical thinking](diaries-no-effect-cognitive-strategies.md) — related
 - [Neither diary-keeping nor diary-plus-instruction improved university students' academic performance](no-academic-performance-improvement.md) — related

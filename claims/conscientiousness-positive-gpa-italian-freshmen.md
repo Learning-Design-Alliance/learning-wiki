@@ -51,7 +51,7 @@ OLS regression of standardized GPA on standardized Big Five scores for 3,242 fre
 ## Related Claims
 - [Higher openness to experience predicts higher first-year GPA, to a smaller extent than conscientiousness](openness-positive-gpa-italian-freshmen.md) — related
 - [A reduced set of non-cognitive factors alone explains 17–25% of the variance in university GPA across three years of a degree](noncognitive-factors-explain-17-25-percent-gpa-variance-three-years.md) — a broader claim this one bears on
-- [Women outperform men in first-year GPA, with no heterogeneous personality-trait effects by gender](gender-gap-gpa-no-trait-moderation.md) — related
+- Women outperform men in first-year GPA, with no heterogeneous personality-trait effects by gender — related
 - [Extraversion, agreeableness and emotional stability show no significant association with GPA](other-big-five-traits-no-gpa-effect.md) — related
 - [Conscientiousness shows the strongest links to SRL and robustly predicts academic performance even after accounting for cognitive ability](conscientiousness-predicts-achievement-srl-link.md) — a broader claim this one bears on
 - [Gender, country, intellect, and conscientiousness predict GPA, with intrinsic motivation ceasing to predict once personality traits are added](hierarchical-regression-gpa-predictors-pe-students.md) — related

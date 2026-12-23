@@ -49,4 +49,4 @@ In the qualitative interview study of five Illinois districts' evaluation commit
 - [Districts implementing new teacher evaluation systems faced challenges using evaluations for instructional improvement](teacher-evaluation-challenge-instructional-improvement.md) — related
 - [Incorporating measures of student growth into teacher evaluation systems remained an ongoing challenge for early adopter districts](student-growth-measures-ongoing-challenge.md) — related
 - [Districts with data systems in place still face challenges in the strategic use of data](districts-face-strategic-data-use-challenges-despite-systems.md) — related
-- [Over half of principals were highly engaged in the new evaluation system, while disengaged principals cited its labor intensity amid simultaneous district initiatives](principal-engagement-labor-intensity.md) — related
+- Over half of principals were highly engaged in the new evaluation system, while disengaged principals cited its labor intensity amid simultaneous district initiatives — related

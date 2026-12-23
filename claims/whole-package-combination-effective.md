@@ -48,5 +48,5 @@ Theme 4 of the thematic analysis. Physiotherapists valued the accompanying resou
 - [Training consolidated and refined existing OA management skills and enabled a rapid switch to telehealth when COVID-19 affected in-person care](broader-practice-impact-covid-switch.md) — a broader claim this one bears on
 - [Physiotherapists perceived an e-learning program on knee OA management with telehealth delivery as effective and acceptable, with five themes emerging from interviews](peak-elearning-five-themes-acceptability.md) — a broader claim this one bears on
 - [Mock consultations and practice consultations with individualized feedback built physiotherapists' confidence and preparedness to implement new skills](practice-with-feedback-built-confidence.md) — related
-- [All respondents reported confidence in performing virtual consultations after the experiential learning phase](vc-module-practical-phase-confidence.md) — a narrower finding that bears on this claim
+- All respondents reported confidence in performing virtual consultations after the experiential learning phase — a narrower finding that bears on this claim
 - [Physiotherapists inexperienced with telehealth became confident and able to deliver remote care after training, though technological challenges persisted](telehealth-confidence-after-training.md) — related

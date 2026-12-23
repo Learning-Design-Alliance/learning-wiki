@@ -59,7 +59,7 @@ Heterogeneity assessment across the pooled short-term effect sizes in the review
 - Substantial between-study heterogeneity remained unexplained after the three design characteristics were accounted for (τ² = 0.03; QE = 101.25, df = 24, p < 0.001) — related
 - Meta-regression finds no significant moderator of the ECE effect, leaving heterogeneity sources unexplained — related
 - [Class size and disciplinary domain do not significantly moderate POGIL's achievement effect, leaving residual heterogeneity unexplained](pogil-achievement-moderators-nonsignificant.md) — a narrower finding that bears on this claim
-- [Class-level residual variance remains high after adjustment, indicating substantial unobserved class-level factors](residual-class-variance-high-after-adjustment.md) — related
+- Class-level residual variance remains high after adjustment, indicating substantial unobserved class-level factors — related
 - [Effect sizes show substantial unexplained heterogeneity in both synergy and augmentation](human-ai-synergy-effect-heterogeneity-high.md) — related
 - [Substantial heterogeneity between studies in the effects of interventions on teacher self-efficacy](substantial-heterogeneity-teacher-self-efficacy-interventions.md) — related
 - [Effect sizes show substantial residual heterogeneity across and within studies of dialogue-based CALL](dialogue-based-call-heterogeneity-substantial.md) — related

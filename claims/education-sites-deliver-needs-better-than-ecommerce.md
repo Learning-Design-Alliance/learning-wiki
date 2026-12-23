@@ -45,7 +45,7 @@ Eye-tracking usability evaluation of selected web interfaces from the e-commerce
 
 
 ## Related Claims
-- [Eye-tracking usability evaluation measured fixation count, fixation length and saccade length per website](eye-tracking-fixation-saccade-usability-measures.md) — related
+- Eye-tracking usability evaluation measured fixation count, fixation length and saccade length per website — related
 - [Combining task-oriented eye tracking with a subsequent questionnaire yields tangible indications of test users' search patterns and their appraisal of usability and web design](eye-tracking-survey-yields-search-pattern-indications.md) — related
 - [Preliminary checklist results indicate a need to strengthen web performance to reinforce autonomous language students' experience](web-performance-strengthens-autonomous-learner-experience.md) — related
 - [On the educational institute website, most course-search tasks were accomplished effectively and efficiently with positive user feedback, yet improvement potential was detected in the images and the location of the search field](website-tasks-effective-but-images-search-field-improvable.md) — related

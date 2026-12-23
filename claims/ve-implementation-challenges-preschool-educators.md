@@ -48,6 +48,6 @@ Synthesis across the eight included studies. The review concludes that "preschoo
 ## Related Claims
 - [Lack of time and heavy workload are organizational barriers to team-based professional development in higher education](time-workload-barriers-team-pd.md) — related
 - [Barriers to soft skills integration: time constraints, systemic obstacles, learner emotional strain, and adapting to new modalities](soft-skills-curricular-barriers-medical-education.md) — related
-- [Resistance to digital innovation is particularly evident in institutions with rigid administrative structures where innovation is perceived as an added burden](rigid-administrative-structures-resistance-digital.md) — related
+- Resistance to digital innovation is particularly evident in institutions with rigid administrative structures where innovation is perceived as an added burden — related
 - [Professional learning on emerging technologies is widely available but misaligned with faculty workload, time, and incentives](professional-learning-misaligned-faculty-workload.md) — related
 - [Perceived administrative workload is not significantly associated with competency integration despite being widely reported as a barrier](administrative-workload-no-association.md) — related

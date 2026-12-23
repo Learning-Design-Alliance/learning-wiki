@@ -55,7 +55,7 @@ Mixed ANOVA results from the RCT (n=249): the main effect of Session was always 
 - [The Grouped Dashboard partition scored significantly higher on two literacy test units, with no significant differences on the other seven units including all numeracy tests](grouped-dashboard-literacy-gains-only.md) — related
 - Early numeracy scores rose significantly from pre-test to post-test over 12 weeks in the cooperative learning, individual learning, and control groups, with changes measured within each group — related
 - [At baseline, business-as-usual children scored significantly higher than Plus and Basic children on pre-test number sense and operations](mtp-ms-baseline-pretest-differences.md) — related
-- [Pre-post knowledge survey scores varied across years, with scores for only questions 4 and 7 consistently rising from pre-test to post-test in one group with no comparison group](knowledge-survey-gains-inconsistent.md) — related
+- Pre-post knowledge survey scores varied across years, with scores for only questions 4 and 7 consistently rising from pre-test to post-test in one group with no comparison group — related
 - [The three classrooms entered the trial with no statistically significant differences in letter-sound knowledge](pretest-letter-sound-equivalence-three-groups.md) — related
 - [Main effect of time was significant while main effect of condition was not in the linear mixed model](time-main-effect-significant-condition-not-online-chemistry.md) — related
 - [Playing the Number Trace fraction game improved participants' conceptual fraction knowledge regardless of scaffolding condition](number-trace-improved-fraction-knowledge.md) — related

@@ -46,7 +46,7 @@ Synthesis of three studies assessing subjective behavior change. Holmes et al. f
 
 ## Related Claims
 - [Findings from other postgraduate specialties suggest PBL and CBL improve performance, knowledge and confidence, but overall RCT quality in this field is deemed unsatisfactory](other-postgraduate-specialty-reviews-pbl-cbl-quality-unsatisfactory.md) — related
-- [AI-based assessment practices within PBL contexts remain underdeveloped, with limited empirical evidence on automated feedback, formative assessment, and learning analytics](ai-pbl-assessment-underdeveloped-gap.md) — related
+- AI-based assessment practices within PBL contexts remain underdeveloped, with limited empirical evidence on automated feedback, formative assessment, and learning analytics — related
 - [Reviewed peer-tutoring simulation studies mostly reached only Kirkpatrick Level 2, with no assessment of behavior change or clinical-practice results](kirkpatrick-level2-ceiling-peer-tutoring-sbe.md) — related
 - [Objective knowledge assessments show no significant improvement after PBL in family medicine residency, with gains comparable to lectures](pbl-no-significant-objective-knowledge-gains-pgme.md) — related
 - [PBL is associated with improved self-reported behavioural outcomes in PGME residents](pbl-improves-self-reported-behaviours.md) — reports the opposite

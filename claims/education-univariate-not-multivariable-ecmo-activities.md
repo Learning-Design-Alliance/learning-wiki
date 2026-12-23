@@ -48,4 +48,4 @@ Univariate linear regression models (Table 3, n = 83) examined demographic and p
 - [RNs report the highest engagement in general nursing care of ECMO-supported patients and markedly lower engagement in emergency ECMO activities and medication/blood administration](ecmo-activity-domain-frequency-differences.md) — related
 - [RN–perfusionist teamwork is negatively associated with nurses' medication and blood administration through the ECMO circuit](rn-perfusionist-teamwork-negative-medication-administration.md) — related
 - [Perceived ECMO knowledge is positively associated with the frequency of ECMO device calibration and monitoring activities](perceived-knowledge-associated-ecmo-calibration-monitoring.md) — related
-- [Tablet in the bedroom was associated with poor sleep quality in univariate analysis (86.1% vs 71.7%), but this association did not persist in the multivariable model](tablet-bedroom-association-not-persistent.md) — related
+- Tablet in the bedroom was associated with poor sleep quality in univariate analysis (86.1% vs 71.7%), but this association did not persist in the multivariable model — related

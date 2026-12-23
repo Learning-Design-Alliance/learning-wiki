@@ -53,4 +53,4 @@ Analytical methodological result derived from the article's key insight about pa
 - [In time-series field studies of behavior modification, all 17 quasi-d feedback effects were positive with a mean quasi-d of 1.69](fi-time-series-field-studies-all-positive.md) — related
 - [The working paper examines the sensitivity and precision of teacher value-added estimates under specifications differing in student-level, peer-level, and double-lagged achievement controls](vam-sensitivity-student-peer-controls-examined.md) — related
 - [Adding a polygenic score as a control variable in a randomized controlled trial can be worth a 13% reduction in sample size](pgs-control-variable-rct-sample-savings.md) — related
-- [The pooled standard deviation is the best estimate of the population standard deviation for between-group designs assuming homogeneous variances](pooled-sd-best-divider-between-group.md) — related
+- The pooled standard deviation is the best estimate of the population standard deviation for between-group designs assuming homogeneous variances — related

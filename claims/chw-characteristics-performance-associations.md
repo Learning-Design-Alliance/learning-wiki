@@ -47,7 +47,7 @@ Review synthesis of CHW characteristic studies (e.g. Crispin et al. 2012 in Keny
 ## Related Claims
 - [Intervention designs with frequent supervision and continuous training led to better CHW performance in certain settings](frequent-supervision-continuous-training-better-chw-performance.md) — related
 - [Community support in the form of feedback and rewards had a greater influence on CHW performance than support from the health system](community-feedback-rewards-greater-influence-chw-performance.md) — related
-- [Longer service delivery time and more time spent on the job were associated with higher CHW performance](service-delivery-time-associated-chw-performance.md) — related
+- Longer service delivery time and more time spent on the job were associated with higher CHW performance — related
 - [Training positively influenced CHW motivation, job satisfaction and performance, though effects varied across studies](training-positive-influence-chw-motivation-performance.md) — related
 - [Clearly defined CHW roles and clear communication processes among health system levels could strengthen CHW performance](clear-roles-communication-strengthen-chw-performance.md) — related
 - [The session's effectiveness in knowledge and attitude does not vary by socio-demographic characteristics, though baseline knowledge differs by education, occupation, income and household-head status](effectiveness-uniform-across-socio-demographics.md) — related

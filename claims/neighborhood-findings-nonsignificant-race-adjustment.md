@@ -45,7 +45,7 @@ Supplementary models (Table S4) adjusted for race/ethnicity in the ABCD sample; 
 
 
 ## Related Claims
-- [Income-to-needs shows no significant association with changes in within-network connectivity when parental education and neighborhood disadvantage are accounted for](income-no-independent-connectivity-change-association.md) — related
+- Income-to-needs shows no significant association with changes in within-network connectivity when parental education and neighborhood disadvantage are accounted for — related
 - [Race is more strongly associated with preschool chronic absenteeism than neighborhood poverty; African American students are about twice as likely to be chronically absent](race-stronger-than-poverty-preschool-chronic-absence.md) — related
 - [Predominantly Hispanic and schools serving large numbers of African American and Hispanic students have lower standardized test scores than predominantly White schools even after adjusting for socioeconomic factors](school-level-achievement-gap-beyond-ses.md) — related
 - [Within the same neighborhoods and schools, boys and Black students are more likely to be overage for grade, a proxy for prior retention](boys-black-students-more-likely-overage.md) — related

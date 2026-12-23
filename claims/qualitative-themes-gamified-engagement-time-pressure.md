@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · D. Punja and A. Tomar 2026 (2): the comparison group also received the intervention (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Most students highlighted the gamified approach as more engaging, enjoyable, and motivating compared to traditional formats. [→ D. Punja and A. Tomar 2026](#d-punja-and-a-tomar-2026)
@@ -65,6 +66,6 @@ Thematic analysis of the same 657 open-ended responses; "some students noted cha
 
 ## Related Claims
 - [Intervention students most often described the gamified activities as engaging, but 41.5% reported nervousness during gameplay](gamified-activities-engaging-but-nervousness-common.md) — related
-- [Interviewed students reported heightened motivation, an active atmosphere, essential teacher guidance, and perceived reading and soft-skill gains, alongside competitive pressure](interview-themes-gamified-efl-reading-course.md) — related
+- Interviewed students reported heightened motivation, an active atmosphere, essential teacher guidance, and perceived reading and soft-skill gains, alongside competitive pressure — related
 - [Thematic analysis of open-ended feedback supported adaptive gamification while flagging abrupt difficulty transitions and technical lag](qualitative-themes-adaptive-gamification.md) — related
 - [Qualitative thematic analysis yielded three categories — motivation, group cohesion, and engagement — linked to the escape-room experience](escape-room-qualitative-motivation-cohesion-engagement.md) — related

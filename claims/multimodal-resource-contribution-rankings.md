@@ -45,7 +45,7 @@ Survey of 149 novice veterinary students rating five preparatory resource catego
 
 
 ## Related Claims
-- [Network analysis showed the strongest correlation among preparatory resources was between auditory and dynamic visual information (r=0.74)](auditory-dynamic-visual-strongest-resource-correlation.md) — related
+- Network analysis showed the strongest correlation among preparatory resources was between auditory and dynamic visual information (r=0.74) — related
 - Visual perception dominates multimodal sensory design (98.7%), with auditory (39.7%), kinesthetic (29.5%), tactile (19.2%), and olfactory (1.3%) far less common — related
 - [The animation advantage is largest when instruction includes no accompanying text](animation-advantage-largest-without-accompanying-text.md) — related
 - [Novice veterinary students rated training videos as more frequently used and more necessary for skill acquisition than either mouse simulator](videos-rated-more-necessary-than-simulators-mouse-skills.md) — related

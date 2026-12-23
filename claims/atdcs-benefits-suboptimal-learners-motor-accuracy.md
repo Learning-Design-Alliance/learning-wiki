@@ -67,4 +67,4 @@ Pooled Modeling plus Validation datasets comparison: "The change in accuracy in 
 - [atDCS significantly worsens first-day accuracy in the high tier of optimal learners in both datasets](atdcs-detrimental-optimal-learners.md) — related
 - [The differential effect of atDCS across learner tiers was replicated in an independent cohort of 40 middle-aged and older adults](atdcs-differential-effect-replicated-validation.md) — related
 - [No significant correlation between estimated likelihood to benefit from stimulation and MMSE scores in middle-aged and older adults](mmse-correlation-null-atdcs-likelihood.md) — related
-- [SICI modulation during movement preparation changed after training only in middle-aged verum participants, with no verum-placebo difference in older adults](sici-modulation-middle-aged-only.md) — related
+- SICI modulation during movement preparation changed after training only in middle-aged verum participants, with no verum-placebo difference in older adults — related

@@ -5,6 +5,20 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-23 · First Tier B pruning; study-validity second reads by agents
+
+- **5,032 claims removed** (`prune_tier_b.py --apply`): one study at q2 or below, cited by no design-side page, and two
+  readers from different model families agreeing a designer could not act on it. At the maintainer's suggestion agents
+  (`claude/unspecified`) read all 21,200 undecided candidates; the 8,840 they would drop went to a second model, which
+  agreed on 4,967. Thirty sampled removals were read and all stood. Every vote is in `eval/prune/tier-b.ndjson`.
+- **1,170 study-validity entries** from batch j-r2612-a were second-read by agents from the full text, a different family from
+  the first judge. 641 claims gained a Design limits line, 14 had limits added to theirs, and 23 that stated a self-report
+  as a tested result were retitled. Agents agreed with only a third of the first judge's "bundled" flags.
+- **A retracted article was found by a reader, not by the checks**: Shi (2027) is stamped RETRACTED on every page, but has no
+  DOI on its record to look up. Its six claims and one design are removed, and `stat_checks.retracted_stamp` now reports any
+  source stamped this way as high severity.
+- Five claims from Weicker's thesis cited the DOI of one of its published studies; each now cites the right work.
+
 ## 2026-12-23 · December refresh, second pass (batches from j-ref202612-3 on)
 
 New since 2026-12-17: PubMed Central 27 (24 passed), OpenAlex 27 (24), arXiv 11 (3), ERIC none, and the HCI universe's first

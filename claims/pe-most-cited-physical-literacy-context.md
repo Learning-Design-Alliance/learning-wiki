@@ -45,4 +45,4 @@ Frequency analysis of contextual factors across the 50 reviewed papers. PE was t
 
 
 ## Related Claims
-- [Cooperation was the most frequently mentioned skill in the teacher interviews, cited thirteen times](cooperation-most-mentioned-teacher-theme.md) — related
+- Cooperation was the most frequently mentioned skill in the teacher interviews, cited thirteen times — related

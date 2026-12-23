@@ -46,6 +46,6 @@ Descriptive analysis of K10 scores in the 511-participant cross-sectional survey
 
 
 ## Related Claims
-- [First-year students report coexisting high approval of AI-enabled courses and high self-reported psychological strain, with strain indicators endorsed by more than two-thirds of the sample](high-support-high-strain-coexistence-first-years.md) — related
+- First-year students report coexisting high approval of AI-enabled courses and high self-reported psychological strain, with strain indicators endorsed by more than two-thirds of the sample — related
 - [Stress-resilience dissociations were identified, with high distress coexisting alongside moderate-to-high resilience](stress-resilience-dissociation-high-distress.md) — related
 - [All six UNI psychosocial need factors correlate positively with students' psychological distress](uni-factors-correlate-distress.md) — related

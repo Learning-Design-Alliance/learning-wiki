@@ -46,4 +46,4 @@ Faculty-level descriptive analysis of fall-semester records (Figures 4–5). Sev
 
 ## Related Claims
 - [Female enrollment concentrated in a limited set of large faculties, most notably Foreign Literature, Law and Political Sciences, Social Sciences, Psychology and Educational Sciences, and Pharmacy](female-students-concentrated-large-faculties.md) — related
-- [Women earn substantial shares of bachelor's degrees in most math and science fields but remain underrepresented in computer sciences, physics, and engineering](women-underrepresented-physics-engineering-computer-science-degrees.md) — related
+- Women earn substantial shares of bachelor's degrees in most math and science fields but remain underrepresented in computer sciences, physics, and engineering — related

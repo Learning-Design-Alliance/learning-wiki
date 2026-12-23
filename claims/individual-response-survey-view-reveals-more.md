@@ -47,4 +47,4 @@ The author's design argument for the Colorful Individual Student view: a large t
 ## Related Claims
 - [Real-time display of open-format student responses in calculus revealed a constant-bounds misconception that dropped after immediate class discussion](inksurvey-realtime-misconception-repair-calculus.md) — related
 - [GBC gives instructors a quantitative report of common student errors, revealing class-wide misconceptions beyond per-problem averages](gbc-quantitative-error-report.md) — related
-- [Latent class analysis of 641 higher education students' survey responses identifies four distinct classes of feedback experience](four-latent-classes-feedback-experiences.md) — related
+- Latent class analysis of 641 higher education students' survey responses identifies four distinct classes of feedback experience — related

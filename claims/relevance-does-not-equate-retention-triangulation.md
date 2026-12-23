@@ -47,5 +47,5 @@ Integration of the quantitative and qualitative phases of the mixed-methods stud
 ## Related Claims
 - [GP registrars perceived basic sciences as the backbone of clinical medicine, applied subconsciously in reasoning and diagnosis](basic-sciences-backbone-of-clinical-medicine.md) — related
 - [GP registrars' basic science retention varied by discipline, with the highest mean score in biochemistry and the lowest in anatomy](bsre-discipline-score-variation-gp-registrars.md) — related
-- [Discipline-level predictors differed: gender predicted anatomy scores, graduate type predicted physiology, social sciences and biochemistry scores](discipline-level-predictors-bsre.md) — related
+- Discipline-level predictors differed: gender predicted anatomy scores, graduate type predicted physiology, social sciences and biochemistry scores — related
 - [Basic science retention varies by discipline, with anatomy retained best and microbiology lowest](retention-varies-by-discipline-anatomy-microbiology.md) — reports the opposite

@@ -45,9 +45,9 @@ Spearman's correlation analysis of the 45-student questionnaire. Table 6 reports
 
 
 ## Related Claims
-- [In the user trial, strong Spearman correlations (rs > 0.7) linked career exploration with identifying learning opportunities, and perceived career value with personal development value](c3-ioc-usefulness-career-personal-development-correlations.md) — related
+- In the user trial, strong Spearman correlations (rs > 0.7) linked career exploration with identifying learning opportunities, and perceived career value with personal development value — related
 - [Platform satisfaction is strongly positively correlated with willingness to recommend](cataract-vsim-satisfaction-recommend-correlation.md) — related
-- [Perceptions of structure, clarity, and tutor preparedness were strongly positively correlated within each teaching group](structure-clarity-engagement-strong-correlations.md) — related
+- Perceptions of structure, clarity, and tutor preparedness were strongly positively correlated within each teaching group — related
 - [LLM-annotated empathy dimensions correlate positively with intention to follow, self-efficacy, and chatbot usefulness despite participants not preferring empathetic chatbots](empathy-dimensions-correlate-with-outcomes.md) — related
 - [Knowledge, attitude, and practice scores for ANE management are positively intercorrelated, with attitude most strongly linked to practice](kap-domain-correlations-ane.md) — related
 - [User trial participants rated the C3-IoC system positively for usability, with the Job roles map and Job roles overview the highest-rated components](c3-ioc-user-trial-usability-positive.md) — related

@@ -48,6 +48,6 @@ Regression predicting academic engagement (R² = 0.160, F = 101.506, p < 0.001) 
 - [Academic Anxiety](../learner-variables/academic-anxiety.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Academic engagement is positively associated with academic performance](academic-engagement-improves-gpa.md) — related
+- Academic engagement is positively associated with academic performance — related
 - [Social anxiety is negatively associated with college students' academic performance (GPA)](social-anxiety-negative-academic-performance.md) — related
 - [Social media addiction and academic engagement serially mediate the social anxiety–academic performance link](serial-mediation-sma-engagement.md) — related

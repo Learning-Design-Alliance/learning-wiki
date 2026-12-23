@@ -45,7 +45,7 @@ Multiple-choice question in which respondents chose 6 of 15 items as the most va
 
 
 ## Related Claims
-- [Instructor e-readiness for online EFL class averaged 3.708, slightly below the ready level but higher than students' level](instructor-ereadiness-3708-higher-than-students.md) — related
+- Instructor e-readiness for online EFL class averaged 3.708, slightly below the ready level but higher than students' level — related
 - [In a Web-based teacher education course, screen-capture videos and Flash animations modeling the instructor's internal problem-solving processes were the elements students most strongly associated with cognitive apprenticeship modeling](oms-videos-animations-most-impactful-modeling.md) — related
 - [Staying motivated was the most pervasive challenge of learning remotely, and students missed instructor feedback, peer collaboration, and hands-on experiences](motivation-and-lost-interaction-challenges-remote.md) — related
 - [Easy access to AI-generated answers may reduce learners' motivation to engage deeply with material](ai-over-reliance-reduces-deep-engagement.md) — related

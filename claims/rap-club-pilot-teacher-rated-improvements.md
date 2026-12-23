@@ -50,4 +50,4 @@ The power-calculation section cites the authors' own pilot randomized study of R
 - [Affect Regulation](../learner-variables/affect-regulation.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Project POWER is a school-based randomized controlled trial randomizing 800 eighth graders in 32 Baltimore City public schools to RAP Club or an active health education control](project-power-rct-design.md) — related
+- Project POWER is a school-based randomized controlled trial randomizing 800 eighth graders in 32 Baltimore City public schools to RAP Club or an active health education control — related

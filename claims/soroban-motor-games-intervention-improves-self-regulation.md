@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A 12-week motor-games plus soroban abacus intervention improves self-regulation in first-cycle primary school children
-description: A 12-week motor-games plus soroban abacus intervention improves self-regulation in first-cycle primary school children
+title: "First-cycle primary school children reported better self-regulation after a 12-week motor-games plus soroban abacus intervention than controls did"
+description: "First-cycle primary school children reported better self-regulation after a 12-week motor-games plus soroban abacus intervention than controls did"
 id: soroban-motor-games-intervention-improves-self-regulation
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 3
 ---
 
-# A 12-week motor-games plus soroban abacus intervention improves self-regulation in first-cycle primary school children
+# First-cycle primary school children reported better self-regulation after a 12-week motor-games plus soroban abacus intervention than controls did
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q4` · `i3` large

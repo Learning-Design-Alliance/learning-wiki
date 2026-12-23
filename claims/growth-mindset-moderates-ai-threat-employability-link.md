@@ -64,11 +64,11 @@ Simple slope analysis at one SD below and above the growth mindset mean showed a
 ## Related Claims
 
 - [The meta-analytic correlation between growth mind-set and academic achievement is weak (r = .10)](growth-mindset-achievement-correlation-weak.md) — the general claim this finding bears on, with the studies behind it
-- [AI employment threat perception positively predicts career decision-making anxiety among Chinese college students](ai-employment-threat-perception-predicts-career-decision-making-anxiety.md) — related
+- AI employment threat perception positively predicts career decision-making anxiety among Chinese college students — related
 - [AI employment threat perception negatively predicts perceived employability among Chinese college students](ai-threat-negatively-predicts-perceived-employability.md) — related
 - [Growth mindset weakens the indirect effect of AI employment threat perception on career decision-making anxiety through perceived employability](growth-mindset-weakens-moderated-mediation-indirect-effect.md) — related
 - [Perceived employability negatively predicts career decision-making anxiety among Chinese college students](perceived-employability-negatively-predicts-career-anxiety.md) — related
 - [Profiles also differ in self-perceived employability, and elevated AI-related threat is not necessarily incompatible with career preparation](profiles-differ-in-perceived-employability-threat-not-incompatible.md) — related
-- [Perceived employability partially mediates the relationship between AI employment threat perception and career decision-making anxiety](employability-partially-mediates-ai-threat-anxiety.md) — related
+- Perceived employability partially mediates the relationship between AI employment threat perception and career decision-making anxiety — related
 - [Personal growth initiative moderates the growth mindset–academic performance link, with a steeper slope at high PGI](pgi-moderation-growth-mindset-performance.md) — related
 - [Growth mindset buffers the negative effects of technostress on both CIT and TPACK, more strongly for TPACK](growth-mindset-moderates-technostress-cit-tpack.md) — related

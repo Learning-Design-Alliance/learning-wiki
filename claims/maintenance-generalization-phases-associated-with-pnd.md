@@ -52,5 +52,5 @@ Kruskal-Wallis test across phase conditions among the 140 observed cases, follow
 - Contrived approaches show greater generalization of spoken language skills than naturalistic approaches in children with autism — related
 - Naturalistic approaches show higher mean PND than contrived approaches for maintenance of language skills — related
 - [PND is sensitive to the number of baseline sessions, observation session length, and recording system, but not to the number of treatment sessions](pnd-sensitive-to-baseline-sessions-session-length-recording-system.md) — related
-- [The review did not summarize evidence on the retention phase, so maintenance of motor skills after observational learning interventions is unclear](retention-phase-evidence-gap-ol-review.md) — related
+- The review did not summarize evidence on the retention phase, so maintenance of motor skills after observational learning interventions is unclear — related
 - [Personalized VR heatmap-plus-verbal feedback produces an immediate, strong improvement in novice visual scanning, with PND exceeding 70% in many participants and phases](vr-eye-tracking-feedback-improves-novice-scanning.md) — related

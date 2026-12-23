@@ -45,7 +45,7 @@ Qualitative thematic analysis of the open-ended SET-M question answered by 9 of 
 
 
 ## Related Claims
-- [The handoff simulation project mapped to multiple AACN 2021 DNP Essentials Sub-Competencies.](handoff-simulation-maps-aacn-dnp-essentials-subcompetencies.md) — related
+- The handoff simulation project mapped to multiple AACN 2021 DNP Essentials Sub-Competencies. — related
 - [Simulation-based handoff training with a structured communication tool enhanced nurse anesthesia students' perceived confidence in clinical decision-making and empowerment.](sim-handoff-training-increased-perceived-decision-making-confidence.md) — related
 - [Student confidence in patient communication showed more variability than confidence in provider-to-provider communication after the handoff simulation.](sim-handoff-training-patient-communication-confidence-variability.md) — related
 - [Simulation-based handoff training with a structured communication tool enhanced nurse anesthesia students' perceived confidence in team communication and patient safety interventions.](sim-handoff-training-increased-perceived-team-communication-safety-confidence.md) — related

@@ -49,9 +49,9 @@ Cross-case findings from interviews and classroom observations at four sites. Du
 
 ## Related Claims
 - [Teachers commonly attribute increased student engagement to ILC-influenced instruction](ilc-attributed-student-engagement-gains.md) — possibly the same claim (merge candidate)
-- [Large majorities of ILC workshop participants report their ILC experiences influenced curriculum, instruction, assessment, engagement, and learning to a great extent](ilc-participants-report-practice-influence.md) — related
+- Large majorities of ILC workshop participants report their ILC experiences influenced curriculum, instruction, assessment, engagement, and learning to a great extent — related
 - [Students with a stronger sense of belonging tend to show more academic self-confidence, motivation, engagement and achievement (review reports Pedler et al.)](stronger-belonging-linked-engagement-achievement.md) — related
-- [Over four years, more than 250 ILC leaders provided multi-session professional learning to more than 32,000 California educators across more than 2,000 schools and at least 495 districts](ilc-reach-32000-educators-495-districts.md) — related
+- Over four years, more than 250 ILC leaders provided multi-session professional learning to more than 32,000 California educators across more than 2,000 schools and at least 495 districts — related
 - [VSDR helped students reflect on alternative problem-solving approaches to tasks and suggest improvements to their own](vsdr-alternative-problem-solving-reflection.md) — related
 - [Teachers reported providing deep-engagement opportunities at levels similar to or greater than student reports, and about 8 in 10 attributed instruction changes to the network](teacher-reported-engagement-opportunities-increased.md) — related
 - [Teachers' written reflections attribute fraction-knowledge gains to solving and discussing tasks, studying curriculum and research, and observing students during research lessons](lesson-study-processes-teachers-report-knowledge-growth.md) — related

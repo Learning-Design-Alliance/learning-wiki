@@ -64,7 +64,7 @@ Authors' interpretation of item-level results in the supplementary appendix; the
 
 
 ## Related Claims
-- [GenAI use is positively associated with attitude, subjective norm, perceived behavioral control, and behavioral intention toward GenAI-assisted learning](genai-use-positively-associated-tpb-constructs.md) — related
+- GenAI use is positively associated with attitude, subjective norm, perceived behavioral control, and behavioral intention toward GenAI-assisted learning — related
 - [Performance expectancy, effort expectancy, and social influence positively predict behavioral intention to use ChatGPT among Lesotho higher education students](pe-ee-si-predict-chatgpt-intention-lesotho.md) — related
 - [Staff knowledge about urinary catheter use rose significantly from baseline to follow-up after implementation of the intervention bundle, with small-to-moderate effect sizes, in one uncontrolled pre-post study](iuc-bundle-knowledge-increase.md) — related
 - [Staff perception of current practices and culture regarding safe urinary catheter use increased significantly after the intervention](iuc-perception-culture-increase.md) — related

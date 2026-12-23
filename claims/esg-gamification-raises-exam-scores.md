@@ -67,5 +67,5 @@ Balance check within the same cluster randomized experiment: the analysis reveal
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
 - [Psychological ownership had a significant positive effect on perceived importance of ESG course content](esg-ownership-raises-perceived-importance.md) — related
 - [Autonomy support, interactivity, and competition each positively influenced psychological ownership in gamified ESG courses](esg-gamification-affordances-foster-ownership.md) — related
-- [Students expressed satisfaction, engagement and motivation with all three systems, with final average assessments of 4.28, 4.61 and 4.47 out of 5.](students-satisfied-gamified-crs-anatomy.md) — related
+- Students expressed satisfaction, engagement and motivation with all three systems, with final average assessments of 4.28, 4.61 and 4.47 out of 5. — related
 - [Psychological ownership and perceived importance were significant predictors of ESG academic performance](esg-ownership-importance-predict-performance.md) — related

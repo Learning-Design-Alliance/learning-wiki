@@ -45,7 +45,7 @@ K-means-based time series clustering (tslearn, DTW distance) of participants' ne
 
 
 ## Related Claims
-- [Cluster differences in BFD scores are significant only for node connectivity and reciprocity among eleven network metrics](anova-cluster-differences-node-connectivity-reciprocity.md) — related
+- Cluster differences in BFD scores are significant only for node connectivity and reciprocity among eleven network metrics — related
 - [Number of nodes, number of edges, and average PageRank are significant positive predictors of X-ray reading performance](node-edge-pagerank-positive-predictors-xray-performance.md) — related
 - [Unsupervised clustering of individual learning curves identifies seven distinct learner profiles whose proportions shift with target geometry](seven-learner-profiles-soft-dtw-clustering.md) — related
 - [K-Means++ clustering of self-reported behavioral proxies yields six distinct, stable learner profiles (k = 6, Silhouette = 0.62)](six-behavioral-learner-profiles-kmeans-plus.md) — related

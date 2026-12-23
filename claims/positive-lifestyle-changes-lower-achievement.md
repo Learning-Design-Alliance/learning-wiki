@@ -51,4 +51,4 @@ The SEM found positive lifestyle changes were "significantly and weakly associat
 - [The pandemic negatively affected most children's lifestyle domains regardless of vulnerability status](pandemic-negative-lifestyle-effects-across-groups.md) — related
 - [Children with school readiness vulnerabilities experienced greater learning difficulties during the COVID-19 pandemic](school-readiness-vulnerability-predicts-pandemic-learning-difficulties.md) — related
 - [School readiness vulnerability was not associated with significantly greater lifestyle disruptions during the pandemic](no-association-vulnerability-lifestyle-changes.md) — related
-- [More than half of teachers reported students performed below grade expectations during 2020–2021, with drops reported more frequently in lower-SES classrooms](teachers-report-performance-decline-ses-gradient.md) — related
+- More than half of teachers reported students performed below grade expectations during 2020–2021, with drops reported more frequently in lower-SES classrooms — related

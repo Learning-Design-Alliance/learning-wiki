@@ -46,9 +46,9 @@ Documentary comparison of testing-inclusion rules plus Figures 3 and 4 showing 2
 
 
 ## Related Claims
-- [The 1998-99 CPS bilingual education policy overhaul shifted thousands of students into the tested-but-excluded category, raising tested-and-included counts by more than 12,000](bilingual-policy-overhaul-shifted-test-inclusion-categories.md) — related
-- [In fifth-grade mathematics, ITBS scores declined while ISAT scores rose, a statistically significant difference in opposing trends](fifth-grade-math-opposing-trends-significant.md) — related
-- [In fifth-grade reading, ITBS scores declined significantly more than ISAT scores from 1999 to 2002](fifth-grade-reading-itbs-greater-decline-than-isat.md) — related
+- The 1998-99 CPS bilingual education policy overhaul shifted thousands of students into the tested-but-excluded category, raising tested-and-included counts by more than 12,000 — related
+- In fifth-grade mathematics, ITBS scores declined while ISAT scores rose, a statistically significant difference in opposing trends — related
+- In fifth-grade reading, ITBS scores declined significantly more than ISAT scores from 1999 to 2002 — related
 - [ITBS mathematics is heavily weighted toward computation while ISAT contains up to three times as many items on algebra, geometry, measurement, and probability and statistics](itbs-computation-isat-higher-order-math-content.md) — related
 - The share of CPS students whose test scores were included in public reporting declined through the 1990s, reaching 74.2 percent in 2000 — possibly the same claim (merge candidate)
 - [ISAT scores are not comparable over time: students with identical earlier and later test scores earned different seventh-grade ISAT scores depending on the year tested](isat-scores-noncomparable-over-time.md) — related

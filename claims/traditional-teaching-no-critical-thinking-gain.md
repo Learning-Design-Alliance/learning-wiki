@@ -49,7 +49,7 @@ Paired samples T test of the control group receiving conventional classroom teac
 - [PBL teaching did not significantly improve students' CET4 English scores compared with traditional teaching](pbl-no-effect-english-scores.md) — related
 - The control group showed no significant pre-test to post-test difference under conventional teaching — possibly the same claim (merge candidate)
 - [The control group taught by the traditional method showed no significant pre-test to post-test improvement](traditional-group-no-vocabulary-gain.md) — possibly the same claim (merge candidate)
-- [Both experimental and control groups improved significantly from pretest to posttest over the four-month period](both-groups-significant-pretest-posttest-gains.md) — reports the opposite
+- Both experimental and control groups improved significantly from pretest to posttest over the four-month period — reports the opposite
 - [Post-test comparison shows the PBL group significantly outperformed the control group on analysis, openness and justice temperaments and analysis and interpretation skills](pbl-posttest-group-differences.md) — related
 - [Purposely teaching for higher order thinking skills enhances high school students' critical thinking compared with traditional teaching](hots-teaching-enhances-critical-thinking.md) — related
 - [PBL and traditional teaching do not differ significantly in their effect on pre-service teachers’ critical thinking dispositions](pbl-no-difference-critical-thinking-disposition.md) — related
@@ -58,4 +58,4 @@ Paired samples T test of the control group receiving conventional classroom teac
 - [Control-group students' academic performance means significantly decreased over the same period while the experimental group's increased](control-group-means-decreased-during-intervention-period.md) — related
 - [Comparison-group students showed a statistically significant decrease in emotional engagement from pretest to posttest](comparison-group-emotional-engagement-decrease.md) — related
 - [Traditional teaching did not improve vocational students' learning strategies over the same period (all four p-values over 0.05)](traditional-teaching-no-strategy-gain.md) — related
-- [Before the intervention, the blended and traditional groups showed no statistically significant difference in CET4 scores](baseline-equivalence-cet4-blended-efl-cohort.md) — related
+- Before the intervention, the blended and traditional groups showed no statistically significant difference in CET4 scores — related

@@ -55,4 +55,4 @@ Controlled experiment with 53 Standard II boys in a London elementary school. Tw
 - [Twelve weeks of copy-and-home-study spelling practice with next-day dictation produced no improvement in Standard I boys' ability to acquire new spellings](home-copy-dictation-no-improvement-standard-i.md) — related
 - [A head-to-head teaching contest between a primarily visual method and a combined method produced nearly identical averages (22.9 vs 23.0) and could not decide between the methods because of uncontrolled confounds](uncontrolled-teacher-contest-inconclusive.md) — reports the opposite
 - The journal prints a correction to the probable-error formula in W. H. Winch's article on learning to spell — related
-- [The intervention program combined phonological-awareness and executive-function work through a playful, progressive, multisensory classroom design](playful-progressive-multisensory-early-literacy-program-design.md) — related
+- The intervention program combined phonological-awareness and executive-function work through a playful, progressive, multisensory classroom design — related

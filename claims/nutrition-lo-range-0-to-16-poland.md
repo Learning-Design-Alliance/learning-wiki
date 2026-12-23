@@ -49,7 +49,7 @@ Descriptive analysis of official governmental educational standards documents fo
 - [No nutrition-related learning objectives exist in the standards for paramedics, laboratory diagnostics, and physiotherapy](no-nutrition-los-paramedics-labdiag-physio.md) — a narrower finding that bears on this claim
 - [None of the analysed programmes provide comprehensive training in nutritional care](no-programme-comprehensive-nutrition-care.md) — related
 - [Pharmacy and nursing programmes contain the highest number of nutrition-related learning objectives](pharmacy-nursing-highest-nutrition-los.md) — related
-- [Nutritional assessment learning objectives appear only in nursing and midwifery standards](nutritional-assessment-nursing-midwifery-only.md) — related
-- [Seven themes of nutrition-related learning objectives were identified across the analysed programmes](seven-nutrition-themes-identified.md) — related
+- Nutritional assessment learning objectives appear only in nursing and midwifery standards — related
+- Seven themes of nutrition-related learning objectives were identified across the analysed programmes — related
 - [Food technology learning objectives appear only in the pharmacy educational standard](food-tech-los-pharmacy-only.md) — related
 - [Nutrition-related learning objectives are inconsistently distributed across knowledge, skills, and attitudes domains](nutrition-los-domain-distribution.md) — related

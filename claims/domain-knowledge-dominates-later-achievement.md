@@ -67,7 +67,7 @@ SEM models including academic precursors (Figures 3 and 4) showed spelling and m
 - [Preschool working memory–flexibility predicts later math achievement, especially in Grade 3](preschool-wm-flexibility-predicts-math-achievement.md) — related
 - [Predictive weights of IQ, memory and study habits do not differ significantly between 3rd and 4th grade](predictor-weights-stable-across-two-grades.md) — related
 - [QNC Level I predicts QNC Level II/III, which in turn predicts Grade 3 mathematics achievement; QNC Level I also retains a direct path to Grade 3 math](qnc-levels-predict-grade-3-math.md) — related
-- [Cascade models in which IQ mediates the WM-to-achievement path fit comparably to, but not significantly better than, the original correlated models](cascade-model-iq-mediation-comparable-fit.md) — related
+- Cascade models in which IQ mediates the WM-to-achievement path fit comparably to, but not significantly better than, the original correlated models — related
 - [IQ and working memory are reliable predictors of academic achievement at the beginning of school when domain knowledge is not controlled](iq-and-wm-predict-early-academic-achievement.md) — related
 - [When previous academic achievement is controlled, intelligence predicts only later reading comprehension and age-10 mathematics, and WMC predicts nothing additionally](precursors-reduce-iq-wmc-prediction.md) — related
 - [Non-verbal intelligence measures (Raven, WISC Block Design) are non-significant math predictors when well-specified spatial and memory measures are in the model](nonverbal-iq-nonsignificant-math-predictor.md) — related
@@ -91,7 +91,7 @@ SEM models including academic precursors (Figures 3 and 4) showed spelling and m
 - [Neighborhood deprivation is no longer a statistically significant predictor of self-reported grades once cognitive ability is included in the models, and models including cognition fit better](neighborhood-deprivation-nonsignificant-with-cognition.md) — related
 - [Across the full sample, individual differences in response-time reductions were best explained by a model combining relational thinking, relational integration, and visual search changes, with relational thinking the strongest single predictor](relational-thinking-predicts-rt-reduction.md) — related
 - [GPAΔ at age 7 correlates negatively with subsequent achievement slopes, with students regressing on average 38.4% toward genomically predicted levels by age 16](gpad-regression-toward-genomic-prediction-one-third.md) — related
-- [Working memory predicts GPA in the initial model but not the final full-sample model](working-memory-gpa-mixed-older-learners.md) — related
+- Working memory predicts GPA in the initial model but not the final full-sample model — related
 - [Prior domain knowledge predicts learning outcomes but not, on average, learning gains](prior-knowledge-predicts-outcomes-not-gains.md) — related
 - [Student-level variables significantly predict GPA change in the control condition, with prior GPA and self-reported grades as top predictors.](student-variables-predict-control-condition-gpa-change.md) — a narrower finding that bears on this claim
 - [Higher observed preschool quality in the mathematical domain is associated with better mathematics at age 12, over and above earlier numerical skills](preschool-math-quality-predicts-age-12-math.md) — related

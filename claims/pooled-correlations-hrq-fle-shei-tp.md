@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2` · `i2`–`i3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sun L and Liu L 2026: no comparison group · Sun L and Liu L 2026 (2): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` HRQ was positively correlated with FLE (r = 0.50) and SHEI (r = 0.19), and FLE was positively correlated with SHEI (r = 0.35) in the pooled sample. [→ Sun L and Liu L 2026](#sun-l-and-liu-l-2026)

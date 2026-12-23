@@ -46,7 +46,7 @@ Multivariate logistic regression (two-level random intercept models with child a
 
 ## Related Claims
 - [In bivariate analyses, PRCMM and follow-up training were significantly associated with correct management while supervision was not](bivariate-associations-quality-improvement-interventions.md) — related
-- [About 64% of observed sick children were correctly managed for major iCCM illnesses in the surveyed health posts](correct-management-prevalence-oromia-2012.md) — related
+- About 64% of observed sick children were correctly managed for major iCCM illnesses in the surveyed health posts — related
 - [Routine supportive supervision on iCCM was not significantly associated with correct management of childhood illness](routine-supervision-not-associated-correct-management.md) — related
 - [Health Extension Workers who received follow-up training within eight weeks of iCCM training were significantly more likely to manage children correctly](follow-up-training-associated-correct-management.md) — related
 - [Health workers strongly desire regular refresher and observation-based training to improve iCCM knowledge and skills](refresher-training-demand-iccm.md) — related

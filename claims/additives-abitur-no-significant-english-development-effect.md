@@ -65,7 +65,7 @@ Descriptive results showed "student-athletes with AA (group 1) performed better 
 
 
 ## Related Claims
-- [Development of English test results and grade points differed among the six student groups over the Abitur phase](english-development-differs-six-groups.md) — related
+- Development of English test results and grade points differed among the six student groups over the Abitur phase — related
 - [English test and grade point development did not differ significantly between student-athletes without AA and dropouts, but developed better for student-athletes at ESS1 and for dropouts at ESS2/3](student-athletes-vs-dropouts-english-development.md) — related
 - [Students attending an Elite Sport School achieved worse English test development than non-student-athletes at comprehensive schools](ess-students-worse-english-development-than-comprehensive.md) — related
 - [Grade point development did not differ between ESS and non-student-athletes except worse development for student-athletes at ESS2/3](grade-point-development-ess-comprehensive-null.md) — related

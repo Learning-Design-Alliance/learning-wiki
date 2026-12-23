@@ -67,11 +67,11 @@ The abstract reports that knowledge and skills aligned with the literature, but 
 ## Related Claims
 - [Competency emphases vary by role and context: IDs focus on ID models, curriculum design, and content creation, while ETs focus on technology evaluation, integration, and support](competency-emphasis-varies-by-role-and-context.md) — related
 - [Interpersonal skills, including communication, active listening, and gaining buy-in, are heavily emphasized by ID/ET professionals](interpersonal-skills-emphasized-by-id-et-professionals.md) — related
-- [Stakeholders worry administrative and managerial skills have been de-emphasized despite instructional leadership being a clear focus](managerial-skills-deemphasized-worry.md) — related
+- Stakeholders worry administrative and managerial skills have been de-emphasized despite instructional leadership being a clear focus — related
 - [POG frameworks most frequently emphasize communication, critical thinking, collaboration, and perseverance/adaptability among their competencies](pog-competencies-communication-critical-thinking-most-frequent.md) — related
 - [Dispositions such as positivity, lifelong learning orientation, and persistence are reported as essential for ID/ET practice](dispositions-essential-for-id-et-practice.md) — related
 - [Communication skills are consistently ranked the most important competencies yet underemphasized in professional preparation](communication-skills-most-important-but-underemphasized.md) — a narrower finding that bears on this claim
 - [Technology's impact on learning depends heavily on teachers' skills, values, and dispositions — core elements of teacher identity](technology-impact-depends-on-teacher-identity.md) — related
-- [Cross-cultural sensitivity, highlighted in the literature for physician leadership, was notably absent from participants' competency perceptions](cross-cultural-sensitivity-absent-from-middle-manager-competency-perceptions.md) — related
+- Cross-cultural sensitivity, highlighted in the literature for physician leadership, was notably absent from participants' competency perceptions — related
 - [Panelists identified communication and relationship-building as a core collaboration domain spanning multi-modal communication, active listening, and relational trust](smh-collab-communication-relationship-domain.md) — related
 - [Skills that no exemplary CP course lists as goals are largely the ones experts say can be learned during research, with keeping a TODO list the least consistent case](course-goal-omissions-match-survey-priorities.md) — related

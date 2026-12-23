@@ -69,8 +69,8 @@ Observational density-distribution analysis (Fig. 5) of overall GPA versus ASTR1
 - [Prior GPA was strongly correlated with overall course success in both sections (overall r = 0.63)](prior-gpa-correlates-course-success.md) — related
 - [Women admitted to MIT with lower SAT math scores perform as well as men in freshman math classes](mit-lower-sat-math-scores-equal-performance.md) — related
 - [A roughly equally weighted combination of SAT and high school GPA (in SD units) best predicts upper division GPA](equal-weight-sat-hsgpa-best-predictor.md) — related
-- [Total ASTR122 scores were uniform across four terms, with means of 56.5, 54.1, 56.7 and 56.3 and standard deviations of 12](astronomy-score-stability-across-four-terms.md) — related
-- [Clark Honors College students average upper GPA 3.7 versus 3.2 overall, suggesting elite-university grades of B+/A- are not unreasonable grade inflation](honors-college-grade-inflation-estimate.md) — related
+- Total ASTR122 scores were uniform across four terms, with means of 56.5, 54.1, 56.7 and 56.3 and standard deviations of 12 — related
+- Clark Honors College students average upper GPA 3.7 versus 3.2 overall, suggesting elite-university grades of B+/A- are not unreasonable grade inflation — related
 - [Mathematics and physics show modest evidence of a cognitive threshold: no student with SAT-M below roughly 600 attained GPA above 3.5](cognitive-threshold-math-physics-satm-600.md) — related
 - [Natural science majors score significantly higher in the objective-graded astronomy course (mean 61±13) than other majors, whose mean scores are identical at 55±12](natural-science-majors-score-higher-intro-astronomy.md) — related
 - [PER research subjects are better prepared mathematically than the overall population of introductory physics students](per-subjects-stronger-math-preparation.md) — related

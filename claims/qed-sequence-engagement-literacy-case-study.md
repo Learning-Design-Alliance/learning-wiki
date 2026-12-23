@@ -47,6 +47,6 @@ Case-study evaluation of the authors' own interventions at a full-time public sc
 ## Related Claims
 - Participating schools highly valued Dialogic Teaching, with teachers reporting positive effects on pupil engagement and confidence — a broader claim this one bears on
 - [Subtle teacher guidance, not imposition, enables interdisciplinary integration in small-group deliberation](subtle-teacher-guidance-not-imposition-enables-interdisciplinary-integration.md) — related
-- [In Task#2 the dyad decided the President of Brazil should implement teachers' and students' proposals for the future school](task2-president-implements-future-school-proposals.md) — related
+- In Task#2 the dyad decided the President of Brazil should implement teachers' and students' proposals for the future school — related
 - [A constructionist Big Data analysis environment was statistically as effective as schoolyard exploration on SLA scientific literacy scores and showed a richer strategy for developing scientific literacy](big-data-constructionist-environment-sla-as-effective-richer.md) — related
-- [The nuclear-physics sequence was evaluated for scientific-literacy and engagement indicators during interventions in a Brazilian public school](nuclear-sequence-literacy-engagement-evaluation.md) — possibly the same claim (merge candidate)
+- The nuclear-physics sequence was evaluated for scientific-literacy and engagement indicators during interventions in a Brazilian public school — possibly the same claim (merge candidate)

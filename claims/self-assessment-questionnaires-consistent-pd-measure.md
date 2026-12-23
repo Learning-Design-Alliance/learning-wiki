@@ -46,5 +46,5 @@ Methodological analysis comparing Likert-scale and six-point numerical questionn
 
 
 ## Related Claims
-- [One-day PD workshops produced uniformly positive reactions and high self-assessed learning and confidence among 22 teachers with little prior Einsteinian physics knowledge](one-day-workshop-high-reaction-learning-confidence.md) — related
+- One-day PD workshops produced uniformly positive reactions and high self-assessed learning and confidence among 22 teachers with little prior Einsteinian physics knowledge — related
 - [Three professional development formats enabled teachers with little prior Einsteinian physics knowledge to gain content knowledge and confidence to teach it from Year 3 to Year 10](three-pd-formats-upskill-teachers-einsteinian-physics.md) — related

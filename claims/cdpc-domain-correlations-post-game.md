@@ -50,7 +50,7 @@ Spearman correlation analysis of domain-wise scores after playing the CDPC game,
 
 ## Related Claims
 - [Post-game competence, effort, and deep-learning strategy use correlate significantly with pre-game measures, but interest does not](pre-post-motivation-correlations-stability.md) — related
-- [Nursing students' e-learning motivation and attitude were positively correlated after training, strongest in the control group](motivation-attitude-positive-correlation-nursing.md) — related
+- Nursing students' e-learning motivation and attitude were positively correlated after training, strongest in the control group — related
 - [No correlation between motivation or engagement measures and tutor learning gains](no-correlation-motivation-learning-gain.md) — related
 - [The Clinical group shows no significant pre/post difference after playing the CDPC game](cdpc-game-no-effect-clinical-group.md) — related
 - [Before playing, the Clinical group rates self-efficacy higher than preclinical students on assessing physical frailty](clinical-group-higher-baseline-self-efficacy.md) — related

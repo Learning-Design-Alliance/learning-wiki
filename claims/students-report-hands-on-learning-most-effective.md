@@ -69,7 +69,7 @@ Qualitative synthesis of collaborative small focus groups with approximately 70 
 - [Students perceive wellness course content as immediately applicable to daily life, which they describe as heightening motivation and sustained engagement](perceived-relevance-heightens-engagement.md) — related
 - [Students who identify working with peers as helpful experience more group work, while those citing size or learning activities experience more lecture](practices-shape-perceived-helpfulness.md) — related
 - [Students in the high-tech group reported higher engagement and perceived value than low-tech students, who wanted more high-tech exposure](high-tech-simulation-qualitative-engagement.md) — related
-- [Facilitators perceive CBL as a powerful educational tool, believing active learning promotes retention of knowledge](facilitators-perceive-cbl-powerful-educational-tool.md) — related
+- Facilitators perceive CBL as a powerful educational tool, believing active learning promotes retention of knowledge — related
 - [Letting students choose their simulation scenario topic from real-world sources increases interest, motivation, and felt responsibility for learning CPR](student-chosen-scenario-increases-motivation-responsibility.md) — related
 - [Students identified authentic cases, collaborative learning, feedback, worksheets, journal writing, and appropriate difficulty as beneficial, with time constraints and workload as challenges](focus-group-benefits-challenges-flipped-reasoning.md) — related
 - [Representative learning design preserves perception-action coupling needed for real-world clinical skill](representative-learning-design-clinical.md) — related
@@ -94,7 +94,7 @@ Qualitative synthesis of collaborative small focus groups with approximately 70 
 - [Hands-on, real-world, active learning STEM activities appeared to promote positive STEM dispositions and greater interest in STEM careers](hands-on-real-world-stem-promotes-dispositions.md) — related
 - [Students learn from applying material to new problems rather than from lectures or reading (authors' teaching experience)](students-learn-by-applying-bnin-exercises.md) — related
 - [Teamwork, collaboration, and real-world design application items drew the strongest agreement within the Establish Connections subscale](teamwork-realworld-strongest-connections-items.md) — related
-- [Focus-group students valued the ball activities as their favorite part of class and related them to the theory](cps-ball-focus-group-favorite-activities.md) — related
+- Focus-group students valued the ball activities as their favorite part of class and related them to the theory — related
 - [Majorities of PBL students reported learning to apply functions as models, to plan research projects, and to see mathematics' applicability in their careers](student-perceptions-pbl-biotech-math.md) — related
 - [Review findings on intervention characteristics: school-based, hands-on, risk-targeted and single-focus interventions](healthy-eating-intervention-characteristics-findings.md) — related
 - [Instructors rate current instructional methods weakest for student engagement and workforce preparation](instructors-rate-engagement-workforce-prep-weakest.md) — related

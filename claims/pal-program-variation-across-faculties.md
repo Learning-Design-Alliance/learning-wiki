@@ -45,9 +45,9 @@ Qualitative and quantitative analysis of the nation-wide survey responses. The d
 
 
 ## Related Claims
-- [PAL programs are established in the Skills-Labs of 33 of 36 (91.7%) German medical faculties](pal-established-33-of-36-german-skills-labs.md) — related
-- [Administrative frameworks of German Skills-Lab PAL programs vary in management, funding, tutor tenure and pay (average 9.2 € per hour)](pal-administrative-framework-variation.md) — related
-- [Faculties cite proven effectiveness, relief of medical teachers, development of practical teaching and exam preparation as main motives for PAL implementation](pal-implementation-motives-survey.md) — related
+- PAL programs are established in the Skills-Labs of 33 of 36 (91.7%) German medical faculties — related
+- Administrative frameworks of German Skills-Lab PAL programs vary in management, funding, tutor tenure and pay (average 9.2 € per hour) — related
+- Faculties cite proven effectiveness, relief of medical teachers, development of practical teaching and exam preparation as main motives for PAL implementation — related
 - [Peer-assisted learning by trained student tutors is equivalent to faculty-led skills lab training and is used in about 90% of surveyed German skills labs](peer-assisted-learning-equivalent-faculty.md) — related
 - [Both PAL and FAL groups reported high satisfaction with skill lab training, with no significant difference between groups](pal-fal-similar-satisfaction.md) — related
 - [Students trained by peer tutors reported significantly higher confidence in performing suturing in the skill lab and on real patients than faculty-trained students](pal-higher-confidence-suturing.md) — related

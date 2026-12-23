@@ -45,7 +45,7 @@ Observational coding study in which three Swedish National Tobacco Quitline coun
 
 
 ## Related Claims
-- [All three counsellors scored below Beginning Proficiency on every MITI variable at baseline](all-counsellors-below-beginning-proficiency-baseline.md) — related
+- All three counsellors scored below Beginning Proficiency on every MITI variable at baseline — related
 - [MI skill varied greatly between counsellors and fluctuated within counsellors over time](great-variation-mi-skill-across-counsellors-over-time.md) — related
 - [MI Spirit skills took almost two years on average to reach Beginning Proficiency](mi-spirit-skills-took-two-years-to-reach-proficiency.md) — a narrower finding that bears on this claim
 - [Open Questions skill was not retained after October 2006](open-questions-skill-not-retained-after-october-2006.md) — a narrower finding that bears on this claim

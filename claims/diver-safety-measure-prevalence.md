@@ -43,7 +43,7 @@ Descriptive survey results from the baseline questionnaire of the same study (n 
 
 
 ## Related Claims
-- [Pre-intervention knowledge was not associated with diving experience, license timing, or annual diving days (null associations)](no-association-experience-license-timing-knowledge.md) — related
+- Pre-intervention knowledge was not associated with diving experience, license timing, or annual diving days (null associations) — related
 - [Knowledge gains after the video were uneven: three items (pulmonary oxygen toxicity, M-value safety margin, decompression tables) remained below 60% correct](uneven-item-gains-three-items-below-60.md) — related
 - [A short answer-explanation video significantly increases commercial divers' OSH knowledge scores immediately after viewing (mean correct answers 6.1 to 8.6, p < 0.0001)](correct-response-rate-46-6-to-66-3.md) — related
 - [After viewing the video, participants reported increased motivation for information seeking and shifted toward video-based information sources](motivation-and-information-source-shift-after-video.md) — related

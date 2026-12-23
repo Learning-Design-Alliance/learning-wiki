@@ -46,7 +46,7 @@ Interview study of 15 education researchers evaluating ML4Ed papers; the authors
 
 
 ## Related Claims
-- [All fifteen interviewed education experts raised critical discussion points outside the traditional ML problem box](ml4ed-discussion-outside-ml-problem-box.md) — a broader claim this one bears on
+- All fifteen interviewed education experts raised critical discussion points outside the traditional ML problem box — a broader claim this one bears on
 - [ML4Ed papers conflate education goals with a single quantitative, short-term metric, per ten of fifteen interviewed education experts](ml4ed-single-metric-conflation.md) — related
 - [Laboratory-established learning principles do not automatically translate to learning gains for all students in real classrooms](lab-principles-not-automatic-classroom-gains.md) — a broader claim this one bears on
 - [Confidence gains after brief RaT workshops do not automatically translate into improved teaching performance](confidence-gains-not-translate-performance.md) — possibly the same claim (merge candidate)

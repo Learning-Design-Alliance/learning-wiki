@@ -48,7 +48,7 @@ In the multimodal analysis of the three groups' collaborative VR geometry sessio
 ## Related Claims
 - [Body movements and positions focusing on virtual objects, and shifts away from or around them, signal key interactional collaborative events in shared VR](body-movement-signals-collaborative-events-vr.md) — related
 - [Multi-modal representations created during collaboration act as metaphors that shape joint reasoning and meaning making](multimodal-representations-as-metaphors-joint-reasoning.md) — related
-- [In VR-based facilitated model-based reasoning about gene regulation, the model's function was examined most frequently, followed by structure and then behavior](sbf-analysis-vr-gene-regulation-function-most-examined.md) — related
+- In VR-based facilitated model-based reasoning about gene regulation, the model's function was examined most frequently, followed by structure and then behavior — related
 - [Virtual objects in shared VR environments can serve as effective media for collaborative knowledge building among in-service teachers manipulating geometric shapes](virtual-objects-shared-vr-collaborative-knowledge-building.md) — possibly the same claim (merge candidate)
 - [Embodied collaborative construction can build shared geometric reasoning](embodied-collaborative-construction-can-build-shared-geometric-reasoning.md) — related
 - [Collaborative speech strongly co-occurs with actions on virtual objects and virtual hand gestures in shared VR geometry tasks](speech-co-occurs-with-actions-and-gestures-shared-vr.md) — related

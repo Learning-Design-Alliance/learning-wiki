@@ -49,7 +49,7 @@ This is the article's review of neuropsychological, developmental-dissociation, 
 - [Beyond crystallized abilities, preschool fluid abilities retain only small direct contributions to later-grade achievement, while cognitive flexibility contributes none](modest-direct-fluid-contributions-later-grades.md) — related
 - [Bootstrapped indirect effects show fluid abilities reach achievement across primary school mainly through crystallized abilities and prior achievement](bootstrapped-mediated-fluid-effects-achievement.md) — related
 - [The mediating contribution of preschool crystallized abilities to school achievement is time-limited, fading after grade 3](crystallized-contribution-time-limited-after-grade-3.md) — related
-- [The reverse mediation model, with fluid abilities as mediator, fits the data poorly and is theoretically unlikely](reverse-mediation-model-rejected.md) — related
+- The reverse mediation model, with fluid abilities as mediator, fits the data poorly and is theoretically unlikely — related
 - [Preschool crystallized abilities are the strongest predictors of early-grade school achievement over and above fluid abilities and controls](preschool-crystallized-strongest-predictor-early-achievement.md) — related
 - [Creativity, crystallized intelligence, fluid intelligence and executive functions are all correlated in children aged 8 to 13](cognitive-variables-creativity-correlations-children.md) — related
 - [Final estimated working memory accuracy correlates positively with fluid intelligence](final-wm-accuracy-correlates-fluid-intelligence.md) — related

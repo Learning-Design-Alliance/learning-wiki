@@ -65,5 +65,5 @@ Psychometric check of the authors' 10-item instructional labs value scale (Table
 
 ## Related Claims
 - [Lab instructors report strong agreement that instructional labs are valued alongside middling hiring and compensation responses, indicating desire for more resources](lab-instructors-desire-more-resources-value-items.md) — related
-- [Physics instructional lab personnel split roughly evenly between faculty and staff roles, with staff showing more varied education levels](lab-instructors-faculty-staff-split-44-40.md) — related
+- Physics instructional lab personnel split roughly evenly between faculty and staff roles, with staff showing more varied education levels — related
 - [Staff lab instructors' primary responsibilities skew toward logistical support while faculty skew toward pedagogical tasks, with significant overlap](lab-staff-logistics-faculty-pedagogy-responsibilities.md) — related

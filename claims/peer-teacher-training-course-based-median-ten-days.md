@@ -46,5 +46,5 @@ Descriptive synthesis across the 16 studies describing peer teacher training con
 
 ## Related Claims
 - [Course-based, internship, and combined peer teacher training approaches yield equivalent learning outcomes](training-format-equivalence-celebi.md) — related
-- [Peer ultrasound teachers are typically fourth-year medical students about one year ahead of their students](peer-teachers-fourth-year-one-year-ahead.md) — related
+- Peer ultrasound teachers are typically fourth-year medical students about one year ahead of their students — related
 - [Short-course PoCUS programs (≤4 h) show greater competency decline (median −11.8%) than long courses (>4 h; median −2.6%)](short-courses-greater-pocus-decline-than-long-courses.md) — related

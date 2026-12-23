@@ -45,8 +45,8 @@ Hundred-mark satisfaction comparison of the two teaching modes using χ2 tests; 
 
 
 ## Related Claims
-- [AR-assisted learning mode was accepted by 99.30% of OBGY students in a single-group questionnaire study](ar-obgy-99-percent-acceptance.md) — related
+- AR-assisted learning mode was accepted by 99.30% of OBGY students in a single-group questionnaire study — related
 - [Most students completed each AR-assisted learning section within 20 minutes, suggesting minimal time burden](ar-obgy-minimal-time-burden.md) — related
 - [The Combined Group reported significantly higher overall course satisfaction than the FCM-only and traditional groups](combined-fcm-mfcs-higher-satisfaction.md) — related
 - [Experimental-group students rated the IAVSE course significantly higher than the control group rated traditional instruction across seven Likert-scale pedagogical dimensions](iavse-higher-likert-feedback.md) — related
-- [Students in both cohorts responded positively to the XR-CBL modules, with CO 2025 reporting higher satisfaction and perceived learning gains than CO 2024 despite identical module delivery](xr-cbl-positive-perceptions-cohort-difference.md) — related
+- Students in both cohorts responded positively to the XR-CBL modules, with CO 2025 reporting higher satisfaction and perceived learning gains than CO 2024 despite identical module delivery — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Meryl Vedrenne-Cloquet 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` STAI-State levels at T2 were not significantly correlated with OSCE2 scores (control: R=0.21, P=0.39; intervention: R=–0.20, P=0.63). [→ Meryl Vedrenne-Cloquet 2026](#meryl-vedrenne-cloquet-2026)

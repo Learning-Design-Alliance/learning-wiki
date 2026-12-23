@@ -69,9 +69,9 @@ Descriptive analysis of the course census found QIS courses rare overall: the "m
 - [In the undergraduate-only QIS course model, the public-private disparity is no longer separately significant and the funding-by-urbanization interaction disappears](undergraduate-qis-courses-funding-gap-not-significant.md) — related
 - [Institutions with a high percentage of Pell grant recipients offer significantly fewer QIS courses](pell-grant-institutions-fewer-qis-courses.md) — related
 - [Minority-serving status does not significantly predict QIS course availability once other factors are controlled, but correlates strongly with Pell grant share](msi-status-not-significant-predictor-qis-courses.md) — related
-- [61 U.S. institutions offer 89 distinct QISE programs, concentrated at PhD-granting institutions](61-institutions-89-qise-programs.md) — related
-- [One-third of sampled institutions offer no course mentioning quantum, with significant differences by Carnegie classification and MSI status](one-third-institutions-no-quantum-courses.md) — related
+- 61 U.S. institutions offer 89 distinct QISE programs, concentrated at PhD-granting institutions — related
+- One-third of sampled institutions offer no course mentioning quantum, with significant differences by Carnegie classification and MSI status — related
 - [QISE programs are heavily concentrated at PhD-granting institutions, which are 25% of the sample but 89% of program-offering institutions](qise-programs-concentrated-phd-granting.md) — related
 - [Quantum and QISE engineering coursework is concentrated at PhD-granting institutions, with two-year and four-year colleges having little or none](qise-coursework-concentrated-phd-institutions.md) — related
-- [Universities recruit professors whose expertise matches offered IT majors and establish research institutes only for selected IT areas, with Go8 universities showing higher professorship coverage](it-supporting-infrastructure-professorship-and-institutes.md) — related
+- Universities recruit professors whose expertise matches offered IT majors and establish research institutes only for selected IT areas, with Go8 universities showing higher professorship coverage — related
 - [PUI faculty have roughly half the research time of R1 faculty due to disproportionate teaching and service burdens](pui-faculty-research-time-half-of-r1.md) — related

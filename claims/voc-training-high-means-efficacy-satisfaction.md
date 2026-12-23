@@ -66,7 +66,7 @@ Reaction data from the posttraining survey showed very high satisfaction and wil
 
 ## Related Claims
 - [Gatekeeper behaviors (identifying, approaching, and referring distressed student veterans) trended upward from before to after training, but did not reach statistical significance on the composite measure, in one uncontrolled pre-post study.](voc-training-gatekeeper-behavior-trend.md) — related
-- [Learners self-reported high satisfaction (4.4/5) and perceived educational value (4.9/5) for the curriculum](pem-sbl-high-satisfaction-educational-value.md) — related
+- Learners self-reported high satisfaction (4.4/5) and perceived educational value (4.9/5) for the curriculum — related
 - [Students reported positive usability and acceptance of MentorChat](mentorchat-positive-usability-acceptance.md) — related
 - [Teachers, parents, and coaches report high satisfaction and strong coach-teacher alliance with First Step Next](fsn-high-satisfaction-alliance.md) — related
 - [Teachers rate LearnLens positively across usability, relevance, and accuracy, with all nine Likert items averaging at least 4.1/5](learnlens-teacher-satisfaction-4-1-of-5.md) — related
@@ -81,13 +81,13 @@ Reaction data from the posttraining survey showed very high satisfaction and wil
 - [A one-on-one TCT refresher training delivered 6–9 months after the original course was highly valued by participants, with 83% believing it should become standard practice](tct-refresher-training-highly-valued-by-trainers.md) — related
 - [Students and faculty reported favorable perceptions of RTS, including ease of use, real-time feedback, and reduced instructor preparation time](rts-favorable-user-perceptions.md) — related
 - [Players rate the NICU serious game highly on story empathy, knowledge acquisition, and perceived effectiveness of serious games for learning](nicu-serious-game-high-educational-usefulness-ratings.md) — related
-- [Physiotherapists rated MECC HCS training highly valuable and found the intervention acceptable across all Theoretical Framework of Acceptability constructs](mecc-hcs-acceptability-tfa.md) — related
+- Physiotherapists rated MECC HCS training highly valuable and found the intervention acceptable across all Theoretical Framework of Acceptability constructs — related
 - [Participants report high satisfaction and perceived utility for the MeTra simulator and the new basic course overall](metra-course-high-satisfaction.md) — related
 - [Underperforming students rated role play highly useful and preferred open-book tests over closed-book tests in remediation feedback](students-rated-role-play-open-book-tests-useful-remediation.md) — related
 - [Interactive e-learning on diabetes distress is acceptable to credentialled diabetes educators, with 93% rating the time commitment as about right and 93% rating difficulty as about right](e-learning-diabetes-distress-acceptable-cdes.md) — a narrower finding that bears on this claim
-- [Participants rate real-time objective feedback as highly useful and easy to use during CPR manikin training](participants-rate-real-time-feedback-highly-useful.md) — related
+- Participants rate real-time objective feedback as highly useful and easy to use during CPR manikin training — related
 - [Midwives rated the compact training highly, with 81% rating it excellent and all stating they would recommend it](high-satisfaction-compact-training.md) — related
 - [Both interventions were very well accepted, with significantly more game participants finding the activity fun](insuonline-both-activities-well-accepted.md) — related
-- [Students rated the usability of the VRBSG instruction as high, with a mean of 126.78 ± 10.34 out of 150](vrbsg-usability-high-rating.md) — related
+- Students rated the usability of the VRBSG instruction as high, with a mean of 126.78 ± 10.34 out of 150 — related
 - [Students, teachers, and one parent rated CICO highly acceptable, with an overall mean of 5.6 out of 6](cico-high-social-validity.md) — related
 - [Medical students rate the Virtual Ophthalmology Clinic highly: 88% found it a valuable learning activity and 93% agreed it would be a useful curriculum addition](voc-positive-student-satisfaction.md) — related

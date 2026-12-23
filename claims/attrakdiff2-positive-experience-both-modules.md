@@ -65,7 +65,7 @@ Between-group AttrakDiff2 comparison in the same RCT: all four scales showed no 
 
 ## Related Claims
 - [Subjective cognitive load rose above reference values after video learning but did not differ between the 360° VR and 2D video groups](subjective-cognitive-load-comparable-between-modules.md) — related
-- [An elevated LF/HF ratio between the 5th and 10th minute seemed to be inversely associated with a high hedonic stimulation score after adjusting for video module](lfhf-ratio-inverse-hedonic-stimulation.md) — related
+- An elevated LF/HF ratio between the 5th and 10th minute seemed to be inversely associated with a high hedonic stimulation score after adjusting for video module — related
 - [Qualitative feedback showed the 360° VR module was fun but caused mild dizziness, while the 2D module was easy to follow but tedious](qualitative-feedback-vr-fun-dizziness-2d-tedious.md) — related
 - [VR module matched a textbook on anatomy knowledge at pre-, post- and retention testing while being rated more engaging and motivating (Stepan et al.)](stepan-vr-equal-knowledge-higher-motivation.md) — related
 - [High-immersion VR produced significantly higher enjoyment than video instruction, with a medium effect size](vr-higher-enjoyment-than-video.md) — related

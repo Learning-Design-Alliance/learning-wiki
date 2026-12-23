@@ -69,5 +69,5 @@ The review reports, citing Lee & Wu (2013), a secondary analysis of 87,735 fifte
 ## Related Claims
 - [An analytical strategy training program embedded in a digital literacy course improved university students' performance on online search and evaluation tasks, though to varying extent.](analytical-strategy-training-improves-online-reading-performance.md) — related
 - [Girls' participation in digital socialization and entertainment during suspension lowered their online learning self-efficacy and increased cyberbullying involvement, while boys' participation showed no significant associations](girls-dse-lowers-ose-raises-cyi.md) — related
-- [CASTLE's interaction hypothesis states that social processes influence and are influenced by motivational, emotional, and metacognitive processes](social-processes-interact-with-motivational-emotional-metacognitive.md) — related
+- CASTLE's interaction hypothesis states that social processes influence and are influenced by motivational, emotional, and metacognitive processes — related
 - [Pre-actional metacognitive, motivational, and positive-emotional components are positively associated with regulatory behavior in the actional phase, while anger and anxiety are negatively associated](pre-actional-components-predict-actional-regulation.md) — related

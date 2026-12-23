@@ -68,4 +68,4 @@ Post-intervention ANOVA on the mean score from four in-class quizzes of five tru
 ## Related Claims
 - [The cyber–physical ball unit improved students' creativity fluency and flexibility relative to the control group](cps-ball-improves-creativity-fluency-flexibility.md) — related
 - [No significant difference between the experimental and control groups in creativity originality after the intervention](cps-ball-originality-no-significant-difference.md) — related
-- [Focus-group students valued the ball activities as their favorite part of class and related them to the theory](cps-ball-focus-group-favorite-activities.md) — related
+- Focus-group students valued the ball activities as their favorite part of class and related them to the theory — related

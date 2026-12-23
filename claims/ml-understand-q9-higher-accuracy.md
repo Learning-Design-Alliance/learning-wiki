@@ -45,6 +45,6 @@ Question-level analysis of the Understand module's summative assessment in the i
 
 
 ## Related Claims
-- [On the Evaluate module's summative assessment, ML students answered Questions 2 and 6 with higher accuracy than Control students, while few students in either group answered Question 9 correctly](ml-evaluate-module-question-accuracy.md) — related
+- On the Evaluate module's summative assessment, ML students answered Questions 2 and 6 with higher accuracy than Control students, while few students in either group answered Question 9 correctly — related
 - [ML students reported higher median confidence in creating a PCP (7.0) than Control students (5.0) on a 7-point scale](ml-group-higher-pcp-creation-confidence.md) — related
 - [In a PCP literacy intervention, students in the Mastery Learning group performed better than Control students on the more difficult Analyze module](ml-outperforms-control-analyze-module.md) — related

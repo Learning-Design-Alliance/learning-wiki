@@ -45,7 +45,7 @@ Qualitative finding from week-07 group discussion recordings. Team-09 criticized
 
 
 ## Related Claims
-- [Student groups in an ED-based physics lab generated a wide variety of solution approaches, with catapult/trebuchet launches most popular, followed by drones and ziplines](ed-lab-students-varied-solution-approaches-catapult-most-popular.md) — related
+- Student groups in an ED-based physics lab generated a wide variety of solution approaches, with catapult/trebuchet launches most popular, followed by drones and ziplines — related
 - Some higher-ability pupils found the VEFP too easy and teachers felt such pupils should not have been in the study — related
 - Teachers reported that targeted SLC interventions were not always optimally matched to selected children, prompting a recommendation to re-evaluate targeting processes — related
 - [Most teams settled on a catapult approach in written reports, which the authors attribute to the influence of the accompanying hands-on and virtual lab scaffolds](scaffolds-may-have-prompted-catapult-solution-choice.md) — related

@@ -51,4 +51,4 @@ Discussion-section analysis of the distribution of all rated client-therapist in
 - [Early-stage therapist complementarity does not differ by outcome group, and the predicted later-stage advantage for successful dyads was not supported](early-and-later-stage-complementarity-null-by-outcome.md) — related
 - [During the middle stage of therapy, successful therapists respond at a significantly lower level of complementarity than unsuccessful therapists](middle-stage-lower-complementarity-successful-therapists.md) — related
 - [The teacher with the more desirable interpersonal style showed overall coordination consistent with the complementarity principle, while the less desirable teacher's coordination did not](desirable-interpersonal-style-overall-coordination-complementarity.md) — related
-- [Professional role complementarity in these partnerships manifests through expertise integration, responsibility distribution, and intervention coordination](role-complementarity-three-dimensions.md) — related
+- Professional role complementarity in these partnerships manifests through expertise integration, responsibility distribution, and intervention coordination — related

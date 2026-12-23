@@ -46,5 +46,5 @@ End-of-laboratory attitudinal survey (Table VI, 25 items, 1-6 scale) completed b
 
 ## Related Claims
 - [In a quasiexperiment, the interactive simulation produced a large pretest-to-posttest improvement (Cohen's d = 1.06) while the paper-based exercise produced a small-to-moderate one (d = 0.40)](simulation-large-improvement-effect-wilsim-gc.md) — related
-- [Attitude and satisfaction outcomes were mostly measured by item-by-item survey comparisons and showed generally positive but mixed results](vp-attitudes-satisfaction-mixed.md) — related
+- Attitude and satisfaction outcomes were mostly measured by item-by-item survey comparisons and showed generally positive but mixed results — related
 - [Students trained with MPathic-VR report significantly more positive attitudes toward their learning experience than computer-based learning students](mpathic-vr-more-positive-attitudes.md) — related

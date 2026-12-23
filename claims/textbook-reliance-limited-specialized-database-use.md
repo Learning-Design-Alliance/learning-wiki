@@ -69,7 +69,7 @@ Chi-square comparisons of search-engine and source use by EBM training status (T
 - [Palestinian medical students report limited access to paid databases, funding, and mentorship as barriers to EBM engagement](structural-barriers-ebm-palestinian-students.md) — related
 - [Only 26.6% of students used credible scientific sources in the open-book stage, revealing limited information-seeking skills even within a gamified high-engagement environment](limited-information-seeking-skills-open-book-stage.md) — related
 - [GPs prefer pre-appraised evidence sources over independently searching and appraising primary research](gps-prefer-pre-appraised-evidence-sources.md) — a broader claim this one bears on
-- [Self-reported frequent engagement with traditional EBM steps is low among UK GPs](low-self-reported-ebm-activity-uk-gps.md) — a broader claim this one bears on
+- Self-reported frequent engagement with traditional EBM steps is low among UK GPs — a broader claim this one bears on
 - [Prior EBM training is associated with higher self-rated EBM skills across all skill domains among Palestinian medical students](ebm-training-higher-self-rated-skills-palestinian-students.md) — related
 - [Practical workshops are the most preferred EBM learning modality among Palestinian medical students, though preference does not differ significantly by training status](practical-workshops-preferred-ebm-modality.md) — related
 - [After the EBM-BOPPPS clerkship, clerks' preferred learning resources shifted toward evidence-based guidelines and away from general search engines](resource-preference-shift-evidence-based-guidelines.md) — related

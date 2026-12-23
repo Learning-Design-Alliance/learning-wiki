@@ -49,7 +49,7 @@ One-group quasi-experimental pretest-posttest study in which 40 college particip
 - [Spatial Ability](../learner-variables/spatial-ability.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Pre- and post-test scores correlated strongly for apparel spatial visualization (r = 0.64) and moderately for fit correction skill (r = 0.42)](asvt-fcst-prepost-correlations.md) — related
+- Pre- and post-test scores correlated strongly for apparel spatial visualization (r = 0.64) and moderately for fit correction skill (r = 0.42) — related
 - [Higher pre-training apparel spatial visualization skill predicted larger fit correction skill gains from the PBL-VR training](asvt-pretest-predicts-fcst-gain.md) — related
 - [Gender and the gender × pre-test interaction significantly predicted ASVT post-test scores, with women improving more at low spatial skill levels](gender-interaction-asvt-women-greater-low-spatial-gains.md) — related
 - [Gender and its interaction with prior fit correction skill did not significantly predict FCST post-test scores](gender-not-significant-fcst-improvement.md) — related

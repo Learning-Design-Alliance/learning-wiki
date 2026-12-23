@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mingya Wang 2026: the intervention came bundled with another change · Mingya Wang 2026 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q1 i?` The authors state gains should be attributed to the whole package of flipped classroom, 3D simulation, and structured peer discussion, and acknowledge the intervention group had structured pre-class study time and mandatory peer-group discussion that the control group lacked. [→ Mingya Wang 2026](#mingya-wang-2026)

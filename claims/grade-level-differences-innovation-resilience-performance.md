@@ -66,6 +66,6 @@ Independent samples t-test for digital learning self-efficacy by grade level, pr
 
 ## Related Claims
 - [Male students report higher innovativeness, academic resilience, and academic performance than female students, with only a small gender gap in DL self-efficacy](gender-differences-innovation-resilience-performance.md) — related
-- [Adolescents' distance learning innovation is only weakly associated with distance learning self-efficacy](distance-learning-innovation-weakly-associated-dl-efficacy.md) — related
+- Adolescents' distance learning innovation is only weakly associated with distance learning self-efficacy — related
 - [Academic resilience is the strongest predictor of adolescents' distance learning innovation in the reverse regression model](academic-resilience-strongest-predictor-innovation.md) — related
 - [Adolescents' distance learning innovation is strongly positively associated with academic resilience in a correlational questionnaire study](distance-learning-innovation-predicts-academic-resilience.md) — related

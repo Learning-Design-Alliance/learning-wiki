@@ -48,7 +48,7 @@ Regression-based analysis of the cross-sectional survey of 2,661 college student
 - [Academic Anxiety](../learner-variables/academic-anxiety.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Academic engagement is positively associated with academic performance](academic-engagement-improves-gpa.md) — related
+- Academic engagement is positively associated with academic performance — related
 - [Social anxiety is negatively related to academic engagement](social-anxiety-reduces-academic-engagement.md) — related
 - [Psychosocial factors (social networks, anxiety, depression) do not predict GPA in older learners](psychosocial-factors-not-predict-gpa-older-learners.md) — reports the opposite
 - [Academic achievement correlated inversely with depression, anxiety, stress, and hyperarousal, most strongly with stress (r = −0.632)](inverse-correlation-mental-health-gpa-wartime-students.md) — related

@@ -48,4 +48,4 @@ Cross-sectional survey of 177 Université de Montréal medical students analyzed
 ## Related Claims
 - [Students' perceptions of AI's role in the future of medicine positively influence their practice of EBM, though less strongly than experiential competences](ai-perceptions-influence-ebm-practice.md) — related
 - [Experiential dHealth competences are positively related to students' perceptions of AI's role in the future of medicine, while knowledge competences are not](dhealth-experiential-competences-ai-perceptions.md) — related
-- [The research model explains 25% of the variance in medical students' practice of EBM](model-explains-25-percent-ebm-variance.md) — related
+- The research model explains 25% of the variance in medical students' practice of EBM — related

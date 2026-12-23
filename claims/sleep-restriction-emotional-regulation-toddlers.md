@@ -64,7 +64,7 @@ Narrative synthesis of 17 cross-sectional analyses (16,536 participants); GRADE 
 
 
 ## Related Claims
-- [Evidence linking massage to early childhood sleep is mixed: null in a meta-analysis of infants ages 0-6 mo but positive in small studies of older infants, toddlers, and preschoolers](massage-sleep-evidence-mixed-by-age.md) — related
+- Evidence linking massage to early childhood sleep is mixed: null in a meta-analysis of infants ages 0-6 mo but positive in small studies of older infants, toddlers, and preschoolers — related
 - Children in the earlier, longer, consistent sleep health class showed greater emotion regulation and assertiveness than peers in the later, shorter, inconsistent class after covariate adjustment — a narrower finding that bears on this claim
 - [Sleepy behaviors (eyes closed, head down) showed medium-sized but non-significant effects of sleep restriction](sleepy-behaviors-nonsignificant-medium-effects.md) — related
 - Children in the earlier, longer, consistent sleep health class scored higher on expressive vocabulary than peers in the later, shorter, inconsistent class after covariate adjustment — related

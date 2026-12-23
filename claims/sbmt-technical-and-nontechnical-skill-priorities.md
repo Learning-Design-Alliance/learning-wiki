@@ -46,6 +46,6 @@ Descriptive survey results across 24 units. The article reports these four skill
 
 ## Related Claims
 - [Most Swiss pediatric SBMT is neither embedded in a larger educational curriculum nor formally evaluated by participants](sbmt-lacks-systematic-approach-and-evaluation.md) — related
-- [Italian paediatric residents show very high interest in SBMT and perceive benefits for decision-making, technical skills and non-technical skills](residents-high-interest-perceived-sbmt-benefits.md) — related
+- Italian paediatric residents show very high interest in SBMT and perceive benefits for decision-making, technical skills and non-technical skills — related
 - [Swiss pediatric SBMT is predominantly in-situ based, with most units conducting training in the actual clinical environment](swiss-pediatric-sbmt-predominantly-in-situ.md) — related
 - [Two-thirds of Swiss pediatric hospitals offered SBMT in 2015, a marked increase from three institutions in 2009](two-thirds-swiss-pediatric-hospitals-sbmt-2015.md) — related

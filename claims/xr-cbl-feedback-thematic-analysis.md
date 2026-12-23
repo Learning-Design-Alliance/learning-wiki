@@ -47,17 +47,17 @@ Qualitative thematic analysis of open-ended survey responses from both cohorts t
 
 ## Related Claims
 - [Thematic analysis showed mixed perceptions and access challenges in the 2021 cohort versus more positive views and enhancement suggestions in the 2022 cohort](thematic-analysis-cohort-themes-3d-ims.md) — related
-- [Students in both cohorts responded positively to the XR-CBL modules, with CO 2025 reporting higher satisfaction and perceived learning gains than CO 2024 despite identical module delivery](xr-cbl-positive-perceptions-cohort-difference.md) — related
+- Students in both cohorts responded positively to the XR-CBL modules, with CO 2025 reporting higher satisfaction and perceived learning gains than CO 2024 despite identical module delivery — related
 - [Students strongly endorse online anatomical image repositories and quizzes as learning aids](student-satisfaction-anatomical-image-repository.md) — related
 - [The variety of learning activities offered each week, along with the engagement and clinical relevance of these, was the strongest theme raised by students in open-ended survey responses.](variety-of-learning-activities-strongest-student-theme.md) — related
 - [Students request clearer course organization, reminders, and more experiential practice opportunities while affirming overall satisfaction with the wellness courses](student-feedback-course-structure-improvements.md) — related
 - [Thematic analysis of open-ended feedback identified three cross-cutting themes, shifting from logistics/clarity in 2022 toward case-based stepwise practice in 2023](qualitative-themes-case-based-practice-shift.md) — related
 - [Students' open-ended feedback clustered around improvements including incorporating clinical context, clearer AI explanation logic, and interactive or comparative features](student-suggested-feedback-improvements.md) — related
-- [Students specifically praised the app's original visual materials as pedagogically helpful and ethnically inclusive](inclusive-visual-materials-praised.md) — related
+- Students specifically praised the app's original visual materials as pedagogically helpful and ethnically inclusive — related
 - [Qualitative feedback grouped enhancement suggestions into valued aspects, platform changes, and changes to the red flags training](qualitative-feedback-three-categories-red-flag-training.md) — related
 - [Attendees reported that interactive quizzes during the workshops reinforced their understanding of anatomy concepts](quizzes-reinforce-anatomy-understanding-perceived.md) — related
-- [Students' top perceived advantage of AR was clearer, more intuitive and vivid presentation (56.14%)](ar-obgy-top-advantage-vividness.md) — related
-- [The authors state no prior platform has superimposed MRI slices onto a 3D neuroanatomical model within a mobile app](first-mobile-app-mri-superimposition-neuroanatomy.md) — related
+- Students' top perceived advantage of AR was clearer, more intuitive and vivid presentation (56.14%) — related
+- The authors state no prior platform has superimposed MRI slices onto a 3D neuroanatomical model within a mobile app — related
 - [Two pilot-study students reported difficulty viewing small anatomical structures such as the pontine arteries](pilot-feedback-small-structure-visibility-difficulty.md) — related
 - [Resident feedback identifies expanded training scope, more practice time, and better scheduling as the top improvement requests](resident-feedback-curriculum-improvements.md) — related
 - [Free-text feedback on the US-PIVC course clusters around technical skills, improved confidence, clinical utility and future use, with praise for interactivity and repeated practice](us-pivc-course-feedback-themes.md) — related

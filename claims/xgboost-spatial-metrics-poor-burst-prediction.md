@@ -46,7 +46,7 @@ XGBoost regression with repeated 5-fold cross-validation (10 repeats, 80/20 spli
 
 
 ## Related Claims
-- [Operator experience level is not associated with suture burst pressure differences](experience-no-burst-pressure-difference.md) — related
+- Operator experience level is not associated with suture burst pressure differences — related
 - [Objective performance indicators alone poorly predict robotic ventral hernia case complexity compared with clinical factors (F1 0.58 vs 0.87)](opi-alone-poor-predictor-hernia-case-complexity.md) — a broader claim this one bears on
 - [TRACE outperforms LSTM, GNN and XGBoost baselines on grade prediction](trace-outperforms-lstm-gnn-xgboost.md) — related
 - [Logistic regression performs poorly (mean accuracy 0.4243) and SVM moderately (0.7374) on physiological exam-outcome prediction](logistic-regression-poor-svm-moderate-physiological-exam-prediction.md) — related

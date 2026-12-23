@@ -47,9 +47,9 @@ Participant-profile section of the activity report describing the learners outre
 
 ## Related Claims
 - [ASP2024 received 534 student applications from 50 countries, the largest application count of any ASP edition, with about 200 students selected through a 25-member committee review](asp2024-534-applications-200-selected.md) — related
-- [Feedback from local authorities, teachers, and learners indicated the program was successful with interest in future editions](asp2024-learners-feedback-success.md) — related
+- Feedback from local authorities, teachers, and learners indicated the program was successful with interest in future editions — related
 - [Over 60% of surveyed ASP2024 students suggested cutting down the program, citing the broadness and load of the classes as making the school difficult, and only nine lecture sessions averaged above four](asp2024-program-broadness-load-feedback.md) — related
 - [Eighty Moroccan high school teachers, selected nationally from nearly 200 applications across 12 regional academies, attended a program of plenary lectures plus three hands-on workshops and reported satisfaction](asp2024-teacher-program-80-teachers.md) — related
 - [ASP2022 was the largest ASP event to date, with 231 high school pupils, 76 high school teachers, and 191 university students attending](asp2022-largest-asp-event-participation.md) — related
 - [The 2022 ASP Learners Program reached 231 high school learners across five daily workshops combining hands-on particle physics activities with open Q&A with physicists](asp2022-learners-program-231-learners.md) — related
-- [ASP2026's learners' outreach program drew over two thousand Nairobi-region high school pupils over four days, with attendance figures reported inconsistently across sections](asp2026-learners-outreach-attendance.md) — related
+- ASP2026's learners' outreach program drew over two thousand Nairobi-region high school pupils over four days, with attendance figures reported inconsistently across sections — related

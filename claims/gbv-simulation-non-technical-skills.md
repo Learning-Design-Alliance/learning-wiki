@@ -53,4 +53,4 @@ Content analysis of student interviews (Category 3, Subcategory 3.3) on learning
 - [Students report that EI supports interpersonal relationships and teamwork through empathy, active listening, and conflict management](ei-teamwork-empathy-conflict-management.md) — related
 - [Training improves self-rated empathy alongside other communication skills items](cst-empathy-item-improvement.md) — related
 - [Students reported learning to address IPV with survivors in an empathic, non-judgmental manner](students-learned-empathic-nonjudgmental-ipv-approach.md) — related
-- [Students most frequently report practising active listening (49%) and motivational techniques (48%) in the AI-simulated patient exercise](ai-simulation-perceived-learning-aspects.md) — related
+- Students most frequently report practising active listening (49%) and motivational techniques (48%) in the AI-simulated patient exercise — related

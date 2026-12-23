@@ -49,4 +49,4 @@ Qualitative case study of one dyad (Agnes and Deca, two female students aged 17 
 - [Habitual self-formative dialogue with a synthetic position tends to absorb the integrative authorship of the meta- and promoter positions (synthetic promotion)](synthetic-promotion-cedes-promoter-function.md) — related
 - [Intersubjective understanding can be achieved through inter-animation of persistently opposed perspectives without convergence](intersubjectivity-amid-persistently-opposed-perspectives.md) — related
 - [Pre-written prompts increase Justifications and Alternative ideas in children's pair-programming talk and shift the role of Simple questions](prompts-increase-exploratory-talk-elements-pair-programming.md) — related
-- [In Task#2 the dyad decided the President of Brazil should implement teachers' and students' proposals for the future school](task2-president-implements-future-school-proposals.md) — related
+- In Task#2 the dyad decided the President of Brazil should implement teachers' and students' proposals for the future school — related

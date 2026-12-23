@@ -46,4 +46,4 @@ Descriptive report of curricular design. The article states the SBEP "comprised 
 
 ## Related Claims
 - [Iterative refinement across ten academic cycles targeted scenario fidelity, debriefing structure, and CR alignment, without an evaluation of outcomes](iterative-refinement-ten-academic-cycles.md) — related
-- [A total of 1,441 students completed the four-year SBEP and 80% of physiotherapy faculty were trained in simulation methodology](sbep-reached-1441-students-80-faculty-trained.md) — related
+- A total of 1,441 students completed the four-year SBEP and 80% of physiotherapy faculty were trained in simulation methodology — related

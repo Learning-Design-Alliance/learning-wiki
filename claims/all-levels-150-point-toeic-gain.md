@@ -46,4 +46,4 @@ Within-experimental-group testing across three testing points (April 2014, July 
 
 ## Related Claims
 - [The flipped-learning experimental group improved TOEIC scores significantly more than the paper-based control group](flipped-course-toeic-gain-exceeds-control.md) — related
-- [TOEIC listening scores improved significantly from pre-test to post-test regardless of group (test-type effect, partial eta-squared = .231)](toeic-listening-pre-post-improvement-significant.md) — related
+- TOEIC listening scores improved significantly from pre-test to post-test regardless of group (test-type effect, partial eta-squared = .231) — related

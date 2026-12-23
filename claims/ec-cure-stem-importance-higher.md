@@ -68,7 +68,7 @@ The same ANOVA series on the STEM Support and STEM Career Interest subscales fou
 - [Students in ec-CUREs rate course benefits higher than students in CUREs or no-CURE courses, especially in communication and independent-scientist skills](ec-cure-course-benefits-higher.md) — related
 - [Students in externally collaborative CUREs (ec-CUREs) show greater gains in experimental design ability than students in single-institution CUREs or no-CURE courses](ec-cure-edat-experimental-design-gains.md) — related
 - [ec-CURE students self-report greater gains on projects where no one knows the outcome and in oral presentation ability than CURE and no-CURE students](ec-cure-self-reported-skill-gains.md) — related
-- [Faculty report external collaboration was important to student learning gains, student attitudes, and their own course satisfaction](faculty-report-collaboration-importance.md) — related
+- Faculty report external collaboration was important to student learning gains, student attitudes, and their own course satisfaction — related
 - [External collaboration in CUREs did not improve scientific literacy skills (TOSLS) relative to single-institution CUREs or no-CURE courses](ec-cure-tosls-no-difference.md) — related
 - [Full-semester CURE students report greater STEM support, career interest, importance, and course satisfaction than mCURE and control students](ccure-stem-career-attitudes-advantage.md) — related
 - [CURE duration shows no significant effect on scientific literacy, self-reported learning gains, one-year GPA, or one-year retention](cure-duration-null-learning-outcomes.md) — related

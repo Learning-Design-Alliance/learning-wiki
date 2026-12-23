@@ -45,6 +45,6 @@ Pilot evaluation in which six blinded gastroenterology fellows each completed 20
 
 
 ## Related Claims
-- [Ratings differed significantly across domains, with educational value rated significantly higher than the other three domains](educational-value-highest-domain-friedman.md) — possibly the same claim (merge candidate)
+- Ratings differed significantly across domains, with educational value rated significantly higher than the other three domains — possibly the same claim (merge candidate)
 - [In an exploratory comparison, final evaluation panellists rated all domains significantly higher than initial testers (all p < 0.01)](final-panellists-rated-higher-than-initial-testers.md) — related
 - [The authors conclude the LLM-based simulator may be an accessible, cost-effective tool for clinical reasoning training, pending validation with objective outcomes](llm-simulator-accessible-cost-effective-pending-validation.md) — a broader claim this one bears on

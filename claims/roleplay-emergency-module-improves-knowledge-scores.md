@@ -45,7 +45,7 @@ Pre/post analysis of the mandatory module assessed with a 16-item multiple-choic
 
 
 ## Related Claims
-- [The role-play emergency module ran over four consecutive academic years, with 2020 pre-test scores highest across all academic years for every school year in one uncontrolled pre-post study](module-reproducible-sustainable-four-years.md) — related
+- The role-play emergency module ran over four consecutive academic years, with 2020 pre-test scores highest across all academic years for every school year in one uncontrolled pre-post study — related
 - [Knowledge scores rose from pre-test to post-test after the emergency module, with the largest rise among Year 4 students and smallest among Year 6 students, in one study with no comparison group](year4-highest-emergency-knowledge-gain.md) — a narrower finding that bears on this claim
 - [Year-6 OSCE pass rates on the medical emergency station are significantly associated with the number of times the module was completed](osce-pass-associated-with-module-frequency.md) — related
 - [Each repeated enrollment in the emergency module adds on average 0.88 points to the final exam score](repeated-module-enrollment-raises-exam-score.md) — related

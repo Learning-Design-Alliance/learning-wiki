@@ -51,8 +51,8 @@ Qualitative content analysis of individual interviews and focus group discussion
 - [Cultural beliefs about suctioning and tilting newborns conflict with HBB-trained resuscitation practice and can delay appropriate care](cultural-beliefs-delay-neonatal-resuscitation.md) — related
 - [Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skills decayed within 4–6 months without maintenance](hbb-simulation-reduced-mortality-skill-decay.md) — related
 - [HBB training revealed existing malpractices and improved newborn care practices, including continuous resuscitation until death is certain](hbb-training-revealed-malpractices-improved-care.md) — related
-- [Midwives face daily ethical dilemmas prioritising between the mother and the newborn under extreme workload](midwife-ethical-dilemmas-mother-newborn-prioritisation.md) — related
-- [A retrospective chart review identified 1,096 perinatal-loss diagnoses at the hospital over roughly three years](1096-perinatal-loss-diagnoses-2021-2024.md) — related
+- Midwives face daily ethical dilemmas prioritising between the mother and the newborn under extreme workload — related
+- A retrospective chart review identified 1,096 perinatal-loss diagnoses at the hospital over roughly three years — related
 - [Early neonatal death rates at 24 hours and 7 days were significantly lower in 2019 than in 2017 during implementation](early-neonatal-death-reduction-2019-vs-2017.md) — related
 - [HBB simulation training significantly increases health care workers' newborn resuscitation knowledge at district hospitals in northern Tanzania](hbb-training-increases-hcw-knowledge-tanzania.md) — related
 - [Hands-on training (HOT) with live clinical mentorship during actual neonatal resuscitation events decreases fear and enables clinical skills transfer](hot-live-resuscitation-mentorship-skills-transfer.md) — related

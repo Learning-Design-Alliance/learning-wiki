@@ -47,7 +47,7 @@ Descriptive group comparison in the results section: "Experts consistently perfo
 ## Related Claims
 - [Task completion time for nail insertion decreased significantly across simulation runs and remained stable during retention](ar-simulator-insertion-time-decrease-retention.md) — related
 - [Number of simulated fluoroscopic images declined significantly for insertion and alignment across training runs](ar-simulator-fluoroscopic-image-count-decline.md) — related
-- [Faster completion correlates with higher total score, significant for Run 1 only](helpmesee-time-score-correlation.md) — related
+- Faster completion correlates with higher total score, significant for Run 1 only — related
 - [No significant group difference in procedure time or number of fluoroscopic images; experienced surgeons used more fluoroscopy, which the authors argue should not compromise care quality](no-significant-difference-time-fluoroscopy-count.md) — reports the opposite
 - [The interactive visualization's advantage was significant for femoral stem insertion (task 3) but minimal for acetabular cup insertion (task 2)](task3-significant-iv-advantage-task2-minimal.md) — related
 - [Simulation training in interventional radiology produces consistent within-learner pre–post improvements, with fluoroscopy time falling 50–72% and procedure time 27–53% across paired-data studies](ir-simulation-prepost-improvements.md) — related

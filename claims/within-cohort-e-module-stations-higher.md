@@ -46,6 +46,6 @@ Within-cohort comparison of different stations in the 2012-2013 OSCE: text-based
 
 ## Related Claims
 - [Stations that changed from text-based to e-module preparation between 2012 and 2013 showed significantly higher scores, while text-only stations did not change](between-cohort-e-module-introduction-gain.md) — related
-- [E-modules were developed for the more difficult skills, suggesting the observed improvement may underestimate the true effect](e-modules-developed-for-difficult-stations.md) — related
+- E-modules were developed for the more difficult skills, suggesting the observed improvement may underestimate the true effect — related
 - [Overall OSCE scores were significantly higher in the academic year in which more e-modules were available for skills training preparation](more-e-modules-year-higher-osce-average.md) — a broader claim this one bears on
 - [Within participants, students scored significantly higher on the OSCE station prepared with an e-module than on their text-based-prepared station, but station order may bias this comparison](within-participant-e-module-advantage-order-bias.md) — related

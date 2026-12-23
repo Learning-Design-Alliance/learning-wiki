@@ -46,4 +46,4 @@ Before-and-after comparison using Fisher's exact test on 138 pre-intervention an
 
 ## Related Claims
 - [Baseline quality of pediatric AKI care in Rwandan district hospitals is poor, with KDIGO staging documented in only 5.8% and urine output monitoring in 3.6% of cases.](poor-baseline-aki-care-quality-rwanda.md) — related
-- [Post-intervention patients showed a shift toward earlier KDIGO staging (Stage 1: 22.2% vs. 2.2%, p=0.015), though causal attribution is precluded by demographic differences.](post-intervention-earlier-kdigo-staging-shift.md) — related
+- Post-intervention patients showed a shift toward earlier KDIGO staging (Stage 1: 22.2% vs. 2.2%, p=0.015), though causal attribution is precluded by demographic differences. — related

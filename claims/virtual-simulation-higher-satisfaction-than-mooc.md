@@ -45,7 +45,7 @@ Post-class questionnaire (Cronbach's alpha 0.981, KMO 0.941) completed by 121 of
 
 
 ## Related Claims
-- [Teacher-student and student-student interaction was the lowest-rated satisfaction item in the virtual simulation group, indicating room for improvement](interaction-lowest-rated-item-virtual-simulation-group.md) — related
+- Teacher-student and student-student interaction was the lowest-rated satisfaction item in the virtual simulation group, indicating room for improvement — related
 - [Teacher-rated debridement animal experiment reports scored higher for the virtual simulation group than the MOOC group](virtual-simulation-higher-lab-report-ratings.md) — related
 - [Third-year medical students taught debridement with a virtual simulation platform scored significantly higher on the post-course theory test than students taught with a MOOC](virtual-simulation-higher-post-theory-test-than-mooc-debridement.md) — related
 - [Experimental-group students rated the IAVSE course significantly higher than the control group rated traditional instruction across seven Likert-scale pedagogical dimensions](iavse-higher-likert-feedback.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Naji Kortam and Khozama Khalil NasrAldeen 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` Experimental-group students showed significant improvement in sustainable food literacy knowledge (Cohen's d = 0.97) with a significant time × group interaction (partial η² = 0.16). [→ Naji Kortam and Khozama Khalil NasrAldeen 2026](#naji-kortam-and-khozama-khalil-nasraldeen-2026)

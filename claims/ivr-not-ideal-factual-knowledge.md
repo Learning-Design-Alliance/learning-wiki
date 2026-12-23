@@ -56,5 +56,5 @@ The review reports Parong and Mayer (2018) comparing an immersive VR lesson with
 - [IVR presentation did not outperform desktop VR on semantic knowledge acquisition in a randomized experiment with a virtual Sistine Chapel environment](ivr-no-advantage-semantic-knowledge.md) — related
 - [Textbook learning outperformed VR on both factual and conceptual knowledge gains in vegetation-fire training](textbook-beats-vr-factual-conceptual-knowledge.md) — related
 - [Review reports VR simulations improved secondary students' conceptual understanding of complex and abstract physics topics](vr-improved-physics-conceptual-understanding.md) — related
-- [The IVR lesson was deliberately stripped to a single medium characteristic — 3D portrayal of space — and designed to Mayer's multimedia principles to equate cognitive load with the PowerPoint condition](ivr-lesson-minimal-design-mayer-principles.md) — related
+- The IVR lesson was deliberately stripped to a single medium characteristic — 3D portrayal of space — and designed to Mayer's multimedia principles to equate cognitive load with the PowerPoint condition — related
 - [A university science-lab experiment found higher presence (d = 1.30) with lower learning (d = 0.80 favoring the comparator) and higher cognitive load under IVR](ivr-presence-higher-learning-lower-science-lab.md) — related

@@ -43,7 +43,7 @@ Two-cohort quasi-experiment comparing graded performance (2024 n=12, 2025 n=13) 
 
 
 ## Related Claims
-- [The 2024 and 2025 cohorts showed no significant baseline differences in prior programming experience or in AI-free foundational homework scores](a3-cohort-baseline-equivalence-null.md) — related
+- The 2024 and 2025 cohorts showed no significant baseline differences in prior programming experience or in AI-free foundational homework scores — related
 - [Student reliance on AI increased with the upgraded tools while perceived difficulty applying knowledge decreased](a3-reliance-up-difficulty-down.md) — related
 - [The AI upgrade shifted top-ranked help-seeking from classmates (2024) to experimenting on one's own (2025), with online-resource and AI consultation rising and instructor help falling to last place](a3-help-seeking-shift-toward-autonomy.md) — related
 - [The AI upgrade shifted the course's affective climate from mixed and objective sentiment (2024) to predominantly positive and subjective sentiment (2025)](a3-sentiment-critique-to-endorsement.md) — related

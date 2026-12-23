@@ -67,7 +67,7 @@ Authors' summary of the HLM subscale analyses (Tables 3 and 4): the Ratio/Propor
 
 ## Related Claims
 
-- [Students with MD-PS and their teachers reported positive perceptions of the SBI intervention's diagrams and problem-solving procedures](sbi-acceptability-ratings-students-teachers.md) — related
+- Students with MD-PS and their teachers reported positive perceptions of the SBI intervention's diagrams and problem-solving procedures — related
 - [SBI did not moderate student growth over time in proportional problem solving for students with MD-PS](sbi-did-not-moderate-growth-over-time.md) — related
 - [Schema-based instruction improves immediate proportional problem-solving performance of seventh graders with mathematics problem-solving difficulties](sbi-improves-pps-posttest-mdps.md) — related
 - [SBI gains in proportional problem-solving are maintained 9 weeks after the intervention for students with MD-PS](sbi-pps-gains-maintained-9-weeks.md) — a broader claim this one bears on

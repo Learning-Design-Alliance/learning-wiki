@@ -47,4 +47,4 @@ Descriptive thematic synthesis in the review's results section, coding 25 AIL co
 ## Related Claims
 - [Four AIL domains—Application & Tool Usage, Critical Evaluation & Interpretation, Ethical/Legal/Societal Judgment, and Foundational AI Knowledge—appear in more than 70% of reviewed constructs, forming a baseline profile.](ail-baseline-profile-four-domains.md) — a narrower finding that bears on this claim
 - [Iterative coding of 27 AIL sources yields seven dimensions, with technical, application and critical-thinking dimensions most frequent and legal/regulatory knowledge rarest](ail-seven-dimensions-coding-frequencies.md) — related
-- [Legal and Regulatory Knowledge is the least represented AIL dimension in existing conceptualizations yet is framed as a core competency given evolving regulation](lrk-underrepresented-core-competency.md) — related
+- Legal and Regulatory Knowledge is the least represented AIL dimension in existing conceptualizations yet is framed as a core competency given evolving regulation — related

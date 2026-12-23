@@ -47,7 +47,7 @@ Deductive content analysis of optional free-description responses from 68 of the
 ## Related Claims
 - [A co-taught session with case-based learning and peer role-play is associated with a large immediate self-reported increase in fourth-year medical students' understanding of medical social workers' roles](cotught-session-large-immediate-self-reported-msw-role-understanding-gain.md) — related
 - [Free-text feedback was dominated by praise (71.3% of 384 comments), with improvement suggestions including more interactive cases, more algorithms, and less text-heavy content](espe-cme-free-text-feedback-themes.md) — related
-- [Qualitative analysis of student interviews revealed 12 subcategories across specialized skill, scientific research ability, and comprehensive qualities](qualitative-student-outcomes-three-domains.md) — related
+- Qualitative analysis of student interviews revealed 12 subcategories across specialized skill, scientific research ability, and comprehensive qualities — related
 - [Thematic analysis of open-ended responses identified four themes: enhanced skill development and safe learning environment, bridging theory with practice, barriers, and looking ahead](four-themes-sbl-oral-radiology-qualitative.md) — related
 - [Thematic analysis of students' open-ended responses identified four themes about the blended course experience, including that LXD enhanced engagement and that the teacher's use of multiple solution strategies had pedagogical value](qualitative-four-themes-blended-lxd.md) — related
 - [Thematic analysis of 120 free-form comments identified four themes: improved learning experience, engagement, collaborative learning and skill development](cartooning-feedback-four-themes.md) — related

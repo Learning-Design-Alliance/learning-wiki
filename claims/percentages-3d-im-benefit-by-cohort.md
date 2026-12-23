@@ -47,5 +47,5 @@ Descriptive percentages reported in the discussion comparing cohort perceptions;
 ## Related Claims
 - [The 2022 cohort rated 3D imaged models significantly more positively than the 2021 cohort for visualisation, understanding and self-assessment of tooth preparations](cohort-2022-rated-3d-ims-more-positively.md) — possibly the same claim (merge candidate)
 - [Thematic analysis showed mixed perceptions and access challenges in the 2021 cohort versus more positive views and enhancement suggestions in the 2022 cohort](thematic-analysis-cohort-themes-3d-ims.md) — related
-- [Perceived visualisation, understanding and self-assessment ratings of 3D IMs were strongly positively inter-correlated, while preference for physical models correlated weakly negatively](spearman-correlations-3d-im-likert-items.md) — related
+- Perceived visualisation, understanding and self-assessment ratings of 3D IMs were strongly positively inter-correlated, while preference for physical models correlated weakly negatively — related
 - [There was no statistically significant difference between cohorts in preference for physical models, with a small-to-medium effect suggesting slightly greater 2022 preference](no-cohort-difference-physical-model-preference.md) — related

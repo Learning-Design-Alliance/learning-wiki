@@ -48,7 +48,7 @@ CEQ item-level comparisons (five-point Likert; 162 vs. 156 respondents) between 
 ## Related Claims
 - [Undergraduate otolaryngology students taught with the BOPPPS model reported higher competency self-ratings and learning motivation than traditionally taught peers](boppps-higher-competency-self-ratings-otolaryngology.md) — possibly the same claim (merge candidate)
 - [Blended BOPPPS teaching is associated with favorable subjective outcomes including autonomous learning, teamwork, and problem-solving ability](blended-boppps-favorable-subjective-outcomes.md) — a broader claim this one bears on
-- [Students strongly agreed the flipped classroom was enjoyable and enhanced problem-solving, analytical ability, teamwork, and work planning](flipped-students-strongly-agree-enjoyable-skills.md) — related
+- Students strongly agreed the flipped classroom was enjoyable and enhanced problem-solving, analytical ability, teamwork, and work planning — related
 - [FC-TBL students reported greater perceived gains in independent learning, teamwork, thinking, communication and problem-solving than LBL students](fc-tbl-perceived-competency-gains.md) — related
 - [More flipped classroom residents self-reported improved communication, problem-solving, information-retrieval and teamwork abilities than lecture-based residents](fc-residents-self-reported-learning-ability-gains.md) — related
 - [About 75% of students endorsed promoting integrated PBL, with >80% satisfaction and perceived gains in independent learning and problem-solving](integrated-pbl-student-satisfaction-feedback.md) — related

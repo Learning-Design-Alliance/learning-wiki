@@ -49,5 +49,5 @@ Anonymous tick-box questionnaire on supplementary resource use completed by 106 
 - [Summative examinations quadruple the odds of students spending more than two hours per week on voluntary ECG self-study](summative-assessment-increases-self-study-time.md) — related
 - [Emergency medicine residents spend extracurricular time on education: 97.7% report at least one hour per week and 34.4% report two to four hours](em-residents-extracurricular-education-hours.md) — related
 - [The most-used specific resources are EM:RAP (81.4%), UpToDate (73%), and EMCrit (52.6%)](emrap-uptodate-emcrit-most-used.md) — related
-- [Combined weekly reading time (medical journals plus textbooks) increased from a median of 3.5 to 4 hours between 1993 and 2004](combined-weekly-reading-time-increased-1993-2004.md) — related
+- Combined weekly reading time (medical journals plus textbooks) increased from a median of 3.5 to 4 hours between 1993 and 2004 — related
 - [Assignments were rated manageable, with most students spending under two days per assignment](q-beast-assignments-manageable-workload.md) — related

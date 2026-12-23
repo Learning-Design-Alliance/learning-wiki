@@ -50,4 +50,4 @@ When asked how a little charge knows it will be accepted or rejected, Xinmiao de
 - [Students express that electric interactions are stronger when charges are closer and that charges have a range of effect](electric-interaction-strength-varies-with-distance.md) — related
 - [Students express that opposite charges attract and like charges repel across multiple activity sections](opposite-attract-like-repel-student-idea.md) — related
 - [Students' reasoning about electric fields is variable and context-sensitive rather than fixed](student-reasoning-variability-context-sensitive.md) — a broader claim this one bears on
-- [Guanhua developed his understanding of superposition of electric forces during the interview, showing forces act simultaneously](superposition-understanding-developed-in-interview.md) — related
+- Guanhua developed his understanding of superposition of electric forces during the interview, showing forces act simultaneously — related

@@ -47,4 +47,4 @@ Qualitative thematic analysis of semi-structured interviews with 35 nursing prof
 ## Related Claims
 - [Despite prior basic life support training and CPR participation, nursing professionals report insecurity providing arrest care in Primary Health Care because such events are not routine there.](phc-cpr-insecurity-nonroutine.md) — related
 - [Healthcare professionals in tertiary hospitals had significantly higher odds of high knowledge-based BLS competency than those in primary hospitals.](tertiary-hospital-higher-bls-competency-than-primary.md) — related
-- [Availability of materials, adequate physical structure, service routine and work processes are reported as determining factors for arrest care in Primary Health Care.](work-processes-materials-determine-phc-cpa-care.md) — related
+- Availability of materials, adequate physical structure, service routine and work processes are reported as determining factors for arrest care in Primary Health Care. — related

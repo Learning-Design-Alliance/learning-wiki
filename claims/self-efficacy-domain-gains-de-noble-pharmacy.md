@@ -46,7 +46,7 @@ Paired t-test results reported in Table 2 for the De Noble domains; the initiati
 
 ## Related Claims
 - [The gamified entrepreneurship and business program significantly increased pharmacy students' total entrepreneurial self-efficacy](gamified-program-raised-pharmacy-self-efficacy-total.md) — a broader claim this one bears on
-- [Students' learning scores correlate with the self-efficacy domains of initiating investor relationships (negatively), coping with unexpected challenges, and developing new products and market opportunities](self-efficacy-domains-regression-learning-scores.md) — related
+- Students' learning scores correlate with the self-efficacy domains of initiating investor relationships (negatively), coping with unexpected challenges, and developing new products and market opportunities — related
 - [Clinical decision-making showed the largest self-efficacy gain from SBE yet remained the area of lowest confidence](sbe-largest-gain-clinical-decision-making-lowest-confidence.md) — related
 - [Domain- and task-specific self-efficacy measures predict outcomes better than global 'omnibus' measures](domain-specific-efficacy-measures-better-predictors.md) — related
 - [Self-rated self-efficacy scores rose from pre-session to post-session within each SBE scenario but did not change across the academic unit: pre-session scores returned to baseline at each new scenario in one group measured before and after](sbe-self-efficacy-does-not-transfer-between-clinical-areas.md) — related

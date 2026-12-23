@@ -60,7 +60,7 @@ Conventional content analysis (Hsieh and Shannon method) of the 60 included arti
 - [Students held mixed attitudes toward asynchronous learning but overwhelmingly valued its flexibility](mixed-attitudes-asynchronous-flexibility.md) — a narrower finding that bears on this claim
 - [Tutors and students identified advantages of the fully online format, including participation from across Africa, cost-effectiveness and learning at one's own time and pace](online-ebm-module-advantages-global-access-flexibility.md) — related
 - [Students most valued the realistic experimental interface, interactive parameter adjustment, and self-paced learning flexibility](openphys-most-valued-features.md) — a narrower finding that bears on this claim
-- [Digital education carries stated potential advantages and disadvantages for health professions education](dhec-potential-advantages-disadvantages-digital-education.md) — a broader claim this one bears on
+- Digital education carries stated potential advantages and disadvantages for health professions education — a broader claim this one bears on
 - [The authors report low-proficient learners benefited most from the self-paced BBCALL treatments](cl-low-proficient-learners-benefit-most-bbcall.md) — related
 - [Digital education characteristics believed to improve knowledge include flexible access, repeatable interactive lessons, and practice exercises with feedback](digital-education-characteristics-improve-knowledge.md) — related
 - [The review concludes chatbots offer benefits including teaching personalization, self-learning, and real-time feedback](chatbot-benefits-personalization-self-learning-feedback.md) — related

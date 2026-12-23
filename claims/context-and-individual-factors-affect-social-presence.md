@@ -43,6 +43,6 @@ The review's synthesis of studies showing social presence is influenced by conte
 
 
 ## Related Claims
-- [A systematic review identified 233 findings from 152 studies on predictors of social presence, grouped into immersive qualities, contextual properties, and individual traits](social-presence-predictors-233-findings-review.md) — a broader claim this one bears on
+- A systematic review identified 233 findings from 152 studies on predictors of social presence, grouped into immersive qualities, contextual properties, and individual traits — a broader claim this one bears on
 - [Visual aptitude phenotype affects perceived relevance, satisfaction, and presence in a VR anatomy lab: Rotators report lower Relevance and Satisfaction than Visualizers](vr-anatomy-visual-aptitude-phenotype-relevance-satisfaction.md) — a narrower finding that bears on this claim
 - [Prior VR experience had no statistically significant impact on survey scores except a sense of virtual presence (IPQ, p < 0.05)](prior-vr-experience-null-except-presence.md) — related

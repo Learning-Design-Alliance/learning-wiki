@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Abylkassymova A 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` In the needs assessment survey, 61.7% of students preferred collaborative and project-based learning environments and 51.7% expressed interest in engineering-oriented learning activities. [→ Abylkassymova A 2026](#abylkassymova-a-2026)

@@ -48,9 +48,9 @@ Concurrent functional linear regression linking semester GPA to daily sleep func
 - [Sleep](../learner-variables/sleep.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Academic major did not significantly influence average sleep duration, and sleep–GPA relationships were similar for STEM and non-STEM majors](academic-major-no-effect-on-sleep.md) — a narrower finding that bears on this claim
-- [Females showed a stronger average sleep–GPA association (41.8 minutes/GPA point) than males (22.6 minutes/GPA point), though the difference was not consistently significant over time](gender-difference-sleep-gpa-association.md) — a narrower finding that bears on this claim
+- Academic major did not significantly influence average sleep duration, and sleep–GPA relationships were similar for STEM and non-STEM majors — a narrower finding that bears on this claim
+- Females showed a stronger average sleep–GPA association (41.8 minutes/GPA point) than males (22.6 minutes/GPA point), though the difference was not consistently significant over time — a narrower finding that bears on this claim
 - [The sleep–GPA association follows a U-shaped temporal pattern: strongest in freshman year (54 minutes/GPA point), weakest in junior year (5 minutes), and recovering in senior year (48 minutes)](u-shaped-sleep-gpa-temporal-pattern.md) — related
 - [Sleep regularity (SRI) is positively correlated with academic performance (GPA) in undergraduates, independent of sleep duration](sleep-regularity-index-positive-gpa-correlation.md) — related
 - [College students' average sleep duration increases significantly across the four undergraduate years, with pronounced seasonal fluctuations tied to the academic calendar](sleep-duration-increases-across-college-years-seasonal-fluctuations.md) — related
-- [Social network characteristics show no statistically significant associations with sleep patterns, though students with larger networks consistently slept slightly less](social-networks-null-association-with-sleep.md) — related
+- Social network characteristics show no statistically significant associations with sleep patterns, though students with larger networks consistently slept slightly less — related

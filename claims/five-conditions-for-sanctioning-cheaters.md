@@ -49,4 +49,4 @@ Theoretical argument (section 3.2) enumerating necessary conditions for sanction
 - [Implementing restorative justice in schools requires staff time, buy-in, training, and resources beyond traditional sanctions, with full climate shifts estimated to take three to five years](rj-implementation-demands-and-timeline.md) — related
 - [Interventions are more effective for general suspensions and in-school exclusion than for severe sanctions such as permanent exclusion and out-of-school suspension](exclusion-type-moderates-intervention-effect.md) — related
 - [Comprehensive behavioral policies with rewards and sanctions are associated with positive charter-school impacts](behavioral-policies-rewards-sanctions-charter-impacts.md) — related
-- [Unfair advantages arise without cheating, weakening the unfair-advantage argument against cheaters specifically](unfair-advantage-without-cheating-tutoring-example.md) — related
+- Unfair advantages arise without cheating, weakening the unfair-advantage argument against cheaters specifically — related

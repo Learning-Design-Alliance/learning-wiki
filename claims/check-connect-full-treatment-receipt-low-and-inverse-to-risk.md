@@ -66,4 +66,3 @@ Descriptive comparison of predicted graduation probabilities among treatment stu
 ## Related Claims
 
 - [Mentors provided intensive interventions to a majority of students regardless of whether students were designated high risk](intensive-interventions-regardless-of-risk-designation.md)
-- [Monthly check-data documentation declined across the three years, reaching only about 65% of treatment students in year one and 60% of nontransfer students by year three](check-data-documentation-declined.md)

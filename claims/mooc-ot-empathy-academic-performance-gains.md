@@ -67,4 +67,4 @@ The review reports the single MOOC study (videos, clinical cases, discussion for
 - [Empathy scores increased significantly from pre to post after MOOC participation in health sciences undergraduates](mooc-prepost-empathy-increase.md) — possibly the same claim (merge candidate)
 - [Health sciences undergraduates who completed a MOOC achieved significantly higher academic performance in subjects related to the MOOC content](mooc-higher-academic-performance-related-subjects.md) — a narrower finding that bears on this claim
 - [MOOC completion and participation significantly predicted academic performance (58% of variance), cognitive empathy (35%) and affective empathy (48%)](mooc-engagement-predicts-performance-empathy.md) — related
-- [All bivariate correlations among motivation, MOOC engagement, academic performance and both empathy types were significant and positive](bivariate-correlations-mooc-variables-significant.md) — related
+- All bivariate correlations among motivation, MOOC engagement, academic performance and both empathy types were significant and positive — related

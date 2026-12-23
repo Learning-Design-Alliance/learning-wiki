@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mehriniso Turakulova 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` After an eight-week intervention, seventh-grade experimental groups in six Uzbek schools achieved significantly higher post-test scores than control groups (all p < 0.05), with large effect sizes. [→ Mehriniso Turakulova 2026](#mehriniso-turakulova-2026)

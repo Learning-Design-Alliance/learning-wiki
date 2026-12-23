@@ -64,4 +64,4 @@ Structured review reporting published NPTE pass rates for the USA, 2016–2020: 
 
 
 ## Related Claims
-- [Canada (excluding Quebec) is the only country of 17 requiring a clinical competency examination for licensure of domestic physical therapy graduates](canada-only-country-clinical-competency-exam-pt-licensure.md) — related
+- Canada (excluding Quebec) is the only country of 17 requiring a clinical competency examination for licensure of domestic physical therapy graduates — related

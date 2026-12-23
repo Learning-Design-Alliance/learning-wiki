@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Valero Carrero S and Acedo Barroso AI 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` P35, P38 and P40 (metacognitive) and P49, P50, P51, P54 and P55 (affective-motivational) reached significance in both groups; because no inferential test compared change between groups, the article concludes the changes cannot be specifically attributed to the mediation activity. [→ Valero Carrero S and Acedo Barroso AI 2026](#valero-carrero-s-and-acedo-barroso-ai-2026)

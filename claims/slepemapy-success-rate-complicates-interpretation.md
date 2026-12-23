@@ -46,5 +46,5 @@ Stated limitation in the article's LIMITATIONS section about the adaptive questi
 
 
 ## Related Claims
-- [Simulation-based healthcare improvement outcomes should be interpreted cautiously because healthcare is a complex adaptive system](simulation-improvement-outcomes-interpret-cautiously.md) — related
+- Simulation-based healthcare improvement outcomes should be interpreted cautiously because healthcare is a complex adaptive system — related
 - [The guide argues that overfocusing on intervention selection alone risks a 'magic bullet' view because average positive outcomes do not guarantee local success](magic-bullet-risk-selection-without-needs-assessment.md) — related

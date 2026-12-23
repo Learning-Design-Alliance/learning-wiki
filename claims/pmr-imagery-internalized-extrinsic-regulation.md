@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Saket I 2026: groups were assigned but students were analysed as independent · Saket I 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` Identified regulation showed a significant Time × Group interaction (η2p = 0.31) that survived Bonferroni adjustment. [→ Saket I 2026](#saket-i-2026)

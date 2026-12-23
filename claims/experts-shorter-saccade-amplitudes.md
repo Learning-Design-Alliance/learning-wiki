@@ -48,5 +48,5 @@ Mixed-effects modelling of 31,998 saccades: experts averaged 2.31 degrees versus
 - [Experts shorten saccades selectively in video sections where enlarged lymph nodes are present](experts-shorten-saccades-when-elns-present.md) — related
 - [Average saccade length decreases progressively with ophthalmology experience, with attendings' saccades significantly shorter than PGY2s'](saccade-length-decreases-with-experience.md) — related
 - [Higher- and lower-level referees show no significant differences in fixation and saccade measures](no-expertise-differences-referee-gaze-behavior.md) — related
-- [Mean saccade amplitude was positively associated with event-level self-efficacy, contrary to the predicted negative direction](saccade-amplitude-positive-self-efficacy.md) — related
+- Mean saccade amplitude was positively associated with event-level self-efficacy, contrary to the predicted negative direction — related
 - [Easy-to-Read format produces larger average saccade amplitudes than both control and hard-to-read formats](e2r-larger-saccade-amplitudes.md) — related

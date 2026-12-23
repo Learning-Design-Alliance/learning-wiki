@@ -61,5 +61,5 @@ Official university dropout records identified "321 students who were withdrawn 
 
 ## Related Claims
 - [Autonomous motivation, academic satisfaction, academic engagement and first-semester dropout intention can be used as indicators of future first-year dropout](cognitive-motivational-variables-early-dropout-indicators.md) — related
-- [Controlled motivation did not differ significantly between students who dropped out and those who remained (p = 0.09)](controlled-motivation-no-significant-dropout-difference.md) — related
+- Controlled motivation did not differ significantly between students who dropped out and those who remained (p = 0.09) — related
 - [First-year students with dropout intention show lower autonomous motivation, academic satisfaction and academic engagement, and higher controlled motivation, than students intending to remain](study1-intention-group-lower-motivation-satisfaction-engagement.md) — related

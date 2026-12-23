@@ -67,7 +67,7 @@ Follow-up items on frequency and identity of harassers among the women reporting
 ## Related Claims
 - [Most female physics Ph.D. students (67%) report experiencing discrimination during their studies, versus 19% of men, mainly on grounds of gender and pregnancy/parenthood](gender-discrimination-israeli-physics-phd.md) — related
 - [Physics Ph.D. students report three main areas of difficulty: professional, economic and personal](physics-phd-three-difficulty-areas.md) — related
-- [Harassment is high in the Brazilian physics community and more pronounced among women](harassment-high-more-pronounced-among-women.md) — related
+- Harassment is high in the Brazilian physics community and more pronounced among women — related
 - [Moral and sexual harassment incidence is higher in subgroups differing from the cisgender-heterosexual majority profile](higher-harassment-non-cisgender-non-heterosexual.md) — related
 - [Women Ph.D. students report difficulty meeting professional expectations more often than men, with health-related problems cited far more often](women-phd-health-related-difficulty-gap.md) — related
 - [Female physics Ph.D. students report far more gender-based discrimination and sexual harassment than their male peers](women-phd-physics-report-more-discrimination-harassment.md) — a broader claim this one bears on

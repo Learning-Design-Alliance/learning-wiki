@@ -45,4 +45,4 @@ Course analysis filtering a national dataset of 8456 quantum-related courses for
 
 
 ## Related Claims
-- [U.S. institutions offer 8,456 courses mentioning quantum, mostly in physics and chemistry, and 529 dedicated QISE courses](8456-quantum-courses-529-qise.md) — related
+- U.S. institutions offer 8,456 courses mentioning quantum, mostly in physics and chemistry, and 529 dedicated QISE courses — related

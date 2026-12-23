@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i0` negligible
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yan Y and Bakhir NM 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i0` PLS-SEM on VR-condition data showed a significant indirect effect of cultural immersion on heritage support intentions via cultural identification (β = 0.24, 95% CI [0.14, 0.35]), with a non-significant direct effect (β = 0.09), indicating full mediation. [→ Yan Y and Bakhir NM 2026](#yan-y-and-bakhir-nm-2026)

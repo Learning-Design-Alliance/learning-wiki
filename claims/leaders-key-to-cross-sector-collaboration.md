@@ -54,15 +54,15 @@ Perception finding from interviews with central office administrators and school
 - An innovation and improvement space in local school communities brought forward new leaders — related
 - [Principals in improving schools actively reach out to teachers, parents, and community leaders and coordinate programs strategically](improving-school-principals-reach-out-coordinate-programs.md) — related
 - [Principal leadership, school orientation toward innovation, and teacher professional community promote professional development quality, with mutual reinforcement](school-supports-promote-pd-quality.md) — related
-- [City leaders showed substantial lack of knowledge of the Chicago Annenberg Challenge, with about half of business and government leaders unable to describe its goals](city-leaders-lack-knowledge-annenberg-challenge.md) — related
+- City leaders showed substantial lack of knowledge of the Chicago Annenberg Challenge, with about half of business and government leaders unable to describe its goals — related
 - [Cross-sector education partnerships that overcome common challenges are characterized by shared goals, mutually reinforcing activities, and effective communication](cross-sector-partnership-success-characteristics.md) — related
 - [Leveraging pre-existing networks or hubs may support greater potential for long-term sustainability of cross-sector reform](preexisting-networks-support-sustainability.md) — related
 - [Effective leadership plays a pivotal role in guiding digital transformation in educational organizations](leadership-pivotal-digital-transformation-education.md) — related
 - [Strong leadership is central to rapid school improvement, per the article's summary of research](leadership-central-rapid-school-improvement.md) — related
 - [School leaders should be viewed and trained as instructional leaders](school-leaders-as-instructional-leaders.md) — related
 - [Time constraints, student attendance, and slow central-office approval of Statements of Work were the major implementation barriers reported by coordinators, principals, and vendors](coc-implementation-barriers-time-attendance-sow.md) — related
-- [Teachers give the most negative impact ratings to distant governance bodies: state policy (32 percent positive), subdistricts (30 percent), and central office (27 percent)](external-governance-bodies-rated-negatively.md) — related
+- Teachers give the most negative impact ratings to distant governance bodies: state policy (32 percent positive), subdistricts (30 percent), and central office (27 percent) — related
 - [Transition Leaders play a central role in coordinating collaboration between schools and stakeholders, but their effectiveness depends on sufficient flexibility and resources](transition-leaders-coordinate-collaboration.md) — a narrower finding that bears on this claim
 - [Stakeholders viewed the co-produced principles as distinct across organisational, sectoral and policy levels](principles-distinct-across-levels.md) — related
 - [Leadership support and stakeholder connectivity support sustainability of innovations](leadership-connectivity-support-sustainability.md) — a broader claim this one bears on
-- [Proactive leader problem-solving plays a central, previously under-examined role in reinforcing PSC in school settings](proactive-leadership-reinforces-psc.md) — related
+- Proactive leader problem-solving plays a central, previously under-examined role in reinforcing PSC in school settings — related

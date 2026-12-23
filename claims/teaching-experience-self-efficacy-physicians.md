@@ -65,7 +65,7 @@ Analysis of variance across the four teaching-experience categories in the same 
 
 ## Related Claims
 - [Physicians who previously completed didactics training rated themselves significantly more self-efficacious in teaching](didactics-training-higher-teaching-self-efficacy.md) — related
-- [Physicians' teaching-related self-efficacy did not correlate significantly with emotional exhaustion](teaching-self-efficacy-emotional-exhaustion-null.md) — related
+- Physicians' teaching-related self-efficacy did not correlate significantly with emotional exhaustion — related
 - [Physicians' teaching-related self-efficacy correlates positively with their job satisfaction (r=0.138)](teaching-self-efficacy-job-satisfaction-physicians.md) — related
 - [Physicians' teaching-related self-efficacy correlates positively with their job motivation (r=0.278)](teaching-self-efficacy-job-motivation-physicians.md) — related
 - [Teachers' self-innovativeness significantly affects DL self-efficacy and DL teaching practices both directly and indirectly via accountability and self-efficacy](self-innovativeness-drives-dl-efficacy-and-practices.md) — related

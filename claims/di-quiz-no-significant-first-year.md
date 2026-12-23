@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i0` negligible
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Anna Apostolidi 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i0` Among first-year students, the difference in quiz scores between instructional approaches was not statistically significant (p_adj = 0.963, r = 0.09). [→ Anna Apostolidi 2026](#anna-apostolidi-2026)

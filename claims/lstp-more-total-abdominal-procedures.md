@@ -48,4 +48,4 @@ Non-concurrent cohort study comparing 23 LSTP graduates (2013-2015) with 5 contr
 - [LSTP-trained residents performed a higher share of their laparoscopic procedures in the first residency year (32.6% vs 15.8%)](lstp-earlier-laparoscopic-exposure-pgy1.md) — related
 - [LSTP-trained residents performed more intermediate-to-complex abdominal procedures (48 vs 30, p=0.02)](lstp-more-intermediate-complex-procedures.md) — related
 - [LSTP-trained residents performed more laparoscopic procedures (183 vs 148) with no significant difference in open procedures](lstp-more-laparoscopic-not-open-procedures.md) — related
-- [Primary-surgeon procedure volume progressed across residency years, with 22.1% in PGY1, 36.3% in PGY2 and 41.6% in PGY3](procedure-volume-progresses-across-pgy.md) — related
+- Primary-surgeon procedure volume progressed across residency years, with 22.1% in PGY1, 36.3% in PGY2 and 41.6% in PGY3 — related

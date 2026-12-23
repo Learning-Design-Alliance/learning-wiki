@@ -64,5 +64,5 @@ T-test of pre/post Oxford listening scores for the experimental group after the 
 
 ## Related Claims
 - [Flipped classroom produced a statistically significant improvement in EFL listening comprehension where the non-flipped active-learning strategy did not](flipped-efl-listening-significant-gain.md) — related
-- [ANCOVA with pre-test covariates showed no statistically significant baseline differences between the flipped and control groups in listening or grammar](flipped-efl-baseline-equivalence-ancova.md) — related
-- [Experimental and control intact classes were comparable in English level before treatment, with no significant OPT difference](opt-comparability-no-significant-difference.md) — related
+- ANCOVA with pre-test covariates showed no statistically significant baseline differences between the flipped and control groups in listening or grammar — related
+- Experimental and control intact classes were comparable in English level before treatment, with no significant OPT difference — related

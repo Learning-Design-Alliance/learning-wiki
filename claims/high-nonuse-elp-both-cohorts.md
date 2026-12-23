@@ -47,6 +47,6 @@ Descriptive tally combining non-registrants and nonuser-group members. The artic
 
 ## Related Claims
 - [COVID-19 lockdown significantly increases first-year medical students' acceptance of an e-learning platform, with registration rising from 68 of 251 to 201 of 255 enrolled students](lockdown-increases-elp-registration-medical-students.md) — reports the opposite
-- [The relative distribution of e-learning user types (online, offline, balanced, nonusers) did not change during the COVID-19 lockdown](user-type-distribution-unchanged-lockdown.md) — reports the opposite
-- [Reads and downloads per user per day approximately doubled during the lockdown period, with a statistically significant difference for reads (p = 0.0059)](reads-per-user-day-doubled-lockdown.md) — related
+- The relative distribution of e-learning user types (online, offline, balanced, nonusers) did not change during the COVID-19 lockdown — reports the opposite
+- Reads and downloads per user per day approximately doubled during the lockdown period, with a statistically significant difference for reads (p = 0.0059) — related
 - [Students most valued downloading items and searching the book collection among e-learning platform functions, by self-report in both cohorts](survey-valued-elp-functions-downloads-search.md) — related

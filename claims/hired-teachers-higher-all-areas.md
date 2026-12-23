@@ -45,5 +45,5 @@ Mann-Whitney U comparison by employment status in the 3,142-teacher survey; Tabl
 
 
 ## Related Claims
-- [In 2021–22, only 28% of Texas first-time teacher hires held a standard certificate; 57% held a substandard intern certificate, emergency permit, or no certification at all](texas-first-time-hires-largely-underprepared.md) — related
+- In 2021–22, only 28% of Texas first-time teacher hires held a standard certificate; 57% held a substandard intern certificate, emergency permit, or no certification at all — related
 - [Extreme country cases: Spain reports universal external control of hiring while the Netherlands reports universal internal control of HR, curriculum, and budget](extreme-country-control-cases-spain-netherlands.md) — related

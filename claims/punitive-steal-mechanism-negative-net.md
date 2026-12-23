@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · D. Punja and A. Tomar 2026: the comparison group also received the intervention (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Net winnings differed substantially between sessions: 95% of CNS teams finished with negative net scores compared to 40% in Endocrinology teams. [→ D. Punja and A. Tomar 2026](#d-punja-and-a-tomar-2026)

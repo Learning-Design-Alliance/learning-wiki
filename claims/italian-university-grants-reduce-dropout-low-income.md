@@ -47,5 +47,5 @@ Bayesian principal stratification analysis of fuzzy RD data from first-year stud
 ## Related Claims
 - [Discontinuity is visible in both application rate and dropout rate at the eligibility threshold](discontinuity-application-dropout-threshold.md) — related
 - [Grant effect is larger for always-applicants (16.1% dropout reduction) than compliant-applicants, whose small effect dilutes the complier effect](grant-effect-larger-always-applicants.md) — related
-- [Undergraduates with a household economic indicator (ISEE) of at least 30000 euro have a significantly higher drop-out probability, while the first three ISEE classes do not differ](high-isee-higher-dropout.md) — related
+- Undergraduates with a household economic indicator (ISEE) of at least 30000 euro have a significantly higher drop-out probability, while the first three ISEE classes do not differ — related
 - [Principal strata proportions: more than 61% never-applicants, more than 32% always-applicants, less than 6.5% compliant-applicants](principal-strata-proportions-italian-grants.md) — related

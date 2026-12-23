@@ -67,4 +67,4 @@ On the Subtraction data set, 'The DBN model again demonstrates a significantly h
 ## Related Claims
 - [DBN models with skill hierarchies significantly outperform BKT, AFM and PFA in prediction accuracy across the evaluated learning domains](dbn-outperforms-bkt-pfa-prediction-accuracy.md) — a broader claim this one bears on
 - [Prediction-accuracy gains of hierarchical DBNs are smallest on the less hierarchical Spelling domain, where DBN performs in range with PFA](dbn-spelling-gains-small-pfa-comparable.md) — related
-- [Brier score decomposition into calibration and resolution echoes the SDT conclusion that simple confidence-performance correlations are influenced by task performance](brier-decomposition-echoes-sdt-performance-confound.md) — related
+- Brier score decomposition into calibration and resolution echoes the SDT conclusion that simple confidence-performance correlations are influenced by task performance — related

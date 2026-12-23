@@ -45,7 +45,7 @@ Item-level comparison of the highest 10 mean VAS item scores in the cross-sectio
 
 
 ## Related Claims
-- [Both nurses and charge nurses rated overall nurse competence as excellent](both-rater-groups-rate-competence-excellent.md) — related
+- Both nurses and charge nurses rated overall nurse competence as excellent — related
 - [ICU nurses widely perform pressure ulcer risk assessment with the Braden Scale but less often implement individualised nutrition plans and support surfaces](risk-assessment-high-prevention-low.md) — related
 - [Among South Korean fourth-year nursing students, NICU training needs exceeded NICU training experience in all 21 surveyed categories, with the greatest gap in high-risk newborn care](nicu-training-needs-exceed-experience-all-21-categories.md) — related
 - [Self-assessment exceeds manager assessment only on the helping role, teaching–coaching, and ensuring quality subscales](ncs-subscale-differences-helping-teaching-quality.md) — related

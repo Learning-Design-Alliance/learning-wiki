@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yang 2026: no comparison group · Yang 2026 (2): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Among tested predictor–outcome combinations, only pre-learning total score significantly predicted post-learning declarative percentage scores, accounting for approximately 9.1% of the variance. [→ Yang 2026](#yang-2026)

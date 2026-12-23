@@ -46,7 +46,7 @@ Program evaluation and assessment structure described by the organizers. Interns
 
 
 ## Related Claims
-- [The Fermilab summer program has hosted approximately 530 Italian students from more than 20 Italian universities over 34 years, with engineering students now as many as physics students](fermilab-italian-summer-program-530-students.md) — related
+- The Fermilab summer program has hosted approximately 530 Italian students from more than 20 Italian universities over 34 years, with engineering students now as many as physics students — related
 - [Over eight years, 166 fellows attended the ESO CCASP and all who took the final certification exam passed it](ccasp-166-graduates-final-exam-pass.md) — related
 - [Lung cancer CCASP: mean module-test pass of 81% and a 100% certification exam pass for all 16 attenders](ccasp-lung-program-exam-outcomes.md) — related
 - [Breast cancer CCASP: mean module-test pass of 79.3% and certification exam pass of 83%, with 7% failing](ccasp-breast-program-exam-outcomes.md) — related

@@ -68,7 +68,7 @@ Full regression model on the 2019 student data adjusting for SES, gender, and mi
 
 ## Related Claims
 - [Sleep deficits mediated part of the decline in Norwegian 9th graders' mathematics and science achievement from 2015 to 2019, explaining about 18% of the mathematics decline and 11% of the science decline](sleep-deficits-mediate-timss-achievement-decline.md) — related
-- [Norwegian 9th graders' mathematics and science achievement declined between 2015 and 2019, by 9 points in mathematics and 13 points in science](timss-norway-math-science-declined-2015-2019.md) — related
+- Norwegian 9th graders' mathematics and science achievement declined between 2015 and 2019, by 9 points in mathematics and 13 points in science — related
 - [Inattention mediates the association between daytime sleepiness and reading and mathematics in Grade 3](inattention-mediation-sleep-achievement.md) — related
 - [Frequent daytime sleepiness is associated with impaired academic achievement, attention, and learning motivation in school-aged children](frequent-daytime-sleepiness-impaired-school-performance.md) — a broader claim this one bears on
 - [Within-pair daytime sleepiness differences predict all four outcomes in Grade 3](within-pair-sleepiness-grade3.md) — related

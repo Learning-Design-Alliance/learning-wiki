@@ -46,5 +46,5 @@ Conclusion the article draws from its own previous research on chatbot classific
 
 ## Related Claims
 - [The effect of context awareness on perceived task-completion support depends on the pedagogical guidance style it is paired with](context-effect-depends-on-guidance-style.md) — a narrower finding that bears on this claim
-- [Written feedback from dissatisfied AI chatbot users split roughly equally between technical and pedagogical critiques](ai-chatbot-critiques-technical-and-pedagogical.md) — related
+- Written feedback from dissatisfied AI chatbot users split roughly equally between technical and pedagogical critiques — related
 - [Faculty testing of AI chatbots on real student homework found feedback quality uneven, prompting-dependent, and focused on surface features](ai-chatbot-homework-feedback-limits.md) — related

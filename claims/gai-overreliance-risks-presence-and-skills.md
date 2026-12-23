@@ -46,7 +46,7 @@ Authors' conceptual interpretation in the framework development section, not a t
 
 ## Related Claims
 - [Excessive GenAI reliance risks undermining foundational ICT knowledge, supporting supervised in-person assessment of foundational content](excessive-genai-reliance-hinders-foundational-knowledge.md) — a narrower finding that bears on this claim
-- [Faculty members and students anticipate AI will transform education and professions, sharing concerns that excessive dependence could weaken cognitive skills](long-term-ai-transformation-cognitive-skill-weakening-concerns.md) — a broader claim this one bears on
+- Faculty members and students anticipate AI will transform education and professions, sharing concerns that excessive dependence could weaken cognitive skills — a broader claim this one bears on
 - [Excessive dependence on AI may reduce human interaction and dehumanize adult education](over-reliance-ai-reduces-human-interaction.md) — a narrower finding that bears on this claim
 - [Nursing students and faculty report concerns that AI use may weaken critical thinking, enable plagiarism and misinformation, and create unequal access](ai-concerns-critical-thinking-plagiarism-nursing.md) — related
 - [Nursing academics fear GenAI overreliance undermines critical thinking, knowledge translation and graduates' readiness for safe clinical practice](genai-overreliance-threatens-clinical-readiness.md) — a narrower finding that bears on this claim
@@ -74,7 +74,7 @@ Authors' conceptual interpretation in the framework development section, not a t
 - [Misuse of GenAI has the potential to undermine critical thinking and creativity skills nurtured through traditional teaching methods](genai-misuse-may-undermine-critical-thinking-creativity.md) — related
 - [AI dependency and overtrust erode learner agency: excessive reliance undermines independent problem-solving, and explicit instruction about AI's statistical nature can restore critical engagement](ai-dependency-overtrust-erode-agency.md) — related
 - [Review warns excessive dependence on AI-generated feedback may reduce opportunities for critical thinking and independent problem solving](llm-feedback-overreliance-critical-thinking.md) — a narrower finding that bears on this claim
-- [The most common positive perceptions of online CBL concerned accessibility to advanced multimedia content with interactive activities and developing analytical and critical thinking](cl-006-online-cbl-positive-perceptions.md) — related
+- The most common positive perceptions of online CBL concerned accessibility to advanced multimedia content with interactive activities and developing analytical and critical thinking — related
 - [AI use raises concerns of excessive dependence and decline in deep comprehension, critical thinking, and autonomous learning](ai-dependence-deep-comprehension-decline-concerns.md) — related
 - [GAI use interacted positively with critical thinking skills in predicting in-depth learning, amplifying effects for students with high critical thinking](gai-amplifies-critical-thinking-interaction-in-depth-learning.md) — related
 - [The review reports concerns that inappropriate use of emerging technologies can decrease social interaction and critical thinking](inappropriate-tech-use-social-interaction-critical-thinking.md) — related

@@ -45,7 +45,7 @@ Documentary analysis found Theme 4 least frequent. The study also reports Theme 
 
 
 ## Related Claims
-- [Clinical Practice is the curricular area with the most communication competency quotes (n = 156), while foundational areas show fewer references](clinical-practice-most-quotes.md) — related
+- Clinical Practice is the curricular area with the most communication competency quotes (n = 156), while foundational areas show fewer references — related
 - [Medical record documentation competencies show a longitudinal progression across courses but are absent in some curricular areas](documentation-longitudinal-progression.md) — related
 - [Students conceptualize EI as the foundation of leadership development and leadership readiness, including patient-centered leadership](ei-leadership-readiness-foundation.md) — related
 - Students' attitudes toward life made gradual progress across the ten weekly themes of the course — related

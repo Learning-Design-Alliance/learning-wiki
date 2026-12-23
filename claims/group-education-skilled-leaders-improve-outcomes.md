@@ -45,7 +45,7 @@ The article attributes this to two Scandinavian systematic reviews of patient ed
 
 
 ## Related Claims
-- [COR-PRIM is designed to test whether one year of PBL patient education improves beliefs, self-efficacy and empowerment to change self-care more than home-sent patient information](cor-prim-hypothesis-pbl-vs-home-sent-info.md) — a narrower finding that bears on this claim
+- COR-PRIM is designed to test whether one year of PBL patient education improves beliefs, self-efficacy and empowerment to change self-care more than home-sent patient information — a narrower finding that bears on this claim
 - [Educational programmes are consistently associated with statistically significant improvements in nurses' knowledge of diabetic foot care across nine quasi-experimental studies, with very low certainty of evidence](educational-programmes-improve-nurse-diabetic-foot-knowledge.md) — related
 - [GPs’ self-reported beliefs about lacking time for non-drug therapies, non-drug treatment being other professionals’ business, or feeling overwhelmed by psychosocial problems did not significantly change from pre-test to post-test after the e-module, in one single-group pre-post study](elearning-no-change-time-overwhelm-determinants.md) — related
-- [A systematic review of 13 articles found nurses achieved higher satisfaction in patient self-care and adherence than physicians](nurses-higher-satisfaction-self-care-adherence.md) — related
+- A systematic review of 13 articles found nurses achieved higher satisfaction in patient self-care and adherence than physicians — related

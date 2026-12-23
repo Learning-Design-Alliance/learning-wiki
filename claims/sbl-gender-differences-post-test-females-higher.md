@@ -53,7 +53,7 @@ Independent samples t-tests comparing males (N = 174) and females (N = 366) in t
 - [Within the brainstorming-taught experimental group, female students significantly outperformed male students on the English grammar post-test](brainstorming-grammar-achievement-gender-females-outperform.md) — related
 - Male and female clicker users did not differ significantly in ESP post-test scores, but only males improved significantly from pre-test to post-test — related
 - [Male and female experimental groups did not differ significantly in reading comprehension at post-test after Telegram instruction](no-gender-difference-telegram-reading-posttest.md) — related
-- [Male and female experimental and control students were homogeneous in reading comprehension before the treatment](pretest-homogeneity-blog-reading-study.md) — related
+- Male and female experimental and control students were homogeneous in reading comprehension before the treatment — related
 - Within the group learning treatment, female students achieved significantly higher mathematics post-test scores than male students — related
 - [Female medical students scored higher than male students on both pre-test and post-test knowledge measures in the escape room evaluation](escape-room-gender-knowledge-correlation.md) — related
 - [Male students outperform female students across all four competence domains in self-rated emergency response competence](sex-difference-competence-males-higher.md) — reports the opposite

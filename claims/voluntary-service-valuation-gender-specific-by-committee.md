@@ -65,9 +65,9 @@ Fig 3 panel (b) shows predicted interview grades for male candidates by voluntar
 
 ## Related Claims
 - [Male candidates in all-female committees achieved an average interview rank 43 places better than female candidates, significantly improving their ranking despite weaker high school grades](ff-committees-interview-rank-advantage-men.md) — related
-- [For male candidates in all-female committees, admission probability remained around 20% even with lower Abitur grades, unlike the other five interviewer-interviewee pairs](ff-committees-men-admitted-with-lower-grades.md) — related
+- For male candidates in all-female committees, admission probability remained around 20% even with lower Abitur grades, unlike the other five interviewer-interviewee pairs — related
 - [All-female committees rated male candidates approximately one point higher than female candidates in semi-structured medical school interviews, though the difference was not statistically significant](ff-committees-rated-male-candidates-one-point-higher.md) — related
 - [The authors attribute variations in interview outcomes to absence of standardization rather than to gender bias](interview-variations-attributed-to-nonstandardization.md) — related
-- [Completing voluntary service was significantly linked to approximately one additional interview point across all interview subcategories](voluntary-service-one-point-interview-bonus.md) — related
+- Completing voluntary service was significantly linked to approximately one additional interview point across all interview subcategories — related
 - [Male candidates interviewed by all-female committees had a significantly higher probability of admission (45.6%) than female candidates (40.6%)](ff-committees-higher-admission-probability-men.md) — related
 - [The mentoring intervention benefited men and women nearly identically across all eight outcomes](peer-mentoring-benefits-similar-for-men-and-women.md) — related

@@ -46,6 +46,6 @@ Theoretical argument, not a tested result: the article draws on the CASA paradig
 
 ## Related Claims
 - [Experiential exposure to AI failure modes is argued to be necessary because declarative instruction alone does not produce debiasing](experiential-exposure-beats-declarative-instruction.md) — related
-- [Pilot course observations are consistent with the three-phase inoculation cycle](pilot-course-inoculation-cycle-observations.md) — related
-- [Anonymized vignettes illustrate differentiated trust strategies emerging after consequential AI failure](vignettes-differentiated-trust-strategies.md) — a narrower finding that bears on this claim
+- Pilot course observations are consistent with the three-phase inoculation cycle — related
+- Anonymized vignettes illustrate differentiated trust strategies emerging after consequential AI failure — a narrower finding that bears on this claim
 - [AI companions are frictionless and sycophantic, lacking the corrective feedback that real relationships provide](sycophantic-ai-companions-lack-corrective-feedback.md) — related

@@ -47,5 +47,5 @@ Longitudinal single-task experiment (N = 9, 40 trials each) fitting a linear mix
 
 ## Related Claims
 - [Self-reported Flow did not increase with skill acquisition across sessions despite performance improvement](flow-not-increasing-with-skill-acquisition.md) — related
-- [The relationship between trial-wise Flow and performance deviation may be moderated by perceived task importance, but the interaction was not significant](perceived-importance-moderation-flow-performance.md) — related
-- [Performance in the steering task improved with practice and was well approximated by a power law of practice](steering-performance-power-law-of-practice.md) — a broader claim this one bears on
+- The relationship between trial-wise Flow and performance deviation may be moderated by perceived task importance, but the interaction was not significant — related
+- Performance in the steering task improved with practice and was well approximated by a power law of practice — a broader claim this one bears on

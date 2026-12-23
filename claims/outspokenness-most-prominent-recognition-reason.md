@@ -47,7 +47,7 @@ Qualitative coding of 46 fall and 29 spring non-blank nomination explanations us
 ## Related Claims
 - [Discussion forum contributions predict receiving lecture-context nominations but not lab-context nominations](forum-contributions-predict-lecture-not-lab-nominations.md) — related
 - [In the lab course, men nominate men more than women because of interaction-related skills such as being helpful, but men and women nominate for similar skill sets in the lecture course](lab-course-nominations-rationale-gender-difference.md) — related
-- [Women disproportionately under-nominate men as strong in the spring offering of the lecture course, contrary to prior predictions](women-under-nominate-men-spring-lecture.md) — related
+- Women disproportionately under-nominate men as strong in the spring offering of the lecture course, contrary to prior predictions — related
 - [Outspokenness in direct peer interactions is associated with peer recognition in the fall course but not in the spring course](peer-interactions-recognition-fall-not-spring.md) — related
 - [Peer recognition is largely stable across semesters, but celebrity status can change dramatically in either direction even with the same students and instructor](celebrity-status-fluctuates-across-physics-sequence.md) — related
 - [Students' reported interaction topics closely align with course structure: small-group work dominates lab talk while homework dominates lecture talk](interaction-topics-align-with-course-structure.md) — related

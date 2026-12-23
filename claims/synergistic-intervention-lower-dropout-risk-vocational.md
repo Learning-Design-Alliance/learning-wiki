@@ -47,7 +47,7 @@ Three-wave quasi-experimental study (baseline, post-intervention, follow-up) wit
 ## Related Claims
 - [The intervention is associated with higher school belonging and higher academic self-efficacy than usual support](synergistic-intervention-belonging-self-efficacy.md) — related
 - [The intervention is associated with lower chronic absenteeism but not with a statistically significant retention difference](synergistic-intervention-absenteeism-retention-vocational.md) — related
-- [The intervention was delivered with high coverage and documented dosage across its components](intervention-coverage-dosage-indicators.md) — related
+- The intervention was delivered with high coverage and documented dosage across its components — related
 - [The belonging and self-efficacy scales and the four-domain composite dropout risk index showed acceptable reliability and coherence](dropout-risk-index-reliability-properties.md) — related
 - [School belonging and academic self-efficacy partly account for the intervention-associated difference in dropout risk](belonging-efficacy-mediate-dropout-risk.md) — related
 - [The Shaping the Social intervention reduced school dropout in vocational education over 2 years (36% vs 40%; OR = 0.86)](shaping-social-reduced-vocational-dropout.md) — a broader claim this one bears on

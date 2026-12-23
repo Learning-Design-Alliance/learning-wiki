@@ -46,5 +46,5 @@ Yes/No responses to survey question #14 among the 86 participants. Themes from t
 
 ## Related Claims
 - [Most CS students attending a university career fair seek internships, with underclassmen internship-oriented and upperclassmen and graduates focused on full-time employment](cs-career-fair-attendance-goals-internships.md) — related
-- [CS students generally rate their career fair experience positively, with most rating it Good or higher](cs-career-fair-experience-positive-ratings.md) — related
+- CS students generally rate their career fair experience positively, with most rating it Good or higher — related
 - [CS students prepare lightly to moderately for career fairs, most commonly by updating resumes, and none sought advice from faculty or career offices](cs-career-fair-preparation-resume-updating.md) — related

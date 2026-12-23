@@ -47,8 +47,8 @@ Survey results on barriers to SBMT implementation in Italian paediatric residenc
 
 ## Related Claims
 - [Most Italian paediatric residency programmes lack simulation facilities and support personnel](italian-paediatric-programmes-lack-simulation-facilities.md) — related
-- [Italian paediatric residents receive very little simulation-based medical training, with 88% reporting under 5 hours in the 2015–2016 academic year](italian-paediatric-residents-low-sbmt-exposure.md) — related
+- Italian paediatric residents receive very little simulation-based medical training, with 88% reporting under 5 hours in the 2015–2016 academic year — related
 - [The main barrier to applying the gamified exergaming intervention was the logistics of materials and spaces](gamified-exergaming-logistics-barrier.md) — related
-- [Teachers and stakeholders centred their views of ICT's role on first-order barriers of resources and students](ict-role-first-order-resources-students.md) — related
-- [Italian paediatric residents show very high interest in SBMT and perceive benefits for decision-making, technical skills and non-technical skills](residents-high-interest-perceived-sbmt-benefits.md) — related
+- Teachers and stakeholders centred their views of ICT's role on first-order barriers of resources and students — related
+- Italian paediatric residents show very high interest in SBMT and perceive benefits for decision-making, technical skills and non-technical skills — related
 - [Where SBMT is used in Italian paediatric residencies it focuses on procedures and skills, with debriefing least common](sbmt-use-focuses-on-procedures-not-debriefing.md) — related

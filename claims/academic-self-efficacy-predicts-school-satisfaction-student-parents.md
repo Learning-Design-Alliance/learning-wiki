@@ -68,8 +68,8 @@ Mediation testing used bias-corrected bootstrapped standard errors with 1000 dra
 - [School-family balance is predicted by both academic and parental self-efficacy and in turn predicts school and family satisfaction](school-family-balance-predicted-by-efficacy-predicts-satisfaction.md) — a broader claim this one bears on
 - [Age of youngest child is inversely associated with parental self-efficacy among student parents](age-youngest-child-inversely-associated-parental-self-efficacy.md) — related
 - [Family satisfaction fully mediates the relationship between school-family balance and life satisfaction among student parents](family-satisfaction-fully-mediates-balance-life-satisfaction.md) — related
-- [Partnered student parents report higher school and family satisfaction, and part-time enrolment is associated with higher family satisfaction](partner-status-enrolment-subgroup-satisfaction-differences.md) — related
-- [The corrected article examines the association between parental internalizing disorders and child school performance](parental-internalizing-disorders-child-school-performance-correction.md) — related
+- Partnered student parents report higher school and family satisfaction, and part-time enrolment is associated with higher family satisfaction — related
+- The corrected article examines the association between parental internalizing disorders and child school performance — related
 - [No significant associations between GPA and relationship status, parental status, academic year, residence, self-esteem, competence, well-being, or life satisfaction](null-associations-gpa-demographic-psychosocial.md) — related
 - [Graduate-entry students showed higher self-efficacy and more positive tutor-relationship responses than school-leavers](graduate-entry-higher-self-efficacy.md) — related
 - [Effects of family-centered practices on parent-child interactions and child development are mediated by parents' self-efficacy beliefs and well-being](family-centered-practices-mediated-by-parent-beliefs.md) — related

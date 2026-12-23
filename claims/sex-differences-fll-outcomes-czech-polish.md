@@ -61,4 +61,4 @@ In the Polish sample, women rated attention improvement higher than men: "Learni
 
 ## Related Claims
 - [Polish senior learners express stronger agreement than Czech seniors on most positive outcomes of foreign language learning](polish-seniors-higher-agreement-positive-outcomes.md) — related
-- [Older adults attending foreign language courses report high positive emotional and social well-being outcomes from FLL](fll-high-wellbeing-outcomes-seniors.md) — related
+- Older adults attending foreign language courses report high positive emotional and social well-being outcomes from FLL — related

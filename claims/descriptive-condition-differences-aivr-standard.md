@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Khoiron 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` The adaptive group reported higher perceived adaptive support than the standard group (d = 1.87), with large descriptive differences in Cognitive Load (d = −1.21), Cybersickness (d = −1.13), and Learning Engagement (d = 0.92). [→ Khoiron 2026](#khoiron-2026)

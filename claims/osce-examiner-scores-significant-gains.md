@@ -46,6 +46,6 @@ Paired t-tests of examiner-rated OSCE performance for the experimental group (n 
 
 ## Related Claims
 - [Standardized patients rated the experimental group's post-test OSCE communication performance significantly higher than pre-test on all questions (p < 0.001)](osce-sp-rated-performance-gains.md) — related
-- [One OSCE item, estimating the patient's carbohydrate intake in servings, showed no statistically significant pre-to-post improvement](osce-carbohydrate-estimation-item-not-significant.md) — related
+- One OSCE item, estimating the patient's carbohydrate intake in servings, showed no statistically significant pre-to-post improvement — related
 - [After controlling for pre-test scores, dietetic students completing a 12-week scenario-based simulation course scored significantly higher than controls on self-assessed communication confidence, self-efficacy, and competence](simulation-course-posttest-higher-than-control-ancova.md) — related
 - [All ten OSCE competency stations showed significant pre-post improvement, with the largest gains in nutrition education and glucometer use](osce-all-ten-stations-significant-improvement.md) — a broader claim this one bears on

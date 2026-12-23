@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jiawei Shao 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i2` Gamification (with or without the AI companion) improved posttest achievement relative to traditional lecture, with an omnibus group effect of partial η2 = .085; the AI component added no significant achievement gain over gamification alone. [→ Jiawei Shao 2026](#jiawei-shao-2026)

@@ -46,7 +46,7 @@ Between-group comparison of the binary HIV knowledge awareness outcome in a quas
 ## Related Claims
 - [The board game group showed a substantially larger post-intervention improvement in HIV-related attitudes than the lecture group (MD = 7.82, Cohen's d = 2.23)](board-game-hiv-education-attitude-gains.md) — related
 - [The board game group showed a greater post-intervention improvement in HIV preventive behaviors than the lecture group (MD = 3.43, Cohen's d = 0.72)](board-game-hiv-education-behavior-gains.md) — related
-- [The board game group showed a greater post-intervention improvement in HIV prevention skills than the lecture group (MD = 2.84, Cohen's d = 0.84)](board-game-hiv-education-skill-gains.md) — related
+- [The board game group rated their HIV prevention skills higher after the intervention than the lecture group did (MD = 2.84, Cohen's d = 0.84)](board-game-hiv-education-skill-gains.md) — related
 - [Condom use self-efficacy after the intervention was significantly higher in the board game group than the lecture group (median difference = 4.00, r = 0.31)](board-game-hiv-education-condom-self-efficacy.md) — related
 - [Educational digital storytelling significantly improved HIV/AIDS knowledge among English language speaking children in rural Nigeria at post-treatment compared with a no-intervention control group](edsi-improves-hiv-knowledge-rural-children.md) — related
 - [A board-game gamification intervention produced significantly greater one-month AMR knowledge retention than a conventional lecture covering the same information.](board-game-better-amr-retention-than-lecture.md) — related

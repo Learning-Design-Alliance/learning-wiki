@@ -52,4 +52,4 @@ Formative and summative evaluation findings on the iGuides system: "the repeated
 - [Technical issues (login scanning, internet connectivity, projector setup, and glitches) frustrated students and created a significant barrier to playlist implementation](technical-issues-barrier-playlist-implementation.md) — related
 - [Iraqi EFL learners reported infrastructure, technology, and social barriers to flipped classroom implementation](fci-implementation-barriers-iraq.md) — a narrower finding that bears on this claim
 - [Password-related challenges dominated technology training, driven by required password length and complexity](password-challenges-dominated-training.md) — related
-- [Respondents treat chatbot malfunctions as a technological issue, defining the technology discourse negatively](chatbot-technology-discourse-negative-definition.md) — a narrower finding that bears on this claim
+- Respondents treat chatbot malfunctions as a technological issue, defining the technology discourse negatively — a narrower finding that bears on this claim

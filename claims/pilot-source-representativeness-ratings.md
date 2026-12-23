@@ -43,4 +43,4 @@ Preliminary pilot assessment with 83 students rating six university-related acto
 
 
 ## Related Claims
-- [Teachers give the most negative impact ratings to distant governance bodies: state policy (32 percent positive), subdistricts (30 percent), and central office (27 percent)](external-governance-bodies-rated-negatively.md) — related
+- Teachers give the most negative impact ratings to distant governance bodies: state policy (32 percent positive), subdistricts (30 percent), and central office (27 percent) — related

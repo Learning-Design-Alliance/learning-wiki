@@ -48,7 +48,7 @@ Retrospective cohort analysis of operative time as a continuous measure of techn
 - [The operative-time CUSUM identified a concordant proficiency point at case 26, suggesting technical efficiency and clinical outcomes mature in parallel](concordant-time-based-proficiency-case-26.md) — related
 - [CUSUM analysis of a single surgeon's first 51 THD-Anolift cases identifies a proficiency point at case 23 for the composite failure endpoint](cusum-proficiency-case-23-thd-anolift.md) — related
 - [Console time decreased substantially with increasing surgical experience, with an estimated reduction of 33.2 min over the first 14 procedures](console-time-decreases-with-experience-versius.md) — related
-- [Tertile analysis showed a significant stepwise decrease in operative time across experience but only a non-significant decreasing trend in composite failure](tertile-analysis-stepwise-operative-time.md) — related
+- Tertile analysis showed a significant stepwise decrease in operative time across experience but only a non-significant decreasing trend in composite failure — related
 - [Surgeon experience in hip arthroscopy is associated with significantly shorter operative time in late versus early experience phases](hip-arthroscopy-experience-shorter-operative-time.md) — related
 - [Comparing the first 15 RPDs per center with subsequent procedures, operative time decreased while bile leakage grade B/C increased and most other outcomes did not significantly differ](learnbot-first15-versus-later-outcomes.md) — related
 - [Operative time decreases significantly after reaching competency at 46 RDP procedures](rdp-operative-time-decrease-after-competency.md) — related

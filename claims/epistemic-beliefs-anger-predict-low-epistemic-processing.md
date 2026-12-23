@@ -52,7 +52,7 @@ Standard multiple regression with epistemic processing during other-side text re
 ## Related Claims
 - [Cognitive processing differs by text type: participants engaged in more epistemic processing, meta-comprehension, and coherence-based processing when reading the other-side text than the own-side text](differential-processing-own-other-side-texts.md) — related
 - [Participants with evaluativist epistemic beliefs are more likely to write two-sided reports than those with absolutist or multiplist epistemic beliefs](evaluativist-beliefs-two-sided-reports.md) — related
-- [Emotions reported during think-aloud reading were mostly negative (anger, sadness) for both texts, in contrast to positive questionnaire-reported emotions toward the other ethnic group](negative-think-aloud-emotions-both-texts.md) — related
+- Emotions reported during think-aloud reading were mostly negative (anger, sadness) for both texts, in contrast to positive questionnaire-reported emotions toward the other ethnic group — related
 - [The think-aloud emotion of sadness and prior knowledge predict coherence-based processing during reading of the other-side text](sadness-prior-knowledge-predict-coherence-processing.md) — related
 - [Greater anger, hopelessness, and negative emotions overall during reading are associated with poorer text comprehension, while positive emotions show no relation](negative-achievement-emotions-poorer-text-comprehension.md) — related
 - [Students whose beliefs aligned with knowledge building showed more productive participation patterns on Knowledge Forum](kb-aligned-beliefs-productive-participation.md) — related

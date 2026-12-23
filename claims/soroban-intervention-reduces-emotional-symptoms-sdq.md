@@ -51,4 +51,4 @@ Secondary exploratory outcome in the randomized controlled trial, measured with 
 - [Teacher-rated prosocial behavior improved for CalmSpace children relative to waitlist controls](calm-space-prosocial-behavior-improvement.md) — related
 - [Teacher-rated SDQ total difficulties improved more for CalmSpace children than for waitlist controls](calm-space-sdq-total-difficulties-improvement.md) — related
 - [The combined intervention improves teacher-rated emotional regulation in young primary school children](soroban-motor-games-intervention-improves-emotional-regulation.md) — related
-- [A 12-week motor-games plus soroban abacus intervention improves self-regulation in first-cycle primary school children](soroban-motor-games-intervention-improves-self-regulation.md) — related
+- [First-cycle primary school children reported better self-regulation after a 12-week motor-games plus soroban abacus intervention than controls did](soroban-motor-games-intervention-improves-self-regulation.md) — related

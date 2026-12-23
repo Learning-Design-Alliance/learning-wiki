@@ -45,6 +45,6 @@ Multivariable linear regression with competence score as the outcome: 'Medical s
 
 
 ## Related Claims
-- [The P2 face-to-face and virtual cohorts differed significantly in age, race/ethnicity distribution, and cumulative GPA before the course](p2-cohort-demographic-baseline-differences.md) — related
-- [High school grade average is the strongest multivariate predictor of cumulative GPA at graduation among allied health students at King Saud University](hsga-strongest-admission-predictor-allied-health-gpa.md) — related
+- The P2 face-to-face and virtual cohorts differed significantly in age, race/ethnicity distribution, and cumulative GPA before the course — related
+- High school grade average is the strongest multivariate predictor of cumulative GPA at graduation among allied health students at King Saud University — related
 - [None of the five pre-admission variables significantly predicts cGPA in clinical years](no-preadmission-variable-predicts-clinical-cgpa.md) — related

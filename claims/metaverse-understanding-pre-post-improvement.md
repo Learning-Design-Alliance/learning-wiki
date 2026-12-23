@@ -50,6 +50,6 @@ Wilcoxon signed-rank comparison of pre- and post-test understanding scores for t
 - [The VR-headset group achieved higher post-test understanding of cultural content than the mobile-phone group](vr-headset-understanding-beats-mobile-posttest.md) — related
 - [The VR-headset group achieved higher post-test recalling of cultural content than the mobile-phone group](vr-headset-recall-beats-mobile-posttest.md) — related
 - [Gain scores in recalling, understanding and total achievement were significantly higher in the VR-headset group than the mobile-phone group](vr-headset-gain-scores-exceed-mobile.md) — related
-- [Qualitative feedback indicated high cultural appreciation, with 77% of participants reporting better understanding of Lanna Dance's cultural context](metaverse-lanna-cultural-appreciation.md) — related
+- Qualitative feedback indicated high cultural appreciation, with 77% of participants reporting better understanding of Lanna Dance's cultural context — related
 - [In one single-group pre-post study, self-reported intrinsic motivation scores rose from pre-test to post-test across perceived competence, interest, and effort after Metaverse-based Lanna Dance learning](metaverse-lanna-intrinsic-motivation.md) — related
 - [The VR-headset advantage on post-test achievement remains statistically significant after adjusting for pre-test performance](vr-headset-advantage-persists-after-covariate.md) — related

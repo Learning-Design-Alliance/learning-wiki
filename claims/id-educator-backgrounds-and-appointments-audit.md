@@ -47,5 +47,5 @@ Descriptive analysis of educator backgrounds from the Phase 2 staff survey (Tabl
 
 ## Related Claims
 - [A majority of compulsory intellectual disability units were assessed by examinations or other assessments, but assessment appears to have decreased since the 1999 audit](id-content-assessment-frequency-audit.md) — related
-- [Australian universities show an escalating trend toward contingent academic appointments and a declining trend in continuing teaching-and-research staff](contingent-academic-employment-trend-australia.md) — related
+- Australian universities show an escalating trend toward contingent academic appointments and a declining trend in continuing teaching-and-research staff — related
 - [Schools with staff who specialised in or had a particular interest in intellectual disability offered more intellectual disability units on average than schools without such staff](id-specialist-staff-associated-more-units.md) — related

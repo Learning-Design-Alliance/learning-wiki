@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mahling et al. 2014: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q3 i?` Objective manikin-measured compression depth and rate at post-test were mostly within recommended ranges and did not differ significantly across the three group sizes. [→ Mahling et al. 2014](#mahling-et-al-2014)

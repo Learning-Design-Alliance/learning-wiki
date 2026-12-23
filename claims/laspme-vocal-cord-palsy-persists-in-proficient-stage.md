@@ -50,5 +50,5 @@ Authors' interpretation of the perioperative outcomes in Table 3, where vocal co
 - [PDCA implementation significantly reduced oesophageal intubation and laryngeal oedema/vocal cord injury rates](pdca-reduces-key-etl-complications.md) — related
 - [Postoperative outcome learning curves (length of stay, major complications) stabilise around case 30, earlier than the telemetry proficiency threshold, and blood loss shows no temporal trend](postoperative-outcome-curves-stabilise-case-30.md) — related
 - [Postoperative hospital stay and anastomotic fistula incidence decreased significantly from the preliminary to the proficient stage](laspme-postoperative-outcomes-improve-by-proficient-stage.md) — related
-- [Major complications occurred only after the learning phase, and phase differences in severe complications and anastomotic leakage were not statistically significant](complications-after-proficiency-phase.md) — related
+- Major complications occurred only after the learning phase, and phase differences in severe complications and anastomotic leakage were not statistically significant — related
 - [Lymph node dissection quality improved across learning-curve stages, with total, mediastinal, and RLN lymph node counts and RLN harvest rate rising by the proficient stage](laspme-lymph-node-harvest-improves-across-stages.md) — related

@@ -52,12 +52,12 @@ Multi-group invariance testing on the N = 600 sample across subgroups by teachin
 - [Measurement invariance across gender is supported, but full structural equivalence is rejected, with differences localized to transformational-leadership paths](measurement-invariance-gender-structural-equivalence-rejected.md) — related
 - [The GenAI-SRL scale achieves measurement invariance across gender groups at metric and scalar levels](genai-srl-measurement-invariance-gender.md) — related
 - [MAP tests show metric invariance across grades for all studied tests except Michigan Mathematics tests](map-cat-metric-invariance-across-grades.md) — related
-- [Measurement invariance across studies was met, and cross-lagged betas were invariant across studies (ΔCFI < .001, ΔRMSEA = .001)](cross-lagged-beta-invariance-across-studies.md) — related
+- Measurement invariance across studies was met, and cross-lagged betas were invariant across studies (ΔCFI < .001, ΔRMSEA = .001) — related
 - [SFAILQ shows scalar measurement invariance across adolescents, young adults, and middle-aged adults](sfailq-scalar-invariance-age-groups.md) — related
 - [Teachers' cognitive load is directly and negatively associated with innovative teaching behavior in AI-enhanced English instruction](cl-neg-cognitive-load-innovation.md) — related
 - [Cognitive load is negatively associated with teachers' technological adaptability](cl-cognitive-load-reduces-adaptability.md) — related
 - [The negative load–adaptability relationship is weaker in institutions with established technology support infrastructure](cl-institutional-infrastructure-moderates-load-adaptability.md) — related
 - [Technological adaptability mediates over half of the negative relationship between cognitive load and innovative teaching behavior](cl-mediation-tech-adaptability.md) — related
 - [The AGS shows scalar measurement invariance across gender among Chinese early adolescents](ags-scalar-invariance-gender.md) — related
-- [Teenagers’ gender moderates the links between parental socialization and adjustment and academic performance: the model structure is equivalent across gender but the structural relationships are not invariant](gender-moderates-parenting-academic-performance-links.md) — related
+- Teenagers’ gender moderates the links between parental socialization and adjustment and academic performance: the model structure is equivalent across gender but the structural relationships are not invariant — related
 - [The NAEP-scale linking recovers district means similarly across gender and racial/ethnic subgroups](linking-population-invariance-subgroups.md) — related

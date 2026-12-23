@@ -47,8 +47,8 @@ Commentary abstract describing the paper's exploratory discussion of how "learne
 ## Related Claims
 - [SEA staff describe their role as providing both support and accountability to LEAs, and describe struggling to balance the two.](seas-balance-support-and-accountability.md) — related
 - [SEAs take on multiple, malleable roles in their work with LEAs, shifting based on identified needs, capacity, and context.](seas-take-multiple-malleable-roles.md) — related
-- [SEAs are leveraging ESSA requirements and increased flexibility to specify SEA and LEA roles and push evidence-based, locally contextualized improvement strategies.](seas-leverage-essa-requirements-to-define-roles.md) — related
+- SEAs are leveraging ESSA requirements and increased flexibility to specify SEA and LEA roles and push evidence-based, locally contextualized improvement strategies. — related
 - [Hands-on collaborative activity in responsive environments helps learners understand from multiple perspectives and begin to become experts (authors' reported experience)](hands-on-collaboration-becoming-experts.md) — related
 - [SEAs differentiate support to districts based on the number of CSI/TSI-identified schools, district capacity, and district willingness to engage.](seas-differentiate-support-by-district-characteristics.md) — related
 - [The SEA-as-resource-provider role was the most commonly emphasized approach, named in 10 of 23 state ESSA plans.](sea-resource-role-most-emphasized.md) — related
-- [The expert workshop yielded key insights including the value of an educational-psychological perspective and the need to differentiate Modalities](bcp-expert-workshop-insights.md) — related
+- The expert workshop yielded key insights including the value of an educational-psychological perspective and the need to differentiate Modalities — related

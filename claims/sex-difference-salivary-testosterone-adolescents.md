@@ -48,5 +48,5 @@ One-way ANOVA on log-transformed salivary testosterone in the full trial sample 
 ## Related Claims
 - [Post-test salivary testosterone concentration correlated significantly with post-test fine motor skill score only in the cardiovascular exercise group (r = 0.31)](cve-post-test-testosterone-fine-motor-correlation.md) — related
 - [Neither coordinative nor cardiovascular exercise training changed salivary testosterone concentration in adolescents over the 10-week intervention](exercise-training-no-testosterone-change-adolescents.md) — related
-- [Male students show significantly higher SBP and lower SpO2 than female students at each time point, with negligible clinical significance](males-higher-sbp-lower-spo2-across-time-points.md) — reports the opposite
-- [Simple regressions between salivary stress biomarkers and clinical or demographic data show no clinically relevant associations](regressions-biomarkers-clinical-data-no-relevant-statistics.md) — related
+- Male students show significantly higher SBP and lower SpO2 than female students at each time point, with negligible clinical significance — reports the opposite
+- Simple regressions between salivary stress biomarkers and clinical or demographic data show no clinically relevant associations — related

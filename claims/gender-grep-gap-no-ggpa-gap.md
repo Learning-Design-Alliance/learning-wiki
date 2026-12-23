@@ -47,7 +47,7 @@ Point-biserial comparisons among US students in the dataset, shown in Figure 3(b
 ## Related Claims
 - [In the multiple regression, female students earn significantly higher graduate grades than male students with the same admissions scores (β = 0.13, p = .04)](female-higher-ggpa-holding-scores-constant.md) — reports the opposite
 - [Sample 1 female students earned somewhat higher course grades than male students despite lower FCI scores](fci-female-course-grades-higher.md) — related
-- [Graduate GPA is the admissions-related measure most strongly correlated with PhD completion (rpb = 0.43)](ggpa-strongest-correlate-phd-completion.md) — related
+- Graduate GPA is the admissions-related measure most strongly correlated with PhD completion (rpb = 0.43) — related
 - [Quantitative GRE percentiles negatively correlate with PhD time to degree for all students, females, and international students](gre-quant-percentiles-correlated-ttd.md) — related
 - [Female students earn lower grades than equivalently prepared male counterparts in most courses studied (β −0.021 to −0.133; up to 0.303 grade points lower)](gender-gap-upper-level-life-science-courses.md) — related
 - [Female physiotherapy students achieve higher GPAs than male students](female-students-higher-gpa-physiotherapy.md) — related

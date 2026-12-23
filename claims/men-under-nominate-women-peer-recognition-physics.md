@@ -49,9 +49,9 @@ Exponential random graph model (ERGM) analysis of four recognition networks from
 - [The gender bias in peer recognition persists after controlling for lab group composition and other interaction patterns](gender-bias-persists-after-interaction-controls.md) — related
 - [In the lab course, men nominate men more than women because of interaction-related skills such as being helpful, but men and women nominate for similar skill sets in the lecture course](lab-course-nominations-rationale-gender-difference.md) — related
 - [In three of four courses, men disproportionately keep more of their interaction ties with men than with women as recognition nominations](men-keep-male-interaction-ties-in-recognition.md) — related
-- [Women disproportionately under-nominate men as strong in the spring offering of the lecture course, contrary to prior predictions](women-under-nominate-men-spring-lecture.md) — related
+- Women disproportionately under-nominate men as strong in the spring offering of the lecture course, contrary to prior predictions — related
 - [Men significantly under-nominate women as strong in lecture material in first-year physics courses, while women proportionately nominate both genders](men-under-nominate-women-first-year-physics-lecture.md) — related
-- [Women nominated women significantly more than men nominated men in Course C's lecture perception network only](women-over-nominate-women-course-c-lecture.md) — related
+- Women nominated women significantly more than men nominated men in Course C's lecture perception network only — related
 - [Both women and men nominated female classmates at proportions below women's actual success rates, with men underestimating women most consistently](peers-undervalue-outperforming-women-stem.md) — related
 - [On aggregate, men report significantly higher perceived peer recognition than women in both lab and lecture contexts, with small effect sizes](aggregate-gender-gap-perceived-recognition-small-effect.md) — related
 - [Peer recognition appears course-specific and highly sensitive to fluctuating student participation, challenging the generalizability of the academic-year pattern of gender bias](peer-recognition-course-specific-challenges-academic-year-pattern.md) — related

@@ -46,11 +46,11 @@ Null correlational analysis comparing single-brain EEG features (relative power 
 
 
 ## Related Claims
-- [Outcome-related inter-brain coupling is frequency-specific: theta for Math and alpha for Chinese, with no significant correlations in the beta bands](frequency-specificity-interbrain-coupling.md) — related
+- Outcome-related inter-brain coupling is frequency-specific: theta for Math and alpha for Chinese, with no significant correlations in the beta bands — related
 - [Theta-band student-class coupling during Chinese sessions correlates with Math final exam scores, suggesting a discipline-general role for student-class coupling](theta-class-coupling-cross-discipline-math.md) — related
-- [Alpha-band student-top coupling during Chinese classes is positively correlated with Chinese final exam scores](alpha-student-top-coupling-chinese-scores.md) — related
-- [Theta-band student-class coupling during Math classes is positively correlated with Math final exam scores](theta-student-class-coupling-math-scores.md) — related
-- [Peer-based inter-brain coupling predicts math improvement only via class-average coupling and shows subject-specific static patterns](peer-coupling-subject-specific-prediction.md) — related
+- Alpha-band student-top coupling during Chinese classes is positively correlated with Chinese final exam scores — related
+- Theta-band student-class coupling during Math classes is positively correlated with Math final exam scores — related
+- Peer-based inter-brain coupling predicts math improvement only via class-average coupling and shows subject-specific static patterns — related
 - [Static same-wave student-teacher inter-brain coupling is negatively associated with concurrent math performance](static-coupling-negative-math-association.md) — related
 - [Inter-brain attention coupling to class-average attention dynamics during lectures is positively correlated with primary school students' academic performance](inter-brain-attention-coupling-correlates-academic-performance.md) — related
 - [Relaxation-index and EEG-power-based coupling analyses show no significant correlations with academic performance](relaxation-and-eeg-power-null-correlations.md) — a broader claim this one bears on

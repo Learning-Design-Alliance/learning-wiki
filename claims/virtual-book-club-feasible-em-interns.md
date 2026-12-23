@@ -46,6 +46,6 @@ Implementation evaluation at a single academic institution: all 15 incoming EM i
 
 ## Related Claims
 - [Participants reported the book club contributed to peer bonding and engagement with the residency program](book-club-bonding-engagement.md) — related
-- [Two thirds of participants wanted additional book clubs during residency, but fewer than half planned to read another professional development book within 12 months](book-club-future-intentions.md) — a narrower finding that bears on this claim
+- Two thirds of participants wanted additional book clubs during residency, but fewer than half planned to read another professional development book within 12 months — a narrower finding that bears on this claim
 - [Most intern participants agreed the virtual book club showed the importance of professional development and prompted reflection on their own development](book-club-survey-pd-importance-reflection.md) — related
 - [Thematic analysis identified five themes for how the book club contributed to professional and personal development](book-club-five-qualitative-themes.md) — related

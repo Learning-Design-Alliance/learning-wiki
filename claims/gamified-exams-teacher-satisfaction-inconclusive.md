@@ -49,5 +49,5 @@ In the two-group teacher survey the satisfaction scale mean was 3.47 (gamified) 
 - [Gamified examinations allow learning during the test, especially in the peer-correction process](gamified-exams-learning-during-test.md) — related
 - [Teachers find little difference in student performance between gamified and traditional examinations](gamified-exams-performance-little-difference.md) — related
 - [In one mixed-methods study of university students, reported in a review, gamified vocabulary learning gave better test results, motivation and satisfaction than traditional instruction](gamification-raises-motivation-satisfaction.md) — related
-- [Students expressed satisfaction, engagement and motivation with all three systems, with final average assessments of 4.28, 4.61 and 4.47 out of 5.](students-satisfied-gamified-crs-anatomy.md) — related
+- Students expressed satisfaction, engagement and motivation with all three systems, with final average assessments of 4.28, 4.61 and 4.47 out of 5. — related
 - [Teachers perceive significantly higher student motivation in gamified examinations than in traditional examinations](gamified-exams-higher-perceived-motivation.md) — related

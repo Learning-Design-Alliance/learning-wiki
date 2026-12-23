@@ -48,5 +48,5 @@ ANCOVA on post-training learning adaptability, controlling for pre-test, compari
 
 ## Related Claims
 - [In-service personnel using an adaptive microlearning system reported significantly lower cognitive load than those using a conventional microlearning system](aml-lower-cognitive-load-than-cml.md) — related
-- [Prior knowledge did not differ significantly between the AML and CML groups before the intervention](aml-cml-pretest-homogeneity-null.md) — related
+- Prior knowledge did not differ significantly between the AML and CML groups before the intervention — related
 - [Learning-styles-based adaptive tutoring did not increase academic achievement relative to conventional computer-based tutoring in EFL](learning-styles-tutoring-no-achievement-gain-efl.md) — related

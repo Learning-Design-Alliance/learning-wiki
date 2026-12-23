@@ -68,7 +68,7 @@ Within-Newark comparison of students in poverty in charter versus other district
 - [Socioeconomic Status](../learner-variables/socioeconomic-status.md) — moderator: an instructional effect differs by group
 
 ## Related Claims
-- [Newark charter school ELL students showed markedly above-state-average growth in both subjects in 2018-19](newark-charter-ell-growth-vs-state.md) — related
-- [Newark charter school students outgrew the state average in both reading and math in 2018-19](newark-charter-growth-vs-state-2018-19.md) — related
-- [Newark charter school students outgrew similar Newark district school students in reading but not significantly in math in 2018-19](newark-charter-vs-district-within-newark-2018-19.md) — related
-- [Newark CMO-affiliated charters outgrew the state average in both subjects, while independent charters did so only in math](newark-cmo-vs-independent-charter-growth.md) — related
+- Newark charter school ELL students showed markedly above-state-average growth in both subjects in 2018-19 — related
+- Newark charter school students outgrew the state average in both reading and math in 2018-19 — related
+- Newark charter school students outgrew similar Newark district school students in reading but not significantly in math in 2018-19 — related
+- Newark CMO-affiliated charters outgrew the state average in both subjects, while independent charters did so only in math — related

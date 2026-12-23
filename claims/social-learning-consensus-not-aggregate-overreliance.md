@@ -65,6 +65,6 @@ Analytical result (Proposition 2, proof in supplement): under the DeGroot trust 
 
 
 ## Related Claims
-- [In the model, topology shifts aggregate reliance only under opinion dynamics, when influential hubs transmit correlated beliefs that move agents across the verify/use margin](opinion-dynamics-hubs-shift-consensus-trust.md) — possibly the same claim (merge candidate)
+- In the model, topology shifts aggregate reliance only under opinion dynamics, when influential hubs transmit correlated beliefs that move agents across the verify/use margin — possibly the same claim (merge candidate)
 - [In the model, interventions that alter the feedback channel (verification visibility, social-proof damping) reduce overreliance and regret, while lowering verification cost alone does not lower regret](verification-visibility-counter-cascade-interventions.md) — related
 - [In the model, visible unverified peer use (social proof) suppresses verification and tips the population into collective overreliance, via a smooth crossover with no hysteresis](social-proof-verification-collapse-cascade.md) — related

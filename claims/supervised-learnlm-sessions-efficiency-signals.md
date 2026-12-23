@@ -65,5 +65,5 @@ Post-trial survey of all 17 supervising tutors. When asked about LearnLM's most 
 
 ## Related Claims
 - [Students tutored by supervised LearnLM showed greater knowledge transfer to the next topic than students tutored by humans alone](learnlm-knowledge-transfer-advantage-human-tutor.md) — related
-- [Tutors' self-reported comfort with AI tools rose from 3.4 to 3.9 out of 5 over the trial](tutor-comfort-with-ai-rose-during-trial.md) — related
+- Tutors' self-reported comfort with AI tools rose from 3.4 to 3.9 out of 5 over the trial — related
 - [Users experienced a trade-off between conversational depth and interaction efficiency between the fine-tuned and baseline chatbots](depth-efficiency-tradeoff-instructional-chatbots.md) — related

@@ -50,6 +50,6 @@ Post-test analysis of Q6 (smallest and largest things students can think of) acr
 
 ## Related Claims
 - [In trials that added a dedicated practice activity, post-test use of adding powers of ten for multiplication reached 74% and 90%, against 16% and 10% pre-test, in uncontrolled sequential trials](powers-ten-multiplication-needs-practice.md) — related
-- [Pilot post-tests of the Powers of the Universe module show 78% of students preferred powers of ten notation and 98% expanded their understanding of the scale of the Universe](meu-extreme-numbers-module-post-test.md) — possibly the same claim (merge candidate)
+- Pilot post-tests of the Powers of the Universe module show 78% of students preferred powers of ten notation and 98% expanded their understanding of the scale of the Universe — possibly the same claim (merge candidate)
 - [A 6-hour activity-based powers-of-ten module raised average test scores from 18% to 68% across three trials with students aged 7-13](powers-of-ten-module-pre-post-gains.md) — related
 - [Ten months after the module, all re-tested students could write large numbers in powers of ten, but only 9% correctly identified that 2^10 is approximately 10^3](ten-month-retention-powers-of-ten.md) — related

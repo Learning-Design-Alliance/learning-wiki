@@ -46,7 +46,7 @@ Study 1 latent correlations from hierarchical (multilevel for state) CFA models 
 
 ## Related Claims
 - [Abundance hypothesis: state test boredom relates negatively to performance on the difficult test part but not the easy part](abundance-hypothesis-overchallenge-boredom-performance.md) — related
-- [Nonlinear CVT extensions show cubic control terms with negative coefficients for negative emotions in the full sample, but the coefficient's sign differs across latent profiles](nonlinear-cvt-diverges-across-profiles.md) — related
+- Nonlinear CVT extensions show cubic control terms with negative coefficients for negative emotions in the full sample, but the coefficient's sign differs across latent profiles — related
 - [Test boredom correlates negatively with math grades but not with the math test score in Study 1](test-boredom-negative-grades-not-test-score.md) — related
 - [Students report statistically significant levels of boredom during mathematics tests, for both trait and state measures](test-boredom-occurs-significant-levels.md) — related
 - The experimental manipulation succeeded: most participants reported overchallenge during difficult tasks and underchallenge during easy tasks — related

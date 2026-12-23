@@ -46,8 +46,8 @@ The introduction attributes to the final study by Lew and Schmidt a content anal
 
 ## Related Claims
 - [A special-issue study proposed and tested a model of how collaborative group work and independent self-study interact and build on each other across PBL phases](pbl-cumulative-learning-phase-model-study.md) — related
-- [A special-issue study devised an item-level causal model testing how individual problem characteristics influence student learning and achievement in PBL](problem-characteristics-item-level-causal-model-study.md) — related
+- A special-issue study devised an item-level causal model testing how individual problem characteristics influence student learning and achievement in PBL — related
 - [A special-issue study examined under which conditions students in PBL feel more autonomous and engage more cognitively](pbl-cognitive-engagement-autonomy-study.md) — related
-- [A special-issue study applied a microanalytical approach to determine which tutor-related behaviors most affect students' knowledge construction and when during PBL](tutor-behaviors-knowledge-construction-microanalytic-study.md) — related
-- [A special-issue study used a quasi-experimental approach to compare the effects of worksheet scaffolds on student learning and academic achievement in PBL](worksheet-scaffold-quasi-experimental-study.md) — related
+- A special-issue study applied a microanalytical approach to determine which tutor-related behaviors most affect students' knowledge construction and when during PBL — related
+- A special-issue study used a quasi-experimental approach to compare the effects of worksheet scaffolds on student learning and academic achievement in PBL — related
 - [Situational cognitive engagement during the PBL day correlates significantly with end-of-semester course grades](engagement-correlates-with-grades.md) — related

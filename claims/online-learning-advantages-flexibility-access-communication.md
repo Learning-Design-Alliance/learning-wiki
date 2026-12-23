@@ -46,6 +46,6 @@ The article asserts these advantages of online learning for obtaining quality ed
 
 ## Related Claims
 - [Trainees named no travel, time and cost savings and increased flexibility as main advantages of e-learning, and less personal interaction and technical obstacles as main disadvantages.](e-learning-advantages-disadvantages-gp-trainees.md) — related
-- [Digital education carries stated potential advantages and disadvantages for health professions education](dhec-potential-advantages-disadvantages-digital-education.md) — a broader claim this one bears on
+- Digital education carries stated potential advantages and disadvantages for health professions education — a broader claim this one bears on
 - [Pre-service teachers liked SWBL's facilitating learning, anywhere/anytime access, just-in-time learning, ease of use, meaningful learning and reliability, but disliked reduced classroom communication and Internet dependence](swbl-liked-and-disliked-features-themes.md) — related
 - [Online apprenticeship learning offers greater flexibility than in-person learning despite implementation challenges for hybrid or remote options](online-apprenticeship-learning-flexibility-tradeoffs.md) — related

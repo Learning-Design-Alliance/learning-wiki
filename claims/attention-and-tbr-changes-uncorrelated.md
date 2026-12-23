@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i0` negligible
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yeşer Eroğlu Eskicioğlu · Şirin Pepe · Hande Baba Kaya · Gülşah Koç 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i0` The association between individual change scores on d2 TN-E and TBR, controlling for group, was negligible (partial r = .04). [→ Yeşer Eroğlu Eskicioğlu · Şirin Pepe · Hande Baba Kaya · Gülşah Koç 2026](#yeser-eroglu-eskicioglu-sirin-pepe-hande-baba-kaya-gulsah-koc-2026)
@@ -46,7 +47,7 @@ Exploratory analysis added in response to peer review: Pearson and Spearman corr
 
 ## Related Claims
 - [Participation in a 12-week sports-based cognitive game development program produced a greater improvement in selective attention (d2 TN-E) than no intervention in active athletes](sports-cognitive-game-program-improves-selective-attention.md) — related
-- [The control group showed no statistically significant change over time on either outcome, though its confidence intervals did not exclude small changes](control-group-change-not-significant-both-outcomes.md) — related
-- [The program was associated with a greater reduction in resting Fz theta/beta ratio than no intervention, as an exploratory neurophysiological outcome](program-reduces-resting-fz-theta-beta-ratio.md) — related
+- The control group showed no statistically significant change over time on either outcome, though its confidence intervals did not exclude small changes — related
+- The program was associated with a greater reduction in resting Fz theta/beta ratio than no intervention, as an exploratory neurophysiological outcome — related
 - [The magnitude of the program's effect on TBR depended on baseline TBR, being larger at higher pre-test values](tbr-group-effect-depends-on-pretest-level.md) — related
 - [At post-test the experimental group scored higher on d2 TN-E and lower on Fz theta/beta ratio than the control group](posttest-between-group-differences-attention-and-tbr.md) — related

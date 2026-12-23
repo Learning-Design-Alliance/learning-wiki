@@ -47,11 +47,11 @@ Cross-sectional survey of 220 full-time general-medicine students from four Pale
 
 ## Related Claims
 - [Traditional coffee and tea consumption during exam periods is associated with slightly lower average grades among Palestinian medical students](coffee-tea-exam-consumption-lower-grades-palestinian-medical.md) — related
-- [The inverse sweet–GPA association contrasts with a reported positive association among Mongolian schoolchildren, possibly due to socioeconomic confounding differences](sweet-gpa-contrast-mongolia-ses-confounding.md) — related
-- [Unhealthy behaviors cluster: students with lower physical activity, irregular breakfast, and abnormal SDQ scores were more prone to frequent sweet eating](unhealthy-behavior-clustering-palestinian-students.md) — related
+- The inverse sweet–GPA association contrasts with a reported positive association among Mongolian schoolchildren, possibly due to socioeconomic confounding differences — related
+- Unhealthy behaviors cluster: students with lower physical activity, irregular breakfast, and abnormal SDQ scores were more prone to frequent sweet eating — related
 - [Abnormal mental health scores on the Strengths and Difficulties Questionnaire are independently associated with lower GPA](abnormal-sdq-scores-lower-gpa-palestinian-students.md) — related
 - [Low physical activity is independently associated with lower GPA among Palestinian university medical students](low-physical-activity-lower-gpa-palestinian-students.md) — related
 - [Regular breakfast consumption is not significantly associated with GPA in the fully adjusted model](breakfast-gpa-null-association-palestinian-students.md) — related
-- [Skipping breakfast is associated with low academic performance in univariate analysis but not after adjustment for other lifestyle factors](breakfast-skipping-null-after-adjustment-academic-performance.md) — related
+- Skipping breakfast is associated with low academic performance in univariate analysis but not after adjustment for other lifestyle factors — related
 - [Regular breakfast consumption is associated with increased odds of high academic achievement in Norwegian adolescent girls and boys, most strongly in girls](regular-breakfast-associated-high-academic-achievement-norwegian-adolescents.md) — related
 - [Not meeting fruit consumption recommendations is associated with lower GPA among Australian university students](not-meeting-fruit-recommendations-lower-gpa-university-students.md) — related

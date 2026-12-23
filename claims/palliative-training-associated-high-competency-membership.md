@@ -45,6 +45,6 @@ Multivariate logistic regression with the moderate-competency group as reference
 
 
 ## Related Claims
-- [Higher monthly night-shift frequency is associated with lower odds of low-competency rather than moderate-competency profile membership (OR = 0.887), an exploratory finding.](night-shift-frequency-exploratory-low-competency-association.md) — related
+- Higher monthly night-shift frequency is associated with lower odds of low-competency rather than moderate-competency profile membership (OR = 0.887), an exploratory finding. — related
 - [Palliative care training is significantly associated with Ethiopian nurses' knowledge of palliative care (AOR = 4.64)](palliative-care-training-associated-with-nurse-knowledge-aor-4-64.md) — related
 - [Oncology nurses fall into three distinct latent profiles of palliative care core competency: low (27%), moderate (45%), and high (28%).](three-latent-profiles-palliative-care-competency-oncology-nurses.md) — related

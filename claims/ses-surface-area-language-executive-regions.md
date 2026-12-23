@@ -48,4 +48,4 @@ Vertex-wise regional maps from the PING cohort localized socioeconomic variation
 ## Related Claims
 - [Family income, but not parental education, accounted for unique variance in cortical surface area when both socioeconomic factors were modeled together](income-unique-variance-surface-area.md) — related
 - [Family income and parental education show regionally specific positive relationships with children's cortical surface area, strongest at the lowest SES levels](ses-cortical-surface-area-strongest-at-low-ses.md) — a broader claim this one bears on
-- [In Chinese children aged 10-12, oral word reading efficiency is positively correlated with cortical thickness in the LSTG, LITG, LSMG and RSTG](word-reading-ct-temporoparietal-occipitotemporal-chinese-children.md) — related
+- In Chinese children aged 10-12, oral word reading efficiency is positively correlated with cortical thickness in the LSTG, LITG, LSMG and RSTG — related

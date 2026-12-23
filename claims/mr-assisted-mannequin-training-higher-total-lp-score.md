@@ -45,7 +45,7 @@ Principal ANCOVA of the pilot RCT (30 interns, 15 per group), with post-interven
 
 
 ## Related Claims
-- [Most MR-group interns rated the MR glasses positively for confidence, accuracy and spatial understanding, reported only as acceptability](mr-acceptability-intern-ratings.md) — related
+- Most MR-group interns rated the MR glasses positively for confidence, accuracy and spatial understanding, reported only as acceptability — related
 - [The MR group's advantage on the core puncture procedure dimension was reported as a simple effect of 5.79 points because the parallel-slopes assumption was violated](mr-core-puncture-simple-effect.md) — a narrower finding that bears on this claim
 - [No between-group difference was observed on preoperative preparation and assessment, the only dimension where MR showed no advantage](no-mr-advantage-preoperative-preparation.md) — related
 - [After MR simulator training, correct angle and direction of the puncture needle improved from 22/40 to 35/40 (p = 0.0001).](mr-training-improved-needle-angle-direction.md) — related

@@ -46,5 +46,5 @@ Descriptive comparison of CENVE score reductions stratified by self-reported eng
 
 ## Related Claims
 - [A 7-day Instagram intervention of daily positive messages about aging reduced negative stereotypes towards aging, as measured by lower CENVE scores post-intervention](instagram-positive-aging-psychoeducation-reduces-cenve.md) — related
-- [No sociodemographic variable was associated with pre-intervention CENVE scores or with the pre-post differences in scores](no-sociodemographic-association-cenve-scores.md) — related
-- [Descriptive subgroup trends in CENVE score reductions: the youngest age group and participants with significant grandparent relationships showed larger mean decreases](subgroup-trends-cenve-reduction-descriptive.md) — related
+- No sociodemographic variable was associated with pre-intervention CENVE scores or with the pre-post differences in scores — related
+- Descriptive subgroup trends in CENVE score reductions: the youngest age group and participants with significant grandparent relationships showed larger mean decreases — related

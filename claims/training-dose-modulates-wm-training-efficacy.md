@@ -11,16 +11,16 @@ evidence_strength: moderate
 newest_evidence: 2021
 sources:
   - id: weicker-2021
-    resource: "https://doi.org/10.3389/fnagi.2018.00247"
-    title: "Weicker, J. (2021). Development and evaluation of an adaptive working memory training intervention. Dissertation, Universität Leipzig. https://doi.org/10.3389/fnagi.2018.00247"
+    resource: "https://ul.qucosa.de/id/qucosa%3A74241"
+    title: "Weicker, J. (2021). Development and evaluation of an adaptive working memory training intervention. Dissertation, Universität Leipzig. https://ul.qucosa.de/id/qucosa%3A74241"
     author: Weicker, J.
     q: 3
     i: "?"
     kind: causal
     rigour: 2
   - id: weicker-2021-2
-    resource: "https://doi.org/10.3389/fnagi.2018.00247"
-    title: "Weicker, J. (2021). Development and evaluation of an adaptive working memory training intervention. Dissertation, Universität Leipzig. https://doi.org/10.3389/fnagi.2018.00247"
+    resource: "https://ul.qucosa.de/id/qucosa%3A74241"
+    title: "Weicker, J. (2021). Development and evaluation of an adaptive working memory training intervention. Dissertation, Universität Leipzig. https://ul.qucosa.de/id/qucosa%3A74241"
     author: Weicker, J.
     q: 3
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Weicker 2021
 
-Weicker, J. (2021). Development and evaluation of an adaptive working memory training intervention. Dissertation, Universität Leipzig. https://doi.org/10.3389/fnagi.2018.00247
+Weicker, J. (2021). Development and evaluation of an adaptive working memory training intervention. Dissertation, Universität Leipzig. https://ul.qucosa.de/id/qucosa%3A74241
 
 `q3 · i?` · `causal · r2`
 
@@ -52,7 +52,7 @@ Cross-study comparison of training intensities and tasks across the evaluation t
 
 ### Weicker 2021 (2)
 
-Weicker, J. (2021). Development and evaluation of an adaptive working memory training intervention. Dissertation, Universität Leipzig. https://doi.org/10.3389/fnagi.2018.00247
+Weicker, J. (2021). Development and evaluation of an adaptive working memory training intervention. Dissertation, Universität Leipzig. https://ul.qucosa.de/id/qucosa%3A74241
 
 `q3 · i?` · `causal · r1`
 

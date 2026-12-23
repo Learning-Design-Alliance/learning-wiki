@@ -47,5 +47,5 @@ Numerical result reported in the Results section for the MLP trained on the 5000
 
 ## Related Claims
 - [An MLP model trained on lecturer evaluation metrics achieves a test MAE of 13.76 and test MSE of 256.99 in predicting lecturer performance](mlp-lecturer-performance-test-mae-13-76-mse-256-99.md) — related
-- [MLP training loss decreases significantly in the first epochs and then stabilizes, which the authors read as the model learning to generalize](mlp-training-loss-decreases-then-stabilizes.md) — related
-- [The MLP starts with high loss (MAE about 74.92, MSE 5840.22) and gradually reduces error across epochs to the final test values](mlp-initial-high-loss-reduced-across-epochs.md) — related
+- MLP training loss decreases significantly in the first epochs and then stabilizes, which the authors read as the model learning to generalize — related
+- The MLP starts with high loss (MAE about 74.92, MSE 5840.22) and gradually reduces error across epochs to the final test values — related

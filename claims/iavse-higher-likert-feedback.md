@@ -57,7 +57,7 @@ Questionnaire administered to all 102 students after the intervention with 100% 
 - [DMIS students rated course content and self-efficacy higher than controls after laboratory lectures](dmis-higher-course-content-self-efficacy-ratings.md) — related
 - [Experimental-group trainees report higher satisfaction than controls in teaching atmosphere, learning interest, and learning efficiency](digital-cbl-higher-satisfaction-interest-efficiency.md) — related
 - [IVR trainees rate the educational module higher than control trainees on enjoyment, ease of use, repetitivity, perceived improvement, and overall satisfaction](ivr-higher-perceived-benefits-ratings.md) — related
-- [Students in the blended model reported uniformly high satisfaction across course content, teaching effectiveness, and course application dimensions](high-satisfaction-blended-surgical-model.md) — related
+- Students in the blended model reported uniformly high satisfaction across course content, teaching effectiveness, and course application dimensions — related
 - [No significant difference in satisfaction between AR-assisted and traditional teaching for anatomy and delivery sections](ar-obgy-satisfaction-no-difference.md) — related
 - [Experimental-group students report high satisfaction with VSO but note limited emotional interaction and virtual-to-real transfer issues](vso-student-survey-feedback.md) — related
 - [All learner groups rate simulator-based training highly for improving practical skills and transferring theory into practice, with practical-year students rating practical-skill gains highest](sbt-rated-improving-practical-skills.md) — related
@@ -68,7 +68,7 @@ Questionnaire administered to all 102 students after the intervention with 100% 
 - [Trainees who assessed peer performance during simulation training were more satisfied with the training format than those who did not](peer-assessment-raises-training-satisfaction.md) — related
 - [Online asynchronous students reported higher satisfaction with the module than classroom students, except for timeliness of tutor feedback](online-variant-higher-satisfaction-except-feedback-timeliness.md) — related
 - [Students find online feedback more enjoyable and useful than traditional feedback in undergraduate mathematical assessment](online-feedback-more-enjoyable-useful-than-traditional.md) — related
-- [Students reported overall high satisfaction with the application (2.84, S.D. 0.13), with enjoyment rated highest](place-value-app-student-satisfaction-high.md) — related
+- Students reported overall high satisfaction with the application (2.84, S.D. 0.13), with enjoyment rated highest — related
 - [Compared to students in traditional lecture-based courses, HoS students changed in the opposite direction on all four attitude dimensions (significant group × time interactions)](hos-versus-lecture-opposite-attitude-change.md) — related
 - [Experimental evaluations of educational chatbots primarily point to improved learning and subjective satisfaction](chatbot-experiments-improved-learning.md) — a broader claim this one bears on
 - [Experimental-group students rated classroom satisfaction, content acceptance, examination satisfaction, and method effectiveness higher than control-group students](experimental-group-higher-course-evaluation-ratings.md) — related

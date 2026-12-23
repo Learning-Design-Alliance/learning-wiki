@@ -47,7 +47,7 @@ Whole-brain one-way ANOVA on FCI > Control activity across the three normative g
 ## Related Claims
 - [Task-based functional connectivity during physics reasoning couples V5/MT+ with dorsal attention areas, dlPFC with V5/MT+ and DMN areas, and RSC with frontoparietal, DMN, and salience regions](physics-reasoning-ppi-network-coupling.md) — related
 - [Physics problem solving engages a fronto-temporo-parietal network including PFC, PPC, RSC, and V5/MT+ relative to control questions](physics-problem-solving-fronto-temporo-parietal-activation.md) — related
-- [Observational learning is associated with changed functional connectivity between V5/MT and sensorimotor areas, and pre-learning sensorimotor connectivity predicts subsequent learning gains](fmri-connectivity-changes-observational-learning.md) — related
+- Observational learning is associated with changed functional connectivity between V5/MT and sensorimotor areas, and pre-learning sensorimotor connectivity predicts subsequent learning gains — related
 - [Sequential problem-solving phases recruit dissociable networks: fronto-temporo-parietal at initiation, dorsal attention at question presentation, and default mode at answer selection](physics-phases-dissociable-network-transitions.md) — related
 - [A network of three mutually overlapping intuitive ideas (less distance implies less time, bunched up means faster, faster implies less time) stabilizes students' initial thinking](network-of-intuitive-ideas-stabilizes-thinking.md) — related
 - [Module analysis of FCI responses identified 13 student subgroups, with three normative groups differing in accuracy (77%, 73%, 53%) and in conceptual coherence](module-analysis-13-student-groups-fci.md) — related

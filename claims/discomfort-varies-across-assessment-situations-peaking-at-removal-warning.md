@@ -46,5 +46,5 @@ Descriptive results from the 20-item PADS in the dermatology assessor survey (ov
 
 ## Related Claims
 - [Assessors reporting higher discomfort in clinical performance assessment are significantly more likely to self-report failure to fail](assessor-discomfort-associated-with-failure-to-fail.md) — related
-- [No significant associations between assessor demographics and self-reported discomfort or MUM behaviours](no-demographic-associations-with-discomfort-or-mum.md) — related
+- No significant associations between assessor demographics and self-reported discomfort or MUM behaviours — related
 - [Assessors delivering negative feedback report minimal MUM behaviours except sugarcoating by emphasising positives (81.8%)](mum-behaviours-minimal-except-emphasising-positives.md) — related

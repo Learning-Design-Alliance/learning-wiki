@@ -62,4 +62,4 @@ Repeated measures ANOVA on optimal performance across four 25-trial epochs showe
 ## Related Claims
 - [Working memory capacity is significantly smaller in lower-SES than higher-SES adolescents](lower-ses-smaller-working-memory-capacity.md) — related
 - [Lower-SES adolescents have smaller hippocampal and DLPFC volumes but do not differ in caudate volumes](ses-hippocampus-dlpfc-not-caudate-volumes.md) — related
-- [Exploratory ROI volume–behavior correlations within SES groups did not survive FDR correction](exploratory-roi-behavior-correlations-not-significant-after-fdr.md) — related
+- Exploratory ROI volume–behavior correlations within SES groups did not survive FDR correction — related

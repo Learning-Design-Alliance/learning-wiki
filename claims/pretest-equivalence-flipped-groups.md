@@ -46,13 +46,13 @@ Pre-test administered to both groups to verify homogeneity before treatment; the
 
 ## Related Claims
 - [The two groups did not differ significantly in age or psychology pretest scores before the treatment](pretest-equivalence-cooperative-learning-groups.md) — related
-- [The two groups did not differ significantly in writing quality before the treatment](pretest-equivalence-peer-comment-groups.md) — related
-- [Baseline academic achievement was homogeneous between the flipped and semi-traditional groups before the experiment](baseline-gpa-homogeneous-groups.md) — related
-- [The experimental and control groups were statistically equivalent on the academic achievement pre-test before the intervention](groups-equivalent-pretest-achievement.md) — related
+- The two groups did not differ significantly in writing quality before the treatment — related
+- Baseline academic achievement was homogeneous between the flipped and semi-traditional groups before the experiment — related
+- The experimental and control groups were statistically equivalent on the academic achievement pre-test before the intervention — related
 - [The experimental and control groups did not differ in motivation or grammar at pretest](groups-equivalent-at-pretest.md) — related
 - [No significant pre-test difference existed between the two groups' entry listening knowledge](no-pretest-listening-difference-groups.md) — related
 - [Before implementation, the experimental and control groups showed no statistically significant difference in academic achievement pre-test scores](absl-social-studies-pretest-equivalence.md) — related
 - [Before treatment, the flipped and non-flipped groups showed no significant difference in grammatical competence or paragraph writing pretest scores.](pretest-group-equivalence-grammar-writing.md) — related
 - [Internal and external locus of control groups were statistically equivalent on the achievement pretest before the flipped learning treatment](flipped-pretest-homogeneity-internal-external.md) — related
-- [ANCOVA with pre-test covariates showed no statistically significant baseline differences between the flipped and control groups in listening or grammar](flipped-efl-baseline-equivalence-ancova.md) — possibly the same claim (merge candidate)
+- ANCOVA with pre-test covariates showed no statistically significant baseline differences between the flipped and control groups in listening or grammar — possibly the same claim (merge candidate)
 - [Both flipped classroom and active-learning strategies significantly improved English grammar, with no statistically significant difference between the two groups](flipped-efl-grammar-both-strategies-improve.md) — related

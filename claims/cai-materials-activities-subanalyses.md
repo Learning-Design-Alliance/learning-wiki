@@ -104,7 +104,6 @@ Subanalysis based on one study (n=181) providing online chat rooms. Pooled "SMD=
 ## Related Claims
 
 - [Distributed CAI instruction beats face-to-face teaching, but only when CAI is part of blended learning](distributed-cai-benefit-only-blended.md)
-- [Included studies rarely articulated learning theories explicitly, yet their CAI activities aligned with contemporary theories of learning](learning-theories-rarely-explicit-cai.md)
 - [Unrestricted 24/7 access to CAI materials is associated with better ECG outcomes, while restricted access is not](unrestricted-cai-access-benefit.md)
 - [Evidence on CAI for longer-term retention of ECG competence is inconclusive, resting on one study with 14% response rate](cai-retention-inconclusive-one-study.md)
 - [CAI within a blended learning strategy outperforms face-to-face teaching alone for ECG competence acquisition](blended-cai-beats-face-to-face-ecg.md) — related

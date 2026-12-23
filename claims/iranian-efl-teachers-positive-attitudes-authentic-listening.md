@@ -48,7 +48,7 @@ Teacher questionnaire (30 teachers) on attitudes toward authentic listening mate
 - [Oral Language](../learner-variables/oral-language.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Iranian EFL learners at pre-intermediate proficiency level hold positive attitudes toward authentic listening materials](pre-intermediate-iranian-efl-learners-positive-attitudes-authentic-listening.md) — related
+- Iranian EFL learners at pre-intermediate proficiency level hold positive attitudes toward authentic listening materials — related
 - [Most teachers prefer listening classes combining both authentic and simplified materials rather than either type alone](teachers-prefer-mix-authentic-simplified-materials.md) — related
 - [Teachers in the study favor exposing learners to authentic listening materials earlier than expert consensus recommends](teachers-favor-early-exposure-authentic-materials.md) — related
 - [Teachers most prefer taped short stories and novels, cartoons, TV, and songs as authentic listening material types](preferred-authentic-listening-material-types.md) — related

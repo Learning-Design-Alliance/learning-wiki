@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Neslihan Altuntaş Yılmaz and İrem Caner 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` No statistically significant changes over time were observed in professional satisfaction, professional qualifications, general concerns, or total attitude scores in either group (all p > 0.05). [→ Neslihan Altuntaş Yılmaz and İrem Caner 2026](#neslihan-altuntas-ylmaz-and-irem-caner-2026)

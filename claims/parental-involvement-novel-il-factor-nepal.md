@@ -47,5 +47,5 @@ The factor analysis of the adapted PIMRS produced a three-item parental involvem
 ## Related Claims
 - [The three identified factors align with international leadership pathways, including the parent-community ties pathway in Chicago research](factors-align-international-pathways.md) — related
 - [Explicit direction to interview parents and share data was needed because implicit direction to consider parental needs did not establish substantive parent interaction](explicit-family-direction-needed.md) — related
-- [Principals credit LSCs with helping initiate new school-community partnerships, supporting the claim that LSCs build social capital in urban neighborhoods](lsc-community-partnerships-social-capital.md) — related
+- Principals credit LSCs with helping initiate new school-community partnerships, supporting the claim that LSCs build social capital in urban neighborhoods — related
 - [Interviewees identified leadership prioritization, staff buy-in, and investments in staffing, training, partnerships, and funding as facilitators of trauma-engaged implementation](leadership-buy-in-investments-facilitate-trauma-engaged-implementation.md) — related

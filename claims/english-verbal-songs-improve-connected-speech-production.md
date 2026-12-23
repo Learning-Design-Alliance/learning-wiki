@@ -45,7 +45,7 @@ A quasi-experimental study with 40 adult intermediate EFL learners in Tehran com
 
 
 ## Related Claims
-- [Songs were selected based on popularity, familiarity, amount, and speed of speech delivery criteria](song-selection-criteria-connected-speech.md) — related
+- Songs were selected based on popularity, familiarity, amount, and speed of speech delivery criteria — related
 - [Song intervention significantly improves connected speech in speaking mode](songs-improve-speaking-connected-speech.md) — a narrower finding that bears on this claim
 - [Song intervention significantly improves connected speech in reading-aloud mode](songs-improve-reading-aloud-connected-speech.md) — a narrower finding that bears on this claim
 - [English verbal songs show no significant difference in effect between reading-aloud and speaking modes of speech production](songs-equal-effect-reading-aloud-speaking.md) — related

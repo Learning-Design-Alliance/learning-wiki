@@ -46,6 +46,6 @@ Main-effect estimates from the mixed-effects regression discontinuity models in 
 
 ## Related Claims
 - [Schooling showed no significant interaction with cogPGS or SES on any intelligence domain, and Bayesian ROPE analysis found interaction effects under 0.05 SD with 95% probability](schooling-no-interaction-ses-cogpgs.md) — related
-- [In a European-ancestry subsample, main-effect results stayed generally the same with slightly larger cogPGS and smaller SES effects, and interactions remained non-significant](european-ancestry-subsample-replicates-pattern.md) — related
+- In a European-ancestry subsample, main-effect results stayed generally the same with slightly larger cogPGS and smaller SES effects, and interactions remained non-significant — related
 - [All SES subcomponents (parental education, family income, neighborhood quality) significantly predicted each intelligence domain, with education and income effects about twice neighborhood quality](ses-subcomponents-predict-intelligence-domains.md) — a narrower finding that bears on this claim
 - [Within-family cogPGS effect on crystallized intelligence was roughly half the between-family effect, indicating passive genotype-environment correlation](within-family-cogpgs-half-between-family-ciq.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Neslihan Altuntaş Yılmaz and İrem Caner 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Post-intervention visual learning strategy scores were significantly higher in the intervention group than in the control group (p = 0.001). [→ Neslihan Altuntaş Yılmaz and İrem Caner 2026](#neslihan-altuntas-ylmaz-and-irem-caner-2026)

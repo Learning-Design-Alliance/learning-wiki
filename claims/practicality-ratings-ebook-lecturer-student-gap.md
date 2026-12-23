@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Rina Ari Rohmah 2026: no comparison group · Rina Ari Rohmah 2026 (2): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Overall practicality ratings were 69.89% (students) and 86.88% (lecturers), with lecturers rating higher on all indicators. [→ Rina Ari Rohmah 2026](#rina-ari-rohmah-2026)

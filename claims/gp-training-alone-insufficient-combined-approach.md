@@ -52,5 +52,5 @@ The review attributes this conclusion to Sikorski and colleagues' 2012 systemati
 - [Meta-analysis shows pooled effect of GP training alone is non-significant (d = -0.07)](meta-analysis-gp-training-alone-pooled-d-0-07-ns.md) — a narrower finding that bears on this claim
 - [Provider training is not associated with symptom change in collaborative care meta-regression](provider-training-not-predictor-symptom-change-collaborative-care.md) — related
 - [Consultation-liaison supervision of GPs has not been shown effective for depressive symptoms](consultation-liaison-not-effective-depressive-symptoms.md) — related
-- [GPs in gatekeeper settings show little interest in becoming more involved in active ADHD care or shared care](gps-reluctant-shared-care-adhd.md) — related
+- GPs in gatekeeper settings show little interest in becoming more involved in active ADHD care or shared care — related
 - [Screening alone does not improve depression outcomes without organizational changes](screening-alone-no-outcome-improvement.md) — related

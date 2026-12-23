@@ -50,4 +50,4 @@ In the adjusted regression models of the cross-sectional accelerometry study, "a
 - [Each additional hour of objectively measured sedentary time at 14.5y is associated with 6.9 more GCSE points at 16y](objective-sedentary-time-positive-gcse.md) — related
 - [Each additional hour of self-reported screen time at 14.5y is associated with 9.3 fewer GCSE points at 16y](screen-time-negative-gcse-points.md) — related
 - [Short sedentary bouts (1–4 minutes) are associated with higher academic performance in adolescent boys and girls](short-sedentary-bouts-associated-higher-academic-performance.md) — related
-- [Total sedentary time was not associated with academic performance, unlike sedentary time patterns](total-sedentary-time-not-associated-academic-performance.md) — related
+- Total sedentary time was not associated with academic performance, unlike sedentary time patterns — related

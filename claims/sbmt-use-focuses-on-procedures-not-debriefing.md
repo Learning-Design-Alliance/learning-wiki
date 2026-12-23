@@ -46,8 +46,8 @@ Survey results on current SBMT use. The article adds that SBMT was used for asse
 
 ## Related Claims
 - [Most Italian paediatric residency programmes lack simulation facilities and support personnel](italian-paediatric-programmes-lack-simulation-facilities.md) — related
-- [Italian paediatric residents receive very little simulation-based medical training, with 88% reporting under 5 hours in the 2015–2016 academic year](italian-paediatric-residents-low-sbmt-exposure.md) — related
-- [Italian paediatric residents show very high interest in SBMT and perceive benefits for decision-making, technical skills and non-technical skills](residents-high-interest-perceived-sbmt-benefits.md) — related
+- Italian paediatric residents receive very little simulation-based medical training, with 88% reporting under 5 hours in the 2015–2016 academic year — related
+- Italian paediatric residents show very high interest in SBMT and perceive benefits for decision-making, technical skills and non-technical skills — related
 - [The main barriers to SBMT implementation are lack of experts, lack of school director support, lack of organisation and lack of teaching materials](barriers-sbmt-implementation-italian-residencies.md) — related
 - [SBMT is the preferred method for teaching several emergency technical skills, including chest compressions and cardioversion/defibrillation](sbmt-preferred-method-emergency-technical-skills.md) — related
 - [Resource limitations, technical hurdles and time constraints were the primary reported barriers to implementing paediatric SBE](sbe-implementation-barriers-cost-faculty-maintenance.md) — related

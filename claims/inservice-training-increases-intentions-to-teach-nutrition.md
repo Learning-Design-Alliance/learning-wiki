@@ -67,6 +67,6 @@ Item-level analyses showed significant pre-post intention gains on six measures 
 - [In-service nutrition professional development significantly increases health teachers' nutrition self-efficacy relative to controls](inservice-training-increases-nutrition-teaching-self-efficacy.md) — related
 - [In-service nutrition training significantly increases teachers' nutrition outcome expectations relative to controls](inservice-training-increases-nutrition-outcome-expectations.md) — related
 - [In-service nutrition training increases teachers' rating of the value of conflict resolution and personal health skills](inservice-training-increases-outcome-value-health-skills.md) — related
-- [The intervention and control groups differed significantly in race, with more African American teachers in the intervention group](group-race-imbalance-nutrition-pd-study.md) — related
+- The intervention and control groups differed significantly in race, with more African American teachers in the intervention group — related
 - [A six-lesson constructivist-oriented nutrition curriculum significantly increased urban middle school students' nutrition knowledge relative to controls](constructivist-nutrition-education-knowledge-gains.md) — related
 - [No interaction effects between nutrition groups were found for academic performance over time](no-interaction-effects-nutrition-groups-academic.md) — related

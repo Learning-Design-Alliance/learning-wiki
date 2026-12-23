@@ -46,7 +46,7 @@ Item-level descriptive analysis of all 20 questionnaire items within the experim
 
 
 ## Related Claims
-- [Among workshop participants, the three questionnaire dimensions were positively and significantly intercorrelated, with the highest association between block-based programming familiarity and active-learning perceptions](dimension-correlations-spearman-experimental-group.md) — related
+- Among workshop participants, the three questionnaire dimensions were positively and significantly intercorrelated, with the highest association between block-based programming familiarity and active-learning perceptions — related
 - [Exploratory regression models showed both technical dimensions were significantly associated with active-learning perceptions, while only active learning was significantly associated with self-reported knowledge of programming and machine learning](exploratory-regression-dimension-associations.md) — related
 - [Cluster analysis identified three exploratory response profiles among workshop participants — reluctant, intermediate, and enthusiastic — with the reluctant profile showing low technical familiarity alongside favorable perceptions of several pedagogical applications](three-response-profiles-reluctant-intermediate-enthusiastic.md) — related
 - [A two-hour CCPS-informed coding, robotics, and machine-learning workshop was associated with higher post-intervention self-reported scores for pre-service teachers than a non-equivalent control group on all three questionnaire dimensions](microintervention-posttest-differences-three-dimensions.md) — related

@@ -46,4 +46,4 @@ GEE analysis of the GUTS cohort comparing homeschooled versus public school atte
 
 ## Related Claims
 - [Homeschooling versus public schooling is associated with more frequent volunteering, greater forgiveness, and more frequent religious service attendance in young adulthood](homeschooling-volunteering-forgiveness-attendance.md) — related
-- [E-value analyses indicate homeschooling associations are moderately robust to unmeasured confounding, whereas private and religious school associations are fragile](evalues-homeschooling-robust-private-religious-fragile.md) — related
+- E-value analyses indicate homeschooling associations are moderately robust to unmeasured confounding, whereas private and religious school associations are fragile — related

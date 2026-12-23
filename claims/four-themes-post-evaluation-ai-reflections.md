@@ -80,9 +80,9 @@ Context-specific sentiment analysis with a custom lexicon and LDA topic modellin
 - [K-12 students and teachers both consider AI imperfect at detecting students' knowledge and assigning appropriate tasks, and therefore prefer more human control over AI decisions](students-teachers-see-ai-imperfect-prefer-human-control.md) — a narrower finding that bears on this claim
 - [Student engagement with generative AI in unsupervised assessments forms a spectrum bounded by cognitive outsourcing and cognitive reallocation](genai-engagement-spectrum-outsourcing-to-reallocation.md) — related
 - [Assessing AI feedback within PAIRR helped students develop AI literacy and writerly agency, with very few showing overconfidence in AI](assessing-ai-feedback-builds-ai-literacy-and-agency.md) — related
-- [Students' primary concerns about AI videos are inaccurate information, reduced interaction with educators, and diminished educational value](student-concerns-ai-videos-quality-interaction-value.md) — related
+- Students' primary concerns about AI videos are inaccurate information, reduced interaction with educators, and diminished educational value — related
 - [Thematic analysis identified exam-aligned structured practice as the core perceived value of AIVP](aivp-thematic-exam-aligned-practice.md) — related
-- [No themes in the thematic analysis related to the Evaluation and Feedback step of Kern's curriculum design process.](no-themes-evaluation-feedback-step.md) — related
+- No themes in the thematic analysis related to the Evaluation and Feedback step of Kern's curriculum design process. — related
 - [Students' willingness to use AI varies by task type: greater acceptance for research and idea generation, hesitation for writing and homework](ai-willingness-varies-by-task-type.md) — related
 - [Students attribute the usefulness of AI-generated feedback to twelve features spanning four themes: Evaluation, Content, Presentation, and Depth](twelve-valued-ai-feedback-features-four-themes.md) — related
 - [Professors held a hierarchy of acceptability for GenAI text processing: granular language tasks seen as legitimate, initial drafting viewed with skepticism](genai-text-processing-acceptability-hierarchy.md) — related

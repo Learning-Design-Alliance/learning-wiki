@@ -52,4 +52,4 @@ Axial coding across the 42-study qualitative synthesis, following Strauss and Co
 - [Deeper co-leadership emerges when staff support lets partners progressively take on responsibility, but recedes when staff carry the process](calibrated-support-co-leadership.md) — related
 - [Interview respondents identify collaborative relationships, trust in evidence and its users, clarity on research types, and supportive leadership as facilitators of evidence use](interview-facilitators-evidence-use.md) — related
 - [Interacting repeatedly across convenings built trust that enabled districts to give and receive critiques of one another's plans](repeated-convenings-trust-enables-critique.md) — related
-- [Professional role complementarity in these partnerships manifests through expertise integration, responsibility distribution, and intervention coordination](role-complementarity-three-dimensions.md) — related
+- Professional role complementarity in these partnerships manifests through expertise integration, responsibility distribution, and intervention coordination — related

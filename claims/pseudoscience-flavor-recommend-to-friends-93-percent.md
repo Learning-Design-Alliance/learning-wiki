@@ -47,5 +47,5 @@ Course-evaluation data from the Pseudoscience-flavor Physical Science class, rec
 ## Related Claims
 - [AVID students in CPS report extremely high satisfaction with the program](avid-students-extremely-satisfied-cps-2007.md) — related
 - [Even students in lowest-rated AVID schools are fairly positive, though only half would recommend AVID to friends](avid-lowest-schools-students-fairly-positive.md) — related
-- [Most students endorse the service learning model and would recommend it for future students](service-learning-student-endorsement-recommendation.md) — related
+- Most students endorse the service learning model and would recommend it for future students — related
 - [Students strongly approved of the Physics in Films course on in-class response-system questions in Summer and Fall 2002](physics-in-films-student-approval.md) — related

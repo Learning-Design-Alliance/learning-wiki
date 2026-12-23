@@ -68,4 +68,4 @@ Covariate model reported in Results: students tracked below Algebra 1 in 9th gra
 - [School SES and education-PGS each predicted completing Calculus without a significant interaction, and even top-2% polygenic-score students rarely took Calculus](calculus-completion-pgs-school-ses-no-interaction.md) — related
 - [Higher education polygenic scores predict placement into more advanced 9th-grade math courses, robust to family SES, school SES, and school fixed effects](education-pgs-predicts-9th-grade-math-tracking.md) — related
 - [Education polygenic scores predict year-to-year math enrollment above and beyond prior-year math GPA, family SES, and school SES](education-pgs-predicts-enrollment-beyond-gpa.md) — possibly the same claim (merge candidate)
-- [Children in higher SES families have higher average polygenic scores for educational attainment](higher-pgs-mean-in-higher-ses-groups.md) — related
+- Children in higher SES families have higher average polygenic scores for educational attainment — related

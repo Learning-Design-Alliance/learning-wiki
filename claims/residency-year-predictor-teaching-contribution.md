@@ -47,7 +47,7 @@ Multivariate logistic regression on the survey data (n = 105) testing age, postg
 
 ## Related Claims
 - [Most residents at FMSo enter residency with no prior training on how to teach, and most receive RaT training only during residency](fmso-residents-no-prior-teaching-training.md) — related
-- [68.6% of residents at FMSo report teaching weekly, but most spend only 1–5 hours and a quarter report zero teaching hours](fmso-residents-weekly-teaching-hours.md) — related
+- 68.6% of residents at FMSo report teaching weekly, but most spend only 1–5 hours and a quarter report zero teaching hours — related
 - [A notable feedback gap exists: many FMSo residents receive no feedback on their teaching from supervisors or learners](fmso-residents-teaching-feedback-gap.md) — related
 - [FMSo residents frequently teach clinical examination and diagnosis skills but place less emphasis on professionalism, empathy, and family communication](residents-teach-clinical-skills-not-professionalism.md) — related
 - [FMSo residents rate interactive methods (case discussions, role-playing, brainstorming, workshops, CRBL) as more efficient than didactic courses and e-learning](fmso-residents-preferred-teaching-methods.md) — related

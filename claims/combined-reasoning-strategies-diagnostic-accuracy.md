@@ -45,5 +45,5 @@ Narrative review report cited to a clinical-reasoning study about novice diagnos
 
 
 ## Related Claims
-- [Clinical reasoning facilitation employs both analytical and non-analytical thinking approaches](analytical-non-analytical-clinical-reasoning-facilitation.md) — related
+- Clinical reasoning facilitation employs both analytical and non-analytical thinking approaches — related
 - [Problem-solving facilitates diagnostic competences independent of learners' professional knowledge base](problem-solving-facilitates-diagnostic-competences-regardless-knowledge-base.md) — related

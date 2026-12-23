@@ -45,5 +45,5 @@ Age-of-dominance analysis restricted to the 406 continuously educated cases (age
 
 
 ## Related Claims
-- [LAS scoring identified seven consecutive complexity levels, from single representations to single principles, in the lifespan data](las-seven-consecutive-complexity-levels.md) — related
+- LAS scoring identified seven consecutive complexity levels, from single representations to single principles, in the lifespan data — related
 - [Younger students mostly use concrete strategies (e.g., inserting numbers) while older students use abstract rule-based strategies, with the transition around age 14–15](concrete-to-rule-based-strategy-transition-age-14-15.md) — related

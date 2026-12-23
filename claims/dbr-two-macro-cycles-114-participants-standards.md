@@ -46,9 +46,9 @@ Design-based research study with two macro cycles of design, experiment, and ret
 
 ## Related Claims
 - [Participant feedback in macro cycle one prompted renaming the Administrator standard to Coordinator and reordering the standards](administrator-renamed-coordinator-feedback.md) — a narrower finding that bears on this claim
-- [By macro cycle two, faculty reported no changes were needed to five of the six overarching standards, indicating acceptance](mc2-acceptance-five-of-six-standards.md) — a narrower finding that bears on this claim
+- By macro cycle two, faculty reported no changes were needed to five of the six overarching standards, indicating acceptance — a narrower finding that bears on this claim
 - [The authors declined requests to name specific technologies or focus the standards on AI, citing rapid technological change](no-named-technologies-standards-scope.md) — related
 - [International faculty feedback revealed that the term service is not clearly recognized outside North America, prompting wording changes for global comprehensibility](service-term-international-comprehensibility.md) — a narrower finding that bears on this claim
 - [First DBR iteration evaluation showed disjointed transitions between gaming and academic work, prompting a revised three-step teaching model with domain knowledge acquisition first](dbr-iteration-disjointed-gaming-academic-transitions.md) — related
 - Design-based research is criticized for focusing on individual projects without guidance on long-term viability of innovations — related
-- [A semester-long (17 weeks) Design Based Research study cultivated the experiences of 68 Luganda language teacher-trainees in utilizing emerging educational technologies in their teaching](dbr-17-week-68-luganda-trainees-et-experiences.md) — related
+- A semester-long (17 weeks) Design Based Research study cultivated the experiences of 68 Luganda language teacher-trainees in utilizing emerging educational technologies in their teaching — related

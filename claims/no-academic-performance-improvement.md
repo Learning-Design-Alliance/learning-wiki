@@ -65,5 +65,5 @@ Across the four-course comparison with pre–post measures, the article reports 
 - [Neither interest variables nor the intervention predicted course performance in the introductory animal science course](no-interest-intervention-effect-on-course-performance.md) — related
 - [Social Skills did not change significantly after the program, despite being targeted as a secondary outcome](hami-no-significant-social-skills-change.md) — related
 - [During the experimental period, learning diaries showed master's students identifying more efficient strategies, barriers, knowledge gaps, and study timelines](learning-diaries-strategy-identification-masters.md) — related
-- [Fear of failure was the most frequently reported barrier to learning among experimental-group master's students (63.26%)](fear-of-failure-top-learning-barrier-masters.md) — related
+- Fear of failure was the most frequently reported barrier to learning among experimental-group master's students (63.26%) — related
 - [Pooled-sample DERS improved over time but with no condition-specific advantage](dbt-digital-formats-ders-time-effect-no-interaction.md) — related

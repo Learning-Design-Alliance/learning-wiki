@@ -62,7 +62,7 @@ Narrative synthesis of the agency-supportive theme family (118 of 123 included s
 - [Argumentative dialogs between humans and generative AI can support knowledge transformation when prompted appropriately](human-ai-argumentative-dialog-knowledge-transformation.md) — related
 - [AI feedback supports or undermines self-regulated practice depending on whether it supports or substitutes for internal monitoring](ai-feedback-support-or-dependence-self-regulation.md) — related
 - [IPS implemented with adult support and regular review may increase students’ academic engagement, agency, career-relevant knowledge and skills, and college/career drive](ips-with-adult-support-and-review-associated-outcomes.md) — related
-- [Teacher-AI learning task design objectives cluster into cognitive gains and thinking skills, behavioral changes and design efficiency, and adaptivity, engagement, self-efficacy, and inclusivity](teacher-ai-design-objectives-three-clusters.md) — related
+- Teacher-AI learning task design objectives cluster into cognitive gains and thinking skills, behavioral changes and design efficiency, and adaptivity, engagement, self-efficacy, and inclusivity — related
 - [Teachers shape writing outcomes through instructional practices and through engagement, support, and feedback](teacher-practices-support-feedback-shape-writing.md) — related
 - [AI self-efficacy and self-regulated learning mediate the support–competence associations in opposite patterns for the two supports](dual-mediation-ai-efficacy-srl-opposite-patterns.md) — a narrower finding that bears on this claim
 - [Human-AI writing practices were perceived to enhance doctoral students' cognitive and metacognitive engagement, confidence, and learner agency](ai-writing-engagement-confidence-agency.md) — a narrower finding that bears on this claim
@@ -71,4 +71,4 @@ Narrative synthesis of the agency-supportive theme family (118 of 123 included s
 - [A game mechanic's motivational potential depends on how it is implemented and perceived, not only on which mechanic is chosen](mechanic-motivational-potential-context-dependent.md) — related
 - [Students in the R&E AI course reported strong gains in academic agency and preparedness for college-level work (mean = 4.37)](re-ai-course-student-academic-agency-gains.md) — a narrower finding that bears on this claim
 - [Educator self-efficacy at baseline significantly predicted perceived self-regulation program effectiveness and perceived competence to implement the PRSIST program](educator-self-efficacy-predicts-program-perceptions.md) — related
-- [Whether AI literacy training effects differ by baseline self-efficacy remains an open empirical question not tested by this study](baseline-self-efficacy-differential-effects-open-question.md) — related
+- Whether AI literacy training effects differ by baseline self-efficacy remains an open empirical question not tested by this study — related

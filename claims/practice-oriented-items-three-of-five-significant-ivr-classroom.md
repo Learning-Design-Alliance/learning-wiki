@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Oliver Christ 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Kruskal–Wallis tests showed significant condition differences for three of five practice-oriented items: better prepared for practical work (χ2(5) = 22.231, p < 0.001, η2_H = 0.14), safer prepared (χ2(5) = 17.799, p = 0.003, η2_H = 0.11), and hazards made very clear (χ2(5) = 18.488, p = 0.002, η2_H = 0.11). [→ Oliver Christ 2026](#oliver-christ-2026)

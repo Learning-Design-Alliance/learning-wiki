@@ -50,7 +50,7 @@ Regression paths from the CEPS moderated mediation model (Table 2) controlling f
 ## Related Claims
 - [In Chinese adolescents, the impact of peer relationships on academic performance is moderated by a three-way interaction of physical activity and gender](pa-gender-three-way-moderates-peer-relationship-academic-performance.md) — related
 - [Students' emotional experience predicts later academic achievement, while relationship quality does not](emotions-predict-achievement-relationship-does-not.md) — related
-- [Academic performance improved significantly over the one-year interval while mental health scores showed no significant change](academic-gains-stable-mental-health-over-year.md) — related
+- Academic performance improved significantly over the one-year interval while mental health scores showed no significant change — related
 - [For highly physically active female adolescents, the indirect effect of depression on academic performance through peer relationships is non-significant, while it remains significant for highly active male adolescents](high-pa-females-offset-indirect-effect-depression-academic-performance.md) — a narrower finding that bears on this claim
 - [For low-physical-activity adolescents of both genders, depression has a significant negative indirect effect on academic performance through peer relationships](low-pa-indirect-effect-significant-both-genders.md) — a narrower finding that bears on this claim
 - [The moderated mediation effect through the depression-to-peer-relationship path (Model A) was not statistically significant](moderated-mediation-depression-peer-path-not-significant.md) — related

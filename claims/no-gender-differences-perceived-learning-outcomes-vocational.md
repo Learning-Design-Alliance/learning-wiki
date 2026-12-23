@@ -56,13 +56,13 @@ Independent-samples t-test comparing male (n = 388) and female (n = 722) student
 - [Gender, age and English proficiency show nuanced group differences in chatbot attitudes and concerns](gender-age-proficiency-chatbot-differences.md) — related
 - [After gamified security training, female students gave more positive confidence and format-preference ratings than male students (descriptive survey percentages, no inferential test)](gender-differences-gamified-security-training.md) — related
 - [Male faculty report modestly higher self-perceived GenAI knowledge than female faculty in TK and TPK, with small effect sizes](gender-differences-technological-genai-knowledge-small-effects.md) — related
-- [Gender was not significantly correlated with social–emotional competence in this sample, though it functioned as a moderator](no-zero-order-gender-difference-in-preschoolers-social-emotional-competence.md) — related
+- Gender was not significantly correlated with social–emotional competence in this sample, though it functioned as a moderator — related
 - [Perceived learning outcomes differ across grades only in the skill application dimension, with first-year students scoring significantly higher than second-year students](grade-differences-limited-to-skill-application-first-year-higher.md) — related
 - [Student gender showed no detectable effect on rubric-based teaching quality scores, though the analysis was underpowered](gender-no-detectable-effect-underpowered.md) — related
 - [The technological gender gap emerges only within Technology-oriented pathways, with parity in Arts and Sciences](gender-gap-emerges-only-in-technology-pathway.md) — related
 - [Female students performed significantly worse than male students overall, and learning effects of experience were higher for male students](gender-differences-legal-exam-performance.md) — related
 - [Gender disparities in CT education show a very small but statistically significant overall effect favoring males (g = 0.106)](small-significant-gender-gap-ct-overall.md) — related
-- [All dimensions of perceived learning outcomes differ significantly across major categories, with Education, Food/Pharmaceuticals and Transportation students scoring higher than Civil Engineering, Biology/Chemical and Electronics students](major-category-differences-perceived-learning-outcomes-vocational.md) — related
+- All dimensions of perceived learning outcomes differ significantly across major categories, with Education, Food/Pharmaceuticals and Transportation students scoring higher than Civil Engineering, Biology/Chemical and Electronics students — related
 - [No gender differences in writing self-efficacy were found in any included postsecondary study](no-gender-differences-writing-self-efficacy.md) — related
 - [The exam playbook intervention showed no statistically significant treatment-effect differences by gender, race, class standing, or prior performance](exam-playbook-no-subgroup-treatment-differences.md) — related
 - [The review reports that highly competent PALs increased learners' application of acquired knowledge while low-competent PALs increased self-efficacy](pal-competency-self-efficacy-application-tradeoff.md) — related
@@ -99,7 +99,7 @@ Independent-samples t-test comparing male (n = 388) and female (n = 722) student
 - [Evaluation scores differed significantly by demographics: female, younger, and undergraduate students rated e-learning quality higher](elearning-quality-demographic-differences.md) — reports the opposite
 - [Graduating GPA did not differ significantly between male and female students except within the Makrumah pathway, where male students performed better](no-gender-gpa-difference-except-makrumah.md) — related
 - [Satisfaction with the computer laboratory was the most favorably rated e-Learning component while satisfaction with teaching faculty was the least rated, with significant differences by gender, school, age and year of study](ghana-elearning-satisfaction-lab-highest-faculty-lowest.md) — related
-- [Pre-test OSCE scores differed by age and gender, but post-test scores did not](pre-test-osce-scores-differed-by-age-gender.md) — related
+- Pre-test OSCE scores differed by age and gender, but post-test scores did not — related
 - [Self-confidence levels did not differ significantly by GPA, gender, or university](cxr-confidence-no-differences-gpa-gender-university.md) — related
 - [Gender is not a significant predictor of first-term academic performance in any of the analyzed degrees](gender-not-significant-predictor-api.md) — related
 - [No gender difference in any of the six GAP-test competence domains among medical students](no-gender-difference-gap-test-domains.md) — possibly the same claim (merge candidate)

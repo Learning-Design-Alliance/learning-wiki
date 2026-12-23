@@ -52,5 +52,5 @@ Qualitative semi-structured interviews with eight randomly selected students fro
 - [IVR-based 3D modeling significantly enhanced elementary students' overall creative thinking compared with CVR-based 3D modeling](ivr-3d-modeling-enhances-creative-thinking.md) — related
 - [IVR-based 3D modeling reduced students' cognitive load, including both mental load and mental effort, compared with CVR-based 3D modeling](ivr-3d-modeling-reduces-cognitive-load.md) — related
 - [IVR-based 3D modeling improved the curiosity, imagination, and challenge sub-dimensions of creative thinking, but not risk-taking](ivr-3d-modeling-creative-subdimensions.md) — related
-- [Students' top perceived advantage of AR was clearer, more intuitive and vivid presentation (56.14%)](ar-obgy-top-advantage-vividness.md) — related
+- Students' top perceived advantage of AR was clearer, more intuitive and vivid presentation (56.14%) — related
 - [Spatial ability correlated positively with neuroanatomy performance across pretest and both quizzes in a crossover 3D-module study (Allen et al.)](allen-spatial-ability-correlates-neuroanatomy-performance.md) — related

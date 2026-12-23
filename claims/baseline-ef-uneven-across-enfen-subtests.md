@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Figueroa-Quiñones J 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` At baseline, very low phonological fluency was common (36.0% experimental, 65.4% control) while rings scores more often fell in the average range. [→ Figueroa-Quiñones J 2026](#figueroa-quinones-j-2026)

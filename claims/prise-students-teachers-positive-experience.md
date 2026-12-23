@@ -46,7 +46,7 @@ Annual questionnaire survey of programme participants (students n = 150, teacher
 
 
 ## Related Claims
-- [Students most frequently describe PRiSE experiences as interesting, challenging, exciting, inspiring and fun](prise-experience-adjectives.md) — related
+- Students most frequently describe PRiSE experiences as interesting, challenging, exciting, inspiring and fun — related
 - [PRiSE is perceived considerably more positively than typical schools STEM engagement programmes](prise-more-positive-than-outreach-benchmark.md) — related
 - [All PRiSE support elements are rated positively and appear almost equally important](prise-support-elements-equally-important.md) — related
 - [Teachers and schools are positively affected by PRiSE participation across eight areas, including knowledge, confidence, pedagogy, and university relationships](prise-teacher-school-impacts.md) — related

@@ -46,7 +46,7 @@ Numerical estimation of HMM transition matrix parameters from approximately 170,
 
 
 ## Related Claims
-- [PES students come from families with lower income levels compared to FES and MES students](pes-students-lower-family-income.md) — related
+- PES students come from families with lower income levels compared to FES and MES students — related
 - [Switching from FES to PES is associated with increased dropout probability and decreased GPA](switching-fes-to-pes-increases-dropout-decreases-gpa.md) — related
 - [Switching from MES to FES is associated with increased GPA for both FTIC and transfer students](switching-mes-to-fes-increases-gpa.md) — related
 - [Each additional semester of continuous college enrollment is associated with a higher completion rate, but no specific semesters carry distinctive predictive value](continuous-enrollment-semesters-completion-gradient.md) — related

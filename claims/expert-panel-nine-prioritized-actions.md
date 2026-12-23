@@ -51,7 +51,7 @@ Phase 2 one-round expert panel (seven members: coordinator, five faculty with si
 - [A Delphi panel of 24 simulation center heads in China reached consensus on 24 evaluation items across six categories, forming the STRIVE model](delphi-consensus-24-items-strive-hsc.md) — related
 - [Delphi panel reaches broad consensus on CAMHS crisis team competencies and outcomes, with over 90% of proposed items meeting the consensus threshold](delphi-consensus-camhs-crisis-competencies-outcomes.md) — related
 - [Content validity evaluation of the preliminary 30-item CRCDCS indicated CVR values from 0.40 to 1.00 with nine items below the 0.62 threshold removed, and I-CVI values from 0.80 to 1.00 for retained items.](crcdc-content-validity-cvr-icvi.md) — related
-- [Experts' AHP priorities cluster into three groups differing by seniority and LA expertise](expert-priority-clusters-seniority-la-expertise.md) — related
+- Experts' AHP priorities cluster into three groups differing by seniority and LA expertise — related
 - [In expert validation with 11 experts, most items of a 20-item virtual simulation scenario for teaching Standard Precautions reached content validity indices above 0.80, while four item ratings were 0.73](virtual-simulation-scenario-standard-precautions-cvi-above-080.md) — related
 - [Three consensus-selected change plans were implemented in the ward: improving education, involving nursing students in patients' education, and increasing motivation through peer evaluation and nurse of the week.](par-three-change-plans-surgical-ward.md) — related
 - [Needs most readily uncovered in simulation debriefs may represent the highest priority needs](readily-uncovered-needs-highest-priority.md) — related

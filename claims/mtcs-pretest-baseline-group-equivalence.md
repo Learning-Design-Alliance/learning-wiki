@@ -45,6 +45,6 @@ Pre-test t-test comparison (Table 2) of the two groups before treatment: experim
 ## Related Claims
 - [The control group showed no test effect, and pre-test knowledge did not differ between treatment groups or genders.](no-test-effect-control-group.md) — related
 - [After a four-week intervention, pre-service teachers in the experimental group demonstrated significantly higher mathematics teaching competence than the control group](ict-pedagogy-posttest-higher-teaching-competence.md) — related
-- [The experimental and control groups differed significantly on pre-test scores before instruction](iwb-study-pretest-group-difference.md) — reports the opposite
+- The experimental and control groups differed significantly on pre-test scores before instruction — reports the opposite
 - [The experimental group closed the prior-knowledge gap: control started with significantly higher ACT scores, but post-ACT scores showed no significant difference](experimental-closed-prior-knowledge-gap.md) — related
 - [The experimental and control groups were not equivalent at pre-test, with more positive results in the experimental group](pre-test-nonequivalence-robotics-groups.md) — reports the opposite

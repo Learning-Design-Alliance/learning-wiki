@@ -50,5 +50,5 @@ Discussion of challenges from the 2020 survey respondents and authors' observati
 - [Students reported implementation challenges with flipped learning: technical difficulties, workload, and deadlines](fl-implementation-challenges-technical-workload-deadlines.md) — related
 - [Resource limitations, technical hurdles and time constraints were the primary reported barriers to implementing paediatric SBE](sbe-implementation-barriers-cost-faculty-maintenance.md) — related
 - [Infrastructure and access constraints were reported in 18 of 54 studies (33%) as the second higher-order technical limitation category](infrastructure-access-constraints-ai-efl.md) — a narrower finding that bears on this claim
-- [93.58% of surveyed Indian optometry educators switched to e-learning mode within a very short period during the COVID-19 lockdown](optometry-educators-switched-e-learning-lockdown.md) — related
-- [Indian optometry education shifted from teacher-centric classroom teaching toward student-centric, competency-based e-learning between 2018 and 2020](shift-teacher-centric-to-competency-based-e-learning.md) — related
+- 93.58% of surveyed Indian optometry educators switched to e-learning mode within a very short period during the COVID-19 lockdown — related
+- Indian optometry education shifted from teacher-centric classroom teaching toward student-centric, competency-based e-learning between 2018 and 2020 — related

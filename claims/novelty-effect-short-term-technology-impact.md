@@ -72,7 +72,7 @@ Authors' stated limitations of the eight-week intervention. The article notes "s
 - [The mental group outperformed the technology group in reasoning on the postponed test, with no other significant postponed differences](mental-beats-technology-reasoning-postponed.md) — related
 - [Brain-based learning delivered with technology outperformed conventional teaching on the immediate post-test in application level and overall achievement](technology-brain-based-group-post-test-advantage.md) — related
 - [Brain-based learning without technology produced longer-lasting retention: the mental group outperformed the control group on the postponed test](mental-group-postponed-retention-advantage.md) — related
-- [The omnibus multivariate tests detected significant differences among the three groups at both post-test and postponed test](omnibus-manconva-group-differences.md) — related
+- The omnibus multivariate tests detected significant differences among the three groups at both post-test and postponed test — related
 - [The positive achievement effect of interactive-whiteboard teaching may attenuate over time as novelty fades (authors' stated caution)](iwb-novelty-effect-may-decline-longitudinally.md) — related
 - [The novelty effect produces short-term motivational gains from gamification that decline with further exposure](gamification-novelty-effect-short-term-gains.md) — related
 - [Technological and scenic novelty sustained learners' situational interest across repeated VR lessons, contrary to the expectation that novelty fades](scenic-technological-novelty-sustains-interest.md) — reports the opposite

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Deefallah Alshorman 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Descriptive questionnaire results showed perceived usefulness M = 4.41, enjoyment M = 4.36, ease of use M = 4.18, and engagement M = 4.45 (overall subdimension range 4.18 to 4.45). [→ Deefallah Alshorman 2026](#deefallah-alshorman-2026)
@@ -48,4 +49,4 @@ Descriptive analysis of the 15-item Student Opinion Questionnaire (α = 0.84) co
 - [Students evaluated the VR heritage experience very positively on enjoyment, usefulness, and willingness to repeat](positive-student-perceptions-vr-heritage.md) — related
 - [Students taught the Solar System through VR reported significantly higher post-test motivation toward science learning than traditionally taught students, controlling for pre-test motivation](vr-solar-system-higher-motivation.md) — related
 - [Both undergraduate and postgraduate participants rated the GVDC positively on usefulness, ease of use, and enjoyment, with no statistically significant differences between groups (P > 0.05).](gvdc-positive-perceptions-no-group-differences.md) — related
-- [Undergraduate students on a BSc programme found the virtual microscope easy to use and enjoyable despite finding histology subject matter difficult.](vm-easy-enjoyable-despite-difficult-subject.md) — related
+- Undergraduate students on a BSc programme found the virtual microscope easy to use and enjoyable despite finding histology subject matter difficult. — related

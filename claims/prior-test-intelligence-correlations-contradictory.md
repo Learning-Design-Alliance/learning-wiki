@@ -64,4 +64,4 @@ The review reports Seashore's 1897-1899 Iowa experiments on nearly 200 children 
 
 
 ## Related Claims
-- [Exact parallelism between physical and mental development cannot be demonstrated; correlations vary enormously from individual to individual](no-exact-physical-mental-parallelism.md) — related
+- Exact parallelism between physical and mental development cannot be demonstrated; correlations vary enormously from individual to individual — related

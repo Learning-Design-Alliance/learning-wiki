@@ -45,7 +45,7 @@ Static physiological results of the 26-participant study (Table 1), where paired
 
 
 ## Related Claims
-- [Heart rate was significantly elevated in the threat appraisal group at the early time point of both scenarios and the mid juncture of Scenario 1](threat-group-elevated-hr-early-mid-junctures.md) — related
+- Heart rate was significantly elevated in the threat appraisal group at the early time point of both scenarios and the mid juncture of Scenario 1 — related
 - [Paramedicine students who appraised a simulated OSCE as a challenge performed on average 17% better clinically than those who appraised it as a threat](challenge-appraisal-higher-osce-clinical-performance.md) — related
 - [Both threat and challenge appraisal groups improved their clinical scores significantly from Scenario 1 to Scenario 2](clinical-scores-improve-scenario1-to-2.md) — related
 - [Threat-appraising students showed a significant cortisol increase after Scenario 1, while the challenge group's rise was not significant](threat-appraisal-cortisol-increase-scenario1.md) — related

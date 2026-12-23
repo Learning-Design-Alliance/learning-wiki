@@ -46,9 +46,9 @@ Null comparison reported in the final comments synthesis of the CLASS survey. Th
 
 ## Related Claims
 - [Largest teacher–trainee CLASS gaps fall in Applied conceptual understanding and Sophistication in problem solving, while top-agreement categories coincide](largest-teacher-trainee-class-gaps-acu-pss.md) — related
-- [No significant differences between Uruguayan physics teacher-training students and Physics/Mathematics or Engineering undergraduates, or between teachers and local researchers](no-difference-trainees-physics-engineering-undergrads.md) — related
+- No significant differences between Uruguayan physics teacher-training students and Physics/Mathematics or Engineering undergraduates, or between teachers and local researchers — related
 - [Uruguayan physics teachers show higher expert agreement on CLASS than teacher-training students, with less dispersion across categories](uruguayan-physics-teachers-higher-class-expert-agreement-than-trainees.md) — related
 - [On the CLASS, women score less expertlike on real world connections, personal interest, problem solving confidence, and problem solving sophistication, and more expertlike on sense-making/effort](class-gender-category-differences.md) — related
-- [Uruguayan and Thai physics teachers' CLASS responses differ significantly on only two of 42 questions, where Uruguayan teachers agree more with experts](uruguay-thailand-teachers-differ-only-questions-8-22.md) — related
-- [Uruguayan physics teacher-training students' CLASS average (63.5%) is similar to thirteen university groups in Canada, the US and the UK (64.1%)](uruguayan-trainee-class-average-similar-international.md) — related
-- [Uruguayan physics teachers show more expert-like CLASS responses than future physics teachers (80% vs 67% average agreement with experts)](class-teachers-versus-future-teachers-uruguay.md) — related
+- Uruguayan and Thai physics teachers' CLASS responses differ significantly on only two of 42 questions, where Uruguayan teachers agree more with experts — related
+- Uruguayan physics teacher-training students' CLASS average (63.5%) is similar to thirteen university groups in Canada, the US and the UK (64.1%) — related
+- Uruguayan physics teachers show more expert-like CLASS responses than future physics teachers (80% vs 67% average agreement with experts) — related

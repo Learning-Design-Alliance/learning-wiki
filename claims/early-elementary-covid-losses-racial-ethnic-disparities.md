@@ -72,10 +72,10 @@ Figure 2 disaggregates MAP Growth percentile rank changes from 2019 to 2022 by r
 - [Natural uptake of the freely available Exam Playbook differed by gender and race but not academic ability or first-generation status](exam-playbook-natural-uptake-demographics.md) — related
 - Self-affirmation eliminated the Hispanic students' reading and mathematics deficit observed in the comparison group — related
 - [Hispanic origin predicted lower spring NWEA mathematics and reading scores](barr-rct-hispanic-origin-achievement-gap.md) — related
-- [Non-white biosciences students in the UK gained higher-class degrees at rates between 9.8% and 21.4% lower than white students in 2019/2020](biosciences-ethnicity-awarding-gap-uk-2019-20.md) — related
+- Non-white biosciences students in the UK gained higher-class degrees at rates between 9.8% and 21.4% lower than white students in 2019/2020 — related
 - [Achievement gaps (gender, racial, class year, math background) were smaller at the end of the course than before it, based on a pre-test/post-test comparison within the course](course-tended-to-reduce-achievement-gaps.md) — related
 - [In LA-supported courses, average effect sizes of white students differed significantly from Asian, black, and other students, with white students outperforming Asian and other students](lasso-race-effect-size-differences.md) — related
 - [After controlling for pretest scores, White and Hispanic female students had significantly lower gains than male peers, while Asian, Black, and Pacific Islander female students had gains similar to male peers](intersectional-gain-differences-college-physics.md) — related
-- [Large racial disparities in grade 3 academic outcomes exist within this CPS-involved infant cohort](racial-disparities-cps-cohort-outcomes.md) — related
+- Large racial disparities in grade 3 academic outcomes exist within this CPS-involved infant cohort — related
 - [White-black and white-Hispanic gaps are roughly 1.5 grade levels in third grade, and subgroup growth-rate differences are modest](reardon-2019-racial-gaps-early-large-growth-modest.md) — related
 - [Demographic predictors of post-learning performance differed by modality: race was marginally related in the VR group only, and prior VR experience was unequally distributed by race](demographics-race-vr-experience-equity.md) — related

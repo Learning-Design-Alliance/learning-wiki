@@ -32,6 +32,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · no dated study recorded · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sánchez-Polán 2027: no comparison group · Sánchez-Polán 2027 (2): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Post-intervention intrinsic, integrated and identified regulation correlate positively with awareness of social justice, socioeducational action and total commitment, with the article printing two strong associations with socioeducational action and two with total commitment. [→ Sánchez-Polán 2027](#sanchez-polan-2027)

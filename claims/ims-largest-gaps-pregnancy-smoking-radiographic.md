@@ -66,7 +66,7 @@ Medication/smoking domain comparison (Table 5); the radiographic examination ite
 
 ## Related Claims
 - [Diabetes-periodontitis knowledge is high and comparable between internal medicine physicians and dentists, the only domain where IMS scored higher](diabetes-periodontitis-knowledge-comparable-ims-dentists.md) — related
-- [Only 23.4% of internal medicine physicians report referring patients with suspected dental infections directly to a dentist without prescribing antibiotics or antiseptic mouthwash](ims-antibiotic-prescribing-before-dental-referral.md) — related
+- Only 23.4% of internal medicine physicians report referring patients with suspected dental infections directly to a dentist without prescribing antibiotics or antiseptic mouthwash — related
 - [Internal medicine physicians' self-assessed periodontal knowledge increased significantly after completing the survey despite objective knowledge gaps](ims-self-assessment-increased-post-survey.md) — related
 - [Internal medicine specialists score significantly higher than residents across all periodontal knowledge domains, with specialist status independent of age](specialists-outperform-residents-periodontal-knowledge.md) — related
 - [Internal medicine specialists/residents in Turkey demonstrate significantly lower periodontal knowledge than dentists, an effect independent of demographic confounders](ims-lower-periodontal-knowledge-than-dentists-turkey.md) — a broader claim this one bears on

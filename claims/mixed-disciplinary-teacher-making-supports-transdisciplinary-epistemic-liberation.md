@@ -64,7 +64,7 @@ This is a small, purposively-sampled design-based research study (6 core teacher
 - [Teachers rated ChatGPT as effective for interdisciplinary integration, with 61% giving ratings of 4 or above](chatgpt-supports-interdisciplinary-integration-ratings.md) — related
 - [Teachers in one focus-group study show disciplinary variation in how they assess communication](disciplinary-variation-communication-assessment.md) — related
 - [Language teachers in two workshops responded positively to the evaluation framework, leading to a four-category revision](teacher-workshops-validate-app-evaluation-framework.md) — related
-- [Interpreting student work is an inherently epistemic endeavor in which teachers evaluate others' knowledge representations against their own epistemic ideals](interpreting-student-work-epistemic-endeavor.md) — related
+- Interpreting student work is an inherently epistemic endeavor in which teachers evaluate others' knowledge representations against their own epistemic ideals — related
 - [Bennett et al.'s study engaged a diverse cross-section of university teachers across disciplines and modalities, yet reported common shared design practices](diverse-cohort-common-shared-design-practices.md) — related
 - [Disciplinary diversity among facilitators was consistently perceived as a strength enriching training and group supervision](disciplinary-diversity-strength-training-supervision.md) — related
 - [Workshop participants raised no contention about the scaffolded learning design and outcomes across six breakout groups](workshop-no-contention-learning-design-representation.md) — related

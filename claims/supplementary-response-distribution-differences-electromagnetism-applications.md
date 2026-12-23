@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Dimitra Polymerou 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Exploratory Fisher's exact tests on response-category distributions (correct, partially correct, incorrect/blank) found additional differences, most notably for technological applications of electromagnetism. [→ Dimitra Polymerou 2026](#dimitra-polymerou-2026)
@@ -45,4 +46,4 @@ Supplementary exploratory Fisher's exact tests applied to the distribution of re
 
 
 ## Related Claims
-- [EEQ response patterns are statistically similar between two institutions on three of four sub-questions, but differ significantly on the Carnot working-substance question](eeq-cross-institution-response-similarity.md) — related
+- EEQ response patterns are statistically similar between two institutions on three of four sub-questions, but differ significantly on the Carnot working-substance question — related

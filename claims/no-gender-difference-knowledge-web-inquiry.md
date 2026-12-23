@@ -50,10 +50,10 @@ Multilevel Model 1 fixed-effect results from the pretest/posttest study. The Gir
 - [A Web-based collaborative inquiry project produces significant overall learning gains in science knowledge in secondary classrooms](web-based-collaborative-inquiry-significant-knowledge-gains.md) — a broader claim this one bears on
 - [All student groups benefited equally in inquiry skills improvement after Web-based collaborative inquiry, with no significant effects of gender, achievement level, or academic track](equal-inquiry-skills-gains-all-groups.md) — related
 - [Increases in the percentage of students in the Harlem Fitness Zone were generally larger for boys than for girls](healthy-harlem-hfz-gains-larger-for-boys.md) — related
-- [The boys-versus-girls achievement gap narrows and disappears in the highest SES group](sex-gap-in-ea-narrows-at-highest-ses.md) — related
+- The boys-versus-girls achievement gap narrows and disappears in the highest SES group — related
 - [Girls produced 34 comprehensive PSAs and dozens of mini-Scratch projects, providing project-based evidence of computing knowledge gain](e5c-scratch-project-artifacts.md) — related
 - TDTS was more effective for girls than for boys, with effect sizes of +0.32 and +0.12 respectively — related
 - [Under authentic learning, girls outperformed boys at posttest although both genders improved](authentic-learning-girls-outperform-boys-posttest.md) — related
 - [Girls outperformed boys on the immediate post-test but this gender difference disappeared at delayed post-test](gender-gap-post-test-disappears-delayed.md) — reports the opposite
 - [Scaffolding does not preferentially benefit female students; apparent preferential gain is an artifact of achievement-level composition](scaffolding-gains-level-dependent-not-gender.md) — related
-- [Boys had a higher mean inquiry-skill gain than girls, a statistically significant difference without practical importance (η2 = 0.004)](gender-gap-inquiry-gain-without-practical-importance.md) — related
+- Boys had a higher mean inquiry-skill gain than girls, a statistically significant difference without practical importance (η2 = 0.004) — related

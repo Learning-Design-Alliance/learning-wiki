@@ -45,8 +45,8 @@ Cross-sectional online survey at one Chinese college comparing 79 domestic and 3
 
 
 ## Related Claims
-- [Cooperative program students report more specific professional interests but fewer regular daytime naps than domestic students](cooperative-interests-naps-group-differences.md) — related
+- Cooperative program students report more specific professional interests but fewer regular daytime naps than domestic students — related
 - [Cooperative program students report higher scores on all six intrinsic and extrinsic motivation subscales and lower amotivation than domestic students](cooperative-subscales-lower-amotivation.md) — possibly the same claim (merge candidate)
 - [Rehabilitation students with at least one specific professional interest report higher self-determined academic motivation than students without one](specific-interest-higher-sdi-rehabilitation-students.md) — related
-- [Gender, BMI, and sleep habits are not significantly associated with academic motivation in rehabilitation students](gender-bmi-sleep-not-associated-sdi.md) — related
+- Gender, BMI, and sleep habits are not significantly associated with academic motivation in rehabilitation students — related
 - [Third-year rehabilitation students reported higher perceived knowledge but lower motivation than first-year students](third-year-higher-knowledge-lower-motivation.md) — related

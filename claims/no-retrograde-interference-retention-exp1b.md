@@ -47,4 +47,4 @@ Re-test of 17 subjects 3–9 months after Experiment 1A: contrary to the retrogr
 ## Related Claims
 - [Later sequence position worsens initial performance in low- and mid-level perceptual tasks (Experiment 1A)](anterograde-interference-initial-performance-exp1a.md) — related
 - [Experiment 2 replicates Vernier anterograde interference and Shape independence with no retrograde interference](exp2-vernier-interference-shape-independence.md) — a narrower finding that bears on this claim
-- [Neither consolidation-disruption nor breakdown-of-inhibition hypotheses are supported for the finger-tapping task; only tenuous support exists for the resource hypothesis](hypothesis-adjudication-consolidation-inhibition-rejected.md) — related
+- Neither consolidation-disruption nor breakdown-of-inhibition hypotheses are supported for the finger-tapping task; only tenuous support exists for the resource hypothesis — related

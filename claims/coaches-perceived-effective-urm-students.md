@@ -45,5 +45,5 @@ Nested qualitative study of 48 semi-structured interviews with 24 URM PhD studen
 
 
 ## Related Claims
-- [At baseline, 42% of URM PhD students felt their relationship with research mentors was limited, mainly because mentors were too busy for career-related discussions](mentor-unavailability-limits-vicarious-learning.md) — related
+- At baseline, 42% of URM PhD students felt their relationship with research mentors was limited, mainly because mentors were too busy for career-related discussions — related
 - [Coaching support was not always perceived as needed or accessible: some students relied on supportive mentors, and others could not engage due to time constraints and infrequent group meetings](coaching-support-not-always-accessible.md) — related

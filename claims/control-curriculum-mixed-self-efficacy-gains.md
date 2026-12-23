@@ -70,5 +70,5 @@ Paired samples t test of the control group's negative self-efficacy sub-dimensio
 ## Related Claims
 - [Students taught with creative drama-supported PBL showed significant pre-test to post-test gains on every sub-dimension of geometry self-efficacy](experimental-group-pre-post-self-efficacy-gains.md) — related
 - [Creative drama-supported problem-based learning produced higher post-test geometry self-efficacy than the current curriculum in a 6-week quasi-experiment with 42 fifth graders](creative-drama-pbl-higher-geometry-self-efficacy-posttest.md) — related
-- [Experimental and control groups were equivalent in geometry self-efficacy before the intervention, with no significant pre-test differences on any sub-dimension](pretest-equivalence-of-experimental-and-control-groups.md) — related
+- Experimental and control groups were equivalent in geometry self-efficacy before the intervention, with no significant pre-test differences on any sub-dimension — related
 - [The control group showed no significant pre-to-post change on any learning self-efficacy dimension](control-group-no-self-efficacy-change.md) — reports the opposite

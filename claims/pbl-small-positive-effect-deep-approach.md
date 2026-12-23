@@ -47,5 +47,5 @@ Systematic review with vote counting, sign test, and effect sizes (Lipsey and Wi
 ## Related Claims
 - [Curriculum-wide PBL implementation has a more positive impact on the deep approach (ES = .18) than single-course implementation (ES = −.05)](curriculum-wide-pbl-deep-approach-advantage.md) — related
 - [Problem-based learning has little effect on surface approaches to learning (average ES = .08), with eleven of 21 studies showing no effect](pbl-little-effect-surface-approach.md) — related
-- [Differences in PBL effects on deep and surface approaches cannot be explained by study quality](study-quality-does-not-explain-pbl-effects.md) — related
+- Differences in PBL effects on deep and surface approaches cannot be explained by study quality — related
 - [Statistically significant differences in approaches to learning can constitute small effects of little theoretical or practical importance](significant-differences-small-effects-approaches.md) — related

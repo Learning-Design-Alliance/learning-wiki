@@ -122,7 +122,7 @@ Intrinsic interest is less reliably shapeable in the short term than utility val
 - Integrative motivation sustains long-term language-learning motivation better than instrumental motivation — related
 - [Deeper processing of target language improves lexical retention and long-term learning](depth-of-processing-improves-l2-retention.md) — related
 - [Employers value social and emotional development alongside content knowledge for workforce preparation](employers-value-social-emotional-skills.md) — related
-- [Education researchers have not isolated cost-effective, reliable predictors of teacher performance, motivating exam-based certification](no-reliable-cost-effective-teacher-performance-predictors.md) — related
+- Education researchers have not isolated cost-effective, reliable predictors of teacher performance, motivating exam-based certification — related
 - [Positive academic mindsets increase perseverance and academic behaviors, yielding higher grades; negative mindsets produce a self-defeating cycle](mindsets-increase-perseverance-behaviors-grades.md) — related
 - [Students show the highest learning gains in classes that are both challenging and where students actually do work aligned with teachers' expectations; grades are higher in challenging classrooms with high support than in easier classrooms with little support](challenge-plus-support-highest-gains.md) — related
 - [DHH students often experience systemic barriers to academic success, especially low expectations of what they know and can do](dhh-systemic-barriers-low-expectations.md) — related
@@ -143,7 +143,7 @@ Intrinsic interest is less reliably shapeable in the short term than utility val
 - [Developing a common understanding of expected learning helps all students succeed, not only those with school-aligned prior knowledge](shared-understanding-expected-learning-helps-all-students.md) — related
 - [Performance assessments are associated with positive instructional changes, student skill development, engagement, and complex conceptual understanding](performance-assessments-positive-outcomes.md) — related
 - [Students and faculty value real-world examples in gateway math, but limited resources and training often lead to procedural instruction](real-world-relevance-gateway-math-procedural-instruction.md) — a narrower finding that bears on this claim
-- [The Artifact captures learning experiences within and beyond the classroom, revealing learning habits and mindsets relevant to action-based pedagogy](artifact-captures-learning-in-action.md) — related
+- The Artifact captures learning experiences within and beyond the classroom, revealing learning habits and mindsets relevant to action-based pedagogy — related
 - [AI agents designed for specific educational purposes can support joyful assessment by creating low-stakes opportunities for practice, feedback, reflection, personalization, and multimodal demonstration of learning](ai-agents-support-joyful-assessment.md) — related
 - [AI availability led some students to question the long-term value of programming skills, while others saw programming as equally or more valuable](ai-availability-questions-programming-skill-utility.md) — a narrower finding that bears on this claim
 - [Users alter expectations and behavior based on perceived AI capabilities even when actual AI performance is unchanged (the placebo effect of AI)](placebo-effect-of-ai-perceived-capabilities.md) — related
@@ -202,7 +202,7 @@ Intrinsic interest is less reliably shapeable in the short term than utility val
 - [Access to evidence-based strategies and understanding how students learn are top motivators for both groups' interest in DLP research](evidence-based-strategies-top-motivator.md) — related
 - [Mastery-focused environments increase motivation to learn while performance-focused environments detract from it for all but the highest achievers](mastery-environments-increase-motivation.md) — a narrower finding that bears on this claim
 - [Soft skills play an equally important role in education investments and outcomes as cognitive skills](soft-skills-equally-important-as-cognitive-skills.md) — related
-- [Mainstream motivation theories have extended toward identity and culture but keep explanatory constructs within individuals](mainstream-motivation-theories-individual-constructs.md) — related
+- Mainstream motivation theories have extended toward identity and culture but keep explanatory constructs within individuals — related
 - [Students use strategies to regulate their own motivation and affect](students-regulate-motivation-affect-strategies.md) — related
 - [ANN analysis identifies AI learning self-efficacy and perceived usefulness as the strongest and most stable predictors of AI learning anxiety, with only modest advantage over linear benchmarks](ann-appraisals-strongest-anxiety-predictors.md) — related
 - [Lack of knowledge of cognition, regulation of cognition, and intrinsic motivation hinder learners' metacognitive strategy use](problems-hindering-metacognitive-strategy-use.md) — related
@@ -263,7 +263,7 @@ Intrinsic interest is less reliably shapeable in the short term than utility val
 - [Meta-analytic effects of PBL on expectancy-value constructs: self-efficacy/control d = 0.403, task value d = 0.587, attitude toward learning d = 0.240](pbl-meta-analysis-expectancy-value-effects.md) — a narrower finding that bears on this claim
 - [Global intrinsic motivation positively predicts students' perceived importance of physical education, which in turn predicts intentions to be physically active](intrinsic-motivation-importance-intentions-chain.md) — a narrower finding that bears on this claim
 - [Both early-research-exposure contexts increased student motivation to orient their careers toward research](both-contexts-increased-motivation-toward-research.md) — a narrower finding that bears on this claim
-- [Pre-service teachers' opinions of how interesting and important physics and astronomy are, and how much is left to discover, rise non-significantly from a high baseline](niaq-opinion-gains-not-significant.md) — related
+- Pre-service teachers' opinions of how interesting and important physics and astronomy are, and how much is left to discover, rise non-significantly from a high baseline — related
 - [Physics interest was strongly correlated with interest/enjoyment, value/usefulness, autonomy, and performance-approach orientation](physics-interest-intrinsic-motivation-correlations.md) — related
 - [Initial student interest in a project topic is not a necessary condition for ownership; interest and perceived value can increase over time](initial-interest-not-necessary-ownership-grows.md) — a narrower finding that bears on this claim
 - [In one case study, a life-science student who began with high physics anxiety later reported using physics to reason through everyday phenomena, in contrast to the common deterioration of relevance beliefs](contrasting-case-student-finds-physics-relevant-in-daily-life.md) — related

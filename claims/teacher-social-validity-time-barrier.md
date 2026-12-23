@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jihyun Lee 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q1 i?` Two treatment teachers rated the module's acceptability, usefulness, and feasibility favorably (M = 3.20, SD = 0.65 across 20 items) but reported lower agreement that each lesson could be completed within one class period (M = 1.50, SD = 0.71). [→ Jihyun Lee 2026](#jihyun-lee-2026)
@@ -46,5 +47,5 @@ Descriptive analysis of a 4-point Likert teacher social validity questionnaire c
 
 ## Related Claims
 - [Student social validity responses were generally favorable, with highest agreement for small-group or partner work and mixed responses on graphing](student-social-validity-favorable.md) — related
-- [Teachers and parents rated PTR-YC as socially valid, finding it acceptable, effective, and unlikely to produce negative side effects](ptr-yc-social-validity-teacher-parent-ratings.md) — related
+- Teachers and parents rated PTR-YC as socially valid, finding it acceptable, effective, and unlikely to produce negative side effects — related
 - [Implementing collaborative argumentation is challenged by time constraints, curriculum fit, teacher training, and system-level support](argumentation-implementation-challenges.md) — related

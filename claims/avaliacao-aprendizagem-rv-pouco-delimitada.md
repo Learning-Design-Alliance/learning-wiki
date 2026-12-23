@@ -46,5 +46,5 @@ Revisão sistemática sobre avaliação da aprendizagem em RV na Educação Bás
 
 ## Related Claims
 - [Engajamento em ambientes de RV não deve ser tomado como sinônimo de sucesso pedagógico](engajamento-nao-e-sinonimo-sucesso-pedagogico.md) — possibly the same claim (merge candidate)
-- [Os estudos revisados incluem comparações entre modelos tradicionais e imersivos de avaliação da aprendizagem](comparacoes-modelos-tradicionais-imersivos-avaliacao.md) — related
+- Os estudos revisados incluem comparações entre modelos tradicionais e imersivos de avaliação da aprendizagem — related
 - [Os estudos revisados propõem atividades avaliativas imersivas ancoradas em referenciais como a Taxonomia de Bloom e no desempenho em tarefas (\"saber fazer\")](avaliativas-imersivas-bloom-saber-fazer.md) — related

@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Deepti Bora 2025: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Deepti Bora 2025 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Intervention groups showed significantly greater pre-to-post development than control on in-game measures and on most oral- and paper-based measures (all but rhyme oddity, RAN and Grade 1 word reading). [→ Deepti Bora 2025](#deepti-bora-2025)

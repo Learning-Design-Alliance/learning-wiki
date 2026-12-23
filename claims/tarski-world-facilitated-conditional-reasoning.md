@@ -49,7 +49,7 @@ Empirical evaluation reported in the abstract comparing Tarski's World instructi
 - [Algebraic Thinking](../learner-variables/algebraic-thinking.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Learning is assumed to be a non-symbolic inductive process enhanced by formal systems acting as tools](learning-non-symbolic-inductive-enhanced-by-formal-systems.md) — a broader claim this one bears on
+- Learning is assumed to be a non-symbolic inductive process enhanced by formal systems acting as tools — a broader claim this one bears on
 - [Guidance in a computer-based logic environment significantly influences pre- to post-test scores for learning the conditional](guidance-improves-posttest-logic-conditional.md) — related
 - [The authors conclude that guidance combined with the possibility to manipulate objects supports acquisition of knowledge and skills in a domain](guidance-plus-manipulation-support-acquisition.md) — a broader claim this one bears on
 - [Object manipulation in a visual representation significantly improves scores from post-test to retention test after two weeks of non-instruction](manipulation-improves-retention-logic.md) — related

@@ -47,4 +47,4 @@ Editorial summary of Dr. Wardrip's practical response focusing on "the educators
 ## Related Claims
 - [Equity commitments in technology adoption face ongoing constraints from infrastructure, funding, and organizational capacity](equity-commitments-constrained-infrastructure-capacity.md) — a broader claim this one bears on
 - [Inclusive school leadership plays a critical role in building teachers' capacity for school improvement](inclusive-leadership-builds-teacher-capacity.md) — related
-- [Technology can play a key role in comprehensive reform, but the adaptive capacity of the institution is equally critical for success](technology-role-adaptive-capacity-reform.md) — related
+- Technology can play a key role in comprehensive reform, but the adaptive capacity of the institution is equally critical for success — related

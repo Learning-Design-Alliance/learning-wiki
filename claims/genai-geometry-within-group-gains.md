@@ -61,7 +61,7 @@ Paired-samples t-test within the experimental group in the quasi-experimental st
 - At-risk grade 2 experimental students made significant within-group gains in Applied Problems, but these gains were not significantly larger than their non-at-risk peers' gains — related
 - Both groups improved from pre-test to post-test, but the experiment group's within-group gains in mastery goal and achievement were larger than the control group's — related
 - [Participating in an informal letter-writing assignment did not significantly improve scores on a multiple-choice-only quiz](letter-writing-no-effect-mc-quiz.md) — related
-- [Both the treatment and control groups achieved significant pre-to-post gains on all six writing subscales](both-groups-significant-gains-all-six-subscales.md) — related
+- Both the treatment and control groups achieved significant pre-to-post gains on all six writing subscales — related
 - [Both feedback conditions improve radiographic diagnostic scores from pre-test to post-test, with the larger within-group gain in the personalized-feedback group](both-groups-pre-post-improvement-radiographic.md) — related
 - [Both groups improved from pre-test to post-test, with a larger descriptive gain in the motion graphic group](descriptive-gains-motion-graphic-versus-control.md) — related
 - [Students in a 15-week PBL geometry course rated their creativity gains significantly higher than students given traditional instruction](pbl-improves-creativity-geometric-construction.md) — related

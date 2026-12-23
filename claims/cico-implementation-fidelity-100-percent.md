@@ -72,6 +72,6 @@ Indirect parent-fidelity assessment across 100% of sessions via signed DRCs; par
 - [All participating students completed 100% of simulation checklist items, supporting feasibility of the program.](simulation-checklist-completion-feasibility.md) — related
 - [Tutoring sessions were implemented with high procedural fidelity (mean 93.4%)](treatment-fidelity-peer-tutoring-sessions.md) — related
 - [Minimally trained, non-education-major college tutors implemented the structured program with high fidelity (average 96.3%)](minimally-trained-tutors-high-fidelity.md) — related
-- [Intervention sessions were delivered with high content fidelity (98% as planned) alongside some deviancies](invented-writing-program-content-fidelity.md) — related
+- Intervention sessions were delivered with high content fidelity (98% as planned) alongside some deviancies — related
 - [Check-In/Check-Out increased academic engagement with medium-to-large Tau-U effects in three at-risk first-grade students](cico-increases-academic-engagement-tau-u.md) — related
 - [Problem behavior fell from pre-test to post-test after Check-In/Check-Out, in one uncontrolled pre-post study, with Tau-U effects ranging from small to large across students](cico-reduces-problem-behavior-tau-u.md) — related

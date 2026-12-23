@@ -48,4 +48,4 @@ One-way between-subjects ANCOVA of post-intervention total suturing scores with 
 - [Group assignment retains a significant effect on post-test patient interaction scores after ANCOVA adjustment for GPA (partial eta squared = 0.197)](ancova-group-effect-patient-interaction-gpa-adjusted.md) — related
 - [Performance differences remained significant after controlling for age and GPA, and no gender effects were observed](gjump-effects-robust-to-gpa-age-gender.md) — related
 - [GPA shows no significant main effect or interaction with group on patient interaction or suturing scores, though post-hoc power was moderate (0.648)](gpa-no-significant-effect-or-interaction-moderate-power.md) — related
-- [ANCOVA showed a significant training-group effect on post-test practical teaching skills controlling for pre-test skill (partial η² = 0.278)](ancova-training-effect-skills-vr-ece.md) — related
+- ANCOVA showed a significant training-group effect on post-test practical teaching skills controlling for pre-test skill (partial η² = 0.278) — related

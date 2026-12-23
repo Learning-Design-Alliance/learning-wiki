@@ -47,7 +47,7 @@ Moderated ACE-beta model M3a on N = 1029 twin pairs, with all incoming pathways 
 ## Related Claims
 - [High-SES students' expectations are less responsive to cognitive ability, a pattern in line with the compensatory advantage mechanism](ses-moderation-responsiveness-cognitive-ability.md) — related
 - [Genetic variance in educational performance decreases with increasing school SES, partly independent of parental SES](school-ses-gene-environment-interplay.md) — related
-- [Moderation findings are sensitive to the assumed genetic relatedness of same-sex twins: no school-quality moderation at rSSG 0.75 or 0.80, and the gene-SES moderation holds at 0.75 but not 0.80](robustness-genetic-relatedness-assumptions.md) — related
+- Moderation findings are sensitive to the assumed genetic relatedness of same-sex twins: no school-quality moderation at rSSG 0.75 or 0.80, and the gene-SES moderation holds at 0.75 but not 0.80 — related
 - [The gene-environment interplay in Dutch educational performance is an SES composition effect rather than a school quality effect](gene-env-interplay-ses-composition-effect.md) — related
-- [Non-parametric moderation analyses show more genetic variance in the lowest-quality schools, with only the first-versus-fourth quantile difference statistically significant](nonparametric-quantile-school-quality.md) — related
+- Non-parametric moderation analyses show more genetic variance in the lowest-quality schools, with only the first-versus-fourth quantile difference statistically significant — related
 - [Apparent SES differences in the responsiveness of expectations to prior performance disappear once SES differences in the responsiveness to cognitive ability are accounted for](ses-performance-responsiveness-disappears-m3b.md) — related

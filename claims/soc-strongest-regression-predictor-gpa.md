@@ -85,7 +85,7 @@ Stepwise regression performed to confirm robustness of the simultaneous model in
 - [Internet abusive use is negatively correlated with academic performance (GPA) in nursing students](internet-abusive-use-gpa-negative-correlation.md) — related
 - [State Graduation Exam score predicted final-year medical school GPA, explaining 12.3% of variance](sge-predicts-final-medical-school-gpa.md) — related
 - [Gender and age group negatively predict academic achievement, with females and older adolescents at disadvantage in this sample](gender-age-negatively-predict-adolescent-achievement.md) — reports the opposite
-- [Female gender, CAMS college, program type and earlier graduation year each predicted cumulative GPA alongside admission scores](gender-college-program-year-predict-gpa.md) — related
+- Female gender, CAMS college, program type and earlier graduation year each predicted cumulative GPA alongside admission scores — related
 - [Female students show higher academic performance than male students in this sample](female-higher-academic-performance-indian-adolescents.md) — related
 - [Gender is not a significant predictor of first-term academic performance in any of the analyzed degrees](gender-not-significant-predictor-api.md) — reports the opposite
 - [Male gender is associated with a significant reduction in both literacy and mathematics achievement-test scores](male-gender-lower-achievement-scores.md) — related
@@ -93,6 +93,6 @@ Stepwise regression performed to confirm robustness of the simultaneous model in
 - [Being female is negatively associated with Math and Science scores but has no significant effect on Reading](female-negative-math-science-not-reading.md) — related
 - [Female gender and higher IQ tertile are significantly positively correlated with academic performance](gender-iq-correlated-academic-performance.md) — related
 - [Male gender is the only significant predictor of lower overall CIA/pCIA knowledge scores in a multivariate regression](male-gender-lower-knowledge-scores.md) — related
-- [Sex has a statistically significant but trivial association with complexity level once education is accounted for](sex-negligible-complexity-effect.md) — related
+- Sex has a statistically significant but trivial association with complexity level once education is accounted for — related
 - [Endline examination scores were predicted by female gender, younger age, and higher baseline scores, and by daily-question accuracy but not group allocation or years of experience](mcme-endline-score-predictors-regression.md) — related
 - [Formative Comprehensive Integrative Puzzle performance correlated moderately with final examination scores, with no significant gender difference in CIP performance](cip-formative-correlation-final-exam.md) — related

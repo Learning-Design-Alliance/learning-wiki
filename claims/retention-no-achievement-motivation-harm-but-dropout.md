@@ -47,5 +47,5 @@ Authors' synthesis in the Discussion of prior publications from this same longit
 ## Related Claims
 - [Retention in grades 1-5 increases the odds of dropping out of high school rather than graduating, above propensity to be retained](early-retention-increases-dropout-odds.md) — possibly the same claim (merge candidate)
 - [Mid-year promotions after retention neither helped nor harmed students' tested achievement in basic skills](mid-year-promotions-no-achievement-effect.md) — related
-- [Elementary schools with high poverty and high suspension rates have higher grade retention odds among similar-achieving students](elementary-school-poverty-suspension-retention-odds.md) — related
+- Elementary schools with high poverty and high suspension rates have higher grade retention odds among similar-achieving students — related
 - [Uncontrolled estimates of retention effects on dropout are larger than propensity-adjusted estimates, suggesting confounding inflates naive associations](confounding-inflates-retention-dropout-estimates.md) — related

@@ -47,5 +47,5 @@ Between-group comparison of pre-exam WHOQOL-BREF domain scores among 78 students
 ## Related Claims
 - [Higher-performing students (pass with a class) had significantly higher quality-of-life scores in every domain than simple-pass students](better-performers-higher-qol-domains.md) — related
 - [Lower-performing students report poorer health-related quality of life in five of eight RAND-36 domains](lower-aps-poorer-rand36-domains.md) — a broader claim this one bears on
-- [Biochemical markers did not differ between students by examination performance](biochem-markers-not-differ-by-exam-performance.md) — related
+- Biochemical markers did not differ between students by examination performance — related
 - [Medical students' quality of life is significantly lower before a major examination than after it](pre-exam-qol-lower-than-post-exam-med-students.md) — related

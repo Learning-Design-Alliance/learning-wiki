@@ -46,5 +46,5 @@ Qualitative thematic analysis by English subject experts of the 50 and 47 indire
 
 ## Related Claims
 - [Synectics-based teaching leads students to learn far more words indirectly during the process, with significantly higher learning levels of those words](synectics-increases-indirectly-learned-vocabulary.md) — related
-- [Words learned indirectly under Synectics instruction are predominantly negative in connotation in both experimental groups](synectics-indirect-words-negative-connotation.md) — related
+- Words learned indirectly under Synectics instruction are predominantly negative in connotation in both experimental groups — related
 - [Synectics-based teaching produces significantly higher retention of indirectly learned vocabulary than the direct method](synectics-improves-indirect-vocabulary-retention.md) — related

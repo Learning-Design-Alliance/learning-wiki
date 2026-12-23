@@ -50,4 +50,4 @@ Discussion section interpreting the FGS signs-and-symptoms results for the 44 aw
 - [Among FGS-aware students, 91% wrongly selected antibiotics as FGS treatment while only 52.3% chose praziquantel](fgs-mistaken-antibiotic-treatment.md) — related
 - [School/workshops were the commonest reported source of information on both FGS (59.1%) and urinary schistosomiasis (54.9%)](school-workshops-commonest-information-source.md) — related
 - [About 93% of US-aware students correctly identified blood in urine as a symptom, but many held misconceptions about other symptoms, transmission and treatment](haematuria-symptom-recognition-us.md) — related
-- [School attended was associated with urinary schistosomiasis awareness (p = 0.002) but not with FGS awareness (p = 0.458)](school-association-us-awareness-not-fgs.md) — related
+- School attended was associated with urinary schistosomiasis awareness (p = 0.002) but not with FGS awareness (p = 0.458) — related

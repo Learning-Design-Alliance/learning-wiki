@@ -47,5 +47,5 @@ Three-group comparison (UCSD PBPM n = 25, other PBPM n = 34, no PBPM n = 329) of
 ## Related Claims
 - [UCSD PBPM program alumni's preclerkship exam performance does not significantly differ from classmates who did not participate in a PBPM program, despite lower incoming GPA and MCAT percentiles](ucsd-pbpm-preclerkship-performance-not-different.md) — related
 - [PBPM participants differed demographically and academically from non-PBPM classmates: more URiM students, older at admission, lower GPA and MCAT percentile, and more social science majors](pbpm-demographic-academic-differences.md) — related
-- [In hierarchical regression for PBPM students, PBPM program GPA explained an additional 7% of variance in USMLE Step 1 performance beyond BCPM GPA and MCAT, for 27% total](pbpm-gpa-predicts-usmle-step1-performance.md) — related
-- [Preadmission academic variables correlate moderately with preclerkship and USMLE Step 1 performance, and the two outcomes correlate strongly with each other (r = 0.75)](preadmission-variables-correlate-with-outcomes.md) — related
+- In hierarchical regression for PBPM students, PBPM program GPA explained an additional 7% of variance in USMLE Step 1 performance beyond BCPM GPA and MCAT, for 27% total — related
+- Preadmission academic variables correlate moderately with preclerkship and USMLE Step 1 performance, and the two outcomes correlate strongly with each other (r = 0.75) — related

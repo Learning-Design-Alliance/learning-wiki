@@ -45,7 +45,7 @@ Latent profile analysis (model 1, equal variance, zero covariance) run on COPUS 
 
 
 ## Related Claims
-- [BIC favors the five-profile solution, with a sharp drop from three to five profiles and nearly equal BIC for five through seven profiles](bic-favors-five-profile-solution.md) — related
+- BIC favors the five-profile solution, with a sharp drop from three to five profiles and nearly equal BIC for five through seven profiles — related
 - [Distinct COPUS codes characterize each active learning profile: lecture and clickers for the lecture-like profile, student presentations and whole-class discussion for Modeling Instruction, predictions for CRP labs, and group worksheets for recitations](copus-codes-distinguish-active-learning-profiles.md) — a narrower finding that bears on this claim
 - [A two-profile latent profile solution separates physics active learning observations into interactive lecture-like and other](lpa-two-profiles-lecture-like-versus-other.md) — related
 - [Student COPUS profiles looked nearly the same for Tutorials, ISLE recitations, and Context-Rich Problems discussion sections, suggesting the need for a more detailed observation instrument](calep-copus-profiles-indistinguishable-need-detail.md) — related

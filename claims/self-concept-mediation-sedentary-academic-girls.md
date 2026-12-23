@@ -50,6 +50,6 @@ Mediation analysis using the Karlson Holm Breen method decomposed total effects 
 ## Related Claims
 - [Anxiety-free self-concept mediated the association of short sedentary bouts and breaks with academic performance in girls](anxiety-free-self-concept-mediation-girls.md) — related
 - [Long sedentary bouts of 30 minutes or more are associated with lower academic performance in both adolescent boys and girls](long-sedentary-bouts-30min-associated-lower-academic-performance.md) — related
-- [Sedentary time patterns correlate with self-concept domains most consistently among girls](self-concept-correlations-sedentary-patterns-girls.md) — a broader claim this one bears on
+- Sedentary time patterns correlate with self-concept domains most consistently among girls — a broader claim this one bears on
 - [In boys, total and intellectual self-concept mediated only the association between 5–14 minute sedentary bouts and academic performance](self-concept-mediation-boys-only-5-14-min-bouts.md) — related
-- [Total sedentary time was not associated with academic performance, unlike sedentary time patterns](total-sedentary-time-not-associated-academic-performance.md) — related
+- Total sedentary time was not associated with academic performance, unlike sedentary time patterns — related

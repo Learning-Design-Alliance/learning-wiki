@@ -48,9 +48,9 @@ The report's challenge section cites statistics including that "Almost 40% of hi
 - Summer reading loss disproportionately widens academic gaps for low-income children — related
 - [Effective teachers compound their advantage over consecutive years, and low-achieving students are disproportionately assigned to ineffective ones](teacher-effectiveness-compounds-over-consecutive-years.md) — related
 - [Youth focus groups surfaced four key digital well-being challenge themes: addiction and compulsive use, impact on thinking, effects on social skills, and effects on mental health](youth-focus-groups-four-digital-wellbeing-challenge-themes.md) — related
-- [Half of reported developmental barriers stem from academic-related challenges (50.39%)](academic-challenges-half-of-development-barriers.md) — related
+- Half of reported developmental barriers stem from academic-related challenges (50.39%) — related
 - A global survey found more than 50% of 10,000 young people across 10 countries feel sad, anxious, angry, powerless, helpless, and guilty about climate change — related
-- [Global inclusion gaps persist despite large EdTech investment](inclusion-gap-persists-despite-edtech-investment.md) — related
+- Global inclusion gaps persist despite large EdTech investment — related
 - [The Yolo County needs assessment identifies eight countywide needs for children, youth, and families, led by childcare, mental health access, and transportation](yolo-county-eight-countywide-needs.md) — related
 - [Many countries face serious STEM education problems, and tailoring instruction to students' knowledge levels is identified as a key challenge](stem-problems-tailoring-instruction-challenge.md) — related
 - [Focus groups identified lengthy pre-reading material as the predominant driver of learner dissatisfaction and disengagement with TBL.](tbl-pre-reading-burden-dissatisfaction.md) — related

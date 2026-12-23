@@ -33,7 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
-> **Design limits** · Sok Ying Liaw 2023 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-11)
+> **Design limits** · Sok Ying Liaw 2023 (2): the intervention came bundled with another change · Sok Ying Liaw 2023: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i2` The AI-powered group scored significantly higher posttest sepsis care knowledge than the human-controlled group (η2=0.106). [→ Sok Ying Liaw 2023](#sok-ying-liaw-2023)

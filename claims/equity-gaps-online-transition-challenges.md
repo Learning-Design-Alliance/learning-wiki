@@ -87,9 +87,9 @@ Survey analysis compared frequencies of connectivity and hardware/software probl
 - [AI in adult education risks reinforcing existing inequalities via the digital divide, particularly for rural, low-income, and marginalized learners](ai-digital-divide-reinforces-inequality.md) — related
 - [Distributing hardware without capable software produced no measurable effect on mathematics or language scores in a large randomized evaluation, as the article reports citing Cristia et al.](olpc-randomized-hardware-null-no-score-effect.md) — related
 - [Most Digital Café participants had home Internet but no one to help with everyday computer learning needs](cafe-participants-home-internet-no-help.md) — related
-- [Canadian federal and provincial digital policies reflect a laissez-faire approach with near absence of consideration of affordability and digital skills for low-income adults](laissez-faire-digital-policy-gaps.md) — related
+- Canadian federal and provincial digital policies reflect a laissez-faire approach with near absence of consideration of affordability and digital skills for low-income adults — related
 - [Maintaining motivation was the most prevalent non-technology challenge students faced learning at a distance](motivation-most-prevalent-remote-challenge.md) — related
-- [Internet connection rates in Canada differ sharply by income, with 97% of the highest income quartile connected versus 58% of the lowest](income-internet-connection-gap.md) — related
+- Internet connection rates in Canada differ sharply by income, with 97% of the highest income quartile connected versus 58% of the lowest — related
 - [The multilevel digital divide presents multiple challenges for parents in technology-integrated family–school partnerships](multilevel-digital-divide-challenges-parents-partnerships.md) — related
 - [The second-level digital divide (skills and usage gaps) limits the benefits of technology-integrated family–school partnerships for many parents](second-level-digital-divide-limits-partnership-benefits.md) — related
 - [Perceived adult support with homeschooling was higher for teachers of higher-income students](adult-homeschooling-support-ses-gradient.md) — related
@@ -106,4 +106,4 @@ Survey analysis compared frequencies of connectivity and hardware/software probl
 - [Under-connectivity limits educational internet use: children with mobile-only access use the internet for interest-driven learning less than those with desktop or laptop access](under-connectivity-limits-interest-driven-learning.md) — related
 - [Underrepresented students in a large remote CS course were more likely to request software-matched study groups than majority-group peers](underrepresented-students-request-software-matched-groups-more.md) — related
 - [Writing improvement after LLM availability was mostly larger for high-SES than low-SES students within linguistically disadvantaged groups](llm-writing-gains-concentrated-high-ses.md) — related
-- [The remote study recruited a lower frequency of white participants than in-lab comparison studies, another online study, and the 2020 US Census](remote-rct-lower-white-participant-frequency.md) — related
+- The remote study recruited a lower frequency of white participants than in-lab comparison studies, another online study, and the 2020 US Census — related

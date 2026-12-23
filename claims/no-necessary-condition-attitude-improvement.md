@@ -47,4 +47,4 @@ Univariate necessity analysis of the five conditions (FA, TA, PA, FE, PER) and t
 - [Four configurations of five antecedent conditions (teacher participation, failure, participation, flow experience, operating performance) are sufficient for improving entrepreneurial attitude in BSGs](four-fsqca-configurations-attitude-promotion.md) — related
 - [No single antecedent condition is necessary for high or non-high academic achievement among Chinese undergraduates](no-single-necessary-condition-academic-achievement-fsqca.md) — related
 - [High GAI use is not a necessary condition for high learning engagement, and no single condition is strictly necessary](gai-use-not-necessary-high-engagement-fsqca.md) — related
-- [No barrier is necessary and no barrier configuration is sufficient for low AI readiness (fsQCA null result)](fsqca-no-necessary-or-sufficient-barrier-low-readiness.md) — related
+- No barrier is necessary and no barrier configuration is sufficient for low AI readiness (fsQCA null result) — related

@@ -46,5 +46,5 @@ Descriptive exam outcomes across three academic years of the course: 89% of 40 e
 
 ## Related Claims
 - [Weighted across components, ChatGPT would have earned a 1.5 course grade — passing, but below the graduation threshold](chatgpt-course-grade-1-5-passing-below-graduation.md) — related
-- [Administration and academic changes were a contributory factor in a roughly 10% pass-rate increase and roughly 13% progression-rate increase between 2006-07 and 2008-09](early-contact-linked-ten-percent-pass-rate-thirteen-percent-progression-gain.md) — related
+- Administration and academic changes were a contributory factor in a roughly 10% pass-rate increase and roughly 13% progression-rate increase between 2006-07 and 2008-09 — related
 - [Ninth graders who fail Algebra I are demographically similar to those who pass, but are more likely to be male and African American](algebra-i-failers-more-likely-male-african-american.md) — related

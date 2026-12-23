@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Thomas Wyssenbach 2025: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i3` Correlations between corresponding measures were strong for ICL (r = 0.61), moderate for ECL (r = 0.46), and strong for GCL (r = 0.53). [→ Thomas Wyssenbach 2025](#thomas-wyssenbach-2025)

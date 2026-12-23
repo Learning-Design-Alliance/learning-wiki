@@ -85,4 +85,4 @@ ABX tests on place-of-articulation contrasts among plosives and fricatives, whic
 ## Related Claims
 - [Bottom-up models trained on context-free acoustic input do not distinguish phonemes from allophones](allophony-not-captured-bottom-up.md) — related
 - [Autoencoders trained on context-free acoustic input develop phone clustering well above chance in both native and foreign evaluation conditions](autoencoder-clustering-above-baseline-both-languages.md) — related
-- [On the general ABX test over all phone pairs, models discriminate exposed-language phones significantly better than foreign-language phones](general-abx-exposed-better-than-foreign.md) — related
+- On the general ABX test over all phone pairs, models discriminate exposed-language phones significantly better than foreign-language phones — related

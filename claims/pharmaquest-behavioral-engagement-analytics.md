@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Atashpour S 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` App analytics showed high time investment and level completion among intervention students. [→ Atashpour S 2026](#atashpour-s-2026)
@@ -47,7 +48,7 @@ Behavioral engagement measured objectively via embedded backend analytics (total
 ## Related Claims
 - [Treatment children sustained high engagement with the app across the 16-week study, averaging 101 minutes and 61 unique activities per week.](abcmouse-english-16-week-engagement.md) — related
 - [Most participants assigned to the app downloaded it, but fewer engaged, averaging about 11 days and 128 minutes of practice over four weeks](hmp-app-engagement-adherence-pattern.md) — related
-- [Participants engaged actively with RhythmPath, logging in an average of 32 times with a mean total usage of 7.2 ± 1.8 hours, with the practice module most accessed](rhythmpath-usage-32-logins-7-2-hours-practice-module-most-accessed.md) — related
-- [Participants used the prescription application an average of 4.24 hours over the three-week period](usage-time-prescription-app-4-24-hours.md) — related
+- Participants engaged actively with RhythmPath, logging in an average of 32 times with a mean total usage of 7.2 ± 1.8 hours, with the practice module most accessed — related
+- Participants used the prescription application an average of 4.24 hours over the three-week period — related
 - [During the intervention period, DHH participants worked with Omega-is-d2 for an average of 12 days and about 33 minutes per day, more than three times the recommended minimum](omega-is-d2-dose-12-days-33-minutes-day.md) — related
 - [PharmaQuest plus lectures improved immediate cardiovascular pharmacology recall among Iranian health professions students versus lecture-only controls (d = 1.02)](pharmaquest-mcq-recall-gain.md) — related

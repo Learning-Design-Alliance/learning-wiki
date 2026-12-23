@@ -49,7 +49,7 @@ Analysis of student groups' laboratory notebooks during two first-semester exper
 - [Post-survey: most students found JN activities interesting and planned future use, but only half felt capable of using JNs for data analysis](jn-interest-confidence-gap-post-survey.md) — related
 - [Students held uniformly positive attitudes toward learning programming early, and these views persisted or improved after instruction](positive-attitudes-programming-persist.md) — related
 - [The authors observed a qualitative shift toward self-driven, on-the-spot data analysis during experimentation after introducing computation](on-the-spot-data-analysis-engagement.md) — related
-- [Post-survey: the large majority of students found the Python introduction feasible or easy, and none chose 'Very difficult'](python-introduction-feasibility-post-survey.md) — related
+- Post-survey: the large majority of students found the Python introduction feasible or easy, and none chose 'Very difficult' — related
 - [Adding computation to a physics course creates a dual teaching burden of teaching the computational skill and the physics lesson it embodies within a fixed semester length](dual-burden-skill-plus-physics-fixed-semester.md) — related
 - [High rubric scores in the introductory Jupyter Notebook sessions of a first-semester physics lab course indicated an early grasp of Python data-analysis essentials, particularly Implement skills](jn-intro-sessions-high-implement-scores.md) — related
 - [Students held generally positive views about integrating computation into the physics laboratory course and maintained them throughout the intervention](positive-student-attitudes-computation-integration.md) — related

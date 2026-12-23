@@ -48,9 +48,9 @@ Self-report survey of the same 86-paramedic cohort using Likert-scale items on c
 
 ## Related Claims
 - [Cited meta-analytic success rates for prehospital cricothyrotomy (65.8% needle, 90.5% surgical) may not generalize to ground paramedics with variable training](cricothyrotomy-success-rates-meta-analysis-cited.md) — related
-- [Half of surveyed paramedics able to recall reported receiving proficiency verification for cricothyrotomy within the past five years](half-paramedics-recall-recent-cricothyrotomy-verification.md) — related
+- Half of surveyed paramedics able to recall reported receiving proficiency verification for cricothyrotomy within the past five years — related
 - [The survey found no uniform continuing-education requirements for paramedic airway skills, with training and skills re-verification varying by state and medical director](paramedic-continuing-education-variable-no-required-elements.md) — related
-- [Only 20% of surveyed ground paramedics had ever attempted cricothyrotomy, and 76% of those who had were providers with greater than 10 years of experience](paramedics-rarely-attempt-cricothyrotomy-survey.md) — related
+- Only 20% of surveyed ground paramedics had ever attempted cricothyrotomy, and 76% of those who had were providers with greater than 10 years of experience — related
 - [Among surveyed paramedics with five or more years of experience, 56% reported only 0–1 hours per year of practical cricothyrotomy training in the past five years](paramedics-report-minimal-practical-cricothyrotomy-training-hours.md) — related
 - [No conclusive evidence exists to recommend one paramedic training method over another; most extended-skill studies combined theory and practical training](no-evidence-preferred-paramedic-training-method.md) — related
-- [Most survey respondents reported increased confidence and rated the cricothyrotomy SBML programme highly](sbml-cricothyrotomy-confidence-survey.md) — related
+- Most survey respondents reported increased confidence and rated the cricothyrotomy SBML programme highly — related

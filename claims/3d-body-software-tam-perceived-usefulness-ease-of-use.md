@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mingya Wang 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q1 i?` On a 7-point Likert TAM evaluation, a significant majority of students assigned high ratings for perceived ease of use, and perceived usefulness ratings indicated students broadly viewed the software as beneficial. [→ Mingya Wang 2026](#mingya-wang-2026)

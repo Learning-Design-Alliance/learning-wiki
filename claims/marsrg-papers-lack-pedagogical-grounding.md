@@ -47,4 +47,4 @@ The review's catalog of captured learning theories (Supplementary Table S2) foun
 ## Related Claims
 - [Most included MARSG works combined game elements from multiple pedagogical theories: fourteen combined two theories and eight used all three.](marsrg-combined-theory-element-realization.md) — related
 - [Higher-incidence MARSG game elements are search, points, goals/quests, teamwork, narratives, clues, collection, leaderboards, and creation, with only two top-half elements anchored under behaviorism.](marsrg-game-element-incidence-rates.md) — related
-- [Most reviewed ILE studies did not specify pedagogical strategies but described active-learning aspects; experiential and game-based learning were the most named approaches](ile-review-pedagogy-unspecified-active-learning.md) — related
+- Most reviewed ILE studies did not specify pedagogical strategies but described active-learning aspects; experiential and game-based learning were the most named approaches — related

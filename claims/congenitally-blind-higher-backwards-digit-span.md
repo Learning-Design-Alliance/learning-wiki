@@ -49,4 +49,3 @@ ANCOVA of verbal backwards digit span (WAIS-R subtest with an added 9-digit leve
 - Digit span correlates with phonemic fluency in the congenitally blind but not the sighted — related
 - Congenitally blind adults outperform sighted controls on verbal memory recall across timepoints — related
 - Congenitally blind adults produce more items on phonemic and semantic verbal fluency tasks than sighted controls — related
-- [No significant group difference in working memory as measured by the Digit Span Backward subtest](no-group-difference-working-memory-dsb.md)

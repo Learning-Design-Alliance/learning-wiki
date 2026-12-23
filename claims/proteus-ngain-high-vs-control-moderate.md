@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Arief UM 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` The difference in N-Gain between the two groups was statistically significant (U = 42.00; Z = −6.14; p < 0.001; r = 0.78), with the experimental group at 0.93 (high) and the control at 0.38 (moderate). [→ Arief UM 2026](#arief-um-2026)

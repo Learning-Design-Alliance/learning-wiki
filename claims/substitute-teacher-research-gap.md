@@ -47,4 +47,4 @@ The review's motivating statement, from its abstract, establishes the gap its sy
 
 ## Related Claims
 - [Substitute teachers are a heterogeneous group whose work conditions and experiences are less than satisfactory, exacerbated by a lack of targeted support](substitute-teachers-unsatisfactory-conditions-lack-support.md) — related
-- [Little is known about teachers certified through alternative certification programs and their experiences after certification](limited-knowledge-alt-cert-teachers-experiences.md) — related
+- Little is known about teachers certified through alternative certification programs and their experiences after certification — related

@@ -50,7 +50,7 @@ Null finding from the same hierarchical regression models predicting academic pe
 
 ## Related Claims
 - [Inhibitory and attentional control deficit, delay aversion, and time perception/working memory deficit are three dissociable neuropsychological factors in preschoolers](three-dissociable-neuropsychological-factors-preschool-adhd.md) — related
-- [Delay aversion is only marginally associated with hyperactivity/impulsivity and does not predict inattention in preschoolers](delay-aversion-marginal-hi-only.md) — related
+- Delay aversion is only marginally associated with hyperactivity/impulsivity and does not predict inattention in preschoolers — related
 - [Time perception and working memory deficits predict word reading and numeration across time, more strongly than other neuropsychological constructs](time-perception-working-memory-predict-academics.md) — related
 - [Executive function measures predict early mathematics achievement over and above reading ability and IQ](executive-functions-predict-early-math-over-iq.md) — related
 - [IQ and working memory are reliable predictors of academic achievement at the beginning of school when domain knowledge is not controlled](iq-and-wm-predict-early-academic-achievement.md) — related

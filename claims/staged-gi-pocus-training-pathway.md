@@ -47,7 +47,7 @@ Authors' interpretation drawn from the multinomial regression findings of the 20
 ## Related Claims
 - [Documenting GI-POCUS findings in nursing charts and proficiency in probe operation independently distinguish good from poor proficiency](documentation-and-probe-skill-predict-gi-pocus-proficiency.md) — related
 - [ICU nurses apply GI-POCUS mainly to routine enteral nutrition tasks while recognition of complex pathology and image findings lags far behind](gi-pocus-application-stratified-routine-versus-complex.md) — related
-- [Only a minority of Chinese ICU nurses rate their GI-POCUS proficiency as good, with most rating it poor](icu-nurses-gi-pocus-proficiency-low.md) — related
-- [Nurses perceiving higher diagnostic sensitivity of GI-POCUS are significantly more likely to report good than poor proficiency](perceived-diagnostic-sensitivity-predicts-gi-pocus-proficiency.md) — related
+- Only a minority of Chinese ICU nurses rate their GI-POCUS proficiency as good, with most rating it poor — related
+- Nurses perceiving higher diagnostic sensitivity of GI-POCUS are significantly more likely to report good than poor proficiency — related
 - [Training participation predicts progression from poor to general GI-POCUS proficiency but not from general to good](training-predicts-early-but-not-advanced-gi-pocus-proficiency.md) — related
 - [Consultation content shifted in a staged progression from foundational, protocol-driven examinations in PGY-1 toward complex, judgment-dependent examinations by PGY-3](staged-shift-consultation-content-foundational-to-complex.md) — related

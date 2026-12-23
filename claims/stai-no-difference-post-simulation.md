@@ -46,7 +46,7 @@ Post-shift 20-item STAI state-anxiety surveys were collected from 81 physicians 
 
 ## Related Claims
 - [An adaptive COVID-19 simulation intervention increased heart rate variability (reduced physiologic stress) in emergency physicians during clinical shifts immediately following the intervention](adaptive-simulation-reduced-physiologic-stress-hrv.md) — related
-- [The CRI:SIS intervention was iteratively adapted 22 times over 12 months in response to evolving COVID-19 guidelines](crisis-iterative-guideline-adaptations.md) — related
+- The CRI:SIS intervention was iteratively adapted 22 times over 12 months in response to evolving COVID-19 guidelines — related
 - [Simulation training does not significantly reduce anxiety or stress relative to theoretical instruction alone, though both improved within the simulation group](simulation-no-between-group-anxiety-stress-reduction.md) — possibly the same claim (merge candidate)
 - [Simulation-based training reduces self-reported anxiety among novice neurology trainees measured by both a general VAS scale and the STAI-6](sbme-reduces-anxiety-neurology-trainees.md) — reports the opposite
 - [State anxiety correlated positively with satisfaction and self-confidence only in the control group (r = 0.221, p = 0.030), not in the intervention group](anxiety-satisfaction-correlation-control-only.md) — related

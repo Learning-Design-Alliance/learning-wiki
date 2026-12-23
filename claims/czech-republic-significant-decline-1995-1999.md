@@ -47,5 +47,5 @@ Footnote reporting the TIMSS 1999 versus 1995 grade 8 mathematics comparison for
 
 ## Related Claims
 - [U.S. eighth-graders scored significantly lower on TIMSS mathematics than peers in the other participating countries in 1995, and participating countries again outscored the U.S. in 1999 except the Czech Republic](us-eighth-graders-significantly-lower-timss-mathematics.md) — related
-- [U.S. eighth graders averaged below the 23-country average on the 1999 TIMSS-R mathematics and science assessment](1999-timss-r-us-below-23-country-average.md) — related
+- U.S. eighth graders averaged below the 23-country average on the 1999 TIMSS-R mathematics and science assessment — related
 - [Japanese and Hong Kong SAR eighth-graders were among the highest achieving on the TIMSS 1995 mathematics assessment and not significantly different from each other](japan-hong-kong-highest-1995-not-different.md) — related

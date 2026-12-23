@@ -45,7 +45,7 @@ Descriptive analysis of the 17-item SLS-OLE (Table 6) in the same cohort; instru
 
 
 ## Related Claims
-- [Students assigned the highest clinical education scores to instructor performance and monitoring and evaluation, and the lowest to the learning environment.](instructor-monitoring-highest-environment-lowest-scores.md) — related
+- Students assigned the highest clinical education scores to instructor performance and monitoring and evaluation, and the lowest to the learning environment. — related
 - [Nursing students reported high satisfaction with community care simulation, with all SDS domain means around 4.5 and support rated lowest](ccs-high-satisfaction-sds-domain-scores.md) — related
 - [Participants rated the EBP course highly on materials, methods, relevance, clarity and applicability, with course duration rated lowest](ebp-course-high-satisfaction-ratings.md) — related
 - [Nursing students reported moderate to high satisfaction with the psychiatric emergencies microlearning course](moderate-high-satisfaction-microlearning-nursing.md) — related

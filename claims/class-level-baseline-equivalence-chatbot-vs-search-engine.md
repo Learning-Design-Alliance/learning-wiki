@@ -59,13 +59,13 @@ Quasi-experimental baseline check comparing the two intact classes on previous-s
 - Prior knowledge and ability levels controlled via semester evaluation score — related
 - The three groups were equivalent on EPT pre-test scores before the intervention — related
 - The experimental and control classes were statistically equivalent before the intervention on prior economics achievement — related
-- [The lecture and academic controversy groups showed no significant difference in TUCE pretest scores, indicating equivalent prior economic knowledge](tuce-pretest-equivalence-controversy-lecture.md) — related
+- The lecture and academic controversy groups showed no significant difference in TUCE pretest scores, indicating equivalent prior economic knowledge — related
 - The experimental and control groups did not differ significantly on the pre test — related
-- [The two groups did not differ significantly in writing quality before the treatment](pretest-equivalence-peer-comment-groups.md) — related
+- The two groups did not differ significantly in writing quality before the treatment — related
 - Pretest analysis showed the control and treatment groups of 7th graders were parallel in previous algebra knowledge — related
 - The two groups did not differ significantly on the pretest before instruction — related
 - The control and experimental groups showed no significant difference in vocabulary knowledge at pre-test — related
-- [The mock-test and conventional-instruction groups did not differ significantly on the pretest before the intervention](mock-test-groups-homogeneous-pretest.md) — related
+- The mock-test and conventional-instruction groups did not differ significantly on the pretest before the intervention — related
 - [The two groups did not differ significantly in listening ability at pretest, supporting group homogeneity](pretest-homogeneity-listening-groups.md) — related
 - Experimental and control groups showed no significant pre-test difference before the intervention — related
 - Experimental and control groups did not differ significantly on the stoichiometry pre-test — related
@@ -74,18 +74,18 @@ Quasi-experimental baseline check comparing the two intact classes on previous-s
 - Prior knowledge does not significantly influence treatment-dependent learning achievement — related
 - [The two groups were comparable in gender, age, and educational background before instruction](3d-visualization-pbl-groups-comparable-baseline.md) — related
 - [Prior AI tool use and end-of-semester course scores did not differ between groups, supporting attribution of the score difference to chatbot use](baseline-ai-use-and-course-scores-comparable.md) — related
-- [The intervention and control groups did not differ significantly in knowledge before the intervention](no-baseline-knowledge-difference-groups.md) — related
-- [Feedback and control groups were comparable at baseline in conversation length and sociodemographics before the feedback intervention](baseline-comparability-chat-transcript-word-count.md) — related
+- The intervention and control groups did not differ significantly in knowledge before the intervention — related
+- Feedback and control groups were comparable at baseline in conversation length and sociodemographics before the feedback intervention — related
 - [The two cohorts were of equivalent academic standard before the module, with a non-significant mean prior-grade difference of 0.24](cohorts-equivalent-prior-achievement.md) — related
 - [Baseline equivalence checks show treatment and control groups did not differ in prior grades or gender distribution](baseline-equivalence-checks-fa-experiment.md) — related
 - [No statistically significant difference existed between the blended and control groups on the pretest (p=0.7)](no-pretest-difference-dermatology-groups.md) — related
 - [The intervention's benefit on composite scores was consistent across baseline classes two, three and four](stripes-effect-consistent-across-classes.md) — related
-- [Before instruction, the experimental and control classes did not differ significantly in prior academic ability on the pre-test](inochemlaw-pretest-equivalence.md) — related
+- Before instruction, the experimental and control classes did not differ significantly in prior academic ability on the pre-test — related
 - [The CBAET and waitlist control groups showed no significant baseline differences in test construction skills or in demographic composition](cbaet-groups-baseline-equivalence.md) — related
 - [The two comparison groups did not differ in initial chemistry ability before the intervention](no-initial-ability-difference-groups.md) — related
-- [Before the intervention, the treatment and control groups did not differ significantly in collaboration level](pbl-collaboration-pretest-no-difference.md) — related
+- Before the intervention, the treatment and control groups did not differ significantly in collaboration level — related
 - [Pretest scores did not differ significantly across the three groups before the intervention](pretest-homogeneity-three-groups-surgical-game.md) — related
-- [Prior knowledge did not differ significantly between the AML and CML groups before the intervention](aml-cml-pretest-homogeneity-null.md) — related
-- [The two groups were equivalent in overall prior knowledge before the experiment, but their baseline component scores differed significantly in knowledge and skills](prior-knowledge-equivalent-overall-component-differences.md) — a narrower finding that bears on this claim
+- Prior knowledge did not differ significantly between the AML and CML groups before the intervention — related
+- The two groups were equivalent in overall prior knowledge before the experiment, but their baseline component scores differed significantly in knowledge and skills — a narrower finding that bears on this claim
 - [Random assignment produced baseline equivalence between Treatment and Control groups across overall mathematics achievement, subdomains, and complexity levels](blended-math-pilot-baseline-equivalence.md) — related
 - [The control and experimental groups did not differ significantly at baseline in AI competence-level distribution](ticii-baseline-comparability.md) — related

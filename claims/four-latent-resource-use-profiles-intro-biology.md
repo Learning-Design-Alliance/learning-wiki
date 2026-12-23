@@ -46,7 +46,7 @@ Survey study of 1944 matched introductory biology students at seven U.S. univers
 
 
 ## Related Claims
-- [Women had significantly lower odds than men of being in the Low Overall Frequency profile versus the Moderate Guided Users profile (OR = 0.57).](women-lower-odds-low-frequency-profile.md) — a narrower finding that bears on this claim
+- Women had significantly lower odds than men of being in the Low Overall Frequency profile versus the Moderate Guided Users profile (OR = 0.57). — a narrower finding that bears on this claim
 - [Hispanic students had significantly higher odds than white students of being in the Independent Navigator profile versus the Moderate Guided Users profile (OR = 2.01).](hispanic-students-independent-navigator-odds.md) — a narrower finding that bears on this claim
 - [Students who reported frequent use of both social and material resources earned significantly lower grades than students in other resource-use profiles.](high-frequency-resource-use-lower-grades.md) — a narrower finding that bears on this claim
 - [Four distinct LLM learner profiles emerge from latent class analysis of learning contexts, tasks, and devices](four-llm-learner-profiles-lca.md) — related

@@ -46,7 +46,7 @@ Three correlated latent variables (inattention, hyperactivity, impulsivity) from
 
 ## Related Claims
 - [All three externalizing symptom scales correlate negatively and significantly with overall achievement, with attention problems highest in both school groups](externalizing-scales-negative-correlation-gpa.md) — reports the opposite
-- [Hyperactivity–impulsivity predicts achievement only in some subsectors and does not contribute to explaining overall academic achievement in primary school](hyperactivity-selective-achievement-predictor.md) — related
+- Hyperactivity–impulsivity predicts achievement only in some subsectors and does not contribute to explaining overall academic achievement in primary school — related
 - [Inattention symptoms, but not hyperactivity-impulsivity symptoms, predict academic performance and academic adjustment in South African first-year undergraduates](inattention-not-hyperactivity-predicts-academic-success.md) — related
 - [Total ADHD symptomatology at program start is a significant, modest predictor of lower final GPA for both men and women](total-adhd-symptomatology-modest-predictor-lower-final-gpa.md) — related
 - [Students who withdrew before graduating had higher inattention symptoms than graduates, but not higher hyperactivity or impulsivity symptoms](inattention-symptoms-higher-among-students-who-withdrew.md) — related

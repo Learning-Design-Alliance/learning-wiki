@@ -68,4 +68,4 @@ Sex effects in the same DiD models: "female students generally performing better
 - [In unadjusted analysis, low maternal education, low caregiver income and male child sex are associated with lower overall academic performance, while depression/anxiety and poverty proxies are not](unadjusted-sociodemographic-predictors-academic-performance.md) — related
 - [Household income-to-needs is positively associated with performance on both cued and memory-guided attention tasks](inr-associated-with-attention-performance.md) — related
 - [Low birthweight, crowded housing, very remote residence, ESL status and younger assessment age show domain-specific associations with NAPLAN results](covariates-domain-specific-naplan-associations.md) — related
-- [Male sex predicted 0.60 more years of education and each 1 SD higher household economic status predicted 0.82 more years, with no sex-by-HES interaction in phenotypic regression](hes-and-sex-predict-ea-multilevel-regression.md) — related
+- Male sex predicted 0.60 more years of education and each 1 SD higher household economic status predicted 0.82 more years, with no sex-by-HES interaction in phenotypic regression — related

@@ -66,5 +66,5 @@ Same anonymous voluntary evaluation (43 analyzed): 37 respondents (86%) rated ef
 ## Related Claims
 - [Students judged the module's time scope appropriate and prior knowledge sufficient, but rated content difficulty as slightly too high](time-difficulty-ratings-radiotherapy-module.md) — related
 - [Most students worked on the digital learning materials before the internship, supporting preparation-based use of the blended design](pre-internship-digital-preparation-behavior.md) — related
-- [The online seminar with preparatory case processing was rated positively for deepening understanding and enabling active participation](online-seminar-case-preparation-positive-ratings.md) — a narrower finding that bears on this claim
+- The online seminar with preparatory case processing was rated positively for deepening understanding and enabling active participation — a narrower finding that bears on this claim
 - [Usage of the digital learning module varied widely, with 152 of 351 assigned students visiting all pages and most students spending less time than planned](variable-usage-digital-radiotherapy-module.md) — related

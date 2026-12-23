@@ -59,8 +59,8 @@ Treatment fidelity check on peer tutoring sessions: the first and fourth authors
 - Implementation fidelity and global instructional quality were high across the intervention's instructional components — related
 - [Teachers in a 16-week cross-age peer tutoring RCT reported high implementation fidelity and support, with 94% reporting pairs worked well together](teacher-reported-high-fidelity-peer-tutoring-implementation.md) — related
 - [Students across repeatedly taught groups reported no significant differences in clarity of explanations and tutor preparedness](pre-session-planning-consistent-clarity-preparedness.md) — related
-- [Implementation fidelity of the programme was high, with a global fidelity index of 98% across one third of sessions observed](program-fidelity-index-98-percent.md) — related
-- [Intervention sessions were delivered with high content fidelity (98% as planned) alongside some deviancies](invented-writing-program-content-fidelity.md) — related
+- Implementation fidelity of the programme was high, with a global fidelity index of 98% across one third of sessions observed — related
+- Intervention sessions were delivered with high content fidelity (98% as planned) alongside some deviancies — related
 - [CICO was implemented with 100% fidelity by coordinators and teachers, with parent DRC use averaging 80% of sessions](cico-implementation-fidelity-100-percent.md) — related
 - [Audiotaped fidelity checks showed near-complete implementation of essential lesson points at the distal Houston site](fuchs-2008-high-fidelity-distal-site.md) — related
 - [Tutoring implementation fidelity was high and statistically comparable across the two practice conditions](high-comparable-fidelity-across-practice-conditions.md) — related

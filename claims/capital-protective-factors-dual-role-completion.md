@@ -47,5 +47,5 @@ The review's qualitative synthesis found both capitals act as 'protective factor
 ## Related Claims
 - [Navigational Capital provided to African American male students appears insufficient for AAFS, who face exclusive dual-role complexities](navigational-capital-insufficient-for-father-students.md) — related
 - [Family, community, and faculty are the major support systems providing Aspirational and Navigational Capital to AAFS](kinship-faculty-support-systems-provide-capital.md) — related
-- [There is a dearth of research on factors contributing to African American Father Students' postsecondary completion, with most literature focused on community college settings](dearth-of-research-on-aafs-completion.md) — related
+- There is a dearth of research on factors contributing to African American Father Students' postsecondary completion, with most literature focused on community college settings — related
 - [Black student fathers withdraw from college before earning a degree at nearly 75%, more than double the rate for all undergraduate students](black-student-fathers-withdrawal-rate-75-percent.md) — related

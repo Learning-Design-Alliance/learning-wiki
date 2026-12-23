@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hu W 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` The experimental group scored significantly higher on comprehensive analytical questions measuring knowledge application, analysis and synthesis (39.73 ± 8.43 vs. 34.28 ± 8.11, d = 0.66). [→ Hu W 2026](#hu-w-2026)

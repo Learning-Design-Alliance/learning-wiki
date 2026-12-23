@@ -46,6 +46,6 @@ Correlational analysis of learning gains in the lab experiment, computed by subt
 
 ## Related Claims
 - [Engaging students in ecological modeling through VERA improved biological content knowledge in a classroom study](vera-classroom-biology-knowledge-gains.md) — related
-- [Among workshop participants, the three questionnaire dimensions were positively and significantly intercorrelated, with the highest association between block-based programming familiarity and active-learning perceptions](dimension-correlations-spearman-experimental-group.md) — related
+- Among workshop participants, the three questionnaire dimensions were positively and significantly intercorrelated, with the highest association between block-based programming familiarity and active-learning perceptions — related
 - [Prior real or simulated arthroscopy experience, handedness, sports activity and video-game experience do not correlate with training improvement or final scores](no-demographic-predictors-of-simulator-training-gains.md) — reports the opposite
 - [Lab experiment showed no gains on modeling and simulation questions, with students viewing models as ground truths rather than abstractions](vera-lab-no-modeling-gains-ground-truths.md) — related

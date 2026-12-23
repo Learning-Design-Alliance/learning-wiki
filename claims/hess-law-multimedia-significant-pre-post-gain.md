@@ -46,7 +46,7 @@ Paired-samples t-test of field-trial pre- and post-test scores, run in SPSS afte
 
 ## Related Claims
 - [Quality ratings placed the Hess' Law multiple-representation multimedia in the good criterion in both small-group and field trials](hess-law-multimedia-quality-good-ratings.md) — related
-- [Pre-service science teachers reported feeling challenged and actively involved when learning Hess' Law through the multiple-representation multimedia](multirepresentation-multimedia-motivation-challenge.md) — related
-- [Most field-trial respondents reported being able to study Hess' Law independently without lecturer accompaniment](multirepresentation-multimedia-independent-study.md) — related
+- Pre-service science teachers reported feeling challenged and actively involved when learning Hess' Law through the multiple-representation multimedia — related
+- Most field-trial respondents reported being able to study Hess' Law independently without lecturer accompaniment — related
 - [All ten multimedia treatment conditions produced significant pre-to-post achievement gains with medium or high effect sizes](all-treatments-produced-significant-gains.md) — a broader claim this one bears on
 - [Android-based learning media with local cultural content produced a statistically significant difference in the increase of learners' diagrammatic and argumentative representation competence between experimental and control classes](android-local-culture-media-improves-representation-competence.md) — related

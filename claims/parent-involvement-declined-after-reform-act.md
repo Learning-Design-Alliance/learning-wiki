@@ -48,11 +48,11 @@ Stakeholder testimony gathered through the Consortium's consultation interviews 
 - [Home Learning Environment](../learner-variables/home-learning-environment.md) — outcome: instruction changes it
 
 ## Related Claims
-- [LSC parent and community members make a substantial time commitment to their schools, beyond formal council duties](lsc-members-substantial-time-commitment.md) — related
+- LSC parent and community members make a substantial time commitment to their schools, beyond formal council duties — related
 - [Chicago school organizational supports (leadership, professional capacity, parent involvement) improved across eras, but instructional quality did not, and student-reported teacher support declined after 2005](organizational-gains-without-instructional-gains.md) — related
-- [Teachers rate Local School Councils most helpful for school operations such as parent involvement, community relations, facilities, and safety, and least helpful for student behavior](lsc-contributions-strongest-in-operations-weakest-on-student-behavior.md) — related
+- Teachers rate Local School Councils most helpful for school operations such as parent involvement, community relations, facilities, and safety, and least helpful for student behavior — related
 - [Educators reported the promotion policy increased parental concern about student progress](promotion-policy-increased-parental-concern.md) — reports the opposite
 - [In selected Chicago schools, external partners sparked documented improvements in instruction, parent involvement, or school climate](partners-sparked-positive-changes-despite-limited-influence.md) — related
 - [Parental involvement declines as students move from eighth to tenth grade in Chicago and nationally](parental-involvement-declines-high-school-transition.md) — related
-- [Principals credit LSCs with helping initiate new school-community partnerships, supporting the claim that LSCs build social capital in urban neighborhoods](lsc-community-partnerships-social-capital.md) — related
-- [Interviewed students did not regard academic honesty as a main concern, and many reported little parental guidance at home](students-low-priority-academic-honesty-interviews.md) — related
+- Principals credit LSCs with helping initiate new school-community partnerships, supporting the claim that LSCs build social capital in urban neighborhoods — related
+- Interviewed students did not regard academic honesty as a main concern, and many reported little parental guidance at home — related

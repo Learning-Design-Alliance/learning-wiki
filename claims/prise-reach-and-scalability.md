@@ -47,4 +47,4 @@ Programme participation counts reported in Table 2 and running text, alongside a
 ## Related Claims
 - [PRiSE has served schools with significantly more disadvantaged students than comparable UK research-in-schools programmes IRIS and HiSPARC in free school meals and deprivation measures](prise-more-disadvantaged-schools-than-iris-hisparc.md) — related
 - [PRiSE is perceived considerably more positively than typical schools STEM engagement programmes](prise-more-positive-than-outreach-benchmark.md) — related
-- [Schools that complete at least one PRiSE year are far more likely to participate again in subsequent years, independent of background](completion-predicts-multiyear-return.md) — related
+- Schools that complete at least one PRiSE year are far more likely to participate again in subsequent years, independent of background — related

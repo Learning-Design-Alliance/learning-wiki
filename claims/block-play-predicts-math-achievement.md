@@ -99,7 +99,7 @@ An intact group of 37 four-year-olds at a play-oriented preschool was rated on b
 - [Spatial ability correlates with educational performance across many STEM disciplines and sub-disciplines](spatial-ability-correlates-stem-performance.md) — related
 - [ANS acuity is a unique concurrent predictor of preschool math ability beyond expressive vocabulary, non-numerical attention RT, and memory span](ans-acuity-unique-concurrent-predictor-beyond-domain-general.md) — related
 - [Non-verbal intelligence measures (Raven, WISC Block Design) are non-significant math predictors when well-specified spatial and memory measures are in the model](nonverbal-iq-nonsignificant-math-predictor.md) — related
-- [Supporting early childhood math development is important for young children's development](early-math-development-importance.md) — a broader claim this one bears on
+- Supporting early childhood math development is important for young children's development — a broader claim this one bears on
 - [Spatial ability scores are positively associated with mathematics performance across children and adults, as the review reports](spatial-ability-associated-mathematics-performance.md) — a broader claim this one bears on
 - No evidence that experience with metal building outfits or Tinker Toy blocks improves constructive ability test performance — related
 - [Not all spatial interventions are equivalent: concrete-material training yields larger math gains than computer-based training, and effects increase with age](spatial-training-moderators-concrete-materials-and-age.md) — related

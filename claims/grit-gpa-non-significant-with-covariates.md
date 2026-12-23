@@ -48,9 +48,9 @@ Cross-sectional regression study of 520 undergraduates. The article reports the 
 - [Personality Traits](../learner-variables/personality-traits.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Class year and age predict GPA, but adding them as covariates does not change the grit, depression, and social desirability findings](class-year-age-covariates-gpa-findings-unchanged.md) — related
+- Class year and age predict GPA, but adding them as covariates does not change the grit, depression, and social desirability findings — related
 - [Depressive symptoms are negatively related to GPA among college students](depressive-symptoms-negatively-related-to-gpa.md) — related
 - [Grit does not moderate the relationship between depressive symptoms and GPA](grit-does-not-moderate-depression-gpa.md) — related
-- [Social desirability is negatively related to GPA among college students](social-desirability-negatively-related-to-gpa.md) — related
+- Social desirability is negatively related to GPA among college students — related
 - [Grit is related to GPA only at low levels of social desirability](grit-gpa-only-at-low-social-desirability.md) — related
 - [Psychological symptom burden is independently and negatively associated with self-perceived academic performance](psychological-symptom-burden-negative-aps.md) — related

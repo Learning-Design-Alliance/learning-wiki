@@ -45,5 +45,5 @@ Chi-square comparison of respondents' low/medium/high RE-AIM ratings for usual p
 
 
 ## Related Claims
-- [The top barriers to prenatal care—child care, transportation, and language issues—were the same for current care and for CP, but adopters and nonadopters differed on language issues](barriers-childcare-transportation-language-same-across-models.md) — related
-- [Sites that adopted Centering Pregnancy differed from nonadopters in staff age, race, provision of prenatal care, and prior awareness of CP](adopters-differed-from-nonadopters-in-staff-characteristics.md) — a narrower finding that bears on this claim
+- The top barriers to prenatal care—child care, transportation, and language issues—were the same for current care and for CP, but adopters and nonadopters differed on language issues — related
+- Sites that adopted Centering Pregnancy differed from nonadopters in staff age, race, provision of prenatal care, and prior awareness of CP — a narrower finding that bears on this claim

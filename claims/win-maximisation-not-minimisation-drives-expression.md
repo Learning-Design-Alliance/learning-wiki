@@ -47,7 +47,7 @@ The authors' summary interpretation of the group-level contrasts across Experime
 ## Related Claims
 - [Calmness against unexploitable opponents rises when they are played in the context of exploitable, but not exploiting, opponents](calmness-transfers-from-exploitable-context.md) — possibly the same claim (merge candidate)
 - [Loss-restlessness is not observed even in structured environments, though restlessness is generally higher against exploiting opponents](no-loss-restlessness-structured-contexts.md) — related
-- [Against unexploitable opponents, neither win-calmness nor loss-restlessness appears; calmness is instead lower after wins and restlessness lower after losses](no-win-calmness-unexploitable-opponents.md) — a narrower finding that bears on this claim
-- [Win-calmness appears only against exploitable opponents; exploiting opponents instead reproduce the reversed pattern](win-calmness-exploitable-opponents-only.md) — a narrower finding that bears on this claim
-- [Only against exploitable opponents does individual win rate correlate with win-calmness (positively) and loss-restlessness (negatively)](win-rate-correlations-exploitable-only.md) — a narrower finding that bears on this claim
+- Against unexploitable opponents, neither win-calmness nor loss-restlessness appears; calmness is instead lower after wins and restlessness lower after losses — a narrower finding that bears on this claim
+- Win-calmness appears only against exploitable opponents; exploiting opponents instead reproduce the reversed pattern — a narrower finding that bears on this claim
+- Only against exploitable opponents does individual win rate correlate with win-calmness (positively) and loss-restlessness (negatively) — a narrower finding that bears on this claim
 - [Students with higher desire to win strategically selected lower-rated opponents for an easy win](strategic-winners-select-lower-rated-opponents.md) — related

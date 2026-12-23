@@ -68,7 +68,7 @@ Same random-intercept regressions for spelling and reading: mother's educational
 - [Prior achievement was the only measured predictor of achievement nine weeks after the re-start of school](prior-achievement-only-t3-predictor.md) — reports the opposite
 - [Summer vacation effects differ by socioeconomic status: middle-class students gain on grade-level equivalent reading recognition tests over summer while lower-class students lose](summer-loss-ses-divergence-reading.md) — related
 - [Reading skills improved over the nine-week summer vacation and continued to improve nine weeks after school restarted](reading-gain-nine-week-summer-vacation.md) — related
-- [Mothers' education predicts spelling and fathers' education predicts reading, but not math, in the fully adjusted model](parental-education-predicts-reading-spelling-rural-bangladesh.md) — reports the opposite
+- Mothers' education predicts spelling and fathers' education predicts reading, but not math, in the fully adjusted model — reports the opposite
 - [Mother's and father's education levels each significantly predict eighth-grade mathematics achievement in Taiwan](parent-education-predicts-math-achievement-taiwan.md) — related
 - [Summer loss is not moderated by student gender or race, but its negative effect increases with students' grade level](summer-loss-grade-moderation-gender-race-null.md) — related
 - [Achievement test scores decline over summer vacation by about one month on a grade-level equivalent scale, or one tenth of a standard deviation relative to spring test scores](summer-loss-one-month-grade-level-equivalent.md) — related

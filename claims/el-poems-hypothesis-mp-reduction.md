@@ -45,7 +45,7 @@ This is a stated hypothesis in a prospective RCT protocol, not a reported result
 
 
 ## Related Claims
-- [The trial's secondary hypothesis is that the intervention group will modify posture behavior compared with controls, measured objectively with the REBA tool](el-poems-hypothesis-posture-behavior-reba.md) — related
+- The trial's secondary hypothesis is that the intervention group will modify posture behavior compared with controls, measured objectively with the REBA tool — related
 - [Students' agreement that ergonomic practice reduces musculoskeletal pain increased post-course for all assessed body regions](attitudes-toward-ergonomics-pain-prevention-improved.md) — related
 - [Better post-course postural performance correlated strongly and negatively with belief in ergonomics' effectiveness for pain relief (r = -0.624)](dea-score-negative-correlation-belief-ergonomics-efficacy.md) — related
 - [A cognitive educational intervention based on a non-injury model produced at least as good outcomes as symptom-based physical training in chronic low back pain, despite fewer treatment sessions](educational-non-injury-model-at-least-as-effective-as-physical-training.md) — a broader claim this one bears on

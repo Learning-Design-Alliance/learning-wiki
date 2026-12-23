@@ -46,6 +46,6 @@ Cost accounting for the GOSCE program delivered to 45 research staff, comparing 
 
 ## Related Claims
 - [The VR-based station saves approximately €750 per semester in recurring costs, which must be weighed against approximately €25,000 in development costs](vrs-cost-savings-offset-development.md) — related
-- [Research staff rate the recruitment GOSCE as highly acceptable, with nearly all reporting it taught them something new and provided valuable feedback](gosce-recruitment-training-acceptable-to-research-staff.md) — related
+- Research staff rate the recruitment GOSCE as highly acceptable, with nearly all reporting it taught them something new and provided valuable feedback — related
 - [Standardized participant checklist ratings show wide variation in research staff communication skills, distinguishing higher and lower performers](gosce-checklist-differentiates-communication-skills.md) — related
 - [Research staff self-rated recruitment communication skills improve significantly after the GOSCE](gosce-significant-self-rated-skill-improvement.md) — related

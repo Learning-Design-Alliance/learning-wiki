@@ -47,6 +47,6 @@ Model comparison of two SIPTW-adjusted initial growth models for 134,425 student
 
 ## Related Claims
 - [In a prospective longitudinal sample (ECLS-K:2011), numbers reversed performance follows a logarithmic growth pattern, decelerating over ages 6–11](wm-logarithmic-growth-ecls.md) — related
-- [Growth models show substantial variability in the shape and rate of learning, but no statistically significant EAPGS associations with that variation](growth-models-pgs-null-shape-rate.md) — related
+- Growth models show substantial variability in the shape and rate of learning, but no statistically significant EAPGS associations with that variation — related
 - [Quadratic latent growth fits MAP longitudinal achievement data better than linear growth across ten states](quadratic-growth-fits-map-better-than-linear.md) — related
 - [One year of Utah Compose exposure raised students' SAGE ELA scale scores by 9.14 points (ES = 0.12) versus no exposure](uc-one-year-ela-ate-9-points.md) — related

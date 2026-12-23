@@ -51,4 +51,4 @@ Random-effects meta-regression (Table 2, N = 94 subgroups) using unstandardised 
 - [Neighbourhood social disorganisation is negatively associated with educational achievement, with the effect much smaller when sample size increases](neighbourhood-social-disorganisation-negative-achievement.md) — related
 - [Controlling for family SES strengthens the neighbourhood poverty effect but weakens the social disorganisation effect, supporting both bias scenarios](family-ses-controls-both-bias-directions.md) — related
 - [Controlling for school-related variables weakens the neighbourhood poverty effect but strengthens the poor educational climate effect, suggesting two opposing mechanisms](school-controls-opposite-effects-poverty-versus-climate.md) — related
-- [Exposure to neighbourhood poverty is negatively associated with educational attainment, with the strongest standardised effect during adolescence](poverty-exposure-negative-education-netherlands.md) — related
+- Exposure to neighbourhood poverty is negatively associated with educational attainment, with the strongest standardised effect during adolescence — related

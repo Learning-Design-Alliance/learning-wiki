@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Marques-Sule E 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` At T3, participants reported high scores for teaching presence (mean 4.31), followed by cognitive presence (mean 3.98) and social presence (mean 3.68). [→ Marques-Sule E 2026](#marques-sule-e-2026)

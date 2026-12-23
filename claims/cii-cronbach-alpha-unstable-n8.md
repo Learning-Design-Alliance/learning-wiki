@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zidani Y 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q1 i?` At N = 8, only Cronbach's alpha could be computed for the CII and its estimates are highly unstable; CFA/SEM, which require N ≥ 100–200, are identified as mandatory future steps. [→ Zidani Y 2026](#zidani-y-2026)

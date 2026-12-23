@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q3` · `i2`–`i3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sun L and Liu L 2026: groups were assigned but students were analysed as independent · Sun L and Liu L 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` The two-way MANOVA showed a significant multivariate main effect of learning mode across HRQ, FLE, and SHEI. [→ Sun L and Liu L 2026](#sun-l-and-liu-l-2026)

@@ -47,7 +47,7 @@ Content validity was assessed by a questionnaire disseminated to 5 consultants a
 ## Related Claims
 - [The simulator shows construct validity for target biopsy: all experts identified the target lesion on ultrasound versus no novices (p = 0.01)](tp-simulator-target-lesion-identification-construct-validity.md) — related
 - [The simulator shows construct validity: experts significantly more accurate than novices in 12-core systematic biopsy (p = 0.02)](tp-simulator-construct-validity-systematic-accuracy.md) — related
-- [Participants rated the simulator highly for educational value: 4.86/5 for confidence improvement and 85.7% strongly agreed it improved their confidence](tp-simulator-educational-value-confidence-ratings.md) — related
+- Participants rated the simulator highly for educational value: 4.86/5 for confidence improvement and 85.7% strongly agreed it improved their confidence — related
 - [The simulator shows face validity: overall realism rated 4.57/5 with no significant expert–novice differences](tp-simulator-face-validity-realism-ratings.md) — related
 - [Two rounds of Delphi expert consultation with 22 experts demonstrate significant consensus and refine the retraining program from 9 to 11 learning modules.](delphi-consultation-refines-retraining-program-modules.md) — related
 - [More experienced surgeons rate knowledge of imaging anatomy and spatial perception as more important pre-operative general skills than trainees do](experience-level-differences-general-skill-importance-ratings.md) — related

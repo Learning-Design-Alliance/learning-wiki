@@ -47,4 +47,4 @@ Regression Model 2 for CSEM Gain (N=154) adding first-year overall GPA and hours
 
 ## Related Claims
 - [In multiple linear regression models, classroom interactivity was a highly significant predictor of conceptual learning gains, with a standardized coefficient comparable to first-semester final exam score in mechanics](interactivity-significant-predictor-regression-mechanics.md) — related
-- [In multivariable logistic regression, neither group, GPA, nor their interaction significantly predicted Pre-CC OSCE performance](osce-logistic-regression-null.md) — related
+- In multivariable logistic regression, neither group, GPA, nor their interaction significantly predicted Pre-CC OSCE performance — related

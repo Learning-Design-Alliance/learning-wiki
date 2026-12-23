@@ -45,7 +45,7 @@ Polygenic score regression in the TEDS genotyped sample (clustered observations 
 
 
 ## Related Claims
-- [Within-family sibling-difference analyses show the direct NonCog PGS effect on achievement also increases from age 7 to 16, while direct Cog PGS effects remain stable](within-family-noncog-effect-increases.md) — related
+- Within-family sibling-difference analyses show the direct NonCog PGS effect on achievement also increases from age 7 to 16, while direct Cog PGS effects remain stable — related
 - [Correlations between polygenic scores and academic achievement increase across development, with EA polygenic score correlations rising from r = 0.23 at age 7 to r = 0.35 at age 16](pgs-achievement-correlations-increase-development.md) — related
-- [Polygenic score correlations with academic achievement strengthen over compulsory education, with the EA PGS correlation rising from 0.20 at age 7 to 0.36 at age 16](pgs-achievement-correlation-increases-development.md) — related
+- Polygenic score correlations with academic achievement strengthen over compulsory education, with the EA PGS correlation rising from 0.20 at age 7 to 0.36 at age 16 — related
 - [Education-specific non-cognitive skills mediate polygenic score associations with academic achievement, with effects increasing across compulsory education](noncognitive-skills-mediate-pgs-achievement-developmentally-increasing.md) — related

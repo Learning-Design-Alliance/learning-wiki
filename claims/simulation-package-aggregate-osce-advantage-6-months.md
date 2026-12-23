@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Matovelo D 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` At 6 months (T3), Cluster A's aggregate OSCE score was significantly higher than Cluster B's (82% versus 69%; p = 0.046; Wilcoxon rank sum p = 0.049). [→ Matovelo D 2026](#matovelo-d-2026)

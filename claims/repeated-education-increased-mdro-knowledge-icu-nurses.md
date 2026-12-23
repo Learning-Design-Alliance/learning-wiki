@@ -82,5 +82,5 @@ Bonferroni-adjusted pairwise comparison in the same repeated measures ANOVA show
 - [Knowledge scores differ significantly across the four testing rounds over time](time-trend-knowledge-scores-testing-rounds.md) — related
 - [Gains were maintained at the three-week follow-up, with the experimental group higher than the control group on all criteria, though some effect sizes decreased slightly](ds-followup-maintenance-partial-decline.md) — related
 - [No significant difference between post and one-month follow-up cognitive achievement scores, both significantly higher than pretest](cognitive-gains-retained-one-month-online.md) — related
-- [Repeated-measures ANOVA confirmed knowledge differed across the three time points of the microlearning intervention](rm-anova-knowledge-time-effect.md) — related
+- Repeated-measures ANOVA confirmed knowledge differed across the three time points of the microlearning intervention — related
 - [Self-rated self-achievement scores did not differ significantly between post-test and two-week follow-up in the experimental group](self-achievement-sustained-two-week-follow-up.md) — related

@@ -45,12 +45,12 @@ CUSUM analysis of prospectively collected procedure and fluoroscopy times from 1
 
 
 ## Related Claims
-- [After the learning-curve inflection, total procedure time, fluoroscopy time, and contrast dye volume were significantly reduced in later-experience TAVR cases for native AR](tavr-ar-later-cases-shorter-times-less-contrast.md) — related
-- [Device success and 30-day mortality did not differ significantly between early- and late-experience TAVR groups for native AR](tavr-ar-outcomes-not-different-across-learning-curve.md) — related
-- [Extubation in the operating room was significantly higher in the late-experience group, while ICU and hospital stay did not differ](tavr-ar-extubation-in-or-higher-later-group.md) — related
-- [The late-experience group had a higher comorbidity burden, including pulmonary hypertension, chronic kidney disease, coronary artery disease, and lower LVEF](tavr-ar-later-group-higher-comorbidity-burden.md) — related
+- After the learning-curve inflection, total procedure time, fluoroscopy time, and contrast dye volume were significantly reduced in later-experience TAVR cases for native AR — related
+- Device success and 30-day mortality did not differ significantly between early- and late-experience TAVR groups for native AR — related
+- Extubation in the operating room was significantly higher in the late-experience group, while ICU and hospital stay did not differ — related
+- The late-experience group had a higher comorbidity burden, including pulmonary hypertension, chronic kidney disease, coronary artery disease, and lower LVEF — related
 - [The operative-time CUSUM identified a concordant proficiency point at case 26, suggesting technical efficiency and clinical outcomes mature in parallel](concordant-time-based-proficiency-case-26.md) — related
 - [Learning curves showed proficiency gains with inflection points at session 6 (juniors) and session 4 (intermediates)](learning-curve-cusum-inflection-points.md) — related
-- [At 1-month follow-up, left ventricular dimensions were reduced significantly in both groups, with LVEF significantly better in the early-experience group](tavr-ar-echo-remodeling-lvef-group-difference.md) — related
+- At 1-month follow-up, left ventricular dimensions were reduced significantly in both groups, with LVEF significantly better in the early-experience group — related
 - [A PD-ROBOSCORE-adjusted RA-CUSUM of idle time identifies a proficiency inflection around case 60 in the RPD learning curve](ra-cusum-idle-time-proficiency-inflection-case-60.md) — related
 - [Dose measures and procedure time correlated negatively with the number of patients treated (accumulating operator experience)](pae-dose-negative-correlation-experience.md) — related

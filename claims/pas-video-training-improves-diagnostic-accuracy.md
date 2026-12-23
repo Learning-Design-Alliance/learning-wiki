@@ -65,5 +65,5 @@ Descriptive predictive values from the same paired pre–post video-case assessm
 
 ## Related Claims
 - [Pas Training Improves Specificity](pas-training-improves-specificity.md)
-- [Trainees self-reported improved understanding of PAS, higher confidence, and satisfaction with the training curriculum](pas-training-self-reported-confidence-satisfaction.md) — related
+- Trainees self-reported improved understanding of PAS, higher confidence, and satisfaction with the training curriculum — related
 - [Diagnostic sensitivity showed only a small, non-significant increase after PAS ultrasound training](pas-training-sensitivity-non-significant.md) — related

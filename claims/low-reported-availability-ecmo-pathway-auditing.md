@@ -51,5 +51,5 @@ Item-level organizational-readiness responses from the 422-participant survey. T
 - [ICU clinicians' lowest correct-response rates concerned the SpO₂/FiO₂ ratio, higher PEEP without prolonged recruitment maneuvers, and lung ultrasonography](ards-knowledge-gaps-spo2-fio2-peep-ultrasound.md) — related
 - [High workload, inadequate staffing, and insufficient practical refresher training were the most frequently reported major barriers to ARDS care delivery](ards-implementation-barriers-workload-staffing-refresher-training.md) — related
 - [Spirometry was available in only 33.5% of surveyed clinics, while chest radiography was available in 61.2%](spirometry-access-limited-malaysian-primary-care.md) — related
-- [Perceived organizational readiness showed the largest adjusted association with self-reported ARDS practice, with each 10-point increase associated with a 2.54-point higher practice score](readiness-largest-association-practice-score.md) — related
+- Perceived organizational readiness showed the largest adjusted association with self-reported ARDS practice, with each 10-point increase associated with a 2.54-point higher practice score — related
 - [Case-report exposure raises the rated importance of ECMO availability in hospital selection, within a heterogeneous small-to-moderate domain](case-report-hospital-selection-ecmo.md) — related

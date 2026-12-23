@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q4`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Tenório 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q4 i?` Analysts using the AI component assessed significantly more images than control analysts in a 30-minute window (mean 452.51 vs 96.08 responses). [→ Tenório 2026](#tenorio-2026)
@@ -46,5 +47,5 @@ Parallel two-arm randomized controlled study with 76 PNLD analysts; the AI-assis
 
 ## Related Claims
 - [AI-supported analysts achieved a statistically significant, modestly higher percentage of correct image classifications than controls](ai-component-higher-percentage-correct-responses.md) — related
-- [Experimental-group analysts reported predominantly positive perceptions of the AI component's usefulness, acceptance, and productivity potential, with mixed views on role replacement](analyst-perceptions-ai-component-survey.md) — related
+- Experimental-group analysts reported predominantly positive perceptions of the AI component's usefulness, acceptance, and productivity potential, with mixed views on role replacement — related
 - [Analyst performance with AI support was heterogeneous relative to the standalone AI component: 21 of 39 analysts outperformed it with broadly comparable aggregate accuracy](human-ai-collaboration-heterogeneous-vs-standalone-ai.md) — related

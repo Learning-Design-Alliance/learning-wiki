@@ -45,7 +45,7 @@ Conjunction ALE analysis comparing the symbolic and nonsymbolic single-dataset A
 
 
 ## Related Claims
-- [Passive-viewing studies show fronto-parietal convergence for number processing in the absence of explicit task demands](passive-viewing-number-processing-frontoparietal-convergence.md) — related
+- Passive-viewing studies show fronto-parietal convergence for number processing in the absence of explicit task demands — related
 - [Nonsymbolic number processing activates a right-lateralized fronto-parietal network distinct from symbolic processing](nonsymbolic-greater-than-symbolic-right-frontoparietal-network.md) — related
 - [Format-specific activation persists when the symbolic map is restricted to Arabic digits only](arabic-digits-only-contrast-replicates-format-distinction.md) — related
 - [Split-half reliability is lower for the nonsymbolic ALE map than for the symbolic map](split-half-reliability-nonsymbolic-map-lower.md) — related

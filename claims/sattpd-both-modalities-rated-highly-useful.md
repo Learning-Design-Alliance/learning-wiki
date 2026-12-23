@@ -45,10 +45,10 @@ Case-study comparison of two SATTAA iterations via constant comparative coding o
 
 
 ## Related Claims
-- [The online SATTAA iteration served schools with higher minority and economic-need demographics than city-wide, and the trend strengthened in the online year](online-tpd-reached-high-need-schools.md) — related
+- The online SATTAA iteration served schools with higher minority and economic-need demographics than city-wide, and the trend strengthened in the online year — related
 - [Online delivery expanded SATTAA participation from local preservice teachers to state-wide, mostly in-service teacher participation](sattaa-participation-expanded-statewide.md) — related
 - [Mixed teams of preservice and inservice teachers were appreciated by all participants, though inservice teachers saw added value in inservice-only grouping](sattaa-mixed-teacher-teams-feedback.md) — related
 - [Virtual field trips were rated slightly lower than in-person field trips by online-iteration participants](virtual-field-trips-rated-lower-than-f2f.md) — related
-- [Technology was highlighted as a key benefit only in the online (2020) iteration, mentioned in 13.7% of benefit statements, versus none in 2019](technology-key-benefit-emerged-online-only.md) — related
+- Technology was highlighted as a key benefit only in the online (2020) iteration, mentioned in 13.7% of benefit statements, versus none in 2019 — related
 - [Comparative studies of delivery formats show mixed results: one found higher competency gains online-only, others found no format differences or f2f-driven gains](otpd-format-comparison-mixed-findings.md) — related
 - [F2F delivery rated significantly higher on clear explanations, well-prepared materials, teaching methods, content coverage, and other satisfaction items](f2f-higher-explanations-materials-teaching-methods-satisfaction.md) — reports the opposite

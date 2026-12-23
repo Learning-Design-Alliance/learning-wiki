@@ -70,4 +70,4 @@ Kendall's tau-b correlations between Q11 and Q6–Q8 in the post-class questionn
 - [Kuwaiti pre-service teachers held favourable perceptions of flipped learning, with over 90% agreement on six questionnaire items](positive-student-perceptions-flipped-learning.md) — related
 - [Flipped-group students perceived the approach positively for class preparation and confidence, though some remained unsure about preferring pre-recorded over live lectures](flipped-learning-positive-perceptions-haematology.md) — related
 - [Students received more peer interventions and referred to the demonstration video more often while practicing intravenous cannulation than bag mask ventilation](more-interventions-video-referrals-ivc-than-bmv.md) — related
-- [Most students endorse the service learning model and would recommend it for future students](service-learning-student-endorsement-recommendation.md) — related
+- Most students endorse the service learning model and would recommend it for future students — related

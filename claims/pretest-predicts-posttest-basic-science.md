@@ -46,6 +46,6 @@ Same pilot randomised ANCOVA study of 30 students. The pretest covariate effect 
 - [Pretest scores strongly predict posttest essay performance in the planning experiment](pretest-covariate-strong-effect-essay-posttest.md) — related
 - [Laboratory-based pedagogy significantly improves junior secondary students' adjusted posttest Basic Science achievement over conventional teacher-centred instruction](lbp-improves-basic-science-achievement.md) — related
 - [Pre-test achievement significantly predicted post-test outcomes, F(1, 180) = 33.43, p < .001, partial η2 = .157](pre-test-covariate-predicts-achievement.md) — related
-- [Pretest (initial achievement) covariate significantly predicted posttest physics achievement](pretest-covariate-physics-achievement.md) — related
+- Pretest (initial achievement) covariate significantly predicted posttest physics achievement — related
 - [Lower pre-test exploratory levels predicted greater gain scores, with the covariate significantly predicting difference scores](inquiry-preschool-science-pretest-covariate-gain.md) — related
 - [Posttest learning outcomes and religious character correlate with pretest scores, with the pretest covariate significant for both outcomes](pretest-covariate-significant-both-outcomes.md) — related

@@ -47,4 +47,4 @@ Cross-sectional CLASS survey administered once to first-year General Physics I s
 
 ## Related Claims
 - [Pre-post survey results show students enter introductory science classes with epistemological expectations about two-thirds in accord with their instructor's, and leave with expectations unchanged or deteriorated](mpex-pre-post-expectations-deteriorate.md) — related
-- [Uruguayan physics teacher-training students' CLASS average (63.5%) is similar to thirteen university groups in Canada, the US and the UK (64.1%)](uruguayan-trainee-class-average-similar-international.md) — related
+- Uruguayan physics teacher-training students' CLASS average (63.5%) is similar to thirteen university groups in Canada, the US and the UK (64.1%) — related

@@ -53,11 +53,11 @@ when the tool became optional for midterm 2."
 - [Students reported considerable satisfaction with the online program, with over 85% agreeing it was interactive and educational](student-satisfaction-online-case-program.md) — related
 - [Midwives rated the compact training highly, with 81% rating it excellent and all stating they would recommend it](high-satisfaction-compact-training.md) — related
 - [Participants rated GBL positively: most would recommend it, found it enjoyable, and believed it improves test interpretation](gbl-positive-perceptions.md) — related
-- [Students reported high satisfaction with SATMAS and would recommend it to peers](satmas-satisfaction-recommendation.md) — related
+- Students reported high satisfaction with SATMAS and would recommend it to peers — related
 - [In a recent survey, 100 percent of polled Academy graduates said they would recommend participation to a colleague](academy-graduates-recommend-survey.md) — related
 - [Students reported transferring confidence-rating and explanation strategies from the practice tool to actual midterms and future courses](metacognitive-strategies-transferred-to-real-exams.md) — related
-- [Students reported strongly positive perceptions of the supplemental materials: over 88% reported positive exam impact and about 98% would recommend them](student-survey-positive-perceptions-supplemental.md) — related
-- [A majority of participants in both groups said they would play the game again and would be open to using such a game in their own future classrooms](majority-willing-reuse-game-future-classrooms.md) — related
+- Students reported strongly positive perceptions of the supplemental materials: over 88% reported positive exam impact and about 98% would recommend them — related
+- A majority of participants in both groups said they would play the game again and would be open to using such a game in their own future classrooms — related
 - [Most simulator-access students reported the program improved their code management ability and said they would use it again](simulator-users-positive-subjective-satisfaction.md) — related
 - [Mobile VR and video refresher training were highly acceptable, with about 95–98% of respondents willing to use their assigned intervention again](ehbb-high-acceptability-vr-video.md) — related
 - [Physicians reported satisfaction and self-anticipated practice change after the gamified case series](physicians-self-report-practice-change-and-satisfaction.md) — related

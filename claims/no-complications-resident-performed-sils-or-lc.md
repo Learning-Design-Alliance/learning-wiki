@@ -47,6 +47,6 @@ In the retrospective case-control comparison, the article reports "no complicati
 ## Related Claims
 - [Resident-performed SILS cholecystectomy achieves operative times similar to resident-performed traditional LC (70.0 vs 66.0 minutes).](resident-sils-operative-time-similar-traditional-lc.md) — related
 - [SILS procedures were performed by more senior residents, with a mean PGY level of 4.85 versus 3.35 for traditional LC.](sils-performed-by-more-senior-residents-pgy.md) — related
-- [SILS patients were significantly younger than traditional LC patients (median 31.0 vs 46.5 years).](sils-patients-younger-than-traditional-lc.md) — related
-- [Mean hospital length of stay did not differ between resident-performed SILS and traditional LC groups.](resident-sils-length-of-stay-similar-traditional-lc.md) — related
+- SILS patients were significantly younger than traditional LC patients (median 31.0 vs 46.5 years). — related
+- Mean hospital length of stay did not differ between resident-performed SILS and traditional LC groups. — related
 - [The training program produced no difference in operative time, blood loss, or complications in residents' first operative laparoscopy](no-difference-operative-time-blood-loss-complications-first-laparoscopy.md) — related

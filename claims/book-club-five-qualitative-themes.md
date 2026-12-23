@@ -46,6 +46,6 @@ Thematic analysis of free-response survey data by two researchers using the cons
 
 ## Related Claims
 - [Participants reported the book club contributed to peer bonding and engagement with the residency program](book-club-bonding-engagement.md) — related
-- [Qualitative interviews identify five themes: learning interest, self-directed learning, communication and humanistic care, clinical thinking, and improvement suggestions](boppps-virtual-simulation-qualitative-themes.md) — related
+- Qualitative interviews identify five themes: learning interest, self-directed learning, communication and humanistic care, clinical thinking, and improvement suggestions — related
 - [Most intern participants agreed the virtual book club showed the importance of professional development and prompted reflection on their own development](book-club-survey-pd-importance-reflection.md) — related
 - [A virtual professional development book club was feasible to implement for emergency medicine interns during orientation](virtual-book-club-feasible-em-interns.md) — related

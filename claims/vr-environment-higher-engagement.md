@@ -45,7 +45,7 @@ Group comparison of engagement scores between an experimental group taught under
 
 
 ## Related Claims
-- [Learners report high satisfaction with the VR system, highest for cognitive ease of use and user satisfaction](vr-relativity-system-high-satisfaction.md) — related
+- Learners report high satisfaction with the VR system, highest for cognitive ease of use and user satisfaction — related
 - [Learning special relativity with the VR system incurs significantly lower cognitive load than learning with textbooks](vr-relativity-lower-cognitive-load.md) — related
 - [The VR advantage in reduced cognitive load is stronger for mental load than for mental effort](vr-mental-load-reduction-stronger-than-mental-effort.md) — related
 - [VR participants lacked mutual engagement in collaborative role-playing during the teaching simulation](vr-participants-lacked-mutual-engagement-role-playing.md) — related

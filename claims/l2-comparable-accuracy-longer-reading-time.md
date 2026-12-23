@@ -46,9 +46,9 @@ Two-sample t-tests comparing 51 L1 and 55 L2 readers on comprehension accuracy a
 
 
 ## Related Claims
-- [Univariate brain activation differs between L1 and L2 readers even though model-brain alignment is comparable](univariate-activation-differs-despite-comparable-alignment.md) — related
+- Univariate brain activation differs between L1 and L2 readers even though model-brain alignment is comparable — related
 - [The L1-L2 distinction in incidental vocabulary acquisition from reading lies in the rate, not the ultimate outcome, of the acquisition process](l1-l2-distinction-rate-not-outcome.md) — related
 - [Unknown words are read significantly longer than known control words in all four eye-tracking measures](targets-read-longer-than-controls-all-measures.md) — related
 - [A 2010 narrative review reports that even very advanced L2 learners read more slowly than native speakers and miss subtle anaphoric interpretation distinctions](l2-skill-never-fully-native-like.md) — related
 - [GPT-2 contextual embeddings predict brain responses comparably in L1 and L2 readers across widespread brain regions](comparable-model-brain-alignment-l1-l2.md) — related
-- [Contextual embeddings uniquely contribute to model-brain alignment in frontoparietal and frontotemporal regions for both L1 and L2 readers](unique-contextual-embedding-contribution-both-groups.md) — related
+- Contextual embeddings uniquely contribute to model-brain alignment in frontoparietal and frontotemporal regions for both L1 and L2 readers — related

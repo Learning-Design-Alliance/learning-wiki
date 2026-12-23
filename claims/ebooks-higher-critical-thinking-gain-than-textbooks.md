@@ -47,7 +47,7 @@ Non-parametric Mann-Whitney test (SPSS 18) on N-gain scores from a nonrandomized
 ## Related Claims
 - [Normalized gain in mathematical critical thinking was 0.83 in the e-book class versus 0.76 in the conventional-textbook class](n-gain-083-ebook-vs-076-control.md) — a narrower finding that bears on this claim
 - [Posttest critical thinking scores averaged 11.64 in the e-book class versus 9.41 in the control class, with pretest means of 4.42 and 4.31](posttest-means-ebook-1164-vs-control-941.md) — a narrower finding that bears on this claim
-- [N-gain score distributions differed in normality between classes: the experimental class's N-gain was not normally distributed while the control class's was](n-gain-normality-differs-between-classes.md) — related
+- N-gain score distributions differed in normality between classes: the experimental class's N-gain was not normally distributed while the control class's was — related
 - A debate model in yellow book learning can increase students' critical thinking skills relative to conventional learning models — related
 - Students taught with the LAPS-Heuristic model show higher critical thinking skills than students taught conventionally on demand and supply material in vocational economics — related
 - First-grade students taught with tablet e-textbooks showed significant pre-test to post-test improvement in core curriculum achievement — a broader claim this one bears on
@@ -59,6 +59,6 @@ Non-parametric Mann-Whitney test (SPSS 18) on N-gain scores from a nonrandomized
 - [Infusion learning strategy produces significantly higher mathematical argumentation post-test scores than conventional instruction among prospective mathematics teachers](infusion-strategy-improves-mathematical-argumentation.md) — related
 - [Conventional media produced no significant pretest-post-test learning outcome gain in the control class](control-class-no-significant-outcome-gain-conventional-media.md) — related
 - [Learning special relativity with a VR space-exploration system yields higher achievement than learning with physics textbooks](vr-spacecraft-relativity-higher-achievement-than-textbook.md) — a narrower finding that bears on this claim
-- [Control-group students following the standard textbook curriculum showed no significant pretest-to-posttest change in critical thinking skills](control-group-no-ctss-gain.md) — related
-- [The size of the e-book condition's advantage did not differ significantly between the two universities (group-by-campus interaction not significant)](cross-campus-consistency-proposal-writing-effect.md) — related
+- [Control-group students following the standard textbook curriculum showed no significant pretest-to-posttest change in self-rated critical thinking](control-group-no-ctss-gain.md) — related
+- The size of the e-book condition's advantage did not differ significantly between the two universities (group-by-campus interaction not significant) — related
 - [The experimental group's post-test mathematical reasoning scores were significantly higher than the control group's](hbmr-experimental-beats-control-posttest.md) — related

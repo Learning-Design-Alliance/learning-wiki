@@ -74,4 +74,4 @@ fromthecorpus."
 - [The DCI experimental group showed greater score homogeneity (lower coefficient of variation) than the control group, narrowing the gap between high and low achievers](dci-reduces-achievement-gap-cv.md) — related
 - [Review-reported experiment found output performed noticing and hypothesis-testing functions but no apparent metalinguistic function in L2 writing](zhao-ping-output-functions-writing-experiment.md) — related
 - [Extensive reading reduced Japanese EFL learners' anxiety about foreign-language reading (r = .34)](er-reduced-anxiety-efl-reading-attitude.md) — related
-- [WETA's motivational-affective benefits are implied but hypothesis-generating, without direct psychometric measurement](weta-implied-motivational-affective-benefits.md) — related
+- WETA's motivational-affective benefits are implied but hypothesis-generating, without direct psychometric measurement — related

@@ -45,6 +45,6 @@ Pearson correlation analysis of subscale scores from the 53-teacher cross-sectio
 
 
 ## Related Claims
-- [Teachers' creative teaching ability correlates with creative teaching behaviors, most strongly with characteristics and motivations](creative-teaching-ability-correlates-behaviors.md) — related
+- Teachers' creative teaching ability correlates with creative teaching behaviors, most strongly with characteristics and motivations — related
 - [Creative teaching self-efficacy fully mediates the effect of school teamwork climate on teachers' characteristics-and-motivations creative teaching behavior](self-efficacy-fully-mediates-teamwork-creative-teaching.md) — related
 - [Teamwork climate negatively moderates the effect of teachers' creative teaching ability on characteristics-and-motivations creative teaching behavior](teamwork-negatively-moderates-ability-behavior.md) — related

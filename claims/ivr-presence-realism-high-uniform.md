@@ -52,6 +52,6 @@ Self-report check in the IVR experiment using nine presence items and six realis
 - [A high proportion of high-performing classmates lowers sixth-graders' situational academic self-concept, an experimental BFLPE at the extreme contrast](bflpe-experimental-situational-self-concept.md) — related
 - [Students' perceived class performance level fully mediates the effect of classmates' hand-raising behavior on situational self-concept](perceived-performance-mediates-bflpe.md) — related
 - [The low- and high-coercion versions of NTool did not differ on perceived sociability or social presence](ntool-no-social-aspect-differences.md)
-- [Children report moderate to high sense of presence in IVR](children-moderate-high-presence-ivr.md) — related
+- Children report moderate to high sense of presence in IVR — related
 - [Participants experienced a good sense of presence in the virtual classroom, stable across the three sessions](good-sense-of-presence-virtual-classroom.md) — related
 - [Students in IVR-based social studies lessons reported high multimodal presence across physical, social, and self-presence dimensions](ivr-high-multimodal-presence-social-studies.md) — related

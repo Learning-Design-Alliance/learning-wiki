@@ -50,5 +50,5 @@ Cross-sectional questionnaire study; Table 11 reports 189 (47.6%) Bulgarian stud
 - [Oral assessments can induce more anxiety than written ones, yet many students still prefer them](oral-assessments-anxiety-but-preferred.md) — related
 - [More than half of students reported not receiving an individualized educational approach, in contrast to academic staff perceptions](students-report-no-individualized-approach-staff-discrepancy.md) — related
 - [Most students reported that the organization of practical sessions met their expectations, although international students reported lower agreement than Bulgarian students](practical-lessons-meet-expectations-international-lower-agreement.md) — related
-- [Approximately half of students reported attending all lectures, with attendance of dental-discipline lectures more common among international students](dental-lecture-attendance-half-report-full-attendance.md) — related
+- Approximately half of students reported attending all lectures, with attendance of dental-discipline lectures more common among international students — related
 - [Overall perceptions of alignment between examinations and course material were moderate to high across all respondent groups](moderate-high-perceived-exam-course-alignment.md) — related

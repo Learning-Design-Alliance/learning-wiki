@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Gao Yu 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i1` ITS and T-TPQ were weakly but significantly positively correlated (ρ = 0.160, P = 0.013), and both correlated negatively with depression, anxiety, and stress. [→ Gao Yu 2026](#gao-yu-2026)

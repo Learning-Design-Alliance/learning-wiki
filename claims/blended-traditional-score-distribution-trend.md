@@ -46,5 +46,5 @@ Boxplot comparison (Fig. 1) of 2019 CBE and 2021 blended exam scores for the sam
 
 
 ## Related Claims
-- [In the 2019 traditional all-closed-book cohort, final exam scores were significantly higher than midterm scores](2019-cbe-final-higher-than-midterm.md) — a narrower finding that bears on this claim
+- In the 2019 traditional all-closed-book cohort, final exam scores were significantly higher than midterm scores — a narrower finding that bears on this claim
 - [In the 2021 blended cohort, online open-book final scores were significantly higher than in-person closed-book midterm scores](2021-obe-final-higher-than-cbe-midterm.md) — related

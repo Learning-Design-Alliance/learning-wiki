@@ -45,4 +45,4 @@ Randomised controlled trial with an authentic cohort: the control group received
 
 
 ## Related Claims
-- [Students gave highly positive feedback on rubric-based assessment, affirming improved objectivity, self-reflection, and clarity](positive-student-feedback-rubric-assessment-dental.md) — related
+- Students gave highly positive feedback on rubric-based assessment, affirming improved objectivity, self-reflection, and clarity — related

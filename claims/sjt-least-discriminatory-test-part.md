@@ -46,7 +46,7 @@ Aggregation of per-item indices of discrimination (correlation of item with tota
 
 
 ## Related Claims
-- [Applicants judged the SJT the least difficult but the most important part of the admission examination](sjt-rated-least-difficult-most-important.md) — related
+- Applicants judged the SJT the least difficult but the most important part of the admission examination — related
 - [SJT scores correlate only weakly with the cognitive test parts, while biology and chemistry show the strongest mutual correlation](sjt-weak-correlation-cognitive-parts.md) — related
 - [Most SJT items show positive corrected point-biserial discrimination, with 72% at 0.10 or higher](sjt-items-point-biserial-discrimination-mostly-positive.md) — related
-- [Women consistently outperform men on the SJT part of the medical admission test with weak to moderate effect sizes](women-outperform-men-sjt-medical-admission.md) — related
+- Women consistently outperform men on the SJT part of the medical admission test with weak to moderate effect sizes — related

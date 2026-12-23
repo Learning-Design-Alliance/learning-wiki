@@ -47,5 +47,5 @@ Qualitative semi-structured interviews at completion of the three-case QStream p
 ## Related Claims
 - [Eight of eleven interviewed clinicians said the QStream program would change how they refer women for genetic counselling and testing](qstream-perceived-referral-behaviour-change.md) — related
 - [Referrals for genetic assessment rose at both pilot sites post-intervention while the number of eligible diagnoses stayed similar](qstream-referral-increase-two-sites.md) — related
-- [The brief QStream pilot had a 13% attrition rate among clinicians who commenced, which the authors judged acceptable for this cohort](qstream-pilot-attrition-rate.md) — related
+- The brief QStream pilot had a 13% attrition rate among clinicians who commenced, which the authors judged acceptable for this cohort — related
 - [Some family violence training raises clinician awareness of covert indicators, but these clinicians still report needing further training](some-training-covert-indicator-awareness-partial.md) — related

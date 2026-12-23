@@ -54,4 +54,4 @@ Independent samples T test comparing post-test scores of the control and experim
 - [Traditional classroom teaching showed no significant improvement in students' critical thinking ability over the same period](traditional-teaching-no-critical-thinking-gain.md) — related
 - [A one-way ANOVA on the same data verified the t-test finding that the experimental group outperformed the control group on total marks](anova-verifies-prw-total-score-advantage.md) — related
 - [Implementing controversial religious issues in learning improves students' critical thinking skills in higher education](controversial-religious-issues-improve-critical-thinking.md) — related
-- [The experimental group significantly outperformed the control group on the final critical thinking test (η² = 0.80)](experimental-outperformed-control-final-test.md) — related
+- [The experimental class rated its critical thinking significantly higher than the control class on the final Critical Thinking Skills Scale (η² = 0.80)](experimental-outperformed-control-final-test.md) — related

@@ -48,8 +48,8 @@ Two-mediator SEM models in the TEDS sample tested each family environment jointl
 - [Social Supports](../learner-variables/social-supports.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Family environments, especially family SES, mediate polygenic score effects on academic achievement across development, with SES mediating nearly one third of the EA PGS prediction at some ages](family-environments-mediate-pgs-achievement-effects.md) — a broader claim this one bears on
+- Family environments, especially family SES, mediate polygenic score effects on academic achievement across development, with SES mediating nearly one third of the EA PGS prediction at some ages — a broader claim this one bears on
 - [Mediation effects of non-cognitive skills remain significant after controlling for general cognitive ability and family socioeconomic status](mediation-robust-to-cognitive-ability-and-ses-controls.md) — related
-- [Environmental mediation of polygenic score effects on achievement is nearly exclusively observed between families, consistent with passive gene-environment correlation](mediation-between-family-passive-rge.md) — related
-- [Family environments mediate noncognitive polygenic score effects on achievement more strongly than cognitive polygenic score effects](noncognitive-pgs-stronger-environmental-mediation.md) — related
-- [Neighbourhood characteristics show only weak mediation of polygenic score effects on academic achievement](neighbourhood-weak-mediation-pgs-achievement.md) — related
+- Environmental mediation of polygenic score effects on achievement is nearly exclusively observed between families, consistent with passive gene-environment correlation — related
+- Family environments mediate noncognitive polygenic score effects on achievement more strongly than cognitive polygenic score effects — related
+- Neighbourhood characteristics show only weak mediation of polygenic score effects on academic achievement — related

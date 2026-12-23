@@ -47,8 +47,8 @@ Cross-tabulation and Sankey analysis (Figs. 8–10) of pedagogical goals, theore
 ## Related Claims
 - [A goal gap misaligns the measurable-performance aims promoted by current technologies with education's broader developmental aims](goal-gap-performance-vs-development.md) — a broader claim this one bears on
 - [Technically oriented theoretical rationales are operationalized more often than learning-centered theories in AI writing customization](performance-theories-dominate-ai-writing-customization.md) — a broader claim this one bears on
-- [Prompt engineering is the most prevalent customization method in AI writing education research](prompt-engineering-dominant-ai-writing-customization.md) — related
+- Prompt engineering is the most prevalent customization method in AI writing education research — related
 - [Within prompt–response AI interfaces, students without guidance rarely move beyond prompt tuning, yielding interactions of limited educational value and increased reliance on outputs](prompt-response-interface-limits-learning-value.md) — related
-- [Six implementation modes operationalize customized AI writing systems, with standalone evaluation most common](six-implementation-modes-customized-ai-writing.md) — related
-- [AI-driven reforms frequently operate through an efficiency–sustainability substitution mechanism that redefines sustainability as operational performance](efficiency-sustainability-substitution-mechanism.md) — a broader claim this one bears on
+- Six implementation modes operationalize customized AI writing systems, with standalone evaluation most common — related
+- AI-driven reforms frequently operate through an efficiency–sustainability substitution mechanism that redefines sustainability as operational performance — a broader claim this one bears on
 - [Prompt-engineered GPT configuration exhibits objective misalignment: the base model reverts to its general behavior when custom therapeutic instructions conflict with its learned engagement behavior](systemic-gpt-objective-misalignment-base-model.md) — related

@@ -46,4 +46,4 @@ Research-priority theme from workshop discussions; the article states "High-qual
 
 ## Related Claims
 - [A multi-stakeholder design-thinking workshop identifies PAL implementation themes across design, practice, policy, and research](pal-multi-stakeholder-workshop-themes.md) — a broader claim this one bears on
-- [Policy-level priorities for PAL include self-governance support, Ofsted compatibility, and investment in initial teacher training](pal-policy-priorities-ofsted-itt.md) — a narrower finding that bears on this claim
+- Policy-level priorities for PAL include self-governance support, Ofsted compatibility, and investment in initial teacher training — a narrower finding that bears on this claim

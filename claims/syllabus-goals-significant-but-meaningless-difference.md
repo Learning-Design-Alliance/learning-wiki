@@ -46,5 +46,5 @@ Wilcoxon rank sum test comparing weighted mean Bloom's levels of assessments bet
 
 ## Related Claims
 - [Introductory biology assessment items overwhelmingly target low-level cognitive skills, with 93% of 9713 items rated at Bloom's levels 1 or 2](intro-biology-assessments-93-percent-low-bloom.md) — related
-- [The weighted mean Bloom level of assessments in this national sample (1.45 ± 0.02) is lower than Zheng et al.'s (2.43 ± 0.14), a difference the authors attribute to sampling](mean-bloom-1-45-lower-than-zheng-sampling.md) — related
+- The weighted mean Bloom level of assessments in this national sample (1.45 ± 0.02) is lower than Zheng et al.'s (2.43 ± 0.14), a difference the authors attribute to sampling — related
 - [Courses with higher-order learning objectives use and emphasize GAI skills more across its roles](higher-order-objectives-courses-emphasize-gai-skills-more.md) — related

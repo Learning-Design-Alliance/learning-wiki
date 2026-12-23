@@ -67,4 +67,4 @@ ANOVA and Tukey HSD comparison of SCII factor scores across all participating in
 ## Related Claims
 - [Departmental climate (Mentoring and Material Support) did not significantly predict learner-centered teaching practices](departmental-climate-nonsignificant-predictor-rtop.md) — related
 - [Educators face challenges at the student level, teacher level, and institutional level](makerspace-three-level-challenges.md) — related
-- [Institutional interventions to promote psychological safety competencies are rated as barely implemented yet highly significant](institutional-interventions-low-implementation-high-significance.md) — related
+- Institutional interventions to promote psychological safety competencies are rated as barely implemented yet highly significant — related

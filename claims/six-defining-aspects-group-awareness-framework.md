@@ -46,8 +46,8 @@ The commentary narrates the Schnaubert and Bodemer Special Issue paper as a conc
 
 ## Related Claims
 - [Regulating GA proceeds via metacognitive monitoring of adequacy and accuracy plus control through outward- and inward-oriented strategies](ga-regulation-monitoring-control-strategies.md) — related
-- [GA accuracy — alignment of perceived group cognitions with actual group characteristics — is a research target whose role is not confirmed and awaits direct measurement](ga-accuracy-unconfirmed-pending-measurement.md) — related
-- [Comparison and integration of different types of group awareness information is a research gap despite firmly established positive tool effects](group-awareness-information-types-comparison-gap.md) — related
+- GA accuracy — alignment of perceived group cognitions with actual group characteristics — is a research target whose role is not confirmed and awaits direct measurement — related
+- Comparison and integration of different types of group awareness information is a research gap despite firmly established positive tool effects — related
 - [Forming and maintaining group awareness strains working memory during collaborative learning](ga-formation-strains-working-memory.md) — related
 - [Visualizing group awareness information strongly impacts dyads' joint regulation of the collaborative process](group-awareness-visualization-impacts-joint-regulation.md) — related
 - Quality criteria for technology integration conceptual models: accuracy, consistency, scope, simplicity and fruitfulness — related

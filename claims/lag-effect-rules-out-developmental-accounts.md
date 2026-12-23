@@ -45,5 +45,5 @@ Authors' interpretive argument in the General Discussion, drawing on Experiment 
 
 
 ## Related Claims
-- [Preschoolers' recall of repeated items exceeds the maximum predicted by encoding variability theories assuming independent encodings](preschoolers-recall-exceeds-encoding-variability-prediction.md) — related
-- [A rehearsal-based deficient-processing account cannot explain the developmental emergence of the spacing effect](rehearsal-account-inconsistent-with-developmental-spacing-pattern.md) — related
+- Preschoolers' recall of repeated items exceeds the maximum predicted by encoding variability theories assuming independent encodings — related
+- A rehearsal-based deficient-processing account cannot explain the developmental emergence of the spacing effect — related

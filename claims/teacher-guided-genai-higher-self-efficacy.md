@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Wang X 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i2` After controlling for pretest scores, the teacher-guided GenAI use group scored significantly higher on posttest Teaching Self-efficacy than the traditional group (p = .010) and the self-directed group (p = .028); the overall effect was significant but modest (partial η2 = .08). [→ Wang X 2026](#wang-x-2026)

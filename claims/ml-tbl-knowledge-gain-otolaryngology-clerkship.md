@@ -47,4 +47,4 @@ Quasi-experimental study with non-equivalent pre/post design comparing two contr
 
 ## Related Claims
 - [The combined ML–TBL intervention group achieved higher DOPS performance scores than both control groups on all assessed tasks](ml-tbl-dops-higher-than-controls-all-tasks.md) — related
-- [Repeated-measures ANOVA found no significant differences in mean DOPS scores across tasks within each study group](dops-task-type-no-significant-effect.md) — related
+- Repeated-measures ANOVA found no significant differences in mean DOPS scores across tasks within each study group — related

@@ -47,4 +47,4 @@ Repeated measures analysis of 64 patients of a mental health facility who used S
 ## Related Claims
 - [Psychiatric patients have a less positive baseline stress mindset than healthy participants](patients-lower-baseline-stress-mindset-than-healthy.md) — related
 - [Healthy participants show a significantly more positive stress mindset after one 1-hour Stressjam session](stressjam-one-session-improves-stress-mindset-healthy.md) — related
-- [Patient 1 evaluations showed significant positive variability in the closing session domain (F = 40.36; p = 5.18949E-10)](patient1-closing-session-significant-model.md) — related
+- Patient 1 evaluations showed significant positive variability in the closing session domain (F = 40.36; p = 5.18949E-10) — related

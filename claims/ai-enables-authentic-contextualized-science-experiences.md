@@ -78,12 +78,12 @@ RQ3 theme on bridging virtual and real-world practice. Repeated virtual practice
 - [Teachers report AI tools enhance students' higher-order scientific skills including experimental design, inquiry, hypothesis testing, and argumentation](ai-enhances-higher-order-scientific-skills.md) — related
 - [Digital tools complemented hands-on investigations by providing opportunities not possible in the classroom and letting children easily practice what they learned in hands-on activities.](nico-nor-digital-tools-complement-hands-on.md) — related
 - [Simulator-based VET instruction in this study centres on volume training of routine tasks rather than rehearsing specific high-stakes, risky situations.](vet-simulator-instruction-volume-training-not-high-stakes.md) — related
-- [AIED techniques did not come to encompass fully integrated practical learning environments as hoped in 1998](aied-integration-expectation-unfulfilled.md) — related
+- AIED techniques did not come to encompass fully integrated practical learning environments as hoped in 1998 — related
 - [Virtual labs increase confidence but cannot fully replace hands-on experimental learning](virtual-labs-cannot-replace-hands-on-learning.md) — related
 - [Direct and interactive visualization of complex invisible phenomena is reported effective for learning in pilot qualitative experiences](direct-interactive-visualization-effective-pilot.md) — related
 - [Simulations can supplement experiential learning where hands-on activities are absent](simulations-supplement-hands-on-physics.md) — related
 - [Dusty plasma experiments serve as a learning tool for undergraduate and post-graduate physics students, per the author's perspective argument](dusty-plasma-experiments-learning-tool-physics-students.md) — related
-- [About half of students said the lab let them explore physics phenomena studied at school, and two thirds rated its capacity to engage students as good](lab-helped-explore-school-physics.md) — related
+- About half of students said the lab let them explore physics phenomena studied at school, and two thirds rated its capacity to engage students as good — related
 - [Teachers perceive digital simulations as easier to implement than real experiments, valuing repeatability and visualization of abstract phenomena](simulations-perceived-easier-repeatable.md) — related
 - [WWSL enables students to study effects unobservable in traditional labs, including phenomena requiring simultaneous tests at different geographical points](wwsl-network-studies-unobservable-effects.md) — a narrower finding that bears on this claim
 - [Virtual simulations and excursions in the Metaverse help students learn complex concepts and real-world situations more engagingly](metaverse-simulations-excursions-engagement.md) — related

@@ -47,5 +47,5 @@ The complementary contrast ALE analysis (nonsymbolic map minus symbolic map), sa
 ## Related Claims
 - [Format-specific activation persists when the symbolic map is restricted to Arabic digits only](arabic-digits-only-contrast-replicates-format-distinction.md) — possibly the same claim (merge candidate)
 - [Symbolic and nonsymbolic number processing converge in bilateral inferior parietal lobules, precuneus, left superior parietal lobule and right superior frontal gyrus](conjunction-overlap-symbolic-nonsymbolic-parietal-frontal.md) — related
-- [Passive-viewing studies show fronto-parietal convergence for number processing in the absence of explicit task demands](passive-viewing-number-processing-frontoparietal-convergence.md) — related
+- Passive-viewing studies show fronto-parietal convergence for number processing in the absence of explicit task demands — related
 - [Split-half reliability is lower for the nonsymbolic ALE map than for the symbolic map](split-half-reliability-nonsymbolic-map-lower.md) — related

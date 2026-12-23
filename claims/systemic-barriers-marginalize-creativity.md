@@ -53,4 +53,4 @@ The review's narrative account of barriers to integrating creativity into mainst
 - [Early training produces neural and physiological adaptations that can be misattributed to innate talent](early-training-adaptations-misread-as-talent.md) — related
 - [After training, better professional vision and reasoning are correlated with more learning-centered conception changes and fewer misconceptions](posttest-correlations-vision-conceptions.md) — related
 - [Historical increases in peak performance contradict fixed innate upper limits](historical-improvements-reject-immutable-limits.md) — related
-- [Fixed degree structures struggle to keep pace with evolving knowledge, leading to program proliferation with marginal differentiation](fixed-degrees-struggle-with-evolving-knowledge.md) — related
+- Fixed degree structures struggle to keep pace with evolving knowledge, leading to program proliferation with marginal differentiation — related

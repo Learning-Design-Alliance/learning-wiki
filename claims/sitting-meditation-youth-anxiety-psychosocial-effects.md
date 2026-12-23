@@ -51,4 +51,4 @@ Systematic review of 11 psychosocial/behavioral-outcome studies (69% of the 16),
 - [School meditation programmes foster small improvements in well-being, more consistently reducing negative outcomes than promoting positive ones](meditation-small-wellbeing-gains-negative-outcomes.md) — a broader claim this one bears on
 - [Sitting meditation consistently decreased systolic blood pressure relative to controls among youth, with median physiologic effect sizes of 0.16 to 0.29](sitting-meditation-youth-sbp-physiologic-effects.md) — related
 - [Sitting meditation significantly improved social/behavioral problems in 7 of 9 reviewed youth studies, including absenteeism, rule infractions, externalizing and attentional problems](sitting-meditation-youth-social-behavioral-improvements.md) — related
-- [Youth meditation effect sizes are slightly smaller than those reported in adult samples, with both typically yielding small-to-medium effects](youth-meditation-effects-smaller-than-adults.md) — related
+- Youth meditation effect sizes are slightly smaller than those reported in adult samples, with both typically yielding small-to-medium effects — related

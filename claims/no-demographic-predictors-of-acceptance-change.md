@@ -49,6 +49,6 @@ Second multiple linear regression predicting change in GAENE scores after the in
 - [BYU, PLNU, and EU students' self-reported evolution acceptance (GAENE) scores rose from pre-test to post-test in single-group measurements without comparison groups](reconciliation-module-gaene-acceptance-gains.md) — related
 - [Most demographic variables do not significantly predict science literacy performance; high school background and mother education are non-significant in the multilevel models](demographics-nonsignificant-science-literacy-mms.md) — related
 - [Demographic variables (gender, ethnicity, socioeconomic status, age) are not significant predictors of community college astronomy performance](demographics-not-predictors-community-college-astronomy-performance.md) — related
-- [No significant baseline differences in engagement, positive emotions, or academic emotions by most demographic variables](no-demographic-differences-baseline-nursing-engagement-emotions.md) — related
+- No significant baseline differences in engagement, positive emotions, or academic emotions by most demographic variables — related
 - [Conflict-reducing practices did not statistically significantly influence students' evolution understanding in a randomized controlled study](crp-video-no-understanding-effect-rct.md) — related
 - [Religiosity and religious identity outweigh education in predicting college students' evolution understanding](religiosity-outweighs-education-evolution-understanding.md) — related

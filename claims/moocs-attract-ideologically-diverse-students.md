@@ -51,5 +51,5 @@ Survey-based descriptive analysis of U.S. pre-course survey respondents (Saving 
 - [Political ideology shows essentially no relationship with total forum activity in politically-themed MOOCs](ideology-no-relationship-forum-activity.md) — related
 - [Course-created forum threads in these MOOCs showed balanced ideological contribution, with only small conservative-leaning exceptions](threads-ideologically-balanced.md) — related
 - [Structural topic models show partisan differences in topic use amount to less than 2% of all MOOC forum posts](topic-use-converges-across-partisans.md) — related
-- [Partisan language is only weakly predictive of ideology in MOOC forum posts, suggesting linguistic convergence](weak-partisan-language-distinctiveness.md) — related
-- [Upvote assortativity by ideology appeared in American Government but not Saving Schools, with sorting stronger among conservatives](upvote-assortativity-mixed-across-courses.md) — related
+- Partisan language is only weakly predictive of ideology in MOOC forum posts, suggesting linguistic convergence — related
+- Upvote assortativity by ideology appeared in American Government but not Saving Schools, with sorting stronger among conservatives — related

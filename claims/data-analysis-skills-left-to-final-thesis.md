@@ -49,6 +49,6 @@ The author's observation from higher education teaching practice, offered withou
 
 ## Related Claims
 - [Business-as-usual students who completed the phylogenetics laboratory gained only on some tree-thinking skills, with no increase on polytomy, inference, or subsets of the ToL](lab-only-gains-restricted-to-few-skills.md) — related
-- [Among students who had defined a final/diploma thesis topic, a majority feared pandemic disruptions would prevent completing the thesis within the planned time](thesis-completion-delay-fear-pandemic.md) — related
+- Among students who had defined a final/diploma thesis topic, a majority feared pandemic disruptions would prevent completing the thesis within the planned time — related
 - [Students reify visually depicted cladogram relationships, and understanding cladograms as subsets of the complete Tree of Life may be the fundamental difficulty in acquiring tree-thinking expertise](reifying-subsets-of-tree-of-life-fundamental-difficulty.md) — related
 - [Students demonstrated difficulty depicting treatment and control group data and variability in experimental outcomes](student-difficulty-treatment-control-variability.md) — related

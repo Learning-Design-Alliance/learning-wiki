@@ -67,6 +67,6 @@ Self-rated knowledge distribution in the perception section of the survey; poor 
 - [About half of surveyed Italian ObGyn residents demonstrate insufficient knowledge of women's nutrition across life stages](italian-obgyn-residents-insufficient-nutrition-knowledge.md) — related
 - [Dedicated women's nutrition clinics are rare in residents' hospitals and more common in Northern Italy](regional-variation-womens-nutrition-clinics.md) — related
 - [Residents' correct answers vary widely across nutrition topics, lowest for macronutrient distribution and highest for fish portions](topic-level-nutrition-knowledge-gaps-residents.md) — related
-- [Smoking status and practicing in Southern Italy are associated with insufficient nutrition knowledge among surveyed residents](smoking-southern-italy-linked-insufficient-nutrition-knowledge.md) — related
-- [Supplementation recommendations among surveyed residents are prevalent but heterogeneous across conditions and micronutrients](heterogeneous-supplement-prescription-residents.md) — related
+- Smoking status and practicing in Southern Italy are associated with insufficient nutrition knowledge among surveyed residents — related
+- Supplementation recommendations among surveyed residents are prevalent but heterogeneous across conditions and micronutrients — related
 - [Post-course, most respondents reported their nutrition counselling increased or improved and they planned more counselling and dietitian referrals](nutrition-course-counselling-increase-post.md) — related

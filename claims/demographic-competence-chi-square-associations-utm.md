@@ -89,4 +89,4 @@ Chi-square analysis of academic profile against the competence categories. The a
 - [Inferential analysis found no significant differences in knowledge across the demographic variables examined](no-significant-differences-demographic-variables.md) — related
 - [Teachers' SRL competence profiles do not differ by gender, age, or teaching experience](srl-profiles-no-demographic-differences.md) — related
 - [Self-perceived digital pedagogy competence differed significantly with the interaction between sex and academic profile](sex-academic-profile-interaction-digital-pedagogy-utm.md) — related
-- [Faculty at the Technical University of Manabí self-perceive their digital teaching competence predominantly in the intermediate Integrator and Expert categories](utm-faculty-self-perceive-dtc-integrator-expert.md) — related
+- Faculty at the Technical University of Manabí self-perceive their digital teaching competence predominantly in the intermediate Integrator and Expert categories — related

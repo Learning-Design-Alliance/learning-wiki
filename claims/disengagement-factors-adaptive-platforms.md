@@ -73,9 +73,9 @@ The review reports, citing included studies, that W-Pal lesson activity "decreas
 - Problems encountered in the flipped classroom fell into three themes: motivation, content, and learning — related
 - [Physiotherapists valued the comprehensive, self-paced web-based modules but were frustrated by unwieldy platform features](self-paced-modules-valued-platform-frustrations.md) — a narrower finding that bears on this claim
 - [Students were fully engaged and having fun during the robot exercise, which the authors attribute to the robot being a non-standard teaching tool](robot-exercise-engagement-fun-attributed-to-nonstandard-tool.md) — a narrower finding that bears on this claim
-- [Learner disengagement is widespread in developed countries' school systems](learner-disengagement-developed-countries-survey-data.md) — related
+- Learner disengagement is widespread in developed countries' school systems — related
 - [Students with disabilities report that STEM course practices create barriers to effectively engaging with class content](stem-course-barriers-engaging-content-disabilities.md) — related
-- [The review attributes challenges of the traditional education system to weak learning-outcome orientation, uneven learner preparation, lack of skill-based education and teacher quality problems](traditional-education-challenges-review.md) — related
+- The review attributes challenges of the traditional education system to weak learning-outcome orientation, uneven learner preparation, lack of skill-based education and teacher quality problems — related
 - [The process-focused simulation instruction and assessments frustrated students and decreased their motivation to learn](simulation-process-focus-frustrated-students.md) — related
 - [Three challenges recur in chatbot-supported flipped learning: limited technical functionality, lacking authenticity, and insufficient student motivation](chatbot-flipped-learning-challenges-three.md) — related
 - [Pupils' negative attitudes towards physics were attributed mainly to the lack of practical examples during traditional learning and boredom during classes](negative-physics-attitudes-lack-practical-examples.md) — related

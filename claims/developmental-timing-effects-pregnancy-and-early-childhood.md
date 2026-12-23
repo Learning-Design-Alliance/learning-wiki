@@ -68,5 +68,5 @@ Among timing studies, 13 examining economic resourcing in the newborn–preschoo
 
 ## Related Claims
 - [Movement in and out of social and economic exposure (mobility) across childhood has implications for educational and cognitive outcomes, with upward and downward changes differing in benefit and risk](mobility-effects-transient-exposure-outcomes.md) — related
-- [A recent reanalysis of Moving to Opportunity data found positive program impacts on girls' mental health and behavior were related to length of time spent exposed to low-poverty neighborhoods](mto-reanalysis-exposure-duration-matters.md) — related
+- A recent reanalysis of Moving to Opportunity data found positive program impacts on girls' mental health and behavior were related to length of time spent exposed to low-poverty neighborhoods — related
 - [Most longitudinal studies of childhood social and economic circumstances find evidence that temporality (duration, timing, or mobility of exposure) relates to educational and cognitive outcomes](temporality-evidence-88-percent-longitudinal-studies.md) — a broader claim this one bears on

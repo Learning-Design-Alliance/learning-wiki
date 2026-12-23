@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yangyi Zhu & Bin He 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` After the VR intervention, mean interest scores rose from 3.08 to 4.04 on a 5-point scale, a statistically significant increase. [→ Yangyi Zhu & Bin He 2026](#yangyi-zhu-bin-he-2026)

@@ -59,11 +59,11 @@ Thematic analysis of open-ended questionnaire responses, coded independently by 
 - [Team-based Kahoot® quizzes yield significantly higher quiz scores than individual play in histology teaching sessions](team-based-kahoot-quiz-scores-higher-than-individual.md) — related
 - [Peer leaders attribute critical thinking change to interacting with others, utilizing different approaches to learning, and problem solving](peer-leaders-attributed-ct-factors-three-themes.md) — related
 - [Anonymous peer review supports perceived competence: students perceived improved work quality, critical thinking and workplace skills, with noted difficulties](anonymous-peer-review-perceived-competence.md) — related
-- [Team leaders report gains in skills, confidence, and interest in astronomy among participants](pacselab-reported-skill-interest-gains.md) — related
+- Team leaders report gains in skills, confidence, and interest in astronomy among participants — related
 - [STEM education is the most frequently documented educational proposal for developing future-work skills, promoting critical thinking, teamwork, and creativity](stem-education-proposal-future-skills.md) — related
 - [Students attending ASSC reported collaboration and teamwork, including leading collaborative activities, as a dominant acquired skill](assc-collaboration-teamwork-skill.md) — related
-- [Students' open-ended reports most frequently cited collaboration and teamwork, perseverance and intrinsic motivation, and community and global citizenship as program learnings](qualitative-learning-themes-collaboration-perseverance.md) — related
+- Students' open-ended reports most frequently cited collaboration and teamwork, perseverance and intrinsic motivation, and community and global citizenship as program learnings — related
 - [Students reported positive perceptions of HistoRM across the learning content, game, and learning experience domains](historm-positive-student-perceptions.md) — related
 - [Teachers rated peer feedback's contribution to competence development highest for teamwork (M = 4.9), followed by critical reflective thinking and communication (M = 4.80)](peer-feedback-highest-agreement-teamwork-nursing-teachers.md) — related
 - [Qualitative analysis found students attributed increased motivation, interest and teaching self-confidence to the gamified course](qualitative-gamification-motivation-confidence.md) — related
-- [Student interviews reported increased interest, participation, confidence, and perceived critical thinking gains across subjects](interviews-report-engagement-and-transfer.md) — related
+- Student interviews reported increased interest, participation, confidence, and perceived critical thinking gains across subjects — related

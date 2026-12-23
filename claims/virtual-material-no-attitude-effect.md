@@ -46,7 +46,7 @@ Attitude Scale for Science and Technology lesson (27 items, Cronbach-α 0.919) a
 
 ## Related Claims
 - [The animation-assisted 5E application produced a significant pre-to-post attitude change in the experimental group while the control group's attitudes did not change](animation-5e-attitude-change-experimental-only.md) — related
-- [No significant association was found between students' achievement and their attitudes toward the science lesson in either group](no-achievement-attitude-correlation.md) — related
+- No significant association was found between students' achievement and their attitudes toward the science lesson in either group — related
 - Visual-materials instruction produced a statistically significant within-group increase in global warming attitudes (d = 0.93), while traditional instruction did not (d = 0.33) — related
 - When pretest scores were controlled, the posttest attitude difference between the visual-materials and traditional groups was not statistically significant, though the experimental group's adjusted mean was higher — related
 - [Attitudes toward mathematics did not differ significantly between the VM-enriched ePBL group and the traditional PBL group after the intervention](vm-enriched-pbl-no-attitude-difference.md) — related

@@ -48,6 +48,6 @@ Questionnaire of student perceptions (N=29) using a four-point Likert scale, ana
 - [After simulation, observed student character reached the very good category, with good at 56.29% and very good at 42.71%](simulation-character-very-good-category.md) — related
 - [Observed student character-education development rose from before to after simulation implementation in learning economics, in one uncontrolled pre-post study](simulation-improves-character-education-economics.md) — related
 - [Students perceived simulator-based cardiovascular physiology practicals very positively](positive-student-perception-simulator-practicals.md) — related
-- [Participants rate the multidisciplinary neurology simulation course very positively and report high confidence in identifying and managing acute neurological scenarios](sbme-neurology-high-satisfaction-confidence.md) — related
-- [Most experimental-group students liked the blended design and found it fun, but minorities reported virtual simulation training and the PAL app were not helpful](positive-student-attitudes-smart-classroom-design.md) — related
+- Participants rate the multidisciplinary neurology simulation course very positively and report high confidence in identifying and managing acute neurological scenarios — related
+- Most experimental-group students liked the blended design and found it fun, but minorities reported virtual simulation training and the PAL app were not helpful — related
 - [Implementation of the model is rated good by students and very good by teachers](construction-project-model-implementation-ratings.md) — related

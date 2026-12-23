@@ -48,5 +48,5 @@ Exploratory pilot study, pre-task cohort (n = 11 otolaryngologists and anesthesi
 - [In the baseline cohort, higher HRV measured several days before airway simulation is associated with higher supervisor-rated performance](baseline-hrv-positive-performance-association.md) — reports the opposite
 - [HRV–performance association direction differs between cohorts measured pre-task versus at resting baseline, but this is hypothesis-generating only](hrv-performance-direction-differs-by-measurement-context.md) — a broader claim this one bears on
 - [Self-reported stress shows no association with either HRV or simulation performance in either cohort](no-stress-association-hrv-or-performance.md) — related
-- [The two cohorts differed significantly in age, years in practice, and performance scores, but not in HRV or self-reported stress](cohort-differences-age-experience-performance.md) — related
+- The two cohorts differed significantly in age, years in practice, and performance scores, but not in HRV or self-reported stress — related
 - [The timing of HRV measurement may explain contradictory findings on whether low or high HRV predicts performance in extreme military conditions](hrv-measurement-timing-explains-contradictory-military-findings.md) — a broader claim this one bears on

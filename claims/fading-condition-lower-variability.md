@@ -45,5 +45,5 @@ Descriptive observation reported in the discussion without a statistical test: "
 
 
 ## Related Claims
-- [Standard deviations on follow-up reading measures were smaller in the RtI group than in the comparison group](smaller-sd-rti-group-followup.md) — related
+- Standard deviations on follow-up reading measures were smaller in the RtI group than in the comparison group — related
 - [In a nonparametric analysis, the fading condition was more likely to achieve the maximum transfer score, and the concrete–generic difference was not significant at any time point](fading-max-score-logistic-regression.md) — related

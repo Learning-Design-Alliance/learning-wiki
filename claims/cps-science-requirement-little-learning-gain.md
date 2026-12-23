@@ -65,4 +65,4 @@ Cohort comparison of graduate transcripts controlling for incoming characteristi
 
 ## Related Claims
 - [Chicago's 1997 three-year college-preparatory science graduation requirement more than doubled the percentage of graduates completing three or more years of science](cps-1997-science-requirement-increased-course-completion.md) — related
-- [Most Chicago freshmen fail at least one course, miss substantial school, or earn below a C average in their first year](freshman-year-room-for-improvement.md) — related
+- Most Chicago freshmen fail at least one course, miss substantial school, or earn below a C average in their first year — related

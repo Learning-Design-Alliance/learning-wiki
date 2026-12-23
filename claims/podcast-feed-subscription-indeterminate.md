@@ -46,4 +46,4 @@ Server-log analysis of the six courses' RSS podcast feeds: the authors suspect '
 
 ## Related Claims
 - [Only a very small number of students added tags to lecture audio despite demonstrations and encouragement across six astronomy courses](low-student-tagging-of-lecture-audio.md) — related
-- [Podcast utilization was measured mainly as downloads, views, and website traffic, and no paper measured listener retention within a single episode](utilization-metrics-downloads-no-retention.md) — a broader claim this one bears on
+- Podcast utilization was measured mainly as downloads, views, and website traffic, and no paper measured listener retention within a single episode — a broader claim this one bears on

@@ -47,8 +47,8 @@ In step 2 of the final hierarchical regression (N = 329), years of prior educati
 ## Related Claims
 - [Age is not associated with academic performance (GPA) in older learners up to the eighth decade](age-not-associated-gpa-older-learners.md) — related
 - [Language processing and episodic memory predict first-year GPA in older university learners](episodic-memory-language-predict-gpa-older-learners.md) — related
-- [Midlife engagement in cognitively stimulating non-specific activities predicts GPA in older learners](midlife-cognitive-activities-predict-gpa-older-learners.md) — related
-- [Working memory predicts GPA in the initial model but not the final full-sample model](working-memory-gpa-mixed-older-learners.md) — related
+- Midlife engagement in cognitively stimulating non-specific activities predicts GPA in older learners — related
+- Working memory predicts GPA in the initial model but not the final full-sample model — related
 - [Full-scale IQ does not predict GPA in older learners](iq-not-predict-gpa-older-learners.md) — related
 - [Psychosocial factors (social networks, anxiety, depression) do not predict GPA in older learners](psychosocial-factors-not-predict-gpa-older-learners.md) — related
 - [Neither cognitive ability, curiosity, nor epistemic behavior significantly predicts tertiary academic performance in the heterogeneous sample](no-significant-predictors-tertiary-gpa.md) — related

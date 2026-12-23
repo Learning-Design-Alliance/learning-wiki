@@ -50,5 +50,5 @@ Hierarchical regression reanalysis of long-time-span studies (more than 1 day, s
 ## Related Claims
 - [Regression results support the predicted negative curvilinear cognitive ability relationship but do not support the predicted perceptual speed and psychomotor ability relationships with consistent and inconsistent task performance](ackerman-predictor-criterion-relationships-unsupported.md) — related
 - [In short-time-span studies the perceptual speed ability-consistent task performance relationship follows a significant cubic trend over time, not the predicted inverted-U quadratic](perceptual-speed-consistent-cubic-short-span.md) — related
-- [Correlations between baseline scores and practice performance follow task-specific qualitative trajectories (upward, downward, or constant) that do not cluster by cognitive ability domain](task-specific-pgs-correlation-trajectories.md) — related
+- Correlations between baseline scores and practice performance follow task-specific qualitative trajectories (upward, downward, or constant) that do not cluster by cognitive ability domain — related
 - [Deterioration of validity over time is more ubiquitous than previously suggested, and its pervasive form is cubic with a negative trend](validity-deterioration-ubiquitous-cubic-negative.md) — a broader claim this one bears on

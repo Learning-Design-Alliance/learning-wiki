@@ -45,5 +45,5 @@ Paired pre-post comparison of five rubric-scored subskills after the interactive
 
 
 ## Related Claims
-- [Post-intervention EFL writing subskills were positively and strongly correlated (r = .58–.75, all p < .01), strongest between sentence construction and cohesion](efl-writing-subskill-correlations-r58-75.md) — related
+- Post-intervention EFL writing subskills were positively and strongly correlated (r = .58–.75, all p < .01), strongest between sentence construction and cohesion — related
 - [In one single-group pre-post study with no comparison group, overall EFL writing scores of eighth graders rose significantly from pre-test to post-test after a single 10-minute interactive video session (t(24) = 4.72, p < .001)](interactive-video-improved-efl-writing-overall-t24.md) — related

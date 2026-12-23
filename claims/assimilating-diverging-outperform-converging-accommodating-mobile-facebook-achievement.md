@@ -48,7 +48,7 @@ A quasi-experimental study of 134 university students in an Electronic Commerce 
 - [Assimilating and Diverging learners report significantly higher observational modelling through mobile Facebook than Converging and Accommodating learners](assimilating-diverging-higher-observational-modelling-mobile-facebook.md) — related
 - [Assimilating and Diverging learners report significantly higher self-efficacy toward learning in mobile Facebook than Converging and Accommodating learners](assimilating-diverging-higher-self-efficacy-mobile-facebook.md) — related
 - No significant pre-test score differences existed among learning style groups before the mobile Facebook treatment — related
-- [Pre-test learning styles of the experimental group differed significantly by gender, with females dominant in converging and males in accommodating styles](layered-curriculum-pretest-gender-difference-experimental.md) — related
+- Pre-test learning styles of the experimental group differed significantly by gender, with females dominant in converging and males in accommodating styles — related
 - [Mobile learning produced significantly higher academic achievement than face-to-face learning in a fourteen-week quasi-experiment with English-major students](mobile-learning-higher-achievement-quasi-experiment.md) — related
 - Chinese EFL students learning vocabulary via daily SMS messages outperformed a paper-based self-regulated group on the immediate posttest after a three-week intervention — related
 - [Writing achievement decreased significantly in the control group but did not change significantly in the Facebook experimental group over the 14-week course](facebook-writing-achievement-control-decreased-experimental-unchanged.md) — related

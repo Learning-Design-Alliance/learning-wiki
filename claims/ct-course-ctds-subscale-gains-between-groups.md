@@ -91,4 +91,4 @@ Between-group posttest comparison of the Open-mindedness subscale: the differenc
 - [Critical thinking gains favour TA+CBL rounds on six of seven dimensions, with no significant difference on cognitive maturity](ta-cbl-critical-thinking-dimensions-cognitive-maturity-null.md) — related
 - [Four CTDI-CV dimensions (open-mindedness, inquisitiveness, cognitive maturity, systematicity) scores rose significantly from pre-test to post-test after mind mapping, in one uncontrolled pre-post study](mind-mapping-improved-four-ctdi-dimensions.md) — related
 - [A 14-week structured critical thinking course raised first-year nursing students' CTDS critical thinking disposition scores relative to a control elective group](ct-course-raises-ctds-nursing-students.md) — a broader claim this one bears on
-- [CTDS systematicity correlated negatively with NESS nursing education stress at posttest (r = −0.385)](ctds-systematicity-negative-correlation-ness.md) — related
+- CTDS systematicity correlated negatively with NESS nursing education stress at posttest (r = −0.385) — related

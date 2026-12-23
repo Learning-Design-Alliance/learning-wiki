@@ -49,4 +49,4 @@ Independent-samples t-tests on APRA visual errors (additions, omissions, reversa
 - [Magnocellular training improved coherent motion detection (RDK thresholds) in children with reading difficulty, with gains persisting at one-month follow-up](magnocellular-training-improves-rdk-threshold.md) — related
 - [Magnocellular training improved reading accuracy in Persian children with reading difficulty, with gains persisting at follow-up](magnocellular-training-improves-reading-accuracy.md) — related
 - [Phonological errors unexpectedly increased in the trained group, interpreted via the dual route model as reliance on the lexical route](phonological-errors-increased-after-training.md) — related
-- [Magnocellular-based visual motion training is a multi-component program combining saccadic, motion-detection, counting and accommodation tasks with home practice](magnocellular-multicomponent-training-program.md) — related
+- Magnocellular-based visual motion training is a multi-component program combining saccadic, motion-detection, counting and accommodation tasks with home practice — related

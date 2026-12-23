@@ -49,4 +49,4 @@ The review's overall conclusion from synthesising the 39 included papers: VR is 
 - [Participants view virtual training as a resource-efficient supplement to, not a replacement for, real-life exercises](virtual-training-supplement-not-replacement.md) — related
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — related
 - [The review reports that real-world experiential simulations offer affordances beyond virtual-only formats, including heightened presence through embodiment, place, and face-to-face social immersion](real-world-simulations-embodiment-affordances.md) — related
-- [Extended reality in flight simulators is being introduced in the commercial and military aviation sectors](xr-flight-simulators-introduced-commercial-military.md) — related
+- Extended reality in flight simulators is being introduced in the commercial and military aviation sectors — related

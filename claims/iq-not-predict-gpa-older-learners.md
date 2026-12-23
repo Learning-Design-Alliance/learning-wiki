@@ -48,8 +48,8 @@ In the initial multiple regression (N = 181), WAIS full-scale IQ was non-signifi
 - [General Cognitive Ability](../learner-variables/general-cognitive-ability.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Candidate gene polymorphisms (APOE, BDNF, COMT, KIBRA, SERT) are not associated with GPA in older learners](gene-polymorphisms-not-associated-gpa-older-learners.md) — related
-- [Working memory predicts GPA in the initial model but not the final full-sample model](working-memory-gpa-mixed-older-learners.md) — related
+- Candidate gene polymorphisms (APOE, BDNF, COMT, KIBRA, SERT) are not associated with GPA in older learners — related
+- Working memory predicts GPA in the initial model but not the final full-sample model — related
 - [Language processing and episodic memory predict first-year GPA in older university learners](episodic-memory-language-predict-gpa-older-learners.md) — reports the opposite
 - [Letter fluency shows no age-group difference in ANOVA, but older adults outperform young adults once processing speed and IQ are controlled](letter-fluency-age-advantage-emerges-after-speed-control.md) — related
 - [Years of prior education significantly predict GPA in older learners](prior-education-predicts-gpa-older-learners.md) — related

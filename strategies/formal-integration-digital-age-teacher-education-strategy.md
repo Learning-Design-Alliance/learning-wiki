@@ -39,10 +39,10 @@ The article recommends institutionalizing structured digital pedagogy training w
 
 ## Claims
 
-- [Across all four assessed competency domains, the experimental group showed substantial pre-to-post gains relative to the control condition](../claims/digital-age-module-gains-across-four-domains.md) [+W]
-- [The digital-age teaching module significantly improved pre-service teachers' ability to facilitate collaborative learning](../claims/digital-age-module-improves-collaborative-learning.md) [+W]
-- [The digital-age teaching module significantly improved pre-service teachers' digital literacy after controlling for prior digital literacy](../claims/digital-age-module-improves-digital-literacy.md) [+W]
-- [The digital-age teaching module significantly improved pre-service teachers' instructional planning skills after controlling for prior planning ability](../claims/digital-age-module-improves-instructional-planning.md) [+W]
+- [Pre-service teachers given a digital-age teaching module rated their competence higher than controls in all four assessed domains](../claims/digital-age-module-gains-across-four-domains.md) [+W]
+- [Pre-service teachers given a digital-age teaching module rated their ability to facilitate collaborative learning higher than controls did](../claims/digital-age-module-improves-collaborative-learning.md) [+W]
+- [Pre-service teachers given a digital-age teaching module rated their digital literacy higher than controls did, after controlling for prior ratings](../claims/digital-age-module-improves-digital-literacy.md) [+W]
+- [Pre-service teachers given a digital-age teaching module rated their instructional planning skills higher than controls did, after controlling for prior ratings](../claims/digital-age-module-improves-instructional-planning.md) [+W]
 
 ## Related Strategies
 

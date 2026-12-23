@@ -68,12 +68,12 @@ The review's meta-aggregation (Table 4, Category 8) includes the finding 'Builds
 - [Direct SMS communication with healthcare workers strengthened patient-provider relationships and trust](sms-communication-strengthens-patient-provider-relationships.md) — related
 - [Four relational components—positive feedback, rapport, mutual respect, and reciprocal trust—form the relational framework of coaching](four-relational-components-coaching-partnership.md) — related
 - [Patients experience healthcare professionals as competent in digital counselling when they support self-management through tailored guidance and disease-specific information](patients-experience-hcp-competence-self-management-support.md) — related
-- [Nurse-led telecare and telemedicine improve communication, self-management, and continuity of care in biologics therapy](nurse-led-telecare-improves-biologics-care.md) — related
+- Nurse-led telecare and telemedicine improve communication, self-management, and continuity of care in biologics therapy — related
 - [Reciprocity in SL requires meaningful relationships and hearing the voices of those served](sl-reciprocity-voices-of-served.md) — related
 - [Human technology support reached all mentees and 46.2% of mentors and helped close hemodialysis patients' digital divides in a patient-facing digital intervention](technology-support-closed-hemodialysis-digital-divides.md) — related
 - [Stakeholders expect digital health navigators to build patient relationships marked by interpersonal warmth, empathy, and patience, not only technical support](dhn-interpersonal-warmth-empathy-expectations.md) — related
 - [Trainers view empathy-based teaching as helping older adults overcome fear of technology and build self-confidence](empathy-based-teaching-overcomes-tech-fear.md) — related
 - [The standard training program showed intermediate effects on three values-related competencies but no effect on three technical competencies](values-competencies-intermediate-technical-no-effect.md) — related
-- [Students propose humanizing care for critically ill patients and better supporting their families, including adequate information and comfortable visiting](improving-care-families-critically-ill.md) — related
+- Students propose humanizing care for critically ill patients and better supporting their families, including adequate information and comfortable visiting — related
 - [Empathy is co-constructed through communication, a reciprocal dynamic the individual-faculty model does not capture](empathy-co-constructed-dynamic.md) — related
 - [Expert teachers create positive, supportive learning environments and build close relationships marked by mutual respect and trust](expert-teachers-positive-relationships-trust.md) — related

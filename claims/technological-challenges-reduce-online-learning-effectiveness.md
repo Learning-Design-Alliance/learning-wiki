@@ -54,4 +54,4 @@ Thematic analysis of qualitative data identified technological challenges as a t
 - [Satisfaction with online learning was low among district health managers, attributed to weak online infrastructure and low technology skills](low-satisfaction-online-learning-district-health-managers.md) — related
 - [Existing Minecraft-in-education research assumes infrastructure and teacher support unavailable in low-resource, multilingual, exam-oriented settings](minecraft-research-assumes-well-resourced-settings.md) — related
 - [Technical issues and reduced teacher-student interaction are the factors the review identifies behind lower satisfaction with online anatomy teaching](technical-issues-interaction-drive-online-satisfaction.md) — related
-- [Respondents treat chatbot malfunctions as a technological issue, defining the technology discourse negatively](chatbot-technology-discourse-negative-definition.md) — a narrower finding that bears on this claim
+- Respondents treat chatbot malfunctions as a technological issue, defining the technology discourse negatively — a narrower finding that bears on this claim

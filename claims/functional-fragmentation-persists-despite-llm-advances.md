@@ -55,11 +55,11 @@ Theme 1 of the article's thematic analysis of studies in its Tables 2 and 3, an 
 - Most published studies of AI agents in higher education concern task-specific tools or single-agent systems, with only about 8% covering agentic multi-agent systems — related
 - [Evidence for agentic AI in education is strongest for formative tutoring and SRL coaching, while orchestration and assessment applications remain at mid technology-readiness stages](agentic-ai-evidence-strongest-tutoring-srl-coaching.md) — related
 - [An agentic AI instructor sustained and deepened student engagement across successive course modules in a field deployment](agentic-instructor-sustained-engagement-iisc.md) — related
-- [AI-based assessment practices within PBL contexts remain underdeveloped, with limited empirical evidence on automated feedback, formative assessment, and learning analytics](ai-pbl-assessment-underdeveloped-gap.md) — related
+- AI-based assessment practices within PBL contexts remain underdeveloped, with limited empirical evidence on automated feedback, formative assessment, and learning analytics — related
 - [Most AI-for-sustainability initiatives in higher education remain limited in scope, exploratory, and not integrated into institutional strategies](ai-sustainability-initiatives-limited-exploratory.md) — related
 - [Predictive models built in a modelable ecosystem generalize across institutions](cross-institutional-generalizability-coursekata-models.md) — related
 - [GPT-series models and LangChain dominate educational agentic implementations, while frontier paradigms such as OpenClaw remain largely absent](frontier-agent-paradigms-absent-education.md) — related
 - [The deficit model of education remains the most common paradigm in AIED systems and falls short in promoting inclusive practices.](aied-deficit-model-limits-inclusion.md) — related
-- [The gold standard for advanced cyberlearning technology shifted from one-on-one tutoring parity to empowering individuals and teams in dynamic configurations (authors' historical account)](new-gold-standard-beyond-its-parity.md) — related
+- The gold standard for advanced cyberlearning technology shifted from one-on-one tutoring parity to empowering individuals and teams in dynamic configurations (authors' historical account) — related
 - [The three-skill framework helps instructors diagnose whether student problems stem from discrete skill deficits or meta-strategic deficits (authors' experience)](framework-diagnoses-student-problems.md) — related
 - [GPT-2-based generation of narrative fragments integrated into learning paths showed excellent results in empirical research on learner engagement](gpt2-narrative-fragments-learning-path.md) — related

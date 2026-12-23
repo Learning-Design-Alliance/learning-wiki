@@ -46,4 +46,4 @@ Pearson correlation analysis of 291 nurses' data (Table 2): activities–skills 
 - [Among South Korean clinical nurses, patient safety skills competency shows the strongest positive association with patient safety activities in multiple regression](nurse-safety-skills-strongest-association-activities.md) — a narrower finding that bears on this claim
 - [Nurses identify staffing levels, leadership support, teamwork, and the adverse event management system as factors influencing patient safety competency](influencing-factors-psychiatric-safety-competency.md) — related
 - [Patient safety silence is negatively associated with nurses' patient safety activities](patient-safety-silence-negatively-associated-activities.md) — related
-- [Age correlates with patient safety activities but is not a significant regression predictor](age-correlates-not-significant-predictor-activities.md) — related
+- Age correlates with patient safety activities but is not a significant regression predictor — related

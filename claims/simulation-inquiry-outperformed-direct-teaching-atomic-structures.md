@@ -45,7 +45,7 @@ A simple randomized control trial with two grade 8 classes of 34 learners each c
 
 
 ## Related Claims
-- [Learners in the experimental class reported that using computers in the classroom helped them better understand atomic structure, with 90.6% strongly agreeing](learners-report-simulations-aided-atomic-structure-understanding.md) — related
+- Learners in the experimental class reported that using computers in the classroom helped them better understand atomic structure, with 90.6% strongly agreeing — related
 - [Students taught light and sound waves with guided inquiry teaching method scored significantly higher at post-test than students taught with the conventional method](gitm-beats-conventional-light-sound-waves.md) — a broader claim this one bears on
 - [Learning physics with the interactive Motion and Vector Analysis software produced higher conceptual understanding than traditional instruction in a quasi-experiment with XI-grade students](interactive-motion-vector-software-improves-conceptual-understanding.md) — a broader claim this one bears on
 - [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture](simulation-method-higher-posttest-human-body-unit.md) — a broader claim this one bears on

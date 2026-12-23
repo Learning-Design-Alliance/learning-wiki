@@ -64,5 +64,5 @@ Same interview study: participant Dani reported using oral tests within teaching
 
 ## Related Claims
 - [Contextual factors — absent misconception-diagnosis training and exam-driven curriculum density — shape teachers' assessment practice](contextual-factors-training-curriculum-shape-practice.md) — related
-- [Phenomenological analysis of eight physics teachers' interview data yields four themes about diagnosing physics misconceptions](four-themes-physics-teacher-diagnostic-assessment.md) — related
+- Phenomenological analysis of eight physics teachers' interview data yields four themes about diagnosing physics misconceptions — related
 - [Knowledge of formal diagnostic tools for physics misconceptions is limited among most teachers, differing by education level](limited-teacher-knowledge-diagnostic-tools.md) — related

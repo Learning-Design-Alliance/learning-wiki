@@ -46,5 +46,5 @@ Cross-sectional questionnaire survey of 171 fifth-year medical students at Natio
 
 ## Related Claims
 - [Most clerkship students perceive that CBL improved their clinical reasoning ability](cbl-perceived-clinical-reasoning-gain.md) — related
-- [Students largely agree that the moderator's approach and style affects the CBL session outcome (76.6% agreement)](cbl-moderator-style-perceived-influence.md) — related
-- [65.5% of students agree that CBL improved their academic performance, but no controlled assessment tested this](cbl-perceived-academic-performance-gain.md) — related
+- Students largely agree that the moderator's approach and style affects the CBL session outcome (76.6% agreement) — related
+- 65.5% of students agree that CBL improved their academic performance, but no controlled assessment tested this — related

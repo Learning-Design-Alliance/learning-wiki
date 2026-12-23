@@ -46,7 +46,7 @@ Student interview in the pilot qualitative study. Sarah reflected on how her sel
 
 ## Related Claims
 - [Participants reported improved communication skills and faculty modeling of positive interpersonal interaction](prison-college-communication-skills-modeling.md) — related
-- [All surveyed former students strongly agreed that prison college participation positively affected their lives, behavior in prison, and post-release lives](prison-college-students-strongly-agree-positive-effects.md) — related
+- All surveyed former students strongly agreed that prison college participation positively affected their lives, behavior in prison, and post-release lives — related
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — related
 - [One adult educator's first-person reflection reports that facilitated class discussions left her feeling empowered as an individual contributor](facilitated-self-directed-learning-empowers-adults.md) — related
 - [Prison higher education alone was reported as insufficient for post-release employment, with criminal-record and reentry barriers persisting](prison-college-limited-employment-benefits.md) — related

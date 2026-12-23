@@ -49,8 +49,8 @@ Two-way ANOVAs comparing NAPLAN completers and non-completers across LBOTE and E
 - [Socioeconomic Status](../learner-variables/socioeconomic-status.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [LBOTE children were disadvantaged demographically: lower family income, lower birthweight, and younger at Grade 3 NAPLAN testing](lbote-demographic-disadvantages.md) — related
+- LBOTE children were disadvantaged demographically: lower family income, lower birthweight, and younger at Grade 3 NAPLAN testing — related
 - [LBOTE children outperform ELB children on Grade 3 writing and spelling and Grade 5 spelling NAPLAN tests, and match them on the remaining assessments](lbote-outperform-elb-naplan-writing-spelling.md) — related
-- [The authors propose that longer breastfeeding and lower maternal tobacco and alcohol use may partially contribute to LBOTE children's NAPLAN performance](maternal-factors-may-partially-explain-lbote-performance.md) — related
+- The authors propose that longer breastfeeding and lower maternal tobacco and alcohol use may partially contribute to LBOTE children's NAPLAN performance — related
 - [Low birthweight, crowded housing, very remote residence, ESL status and younger assessment age show domain-specific associations with NAPLAN results](covariates-domain-specific-naplan-associations.md) — related
 - [Homework and tutoring variables showed no differences between LBOTE and ELB children except homework help at Wave 6](no-homework-tutoring-differences-lbote.md) — related

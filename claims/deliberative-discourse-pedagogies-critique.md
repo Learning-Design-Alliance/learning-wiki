@@ -65,11 +65,11 @@ In the Debates and Critiques section the review reports multiculturalist concern
 
 
 ## Related Claims
-- [A discursive review of 377 peer-reviewed articles identifies eight versions of democratic education](377-articles-eight-versions-democratic-education.md) — a broader claim this one bears on
-- [Participatory discourse privileges action and praxis over communication and consensus, and treats elitism as antidemocratic](participatory-discourse-action-praxis.md) — related
+- A discursive review of 377 peer-reviewed articles identifies eight versions of democratic education — a broader claim this one bears on
+- Participatory discourse privileges action and praxis over communication and consensus, and treats elitism as antidemocratic — related
 - [Deliberative policy proposals center on inclusive decision making governed by nonrepression and nondiscrimination principles](deliberative-policy-nonrepression-nondiscrimination.md) — a narrower finding that bears on this claim
 - [Mutual understanding on the euro prevailed among participants in the Danish Deliberative Poll](deliberative-poll-mutual-understanding.md) — related
-- [Liberal discourse grounds democratic education in knowledge of democratic institutions and critical thinking across the curriculum](liberal-discourse-knowledge-and-reason.md) — related
-- [Multiculturalist discourse prioritizes diversity over universal frameworks and recommends curricula of self-understanding, encounter with the Other, and intercultural competency](multiculturalist-discourse-diversity-curriculum.md) — related
+- Liberal discourse grounds democratic education in knowledge of democratic institutions and critical thinking across the curriculum — related
+- Multiculturalist discourse prioritizes diversity over universal frameworks and recommends curricula of self-understanding, encounter with the Other, and intercultural competency — related
 - [Debate Mode: two students argue conflicting understandings with dissonant interaction style and argumentation discourse](debate-mode-dissonant-argumentation.md) — related
 - [Consonant interactions are not necessarily better than dissonant interactions for group work](consonant-not-necessarily-better.md) — related

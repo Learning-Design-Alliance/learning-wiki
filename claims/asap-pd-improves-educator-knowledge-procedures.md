@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The ASAP-PD professional development model raised educators' knowledge of ASAP content and reported use of ASAP procedures relative to materials-only classrooms"
-description: "The ASAP-PD professional development model raised educators' knowledge of ASAP content and reported use of ASAP procedures relative to materials-only classrooms"
+title: "Lead teachers in ASAP-PD professional development classrooms described more knowledge of ASAP content and more use of its procedures in interviews than those in materials-only classrooms"
+description: "Lead teachers in ASAP-PD professional development classrooms described more knowledge of ASAP content and more use of its procedures in interviews than those in materials-only classrooms"
 id: asap-pd-improves-educator-knowledge-procedures
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# The ASAP-PD professional development model raised educators' knowledge of ASAP content and reported use of ASAP procedures relative to materials-only classrooms
+# Lead teachers in ASAP-PD professional development classrooms described more knowledge of ASAP content and more use of its procedures in interviews than those in materials-only classrooms
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Classrooms receiving ASAP-PD scored higher than ASAP-MO classrooms on the ASAP Knowledge and Procedures fidelity measure at both midpoint and post-test. [→ Steinbrenner 2026](#steinbrenner-2026)
+`q2 i?` Classrooms receiving ASAP-PD scored higher than ASAP-MO classrooms on the ASAP Knowledge and Procedures fidelity measure at both midpoint and post-test (self-reported). [→ Steinbrenner 2026](#steinbrenner-2026)
 
 ## Evidence
 

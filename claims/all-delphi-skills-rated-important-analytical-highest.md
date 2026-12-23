@@ -48,7 +48,7 @@ Survey of 121 of 176 project team members (70 AA, 51 PR) using five-point Likert
 - [Delphi round two selected 40 of the 52 competencies as most important using pre-defined consensus cut-off values](round-two-40-competencies-selected.md) — related
 - [Experts rate AI-related competences for learners and educators as the highest-impact and most important AI-in-education trend](ai-competences-highest-rated-delphi-trend.md) — related
 - [AHP weighting ranks Communication and Health Education Skills highest (0.235) among the seven competency dimensions](ahp-weights-communication-highest-tb-educator-competency.md) — related
-- [AHP weighting assigns the highest weight to professional theoretical knowledge (0.2168) and the lowest to professional development ability (0.1649), with consistency ratio 0.0013](ahp-weights-primary-indicators-clinical-nutritionists.md) — related
+- AHP weighting assigns the highest weight to professional theoretical knowledge (0.2168) and the lowest to professional development ability (0.1649), with consistency ratio 0.0013 — related
 - [Skill increase during the QICs was modest, lower in Process Redesign than Advanced Access, with analytical skills increasing most](modest-skill-increase-lower-in-pr.md) — related
 - [Canadian astronomers overwhelmingly rate statistical analysis as critically important to their research](astronomers-rate-statistics-critically-important.md) — related
 - [Life science faculty rate all 22 surveyed science process skills as important for undergraduates, with problem solving, data interpretation, and communication rated highest](faculty-rate-all-22-process-skills-important.md) — related

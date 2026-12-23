@@ -46,6 +46,6 @@ Qualitative interview study (30–45 minute semistructured interviews) with 23 c
 
 ## Related Claims
 - [Effective use of the Serious Illness Conversation Guide is itself a competence requiring balance between structure and flexibility](sicg-use-structure-flexibility-competence.md) — related
-- [Only 14.5–40% of patients with serious illness have a goals conversation with their clinician, and documented orders frequently discord with patient preferences](low-rate-gopc-conversations-discordant-orders.md) — related
+- Only 14.5–40% of patients with serious illness have a goals conversation with their clinician, and documented orders frequently discord with patient preferences — related
 - [System-level supports such as electronic alerts, EHR templates, and documentation access increase goals-of-care conversation occurrence and documentation](gopc-system-supports-increase-conversations.md) — related
 - [Communication skills training improves clinician communication behaviors and confidence in goals-of-care conversations, with effects varying by skill and measure](gopc-training-improves-clinician-communication.md) — related

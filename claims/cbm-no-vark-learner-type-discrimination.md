@@ -51,4 +51,4 @@ Mean-comparison tests (one-way ANOVA and t-tests) within a quasi-experimental CB
 - [Preferred VARK learning style did not affect shoulder examination scores](vark-learning-style-no-effect-shoulder-examination.md) — related
 - [Aligning instructional modality with learner-stated VARK preference does not significantly improve short-term learning gains](preference-alignment-no-significant-learning-gains.md) — related
 - [CBM achievement did not differ significantly by self-reported rehearsal times or learning start](cbm-no-study-effort-differences.md) — related
-- [Most medical students perceive CBM as fair and useful, mainly for revision exams](students-appreciate-cbm-revision.md) — related
+- Most medical students perceive CBM as fair and useful, mainly for revision exams — related

@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Cai J 2026: groups were assigned but students were analysed as independent · Cai J 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Mean written examination scores were significantly higher in the experimental group than the control group (t = −11.140, p < 0.001). [→ Cai J 2026](#cai-j-2026)
@@ -60,7 +61,7 @@ One-way ANOVA across the four classes on written scores, F = 42.247, p < 0.001, 
 
 
 ## Related Claims
-- [Within the hybrid cohorts, the Class of 2020 achieved the highest total scores, which the authors link to iterative curriculum improvement under OBE](class-2020-highest-total-scores.md) — related
+- Within the hybrid cohorts, the Class of 2020 achieved the highest total scores, which the authors link to iterative curriculum improvement under OBE — related
 - [OBE-based hybrid online-offline teaching produced higher total course scores than traditional face-to-face instruction in environmental health](obe-hybrid-higher-total-scores-environmental-health.md) — related
 - [BOPPPS-flipped classroom reform is linked to significantly higher final examination scores and a distribution shift toward higher grade intervals](boppps-flipped-higher-final-exam-scores.md) — related
 - [Hybrid teaching produced significantly higher subjective-question scores, which the authors interpret as evidence of gains in knowledge application and comprehensive analytical skills](subjective-scores-higher-hybrid.md) — related

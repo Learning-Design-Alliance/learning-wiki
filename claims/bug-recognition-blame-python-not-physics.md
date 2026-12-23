@@ -65,7 +65,7 @@ Audio-recorded group discussion during the bug-recognition phase of the case stu
 
 ## Related Claims
 - [The P3 group's less strategic strategy, play, involved haphazard changes to the initial momentum that eventually resolved the bug](play-strategy-haphazard-code-changes.md) — related
-- [Physics debugging in P3 is bounded by two phases, bug recognition and bug resolution, identified around (60 ± 5) minutes into the group's problem](physics-debugging-bounded-recognition-resolution.md) — related
+- Physics debugging in P3 is bounded by two phases, bug recognition and bug resolution, identified around (60 ± 5) minutes into the group's problem — related
 - [The authors argue that the computational nature of P3 tasks — translating physics into code that must logically flow plus immediate visual display — produced learning opportunities that might otherwise have been missed in an analytic task](computational-translation-affords-learning-opportunities.md) — a broader claim this one bears on
 - [Physics-debugging groups in P3 exhibit a unique group interaction afforded by the practices specific to computational physics, namely problem debugging](physics-debugging-unique-group-interaction-p3.md) — a broader claim this one bears on
 - [In the physics-debugging phase, the P3 group used a more strategic strategy, self-consistency: confirming individual fundamental physics principles, the links between them, and the corresponding lines of code](self-consistency-strategy-physics-debugging.md) — related

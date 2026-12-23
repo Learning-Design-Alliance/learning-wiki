@@ -49,4 +49,4 @@ Content analysis of 6599 L-PLC WhatsApp messages annotated by two experts (IRR >
 - [Requests for and sharing of technological knowledge rose sharply during COVID-19 (TK from 9 to 206 tags; ASK-TK from 6 to 82 tags between cohorts I and III)](covid-surge-tk-ask-tk-tags.md) — related
 - [Positive Feedback tags peaked significantly in the first pandemic cohort, interpreted as socioemotional support during a time of crisis](positive-feedback-peak-crisis-cohort.md) — related
 - [Faculty dispositions and use of technological affordances for online teaching changed over time during the pandemic](faculty-dispositions-change-over-time-pandemic.md) — related
-- [The COVID-19 crisis accelerated growth of EdTech start-ups and adoption of online learning platforms](edtech-startup-growth-covid-crisis.md) — related
+- The COVID-19 crisis accelerated growth of EdTech start-ups and adoption of online learning platforms — related

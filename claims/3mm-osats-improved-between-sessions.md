@@ -47,5 +47,5 @@ Observational analysis of the same 43-trainee cohort, comparing 3-mm instrument 
 
 ## Related Claims
 - [With 5-mm instruments, ILK mastery and OSATS scores were stable between the two IAD_PLSC sessions while knot completion time improved significantly](5mm-ilk-mastery-stable-knot-time-improved.md) — related
-- [Post hoc subgroup analysis: trainees who improved their OSATS score between sessions had shorter PT times and faster knot completion at session 2](improver-subgroup-shorter-pt-time.md) — related
+- Post hoc subgroup analysis: trainees who improved their OSATS score between sessions had shorter PT times and faster knot completion at session 2 — related
 - [Initial dexterity (Peg Transfer time) correlates with 5-mm knot performance but not with 3-mm performance](pt-time-correlates-5mm-not-3mm.md) — related

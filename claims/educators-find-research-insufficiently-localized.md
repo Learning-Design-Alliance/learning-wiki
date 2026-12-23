@@ -46,4 +46,4 @@ The article reports, citing Farley-Ripple et al. (2022), an online survey with N
 
 
 ## Related Claims
-- [About one-third of edtech coaches felt unprepared at closure onset to support non-digital-instruction needs such as social-emotional support and equitable lessons](coach-readiness-gaps-nondigital-support.md) — related
+- About one-third of edtech coaches felt unprepared at closure onset to support non-digital-instruction needs such as social-emotional support and equitable lessons — related

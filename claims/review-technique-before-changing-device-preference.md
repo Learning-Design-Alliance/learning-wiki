@@ -46,8 +46,8 @@ Patient preferences and satisfaction section of the survey (Table 3, N = 554): "
 
 ## Related Claims
 - [About 71% of professionals always train patients in correct use of a newly prescribed inhaler, with training shared between nurses and physicians](inhaler-patient-training-practices-survey.md) — related
-- [Professionals rank previous experience, severity and patient preference as the main criteria for choosing a COPD inhaler](inhaler-selection-criteria-experience-severity-preference.md) — related
-- [Professionals' device-suitability judgments vary by inspiratory flow, coordination and exacerbation status, with wide dispersion across devices](device-suitability-judgments-flow-coordination-exacerbation.md) — related
+- Professionals rank previous experience, severity and patient preference as the main criteria for choosing a COPD inhaler — related
+- Professionals' device-suitability judgments vary by inspiratory flow, coordination and exacerbation status, with wide dispersion across devices — related
 - [Many Spanish health professionals cannot identify the critical steps for correct inhalation with pMDI and DPI devices](copd-inhaler-critical-steps-knowledge-gaps-survey.md) — related
 - [Systematic review evidence indicates only a minority of health care professionals demonstrate correct inhaler technique, with declining rates over time](minority-hcp-correct-inhaler-technique-review.md) — related
 - [Structured education significantly improves health care providers' asthma crisis management and inhaler technique scores over 12 months](structured-education-improves-hcp-inhaler-technique-scores.md) — related

@@ -87,5 +87,5 @@ Paired t-test on individual pre-to-post differences of control-group students ta
 - [Group membership (experimental vs control) had no statistically significant main effect on test scores](eds-no-main-group-effect-economics.md) — related
 - [Repeated measures ANOVA confirms significant within-group improvement over time in both intervention groups but not control](repeated-anova-within-group-improvement.md) — related
 - [Both groups improved from pre- to post-intervention, with a larger within-group effect in the intervention group](ebp-within-group-gains-both-groups.md) — related
-- [TOEIC listening scores improved significantly from pre-test to post-test regardless of group (test-type effect, partial eta-squared = .231)](toeic-listening-pre-post-improvement-significant.md) — related
-- [The digital-age teaching module significantly improved pre-service teachers' ability to facilitate collaborative learning](digital-age-module-improves-collaborative-learning.md) — related
+- TOEIC listening scores improved significantly from pre-test to post-test regardless of group (test-type effect, partial eta-squared = .231) — related
+- [Pre-service teachers given a digital-age teaching module rated their ability to facilitate collaborative learning higher than controls did](digital-age-module-improves-collaborative-learning.md) — related

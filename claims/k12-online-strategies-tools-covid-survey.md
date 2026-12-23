@@ -64,8 +64,8 @@ Survey item on overall teaching approach (Fig. 1), reported in the Discussion. T
 
 
 ## Related Claims
-- [Teachers' feelings about online teaching during early COVID-19 showed near-zero, insignificant correlations with age and years of teaching experience](feelings-online-teaching-uncorrelated-age-experience.md) — related
+- Teachers' feelings about online teaching during early COVID-19 showed near-zero, insignificant correlations with age and years of teaching experience — related
 - [Project-based learning during early COVID-19 online teaching was reported by 45.5% of grades 6–8 teachers but only 29.3% of grades P-5 teachers](pbl-grade-level-difference-covid-online.md) — related
 - [Most surveyed US K-12 teachers reported knowledge, comfort, and confidence for online teaching during early COVID-19, but only 19% preferred online teaching to classroom teaching](k12-teachers-covid-self-efficacy-online-teaching.md) — related
-- [Five themes characterized K-12 teachers' perspectives of the post-COVID 'new normal', including more online or blended learning and uncertainty about what it would look like](new-normal-perspectives-five-themes.md) — related
+- Five themes characterized K-12 teachers' perspectives of the post-COVID 'new normal', including more online or blended learning and uncertainty about what it would look like — related
 - [Most surveyed K-12 educators had never turned on captions despite frequently showing videos](educators-rarely-turn-on-captions.md) — related

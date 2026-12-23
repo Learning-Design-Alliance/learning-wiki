@@ -45,5 +45,5 @@ Post hoc two-tailed paired-samples t tests on within-group UTR change in the pil
 
 
 ## Related Claims
-- [No baseline difference in Universal Tennis Rating between the intervention and training-as-usual groups](no-baseline-utr-difference-groups.md) — related
+- No baseline difference in Universal Tennis Rating between the intervention and training-as-usual groups — related
 - [Adolescent tennis players who supplemented regular training with an adaptive VR cognitive training program showed significantly greater Universal Tennis Rating improvement than a training-as-usual control group](vr-cognitive-training-greater-utr-improvement-ancova.md) — related

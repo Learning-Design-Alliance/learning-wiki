@@ -46,6 +46,6 @@ Chi-squared analysis (Pearson's chi-square with Cramér's V, per the methods) of
 
 
 ## Related Claims
-- [Students with undergraduate engineering degrees received significantly higher faculty ratings, while physics degrees showed no advantage over other degree types](engineering-degree-higher-faculty-rating.md) — related
+- Students with undergraduate engineering degrees received significantly higher faculty ratings, while physics degrees showed no advantage over other degree types — related
 - [Undergraduate GPA was not correlated with faculty rating in this highly selected graduate cohort](undergraduate-gpa-not-correlated-faculty-rating.md) — related
-- [Undergraduate GPA correlates with time to degree only for domestic students](ug-gpa-predicts-ttd-domestic-only.md) — related
+- Undergraduate GPA correlates with time to degree only for domestic students — related

@@ -66,4 +66,4 @@ Post-test comparison in the same experiment: the article states that "students f
 ## Related Claims
 - [Eds No Main Group Effect Economics](eds-no-main-group-effect-economics.md)
 - [Both experimental and control groups improved significantly from pre-test to post-test](eds-prepost-gains-both-groups.md) — related
-- [For arthropod hostility ratings, Bayesian repeated measures ANOVA supports both main effects, and Bayesian model averaging shows strong inclusion support for the main factors but only weak support for the interaction](bayesian-repeated-measures-anova-arthropod-hostility.md) — related
+- For arthropod hostility ratings, Bayesian repeated measures ANOVA supports both main effects, and Bayesian model averaging shows strong inclusion support for the main factors but only weak support for the interaction — related

@@ -51,7 +51,7 @@ Observational comparison of MAP Growth median percentile ranks between a spring 
 - [Second graders' 2021–22 fall–spring growth in math and reading paralleled prepandemic achievement gains](second-graders-2021-22-growth-paralleled-prepandemic.md) — related
 - [First graders in 2021–22 grew less in math and reading than a typical prepandemic year, by 6–7%](first-graders-2021-22-growth-below-typical-year.md) — related
 - [By spring 2021 students remained behind typical prepandemic achievement averages in both math and reading](spring-2021-students-behind-prepandemic-averages.md) — related
-- [End-of-2021-22 student achievement remained lower than a typical year, with larger declines in math (5 to 10 percentile points) than reading (2 to 4 percentile points)](spring-2022-achievement-below-typical-math-declines-larger.md) — related
+- End-of-2021-22 student achievement remained lower than a typical year, with larger declines in math (5 to 10 percentile points) than reading (2 to 4 percentile points) — related
 - [After eight months of eSpark usage in first-grade ELA classrooms, NWEA reading percentile scores showed no pattern of increasing achievement](espark-no-nwea-achievement-gains-first-grade.md) — related
 - [Reading and math achievement gains in 2021-22 paralleled pre-pandemic trends in many grades, with stronger rebounding in math and among younger students](pandemic-rebound-2021-22-gains-paralleled-prepandemic.md) — related
 - [No shift was observed at the lower end of the diagnostic score distribution, where students from under-resourced schools typically score](no-lower-end-distribution-shift-2021.md) — related

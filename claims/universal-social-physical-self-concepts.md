@@ -49,4 +49,3 @@ Theoretical contrast drawn in the abstract between universal self-knowledge such
 
 - [The relative importance of academic self-concepts depends on explicit social and cultural supports for their valuation](academic-self-concept-cultural-valuation.md) — possibly the same claim (merge candidate)
 - [Development of biologically secondary abilities promotes the emergence of academic self-concepts supported by evolved self-awareness systems](secondary-abilities-promote-academic-self-concepts.md) — related
-- [Universal formal schooling is an historically recent phenomenon](formal-schooling-historically-recent.md)

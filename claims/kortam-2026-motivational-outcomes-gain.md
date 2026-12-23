@@ -47,6 +47,6 @@ Baseline-adjusted ANCOVAs on the Said et al.-adapted questionnaire in the teache
 ## Related Claims
 - [Sixth-graders taught ecosystems through a teacher-guided AI-supported digital unit showed higher post-intervention achievement than peers taught the same content without AI, after baseline adjustment](kortam-2026-ecosystem-achievement-gain.md) — related
 - [The intervention's motivational effects did not differ by gender: no significant Group × Gender interactions on interest, attitudes, or self-efficacy](kortam-2026-no-gender-moderation.md) — related
-- [Boys reported higher interest and self-efficacy than girls, and mothers' education was positively associated with interest and attitudes, within the sample](kortam-2026-gender-parental-correlates.md) — related
-- [Within the experimental group, satisfaction with the unit was positively correlated with interest, attitudes, and science self-efficacy](kortam-2026-satisfaction-motivation-correlations.md) — related
+- Boys reported higher interest and self-efficacy than girls, and mothers' education was positively associated with interest and attitudes, within the sample — related
+- Within the experimental group, satisfaction with the unit was positively correlated with interest, attitudes, and science self-efficacy — related
 - [Within the experimental group, satisfaction with the unit significantly predicted post-intervention science self-efficacy](kortam-2026-satisfaction-predicts-self-efficacy.md) — related

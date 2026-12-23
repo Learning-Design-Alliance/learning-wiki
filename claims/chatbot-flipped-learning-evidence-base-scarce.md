@@ -68,4 +68,4 @@ The review's synthesis of evidence quality: effectiveness findings rested mainly
 - [Three challenges recur in chatbot-supported flipped learning: limited technical functionality, lacking authenticity, and insufficient student motivation](chatbot-flipped-learning-challenges-three.md) — related
 - [The evidence base for PjBL in kindergarten and elementary education is very small: eleven articles comprising 722 students aged 6 to 11](pjbl-basic-education-evidence-base-small.md) — related
 - [Students generally show positive perceptions toward innovative, active-learning pedagogical strategies in dental materials science, based on a review of 12 primary studies](positive-perceptions-innovative-pedagogy-dental-materials.md) — related
-- [FliP-CoIn is the first Concept Inventory developed bilingually from scratch, based on an ERIC and Google Scholar search](first-bilingually-developed-concept-inventory.md) — related
+- FliP-CoIn is the first Concept Inventory developed bilingually from scratch, based on an ERIC and Google Scholar search — related

@@ -111,7 +111,7 @@ This review addresses the "representation dilemma": students often must learn un
 - [LLM accuracy varies across mathematically equivalent problem representations even under deterministic decoding, in both interaction conditions](llm-representational-sensitivity-equivalent-math-forms.md) — related
 - [Substantial existing research addresses the effectiveness of many types and formats of peer tutoring in colleges and universities](peer-tutoring-effectiveness-research-base.md) — related
 - [Productive failure students demonstrated greater representation flexibility in working with graphical representations than students in the other two conditions](pf-greater-representation-flexibility-graphical.md) — related
-- [Basic DCT mechanisms can be used to model diverse educational phenomena](dct-mechanisms-model-educational-phenomena.md) — related
+- Basic DCT mechanisms can be used to model diverse educational phenomena — related
 - [Students answered questions requiring coordination of two or more representations less accurately than questions answerable from a single representation](coordination-of-two-representations-correctless.md) — related
 - [In verbal protocols, references concentrated on the model (44.4%) and graph (39.4%) with few to the equation (16.1%), and students referenced multiple representations on 42.6% of questions](verbal-protocol-representation-reference-frequencies.md) — related
 - [Reducing extraneous load can also remove affordances for germane processes](extraneous-load-reduction-may-remove-germane-affordances.md) — related
@@ -144,7 +144,7 @@ This review addresses the "representation dilemma": students often must learn un
 - [Using graphs effectively in physics requires four general skills](four-skills-graphs-physics.md) — related
 - [Tasks cuing students to engage with multiple representations facilitate generation and connection of ideas and establishing coherence between them](multiple-representations-facilitate-idea-generation-and-coherence.md) — related
 - [Completing supplemental math material 1 (vectors) is associated with better exam performance, and the association grows with the material's relevance to exam content](vectors-material-completion-better-exam-performance.md) — related
-- [A mid-performing student independently combined two separate textbook visual representations of sound and reproduced them without prompt](student-combined-textbook-sound-representations.md) — a narrower finding that bears on this claim
+- A mid-performing student independently combined two separate textbook visual representations of sound and reproduced them without prompt — a narrower finding that bears on this claim
 - [Students perceived the game and simulation as serving distinct but complementary roles in their learning](game-simulation-complementary-roles.md) — a narrower finding that bears on this claim
 - [Simultaneous multiple representations in educational technologies are associated with improved conceptual understanding](multiple-representations-improve-conceptual-understanding.md) — a broader claim this one bears on
 - [Higher explanatory quality remained rare across conditions, and representational integration was not consistently accompanied by higher explanatory quality](ar-integration-not-higher-quality.md) — related

@@ -47,7 +47,7 @@ Meta-analysis of 829 conditions from 72 articles on spacing with explicit memory
 ## Related Claims
 - [A well-controlled experiment (Begg & Green, 1988) found superadditivity in all ten possible comparisons](begg-green-superadditivity-serial-position-controls.md) — a narrower finding that bears on this claim
 - [Cued-recall conditions also show superadditivity, ruling out list-strength output-interference artifact](superadditivity-cued-recall-rules-out-list-strength.md) — a narrower finding that bears on this claim
-- [Preschoolers' recall of repeated items exceeds the maximum predicted by encoding variability theories assuming independent encodings](preschoolers-recall-exceeds-encoding-variability-prediction.md) — related
+- Preschoolers' recall of repeated items exceeds the maximum predicted by encoding variability theories assuming independent encodings — related
 - [The optimal interstudy interval increases as the retention interval increases](optimal-isi-increases-with-retention-interval.md) — related
 - [With incidental orienting tasks that focus processing on individual words and give no incentive to form associations, distributed presentations produce better free recall than massed presentations](contextual-spacing-effect-survives-orienting-tasks.md) — related
 - [In continuous recognition memory, the lag function is inverted U-shaped after a short retention interval and monotonically increasing after a long retention interval](spacing-lag-function-shape-depends-on-cue-bias-and-retention-interval.md) — related

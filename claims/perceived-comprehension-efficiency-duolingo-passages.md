@@ -46,5 +46,5 @@ Thematic analysis of the experimental-group interviews (Theme 2). Participants r
 
 ## Related Claims
 - [Gamified reading with Duolingo did not significantly change reading self-efficacy relative to traditional instruction, though self-efficacy rose over time in both groups](no-duolingo-effect-reading-self-efficacy.md) — related
-- [Interview themes also included challenges and limitations and the perceived value of gamification in language learning](interview-themes-challenges-and-gamification-value.md) — related
+- Interview themes also included challenges and limitations and the perceived value of gamification in language learning — related
 - [PBL-CBL outperforms LBL on subjective comprehensive competencies including self-learning, interest, efficiency, clinical thinking, teamwork, and communication](pbl-cbl-subjective-competencies-orthopedics.md) — related

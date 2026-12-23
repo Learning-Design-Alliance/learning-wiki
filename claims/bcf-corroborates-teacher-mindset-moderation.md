@@ -64,4 +64,4 @@ Numerical pattern shown in Figure 2 of the BCF posterior distributions. The auth
 
 
 ## Related Claims
-- [Treatment effect heterogeneity on math grades was about as large across teachers (47% of variation) as across schools (49%)](treatment-effect-heterogeneity-teachers-versus-schools.md) — related
+- Treatment effect heterogeneity on math grades was about as large across teachers (47% of variation) as across schools (49%) — related

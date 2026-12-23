@@ -48,5 +48,5 @@ Spearman rank correlation in the 27-student experimental group between post-moti
 ## Related Claims
 - [The OLM method significantly increases elementary students’ observed motivation to learn mathematics in geometry](olm-increases-student-motivation.md) — related
 - [Grade 4 students taught geometry with the OLM method achieve significantly higher post-test scores than students taught conventionally, with no pre-test difference](olm-improves-geometry-achievement.md) — related
-- [Nursing students' e-learning motivation and attitude were positively correlated after training, strongest in the control group](motivation-attitude-positive-correlation-nursing.md) — related
+- Nursing students' e-learning motivation and attitude were positively correlated after training, strongest in the control group — related
 - [Elementary students hold very positive opinions of the Outdoor Learning in Mathematics method in geometry, with 85.56% agreeing or strongly agreeing](olm-positive-student-opinions-geometry.md) — related

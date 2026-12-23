@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Pinzón-Salazar S 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` The Condition × Time interaction did not reach statistical significance for gratitude in the face of suffering (F(3,156.0) = 2.58, p = .055) or expression of gratitude (F(3,156.0) = 2.27, p = .082). [→ Pinzón-Salazar S 2026](#pinzon-salazar-s-2026)

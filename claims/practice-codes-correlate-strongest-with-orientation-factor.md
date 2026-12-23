@@ -45,7 +45,7 @@ Joint analysis correlating consolidated qualitative codes with the factor score 
 
 
 ## Related Claims
-- [AI pedagogical orientation strongly predicts self-reported AI use across research, teaching, and other professional domains](ai-pedagogical-orientation-predicts-ai-use.md) — related
+- AI pedagogical orientation strongly predicts self-reported AI use across research, teaching, and other professional domains — related
 - [Institutional initiatives, demographics, teaching practices, and information sources show weak or null associations with AI pedagogical orientation and use](institutional-and-information-variables-weakly-related-to-ai-use.md) — related
 - [Faculty with negative versus positive AI pedagogical orientation differ in how they interpret AI's role in thinking: cautious peripheral use versus integrated use with managed concerns](orientation-extremes-differ-in-epistemic-interpretation-of-ai.md) — related
 - [Professional development access is the institutional factor most strongly correlated with competency integration](professional-development-strongest-integration-correlate.md) — related

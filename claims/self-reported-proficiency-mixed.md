@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sun X 2026: groups were assigned but students were analysed as independent · Sun X 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` For metal preformed crown restoration, anterior transparent resin crown restoration, and apexification, a larger proportion of the control cohort reported high proficiency, whereas the intervention cohort more often selected moderate proficiency. [→ Sun X 2026](#sun-x-2026)

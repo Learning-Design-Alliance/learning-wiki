@@ -46,7 +46,7 @@ Mixed ANOVA in a two-month quasi-experimental pre-post study with 32 pre-service
 
 
 ## Related Claims
-- [Pre-service biology teachers' pPCK, professional values, and motivational orientations show no significant pre-test correlations](no-correlations-ppck-values-motivations.md) — related
+- Pre-service biology teachers' pPCK, professional values, and motivational orientations show no significant pre-test correlations — related
 - [Training the Plan–Teach–Reflect Cycle of ePCK produces a strong increase in pre-service biology teachers' motivational orientations to implement language-sensitive biology instruction](ptr-cycle-training-enhances-motivational-orientations.md) — related
 - [Including the Teach component (real school teaching) in the Plan–Teach–Reflect Cycle strengthens the effect on pre-service biology teachers' pPCK compared with replacing it by oral presentations of lesson plans](teach-component-strengthens-ppck-effect.md) — related
 - [Including the Teach component in the Plan–Teach–Reflect Cycle strongly strengthens the effect on pre-service biology teachers' motivational orientations compared with oral presentations of lesson plans](teach-component-strengthens-motivational-effect.md) — related

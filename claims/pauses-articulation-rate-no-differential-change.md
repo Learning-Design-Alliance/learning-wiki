@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Elsayed Issa 2026: the intervention came bundled with another change · Elsayed Issa 2026 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` The group x time interaction for number of pauses was not significant (b = −0.354, p = 0.295). [→ Elsayed Issa 2026](#elsayed-issa-2026)

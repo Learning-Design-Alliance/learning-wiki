@@ -45,7 +45,7 @@ The authors' theoretical argument (type e) motivating a new framework: existing 
 
 
 ## Related Claims
-- [Existing reviews and meta-studies of pedagogical agents provide neither a comprehensive design framework nor a consistent picture of contested design aspects](pa-reviews-lack-design-guidance.md) — related
+- Existing reviews and meta-studies of pedagogical agents provide neither a comprehensive design framework nor a consistent picture of contested design aspects — related
 - [Existing ACLS taxonomies describe support dimensions but fall short of an integrated instructional framework grounded in learning theory](acls-taxonomies-lack-integrated-framework.md) — related
 - [The universality of a single computational thinking framework is problematic when applying it to a different context](ct-framework-universality-problematic-across-contexts.md) — related
 - [Most CBIs provide little to no information about how theory was applied in their design](cbis-lack-theory-application-detail.md) — related

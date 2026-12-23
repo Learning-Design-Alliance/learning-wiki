@@ -47,7 +47,7 @@ Pooled linear-regression analysis of Danish national mathematics tests (grades 3
 ## Related Claims
 - [The lower pooled mathematics scores are driven by children operated for bilateral cataract](bilateral-cataract-surgery-drives-mathematics-deficit.md) — related
 - [Children with cataract have lower participation in national school tests than matched controls (62.5% vs 77.2%)](cataract-children-lower-national-test-participation.md) — related
-- [Socioeconomic differences between cataract and control groups did not explain the mathematics score difference](socioeconomic-differences-do-not-explain-mathematics-gap.md) — possibly the same claim (merge candidate)
+- Socioeconomic differences between cataract and control groups did not explain the mathematics score difference — possibly the same claim (merge candidate)
 - [Cataract children without test scores had more somatic disease, neurodevelopmental disorders and bilateral surgery](cataract-nonparticipants-more-comorbidity-bilateral-surgery.md) — related
 - [Exposure to parental depressive or anxiety disorders during compulsory school years was associated with lower ninth-grade school performance](parental-mental-disorders-lower-school-grades.md) — related
 - [Grade-specific analyses show reading differences for bilateral cataract surgery not seen in pooled analyses](grade-specific-reading-differences-bilateral-cataract.md) — related

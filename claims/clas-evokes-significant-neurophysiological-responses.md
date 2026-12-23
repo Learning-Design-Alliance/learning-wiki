@@ -46,7 +46,7 @@ In a randomized between-subjects nap study with 102 healthy young adults, stimul
 
 ## Related Claims
 - [Detected slow oscillation amplitude predicts evoked SO amplitude, and detected spindle amplitude predicts evoked spindle amplitude in delayed stimulation, but not cross-band.](detected-oscillation-amplitude-predicts-evoked-same-band.md) — related
-- [Evoked spindle activity showed modest negative correlations with piano task performance changes, while evoked SO strength showed no clear relationship with performance change.](evoked-spindle-activity-correlates-piano-performance.md) — related
+- Evoked spindle activity showed modest negative correlations with piano task performance changes, while evoked SO strength showed no clear relationship with performance change. — related
 - [Immediate spindle stimulation truncates the stimulated spindle, while delayed stimulation enhances spindle activity without interruption.](spindle-stimulation-timing-truncates-or-enhances-spindles.md) — related
 - [Slow oscillation and spindle stimulation did not differentially affect motor sequence learning improvement compared to control conditions.](no-condition-effect-procedural-memory-msl.md) — related
 - [Auditory cueing during NREM sleep elevates slow wave and spindle power relative to no stimulation, with effects concentrated in frontal and central regions](tmr-elevates-sw-spindle-power-nrem.md) — a narrower finding that bears on this claim

@@ -49,7 +49,7 @@ Retention questionnaire with 22 trial-1 participants ten months after the module
 - [Operations and Place Value](../learner-variables/operations-and-place-value.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Pilot post-tests of the Powers of the Universe module show 78% of students preferred powers of ten notation and 98% expanded their understanding of the scale of the Universe](meu-extreme-numbers-module-post-test.md) — related
+- Pilot post-tests of the Powers of the Universe module show 78% of students preferred powers of ten notation and 98% expanded their understanding of the scale of the Universe — related
 - [A 6-hour activity-based powers-of-ten module raised average test scores from 18% to 68% across three trials with students aged 7-13](powers-of-ten-module-pre-post-gains.md) — related
 - [Doubling and halving activities with powers of two raised correct ancestor-counting scores to 85-96% in all three trials](powers-of-two-ancestor-counting-gains.md) — related
 - [In trials that added a dedicated practice activity, post-test use of adding powers of ten for multiplication reached 74% and 90%, against 16% and 10% pre-test, in uncontrolled sequential trials](powers-ten-multiplication-needs-practice.md) — related

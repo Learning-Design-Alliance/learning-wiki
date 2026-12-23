@@ -45,6 +45,6 @@ Framework analysis of second interviews found that, unlike busy research mentors
 
 
 ## Related Claims
-- [At baseline, 42% of URM PhD students felt their relationship with research mentors was limited, mainly because mentors were too busy for career-related discussions](mentor-unavailability-limits-vicarious-learning.md) — related
+- At baseline, 42% of URM PhD students felt their relationship with research mentors was limited, mainly because mentors were too busy for career-related discussions — related
 - [Coaches were useful where research mentors valued a different type of academic career than the student, because such PIs did not function as effective models](coach-career-type-mismatch.md) — related
 - [Non-URM coaches with training were perceived as just as useful sources of vicarious learning as URM coaches](non-urm-coaches-equally-useful.md) — related

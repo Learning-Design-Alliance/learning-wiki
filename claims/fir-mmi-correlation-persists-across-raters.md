@@ -48,6 +48,6 @@ Single-rater correlational analysis across stations of the 2012 MMI data; the me
 ## Related Claims
 - [Prediction Independent Rater Identity](prediction-independent-rater-identity.md)
 - [First impression ratings formed a moderately internally consistent scale across MMI stations (α = 0.71), about equal to the internal consistency of MMI performance ratings (α = 0.69)](fir-internal-consistency-alpha-071.md) — related
-- [Total scores for first impression and MMI performance correlated at r = 0.49 in the 2012 selection cohort](fir-mmi-correlation-r049.md) — related
+- Total scores for first impression and MMI performance correlated at r = 0.49 in the 2012 selection cohort — related
 - [A preliminary analysis did not support the hypothesized increase of the first impression–MMI correlation over the course of the rating session (rater fatigue)](rater-fatigue-increase-not-supported.md) — related
 - [First impression and MMI performance weakly predicted psychosocial OSCE performance 18 months later (8.4% explained variance, p(F) = 0.009)](weak-osce-prediction-fir-mmi.md) — related

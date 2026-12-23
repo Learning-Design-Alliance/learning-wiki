@@ -46,6 +46,6 @@ A lessons-learned account in Section 4 of this proceeding, describing how planne
 
 ## Related Claims
 - Cross-collaboration knowledge sharing within the MDN motivated concrete EDI changes in member collaborations, including VERITAS adopting service awards and a collaboration code of conduct — related
-- [A mentoring-program knowledge-sharing session in the MDN led the LISA Consortium to pursue its own mentoring program](mdn-mentoring-sharing-lisa-adoption.md) — related
+- A mentoring-program knowledge-sharing session in the MDN led the LISA Consortium to pursue its own mentoring program — related
 - Sharing collaboration-wide survey experiences within the MDN helped move member collaborations to act on survey results, with NANOGrav adding support structures and restructuring membership after its surveys — related
 - [Cross-sector leadership programs were widely viewed as the most successful collaboration grant activities, while limited grant time period and scope and lack of goal clarity hindered implementation](leadership-programs-most-successful-grant-activities.md) — related

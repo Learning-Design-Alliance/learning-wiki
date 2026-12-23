@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Rina Ari Rohmah 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Rina Ari Rohmah 2026 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` In combined data, the experimental group outscored the control group on the research proposal writing posttest by 11.54 points (d = 1.49). [→ Rina Ari Rohmah 2026](#rina-ari-rohmah-2026)
@@ -64,7 +65,7 @@ Campus-level comparisons in the same two-university quasi-experiment, using Stud
 
 
 ## Related Claims
-- [The size of the e-book condition's advantage did not differ significantly between the two universities (group-by-campus interaction not significant)](cross-campus-consistency-proposal-writing-effect.md) — related
+- The size of the e-book condition's advantage did not differ significantly between the two universities (group-by-campus interaction not significant) — related
 - [The experimental group's mean normalized gain (0.415, moderate) exceeded the control group's (0.093, low), with an unusually large d = 3.02 interpreted descriptively](normalized-gain-proposal-writing-ebook.md) — possibly the same claim (merge candidate)
 - [The posttest advantage of the e-book condition remained after pretest adjustment (ANCOVA: 13.07 points, partial η² = 0.76) and in a mixed model with class as a random effect](ancova-mixed-model-proposal-writing-adjusted-difference.md) — possibly the same claim (merge candidate)
 - [Posttest critical thinking scores averaged 11.64 in the e-book class versus 9.41 in the control class, with pretest means of 4.42 and 4.31](posttest-means-ebook-1164-vs-control-941.md) — related

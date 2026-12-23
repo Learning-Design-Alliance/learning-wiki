@@ -47,4 +47,4 @@ Doubly-latent multilevel model 4 (48 teachers, 1036 students); class-level stand
 ## Related Claims
 - [Teachers' subject-specific enthusiasm is significantly positively related to students' performance](subject-specific-enthusiasm-positive-student-performance.md) — reports the opposite
 - [Student-perceived teacher enthusiasm mediates the relationship between teacher enjoyment and student enjoyment](teacher-enthusiasm-mediation-enjoyment.md) — related
-- [Emotional volatility shows small marginally significant incremental positive associations with cognitive activation, classroom management, and teacher enthusiasm, and the general anxiety factor is weakly negatively associated with classroom management](emotional-volatility-incremental-positive-associations.md) — related
+- Emotional volatility shows small marginally significant incremental positive associations with cognitive activation, classroom management, and teacher enthusiasm, and the general anxiety factor is weakly negatively associated with classroom management — related

@@ -47,5 +47,5 @@ Correlational analysis in the same longitudinal cohort comparing the 16-item (12
 ## Related Claims
 - [Medical students' observed communication skills with simulated patients improved between year 1 and year 2 regardless of curriculum cohort](communication-skills-improve-over-first-two-years.md) — related
 - [Year 2 observed communication was related to confidence in knowing how to listen to patients and to lower nervousness, but not to general communication confidence](listening-confidence-and-nervousness-relate-to-communication.md) — related
-- [Year 1 communication ratings inversely predicted year 5 OSCE performance for traditional curriculum students only](year1-communication-inverse-year5-osce-traditional.md) — related
-- [Change in communication skills over time differed by cohort depending on the specific Interview Rating Scale item (three-way interaction)](time-cohort-item-three-way-interaction.md) — related
+- Year 1 communication ratings inversely predicted year 5 OSCE performance for traditional curriculum students only — related
+- Change in communication skills over time differed by cohort depending on the specific Interview Rating Scale item (three-way interaction) — related

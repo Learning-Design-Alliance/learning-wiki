@@ -50,5 +50,5 @@ Spearman correlation analysis of post-course questionnaire variables across the 
 ## Related Claims
 - [Greater teamwork is positively and significantly correlated with critical thinking in secondary school students (r=.532, p<.001)](teamwork-correlated-critical-thinking-secondary.md) — a broader claim this one bears on
 - [Teamwork predicts critical thinking directly and via work skills (Ind1: Twork→WSk→CThink, β=.053, 95% CI .0312-.0717)](teamwork-via-work-skills-indirect-effect.md) — related
-- [Pre-course confidence in the three hemostasis techniques correlates strongly with one another, suggesting shared underlying principles](hemostasis-confidence-intercorrelations.md) — related
+- Pre-course confidence in the three hemostasis techniques correlates strongly with one another, suggesting shared underlying principles — related
 - [PTEBL-based Stop the Bleed training produces greater self-reported improvement in teamwork skills than traditional teaching (94.8% vs 81.6%, P = 0.011)](ptebl-improves-teamwork-skills-stb.md) — related

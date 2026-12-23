@@ -45,7 +45,7 @@ Quasi-experimental pre-post study of 30 university midwifery educators in Kenya;
 
 
 ## Related Claims
-- [Most Kenyan university midwifery educators had no recent hands-on basic EmONC training before the workshop](educators-lacked-recent-emonc-training.md) — related
+- Most Kenyan university midwifery educators had no recent hands-on basic EmONC training before the workshop — related
 - [The workshop significantly improved educators' EmONC practical skills, with the largest gain in newborn resuscitation](emonc-workshop-improved-educator-skills.md) — related
 - [Educators' self-rated confidence in simulation, scenario teaching, and peer teaching and support rose from pre-test to post-test after the workshop, in one uncontrolled pre-post study](workshop-increased-confidence-participatory-pedagogies.md) — related
 - [Providers' hands-on resuscitation skills (OSCE B) scores declined significantly from immediately post-training to 4 and 9 months after training in one uncontrolled pre-post study](osce-b-skills-decline-after-training.md) — related

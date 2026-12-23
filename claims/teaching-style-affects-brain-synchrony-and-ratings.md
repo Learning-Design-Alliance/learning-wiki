@@ -46,8 +46,8 @@ Repeated-measures two-way ANOVA across 11 recording days in one class of 12 stud
 
 ## Related Claims
 - [Group affinity and empathy each predict student-to-group synchrony independently of teaching style](affinity-empathy-predict-synchrony.md) — related
-- [Day-by-day student ratings and group synchrony were not correlated](day-by-day-ratings-group-synchrony-null.md) — related
-- [Student-to-group synchrony correlates strongly with post-semester teaching-style ratings (r = .61)](synchrony-correlates-post-semester-ratings.md) — related
+- Day-by-day student ratings and group synchrony were not correlated — related
+- Student-to-group synchrony correlates strongly with post-semester teaching-style ratings (r = .61) — related
 - [Synchrony is consistently higher for video than lecture sessions, and the size of this difference tracks teacher likeability (r = 0.72)](video-lecture-synchrony-difference-teacher-rating.md) — a narrower finding that bears on this claim
 - [Student focus predicts synchrony independent of teaching style, while post-semester ratings do not](focus-predicts-synchrony-beyond-stimulus.md) — related
 - [A conversational, first-person script style increases engagement and attention compared with a formal presentation style](conversational-script-style-engagement.md) — related

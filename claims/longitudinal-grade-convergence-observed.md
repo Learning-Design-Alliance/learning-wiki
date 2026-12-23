@@ -45,6 +45,6 @@ Unpublished preliminary observational data from one Physical Education program, 
 
 
 ## Related Claims
-- [Brazil's affirmative action policy is designed to equalize access to university, not to equalize academic performance at the point of entry](affirmative-action-equalizes-access-not-entry-performance.md) — related
+- Brazil's affirmative action policy is designed to equalize access to university, not to equalize academic performance at the point of entry — related
 - [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large same-district replication found no effect](self-affirmation-improves-outcomes.md) — related
 - [Values affirmation substantially reduced the male-female performance and learning difference in college introductory physics (Miyake et al.)](values-affirmation-reduced-gender-gap-introductory-physics.md) — related

@@ -60,6 +60,6 @@ The authors' comparison of adjusted R2 values across the three regression models
 
 
 ## Related Claims
-- [Learning motivation significantly and positively predicts the affection component of learning attitude](motivation-predicts-affection-component.md) — related
+- Learning motivation significantly and positively predicts the affection component of learning attitude — related
 - [Learning motivation significantly and positively predicts the cognition component of learning attitude](motivation-predicts-cognition-component.md) — related
 - [Autonomous or intrinsic motivation is positively associated with academic performance, while controlled or extrinsic motivation shows minimal or negative associations](autonomous-motivation-positive-controlled-motivation-not.md) — related

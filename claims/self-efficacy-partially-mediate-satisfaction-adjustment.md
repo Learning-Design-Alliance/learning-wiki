@@ -63,5 +63,5 @@ Bootstrap indirect-effect estimate from the same mediation analysis. The indirec
 
 
 ## Related Claims
-- [AI proficiency partially mediates the association between course development satisfaction and self-reported psychological adjustment (indirect effect = 0.124)](ai-proficiency-partial-mediation-adjustment.md) — a broader claim this one bears on
+- AI proficiency partially mediates the association between course development satisfaction and self-reported psychological adjustment (indirect effect = 0.124) — a broader claim this one bears on
 - [Six psychological predictors jointly explain 19.5% of the variance in first-year Romanian psychology students' intention to complete their studies](six-predictors-explain-intention-romanian-psychology.md) — related

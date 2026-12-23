@@ -47,6 +47,6 @@ Cross-sectional double-blinded clinical exam of 72 fifth-year students (30 male,
 ## Related Claims
 - [Final impression was the only rubric parameter with a significant gender difference, favouring female students](final-impression-significant-gender-difference.md) — related
 - [Tissue management scored highest and time management lowest among rubric parameters for both genders](tissue-management-highest-time-management-lowest.md) — related
-- [Exploratory gender differences in confidence for three procedures were not statistically significant after Holm adjustment for multiple comparisons.](gender-confidence-differences-nonsignificant-after-holm-adjustment.md) — related
+- Exploratory gender differences in confidence for three procedures were not statistically significant after Holm adjustment for multiple comparisons. — related
 - [Students' CGPA correlates weakly and nonsignificantly with clinical rubric performance](cgpa-weak-nonsignificant-correlation-clinical-performance.md) — related
 - [Gender differences in satisfaction were not statistically significant in either curriculum group](satisfaction-gender-differences-nonsignificant-both-groups.md) — related

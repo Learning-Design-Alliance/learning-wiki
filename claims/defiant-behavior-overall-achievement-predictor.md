@@ -46,6 +46,6 @@ Regression analysis of the primary school sample reported in the Results section
 
 ## Related Claims
 - [Self-reported attention problems are the only externalizing-symptom predictor present in all regression models of overall and subsector academic achievement in both primary and secondary school](attention-problems-predictor-all-achievement-models.md) — related
-- [Hyperactivity–impulsivity predicts achievement only in some subsectors and does not contribute to explaining overall academic achievement in primary school](hyperactivity-selective-achievement-predictor.md) — related
+- Hyperactivity–impulsivity predicts achievement only in some subsectors and does not contribute to explaining overall academic achievement in primary school — related
 - [All three externalizing symptom scales correlate negatively and significantly with overall achievement, with attention problems highest in both school groups](externalizing-scales-negative-correlation-gpa.md) — related
-- [Regression models explain 23.7% of overall achievement variance in primary school and 17.1% in secondary school](regression-variance-primary-secondary-achievement.md) — related
+- Regression models explain 23.7% of overall achievement variance in primary school and 17.1% in secondary school — related

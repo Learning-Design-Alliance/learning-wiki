@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hoda Ahmari Tehran 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` Habitual Action (partial η² = 0.289), Understanding (0.166), Reflection (0.230) and Critical Reflection (0.294) each changed significantly across the four assessment points. [→ Hoda Ahmari Tehran 2026](#hoda-ahmari-tehran-2026)

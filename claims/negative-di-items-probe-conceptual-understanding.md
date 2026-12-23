@@ -45,7 +45,7 @@ While engaging with an Olympiad screening dataset, the authors observed that que
 
 
 ## Related Claims
-- [In IJSO 2013 data, 21 questions had very high DI (0.5 to 0.8) and 17 questions had reasonable DI (0.1 to 0.4)](ijso-2013-di-question-level-distribution.md) — related
+- In IJSO 2013 data, 21 questions had very high DI (0.5 to 0.8) and 17 questions had reasonable DI (0.1 to 0.4) — related
 - [Assessment drives learning, and assessment tools that probe only algorithmic plug-and-chug procedures eliminate students' incentives to acquire deep understanding](assessment-drives-learning-algorithmic-tests-undermine-deep-understanding.md) — a broader claim this one bears on
 - [Questions with difficulty index close to 0.27 that reach their maximum DI have the highest discrimination power, per the article's theoretical-limit analysis](diff-i-near-0-27-highest-discrimination-potential.md) — related
 - [Student-generated MCQs showed higher item discrimination than AI-generated MCQs, with a small effect size and a majority of AI items in the poor-discrimination band](student-gen-items-higher-discrimination.md) — related

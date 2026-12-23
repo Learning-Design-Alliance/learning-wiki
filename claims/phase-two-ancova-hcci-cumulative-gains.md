@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In Phase Two (n=34), holistic care competence improved significantly across T1, T2, and T3, with medium-to-large T1-to-T3 effect sizes (d = 0.81–1.07)
-description: In Phase Two (n=34), holistic care competence improved significantly across T1, T2, and T3, with medium-to-large T1-to-T3 effect sizes (d = 0.81–1.07)
+title: "In Phase Two (n=34), self-reported holistic care competence rose across T1, T2, and T3, with medium-to-large T1-to-T3 effect sizes (d = 0.81–1.07) and no comparison group"
+description: "In Phase Two (n=34), self-reported holistic care competence rose across T1, T2, and T3, with medium-to-large T1-to-T3 effect sizes (d = 0.81–1.07) and no comparison group"
 id: phase-two-ancova-hcci-cumulative-gains
 status: review
 generated:
@@ -28,15 +28,16 @@ sources:
     rigour: 1
 ---
 
-# In Phase Two (n=34), holistic care competence improved significantly across T1, T2, and T3, with medium-to-large T1-to-T3 effect sizes (d = 0.81–1.07)
+# In Phase Two (n=34), self-reported holistic care competence rose across T1, T2, and T3, with medium-to-large T1-to-T3 effect sizes (d = 0.81–1.07) and no comparison group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Liao F 2026: the intervention came bundled with another change · Liao F 2026 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i3` Repeated-measures ANOVA showed significant improvement in holistic care competence across the three time points in the simulation phase (η2p = 0.310). [→ Liao F 2026](#liao-f-2026)
-`q2 i3` T1-to-T3 effect sizes ranged from medium to large across holistic care dimensions, largest for physical care (d = 1.07) and smallest for spiritual support (d = 0.82). [→ Liao F 2026 (2)](#liao-f-2026-2)
+`q2 i3` Repeated-measures ANOVA showed significant improvement in holistic care competence across the three time points in the simulation phase (η2p = 0.310) (self-reported). [→ Liao F 2026](#liao-f-2026)
+`q2 i3` T1-to-T3 effect sizes ranged from medium to large across holistic care dimensions, largest for physical care (d = 1.07) and smallest for spiritual support (d = 0.82) (self-reported). [→ Liao F 2026 (2)](#liao-f-2026-2)
 
 ## Evidence
 
@@ -64,5 +65,5 @@ Effect-size analysis of the Phase Two subsample using Cohen's d with pooled SD, 
 
 
 ## Related Claims
-- [Phase One online dialogic seminars significantly improved holistic care competence and therapeutic relationship skills from T1 to T2 (N=337)](dialogic-seminars-improved-hcci-and-blri-t1-t2.md) — related
+- [Self-reported holistic care competence and therapeutic relationship skills rose from T1 to T2 after online dialogic seminars, in one group with no comparison group (N=337)](dialogic-seminars-improved-hcci-and-blri-t1-t2.md) — related
 - [EGCUS generic-competency scores increase over time, but because lower scores indicate higher perceived competence, the increases are not interpreted as improvements](egcus-score-increases-not-improvements.md) — related

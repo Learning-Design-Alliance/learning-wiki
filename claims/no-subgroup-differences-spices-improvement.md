@@ -45,7 +45,7 @@ Exploratory subgroup analysis (Results) of the 86-participant paired sample. A n
 
 
 ## Related Claims
-- [Academic success shows no statistically significant association with gender, marital status, GPA, academic year, residence status, or income adequacy](demographics-null-associations-academic-success.md) — related
+- Academic success shows no statistically significant association with gender, marital status, GPA, academic year, residence status, or income adequacy — related
 - [In one single-group pre-post study, clinical reasoning ability as the main outcome did not differ by general characteristics (p > .05)](general-characteristics-no-confounding-effects.md) — related
 - [None of the studied background variables (age group, sex, sexual orientation, marital status, IPV survivor status) significantly relate to changes in IPV self-efficacy](no-background-variable-effect-on-ipv-se-change.md) — related
-- [No significant baseline differences in engagement, positive emotions, or academic emotions by most demographic variables](no-demographic-differences-baseline-nursing-engagement-emotions.md) — related
+- No significant baseline differences in engagement, positive emotions, or academic emotions by most demographic variables — related

@@ -52,4 +52,4 @@ ANCOVA of retention-test scores taken one month after the intervention, with pre
 - [ANCOVA showed a statistically significant post-test difference between the three groups, F(2,91) = 6.29, p < .05, partial η² = .121, with VH-GSU significantly higher than both VH-PL and NVH-CI](ancova-posttest-significant-group-difference.md) — related
 - [Conventional-instruction students showed retention losses, with L2 students dropping from 11 at post-test to 6 at retention (a 15.7% decrease), while VH-GSU students held their L2 level](conventional-group-retention-loss-l2.md) — related
 - [The VH-GSU group showed the highest progression, with 93.8% of students progressing to the next van Hiele level versus 75.0% for VH-PL and 46.9% for conventional instruction](vh-gsu-highest-progression-938.md) — related
-- [The omnibus multivariate tests detected significant differences among the three groups at both post-test and postponed test](omnibus-manconva-group-differences.md) — related
+- The omnibus multivariate tests detected significant differences among the three groups at both post-test and postponed test — related

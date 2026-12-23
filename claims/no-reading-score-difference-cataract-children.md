@@ -48,5 +48,5 @@ Pooled analysis of Danish national reading tests (grades 2, 4, 6 and 8). The adj
 - [The lower pooled mathematics scores are driven by children operated for bilateral cataract](bilateral-cataract-surgery-drives-mathematics-deficit.md) — related
 - [Grade-specific analyses show reading differences for bilateral cataract surgery not seen in pooled analyses](grade-specific-reading-differences-bilateral-cataract.md) — related
 - [Children with cataract score significantly lower in pooled mathematics tests after adjustment for confounders](cataract-children-lower-pooled-mathematics-scores.md) — related
-- [Socioeconomic differences between cataract and control groups did not explain the mathematics score difference](socioeconomic-differences-do-not-explain-mathematics-gap.md) — related
+- Socioeconomic differences between cataract and control groups did not explain the mathematics score difference — related
 - [Children with cataract without comorbidities or psychosocial adversities seem to do well in school](healthy-cataract-children-do-well-in-school.md) — related

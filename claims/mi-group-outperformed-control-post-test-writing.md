@@ -74,4 +74,4 @@ Independent-samples t-test comparing post-test essay scores of the experimental 
 - EFL students' writing skills rose significantly from pre-test to post-test in one uncontrolled pre-post study of teacher scaffolding within a writing process approach. — related
 - [Undergraduates using the PROMPTa ICT-based alternative assessment platform outperformed a traditionally assessed control group on writing post-test scores](prompta-raises-undergraduate-writing-posttest.md) — related
 - [Process oriented writing activities improve the writing achievement of preservice primary school teachers](process-writing-improves-preservice-teacher-achievement.md) — related
-- [Post-intervention EFL writing subskills were positively and strongly correlated (r = .58–.75, all p < .01), strongest between sentence construction and cohesion](efl-writing-subskill-correlations-r58-75.md) — related
+- Post-intervention EFL writing subskills were positively and strongly correlated (r = .58–.75, all p < .01), strongest between sentence construction and cohesion — related

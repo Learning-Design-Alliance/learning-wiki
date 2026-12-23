@@ -68,4 +68,4 @@ Authors' stated limitation of the same quasi-experimental design: with "the abse
 - [Primary-stage gains concentrated in the Mental and Reflective TEC dimensions for School B, with a ceiling effect limiting External-dimension improvement](tec-dimension-gains-primary.md) — a narrower finding that bears on this claim
 - [Universal school-based SEL programs produce statistically significant positive effects on social-emotional and related outcomes, per two comprehensive meta-analyses](sel-meta-analyses-significant-positive-effects.md) — a broader claim this one bears on
 - [Social and emotional learning programs promote competencies, reduce behavior problems, and improve engagement and achievement, with sustained longer-term benefits](sel-programs-improve-behavior-engagement-achievement.md) — a broader claim this one bears on
-- [Pretest differences between the two schools favored the Venezuelan school, limiting direct cross-context comparison](pretest-differences-favor-school-b.md) — related
+- Pretest differences between the two schools favored the Venezuelan school, limiting direct cross-context comparison — related

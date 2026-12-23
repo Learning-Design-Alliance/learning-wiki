@@ -65,6 +65,6 @@ Subgroup of the GEE analysis for hospitals at or below the median physician part
 
 ## Related Claims
 - [Hospitals with nurse simulation-training participation above the median showed significant increases in vaginal deliveries, while hospitals at or below the median showed a significant increase only between Periods 2 and 3](nurse-participation-above-median-vaginal-birth-gains.md) — related
-- [Hospitals in the Appropriate Delivery Project pilot showed a significant, sustained increase in the percentage of vaginal deliveries across the three observation periods](ppa-pilot-vaginal-delivery-increase.md) — related
-- [Private hospitals showed significant increases in vaginal deliveries across all period contrasts, while public hospitals showed no significant change](private-hospitals-gains-public-null.md) — related
+- Hospitals in the Appropriate Delivery Project pilot showed a significant, sustained increase in the percentage of vaginal deliveries across the three observation periods — related
+- Private hospitals showed significant increases in vaginal deliveries across all period contrasts, while public hospitals showed no significant change — related
 - [After the training, the estimated median duration of active labor until vaginal delivery was longer (330 to 435 minutes)](longer-active-labor-duration-post-training.md) — related

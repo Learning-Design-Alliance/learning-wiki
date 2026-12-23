@@ -45,4 +45,4 @@ Thematic analysis of 12 semi-structured interviews and 2 focus groups; a partici
 
 
 ## Related Claims
-- [Only 32% of Jordanian ICU nurses had received formal mental health training, and 79% felt they could be better prepared with additional education](icu-nurses-mental-health-training-gap.md) — related
+- Only 32% of Jordanian ICU nurses had received formal mental health training, and 79% felt they could be better prepared with additional education — related

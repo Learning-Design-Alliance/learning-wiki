@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mohammad Yousefi and Razieh Khanmohammadi 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` The mindfulness group significantly outperformed the control group for goal-kicking (p = 0.001, Cohen's d = 1.29), but the mindfulness–control difference for passing was not statistically significant (p = 0.077, Cohen's d = 0.74). [→ Mohammad Yousefi and Razieh Khanmohammadi 2026](#mohammad-yousefi-and-razieh-khanmohammadi-2026)

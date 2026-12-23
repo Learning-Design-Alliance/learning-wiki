@@ -49,4 +49,4 @@ Correlations among outcome measures (GAEL-P, PSI, LNT, PPVT) at two years post-C
 - [Sustained visual attention (vCPT) performance shows no significant relations with speech or language outcomes in deaf children with cochlear implants](vcpt-sustained-visual-attention-no-relation-outcomes.md) — related
 - [Word-learning performance correlates with later vocabulary size in children with cochlear implants](word-learning-predicts-vocabulary-ci.md) — a narrower finding that bears on this claim
 - [Behavioral inhibition skills of prelingually deaf children are related to several audiological outcome measures after cochlear implantation](behavioral-inhibition-related-audiological-outcomes-ci-children.md) — related
-- [Relations between behavioral inhibition (dCPT) and expressive language and speech intelligibility were significant only at 1 year post implantation](dcpt-expressive-language-intelligibility-only-year-one.md) — related
+- Relations between behavioral inhibition (dCPT) and expressive language and speech intelligibility were significant only at 1 year post implantation — related

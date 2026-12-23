@@ -48,7 +48,7 @@ ANCOVA on post-test scores of the Waller and Papi (2017) L2 writing motivation s
 ## Related Claims
 - [Blog-based writing instruction significantly outperforms traditional instruction on post-test IELTS writing performance of Chinese EFL learners after pre-test adjustment](blog-instruction-boosts-ielts-writing-chinese-efl.md) — related
 - [Blog-integrated writing instruction produced greater writing-score gains than traditional in-class process-oriented instruction in Chinese tertiary EFL classes](blog-integrated-writing-instruction-better-performance.md) — related
-- [Blog and control groups showed no significant difference in general English proficiency on the DIALANG test before the intervention](dialang-homogeneity-blog-control-chinese-efl.md) — related
+- Blog and control groups showed no significant difference in general English proficiency on the DIALANG test before the intervention — related
 - [Blended Blackboard CMC instruction using discussion boards, blogs and wikis significantly improves integrated reading/writing performance in EFL college students](blackboard-cmc-improves-integrated-reading-writing.md) — related
 - [In one uncontrolled pre-post study, tertiary students' argumentative essay writing scores in EFL writing classes rose significantly from pre-test to post-test after reflective blogfolios](reflective-blogfolios-improved-argumentative-writing.md) — related
 - [EFL students taught paragraph writing with Edmodo as a blended follow-up tool outperformed traditionally taught peers on post-test paragraph writing](edmodo-blended-improves-efl-paragraph-writing.md) — related

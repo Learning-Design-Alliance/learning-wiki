@@ -52,4 +52,4 @@ Adjusted multinomial logistic regression result from the 1145-student survey; "h
 - [Sub-optimal e-learning readiness is significantly associated with higher odds of moderate and high perceived e-learning stress among Bangladeshi university students](sub-optimal-e-learning-readiness-higher-perceived-stress-bangladesh.md) — related
 - [Higher parental education is associated with moderately and highly stressed e-learning students relative to primary-level parental education](parental-education-e-learning-stress-association.md) — related
 - [Students outside Dhaka reported higher odds of moderate perceived e-learning stress than students in Dhaka](non-dhaka-residence-moderate-e-learning-stress.md) — related
-- [Most surveyed Bangladeshi university students reported moderate perceived e-learning stress and sub-optimal e-learning readiness during COVID-19 closures](moderate-stress-sub-optimal-readiness-prevalence-bangladesh.md) — related
+- Most surveyed Bangladeshi university students reported moderate perceived e-learning stress and sub-optimal e-learning readiness during COVID-19 closures — related

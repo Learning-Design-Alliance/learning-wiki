@@ -49,4 +49,4 @@ Comparison of the percentage of students attaining at least a C grade in Physics
 - [In the authors' conditions P&E outperformed both Interactive Lecture Demonstrations and Peer Instruction](pe-outperformed-ild-and-pi.md) — related
 - [Students in RTP labs report a stronger perceived connection between lab experiment concepts and lecture theory than students in traditional labs](rtp-students-report-lab-lecture-connection.md) — related
 - [In Physics II, gains are lower overall, but students taking any Physics Suite component more than doubled their gain over the traditional-format-only group](physics2-any-suite-component-doubled-gain.md) — related
-- [Interviewed students gave majority-positive feedback on the RTP lab format, reporting modified preconceptions and improved understanding](student-interviews-positive-rtp-feedback.md) — related
+- Interviewed students gave majority-positive feedback on the RTP lab format, reporting modified preconceptions and improved understanding — related

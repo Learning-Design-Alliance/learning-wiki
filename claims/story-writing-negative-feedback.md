@@ -66,7 +66,7 @@ Second iteration in spring 2013 after the author increased rubric emphasis on sc
 ## Related Claims
 - [CUE diagnostic scores showed no evidence that the story-writing activity adversely affected student learning relative to comparable courses](cue-scores-no-learning-harm.md) — related
 - [A semester-long science-fiction story-writing task elicited high effort from upper-division physics students, with all students submitting stories averaging 7,000 words](story-writing-high-effort-em.md) — related
-- [GPT4-coded sentiment of students' open-ended general feedback about the intervention was overwhelmingly positive](positive-sentiment-open-ended-feedback.md) — related
+- GPT4-coded sentiment of students' open-ended general feedback about the intervention was overwhelmingly positive — related
 - [Most students responded positively to video recording and feedback: 66% of open-ended survey comments were positive, and three quarters agreed the video provided an authentic picture of their skills (M = 4.0, SD = 1.47)](positive-student-perceptions-video-feedback.md) — related
 - [Students reported uniformly positive reactions to using IF-AT scratch-off cards in group review](ifat-student-comments-positive.md) — related
 - [Offering voluntary multiple-choice questions was associated with overwhelmingly positive student evaluation comments each semester](voluntary-mcqs-positive-student-evaluation-comments.md) — related
@@ -74,4 +74,4 @@ Second iteration in spring 2013 after the author increased rubric emphasis on sc
 - [Anonymous student comments exposed a general feeling of unfairness with random assessment](rpbl-student-perceived-unfairness.md) — related
 - [Student feedback on the open-ended term projects raised concerns about time demands and scope](student-feedback-am-course-scope-concerns.md) — related
 - [All student comments on the course's design elements were positive in final-exam reflections and course evaluations](positive-student-reflections-course-design-elements.md) — related
-- [Students gave feedback negative about time demands but positive about collaborative learning](student-feedback-time-collaboration.md) — related
+- Students gave feedback negative about time demands but positive about collaborative learning — related

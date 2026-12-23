@@ -51,6 +51,6 @@ Direct-effects section of the full-sample SEM: "parents’ stress about meeting 
 - [Family income has a significant indirect effect on youth academic achievement through parent and youth economic perceptions](income-indirect-achievement.md) — related
 - [Lower family income is associated with higher parental economic stress about needs and wants and lower parental SSS](income-parent-stress-sss.md) — related
 - [Lower youth subjective social status is marginally associated with lower academic motivation](youth-sss-academic-motivation.md) — related
-- [Associations among economic perceptions and academic outcomes do not differ between preadolescents and early adolescents](no-age-moderation-economic-stress.md) — a broader claim this one bears on
+- Associations among economic perceptions and academic outcomes do not differ between preadolescents and early adolescents — a broader claim this one bears on
 - [An alternate model shows family income is also directly associated with youth stress about needs, and a reverse-causality model fits worse](alternate-models-income-direct-youth-needs.md) — related
-- [Youth who worry more about their family's economic needs have lower parent-reported academic achievement](youth-needs-stress-lower-achievement.md) — related
+- Youth who worry more about their family's economic needs have lower parent-reported academic achievement — related

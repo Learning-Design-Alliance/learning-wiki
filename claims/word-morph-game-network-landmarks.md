@@ -46,4 +46,4 @@ The review reports, citing Iyengar et al. (2012), a study where participants tra
 
 ## Related Claims
 - [The physics-term network has power-law exponent γ = 4.08, resembling a random network without prominent hub nodes](physics-term-network-gamma-4-08-random-like.md) — related
-- [Both students' and researchers' forma mentis networks show a small-world structure distributing connectivity mainly through hubs rather than clustering](fmn-small-world-hub-structure.md) — related
+- Both students' and researchers' forma mentis networks show a small-world structure distributing connectivity mainly through hubs rather than clustering — related

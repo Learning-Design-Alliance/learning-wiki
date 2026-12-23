@@ -48,4 +48,4 @@ Open-ended responses from the Experience and education section of the survey, in
 ## Related Claims
 - [Participants identified five categories of educational needs: training methods, content, objectives, institutional and policy support, and other specific requirements](fgi-five-educational-needs-categories.md) — related
 - [Semi-structured interviews identified nurses' palliative care learning needs that informed the design of the educational sessions](interviews-informed-session-design.md) — related
-- [Prescribing of heart failure medications by HF nurses is associated with access to a specialist multidisciplinary team (42% vs. 31.7%, p = 0.04)](mdt-access-associated-nurse-prescribing-hf.md) — related
+- Prescribing of heart failure medications by HF nurses is associated with access to a specialist multidisciplinary team (42% vs. 31.7%, p = 0.04) — related

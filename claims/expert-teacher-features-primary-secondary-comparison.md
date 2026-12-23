@@ -65,4 +65,4 @@ Same stratified comparison: "reflection (particularly critical reflection) was m
 
 ## Related Claims
 - [Expert teachers have well-developed pedagogical content knowledge and extensive knowledge about their learners](expert-teachers-pck-learner-knowledge.md) — a narrower finding that bears on this claim
-- [Interpersonal relationships are the most prominent student concern in qualitative interviews (30.61% of coded responses)](interpersonal-relationships-top-student-concern-30-61.md) — related
+- Interpersonal relationships are the most prominent student concern in qualitative interviews (30.61% of coded responses) — related

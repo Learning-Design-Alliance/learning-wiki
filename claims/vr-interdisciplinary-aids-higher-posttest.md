@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Shu-Ping Chang 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` The experimental group (VR aids, simulation-based strategy) had significantly higher posttest scores than the control group (traditional aids), Mann–Whitney U = 27.00, p = .016. [→ Shu-Ping Chang 2026](#shu-ping-chang-2026)

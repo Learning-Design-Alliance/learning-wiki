@@ -47,4 +47,4 @@ Omnibus Friedman rank sum tests on eye-tracking data from the 33 participants as
 ## Related Claims
 - [Upper quadrants of the graphical intervention attracted significantly longer fixation than lower quadrants, with the bottom text block among the least-fixated areas](upper-quadrants-longer-fixation-than-lower.md) — possibly the same claim (merge candidate)
 - [No statistically significant differences in mean fixation duration across areas of interest, despite large differences in total fixation duration](no-mean-fixation-duration-differences-aois.md) — related
-- [Mean gaze duration shows no significant difference across interface interest areas](aoi-gaze-duration-null.md) — related
+- Mean gaze duration shows no significant difference across interface interest areas — related

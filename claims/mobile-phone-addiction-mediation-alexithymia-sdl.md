@@ -47,5 +47,5 @@ Cross-sectional survey of 234 nursing undergraduates in Southern China tested a 
 ## Related Claims
 - [Grade, only-child status, high-school class-official experience, alexithymia and mobile phone addiction are significant independent predictors of self-directed learning in multiple regression](regression-predictors-of-sdl-nursing-undergraduates.md) — related
 - [Self-directed learning correlates negatively with mobile phone addiction (r=-0.294) and alexithymia (r=-0.383), while mobile phone addiction correlates positively with alexithymia (r=0.339)](sdl-negative-correlations-phone-addiction-alexithymia.md) — related
-- [Among these nursing undergraduates, mean SDL score was 90.19 ± 10.10, mean MPAI score 40.12 ± 11.10, mean TAS-20 score 51.32 ± 8.59, and 11.8% were identified with alexithymia](sdl-mpai-tas20-descriptive-levels-nursing-undergraduates.md) — related
+- Among these nursing undergraduates, mean SDL score was 90.19 ± 10.10, mean MPAI score 40.12 ± 11.10, mean TAS-20 score 51.32 ± 8.59, and 11.8% were identified with alexithymia — related
 - [Non-freshmen, only children, and students with high-school class-official experience report higher self-directed learning ability](demographic-factors-higher-sdl-nursing.md) — related

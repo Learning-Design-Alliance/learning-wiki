@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Rukiye Aydoğan 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q1 i?` Interview participants reported applying goal setting and error analysis to physics and chemistry study and time planning to daily routines. [→ Rukiye Aydoğan 2026](#rukiye-aydogan-2026)

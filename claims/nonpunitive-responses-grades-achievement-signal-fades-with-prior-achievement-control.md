@@ -65,5 +65,5 @@ Model 2, the more conservative model adding age 14 academic achievement as a cov
 
 ## Related Claims
 - [Cognitive stimulation in the home at age 14 is positively related to academic achievement at age 16, controlling for age-14 achievement, among low-income African American adolescents](cognitive-stimulation-home-predicts-achievement-gains-african-american-adolescents.md) — related
-- [Nearly all low-income African American mothers in the sample indicated they would respond to a low report card, endorsing punitive or nonpunitive responses at high rates](mothers-high-endorsement-of-responses-to-low-grades.md) — related
+- Nearly all low-income African American mothers in the sample indicated they would respond to a low report card, endorsing punitive or nonpunitive responses at high rates — related
 - [Punitive responses to lower-than-expected grades are not related to later academic achievement among low-income African American adolescents](punitive-responses-grades-not-related-adolescent-achievement.md) — related

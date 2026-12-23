@@ -71,6 +71,6 @@ The review reports subject-level variation: Maldonado and De Witte found insigni
 - [Younger children were more negatively affected by COVID-19 school closures than older children (−0.37 SD vs. −0.10 SD)](covid-closures-younger-students-more-affected.md) — a narrower finding that bears on this claim
 - [Children from low-SES families were more negatively affected by COVID-19 school closures than children from high-SES families](covid-closures-low-ses-students-more-affected.md) — a narrower finding that bears on this claim
 - [Projected COVID-19 learning loss was not universal, with the top third of students potentially making gains in reading](covid-learning-loss-not-universal-top-third-reading-gains.md) — a narrower finding that bears on this claim
-- [Reading losses resemble mathematics losses, but science effects are insignificant and reading/science results are unreliable because pre-pandemic trends were non-linear](reading-science-trend-limits.md) — a narrower finding that bears on this claim
+- Reading losses resemble mathematics losses, but science effects are insignificant and reading/science results are unreliable because pre-pandemic trends were non-linear — a narrower finding that bears on this claim
 - [Seven of eight early Covid-19 studies recorded student learning loss among at least some participants](seven-of-eight-studies-learning-loss.md) — related
 - [Four of eight studies observed increased inequality, with disadvantaged demographics experiencing larger Covid-19 learning losses](covid-learning-loss-inequality-increase.md) — related

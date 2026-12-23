@@ -46,7 +46,7 @@ Baseline comparison in the same pre-test post-test control group experiment (n=3
 
 ## Related Claims
 - [Control-group students also improved significantly from pre-test to post-test under the 2018 Turkish Course Curriculum, gaining about 9 points](control-group-curriculum-gain.md) — related
-- [Experimental and control groups did not differ significantly on the listening pretest](listening-pretest-groups-equivalent.md) — possibly the same claim (merge candidate)
+- Experimental and control groups did not differ significantly on the listening pretest — possibly the same claim (merge candidate)
 - The experimental and control groups did not differ significantly on the pre test — possibly the same claim (merge candidate)
 - [Experimental-group students' listening comprehension scores rose significantly from pre-test to post-test after interactive whiteboard instruction with visual materials](iwb-visual-within-group-gain.md) — related
 - [Interactive whiteboard lessons supported by visual materials produce higher listening comprehension achievement than regular 2018 Turkish Course Curriculum teaching in middle school students](iwb-visual-materials-improve-listening-comprehension.md) — related
@@ -61,6 +61,6 @@ Baseline comparison in the same pre-test post-test control group experiment (n=3
 - The experiment and control groups were equivalent on the triangles achievement test before instruction — related
 - No significant pre-test differences existed between the simulation and control groups before the intervention. — related
 - [Dividing long listening texts into phases does not significantly improve comprehension scores compared with listening all at once (1st activity)](phased-listening-no-difference-activity1.md) — related
-- [The experimental and comparison classes were equivalent in reading level before the experiment](pretest-equivalence-reading-classes.md) — related
+- The experimental and comparison classes were equivalent in reading level before the experiment — related
 - [The two groups were equivalent on reading comprehension and DM knowledge before the intervention](dm-study-pretest-equivalence.md) — related
 - [Post-test knowledge scores of experimental group teachers were significantly higher than control group teachers, after baseline equivalence was established](dildav-pilot-posttest-between-group-difference.md) — related

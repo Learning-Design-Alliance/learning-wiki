@@ -47,4 +47,4 @@ Bonferroni-adjusted post-hoc tests following the repeated-measures ANOVAs in the
 - [Players' perceived justice, collective efficacy and satisfaction with the coach showed no significant group-by-time change, while perceived autonomy and competence need-support rose over time in both groups](player-justice-collective-efficacy-no-change.md) — related
 - [Coach self-rated competence showed only a non-significant interaction trend, though post-hoc tests found a significant increase in trained coaches and a trend on teaching and instructing skills](coach-competence-self-rating-mixed.md) — related
 - [The intervention improved collective efficacy and perceived team performance but not individual performance](tactical-team-building-improves-collective-efficacy-team-performance.md) — related
-- [Effective educational leadership arises from cultivating ethical dispositions that prioritize the common good, the review reports](ethical-dispositions-leadership-common-good.md) — related
+- Effective educational leadership arises from cultivating ethical dispositions that prioritize the common good, the review reports — related

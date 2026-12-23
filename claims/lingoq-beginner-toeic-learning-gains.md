@@ -44,4 +44,4 @@ In the three-week deployment study (N=28), learning outcomes were measured with 
 ## Related Claims
 - [Using LingoQ for three weeks significantly increased EFL workers' self-efficacy in English skills (9.5% average gain, p < 0.001)](lingoq-self-efficacy-gain-deployment.md) — related
 - [EFL workers consistently engaged with LingoQ over three weeks and perceived its review practice as more sustainable than prior study methods](lingoq-sustained-engagement-deployment.md) — related
-- [TOEIC listening scores improved significantly from pre-test to post-test regardless of group (test-type effect, partial eta-squared = .231)](toeic-listening-pre-post-improvement-significant.md) — related
+- TOEIC listening scores improved significantly from pre-test to post-test regardless of group (test-type effect, partial eta-squared = .231) — related

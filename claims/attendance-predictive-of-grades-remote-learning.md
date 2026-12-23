@@ -48,11 +48,11 @@ Analysis relating district attendance data and Google Meets participation to 202
 - [Low attendance is linked with lower academic skills, grades, and high school graduation, and high attendance with higher ones](attendance-linked-academic-skills-grades-graduation.md) — the general claim this finding bears on, with the studies behind it
 
 - [Attendance, behavior, and course performance (the ABC indicators) reliably predict which secondary students are at risk of dropping out](abc-early-warning-indicators-predict-dropout.md) — the general claim this finding bears on, with the studies behind it
-- [High school students participated in synchronous remote instruction on more days than they were counted present, suggesting under-minutes rather than full-day absence drove their absences](hs-remote-absence-driven-by-minutes.md) — related
+- High school students participated in synchronous remote instruction on more days than they were counted present, suggesting under-minutes rather than full-day absence drove their absences — related
 - [Behavioral-only metrics from an instrumented online textbook support early prediction of final course grades in flipped statistics courses](behavioral-only-early-prediction-flipped-statistics.md) — related
 - [During remote learning, students at all grade levels spent about four hours per day in synchronous online instruction regardless of district requirements](four-hour-synchronous-remote-instruction-threshold.md) — related
 - [Course grades of students in grades 4-8 declined during remote and hybrid learning relative to pre-pandemic years](cps-grades-4-8-declined-remote-learning.md) — related
-- [High school course grades improved in spring 2020 and remained higher than pre-pandemic levels through spring 2021, with a slight rise in Fs](cps-high-school-grades-improved-remote-learning.md) — related
+- High school course grades improved in spring 2020 and remained higher than pre-pandemic levels through spring 2021, with a slight rise in Fs — related
 - [More than 65% of teachers reported class attendance decreased during remote instruction, with lower attendance more frequent among low-income US students](remote-instruction-attendance-drop-ses.md) — related
 - [Final knowledge gain was not significantly associated with hours spent on pre-class learning in TOTR, in a single-group pre-post study with no comparison group](pre-class-hours-not-significant-predictor.md) — a narrower finding that bears on this claim
 - [Course grades significantly predict participation: A students participate at far higher rates than F students, but practices did not differentially motivate high and low performers](course-grade-predicts-assessment-participation.md) — related

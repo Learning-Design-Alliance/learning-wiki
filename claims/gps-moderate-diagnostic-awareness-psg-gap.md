@@ -49,6 +49,6 @@ Cross-sectional electronic survey of 125 licensed medical practitioners (allopat
 - [Practitioners show a marked gap in awareness of dental and maxillofacial OSA treatments, with only 50.4% recognizing mandibular advancement devices and 34.4% orthognathic surgery as effective](treatment-awareness-gap-mads-orthognathic.md) — related
 - [Referral awareness is the weakest domain, with 91.2% of practitioners reporting that limited knowledge of dental treatment options hinders their referrals and only 14.4% aware of AADSM training](referral-awareness-weakest-aadsm-unknown.md) — related
 - [Craniofacial risk-factor awareness is uneven: malocclusion is widely recognised (78.4%) but retrognathia (40.8%) and high-arched palate (38.4% unaware) are poorly known](craniofacial-risk-factor-awareness-uneven.md) — related
-- [All surveyed residents consider OSA an important clinical disorder and consider identifying at-risk patients important](osa-attitudes-uniformly-important-residents.md) — related
+- All surveyed residents consider OSA an important clinical disorder and consider identifying at-risk patients important — related
 - [Junior residents score lower on OSAKA knowledge than senior residents (83.3% vs 88.9%; p = 0.0219)](junior-residents-lower-osaka-knowledge-scores.md) — related
 - [Canadian otolaryngology residents show high OSA knowledge, with a median OSAKA knowledge score of 16 out of 18 (88.9%)](osa-high-knowledge-canadian-otolaryngology-residents.md) — related

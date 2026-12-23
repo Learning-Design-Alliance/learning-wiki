@@ -48,5 +48,5 @@ Descriptive comparison of communication TI statistics across professions and bra
 ## Related Claims
 - [Individual-level EEG synchronization (student TI) shows no significant correlation with individual TeamSTEPPS scores in virtual SIMBIE](student-ti-no-significant-teamstepps-correlation.md) — related
 - [Group anterior alpha-band EEG synchronization correlates strongly and negatively with group TeamSTEPPS scores across all domains in online hexad virtual SIMBIE](anterior-alpha-group-ti-negative-teamstepps.md) — related
-- [Posterior all-frequency-band group TI correlates positively with most TeamSTEPPS domains but negatively with mutual support](posterior-all-band-ti-positive-teamstepps.md) — related
+- Posterior all-frequency-band group TI correlates positively with most TeamSTEPPS domains but negatively with mutual support — related
 - [Medical doctor and airway nurse professions communicate most frequently and longest in the hexad scenario; radiological technologist and pharmacist least](md-airway-nurse-dominant-communications.md) — related

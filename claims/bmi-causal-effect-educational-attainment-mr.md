@@ -47,7 +47,7 @@ One-sample Mendelian randomization in ALSPAC (N=6113), the only PGS strong enoug
 ## Related Claims
 - [In multivariate-adjusted phenotypic models, all measured child/adolescent health conditions except migraine and asthma are associated with poorer GCSE attainment at 16 (ALSPAC cohort)](phenotypic-health-gcse-associations-alspac.md) — related
 - [School absence mediates health–attainment associations, least for ADHD (7.1%) and most for migraine (72.0%) and BMI (39.9%) (ALSPAC cohort)](school-absence-mediation-health-attainment.md) — related
-- [Two-sample Mendelian randomization in independent adult samples supports negative effects of BMI (and, secondarily, asthma) on years of schooling, with little evidence for migraine](two-sample-mr-bmi-asthma-years-of-schooling.md) — related
+- Two-sample Mendelian randomization in independent adult samples supports negative effects of BMI (and, secondarily, asthma) on years of schooling, with little evidence for migraine — related
 - [Genetic liability for ADHD predicts lower GCSE attainment but not greater school absence (ALSPAC cohort)](adhd-genetic-liability-attainment-not-absence.md) — related
 - [All measured health conditions are associated with greater school absence at 14–16, and depressive symptoms at 10 show a considerably stronger association with GCSEs than at 13 (ALSPAC cohort)](health-school-absence-and-depression-timing-alspac.md) — related
 - [After controlling for selection factors and EduYears GPS, genetic differences between school types disappear and school type explains less than 1% of GCSE variance (down from 7%)](school-type-explains-under-1-percent-gcse-after-controls.md) — related

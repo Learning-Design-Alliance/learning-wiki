@@ -47,6 +47,6 @@ Descriptive stratified analysis of DPRP enrollment data by sex, age, race/ethnic
 
 
 ## Related Claims
-- [Delivery mode is associated with organization type: online and distance-learning enrollment was overwhelmingly through for-profit businesses or insurers, while combination enrollment was almost exclusively through medical providers](national-dpp-delivery-mode-by-organization-type.md) — related
+- Delivery mode is associated with organization type: online and distance-learning enrollment was overwhelmingly through for-profit businesses or insurers, while combination enrollment was almost exclusively through medical providers — related
 - [Between 2012 and 2019 the National DPP enrolled 455,954 participants, with online delivery enrolling more participants than in-person delivery](national-dpp-enrollment-2012-2019-by-delivery-mode.md) — related
 - [Virtual delivery modes recognized in 2015 immediately increased National DPP enrollment, with online enrollment peaking in 2018](national-dpp-virtual-2015-increased-enrollment.md) — related

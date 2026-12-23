@@ -51,6 +51,6 @@ Bivariate analyses of the 1084-pupil cohort comparing girls (n = 530) and boys (
 - [No effect modification by sex on either academic achievement or physical fitness in the fitness–commencement relation](no-sex-effect-modification-fitness-pathways.md) — related
 - [Higher physical fitness is associated with increased odds of commencing post-compulsory education (total-effect OR 1.87 per 10 VO2max units)](physical-fitness-total-effect-post-compulsory-commencement.md) — related
 - [Girls had higher academic results and better selective attention scores than boys, and older children had lower scores, in this disadvantaged cohort](gender-and-age-differences-attention-grades.md) — related
-- [Boys show greater fitness and physical activity than girls, but academic achievement does not differ by sex in this sample](sex-differences-fitness-activity-not-achievement.md) — reports the opposite
-- [Boys spent more time in MVPA and less time in ST during school hours, whereas girls had higher GPAs](gender-descriptive-differences-pa-st-gpa.md) — related
+- Boys show greater fitness and physical activity than girls, but academic achievement does not differ by sex in this sample — reports the opposite
+- Boys spent more time in MVPA and less time in ST during school hours, whereas girls had higher GPAs — related
 - [Higher cardiorespiratory fitness at age 13 is associated with increased odds of receiving A–D grades at age 16 in the whole sample](fitness-age-13-higher-odds-grades-age-16.md) — related

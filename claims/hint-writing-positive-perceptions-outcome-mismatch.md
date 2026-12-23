@@ -64,7 +64,7 @@ Discussion of the survey results against the hint-quality findings in the random
 
 
 ## Related Claims
-- [Most students agreed TBL enhanced critical thinking, engagement, accountability, and conceptual understanding, but only about half wanted TBL extended to other modules.](tbl-positive-feedback-mixed-acceptability.md) — related
+- Most students agreed TBL enhanced critical thinking, engagement, accountability, and conceptual understanding, but only about half wanted TBL extended to other modules. — related
 - [Learners in an EFL academic-writing course reported positive responses on most critical-thinking indicators after peer review, with mixed answers on identifying proper academic writing](peer-review-critical-thinking-perception.md) — related
 - [Research protocol writing in small groups enhanced medical students' critical thinking skills, as perceived by most participants](protocol-writing-enhanced-critical-thinking-perceptions.md) — related
 - [The vast majority of EFL learners perceive debate instruction as effective for developing critical thinking skills](students-perceive-debate-effective-for-ct.md) — related

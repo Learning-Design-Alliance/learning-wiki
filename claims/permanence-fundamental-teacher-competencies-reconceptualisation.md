@@ -46,5 +46,5 @@ Qualitative trend synthesis across the 108-source corpus. The analysis of existi
 
 
 ## Related Claims
-- [The article argues that teacher digital competencies must be reconceptualised beyond person-centric views towards holistic, ecological conceptualisations](ecological-reframing-teacher-digital-competencies.md) — a narrower finding that bears on this claim
+- The article argues that teacher digital competencies must be reconceptualised beyond person-centric views towards holistic, ecological conceptualisations — a narrower finding that bears on this claim
 - [TPACK, while more comprehensive than SAMR, keeps focus on subject learning-related outcomes and is limited for broader teacher digital competence](tpack-subject-learning-focus-limit.md) — related

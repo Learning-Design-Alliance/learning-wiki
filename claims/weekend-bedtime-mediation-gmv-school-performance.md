@@ -48,6 +48,6 @@ Causal mediation analyses (Imai et al. algorithms, 5000 bootstraps) with school 
 - [Sleep](../learner-variables/sleep.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Later weekend bedtime correlates with smaller grey matter volume in right precuneus, right middle/superior frontal gyrus, and right frontal superior medial cortex/left ACC in 14-year-old adolescents](later-weekend-bedtime-smaller-gmv-frontal-precuneus.md) — related
+- Later weekend bedtime correlates with smaller grey matter volume in right precuneus, right middle/superior frontal gyrus, and right frontal superior medial cortex/left ACC in 14-year-old adolescents — related
 - [Poorer school grade average is associated with later weekend bedtime in 14-year-olds, independent of gender, pubertal stage and IQ](poor-grades-later-weekend-bedtime.md) — related
-- [Poorer school grade average correlates with smaller grey matter volume in medial brain regions within weekend wake-up and bedtime ROI masks, but not the weekday time-in-bed mask](school-grades-medial-gmv-correlation.md) — related
+- Poorer school grade average correlates with smaller grey matter volume in medial brain regions within weekend wake-up and bedtime ROI masks, but not the weekday time-in-bed mask — related

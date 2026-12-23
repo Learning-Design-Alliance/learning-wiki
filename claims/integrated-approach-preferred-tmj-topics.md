@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Beyza Betul Sencan 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` Preference distributions across three response options differed significantly from equal proportions for both the most-effective and ideal-approach items, with the integrated approach chosen by 73.5% and 78.3% of participants (Cohen’s w = 0.86 and 0.97). [→ Beyza Betul Sencan 2026](#beyza-betul-sencan-2026)

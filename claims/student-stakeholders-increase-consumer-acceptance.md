@@ -45,7 +45,7 @@ This is the authors' interpretive claim about the LMC design, extending the nano
 
 
 ## Related Claims
-- [A consumer panel of target-group members supplied beliefs, barriers and recruitment input used to tailor intervention content](consumer-panel-informed-intervention-content.md) — related
+- A consumer panel of target-group members supplied beliefs, barriers and recruitment input used to tailor intervention content — related
 - [Target-group pretests rated both intervention versions positively, leading to text shortening and better integration of environmental information](pretest-appreciation-basic-plus-versions.md) — related
 - [Discrepancies between stakeholder criteria required item-level review, e.g. infection-control challenging rated significant by leads but not useful by trainees](criteria-discrepancy-item-review.md) — related
 - [Instructor motivation to use adaptive learning acts as a facilitator influencing student acceptability of adaptive learning](instructor-motivation-facilitates-student-acceptability.md) — related

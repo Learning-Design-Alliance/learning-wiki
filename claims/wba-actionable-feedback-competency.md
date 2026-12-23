@@ -64,7 +64,7 @@ Descriptive survey results on actionable steps: "59% reported that the tool part
 
 
 ## Related Claims
-- [Most South African specialist trainers and trainees report educational gaps, with a recurrent theme of lack of supervision](specialist-training-educational-gaps-south-africa.md) — related
+- Most South African specialist trainers and trainees report educational gaps, with a recurrent theme of lack of supervision — related
 - [Specialist trainees and trainers using WBAs rate trainee supervision, feedback quality and the training program significantly higher than WBA non-users](wba-users-rate-supervision-feedback-program-higher.md) — related
 - [Feedback from well-implemented workplace based assessments, particularly multisource feedback, leads to a perceived positive effect on doctors' practice](wba-feedback-perceived-positive-effect-practice.md) — a broader claim this one bears on
 - [Mini-CEX shows a positive effect of feedback and perceived positive educational impact, with most specialists recording strengths, improvement areas and agreed actions](mini-cex-positive-feedback-effect-educational-impact.md) — a narrower finding that bears on this claim

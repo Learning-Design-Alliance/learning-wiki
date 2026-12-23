@@ -85,4 +85,4 @@ Quasiexperimental study using the Chinese version of the Disaster Preparedness E
 - [Virtual reality simulation training combined with skills training produces higher emergency care capability ratings than conventional training in reserve nurses](vr-simulation-higher-emergency-care-capability.md) — a narrower finding that bears on this claim
 - [Virtual reality simulation training combined with skills training produces higher theoretical assessment scores than conventional emergency-response training in reserve nurses](vr-simulation-higher-theoretical-assessment-reserve-nurses.md) — related
 - [Case-based small-group emergency education increased care workers' self-efficacy in coping with emergencies more than lecture-based education](cbl-program-increased-coping-self-efficacy.md) — related
-- [VR-based immersive training produced higher post-test practical teaching skill scores than pre-test in higher vocational ECE students](vr-training-higher-post-test-skills-ece.md) — related
+- VR-based immersive training produced higher post-test practical teaching skill scores than pre-test in higher vocational ECE students — related

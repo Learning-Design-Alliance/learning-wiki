@@ -85,4 +85,4 @@ Within-group paired-samples analyses reported descriptively in the same study. T
 - [Educators who took a competency-development module reported higher digital literacy than those who did not](module-enhances-educator-digital-literacy.md) — related
 - [Observation-group students reported higher academic self-efficacy scale scores than control-group students](sa-cbs-higher-academic-self-efficacy.md) — related
 - [TikTok-based speaking tasks are associated with a very large pre/post improvement in speaking accuracy (Hedges g = 2.13), based on a single extractable study](tiktok-speaking-accuracy-hedges-g-2-13.md) — related
-- [The experimental group significantly outperformed the control group on the final critical thinking test (η² = 0.80)](experimental-outperformed-control-final-test.md) — related
+- [The experimental class rated its critical thinking significantly higher than the control class on the final Critical Thinking Skills Scale (η² = 0.80)](experimental-outperformed-control-final-test.md) — related

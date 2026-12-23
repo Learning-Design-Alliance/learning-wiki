@@ -49,8 +49,8 @@ Perception section of the cross-sectional survey (Table 1 Likert item, mean 4.2 
 
 ## Related Claims
 - [Fifth-year medical students report high satisfaction with case-based learning, with 92.4% agreeing it is an effective teaching strategy](cbl-high-student-satisfaction-clerkship-survey.md) — related
-- [65.5% of students agree that CBL improved their academic performance, but no controlled assessment tested this](cbl-perceived-academic-performance-gain.md) — related
+- 65.5% of students agree that CBL improved their academic performance, but no controlled assessment tested this — related
 - [Supplementary questionnaire responses from the experimental group indicate perceived gains in learning experience, problem-solving, cooperation, communication, and commitment](boppps-rain-classroom-supplementary-questionnaire-perceptions.md) — related
 - [Students in the WeChat-based PBL group reported more favorable perceptions of motivation, knowledge acquisition, communication, self-learning, clinical thinking, and problem-solving than traditional-teaching students](wechat-pbl-student-perceptions-favorable.md) — related
-- [Students perceive that CBL helped retention and retrieval of information (item mean 4.3/5)](cbl-perceived-retention-retrieval-gain.md) — related
+- Students perceive that CBL helped retention and retrieval of information (item mean 4.3/5) — related
 - [Students are polarised on whether CBL improved teamwork: 8.2% strongly agree while 31.6% strongly disagree](cbl-teamwork-perceptions-polarised.md) — related

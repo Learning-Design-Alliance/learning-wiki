@@ -48,7 +48,7 @@ Re-analysis of a pre-interview with a student in an introductory algebra-based p
 - [Students' moral rationalizations of AI use are typically post hoc and often internally inconsistent](ai-rationalizations-post-hoc-inconsistent.md) — related
 - [Identity-centered making supports simultaneous STEM engagement and identity affirmation for queer youth](identity-centered-making-supports-stem-engagement-and-identity-affirmation.md) — related
 - [Children's apparently inconsistent answers about the earth's shape are largely explained by consistent use of alternative mental models](childrens-inconsistent-earth-answers-reflect-coherent-mental-models.md) — related
-- [Guanhua developed his understanding of superposition of electric forces during the interview, showing forces act simultaneously](superposition-understanding-developed-in-interview.md) — related
+- Guanhua developed his understanding of superposition of electric forces during the interview, showing forces act simultaneously — related
 - [About two-thirds of interviewed students claimed containers with and without a vertical draining pipe drain in the same time](equal-draining-time-misconception.md) — a narrower finding that bears on this claim
 - [Half of interviewed students claimed a fluid element descending a uniform vertical pipe accelerates](vertical-pipe-accelerated-flow-misconception.md) — related
 - [After completing General Physics courses, many university students fail to recognize how a fluid element interacts with its environment, distinguishing poorly between confined and unconfined fluid](fluid-element-interaction-difficulties-post-instruction.md) — related

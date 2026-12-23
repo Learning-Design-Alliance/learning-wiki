@@ -49,4 +49,4 @@ Descriptive analysis of non‐technical skill coverage across the 42 national cu
 ## Related Claims
 - [VR assessments target three of the six ACGME core competencies: Patient Care, Interpersonal and Communication Skills, and Medical Knowledge](vr-assessments-target-three-acgme-competencies.md) — related
 - [Objective assessment and non-technical skills training were not uniformly included across the 29 comprehensive RAS curricula.](ras-curricula-objective-assessment-nts-not-uniform.md) — related
-- [Training centre requirements are specified in 26.2% and trainer qualifications in 23.8% of curricula, with structured mentoring programmes referenced in 26.2%](trainer-centre-requirements-specified-in-less-than-one-third.md) — related
+- Training centre requirements are specified in 26.2% and trainer qualifications in 23.8% of curricula, with structured mentoring programmes referenced in 26.2% — related

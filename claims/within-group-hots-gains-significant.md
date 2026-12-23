@@ -49,7 +49,7 @@ Wilcoxon test applied because the experiment group's pretest data were not norma
 
 ## Related Claims
 - [Students taught with the contextual mathematical thinking learning model showed significantly higher enhancement of higher-order thinking ability than the control group](cmtl-model-higher-gain-than-control.md) — related
-- [Both experimental and control students showed significant pre-to-post gains on the Newton's Laws achievement test](both-groups-significant-pre-post-gains.md) — a broader claim this one bears on
+- Both experimental and control students showed significant pre-to-post gains on the Newton's Laws achievement test — a broader claim this one bears on
 - [Across all four measured HOTS skills, the experimental group's posttest means exceeded the control group's, and pretest-posttest values were significantly linear](experiment-group-higher-means-all-skills.md) — related
-- [Both experimental and control groups improved significantly from pretest to posttest over the four-month period](both-groups-significant-pretest-posttest-gains.md) — a broader claim this one bears on
+- Both experimental and control groups improved significantly from pretest to posttest over the four-month period — a broader claim this one bears on
 - Both experimental and control groups improved their proportional reasoning scores from pretest to posttest — a broader claim this one bears on

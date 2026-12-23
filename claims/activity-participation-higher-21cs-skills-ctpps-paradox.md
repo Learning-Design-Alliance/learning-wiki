@@ -85,5 +85,5 @@ Same survey's t-tests on the CTPSS sub-scale. Non-participants in social (p = 0.
 ## Related Claims
 - [Participating in game jams develops 4C skills (critical thinking, creativity, communication, collaboration) in adolescent students, though skill gains are difficult to verify](game-jams-develop-4c-skills.md) — related
 - [The review reports that role-playing exercises significantly enhanced students' 21st-century skills including communication, collaboration, and critical thinking](role-play-enhances-21st-century-skills.md) — related
-- [Generation Z nursing students self-reported 21st-century skills at a good level and a quasi-rational clinical decision-making profile](genz-nursing-good-21cs-skills-quasi-rational-profile.md) — related
-- [Perceived income and academic year showed selective, small associations with 21st-century skill sub-dimensions but not with total skill scores](income-and-academic-year-selective-skill-associations.md) — related
+- Generation Z nursing students self-reported 21st-century skills at a good level and a quasi-rational clinical decision-making profile — related
+- Perceived income and academic year showed selective, small associations with 21st-century skill sub-dimensions but not with total skill scores — related

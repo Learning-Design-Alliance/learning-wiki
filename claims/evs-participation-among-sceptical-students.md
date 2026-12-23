@@ -47,5 +47,5 @@ Correlational analysis of main questionnaire responses linking usefulness rating
 ## Related Claims
 - [Students report a far higher likelihood of answering questions in class when handsets are used than when responding by raising hands or verbally](evs-raises-participation-likelihood-vs-hands-verbal.md) — related
 - [Around 80% of engineering students found EVS handsets useful or very useful for their Mathematics learning](evs-students-rate-handsets-useful.md) — related
-- [88% of engineering students consider EVS appropriate for teaching Mathematics despite the difficulty of writing suitable questions](evs-appropriate-for-mathematics-teaching.md) — related
+- 88% of engineering students consider EVS appropriate for teaching Mathematics despite the difficulty of writing suitable questions — related
 - [Perceived handset drawbacks (unreliability, setup time) did not substantially alter students' positive perceptions of handset usefulness](evs-drawbacks-do-not-undermine-usefulness.md) — related

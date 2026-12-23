@@ -46,5 +46,5 @@ Consultation-related factor inferred from observational analysis: in GP-initiate
 
 ## Related Claims
 - [Real-life GP consultations contain 19 identifiable context factors that may explain why GPs score low on generic communication assessment yet perform adequately](19-context-factors-explain-gp-communication-deviation.md) — a broader claim this one bears on
-- [All previously identified context factors of GP consultations were observed again in the new sample, spanning doctor-, patient- and consultation-related categories](context-factors-confirmed-in-new-sample.md) — a broader claim this one bears on
+- All previously identified context factors of GP consultations were observed again in the new sample, spanning doctor-, patient- and consultation-related categories — a broader claim this one bears on
 - [GP knowledge of the patient and prior consultations appears to allow abbreviated communication without exploration of background](gp-patient-knowledge-allows-abbreviated-communication.md) — related

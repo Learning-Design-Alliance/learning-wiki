@@ -46,16 +46,16 @@ The synthesis's aggregate finding across the direct-comparison perceptions studi
 
 
 ## Related Claims
-- [The commentary offers a practice-based perspective on Hilton's (2016) OER efficacy review in the context of the COVID-19 pivot to remote instruction](hodges-2021-practice-perspective-hilton-oer.md) — related
+- The commentary offers a practice-based perspective on Hilton's (2016) OER efficacy review in the context of the COVID-19 pivot to remote instruction — related
 - [Students achieve the same or better learning outcomes when using OER compared to commercial textbooks, while saving significant amounts of money.](oer-same-or-better-learning-outcomes-2015-2018.md) — related
-- [The majority of faculty and students who have used OER had a positive experience and would do so again.](oer-positive-perceptions-majority.md) — related
+- The majority of faculty and students who have used OER had a positive experience and would do so again. — related
 - [In studies comparing ratings from separate groups of OER users and CT users, results were mixed: two studies favored CT, two favored OER, and one showed similar ratings.](oer-separate-group-ratings-mixed.md) — related
 - [Open textbooks appear to offer financial benefits to students without decreasing learning outcomes in higher education](open-textbooks-financial-benefits-without-learning-decrease.md) — related
 - [Synthesized studies of OER in college courses found academic outcomes comparable to traditional textbooks and positive perceptions among students and instructors](oer-outcomes-comparable-perceptions-positive.md) — a broader claim this one bears on
 - [Substituting OER for traditional textbooks does not appear to decrease student learning outcomes in higher education.](oer-no-decrease-student-learning.md) — related
 - [Students and faculty are generally positive regarding OER across a variety of settings.](students-faculty-generally-positive-oer.md) — a broader claim this one bears on
 - [Concerns about whether OER decrease the effectiveness of student learning remain unsolved](oer-effectiveness-concerns-unsolved.md) — related
-- [Most U.S. higher education faculty believe OER are a good idea but few actually use them](faculty-believe-oer-but-few-use-them.md) — related
+- Most U.S. higher education faculty believe OER are a good idea but few actually use them — related
 - [No included study reported worse results for simulation education: all 42 studies reported good or better results for simulation](no-study-worse-for-simulation.md) — related
 - [Students rate the commercial textbook excerpt higher than the open textbook excerpt on relevant and well-placed photographs, visual appeal, and engaging and clear writing](commercial-textbook-rated-higher-visuals-writing.md) — related
 - [Students rate the open textbook excerpt higher than the commercial textbook excerpt on how well research findings explain the material and how recent the research findings are](open-textbook-rated-higher-research-findings.md) — a narrower finding that bears on this claim

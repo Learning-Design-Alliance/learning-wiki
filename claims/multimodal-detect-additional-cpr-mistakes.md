@@ -48,4 +48,4 @@ A dedicated dataset of 1107 CCs from five sessions in which one participant deli
 - [Models trained on pooled data generalised across learners because CPR is standardised, but only while the experimental setup remains unchanged](generalisation-across-learners-requires-unchanged-setup.md) — related
 - [Multimodal sensor data can classify standard CPR training mistakes on compression rate, depth and release with over 70% accuracy compared to a ResusciAnne manikin baseline](multimodal-data-detect-standard-cpr-mistakes.md) — related
 - [The CPR Tutor architecture classifies a chest compression in about 70 milliseconds, supporting real-time feedback provision](cpr-tutor-real-time-classification-speed.md) — related
-- [An expert dataset of 4803 annotated chest compressions from 10 experts was collected and downsampled to 3434 samples to train the mistake-detection models](cpr-tutor-expert-dataset-4803-ccs.md) — related
+- An expert dataset of 4803 annotated chest compressions from 10 experts was collected and downsampled to 3434 samples to train the mistake-detection models — related

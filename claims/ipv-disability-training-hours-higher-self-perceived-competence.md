@@ -49,7 +49,7 @@ Multiple linear regression (Model 1) in a cross-sectional survey of 1,151 Swedis
 
 ## Related Claims
 - [Disability-specific IPV routines show a positive association with self-perceived competence in an isolated model, but no significant effect when all study variables are adjusted together](disability-specific-routines-mixed-effect-competence.md) — related
-- [Sufficient employer support for supporting women with disabilities exposed to IPV is associated with higher service-provider self-perceived competence](employer-support-associated-with-ipv-competence.md) — related
-- [Availability of general routines to support IPV victims is associated with higher service-provider self-perceived competence](general-ipv-routines-associated-with-competence.md) — related
+- Sufficient employer support for supporting women with disabilities exposed to IPV is associated with higher service-provider self-perceived competence — related
+- Availability of general routines to support IPV victims is associated with higher service-provider self-perceived competence — related
 - [Police officers report higher self-perceived competence in providing IPV support to women with disabilities than healthcare workers across regression models](police-officers-higher-self-perceived-competence.md) — related
 - [No statistically significant associations between overall VHV competency classification and any demographic or occupational variable examined](vhv-competency-not-differentiated-by-demographics.md) — related

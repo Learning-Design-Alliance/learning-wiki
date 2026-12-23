@@ -52,4 +52,4 @@ Exploratory Spearman's rank correlation analysis in the study of 31 students fou
 - [Satisfaction factors correlate: online learning satisfaction correlates with classroom learning, learning effect, but not learning difficulty](satisfaction-factor-correlations-bl.md) — related
 - [Willingness to recommend the course and perceived benefit correlated positively with overall DREEM scores](abcs3-recommendation-correlates-with-dreem.md) — related
 - [Willingness-to-pay values showed moderate correlation with course satisfaction, supporting their construct validity as a benefit measure](wtp-construct-validity-satisfaction-correlation.md) — related
-- [Teaching satisfaction was strongly associated with post-test theoretical knowledge, but the authors interpret this as exploratory](satisfaction-theoretical-knowledge-partial-correlation-exploratory.md) — related
+- Teaching satisfaction was strongly associated with post-test theoretical knowledge, but the authors interpret this as exploratory — related

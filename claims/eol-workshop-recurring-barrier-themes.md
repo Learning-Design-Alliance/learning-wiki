@@ -46,7 +46,7 @@ Qualitative thematic analysis of group discussions following simulations and of 
 
 
 ## Related Claims
-- [The EOL simulation project produced unanticipated system-level ripple effects, including a national preparedness survey, new palliative care units, and demand for workshops in additional disciplines](eol-project-national-ripple-effects.md) — related
+- The EOL simulation project produced unanticipated system-level ripple effects, including a national preparedness survey, new palliative care units, and demand for workshops in additional disciplines — related
 - [Nurse mentors identified simulation training, doctor-nurse communication, and physician leadership as enablers of high-quality PE/E care](mentor-identified-enablers-pe-e-care.md) — related
 - [With current technology, IVR is a barrier to training sensorimotor skills and non-verbal teamwork skills, while verbal communication goals remain feasible](ivr-limits-sensorimotor-and-nonverbal-teamwork-skills.md) — related
 - [Nurse mentors identified knowledge gaps, resource shortages, staff hierarchy, and poor patient relationships as barriers to high-quality PE/E care in Bihar](mentor-identified-barriers-pe-e-care-bihar.md) — related

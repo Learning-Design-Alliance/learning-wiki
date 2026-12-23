@@ -64,6 +64,6 @@ Interpretive argument for excluding CLE 3210.4.7 (Figure 2, Table 1.1): the auth
 
 
 ## Related Claims
-- [The NGSS adds ecology, evolution, and biodiversity standards on group behavior, climate-change simulation modeling, and four-factor evidence-based evolution explanations, while dropping the evolutionary basis of classification](ngss-adds-ecology-evolution-biodiversity-standards.md) — related
-- [The NGSS deepens high school cellular and molecular biology standards toward macromolecule interactions, hierarchical cell development, and broader homeostasis mechanisms](ngss-deepens-molecular-cellular-biology-standards.md) — related
+- The NGSS adds ecology, evolution, and biodiversity standards on group behavior, climate-change simulation modeling, and four-factor evidence-based evolution explanations, while dropping the evolutionary basis of classification — related
+- The NGSS deepens high school cellular and molecular biology standards toward macromolecule interactions, hierarchical cell development, and broader homeostasis mechanisms — related
 - [Relocating abstract science standards such as cell division from middle grades to high school aligns curriculum with students' developmental readiness, because middle grade learning of abstract material is limited to memorization](ngss-relocates-abstract-standards-to-high-school-cognitive-readiness.md) — related

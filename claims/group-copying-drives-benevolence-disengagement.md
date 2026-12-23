@@ -45,7 +45,7 @@ Supplementary dummy-coded regression analyses on the Study 2 vignette data compa
 
 
 ## Related Claims
-- [Valuing both dependable friendship (benevolence-dependability) and power and influence predicts acceptance of collective cheating](benevolence-dependability-plus-power-predicts-collective-cheating.md) — related
+- Valuing both dependable friendship (benevolence-dependability) and power and influence predicts acceptance of collective cheating — related
 - [The benevolence effect is specific to collective cheating: it does not extend to individual cheating attitudes or to universalism values](benevolence-effect-specific-to-collective-not-individual-cheating.md) — related
 - [Within the competitive context of an end-of-year exam, benevolence value adherence positively predicts moral disengagement toward collective relative to individual cheating](benevolence-moral-disengagement-collective-cheating-exam.md) — possibly the same claim (merge candidate)
 - [Adherence to benevolence values positively predicts attitudes toward collective cheating when a competitive society is portrayed, but not in control or cooperative-society conditions](benevolence-predicts-collective-cheating-attitudes-competitive-society.md) — related

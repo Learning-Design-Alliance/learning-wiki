@@ -47,4 +47,4 @@ Correlational analysis of daily self-report questionnaire data (whether particip
 ## Related Claims
 - [Sleep regularity (SRI) is positively correlated with academic performance (GPA) in undergraduates, independent of sleep duration](sleep-regularity-index-positive-gpa-correlation.md) — related
 - [Consistency of self-reported sleep quality is negatively correlated with future GPA but not current GPA](sleep-quality-consistency-future-gpa.md) — reports the opposite
-- [Self-reported wakefulness does not significantly mediate the effect of nighttime sleep awakening frequency on future GPA](wakefulness-no-mediation-awakening-future-gpa.md) — related
+- Self-reported wakefulness does not significantly mediate the effect of nighttime sleep awakening frequency on future GPA — related

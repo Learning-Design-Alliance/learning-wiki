@@ -45,8 +45,8 @@ Baseline check in the quasi-experiment: an independent-sample t-Test compared th
 
 ## Related Claims
 - [The experimental and control classes did not differ significantly on the listening pre-test](otil-pretest-equivalence-classes.md) — related
-- [The two groups did not differ significantly in writing quality before the treatment](pretest-equivalence-peer-comment-groups.md) — related
+- The two groups did not differ significantly in writing quality before the treatment — related
 - [The two groups did not differ significantly in listening ability at pretest, supporting group homogeneity](pretest-homogeneity-listening-groups.md) — related
-- [Before treatment, the experimental and control groups showed no significant difference in overall language proficiency](portfolio-idiom-study-pretest-proficiency-homogeneity.md) — a broader claim this one bears on
-- [Before implementation, treatment students performed significantly below control students on the standardized reading test](core5-treatment-pretest-disadvantage.md) — reports the opposite
-- [Baseline academic achievement was homogeneous between the flipped and semi-traditional groups before the experiment](baseline-gpa-homogeneous-groups.md) — related
+- Before treatment, the experimental and control groups showed no significant difference in overall language proficiency — a broader claim this one bears on
+- Before implementation, treatment students performed significantly below control students on the standardized reading test — reports the opposite
+- Baseline academic achievement was homogeneous between the flipped and semi-traditional groups before the experiment — related

@@ -50,7 +50,7 @@ Survey of senior residents across 28 Chinese training bases; Table 1 shows 46.97
 - [Most surveyed Chinese senior residents report competence to independently complete intracavitary (78.03%) and vaginal stump (75.00%) GBT, but only 50.03% for interstitial GBT](self-reported-gbt-competence-by-type.md) — related
 - [Residents report confidence in GBT after completing at least 10 intracavitary, 5 vaginal stump, or 20 interstitial cases](gbt-case-thresholds-confidence.md) — related
 - [Performing more than 20 interstitial GBT cases is an independent factor for senior residents' self-reported competence in interstitial brachytherapy](interstitial-gbt-cases-independent-factor.md) — related
-- [Most surveyed family medicine residents reported receiving inadequate nutrition training and believed additional training would help their clinical care](residents-inadequate-nutrition-training-perception.md) — related
+- Most surveyed family medicine residents reported receiving inadequate nutrition training and believed additional training would help their clinical care — related
 - [Most early-career bariatric surgeons want formal endoscopy training but most have never attended a formal upper endoscopy course](endoscopy-course-interest-participation-gap.md) — related
 - [Only half of early-career metabolic and bariatric surgeons reported endoscopic education integrated into their general surgery residency, and 30.8% performed no endoscopic procedures during residency](young-ifso-endoscopy-training-integration-gaps.md) — related
 - [Observation count, not patient care or reading, correlated with confidence in intracavitary and vaginal GBT in multivariable analysis](observation-count-correlates-confidence.md) — related

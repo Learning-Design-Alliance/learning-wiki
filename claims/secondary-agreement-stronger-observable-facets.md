@@ -46,4 +46,4 @@ The review section of this article reports, citing Clausen (2002) and Kunter and
 
 ## Related Claims
 - [Classroom Level Adversity is associated with lower classroom quality, more student externalizing behavior, and poorer teacher well-being (as reported in prior studies cited by the essay)](classroom-level-adversity-associated-outcomes.md) — related
-- [The general sociability reference factor uniquely and positively predicts student-rated classroom management, student support, and teacher enthusiasm, while assertiveness and energy level add no unique prediction](sociability-reference-factor-predicts-teaching.md) — related
+- The general sociability reference factor uniquely and positively predicts student-rated classroom management, student support, and teacher enthusiasm, while assertiveness and energy level add no unique prediction — related

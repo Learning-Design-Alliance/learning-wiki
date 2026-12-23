@@ -45,5 +45,5 @@ Authors' interpretation drawn from six years of teaching the course, not a teste
 
 
 ## Related Claims
-- [PHYS 170 students view the course as challenging but not requiring excessive effort, with 85% spending 12 hours or less per week on physics outside class](phys170-challenging-not-excessive-effort.md) — related
-- [Most PHYS 170 students judge the course's mathematics and calculus level appropriate for their ability](phys170-math-level-judged-appropriate.md) — related
+- PHYS 170 students view the course as challenging but not requiring excessive effort, with 85% spending 12 hours or less per week on physics outside class — related
+- Most PHYS 170 students judge the course's mathematics and calculus level appropriate for their ability — related

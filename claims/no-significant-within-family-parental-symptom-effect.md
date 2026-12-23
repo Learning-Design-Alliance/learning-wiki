@@ -47,6 +47,6 @@ Children-of-siblings regression comparing up to 18,000 cousins in the MoBa cohor
 ## Related Claims
 - [Improving parental mental health in general may not in itself improve children's educational outcomes](improving-parental-mental-health-may-not-improve-achievement.md) — a broader claim this one bears on
 - [Sibling similarity in symptoms is modest, with intraclass correlations of 0.07–0.15](modest-sibling-similarity-in-symptoms.md) — related
-- [Associations between parental symptoms measured close to the test are less attenuated than those measured during pregnancy](timing-moderates-attenuation-of-parental-symptom-associations.md) — related
+- Associations between parental symptoms measured close to the test are less attenuated than those measured during pregnancy — related
 - [Positive observational associations between parental symptoms and English scores disappear in within-family analysis](positive-english-associations-disappear-within-family.md) — a narrower finding that bears on this claim
 - [The article proposes testing whether siblings whose traits more closely match their parents' traits learn more, as a hypothesis not yet empirically modeled](optimal-match-hypothesis-sibling-parent-trait-match.md) — related

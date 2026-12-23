@@ -64,6 +64,6 @@ Effect-size analysis for School B (Venezuela) 5-year-old classroom in the same q
 
 
 ## Related Claims
-- [Pretest differences between the two schools favored the Venezuelan school, limiting direct cross-context comparison](pretest-differences-favor-school-b.md) — related
+- Pretest differences between the two schools favored the Venezuelan school, limiting direct cross-context comparison — related
 - [A structured picture-book intervention produced significantly greater gains in emotion-regulation ability than passive exposure in 4–5-year-old preschoolers](picture-book-intervention-ability-gain-advantage.md) — related
 - [A seven-month school-based SEL intervention was associated with pre-post improvements in children's emotion understanding in both a Spanish and a Venezuelan school](sel-intervention-associated-emotion-understanding-gains.md) — possibly the same claim (merge candidate)

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ziqi Li 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Children in the intervention group reported significantly higher classroom comfort, teacher language warmth, emotional support, and willingness to participate (all P < 0.001). [→ Ziqi Li 2026](#ziqi-li-2026)

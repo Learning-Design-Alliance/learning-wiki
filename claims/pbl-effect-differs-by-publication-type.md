@@ -52,4 +52,4 @@ Moderator analysis by publication type across the 55 datasets (random effects mo
 - [PBL has a high positive effect on science academic achievement compared to traditional instruction (random-effects g = 1.009)](pbl-high-effect-science-achievement-meta-analysis.md) — related
 - Effect sizes differ significantly by publication type, with master's theses highest (g = 1.443) and research articles lowest (g = 0.278) — related
 - [Effectiveness of refutation text varies significantly by publication type, with conference proceedings showing the largest effects and dissertations the smallest](refutation-text-publication-type-moderates.md) — related
-- [PBL in its most current form originated in medical education and has since been used in a variety of disciplines and educational levels](pbl-originated-medical-education-spread-disciplines.md) — related
+- PBL in its most current form originated in medical education and has since been used in a variety of disciplines and educational levels — related

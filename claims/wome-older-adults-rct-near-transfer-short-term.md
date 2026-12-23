@@ -12,7 +12,7 @@ newest_evidence: 2021
 sources:
   - id: weicker-2021
     resource: "https://doi.org/10.3389/fnagi.2018.00247"
-    title: "Weicker, J. (2021). Development and evaluation of an adaptive working memory training intervention. Dissertation, Universität Leipzig. https://doi.org/10.3389/fnagi.2018.00247"
+    title: "Weicker, J. (2021). Development and evaluation of an adaptive working memory training intervention. Dissertation, Universität Leipzig (study IV, published as Weicker et al. 2018, Frontiers in Aging Neuroscience). https://doi.org/10.3389/fnagi.2018.00247"
     author: Weicker, J.
     q: 3
     i: "?"
@@ -20,7 +20,7 @@ sources:
     rigour: "?"
   - id: weicker-2021-2
     resource: "https://doi.org/10.3389/fnagi.2018.00247"
-    title: "Weicker, J. (2021). Development and evaluation of an adaptive working memory training intervention. Dissertation, Universität Leipzig. https://doi.org/10.3389/fnagi.2018.00247"
+    title: "Weicker, J. (2021). Development and evaluation of an adaptive working memory training intervention. Dissertation, Universität Leipzig (study IV, published as Weicker et al. 2018, Frontiers in Aging Neuroscience). https://doi.org/10.3389/fnagi.2018.00247"
     author: Weicker, J.
     q: 3
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Weicker 2021
 
-Weicker, J. (2021). Development and evaluation of an adaptive working memory training intervention. Dissertation, Universität Leipzig. https://doi.org/10.3389/fnagi.2018.00247
+Weicker, J. (2021). Development and evaluation of an adaptive working memory training intervention. Dissertation, Universität Leipzig (study IV, published as Weicker et al. 2018, Frontiers in Aging Neuroscience). https://doi.org/10.3389/fnagi.2018.00247
 
 `q3 · i?` · `causal · r?`
 
@@ -52,7 +52,7 @@ Randomized double-blind placebo-controlled trial over four weeks (12 sessions), 
 
 ### Weicker 2021 (2)
 
-Weicker, J. (2021). Development and evaluation of an adaptive working memory training intervention. Dissertation, Universität Leipzig. https://doi.org/10.3389/fnagi.2018.00247
+Weicker, J. (2021). Development and evaluation of an adaptive working memory training intervention. Dissertation, Universität Leipzig (study IV, published as Weicker et al. 2018, Frontiers in Aging Neuroscience). https://doi.org/10.3389/fnagi.2018.00247
 
 `q3 · i?` · `causal · r2`
 

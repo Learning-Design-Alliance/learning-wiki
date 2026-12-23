@@ -45,7 +45,7 @@ Between-group comparison of four simulator-use groups (EyeSi n = 75, HMS n = 27,
 
 
 ## Related Claims
-- [EyeSi is the most frequently used ophthalmic virtual reality simulator worldwide, followed by HelpMeSee](eyesi-most-used-ophthalmic-vrs-survey.md) — related
+- EyeSi is the most frequently used ophthalmic virtual reality simulator worldwide, followed by HelpMeSee — related
 - [HelpMeSee MSICS simulator overall scores increase significantly with ophthalmic surgical experience, supporting construct validity](helpmesee-msics-score-increases-with-experience.md) — related
 - [The EyeSi Surgical Simulator can differentiate VRS novices from experts, providing construct validity evidence](eyesi-differentiates-novices-from-experts-vrs.md) — related
 - [Validity evidence across ophthalmic simulators is sparse: only two studies provided evidence for all five sources of validity assessment, and the Eyesi Surgical is the most extensively assessed model with 33 validity studies.](only-two-studies-all-five-validity-sources-eyesi-most-assessed.md) — related

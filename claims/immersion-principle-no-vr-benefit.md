@@ -159,7 +159,7 @@ Table 6 summary of the author's lab's experimental tests reports the immersion p
 - [No significant difference in anxiety between HMD VR and desktop VR groups, and both report low anxiety](no-anxiety-difference-between-vr-interfaces.md) — related
 - [Media presentation alone did not directly affect enjoyment or semantic knowledge performance](no-direct-media-effect-enjoyment-semantic.md) — a narrower finding that bears on this claim
 - [No significant differences between the three teaching methodologies on information-recall questions](no-recall-difference-three-methodologies.md) — a narrower finding that bears on this claim
-- [Because both groups received the same video content, the study isolates the learning benefits of VR immersion and interactivity](same-video-content-isolates-immersion-interactivity-benefits.md) — related
+- Because both groups received the same video content, the study isolates the learning benefits of VR immersion and interactivity — related
 - [Motor skills acquired on a computer screen not only transfer to but improve in HMD-VR](screen-trained-skill-improves-in-hmd-vr-transfer.md) — related
 - [Prior work found symmetric VR collaboration yielded higher presence, immersion and lower intrinsic cognitive load than asymmetric, with equal learning effectiveness](symmetric-vs-asymmetric-vr-cl-presence-cognitive-load.md) — related
 - [The review concludes that VR and AR captivate students' interest and facilitate deeper understanding and retention of complex material](vr-ar-interest-understanding-retention.md) — reports the opposite
@@ -206,4 +206,4 @@ Table 6 summary of the author's lab's experimental tests reports the immersion p
 - [Interaction modality significantly affects physical presence, with complex interaction groups scoring higher than simple ones](vr-interaction-physical-presence-anova.md) — related
 - [Declarative (conceptual) knowledge gains did not differ significantly between VR and lecture modalities](vr-lecture-declarative-no-difference.md) — a narrower finding that bears on this claim
 - [VR instruction yielded more consistent (lower-variance) overall performance than lecture, though total scores did not differ significantly](vr-more-consistent-total-scores.md) — related
-- [VR-based immersive training produced higher post-test practical teaching skill scores than pre-test in higher vocational ECE students](vr-training-higher-post-test-skills-ece.md) — related
+- VR-based immersive training produced higher post-test practical teaching skill scores than pre-test in higher vocational ECE students — related

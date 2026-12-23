@@ -47,4 +47,4 @@ Reanalysis of the same national-test correlation dataset fitting the Fisherian m
 
 ## Related Claims
 - [A Fisherian model including relatives-in-law fits Norwegian national-test correlations with R² = 0.873, estimating heritability of 0.503 and genotypic partner correlation of 0.430, but underestimates monozygotic twins](fisherian-model-with-in-laws-underestimates-mz-twins-school-performance.md) — related
-- [Monozygotic twins correlate far more strongly (~0.85) than dizygotic twins and siblings (~0.50), suggesting nonadditive genetic effects or gene–environment interplay](mz-dz-gap-suggests-nonadditive-effects-or-gxe.md) — related
+- Monozygotic twins correlate far more strongly (~0.85) than dizygotic twins and siblings (~0.50), suggesting nonadditive genetic effects or gene–environment interplay — related

@@ -51,4 +51,4 @@ Multiple case study of three multidisciplinary group discussions (audio-recorded
 - [Organization-simulation knowledge practices support interdisciplinary learning](organization-simulation-knowledge-practices-support-interdisciplinary-learning.md) — related
 - Sequential analysis of discourse reveals meaning-making processes in small-group CSCL interactions — related
 - [Newell's complex systems theory of interdisciplinarity fails to explain integration, as its critics and Newell himself acknowledge](newell-complex-systems-theory-integration-gap.md) — related
-- [Gee's engagement with game studies was instrumental multidisciplinarity, not substantive interdisciplinarity](gee-instrumental-multidisciplinarity-not-interdisciplinarity.md) — related
+- Gee's engagement with game studies was instrumental multidisciplinarity, not substantive interdisciplinarity — related

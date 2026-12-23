@@ -54,7 +54,7 @@ Post-video knowledge test in a randomized study of TalkTools clients: "19 profes
 - [AR and 2D methods boosted knowledge similarly, but the 3D AR method drew greater satisfaction and student preference (Lopez et al.)](lopez-ar-similar-knowledge-higher-satisfaction.md) — related
 - [Students who experienced the virtual field trip via a 3D HMD scored higher on a delayed posttest roughly three weeks later than 2D-video students](hmd-virtual-field-trip-better-delayed-retention.md) — reports the opposite
 - [Immersive stereoscopic VR produced stronger learning gains than an equally interactive 2D flatscreen version of Cellverse](stereoscopic-vr-beats-2d-equally-interactive.md) — related
-- [The VR and 2D video groups did not differ significantly in baseline knowledge before the intervention](vr-and-video-groups-equivalent-baseline-knowledge.md) — related
+- The VR and 2D video groups did not differ significantly in baseline knowledge before the intervention — related
 - [VR experiential learning produced a significant 20.67-point knowledge improvement in assistive technology, whereas 2D video produced a non-significant 3.67-point improvement](vr-experiential-learning-knowledge-gain-assistive-technology.md) — reports the opposite
 - [The VR group scored significantly higher (+2.17 points) than the 2D video group on residential environment evaluation skills](vr-group-higher-rea-evaluation-skills.md) — related
 - [VR-based OSH training produced significantly larger knowledge gains than lecture intervention among electrical workers](vr-training-larger-knowledge-gains-than-lecture-electrical-workers.md) — related

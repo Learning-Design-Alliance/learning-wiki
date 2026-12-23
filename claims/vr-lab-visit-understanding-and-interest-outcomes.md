@@ -45,6 +45,6 @@ Teacher open-interview data from the focus-group evaluation. Teachers' reported 
 
 
 ## Related Claims
-- [Perceived visualisation, understanding and self-assessment ratings of 3D IMs were strongly positively inter-correlated, while preference for physical models correlated weakly negatively](spearman-correlations-3d-im-likert-items.md) — related
+- Perceived visualisation, understanding and self-assessment ratings of 3D IMs were strongly positively inter-correlated, while preference for physical models correlated weakly negatively — related
 - [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Students were surprised at how physics and dance came together and valued the plushies, collaboration, and final end product](student-feedback-physics-dance-connection.md) — related

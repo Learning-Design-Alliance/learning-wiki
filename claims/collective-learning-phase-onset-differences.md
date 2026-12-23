@@ -46,5 +46,5 @@ Post-hoc pairwise comparisons with Holm's correction in the repeated measures mi
 
 ## Related Claims
 - [Pre-service teachers' answer scores on cyberbullying identification, typology, confrontation and prevention questions increase significantly across the seven phases of a Collective Learning session](collective-learning-cyberbullying-score-increase.md) — related
-- [Omnibus tests found significant group, phase and group-by-phase effects on questions 1 and 2, and predominantly group effects on questions 3 and 4](omnibus-group-phase-effects-hate-speech-scores.md) — related
+- Omnibus tests found significant group, phase and group-by-phase effects on questions 1 and 2, and predominantly group effects on questions 3 and 4 — related
 - [Top 1 answers for cyberbullying identification and typology questions reach the maximum score of 10, while prevention reaches only 6](collective-learning-top1-answer-quality.md) — related

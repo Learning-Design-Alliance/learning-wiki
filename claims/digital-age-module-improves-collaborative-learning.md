@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The digital-age teaching module significantly improved pre-service teachers' ability to facilitate collaborative learning"
-description: "The digital-age teaching module significantly improved pre-service teachers' ability to facilitate collaborative learning"
+title: "Pre-service teachers given a digital-age teaching module rated their ability to facilitate collaborative learning higher than controls did"
+description: "Pre-service teachers given a digital-age teaching module rated their ability to facilitate collaborative learning higher than controls did"
 id: digital-age-module-improves-collaborative-learning
 status: review
 generated:
@@ -18,14 +18,15 @@ sources:
     rigour: 2
 ---
 
-# The digital-age teaching module significantly improved pre-service teachers' ability to facilitate collaborative learning
+# Pre-service teachers given a digital-age teaching module rated their ability to facilitate collaborative learning higher than controls did
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Shogbesan YO 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q3 i3` The experimental group scored significantly higher than the control group on post-test collaborative learning, with a group effect of partial eta squared 0.459. [→ Shogbesan YO 2026](#shogbesan-yo-2026)
+`q3 i3` The experimental group scored significantly higher than the control group on post-test collaborative learning, with a group effect of partial eta squared 0.459 (self-reported). [→ Shogbesan YO 2026](#shogbesan-yo-2026)
 
 ## Evidence
 
@@ -43,9 +44,10 @@ highly signiﬁcant, F
 collaborative learning skills."
 
 ## Discussion
+The article prints the same control-group mean and standard deviation before and after the course in Table 3, so the control comparison is doubtful.
 
 
 ## Related Claims
-- [The digital-age teaching module significantly improved pre-service teachers' instructional planning skills after controlling for prior planning ability](digital-age-module-improves-instructional-planning.md) — related
-- [The digital-age teaching module significantly improved pre-service teachers' digital literacy after controlling for prior digital literacy](digital-age-module-improves-digital-literacy.md) — related
+- [Pre-service teachers given a digital-age teaching module rated their instructional planning skills higher than controls did, after controlling for prior ratings](digital-age-module-improves-instructional-planning.md) — related
+- [Pre-service teachers given a digital-age teaching module rated their digital literacy higher than controls did, after controlling for prior ratings](digital-age-module-improves-digital-literacy.md) — related
 - [Both experimental and control groups improved significantly from pre-test to post-test](eds-prepost-gains-both-groups.md) — related

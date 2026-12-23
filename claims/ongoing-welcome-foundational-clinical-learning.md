@@ -45,8 +45,8 @@ Theme 1 of the thematic analysis, drawing on exemplar survey comments (31 commen
 
 
 ## Related Claims
-- [Students report vastly different learning experiences across clinical departments, with two exemplar areas emerging clearly in a survey vote](exemplar-survey-two-ecas-emerge.md) — related
+- Students report vastly different learning experiences across clinical departments, with two exemplar areas emerging clearly in a survey vote — related
 - [Exemplar staff deliberately develop functional staff-student relationships, including mentor assignment, to support learning needs](staff-student-relationship-practices.md) — related
 - [Approximately half of students' supportive comments concerned teachers' values, and staff consciously enacted values such as caring to aid learning](teacher-values-support-student-learning.md) — related
 - [In exemplar clinical areas, responsibility for teaching is collective across multidisciplinary and administrative staff](collective-responsibility-teaching-ecas.md) — related
-- [Bullying comments were largely absent from exemplar departments' survey data, but the cause is undetermined](near-absence-bullying-exemplar-departments.md) — related
+- Bullying comments were largely absent from exemplar departments' survey data, but the cause is undetermined — related

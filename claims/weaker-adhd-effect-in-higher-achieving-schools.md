@@ -47,5 +47,5 @@ Results from Model 4 in the Norwegian cohort. The article reports the printed co
 ## Related Claims
 - [The effect of ADHD symptoms on educational achievement varies between schools, with weaker negative effects in some schools](adhd-effect-on-achievement-varies-between-schools.md) — a broader claim this one bears on
 - [Initial level and growth were negatively related within phonological awareness and letter-name knowledge, consistent with a compensatory pattern](negative-intercept-slope-within-code-related-skills.md) — related
-- [Final achievement level and rate of achievement change were positively correlated: students with higher final levels experienced smaller achievement decrements](intercept-slope-positive-correlation.md) — related
+- Final achievement level and rate of achievement change were positively correlated: students with higher final levels experienced smaller achievement decrements — related
 - [Kindergarten-to-fifth-grade slope-intercept correlations varied across reading measures, showing cumulative, compensatory, and stable patterns for different measures](mixed-slope-intercept-correlations-reading-measures.md) — related

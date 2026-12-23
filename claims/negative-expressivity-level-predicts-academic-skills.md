@@ -48,4 +48,4 @@ Growth model predicting teacher-reported G1 academic skills, controlling for K a
 - [Negative expressivity levels and trajectories did not significantly predict first-grade applied problems (mathematics) scores](expressivity-null-applied-problems.md) — related
 - [The negative expressivity trajectory marginally inversely predicted first-grade passage comprehension, significantly so only for children with lower kindergarten passage comprehension](expressivity-slope-passage-comprehension-moderated.md) — related
 - [Higher kindergarten negative expressivity and steeper negative expressivity trajectories each inversely predicted first-grade observed school engagement](negative-expressivity-predicts-engagement.md) — related
-- [Children's observed negative emotional expressivity in the classroom declined on average from kindergarten to first grade, with significant individual differences in trajectories](negative-expressivity-decline-k-to-g1.md) — related
+- Children's observed negative emotional expressivity in the classroom declined on average from kindergarten to first grade, with significant individual differences in trajectories — related

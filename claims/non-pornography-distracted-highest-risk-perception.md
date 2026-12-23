@@ -50,6 +50,6 @@ CHAID segmentation of the non-isolated segment: pornography is the second most p
 ## Related Claims
 - [Gender, TikTok, videogames, pornography and distraction from study time significantly predict sense of online risk](gender-tiktok-videogames-pornography-distraction-predict-risk-perception.md) — a broader claim this one bears on
 - [Feeling isolated when not online is the strongest predictor of a sense of online risk in the CHAID tree](isolation-strongest-chaid-predictor-of-risk-perception.md) — related
-- [61% of the sampled young people experience a sense of risk linked to internet use](majority-perceive-online-risk.md) — related
+- 61% of the sampled young people experience a sense of risk linked to internet use — related
 - [Males in the isolated-when-offline segment mostly fail to perceive online risks](males-isolated-segment-low-risk-perception.md) — related
 - [Young people who feel isolated when not online are the ones that do not experience a sense of online risk](isolation-when-offline-predicts-no-perceived-online-risk.md) — related

@@ -46,4 +46,4 @@ This commentary reports, citing Kuo and Belland (2016), an exploratory study of 
 
 ## Related Claims
 - [Attending to students' experiences and three interaction types is proposed as a route to more equitable online courses](equitable-online-courses-through-interaction-design.md) — a broader claim this one bears on
-- [Little research has examined minority students' use of online learning resources, per Kuo and Belland (2016)](little-study-of-minority-students-online-learning.md) — related
+- Little research has examined minority students' use of online learning resources, per Kuo and Belland (2016) — related

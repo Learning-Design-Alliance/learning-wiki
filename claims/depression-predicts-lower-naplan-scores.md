@@ -64,6 +64,6 @@ The article's own quantification of the depression effect against the average gr
 
 
 ## Related Claims
-- [Self-reported anxiety and positive affect did not significantly predict NAPLAN scores, though anxiety may have a small non-significant positive effect when depression is held fixed](anxiety-positive-affect-null-naplan.md) — related
+- Self-reported anxiety and positive affect did not significantly predict NAPLAN scores, though anxiety may have a small non-significant positive effect when depression is held fixed — related
 - [Greater composite youth subjective well-being predicts higher NAPLAN Numeracy scores 7–8 months later, controlling for prior scores and confounders, but does not significantly predict Reading scores](wellbeing-index-predicts-numeracy-not-reading.md) — related
 - [Observational associations between parental symptoms and children's maths and reading scores are small and negative](small-observational-parental-symptom-achievement-associations.md) — related

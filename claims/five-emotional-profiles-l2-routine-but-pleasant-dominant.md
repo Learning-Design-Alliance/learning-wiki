@@ -48,9 +48,9 @@ Gaussian mixture clustering of pooled momentary emotion ratings from the 21-day 
 ## Related Claims
 - [Writing shifts episodes toward the Intense but Engaging profile (OR = 1.24) and classroom settings toward Stressful and Tedious (OR = 1.48), but the classroom effect likely reflects modality mix](modality-classroom-effects-emotional-profiles-gee.md) — a narrower finding that bears on this claim
 - [Time-series forecasting with TabPFN-TS markedly improves prediction of next-episode emotions and perceived proficiency over a static model (e.g., anxiety R² 0.458→0.866; boredom 0.596→0.953)](tabpfn-ts-forecasting-l2-emotions-high-accuracy.md) — related
-- [Latent profile analysis of four learning-related achievement emotions yields a five-class solution: four academic-control gradient profiles plus a distinct high-boredom profile](five-latent-emotion-profiles-lpa.md) — related
+- Latent profile analysis of four learning-related achievement emotions yields a five-class solution: four academic-control gradient profiles plus a distinct high-boredom profile — related
 - Academic emotions cluster into four groups by antecedents, with anxiety and hopelessness highly correlated (r > .70) yet kept as separate scales — related
 - [Internally divergent momentary engagement profiles occur within a single task, with students attentive yet emotionally and cognitively disengaged](divergent-internal-engagement-dynamics-single-task.md) — related
 - [Cluster analysis of medical students' emotions after diagnostic tasks reveals three distinct emotion clusters](three-emotion-clusters-diagnostic-tasks.md) — related
 - [Medical students' positive emotions correlate with better diagnostic performance in a computer-based learning environment](positive-emotions-correlate-diagnostic-performance-medical-students.md) — related
-- [Low arousal was the most dominant state during learning (on average 60%), with medium arousal in 24% and high arousal in 17%.](low-arousal-dominant-learning-state.md) — related
+- Low arousal was the most dominant state during learning (on average 60%), with medium arousal in 24% and high arousal in 17%. — related

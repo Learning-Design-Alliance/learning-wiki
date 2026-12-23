@@ -45,5 +45,5 @@ The review reports, citing Dilshad et al. (2025), a comparison in social science
 ## Related Claims
 - [PBL-DeepSeek students show higher Mini-CEX clinical competence across all seven domains than traditionally taught students](deepseek-pbl-minicex-clinical-gains.md) — related
 - [ChatGPT responded significantly faster than DeepSeek on orthopedic MCQs (10.40 vs 34.42 seconds, P<.001)](chatgpt-faster-response-time-than-deepseek-mcqs.md) — related
-- [Experts credit ChatGPT and DeepSeek with explaining complex concepts and personalizing assistance](ai-personalized-explanation-expert-endorsement.md) — related
+- Experts credit ChatGPT and DeepSeek with explaining complex concepts and personalizing assistance — related
 - [Complex Type C integrative questions distinguish models most: the Deepseek-R1 vs. ChatGPT-4o accuracy gap on Type C was nearly 25%](type-c-questions-distinguish-models.md) — related

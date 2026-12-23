@@ -70,4 +70,4 @@ The essay reports, citing Mayer and Moreno (2003), Guo et al. (2014), and Thomso
 - [Gestures accompanying speech have a moderate, beneficial effect on comprehension of verbal information, whether produced or observed by a learner.](gesture-accompanying-speech-moderately-improves-comprehension.md) — related
 - [Effects are larger when practice and test modalities match; cross-modality transfer is limited](modality-matching-larger-effects.md) — related
 - [Auditory deprivation significantly increases badminton players' failure rates when returning smashes](auditory-deprivation-raises-failure-rate.md) — a narrower finding that bears on this claim
-- [The intervention program combined phonological-awareness and executive-function work through a playful, progressive, multisensory classroom design](playful-progressive-multisensory-early-literacy-program-design.md) — a narrower finding that bears on this claim
+- The intervention program combined phonological-awareness and executive-function work through a playful, progressive, multisensory classroom design — a narrower finding that bears on this claim

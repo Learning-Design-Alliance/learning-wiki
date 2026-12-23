@@ -69,5 +69,5 @@ Five multiple-choice skill questions scored out of 100 in the same survey. The a
 - [PTs rate diagnosing and treating sarcopenia and malnutrition as important (4.5 and 4.2/5) but report low self-belief in their ability to do so (2.4 and 2.1/5)](pt-attitude-confidence-gap-mss.md) — related
 - [Physical therapists show very low familiarity with MSS diagnostic guidelines (EWGSOP2 3.6%, GLIM 0.6%) despite 52.5% familiarity with the MSS concept](pt-low-familiarity-mss-diagnostic-guidelines.md) — related
 - [PTs with prior MSS familiarity had significantly higher knowledge, skills, attitudes and beliefs, and interprofessional collaboration than those without](mss-familiarity-higher-competency.md) — related
-- [Interprofessional collaboration in MSS care is limited, particularly in malnutrition care, where 65% of PTs report little-to-no cooperation](limited-interprofessional-collaboration-mss.md) — related
+- Interprofessional collaboration in MSS care is limited, particularly in malnutrition care, where 65% of PTs report little-to-no cooperation — related
 - [PTs who collaborate with other healthcare professionals in sarcopenia management show higher knowledge, skills, and attitudes than non-collaborators](sarcopenia-collaborators-higher-competency.md) — related

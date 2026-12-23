@@ -45,6 +45,6 @@ The authors' stated main limitation from the item reliability statistics (Table 
 
 ## Related Claims
 - [Perceived behavioral control scored lowest (m = 3.85) and behavioral intention highest (m = 4.76) among the eight IQIB-ECEC dimensions](iqib-ecec-dimension-means-pbc-lowest.md) — related
-- [Construct means ranked PE highest and HM lowest, with a full range of only 0.28 scale points](construct-ranking-pe-highest-hm-lowest.md) — related
+- Construct means ranked PE highest and HM lowest, with a full range of only 0.28 scale points — related
 - [Internet use is unrelated to skipping or undifferentiated questionnaire responses, though low and high users respond less predictably within Likert scales](internet-use-questionnaire-response-behaviours.md) — related
 - [Number-right scoring better differentiates student ability because item difficulty varies more widely than under formula scoring](number-right-wider-difficulty-range-better-differentiation.md) — related

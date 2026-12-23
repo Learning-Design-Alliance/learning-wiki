@@ -48,5 +48,5 @@ Questionnaire survey of 249 English majors using two ASR apps for IELTS speaking
 - [Teacher-guided learners are significantly more satisfied with the IELTS Fluent Speaking App than non-guided learners](teacher-guidance-higher-satisfaction-fluent-speaking-app.md) — a narrower finding that bears on this claim
 - [Adult ESL learners report above-neutral perceptions of ASR as a writing tool on usefulness, ease of use, and intention to use](esl-learners-positive-perceptions-asr-writing.md) — related
 - [University EFL students perceived that the Papua app improved oral competences more than other competences and dimensions of learning English](papua-improved-oral-competences-most.md) — related
-- [EG learners held generally positive attitudes toward multimodal phrase-learning materials](positive-attitudes-multimodal-phrase-materials.md) — related
+- EG learners held generally positive attitudes toward multimodal phrase-learning materials — related
 - [High-school students perceived VR public-speaking training as more useful and beneficial for their future oral presentations than classroom rehearsal](students-rate-vr-training-more-useful.md) — related

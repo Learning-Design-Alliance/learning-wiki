@@ -48,7 +48,7 @@ Cross-sectional online survey of 258 Italian ObGyn residents, scored on nine nut
 ## Related Claims
 - [Most surveyed ObGyn residents report insufficient curriculum time for women's nutrition and would value training on the topic](residents-report-insufficient-nutrition-curriculum-time.md) — related
 - [Residents' correct answers vary widely across nutrition topics, lowest for macronutrient distribution and highest for fish portions](topic-level-nutrition-knowledge-gaps-residents.md) — related
-- [Smoking status and practicing in Southern Italy are associated with insufficient nutrition knowledge among surveyed residents](smoking-southern-italy-linked-insufficient-nutrition-knowledge.md) — related
-- [Supplementation recommendations among surveyed residents are prevalent but heterogeneous across conditions and micronutrients](heterogeneous-supplement-prescription-residents.md) — related
+- Smoking status and practicing in Southern Italy are associated with insufficient nutrition knowledge among surveyed residents — related
+- Supplementation recommendations among surveyed residents are prevalent but heterogeneous across conditions and micronutrients — related
 - [Dedicated women's nutrition clinics are rare in residents' hospitals and more common in Northern Italy](regional-variation-womens-nutrition-clinics.md) — related
 - [Residents discussed nutrition with patients in less than half of visits, spending mostly 1–2 minutes, despite believing patients would benefit from more nutrition conversation](baseline-nutrition-counselling-low-frequency-duration.md) — related

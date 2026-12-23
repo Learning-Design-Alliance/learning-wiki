@@ -51,7 +51,7 @@ Chi-square analyses of survey responses on restorative material use (Fig. 3, N =
 - [Treating MIH patients and diagnostic confidence are significantly associated with perceiving a rise in MIH prevalence](mih-prevalence-perception-associations.md) — related
 - [Most German dentists want further MIH training, and familiarity with MIH treatment is associated with age and specialisation](mih-further-training-demand.md) — related
 - [Final-year dental students report lower self-perceived confidence in technically demanding procedures such as stainless steel crown placement and pulpotomy.](final-year-dental-students-low-confidence-technically-demanding-procedures.md) — related
-- [Exploratory gender differences in confidence for three procedures were not statistically significant after Holm adjustment for multiple comparisons.](gender-confidence-differences-nonsignificant-after-holm-adjustment.md) — related
+- Exploratory gender differences in confidence for three procedures were not statistically significant after Holm adjustment for multiple comparisons. — related
 - [Frequency of MIH patient encounters differs significantly by dentist age group](mih-encounters-age-group-differences.md) — related
 - [Yellow/brown defects are the most commonly observed MIH presentation, with enamel breakdown more often seen than white defects](mih-clinical-presentation-observations.md) — related
 - [Higher MIH knowledge scores independently increased the likelihood of selecting resin composite restoration in the first anterior MIH case](mih-knowledge-predicts-resin-composite-selection-anterior.md) — related

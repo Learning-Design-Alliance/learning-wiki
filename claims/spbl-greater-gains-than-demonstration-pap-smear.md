@@ -48,7 +48,7 @@ Quasi-experimental control group pretest-posttest study; 105 third-year nursing 
 
 
 ## Related Claims
-- [No significant pretest differences between the S-PBL and demonstration groups in self-confidence, learner satisfaction, critical thinking, or Pap smear knowledge](pretest-homogeneity-spbl-demonstration.md) — related
+- No significant pretest differences between the S-PBL and demonstration groups in self-confidence, learner satisfaction, critical thinking, or Pap smear knowledge — related
 - [Both S-PBL and demonstration significantly improved self-confidence, learner satisfaction, and critical thinking from pretest to posttest](both-groups-prepost-improvement-pap-smear.md) — related
 - [PBL-CBL teaching was associated with higher critical thinking disposition scores than LBL across CCTDI-adapted questionnaire traits](pbl-cbl-higher-critical-thinking-dispositions.md) — related
 - [PBL teaching produced significantly higher post-intervention critical thinking ability scores than traditional teaching among nursing interns (P = 0.002)](pbl-higher-critical-thinking-nursing-interns.md) — related

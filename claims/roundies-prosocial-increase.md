@@ -47,5 +47,5 @@ Multilevel modeling of teacher-rated SDQ prosocial scores in a quasi-experimenta
 ## Related Claims
 - [Roundies intervention effects did not differ according to children's initial prosocial or difficulty levels](roundies-effect-independent-of-initial-level.md) — related
 - [The Roundies program reduced teacher-rated SDQ total difficulties in children compared to a control group](roundies-sdq-total-difficulties-reduction.md) — related
-- [Differences among teachers accounted for 40 percent of the variance in children's prosocial post-test scores](teacher-level-variance-prosocial-posttest.md) — related
+- Differences among teachers accounted for 40 percent of the variance in children's prosocial post-test scores — related
 - [Teachers reported high satisfaction with the Roundies program and its components](roundies-teacher-satisfaction-97-percent.md) — related

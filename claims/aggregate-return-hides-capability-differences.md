@@ -64,6 +64,6 @@ Capability profiles (Table 5) show, for example, defeat_gnome_warrior at 15.12±
 
 
 ## Related Claims
-- [Within General Capability, model spread concentrates in competition mathematics (AIME), which dominates the aggregate score](aime-dominates-general-capability-spread.md) — related
+- Within General Capability, model spread concentrates in competition mathematics (AIME), which dominates the aggregate score — related
 - [A rule-based non-LLM curriculum (AHC) achieves higher native-task return than fresh native PPO-GTrXL at matched PPO rollout budgets in Craftax-Full, with all 43 actions unmasked](ahc-beats-native-ppo-craftax.md) — related
 - [In an LLM-generated curriculum for Craftax, prerequisite mastery rules leave 27 downstream achievement targets ineligible for direct scheduling when mine entry tops out below the 0.30 threshold](prerequisite-rules-lock-downstream-targets.md) — related

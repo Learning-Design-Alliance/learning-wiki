@@ -46,5 +46,5 @@ Thematic analysis of 29 semi-structured interviews with six edtech providers and
 
 ## Related Claims
 - [Edtech providers actively mitigate technical harms, but the stochastic nature of LLMs prevents guaranteed harm-free outputs](provider-technical-harm-mitigation-stochastic-limit.md) — related
-- [Most edtech providers do not explore harms arising from human-LLM interactions such as academic dishonesty](providers-neglect-human-llm-interaction-harms.md) — related
+- Most edtech providers do not explore harms arising from human-LLM interactions such as academic dishonesty — related
 - [Educators proactively raise that LLM-based edtech could exacerbate systemic inequality through differentially bearable costs](educators-concern-systemic-inequality.md) — related

@@ -48,7 +48,7 @@ Coding of 77 postcourse reports against London Protocol subcategories. The resul
 ## Related Claims
 - [In situ simulation postcourse reports in operating theaters frequently record latent safety threats, with 77 of 103 reports containing codable LSTs across all London Protocol factor types](insitu-sim-reports-frequently-record-lsts.md) — a broader claim this one bears on
 - [Team factors, including gaps in verbal communication and task distribution, are common operating theater LSTs, reported in 77% of reports and 95% of sites](team-factors-common-lst-operating-theaters.md) — related
-- [Equipment design, availability, and maintenance threats are common in operating theaters, reported in 58% of reports and 86% of sites](equipment-threats-common-operating-theater-lst.md) — related
+- Equipment design, availability, and maintenance threats are common in operating theaters, reported in 58% of reports and 86% of sites — related
 - [A shared mental model, built through briefings and recaps, is the most common protective factor against adverse events in operating theater simulations, reported in 64% of reports and 81% of sites](shared-mental-model-top-protective-factor.md) — related
 - [ISS used to assess performance and identify risks: eighteen studies, mostly observational, reported positive benefits for identifying hazards, latent safety threats and guideline non-adherence](iss-assessment-identifies-risks.md) — a broader claim this one bears on
 - [Debriefing deltas revealed a lack of leadership and gaps in ALS protocol knowledge that delayed critical tasks, alongside strong teamwork, communication, and technical performance](debriefing-deltas-leadership-als-protocol-gaps.md) — related

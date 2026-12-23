@@ -46,5 +46,5 @@ Descriptive and comparative analysis of Polish educational standards. The author
 
 ## Related Claims
 - [Pharmacy and nursing programmes contain the highest number of nutrition-related learning objectives](pharmacy-nursing-highest-nutrition-los.md) — related
-- [Seven themes of nutrition-related learning objectives were identified across the analysed programmes](seven-nutrition-themes-identified.md) — related
+- Seven themes of nutrition-related learning objectives were identified across the analysed programmes — related
 - [Nutrition-related learning objectives range from 0 to 16 across the ten analysed Polish health professional programmes](nutrition-lo-range-0-to-16-poland.md) — related

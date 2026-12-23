@@ -46,7 +46,7 @@ Paired samples t-test effectiveness test reported in the Findings section of the
 
 ## Related Claims
 - [The experimental (digital book) group's effectiveness test results were higher than the control group's, which the authors read as the local wisdom digital book improving short story writing results](digital-book-effectiveness-higher-than-control.md) — related
-- [Both the experimental and the control group improved significantly from pre-test to post-test](icpbl-both-groups-prepost-gains.md) — related
+- Both the experimental and the control group improved significantly from pre-test to post-test — related
 - [Experimental-group students improved significantly from pre-test to post-test in short story writing after story-mapping instruction](story-mapping-pretest-posttest-gain.md) — a narrower finding that bears on this claim
 - [Story-mapping instruction produced higher short story writing post-test scores than traditional instruction in tenth-grade EFL students](story-mapping-improves-short-story-writing-posttest.md) — related
 - [Traditional instruction also significantly improves Iranian EFL learners' writing ability from pre-test to post-test](ti-significant-pre-post-writing-gain-iranian-efl.md) — related

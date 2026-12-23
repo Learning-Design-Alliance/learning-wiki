@@ -48,7 +48,7 @@ The review argues, citing prior work, that scarcity captures mental resources, t
 
 ## Related Claims
 - [Parental language input differs in quantity and quality across SES groups and relates to children's vocabulary, grammar, and processing development](ses-differences-quantity-quality-parental-input.md) — related
-- [Maternal depression at 33 months was not a significant mediator of the financial difficulty–ADHD association](maternal-depression-null-mediator-ses-adhd.md) — reports the opposite
+- Maternal depression at 33 months was not a significant mediator of the financial difficulty–ADHD association — reports the opposite
 - [Teachers who took part in funds of knowledge household research came to view their minority students as competent and raised their expectations of them.](funds-of-knowledge-research-raises-teacher-expectations.md) — related
 - [Family stress and family investment models explain mediating processes of SES influence](ses-family-stress-investment-mediation.md) — a broader claim this one bears on
 - [Poverty predicts children's cortisol and executive function, partially mediated by parental sensitive caregiving](poverty-cortisol-executive-function-mediation.md) — a narrower finding that bears on this claim

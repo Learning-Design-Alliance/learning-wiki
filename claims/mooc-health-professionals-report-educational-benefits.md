@@ -48,4 +48,4 @@ Post-course web-based questionnaire (Survey Monkey) sent to the 29,469 active pa
 - [Course non-completers report similar educational and professional benefits to completers](non-completers-report-similar-benefits.md) — related
 - [GPs’ self-reported beliefs about lacking time for non-drug therapies, non-drug treatment being other professionals’ business, or feeling overwhelmed by psychosocial problems did not significantly change from pre-test to post-test after the e-module, in one single-group pre-post study](elearning-no-change-time-overwhelm-determinants.md) — related
 - [Specific knowledge deficits in Ghana and Libya studies: type 2 diabetes, DKA and complications](ssa-nurses-type2-dka-knowledge-deficits.md) — related
-- [Nurse-led telecare and telemedicine improve communication, self-management, and continuity of care in biologics therapy](nurse-led-telecare-improves-biologics-care.md) — related
+- Nurse-led telecare and telemedicine improve communication, self-management, and continuity of care in biologics therapy — related

@@ -47,7 +47,7 @@ Satisfaction questionnaire (15 questions, three dimensions, Cronbach's α = 0.88
 ## Related Claims
 - [Seventh graders learning wetland ecology with a cardboard VR 360° panoramic system achieved significantly higher post-test scores than peers using conventional multimedia teaching materials](cardboard-vr-wetland-higher-achievement.md) — related
 - [Cardboard VR inquiry-based learning produced significantly higher learning motivation than conventional teaching in the wetland ecology experiment](cardboard-vr-wetland-higher-motivation.md) — related
-- [Learners report high satisfaction with the VR system, highest for cognitive ease of use and user satisfaction](vr-relativity-system-high-satisfaction.md) — related
+- Learners report high satisfaction with the VR system, highest for cognitive ease of use and user satisfaction — related
 - [VR use in anatomy learning can cause adverse effects and disorientation for some learners](vr-anatomy-adverse-effects-cybersickness.md) — a broader claim this one bears on
 - [VR sickness in the system is minimal overall (SSQ total 12.88), with nausea lowest and oculomotor symptoms most significant](photon-fusion-minimal-vr-sickness-ssq.md) — related
 - [Formative evaluation shows high technology acceptance for the virtual ecological system (mean 4.09, alpha 0.81)](formative-evaluation-high-acceptance-vr-frog-system.md) — related

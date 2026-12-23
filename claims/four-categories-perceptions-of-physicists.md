@@ -46,10 +46,10 @@ Phenomenographic interview study of 21 upper-level physics students (18 male) at
 
 
 ## Related Claims
-- [Most reinterviewed students shifted their perception category over three to six semesters](five-of-seven-students-transitioned-perception-categories.md) — a narrower finding that bears on this claim
-- [Students' perceptions of physicists differ in the importance they place on doing research as defining a physicist](research-importance-varies-perceptions-physicist.md) — a narrower finding that bears on this claim
-- [Students' perceptions of being a physicist cluster around research, mindset differences, and exclusivity of accomplishments](three-themes-research-mindset-exclusivity.md) — related
+- Most reinterviewed students shifted their perception category over three to six semesters — a narrower finding that bears on this claim
+- Students' perceptions of physicists differ in the importance they place on doing research as defining a physicist — a narrower finding that bears on this claim
+- Students' perceptions of being a physicist cluster around research, mindset differences, and exclusivity of accomplishments — related
 - [Students' perceptions of physicists relate to their goal orientation (mastery versus performance)](physicist-perceptions-goal-orientation-relationship.md) — related
 - [Students who gained undergraduate research experience shifted toward research-centered perceptions of being a physicist](undergraduate-research-shifts-perceptions-toward-research.md) — related
-- [Most students emphasized research as important to being a physicist, which the authors attribute to the studied university's messaging](majority-research-emphasis-university-context.md) — related
+- Most students emphasized research as important to being a physicist, which the authors attribute to the studied university's messaging — related
 - [Interviews with 20 second-year physics students yield six qualitatively different categories of ways of making sense of studying physics in the first year](six-categories-sense-making-first-year-physics.md) — related

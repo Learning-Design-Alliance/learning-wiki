@@ -48,6 +48,6 @@ Cross-sectional correlational study of 97 term-6 and term-8 midwifery students a
 - [An omnibus test shows a significant association between leadership style and students' self-efficacy (P=0.004, Z=3.086)](man-whitney-leadership-self-efficacy-omnibus.md) — related
 - [Most students perceived their teachers as transformational leaders, and no semester difference in self-efficacy was found](midwifery-students-perceive-transformational-majority-no-semester-effect.md) — related
 - [Perceived transactional leadership also correlates with self-efficacy (r=0.584), while passive-avoidant leadership shows no significant association](transactional-correlated-passive-avoidant-not-self-efficacy.md) — related
-- [Self-efficacy was good in 53.3% of midwifery students, moderate in 42.2%, and poor in 4.3%](midwifery-self-efficacy-distribution-2013-cohort.md) — related
+- Self-efficacy was good in 53.3% of midwifery students, moderate in 42.2%, and poor in 4.3% — related
 - [Clinical teachers' contingent reward and contingent punishment behaviors are positively related to residents' training performance in Chinese residency training](tls-contingent-reward-punishment-positively-predict-resident-performance.md) — related
 - [Transformational leadership correlates positively with both teacher performance (r = 0.397) and student achievement (r = 0.468)](tl-correlations-with-teacher-performance-and-achievement.md) — related

@@ -77,4 +77,4 @@ Descriptive comparison of immediate college enrollment by EL status for spring 2
 - [Former English Learners had higher Freshman OnTrack and graduation rates than the district average in Chicago Public Schools](former-els-outperform-district-average-high-school.md) — related
 - [All English Learners, including former English Learners, were more likely to enroll in two-year colleges than the district average](all-els-overrepresented-two-year-colleges.md) — related
 - [Students who began kindergarten as English Learners had similar achievement and growth, and higher attendance, compared to students never classified as ELs](began-as-els-similar-achievement-higher-attendance.md) — related
-- [AI/AN students perform lower than other student subpopulations on common academic measures, per statistics the report cites from the Education Trust](aian-student-achievement-gaps-reported.md) — related
+- AI/AN students perform lower than other student subpopulations on common academic measures, per statistics the report cites from the Education Trust — related

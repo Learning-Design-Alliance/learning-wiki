@@ -48,4 +48,4 @@ Validation dataset (randomized, placebo-controlled, double-blinded study of 20 m
 - [atDCS applied during motor training significantly improves first-day accuracy in suboptimal learners, with larger effects in the low tier, across both datasets](atdcs-benefits-suboptimal-learners-motor-accuracy.md) — related
 - [atDCS significantly worsens first-day accuracy in the high tier of optimal learners in both datasets](atdcs-detrimental-optimal-learners.md) — related
 - [No significant correlation between estimated likelihood to benefit from stimulation and MMSE scores in middle-aged and older adults](mmse-correlation-null-atdcs-likelihood.md) — related
-- [SICI modulation during movement preparation changed after training only in middle-aged verum participants, with no verum-placebo difference in older adults](sici-modulation-middle-aged-only.md) — related
+- SICI modulation during movement preparation changed after training only in middle-aged verum participants, with no verum-placebo difference in older adults — related

@@ -45,4 +45,4 @@ A philosophical argument about the nature of developmental change, illustrated b
 
 
 ## Related Claims
-- [The stage-setting hypothesis emphasises long-term developmental interplay among EF, MC, SR and SRL](stage-setting-hypothesis-long-term-developmental-interplay.md) — related
+- The stage-setting hypothesis emphasises long-term developmental interplay among EF, MC, SR and SRL — related

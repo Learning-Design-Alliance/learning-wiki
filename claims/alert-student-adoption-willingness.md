@@ -50,9 +50,9 @@ Adoption survey administered after the second classroom session to the same 48 F
 - [Most students express positive attitudes and willingness toward virtual simulation training, but a substantial minority doubt it can match real clinical practice](student-attitudes-virtual-simulation-survey.md) — related
 - [Learner acceptance of AI simulations is generally high, with System Usability Scale scores of 61.6 to 78.56 and 72%-93% willingness to recommend](ai-simulation-high-learner-acceptance.md) — related
 - [Medical students report high satisfaction with the Virtual Doc pediatric CPR virtual reality simulation](virtual-doc-high-satisfaction-medical-students.md) — related
-- [In individual user testing, four of five junior oncologists expressed a willingness to use a digital training tool to acquire information-provision skills](junior-oncologists-willing-to-use-digital-cst.md) — related
+- In individual user testing, four of five junior oncologists expressed a willingness to use a digital training tool to acquire information-provision skills — related
 - [Participants rated GBL positively: most would recommend it, found it enjoyable, and believed it improves test interpretation](gbl-positive-perceptions.md) — related
 - [Medical students rate the ALERT STUDENT tools as useful and easy to use in both of two classroom sessions](alert-student-usability-survey-positive.md) — related
 - [Most student participants are extremely willing to use pedagogical prompts in future learning, though a minority express reluctance](student-willingness-to-use-pedagogical-prompts.md) — related
-- [98.7% of participants were willing to apply the virtual-environment technology in other subjects, and 93.5% rated the material as excellent or good](virtual-material-high-ratings-and-transfer-willingness.md) — related
+- 98.7% of participants were willing to apply the virtual-environment technology in other subjects, and 93.5% rated the material as excellent or good — related
 - [A larger share of the hybrid-feedback group would adopt the study's writing methodology, including AI tools, in their future teaching](hybrid-group-more-willing-adopt-writing-methodology.md) — related

@@ -47,7 +47,7 @@ Comparative SEA-CURE analysis (Figure 3) contrasting the one-semester Gonzaga co
 ## Related Claims
 - [One-semester Phage Discovery students report learning gains comparable to or higher than national CRE-course and summer-research students, except in primary-literature reading and oral presentation](phage-discovery-cure-gains-comparable.md) — related
 - [Students in the one-semester Phage Discovery course show significantly higher content-test scores after the course than before](phage-discovery-content-test-gains.md) — related
-- [Open-ended exit-survey responses show students experienced the one-semester course as an authentic research experience, dominated by thinking and working like a scientist](phage-discovery-authentic-experience-qualitative.md) — related
+- Open-ended exit-survey responses show students experienced the one-semester course as an authentic research experience, dominated by thinking and working like a scientist — related
 - [In a pilot with randomly assigned sections, Phage Discovery students reported learning how scientists think and work more frequently than traditional-lab counterparts and more often recommended the lab](phage-discovery-pilot-survey-advantage.md) — related
 - [The course shaped career and interest goals for most students, while 15% reported learning they do not want to pursue a research career](phage-discovery-career-goal-influence.md) — related
 - [Students improved on every content-test question, with the largest gains in experimental-logic questions 7, 8, and 10](phage-discovery-question-level-gains.md) — related

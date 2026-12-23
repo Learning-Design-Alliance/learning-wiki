@@ -44,6 +44,6 @@ Baseline MANOVA in the randomized pilot comparing Treatment (n = 127) and Contro
 
 ## Related Claims
 - [Chatbot and search engine classes showed no significant baseline differences in science learning ability and knowledge before the intervention](class-level-baseline-equivalence-chatbot-vs-search-engine.md) — related
-- [Before treatment, the experimental and control groups showed no significant difference in overall language proficiency](portfolio-idiom-study-pretest-proficiency-homogeneity.md) — related
+- Before treatment, the experimental and control groups showed no significant difference in overall language proficiency — related
 - [Experimental and control groups were statistically equivalent in ICT knowledge before the intervention](groups-equivalent-pretest-tpack.md) — related
 - [Origami and conventional instruction groups showed no preexisting differences on spatial orientation, spatial visualization, or geometric knowledge before treatment](origami-groups-comparable-at-pretest.md) — related

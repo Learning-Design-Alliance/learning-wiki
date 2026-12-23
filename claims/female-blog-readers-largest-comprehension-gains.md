@@ -51,7 +51,7 @@ Descriptive comparison of mean gain scores by group and gender in the same 62-st
 ## Related Claims
 - [Collaborative joint reading through a teacher's blog produces significantly larger reading comprehension gains than individual reading of the same stories on paper](blog-joint-reading-improves-reading-comprehension-gains.md) — related
 - [Post-treatment gain-score differences were concentrated between male control students and blog-group students, while within-condition gender contrasts were not significant](scheffe-gain-pairwise-blog-reading.md) — related
-- [Male and female experimental and control students were homogeneous in reading comprehension before the treatment](pretest-homogeneity-blog-reading-study.md) — related
+- Male and female experimental and control students were homogeneous in reading comprehension before the treatment — related
 - Gender shows no significant difference in reading comprehension achievement between experimental and control groups in the Ekiti quasi-experiment — reports the opposite
 - Students' reading comprehension post-test scores differed significantly by monthly amount of pages read, favouring the heaviest readers — related
 - [No significant gender difference in mastering thanking under explicit instruction: the second null hypothesis was retained](no-gender-difference-explicit-thanking-instruction.md) — reports the opposite

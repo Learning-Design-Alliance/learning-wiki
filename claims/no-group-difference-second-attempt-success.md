@@ -48,4 +48,4 @@ Secondary analysis in the randomized study: the 80 unsuccessful first-attempt pa
 - [Nursing students trained with NIR light visualization achieved the highest first-attempt PVC success rate (67.3%) compared to isometric exercise (40%) and control (29.2%) groups](nir-visualization-highest-first-attempt-pvc-success.md) — related
 - [No between-group differences in PVC psychomotor skill scores (C-PVC) after training with the three vein-prominence techniques](no-group-difference-pvc-psychomotor-skills.md) — related
 - [Vein prominence grades and vein-determination and attempt durations did not differ significantly between the three groups](no-group-difference-vein-prominence-and-durations.md) — related
-- [After a failed first ETI attempt, 19.1% of patients (13 of 68) did not receive a second attempt, and second-pass success among those who did was 85.5% (n = 47)](failed-first-eti-attempt-19-percent-no-second-attempt.md) — related
+- After a failed first ETI attempt, 19.1% of patients (13 of 68) did not receive a second attempt, and second-pass success among those who did was 85.5% (n = 47) — related

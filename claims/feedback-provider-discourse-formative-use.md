@@ -46,7 +46,7 @@ Discourse analysis of the 54-article archive; the feedback-provider discourse fr
 
 ## Related Claims
 - [A common challenge to integrating patients into trainee assessment is determining what patients can assess, when, and how](challenge-what-when-how-patients-assess.md) — related
-- [In the programmatic-assessment discourse, patients are positioned as complementary stakeholders contributing a holistic perspective across assessment design and use](programmatic-assessment-discourse-holistic-patients.md) — related
+- In the programmatic-assessment discourse, patients are positioned as complementary stakeholders contributing a holistic perspective across assessment design and use — related
 - [Feedback facilitators such as faculty coaches can increase trainee receptivity to patient feedback](feedback-facilitators-increase-receptivity.md) — related
 - [Dual formative feedback operates bidirectionally at provider and organizational levels](ohl-mini-cex-dual-feedback.md) — related
 - [In the survey-filler discourse, patient involvement in trainee assessment is driven mainly by accreditation requirements and psychometric reliability concerns](survey-filler-discourse-accreditation-driven.md) — related

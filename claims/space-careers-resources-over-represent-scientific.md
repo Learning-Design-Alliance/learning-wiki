@@ -45,7 +45,7 @@ Chi-squared tests against the Space Census 2020 distribution (n=1540) found the 
 
 
 ## Related Claims
-- [The newly compiled 36-role set is statistically consistent with an even split across job categories and better represents the sector's diversity](new-36-role-set-even-category-split.md) — related
+- The newly compiled 36-role set is statistically consistent with an even split across job categories and better represents the sector's diversity — related
 - [Current UK space careers resources are generally unrepresentative of the UK space sector's role distribution](space-careers-resources-unrepresentative-of-sector.md) — a broader claim this one bears on
 - [None of the five existing UK space careers resources has a near-even split of roles across the 11 Space Census categories](uk-space-careers-resources-uneven-role-split.md) — related
 - [Existing UK space careers resources target upper-secondary and university students, leaving primary and lower-secondary ages underserved](space-careers-resources-target-older-students.md) — related

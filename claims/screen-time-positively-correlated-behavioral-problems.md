@@ -47,4 +47,4 @@ Pearson correlations in the 537-child cross-sectional survey, with the PSC-Paren
 ## Related Claims
 - [School children's screen time is positively correlated with anxiety (SCAS total r = 0.526)](screen-time-positively-correlated-anxiety-scas.md) — related
 - [School children's screen time is negatively associated with academic performance](screen-time-negatively-associated-academic-performance.md) — related
-- [School children's weekly screen time is positively correlated with their BMI (r = 0.522)](screen-time-positively-correlated-bmi-indian-children.md) — related
+- School children's weekly screen time is positively correlated with their BMI (r = 0.522) — related

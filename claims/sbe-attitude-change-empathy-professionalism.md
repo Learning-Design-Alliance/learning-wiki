@@ -47,4 +47,4 @@ Qualitative thematic analysis (output theme, attitude category) of six focus gro
 ## Related Claims
 - [Most participants reported perceived competency gains in interprofessional collaboration, communication, teamwork and empathy, and professional knowledge and skills](mcleims-perceived-competency-gains.md) — related
 - [Innovative andragogical strategies — simulation, narrative medicine, reflective writing — enhance empathy, compassion, and communication skills in medical students](innovative-teaching-practices-soft-skills-medical-students.md) — related
-- [Students perceived longer-term impacts of the SBE intervention on curriculum advancement, quality of care, and the dental profession](sbe-perceived-long-term-impact-curriculum-care.md) — related
+- Students perceived longer-term impacts of the SBE intervention on curriculum advancement, quality of care, and the dental profession — related

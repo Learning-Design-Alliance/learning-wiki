@@ -43,7 +43,7 @@ Regression analysis (Table 3) from the same 386-student study. The article repor
 
 
 ## Related Claims
-- [Learning motivation significantly and positively predicts the affection component of learning attitude](motivation-predicts-affection-component.md) — related
+- Learning motivation significantly and positively predicts the affection component of learning attitude — related
 - [Learning motivation significantly and positively predicts behavioral tendency, the attitude component it most strongly predicts in this study](motivation-predicts-behavioral-tendency.md) — related
 - [Autonomous or intrinsic motivation is positively associated with academic performance, while controlled or extrinsic motivation shows minimal or negative associations](autonomous-motivation-positive-controlled-motivation-not.md) — related
 - [Autonomous extrinsic motivation correlated positively with intrinsic motivation and CBT, with a general positive attitude toward computer-based testing among Iranian paramedical students](autonomous-extrinsic-motivation-positive-cbt-attitude.md) — related

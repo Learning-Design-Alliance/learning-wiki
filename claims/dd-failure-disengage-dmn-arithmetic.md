@@ -57,4 +57,4 @@ Authors' interpretation of the gPPI Group main effect and activation deactivatio
 - [Longitudinal changes in IPS connectivity occur independently of changes in regional activation](connectivity-changes-independent-of-activation-changes.md) — related
 - [Left IPS connectivity with right IPS, superior parietal lobule, and fusiform gyrus increases over childhood](ips-posterior-connectivity-increases-longitudinally.md) — related
 - [Arithmetic in typically developing children recruits a widespread bilateral fronto-parietal network including prefrontal, intraparietal and occipito-temporal areas](children-arithmetic-widespread-fronto-parietal-network.md) — related
-- [Children with dyscalculia show mixed findings of both hyper-activation and hypo-activation in the arithmetic network during calculation](dyscalculia-mixed-activation-findings.md) — related
+- Children with dyscalculia show mixed findings of both hyper-activation and hypo-activation in the arithmetic network during calculation — related

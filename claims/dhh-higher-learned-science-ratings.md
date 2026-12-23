@@ -64,7 +64,7 @@ Figure 6 reports the average student responses to the three Likert-scale questio
 
 
 ## Related Claims
-- [AstroDance surveyed audiences were roughly evenly split by hearing status and gender, mostly aged 13–21, with 89% self-reporting ethnicity](astrodance-audience-demographics.md) — related
+- AstroDance surveyed audiences were roughly evenly split by hearing status and gender, mostly aged 13–21, with 89% self-reporting ethnicity — related
 - [DHH and hearing students reported statistically indistinguishable enjoyment of the AstroDance performance](equivalent-enjoyment-dhh-hearing.md) — related
 - [DHH students reported participating in science-related activities more often than hearing students](dhh-higher-science-participation.md) — related
 - [Free-response survey answers described a unique blending of art and science and reported learning about black holes, supernovae, and gravitational waves](free-response-art-science-blending-learning.md) — related

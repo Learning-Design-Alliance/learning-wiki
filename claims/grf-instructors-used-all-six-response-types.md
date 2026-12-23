@@ -45,7 +45,7 @@ A priori coding of all 134 written GRF responses from two instructors in an intr
 
 
 ## Related Claims
-- [The two instructors showed different feedback profiles: Emily's responses had higher rates of encouraging, normalizing, and empathizing statements, while Taylor's had higher rates of strategy suggestions](grf-instructor-feedback-profiles-differ.md) — related
+- The two instructors showed different feedback profiles: Emily's responses had higher rates of encouraging, normalizing, and empathizing statements, while Taylor's had higher rates of strategy suggestions — related
 - [Both instructors reported that short, vague student reflections made it difficult to write good feedback, and structure feedback sometimes failed to change this](short-reflections-hinder-grf-feedback.md) — related
 - [Student completion of weekly GRF reflections was high, with an 88% submission rate across both sections](grf-high-completion-rate-88-percent.md) — related
 - [The Guided Reflection Form elicited at least one narrative, growth, or action statement in nearly all student reflections](grf-elicits-narrative-growth-action-statements.md) — related

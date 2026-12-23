@@ -48,4 +48,4 @@ Randomized prospective crossover study in which 37 surgeons and residents perfor
 - [The proportion of very good and excellent ratings was greater for ESTBS than SLT on every item, at least twice higher on six items](estbs-proportion-very-good-excellent-higher.md) — a narrower finding that bears on this claim
 - [ESTBS was rated superior to SLT on 7 of 10 questionnaire items, including triangulation, resistance and resilience, ergonomics, design, training, technology and teaching](estbs-superior-seven-of-ten-items.md) — a narrower finding that bears on this claim
 - [ESTBS and SLT received similar ratings for stereotaxy, fulcrum effect and visibility](estbs-slt-similar-stereotaxy-fulcrum-visibility.md) — related
-- [Participants approved the simulation-based laparoscopic training program at very high rates, with module ratings of excellent or very good for all respondents](high-satisfaction-simulation-laparoscopic-program.md) — related
+- Participants approved the simulation-based laparoscopic training program at very high rates, with module ratings of excellent or very good for all respondents — related

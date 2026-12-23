@@ -47,4 +47,4 @@ In the behavioral experiment, the delayed recognition advantage for faces encode
 ## Related Claims
 - [Faces encoded during states of high curiosity are recognized better than faces encoded during low-curiosity states](curiosity-state-improves-incidental-face-recognition.md) — a broader claim this one bears on
 - [High-curiosity states did not enhance recognition memory for incidental face images in children or adolescents](no-curiosity-spillover-incidental-faces-children.md) — reports the opposite
-- [Children with greater curiosity-related trivia memory benefits also show greater curiosity-related incidental face memory benefits](curiosity-answer-face-memory-benefit-correlation.md) — related
+- Children with greater curiosity-related trivia memory benefits also show greater curiosity-related incidental face memory benefits — related

@@ -48,5 +48,5 @@ Content analysis of the 18 trainer interviews (Category 3, Table 3). Conceptual 
 - [Trainer interview findings support the sociocultural framing of the IVR safety training model, including the social setting around individual IVR scenarios](sociocultural-context-supports-ivr-safety-training-model.md) — related
 - [Safety trainers guide social interaction in training situations by facilitating interaction and maintaining temporal structure](trainers-guide-social-interaction-in-safety-training.md) — related
 - [Safety trainers match pedagogy to training goals by ensuring relevance, selecting delivery methods, and evaluating outcomes](trainers-match-pedagogy-to-safety-training-goals.md) — related
-- [SSSCs collaborate with a range of state organizations, most commonly through co-branding or sharing information externally](sssc-collaboration-co-branding-information-sharing.md) — related
+- SSSCs collaborate with a range of state organizations, most commonly through co-branding or sharing information externally — related
 - [Organizational-level support targeted four areas: coordination and leadership, professional norms, monitoring of instruction and learning, and resources](organizational-support-four-target-areas.md) — related

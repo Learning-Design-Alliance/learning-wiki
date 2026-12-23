@@ -48,4 +48,4 @@ Across the 27 interviews, the discourse patterns appeared in both status groups;
 ## Related Claims
 - [Well-intentioned white male physicists justify inaction through discourses that position them as powerless despite holding disproportionate power in physics.](justifying-inaction-privileged-white-men.md) — related
 - [Progressive white male physicists commonly locate inequity at physical distance from themselves, denying it occurs in their own classrooms, departments, institutions and field.](physical-distancing-inequity-white-male-physicists.md) — a narrower finding that bears on this claim
-- [White male physicists attribute causes of inequity to grand societal structures such as the K12 system and socioeconomic factors, absolving themselves of local responsibility.](grand-societal-structures-attribution-inequity.md) — a narrower finding that bears on this claim
+- White male physicists attribute causes of inequity to grand societal structures such as the K12 system and socioeconomic factors, absolving themselves of local responsibility. — a narrower finding that bears on this claim

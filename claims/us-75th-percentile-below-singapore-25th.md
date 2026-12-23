@@ -46,5 +46,5 @@ TIMSS 12th-grade and cross-national percentile comparison of mathematics scores 
 
 
 ## Related Claims
-- [Grade 8 mathematics scores in 2019 decreased at the 10th and 25th percentiles compared to 2017, while the average was 1 point higher than 2017 and 19 points higher than 1990](naep-2019-grade-8-math-lower-percentiles.md) — related
+- Grade 8 mathematics scores in 2019 decreased at the 10th and 25th percentiles compared to 2017, while the average was 1 point higher than 2017 and 19 points higher than 1990 — related
 - [U.S. eighth-graders scored significantly lower on TIMSS mathematics than peers in the other participating countries in 1995, and participating countries again outscored the U.S. in 1999 except the Czech Republic](us-eighth-graders-significantly-lower-timss-mathematics.md) — related

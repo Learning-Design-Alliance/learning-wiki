@@ -47,4 +47,4 @@ Comparison of effect sizes between the two activity formats evaluated in the con
 ## Related Claims
 - [US physicians who participated in internet CME activities made evidence-based clinical choices on case vignettes more often than matched non-participants, with an average effect size of 0.75 across 48 activities](internet-cme-participants-more-evidence-based-choices.md) — a broader claim this one bears on
 - [Effect sizes for internet CME were significantly higher for primary care participants than for specialists](primary-care-internet-cme-higher-effect-size.md) — related
-- [Effect sizes among the 48 internet CME activities were highest for the cardiology and neurology activities](cardiology-neurology-internet-cme-highest-effect-sizes.md) — related
+- Effect sizes among the 48 internet CME activities were highest for the cardiology and neurology activities — related

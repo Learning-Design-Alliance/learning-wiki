@@ -48,4 +48,4 @@ Repeated-measures analysis of questionnaire engagement scores in the two-group S
 - [Disturbing emotions decreased faster in the STEAM group, with a significant between-group difference at post-test](steam-shaolin-disturbing-emotions-decline.md) — a narrower finding that bears on this claim
 - [Independent learning intention rose across tests in the STEAM group and exceeded the conventional group at mid-test and post-test](steam-shaolin-independent-intention-higher.md) — related
 - [Each of the four ARCS motivational components (attention, relevance, confidence, satisfaction) was rated significantly higher in the e-learning group](arcs-components-all-higher-ecme.md) — related
-- [Interviewed STEAM-group students reported positive perceptions of the integrated curriculum](steam-shaolin-interview-perceptions.md) — related
+- Interviewed STEAM-group students reported positive perceptions of the integrated curriculum — related

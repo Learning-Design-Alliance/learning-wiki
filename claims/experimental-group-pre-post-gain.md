@@ -45,7 +45,7 @@ Within-group Wilcoxon signed-rank analysis for the experimental group (n = 9). T
 
 
 ## Related Claims
-- [Both experimental and control students showed significant pre-to-post gains on the Newton's Laws achievement test](both-groups-significant-pre-post-gains.md) — related
+- Both experimental and control students showed significant pre-to-post gains on the Newton's Laws achievement test — related
 - Both experimental and control groups improved their proportional reasoning scores from pretest to posttest — related
 - [The Edtech Cybersecurity and Privacy AAA PD significantly increased K-12 school personnel knowledge from pre-test to post-test](edtech-cybersecurity-pd-significant-knowledge-increase.md) — related
 - [Both experimental groups significantly improved in active learning strategies, value of mathematics learning, and learning environment stimulation, while the control group did not](experimental-groups-gains-active-learning-value-environment.md) — related

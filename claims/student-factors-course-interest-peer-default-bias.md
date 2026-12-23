@@ -84,7 +84,7 @@ Interview data: participant DE021 describes a default path of high scores under 
 
 
 ## Related Claims
-- [In this Chinese medical-student sample, gender did not produce negative bias against female teachers, in contrast to findings reported from Western higher education](no-gender-bias-chinese-medical-set.md) — related
+- In this Chinese medical-student sample, gender did not produce negative bias against female teachers, in contrast to findings reported from Western higher education — related
 - [Evaluation-system factors—doubted anonymity, insufficient feedback, tight timing, heavy workload, and unclear indicators—drive self-protective and arbitrary SET scoring](evaluation-system-factors-anonymity-feedback-timing.md) — related
 - [Informal agreements in which teachers solicit high SET scores, sometimes exchanging grades for evaluations, introduce positive bias and moral hazard](informal-high-score-agreements-set-bias.md) — related
 - [Teacher-student interpersonal factors bias medical students' SET scores, with lenient or high-affinity teachers receiving higher ratings and strictly managed teachers receiving lower ratings](teacher-student-interaction-set-bias-medical.md) — related

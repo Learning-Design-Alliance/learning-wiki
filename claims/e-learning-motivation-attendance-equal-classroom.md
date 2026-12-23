@@ -49,4 +49,4 @@ Same cross-sectional survey (N = 2520) on motivation and attendance. Most studen
 - [A large survey of medical and nursing students reported equal or higher motivation for exclusive e-learning than for classroom courses](covid-elearning-motivation-equal-or-higher.md) — related
 - [After experiencing exclusive e-learning, a majority of Croatian health sciences students preferred a future combination of classroom and e-learning over either alone](students-prefer-blended-future.md) — related
 - [Among employed Croatian health sciences students, a majority reported that employment sometimes prevented participation in e-learning](employment-interferes-e-learning-participation.md) — related
-- [Nearly half of Croatian health sciences students feared the lack of practical education during e-learning could not be compensated, and a majority feared permanent consequences for job preparedness](fear-uncompensated-practical-education-loss.md) — related
+- Nearly half of Croatian health sciences students feared the lack of practical education during e-learning could not be compensated, and a majority feared permanent consequences for job preparedness — related

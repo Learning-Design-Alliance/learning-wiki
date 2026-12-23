@@ -48,4 +48,4 @@ Behavioural analysis of auditory-only post-test responses in the same 18-child l
 - [Phoneme-category response curves along the /aba/–/ada/ continuum remained stable across sessions, with a younger-child response bias toward /aba/](pretest-stable-across-sessions.md) — possibly the same claim (merge candidate)
 - [Children showing stronger behavioural recalibration effects show more left STG activation in session 2 than session 3, regardless of age](stg-recalibration-strength-interaction.md) — related
 - [Left STG developmental activation change interacts with baseline age: younger children peak at session 2, older children show more activation at session 3](stg-activation-age-interaction.md) — related
-- [Cortical activation changes were not linked to reading fluency or phoneme perception, and pre-CG showed no significant covariate interactions](no-links-reading-phonology-precg.md) — related
+- Cortical activation changes were not linked to reading fluency or phoneme perception, and pre-CG showed no significant covariate interactions — related

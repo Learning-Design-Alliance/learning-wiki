@@ -49,6 +49,6 @@ Cochran Q test of hallucination rates across 4 LLMs on 100 IADE questions, with 
 - [No significant intermodel differences in IADE overall success rates, and no significant domain-level differences after Holm adjustment](iade-no-intermodel-differences-success.md) — related
 - [Current-generation LLMs achieve 86% to 94% mean success rates on European anesthesiology examination questions, exceeding the EDAIC part I passing threshold](llm-success-rates-86-94-percent-anesthesiology-exams.md) — related
 - [Gemini 2.5 Pro significantly outperformed GPT-5 on EDAIC questions as the only significant pairwise difference after Holm correction](gemini-outperformed-gpt5-edaic-pairwise.md) — related
-- [IADE confusion rates showed a nominally significant omnibus difference of negligible magnitude not corroborated by pairwise analysis](iade-confusion-nominal-omnibus-negligible.md) — related
+- IADE confusion rates showed a nominally significant omnibus difference of negligible magnitude not corroborated by pairwise analysis — related
 - [Hallucinations were rare for both human and LLM coders, whereas omission errors were more frequent and varied by coder](llm-hallucinations-rare-omissions-frequent.md) — related
 - [AI output errors are frequent: 44.5% fabricated references in drafted research proposals and 5–13% unsafe chatbot medical answers](ai-output-error-rates-fabricated-unsafe.md) — related

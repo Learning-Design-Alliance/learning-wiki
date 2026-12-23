@@ -48,4 +48,4 @@ Baseline homogeneity check in the same quasi-experiment: independent samples t-t
 - [FIT-based adaptive feedback improves VR hands-on learning outcomes more than static feedback after controlling for pretest knowledge](fit-adaptive-feedback-improves-vr-learning-outcomes.md) — related
 - [Baseline pretest scores did not differ significantly between the experimental and control groups](proteus-study-baseline-pretest-equivalence.md) — related
 - [No significant difference existed between VR and control groups at diagnostic baseline](vr-baseline-diagnostic-equivalence-not-established.md) — related
-- [The IVR and control groups showed equivalent social studies prior knowledge before the intervention, with no significant pre-test difference](ivr-pretest-equivalent-prior-knowledge.md) — related
+- The IVR and control groups showed equivalent social studies prior knowledge before the intervention, with no significant pre-test difference — related

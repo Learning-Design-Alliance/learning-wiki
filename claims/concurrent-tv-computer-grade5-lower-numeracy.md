@@ -53,7 +53,7 @@ Cross-sectional (short-term) analysis of grade 5 media use on grade 5 numeracy i
 - [Videogame use showed no association with reading or numeracy performance in late childhood](videogame-use-no-reading-numeracy-association.md) — related
 - [Students with A, B, and C GPAs were significantly more likely than D/F students to watch television and play video games ≤15 hours per week, but social media time showed no GPA differences](gpa-sedentary-screen-time-undergraduates.md) — related
 - [Children meeting the screen time guideline spent more time reading and less time watching television than those not meeting it, suggesting screen time displaces literacy-supporting activities](screen-time-displaces-reading-literacy.md) — related
-- [Spending more than 2 hours per day on screen media was significantly associated with poor academic performance among Hargeisa adolescents](screen-time-over-2h-associated-poor-academic-performance.md) — related
+- Spending more than 2 hours per day on screen media was significantly associated with poor academic performance among Hargeisa adolescents — related
 - [Screen time and television viewing are associated with poorer cognition and academic achievement in children, whereas sedentary behaviors such as reading and drawing may improve them](screen-time-versus-reading-sedentary-cognition.md) — a broader claim this one bears on
 - [Sustained TV exposure of at least 2 hours per day is a significant risk factor for behavioural problems in children](tv-over-2-hours-behavioural-problems.md) — related
 - [Higher TV viewing is associated with less homework, studying and leisure reading, which may decrease academic achievement in children and youth](tv-viewing-homework-academic-achievement.md) — related

@@ -45,6 +45,6 @@ Case description of the Paradigms 2.0 change process in a physics department. Th
 
 
 ## Related Claims
-- [Faculty attrition eroded shared understanding of the curriculum sequence, motivating the revision](faculty-attrition-eroded-curriculum-understanding.md) — related
+- Faculty attrition eroded shared understanding of the curriculum sequence, motivating the revision — related
 - [Charms Department faculty showed high readiness for the cultural change process, with twelve of thirteen survey respondents interested and a unanimous faculty vote to participate](charms-readiness-faculty-vote.md) — related
 - [A two-round modified Delphi process with an integrated workshop produced consensus on 97 of 120 formulated competencies for a delirium e-learning curriculum](delphi-consensus-97-of-120-delirium-competencies.md) — related

@@ -50,4 +50,4 @@ Authors' interpretation of the fitted arithmetic SEM (N = 170 adults): beyond th
 - [Math anxiety impairs numeracy primarily through working memory, with no significant indirect effect through number processing](ma-wm-pathway-numeracy.md) — related
 - [In a cross-sectional model, math anxiety has both a direct negative path and a WM-mediated indirect path to children's verbal Math Reasoning, but only an indirect path to Numerical Operations](math-anxiety-direct-effect-verbal-math-reasoning.md) — related
 - [Higher mathematics test anxiety predicts earlier practice-session exit, mediating lower learning gains in an adaptive math program](math-anxiety-earlier-exit-lower-gains.md) — related
-- [The article proposes three candidate explanations for the ANS-math link — foundational mapping to symbols, arithmetic difficulty, and reduced engagement with math anxiety — but cannot adjudicate among them](ans-math-link-causal-accounts-open.md) — related
+- The article proposes three candidate explanations for the ANS-math link — foundational mapping to symbols, arithmetic difficulty, and reduced engagement with math anxiety — but cannot adjudicate among them — related

@@ -47,7 +47,7 @@ Laboratory study by Wright et al (1988a) varying difficulty of a memory task use
 ## Related Claims
 - [Goal attractiveness rises with task difficulty only before performance, peaking at difficult tasks](goal-attractiveness-nonmonotonic-pretask.md) — related
 - [Across both scenarios, participants showed significant increases in systolic blood pressure and heart rate, with a notably higher relative increment in the threat group](cardiovascular-increases-both-groups-threat-higher.md) — related
-- [Higher heart rate reactivity to acute psychological stress in final-year high school students is associated with better A-level performance the following year](higher-hr-reactivity-better-a-level-performance.md) — related
+- Higher heart rate reactivity to acute psychological stress in final-year high school students is associated with better A-level performance the following year — related
 - [Cardiovascular arousal during performance is greater in hard than in easy or impossible conditions](arousal-during-performance-hard-condition.md) — related
 - [Anticipatory cardiovascular arousal varies nonmonotonically with task difficulty, rising for difficult tasks and falling when avoidance is impossible](anticipatory-cardiovascular-arousal-nonmonotonic-with-difficulty.md) — possibly the same claim (merge candidate)
 - [Subjective aversiveness of an outcome depends on the interaction of task difficulty and expectancy of motive satisfaction (potential motivation)](difficulty-expectancy-interaction-subjective-aversiveness.md) — related

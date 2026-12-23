@@ -66,7 +66,7 @@ The same pre/post comparison in the control group, which was not provided with e
 ## Related Claims
 - [Students perceive content-generation activities (web article search, video generation, self-assessment question generation) as more effective for learning SDG content than activities focused on reviewing peer materials.](content-generation-activities-perceived-more-effective-than-peer-review.md) — related
 - [Post-test environmental attitudes did not differ significantly between experimental and control groups in the ANCOVA](posttest-eas-ancova-no-significant-difference.md) — related
-- [Both experimental and control groups improved significantly from pretest to posttest over the four-month period](both-groups-significant-pretest-posttest-gains.md) — reports the opposite
+- Both experimental and control groups improved significantly from pretest to posttest over the four-month period — reports the opposite
 - [Post-hoc tests showed Social Education students with significantly better understanding of global citizenship, Agenda 2030, sustainable development, and the SDGs, and Master's in Secondary Education students better understanding of climate change](social-education-students-higher-sdg-understanding.md) — related
 - [In the total sample, post-test knowledge of global citizenship rose from 3.60 to 3.86 (p = 0.008), with significant gains also in Agenda 2030, sustainable development, and the SDGs](total-sample-posttest-gains-global-citizenship.md) — related
 - [Social justice was a notable exception among the constructs, with significant differences both pretest–post-test in the experimental group and between groups at post-test](social-justice-exception-significant-gains.md) — related

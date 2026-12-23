@@ -64,5 +64,5 @@ Survey of 118 research-active mathematicians about their purposes in reading jou
 
 
 ## Related Claims
-- [Most interviewed mathematicians said the author of a deductive argument influences how they read it, and surveyed referees were split on trusting authoritative sources](author-influences-proof-reading.md) — related
+- Most interviewed mathematicians said the author of a deductive argument influences how they read it, and surveyed referees were split on trusting authoritative sources — related
 - [A majority of surveyed mathematicians report believing proofs are correct because of journal publication, journal quality, or a trusted authoritative source](mathematicians-authoritarian-conviction-survey.md) — possibly the same claim (merge candidate)

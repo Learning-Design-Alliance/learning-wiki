@@ -46,4 +46,4 @@ Pearson correlation analysis of CTDI-CV total score against term final grade. Th
 
 ## Related Claims
 - [CTDI-M subscales correlate with CTDI-CV subscales, but the two instruments' total scores show no significant correlation](ctdi-m-ctdi-cv-criterion-validity-mixed.md) — related
-- [Demographic covariates (gender, age, birthplace, student cadre status, voluntary career choice) show no significant association with theoretical, practical, SRSSDL or CTDI-CV outcomes](demographics-not-associated-with-ltc-training-outcomes.md) — related
+- Demographic covariates (gender, age, birthplace, student cadre status, voluntary career choice) show no significant association with theoretical, practical, SRSSDL or CTDI-CV outcomes — related

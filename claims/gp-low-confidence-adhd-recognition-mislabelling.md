@@ -65,7 +65,7 @@ Symptom-recognition assessment findings from two studies (Australia 2002, UK 200
 
 ## Related Claims
 - [Only a small minority of GPs had received formal ADHD training, and GPs commonly relied on media as an information source](gp-adhd-training-paucity-media-sources.md) — related
-- [GPs in gatekeeper settings show little interest in becoming more involved in active ADHD care or shared care](gps-reluctant-shared-care-adhd.md) — related
+- GPs in gatekeeper settings show little interest in becoming more involved in active ADHD care or shared care — related
 - [GPs in gatekeeper settings under-recognise ADHD, with reported recognition rates under 1% in Australia and far lower recognition of ADHD than of mood disorders in Canada](gps-under-recognise-adhd-gatekeeper-settings.md) — related
 - [GPs in gatekeeper settings typically express scepticism about ADHD, medicalisation of childhood behaviour, and concern about stigma](gp-scepticism-adhd-medicalisation-stigma.md) — related
 - [GPs attribute ADHD to parenting and family factors as strongly as or more strongly than to biological factors](gps-attribute-adhd-to-parenting-over-biology.md) — related

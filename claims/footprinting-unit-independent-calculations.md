@@ -65,7 +65,7 @@ Written feedback in Coleg-370, assessed against the course goals of determining 
 
 ## Related Claims
 - [An online ecological footprint calculator yields radically different results for different countries even when personal inputs are identical](ecological-footprint-calculator-country-variation.md) — related
-- [The Fall 2016 Hamilton Adirondack Program carbon footprint was estimated at about 4 tons of CO2e per full-time community member per semester, with transportation the dominant contributor](hap-program-footprint-transportation-dominates.md) — related
+- The Fall 2016 Hamilton Adirondack Program carbon footprint was estimated at about 4 tons of CO2e per full-time community member per semester, with transportation the dominant contributor — related
 - [Control-group students identified the three sustainability pillars but confined self-reported application largely to environmental considerations](control-environmental-reductionist-knowledge.md) — related
 - [Interacting with an eco-feedback LLM interface surfaces gaps in students' understanding of digital sustainability and supports learning about the environmental impact of everyday LLM use](eco-feedback-interface-supports-sustainability-learning.md) — related
 - [Scenario simulation game-based instruction produced significantly greater improvement in carbon footprint knowledge than e-textbook instruction in fifth graders](game-based-instruction-beats-etextbook-science-outcomes.md) — related

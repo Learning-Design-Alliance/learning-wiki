@@ -46,7 +46,7 @@ ANOVA treating GTA as a random effect on the 19 student rating items; random GTA
 
 
 ## Related Claims
-- [Undergraduate students rate ST-trained GTAs favorably on all teaching dimensions, with only small institution-to-institution rating differences](student-ratings-gta-instruction-favorable.md) — related
+- Undergraduate students rate ST-trained GTAs favorably on all teaching dimensions, with only small institution-to-institution rating differences — related
 - [GTA self-rated teaching self-efficacy rose from pretest to posttest after presemester scientific-teaching workshops, with a small but statistically significant gain (d = 0.34) in one uncontrolled pre-post study across three institutions](gta-pd-self-efficacy-gains.md) — related
 - [Presemester GTA workshops significantly reduce teaching anxiety overall (d = −0.42), with institution-specific decreases ranging from d = −0.73 to d = −0.10](gta-pd-anxiety-reduction.md) — related
 - [Pedagogical knowledge rose significantly from pretest to posttest after GTA workshops in a single-group pre-post study with no comparison group (d = 0.47), with statistically indistinguishable change across institutions](gta-pedagogical-knowledge-gains.md) — related

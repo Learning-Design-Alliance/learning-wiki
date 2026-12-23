@@ -50,7 +50,7 @@ One-way ANOVA in the same quasi-experiment (27 control, 34 treatment grade XI ph
 - [Satisfaction motivation did not differ significantly between OER blended learning and face-to-face classroom learning](oer-blended-quipper-satisfaction-null.md) — related
 - The e-learning group reported significantly higher motivation to learn than the lecture-based group — related
 - [Each of the four ARCS motivational components (attention, relevance, confidence, satisfaction) was rated significantly higher in the e-learning group](arcs-components-all-higher-ecme.md) — related
-- [ARPS scores are positively and significantly correlated with all four RIMMS motivation dimensions](arps-rimms-positive-correlations.md) — related
+- ARPS scores are positively and significantly correlated with all four RIMMS motivation dimensions — related
 - [AI-featured methods significantly increased motivation across all four ARCS categories for computational problem-solving activities](ai-scaffolding-computational-problems-increases-all-arcs-motivation.md) — related
 - Prospective teachers taught with an activity-based blended learning strategy reported significantly higher motivation than those taught with conventional blended learning — related
 - [ARCS motivation factors significantly predict learning achievement](arcs-factors-predict-learning-achievement.md) — related

@@ -65,6 +65,6 @@ Tukey multiple comparisons across consecutive groups of 10 procedures found grou
 
 
 ## Related Claims
-- [Needle insertion time was not significantly associated with years of experience in invasive prenatal procedures](insertion-time-not-associated-with-experience.md) — related
+- Needle insertion time was not significantly associated with years of experience in invasive prenatal procedures — related
 - [Pooled mean CUSUM analysis identifies a turning point of 20 procedures for US-guided distal radial artery cannulation by novice anesthesiologists](cusum-turning-point-20-procedures-dra-cannulation.md) — related
 - [Procedures required to reach proficiency decreased with years of experience in invasive prenatal procedures, fitting an inverse regression (R 2 = 0.544)](procedures-to-proficiency-inverse-experience-regression.md) — related

@@ -50,9 +50,9 @@ Authors' own stated limitations in the Discussion: single institution, quasi-exp
 - [PBL-trained kidney transplantation trainees achieve higher OSCE scores than traditionally trained trainees across all stations](pbl-higher-osce-scores-kidney-transplant.md) — related
 - [PBL-trained kidney transplantation specialist trainees achieve higher post-training theoretical examination scores than traditionally trained trainees across all tested domains](pbl-higher-theoretical-scores-kidney-transplant-training.md) — related
 - [PBL-trained kidney transplantation trainees report higher satisfaction with training than traditionally trained trainees](pbl-higher-trainee-satisfaction-kidney-transplant.md) — related
-- [Control and PBL cohorts of kidney transplantation trainees were comparable at baseline on demographics, training exposure, and initial theoretical performance](pbl-kidney-transplant-cohorts-baseline-comparable.md) — related
+- Control and PBL cohorts of kidney transplantation trainees were comparable at baseline on demographics, training exposure, and initial theoretical performance — related
 - [The study's evidence for effectiveness is limited to self-assessment; the authors note a possible mismatch with objectively measured skill acquisition, selection bias, and a 21.7% drop-out rate](self-assessment-limitation-ai-virtual-patient-pilot.md) — related
-- [The curriculum's generalizability is limited by a single-institution convenience sample and reliance on self-efficacy measures](otolaryngology-simulation-self-efficacy-study-limitations.md) — related
+- The curriculum's generalizability is limited by a single-institution convenience sample and reliance on self-efficacy measures — related
 - [A non-study-related internal medicine assessment showed no between-group differences, arguing against a Hawthorne effect explanation](internal-medicine-control-hawthorne-effect.md) — related
-- [Research results on PBL's target outcomes have been unclear](pbl-outcome-research-results-unclear.md) — related
+- Research results on PBL's target outcomes have been unclear — related
 - [Intervention students reported higher scores than controls across all four questionnaire domains, though unblinded self-report limits interpretation](boppps-peer-instruction-more-positive-learning-experience.md) — related

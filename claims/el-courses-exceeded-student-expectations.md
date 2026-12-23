@@ -47,5 +47,5 @@ Expectation item from the three-year combined-course survey (99% response rate).
 
 ## Related Claims
 - [Parents' postimplant experiences of children's outcomes largely matched their preimplant expectations, with about four fifths reporting expectations met](ci-parent-expectations-matched-experiences.md) — related
-- [All respondents reported that the cadaver-based cervical spine course met their expectations](cadaver-cervical-course-met-expectations.md) — related
+- All respondents reported that the cadaver-based cervical spine course met their expectations — related
 - [Most students express positive attitudes and willingness toward virtual simulation training, but a substantial minority doubt it can match real clinical practice](student-attitudes-virtual-simulation-survey.md) — related

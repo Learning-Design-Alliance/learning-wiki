@@ -46,6 +46,6 @@ Correlational finding from the math curricula study, reported as consistent with
 
 ## Related Claims
 - [Differentiating curriculum for students above grade level is associated with higher math achievement in 2nd grade only](differentiating-above-grade-level-second-grade-achievement.md) — related
-- [The study analyzed data from classrooms using math curricula to correlate instructional practices with student achievement, and its technical appendix documents the data, curricula, and methods.](math-curricula-study-practices-achievement-correlations-technical-appendix.md) — related
+- The study analyzed data from classrooms using math curricula to correlate instructional practices with student achievement, and its technical appendix documents the data, curricula, and methods. — related
 - [Practices associated with higher math achievement gains include both student-centered and teacher-directed practices, though some student-centered practices were associated with lower gains](mixed-practice-types-associated-with-math-gains.md) — a broader claim this one bears on
 - [Three student-centered practices were associated with lower 2nd-grade math achievement](student-centered-practices-lower-second-grade-achievement.md) — related

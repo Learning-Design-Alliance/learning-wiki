@@ -47,7 +47,7 @@ Hierarchical comparison adding purpose of use, study-time multitasking, pre-slee
 ## Related Claims
 - [Purpose-specific screen use explains academic performance variance beyond total screen-time duration, while total duration adds nothing beyond purpose](screen-use-purpose-beats-duration-academic-performance.md) — reports the opposite
 - [Nocturnal checking was not independently associated with sleep quality or examination performance once pre-sleep duration was included](nocturnal-checking-no-independent-association.md) — related
-- [Adding online vigilance to the media use model increases explained variance in academic performance only from 8% to 9% for the full sample](online-vigilance-negligible-full-sample.md) — related
+- Adding online vigilance to the media use model increases explained variance in academic performance only from 8% to 9% for the full sample — related
 - [Sleep quality and academic performance are associated with different aspects of social media use: timing for sleep, amount for marks](outcome-specificity-timing-versus-amount.md) — possibly the same claim (merge candidate)
 - [Each one-category increase in total daily social media use is associated with examination scores 1.40 percentage points lower](total-daily-social-media-use-lower-examination-scores.md) — related
 - [Duration of pre-sleep social media use is independently associated with poorer sleep quality (higher PSQI global score) among medical and dental students](pre-sleep-social-media-use-poorer-sleep-quality.md) — related

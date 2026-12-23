@@ -45,4 +45,4 @@ Bin-count analysis of the same 2537-applicant dataset, reported with the Fig. 3 
 
 
 ## Related Claims
-- [Applicants with a high physics GRE score and low GPA are admitted at nearly the same rate as applicants with a high GPA and low physics GRE score](high-pgre-low-gpa-no-stand-out-advantage.md) — related
+- Applicants with a high physics GRE score and low GPA are admitted at nearly the same rate as applicants with a high GPA and low physics GRE score — related

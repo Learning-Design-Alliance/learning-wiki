@@ -46,4 +46,4 @@ Paired-sample t-test comparing the same 51 children's production (M = 6.53, SD =
 
 ## Related Claims
 - [Spelling production and recognition accuracy both increase as representational explicitness increases from E1A to E3](accuracy-increases-with-representational-explicitness.md) — related
-- [Children's spelling justifications can be coded into RR-model representational levels, with E1 splitting into phonological (E1A) and morphological (E1B) sub-levels](rr-levels-e1a-e1b-spelling-justifications.md) — related
+- Children's spelling justifications can be coded into RR-model representational levels, with E1 splitting into phonological (E1A) and morphological (E1B) sub-levels — related

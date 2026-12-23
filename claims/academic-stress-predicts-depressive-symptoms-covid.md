@@ -46,7 +46,7 @@ Regression analysis (n = 93) in this cross-sectional survey of health profession
 
 ## Related Claims
 - [Academic stress correlates strongly with depressive symptoms (r = 0.729) and moderately with sleep disturbances (r = 0.435)](academic-stress-correlations-depression-sleep.md) — related
-- [Resourcefulness does not moderate the relationship between academic stress and depressive symptoms nor predict depressive symptoms](resourcefulness-no-moderating-effect-depressive-symptoms.md) — related
+- Resourcefulness does not moderate the relationship between academic stress and depressive symptoms nor predict depressive symptoms — related
 - [Sleep disturbances partially mediate the relationship between academic stress and depressive symptoms](sleep-disturbances-partial-mediation-stress-depression.md) — related
 - [Current GPA does not correlate with academic stress, anxiety, sleep disturbances, depressive symptoms, or resourcefulness](current-gpa-no-correlation-stress-wellbeing.md) — related
 - [High rates of academic stress, sleep disturbance, and depressive symptoms were reported: 79.6% poor sleep quality and 60.2% high depressive symptoms](high-prevalence-sleep-disturbance-depressive-symptoms.md) — related

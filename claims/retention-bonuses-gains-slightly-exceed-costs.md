@@ -45,6 +45,6 @@ Policy simulation of retention-bonus programs using the paper's VA-impact estima
 
 
 ## Related Claims
-- [Replacing a bottom-5% VA teacher with an average teacher would raise students' lifetime income by about $250,000 per classroom, or $185,000 when deselecting on three years of noisy data](deselecting-bottom-5-percent-teachers-250k.md) — related
+- Replacing a bottom-5% VA teacher with an average teacher would raise students' lifetime income by about $250,000 per classroom, or $185,000 when deselecting on three years of noisy data — related
 - [Traditional salary schedules may not reward effective teaching or give the most effective teachers incentives to work in high-need schools, motivating performance-based compensation](traditional-salary-schedules-may-not-reward-effective-teaching.md) — related
-- [Teacher turnover costs districts billions annually and harms student achievement](teacher-turnover-costs-and-achievement-harm.md) — related
+- Teacher turnover costs districts billions annually and harms student achievement — related

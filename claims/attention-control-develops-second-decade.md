@@ -44,7 +44,7 @@ The editorial's narrative overview of the developmental literature, citing Fuste
 
 
 ## Related Claims
-- [Not all neurophysiological aspects of auditory distraction mechanisms are mature in late childhood](distraction-mechanisms-immature-late-childhood.md) — related
+- Not all neurophysiological aspects of auditory distraction mechanisms are mature in late childhood — related
 - [Left ventrolateral prefrontal cortex activation shows linear age-related increases during reappraisal](left-vlpfc-linear-age-increase-reappraisal.md) — related
 - [Working memory capacity increases with age independently of knowledge, encoding speed, and articulation](developmental-capacity-gain-primary.md) — related
 - [Earlier studies suggested mature active-learning patterns emerge only in late childhood, but the article attributes this to paradigm limitations](late-emergence-findings-paradigm-limited.md) — related

@@ -45,9 +45,9 @@ Adjusted linear regression in the cross-sectional survey of 1543 Australian univ
 
 
 ## Related Claims
-- [Unhealthy behaviors cluster: students with lower physical activity, irregular breakfast, and abnormal SDQ scores were more prone to frequent sweet eating](unhealthy-behavior-clustering-palestinian-students.md) — related
+- Unhealthy behaviors cluster: students with lower physical activity, irregular breakfast, and abnormal SDQ scores were more prone to frequent sweet eating — related
 - [Regular breakfast consumption is not significantly associated with GPA in the fully adjusted model](breakfast-gpa-null-association-palestinian-students.md) — reports the opposite
-- [Skipping breakfast is associated with low academic performance in univariate analysis but not after adjustment for other lifestyle factors](breakfast-skipping-null-after-adjustment-academic-performance.md) — reports the opposite
+- Skipping breakfast is associated with low academic performance in univariate analysis but not after adjustment for other lifestyle factors — reports the opposite
 - [Regular breakfast consumption is associated with increased odds of high academic achievement in Norwegian adolescent girls and boys, most strongly in girls](regular-breakfast-associated-high-academic-achievement-norwegian-adolescents.md) — related
 - [Not meeting fruit consumption recommendations is associated with lower GPA among Australian university students](not-meeting-fruit-recommendations-lower-gpa-university-students.md) — related
 - [A higher number of health risk behaviours (Risk Factor Score) is associated with lower GPA, with GPA about 0.1 lower per additional risk behaviour](risk-factor-score-lower-gpa-university-students.md) — a broader claim this one bears on

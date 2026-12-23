@@ -51,4 +51,4 @@ Correlational analyses in the fMRI subsample (n = 37) replicating the original b
 - [None of the HME measures served as a significant promotive factor; the only significant correlation between children's skills and HME factors was negative (Grade 1 HME-formal)](hme-no-promotive-effect.md) — related
 - [Parental number talk measured in a lab free-play session shows no relation to five-year-olds' numeracy skills or brain measures.](number-talk-no-relation-skills-brain.md) — related
 - [Richer home numeracy experiences are associated with lower, not higher, digit-specific brain activity in five-year-olds.](home-numeracy-negative-activity-association.md) — related
-- [Richer home numeracy experiences are associated with stronger number-specific functional connectivity between the left IPS and other regions.](home-numeracy-positive-ips-connectivity.md) — related
+- Richer home numeracy experiences are associated with stronger number-specific functional connectivity between the left IPS and other regions. — related

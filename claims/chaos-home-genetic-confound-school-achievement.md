@@ -49,11 +49,11 @@ The article reports this published twin study, in which "using child twin rating
 
 ## Related Claims
 - [Genetic factors account for a substantial share of variation in educational outcomes and related behavioral traits](genetic-factors-substantial-share-educational-outcome-variation.md) — a broader claim this one bears on
-- [Educational achievement is highly heritable, and the common environmental variance is attributable to SES effects](ea-heritable-common-env-variance-attributable-to-ses.md) — related
+- Educational achievement is highly heritable, and the common environmental variance is attributable to SES effects — related
 - [Delaying definite tracking is associated with a larger genetic influence and a lower shared-environmental influence on secondary educational attainment among Dutch twins](delayed-tracking-larger-genetic-influence.md) — related
 - [School quality does not moderate genetic and shared-environmental influences on educational performance once moderation by school SES and parental SES is considered](school-quality-no-moderation-gene-env.md) — related
 - [A Classical Twin Design model of educational attainment in the TwinLife sample estimates shared environmental influence at 43% and additive genetic influence at 34%](ctd-ea-ace-twinlife-43-c.md) — related
-- [In Dutch twin data, 61–91% of variance in Cito educational performance is attributable to genetic variance, 0–15% to shared environmental and 9–24% to non-shared environmental variance, depending on the assumed genetic relatedness of same-sex twins](twin-decomposition-cito-variance.md) — related
-- [Twin and adoption studies suggest that 50–80% of IQ variation is due to genetic differences, with the range reflecting population heritability](iq-variation-50-80-percent-genetic.md) — related
-- [Moderation findings are sensitive to the assumed genetic relatedness of same-sex twins: no school-quality moderation at rSSG 0.75 or 0.80, and the gene-SES moderation holds at 0.75 but not 0.80](robustness-genetic-relatedness-assumptions.md) — related
+- In Dutch twin data, 61–91% of variance in Cito educational performance is attributable to genetic variance, 0–15% to shared environmental and 9–24% to non-shared environmental variance, depending on the assumed genetic relatedness of same-sex twins — related
+- Twin and adoption studies suggest that 50–80% of IQ variation is due to genetic differences, with the range reflecting population heritability — related
+- Moderation findings are sensitive to the assumed genetic relatedness of same-sex twins: no school-quality moderation at rSSG 0.75 or 0.80, and the gene-SES moderation holds at 0.75 but not 0.80 — related
 - [Associations between the rearing environment and children's outcomes can be partly or fully due to genetic confounding rather than causal environmental transmission](genetic-confounding-rearing-environment-causal-claims.md) — a broader claim this one bears on

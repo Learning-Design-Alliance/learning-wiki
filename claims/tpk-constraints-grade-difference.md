@@ -46,5 +46,5 @@ Non-parametric analysis of content-coded focus-group interview transcripts (122 
 
 
 ## Related Claims
-- [Sentiment scores in GenAI guidelines do not differ significantly by institution size, though small institutions show the highest mean](no-sentiment-difference-institution-size.md) — related
+- Sentiment scores in GenAI guidelines do not differ significantly by institution size, though small institutions show the highest mean — related
 - [Sentiment differs significantly across target audiences, with faculty-targeted guidelines more positive than student-targeted ones](audience-sentiment-difference-faculty-students.md) — related

@@ -47,4 +47,4 @@ Authors' experiential conclusion (type e) from the conclusion section, citing th
 ## Related Claims
 - [A single Sage worksheet resource can combine theoretical information with interactive examples of its practical application](sage-worksheet-theory-plus-interactive-examples.md) — a narrower finding that bears on this claim
 - [Interactive Sage solutions of Physics Olympiad problems reduced competition task correction time to about one third in three years of pilot testing](sage-correction-time-one-third.md) — a narrower finding that bears on this claim
-- [Reciprocity predicts the initiation of new potential collaborations at scientific events](reciprocity-predicts-new-collaboration-initiation.md) — related
+- Reciprocity predicts the initiation of new potential collaborations at scientific events — related

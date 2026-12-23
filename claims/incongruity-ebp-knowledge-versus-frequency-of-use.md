@@ -48,6 +48,6 @@ Survey results on frequency of EBP use over six months (Table 4) among the 381 a
 ## Related Claims
 - [English reading competence is the most critical barrier to applying EBP among Vietnamese physical therapists](english-competence-top-barrier-ebp-vietnam.md) — related
 - [Younger and less-experienced Vietnamese physical therapists report less EBP knowledge and are more likely to view EBP as an unreasonable demand](younger-therapists-less-ebp-knowledge-unreasonable-demand.md) — related
-- [Vietnamese physical therapists report a positive attitude toward EBP, with 80–90% agreeing it is necessary, useful, and improves patient care](vietnamese-pts-positive-attitude-toward-ebp.md) — related
-- [Vietnamese physical therapists read professional literature infrequently, with 41% reading fewer than two articles per month](infrequent-reading-of-professional-literature-vietnam-pts.md) — a narrower finding that bears on this claim
+- Vietnamese physical therapists report a positive attitude toward EBP, with 80–90% agreeing it is necessary, useful, and improves patient care — related
+- Vietnamese physical therapists read professional literature infrequently, with 41% reading fewer than two articles per month — a narrower finding that bears on this claim
 - [Vietnamese physical therapists rely on personal experience, peers, and textbooks rather than research literature for clinical decision-making](pts-rely-on-experience-peers-textbooks-not-research.md) — a narrower finding that bears on this claim

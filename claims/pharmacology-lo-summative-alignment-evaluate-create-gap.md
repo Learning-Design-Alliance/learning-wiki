@@ -64,7 +64,7 @@ Same learning-outcome-to-assessment mapping; "less alignment" was found for Eval
 
 
 ## Related Claims
-- [The seven most common action verbs in pharmacology summative written assessments are discuss, describe, outline, include, explain, give, and write, with weighted frequencies differing across programmes](pharmacology-assessment-seven-common-action-verbs.md) — related
+- The seven most common action verbs in pharmacology summative written assessments are discuss, describe, outline, include, explain, give, and write, with weighted frequencies differing across programmes — related
 - [Pharmacology assessment action verbs are weighted towards the Understand tier of Bloom's revised taxonomy, a pattern unchanged across programmes and years of study](pharmacology-assessment-verbs-weighted-understand-tier.md) — related
 - [A facilitated face-to-face focus group of nine pharmacology educators reached consensus on the meanings of common assessment action verbs and collocated words](pharmacology-focus-group-consensus-verb-meanings.md) — related
 - [The selected-questions-verbs prompting strategy yields the strongest LLM Bloom classification, reaching weighted F1 up to 0.84](selected-questions-verbs-best-prompt.md) — related

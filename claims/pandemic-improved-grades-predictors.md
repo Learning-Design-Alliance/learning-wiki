@@ -47,7 +47,7 @@ Stepwise multivariable logistic regression on the post-pandemic survey (Table 3)
 
 ## Related Claims
 - [78% of post-pandemic freshmen say the pandemic impacted their social relationships, with greater impact reported by females, Italian students, more stressed students, and those using instrumental support or external regulation](pandemic-impact-social-relationships-freshmen-predictors.md) — related
-- [The academic performance coefficient of medical students is negatively correlated with the intensity of tobacco, alcohol, cannabis and hypnotic/sedative use](academic-performance-negatively-correlated-substance-use-intensity-trait-anxiety.md) — related
+- The academic performance coefficient of medical students is negatively correlated with the intensity of tobacco, alcohol, cannabis and hypnotic/sedative use — related
 - [Trait anxiety of medical students is positively correlated with use of tobacco, amphetamines/ecstasy and hypnotics/sedatives, and is related to needing intervention for amphetamine and sedative use](trait-anxiety-associated-substance-use-medical-students.md) — related
 - [47% of post-pandemic freshmen perceive the pandemic worsened their overall academic performance, with higher odds among students with more stress, boredom, introjected regulation, and university connectedness, and lower odds among older students and those with more pride](pandemic-worsened-academic-performance-predictors.md) — related
 - [University freshmen recruited after the COVID-19 pandemic report lower psychological distress on the GHQ-12 than propensity-matched freshmen recruited before the pandemic, though both remain above the distress cut-off](post-pandemic-freshmen-lower-ghq12-distress.md) — related

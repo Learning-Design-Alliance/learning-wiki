@@ -64,5 +64,5 @@ The same univariate GLM contrast found "novices showed a larger connectivity inc
 
 
 ## Related Claims
-- [Multivariate seed-PLS shows post-task resting-state connectivity patterns diverge between experts and novices](seed-pls-post-task-group-divergence.md) — related
+- Multivariate seed-PLS shows post-task resting-state connectivity patterns diverge between experts and novices — related
 - [Crystals gameplay increased DMPFC–posterior cingulate resting-state connectivity relative to Bastion, specific to the empathic accuracy-related network](crystals-dmpfc-pcc-connectivity-increase.md) — related

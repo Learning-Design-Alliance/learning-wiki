@@ -50,9 +50,8 @@ Systematic review with content analysis of articles reporting witnessed or admit
 - [A systematic review of 168 papers yielded 1669 communication skills learning outcomes, refined to a final set of 205](168-papers-1669-outcomes-refined-to-205.md)
 - [Minor rule non-compliance (failing course evaluations, failing to report immunization compliance) predicts students' later unprofessional behaviours](minor-rule-noncompliance-predicts-later-unprofessional-behaviour.md)
 - [Some student behaviours (poor initiative, irresponsibility, diminished capacity for self-improvement) predict future unprofessional behaviour as a physician](some-student-lapses-predict-future-physician-unprofessionalism.md)
-- [Research attention to medical student unprofessional behaviour shifted over time: fraudulent behaviours first (US, around 1980), poor self-awareness around 2000, and internet-related behaviours recently](temporal-shift-in-unprofessional-behaviour-research-focus.md)
 - [Nursing academics link student GenAI misconduct to future unprofessional and unsafe clinical conduct](genai-misconduct-linked-to-professional-conduct.md)
-- [Medical students' views on learning pharmacotherapy cluster into four themes: Curriculum, Clinical placement, Theoretical teaching and Student responsibility](four-themes-students-pharmacotherapy-learning.md) — related
+- Medical students' views on learning pharmacotherapy cluster into four themes: Curriculum, Clinical placement, Theoretical teaching and Student responsibility — related
 - [Early academic failure carries far lower risk of later disciplinary action than unprofessional behavior in medical school](academic-failure-low-disciplinary-risk-versus-unprofessional-behavior.md) — related
 - [Unprofessional behavior and privacy violations on Facebook occur in 0.02% to 16% of cases across reviewed studies](facebook-unprofessional-behavior-privacy-violations-0-02-16-percent.md) — related
 - [Synthesis of nine principle lists yields 30 independent instructional techniques, and combining techniques, dosage, and timing yields a space of about 205 trillion options](instructional-design-space-205-trillion-options.md) — related

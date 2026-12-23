@@ -67,6 +67,6 @@ Analysis of professors' discussion responses classified into five broad categori
 ## Related Claims
 - [Professors initially employed systematic problem-solving heuristics (visualizing, considering conservation laws, examining limiting cases) that students rarely used](expert-systematic-heuristics-under-intuition-failure.md) — related
 - [Most physics professors solving the wheel problem focused on only one of the two essential variables, resembling student Category 2 and 3 responses](experts-also-focus-on-one-variable-nonintuitive-problem.md) — possibly the same claim (merge candidate)
-- [On a familiar analogous linear-motion problem (bullet embedding in a block), all five professors asked responded correctly, showing familiarity drives expert performance](familiar-collision-problem-professors-respond-correctly.md) — related
+- On a familiar analogous linear-motion problem (bullet embedding in a block), all five professors asked responded correctly, showing familiarity drives expert performance — related
 - [In a rolling pool-ball problem, 76% of students claimed higher friction lowers final speed, versus 43% on the isomorphic spinning-wheel problem](rolling-context-doubles-friction-opposes-speed-response.md) — related
 - [Introductory and upper-level physics students showed no clear difference in difficulties with rotational and rolling motion concepts](no-difference-intro-advanced-rotational-difficulties.md) — related

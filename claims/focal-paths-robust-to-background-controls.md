@@ -64,7 +64,7 @@ Secondary control-model analysis of the same 548-teacher sample; the quote repor
 - [AI-TPACK positively predicts science teaching self-efficacy among Chinese pre-service science teachers](ai-tpack-predicts-science-teaching-self-efficacy.md) — related
 - [AI literacy relates to AI integration intention through a serial indirect pathway via AI-TPACK and science teaching self-efficacy](serial-mediation-ai-literacy-tpack-efficacy-intention.md) — related
 - [Structural paths did not differ significantly across AI usage-frequency groups, though exploratory coefficients varied numerically](no-significant-path-differences-across-usage-frequency-groups.md) — related
-- [Main structural paths remain substantively unchanged after controlling for gender, major, and AI tool use frequency](paths-robust-to-demographic-controls.md) — possibly the same claim (merge candidate)
+- Main structural paths remain substantively unchanged after controlling for gender, major, and AI tool use frequency — possibly the same claim (merge candidate)
 - [Exploratory multi-group analyses suggest competence-related paths differ by educational level and gender, with heterogeneity concentrated downstream of intention](mg-sem-competence-paths-subgroups.md) — related
 - [Demographic differences in AI anxiety are small, with only grade showing a significant but modest effect](demographic-differences-ai-anxiety-small-grade-effect.md) — related
 - [General AI literacy is not significantly related to in-service science educators' AI use or to their age, gender, or years of service](ai-literacy-unrelated-to-ai-use-and-demographics.md) — related
@@ -77,4 +77,4 @@ Secondary control-model analysis of the same 548-teacher sample; the quote repor
 - [Self-efficacy, but not attitudes towards technology, predicted negative experiences, explaining 23% of variance; openness to change and school support predicted neither outcome.](self-efficacy-predicts-negative-online-teaching-experiences.md) — related
 - [Supportive coaching had no direct impact on technology integration strategies due to standardized testing](coaching-no-direct-impact-tech-integration.md) — related
 - [High school science achievement, but not science interest, directly predicted AI use at age 24 (β = .18, p < .001)](science-achievement-predicts-adult-ai-use.md) — related
-- [The path model explains 53.8% of variance in intention to use frequently, 25.9% in intention to verify information, and 65.0% in responsible use](sem-explained-variance-chatgpt-attitude-constructs.md) — related
+- The path model explains 53.8% of variance in intention to use frequently, 25.9% in intention to verify information, and 65.0% in responsible use — related

@@ -48,10 +48,9 @@ Theoretical argument in the article's background and motivation section, reviewi
 ## Related Claims
 
 - Learning analytics and EDM researchers raise practical concerns: impoverished ontologies, easy-to-collect data bias, interdisciplinary demands, and negative consequences for students — related
-- [Classical description logic cannot model non-crisp knowledge, and fuzzy and probabilistic DL extensions substantially increase reasoning complexity, limiting practical use](dl-crisp-limitation-fuzzy-probabilistic-complexity.md)
 - [The axiom dataset is work-local: 1,448 of 1,455 axioms map to exactly one work](axiom-dataset-work-local-sparse-reuse.md) — related
 - [Heavy-weight ontology engineering in AIED saw limited adoption despite a complete proof-of-concept](limited-adoption-heavyweight-oe-aied.md) — related
 - [Automatic analysis of collaboration logs via a fuzzy model was redesigned to use Bayesian reasoning for larger groups because fuzzy modelling of teachers' criteria was not easily scalable](fuzzy-to-bayesian-collaboration-analysis-scalability.md) — related
 - [ITS adoption is limited by instructors' lack of programming skills and high outsourcing costs](its-barriers-programming-skills-and-cost.md) — related
 - [Scalability of the MLADs across municipalities was limited by differing educational data sources, varied LMS platforms, and differing teacher familiarity with data-driven dashboards](mlad-scalability-limited-by-municipal-data-lms-variation.md) — related
-- [Adopting blockchain in education faces four stated limitation areas: security, scalability, adoption rate and cost](blockchain-education-limitations-four-areas.md) — related
+- Adopting blockchain in education faces four stated limitation areas: security, scalability, adoption rate and cost — related

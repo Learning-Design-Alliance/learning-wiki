@@ -48,4 +48,4 @@ Quasi-experimental pre-test–post-test control group study of 62 second-semeste
 - [MS-PDCA metacognitive learning produces significantly higher improvement in the conceptual validity aspect of scientific explanations than expository learning](ms-pdca-higher-conceptual-validity-gain.md) — related
 - [Level distributions shifted far more in the MS-PDCA class than the EL class, where nearly 40% of explanations stayed at the same level](ms-pdca-level-distribution-shift-vs-el.md) — related
 - [MS-PDCA enhances technical and conceptual validity aspects of scientific explanations proportionally, shown by a normal-constant distribution shift](ms-pdca-proportional-enhancement-both-aspects.md) — related
-- [Students responded positively to MS-PDCA learning, with 93% reporting the learning phases helped them understand the topic](ms-pdca-positive-student-responses.md) — related
+- Students responded positively to MS-PDCA learning, with 93% reporting the learning phases helped them understand the topic — related

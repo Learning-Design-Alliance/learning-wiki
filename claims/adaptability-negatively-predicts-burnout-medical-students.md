@@ -47,4 +47,4 @@ Hierarchical multiple regression (M2) in a cross-sectional survey of 1977 medica
 ## Related Claims
 - [Medical students' academic adaptability positively predicts immersion in learning (Beta = 0.655, P<0.01)](adaptability-positively-predicts-immersion-learning.md) — related
 - [Medical students' academic adaptability positively predicts academic performance (Beta = 0.407, P<0.01)](adaptability-positively-predicts-academic-performance.md) — related
-- [Chinese medical students report middle-level adaptability, immersion, and performance and low-level burnout](chinese-medical-students-descriptive-levels-adaptability-burnout.md) — related
+- Chinese medical students report middle-level adaptability, immersion, and performance and low-level burnout — related

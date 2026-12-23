@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yu Q 2026: groups were assigned but students were analysed as independent · Yu Q 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i2` Experimental-group scores on Emotion Control, Goal Focus, Interpersonal Assistance, and Positive Cognition improved significantly, with effects ranging from d = 0.32 to 0.76, while Family Support did not change significantly. [→ Yu Q 2026](#yu-q-2026)

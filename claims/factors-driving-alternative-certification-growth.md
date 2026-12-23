@@ -46,13 +46,13 @@ The report's introduction lists, without supporting data in the text shown, the 
 
 
 ## Related Claims
-- [Alternative routes to teaching were promoted in the past decade because of concerns about teacher shortages and teacher quality](alternative-routes-promoted-shortage-quality-concerns.md) — a broader claim this one bears on
+- Alternative routes to teaching were promoted in the past decade because of concerns about teacher shortages and teacher quality — a broader claim this one bears on
 - [Researchers argue that the teacher shortage in poor school districts may stem more from retaining teachers than from attracting them](teacher-shortage-retention-not-recruitment-poor-districts.md) — related
 - [More experienced teachers earned additional certificates in shortage areas (47 percent) than in nonshortage areas (25 percent), with special education the most common shortage area (27 percent)](shortage-areas-dominate-additional-certification-special-education-most-common.md) — related
 - [Congress created the Teacher Quality Partnership Grant Program in 2008, which funds teaching residency programs (TRPs) meant to draw highly qualified teachers to high-need schools](tqp-grant-program-created-trps-2008.md) — related
-- [There is a severe shortage of certified computer science teachers, with only 75 college graduates certified in 2016](cs-teacher-shortage-75-certified-2016.md) — related
-- [Alternatively certified teachers are 25% more likely to leave their schools and the profession, controlling for other factors](alternative-certification-25-percent-more-likely-to-leave.md) — related
-- [Teachers of color disproportionately enter through alternative certification pathways, which predict higher turnover](alternative-certification-pathway-turnover-teachers-of-color.md) — related
+- There is a severe shortage of certified computer science teachers, with only 75 college graduates certified in 2016 — related
+- Alternatively certified teachers are 25% more likely to leave their schools and the profession, controlling for other factors — related
+- Teachers of color disproportionately enter through alternative certification pathways, which predict higher turnover — related
 - [The NSF REU program was created in 1987 to strengthen the STEM workforce](reu-created-1987-stem-workforce.md) — related
 - [Teacher certification program entry requirements do not attract high-achieving physics students into teaching careers](certification-requirements-deter-strong-physics-students.md) — related
-- [Nearly half of new German physics teachers entered via alternative pathways between 2002 and 2008, and roughly 6.5% of teachers teach physics out of field](german-alternative-entry-and-out-of-field-teaching.md) — related
+- Nearly half of new German physics teachers entered via alternative pathways between 2002 and 2008, and roughly 6.5% of teachers teach physics out of field — related

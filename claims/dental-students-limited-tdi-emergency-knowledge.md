@@ -49,7 +49,7 @@ Cross-sectional electronic questionnaire survey of 502 dental undergraduates and
 - [Students' weakest knowledge areas are replantation timing and appropriate transport media for avulsed teeth](weakest-areas-replantation-and-transport-medium.md) — related
 - [Residents know avulsed-tooth storage media well but only 29.3% identify the correct 2-week splinting duration](tdi-knowledge-storage-media-strong-splinting-gap.md) — related
 - [Dental students demonstrate average knowledge of TDI management with significant deficiencies in avulsion of permanent teeth.](dental-students-average-tadi-knowledge-avulsion-deficiency.md) — related
-- [Only 36.3% of residents feel confident treating traumatized immature teeth while 96.9% want more training](low-confidence-high-training-demand-tdi.md) — related
+- Only 36.3% of residents feel confident treating traumatized immature teeth while 96.9% want more training — related
 - [Most Italian dentists incorrectly chose a rigid splint for stabilising a replanted tooth](rigid-splint-misconception-66-8-percent.md) — related
 - [Only 28.3% of surveyed emergency physicians identified cold milk as the most suitable readily available storage medium for an avulsed permanent tooth, and 34.5% reported no prior knowledge](ed-physicians-avulsion-storage-medium-gap.md) — related
 - [Knowledge gaps were most pronounced for intrusion injuries, with 58.0% of physicians reporting no prior knowledge and only 25.9% selecting the designated approach](intrusion-injury-knowledge-gap.md) — related

@@ -47,4 +47,4 @@ In the same online experiment, multiple-choice exam scores at the end of the ses
 ## Related Claims
 - [The video lectures were effective overall, producing significant knowledge gains](video-lecture-overall-effectiveness.md) — a narrower finding that bears on this claim
 - [Human-made teaching videos produce a statistically significant but small advantage over AI-generated videos in participants' learning experience ratings](human-made-videos-small-advantage-learning-experience.md) — related
-- [AI-generated teaching videos will likely proliferate given comparable learning outcomes and ease of creation](ai-teaching-videos-likely-proliferate.md) — a broader claim this one bears on
+- AI-generated teaching videos will likely proliferate given comparable learning outcomes and ease of creation — a broader claim this one bears on

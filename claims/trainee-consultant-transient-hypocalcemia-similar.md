@@ -45,8 +45,8 @@ Results-section rates from the retrospective 208-patient series: transient hypoc
 
 
 ## Related Claims
-- [Consultants managed significantly heavier thyroid tissue than trainees, indicating a selection bias toward experienced surgeons for larger goiters](consultants-managed-larger-goiters-selection-bias.md) — related
-- [Postoperative hemorrhage rates are similar for trainees and consultants after sutureless thyroid surgery](trainee-consultant-postoperative-hemorrhage-similar.md) — related
-- [Recurrent laryngeal nerve injury rates do not differ between trainees and consultants, with permanent injuries confined to the consultant group](trainee-consultant-rlni-rates-comparable.md) — related
+- Consultants managed significantly heavier thyroid tissue than trainees, indicating a selection bias toward experienced surgeons for larger goiters — related
+- Postoperative hemorrhage rates are similar for trainees and consultants after sutureless thyroid surgery — related
+- Recurrent laryngeal nerve injury rates do not differ between trainees and consultants, with permanent injuries confined to the consultant group — related
 - [Trainee-performed sutureless thyroidectomy shows no significant difference in postoperative complications compared with consultant-performed surgery](trainee-thyroid-surgery-complications-no-difference.md) — a broader claim this one bears on
 - [The review reports that trainee participation in thyroid and parathyroid surgery was not associated with increased complication rates, though operative time was longer](trainee-participation-no-complication-increase.md) — a broader claim this one bears on

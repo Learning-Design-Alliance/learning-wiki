@@ -46,7 +46,7 @@ Network analysis of the students' forma mentis network (159 Italian final-year h
 
 
 ## Related Claims
-- [Both students' and researchers' forma mentis networks show a small-world structure distributing connectivity mainly through hubs rather than clustering](fmn-small-world-hub-structure.md) — related
+- Both students' and researchers' forma mentis networks show a small-world structure distributing connectivity mainly through hubs rather than clustering — related
 - [Students hold a mixed stance toward teachers, combining appreciation of mentoring and knowledge transmission with negative associations around testing and grading](students-mixed-teacher-stance-testing-grading.md) — related
 - [Students' anxiety associations centre on testing and assessment rather than on physics or maths, suggesting distinct types of anxiety](test-anxiety-assessment-not-stem-subjects.md) — related
 - [Students perceive scientists positively and mostly non-stereotypically, though a mad-scientist association with crazy persists](students-positive-non-stereotypical-scientist-perception.md) — related

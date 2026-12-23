@@ -46,8 +46,8 @@ Longitudinal repeated measures ANOVA of 94 medical students surveyed annually fo
 
 
 ## Related Claims
-- [Group cohesion scores increase significantly as medical students progress through school years](gcs-increases-across-school-years.md) — related
+- Group cohesion scores increase significantly as medical students progress through school years — related
 - [No gender differences or year-by-gender interaction effects in SDLRS or GCS scores](no-gender-effects-sdlrs-gcs.md) — related
 - [SDL-R in preclinical medical students declines modestly in M1 Spring and then recovers through year two, with gains concentrated at curricular transition points](sdlr-transient-m1-spring-decline-recovery.md) — related
-- [SDLRS subdomain trajectories differ over three years: four subdomains change significantly, with love of learning rising continuously and self-perception declining in the third year](sdlrs-subdomain-differential-trajectories.md) — related
+- SDLRS subdomain trajectories differ over three years: four subdomains change significantly, with love of learning rising continuously and self-perception declining in the third year — related
 - [Repeated-measures ANOVA showed statistically significant change over time in the SDLRS and PSI subscales across the study periods (p < 0.001)](repeated-measures-anova-sdlrs-psi-significant.md) — related

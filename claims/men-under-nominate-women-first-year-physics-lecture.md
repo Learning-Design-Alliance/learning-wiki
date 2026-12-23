@@ -47,13 +47,13 @@ ERGM analysis of peer-nomination networks in three remote introductory physics c
 
 ## Related Claims
 - [Gender bias in peer recognition across introductory STEM studies is consistently associated with course level, not gender composition, discipline, instructional style, or class size](course-level-associated-with-gender-bias-peer-recognition.md) — a broader claim this one bears on
-- [Women nominated women significantly more than men nominated men in Course C's lecture perception network only](women-over-nominate-women-course-c-lecture.md) — related
+- Women nominated women significantly more than men nominated men in Course C's lecture perception network only — related
 - [Both women and men nominated female classmates at proportions below women's actual success rates, with men underestimating women most consistently](peers-undervalue-outperforming-women-stem.md) — related
 - [In the lab course, men nominate men more than women because of interaction-related skills such as being helpful, but men and women nominate for similar skill sets in the lecture course](lab-course-nominations-rationale-gender-difference.md) — related
 - [In three of four courses, men disproportionately keep more of their interaction ties with men than with women as recognition nominations](men-keep-male-interaction-ties-in-recognition.md) — related
 - [Men disproportionately under-nominate women as strong in the course material in both offerings of both distinct lab and lecture physics courses](men-under-nominate-women-peer-recognition-physics.md) — related
 - [Women and men respondents produce significantly different ASES network partitions, with the men network most similar and the women network least similar to the full network](women-men-ases-partition-differences.md) — related
-- [Women disproportionately under-nominate men as strong in the spring offering of the lecture course, contrary to prior predictions](women-under-nominate-men-spring-lecture.md) — related
+- Women disproportionately under-nominate men as strong in the spring offering of the lecture course, contrary to prior predictions — related
 - [On aggregate, men report significantly higher perceived peer recognition than women in both lab and lecture contexts, with small effect sizes](aggregate-gender-gap-perceived-recognition-small-effect.md) — related
 - [Men and women receive proportional recognition in lab contexts, but men receive disproportionately more recognition than expected in lecture contexts](received-recognition-proportional-lab-biased-lecture.md) — related
 - [For students receiving the same amount of peer recognition, women report significantly lower perceived recognition than men in both lab and lecture contexts](women-lower-perceived-recognition-same-received.md) — related

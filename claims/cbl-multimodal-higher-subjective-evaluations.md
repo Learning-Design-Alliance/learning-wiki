@@ -46,7 +46,7 @@ Anonymous paper questionnaire (modified course evaluation questionnaire, Kirkpat
 
 ## Related Claims
 - [CBL multimodal imaging teaching produced higher multimodal image analysis scores than traditional teaching in postgraduate ophthalmology residents](cbl-multimodal-higher-multimodal-image-analysis-scores.md) — related
-- [Over 80% of students rated the HIS-based BOPPPS model positively on learning efficiency, interest, clinical thinking ability, and course satisfaction](boppps-his-positive-student-evaluations.md) — related
+- Over 80% of students rated the HIS-based BOPPPS model positively on learning efficiency, interest, clinical thinking ability, and course satisfaction — related
 - [Questionnaire surveys favor PBL over LBL for theoretical knowledge mastery, clinical diagnostic thinking, teamwork, problem solving, document consultation, learning interest, and learning efficiency](pbl-questionnaire-advantages-chinese-srt.md) — related
 - [BOPPPS/FC-CBL residents self-rated their teamwork and clinical thinking higher than LBL residents on a five-point questionnaire](boppps-fc-cbl-higher-teamwork-clinical-thinking.md) — related
 - [Higher engagement with case-based learning is significantly associated with greater satisfaction, better understanding, and enhanced perceived skills](cbl-engagement-associated-with-satisfaction-and-perceived-benefits.md) — related

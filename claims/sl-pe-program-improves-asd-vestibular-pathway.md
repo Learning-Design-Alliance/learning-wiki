@@ -47,4 +47,4 @@ Quasi-experimental pre/post study with two non-equivalent groups of children wit
 ## Related Claims
 - [After the program, ASD children relied more on the vestibular pathway, followed by visual and somatosensory inputs, and all pathways improved for the experimental group](asd-postural-control-vestibular-reliance.md) — related
 - [Children with ASD in the service-learning PE program showed significant improvements in dynamic postural control, specifically backward MXE and MV and right and left DCL](sl-pe-program-improves-asd-dynamic-postural-control.md) — related
-- [The experimental group showed a significant improvement in the antero-posterior condition of the eyes-open foam-surface static balance test](sl-pe-program-eo-fs-ap-improvement.md) — related
+- The experimental group showed a significant improvement in the antero-posterior condition of the eyes-open foam-surface static balance test — related

@@ -56,8 +56,8 @@ This is the authors' own interpretation offered as a possible explanation ("migh
 - [University students' engagement with AI tools tends to cluster at two extremes: avoidance and uncritical use](student-ai-engagement-clusters-two-extremes.md) — related
 - [A gap exists between students' ethical awareness and their GenAI practices, with students who frequently engage in behaviours they view as unethical and rationalisations normalising such use](awareness-behaviour-gap-genai-integrity.md) — related
 - [Undergraduate students hold mixed views on whether using GenAI for coursework constitutes plagiarism, ranging from not misconduct to serious misconduct](students-mixed-views-genai-plagiarism.md) — related
-- [Whether student GenAI use constitutes academic misconduct depends fundamentally on the prior question of the university's purpose](genai-misconduct-depends-on-university-purpose.md) — related
-- [University administrations endorse contradictory positions on GenAI, encouraging faculty integration while treating AI-generated work as misconduct](institutional-contradiction-genai-integration-versus-misconduct.md) — related
+- Whether student GenAI use constitutes academic misconduct depends fundamentally on the prior question of the university's purpose — related
+- University administrations endorse contradictory positions on GenAI, encouraging faculty integration while treating AI-generated work as misconduct — related
 - [Institutional AI policy formation lags behind practical AI presence in coursework, leaving many faculty in policy vacuums](institutional-ai-policy-maturity-lags-adoption.md) — related
 - [Mixing reflection with high-stakes assessment turns reflection into confession, raising ethical concerns about mandatory, graded reflection](reflection-as-confession-ethics-mandatory-graded-reflection.md) — a narrower finding that bears on this claim
 - [Students report increased clarity about appropriate AI use and its learning effects after the scenario-ranking activity](ai-scenario-activity-student-clarity-reflections.md) — related

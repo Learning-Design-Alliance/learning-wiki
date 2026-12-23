@@ -108,7 +108,7 @@ Student interview excerpt in the theme simulation can support inquiry learning a
 - Students rated the classroom games as fun and engaging (mean 4.7/5) and did not find leaderboards intimidating (mean 1.7/5) — related
 - The authors interpret web-based virtual simulation as shifting the pilgrimage lesson from teacher-centred to student-centred learning consistent with constructivist learning theory — related
 - [Students responded favorably to the modified labs, with 76.5% preferring technology-based labs and 60.3% reporting increased interest](favorable-student-perceptions-spirometry-lab.md) — related
-- [Students respond positively to the OD3R method, reporting the course becomes more fun and laboratory reports easier to prepare](od3r-positive-student-response.md) — related
+- Students respond positively to the OD3R method, reporting the course becomes more fun and laboratory reports easier to prepare — related
 - Experimental group students reported higher attention and concept understanding during activity-based lessons — related
 - Students rated activity-based lessons as more motivational than lecture-based lessons in post-lesson surveys — related
 - Entertainment was the most frequently reported reason young children liked using computers, and it increased post-intervention — related
@@ -118,7 +118,7 @@ Student interview excerpt in the theme simulation can support inquiry learning a
 - [Students most often attributed OrCheTaboo's contribution to retention in learning, followed by fun learning, association between concepts, and increased motivation](orchetaboo-perceived-contribution-categories.md) — related
 - [Teachers observing game-based lessons reported that authentic childhood games motivated and entertained students and eased English learning, but required strong classroom management](teacher-views-authentic-childhood-games.md) — related
 - Expert reviewers judged the suggestopedia approach and model activities useful for guiding fun, directed learning and stimulating critical story development — related
-- [Most integrated-course participants reported the format maximized learning time, inspired interest, enhanced understanding of key concepts, and allotted theory-practice time appropriately](integrated-histology-student-feedback.md) — related
+- Most integrated-course participants reported the format maximized learning time, inspired interest, enhanced understanding of key concepts, and allotted theory-practice time appropriately — related
 - [Two-dimensioned artistic activities were the most creative and most enjoyed part of the museum education program, letting students express feelings and thoughts](artistic-activities-most-creative-enjoyed.md) — related
 - [Students' views on the animated 5E activities clustered around active learning, motivation and enjoyment, with time demands as the main disadvantage](student-views-animated-5e-advantages.md) — related
 - Participation in the Alkhimia curriculum shifted intervention students' identity perceptions and their dispositions toward scientific inquiry — related
@@ -141,8 +141,8 @@ Student interview excerpt in the theme simulation can support inquiry learning a
 - [Teachers judged the Quarked! programs valuable from both a curriculum and affective perspective](teachers-judge-quarked-programs-valuable.md) — related
 - [Over 90% of elementary and middle school students rated the Quarked! hands-on program 3 or higher out of 5, with more than half giving the top rating](quarked-hands-on-program-high-engagement-ratings.md) — related
 - [Table-top VSRT interferometer labs give undergraduates hands-on, intuitive understanding of aperture synthesis without Fourier-transform mathematics](vsrt-labs-intuitive-aperture-synthesis-undergraduates.md) — related
-- [Students reported that the computer models enabled self-directed inquiry learning at a suitable pace](ejs-simulations-enable-self-directed-inquiry.md) — related
-- [Students found learning with the computer models fun, interesting and extending beyond the syllabus, and expressed appreciation](ejs-simulations-fun-beyond-syllabus-appreciation.md) — related
+- Students reported that the computer models enabled self-directed inquiry learning at a suitable pace — related
+- Students found learning with the computer models fun, interesting and extending beyond the syllabus, and expressed appreciation — related
 - [Students and teachers reported a need to balance student-directed inquiry with teacher-directed instruction when using the simulation](fgd-balance-student-inquiry-teacher-instruction.md) — related
 - [Focus group students attributed the value of the EJS model to visualizing the 1st Law and questioned its connection to real-life situations](fgd-simulation-visualization-first-law-not-real-life.md) — related
 - [Students articulated a strong preference for iPad work over traditional physics work and initiated out-of-class physics activity](ipad-work-preferred-over-traditional-physics-work.md) — related
@@ -151,7 +151,7 @@ Student interview excerpt in the theme simulation can support inquiry learning a
 - [Students consistently report enjoying the observing sessions and learning that measurements can be made from their own images](students-report-enjoyment-and-measurement-learning.md) — related
 - [Applying information technologies to teaching Physics is claimed to optimize teaching, support independent learning, motivation and mobility](ict-physics-teaching-benefits.md) — related
 - [Simulations can supplement experiential learning where hands-on activities are absent](simulations-supplement-hands-on-physics.md) — related
-- [Students reported that interactive engagement with the simulations was fun, engaging, and helped them remember how to read the scales](students-report-interactive-engagement-fun-and-memorable.md) — related
+- Students reported that interactive engagement with the simulations was fun, engaging, and helped them remember how to read the scales — related
 - [Students reported that pairing hands-on real tools with virtual tools helped them verify and understand both instruments](students-report-real-and-virtual-tools-mutually-supporting.md) — related
 - [Student performance-task artifacts (research reports and Tracker *.TRZ files) suggest students behaved like scientists in classroom context](tracker-artifacts-indicate-scientist-like-behaviour.md) — related
 - [Open-ended lab exercises that rely on students to determine which features are of physical interest provide insight into how experimental research is conducted and build experimental skills like note-taking](open-ended-unguided-analysis-builds-experimental-skills.md) — related
@@ -172,7 +172,7 @@ Student interview excerpt in the theme simulation can support inquiry learning a
 - [Working with ready-made computer models aids clarity and motivation but is largely reproductive](ready-made-models-reproductive-limitation.md) — related
 - [Student engagement and satisfaction were maintained in the remote kit-based labs: no tuning out was observed and a majority felt the remote labs were equal to in-person labs](remote-kit-labs-engagement-and-satisfaction-maintained.md) — related
 - [Students rated remote labs better for working at their own pace but the same or worse for procedure design and tool-choice agency](remote-labs-own-pace-agency.md) — related
-- [Student evaluation of the transformed lab was positive on the freedom of the second session but split on the logbook (20 of 50 surveyed)](student-feedback-split-on-logbook-positive-on-freedom.md) — related
+- Student evaluation of the transformed lab was positive on the freedom of the second session but split on the logbook (20 of 50 surveyed) — related
 - [Students and teaching assistants qualitatively reported preference for AHaH activities over standard lab exercises](ahah-qualitative-preference-ta-feedback.md) — related
 - [Students reported that hands-on programming exercises and the final project contributed most to their learning in an undergraduate quantum computing course](programming-exercises-final-project-most-contributed-learning-quantum-course.md) — related
 - [Programs partnering scientists with classrooms improve student motivation, questioning, content knowledge and attitudes toward science](scientist-classroom-partnership-benefits.md) — related
@@ -183,11 +183,11 @@ Student interview excerpt in the theme simulation can support inquiry learning a
 - [The article claims masterclasses help students see data as scientists see data through interaction with physicists during data analysis](masterclass-physicist-interaction-goal.md) — related
 - [Students report that interactive visualizations in class were motivating and aided understanding of core concepts](student-survey-interactive-visualizations-motivating.md) — related
 - [Students in the first session liked working in groups but were unhappy that ideas were introduced before concepts were explained](students-like-group-work-dislike-ideas-before-explanation.md) — related
-- [About half of students said the lab let them explore physics phenomena studied at school, and two thirds rated its capacity to engage students as good](lab-helped-explore-school-physics.md) — related
+- About half of students said the lab let them explore physics phenomena studied at school, and two thirds rated its capacity to engage students as good — related
 - [Research indicates typical physics lab courses do not reach desired learning goals](typical-lab-courses-do-not-reach-goals.md) — related
 - [Teachers judged the VR activity effective in helping students understand and visualise particle physics and inspiring interest in science and physicists' work](vr-lab-visit-understanding-and-interest-outcomes.md) — related
 - [Asking questions, doing experiments, and making observations were positively associated with feeling like a scientist, while asking questions and having fun were positively associated with interest in the day's topic](dsbk-activity-associations-scientist-feelings-topic-interest.md) — related
-- [More than 90 percent of MEU students agreed that learning with activities is fun, and 73 percent agreed they like doing activities to learn about numbers](meu-positive-attitude-activities-likert.md) — related
+- More than 90 percent of MEU students agreed that learning with activities is fun, and 73 percent agreed they like doing activities to learn about numbers — related
 - [Students reported that hands-on quantum programming labs improved hands-on skills and understanding of the rationale behind experiments](positive-student-feedback-quantum-labs.md) — related
 - [Students held generally positive views about integrating computation into the physics laboratory course and maintained them throughout the intervention](positive-student-attitudes-computation-integration.md) — related
 - [Students reported largely positive attitudes toward the ISLE-iOLab lab modules, with 61% rating the activities fun and interesting](positive-student-reception-isle-iolab-modules.md) — related

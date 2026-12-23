@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zhorabekova A 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` The Time × Group interaction for motivation was significant, F(1,104) = 24.82, p < .001, partial η2 = .19, with a large between-group gain-score effect (Cohen's d = 0.97). [→ Zhorabekova A 2026](#zhorabekova-a-2026)

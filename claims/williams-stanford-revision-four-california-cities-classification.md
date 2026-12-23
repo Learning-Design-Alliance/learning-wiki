@@ -45,13 +45,13 @@ Entry 435 annotates Williams's 1915 Psychological Clinic article, an "Applicatio
 
 
 ## Related Claims
-- [In Wallin's St. Louis psycho-educational clinic, of 430 referred cases, 25.9% of 320 boys and 40% of 110 girls were found feeble-minded, with almost twice as many backward and retarded as feeble-minded.](wallin-st-louis-clinic-430-cases-feeble-minded-by-sex.md) — related
+- In Wallin's St. Louis psycho-educational clinic, of 430 referred cases, 25.9% of 320 boys and 40% of 110 girls were found feeble-minded, with almost twice as many backward and retarded as feeble-minded. — related
 - [Terman and Knollin indicate the Stanford revision is more accurate than the Vineland revision in estimating dullness, borderlinity and feeble-mindedness.](stanford-revision-more-accurate-than-vineland-for-borderlinity.md) — related
 - [Application of the Stanford Revision to 1000 non-selected children found the intelligence quotient a valid expression of intelligence, practically no sex differences, and social status not a disturbing influence on mental-age estimates.](stanford-revision-1000-non-selected-children-iq-valid-no-sex-differences.md) — related
 - [Woolley found 25.5% of 18-year-old industrial workers feeble-minded on the point scale and advised changing the definition of feeble-mindedness so tested deficiency better matched common-sense opinion.](woolley-18-year-industrial-workers-25-5-percent-feeble-minded.md) — related
 - [The Binet-Simon scale is a valuable diagnostic tool for classifying defective children when used by a trained examiner but dangerous in untrained hands](binet-simon-scale-valuable-trained-dangerous-untrained.md) — related
 - [Delinquent boys at the Texas State Juvenile Training School averaged constructive merit of 51.3, equal to that of normal 9.5-year-olds](delinquent-boys-merit-51-3-equal-normal-9-5-year-old.md) — related
-- [State charity dependent cases contained a much larger percentage of feeble-minded children than the county home cases, 19.5% versus 5.7% by the conservative estimate](state-cases-more-feeble-minded-than-home-cases.md) — related
-- [Among 82 state charity cases of dependent children, the most conservative estimate put 19.5% feeble-minded and only about 37% testing up to normal](state-charity-dependents-19-percent-feeble-minded.md) — related
+- State charity dependent cases contained a much larger percentage of feeble-minded children than the county home cases, 19.5% versus 5.7% by the conservative estimate — related
+- Among 82 state charity cases of dependent children, the most conservative estimate put 19.5% feeble-minded and only about 37% testing up to normal — related
 - [The year scale and the point scale yield disparate results and differ in diagnostic accuracy for delinquent populations, per Haines's studies](haines-point-versus-year-scale-disparity.md) — related
 - [Distributions of normal and feeble-minded groups overlap, with a borderzone between them, per Kohs's examination of 335 inmates](normal-feeble-minded-distributions-overlap-borderzone.md) — related

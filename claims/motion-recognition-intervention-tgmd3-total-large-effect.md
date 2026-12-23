@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yang H and Lee K 2026: the intervention came bundled with another change · Yang H and Lee K 2026 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` The intervention group improved significantly more than the control group on the TGMD-3 Total score after controlling for pre-test scores, with a large effect (η2p = 0.435, d = 0.98). [→ Yang H and Lee K 2026](#yang-h-and-lee-k-2026)

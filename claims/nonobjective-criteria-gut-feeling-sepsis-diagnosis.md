@@ -46,4 +46,4 @@ Self-reported diagnostic behaviour in the 355-physician cross-sectional survey, 
 
 ## Related Claims
 - [Brazilian pediatricians correctly recognize sepsis and severe sepsis in clinical scenarios far less often than septic shock and uncomplicated infection](sepsis-scenario-recognition-low-mid-spectrum.md) — related
-- [The validation panel comprised 12 health professionals with at least six years of experience, rating the scenario on six Pasquali criteria](delphi-panel-twelve-experts-pasquali-criteria.md) — related
+- The validation panel comprised 12 health professionals with at least six years of experience, rating the scenario on six Pasquali criteria — related

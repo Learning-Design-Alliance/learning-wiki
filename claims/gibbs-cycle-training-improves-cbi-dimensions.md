@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Li S 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` Between-group post-training differences favoring the intervention group were significant on all three CBI dimensions, with printed Cohen's d values of 0.63, 0.68, and 0.56. [→ Li S 2026](#li-s-2026)

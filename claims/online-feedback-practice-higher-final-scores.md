@@ -65,7 +65,7 @@ Descriptive final-exam statistics on a 10-point scale for the same two-group exp
 
 
 ## Related Claims
-- [Average scores under the online feedback practice model were similar across two successive subjects (7.22 in Programmable Logic Controller; 7.28 in Basic Electronics Laboratory)](consistent-scores-across-subjects-online-feedback.md) — related
+- Average scores under the online feedback practice model were similar across two successive subjects (7.22 in Programmable Logic Controller; 7.28 in Basic Electronics Laboratory) — related
 - [Final scores in the online feedback practice group showed greater variability than in the face-to-face group](online-feedback-practice-greater-score-variability.md) — related
 - [Integrated online-PBL-CBL teaching yields higher total theoretical examination scores than traditional lecture-based teaching in breast surgery education](online-pbl-cbl-higher-theoretical-exam-scores-breast-surgery.md) — related
 - [Undergraduate medical laboratory students taught with the BOPPPS-PBL model achieved significantly higher summative assessment scores than students taught with traditional methods](boppps-pbl-higher-summative-scores-hematology.md) — related

@@ -48,4 +48,4 @@ Wilcoxon analysis of nonverbal-communication questionnaire items in the DVZ grou
 - [Debating via Zoom improved students' social skills, with question-answering confidence and free expression reaching significance](dvz-improves-social-skills.md) — related
 - [Students' self-rated fluency, pronunciation, and language practice rose significantly from pre-test to post-test after debating via Zoom in one group with no comparison group, while topic definition and vocabulary usage showed no significant change](dvz-improves-speaking-skills.md) — related
 - [Debating via Zoom improved secondary students' critical thinking, with the experimental group outperforming the control group in all tested dimensions after the intervention](dvz-improves-critical-thinking-post-test.md) — related
-- [Most student participants reported that debating via Zoom gave them courage to answer questions (74%) and let them express themselves freely (68.8%)](dvz-student-attitudes-courage-expression.md) — related
+- Most student participants reported that debating via Zoom gave them courage to answer questions (74%) and let them express themselves freely (68.8%) — related

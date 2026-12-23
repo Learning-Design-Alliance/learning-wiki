@@ -65,6 +65,6 @@ Stability evaluation (Table 3, Sec. 4): four cyclic option permutations per ques
 - [GPT-2 generates different text for the same prompt across repeated runs, demonstrating its stochastic output](gpt2-stochastic-output-varies-across-runs.md) — related
 - [When LLMs change their answers under suggestion prompts, they typically flip to the option suggested by the user](llm-flip-to-user-suggested-options.md) — related
 - [Re-sampling the same question against a fixed interaction history produces diverging LLM answers, revealing stochastic flips and trajectory bifurcation](llm-resampling-reveals-stochastic-flips.md) — related
-- [Average effect sizes in most thematic subgroups show non-linear dynamics over time, with different patterns per subgroup](effect-size-temporal-dynamics-nonlinear-by-subgroup.md) — related
+- Average effect sizes in most thematic subgroups show non-linear dynamics over time, with different patterns per subgroup — related
 - [DeepSeek-R1 shows high output stability and reproducibility across repeated NMLE test runs on different computer systems](deepseek-nmle-reproducibility-repeated-tests.md) — related
 - [Answer-key position-A bias in LLM-generated MCQs arises mostly from the example letter in the output template: replacing it with a neutral placeholder cut keys at A from 54% to 23%](template-example-letter-causes-position-a-bias.md) — related

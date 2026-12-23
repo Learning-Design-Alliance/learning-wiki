@@ -65,5 +65,5 @@ The review reports from the same curiosity tradeoff task that "the value of info
 
 
 ## Related Claims
-- [Dopamine neurons treat informational reward like primary reward, and OFC encodes information value separately from reward size](dopamine-and-ofc-encode-information-value.md) — related
+- Dopamine neurons treat informational reward like primary reward, and OFC encodes information value separately from reward size — related
 - [Curiosity about trivia answers is a U-shaped function of confidence, supporting information-gap theory](curiosity-u-shaped-function-of-confidence.md) — related

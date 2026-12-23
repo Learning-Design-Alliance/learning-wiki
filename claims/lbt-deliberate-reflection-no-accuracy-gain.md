@@ -47,7 +47,7 @@ Test-phase one-way ANOVAs in the randomized experiment (56 residents, learning-b
 ## Related Claims
 - [Learning-by-teaching deliberate reflection did not increase residents' reflective reasoning (proportion of contradiction units) when diagnosing future cases](lbt-deliberate-reflection-no-contradiction-unit-gain.md) — related
 - [The null result may reflect that residents already engage in reflective reasoning naturally, or that the taught procedure was learned but not adopted at test](explanations-for-null-reflection-transfer.md) — related
-- [Learning-by-teaching and control residents did not differ in prior clinical experience with the study's symptoms and diagnoses](no-prior-experience-difference-between-conditions.md) — related
+- Learning-by-teaching and control residents did not differ in prior clinical experience with the study's symptoms and diagnoses — related
 - [Immediate feedback combined with reflection improved diagnostic accuracy on training cases versus outpatient clinic attendance or lecture](immediate-feedback-reflection-diagnostic-accuracy-training-cases.md) — related
 - [Virtual patient simulations show mixed effects: improved diagnostic accuracy in one trial, no advantage over video teaching in another, and short-lived knowledge gains](virtual-patients-mixed-psychiatry.md) — related
 - [Most residents in the learning-by-teaching condition could describe the deliberate reflection procedure after the learning phase, but not all described it completely](residents-learned-reflection-steps-in-learning-phase.md) — related

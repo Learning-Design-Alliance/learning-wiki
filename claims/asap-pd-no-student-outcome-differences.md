@@ -46,7 +46,7 @@ Two-level hierarchical linear modeling of child outcomes (engagement and communi
 
 ## Related Claims
 - [Educators and parents rated the ASAP intervention as highly acceptable, with similar ratings across PD conditions](asap-high-social-acceptability.md) — related
-- [The ASAP-PD professional development model raised educators' knowledge of ASAP content and reported use of ASAP procedures relative to materials-only classrooms](asap-pd-improves-educator-knowledge-procedures.md) — related
+- [Lead teachers in ASAP-PD professional development classrooms described more knowledge of ASAP content and more use of its procedures in interviews than those in materials-only classrooms](asap-pd-improves-educator-knowledge-procedures.md) — related
 - [Video-anchored parent and teacher ratings showed significant perceived skill gains pre to post, driven by parents in the ASAP-PD group](vars-perceived-gains-asap-pd.md) — related
 - [ASAP implementation and general classroom practices were low overall and highly variable across classrooms, with fidelity rarely reaching 75%](asap-implementation-low-variable.md) — related
 - [ASAP-PD showed no group differences in observed classroom implementation of ASAP focused practice compared with materials-only classrooms](asap-pd-no-observed-fidelity-difference.md) — related

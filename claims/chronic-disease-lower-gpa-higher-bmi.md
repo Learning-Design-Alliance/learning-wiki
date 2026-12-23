@@ -46,6 +46,6 @@ Independent-samples t-tests in the cross-sectional survey comparing 31 students 
 
 ## Related Claims
 - [Among female health-college undergraduates, academic performance is significantly negatively correlated with BMI (r = −0.391, p = 0.000).](bmi-negatively-correlated-gpa-female-health-students.md) — related
-- [Students with high GPA had significantly lower BMI than students with low GPA (t = 8.956, p = 0.000, η2 = −0.175).](high-gpa-students-lower-bmi.md) — related
+- Students with high GPA had significantly lower BMI than students with low GPA (t = 8.956, p = 0.000, η2 = −0.175). — related
 - [Children with both congenital heart disease and a concurrent major noncardiac anomaly had significantly poorer academic outcomes than children with CHD alone.](chd-with-mca-poorer-outcomes-than-chd-alone.md) — related
 - [Physically active students (38.8%) showed a significantly higher overall mean of academic performance than physically inactive students (61.2%) (F = 3.106, p = 0.027).](active-students-higher-gpa.md) — related

@@ -49,7 +49,7 @@ Binary logistic regression predicting good knowledge among 400 dentists, adjuste
 - [Dentists hold positive attitudes toward BLS/CPR, but positive attitudes alone did not translate into adequate knowledge, confidence, or preparedness](positive-attitudes-not-translate-bls-preparedness.md) — related
 - [Only 26.0% of surveyed dentists in Saudi Arabia demonstrated good knowledge of BLS/CPR, with 41.0% moderate and 33.0% low knowledge](quarter-dentists-saudi-good-bls-knowledge.md) — related
 - [Recent workshop attendance predicts confidence in performing CPR (aOR = 6.93), while male dentists report lower confidence (aOR = 0.59)](workshop-and-gender-predict-cpr-confidence.md) — related
-- [Clinical emergency readiness in surveyed dental clinics is low: 44.5% report an emergency protocol and only 7.5% report an available AED](low-clinic-emergency-readiness-dentists.md) — related
+- Clinical emergency readiness in surveyed dental clinics is low: 44.5% report an emergency protocol and only 7.5% report an available AED — related
 - [Prior hypertension training (AOR = 2.6) and more than 10 years' experience (AOR = 1.8) independently predicted good knowledge among PHC workers](training-and-experience-predict-hypertension-knowledge.md) — related
 - [Prior ECG training is the only independent predictor of adequate ECG knowledge after adjustment](prior-ecg-training-predicts-adequate-knowledge.md) — a narrower finding that bears on this claim
 - [Health care professionals from the Volta and Oti regions were 4.94 times more likely than those from Bono East to have adequate BLS knowledge and skills](volta-oti-higher-bls-odds-than-bono-east.md) — related
@@ -66,5 +66,5 @@ Binary logistic regression predicting good knowledge among 400 dentists, adjuste
 - [Previous attendance at a BLS or AED course had no significant effect on knowledge test scores, and the test is applicable regardless of baseline knowledge](prior-bls-course-no-effect-on-test-score.md) — related
 - [Training is associated with increased odds of provider confidence, perceived resource availability and perceived support in making sepsis decisions](training-associated-enabling-environment-perceptions.md) — related
 - [Participants who completed their most recent ultrasound course most recently showed a trend towards lower and more variable assessment scores](recent-course-completion-trend-lower-scores.md) — related
-- [Higher CME course attendance, more weekly medical reading and higher job satisfaction were associated with doctors' self-reported ability to obtain sufficient information](cme-reading-job-satisfaction-associated-coping.md) — related
-- [Most Kenyan university midwifery educators had no recent hands-on basic EmONC training before the workshop](educators-lacked-recent-emonc-training.md) — related
+- Higher CME course attendance, more weekly medical reading and higher job satisfaction were associated with doctors' self-reported ability to obtain sufficient information — related
+- Most Kenyan university midwifery educators had no recent hands-on basic EmONC training before the workshop — related

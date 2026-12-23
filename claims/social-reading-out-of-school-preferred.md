@@ -45,6 +45,6 @@ Reading Behavior Survey out-of-school checklist responses (N = 414). Authors sug
 
 
 ## Related Claims
-- [Eleven of 17 ELA class groups showed positive change in one or more MRQ dimensions, with five showing growth in four dimensions.](eleven-class-groups-positive-mrq-change.md) — related
+- Eleven of 17 ELA class groups showed positive change in one or more MRQ dimensions, with five showing growth in four dimensions. — related
 - [Seven ELA classroom strategies were most associated with positive changes in MRQ dimensions: group work, encouragement, clear instructions, positive feedback, getting along with students, fun activities, and challenging activities.](seven-strategies-associated-mrq-growth.md) — related
 - [Adolescent reading motivation declines over one academic year on nine MRQ dimensions, regardless of instructional beliefs and practices of their ELA teachers.](adolescent-reading-motivation-declines-over-year.md) — related

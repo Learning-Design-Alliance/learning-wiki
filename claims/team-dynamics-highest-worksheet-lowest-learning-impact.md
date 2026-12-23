@@ -45,5 +45,5 @@ ANOVA comparing the five Learning Impact Questionnaire item scores (worksheet, p
 
 
 ## Related Claims
-- [Students rated the flipped illness script worksheet course positively overall (3.11 of 4), valuing peer learning and reasoning gains but citing time constraints](positive-learning-experience-illness-script-course.md) — related
+- Students rated the flipped illness script worksheet course positively overall (3.11 of 4), valuing peer learning and reasoning gains but citing time constraints — related
 - [Cold calling and volunteering to answer questions cause higher student anxiety than clickers, group work, or worksheets](cold-calling-volunteering-highest-anxiety.md) — related

@@ -45,7 +45,7 @@ Simulation result from Table 1: the printed effect size r = 0.709 for the produc
 
 
 ## Related Claims
-- [Admissions selection induces a spurious negative correlation between admissions variables (GRE score and research experience) among admitted students](selection-induces-spurious-negative-correlation.md) — related
+- Admissions selection induces a spurious negative correlation between admissions variables (GRE score and research experience) among admitted students — related
 - [Selection on the dependent variable (identifying top performers after admission) also suppresses correlations between admissions-time characteristics and performance](selection-on-dependent-variable-suppresses-correlations.md) — related
 - [Range restriction via admissions selection weakens observed correlations between admissions variables and subsequent student performance, even under an accurate admissions model](range-restriction-weakens-admissions-correlations.md) — related
 - [Overweighting one admissions variable (GRE given twice the weight) produces near-zero or negative observed correlations between that variable and performance](overweighting-gre-eliminates-observed-correlation.md) — related

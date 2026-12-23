@@ -194,7 +194,7 @@ The guide reports, citing the Swanborn and de Glopper meta-analysis, that "the p
 - [Extensive reading of graded readers produced substantial vocabulary learning gains for EFL learners across proficiency levels](extensive-reading-produces-vocabulary-gains-efl.md) — a narrower finding that bears on this claim
 - [ESL students using a spaced L2 vocabulary acquisition strategy with monthly incidental listening outperformed comparison students on the End-of-Experiment test](svas-spaced-listening-outperforms-comparison-end-of-experiment.md) — related
 - [Vocabulary instruction effects on taught words do not generalize to untaught words; wide reading is the most reliable gateway](vocabulary-instruction-no-generalization.md) — related
-- [Reported prior exposure to machine-read instructional material rose from 44.5% to 69.9% between sessions, an effect of the study itself rather than a baseline difference](carryover-machine-read-exposure-rose-between-sessions.md) — related
+- Reported prior exposure to machine-read instructional material rose from 44.5% to 69.9% between sessions, an effect of the study itself rather than a baseline difference — related
 - [Captioning second-language videos produces large benefits for comprehension and vocabulary acquisition](captioning-second-language-videos-large-benefits.md) — related
 - [Scaffolding storytelling yields better novel word learning than passive story-listening in first-grade children during in-person sessions](scaffolding-storytelling-better-word-learning-in-person.md) — related
 - [Desktop virtual-world learners needed about half the exposures of associative learners and showed exploratory navigation patterns that predict learning success](virtual-world-fewer-exposures-roaming-entropy.md) — related

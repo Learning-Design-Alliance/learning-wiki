@@ -47,7 +47,7 @@ Authors' argument in the benefits-for-students section (no data reported): becau
 ## Related Claims
 - [PULSE-A participation is associated with professional and academic outcomes for students, including internships at research institutions and engineering companies and continued academic work in laser communication and related fields](pulse-a-student-career-outcomes.md) — related
 - [Survey respondents argue statistical training is important for employability outside academic astronomy](statistics-training-supports-hqp-employability.md) — related
-- [The interviewed experts unanimously encourage students to pursue QIST-related courses, degrees, and careers](experts-encourage-qist-pursuit.md) — related
+- The interviewed experts unanimously encourage students to pursue QIST-related courses, degrees, and careers — related
 - [Managers value cross-domain fluency connecting quantum computation with domain areas such as chemistry, finance, AI, and optimization](cross-domain-fluency-quantum-applications-valued.md) — related
 - [Students believed interdisciplinary studio experiences would ease their transition into the workforce](studio-experience-prepares-students-for-workforce.md) — related
 - [Requiring research participation in all semesters and a final-semester thesis project trains astrophysics master students in scientific research methods](research-integrated-astrophysics-curriculum.md) — related

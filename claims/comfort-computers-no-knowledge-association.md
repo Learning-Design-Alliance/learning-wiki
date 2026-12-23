@@ -45,5 +45,5 @@ General linear model regression relating comfort ratings to mean knowledge postt
 
 
 ## Related Claims
-- [Medicine residents' comfort with computers showed no significant change across nine years of online learning studies (2003–2011)](resident-comfort-computers-stable-nine-years.md) — related
-- [Comfort with computers, perception of prior online experiences, and number of prior experiences were all negligibly and non-significantly correlated](comfort-experience-count-correlations-null.md) — related
+- Medicine residents' comfort with computers showed no significant change across nine years of online learning studies (2003–2011) — related
+- Comfort with computers, perception of prior online experiences, and number of prior experiences were all negligibly and non-significantly correlated — related

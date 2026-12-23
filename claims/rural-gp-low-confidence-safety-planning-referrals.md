@@ -50,4 +50,4 @@ Cross-sectional survey of 25 GPs in a high-IPV/FV regional Western Australian ar
 - [Postgraduate IPV/FV training is associated with higher GP confidence in risk assessment, sign identification and safety planning, but not referral confidence](pgt-training-higher-gp-confidence-ipfv.md) — related
 - [Regional GPs show knowledge gaps on separation injury risk, gender inequality as a driver, and local referral resources](gp-knowledge-gaps-separation-risk-referral-resources.md) — related
 - [Lack of central service coordination and timely local supports is a key barrier, and the UK IRIS programme significantly increased IPV/FV identification and referral rates](service-coordination-barrier-iris-increased-identification.md) — related
-- [GPs hold favourable attitudes towards asking about IPV/FV but only one quarter believe patients can make appropriate choices, with registrars more likely to agree](gp-attitudes-favourable-low-patient-autonomy-belief.md) — related
+- GPs hold favourable attitudes towards asking about IPV/FV but only one quarter believe patients can make appropriate choices, with registrars more likely to agree — related

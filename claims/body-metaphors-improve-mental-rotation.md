@@ -48,4 +48,4 @@ The review reports Amorim et al.'s study in which a mental rotation task was emb
 - [Spatial Ability](../learner-variables/spatial-ability.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Children showed match advantages in both the sentence-picture verification task and the sentence-sensibility judgment task, replicating prior embodied-comprehension findings](match-advantages-replicated-spvt-ssjt.md) — related
+- Children showed match advantages in both the sentence-picture verification task and the sentence-sensibility judgment task, replicating prior embodied-comprehension findings — related

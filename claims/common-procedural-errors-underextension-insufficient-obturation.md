@@ -48,7 +48,7 @@ Radiographic error recording across 213 student RCTs, summarised in Table 1 with
 ## Related Claims
 - [The technical quality of molar root canal treatment provided by undergraduate dental students is generally insufficient, with only 39.6% of treatments deemed sufficient](ug-student-molar-rct-quality-insufficient.md) — related
 - [Procedural errors during preclinical root canal treatment are associated with significantly poorer obturation length and density](procedural-errors-poorer-obturation-quality.md) — related
-- [There was no statistically significant difference in RCT quality or error prevalence between maxillary and mandibular molars](no-arch-difference-rct-quality-errors.md) — related
+- There was no statistically significant difference in RCT quality or error prevalence between maxillary and mandibular molars — related
 - [Overextension of the root canal filling and canal transportation occurred more frequently following manual instrumentation than rotary instrumentation](overextension-transportation-more-frequent-with-manual.md) — related
 - [Rotary instrumentation enabled undergraduate students to complete molar RCT in fewer visits than manual instrumentation](rotary-fewer-visits-than-manual.md) — related
 - [Rotary instrumentation resulted in more sufficient molar RCTs than manual instrumentation when used by undergraduate students](rotary-more-sufficient-treatments-than-manual.md) — related

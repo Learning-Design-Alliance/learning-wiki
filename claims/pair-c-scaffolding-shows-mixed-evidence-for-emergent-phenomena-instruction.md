@@ -61,7 +61,7 @@ This is a single-domain (natural selection), single-population (undergraduates, 
 - [AI-assisted inquiry produced larger decision-making gains than inquiry-only and traditional instruction in secondary climate-change education](ai-assisted-inquiry-largest-decision-making-gains-climate.md) — related
 - [AI-section students showed tool-linked self-efficacy and attenuated metacognitive calibration, with the human-pair contrast group showing larger concept-map gains in cross-links and hierarchy](attenuated-calibration-tool-linked-self-efficacy.md) — related
 - [AI-driven methodologies in chemistry laboratory classes foster deeper understanding of chemical phenomena while raising questions about human intuition and creativity](ai-lab-methodologies-deeper-understanding-questions-intuition.md) — related
-- [Openness to material feedback is proposed as the single organizing dimension behind the FRA differences between science and generative models](openness-material-feedback-organizing-dimension.md) — related
+- Openness to material feedback is proposed as the single organizing dimension behind the FRA differences between science and generative models — related
 - [Scaffolding effects varied by education population, with traditional learners significantly outperforming underperforming learners](education-population-moderates-scaffolding-effect.md) — related
 - Models can only be understood with respect to the aims and intentions of a cognitive agent, not solely in terms of representation — related
 - [Misconceptions decreased over time in all three instructional methods, with no difference between methods](misconceptions-decreased-similarly-all-methods.md)

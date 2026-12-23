@@ -46,12 +46,12 @@ Univariate ANOVA on Step 2 CK scores in the same retrospective dataset (N = 1054
 
 
 ## Related Claims
-- [Students matching into Dermatology had the highest mean USMLE scores and students matching into Family Medicine the lowest](dermatology-highest-family-medicine-lowest-usmle-means.md) — a narrower finding that bears on this claim
-- [USMLE Step 1 scores differ significantly across residency specialties](step1-scores-differ-across-specialties.md) — related
-- [No significant difference in Step 2 CK scores between students who stayed in-state and those who went out-of-state for residency](step2-ck-no-in-state-out-of-state-difference.md) — related
+- Students matching into Dermatology had the highest mean USMLE scores and students matching into Family Medicine the lowest — a narrower finding that bears on this claim
+- USMLE Step 1 scores differ significantly across residency specialties — related
+- No significant difference in Step 2 CK scores between students who stayed in-state and those who went out-of-state for residency — related
 - [Residency specialty match is significantly associated with the combination of USMLE Step 1 and Step 2 CK scores](usmle-scores-associated-with-residency-specialty-manova.md) — a broader claim this one bears on
 - [Mean licensing exam scores differ substantially between students matching into high- versus low-competitiveness specialties](exam-score-gaps-high-vs-low-competitiveness.md) — related
-- [The authors interpret the specialty-score pattern as maintained by self-selection and admission pressure](self-selection-interpretation-of-specialty-score-pattern.md) — related
+- The authors interpret the specialty-score pattern as maintained by self-selection and admission pressure — related
 - [Non-USIMGs had higher Step 2 CK scores and slightly higher patient volume than USIMGs](non-usimgs-higher-step2-scores.md) — related
 - [Neither Step 1 nor Step 2 CK correlates with ACGME competency-domain resident assessments](step-scores-no-association-acgme-competency-domains.md) — related
 - [ACC-MD graduates had a lower mean USMLE Step 2 CK score than TRAD-MD graduates (2 points)](acc-md-lower-mean-step2-ck-score.md) — related

@@ -48,7 +48,7 @@ Univariate follow-up from the 2 × 5 MANCOVA on posttest reading achievement in 
 - [Efficiency in phonological and orthographic processing contributes significantly to individual differences in adult ESL reading measures](phonological-orthographic-efficiency-predicts-esl-reading.md) — related
 - [Some DDL-treated learners outperformed native English speakers on the vocabulary choice appropriateness posttest](ddl-learners-surpass-native-speaker-judgments.md) — related
 - [Sam and Pat showed no impacts for five of six subgroups, with a suggestive but non-significant positive effect on word attack decoding for lower-literacy students (effect size = 0.16)](sam-and-pat-subgroup-lower-literacy-suggestive.md) — related
-- [Rigorous effectiveness research on literacy instruction for adult ESL learners was nearly absent prior to this study](few-rigorous-studies-adult-esl-literacy.md) — related
+- Rigorous effectiveness research on literacy instruction for adult ESL learners was nearly absent prior to this study — related
 - [Sam and Pat showed no statistically significant impacts for subgroups defined by native-language background or study cohort](sam-pat-no-subgroup-impacts-language-cohort.md) — related
 - [The MSDS curriculum showed no statistically significant effects on word recognition, spelling, fluency, or comprehension outcomes](msds-no-effects-other-reading-measures.md) — related
 - [Word attack outcomes favored the C/C, DCEF, and DF groups over the Extensive Reading group](word-attack-cc-df-dcef-beat-extensive-reading.md) — related

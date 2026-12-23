@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Myrzaly N 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Affective scores, lowest at baseline, rose from 50.0% to 78.4% in the experimental group (+28.4 points) versus 52.0% to 67.7% in the control group (+15.7 points). [→ Myrzaly N 2026](#myrzaly-n-2026)

@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Cabero-Almenara 2026 (2): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` In the total sample, cognitive load and attitudes were negatively correlated, r = −0.375, p < 0.001, with similar negative correlations within each condition. [→ Cabero-Almenara 2026](#cabero-almenara-2026)

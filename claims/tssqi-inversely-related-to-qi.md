@@ -45,6 +45,6 @@ LOESS-smoothed plot of 3,260 pooled TSS/QI data points from both semesters (Figu
 
 
 ## Related Claims
-- [The TSS/QI ratio during the surgical and internal medicine semesters stays mainly below 1.0 and exceeds 1.0 only prior to exams](tssqi-below-one-rises-before-exams.md) — related
+- The TSS/QI ratio during the surgical and internal medicine semesters stays mainly below 1.0 and exceeds 1.0 only prior to exams — related
 - [TSS/QI is higher in the semester with two assessments than in the semester with one assessment, significantly when compared globally and at week 8](tssqi-higher-with-two-assessments.md) — a narrower finding that bears on this claim
 - [Increases in TSS/QI result mainly from increased self-study time rather than decreased instruction time](tssqi-raises-driven-by-tss.md) — related

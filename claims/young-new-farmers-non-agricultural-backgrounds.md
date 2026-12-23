@@ -47,9 +47,9 @@ Chi-square analysis of educational backgrounds among 302 surveyed young new farm
 
 ## Related Claims
 - [Students from General Science and Agricultural Science SHS backgrounds had higher odds of belonging to higher GPA categories than Home Economics students](shs-science-background-higher-gpa-nursing-ghana.md) — related
-- [Demographic characteristics of young new farmers show significant distribution differences across gender, age, and education level.](young-new-farmers-demographic-distribution.md) — related
+- Demographic characteristics of young new farmers show significant distribution differences across gender, age, and education level. — related
 - [Young new farmers show high acceptance and proficiency with digital technologies and platforms.](young-new-farmers-digital-technology-acceptance.md) — related
 - [Policy response is the primary motivation for young people entering agriculture, followed by green production values.](young-new-farmers-entry-motivations.md) — related
 - [Vocational ability scores differ significantly across academic backgrounds, with each discipline showing distinct strengths and weaknesses.](vocational-ability-differs-by-discipline.md) — related
 - [K-means clustering identifies three distinct ability profiles among young new farmers, with varying overlap across competency dimensions.](kmeans-clustering-ability-profiles.md) — related
-- [Young new farmers in Guangdong Province exhibit strong professional identity and positive career expectations.](young-new-farmers-strong-professional-identity.md) — related
+- Young new farmers in Guangdong Province exhibit strong professional identity and positive career expectations. — related

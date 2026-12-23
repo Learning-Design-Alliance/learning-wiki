@@ -46,7 +46,7 @@ Review-narrated study (Table 1, Family Medicine): the review reports, citing Bus
 
 ## Related Claims
 - [Step Score Predictive Value Depends On Outcome Measure](step-score-predictive-value-depends-on-outcome-measure.md)
-- [Students matching into Dermatology had the highest mean USMLE scores and students matching into Family Medicine the lowest](dermatology-highest-family-medicine-lowest-usmle-means.md) — related
+- Students matching into Dermatology had the highest mean USMLE scores and students matching into Family Medicine the lowest — related
 - [LDA quantified ACGME milestone content and sentiment in attending free-text evaluations of residents (Zhang et al.), but cluster assignments were not validated against attending impression](lda-quantifies-acgme-milestones-sentiment-evaluations.md) — related
 - [USMLE Step scores predict internal medicine in-training examination (IM-ITE) performance](step2-ck-predicts-im-ite-scores.md) — reports the opposite
 - [USMLE Step 2 CK scores differ significantly across residency specialties, though less strongly than Step 1](step2-ck-scores-differ-across-specialties.md) — related

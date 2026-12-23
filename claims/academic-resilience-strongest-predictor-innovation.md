@@ -45,7 +45,7 @@ Hierarchical multiple linear regression in the 906-student study predicting inno
 
 
 ## Related Claims
-- [Adolescents' distance learning innovation is only weakly associated with distance learning self-efficacy](distance-learning-innovation-weakly-associated-dl-efficacy.md) — related
+- Adolescents' distance learning innovation is only weakly associated with distance learning self-efficacy — related
 - [Adolescents' distance learning innovation is strongly positively associated with academic performance](distance-learning-innovation-predicts-academic-performance.md) — related
 - [Adolescents' distance learning innovation is strongly positively associated with academic resilience in a correlational questionnaire study](distance-learning-innovation-predicts-academic-resilience.md) — related
 - [High school students report higher innovativeness, academic resilience, and academic performance than middle school students, with only a small grade gap in DL self-efficacy](grade-level-differences-innovation-resilience-performance.md) — related

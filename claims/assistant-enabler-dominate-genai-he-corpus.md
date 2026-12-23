@@ -45,8 +45,8 @@ Structured rapid review (PRISMA-ScR-guided) of Scopus records: 5762 initial reco
 
 
 ## Related Claims
-- [The marginality of Generator, Reimaginator, and Synthesizer entanglements reflects institutional accommodation of individualistic competence expectations rather than technological limitation](entanglement-distribution-reflects-institutional-accommodation.md) — related
+- The marginality of Generator, Reimaginator, and Synthesizer entanglements reflects institutional accommodation of individualistic competence expectations rather than technological limitation — related
 - [Collaborative testing shows the taxonomy enables comparison between similar GenAI activities while inevitably falling short of portraying all entangled aspects](taxonomy-testing-reveals-limits-and-comparison.md) — related
 - AIHEd evidence synthesis is dominated by systematic reviews conducted in mostly domestic-only teams, with 66 higher-education reviews included in the corpus — related
 - [The reviewed corpus mostly targets introductory learners in short-term studies, with supervision level structurally tied to deployment context](corpus-introductory-short-term-supervision-environment-association.md) — related
-- [Pedagogical-agent research is dominated by higher-education learners, with few studies of children or adults](pa-research-dominated-by-higher-education.md) — related
+- Pedagogical-agent research is dominated by higher-education learners, with few studies of children or adults — related

@@ -47,5 +47,5 @@ Offline evaluation of a prosody-augmented TAMER agent on the four interactive RL
 
 ## Related Claims
 - [In speech-augmented demonstrations, mean pitch correlates with reward magnitude: higher-pitch \"yes\" utterances accompany higher returns and higher-pitch \"no\" utterances lower returns](pitch-correlates-reward-magnitude-demonstrations.md) — related
-- [Prosodic features of teacher feedback correlate with the advantage function at the individual level but not at the population level](prosody-advantage-correlation-individual-level.md) — related
+- Prosodic features of teacher feedback correlate with the advantage function at the individual level but not at the population level — related
 - [Teachers express prosody more strongly (higher energy and loudness) during negative feedback than positive feedback](stronger-prosody-negative-feedback.md) — related

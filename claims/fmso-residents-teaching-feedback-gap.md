@@ -47,5 +47,5 @@ Attitudes-and-perceptions results of the cross-sectional survey (n = 105) show "
 
 ## Related Claims
 - [Most residents at FMSo enter residency with no prior training on how to teach, and most receive RaT training only during residency](fmso-residents-no-prior-teaching-training.md) — related
-- [68.6% of residents at FMSo report teaching weekly, but most spend only 1–5 hours and a quarter report zero teaching hours](fmso-residents-weekly-teaching-hours.md) — related
+- 68.6% of residents at FMSo report teaching weekly, but most spend only 1–5 hours and a quarter report zero teaching hours — related
 - [Residency year is the only independent predictor of residents' contribution to teaching at FMSo](residency-year-predictor-teaching-contribution.md) — related

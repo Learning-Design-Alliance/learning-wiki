@@ -47,4 +47,4 @@ In the randomized trial, both groups received identical 30-min theoretical intro
 ## Related Claims
 - [Peyton's four-step approach yields significantly higher practical skill scores than conventional instruction for complex spinal manipulation](peyton-four-step-superior-ospe-spinal-manipulation.md) — related
 - [Theoretical knowledge exam scores did not differ significantly between refined Peyton and traditional teaching groups one month after training](refined-peyton-no-theoretical-knowledge-difference.md) — related
-- [The post-training between-group difference approached but did not reach conventional statistical significance (P = 0.06)](between-group-post-difference-not-significant.md) — related
+- The post-training between-group difference approached but did not reach conventional statistical significance (P = 0.06) — related

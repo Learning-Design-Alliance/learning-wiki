@@ -45,7 +45,7 @@ The review's multilevel meta-analysis of secondary behavioural outcomes reports 
 - [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](sel-programs-improve-behavior-and-achievement.md) — reports the opposite
 - Properly conducted LRE programs can reduce delinquent tendencies and improve citizenship attitudes — reports the opposite
 - [Interventions with high schoolers and young adults show strong consistent improvement in cognitive regulation and small but significant improvements in health, mental health, and delinquency](sr-interventions-improve-cognitive-regulation-young-adults.md) — reports the opposite
-- [Adolescent substance use is associated with low academic outcomes, delinquency, and risky sexual behaviors, per cited prior work](adolescent-substance-use-negative-consequences.md) — related
+- Adolescent substance use is associated with low academic outcomes, delinquency, and risky sexual behaviors, per cited prior work — related
 - Individualized homework outperforms non-individualized homework in achievement, attitudes, and conduct — related
 - [Environmentally focused interventions appear to be particularly effective for reducing delinquency and drug use](environmentally-focused-interventions-delinquency-drug-use.md) — reports the opposite
 - [Self-regulation interventions showed positive associations with distal outcomes: academic achievement in 11 of 13 studies (85%), substance abuse in 4 of 5 (80%), and conduct disorders, social skills, depression, behavioral problems, and school suspensions in all reporting studies.](sr-interventions-positive-distal-outcomes-academic-substance-conduct.md) — related

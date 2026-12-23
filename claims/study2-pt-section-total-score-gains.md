@@ -64,6 +64,6 @@ The primary Study 2 analysis used PT/No PT x pre/post two-way ANOVAs with repeat
 
 
 ## Related Claims
-- [Course grades correlated with QR post-test scores in the Study 2 PT section but not in Study 1 sections](course-grades-correlate-qr-study2.md) — related
+- Course grades correlated with QR post-test scores in the Study 2 PT section but not in Study 1 sections — related
 - [Substituting open-ended performance tasks alone produced no significant quantitative-reasoning gains in Study 1](study1-performance-tasks-alone-no-qr-gains.md) — related
 - [Study 2 PT-section gains appeared on the evidence, conclusion, and completeness rubric dimensions but not on alternatives](study2-dimension-level-gains.md) — related

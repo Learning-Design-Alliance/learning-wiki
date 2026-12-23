@@ -48,7 +48,7 @@ Cross-sectional Study 1 multiple-regression model of Chalder Fatigue Scale score
 - [Emotional Intelligence](../learner-variables/emotional-intelligence.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Course development satisfaction is positively associated with first-year students' emotional management, stress coping, and academic adjustment in cross-sectional self-report data](course-development-satisfaction-positive-adjustment-association.md) — related
+- Course development satisfaction is positively associated with first-year students' emotional management, stress coping, and academic adjustment in cross-sectional self-report data — related
 - [Regression analysis identifies interest, platform stability, and academic standardization of resources as significant positive predictors of student satisfaction, while convenience, operational flexibility, section organization, and resource richness are not significant](interest-stability-standardization-predict-satisfaction.md) — related
 - In multiple linear regression, self-development, emotional stability, managing relations, altruistic behaviour and commitment positively predicted CGPA — related
 - [Social-emotional intelligence predicts only part of effective teaching, with the interpersonal component the sole stepwise predictor](ei-predicts-effective-teaching-partially.md) — related

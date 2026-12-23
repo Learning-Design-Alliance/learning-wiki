@@ -65,4 +65,4 @@ Cohort-based paired t-tests (Table 5): Neuroscience eye p = 0.153, ear p = 0.334
 
 ## Related Claims
 - [Acceptance of 3D Organon did not differ significantly between the MSc Human Anatomy and BSc Neuroscience cohorts on any GETAMEL variable](no-cohort-differences-getamel-variables.md) — related
-- [VR-cohort students reported high self-reported understanding, positive format evaluations, and willingness to participate again](vr-students-report-high-understanding-and-willingness.md) — related
+- VR-cohort students reported high self-reported understanding, positive format evaluations, and willingness to participate again — related

@@ -47,5 +47,5 @@ Cross-sectional baseline analysis of participants attending the LSTCP training i
 ## Related Claims
 - [Participants aged 28–37 years had higher odds of high life skills than participants aged 18–27 years](age-28-37-higher-odds-life-skills-lstcp.md) — related
 - [Higher extraversion, agreeableness and conscientiousness, and lower neuroticism, are associated with high life skills among trainees](big-five-traits-associated-life-skills-lstcp.md) — related
-- [Higher physical, social and environmental quality of life scores are associated with high life skills among trainees](quality-of-life-domains-associated-life-skills-lstcp.md) — related
-- [Cell phone addiction risk, anxiety, suicidal ideation, physical activity and peer substance use were associated with life skills in univariate analysis](univariate-correlates-life-skills-lstcp.md) — related
+- Higher physical, social and environmental quality of life scores are associated with high life skills among trainees — related
+- Cell phone addiction risk, anxiety, suicidal ideation, physical activity and peer substance use were associated with life skills in univariate analysis — related

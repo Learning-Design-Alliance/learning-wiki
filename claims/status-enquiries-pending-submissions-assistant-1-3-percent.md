@@ -47,4 +47,4 @@ Retrospective deployment study classifying all 4,093 operational query records b
 ## Related Claims
 - [Only 8.0% of queries reaching a person duplicated existing corpus content, suggesting the knowledge base was already well used](corpus-coverage-8-percent-person-resolved-queries.md) — related
 - [Support demand across participants is concentrated: the most active decile accounts for 34.6% of queries and 42.9% of participants raised exactly one query](demand-concentration-across-participants-lorenz-gini.md) — related
-- [Corpus reuse in the deployed support system is concentrated on a single process step: three certificate/offer-letter entries account for 56.8% of 871 resolutions, with a Gini of 0.586 across entries](corpus-reuse-concentrated-single-process-step-gini-0-586.md) — related
+- Corpus reuse in the deployed support system is concentrated on a single process step: three certificate/offer-letter entries account for 56.8% of 871 resolutions, with a Gini of 0.586 across entries — related

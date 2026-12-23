@@ -46,4 +46,4 @@ Descriptive report of the evaluation commissioned by the Heising-Simons Foundati
 
 
 ## Related Claims
-- [The EDIT was developed iteratively beginning in 2012 under OPRE commissioning](edit-iterative-development-2012-opre.md) — related
+- The EDIT was developed iteratively beginning in 2012 under OPRE commissioning — related

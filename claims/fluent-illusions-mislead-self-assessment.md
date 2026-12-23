@@ -192,13 +192,13 @@ Participants studied words printed in different font sizes for a free-recall tes
 - [Learners' self-efficacy judgments during problem-solving shift from being informed by accuracy to being increasingly informed by fluency over time](self-efficacy-shifts-accuracy-to-fluency.md) — related
 - [Students' perceptions of the tool's impact on learning were partly consistent with their self-reported metacognitive gains and logged tool use](perceived-impact-partly-corroborated-by-gains.md) — related
 - [Learners' judgments of learning track actual test performance in single-evaluation mode but not in joint-evaluation mode](jol-divergence-single-vs-joint-evaluation.md) — related
-- [AI-generated teaching videos will likely proliferate given comparable learning outcomes and ease of creation](ai-teaching-videos-likely-proliferate.md) — related
+- AI-generated teaching videos will likely proliferate given comparable learning outcomes and ease of creation — related
 - [Learning was more comprehensive in the classroom setting than from a recorded video, even with the same instructor](classroom-learning-more-comprehensive-than-recorded-video.md) — related
 - [The author proposes that students in flipped classes perceive less learning because they experience difficulty during class-time problem solving, whereas lecture students perceive understanding while following lectures](difficulty-in-class-lowers-perceived-learning.md) — related
 - [Control learners perceive higher CRM skill improvement than scripted learners, suggesting the script counteracts a fluency-based illusion of competency](script-adjusts-illusion-of-competency.md) — a narrower finding that bears on this claim
 - [Self-perceived competence is a limited proxy for actual competence because perceived competencies do not always match objectively measured competencies](self-perceived-competence-limited-proxy-objective-competence.md) — related
 - [Passive exposure such as rereading is ineffective for creating memories, while retrieval practice and deliberate practice of skills support learning; frequent active homework can increase biology performance](active-homework-retrieval-practice-effectiveness.md) — related
-- [Measuring teaching outcomes cautiously is urged because measurements could create illusions about what students actually learn](measuring-teaching-outcomes-illusion-risk.md) — a broader claim this one bears on
+- Measuring teaching outcomes cautiously is urged because measurements could create illusions about what students actually learn — a broader claim this one bears on
 - [Processing fluency directs student attention to the most accessible cues (initial velocity, mass), which combine with associative activation to produce wrong comparisons](processing-fluency-accessible-cues-projectile.md) — related
 - [LLM access increases perceived learning beyond what actual learning differences explain](llms-inflate-perceived-learning.md) — related
 - [Humans equate processing ease with validity, so visually fluent presentation biases judgments of content quality](fluency-bias-processing-ease-equated-with-validity.md) — related

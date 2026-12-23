@@ -65,4 +65,4 @@ Model 4 result for the internal-focus covariate on event-level self-efficacy rat
 
 ## Related Claims
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — related
-- [Mean saccade amplitude was positively associated with event-level self-efficacy, contrary to the predicted negative direction](saccade-amplitude-positive-self-efficacy.md) — related
+- Mean saccade amplitude was positively associated with event-level self-efficacy, contrary to the predicted negative direction — related

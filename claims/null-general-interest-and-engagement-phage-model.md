@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Xu Lele 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` General biology learning interest (p = 0.232, r = 0.13), desire for regular model-based instruction (p = 0.263), post-lesson model use (p = 0.488), and classroom engagement (Fisher-Freeman-Halton p = 0.256, Cramer's V = 0.21) did not differ significantly between groups. [→ Xu Lele 2026](#xu-lele-2026)

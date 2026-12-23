@@ -66,7 +66,7 @@ Same repeated-measures ANOVA for the subsequent interval: the article reports th
 ## Related Claims
 - [A structured online PBL intervention through small group work produced statistically significant improvement in all SDLRS and PSI subscales for the intervention group compared with waitlist controls at the 8th week](online-pbl-intervention-improves-sdl-week8.md) — related
 - [SDL and PS improvements were sustained through the 28th week, with no significant difference between the intervention and waitlist control groups](sustained-sdl-ps-effects-week-28.md) — related
-- [SDLRS subdomain trajectories differ over three years: four subdomains change significantly, with love of learning rising continuously and self-perception declining in the third year](sdlrs-subdomain-differential-trajectories.md) — related
+- SDLRS subdomain trajectories differ over three years: four subdomains change significantly, with love of learning rising continuously and self-perception declining in the third year — related
 - [LASSI and SDLRS scores significantly decreased between the first and second measurements, and the drop made LASSI subscales better predictors](lassi-scores-decrease-between-measures.md) — related
 - [Medical students' self-directed learning readiness increases significantly one year after admission and then remains stable through the third year](sdlrs-increases-year-one-then-stable.md) — related
 - [After the waitlist control group crossed over to the intervention, only the desire-for-learning and personal-control subscales differed significantly between groups at the 16th week](waitlist-delayed-sdl-ps-gains-week16.md) — related

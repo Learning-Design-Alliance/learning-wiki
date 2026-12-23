@@ -47,4 +47,4 @@ Friedman test of success rates across 4 LLMs on 100 IADE questions across 5 subj
 
 ## Related Claims
 - [Hallucination rates ranged from 11% to 20.1% across LLMs without significant intermodel differences](hallucination-rates-11-20-percent-no-model-differences.md) — related
-- [IADE confusion rates showed a nominally significant omnibus difference of negligible magnitude not corroborated by pairwise analysis](iade-confusion-nominal-omnibus-negligible.md) — related
+- IADE confusion rates showed a nominally significant omnibus difference of negligible magnitude not corroborated by pairwise analysis — related

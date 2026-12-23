@@ -46,4 +46,4 @@ Observational analysis of three terms of assessment data for SO B in EE-340 (Fig
 
 ## Related Claims
 - [Feedback-driven laboratory upgrade for EE-340 was documented in ACT and followed by no student complaints in the succeeding term](ee340-lab-upgrade-documented-improvement.md) — related
-- [In academic year 2017-2018, all student outcomes met the 2.4 achievement threshold except SO F, where direct and indirect scores diverged](so-f-below-threshold-2017-2018.md) — related
+- In academic year 2017-2018, all student outcomes met the 2.4 achievement threshold except SO F, where direct and indirect scores diverged — related

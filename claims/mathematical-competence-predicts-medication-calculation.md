@@ -46,5 +46,5 @@ Results section reporting the stepwise linear regression of general capacity on 
 
 ## Related Claims
 - [General ability, spatial abilities, and in-class attention together explain 83% of individual differences in mathematical competence from 6th to 9th grade](cognitive-factors-explain-83-percent-math-variance.md) — related
-- [Twenty-three of 30 primary variables and all secondary variables correlate significantly with general medication calculation ability](most-variables-correlate-general-ability.md) — related
+- Twenty-three of 30 primary variables and all secondary variables correlate significantly with general medication calculation ability — related
 - [Second-year nursing students show deficient general ability to calculate, prepare, and administer paediatric medication, with a median score of 3/30 and 99.11% not passing](paediatric-medication-calculation-competence-deficient.md) — related

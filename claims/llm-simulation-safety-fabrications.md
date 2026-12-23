@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
+> **Design limits** · Lesselroth Blake 2024: no comparison group (read from the study by two models, 2026-12-13)
 
 ## Subclaims
 `q1 i?` No excessive tension or anxiety was observed, and no GPT responses contained statements that could harm learners' safety. [→ Lesselroth Blake 2024](#lesselroth-blake-2024)

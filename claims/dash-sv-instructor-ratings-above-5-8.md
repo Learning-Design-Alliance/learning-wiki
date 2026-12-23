@@ -46,8 +46,6 @@ Instructor performance was evaluated via learner-completed DASH-SV forms collect
 
 ## Related Claims
 
-- [All eight PEM fellows participated in the 12-month simulation-based curriculum with an overall attendance rate of 68%](pem-sbl-curriculum-68-percent-attendance.md)
-- [Learners self-reported high satisfaction (4.4/5) and perceived educational value (4.9/5) for the curriculum](pem-sbl-high-satisfaction-educational-value.md)
 - [Learners and instructors reported high satisfaction with the Team FIRST curriculum, with composite reaction scores lowest in Module 1](team-first-high-reaction-satisfaction.md) — related
 - [Debriefing quality was equivalent across study groups as rated by residents on the DASH instrument](dash-ratings-similar-across-debriefing-groups.md) — related
 - [AI-generated DASH ratings differentiated debriefing elements: four engagement-related elements had median ratings of 6, while structuring the debriefing had the lowest median rating of 4](ai-dash-rating-profile-structure-lowest.md) — related

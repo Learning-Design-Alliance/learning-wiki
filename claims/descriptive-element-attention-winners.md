@@ -50,4 +50,4 @@ Descriptive analysis of eye-movement data (path diagrams, hot spot maps, Table 2
 - [Mean pupil diameter differs significantly across interest areas, with title and layout areas larger than the font area](aoi-pupil-diameter-differences.md) — related
 - [Text presentation has a significant effect on reading and comprehension for people with dyslexia](text-presentation-significant-effect-dyslexia.md) — related
 - [Green page colour attracted the highest gaze points and duration, and subjects’ gaze first fell on areas with sharper colour contrast](green-page-color-attention.md) — related
-- [Mean gaze duration shows no significant difference across interface interest areas](aoi-gaze-duration-null.md) — related
+- Mean gaze duration shows no significant difference across interface interest areas — related

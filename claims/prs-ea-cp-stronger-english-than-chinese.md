@@ -72,10 +72,10 @@ Aggregate p-value tests (Simes/ACAT) over SBayesR results contrasted English- an
 - [Transcriptome-wide analyses link genetically predicted expression of DUS3L and HSD3B7 to English literacy phenotypes and SEMA6C to Chinese vocabulary breadth](twas-dus3l-hsd3b7-sema6c-literacy.md) — related
 - [Age at assessment and achievement measure moderate polygenic score predictions of educational achievement; the adjusted pooled estimate rises to ρ = 0.50](pgs-achievement-age-grade-moderators-rho-50.md) — related
 - [Sample ancestry significantly moderates polygenic score predictions of educational attainment, with stronger predictions in European-ancestry samples](pgs-attainment-ancestry-moderator.md) — related
-- [Direct and indirect Reading-PGS effects remain largely after controlling for educational-attainment and cognitive-ability polygenic scores](reading-pgs-effects-specific-to-reading-not-education-iq.md) — related
+- Direct and indirect Reading-PGS effects remain largely after controlling for educational-attainment and cognitive-ability polygenic scores — related
 - [Gene-based tests identify associations including KCNC1 with pure-tone phonological composite, GTF3C1 with Chinese vocabulary measures, and CATSPERD with English word reading](gene-based-magma-associations-kcnc1-gtf3c1.md) — related
 - The number of genome-wide significant loci associated with educational attainment increases with GWAS discovery sample size — related
 - [Genome-wide association studies and polygenic scores link genetic variants to individual differences in educational attainment, with small per-SNP but increasing aggregate effects](gwas-polygenic-scores-educational-attainment.md) — related
 - [Polygenic scores for EA and dyslexia have opposite associations with school performance in all three subjects](pgs-ea-dyslexia-opposite-school-performance.md) — related
 - [Four genes (MEF2C, BRINP1, S100A1, S100A13) show genome-wide significant gene-based association with science attainment, with none for maths or English](four-genes-gene-based-association-science-attainment.md) — related
-- [Polygenic risk scores for educational attainment positively predict academic achievement in both sexes, while the PRS for depression negatively predicts achievement in girls](prs-education-predicts-achievement-depression-prs-girls.md) — related
+- Polygenic risk scores for educational attainment positively predict academic achievement in both sexes, while the PRS for depression negatively predicts achievement in girls — related

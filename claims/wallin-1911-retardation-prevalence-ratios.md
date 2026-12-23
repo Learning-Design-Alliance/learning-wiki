@@ -46,5 +46,5 @@ Descriptive statistics compiled by the author from published school surveys of r
 
 
 ## Related Claims
-- [In a Detroit age-grade survey, retardation peaked at the fifth grade and fell to a minimum at the eighth, with retardation greatest among negroes and Italians and acceleration greatest among United States whites, Scotch, and Russians](detroit-age-grade-retardation-grade-pattern.md) — related
+- In a Detroit age-grade survey, retardation peaked at the fifth grade and fell to a minimum at the eighth, with retardation greatest among negroes and Italians and acceleration greatest among United States whites, Scotch, and Russians — related
 - [Schools retard more children than mentality levels would predict: 36.8% are below normal in school versus 20.1% below normal in mentality](schools-retard-mentally-normal-children.md) — related

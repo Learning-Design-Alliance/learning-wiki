@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ahsen Demirhan Kayacık 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i2` Intervention students had significantly higher adjusted posttest knowledge scores than control students (adjusted means 13.27 vs 11.78), controlling for baseline knowledge. [→ Ahsen Demirhan Kayacık 2026](#ahsen-demirhan-kayack-2026)
@@ -46,7 +47,7 @@ Two-arm randomized controlled trial in which ANCOVA compared adjusted posttest P
 
 ## Related Claims
 - [Adding the serious game also raises task-specific PPH management self-efficacy relative to theoretical instruction alone](pph-serious-game-higher-self-efficacy.md) — related
-- [Adding the serious game also raises self-regulated learning scores for clinical nursing practice relative to theoretical instruction alone](pph-serious-game-higher-self-regulated-learning.md) — related
+- [Nursing students who also played the serious game reported higher self-regulated learning in clinical practice than those given theoretical instruction alone](pph-serious-game-higher-self-regulated-learning.md) — related
 - [Theoretical training alone raised PPH knowledge similarly in both randomized groups immediately post-training, with no significant difference (p = 0.285)](theory-only-training-raises-mcq-immediately-equally.md) — related
 - [Student nurse-midwives' skills scores in postpartum hemorrhage prevention and management rose from baseline to endline after simulation-based education, in one uncontrolled pre-post study](simulation-education-improves-pph-skills-tanzanian-nurse-midwives.md) — related
 - [Student nurse-midwives' knowledge of postpartum hemorrhage prevention and management rose from pre-test to post-test after simulation-based education, in one uncontrolled pre-post study (Tanzania)](simulation-education-improves-pph-knowledge-tanzanian-nurse-midwives.md) — related

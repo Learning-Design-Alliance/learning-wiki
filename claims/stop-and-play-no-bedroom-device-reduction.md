@@ -46,7 +46,7 @@ Secondary-outcome generalized linear mixed model from the cluster RCT, in which 
 
 ## Related Claims
 - [The Stop and Play intervention reduced mothers' perception of screen time's positive influence on child well-being and their attitude toward screen time](stop-and-play-improved-maternal-perception-and-attitude.md) — related
-- [Tablet in the bedroom was associated with poor sleep quality in univariate analysis (86.1% vs 71.7%), but this association did not persist in the multivariable model](tablet-bedroom-association-not-persistent.md) — related
+- Tablet in the bedroom was associated with poor sleep quality in univariate analysis (86.1% vs 71.7%), but this association did not persist in the multivariable model — related
 - [The Stop and Play intervention reduced preschool children's screen time by about 202 minutes per day relative to waitlist control at 3 months](stop-and-play-reduced-child-screen-time.md) — related
 - [The Stop and Play intervention increased mothers' self-efficacy to reduce child screen time and to increase child physical activity](stop-and-play-increased-maternal-self-efficacy.md) — related
 - [The Stop and Play intervention reduced mothers' leisure screen time and increased their negative outcome expectations](stop-and-play-reduced-maternal-screen-time.md) — related

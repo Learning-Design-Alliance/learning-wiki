@@ -46,6 +46,6 @@ Descriptive analysis of a structured questionnaire administered to 52 visitors a
 
 ## Related Claims
 - [The hands-on experience was rated very interesting by 96.9% of surveyed visitors, with no negative ratings](public-square-hands-on-very-interesting.md) — related
-- [All 52 surveyed visitors said they would like more events like the public-square physics activity](public-square-unanimous-demand-more-events.md) — related
+- All 52 surveyed visitors said they would like more events like the public-square physics activity — related
 - [Festival visitors rate multi-sensory astronomy as engaging and useful and report increased confidence about accessibility, comparable to high-school students](public-visitors-multisensory-engaging-useful-accessible.md) — related
-- [Most surveyed visitors (78.1%) were already familiar with at least one of the experiments presented](public-square-prior-familiarity-78-percent.md) — related
+- Most surveyed visitors (78.1%) were already familiar with at least one of the experiments presented — related

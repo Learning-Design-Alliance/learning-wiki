@@ -46,5 +46,5 @@ Initial evaluation via an optional feedback survey built into the Moodle LMS; on
 
 ## Related Claims
 - [A post-webinar evaluation survey (n=29) indicated increased awareness of the importance of including adults lacking capacity in trials and commitments to change research practice](post-webinar-survey-awareness-commitment.md) — related
-- [Researchers report that a lack of knowledge about legal, ethical, and methodological issues is the root of the exclusion of adults lacking capacity to consent from trials](knowledge-gap-root-exclusion-impaired-capacity.md) — related
+- Researchers report that a lack of knowledge about legal, ethical, and methodological issues is the root of the exclusion of adults lacking capacity to consent from trials — related
 - [In a UK stakeholder survey (n=82), 40% of the 79 respondents who answered reported no previous training related to research involving adults lacking capacity to consent](survey-82-forty-percent-no-prior-training.md) — related

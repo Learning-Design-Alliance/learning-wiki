@@ -46,7 +46,7 @@ Survey of 708 responses from summer 2020 remote introductory physics and astrono
 
 
 ## Related Claims
-- [Quality of education was the most common pandemic cause of stress for remote physics students (63%), exceeding stress about personal or family health (around 50% each)](education-quality-top-stress-remote-students.md) — related
+- Quality of education was the most common pandemic cause of stress for remote physics students (63%), exceeding stress about personal or family health (around 50% each) — related
 - [Students in a large analytical chemistry course preferred synchronous videoconference lectures over pre-recorded asynchronous lectures](students-prefer-synchronous-lectures-large-course.md) — related
 - [More than 75% of remote-learning students wanted continued access to recorded lectures, review sessions, and online course materials after classes return to face-to-face format](students-want-recorded-lectures-kept.md) — related
 - [Asynchronous and synchronous online formats produce equal post-training knowledge in a two-hour psychiatric emergency course](equal-knowledge-async-sync-online-formats.md) — related

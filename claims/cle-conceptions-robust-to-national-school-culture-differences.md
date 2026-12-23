@@ -46,6 +46,6 @@ Across the international implementation of the CLE tools, the article reports th
 
 ## Related Claims
 - [Teachers' felt need for clear assessment of CLEs was mostly not accompanied by awareness of new student competencies in the CLE classroom](assessment-need-not-accompanied-by-new-competency-awareness.md) — related
-- [Teachers in four European countries conceived web-based CLEs as environments with possibilities for initiating pedagogical innovation and enhancing personal professional development](teachers-conceive-cles-as-innovation-and-professional-development-possibilities.md) — possibly the same claim (merge candidate)
-- [Teachers' conceptions of CLEs varied across the different countries](cross-country-variation-in-teachers-cle-conceptions.md) — related
+- Teachers in four European countries conceived web-based CLEs as environments with possibilities for initiating pedagogical innovation and enhancing personal professional development — possibly the same claim (merge candidate)
+- Teachers' conceptions of CLEs varied across the different countries — related
 - [Teachers' lack of explicit references to guiding strategies in the CLE classroom indicates a need for better understanding of guidance of student learning and classroom social structure](teachers-lack-references-to-guiding-strategies-in-cle-classroom.md) — related

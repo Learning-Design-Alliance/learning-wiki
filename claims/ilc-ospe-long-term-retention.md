@@ -65,4 +65,4 @@ Comparison of OSPE station scores across the Gastrointestinal & Haematology and 
 
 ## Related Claims
 - [Most students expressed positive attitudes toward ILC tasks, integration, and laboratory procedures](ilc-positive-student-perceptions.md) — related
-- [E-modules were developed for the more difficult skills, suggesting the observed improvement may underestimate the true effect](e-modules-developed-for-difficult-stations.md) — related
+- E-modules were developed for the more difficult skills, suggesting the observed improvement may underestimate the true effect — related

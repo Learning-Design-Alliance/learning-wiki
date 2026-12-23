@@ -64,5 +64,5 @@ Distributional analysis of who was involved in each coded instance (Figure 2, Ch
 
 
 ## Related Claims
-- [Students exhibited the five growth mindset practices in 231 instances across four case-study groups](231-growth-mindset-instances-four-groups.md) — a broader claim this one bears on
+- Students exhibited the five growth mindset practices in 231 instances across four case-study groups — a broader claim this one bears on
 - [In DbD classes only, project completion correlated with increased programming growth mindset and fascination in design](dbd-completion-growth-mindset-fascination.md) — related

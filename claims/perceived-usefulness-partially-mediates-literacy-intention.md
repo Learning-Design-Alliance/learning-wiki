@@ -65,7 +65,6 @@ The article's interpretation of the mediation test: perceived usefulness "partia
 
 ## Related Claims
 - [Ai Literacy Predicts Perceived Usefulness Ai](ai-literacy-predicts-perceived-usefulness-ai.md)
-- [Perceived Usefulness Predicts Behavioral Intention Ai](perceived-usefulness-predicts-behavioral-intention-ai.md)
 - [Post-training AI literacy exerted a positive significant effect on pre-service physics teachers' intention to utilize AI-integrated solutions](ai-literacy-predicts-intention-utilize-ai-solutions.md) — related
 - [Post-training AI literacy positively predicted pre-service physics teachers' perceived behavioral control over AI technology](ai-literacy-predicts-perceived-behavioral-control.md) — related
 - [Perceived behavioral control did not significantly predict behavioral intention toward AI and did not significantly mediate the AI literacy-intention link](behavioral-control-insignificant-for-ai-intention.md) — related

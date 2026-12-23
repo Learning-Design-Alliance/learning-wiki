@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Design limits** · Guobin Huang and Lu Hai 2026 (2): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` The school belonging and academic self-efficacy scales showed good internal consistency across the three waves (α = 0.84–0.88). [→ Guobin Huang and Lu Hai 2026](#guobin-huang-and-lu-hai-2026)

@@ -70,7 +70,7 @@ Informal learning findings: "46 per cent of respondents stated that they used Fa
 - [Students were generally opposed to tutors contacting them via Facebook for formal teaching, though a majority saw some role for departmental and module-level administrative uses.](student-opposition-tutor-facebook-contact.md) — related
 - [Student-generated Facebook groups constitute a hidden curriculum that supports learning outside the formal design studio](student-generated-hidden-curriculum-sns.md) — related
 - [Student-created Facebook groups support self-directed design learning and sharing of expertise outside the formal curriculum](sns-groups-support-informal-design-learning.md) — related
-- [A quarter of first-year students reported their academic work was often or very often adversely affected by time spent on Facebook.](facebook-time-detriment-academic-work.md) — related
+- A quarter of first-year students reported their academic work was often or very often adversely affected by time spent on Facebook. — related
 - [Students re-purpose social networking tools like Facebook as course back-channels, and user characteristics correlate with reported propensity to collaborate](facebook-backchannel-course-collaboration.md) — related
 - [Students initially doubted Facebook as an educational space but came to see it as a real resource for keeping the group in contact and fostering dialogue](facebook-initially-doubted-became-resource.md) — related
 - [Social Relations is perceived as the most important purpose of Facebook usage among students.](social-relations-most-important-usage-purpose.md) — related

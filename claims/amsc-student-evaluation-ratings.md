@@ -66,11 +66,11 @@ Survey at the end of the eight-week Akamai program (11 respondents), seven weeks
 ## Related Claims
 - [AMSC students improved their knowledge-survey scores by an average of 80% from pre-test to post-test](amsc-pre-post-knowledge-gain-80-percent.md) — related
 - [Senior medical students rated the pilot robotic training as valuable and increasing preparedness for surgical sub-internships and surgical training](students-rate-robotic-training-valuable-preparedness.md) — related
-- [Physiotherapists rated MECC HCS training highly valuable and found the intervention acceptable across all Theoretical Framework of Acceptability constructs](mecc-hcs-acceptability-tfa.md) — related
+- Physiotherapists rated MECC HCS training highly valuable and found the intervention acceptable across all Theoretical Framework of Acceptability constructs — related
 - [Post-session survey responses indicated students found the session relevant and worthwhile, valuing database search skills and citation management software](post-session-survey-perceptions-positive.md) — related
 - [Pediatric residents rated the three-session NICU boot camp highly useful, with 86.95% combined very/extremely useful responses for the overall program](nicu-boot-camp-high-usefulness-ratings.md) — related
 - [Interns highly accepted the formative OSCE, with 97% agreeing it was valuable and 94% agreeing it should continue](osce-high-acceptance-interns-valuable-continue.md) — related
 - [Residents rated PERCS-ICU as very useful and high-quality, rated the case scenario as very realistic, and all would recommend the course](percs-icu-high-satisfaction-ratings.md) — related
 - [Students responded very positively to the course's content arrangement, with progression as the guiding design principle](progression-principle-well-received.md) — related
-- [In the CDS pilot, 85% of surveyed students (17/20) found the subject valuable or very valuable](cds-pilot-85-percent-subject-value.md) — related
+- In the CDS pilot, 85% of surveyed students (17/20) found the subject valuable or very valuable — related
 - [Students taught by professional trainers showed significant positive effects on self-management and internship preparation, unlike students taught by regular classroom teachers](s4l-professional-trainer-positive-effects.md) — related

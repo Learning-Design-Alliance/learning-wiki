@@ -48,7 +48,7 @@ Linear regression analysis of follow-up survey data; Table 1 reports, for exampl
 - [High wage earners had higher total self-determination, autonomy, and psychological empowerment scores than low wage earners, controlling for intelligence](high-earners-higher-self-determination-scores.md) — a broader claim this one bears on
 - [Metacognitive strategies, effort regulation, and coping with problems significantly predict Japanese EFL learners' proficiency](three-srl-strategy-factors-predict-efl-proficiency.md) — related
 - [The pattern of predictive relationships for self-determination differed significantly depending on which measure of self-determination was used](self-determination-predictor-patterns-vary-by-measure.md) — related
-- [Preschool teachers' median hourly wage is more than $18 lower than kindergarten teachers' median hourly wage](preschool-teacher-wage-gap-14-67-vs-32-80.md) — related
-- [The study targeted students with learning disabilities, mild and moderate mental retardation, and other health impairments](self-determination-study-population-disability-categories.md) — related
+- Preschool teachers' median hourly wage is more than $18 lower than kindergarten teachers' median hourly wage — related
+- The study targeted students with learning disabilities, mild and moderate mental retardation, and other health impairments — related
 - [The e-training program improved psychological empowerment, with significant between-group differences for the total scale, self-determination and impact](e-training-improves-psychological-empowerment.md) — related
 - [At 4-month follow-up the intervention showed a slight adverse effect on most empowerment subscales, significant only for the Meaning subscale](long-term-adverse-meaning-subscale-effect.md) — related

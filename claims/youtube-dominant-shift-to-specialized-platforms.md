@@ -47,7 +47,7 @@ Platform usage data from the cross-sectional survey (Table 2), analyzed by chi-s
 ## Related Claims
 - [Online video lectures are the most preferred learning modality among medical students, chosen by 71.7% versus 26.9% for textbooks and 1.4% for university lectures](ovl-most-preferred-modality-medical-students.md) — related
 - [Students use online video lectures and textbooks significantly more frequently than university lectures, with 92.1% reporting often or always using OVL](ovl-tb-used-more-frequently-than-ul.md) — related
-- [Educational YouTube videos about ChatGPT fall into three structurally distinct discourse groups: learning-oriented scaffolding (G1), skill-building retrieval practice (G2), and output/productivity orientation (G3)](three-chatgpt-youtube-discourse-groups.md) — related
+- Educational YouTube videos about ChatGPT fall into three structurally distinct discourse groups: learning-oriented scaffolding (G1), skill-building retrieval practice (G2), and output/productivity orientation (G3) — related
 - [Titles and thumbnails mirror transcript framing: learning-oriented language and imagery dominate G1/G2 while productivity and urgency language dominate G3](multimodal-titles-thumbnails-mirror-framing.md) — related
 - [Viewers of learning-oriented content describe ChatGPT as a tutor or thinking partner, while viewers of output-oriented content raise over-reliance and cognitive-offloading concerns](viewer-comments-diverge-by-framing.md) — related
 - [Indian students rely mainly on online resources, especially YouTube, for astronomy learning beyond textbooks, and curricula do not teach evaluation of online credibility](india-students-youtube-primary-astronomy-resource.md) — related

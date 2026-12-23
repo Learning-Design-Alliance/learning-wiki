@@ -48,6 +48,6 @@ Baseline group-composition comparison in the 202-child cohort (Table 2, gender p
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [Boys spent more time in MVPA and less time in ST during school hours, whereas girls had higher GPAs](gender-descriptive-differences-pa-st-gpa.md) — related
+- Boys spent more time in MVPA and less time in ST during school hours, whereas girls had higher GPAs — related
 - [The Decline MVPA trajectory was associated with significantly higher reading and mathematics scores than the Low trajectory, but not language](decline-mvpa-trajectory-reading-math-only.md) — related
 - [Three distinct MVPA trajectories (Low, Decline, High) were identified among Chinese primary school children over three years](three-mvpa-trajectories-primary-children.md) — related

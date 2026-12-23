@@ -46,5 +46,5 @@ Analysis of control-group student-level data from 14 MDRC community college RCTs
 
 ## Related Claims
 - [The within-block standard deviation of cumulative credits earned increases substantially from semester 1 to semester 6, making the semester-6 MDTE more than four times larger](cc-cumulative-credits-sigma-grows.md) — related
-- [The within-block standard deviation for degree completion varies substantially across studies, with the MDTE almost four times larger in some studies than others](cc-degree-completion-sigma-cross-study-variation.md) — related
-- [College GPA has a within-block standard deviation near 1.19 in the first semester, with covariates explaining little variance, but is limited to enrolled students](cc-gpa-design-parameters-semester-1.md) — related
+- The within-block standard deviation for degree completion varies substantially across studies, with the MDTE almost four times larger in some studies than others — related
+- College GPA has a within-block standard deviation near 1.19 in the first semester, with covariates explaining little variance, but is limited to enrolled students — related

@@ -45,7 +45,7 @@ Trend mediation analysis using a time dummy variable (0 for 2015, 1 for 2019) on
 
 
 ## Related Claims
-- [Norwegian 9th graders' mathematics and science achievement declined between 2015 and 2019, by 9 points in mathematics and 13 points in science](timss-norway-math-science-declined-2015-2019.md) — related
-- [Teachers' perceptions that students' sleep deficits limit their teaching increased between the 2015 and 2019 TIMSS cycles in Norway](teacher-reported-sleep-deficit-limiting-teaching-increased-2015-2019.md) — related
+- Norwegian 9th graders' mathematics and science achievement declined between 2015 and 2019, by 9 points in mathematics and 13 points in science — related
+- Teachers' perceptions that students' sleep deficits limit their teaching increased between the 2015 and 2019 TIMSS cycles in Norway — related
 - [Student-reported sleepiness at school was negatively associated with mathematics and science achievement among Norwegian 9th graders in 2019](student-sleepiness-associated-lower-achievement-2019.md) — related
 - [Teacher-reported student sleep deficits were negatively associated with mathematics and science achievement in both the 2015 and 2019 TIMSS cycles](teacher-reported-sleep-deficits-lower-math-science-achievement.md) — related

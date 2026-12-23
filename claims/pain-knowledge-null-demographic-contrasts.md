@@ -47,4 +47,4 @@ Table 3 of the 112-nurse cross-sectional survey reports independent t-test and A
 ## Related Claims
 - [Most critical care nurses at a Saudi university hospital had inadequate knowledge and attitudes toward pain management, with only 7.1% scoring at a good level](critical-care-nurses-poor-pain-knowledge-kasrp.md) — related
 - [Nurses in higher ICU positions demonstrated better pain management knowledge and attitudes (p=0.043)](higher-position-nurses-better-pain-knowledge.md) — related
-- [Nurses' pain management knowledge and attitude scores showed no association with most demographic variables except current ICU position (p=0.043)](pain-knowledge-associated-icu-position.md) — a broader claim this one bears on
+- Nurses' pain management knowledge and attitude scores showed no association with most demographic variables except current ICU position (p=0.043) — a broader claim this one bears on

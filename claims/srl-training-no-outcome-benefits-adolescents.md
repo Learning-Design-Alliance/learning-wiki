@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Shruti Athavale 2026: groups were assigned but students were analysed as independent · Shruti Athavale 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` All students gained domain knowledge from pretest to posttest (main effect of Time, ηp2 ≈ .11), but there was no Time × Group interaction (ηp2 ≈ .03, non-significant). [→ Shruti Athavale 2026](#shruti-athavale-2026)

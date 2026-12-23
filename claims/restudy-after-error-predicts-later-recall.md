@@ -65,7 +65,7 @@ Exploratory whole-brain analysis (p<0.001, cluster-corrected) of re-study activa
 
 ## Related Claims
 - [Encoding activation for trials already correct on Test 1 did not distinguish pairs later correct versus incorrect on Test 2](encoding-activation-null-for-retained-pairs.md) — related
-- [fMRI subsequent memory analyses show testing engages encoding-like and retrieval-unique neural processes](distinct-neural-correlates-of-retrieval-and-re-encoding.md) — related
+- fMRI subsequent memory analyses show testing engages encoding-like and retrieval-unique neural processes — related
 - [Right-hemisphere activation during correct retrieval consistently predicts subsequent success, whether on the first or second correct recall](right-hemisphere-activation-predicts-subsequent-success.md) — related
 - [Initial study trials show subsequent memory effects in left-hemisphere ROIs, but restudy trials after initial study show none](restudy-trials-no-subsequent-memory-effects.md) — related
 - [Brain activation during successful retrieval predicts whether the same word pair will be recalled correctly on a later test](retrieval-activation-predicts-later-recall.md) — related

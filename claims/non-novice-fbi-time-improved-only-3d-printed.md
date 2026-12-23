@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Lee CT 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Among non-novice residents, median FBI time decreased significantly in the 3D-printed model group but not in the AirSim manikin group, suggesting a flattened performance curve with the low-fidelity manikin. [→ Lee CT 2026](#lee-ct-2026)

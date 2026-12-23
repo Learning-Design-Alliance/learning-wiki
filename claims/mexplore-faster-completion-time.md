@@ -45,6 +45,6 @@ Completion-time analysis in the same 20-participant user study; Table 7 reports 
 
 
 ## Related Claims
-- [Domain experts rated MExplore positively and recommended it for medical expertise acquisition](expert-interviews-positive-mexplore-acceptance.md) — related
+- Domain experts rated MExplore positively and recommended it for medical expertise acquisition — related
 - [Medical students using MExplore achieved significantly higher illness script accuracy than students using other resources](mexplore-higher-illness-script-accuracy.md) — related
 - [The accuracy advantage of MExplore-supported learning persisted at a 2-week retention test](mexplore-retention-advantage-two-weeks.md) — related

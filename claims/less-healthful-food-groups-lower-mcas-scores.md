@@ -46,7 +46,7 @@ Cross-sectional ordered logistic regression analysis of 430 fourth graders in th
 
 ## Related Claims
 - [English language learner status, IEP enrollment, parental education, sex, and BMI z-score are associated with math and English achievement in this sample](ell-iep-education-achievement-associations.md) — related
-- [Fruit intake may act as a marker of overall sweet consumption, possibly explaining its inverse association with English scores](fruit-intake-marker-of-sweet-consumption.md) — related
+- Fruit intake may act as a marker of overall sweet consumption, possibly explaining its inverse association with English scores — related
 - [High intake of lemonade, sugar-sweetened soft drinks and salty snacks is associated with decreased odds of high academic achievement, mainly in girls](unhealthy-beverage-snack-intake-associated-lower-achievement.md) — related
 - [Consuming one or more sugar-sweetened beverages per day is associated with higher odds of poor ELA performance](sugar-sweetened-beverage-poor-ela-performance.md) — a narrower finding that bears on this claim
 - [Higher reported intake of sweet snacks and of fruits is each associated with lower English language arts scores in fourth graders](sweet-snacks-and-fruit-lower-english-scores.md) — a narrower finding that bears on this claim

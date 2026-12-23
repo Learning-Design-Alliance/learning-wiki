@@ -67,7 +67,7 @@ Model comparison in the same analysis: adding parental SES as moderator (Model 4
 - [Socioeconomic Status](../learner-variables/socioeconomic-status.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [Non-parametric moderation analyses show more genetic variance in the lowest-quality schools, with only the first-versus-fourth quantile difference statistically significant](nonparametric-quantile-school-quality.md) — related
-- [Genetic and environmental variance components of educational achievement decrease with increasing parental SES](genetic-environmental-variance-decrease-with-ses.md) — related
+- Non-parametric moderation analyses show more genetic variance in the lowest-quality schools, with only the first-versus-fourth quantile difference statistically significant — related
+- Genetic and environmental variance components of educational achievement decrease with increasing parental SES — related
 - [Genetic variance in educational performance decreases with increasing school SES, partly independent of parental SES](school-ses-gene-environment-interplay.md) — related
 - [School quality does not moderate genetic and shared-environmental influences on educational performance once moderation by school SES and parental SES is considered](school-quality-no-moderation-gene-env.md) — related

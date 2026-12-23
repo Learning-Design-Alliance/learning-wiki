@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zahra Ahmadivash 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` All participants fell in the moderate or high satisfaction categories, with mean satisfaction 60.11 (SD 9.45) out of 85. [→ Zahra Ahmadivash 2026](#zahra-ahmadivash-2026)

@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Bankole HB and Umesh R 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Estimated marginal means showed higher adjusted post-test scores for TIBLEP than traditional instruction in every demographic category; the overall adjusted means were 79.81 vs 46.22. [→ Bankole HB and Umesh R 2026](#bankole-hb-and-umesh-r-2026)

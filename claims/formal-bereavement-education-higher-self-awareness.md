@@ -45,7 +45,7 @@ Independent t-test sub-analysis comparing PBCCS subscale means between staff wit
 
 
 ## Related Claims
-- [A retrospective chart review identified 1,096 perinatal-loss diagnoses at the hospital over roughly three years](1096-perinatal-loss-diagnoses-2021-2024.md) — related
+- A retrospective chart review identified 1,096 perinatal-loss diagnoses at the hospital over roughly three years — related
 - [Emergency Department staff report lower bereavement self-awareness than Labor and Delivery staff](ed-lower-self-awareness-than-ld.md) — related
 - [Most surveyed hospital staff report no formal education on perinatal bereavement support](majority-staff-no-formal-perinatal-bereavement-education.md) — related
 - [Staff bereavement support confidence is inadequate: total PBCCS mean 116 (72%) falls below the 128-point sufficiency threshold](staff-pbccs-total-below-sufficiency.md) — related

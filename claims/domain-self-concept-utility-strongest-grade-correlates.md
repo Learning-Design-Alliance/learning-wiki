@@ -50,4 +50,4 @@ Preliminary correlational results from Table 1 of the two-wave Finnish sample. T
 ## Related Claims
 - [Math self-concept is more highly correlated with intrinsic value and low cost than with attainment and utility value](self-concept-value-component-correlations.md) — related
 - [Math motivational factors correlate more strongly with each other and with math grades than language arts motivational factors correlate with language arts grades](math-motivation-grade-correlations-stronger.md) — related
-- [Missing questionnaire data are positively related to being male and negatively related to prior grades in math and language arts](missingness-linked-gender-prior-grades.md) — related
+- Missing questionnaire data are positively related to being male and negatively related to prior grades in math and language arts — related

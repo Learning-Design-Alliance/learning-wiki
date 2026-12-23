@@ -48,5 +48,5 @@ Step-level proficiency analysis (Fig. 2) comparing simple versus challenging pro
 ## Related Claims
 - [Procedures rated difficult by the trainer are inversely associated with trainee achievement of proficiency](difficult-procedures-lower-trainee-proficiency.md) — related
 - [Trainees who have performed more than 30 appendectomies are far more likely to be rated proficient than less experienced trainees](experienced-trainees-more-likely-proficient-appendectomy.md) — related
-- [Perforated appendicitis is strongly associated with procedures rated difficult by the trainer](perforation-associated-with-difficult-procedure.md) — related
+- Perforated appendicitis is strongly associated with procedures rated difficult by the trainer — related
 - [Procedures rated difficult take significantly longer than non-difficult procedures, while trainee experience shows no significant operating-time difference](difficult-procedures-longer-operating-time.md) — related

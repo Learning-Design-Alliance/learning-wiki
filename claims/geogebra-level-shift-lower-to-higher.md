@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ardabayeva A 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` In the experimental group the low level fell from 110 (59.5%) to 85 (47.2%) students and the high level rose from 25 (13.5%) to 35 (19.4%), while control-group changes were limited. [→ Ardabayeva A 2026](#ardabayeva-a-2026)

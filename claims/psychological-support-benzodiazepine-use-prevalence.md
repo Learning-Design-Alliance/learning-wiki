@@ -47,4 +47,4 @@ Cross-sectional survey of 192 French final-year medical students assessing recou
 
 ## Related Claims
 - [Self-reported coping strategies were not associated with better national ranking among French final-year medical students.](coping-strategies-not-associated-with-ranking.md) — related
-- [Students with very low trait anxiety report more sport, less benzodiazepine use and less psychological follow-up than those with high/very high trait anxiety.](low-trait-anxiety-coping-profile-differences.md) — a narrower finding that bears on this claim
+- Students with very low trait anxiety report more sport, less benzodiazepine use and less psychological follow-up than those with high/very high trait anxiety. — a narrower finding that bears on this claim

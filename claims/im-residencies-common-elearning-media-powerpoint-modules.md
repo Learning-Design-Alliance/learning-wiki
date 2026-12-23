@@ -48,5 +48,5 @@ Descriptive results from the national APDIM e-learning survey of 214 responding 
 ## Related Claims
 - [Most US internal medicine residency programs use asynchronous e-learning more often than synchronous e-learning](im-residencies-asynchronous-more-than-synchronous-elearning.md) — related
 - [Interactive online modules and videos are the most commonly used enabling technologies in asynchronous e-learning for clinical nurses](interactive-modules-videos-most-common-enabling-technologies-nurses.md) — related
-- [Scenario-based learning, resource access, and narrated PowerPoint lead the enhancing technologies, with simulation/VR and gamification rare](enhancing-technologies-frequency-scenario-gamification.md) — related
+- Scenario-based learning, resource access, and narrated PowerPoint lead the enhancing technologies, with simulation/VR and gamification rare — related
 - [Most internal medicine residency programs lack a budget for integrating e-learning and most lack faculty development for it](im-residencies-elearning-underresourced-budget-faculty-development.md) — related

@@ -45,7 +45,7 @@ Self-evaluation item in the 2012 Belgian survey (667 public, 2589 students). The
 
 
 ## Related Claims
-- [Knowledge scores differ by religious faith among Belgian students, with Muslim students scoring lowest](astronomy-score-faith-differences.md) — related
-- [About one third of Belgian respondents declare an interest in astronomy, with interest rising with cultural level, ecological concern and science background](belgium-astronomy-interest-one-third.md) — related
+- Knowledge scores differ by religious faith among Belgian students, with Muslim students scoring lowest — related
+- About one third of Belgian respondents declare an interest in astronomy, with interest rising with cultural level, ecological concern and science background — related
 - [Widespread misconceptions persist among Belgian respondents about seasons, lunar phases, the Moon's light and the Moon's rotation](astronomy-misconceptions-seasons-moon-phases.md) — related
 - [Nature-of-science perceptions showed no statistically significant change after the astronomy program, but the majority of students' beliefs aligned with NOS tenets throughout](dsbk-nos-perceptions-unchanged-yet-aligned.md) — related

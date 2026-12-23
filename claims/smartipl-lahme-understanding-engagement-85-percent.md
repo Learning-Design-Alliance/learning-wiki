@@ -70,4 +70,4 @@ A narrative review's secondhand report of a post-pandemic study: the review attr
 ## Related Claims
 
 - [Smartphone experiments may improve students' understanding of acceleration more than traditional cookbook and real-time experiments, especially for critical deductive thinking](smartphone-experiments-improve-acceleration-understanding.md) — related
-- [The Covid-19 pandemic significantly increased regular use of smartphones/tablets, simulations, digital exams, and communication tools, with use remaining above pre-pandemic levels afterward](pandemic-boosted-digital-tool-use-in-labs.md) — related
+- The Covid-19 pandemic significantly increased regular use of smartphones/tablets, simulations, digital exams, and communication tools, with use remaining above pre-pandemic levels afterward — related

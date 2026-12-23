@@ -49,11 +49,11 @@ Course evaluation survey using a researcher-designed five-point Likert scale adm
 - [Students rated content relevance and inter-university comparison most highly in post-intervention satisfaction](cblc-satisfaction-highest-items.md) — related
 - [Satisfaction was lowest for technical aspects and time management items](cblc-satisfaction-lowest-technical-items.md) — related
 - [Across all survey items, learners rated the CME modules highly, with median Likert scores of 4 and means above 4.0 for content quality, clarity, motivation, competence, and perceived educational value](espe-cme-high-likert-satisfaction.md) — related
-- [Trainees reported high satisfaction with the simulation course, rating training-effectiveness items highest, while disagreeing most that simulation can replace training on pregnant women](obstetric-sim-satisfaction-survey.md) — related
+- Trainees reported high satisfaction with the simulation course, rating training-effectiveness items highest, while disagreeing most that simulation can replace training on pregnant women — related
 - [More than 80 percent of boot camp participants gave favorable ratings to all aspects of the training](boot-camp-favorable-trainee-ratings.md) — related
 - [Both groups report similarly high satisfaction with the simulation training, with session duration rated lowest](high-satisfaction-similar-groups-duration-lowest.md) — related
 - [Nursing students report high satisfaction with creating educational videos, with applicability rated highest (4.12 ± 0.59) and complexity lowest (3.47 ± 0.69)](nursing-students-high-satisfaction-video-creation.md) — related
-- [Healthcare providers report high satisfaction with an asynchronous virtual care CPD module](virtual-care-cpd-module-high-satisfaction.md) — related
+- Healthcare providers report high satisfaction with an asynchronous virtual care CPD module — related
 - [Participants rated the POCUS course near the maximum on all evaluation measures, exceeding the pre-set satisfaction threshold](pocus-course-high-satisfaction-ratings.md) — related
 - [Participants report very high satisfaction with the cadaveric workshop's content, quality, and materials](cadaveric-workshop-high-satisfaction.md) — related
 - [Students rate the SBE ophthalmology workshop highly on relevance, clarity, facilitation, and applicability to future clinical practice](sbe-ophthalmology-workshop-feedback-ratings.md) — related
@@ -68,10 +68,10 @@ Course evaluation survey using a researcher-designed five-point Likert scale adm
 - [Participants rated the NoTSUS course and full immersion simulation highly, with a mean Likert score of 4.5 out of 5 across survey parameters](notsus-course-positive-educational-value.md) — related
 - [Participants in two faculty development workshops reported high ratings for clarity, organization, and relevance of the workshop](faculty-development-virtual-teaching-workshop-high-ratings.md) — related
 - [Participating veterinarians rated MI skills as highly relevant to their work and reported high satisfaction with the training programme](veterinarians-rate-mi-training-relevant-satisfying.md) — related
-- [Students were highly satisfied with the FC-EBM course, rating every surveyed aspect above 4 on a 5-point scale](fc-ebm-student-satisfaction-above-four.md) — related
+- Students were highly satisfied with the FC-EBM course, rating every surveyed aspect above 4 on a 5-point scale — related
 - [Facilitators and participants rate the simulation training highly in satisfaction surveys](simulation-training-high-satisfaction-ratings.md) — related
-- [The TUM hygiene courses received good to very good student evaluations across four semesters](tum-hygiene-course-evaluations-good.md) — related
-- [Residents rated the simulation session highly (4.29 presentation, 4.41 content) and gave positive qualitative feedback](residents-rate-defibrillator-simulation-highly.md) — related
+- The TUM hygiene courses received good to very good student evaluations across four semesters — related
+- Residents rated the simulation session highly (4.29 presentation, 4.41 content) and gave positive qualitative feedback — related
 - [Accrual accounting and health economics were the least relevant courses and gained among the lowest post-test scores](accrual-accounting-health-economics-least-relevant-lowest-scores.md) — related
 - [Overall assessment of the SPs is very good, with a median of 1 and mean of 1.47](sp-overall-assessment-very-good.md) — related
 - [Students evaluated the online EBP modules positively, reporting new learning and future practice relevance](positive-student-evaluations-ebp-modules.md) — related
@@ -90,17 +90,17 @@ Course evaluation survey using a researcher-designed five-point Likert scale adm
 - [Students perceived the interactive E-learning module positively, with average Likert ratings between 4 and 5 for resource material and 4.09–4.61 for the E-learning activity](positive-student-perceptions-elearning-pharmacology.md) — related
 - [Student feedback improves most teaching quality aspects similarly, with no stable effect for overall ratings of teaching](student-feedback-aspects-differential-effect.md) — related
 - [Participants rated all three training programs favorably on feasibility, acceptability, and adoption, with appropriateness ranked lowest](satisfaction-ratings-favorable-appropriateness-lowest.md) — related
-- [Participants reported high satisfaction with the training program, with duration the main point of dissent](high-satisfaction-with-teacher-training-program.md) — related
-- [Participants reported high satisfaction with the micro-feedback workshop, rating all 22 workshop feedback items at 4 or higher on a 5-point scale](workshop-high-satisfaction-kirkpatrick-level-1.md) — related
-- [Senior nursing students report above-average satisfaction with the online learning method](high-satisfaction-online-learning-method-nursing.md) — related
+- Participants reported high satisfaction with the training program, with duration the main point of dissent — related
+- Participants reported high satisfaction with the micro-feedback workshop, rating all 22 workshop feedback items at 4 or higher on a 5-point scale — related
+- Senior nursing students report above-average satisfaction with the online learning method — related
 - [Teachers rated the RP training as predominantly relevant but used the RP methods only to a small extent](teachers-rate-rp-training-relevant-low-use.md) — related
-- [Participants rated the virtual workshop series positively, with more than 90% rating organization, presentation and discussion quality, and relevance as Excellent/Good](virtual-rws-positive-participant-feedback.md) — related
-- [Trainees reported 100% overall satisfaction with the redesigned competency-based CPD programme](military-nurse-cpd-100-percent-satisfaction.md) — related
+- Participants rated the virtual workshop series positively, with more than 90% rating organization, presentation and discussion quality, and relevance as Excellent/Good — related
+- Trainees reported 100% overall satisfaction with the redesigned competency-based CPD programme — related
 - [Implementation of the model is rated good by students and very good by teachers](construction-project-model-implementation-ratings.md) — related
-- [Process and outcome qualities of the PD modules, coaching, and school consultancy were rated positively by participants](intervention-process-outcome-qualities-rated-positive.md) — related
+- Process and outcome qualities of the PD modules, coaching, and school consultancy were rated positively by participants — related
 - [Nurses rated the web-based program's usability and quality positively, with overall course evaluation highest and computer use lowest among usability variables](nurses-positive-usability-quality-ratings.md) — related
 - [Both curriculum groups rated knowledge and skills gain highly, with nearly identical perceived practical skills gain and comparable course organization ratings](blended-ultrasound-high-acceptance.md) — related
 - [Teachers rated the DilDav program highly on a 13-item satisfaction survey, with an overall mean of 4.33 on a five-point scale](dildav-pilot-satisfaction-survey-4-33.md) — related
-- [Participants reported high satisfaction with and perceived effectiveness of the outcome-based training curriculum](high-learner-satisfaction-outcome-based-curriculum.md) — related
-- [Participants in Study 1 reported high satisfaction with the training and high intentions to apply the acquired knowledge in daily work.](high-satisfaction-intentions-training.md) — related
+- Participants reported high satisfaction with and perceived effectiveness of the outcome-based training curriculum — related
+- Participants in Study 1 reported high satisfaction with the training and high intentions to apply the acquired knowledge in daily work. — related
 - [Satisfaction with peer and instructor interaction was lowest among microlearning course satisfaction dimensions](interaction-dimension-lowest-satisfaction-microlearning.md) — related

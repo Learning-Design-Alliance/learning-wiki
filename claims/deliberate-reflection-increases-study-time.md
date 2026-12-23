@@ -50,4 +50,4 @@ Randomised experiment in which 72 fourth-year medical students diagnosed two jau
 - [The null result may reflect that residents already engage in reflective reasoning naturally, or that the taught procedure was learned but not adopted at test](explanations-for-null-reflection-transfer.md) — related
 - [Most residents in the learning-by-teaching condition could describe the deliberate reflection procedure after the learning phase, but not all described it completely](residents-learned-reflection-steps-in-learning-phase.md) — related
 - [The hypothetico-deductive approach yields slightly better delayed diagnostic accuracy than small-group self-explanation when learning clinical cases](hypothetico-deduction-outperforms-small-group-self-explanation-diagnostic-accuracy.md) — related
-- [Learning-by-teaching and control residents did not differ in prior clinical experience with the study's symptoms and diagnoses](no-prior-experience-difference-between-conditions.md) — related
+- Learning-by-teaching and control residents did not differ in prior clinical experience with the study's symptoms and diagnoses — related

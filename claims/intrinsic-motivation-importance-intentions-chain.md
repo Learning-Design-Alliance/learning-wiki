@@ -49,6 +49,6 @@ Structural equation modeling (maximum likelihood, AMOS 21.0) on data from 416 st
 
 ## Related Claims
 - [Students' perceptions of a controlling teaching style are negatively associated with their global intrinsic motivation in high school physical education](controlling-teaching-negative-intrinsic-motivation-pe.md) — related
-- [Physical activity intentions are positively associated with habitual physical activity, which in turn predicts life satisfaction](intentions-activity-life-satisfaction-chain.md) — related
+- Physical activity intentions are positively associated with habitual physical activity, which in turn predicts life satisfaction — related
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [Emotional intelligence is positively associated with positive emotions, self-determined motivation, resilience, academic performance and intention to be physically active among PE students](ei-positive-associations-pe-outcomes.md) — related

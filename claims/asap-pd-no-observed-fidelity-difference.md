@@ -46,6 +46,6 @@ Intent-to-treat analysis of live classroom observations in the pilot cluster ran
 
 ## Related Claims
 - [ASAP implementation and general classroom practices were low overall and highly variable across classrooms, with fidelity rarely reaching 75%](asap-implementation-low-variable.md) — related
-- [The ASAP-PD professional development model raised educators' knowledge of ASAP content and reported use of ASAP procedures relative to materials-only classrooms](asap-pd-improves-educator-knowledge-procedures.md) — related
+- [Lead teachers in ASAP-PD professional development classrooms described more knowledge of ASAP content and more use of its procedures in interviews than those in materials-only classrooms](asap-pd-improves-educator-knowledge-procedures.md) — related
 - [Classroom observations suggested increases in desired pedagogical practices after PD, but differences were not statistically significant](rwanda-literacy-boost-observed-practices-null.md) — related
 - [ASAP-PD produced no treatment differences on any of five student engagement and social-communication outcomes compared with ASAP-MO](asap-pd-no-student-outcome-differences.md) — related

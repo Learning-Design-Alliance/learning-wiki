@@ -45,6 +45,6 @@ The article asserts that "computerized (online) peer assessment introduced not o
 
 
 ## Related Claims
-- [A broad spectrum of system maturity exists across OPRA systems](opra-system-maturity-spectrum.md) — related
+- A broad spectrum of system maturity exists across OPRA systems — related
 - [System reconfiguration: breakthroughs reshape relationships among actors, capabilities, and institutional routines](breakthrough-system-reconfiguration-actors-routines.md) — a broader claim this one bears on
 - [OPRA systems lean toward either scaffolded or exploratory peer learning based on design choices](opra-scaffolded-vs-exploratory-orientation.md) — related

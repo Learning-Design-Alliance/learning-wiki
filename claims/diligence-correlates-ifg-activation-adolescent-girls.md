@@ -47,5 +47,5 @@ ROI analysis of fMRI data from 40 girls aged 14–15 during an emotional go-no-g
 ## Related Claims
 - [Adolescent girls show high overall diligence on the Academic Diligence Task, and diligence does not correlate with IQ or SES](adt-diligence-high-no-iq-ses-correlation.md) — related
 - [The emotional go-no-go inhibition contrast recruits mainly bilateral temporal regions in adolescent girls, not frontal-striatal regions](temporal-activation-during-adolescent-inhibition.md) — related
-- [Higher diligence is associated with less gyrification of the right inferior frontal gyrus (exploratory), with no association for cortical thickness or fractal dimension](diligence-less-right-ifg-gyrification.md) — related
+- Higher diligence is associated with less gyrification of the right inferior frontal gyrus (exploratory), with no association for cortical thickness or fractal dimension — related
 - [Diligence shows no clear association with striatal activation, striatal gray matter volume, or fronto-striatal connectivity in adolescent girls](no-diligence-striatal-or-connectivity-association.md) — related

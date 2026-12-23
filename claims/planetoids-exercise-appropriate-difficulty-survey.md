@@ -47,4 +47,4 @@ Cumulative online survey (Fig. 2) of OSU Marion students who completed the first
 ## Related Claims
 - [Many students in beginner-programmer introductory physics classes report that the game-like programming exercise was enjoyable or fun](planetoids-exercise-enjoyment-survey.md) — related
 - [Student-reported vector-learning gains from the programming exercise are mixed, which the authors read as a gauge of how connected the activity feels to course material](mixed-vector-learning-gains-programming-lab.md) — related
-- [Most PHYS 170 students judge the course's mathematics and calculus level appropriate for their ability](phys170-math-level-judged-appropriate.md) — related
+- Most PHYS 170 students judge the course's mathematics and calculus level appropriate for their ability — related

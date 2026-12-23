@@ -46,7 +46,7 @@ Thematic analysis of the 60 interviews identified six need themes. Directors wan
 
 
 ## Related Claims
-- [Program directors' motivation for improving evaluation of CanMEDS roles is accreditation driven](accreditation-driven-evaluation-motivation.md) — related
+- Program directors' motivation for improving evaluation of CanMEDS roles is accreditation driven — related
 - [Health advocate emerges as the intrinsic CanMEDS role most difficult to teach and evaluate](health-advocate-most-difficult-role.md) — related
 - [Program directors report that current evaluation of the intrinsic CanMEDS roles is informal, inconsistent, subjective and lacks structure](pd-informal-inconsistent-intrinsic-role-evaluation.md) — related
 - [Program directors describe evaluation of the intrinsic roles as superficial, with inflated ratings and no measuring sticks](superficial-subjective-intrinsic-role-ratings.md) — related

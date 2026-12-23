@@ -45,13 +45,13 @@ Multivariate logistic regression of 3962 physics PhD matriculants across four an
 
 
 ## Related Claims
-- [Doctoral program rank is the strongest and most consistent single predictor of physics PhD completion](program-rank-strongest-completion-predictor.md) — related
+- Doctoral program rank is the strongest and most consistent single predictor of physics PhD completion — related
 - [GRE Physics Subject Test scores are not associated with physics PhD completion in any model studied](gre-physics-no-completion-prediction.md) — related
 - [QGRE correlates only weakly with graduate GPA in the author's program, where undergraduate GPA is a better predictor of graduate GPA and correlates with all three GRE sections](qgre-weak-predictor-ugpa-better.md) — related
 - [GRE Verbal is the only GRE subtest to predict graduate GPA after controlling for other admissions variables](gre-verbal-weakly-predicts-graduate-gpa.md) — related
 - [Undergraduate GPA is a stronger predictor of graduate outcomes than GRE scores](undergrad-gpa-stronger-predictor-than-gre.md) — related
-- [Graduate GPA is the admissions-related measure most strongly correlated with PhD completion (rpb = 0.43)](ggpa-strongest-correlate-phd-completion.md) — related
+- Graduate GPA is the admissions-related measure most strongly correlated with PhD completion (rpb = 0.43) — related
 - [UGPA is the only tested admissions metric that significantly predicts PhD completion, and its effect is entirely indirect through graduate GPA (total effect 6.0% for a 25th-to-75th percentile change)](ugpa-only-significant-predictor-completion-indirect.md) — possibly the same claim (merge candidate)
-- [Collider stratification on graduate admission substantially changes estimated predictive effect sizes of admissions metrics for graduation](collider-stratification-inflates-admissions-effect-estimates.md) — related
+- Collider stratification on graduate admission substantially changes estimated predictive effect sizes of admissions metrics for graduation — related
 - [Dropping both GREs from physics graduate admissions would substantially reduce graduation predictive power, while dropping only GRE-P would lose substantially less](dropping-both-gres-loses-graduation-predictive-power.md) — related
 - [Prior literature does not support the claim that GRE scores and UGPA are non-predictive of physics PhD outcomes; reanalysis found GREs predict graduation odds](gre-predictive-of-phd-completion-reanalysis.md) — reports the opposite

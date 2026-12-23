@@ -46,7 +46,7 @@ Descriptive analysis of scaled TeamSTEPPS scores from 2 trained raters per profe
 
 
 ## Related Claims
-- [Posterior all-frequency-band group TI correlates positively with most TeamSTEPPS domains but negatively with mutual support](posterior-all-band-ti-positive-teamstepps.md) — related
+- Posterior all-frequency-band group TI correlates positively with most TeamSTEPPS domains but negatively with mutual support — related
 - [Individual-level EEG synchronization (student TI) shows no significant correlation with individual TeamSTEPPS scores in virtual SIMBIE](student-ti-no-significant-teamstepps-correlation.md) — related
 - [TPOT scores improved significantly across all five TeamSTEPPS domains, with greatest gains in team structure and leadership](ipstar-tpot-domain-gains.md) — related
 - [Group anterior alpha-band EEG synchronization correlates strongly and negatively with group TeamSTEPPS scores across all domains in online hexad virtual SIMBIE](anterior-alpha-group-ti-negative-teamstepps.md) — related

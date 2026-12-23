@@ -47,6 +47,6 @@ Analysis of professional engagement outcomes for the profile groups in the longi
 ## Related Claims
 - [Teachers with initial Burnout or Wornout profiles were overrepresented among those who subsequently quit teaching](burnout-wornout-profiles-overrepresented-among-quitters.md) — related
 - [Perceived excessive work demands decreased the likelihood of transitioning to Good health or Ambitious profiles](excessive-work-demands-decrease-adaptive-transition-likelihood.md) — related
-- [Latent transition profile analysis shows 28% of teachers changed striving and wellbeing profiles from early to mid-career](ltpa-28-percent-teachers-profile-movers.md) — related
+- Latent transition profile analysis shows 28% of teachers changed striving and wellbeing profiles from early to mid-career — related
 - [Most teachers moving from maladaptive profiles recovered to more adaptive profiles by mid-career](maladaptive-profile-movers-mostly-recover-mid-career.md) — related
 - [Supportive leadership increased the likelihood of transitioning to the Ambitious profile](supportive-leadership-increases-ambitious-transition-likelihood.md) — related

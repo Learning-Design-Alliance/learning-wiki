@@ -65,8 +65,8 @@ Survey results on curricular integration: "95.8% of participants agreed that the
 
 ## Related Claims
 - [Age was associated with having received formal internal medicine training, but not with perceived importance of that knowledge or interest in further training](age-associated-with-training-not-importance-or-interest.md) — related
-- [Half of surveyed Monastir dentists had received no formal training in internal medicine related to dentistry](half-monastir-dentists-no-formal-internal-medicine-training.md) — related
+- Half of surveyed Monastir dentists had received no formal training in internal medicine related to dentistry — related
 - [Formal training in internal medicine and perceived importance of that knowledge are associated with interest in further training and support for curricular integration](internal-medicine-training-linked-to-integration-support.md) — related
-- [Dentists in Monastir overwhelmingly affirm the importance of internal medicine knowledge in dental practice](monastir-dentists-affirm-internal-medicine-importance.md) — related
+- Dentists in Monastir overwhelmingly affirm the importance of internal medicine knowledge in dental practice — related
 - [Most nurses are willing to attend frailty training and prefer blended online-offline formats, short sessions, and practice-oriented content](nurses-frailty-training-preferences.md) — a broader claim this one bears on
-- [The need for collaboration with physicians was the most prominent challenge Monastir dentists faced in managing medically compromised patients](physician-collaboration-most-prominent-challenge-monastir-dentists.md) — related
+- The need for collaboration with physicians was the most prominent challenge Monastir dentists faced in managing medically compromised patients — related

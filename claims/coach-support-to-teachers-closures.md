@@ -45,7 +45,7 @@ Survey of 148 edtech coaches (Figure 9) on areas of teacher support: "82 percent
 
 
 ## Related Claims
-- [About one-third of edtech coaches felt unprepared at closure onset to support non-digital-instruction needs such as social-emotional support and equitable lessons](coach-readiness-gaps-nondigital-support.md) — related
+- About one-third of edtech coaches felt unprepared at closure onset to support non-digital-instruction needs such as social-emotional support and equitable lessons — related
 - [Edtech coaches significantly supported administrators by providing teacher PD and implementing LMS tools during closures](coach-support-to-administrators-closures.md) — related
 - [Edtech coaches supported families with IT tasks, platform training, and home learning environment guidance during closures](coach-support-to-families-closures.md) — related
 - [Most edtech coaches stopped or reduced deep coaching during 2020 school closures to support more teachers](deep-coaching-reduced-during-closures.md) — related
@@ -53,6 +53,6 @@ Survey of 148 edtech coaches (Figure 9) on areas of teacher support: "82 percent
 - [During 2020 school closures, teachers and school/district leaders reached out to edtech coaches more than before, with teachers reaching out more](edtech-coaches-reached-out-more-during-closures.md) — related
 - [A field study with 10 faculty across two institutions observed a 25% reduction in administrative load and improved LMS data utilization from agentic teaching-assistant systems](agentic-teaching-assistant-25-percent-admin-load-reduction.md) — related
 - Video-supported collaborative learning research falls into four major categories, with observation and collaborative analysis the most popular and video-supported synchronous collaboration the least utilized — related
-- [Educators delivered online teaching via multi-device video conferencing tools, educational portals and social media apps, modifying learning objectives for online sessions](online-tools-and-modified-objectives-optometry.md) — related
+- Educators delivered online teaching via multi-device video conferencing tools, educational portals and social media apps, modifying learning objectives for online sessions — related
 - [Faculty most wanted training on advanced LMS features and automatic grading tools for online instruction](faculty-online-teaching-skill-gaps.md) — related
-- [A teacher-focused outreach strategy reached 5,104 educators in person or via live interactive Zoom during the Heliophysics Big Year, with surveyed teachers reporting an average downstream reach of over 500 people each](teacher-workshops-5104-educators-multiplier-500.md) — related
+- A teacher-focused outreach strategy reached 5,104 educators in person or via live interactive Zoom during the Heliophysics Big Year, with surveyed teachers reporting an average downstream reach of over 500 people each — related

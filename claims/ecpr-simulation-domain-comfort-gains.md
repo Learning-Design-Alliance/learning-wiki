@@ -86,4 +86,4 @@ Same pre/post survey analysis; the article reports postcannulation resuscitation
 - [Participation in the eCPR simulation significantly increased participants' overall comfort with eCPR from pre- to postsimulation](ecpr-simulation-increased-overall-comfort.md) — related
 - [High-fidelity simulation and procedural simulation workshops yield similar cannulation times for VA-ECMO training](high-fidelity-vs-procedural-simulation-ecmo-cannulation-time.md) — related
 - [Total procedural quality scores do not differ significantly between high-fidelity simulation and procedural workshop groups](procedural-quality-score-no-difference-ecmo-training.md) — related
-- [The eCPR simulation was well received, with positive postsimulation feedback from all respondents](ecpr-simulation-positive-reception.md) — related
+- The eCPR simulation was well received, with positive postsimulation feedback from all respondents — related

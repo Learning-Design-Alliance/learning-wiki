@@ -52,13 +52,13 @@ Cross-sectional comparison of 544 primary school children (130 SDC, 414 non-SDC,
 - [Cardiovascular fitness is positively associated with mathematics performance in primary school children regardless of socioeconomic status](cardiovascular-fitness-mathematics-association.md) — related
 - [Muscular fitness shows no association with academic performance in primary school children](muscular-fitness-no-academic-association.md) — related
 - [Cardiovascular fitness is positively associated with spelling but not with reading in primary school children](cardiovascular-fitness-spelling-not-reading.md) — related
-- [Boys show greater fitness and physical activity than girls, but academic achievement does not differ by sex in this sample](sex-differences-fitness-activity-not-achievement.md) — related
+- Boys show greater fitness and physical activity than girls, but academic achievement does not differ by sex in this sample — related
 - [Active learning narrows achievement gaps for disadvantaged and underrepresented students](active-learning-narrows-achievement-gaps.md) — related
 - [Effects were larger in intervention schools with a higher percentage of economically disadvantaged students or a lower percentage of White students](assistments-school-composition-moderators.md) — related
 - [Non-symbolic addition performance does not differ by socioeconomic status, though wealthier children score higher on mathematics achievement tests](no-ses-difference-nonsymbolic-addition.md) — related
 - Spelling scores of large groups of white and colored children taught in separate buildings are contrasted in the compiled results — related
 - [Higher muscular fitness is associated with better cognition and academic achievement in school-aged youth](muscular-fitness-associated-cognition-academic-achievement.md) — related
 - [A 20-week school-based physical activity intervention significantly predicted better end-of-year academic results in disadvantaged South African primary school children (B = 0.34, p = 0.032), operating through maintenance of grades rather than gains](pa-intervention-maintains-academic-performance-cluster-rct.md) — related
-- [Among South African primary school boys, higher socioeconomic status is associated with better end-of-year results and grades in life skills and mathematics](ses-associated-boys-academic-achievement-south-africa.md) — related
+- Among South African primary school boys, higher socioeconomic status is associated with better end-of-year results and grades in life skills and mathematics — related
 - [Within the experimental group, SEL scores were higher for primary and lower secondary students, non-disadvantaged students and female students](promehs-sel-moderators-school-gender-disadvantage.md) — related
 - [Time-on-task of socially disadvantaged children was lower than that of non-SDC during regular classroom lessons at three of four observation moments](sdc-lower-time-on-task-than-nonsdc.md) — related

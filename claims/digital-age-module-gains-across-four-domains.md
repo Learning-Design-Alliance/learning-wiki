@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Across all four assessed competency domains, the experimental group showed substantial pre-to-post gains relative to the control condition
-description: Across all four assessed competency domains, the experimental group showed substantial pre-to-post gains relative to the control condition
+title: "Pre-service teachers given a digital-age teaching module rated their competence higher than controls in all four assessed domains"
+description: "Pre-service teachers given a digital-age teaching module rated their competence higher than controls in all four assessed domains"
 id: digital-age-module-gains-across-four-domains
 status: review
 generated:
@@ -18,11 +18,12 @@ sources:
     rigour: "?"
 ---
 
-# Across all four assessed competency domains, the experimental group showed substantial pre-to-post gains relative to the control condition
+# Pre-service teachers given a digital-age teaching module rated their competence higher than controls in all four assessed domains
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Shogbesan YO 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` The experimental group demonstrated substantial gains in Digital Literacy, Instructional Planning, Collaborative Learning, and Technology Integration for Teaching and Assessment compared with the control condition. [→ Shogbesan YO 2026](#shogbesan-yo-2026)
@@ -44,6 +45,7 @@ Assessment, reﬂecting enhanced competencies after exposure to
 the intervention."
 
 ## Discussion
+The article prints the same control-group mean and standard deviation before and after the course in Table 3, so the control comparison is doubtful.
 
 
 ## Related Claims
@@ -51,5 +53,5 @@ the intervention."
 - [Educators who took a competency-development module reported higher digital literacy than those who did not](module-enhances-educator-digital-literacy.md) — related
 - [After a four-week intervention, pre-service teachers in the experimental group demonstrated significantly higher mathematics teaching competence than the control group](ict-pedagogy-posttest-higher-teaching-competence.md) — related
 - [Communication and collaboration, content creation, and security improved more in the experimental group, while the control group excelled in information and data management and problem-solving](area-specific-competence-gains-instagram-vs-control.md) — related
-- [The digital-age teaching module significantly improved pre-service teachers' digital literacy after controlling for prior digital literacy](digital-age-module-improves-digital-literacy.md) — related
-- [The digital-age teaching module significantly improved pre-service teachers' instructional planning skills after controlling for prior planning ability](digital-age-module-improves-instructional-planning.md) — a narrower finding that bears on this claim
+- [Pre-service teachers given a digital-age teaching module rated their digital literacy higher than controls did, after controlling for prior ratings](digital-age-module-improves-digital-literacy.md) — related
+- [Pre-service teachers given a digital-age teaching module rated their instructional planning skills higher than controls did, after controlling for prior ratings](digital-age-module-improves-instructional-planning.md) — a narrower finding that bears on this claim

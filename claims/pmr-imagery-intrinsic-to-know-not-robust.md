@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Saket I 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Intrinsic motivation to know showed a nominally significant Time × Group interaction (p = 0.043, η2p = 0.12) that did not survive correction. [→ Saket I 2026](#saket-i-2026)
@@ -43,7 +44,7 @@ Mixed ANOVA on the SMS-28 intrinsic motivation to know subscale in the two-group
 
 
 ## Related Claims
-- [In Study 1, the omnibus test for occasion on cooperation was not significant, and the T2-vs-baseline contrast did not remain significant after Tukey correction.](cooperation-omnibus-not-significant-tukey.md) — a narrower finding that bears on this claim
+- In Study 1, the omnibus test for occasion on cooperation was not significant, and the T2-vs-baseline contrast did not remain significant after Tukey correction. — a narrower finding that bears on this claim
 - [Waste management was the CFS subscale with the strongest intervention-related effect, with a significant Group × Time interaction (η2p = 0.125) surviving Bonferroni correction](pk-waste-management-subscale-gain.md) — related
 - [An 8-week PMR plus mental imagery program produced greater improvements in Y-Balance dynamic postural control than regular handball training alone in cadet female players](pmr-imagery-improves-ybt-lq-handball.md) — related
 - [The interaction for introjected regulation was small and did not survive Bonferroni correction](pmr-imagery-introjected-not-significant.md) — related

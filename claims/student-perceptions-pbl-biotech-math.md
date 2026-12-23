@@ -65,7 +65,7 @@ Reliability analysis of the same survey instrument: "Cronbach's analysis of the 
 
 
 ## Related Claims
-- [Most experimental-group students perceived the design thinking project as positively impacting their academic training and the practical applicability of mathematics](dt-project-positive-student-perception.md) — possibly the same claim (merge candidate)
+- Most experimental-group students perceived the design thinking project as positively impacting their academic training and the practical applicability of mathematics — possibly the same claim (merge candidate)
 - [Biotechnology PBL experimental groups scored significantly higher than the control group on mathematical functions assessment (p < 0.001)](pbl-biotech-math-higher-scores.md) — related
 - [High school students report they learn best through interactive, hands-on projects, real-world applications, and discussions rather than lectures, note-taking, and worksheets](students-report-hands-on-learning-most-effective.md) — related
 - [Students want curriculum connected to real life, careers, and life skills, and report that the majority of the high school curriculum lacks real-world application](students-want-curricular-relevance-and-life-skills.md) — related

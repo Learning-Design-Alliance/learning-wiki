@@ -64,4 +64,4 @@ An argumentative prediction, offered without data, in the Introduction; the auth
 
 
 ## Related Claims
-- [The article argues that universities could create a generalist graduate program, analogous to MD/PhD programs, in which PhD students complete five or more qualifying examinations across subjects.](generalist-graduate-program-qualifying-examinations.md) — related
+- The article argues that universities could create a generalist graduate program, analogous to MD/PhD programs, in which PhD students complete five or more qualifying examinations across subjects. — related

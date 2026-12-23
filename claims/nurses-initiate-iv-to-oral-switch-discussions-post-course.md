@@ -45,5 +45,5 @@ Informal qualitative discussions with course attendees suggested the course help
 
 
 ## Related Claims
-- [The course was launched in April 2024 and delivered with a total capacity of 200 participants per course](nursing-ams-course-launch-april-2024-capacity-200.md) — related
+- The course was launched in April 2024 and delivered with a total capacity of 200 participants per course — related
 - [Undergraduate medical student education combining didactic sessions, role-play and experiential learning increased confidence in medication history and reconciliation](student-confidence-increased-medication-reconciliation.md) — related

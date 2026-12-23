@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Khalfan Ali Khamis 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` The D-I-D coefficient for hybrid versus control was 8.384 and for pure VSP versus control was 6.179, both with p < 0.05, while hybrid versus pure VSP was not significant (p = 0.071). [→ Khalfan Ali Khamis 2026](#khalfan-ali-khamis-2026)
@@ -46,5 +47,5 @@ Results section reporting a Linear Mixed Model difference-in-difference analysis
 
 ## Related Claims
 - [The hybrid VSP group showed the highest positive attitude toward the need for a special assessment approach for older adults by domain](hybrid-vsp-highest-positive-attitude-special-approach.md) — related
-- [After adjustment, no socio-demographic characteristic was associated with nursing students' attitudes toward gerontological assessment](no-sociodemographic-association-attitude-cga.md) — related
+- After adjustment, no socio-demographic characteristic was associated with nursing students' attitudes toward gerontological assessment — related
 - [Video-selfie pedagogy arms significantly improved gerontological assessment skill levels over time while conventional didactic teaching showed no significant change](vsp-training-improved-gerontological-assessment-skills.md) — related

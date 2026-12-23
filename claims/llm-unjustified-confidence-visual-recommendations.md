@@ -61,8 +61,8 @@ In Student C's chat log debugging the probe-setting problem (P6) with an unknown
 - [AI was found lacking in diagnosing student misconceptions because models do not understand lack of logic or sense making](ai-lacking-diagnosing-misconceptions.md) — related
 - [Educators report a certainty–proof gap: high confidence that student work is AI-generated without ability to prove it](certainty-proof-gap-ai-detection.md) — related
 - [Confidence testing diagnoses misconceptions: two post-test questions showed negative confidence-score correlations](rci-confidence-misconception-diagnosis.md) — related
-- [Student pairs’ component replacements followed an order pattern: all pairs replaced the 100 Ω resistor, all-but-one replaced the faulty op-amp, and the resistor was always replaced before the op-amp, mostly during problem formulation.](repair-order-resistor-before-op-amp.md) — related
-- [Photodiodes and op-amps are common apparatus in optics and electronics labs, making them candidate assessment contexts](photodiodes-op-amps-common-contexts.md) — related
+- Student pairs’ component replacements followed an order pattern: all pairs replaced the 100 Ω resistor, all-but-one replaced the faulty op-amp, and the resistor was always replaced before the op-amp, mostly during problem formulation. — related
+- Photodiodes and op-amps are common apparatus in optics and electronics labs, making them candidate assessment contexts — related
 - [The customized ChatGPT can accurately process graphical information when images are submitted directly through the interface](custom-gpt-direct-image-submission-accurate.md) — related
 - [AI systems giving definitive diagnoses without expressing appropriate uncertainty can reinforce rather than correct misconceptions](ai-definitive-diagnoses-reinforce-misconceptions.md) — a broader claim this one bears on
 - [Students reported positive surprises including near-instant literature synthesis, astronomy knowledge exceeding their own starting background, and ChatGPT diagnosing a code error from a scientific plot alone](llm-positive-surprises-literature-synthesis-plot-debugging.md) — related

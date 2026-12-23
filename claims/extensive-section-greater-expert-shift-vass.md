@@ -66,7 +66,7 @@ Descriptive profile distributions from the same pre/post VASS administration: at
 ## Related Claims
 - [VASS attitude classifications can be grouped into folk, transitional, and expert profiles using percent expert-like response](vass-three-profile-classification.md) — related
 - [Students in an extensively student-centered biology section earn significantly higher mean course exam scores than students in a moderately student-centered section](extensive-section-higher-exam-scores.md) — related
-- [Most Extensive-section students report positive attitudes toward the active-learning pedagogies and judge the preparation workload worthwhile](extensive-section-positive-pedagogy-attitudes.md) — related
+- Most Extensive-section students report positive attitudes toward the active-learning pedagogies and judge the preparation workload worthwhile — related
 - [PBL instruction produces a larger shift toward physics expert-like attitude than traditional instruction among secondary students](pbl-greater-expert-like-attitude-shift-than-traditional.md) — a broader claim this one bears on
 - [Attitudes toward science measured by the CLASS survey showed no significant differences between the concepts-first and active-learning-only sections, and neither section's scores appreciably changed](class-attitudes-no-section-differences.md) — related
 - [Control-group students taught by lecture showed no statistically significant attitude change toward biology](lecture-cg-attitude-change-not-significant.md) — related

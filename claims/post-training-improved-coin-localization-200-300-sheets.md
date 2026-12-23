@@ -47,4 +47,4 @@ One-group pre-post-test comparison of 25 course participants (21 completing post
 ## Related Claims
 - [Physicians without osteopathic training detected the coin better than the pre-training group at 150 sheets and were more accurate on no-coin trials](control-group-beats-pre-training-150-sheets.md) — related
 - [The standardized coin-under-paper palpation tool shows a test-retest reliability of 0.67 as a whole, with good retest reliabilities up to 300 sheets](palpation-tool-test-retest-reliability-0-67.md) — related
-- [Post-training participants outperformed osteopathic experts at 300 sheets, while experts were more accurate than post-training participants when no coin was hidden](post-training-vs-experts-300-sheets-and-no-coin.md) — related
+- Post-training participants outperformed osteopathic experts at 300 sheets, while experts were more accurate than post-training participants when no coin was hidden — related

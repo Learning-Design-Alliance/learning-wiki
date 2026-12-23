@@ -48,6 +48,6 @@ Overnight ANOVA on change from post-learning to post-TMR: "the difference betwee
 - [TMR showed only a non-significant trend toward larger evaluation updating at 3-day delay, alongside a significant cueing-driven familiarity increase at that delay](delayed-tmr-familiarity-increase.md) — related
 - [Cue-elicited delta-theta EEG power during sleep predicted overnight evaluation updating for cued but not uncued snacks](delta-theta-power-predicts-cued-updating.md) — related
 - [Social learning feedback transferred to speeded purchase choices overnight but not to implicit evaluation, with no TMR effects on either measure](feedback-transfers-to-speeded-choice-not-implicit.md) — related
-- [Overnight N2 sleep spindle density predicted overnight evaluation updating for cued snacks — positively for higher and negatively for lower feedback — but not for uncued snacks](n2-spindle-density-cued-updating.md) — related
+- Overnight N2 sleep spindle density predicted overnight evaluation updating for cued snacks — positively for higher and negatively for lower feedback — but not for uncued snacks — related
 - [Observing peers' evaluations significantly updates participants' own snack evaluations in the direction of the peers' ratings](social-learning-feedback-updates-evaluations.md) — related
 - [TMR cueing did not significantly reduce memory errors for peers' evaluative ratings at any phase](tmr-no-effect-memory-errors.md) — related

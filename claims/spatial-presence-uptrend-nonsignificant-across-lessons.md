@@ -46,6 +46,6 @@ Friedman rank-sum test on 10-point single-item spatial presence ratings plotted 
 
 ## Related Claims
 - [Vocabulary score gain did not vary significantly between VR lessons](score-gain-no-variance-between-lessons.md) — related
-- [Spatial presence differed by cultural background but not by age group or learning environment, with no significant post-hoc group differences](spatial-presence-culture-difference.md) — related
+- Spatial presence differed by cultural background but not by age group or learning environment, with no significant post-hoc group differences — related
 - [Umbrella review by Tene et al. found no significant association between immersive technologies and improvements in medical education and training versus traditional methods](immersive-technologies-no-significant-association-umbrella-review.md) — related
 - [VR tour-based English lessons enhanced adult online learners' motivation, with spatial presence a key driver of situational interest](vr-tours-boost-adult-online-language-motivation.md) — related

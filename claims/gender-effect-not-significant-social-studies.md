@@ -45,7 +45,7 @@ In the same experimental study of Junior Secondary School Class II students, tes
 
 
 ## Related Claims
-- [No significant gender differences in depression, loneliness, social satisfaction, or academic achievement scores among university students](no-gender-differences-emotional-functioning-achievement.md) — related
+- No significant gender differences in depression, loneliness, social satisfaction, or academic achievement scores among university students — related
 - [No statistically significant interaction between teaching method and gender was found on the post-test or follow-up test](pictured-letters-no-method-gender-interaction.md) — related
 - [Literacy achievement differences showed no statistically significant effect of gender or of the method-by-gender interaction](no-gender-effect-systemic-approach-literacy.md) — related
 - [No statistically significant difference in reading achievement due to the interaction between gender and teaching strategy](no-gender-strategy-interaction-achievement.md) — related

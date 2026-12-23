@@ -64,4 +64,4 @@ Threshold regression on the same sample for skill development, with a single thr
 
 
 ## Related Claims
-- [Security risk perception is positively associated with perceived academic assistance and skill development benefits of Gen AI among university students](security-risk-positive-academic-skill-benefits.md) — related
+- Security risk perception is positively associated with perceived academic assistance and skill development benefits of Gen AI among university students — related

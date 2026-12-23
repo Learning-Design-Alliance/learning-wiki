@@ -46,4 +46,4 @@ Weight-allocation survey of 181 Saudi undergraduates: the article reports "the i
 
 ## Related Claims
 - [System learnability and visual design rank third and fourth in Saudi students' e-learning usability priorities, with marginal differences among the top four](learnability-visual-design-third-fourth-usability-importance.md) — related
-- [Most Saudi students in the sample had received no training in using the e-learning system](majority-no-elearning-training-saudi-sample.md) — related
+- Most Saudi students in the sample had received no training in using the e-learning system — related

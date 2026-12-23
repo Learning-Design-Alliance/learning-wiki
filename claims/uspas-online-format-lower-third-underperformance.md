@@ -45,5 +45,5 @@ Observational report from the USPAS section on pandemic online operations from W
 
 
 ## Related Claims
-- [The USPAS serves 300 to 350 students per year with 20 to 26 specialized graduate-level courses delivered in two intensive two-week in-person sessions annually](uspas-annual-scale-and-format.md) — related
-- [The fraction of women attendees at USPAS sessions grew from approximately 8% in 1987 to approximately 20% in 2016, then plateaued within a 5% band](uspas-women-fraction-growth-plateau.md) — related
+- The USPAS serves 300 to 350 students per year with 20 to 26 specialized graduate-level courses delivered in two intensive two-week in-person sessions annually — related
+- The fraction of women attendees at USPAS sessions grew from approximately 8% in 1987 to approximately 20% in 2016, then plateaued within a 5% band — related

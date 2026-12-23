@@ -46,4 +46,4 @@ One-way ANOVA with post-hoc Bonferroni tests on tutor ratings within the highest
 
 ## Related Claims
 - [The most lenient and most stringent PBL tutors differ significantly in their mean ratings](lenient-stringent-rater-difference-t2-t13.md) — related
-- [PBL tutorial groups differ significantly in tutor-assigned mean ratings, with the highest-rated group G8 significantly above the lowest-rated group G9](pbl-group-mean-rating-difference-g8-g9.md) — related
+- PBL tutorial groups differ significantly in tutor-assigned mean ratings, with the highest-rated group G8 significantly above the lowest-rated group G9 — related

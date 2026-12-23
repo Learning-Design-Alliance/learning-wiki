@@ -67,7 +67,7 @@ Correlations between UKCAT cognitive scores and tutor assessments in the same co
 - [Non-cognitive personal quality test scores show significant relationships with tutor-assessed professional behaviours in years 1 and 2 of medical school](non-cognitive-tests-predict-tutor-rated-behaviours.md) — related
 - [The abstract reasoning subtest did not significantly predict SJT performance, unlike the other three UKCAT domains](ukcat-abstract-reasoning-not-predictive-of-sjt.md) — related
 - [The UKCAT total score and its cognitive subtests have small but significant predictive validity for medical school exit performance on the EPM and SJT](ukcat-predicts-exit-performance-epm-sjt.md) — related
-- [Female sex, white ethnicity, and higher UKCAT scores are significant predictors of FPAS SJT score among graduate entrants](sex-ethnicity-ukcat-predict-sjt.md) — related
+- Female sex, white ethnicity, and higher UKCAT scores are significant predictors of FPAS SJT score among graduate entrants — related
 - [UKCAT shows little relationship with the other pre-admission criteria, suggesting it measures different dimensions](ukcat-measures-dimensions-distinct-from-tss-interview.md) — related
 - [Tutor-assessed group-participation behaviours best predict overall examination performance and distinguish top from bottom examination achievers](group-participation-ta-items-best-predict-exams.md) — related
 - [Predictive power of pre-admission measures declines across the course: all predicted year 1 written exam but almost none predicted year 5 outcomes](pre-admission-predictive-power-declines-by-year-5.md) — related

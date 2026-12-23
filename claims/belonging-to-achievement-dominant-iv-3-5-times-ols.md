@@ -83,6 +83,6 @@ Second-stage IV estimates for girls: "d = 0.567; 95% CI [0.351, 0.784]" (reading
 
 
 ## Related Claims
-- [IV estimates of earlier achievement on later school belonging are only slightly larger than OLS and small in magnitude](achievement-to-belonging-iv-slightly-larger-than-ols.md) — related
-- [Gender differences in belonging-to-achievement effect estimates: no clear significance by IV confidence intervals, but significant under KLS and in OLS](gender-differences-belonging-effect-estimates-mixed.md) — related
-- [Naive OLS effects in both directions are small, at about 0.1 SD per 1 SD of the predictor](ols-effects-small-about-0-1-sd.md) — related
+- IV estimates of earlier achievement on later school belonging are only slightly larger than OLS and small in magnitude — related
+- Gender differences in belonging-to-achievement effect estimates: no clear significance by IV confidence intervals, but significant under KLS and in OLS — related
+- Naive OLS effects in both directions are small, at about 0.1 SD per 1 SD of the predictor — related

@@ -50,4 +50,4 @@ Observational analysis of 2,874 student turns from 221 completed sessions with a
 - [The top of the student-discourse distribution contains essentially no categories of explicit conceptual reasoning, prediction, comparison to similar problems, or critical engagement with the tutor's suggestions](conceptual-reasoning-absent-from-discourse-head.md) — a narrower finding that bears on this claim
 - [The emergent LLM coding pipeline reaches substantial agreement with expert human coding (Cohen's κ = 0.78, raw agreement 84%) on a stratified 10% sample](llm-discourse-coding-kappa-078-expert-agreement.md) — related
 - [Student–AI interactions in authentic coursework concentrate in a small number of recurring patterns rather than idiosyncratic use](student-ai-interactions-concentrate-recurring-patterns.md) — related
-- [Task-directed turns account for roughly half of interactions, with AI-output references about 30% and own-work references about 20%](interaction-context-distribution-task-domain-half.md) — related
+- Task-directed turns account for roughly half of interactions, with AI-output references about 30% and own-work references about 20% — related

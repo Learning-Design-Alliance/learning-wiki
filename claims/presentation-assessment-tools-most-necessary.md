@@ -47,5 +47,5 @@ Item-level descriptive analysis of post-test PTCD responses reported in the disc
 ## Related Claims
 - [Perceptions of necessity about practical content development tools slightly but significantly decreased after the course, remaining high](necessity-perception-slight-decrease-after-course.md) — related
 - [Students rated the VR-based station similarly to the physical station on most perception items, but showed significant hesitancy toward broader future use of VR in assessments](vrs-acceptance-hesitancy-future-use.md) — related
-- [Experts most strongly agree that QT relevance for industry will increase significantly and that special educational programs for the quantum workforce are necessary](experts-agree-qt-industry-relevance-and-education-programs.md) — related
+- Experts most strongly agree that QT relevance for industry will increase significantly and that special educational programs for the quantum workforce are necessary — related
 - [Online and face-to-face VR-based instruction show no significant differences in most learners' perceptions of learning-material quality, comprehension, skill development, interest, teacher-presence necessity, future use or recommendation](vr-modality-no-difference-most-perceptions.md) — related

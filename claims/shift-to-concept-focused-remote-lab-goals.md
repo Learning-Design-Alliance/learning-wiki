@@ -64,7 +64,7 @@ The same instructor survey showed "the majority of courses with primary learning
 
 
 ## Related Claims
-- [Meeting course learning goals and covering the same content were instructors' primary motivations when designing remote labs](instructor-motivations-learning-goals-content.md) — related
+- Meeting course learning goals and covering the same content were instructors' primary motivations when designing remote labs — related
 - [Skills-focused courses differed observationally from concepts-focused courses: fewer verification labs, more student agency, more uncertainty quantification and lab notebooks](skills-focused-courses-activity-profile.md) — related
 - [First-year students in skills-focused lab courses had higher postinstruction overall E-CLASS scores than students in concepts-focused courses](skills-focused-labs-higher-post-eclas-scores.md) — related
 - [Raw pre-to-post E-CLASS shifts were positive and small in skills-focused courses but negative in first-year concepts-focused and both-focused courses](eclas-shift-skills-positive-concepts-negative.md) — related

@@ -49,5 +49,5 @@ The article's interpretive conclusion from its own two-semester observational an
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Correlation coefficients between absence rate and final grade were negative for both sexes, with a stronger relationship among male students](negative-absence-grade-correlation-by-sex.md) — related
+- Correlation coefficients between absence rate and final grade were negative for both sexes, with a stronger relationship among male students — related
 - [Change in anxiety across the semester is negatively correlated with course grade and GPA for male students but not female students](anxiety-change-performance-correlation-males.md) — related

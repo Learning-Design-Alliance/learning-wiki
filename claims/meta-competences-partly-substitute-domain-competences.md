@@ -49,5 +49,5 @@ Authors' conclusion from the pilot field study comparing two cohorts (N=11) on a
 - [BIM cohort scored higher on self-organization in learning and task satisfaction](bim-cohort-higher-self-organization-scores.md) — related
 - [Both educational scenarios promoted BIM competences relevant to digitized workplaces (RQ1)](both-courses-transfer-digitized-workplace-competences.md) — a broader claim this one bears on
 - [VirtuIng cohort scored higher on communication, collaboration, and self-efficacy items](virtuing-cohort-higher-meta-competence-scores.md) — related
-- [Students emphasized the enormous importance of digital-tool competences for the practice task](digital-tool-competences-emphasized-interviews.md) — related
+- Students emphasized the enormous importance of digital-tool competences for the practice task — related
 - [BIM interventions, whether single or multiple, did not significantly improve critical thinking](bim-did-not-improve-critical-thinking.md) — related

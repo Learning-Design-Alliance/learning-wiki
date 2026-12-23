@@ -46,5 +46,5 @@ Related-samples t-test on the 32-student experimental group using the researcher
 
 ## Related Claims
 - [The reported effect of the Camtasia-supported flipped program on self-achievement was very large (η² = 0.9795, d = 13.62)](camtasia-flipped-eta-squared-effect-size.md) — related
-- [Camtasia-supported flipped learning produced higher post-test self-achievement than traditional instruction among female Educational Technology students](camtasia-flipped-learning-beats-traditional-self-achievement.md) — related
+- [Female Educational Technology students taught with Camtasia-supported flipped learning reported stronger self-learning habits and motivation at post-test than traditionally taught students](camtasia-flipped-learning-beats-traditional-self-achievement.md) — related
 - [Self-rated self-achievement scores did not differ significantly between post-test and two-week follow-up in the experimental group](self-achievement-sustained-two-week-follow-up.md) — related

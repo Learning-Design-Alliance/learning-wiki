@@ -73,8 +73,8 @@ Process maps revealed TFA groups engaged in repeated metacognitive self-loops (f
 - [Positive classroom climate is associated with more frequent socially shared regulation of learning](positive-climate-promotes-shared-regulation.md) — related
 - [Fading is associated with fewer unproductive learning events, which the authors link to better learning outcomes](fading-fewer-unproductive-learning-events.md) — related
 - [Successful discoverers regulate learning more systematically, planning experiments and monitoring progress, while unsuccessful learners work unsystematically](regulation-distinguishes-successful-discoverers.md) — related
-- [Regulation in collaborative learning is layered: the portfolio of regulation layers needs itself to be regulated](layered-self-regulation-meta-metacognition.md) — a broader claim this one bears on
+- Regulation in collaborative learning is layered: the portfolio of regulation layers needs itself to be regulated — a broader claim this one bears on
 - [Most groups maintain stable deliberation patterns across triggering events and fail to adapt to emerging regulatory needs](groups-stable-deliberation-patterns-fail-adapt.md) — related
-- [Classroom events occur at different time scales requiring different modes of cognition](time-scales-require-different-modes-of-cognition.md) — related
+- Classroom events occur at different time scales requiring different modes of cognition — related
 - [Regulatory sequencing in synchronous CSCL: cognitive interactions initiate cycles, co-regulation iterates with task execution, and SSRL follows socio-emotional interactions](regulation-sequencing-pattern-synchronous-cscl.md) — related
 - [Metacognitive interactions between paired students help them efficiently rule out troubleshooting approaches that would not be productive](metacognition-rules-out-unproductive-troubleshooting-approaches.md) — related

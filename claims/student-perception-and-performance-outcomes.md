@@ -64,4 +64,4 @@ Performance analysis reported for 29 of the reviewed apps: "with 26 apps the res
 
 
 ## Related Claims
-- [The Splash and Bubbles show was positively received, with most families reporting children enjoyed it and learned ocean science concepts](splash-bubbles-show-positive-reception-science-learning.md) — related
+- The Splash and Bubbles show was positively received, with most families reporting children enjoyed it and learned ocean science concepts — related

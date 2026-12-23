@@ -48,5 +48,5 @@ Analysis of control-group data from 12 MDRC RCTs (6813 students) estimating desi
 ## Related Claims
 - [The within-block standard deviation of binary enrollment is much larger in later follow-up semesters, peaking near 0.50 as enrollment rates approach 50%](cc-enrollment-sigma-increases-later-semesters.md) — related
 - [Mean effects of community college interventions on cumulative credits earned increase over the first six semesters after random assignment, reaching 1.14 credits by semester 3](cc-intervention-cumulative-credit-effects-increase-over-semesters.md) — related
-- [The within-block standard deviation for degree completion varies substantially across studies, with the MDTE almost four times larger in some studies than others](cc-degree-completion-sigma-cross-study-variation.md) — related
-- [College GPA has a within-block standard deviation near 1.19 in the first semester, with covariates explaining little variance, but is limited to enrolled students](cc-gpa-design-parameters-semester-1.md) — related
+- The within-block standard deviation for degree completion varies substantially across studies, with the MDTE almost four times larger in some studies than others — related
+- College GPA has a within-block standard deviation near 1.19 in the first semester, with covariates explaining little variance, but is limited to enrolled students — related

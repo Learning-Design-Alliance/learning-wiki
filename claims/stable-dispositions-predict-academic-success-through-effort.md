@@ -60,7 +60,7 @@ The review reports this synthesis of educational research on Stable Dispositions
 - [Grit and enjoyment are key positive-psychology predictors of language learning success](grit-and-enjoyment-predict-language-success.md) — related
 - [Academic achievement correlates positively with all five antecedent conditions in the sample](positive-correlations-five-antecedents-achievement.md) — a narrower finding that bears on this claim
 - [Conscientiousness is positively associated with interest/enjoyment, effort/importance, and perceived competence in hybrid flipped learning](conscientiousness-positive-motivation-hybrid-flipped.md) — a narrower finding that bears on this claim
-- [Pilot interviews: students perceived perseverance as the main predictor of academic success and saw empathy as a pre-existing trait medical school cannot teach](interviews-perseverance-empathy-perceptions.md) — related
+- Pilot interviews: students perceived perseverance as the main predictor of academic success and saw empathy as a pre-existing trait medical school cannot teach — related
 - Self-awareness, empathy, self-motivation, integrity and value orientation showed no significant positive influence on academic success in the regression — a narrower finding that bears on this claim
 - [Theorists report perseverance and endurance matter more for success in theoretical physics than innate brilliance](perseverance-over-brilliance-theory-careers.md) — a narrower finding that bears on this claim
 - [No pre-existing personality, motivation, self-efficacy, or attitude-toward-AI differences distinguished dropouts from completers](no-preexisting-traits-dropout-completer-maic.md) — related

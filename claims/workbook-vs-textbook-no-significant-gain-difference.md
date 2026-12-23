@@ -47,7 +47,7 @@ Randomised control trial in 44 Gauteng primary schools (22 per group), Grade 6, 
 ## Related Claims
 - [A larger share of the textbook (CM) group achieved 79% or more curriculum coverage than the workbook (PM) group](cm-group-higher-coverage-rate.md) — related
 - [Gain scores by curriculum coverage diverge by material: CM learners covering 79% or more gained more, while below 79% PM learners gained more, though the latter difference is not significant](coverage-gain-divergence-by-material.md) — reports the opposite
-- [Control schools faced severe textbook shortages: only two of 22 audited schools had sufficient Grade 6 mathematics textbooks and around half had no copies](gauteng-control-schools-textbook-shortage.md) — related
+- Control schools faced severe textbook shortages: only two of 22 audited schools had sufficient Grade 6 mathematics textbooks and around half had no copies — related
 - [Both workbook and textbook groups made statistically significant pre-to-post gains larger than most South African interventions typically achieve](learner-materials-significant-gains-both-groups.md) — related
 - [Under the study's costing assumptions, the PM workbook materials are more expensive per learner per year than the CM textbook and teacher guide](pm-workbook-higher-annual-unit-cost.md) — related
 - First-grade students taught with tablet e-textbooks showed significant pre-test to post-test improvement in core curriculum achievement — reports the opposite

@@ -46,4 +46,4 @@ Independent-sample t-tests compared Group A and Group B on each of four OSCE sta
 
 ## Related Claims
 - [Residents report increased comfort delivering bad news for specific clinical scenarios after simulation training](simulation-training-increases-comfort-specific-obgyn-scenarios.md) — related
-- [Students reported high satisfaction with the simulated-patient bad-news training, rating feedback from simulated patients 4.88 ± 0.50](students-high-satisfaction-spikes-bad-news-training.md) — related
+- Students reported high satisfaction with the simulated-patient bad-news training, rating feedback from simulated patients 4.88 ± 0.50 — related

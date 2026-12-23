@@ -45,7 +45,7 @@ Authors' summary of the quasi-experimental pre/post comparison of static balance
 
 
 ## Related Claims
-- [The experimental group showed a significant improvement in the antero-posterior condition of the eyes-open foam-surface static balance test](sl-pe-program-eo-fs-ap-improvement.md) — reports the opposite
+- The experimental group showed a significant improvement in the antero-posterior condition of the eyes-open foam-surface static balance test — reports the opposite
 - [Children with ASD in the service-learning PE program showed significant improvements in dynamic postural control, specifically backward MXE and MV and right and left DCL](sl-pe-program-improves-asd-dynamic-postural-control.md) — related
 - [Static balance (BESS total score) improved over six months in young ballet students regardless of mirror condition](bess-improvement-over-six-months-young-dancers.md) — related
 - [Balance scores after six months were predicted by baseline (T0) balance values across most BESS items](baseline-bess-predicts-follow-up-balance.md) — related

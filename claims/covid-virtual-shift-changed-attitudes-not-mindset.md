@@ -64,7 +64,7 @@ The same five-semester comparison shows mindset beliefs stayed within uncertaint
 
 
 ## Related Claims
-- [Pre- and postsurvey attitude and mindset scores are moderately correlated over one semester (ρ = 0.5–0.6)](astronomy-attitude-presurvey-postsurvey-stability.md) — related
+- Pre- and postsurvey attitude and mindset scores are moderately correlated over one semester (ρ = 0.5–0.6) — related
 - [Introductory astronomy students strongly agree with standard growth-mindset statements, stably across semesters and course delivery modes](astronomy-students-strong-growth-mindset-endorsement.md) — related
 - [Undergraduate course satisfaction dropped sharply after courses moved fully online during COVID-19, with very satisfied students falling from 51 percent to 19 percent](satisfaction-drop-sudden-online-covid.md) — a broader claim this one bears on
 - [STEM students' course satisfaction dropped sharply after courses moved fully online in spring 2020](stem-satisfaction-dropped-after-remote-shift-covid.md) — a broader claim this one bears on

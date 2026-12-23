@@ -55,7 +55,6 @@ Cross-tabulation of 2011–12 SASS data by school type (Table 3, Figure 4). The 
 - [In 2016, schools with high enrollment of students of color were four times as likely to employ uncertified teachers as schools with low enrollment of students of color](high-student-of-color-schools-four-times-uncertified-teachers.md) — related
 - [State-level disparities in access to certified and experienced teachers vary greatly, with some states showing two to three times as many uncertified or inexperienced teachers in high-enrollment schools](state-variation-teacher-access-inequity.md) — related
 - California students in low-SES schools are about ten times as likely as students in high-SES schools to be taught by uncertified teachers — related
-- [From 1987 to 2012 the number of U.S. minority teachers more than doubled, growing faster than nonminority teachers and minority students](minority-teachers-more-than-doubled-1987-2012.md) — related
-- [A student-teacher racial/ethnic parity gap persists: in 2011–12, 44% of students but only 17.3% of teachers were minority](persistent-student-teacher-parity-gap.md)
+- From 1987 to 2012 the number of U.S. minority teachers more than doubled, growing faster than nonminority teachers and minority students — related
 - [Teachers of color face retention pressures including placement in high-poverty schools, pigeonholing into race-based roles, undervalued ideas, and an unrecognized invisible tax of extra duties.](toc-retention-hostile-conditions.md) — related
 - [Earlier pilot evidence suggested CARE may be more efficacious for teachers in high-risk, high-poverty settings](care-more-efficacious-high-risk-settings.md) — related

@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yang H and Lee K 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` Ball skills improved significantly more in the intervention group than the control group, with a large effect (η2p = 0.335, d = 0.82). [→ Yang H and Lee K 2026](#yang-h-and-lee-k-2026)

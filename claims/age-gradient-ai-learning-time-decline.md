@@ -67,4 +67,4 @@ Grade 5 ramp estimate on ALEKS learning interactions is null: "β=− 0.0012, p=
 - [College students' learning time on AI-susceptible word problems declines 2.80% per quarter relative to graph-based problems after ChatGPT's release, cumulating to 26.9% over eleven quarters](college-learning-time-declines-ai-susceptible-problems.md) — related
 - [The post-ChatGPT response-time divergence on AI-susceptible items vanishes entirely under proctored assessment](proctoring-eliminates-response-time-divergence.md) — related
 - [On randomly assigned proctored retention items, odds of correct response on AI-susceptible items decline 25.0% cumulatively after ChatGPT's release](proctored-retention-odds-decline-25-percent.md) — related
-- [Workers ages 22 to 25 in the most AI-exposed US occupations experienced a 16% relative employment decline following widespread generative AI adoption](early-career-employment-decline-ai-exposed-occupations.md) — related
+- Workers ages 22 to 25 in the most AI-exposed US occupations experienced a 16% relative employment decline following widespread generative AI adoption — related

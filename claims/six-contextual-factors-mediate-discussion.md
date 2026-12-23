@@ -55,6 +55,6 @@ Qualitative comparative case study across three medical schools; the results sec
 - [Group collaborative culture shapes ChatGPT use: weaker collaborative cultures use it sooner and more passively, stronger cultures use it less and more critically](collaborative-culture-moderates-chatgpt-use.md) — related
 - [Cultural factors shape PBL processes, experiences and outcomes, requiring careful consideration in implementation](cultural-factors-shape-pbl-processes.md) — a broader claim this one bears on
 - [The Danish PBL model exhibits higher student self-direction and stronger contextualization than the McMaster and Maastricht models, but isolation still occurs within it.](danish-pbl-model-higher-self-direction-contextualization.md) — related
-- [PBL's underlying values have global origins traceable to many cultures, predating and exceeding its Western attribution](pbl-global-origins-marginalized-perspective.md) — related
+- PBL's underlying values have global origins traceable to many cultures, predating and exceeding its Western attribution — related
 - [Socio-cultural factors shaped Tibetan students' learning attitudes, and Mathematica partially increased motivation and collaborative study](tibetan-sociocultural-attitudes-mathematica-motivation.md) — related
 - [Formal empathy teaching, role models, and encouragement can each either enhance or diminish medical student empathy depending on their quality](bidirectional-empathy-influences.md) — a narrower finding that bears on this claim

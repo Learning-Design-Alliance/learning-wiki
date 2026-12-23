@@ -68,7 +68,7 @@ Single-item 0–10 satisfaction measure administered after training; scores rang
 - [Intensive care knowledge scores rose from pre-test to post-test after escape room training among ICU new nurses, in one uncontrolled pre-post study](escape-room-intensive-care-knowledge-gains.md) — related
 - [Intensive care knowledge positively correlates with satisfaction (r = 0.705) after escape room training](knowledge-satisfaction-correlation-escape-room.md) — related
 - [Prior escape room game experience relates to knowledge and satisfaction but not teamwork attitudes](escape-room-experience-predicts-knowledge-satisfaction.md) — related
-- [Students held very positive perceptions of the remote database escape room, with 97.6% recommending it and 95.6% wanting similar activities in other courses](remote-escape-room-positive-perceptions.md) — related
+- Students held very positive perceptions of the remote database escape room, with 97.6% recommending it and 95.6% wanting similar activities in other courses — related
 - [Students rated the interdisciplinary escape room positively, with the highest ratings for recommendation to peers, fun, relevance, and learning atmosphere](escape-room-student-satisfaction.md) — related
 - [T-TAQ total and all five dimension scores rose from pre-test to post-test after escape room training among ICU new nurses, in one group with no comparison group](escape-room-ttaq-teamwork-attitudes-icu-new-nurses.md) — related
 - [Nursing students reported high satisfaction and acceptance of 360-degree VR, with 97.8% satisfied and 88.8% willing to repeat the experience](vr-high-satisfaction-acceptance-nursing-students.md) — related

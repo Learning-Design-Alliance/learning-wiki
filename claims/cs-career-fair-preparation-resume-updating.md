@@ -47,7 +47,7 @@ Survey responses to question #8 on preparation methods among the 86 participants
 
 ## Related Claims
 - [Most CS students attending a university career fair seek internships, with underclassmen internship-oriented and upperclassmen and graduates focused on full-time employment](cs-career-fair-attendance-goals-internships.md) — related
-- [CS students generally rate their career fair experience positively, with most rating it Good or higher](cs-career-fair-experience-positive-ratings.md) — related
+- CS students generally rate their career fair experience positively, with most rating it Good or higher — related
 - [About half of CS students at a career fair learn about new career paths or technologies, spanning technical, government/defense, and management roles](career-fair-new-career-path-discovery.md) — related
 - [Refining and learning a personal resume and learning the course structure are associated with being offered a place after the oral assessment](oral-assessment-resume-and-course-structure-activities-associated-with-place.md) — related
 - [Among Pathways Program participants with available resumes, 12 of 45 (27%) had biology or medical-related activities, and 6 of 33 (18%) quantum vision posters addressed medical technologies](pathways-students-biology-medical-activity-rates.md) — related

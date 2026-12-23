@@ -45,9 +45,9 @@ Qualitative arm of the mixed-methods sequential explanatory design: semi-structu
 
 
 ## Related Claims
-- [Qualitative interviews identify five themes: learning interest, self-directed learning, communication and humanistic care, clinical thinking, and improvement suggestions](boppps-virtual-simulation-qualitative-themes.md) — related
+- Qualitative interviews identify five themes: learning interest, self-directed learning, communication and humanistic care, clinical thinking, and improvement suggestions — related
 - [Focus group interviews identified four user-experience themes: individualized learning, clinical reasoning engagement, educational applicability, and areas for improvement](vega-focus-group-four-themes.md) — related
-- [Student interviews yielded three themes: emotions, feelings of being a doctor, and interactions with simulated participants](student-interview-themes-communication-curriculum.md) — related
+- Student interviews yielded three themes: emotions, feelings of being a doctor, and interactions with simulated participants — related
 - [All interviewed interns reported developing teamwork skills as a benefit of the simulation-with-CBL training, which used role rotation](role-rotation-teamwork-central-benefit-simulation-cbl.md) — related
 - [Participant experiences of integrated simulation with TBL cluster into four themes: reflection and feedback, highly simulated scenarios, improved clinical thinking, and teamwork and communication](four-theme-clusters-simulation-tbl-experience.md) — related
 - [Students' learning experiences clustered into the theme 'a learner as a director in the learning process', with self-regulation and dynamic formation of applied knowledge categories](learner-as-director-theme.md) — related
@@ -61,4 +61,4 @@ Qualitative arm of the mixed-methods sequential explanatory design: semi-structu
 - [Participants identified fidelity limitations of the simulation: the prompted pain experience lacked credibility and interns' prior medical knowledge may have colored the experience](simulation-fidelity-limitations-pain-prior-knowledge.md) — related
 - [Students identify diverse reasons why representation in STEM matters, spanning nine common themes](notecard-activity-representation-themes.md) — related
 - [Focus group participants described the hybrid training's effectiveness through three themes: educational achievement, dynamic learning experiences, and satisfaction and suggestion](qualitative-three-theme-effectiveness.md) — related
-- [Qualitative interviews identified three themes: distributed curriculum leadership awareness, empathetic communication patterns, and teaching competence with professional development](qualitative-themes-leadership-empathy-development.md) — related
+- Qualitative interviews identified three themes: distributed curriculum leadership awareness, empathetic communication patterns, and teaching competence with professional development — related

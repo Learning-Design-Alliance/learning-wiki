@@ -67,4 +67,4 @@ Subject teachers judged the final products; their average of 87.26 is likewise "
 
 ## Related Claims
 - [Simple house design planning quality is rated good by both industry and teachers](simple-house-design-planning-good-ratings.md) — related
-- [The proposed evaluation scheme assigns knowledge-level scores to questions and classifies learners into printed score-band categories of knowledge level](score-band-knowledge-level-categories-proposal.md) — related
+- The proposed evaluation scheme assigns knowledge-level scores to questions and classifies learners into printed score-band categories of knowledge level — related

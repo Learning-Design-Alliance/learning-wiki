@@ -64,5 +64,5 @@ From written evaluations and focus group discussions following the two-stage tra
 
 
 ## Related Claims
-- [India field trial: 22 of 24 participants felt well-prepared to facilitate, with facilitator interaction, workshop structure, and quality improvement content rated most effective](hbb2-india-field-trial-themes.md) — related
+- India field trial: 22 of 24 participants felt well-prepared to facilitate, with facilitator interaction, workshop structure, and quality improvement content rated most effective — related
 - [Trainees feel more ready to cascade MECC training when delivery fulfils their role and goals they helped set, and many attendees are not prepared to become trainers](preparedness-role-goals-mecc-cascade.md) — related

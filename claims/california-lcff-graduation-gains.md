@@ -47,14 +47,14 @@ The report cites a 2018 study of California's Local Control Funding Formula refo
 ## Related Claims
 - California would need roughly $4,000 more per pupil—an additional $26.5 billion annually—to meet its K–12 education goals — related
 - [Research on school finance reforms finds increased spending improves educational and life outcomes, with larger effects for students from low-income backgrounds, including causal evidence from California's Local Control Funding Formula](increased-funding-improves-outcomes-low-income.md) — a broader claim this one bears on
-- [Student outcome improvements from LCFF funding were more pronounced for cohorts exposed to funding increases for more of their school-age years](lcff-dosage-cohort-exposure-effect.md) — related
+- Student outcome improvements from LCFF funding were more pronounced for cohorts exposed to funding increases for more of their school-age years — related
 - [LCFF-induced per-pupil spending increases caused improvements in math and reading achievement in districts receiving concentration grants](lcff-spending-improved-math-reading-achievement.md) — related
-- [A school finance reform analysis found that a 20% increase in per-pupil spending for a child's k-12 schooling raised high school completion and adult earnings](per-pupil-spending-increase-improves-adult-outcomes.md) — related
+- A school finance reform analysis found that a 20% increase in per-pupil spending for a child's k-12 schooling raised high school completion and adult earnings — related
 - [A $1,000 per-pupil spending increase across high school raised graduation likelihood by 8.2 percentage points, and 3 consecutive years of increased high school spending raised college-readiness standards attainment in math and reading](lcff-spending-graduation-college-readiness-gains.md) — related
 - [LCFF-induced spending increases reduced suspensions and expulsions, with larger effects for boys and the most pronounced effects for Black students](lcff-spending-reduces-suspension-expulsion-disparities.md) — related
 - Increases in per-pupil spending improve educational attainment, wages, and adult poverty outcomes, with stronger effects for low-income children — related
-- [Per-pupil spending on English Learners in California was only about $1,000 more than for non–English Learner peers in recent years](california-el-spending-gap-about-1000-per-pupil.md) — related
-- [LCFF-induced spending increases reduced the probability of grade repetition, particularly in elementary school](lcff-spending-reduces-grade-repetition-elementary.md) — related
+- Per-pupil spending on English Learners in California was only about $1,000 more than for non–English Learner peers in recent years — related
+- LCFF-induced spending increases reduced the probability of grade repetition, particularly in elementary school — related
 - [Increased per-pupil spending across all 12 years of public school is associated with more completed education, higher wages, and reduced adult poverty, with larger effects for low-income children](per-pupil-spending-long-term-outcomes.md) — a broader claim this one bears on
 - [Exploratory analysis found lower-funded schools (below $14,000 per pupil) grew graduation rates faster (1.4%) than higher-funded schools (0.75%), suggesting compensatory funding does not explain the negative spending trend](exploratory-growth-rate-by-funding-level.md) — reports the opposite
 - [Per-pupil spending shows no statistically significant relationship with 4-year graduation rate in the DMV sample](per-pupil-spending-not-significant-graduation-dmv.md) — reports the opposite

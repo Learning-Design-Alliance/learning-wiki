@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Dlamini LV 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Dlamini LV 2026 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` In a quasi-experiment with two intact Grade 10 classes, the Bayesian baseline-adjusted model estimated a 29.12-point post-test FGAT advantage for the teacher-mediated agentic AI-supported class (95% credible interval 27.31–30.92). [→ Dlamini LV 2026](#dlamini-lv-2026)

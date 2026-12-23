@@ -50,6 +50,6 @@ Random-effects meta-analysis of three studies (Ntotal = 2365), two assessing BMI
 ## Related Claims
 - [The A + PAAC trial will test cognitive function, cardiovascular fitness, daily physical activity, BMI and attention-to-task as potential mediators of any achievement effect](a-paac-mediator-measures.md) — related
 - [Sex, body mass index, muscle strength, cardiorespiratory function, inhibition, working memory, and shifting are key factors collaboratively influencing primary school students' academic achievement, with shifting rated most important by most algorithms](ef-fitness-demographics-key-factors-academic-achievement.md) — related
-- [Body mass index was negatively associated with GPA scores in children](bmi-negatively-associated-gpa.md) — related
+- Body mass index was negatively associated with GPA scores in children — related
 - [BMI and aerobic fitness were eliminated from the regression models and showed no effect on mathematics scores](bmi-aerobic-fitness-no-math-effect.md) — related
 - [TOT changes following the lessons were unrelated to fitness, BMI or sex categories](tot-change-unrelated-to-fitness-bmi-sex.md) — related

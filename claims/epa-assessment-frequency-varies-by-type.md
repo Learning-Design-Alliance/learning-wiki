@@ -46,5 +46,5 @@ Quantitative analysis of submitted EPAA e-forms across three phases. The article
 
 ## Related Claims
 - [EPA assessment activity varied substantially across individual units, even within the same specialty](epa-activity-varies-substantially-across-units.md) — related
-- [Registrar assessors conducted the majority of EPAAs, but consultant predominance occurred in Emergency](registrar-assessors-majority-epaas-consultant-emergency.md) — related
+- Registrar assessors conducted the majority of EPAAs, but consultant predominance occurred in Emergency — related
 - [EPA assessments were feasible for interns across specialties, with 738 EPAAs submitted by 119 interns and 283 assessors, mostly completed in 10 minutes or less](epa-assessments-feasible-for-interns-national-framework-pilot.md) — related

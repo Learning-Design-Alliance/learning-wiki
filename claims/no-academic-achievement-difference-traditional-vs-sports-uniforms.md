@@ -47,7 +47,7 @@ Cross-sectional mixed-model analysis of 988 adolescents from 15 Chilean schools,
 ## Related Claims
 - [Adolescents wearing traditional uniforms show no significant difference in cognitive performance compared with those wearing sports uniforms](no-cognitive-performance-difference-traditional-vs-sports-uniforms.md) — related
 - [Bullying and discrimination feelings do not differ by uniform type when models adjust for the school vulnerability index](no-bullying-discrimination-difference-by-uniform-type-adjusted-for-svi.md) — related
-- [Most adolescents (64.1%) believe wearing a traditional uniform affects their physical activity](adolescents-perceive-traditional-uniforms-affect-physical-activity.md) — related
+- Most adolescents (64.1%) believe wearing a traditional uniform affects their physical activity — related
 - [Adolescents who believe traditional uniforms affect their physical activity play 14.5 min more per day than those who do not](playtime-higher-among-adolescents-perceiving-uniform-effect.md) — related
-- [Differences between uniform groups in educational and psychosocial outcomes were not affected by the school vulnerability index, contrary to the study hypothesis](school-vulnerability-index-did-not-modify-uniform-outcome-differences.md) — related
+- Differences between uniform groups in educational and psychosocial outcomes were not affected by the school vulnerability index, contrary to the study hypothesis — related
 - [Traditional-uniform schools showed higher frequencies of frequent bullying and discrimination responses than sports-uniform schools in contingency tables](contingency-tables-lower-frequent-bullying-discrimination-su-schools.md) — related

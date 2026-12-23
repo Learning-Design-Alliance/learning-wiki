@@ -47,6 +47,6 @@ Descriptive means from the 15-item learning satisfaction scale (four TAM constru
 
 ## Related Claims
 - [Intention to continue using AHlam Na 2.0 was lower than attitudes toward the game, indicating hesitation about sustained use](ahlam-na-intention-lower-than-attitude.md) — possibly the same claim (merge candidate)
-- [Gamification-group students reported positive technology acceptance, with Perceived Usefulness, Concentration, and Attitude towards Using the highest-rated TAM domains](tam-acceptance-perceived-usefulness-highest.md) — related
+- Gamification-group students reported positive technology acceptance, with Perceived Usefulness, Concentration, and Attitude towards Using the highest-rated TAM domains — related
 - [Participants who completed VRPST report high technology acceptance across usefulness, ease of use, and behavioral intention](vrpst-high-technology-acceptance.md) — related
 - [Educators and children with SpLD showed high technology acceptance of the five serious games across two interview sessions](spld-serious-games-high-tam-acceptance.md) — related

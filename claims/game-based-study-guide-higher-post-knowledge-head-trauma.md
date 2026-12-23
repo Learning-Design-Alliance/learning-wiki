@@ -46,6 +46,6 @@ Quasi-experimental two-group comparison of 93 eighth-semester nursing students; 
 
 ## Related Claims
 - [Nursing students who used the digital game-based study guide scored significantly higher on post-intervention practical skills than control students](game-based-study-guide-higher-practical-skills.md) — related
-- [Knowledge improved significantly from before to after the intervention in both groups](knowledge-improved-both-groups-lectures.md) — related
-- [The intervention and control groups did not differ significantly in knowledge before the intervention](no-baseline-knowledge-difference-groups.md) — related
+- Knowledge improved significantly from before to after the intervention in both groups — related
+- The intervention and control groups did not differ significantly in knowledge before the intervention — related
 - [The knowledge questionnaire and skills checklist showed acceptable validity and reliability for assessing head trauma assessment learning](trauma-assessment-tool-validity-reliability.md) — related

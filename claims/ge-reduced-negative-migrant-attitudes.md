@@ -62,5 +62,5 @@ Item-level pre-post comparison on the same scale; significant changes on two bel
 ## Related Claims
 - [GE activities left most positive teaching emotions unchanged, with strength and determination significantly lower than after standard lessons](ge-positive-emotions-largely-unchanged.md) — related
 - [Age-related differences in emotions and attitudes found at baseline were not detected after GE activities](ge-leveling-age-differences.md) — related
-- [A substantial share of participating students reported changed values and opinions about other cultures and the situation of migrants after the course](sis-changed-values-migrants-cultures.md) — related
+- A substantial share of participating students reported changed values and opinions about other cultures and the situation of migrants after the course — related
 - [Teachers' sustainability attitudes increased after GE activities, reaching statistical significance only on the environmental and economic dimensions](ge-sustainability-attitudes-environmental-economic.md) — related

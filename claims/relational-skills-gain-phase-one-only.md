@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Therapeutic relationship skills improved primarily during Phase One, with no additional statistically significant gain after the simulation phase
-description: Therapeutic relationship skills improved primarily during Phase One, with no additional statistically significant gain after the simulation phase
+title: "Self-reported therapeutic relationship skills rose primarily during Phase One, with no additional statistically significant gain after the simulation phase"
+description: "Self-reported therapeutic relationship skills rose primarily during Phase One, with no additional statistically significant gain after the simulation phase"
 id: relational-skills-gain-phase-one-only
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Therapeutic relationship skills improved primarily during Phase One, with no additional statistically significant gain after the simulation phase
+# Self-reported therapeutic relationship skills rose primarily during Phase One, with no additional statistically significant gain after the simulation phase
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` B-LRI:mini scores showed a medium T1-to-T3 effect (d = 0.64), with the majority of improvement occurring between T1 and T2 (d = 0.59) and no statistically significant T2-to-T3 change. [→ Liao F 2026](#liao-f-2026)
+`q2 i2` B-LRI:mini scores showed a medium T1-to-T3 effect (d = 0.64), with the majority of improvement occurring between T1 and T2 (d = 0.59) and no statistically significant T2-to-T3 change (self-reported). [→ Liao F 2026](#liao-f-2026)
 
 ## Evidence
 
@@ -49,4 +49,4 @@ Phase Two repeated-measures analysis of B-LRI:mini scores at T1, T2, T3. "the ma
 
 ## Related Claims
 - [Holistic care competence scores rose from pre-test to post-test across all four dimensions in one uncontrolled pre-post study](baseline-relational-skills-predict-learning-gains.md) — related
-- [Phase One online dialogic seminars significantly improved holistic care competence and therapeutic relationship skills from T1 to T2 (N=337)](dialogic-seminars-improved-hcci-and-blri-t1-t2.md) — a broader claim this one bears on
+- [Self-reported holistic care competence and therapeutic relationship skills rose from T1 to T2 after online dialogic seminars, in one group with no comparison group (N=337)](dialogic-seminars-improved-hcci-and-blri-t1-t2.md) — a broader claim this one bears on

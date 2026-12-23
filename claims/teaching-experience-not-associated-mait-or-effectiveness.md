@@ -65,4 +65,4 @@ A second Spearman's rank-order correlation in the experimental group tested year
 
 ## Related Claims
 - [Teachers' MAIT score gains did not significantly predict class-level percentages of children with high monitoring performance](no-association-teacher-mait-gain-student-gains.md) — related
-- [Teachers' feelings about online teaching during early COVID-19 showed near-zero, insignificant correlations with age and years of teaching experience](feelings-online-teaching-uncorrelated-age-experience.md) — related
+- Teachers' feelings about online teaching during early COVID-19 showed near-zero, insignificant correlations with age and years of teaching experience — related

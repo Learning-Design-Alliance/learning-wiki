@@ -46,9 +46,9 @@ Qualitative text analysis comparing the NKLM Scholar role with 13 international 
 
 ## Related Claims
 - [Clinical application of scientific methods is extensively required by international frameworks but only partly covered in the NKLM Scholar role](clinical-application-less-covered-nklm.md) — possibly the same claim (merge candidate)
-- [The NKLM structures its Scholar role into four sub-roles totalling 47 learning objectives](nklm-scholar-four-subroles-47-objectives.md) — related
+- The NKLM structures its Scholar role into four sub-roles totalling 47 learning objectives — related
 - [Research competencies occupy the largest share of the NKLM's Scholar-related objectives (57% of 93 assignable objectives)](nklm-scholar-research-57-percent-objectives.md) — related
 - [Teaching and educating competencies are described in much greater extent in the NKLM than in comparable international frameworks](nklm-teaching-competencies-more-extensive.md) — possibly the same claim (merge candidate)
-- [A systematic search identified 13 national outcome frameworks, seven of which contain an explicit Scholar role](systematic-search-13-outcome-frameworks.md) — related
+- A systematic search identified 13 national outcome frameworks, seven of which contain an explicit Scholar role — related
 - [The NKLM describes lifelong learning more concretely and less abstractly than international frameworks](nklm-lifelong-learning-more-concrete.md) — related
 - [Particles and Nuclei strongly emphasises physical concepts while giving applications little and highly selective attention, exemplified by a one-third-page reactors digression](particles-and-nuclei-emphasises-physical-concepts.md) — related

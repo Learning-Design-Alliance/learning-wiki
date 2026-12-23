@@ -49,7 +49,7 @@ Authors' synthesis-based interpretation from the evaluation section of the narra
 - [Inductive analysis identified a new 'focal' characteristic of MR with four focals: clinical, ethical, epistemological and ontological](four-focals-mr-analysis-grids.md) — related
 - A scoping review following JBI and PRISMA-ScR guidelines identified 1,025 documents and analyzed 36 on metacognitive regulation in physical therapy clinical reasoning — related
 - [Metacognitive regulation in PT clinical reasoning is relational and often co-constructed in interaction with the self, patient, family, professionals and peers](mr-relational-interactive-co-constructed.md) — related
-- [Focal scenario analysis reveals that no existing theory explains coordination of multiple monitoring sources](monitoring-multiplicity-theoretical-gap.md) — related
+- Focal scenario analysis reveals that no existing theory explains coordination of multiple monitoring sources — related
 - [Metacognition assessment is shifting from self-report questionnaires toward process-oriented multimodal methods, which face validity and data-alignment challenges](process-oriented-metacognition-assessment-shift.md) — related
 - [Metacognitive regulation in PT clinical reasoning fits Johnson's three types (self-observation, self-judgment, self-reaction), with all types represented in 58–75% of included articles](mr-types-fit-johnson-taxonomy-pt.md) — related
 - [Traditional self-report methods face significant limitations in capturing the dynamic nature of SRL](self-report-srl-limitations-dynamic-nature.md) — a broader claim this one bears on

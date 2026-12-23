@@ -47,4 +47,4 @@ Survey of learning preferences and barriers administered with pre- and posttests
 ## Related Claims
 - [A resident-authored case-based ECG email curriculum did not significantly improve ECG test performance compared to standard training among first-year internal medicine residents](ecg-email-curriculum-no-significant-improvement-over-control.md) — related
 - [Lack of fixed time constraints and pressure was an important reason some students discontinued the online ECG course prematurely](lack-of-time-pressure-online-course-discontinuation.md) — related
-- [Student perceptions of the NextGenU/flipped classroom model were highly favorable, with 82% preferring a flipped course and all students comfortable with self-directed online learning](flipped-model-favorable-student-perceptions.md) — related
+- Student perceptions of the NextGenU/flipped classroom model were highly favorable, with 82% preferring a flipped course and all students comfortable with self-directed online learning — related

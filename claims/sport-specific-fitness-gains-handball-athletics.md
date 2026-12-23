@@ -48,6 +48,6 @@ Pre/post t-test comparisons in the 12-week study show both sports groups "promot
 - [Physical Well-Being](../learner-variables/physical-wellbeing.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [In boys practicing handball, greater PAQ-C change correlated with higher S1 and A scores and lower IN score](handball-boys-paq-c-change-correlates-attention-planning.md) — related
+- In boys practicing handball, greater PAQ-C change correlated with higher S1 and A scores and lower IN score — related
 - [Twelve weeks of athletics improved semantic fluency (F2) whereas handball improved inhibition (IN) in schoolchildren](handball-inhibition-athletics-semantic-fluency-12-weeks.md) — related
 - [A higher proportion of children gained verbal fluency (F1, F2) with athletics than with handball, and athletics exceeded controls on color-trails (S2) gains](athletics-verbal-fluency-gain-proportion-exceeds-handball.md) — related

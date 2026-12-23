@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Elsayed Issa 2026: no comparison group · Elsayed Issa 2026 (2): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` After reverse-coding, subscale means were 4.19 (usability), 4.40 (learning), and 4.54 (pedagogy) on a 5-point scale. [→ Elsayed Issa 2026](#elsayed-issa-2026)

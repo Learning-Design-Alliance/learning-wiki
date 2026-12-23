@@ -47,9 +47,9 @@ Pre-test check in the equivalent group design: the two groups of 25 were formed 
 ## Related Claims
 - The experimental and control groups were homogeneous in grammar knowledge before the intervention — related
 - [The experimental and control groups did not differ in motivation or grammar at pretest](groups-equivalent-at-pretest.md) — related
-- [Before treatment, the experimental and control groups showed no significant difference in overall language proficiency](portfolio-idiom-study-pretest-proficiency-homogeneity.md) — a broader claim this one bears on
+- Before treatment, the experimental and control groups showed no significant difference in overall language proficiency — a broader claim this one bears on
 - [Experimental and control groups were homogeneous in idiom knowledge before treatment](idiom-drawing-groups-homogeneous-pretest.md) — related
-- [Experimental and control groups did not differ significantly on the ESP reading pretest](esp-pictorial-pretest-no-difference.md) — related
+- Experimental and control groups did not differ significantly on the ESP reading pretest — related
 - The experiment and control groups were equivalent on the triangles achievement test before instruction — related
-- [Both groups started with similar pre-test skill levels, with visibly low listening and speaking performance](a2-groups-similar-low-pretest-listening-speaking.md) — related
+- Both groups started with similar pre-test skill levels, with visibly low listening and speaking performance — related
 - [The contextual and structural groups were statistically equivalent on the pretest before instruction](pretest-equivalence-contextual-structural-groups.md) — related

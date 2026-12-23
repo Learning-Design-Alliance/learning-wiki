@@ -45,7 +45,7 @@ Quasi-experimental study with three intact classes of Japanese university EFL le
 
 
 ## Related Claims
-- [Groups did not differ in pre-treatment reading amount or RSE](pre-treatment-groups-equivalent.md) — related
+- Groups did not differ in pre-treatment reading amount or RSE — related
 - [Short in-class SSR may not increase out-of-class reading for learners lacking intrinsic motivation](short-ssr-limited-out-of-class-reading.md) — related
 - [Word-target participants were the only group to increase free reading after targets were removed](word-targets-increase-post-treatment-free-reading.md) — related
 - [Word-targets produced the only significant increase in reading self-efficacy](word-targets-increase-reading-self-efficacy.md) — related

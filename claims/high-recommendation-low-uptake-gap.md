@@ -47,6 +47,6 @@ Retrospective phase of the diaVAX registry: vaccination histories for the past f
 ## Related Claims
 - [One year after a physician awareness-training program, influenza and pneumococcal vaccination uptake in diabetic patients rose to 63.3% and 40.7%](physician-training-raises-diabetic-vaccination-uptake.md) — related
 - [Patients' own fears and hesitations were the most frequent reported reasons for not receiving influenza and pneumococcal vaccines](patient-fears-main-barrier-vaccination.md) — related
-- [In the five years before training, longer diabetes duration, more concomitant medications and hyperlipidemia decreased the odds of influenza vaccination, while more anti-diabetic medications increased them](influenza-vaccination-predictors-past-five-years.md) — related
-- [Physicians' own influenza self-vaccination was associated with their recommending each vaccination to their patients](physician-self-vaccination-linked-to-recommendation.md) — related
-- [In the five years before training, older age, longer diabetes duration and cardiovascular disease each decreased the odds of pneumococcal vaccination](pneumococcal-vaccination-predictors-past-five-years.md) — related
+- In the five years before training, longer diabetes duration, more concomitant medications and hyperlipidemia decreased the odds of influenza vaccination, while more anti-diabetic medications increased them — related
+- Physicians' own influenza self-vaccination was associated with their recommending each vaccination to their patients — related
+- In the five years before training, older age, longer diabetes duration and cardiovascular disease each decreased the odds of pneumococcal vaccination — related

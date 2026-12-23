@@ -54,5 +54,5 @@ Descriptive analyses of parent-reported data for 192 children aged 6–12 recrui
 - [Multivictimization is associated with higher school absenteeism among maltreated primary-school children](multivictimization-school-absenteeism.md) — related
 - [Older children and boys show worse outcomes within the sample: age relates to very poor performance and sex to special education](age-sex-demographic-differences-school-functioning.md) — related
 - [Child maltreatment has a documented independent negative impact on children's language development](maltreatment-independent-impact-language.md) — related
-- [Maltreatment rarely occurs in isolation: most sampled children experienced multiple types, with psychological abuse plus witnessing violence most common](maltreatment-co-occurrence-combinations.md) — related
+- Maltreatment rarely occurs in isolation: most sampled children experienced multiple types, with psychological abuse plus witnessing violence most common — related
 - [Multivictimization shows no statistically significant association with special education enrollment, though the result approaches significance](multivictimization-special-education-null.md) — related

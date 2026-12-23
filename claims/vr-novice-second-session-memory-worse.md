@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yang Liu 2026: the intervention came bundled with another change · Yang Liu 2026 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i2` After reviewing the content and modifying answers, the VR group's memory scores were significantly lower than the PC group's (U = 222.0, p = 0.013, |r| = 0.337). [→ Yang Liu 2026](#yang-liu-2026)

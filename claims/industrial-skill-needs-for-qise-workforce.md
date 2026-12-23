@@ -68,9 +68,9 @@ As the article emphasizes, "all industry leaders spoke about the importance of b
 ## Related Claims
 - [Coding skills and statistical data-analysis experience are the most widely valued skills across the quantum industry, with laboratory experience, electronics, troubleshooting, materials knowledge, and quantum algorithms also frequently cited](quantum-industry-coding-data-analysis-skills-valued.md) — a narrower finding that bears on this claim
 - [Deep knowledge of quantum information science theory is not a necessary or sufficient requirement to work in the quantum industry; classical physics and engineering skills are highly valued](classical-skills-valued-over-deep-qis-theory.md) — a broader claim this one bears on
-- [Quantum companies report difficulty hiring quantum information theorists with application understanding (33%), engineers with analog electronics experience (29%), and experienced senior-level employees (19%)](quantum-workforce-hiring-gaps.md) — related
+- Quantum companies report difficulty hiring quantum information theorists with application understanding (33%), engineers with analog electronics experience (29%), and experienced senior-level employees (19%) — related
 - [A mismatch exists between higher education's response to quantum workforce demand and what industry requests: only 14% of companies mentioned master's degrees while many institutions are considering them, and 52% requested short on-demand courses](masters-degree-vs-industry-short-course-demand.md) — related
-- [Higher education feeds the quantum industry mainly through physics degrees, with most companies reporting at least one physics Ph.D. employee who often moves into engineering roles](physics-phd-dominant-quantum-workforce-pipeline.md) — related
+- Higher education feeds the quantum industry mainly through physics degrees, with most companies reporting at least one physics Ph.D. employee who often moves into engineering roles — related
 - [QISE program representatives reported shared concerns about student and industry demand, unknown industry needs, and admitting students from broad majors](qise-program-shared-concerns.md) — related
 - [Quantum industry employers value coding, statistics, laboratory experience, electronics, problem-solving, materials properties, and quantum algorithms](industry-quantum-employer-skill-set.md) — related
 - [An earlier interview study of 21 quantum companies found engineering and experimental physicist roles most common and classical programming, statistics, and lab experience most valued](fox-2020-quantum-workforce-interview-findings.md) — related
@@ -80,7 +80,7 @@ As the article emphasizes, "all industry leaders spoke about the importance of b
 - [Quantum technology systems engineering is a major industrial readiness gap with almost no university programs offering the skill set](qt-systems-engineering-gap.md) — related
 - [Industry reports three fundamental training needs — basic awareness, targeted training and study programs — with group-specific priorities](qt-three-fundamental-training-needs.md) — related
 - [Interviews with industry and students identified required competencies and shaped three guiding principles for a QIS undergraduate program](qis-program-interviews-competencies.md) — related
-- [Educators see industry-driven curriculum revisions as a major opportunity for QISE course development](industry-driven-qise-curriculum-revisions.md) — related
+- Educators see industry-driven curriculum revisions as a major opportunity for QISE course development — related
 - [Managers report foundational disciplines — physics, engineering, and computer science — remain indispensable to quantum technology development](foundational-disciplines-still-indispensable-quantum.md) — related
 - [Across 42 QISE industry roles, quantum requirements span the full expertise spectrum, including seven roles requiring no quantum expertise](qise-roles-distributed-across-expertise-levels.md) — related
 - [Quantum KSAs required for QISE industry tasks fall into three categories: experimental; theory and knowledge of experiment; and theory only](qise-task-knowledge-three-categories.md) — related

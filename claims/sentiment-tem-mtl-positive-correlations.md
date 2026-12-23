@@ -47,4 +47,4 @@ Preliminary bivariate correlation analysis (Table 3) among sentiment, TEM and st
 ## Related Claims
 - [Students' sentiment partially mediates the effect of teachers' engaging messages on motivation to learn](sentiment-partially-mediate-tem-mtl.md) — related
 - [Teachers' engaging messages predict students' sentiment about teacher communication, most strongly at the teacher level (β = 0.95)](tem-predict-student-sentiment-teacher-level.md) — related
-- [A partial mediation model fits the TEM–sentiment–motivation data better than a full mediation model](partial-mediation-model-fits-better.md) — related
+- A partial mediation model fits the TEM–sentiment–motivation data better than a full mediation model — related

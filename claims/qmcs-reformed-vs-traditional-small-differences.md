@@ -72,7 +72,7 @@ Per-item comparison in reformed versus traditional modern physics courses. Ref. 
 - [The reformed modern physics course using simulations extensively showed high conceptual learning gains and no negative belief shift, in contrast to low gains and large negative belief shift in comparable unreformed courses](reformed-course-gains-beliefs.md) — related
 - [Zero gain on QMCS questions about the uncertainty principle and the wavelength-potential relationship in modern physics courses](qmcs-zero-gain-uncertainty-principle-wavelength-potential.md) — related
 - [Graduate quantum students show no pretest-posttest difference and no correlation between QMCS scores and final exam scores](qmcs-graduate-courses-no-gains-no-correlation.md) — related
-- [Evaluators distinguished the category expectation value and uncertainty from uncertainty principle, scoring the former high and the latter low on the same questions](uncertainty-versus-uncertainty-principle-category-distinction.md) — related
+- Evaluators distinguished the category expectation value and uncertainty from uncertainty principle, scoring the former high and the latter low on the same questions — related
 - [Interactive engagement methods produced significantly higher QMCS scores than traditional teaching](interactive-engagement-higher-quantum-scores.md) — a narrower finding that bears on this claim
 - [Physics majors started the QMCS consistently higher than engineering majors but ended lower than engineering majors in the reformed courses](physics-majors-start-higher-end-lower.md) — related
 - [A PER-reformed modern physics course for engineering majors produced higher normalized gains on the QMCS than traditional modern physics courses](reformed-modern-physics-higher-qmcs-gains.md) — related

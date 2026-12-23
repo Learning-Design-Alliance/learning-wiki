@@ -48,8 +48,8 @@ Comparison of biopsies before (n = 171, 2002–2011, one skilled nephrologist) a
 - [Kidney biopsy should be an integral part of nephrology fellowship training, performed under tutor supervision, to enable wider diffusion of the technique](biopsy-integral-part-fellow-training-supervised.md) — possibly the same claim (merge candidate)
 - [Simulation training with a porcine kidney/turkey breast phantom reduced severity of biopsy-associated bleeding complications, per the study the article cites](biopsy-simulation-phantom-training-reduced-bleeding-severity.md) — related
 - [Diagnostic power was maintained after trainee involvement, with a significant reduction in median passes needed for an adequate core](diagnostic-power-maintained-fewer-passes-after-2012.md) — related
-- [Female patients had a significantly higher complication rate than male patients after kidney biopsy](female-sex-higher-biopsy-complication-risk.md) — related
-- [Hypertension, including severe controlled hypertension, was not associated with higher biopsy complication risk; complications were more common in normotensive patients](hypertension-not-biopsy-complication-risk-factor.md) — related
-- [More severe renal function impairment (creatinine ≥ 2 mg/dl) was not associated with increased biopsy complications](renal-impairment-not-associated-with-biopsy-complications.md) — related
+- Female patients had a significantly higher complication rate than male patients after kidney biopsy — related
+- Hypertension, including severe controlled hypertension, was not associated with higher biopsy complication risk; complications were more common in normotensive patients — related
+- More severe renal function impairment (creatinine ≥ 2 mg/dl) was not associated with increased biopsy complications — related
 - [Supervised resident-performed stereotactic brain biopsies had complication rates comparable to staff-performed cases (1.7% vs 1.9%)](resident-biopsy-complication-rates-comparable.md) — related
-- [Kidney biopsy complications occur in 18.7% of patients, with only 1.2% major complications, in a mid-sized hospital](kidney-biopsy-18-7-percent-complications-1-2-major.md) — related
+- Kidney biopsy complications occur in 18.7% of patients, with only 1.2% major complications, in a mid-sized hospital — related

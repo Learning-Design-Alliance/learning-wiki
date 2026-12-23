@@ -68,6 +68,6 @@ An eighth-grade NAEP mathematics data study with teacher and student surveys (Ak
 - [Race and Ethnicity](../learner-variables/race-and-ethnicity.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [African American teacher candidates are less likely to receive job offers than white candidates despite similar or better qualifications.](discriminatory-teacher-hiring.md) — related
-- [Senior-year advanced coursework is unevenly distributed by race/ethnicity among CPS graduates](cps-senior-year-coursework-racial-gaps.md) — related
+- African American teacher candidates are less likely to receive job offers than white candidates despite similar or better qualifications. — related
+- Senior-year advanced coursework is unevenly distributed by race/ethnicity among CPS graduates — related
 - Asian and white CPS students score consistently higher than Latino and African-American students in reading and math, and Asian students score significantly higher in math than white students — related

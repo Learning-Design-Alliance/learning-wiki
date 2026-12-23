@@ -45,11 +45,11 @@ Qualitative content and frequency analysis of 30 surgical and 30 psychiatric int
 
 
 ## Related Claims
-- [Clinical skills are described far more frequently in surgical than psychiatric ward round interviews](clinical-skills-surgery-vs-psychiatry.md) — related
-- [Nonverbal communication is described significantly more often in psychiatric than surgical ward round interviews](nonverbal-communication-psychiatry-higher.md) — related
+- Clinical skills are described far more frequently in surgical than psychiatric ward round interviews — related
+- Nonverbal communication is described significantly more often in psychiatric than surgical ward round interviews — related
 - [Experts spontaneously mention only a subset of competences when describing the ward round process, suggesting limited awareness of others](spontaneous-competence-focus-awareness-gap.md) — reports the opposite
 - [Ward round competences are distributed by role: teaching to senior doctors, organization to residents](ward-round-role-distribution-teaching-organization.md) — related
 - [Qualitative interviews identify the doctor-patient relationship as the most prominent area of perceived exchange learning](interviews-doctor-patient-relationship-prominent.md) — related
 - [Interviewed students frequently reported that outreach developed communication skills, with leadership and teamwork mentioned by nearly 50% and 35% of interviews respectively](outreach-interview-communication-teamwork-skills.md) — related
-- [Students most frequently named collaboration as the competence required for the practice task](collaboration-most-named-required-competence.md) — related
+- Students most frequently named collaboration as the competence required for the practice task — related
 - Nurses are present in only 44% of surgical ward rounds, with patient notes forming the main doctor–nurse communication channel — related

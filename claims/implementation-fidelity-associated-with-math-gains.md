@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Meylani R and Kaya I 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Stronger implementation of the intervention was associated with improved student outcomes, with fidelity treated as a continuous, proportional construct. [→ Meylani R and Kaya I 2026](#meylani-r-and-kaya-i-2026)

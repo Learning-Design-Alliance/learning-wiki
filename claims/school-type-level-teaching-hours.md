@@ -46,4 +46,4 @@ Multivariate logistic regression of teaching ≥1 h/year among 669 teachers (Tab
 
 ## Related Claims
 - [Teachers lacking nutrition education background were less likely to teach nutrition](nutrition-education-background-predicts-teaching.md) — related
-- [Most Shanghai health teachers have taught nutrition but few spend ≥1 hour per school year on it](shanghai-health-teachers-nutrition-hours-insufficient.md) — related
+- Most Shanghai health teachers have taught nutrition but few spend ≥1 hour per school year on it — related

@@ -45,9 +45,9 @@ Multiple regressions in the 62-child sample, controlling for age and sex, tested
 
 
 ## Related Claims
-- [Cognitive stimulation in the home marginally mediates the association between SES and VVS activation during cued attention](cognitive-stimulation-mediatates-ses-vvs-cued.md) — related
+- Cognitive stimulation in the home marginally mediates the association between SES and VVS activation during cued attention — related
 - [Children perform better on the cued attention task than the memory-guided attention task](cued-better-than-memory-guided-attention-performance.md) — related
-- [SES is positively associated with recruitment of right inferior frontal gyrus and anterior insula during cued attention](ses-frontoparietal-recruitment-cued-attention.md) — related
-- [VVS activation during cued attention mediates the association between SES and academic achievement](vvs-mediatates-ses-achievement.md) — related
+- SES is positively associated with recruitment of right inferior frontal gyrus and anterior insula during cued attention — related
+- VVS activation during cued attention mediates the association between SES and academic achievement — related
 - [Age, household income, and sex predicted writing performance across dimensions](demographic-covariates-writing-performance-age-income-sex.md) — related
 - [GPA positively predicted work engagement and task performance at baseline](gpa-predicts-engagement-performance.md) — related

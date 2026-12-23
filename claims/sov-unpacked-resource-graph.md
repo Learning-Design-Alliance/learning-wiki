@@ -47,5 +47,5 @@ Analysis of two video episodes shows Alex iteratively adding resources in respon
 ## Related Claims
 - [Students use a \"pulling out\" procedural resource to separate the time and space parts of the wave function when solving the TDSE](pulling-out-procedural-resource-pdes.md) — a narrower finding that bears on this claim
 - [The pulling out resource is reusable: students reactivate it two months later on a more general three-dimensional problem with non-zero potential](pulling-out-resource-reusable-two-months.md) — related
-- [Gestural and metaphorical elements accompany the pulling out resource, evidencing its procedural status](pulling-out-gestural-basis.md) — related
+- Gestural and metaphorical elements accompany the pulling out resource, evidencing its procedural status — related
 - [Separated partial derivative terms in the TDSE cue students to group each side by variable, but not all students know separability is required](tdse-cues-grouping-separability-awareness.md) — related

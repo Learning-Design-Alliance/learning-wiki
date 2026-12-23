@@ -47,6 +47,6 @@ A separate analysis examined topic frequency at institutions serving Black, Hisp
 ## Related Claims
 - [Quantum physics (94%), atomic physics (83%), and relativity (70%) are the most commonly taught topics in US modern physics courses](modern-physics-most-taught-topics-quantum-atomic-relativity.md) — related
 - [Minority Serving Institutions show higher mean quantum hours (79.4) than the larger sample, suggesting no disparity in instructional time](msi-quantum-hours-higher-mean.md) — related
-- [Required quantum course counts show the same trend at Minority Serving Institutions as in the larger dataset](msi-course-requirements-same-trend.md) — related
+- Required quantum course counts show the same trend at Minority Serving Institutions as in the larger dataset — related
 - [Minority-serving status does not significantly predict QIS course availability once other factors are controlled, but correlates strongly with Pell grant share](msi-status-not-significant-predictor-qis-courses.md) — related
 - [QIS education programs appear rarer in rural states and at institutions serving higher populations of low-income students](qis-programs-rarer-in-rural-states.md) — related

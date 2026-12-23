@@ -46,4 +46,4 @@ Theoretical exposition. The article gives examples: developmental status, emotio
 
 ## Related Claims
 - [Parental factors including emotional unreadiness, feeling overwhelmed, and unrealistic expectations can contribute to AAC device abandonment](parent-factors-aac-abandonment.md) — related
-- [Internal and external factors influence clinical reasoning facilitation in clinical settings](internal-external-factors-clinical-reasoning-facilitation.md) — related
+- Internal and external factors influence clinical reasoning facilitation in clinical settings — related

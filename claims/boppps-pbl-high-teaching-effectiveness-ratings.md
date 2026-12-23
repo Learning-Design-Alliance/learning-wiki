@@ -53,8 +53,8 @@ Descriptive self-report ratings on the 12-item Teaching Effectiveness Evaluation
 - [Undergraduates report very high overall satisfaction with instruction management in the cloud-based constructivism and connectivism learning model](high-satisfaction-cloud-constructivism-connectivism-model.md) — related
 - [Students rate the simulation program highly acceptable and useful, with the simulation component rated most useful.](simulation-high-acceptability-ratings.md) — related
 - [Nurses report very high satisfaction with the BOPPPS-plus-simulation training course, with objectives and assessment criteria rated lowest](high-satisfaction-boppps-simulation-training.md) — related
-- [Pre-reform survey found high flipped-classroom awareness but minimal BOPPPS familiarity and limited willingness to participate](pre-survey-awareness-boppps-flipped-dentistry.md) — related
+- Pre-reform survey found high flipped-classroom awareness but minimal BOPPPS familiarity and limited willingness to participate — related
 - [Students reported high satisfaction with the BOPPPS-flipped classroom model in pediatric dentistry](boppps-flipped-high-student-satisfaction.md) — related
-- [Students in the PBL-ChatGPT group gave highly positive satisfaction feedback, with no dissatisfied responses reported](high-student-satisfaction-pbl-chatgpt-teaching.md) — related
+- Students in the PBL-ChatGPT group gave highly positive satisfaction feedback, with no dissatisfied responses reported — related
 - [Nursing students reported high learning satisfaction after participating in the S-PBL sessions](spbl-high-learning-satisfaction.md) — related
 - [Self-assessed programming skills rose from 2.76 to 3.73 and project-creation ability reached 4.01 in the experimental group after PBL with cloud tools](cl-pbl-cloud-programming-self-assessment-gains.md) — related

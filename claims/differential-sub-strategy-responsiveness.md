@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kefei Tan 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i2` Significant Group × Time interactions were found for Self-Goal Setting, Self-Reward, Self-Talk, Task-Based Natural Reward, Task and Relation-Based Observation, and Individual-Oriented Evaluation of Beliefs and Assumptions (η2 = 0.07–0.11). [→ Kefei Tan 2026](#kefei-tan-2026)

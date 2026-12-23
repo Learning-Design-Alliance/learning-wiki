@@ -45,7 +45,7 @@ Eye-tracking experiment with 30 design-related college students browsing CGTN in
 
 
 ## Related Claims
-- [Mean gaze duration shows no significant difference across interface interest areas](aoi-gaze-duration-null.md) — related
+- Mean gaze duration shows no significant difference across interface interest areas — related
 - [Mean pupil diameter differs significantly across interest areas, with title and layout areas larger than the font area](aoi-pupil-diameter-differences.md) — related
 - [Mean number of eye jumps differs significantly across interest areas, with title, link and font size areas exceeding layout and font areas](aoi-saccade-count-differences.md) — related
 - [Descriptive eye-movement results point to Times New Roman fonts, blue font colour, large titles, Banner layout and underline-free links as the most attention-attracting samples](descriptive-element-attention-winners.md) — related

@@ -49,4 +49,4 @@ Descriptive questionnaire results on disaster interest: in the control group flo
 - [Motivation](../learner-variables/motivation.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Students in both groups rated the e-module as compatible with the disaster-management lecture program](e-module-compatible-with-lecture-program.md) — related
+- Students in both groups rated the e-module as compatible with the disaster-management lecture program — related

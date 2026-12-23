@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Belay 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Belay 2026 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` Students in the flipped learning group showed significantly higher writing autonomy at post-test than the conventional instruction group (d = 1.27). [→ Belay 2026](#belay-2026)

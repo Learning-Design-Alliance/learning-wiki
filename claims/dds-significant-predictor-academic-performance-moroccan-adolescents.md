@@ -51,6 +51,6 @@ Cross-sectional questionnaire study of 528 students in Eastern Morocco; multivar
 - [Weight status is strongly associated with academic performance: obesity negatively, normal weight positively](weight-status-associated-academic-performance.md) — related
 - [Absenteeism is significantly negatively associated with academic performance](absenteeism-negative-academic-performance.md) — related
 - [Owning a computer with internet connection at home is significantly positively associated with academic performance](it-tools-home-positive-academic-performance.md) — related
-- [Smoking is significantly negatively associated with academic performance](smoking-negative-academic-performance.md) — related
-- [Sex, family size, teacher sex preference, food additive intake and preschool attendance were non-significant predictors of academic performance](null-predictors-sex-family-size-teacher-sex-additives-preschool.md) — related
+- Smoking is significantly negatively associated with academic performance — related
+- Sex, family size, teacher sex preference, food additive intake and preschool attendance were non-significant predictors of academic performance — related
 - [HAZ score, BAZ score, and dietary diversity score showed no direct, indirect, or total effects on academic performance](haz-baz-dds-no-effect-academic-performance.md) — reports the opposite

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Okuyemi KS 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i1` Faculty in extended dose arms had higher unadjusted odds of any national award (OR = 1.67, P = .050), but the association was not significant after adjustment (OR = 1.41, P = .221). [→ Okuyemi KS 2026](#okuyemi-ks-2026)
@@ -47,7 +48,7 @@ Unadjusted logistic regression on coaching duration among faculty in the randomi
 ## Related Claims
 - [Structured scientific advisor engagement, but not extended coaching dose, doubled faculty success odds among submitters of national proposals](structured-sa-engagement-faculty-success-rates.md) — related
 - [Extended coaching dose benefited faculty with prior research grant submissions but not those without](extended-dose-prior-submission-moderator.md) — reports the opposite
-- [Faculty success rates in the coaching program exceeded national NIH benchmarks for R01-equivalent and K awards](faculty-success-exceeds-nih-benchmarks.md) — related
+- Faculty success rates in the coaching program exceeded national NIH benchmarks for R01-equivalent and K awards — related
 - [Neither intervention factor significantly affected award or success outcomes for postdoctoral fellows](postdocs-no-intervention-effects.md) — related
 - [Structured engagement of participants' scientific advisors in group coaching is associated with significantly higher odds of faculty receiving national grant awards, driven by NIH K awards](structured-sa-engagement-faculty-award-odds.md) — related
 - [Structured scientific advisor engagement benefited URM faculty substantially more than non-URM faculty for R01-like awards and success rates](structured-sa-urm-moderator.md) — related

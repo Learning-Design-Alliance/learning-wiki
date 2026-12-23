@@ -48,4 +48,4 @@ Qualitative evaluation using three focus groups with 23 participants and 10 indi
 - [Students identified the palliative care course competencies, supportive qualified nurses and supportive family caregivers as facilitators of learning transfer](palliative-transfer-facilitators.md) — related
 - [Students perceived barriers to transfer in four areas: their student status, qualified nurses, the practice setting, and patients and family caregivers](palliative-transfer-barriers.md) — related
 - [Despite palliative care education, students reported avoiding difficult interactions such as talking about dying, and sometimes lacked competence and confidence](palliative-avoidance-despite-education.md) — related
-- [Simulation-based learning experiences are being used to teach palliative and end-of-life communication skills to nursing students and clinicians](sble-teach-palliative-eol-communication-nursing.md) — a broader claim this one bears on
+- Simulation-based learning experiences are being used to teach palliative and end-of-life communication skills to nursing students and clinicians — a broader claim this one bears on

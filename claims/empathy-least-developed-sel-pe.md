@@ -47,11 +47,11 @@ Grounded-theory coding of the three teacher interviews found empathy "developed 
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Cooperation was the most frequently mentioned skill in the teacher interviews, cited thirteen times](cooperation-most-mentioned-teacher-theme.md) — related
+- Cooperation was the most frequently mentioned skill in the teacher interviews, cited thirteen times — related
 - [Semistructured interviews with student navigators identified three themes: increased empathy and understanding of patients' lives, improved clinical skills, and interpersonal enrichment](flip-interview-three-themes-empathy-skills-enrichment.md) — reports the opposite
 - [Students perceive that interacting with others in experiential learning fosters empathy and a sense of community by enhancing perspective-taking (beauty)](students-interaction-empathy-perspective-taking.md) — related
 - [Students report that EI supports interpersonal relationships and teamwork through empathy, active listening, and conflict management](ei-teamwork-empathy-conflict-management.md) — related
 - [Students value role-play for interpersonal engagement and virtual patients for reducing stress and supporting reflective learning](qualitative-mechanisms-roleplay-vs-virtual-patients.md) — related
 - [Interviewed students frequently reported that outreach developed communication skills, with leadership and teamwork mentioned by nearly 50% and 35% of interviews respectively](outreach-interview-communication-teamwork-skills.md) — related
 - [Cooperative Learning in physical education develops interpersonal skills, empathy, and leadership, occurring alongside academic gains](cl-pe-social-learning-outcomes.md) — reports the opposite
-- [Students most frequently report practising active listening (49%) and motivational techniques (48%) in the AI-simulated patient exercise](ai-simulation-perceived-learning-aspects.md) — related
+- Students most frequently report practising active listening (49%) and motivational techniques (48%) in the AI-simulated patient exercise — related

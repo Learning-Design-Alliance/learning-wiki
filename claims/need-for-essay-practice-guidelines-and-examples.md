@@ -45,4 +45,4 @@ This is the authors' forward-looking assessment rather than a tested result: the
 
 
 ## Related Claims
-- [Six response essays propose ways to action practical learning in online spaces, building on the Zacharia et al. (2015) guidance review](six-responses-practical-learning-online.md) — related
+- Six response essays propose ways to action practical learning in online spaces, building on the Zacharia et al. (2015) guidance review — related

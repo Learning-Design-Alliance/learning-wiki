@@ -65,6 +65,6 @@ Cross-stage comparison of tobacco use in the pilot cohort; the article reports t
 
 
 ## Related Claims
-- [Fourth-year medical students show higher prevalence of previous or current marijuana and amphetamine/ecstasy use than students in other years](fourth-year-higher-marijuana-amphetamine-prevalence.md) — reports the opposite
-- [Lower academic performance in medical students is associated with previous use of tobacco, marijuana, amphetamines or ecstasy, and hypnotics or sedatives](worse-performance-tobacco-cannabis-sedative-use-medical-students.md) — related
+- Fourth-year medical students show higher prevalence of previous or current marijuana and amphetamine/ecstasy use than students in other years — reports the opposite
+- Lower academic performance in medical students is associated with previous use of tobacco, marijuana, amphetamines or ecstasy, and hypnotics or sedatives — related
 - [Trait anxiety of medical students is positively correlated with use of tobacco, amphetamines/ecstasy and hypnotics/sedatives, and is related to needing intervention for amphetamine and sedative use](trait-anxiety-associated-substance-use-medical-students.md) — related

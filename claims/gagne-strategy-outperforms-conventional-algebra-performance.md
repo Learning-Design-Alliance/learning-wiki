@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Anietimfon EW 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` After statistically controlling for pretest differences, students taught with Gagné's instructional strategy scored significantly higher on an Algebra posttest than students taught with the conventional method (partial η² = .577). [→ Anietimfon EW 2026](#anietimfon-ew-2026)

@@ -85,4 +85,4 @@ Effect sizes for the between-group PETQ differences were evaluated against Cohen
 
 ## Related Claims
 - [The multimedia-assisted teaching effect was largest on the LA (learning assessment) PETQ factor, with eta-squared = 0.57](mat-largest-effect-learning-assessment.md) — a narrower finding that bears on this claim
-- [The experimental and control badminton classes were homogeneous in gender, age, height, weight, and BMI at baseline](baseline-homogeneity-mat-groups.md) — related
+- The experimental and control badminton classes were homogeneous in gender, age, height, weight, and BMI at baseline — related

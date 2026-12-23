@@ -45,5 +45,5 @@ Focus group analysis within the Student–VP Interaction category: e-Relationshi
 
 
 ## Related Claims
-- [Patient 2 evaluations showed significant trends in all domains, with the highest variability in sustaining relationship (F = 96.37) and closing session (F = 108.29)](patient2-domain-trends-highest-variability.md) — related
+- Patient 2 evaluations showed significant trends in all domains, with the highest variability in sustaining relationship (F = 96.37) and closing session (F = 108.29) — related
 - [Students and teachers viewed online patient encounters as more distanced, hindering relationship-building with patients](online-patient-encounters-hinder-relationship-building.md) — related

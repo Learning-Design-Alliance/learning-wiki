@@ -106,6 +106,6 @@ In the adjusted hippocampal models, "There were no associations between parental
 - [Parental education is quadratically associated with left hippocampal volume, with proportionally greater increases per year of education at the lower end of the educational spectrum](parental-education-quadratic-left-hippocampal-volume.md) — related
 - [Lower-SES adolescents have smaller hippocampal and DLPFC volumes but do not differ in caudate volumes](ses-hippocampus-dlpfc-not-caudate-volumes.md) — reports the opposite
 - [Parenting quality and life stress fully mediate the relationship between SES and children's hippocampal volume](stress-parenting-mediate-ses-hippocampal-volume.md) — related
-- [Early life stress produces structural and functional alterations in prefrontal-hippocampal-amygdala circuits in animals and humans, with reduced hippocampal volume among the most reliable human findings](els-pfc-hippocampus-amygdala-alterations.md) — related
-- [Brain–achievement and brain–intelligence associations persist after adjusting for family socioeconomic status](cl-ses-robustness.md) — related
+- Early life stress produces structural and functional alterations in prefrontal-hippocampal-amygdala circuits in animals and humans, with reduced hippocampal volume among the most reliable human findings — related
+- Brain–achievement and brain–intelligence associations persist after adjusting for family socioeconomic status — related
 - [Children's whole-brain surface area partially mediated the association between family income and executive function performance on flanker and working memory tasks](surface-area-partially-mediates-income-executive-function.md) — related

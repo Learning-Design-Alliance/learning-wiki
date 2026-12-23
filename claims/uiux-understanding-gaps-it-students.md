@@ -46,5 +46,5 @@ The review reports, from its synthesis of existing literature, "current gaps in 
 
 
 ## Related Claims
-- [Design approaches must adapt to the diverse needs of users and systems](adapt-design-diverse-user-system-needs.md) — related
+- Design approaches must adapt to the diverse needs of users and systems — related
 - [Design quality relates to user perception of products](design-quality-relates-user-perception.md) — related

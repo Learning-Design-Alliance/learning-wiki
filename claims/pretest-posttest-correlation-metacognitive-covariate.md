@@ -47,7 +47,7 @@ Pearson product-moment correlation analysis of the quasi-experiment's pretest an
 ## Related Claims
 - [After controlling for pretest scores, students taught with the CirGI model achieved higher posttest metacognitive skills scores than students taught with conventional learning](cirgi-raises-metacognitive-skills-versus-conventional.md) — related
 - [Pretest scores significantly predicted posttest scores, supporting the pretest as an ANCOVA covariate in this study](pretest-covariate-significant-ancova-games-study.md) — possibly the same claim (merge candidate)
-- [Pretest (initial achievement) covariate significantly predicted posttest physics achievement](pretest-covariate-physics-achievement.md) — related
+- Pretest (initial achievement) covariate significantly predicted posttest physics achievement — related
 - [Group (AR vs non-AR) had no significant impact on math post-test scores when pre-test was the covariate](ancova-group-no-significant-impact-math-posttest.md) — related
 - [ANCOVA controlling for pre-test confirms a significant effect of metacognitive strategy treatment on post-test comprehension](ancova-metacognitive-strategy-effect.md) — related
 - [Pretest, quiz 1, and quiz 2 scores significantly predict posttest, while female and English-language-learner indicators do not](prior-scores-predict-posttest-gender-ell-do-not.md) — related

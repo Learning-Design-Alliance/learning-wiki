@@ -66,4 +66,4 @@ The authors report, from the per-semester regression plots (Fig. 6), individual 
 ## Related Claims
 - [Homework effort correlates with test achievement as a stable linear 'academic main sequence' in introductory physics, at least until about 2016](academic-main-sequence-homework-effort-predicts-test-achievement.md) — related
 - [The post-2016 breakdown of the academic main sequence overlaps remarkably with rising web traffic to the online solution vendors chegg.com and coursehero.com](online-solutions-traffic-overlaps-fit-breakdown.md) — related
-- [Best-fit slope and intercept of the academic main sequence are inversely correlated, so the sequence is effectively characterized by a single degree of freedom](slope-intercept-inverse-correlation-main-sequence.md) — related
+- Best-fit slope and intercept of the academic main sequence are inversely correlated, so the sequence is effectively characterized by a single degree of freedom — related

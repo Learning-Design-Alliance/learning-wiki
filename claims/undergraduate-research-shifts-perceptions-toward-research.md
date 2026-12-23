@@ -46,9 +46,9 @@ Longitudinal case analysis of three physics majors who undertook undergraduate r
 
 ## Related Claims
 - [Experiencing authentic research shifts the perceived threshold from doing research to doing independent research](authentic-research-shifts-threshold-to-independent-research.md) — related
-- [Most reinterviewed students shifted their perception category over three to six semesters](five-of-seven-students-transitioned-perception-categories.md) — a broader claim this one bears on
+- Most reinterviewed students shifted their perception category over three to six semesters — a broader claim this one bears on
 - [Upper-level physics students hold four qualitatively different perceptions of what it means to be a physicist](four-categories-perceptions-of-physicists.md) — related
 - [Students' perceptions of physicists relate to their goal orientation (mastery versus performance)](physicist-perceptions-goal-orientation-relationship.md) — related
-- [Students' perceptions of being a physicist cluster around research, mindset differences, and exclusivity of accomplishments](three-themes-research-mindset-exclusivity.md) — a broader claim this one bears on
-- [Students' perceptions of physicists differ in the importance they place on doing research as defining a physicist](research-importance-varies-perceptions-physicist.md) — related
+- Students' perceptions of being a physicist cluster around research, mindset differences, and exclusivity of accomplishments — a broader claim this one bears on
+- Students' perceptions of physicists differ in the importance they place on doing research as defining a physicist — related
 - [The real shift toward identifying as a legitimate theoretical physicist appears at PhD and postdoctoral level, marked by strengthening social relations](phd-postdoc-social-relations-strengthening.md) — related

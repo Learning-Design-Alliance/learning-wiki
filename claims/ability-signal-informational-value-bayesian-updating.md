@@ -50,7 +50,7 @@ Survey-based analysis of students in the Oakland Unified School District. The da
 - [The ability signal made students substantially more likely to take an AP exam and to pass more exams by year's end](personalized-ap-message-increases-exam-taking-and-passing.md) — related
 - [Small changes in the way information is presented can have a large impact on a person's decision to participate in a program](small-presentation-changes-large-participation-impact.md) — a broader claim this one bears on
 - [Students who were not surveyed for the study did not respond to the ability signal](non-surveyed-students-did-not-respond-to-signal.md) — related
-- [Most CTE students also participated in college-level coursework, though CTE students had slightly lower AP participation](cte-students-college-coursework-participation.md) — related
-- [Oakland Unified high school participation in Linked Learning career pathways rose from 49% in 2014 to 87.7% in 2020–21](linked-learning-pathway-participation-growth.md) — related
+- Most CTE students also participated in college-level coursework, though CTE students had slightly lower AP participation — related
+- Oakland Unified high school participation in Linked Learning career pathways rose from 49% in 2014 to 87.7% in 2020–21 — related
 - [Bayesian plan recognition worked poorly in a goal-free interface because students often had no recognizable plan](plan-recognition-fails-goal-free-interface.md) — related
 - [Students who failed the oral exam were excluded because they received immediate notification of non-passing status and could not make an independent self-assessment](failed-students-excluded-independent-self-assessment.md) — related

@@ -54,8 +54,8 @@ Delphi consensus study of 30 invited heads of healthcare simulation centers in m
 - [Expert consensus was reached on four core competency domains for Eating Support Healthcare Aides: chewing/swallowing assessment, oral function and safe eating support, meal-type application, and nutritionally adequate meal preparation.](four-competency-domains-eating-support-aides.md) — related
 - [In the first Delphi round, 12 of 22 potential competencies received unanimous endorsement and 10 required revisions based on expert feedback.](delphi-first-round-12-unanimous-10-revised.md) — related
 - [The authors report a follow-up validity study of STRIVE across 40 Chinese hospitals with promising preliminary results](strive-followup-validity-40-hospitals.md) — related
-- [The authors position STRIVE as a concise, center-level complement to international simulation frameworks that focus on course phases and accreditation processes](strive-institutional-perspective-vs-course-phase-frameworks.md) — related
-- [Expert panel was predominantly female, doctoral-level, with healthcare and SCI experience](iafee-ecs-expert-panel-characteristics.md) — related
+- The authors position STRIVE as a concise, center-level complement to international simulation frameworks that focus on course phases and accreditation processes — related
+- Expert panel was predominantly female, doctoral-level, with healthcare and SCI experience — related
 - [A three-round modified Delphi consensus process with neurosurgical key opinion leaders produced a prioritised list of 47 procedural skills for simulation-based learning](delphi-consensus-47-neurosurgical-procedures-sbe.md) — related
 - [An expert panel prioritized nine of 23 improvement actions, grouped into program competitiveness, prebriefing, and debriefing categories](expert-panel-nine-prioritized-actions.md) — related
 - [A three-round Delphi study with 25 Finnish experts identified 52 health education teacher competencies, categorized into eight core competence domains](delphi-52-he-teacher-competencies-eight-domains.md) — related

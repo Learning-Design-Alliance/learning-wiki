@@ -48,4 +48,3 @@ Editorial argument, not an empirical study. The author lists reasons lecturing p
 
 - [Struggling to encode, retrieve, and reorganize information produces deeper comprehension and retention, and AI-supplied ready-made solutions short-circuit these processes](ai-removing-struggle-short-circuits-desirable-difficulties.md) — related
 - [Fluent Illusions Mislead Self Assessment](fluent-illusions-mislead-self-assessment.md) — related
-- [The limitations of mental discipline have been shown in many investigations, yet it remains a cornerstone of curricular argument among educators](mental-discipline-discredited-yet-still-cited.md)

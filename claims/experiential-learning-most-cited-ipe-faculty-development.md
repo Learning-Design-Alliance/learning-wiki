@@ -49,4 +49,4 @@ This scoping review found that "15 addressed learning theories to guide faculty 
 - [Six teaching strategies are used in IPE, with participating in a collaborative activity the most frequently reported](six-ipe-teaching-strategies.md) — related
 - [Case-based discussion is the most commonly used learning activity type in interprofessional education for undergraduate healthcare students](cbd-most-common-ipe-activity.md) — related
 - The most widely adopted theory among the reviewed studies is Experiential Learning Theory — related
-- [Most reviewed ILE studies did not specify pedagogical strategies but described active-learning aspects; experiential and game-based learning were the most named approaches](ile-review-pedagogy-unspecified-active-learning.md) — related
+- Most reviewed ILE studies did not specify pedagogical strategies but described active-learning aspects; experiential and game-based learning were the most named approaches — related

@@ -53,4 +53,4 @@ Cross-cohort comparison with the authors' prior medical-student study using the 
 - [Group size (one to four trainees) did not significantly affect transfer test performance on OSAUS or GRS scores after simulation-based ultrasound training](group-size-no-effect-skills-transfer.md) — related
 - [Simulator performance metrics did not predict subsequent clinical performance](simulator-metrics-not-predictive-of-clinical-performance.md) — related
 - [Associations between simulator performance and previous procedural experience support experience-related construct validity rather than prediction of subsequent operative performance](simulator-experience-construct-validity-not-prediction.md) — related
-- [Procedure duration and number of needle-stick attempts were significantly associated with several global rating scale rubric variables during the cadaveric skills assessment.](grs-duration-attempt-associations.md) — related
+- Procedure duration and number of needle-stick attempts were significantly associated with several global rating scale rubric variables during the cadaveric skills assessment. — related

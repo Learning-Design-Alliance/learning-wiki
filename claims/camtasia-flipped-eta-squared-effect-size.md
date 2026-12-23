@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Al-Eidan AA and Almisad BM 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` Eta squared of 0.9795 and effect size d of 13.62 were reported, described as a very large effect. [→ Al-Eidan AA and Almisad BM 2026](#al-eidan-aa-and-almisad-bm-2026)
@@ -43,7 +44,7 @@ Eta squared and effect size were computed from the t value (55.304) and df (64) 
 
 
 ## Related Claims
-- [Camtasia-supported flipped learning produced higher post-test self-achievement than traditional instruction among female Educational Technology students](camtasia-flipped-learning-beats-traditional-self-achievement.md) — possibly the same claim (merge candidate)
+- [Female Educational Technology students taught with Camtasia-supported flipped learning reported stronger self-learning habits and motivation at post-test than traditionally taught students](camtasia-flipped-learning-beats-traditional-self-achievement.md) — possibly the same claim (merge candidate)
 - [Within the experimental group, self-achievement rose significantly from pre- to post-measurement under Camtasia-supported flipped learning](experimental-group-pre-post-self-achievement-gain.md) — related
 - [Blackboard-based blended teaching produced significantly higher academic achievement than traditional teaching, with η² = 0.75](blackboard-blended-teaching-achievement-eta-075.md) — related
 - [Flipped teaching significantly increases learner autonomy of female high school EFL students](flipped-teaching-increases-efl-learner-autonomy.md) — related

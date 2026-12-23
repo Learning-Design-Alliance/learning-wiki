@@ -85,5 +85,5 @@ Item-level gender comparison for "appears confident" in the same study: "their f
 ## Related Claims
 - [Communication Course Improves Medical Student Ccog Scores](communication-course-improves-medical-student-ccog-scores.md)
 - [In same-instructor algebra-based courses, the bottom 1/3 of female students benefited more from EBAE pedagogies on the final exam than the bottom 1/3 of male students, while top and middle 1/3 male students benefited more](bottom-third-women-benefit-ebae-final-exam.md) — related
-- [Interview length increased significantly after the course but was no longer correlated with communication scores](interview-length-increased-uncorrelated-with-communication-scores.md) — related
+- Interview length increased significantly after the course but was no longer correlated with communication scores — related
 - [Technically oriented communication items improved more after the course than emotional communication items](technical-communication-items-improve-more-than-emotional.md) — related

@@ -65,6 +65,6 @@ Trajectory analysis of sight word reading (Fig. 5) at the one-and-a-half-year fo
 
 ## Related Claims
 - [Rti Group Favorable Reading Development Nonsignificant](rti-group-favorable-reading-development-nonsignificant.md)
-- [Standard deviations on follow-up reading measures were smaller in the RtI group than in the comparison group](smaller-sd-rti-group-followup.md) — related
+- Standard deviations on follow-up reading measures were smaller in the RtI group than in the comparison group — related
 - [Different responsiveness-determination approaches (status vs. slope, criteria, domains, cut points) identify different students as adequate and inadequate responders, with little or no overlap](rti-responsiveness-criteria-disagree.md) — related
 - [RtI studies use three identification methods for struggling readers with no consensus on criteria](rti-identification-methods-no-consensus.md) — related

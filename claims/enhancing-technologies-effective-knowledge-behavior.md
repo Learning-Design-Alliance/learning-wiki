@@ -46,7 +46,7 @@ The review's synthesis of outcome patterns across included studies using enhanci
 
 
 ## Related Claims
-- [Scenario-based learning, resource access, and narrated PowerPoint lead the enhancing technologies, with simulation/VR and gamification rare](enhancing-technologies-frequency-scenario-gamification.md) — related
+- Scenario-based learning, resource access, and narrated PowerPoint lead the enhancing technologies, with simulation/VR and gamification rare — related
 - [Immersive technologies are rarely adopted in robotics GBL/gamification but studies using them report heightened engagement, improved spatial reasoning, and enhanced perceived realism](immersive-tech-underused-positive-outcomes-robotics.md) — related
 - [Conventional training received significantly higher ratings for perceived realism and immersion than VR-based training (r=0.774)](conventional-training-higher-realism-immersion.md) — related
 - [Virtual reality was particularly effective for procedural skill development and knowledge retention in paediatric undergraduate training](vr-effective-procedural-skills-retention.md) — a narrower finding that bears on this claim

@@ -47,5 +47,5 @@ Group-level Pearson correlation analysis of 30 six-person virtual SIMBIE session
 ## Related Claims
 - [Alpha-band communication TI deviates more from baseline than all-frequency-band TI, suggesting greater informational value for synchronization](alpha-band-ti-deviates-more-from-baseline.md) — related
 - [Individual-level EEG synchronization (student TI) shows no significant correlation with individual TeamSTEPPS scores in virtual SIMBIE](student-ti-no-significant-teamstepps-correlation.md) — related
-- [Posterior all-frequency-band group TI correlates positively with most TeamSTEPPS domains but negatively with mutual support](posterior-all-band-ti-positive-teamstepps.md) — reports the opposite
+- Posterior all-frequency-band group TI correlates positively with most TeamSTEPPS domains but negatively with mutual support — reports the opposite
 - [Teams score best in situation monitoring and worst in mutual support, with profession-specific strengths across TeamSTEPPS domains](teamstepps-domain-strengths-by-profession.md) — related

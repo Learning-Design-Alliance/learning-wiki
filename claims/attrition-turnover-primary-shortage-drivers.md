@@ -47,7 +47,7 @@ The report's analysis of district turnover rates finds an association between tu
 
 ## Related Claims
 - [Teacher turnover is 35%–37% higher in schools with the largest concentrations of students of color and students from low-income backgrounds than in schools with the smallest](school-composition-turnover-inequity.md) — related
-- [Teachers on substandard credentials are unequally distributed, concentrated in districts serving more low-income students](substandard-credentials-unequal-district-distribution.md) — related
+- Teachers on substandard credentials are unequally distributed, concentrated in districts serving more low-income students — related
 - [High teacher attrition, near 8% annually, is the largest share of teacher demand, and halving it could virtually eliminate shortages](teacher-attrition-largest-demand-driver.md) — related
 - [Teachers reporting higher leadership effectiveness and supports have lower predicted turnover (9.0% vs. 18.7% for low-leadership teachers)](school-leadership-associated-with-lower-turnover.md) — related
 - California's K-3 class size reduction policy sharply increased the proportion of teachers without full credentials, with low-income students most affected — related

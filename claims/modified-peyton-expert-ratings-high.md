@@ -46,7 +46,7 @@ Expert-rating component of the descriptive study: two blinded observers (n = 2) 
 
 ## Related Claims
 - [Trainees valued repeated observation, instructing peers, and the opportunity for independent performance in the modified Peyton's Approach](trainees-valued-observation-instruction-performance.md) — related
-- [Tutors reported trainees stayed highly attentive throughout the small-group sessions and saw repeated observation as valuable preparation for their own performance](tutors-reported-high-attention-and-preparation.md) — related
+- Tutors reported trainees stayed highly attentive throughout the small-group sessions and saw repeated observation as valuable preparation for their own performance — related
 - [Blind OSATS global rating scoring of simulator sessions showed high interrater agreement between two expert observers](osats-high-interrater-agreement-bg-pdt-simulator.md) — related
 - [Two independent blinded video raters showed excellent agreement when scoring chest tube insertions with the modified OSATS (ICC=0.96)](osats-chest-tube-interrater-reliability-icc.md) — related
 - [Trainees' self-efficacy for IV catheter insertion increased significantly after skills-lab training using the modified Peyton's Approach for small groups](modified-peyton-small-group-self-efficacy-gain.md) — related

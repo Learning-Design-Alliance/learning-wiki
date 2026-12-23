@@ -50,5 +50,5 @@ Descriptive statistics cited in the Introduction from prior reports and Table I,
 
 ## Related Claims
 - [The IBM-HBCU Quantum Center engaged 441 unique faculty, students, and researchers by March 2021](center-441-unique-participants-2021.md) — related
-- [Enrollment patterns differ by race/ethnicity mainly in that Asian students more often choose biological sciences, economics, and other STEM, while URM and White students choose similar major distributions](enrollment-patterns-by-race-ethnicity.md) — related
+- Enrollment patterns differ by race/ethnicity mainly in that Asian students more often choose biological sciences, economics, and other STEM, while URM and White students choose similar major distributions — related
 - [Black students in engineering are more likely to transfer from other four-year institutions than from two-year institutions](black-engineering-students-transfer-more-from-four-year.md) — related

@@ -50,7 +50,7 @@ Finding from the comparative case study of 18 schools across nine networks, wher
 - [High-stakes testing pushed some Chicago schools toward test preparation and away from partners' long-term instructional improvement efforts](high-stakes-testing-crowded-out-partner-efforts.md) — related
 - [In selected Chicago schools, external partners sparked documented improvements in instruction, parent involvement, or school climate](partners-sparked-positive-changes-despite-limited-influence.md) — related
 - [Principals in implementation networks reported moderate school improvement from working with external partners and other network schools, attributed largely to teacher collaboration](network-participation-moderate-school-improvement.md) — related
-- [External partners' influence is necessarily limited by their minor role in schools' attention and activity](partner-influence-limited-by-minor-role-in-schools.md) — related
+- External partners' influence is necessarily limited by their minor role in schools' attention and activity — related
 - [Principals in improving schools actively reach out to teachers, parents, and community leaders and coordinate programs strategically](improving-school-principals-reach-out-coordinate-programs.md) — related
 - [Educational needs vary by occupational group, supporting differentiated role-based training modules](fgi-role-differentiated-training-needs.md) — related
 - [The supervising teacher reports composting activities are usable from sixth grade of fundamental education, extendable to high school Biology, with strong potential to contextualize the UN Sustainable Development Goals](supervisor-teacher-grade-6-onward-sdgs-potential.md) — related

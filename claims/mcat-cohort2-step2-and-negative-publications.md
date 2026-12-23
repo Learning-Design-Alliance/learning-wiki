@@ -47,6 +47,6 @@ Regression analysis of cohort 2 graduates (N = 65) showed a significant negative
 ## Related Claims
 - [For the 1963–1977 cohort, MCAT score was not significantly associated with any assessed MD–PhD training or career outcome](mcat-cohort1-no-outcome-associations.md) — related
 - [Combining MCAT score with uGPA did not increase predictive associations with most outcome measures, unlike prior medical-student studies](mcat-ugpa-combination-no-gain.md) — related
-- [Higher MCAT predicts higher Step 2 score while higher NIH research grant funds per faculty member predict lower Step 2 score](step2-mcat-positive-nih-funds-negative.md) — related
+- Higher MCAT predicts higher Step 2 score while higher NIH research grant funds per faculty member predict lower Step 2 score — related
 - [MCAT score and uGPA showed no significant association with career outcome, predoctoral fellowships, time-to-PhD defense, or USMLE Step I and Step III scores in any cohort](mcat-ugpa-null-career-fellowship-timing.md) — related
 - [For the 1992–2003 cohort, MCAT score was significantly associated with medical school clinical GPA but not with graduate school GPA, publications, or other outcomes](mcat-cohort3-clinical-gpa-only.md) — related

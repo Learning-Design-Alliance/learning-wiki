@@ -46,6 +46,6 @@ Structural equation modeling on 457 Mexican high school students tested one mode
 
 ## Related Claims
 - [The English structural model showed the worst fit among the five per-subject models by ECVI and AIC](english-model-worst-fit-ecvi-aic.md) — related
-- [School satisfaction predicts academic grades most strongly through geography and history, with all subjects showing similar predictive values](school-satisfaction-predicts-grades-gh-strongest.md) — related
+- School satisfaction predicts academic grades most strongly through geography and history, with all subjects showing similar predictive values — related
 - [Boredom in physical education and Spanish are the strongest predictors of school boredom](pe-and-spanish-boredom-predict-school-boredom.md) — related
 - [Boredom with school subjects does not significantly predict academic grades](subject-boredom-does-not-predict-grades.md) — related

@@ -66,10 +66,10 @@ Descriptive image-interpretation results reported for Figure 3 in the same surve
 
 ## Related Claims
 - [A staged GI-POCUS training pathway — foundational probe skills, intermediate quantitative interpretation, advanced complex-image judgment — is supported by the proficiency predictors](staged-gi-pocus-training-pathway.md) — related
-- [Only a minority of Chinese ICU nurses rate their GI-POCUS proficiency as good, with most rating it poor](icu-nurses-gi-pocus-proficiency-low.md) — related
+- Only a minority of Chinese ICU nurses rate their GI-POCUS proficiency as good, with most rating it poor — related
 - [Documenting GI-POCUS findings in nursing charts and proficiency in probe operation independently distinguish good from poor proficiency](documentation-and-probe-skill-predict-gi-pocus-proficiency.md) — related
-- [Nurses in departments where GI-POCUS examinations are billable report higher proficiency than those in nonbillable settings](billability-associated-with-gi-pocus-proficiency.md) — related
-- [Nurses perceiving higher diagnostic sensitivity of GI-POCUS are significantly more likely to report good than poor proficiency](perceived-diagnostic-sensitivity-predicts-gi-pocus-proficiency.md) — related
+- Nurses in departments where GI-POCUS examinations are billable report higher proficiency than those in nonbillable settings — related
+- Nurses perceiving higher diagnostic sensitivity of GI-POCUS are significantly more likely to report good than poor proficiency — related
 - [Training participation predicts progression from poor to general GI-POCUS proficiency but not from general to good](training-predicts-early-but-not-advanced-gi-pocus-proficiency.md) — related
 - [Low-frequency GI-POCUS users have substantially lower odds of good proficiency than high-frequency users](usage-frequency-predicts-gi-pocus-proficiency.md) — related
 - [Knowledge and practice gaps concentrate in tube flushing, enteral nutrition with lower gastrointestinal bleeding, intra-abdominal pressure measurement and caloric/protein assessment](en-specific-knowledge-practice-gaps.md) — related

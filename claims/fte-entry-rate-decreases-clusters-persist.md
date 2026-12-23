@@ -47,4 +47,4 @@ Global patterns evident in thinking-time-vs-index plots for subjects across both
 ## Related Claims
 - [A fractal-clustered link matrix yields a reasonable recall function but loses the decreasing term entry rate](fractal-matrix-solves-gamma-loses-rate-decline.md) — related
 - [FTE thinking times correlate with term relatedness: expert-judged unrelated terms take longer to recall](fte-thinking-time-correlates-term-relatedness.md) — related
-- [FTE thinking-time logarithms are approximately normally distributed with a leading spike and slight right skew](fte-thinking-times-lognormal-with-spike.md) — related
+- FTE thinking-time logarithms are approximately normally distributed with a leading spike and slight right skew — related

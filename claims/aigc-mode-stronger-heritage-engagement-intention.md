@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i0`–`i2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sun L and Liu L 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i2` Learning mode had a significant main effect on SHEI, with the AIGC-supported mode reporting higher engagement intention. [→ Sun L and Liu L 2026](#sun-l-and-liu-l-2026)

@@ -56,5 +56,5 @@ Quasi-experimental pre-test post-test non-equivalent control group study of 122 
 - [Concept map teaching significantly raised Form Two students' overall History achievement compared with conventional teaching](concept-maps-raise-overall-history-achievement.md) — related
 - [Concept map teaching significantly raised Form Two students' structured-question History scores compared with conventional teaching](concept-maps-raise-structured-question-history-scores.md) — related
 - [Home related science activities enhanced junior secondary students' basic science performance better than utilizing only school science or classroom activities](home-related-science-activities-improve-basic-science-performance.md) — related
-- [Before teaching, lecture and concept map groups did not differ significantly in puerperal sepsis learning scores](no-pretest-difference-lecture-concept-map.md) — related
+- Before teaching, lecture and concept map groups did not differ significantly in puerperal sepsis learning scores — related
 - [Laboratory-based pedagogy significantly improves junior secondary students' adjusted posttest Basic Science achievement over conventional teacher-centred instruction](lbp-improves-basic-science-achievement.md) — related

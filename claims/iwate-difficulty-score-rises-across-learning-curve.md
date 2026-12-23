@@ -47,8 +47,8 @@ Cumulative average analysis of Iwate difficulty scores in the Phase 2 (Proficien
 ## Related Claims
 - [Approximately 65 robotic liver resections are needed for a surgeon already experienced in open and laparoscopic liver surgery to attain full mastery](65-cases-to-full-mastery-robotic-liver-resection.md) — related
 - [A surgeon's robotic liver resection learning curve divides into four phases: Competency (cases 1–20), Proficiency (21–30), Early Mastery (31–65), and Full Mastery (66–100)](four-phase-robotic-liver-learning-curve.md) — related
-- [The two centers followed opposite volume-complexity trajectories during implementation](opposite-volume-complexity-trajectories.md) — related
+- The two centers followed opposite volume-complexity trajectories during implementation — related
 - [Perioperative outcomes vary significantly across learning-curve phases, with morbidity peaking at 80% in the Proficiency phase when major resections begin](outcomes-vary-across-learning-phases-morbidity-peaks-phase-2.md) — related
 - [Cumulative average operation time in robotic liver resections decreases significantly across a surgeon's first 100 cases, from about 450 to about 300 minutes](robotic-liver-resection-operation-time-declines-over-100-cases.md) — related
-- [Estimated blood loss decreased modestly as institutional case numbers progressed, while higher IWATE difficulty increased blood loss](blood-loss-decreases-with-case-number-iwate-increases.md) — related
+- Estimated blood loss decreased modestly as institutional case numbers progressed, while higher IWATE difficulty increased blood loss — related
 - [The ChatGPT group showed the steepest cumulative learning curves for both theoretical knowledge (slope 13.02) and skills (slope 0.62) among the three training groups](chatgpt-group-steepest-learning-curves.md) — related

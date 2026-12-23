@@ -67,5 +67,5 @@ Discussion-section interpretation in this longitudinal study of 117 medical stud
 ## Related Claims
 - [In the dark path, exhaustion does not mediate the self-criticism–GPA relationship, but higher initial self-criticism links to higher initial exhaustion and lower GPA, and decreasing exhaustion links to rising GPA](dark-path-self-criticism-exhaustion-gpa.md) — related
 - [Exhaustion is significantly negatively related to academic achievement (rc+ = −.15)](exhaustion-negative-achievement.md) — related
-- [Nationality and gender covariates predict engagement, self-criticism and exhaustion trajectories among medical Bachelor students](nationality-gender-covariate-trajectories.md) — related
+- Nationality and gender covariates predict engagement, self-criticism and exhaustion trajectories among medical Bachelor students — related
 - [Reduced efficacy shows the largest negative correlation with academic achievement (rc+ = −.39)](reduced-efficacy-largest-negative-achievement.md) — related

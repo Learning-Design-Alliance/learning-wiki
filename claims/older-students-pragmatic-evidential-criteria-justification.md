@@ -67,7 +67,7 @@ In the qualitative analysis of written responses, "about 75% to 80% of the 11th-
 - [Epistemic Beliefs](../learner-variables/epistemic-beliefs.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Four intermediate epistemic levels — late absolutist, early multiplist, late multiplist, and early evaluatist — emerged when students' forced-choice assumptions were triangulated with their written justifications](four-intermediate-epistemic-levels-model-evaluation.md) — related
+- Four intermediate epistemic levels — late absolutist, early multiplist, late multiplist, and early evaluatist — emerged when students' forced-choice assumptions were triangulated with their written justifications — related
 - [Eighth- and 11th-grade students do not differ statistically significantly in their choice of epistemic assumptions about model evaluation, although a higher percentage of 11th graders chose the evaluatist assumption](grade-levels-no-significant-difference-model-evaluation-assumptions.md) — related
 - [Participants with evaluativist epistemic beliefs are more likely to write two-sided reports than those with absolutist or multiplist epistemic beliefs](evaluativist-beliefs-two-sided-reports.md) — related
 - [The context of model-evaluation questions significantly influenced students' epistemic views, with fewer than half of students giving consistent answers across the SARS and dinosaur-extinction contexts](question-context-shifts-epistemic-views-model-evaluation.md) — related

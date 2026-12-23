@@ -46,7 +46,7 @@ Comparative knowledge analysis across experience categories using Kruskal-Wallis
 
 ## Related Claims
 - [Overall knowledge scores did not differ significantly by sepsis training level or highest qualification, with differences only at item level](no-overall-knowledge-score-group-differences.md) — related
-- [School background experience affects TQM perceptions, with 11-15-year staff less positive in cultural and human-resource dimensions; professional seniority shows no significant difference](background-experience-effect-tqm-perceptions.md) — related
+- School background experience affects TQM perceptions, with 11-15-year staff less positive in cultural and human-resource dimensions; professional seniority shows no significant difference — related
 - [Hip fracture-specific regional analgesia training was significantly more common among ED doctors with ≥6 years of experience than those with <1 year](hip-fracture-ra-training-more-common-senior-doctors.md) — related
 - [Lack of skills is the most cited barrier to using regional analgesia for hip fractures, and reporting this barrier decreases significantly with ED experience](lack-of-skills-barrier-decreases-with-experience.md) — related
 - [ED doctors' theoretical knowledge of regional analgesia for hip fractures is low for single best answer and complications questions but higher for contraindications and indications](ra-hip-fracture-knowledge-scores-low-sba-complications.md) — related

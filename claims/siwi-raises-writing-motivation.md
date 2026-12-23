@@ -52,4 +52,4 @@ Cluster-randomized replication using the Writing Activity and Motivation Scale, 
 - [SIWI improved discourse-level writing traits in both personal narrative and persuasive genres among grade 3-5 d/hh students](siwi-writing-trait-gains-elementary-dhh.md) — related
 - [SIWI PD increased deaf education teachers' interest in teaching writing, with a large experimental effect](siwi-pd-increased-interest-teaching-writing.md) — related
 - [Teachers implemented interactive instruction principles more faithfully than strategic or linguistic/metalinguistic principles in their first year of SIWI professional development](siwi-fidelity-interactive-first.md) — related
-- [Treatment and comparison groups differed significantly at pretest on most writing and language measures, favoring comparison](siwi-pretest-differences-limitation.md) — related
+- Treatment and comparison groups differed significantly at pretest on most writing and language measures, favoring comparison — related

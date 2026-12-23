@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jiayi Han 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` The proportion of structured memory units in free recall was significantly higher in the dynamic group (0.55 ± 0.10) than in the static group (0.44 ± 0.08), t = 3.489, p = 0.001, Cohen's d = 1.215. [→ Jiayi Han 2026](#jiayi-han-2026)

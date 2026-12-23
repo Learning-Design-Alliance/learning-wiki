@@ -68,4 +68,4 @@ Same T4 item in the post-test; "more than half of the participants (n = 19; 51.4
 - [Seniors improved on all test questions after the sessions but retained most difficulty on fraction calculation and polygon identification](item-level-gains-residual-fraction-difficulty.md) — a broader claim this one bears on
 - [Post-test scores after the four STEAM sessions were significantly higher than pre-test scores among the seniors](significant-pre-post-score-increase-golden-ratio-sessions.md) — a broader claim this one bears on
 - [Senior citizens showed widespread unfamiliarity with the golden ratio, the Fibonacci sequence and related terms before the STEAM sessions](seniors-lack-golden-ratio-knowledge-diagnostic.md) — related
-- [Seniors partially agreed that the golden ratio spans areas of knowledge, with strongest agreement on sustainability applications](seniors-partial-agreement-golden-ratio-steam-areas.md) — related
+- Seniors partially agreed that the golden ratio spans areas of knowledge, with strongest agreement on sustainability applications — related

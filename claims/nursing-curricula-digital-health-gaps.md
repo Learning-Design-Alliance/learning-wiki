@@ -46,6 +46,6 @@ Narrative review synthesis citing prior studies (including a systematic review o
 
 
 ## Related Claims
-- [No post-pandemic scholarship establishes telehealth competencies for pre-licensure nursing education](no-post-pandemic-prelicensure-telehealth-competency-scholarship.md) — related
+- No post-pandemic scholarship establishes telehealth competencies for pre-licensure nursing education — related
 - [During AI-tutor interactions, students' turns were dominated by help requests with near-absent monitoring and evaluation](request-dominance-monitoring-evaluate-absent.md) — related
 - [Small-group, communication-focused SP simulations increase pre-licensure nursing students' comfort and confidence in therapeutic communication](sp-simulation-increases-therapeutic-communication-comfort.md) — related

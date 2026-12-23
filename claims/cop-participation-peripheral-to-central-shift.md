@@ -64,7 +64,7 @@ Colleague interview (Francesca, 2024) triangulated with facilitator observations
 
 
 ## Related Claims
-- [In AdLab observations, a centrally-positioned student's positive affect toward physics became spontaneous and unsolicited](spontaneous-positive-affect-central-membership.md) — related
+- In AdLab observations, a centrally-positioned student's positive affect toward physics became spontaneous and unsolicited — related
 - [In the case of Sally, exploring physics through legitimate peripheral practice led to declaring a physics major and a shift from moratorium to identity achieved status](sally-moratorium-to-achieved.md) — related
 - [Sustained positive affect and increasing acceptance in a research group accompany a student's growing commitment to a physics identity](sally-positive-affect-research-group.md) — related
 - [Pedagogical agency enacted leadership: micro-sequencing, macro-sequencing, and systems-thinking changes in instruction](pedagogical-agency-sequencing-systems-thinking.md) — related

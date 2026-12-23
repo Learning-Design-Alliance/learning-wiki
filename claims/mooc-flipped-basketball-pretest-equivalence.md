@@ -24,6 +24,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person · recheck by 2026: local conditions change quickly
+> **Design limits** · Hu T 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i?` Independent samples t-tests showed no statistically significant pre-test differences between the experimental and control groups on any of the four measures (all p > 0.05). [→ Hu T 2023](#hu-t-2023)

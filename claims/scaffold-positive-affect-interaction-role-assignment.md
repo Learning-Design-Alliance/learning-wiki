@@ -46,4 +46,4 @@ Two-way ANOVA in the quasi-experimental study of 98 undergraduates in four condi
 
 ## Related Claims
 - [Role assignment increased students' negative affect during dialogic peer feedback](role-assignment-increased-negative-affect.md) — related
-- [Argumentation scaffold improved social metacognitive knowledge and judgments, independent of role assignment](scaffold-social-metacognition-knowledge-judgments.md) — related
+- [Students given an argumentation scaffold reported higher social metacognitive knowledge and judgments, independent of role assignment](scaffold-social-metacognition-knowledge-judgments.md) — related

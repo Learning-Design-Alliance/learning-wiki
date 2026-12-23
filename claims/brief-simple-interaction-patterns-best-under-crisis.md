@@ -48,4 +48,4 @@ Observational multi-method study of nuclear power plant crews (Stachowski et al.
 - [Stress predominantly impairs team performance through a narrow task-execution focus, unclear responsibilities, diminished situational understanding and emotional effects](stress-impairs-team-performance-narrow-focus-unclear-responsibilities.md) — related
 - [Off-task activity appeared more common in the larger six-to-seven-member teams than in the compact teams, though not in every larger team](off-task-more-common-in-larger-making-teams.md) — a narrower finding that bears on this claim
 - [Overconfidence in situational awareness under stress increases risk-taking, and perceived team engagement reduces this overconfidence](team-engagement-reduces-sa-overconfidence-risk-taking.md) — related
-- [Stressors experienced by teams under pressure fall into three non-mutually exclusive types: performance pressure, role pressure and time pressure](three-team-stressor-types-performance-role-time.md) — related
+- Stressors experienced by teams under pressure fall into three non-mutually exclusive types: performance pressure, role pressure and time pressure — related

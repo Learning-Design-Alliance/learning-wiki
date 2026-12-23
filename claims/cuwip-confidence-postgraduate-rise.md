@@ -45,7 +45,7 @@ Self-reported attendee survey figures around the 2020 Conference for Undergradua
 
 
 ## Related Claims
-- [After the later workshops, 100% of attendees reported feeling more confident assisting in theatre and would recommend the course](unanimous-confidence-and-recommendation-later-workshops.md) — related
+- After the later workshops, 100% of attendees reported feeling more confident assisting in theatre and would recommend the course — related
 - [NIPT training significantly improved midwives' self-perceived confidence in discussing NIPT with women, sustained at one-month follow-up](nipt-training-improved-midwife-confidence.md) — related
 - [Delegates' confidence in dealing with ECMO increased after the simulation course, with 93% agreeing they felt more confident](ecmo-simulation-confidence-increase.md) — related
 - [Most postgraduate trainees (84.6%) reported confidence in applying CT skills in professional life after the foundation course](ct-course-confidence-feedback-84-percent.md) — related

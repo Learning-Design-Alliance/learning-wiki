@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hoda Ahmari Tehran 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i2` Total reflective thinking correlated negatively with total PSI (r = −0.32, p < 0.01), and critical reflection correlated with approach–avoidance style (r = −0.39, p < 0.01). [→ Hoda Ahmari Tehran 2026](#hoda-ahmari-tehran-2026)

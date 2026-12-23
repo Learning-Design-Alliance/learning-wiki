@@ -46,5 +46,5 @@ An anonymous 16-question 5-point Likert questionnaire completed by student volun
 
 
 ## Related Claims
-- [Mean Likert ratings across engagement, collaboration, conceptual understanding, and satisfaction criteria were approximately 4.00 on the 5-point scale](mhw-tbl-mean-likert-4.md) — a broader claim this one bears on
+- Mean Likert ratings across engagement, collaboration, conceptual understanding, and satisfaction criteria were approximately 4.00 on the 5-point scale — a broader claim this one bears on
 - [In a two-class comparison experiment, groups using the MBCL platform earned statistically higher cooperative learning grades than groups using the conventional hand-raising interaction method](mbcl-groups-outperform-conventional-method-cooperative-learning.md) — related

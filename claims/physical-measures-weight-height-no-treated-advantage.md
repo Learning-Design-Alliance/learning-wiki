@@ -49,5 +49,5 @@ Physical tests taken by the school's physical director: standing height and weig
 
 ## Related Claims
 - [After one school year, the dental-treatment class led in nine of ten psychological and psycho-physical tests, having led in only five of ten before treatment](dental-treatment-class-led-nine-of-ten-tests-after-treatment.md) — related
-- [Groups one year ahead of normal grade increase more rapidly in both weight and height than normal groups of the same age, with one exception](above-grade-faster-growth-increments.md) — related
+- Groups one year ahead of normal grade increase more rapidly in both weight and height than normal groups of the same age, with one exception — related
 - [Group averages are misleading when applied to individual pupils because of extensive overlapping in weight and height across grades](group-averages-misleading-individual-overlap.md) — related

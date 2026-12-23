@@ -54,7 +54,7 @@ Linear regression of demographic factors on follow-up exam scores (Table 4). The
 - [Training institute (HTI) significantly influenced clinical case and physical exam scores at follow-up](hti-influences-assessment-scores.md) — related
 - [Patient satisfaction differs significantly by patient age and gender but not by monthly income or residence](patient-satisfaction-differs-by-age-gender-not-income-residence.md) — related
 - [Multivariate analysis identified experience with the respective device, and level of medical education, as factors influencing insertion success, and device experience as the only factor influencing time to first ventilation](device-experience-predicts-success-and-speed.md) — related
-- [Men perform considerably better than women in the physics and mathematics parts of the admission test](men-outperform-women-physics-mathematics-admission.md) — related
+- Men perform considerably better than women in the physics and mathematics parts of the admission test — related
 - [In-person superiority varied by subgroup: significant for men, participants over 31, bachelor-level education, and 4+ years of experience, but not significant for women, younger participants, or less-experienced providers](in-person-advantage-subgroup-pattern.md) — related
 - [Post-test scientific-writing knowledge differences by gender and age were not statistically significant in the gamified platform study](no-gender-age-differences-writing-knowledge-gains.md) — reports the opposite
 - [Satisfaction with the VR experience differed significantly by gender, with female students reporting higher satisfaction than male students](vr360-satisfaction-gender-difference.md) — related

@@ -85,7 +85,7 @@ After one astrophysics professor kept her waiting months before reporting no fun
 ## Related Claims
 - [Rejection from potential research groups, perceived as personal failing, undermined belonging and drove consideration of leaving](group-search-rejection-undermined-belonging-attrition-risk.md) — related
 - [Even the top students in a school can go almost unnoticed by adults in college planning, missing steering to selective colleges and relying on luck to find a good fit](top-students-unnoticed-college-planning.md) — related
-- [Two physics PhD students had drastically different experiences joining a research group in graduate school](drastically-different-phd-group-search-experiences.md) — a broader claim this one bears on
+- Two physics PhD students had drastically different experiences joining a research group in graduate school — a broader claim this one bears on
 - [Physics PhD students characterize joining a research group as a significant decision because of the advisor relationship, long-term commitment, career impact, and risk of leaving](joining-research-group-significant-decision-phd.md) — related
 - [Students with broader research interests upon entering graduate school tended to join research groups later than students with narrower interests](broad-interests-later-group-joining.md) — related
 - [Nearly half of physics PhD students in the sample committed to a research group during or before their first semester of graduate school](half-phd-students-commit-group-first-semester-or-before.md) — related

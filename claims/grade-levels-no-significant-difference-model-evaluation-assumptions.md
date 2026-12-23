@@ -48,8 +48,8 @@ Chi-square independent tests on 188 surveyed students' forced-choice answers (10
 - [Epistemic Beliefs](../learner-variables/epistemic-beliefs.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Four intermediate epistemic levels — late absolutist, early multiplist, late multiplist, and early evaluatist — emerged when students' forced-choice assumptions were triangulated with their written justifications](four-intermediate-epistemic-levels-model-evaluation.md) — related
+- Four intermediate epistemic levels — late absolutist, early multiplist, late multiplist, and early evaluatist — emerged when students' forced-choice assumptions were triangulated with their written justifications — related
 - [Among students choosing multiplist and evaluatist assumptions, 11th-grade students were more likely than eighth-grade students to justify their views with pragmatic and evidential criteria of knowing](older-students-pragmatic-evidential-criteria-justification.md) — related
 - [The context of model-evaluation questions significantly influenced students' epistemic views, with fewer than half of students giving consistent answers across the SARS and dinosaur-extinction contexts](question-context-shifts-epistemic-views-model-evaluation.md) — related
-- [African and Asian students did not differ significantly in their answers about ChatGPT](no-background-difference-in-chatgpt-opinions.md) — related
+- African and Asian students did not differ significantly in their answers about ChatGPT — related
 - [More than 96% of students in each semester listed model objective, variables, assumptions, and sensitivity analysis among their top six criteria for evaluating a model.](midterm-modeling-process-criteria-mastery.md) — related

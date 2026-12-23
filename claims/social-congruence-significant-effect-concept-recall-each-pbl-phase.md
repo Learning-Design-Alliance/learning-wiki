@@ -49,4 +49,4 @@ ANCOVA of concept recall scores from 223 second-year polytechnic students in a o
 - [Students' recalled concepts increased sharply after self-directed learning and only marginally after the reporting phase](concept-recall-increases-across-pbl-phases.md) — related
 - [No significant effects of tutor subject-matter expertise or cognitive congruence were found on concept recall at any PBL phase](no-significant-expertise-cognitive-congruence-effect-learning-phases.md) — related
 - [A special-issue study proposed and tested a model of how collaborative group work and independent self-study interact and build on each other across PBL phases](pbl-cumulative-learning-phase-model-study.md) — related
-- [A special-issue study applied a microanalytical approach to determine which tutor-related behaviors most affect students' knowledge construction and when during PBL](tutor-behaviors-knowledge-construction-microanalytic-study.md) — a broader claim this one bears on
+- A special-issue study applied a microanalytical approach to determine which tutor-related behaviors most affect students' knowledge construction and when during PBL — a broader claim this one bears on

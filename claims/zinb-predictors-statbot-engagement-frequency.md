@@ -84,7 +84,7 @@ In the same ZINB count model of StatBot use, prior knowledge carried a negative 
 - [CAMEO users are more likely to be young, male, less educated, and international than other certificate earners](cameo-users-more-likely-young-male-international.md) — related
 - [Gender, computer experience and computer attitudes each significantly predict classroom computer use](gender-experience-attitudes-predict-computer-use.md) — related
 - [Male students show higher PSMU scores than female students in three of five studies examining gender](males-higher-psmu-scores-mena-students.md) — related
-- [Student personal and educational characteristics (gender, age, grade, GPA, courses taken, SAE type) were descriptively profiled for the 102 participants in the two groups](participant-characteristics-oklahoma-animal-science-students.md) — related
+- Student personal and educational characteristics (gender, age, grade, GPA, courses taken, SAE type) were descriptively profiled for the 102 participants in the two groups — related
 - Female students used the application more and learned more vocabulary, while male students scored higher on performance rating and posttest — related
 - [Female participants scored significantly higher than male participants on perceived skills in promoting student SEL](lq-gender-difference-perceived-sel-skills.md) — related
 - [Female students are more negative about their overall integrated TBL experience than male students.](female-students-more-negative-overall-tbl-experience.md) — related
@@ -95,7 +95,7 @@ In the same ZINB count model of StatBot use, prior knowledge carried a negative 
 - [Only course repetition, among demographic variables, is significantly associated with lower ATSHWS scores](course-repetition-lower-atshws-scores.md) — related
 - [Gender differences in statistics engagement favor female students in clinical application and method familiarity, with all comparisons significant at p < 0.05](gender-differences-statistics-engagement-medical-students.md) — related
 - [General experience of the journal club differed by gender and course, with engagement and clarity ratings varying between groups](journal-club-engagement-clarity-group-differences.md) — reports the opposite
-- [Discipline-level predictors differed: gender predicted anatomy scores, graduate type predicted physiology, social sciences and biochemistry scores](discipline-level-predictors-bsre.md) — related
+- Discipline-level predictors differed: gender predicted anatomy scores, graduate type predicted physiology, social sciences and biochemistry scores — related
 - [Gender effects on e-Learning use ran in opposite directions across measures: females used live chats with colleagues more (p < 0.05) but were less likely than males to write IAs (Coef.=-0.49) or upload assignments (Coef.=-0.66)](ghana-elearning-gender-mixed-effects-utilization.md) — related
 - [In the multiple regression, female students earn significantly higher graduate grades than male students with the same admissions scores (β = 0.13, p = .04)](female-higher-ggpa-holding-scores-constant.md) — related
 - [Voluntary tutor usage is positively correlated with Unit 1 assessment grades among adult learners (Transactions coefficient 0.26, p < 0.001)](tutor-transactions-positive-grade-correlation.md) — related

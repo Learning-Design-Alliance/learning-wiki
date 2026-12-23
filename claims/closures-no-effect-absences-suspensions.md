@@ -69,7 +69,7 @@ Quantitative analysis of administrative data comparing closed and welcoming scho
 
 ## Related Claims
 
-- [In Maryland, disciplinary removals (out-of-school suspensions and expulsions) declined over the past 10 years while discipline disparities persisted](maryland-disciplinary-removals-declined-disparities-persist.md) — related
+- In Maryland, disciplinary removals (out-of-school suspensions and expulsions) declined over the past 10 years while discipline disparities persisted — related
 - [Core GPA was not affected immediately after closures, but students from closed schools showed small negative effects in years three and four, more pronounced for students in grades 3-5 at announcement](core-gpa-delayed-negative-effects-closed-schools.md) — related
 - [Welcoming-school students transferred out at higher-than-expected rates just before the merger, driven exclusively by the 14 welcoming schools that had to relocate into closed-school buildings](welcoming-school-mobility-spike-relocating-schools.md) — related
 - [Test scores of students in both closed and welcoming schools were negatively affected, with closed-school students showing the largest negative effect](test-scores-negatively-affected-closed-and-welcoming-schools.md) — related

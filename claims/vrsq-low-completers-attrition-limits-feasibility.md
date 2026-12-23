@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Song XiaCheng 2026: no comparison group · Song XiaCheng 2026 (2): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` VR participants with valid data reported low VRSQ symptoms (36 of 46, 78%, reported zero symptoms), while 10 of 56 assigned VR participants were excluded for discomfort, technical failure, or incomplete participation. [→ Song XiaCheng 2026](#song-xiacheng-2026)

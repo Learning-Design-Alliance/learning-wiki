@@ -46,7 +46,7 @@ Spearman correlation analysis in the same survey of 287 students. The article re
 
 ## Related Claims
 - [Communication apprehension differed by academic department, with health communication sciences students higher than radiological sciences students](ca-differences-academic-departments-health-college.md) — related
-- [GPA was significantly positively correlated with self-esteem among female health college students (r = 0.065, p = 0.02)](gpa-positive-correlation-self-esteem-female-health-students.md) — related
+- GPA was significantly positively correlated with self-esteem among female health college students (r = 0.065, p = 0.02) — related
 - [Among female health college students during COVID-19, 28.2% reported high communication apprehension and interpersonal speaking showed the highest apprehension (mean 19.3)](high-communication-apprehension-female-health-students-covid.md) — related
 - [Married female students reported significantly higher communication apprehension than single students](married-students-higher-communication-apprehension.md) — related
-- [Self-esteem did not significantly moderate the relationship between communication apprehension and GPA among female health college students](self-esteem-no-moderating-effect-ca-gpa.md) — related
+- Self-esteem did not significantly moderate the relationship between communication apprehension and GPA among female health college students — related

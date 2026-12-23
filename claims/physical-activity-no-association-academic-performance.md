@@ -47,7 +47,7 @@ ANOVA (N = 1,049) and stepwise linear regression (Model 1, Step 4) both found no
 ## Related Claims
 - [The overall prospective relationship between physical activity and academic achievement is effectively null in this population sample](pa-academic-relationship-effectively-null.md) — a broader claim this one bears on
 - [The negative association between vigorous-intensity physical activity and academic performance disappears after adjusting for school fixed effects](vigorous-activity-association-school-fixed-effects.md) — related
-- [Physical activity and fast-food consumption show no significant direct or brain-mediated association with adolescent academic achievement](no-brain-mediated-link-activity-fastfood-grades.md) — related
+- Physical activity and fast-food consumption show no significant direct or brain-mediated association with adolescent academic achievement — related
 - [Substituting academic classes with two weekly PA sessions was neither detrimental to cognitive performance nor academic achievement](pa-substitution-not-detrimental.md) — related
 - [Objectively measured physical activity shows no significant association with academic achievement in children with overweight/obesity](physical-activity-no-association-academic-achievement.md) — related
 - [Trait mindfulness does not moderate the association between health behaviours and academic performance in the simultaneous regression model](trait-mindfulness-no-moderation-health-behaviours-academic-performance.md) — related

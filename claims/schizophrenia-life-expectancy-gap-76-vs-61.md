@@ -46,4 +46,4 @@ The paper reports, citing Hennekens et al. (2005) and Crump et al. (2013), that 
 
 
 ## Related Claims
-- [Type 3 and 5 coronary perforations carry markedly higher life-threatening injury and mortality than other PCI complications in operator reports](coronary-perforation-highest-severity-mortality.md) — related
+- Type 3 and 5 coronary perforations carry markedly higher life-threatening injury and mortality than other PCI complications in operator reports — related

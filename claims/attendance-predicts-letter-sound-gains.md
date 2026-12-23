@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Deepti Bora 2025: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Across both intervention groups, more attendance at teacher-led phonics lessons predicted larger paper-based letter sound knowledge gains. [→ Deepti Bora 2025](#deepti-bora-2025)

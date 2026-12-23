@@ -45,5 +45,5 @@ Self-administered questionnaire completed by 457 LHWs, reported in the Results s
 
 
 ## Related Claims
-- [Communities recognise LHWs mainly as polio vaccinators, compromising recognition of their broader MNCH role](lhws-perceived-as-polio-workers.md) — related
+- Communities recognise LHWs mainly as polio vaccinators, compromising recognition of their broader MNCH role — related
 - [Lady Health Workers currently perform antenatal identification, danger-sign screening, counselling and referral tasks that form the existing platform for community-level pre-eclampsia care in Pakistan](lhw-current-antenatal-responsibilities-platform.md) — related

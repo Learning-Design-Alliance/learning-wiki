@@ -67,7 +67,7 @@ Replication path analysis in the QLSCD population-representative sample (n = 158
 - [The mediating contribution of preschool crystallized abilities to school achievement is time-limited, fading after grade 3](crystallized-contribution-time-limited-after-grade-3.md) — related
 - [Preschool fluid abilities (visual-spatial skills, short-term memory) predict crystallized abilities, supporting the mediation sequence](fluid-abilities-predict-crystallized-factor.md) — related
 - [Beyond crystallized abilities, preschool fluid abilities retain only small direct contributions to later-grade achievement, while cognitive flexibility contributes none](modest-direct-fluid-contributions-later-grades.md) — related
-- [The reverse mediation model, with fluid abilities as mediator, fits the data poorly and is theoretically unlikely](reverse-mediation-model-rejected.md) — related
+- The reverse mediation model, with fluid abilities as mediator, fits the data poorly and is theoretically unlikely — related
 - [Bootstrapped indirect effects show fluid abilities reach achievement across primary school mainly through crystallized abilities and prior achievement](bootstrapped-mediated-fluid-effects-achievement.md) — related
 - [School achievement is highly stable across primary school, with prior achievement the main predictor by grades 4 and 6](school-achievement-high-autoregressive-stability.md) — related
 - [Neuropsychological double dissociations and fractionation evidence contradict interpreting g as a within-individual general cognitive ability](neuropsychological-dissociation-against-general-ability.md) — related

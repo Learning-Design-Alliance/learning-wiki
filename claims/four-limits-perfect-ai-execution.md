@@ -79,13 +79,13 @@ Theoretical argument on the safety/legitimacy distinction. The article holds tha
 - [AI-generated text can pass as human-authored in up to 80% of cases, making reliable differentiation a significant challenge](ai-text-passes-as-human-up-to-80-percent.md) — related
 - [Detection-oriented integrity approaches are increasingly misaligned with GenAI-augmented assessment (theoretical argument)](detection-approaches-misaligned-genai-assessment.md) — related
 - [Every assessment procedure or instrument embodies a sense of telos, producing data that locate people along the researcher's assumed developmental path](assessment-instruments-embed-telos.md) — related
-- [Commercialization of AIED brings funding and sustainable systems but carries profit-motive risks misaligned with education's long-term goals](commercialization-aied-benefits-and-profit-motive-risks.md) — related
+- Commercialization of AIED brings funding and sustainable systems but carries profit-motive risks misaligned with education's long-term goals — related
 - [AI in accountability-oriented policy risks automated decision-making replacing human judgment and poor-quality data driving high-stakes decisions](aied-policy-automated-accountability-risks.md) — a narrower finding that bears on this claim
 - [AI-based assessment systems show strong internal performance and early real-time deployment for critical view of safety detection, but lack external validation and clinical impact evidence](ai-lc-assessment-strong-internal-weak-external.md) — related
 - [ChatGPT-4.0 and 3.5 cannot replace the comprehensive skill set required for effective medical practice](chatgpt-cannot-replace-comprehensive-medical-practice-skills.md) — related
 - [Assessment setting is a foundational criterion for AI vulnerability because unobserved AI use cannot be reliably detected](assessment-setting-primary-ai-vulnerability-criterion.md) — related
 - [Realism of the dramatization strategy contributes to perceived legitimacy and triggers psychological reactions resembling actual practice](realism-legitimacy-dramatization-simulation.md) — related
 - [The authors argue that safety interventions targeting more than one dimension of the 3D safety model (culture, system, technology) are more likely to make a substantial impression than one-dimensional interventions](multi-dimensional-safety-interventions-hypothesis.md) — related
-- [The legitimacy of academic rules rests in the legitimacy of the issuing authority, not in individual students' judgments of rational justification](rule-legitimacy-rests-with-issuing-authority.md) — related
+- The legitimacy of academic rules rests in the legitimacy of the issuing authority, not in individual students' judgments of rational justification — related
 - [Behavioural architecture risks a Solaria effect: improving individual outcomes while dismantling collective learning capacity that current metrics cannot detect](solaria-risk-collective-capacity-loss.md) — related
 - [Markers cannot reliably distinguish AI-produced student work from student-authored work, even with authentic assessment formats](markers-cannot-detect-genai-assessments.md) — related

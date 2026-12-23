@@ -55,7 +55,7 @@ School-level analysis of 2004–06 Cal-SCHLS and testing data. After socioeconom
 - [African-American students' disproportionate retention was largely explained by lower prior test scores](retention-racial-disparity-explained-by-scores.md) — related
 - [Racial achievement gaps in Chicago increased in all three eras, with African American students falling behind all other groups, especially in Era 3](cps-racial-gaps-increased-african-american-students.md) — related
 - [Large racial and socioeconomic achievement disparities persisted in an affluent high-performing district](ousd-persistent-race-class-disparities.md) — related
-- [Schools serving large numbers of students of color and students from low-income families have significantly fewer resources than schools serving more affluent White students](resource-gaps-high-poverty-schools.md) — related
+- Schools serving large numbers of students of color and students from low-income families have significantly fewer resources than schools serving more affluent White students — related
 - [The authors interpret stereotype threat as a partial explanation for the standardized-test achievement gap between low- and high-SES students](stereotype-threat-partly-explains-ses-achievement-gap.md) — related
 - [The SES achievement gap produced by evaluators occurs even in the absence of actual performance differences](gap-created-absent-performance-differences.md) — related
 - [Lower standardized test scores are not a fixed attribute of African American students](test-scores-not-fixed-attribute.md) — related

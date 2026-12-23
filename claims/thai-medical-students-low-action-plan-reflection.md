@@ -47,5 +47,5 @@ Retrospective analysis of 24 individual reflection sessions from a ten-week intr
 ## Related Claims
 - [No correlation was found between students' highest Gibbs' reflection levels and their history-taking OSCE scores](no-correlation-reflection-level-osce-history-taking.md) — related
 - [Peers recognised areas for improvement and suggested action plans at a higher rate (15%) than students did in individual reflective practice (4%)](peer-feedback-exceeds-individual-reflection-rate.md) — related
-- [Residents' overall reflection levels were low: 58% at thoughtful action, only 4% reaching critical reflection, with 40% showing transformative learning](low-reflection-levels-first-narrative-gp-residents.md) — related
+- Residents' overall reflection levels were low: 58% at thoughtful action, only 4% reaching critical reflection, with 40% showing transformative learning — related
 - [Gibbs' reflective cycle training improves all three reflective ability dimensions (reviewing, reflecting, extending nursing practice) relative to control](gibbs-cycle-training-improves-reflective-dimensions.md) — related

@@ -48,4 +48,4 @@ Pre- and post-test (13 extended matching items, 20 key-feature items) completed 
 - [Gain in skills and knowledge was higher on key feature questions (42%) than on extended matching questions (19%)](key-feature-gain-exceeds-emq-gain.md) — a narrower finding that bears on this claim
 - [Individual gains in skills and knowledge were highly heterogeneous, ranging from 13% to 48%](individual-gain-heterogeneity-13-48-percent.md) — a narrower finding that bears on this claim
 - [All students appreciated the inverted classroom approach because it freed seminar time for interactive, practice-based learning](inverted-classroom-appreciated-interactive-time.md) — related
-- [The seminar's inverted classroom concept received the highest possible marks in the standardized university evaluation](highest-marks-standardized-evaluation.md) — related
+- The seminar's inverted classroom concept received the highest possible marks in the standardized university evaluation — related

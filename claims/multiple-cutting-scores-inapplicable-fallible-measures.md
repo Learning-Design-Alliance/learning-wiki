@@ -47,5 +47,5 @@ Mathematical argument stated in the article's abstract: the case for multiple cu
 ## Related Claims
 - [When the selector variables are fallible, the optimum selection contour may appropriately be shifted to obtain more or fewer selectees.](fallible-selectors-contour-shifting-appropriate.md) — related
 - [The mean of the array of scores on one scale associated with a given score on another fallible measure tends to be nearer the overall mean than the truly corresponding value is, so the regression line does not show true correspondence](otis-1922-array-means-regress-toward-mean.md) — related
-- [The regression equation is a special case of the relation line when one variable is measured without error, and the relation formula is not to be used for prediction](otis-1922-regression-as-special-case.md) — related
-- [For two tests of the same trait with unequal reliabilities, the line of true correspondence is y = (σY/σX)√(rYY/rXX)·x, measured from the respective means](otis-1922-relation-line-with-reliabilities.md) — related
+- The regression equation is a special case of the relation line when one variable is measured without error, and the relation formula is not to be used for prediction — related
+- For two tests of the same trait with unequal reliabilities, the line of true correspondence is y = (σY/σX)√(rYY/rXX)·x, measured from the respective means — related

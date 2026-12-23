@@ -45,8 +45,8 @@ Subset analysis limited to charter students who first enrolled between 2015-16 a
 
 
 ## Related Claims
-- [First- and second-year Idaho charter students show growth not statistically different from their TPS VCRs](idaho-charter-years-of-enrollment-null.md) — a narrower finding that bears on this claim
-- [New Mexico charter students' reading advantage emerges in the third year of enrollment, while math growth does not differ by years enrolled](nm-charter-third-year-reading-gain.md) — reports the opposite
+- First- and second-year Idaho charter students show growth not statistically different from their TPS VCRs — a narrower finding that bears on this claim
+- New Mexico charter students' reading advantage emerges in the third year of enrollment, while math growth does not differ by years enrolled — reports the opposite
 - [Charter learning gains in each of the three growth periods do not differ statistically from TPS peers](wa-charter-gains-by-growth-period.md) — related
 - [Charter enrollment duration matters: first-year students lag in both subjects, while fourth-year students outperform in reading but still lag in math](sc-charter-gains-by-years-of-enrollment.md) — reports the opposite
 - [Washington charter students' overall annual reading and math gains do not differ statistically from matched TPS peers](wa-charter-overall-gains-no-significant-difference.md) — related

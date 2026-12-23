@@ -49,7 +49,7 @@ Semi-structured interviews with 40 first- and second-year physics PhD students f
 - [Students who searched for research groups before arriving to graduate school reported fewer difficulties than students whose search took place during the first year](pre-arrival-search-fewer-difficulties.md) — related
 - [Students who entered graduate school knowing the exact research they wanted tended to commit to a research group early](exact-research-certainty-early-joining.md) — related
 - [Students with broader research interests upon entering graduate school tended to join research groups later than students with narrower interests](broad-interests-later-group-joining.md) — related
-- [Two physics PhD students had drastically different experiences joining a research group in graduate school](drastically-different-phd-group-search-experiences.md) — related
-- [REU participation and prior family familiarity gave Alex access to prospective advisors before matriculation, enabling pre-graduate-school matching](reu-access-enabled-early-advisor-matching.md) — related
+- Two physics PhD students had drastically different experiences joining a research group in graduate school — related
+- REU participation and prior family familiarity gave Alex access to prospective advisors before matriculation, enabling pre-graduate-school matching — related
 - [A first-generation student's search was delayed by missing norms knowledge, conflicting departmental guidance, and funding-based rejections](conflicting-guidance-and-funding-rejections-delayed-group-search.md) — related
 - [Physics PhD students enter graduate school with widely varying certainty about their research interests, spanning broad interests to knowing exact research](interest-certainty-spectrum-phd-students.md) — related

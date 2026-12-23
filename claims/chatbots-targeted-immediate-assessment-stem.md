@@ -47,4 +47,4 @@ Systematic review of literature on digital transformation in education and chatb
 ## Related Claims
 - [GenAI can help students overcome contextual constraints when eliciting feedback](genai-overcomes-eliciting-constraints.md) — related
 - [AI chatbots enable flexible personalized learning by adapting teaching strategies to individual student needs](chatbot-flexible-personalized-learning.md) — related
-- [Experimental-group students reported immediate answers to questions posted on the WeChat platform and found the tool portable and instantly accessible](immediate-wechat-answers-student-perception.md) — related
+- Experimental-group students reported immediate answers to questions posted on the WeChat platform and found the tool portable and instantly accessible — related

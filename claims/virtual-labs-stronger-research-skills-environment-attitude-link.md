@@ -46,5 +46,5 @@ A research experiment comparing an experimental group using virtual laboratories
 
 ## Related Claims
 - [Posttest attitude dimensions were more strongly interconnected in the GIBLEI group than in the traditional-instruction group](giblei-attitude-dimension-correlations.md) — related
-- [Positive correlations exist between use of scientific methods, ability to conduct experiments, and attitude to the learning environment in both experimental and control groups](positive-correlation-scientific-methods-experiments-environment-attitude.md) — related
+- Positive correlations exist between use of scientific methods, ability to conduct experiments, and attitude to the learning environment in both experimental and control groups — related
 - [Pre-service science teachers' scientific process skills rose significantly from pretest to post-test within the experimental group during inquiry-based instruction in a university biology laboratory](inquiry-instruction-improved-preservice-spst-pre-post.md) — related

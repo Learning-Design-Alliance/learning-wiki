@@ -47,5 +47,5 @@ Liability threshold model-fitting results (Fig. 1) for categorical subject-choic
 ## Related Claims
 - [Choosing to continue to A-levels after compulsory education is moderately heritable (44%) with an equally large shared-environment influence (47%)](a-level-continuation-choice-moderately-heritable.md) — related
 - [A-level achievement at age 18 is highly heritable (59% overall; 65% STEM, 49% humanities) with small shared-environment influence](a-level-achievement-highly-heritable.md) — related
-- [Twin and adoption studies suggest that 50–80% of IQ variation is due to genetic differences, with the range reflecting population heritability](iq-variation-50-80-percent-genetic.md) — related
+- Twin and adoption studies suggest that 50–80% of IQ variation is due to genetic differences, with the range reflecting population heritability — related
 - [Educational achievement is highly heritable across school years and subjects, with twin heritability around 60% and SNP heritability around 30%](educational-achievement-heritability-60-percent-twin-30-snp.md) — related

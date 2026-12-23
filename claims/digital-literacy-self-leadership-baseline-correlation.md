@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kefei Tan 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` At pre-test, digital literacy was positively correlated with total self-leadership (r = 0.31), behavior-focused strategies (r = 0.28), natural reward strategies (r = 0.22), and constructive thought pattern strategies (r = 0.26). [→ Kefei Tan 2026](#kefei-tan-2026)

@@ -45,7 +45,7 @@ Spearman correlation analysis in the same 340-student cohort between peer evalua
 
 
 ## Related Claims
-- [Cooperative attitude scores correlate across school years (rs = 0.225) and with paper test scores in both settings](cooperative-attitude-correlates-across-years-and-achievement.md) — related
+- Cooperative attitude scores correlate across school years (rs = 0.225) and with paper test scores in both settings — related
 - [Contribution to group discussion in book review sessions correlates only weakly with paper test scores (rs = 0.146), unlike PBL discussion scores (rs = 0.515)](discussion-book-review-weak-achievement-correlation.md) — related
 - [Peer evaluation scores in all three domains were significantly higher in PBL sessions than in first-year book review sessions](pbl-peer-evaluation-scores-higher-than-book-review.md) — related
 - [Peer evaluation scores for degree of prior learning in first-year book review sessions correlate with those in preclinical PBL sessions (rs = 0.355)](prior-learning-peer-evaluation-correlates-across-years.md) — related

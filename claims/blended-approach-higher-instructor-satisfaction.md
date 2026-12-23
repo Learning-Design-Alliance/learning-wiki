@@ -46,7 +46,7 @@ Bergmans E, Billington A, Thies K-C. (2023). From tradition to innovation: a com
 
 ## Related Claims
 - [Candidate satisfaction did not differ significantly between the traditional 4-step and blended teaching approaches](candidate-satisfaction-no-difference-blended-4step.md) — related
-- [Students in the blended model reported uniformly high satisfaction across course content, teaching effectiveness, and course application dimensions](high-satisfaction-blended-surgical-model.md) — related
+- Students in the blended model reported uniformly high satisfaction across course content, teaching effectiveness, and course application dimensions — related
 - [General course satisfaction was significantly higher in the traditional face-to-face group than in the blended e-learning group](als-satisfaction-higher-face-to-face.md) — related
 - [Experimental-group students rated the IAVSE course significantly higher than the control group rated traditional instruction across seven Likert-scale pedagogical dimensions](iavse-higher-likert-feedback.md) — related
 - [Blended learning interns reported significantly higher satisfaction than traditional-group interns across all five evaluated dimensions](blended-radiology-assistant-higher-satisfaction-all-dimensions.md) — related

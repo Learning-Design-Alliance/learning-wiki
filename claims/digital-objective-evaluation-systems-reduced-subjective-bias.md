@@ -49,6 +49,6 @@ Authors' interpretation in the Discussion, not a tested result. In the competiti
 
 ## Related Claims
 - [Automated AI assessment systems reduce grading time and improve evaluation consistency in nursing education](automated-ai-assessment-reduces-grading-time-bias.md) — a broader claim this one bears on
-- [AI-based assessment practices within PBL contexts remain underdeveloped, with limited empirical evidence on automated feedback, formative assessment, and learning analytics](ai-pbl-assessment-underdeveloped-gap.md) — related
+- AI-based assessment practices within PBL contexts remain underdeveloped, with limited empirical evidence on automated feedback, formative assessment, and learning analytics — related
 - [Mean operative skill scores improved significantly from the 2nd to the 3rd Guanghua Cup at the periodontology, prosthodontics, and dental anatomy stations (p < 0.05)](guanghua-cup-operative-scores-improved-stations-2-4-5.md) — related
 - [Participation in the Guanghua Cup grew across its three years, reaching 24 schools and 228 undergraduate dental students from all geographical regions of China](guanghua-cup-participation-growth-24-schools.md) — related

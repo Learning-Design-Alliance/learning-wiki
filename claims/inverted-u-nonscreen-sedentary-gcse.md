@@ -45,6 +45,6 @@ Prospective observational analysis of 845 adolescents; the quadratic term was th
 
 
 ## Related Claims
-- [Screen and non-screen sedentary behaviours have independent associations with GCSE performance when mutually adjusted](independent-screen-nonscreen-associations.md) — related
+- Screen and non-screen sedentary behaviours have independent associations with GCSE performance when mutually adjusted — related
 - [Each additional hour of non-screen sedentary time (reading/homework) at 14.5y is associated with 23.1 more GCSE points at 16y](non-screen-sedentary-positive-gcse.md) — related
 - [Each additional hour of objectively measured sedentary time at 14.5y is associated with 6.9 more GCSE points at 16y](objective-sedentary-time-positive-gcse.md) — related

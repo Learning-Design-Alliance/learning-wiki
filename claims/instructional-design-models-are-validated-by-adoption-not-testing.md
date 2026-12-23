@@ -64,12 +64,12 @@ A textbook chapter by a co-author of the *Survey of Instructional Design Models*
 - [Existing reflection models lack strategies to manage challenges introduced by GenAI](existing-reflection-models-lack-genai-strategies.md) — related
 - [The framework's validation is limited: structure and parameterisation were tested only on a small dataset and only for predictive accuracy](causal-assessment-framework-validation-limitations.md) — a narrower finding that bears on this claim
 - [A gap exists between prescriptive readings on learner-generated drawing and research-based understandings](gap-prescriptive-versus-research-drawing-strategy.md) — related
-- [Existing approaches to evaluating higher education and school learning environments fall short when judged against contemporary approaches to teaching and learning](learning-space-evaluation-approaches-pedagogical-gaps.md) — related
+- Existing approaches to evaluating higher education and school learning environments fall short when judged against contemporary approaches to teaching and learning — related
 - [Very little empirical work exists on the effectiveness of strategies for developing students' evaluative judgement](little-empirical-work-evaluative-judgement-strategies.md) — a narrower finding that bears on this claim
 - [Many popular school-based prevention approaches have not been well studied to date](popular-prevention-approaches-understudied.md) — a narrower finding that bears on this claim
 - Culture has been mostly ignored as a design construct in the field of instructional design — related
 - [Practitioners hold that general instructional design principles are universal but must be separated from culturally specific applications](universal-principles-separated-from-applications.md) — related
-- [District teams struggled to produce rigorous, reliable evidence for assessing their improvement work](districts-struggled-with-evidence-rigor.md) — related
+- District teams struggled to produce rigorous, reliable evidence for assessing their improvement work — related
 - [Classroom teachers rarely consult research when making decisions about their classroom practices, citing time constraints, the vastness of research, paywalls, and perceived distance from practice](teachers-rarely-consult-research-decision-making.md) — related
 - [The system has no empirical evaluation yet: profile accuracy has not been assessed and learning outcomes remain an open question](ecnuclaw-no-empirical-evaluation-yet.md) — related
 - [The TCSA literature is sparse, with very few empirical or quantitative studies of the models' measurement properties](tcsa-literature-sparse-few-quantitative-studies.md) — a narrower finding that bears on this claim
@@ -84,7 +84,7 @@ A textbook chapter by a co-author of the *Survey of Instructional Design Models*
 - [The article concludes Relevance Theory-based reading teaching has advantages over traditional teaching but leaves evaluation questions open](relevance-theory-reading-conclusion-advantages.md) — related
 - [Existing remediation approach models explain little of the outcome variance in clinical skills, knowledge or professionalism](remediation-models-explain-little-variance.md) — a narrower finding that bears on this claim
 - [Teaching effectiveness at research universities is overwhelmingly assessed with end-of-course student evaluation surveys despite evidence they rarely measure effectiveness and contain known biases](student-evaluations-dominate-despite-bias.md) — a narrower finding that bears on this claim
-- [Teaching strategies must serve personal and human growth, not only instruction and summative evaluation of school performance](teaching-strategies-serve-human-growth.md) — related
+- Teaching strategies must serve personal and human growth, not only instruction and summative evaluation of school performance — related
 - [The article claims the ownership principle immediately generates rich school structures and selection criteria for new elements](ownership-principle-generates-structures.md) — related
 - [Rigorous research is still needed on the educational impact, scalability, cost-effectiveness, and fitness-to-practice effects of blending simulation and e-learning](blended-simulation-elearning-research-gap.md) — a narrower finding that bears on this claim
 - [Validity is a property of tests, whereas validation is an activity, and the two should not be confused](validity-property-validation-activity-distinction.md) — related

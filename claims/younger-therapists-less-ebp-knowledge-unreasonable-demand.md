@@ -48,8 +48,8 @@ Cross-tab trend analyses (Table 6) of associations between demographics and EBP 
 ## Related Claims
 - [English reading competence is the most critical barrier to applying EBP among Vietnamese physical therapists](english-competence-top-barrier-ebp-vietnam.md) — related
 - [Vietnamese physical therapists show an incongruity between reported knowledge of EBP and low frequency of using its five steps](incongruity-ebp-knowledge-versus-frequency-of-use.md) — related
-- [Vietnamese physical therapists report a positive attitude toward EBP, with 80–90% agreeing it is necessary, useful, and improves patient care](vietnamese-pts-positive-attitude-toward-ebp.md) — related
-- [Vietnamese physical therapists read professional literature infrequently, with 41% reading fewer than two articles per month](infrequent-reading-of-professional-literature-vietnam-pts.md) — related
+- Vietnamese physical therapists report a positive attitude toward EBP, with 80–90% agreeing it is necessary, useful, and improves patient care — related
+- Vietnamese physical therapists read professional literature infrequently, with 41% reading fewer than two articles per month — related
 - [Vietnamese physical therapists rely on personal experience, peers, and textbooks rather than research literature for clinical decision-making](pts-rely-on-experience-peers-textbooks-not-research.md) — related
 - [Agreement with introducing CSA varies by age and years since licensure, with DKMs younger than 40 or licensed under 10 years more likely to agree](csa-agreement-varies-age-licensure-years.md) — related
 - [Younger nurses (<20 years) had significantly higher odds of NCI-prevention knowledge than nurses aged 20–40 and 41–60, contrary to prior literature](younger-nurses-higher-nci-knowledge-odds.md) — related

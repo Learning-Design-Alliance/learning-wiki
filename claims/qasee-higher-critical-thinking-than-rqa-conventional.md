@@ -61,4 +61,4 @@ Quasi-experimental pretest-posttest nonequivalent control group study of 107 pre
 - [The CITP learning model affects class X students' critical thinking skills on Ecosystem material compared with conventional learning](citp-affects-critical-thinking-skills.md) — related
 - [LoIRQA produced significantly higher critical thinking scores than LoI or RQA in Indonesian eleventh-grade biology classes](loirqa-higher-critical-thinking-than-loi-rqa.md) — related
 - [Inquiry-creative learning produced substantially higher critical thinking skills than inquiry learning and traditional teaching among prospective STEM teachers](inquiry-creative-outperforms-inquiry-traditional-ct.md) — related
-- [The experimental group significantly outperformed the control group on the final critical thinking test (η² = 0.80)](experimental-outperformed-control-final-test.md) — related
+- [The experimental class rated its critical thinking significantly higher than the control class on the final Critical Thinking Skills Scale (η² = 0.80)](experimental-outperformed-control-final-test.md) — related

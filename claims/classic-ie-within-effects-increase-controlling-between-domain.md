@@ -46,4 +46,4 @@ Reanalysis of PISA 2000 data (N = 55,582 students from 26 countries) comparing c
 
 ## Related Claims
 - [Within-domain effects in the difference I/E model decrease after controlling for between-domain effects when classic I/E between-domain effects are negative](difference-ie-within-effects-decrease-controlling-between-domain.md) — related
-- [Stronger between-domain effects in the I/E model versions are associated with stronger changes in within-domain effects after controlling for the between-domain effects](stronger-between-domain-effects-larger-within-domain-changes.md) — a broader claim this one bears on
+- Stronger between-domain effects in the I/E model versions are associated with stronger changes in within-domain effects after controlling for the between-domain effects — a broader claim this one bears on

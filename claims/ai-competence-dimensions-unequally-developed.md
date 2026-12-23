@@ -48,4 +48,4 @@ Finding reported in the abstract of the survey study with N = 480 vocational sch
 ## Related Claims
 - CFA partially supports the six-dimension structure of perceived AI competence — related
 - Perceived AI competence is best modeled as a latent factor over four dimensions after removing PF and AT — related
-- [Interest profiles combine homogeneous and heterogeneous patterns across the six dimensions](interest-profiles-homogeneous-and-heterogeneous-patterns.md) — related
+- Interest profiles combine homogeneous and heterogeneous patterns across the six dimensions — related

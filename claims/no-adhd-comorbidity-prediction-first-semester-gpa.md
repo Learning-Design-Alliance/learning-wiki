@@ -52,10 +52,10 @@ Hierarchical regression (Table 8) on the Time 1 sample predicted weighted first-
 - [Psychological symptom burden is independently and negatively associated with self-perceived academic performance](psychological-symptom-burden-negative-aps.md) — related
 - [Study completers had significantly better first-semester academic performance than non-completers, while baseline psychiatric symptoms did not differ between groups](completers-higher-gpa-than-non-completers.md) — related
 - [Depressive symptoms are negatively related to GPA among college students](depressive-symptoms-negatively-related-to-gpa.md) — related
-- [Self-reported anxiety and positive affect did not significantly predict NAPLAN scores, though anxiety may have a small non-significant positive effect when depression is held fixed](anxiety-positive-affect-null-naplan.md) — related
+- Self-reported anxiety and positive affect did not significantly predict NAPLAN scores, though anxiety may have a small non-significant positive effect when depression is held fixed — related
 - [Depressive symptomatology is significantly inversely correlated with students' overall evaluation of the distance education experience](depression-negatively-correlated-de-evaluation.md) — related
 - [Exhaustion relates positively to depression and negatively to life satisfaction; engagement relates positively to life satisfaction; neither relates to academic achievement](burnout-engagement-outcomes-achievement-null.md) — related
 - [Poorer study skills correlate with higher depressive symptoms among medical students](poor-study-skills-correlate-depressive-symptoms.md) — related
 - [K-means++ clustering of first-year students' spring-semester CES-D scores identifies four depressive symptom trajectory groups: low-stable, increasing, decreasing, and high-stable](four-depression-trajectory-groups-first-year-spring.md) — related
 - [Externalizing behaviors and conduct problems before the transition are associated with poorer academic outcomes after it](externalizing-behaviors-transition-gpa.md) — reports the opposite
-- [In multivariable logistic regression, neither group, GPA, nor their interaction significantly predicted Pre-CC OSCE performance](osce-logistic-regression-null.md) — related
+- In multivariable logistic regression, neither group, GPA, nor their interaction significantly predicted Pre-CC OSCE performance — related

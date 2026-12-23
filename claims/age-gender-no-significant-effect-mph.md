@@ -50,4 +50,4 @@ Multiple linear regression on 605 students. "For the demographic variables age a
 - [The regression model based on cumulative GPA explains more variance than the model based on first-year GPA](cumulative-gpa-model-better-fit.md) — related
 - [Graduates who earned their Bachelor's degree outside MUW had significantly lower first-year and cumulative GPAs](bachelors-degree-location-negative-predictor.md) — related
 - [All five thematic subtests of the MCQ entrance exam are significant predictors of academic success in the Master of Public Health program](mcq-subtests-significant-predictors-mph.md) — related
-- [Female gender, CAMS college, program type and earlier graduation year each predicted cumulative GPA alongside admission scores](gender-college-program-year-predict-gpa.md) — reports the opposite
+- Female gender, CAMS college, program type and earlier graduation year each predicted cumulative GPA alongside admission scores — reports the opposite

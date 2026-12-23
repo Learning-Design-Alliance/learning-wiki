@@ -52,4 +52,4 @@ The article's IMPACT section reports workforce composition figures citing NSF Sc
 ## Related Claims
 - [Women and minority students are underrepresented in quantum-related Bachelor's disciplines, motivating early introductory QISE courses as gateways](qise-underrepresentation-early-gateway-courses.md) — related
 - [Pre-MAP recruits a higher percentage of underrepresented minorities and an equal percentage of women compared to the incoming UW class (2005-2011)](premap-recruits-higher-urm-percentage.md) — related
-- [Enrollment patterns differ by race/ethnicity mainly in that Asian students more often choose biological sciences, economics, and other STEM, while URM and White students choose similar major distributions](enrollment-patterns-by-race-ethnicity.md) — related
+- Enrollment patterns differ by race/ethnicity mainly in that Asian students more often choose biological sciences, economics, and other STEM, while URM and White students choose similar major distributions — related

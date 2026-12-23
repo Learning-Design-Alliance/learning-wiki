@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Adirbekova Z 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` Adjusted difference in change on Emotion Recognition was 0.88 points, Holm-adjusted p = .034, with a printed effect size of dDiD = 0.48. [→ Adirbekova Z 2026](#adirbekova-z-2026)

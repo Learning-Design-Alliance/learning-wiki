@@ -50,6 +50,6 @@ Bivariate Pearson correlation analysis of the survey variables. The text reports
 ## Related Claims
 - [No gender differences in visual art participation or academic performance among Chinese primary students](no-gender-differences-vap-academic.md) — related
 - [Out-of-school visual art participation in private training centers and parent-supported activities predicts primary students' academic performance](oos-visual-art-predicts-academic-performance.md) — a broader claim this one bears on
-- [Parental SES components differentially relate to parent-supported art participation and academic performance](parental-ses-components-vap2-academic.md) — related
+- Parental SES components differentially relate to parent-supported art participation and academic performance — related
 - [SES does not mediate the effect of private-center visual art participation on academic performance, challenging the social inequality gap reduction model](ses-mediation-visual-art-effects.md) — related
 - [SES predicts parent-supported visual art participation but not participation in private training centers](ses-predicts-vap2-not-vap1.md) — related

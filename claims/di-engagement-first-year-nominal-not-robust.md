@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Anna Apostolidi 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` In first-year classes the unadjusted engagement difference reached nominal significance (p = 0.031, r = 0.39) but was not significant after Holm-Bonferroni correction (p_adj = 0.093). [→ Anna Apostolidi 2026](#anna-apostolidi-2026)

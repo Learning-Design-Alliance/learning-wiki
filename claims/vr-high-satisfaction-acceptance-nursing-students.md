@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Durmuş S.Ç. 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` A significant majority expressed interest in further VR education (88.8%) and were satisfied with the 360-degree immersive video (97.8%); 95.5% supported curricular integration. [→ Durmuş S.Ç. 2026](#durmus-sc-2026)

@@ -51,4 +51,4 @@ Mann-Whitney test comparing white/European mentees (n = 51) with combined underr
 - [Asking for Accommodations scores were higher for mentoring relationships before graduate school, explained by mentor composition](accommodations-scores-higher-pre-graduate.md) — related
 - [Underrepresented minority students in the course showed significantly positive individualized treatment effects from supplemental instruction](si-urm-subgroup-positive-ite.md) — related
 - [Final grade, but not commitment to active learning, varies by race/ethnicity in this course](race-ethnicity-grade-difference-active-learning.md) — related
-- [Deaf Community Capital scores differed by mentee parents' education level, an unexplained difference](deaf-community-capital-parents-education.md) — related
+- Deaf Community Capital scores differed by mentee parents' education level, an unexplained difference — related

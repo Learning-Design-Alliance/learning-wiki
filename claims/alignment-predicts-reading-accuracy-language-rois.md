@@ -70,4 +70,4 @@ Linear regression models with leave-one-run-out cross-validation predicted readi
 - [Linguistic abilities shape model-brain alignment in both groups, whereas attentional abilities predict alignment only for L2 readers](expertise-attention-divergent-effects-alignment.md) — related
 - [Language dominance interacts with vocabulary size and alerting ability in predicting model-brain alignment in L2 readers](language-dominance-interacts-expertise-l2-alignment.md) — related
 - [GPT-2 contextual embeddings predict brain responses comparably in L1 and L2 readers across widespread brain regions](comparable-model-brain-alignment-l1-l2.md) — related
-- [Contextual embeddings uniquely contribute to model-brain alignment in frontoparietal and frontotemporal regions for both L1 and L2 readers](unique-contextual-embedding-contribution-both-groups.md) — related
+- Contextual embeddings uniquely contribute to model-brain alignment in frontoparietal and frontotemporal regions for both L1 and L2 readers — related

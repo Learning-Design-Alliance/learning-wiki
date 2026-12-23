@@ -46,4 +46,4 @@ Null multivariate multilevel model fitted to the Italian combined TIMSS&PIRLS 20
 
 
 ## Related Claims
-- [Class-level residual variance remains high after adjustment, indicating substantial unobserved class-level factors](residual-class-variance-high-after-adjustment.md) — related
+- Class-level residual variance remains high after adjustment, indicating substantial unobserved class-level factors — related

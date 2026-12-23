@@ -67,7 +67,7 @@ Narrative synthesis in the same results subsection, attributing the finding to t
 - [Across 38 studies, four factor groups were identified as impacting teachers' occupational wellbeing, with high self-efficacy for instruction and behavioural management critically significant](review-38-studies-four-factors-wellbeing.md) — related
 - [Teacher burnout dimensions show the strongest correlations with CMSE among teacher-level psychometric constructs](cmse-teacher-burnout-strongest-teacher-level-correlate.md) — related
 - [Studies of emotional training of aspiring and practicing teachers report positive outcomes for dealing with emotions and reducing stress and burnout](teacher-emotional-training-studies-positive-outcomes.md) — related
-- [Physicians' teaching-related self-efficacy did not correlate significantly with emotional exhaustion](teaching-self-efficacy-emotional-exhaustion-null.md) — related
+- Physicians' teaching-related self-efficacy did not correlate significantly with emotional exhaustion — related
 - [ER difficulties are positively associated with each burnout dimension: cynicism, emotional exhaustion, and lack of efficacy](er-difficulties-burnout-dimensions.md) — related
 - [Teacher wellbeing is positively correlated with desirable outcomes across the entire spectrum of potential outcomes, and negatively with unwanted outcomes](teacher-wellbeing-correlated-desirable-outcomes.md) — a broader claim this one bears on
 - [More experienced teachers with low levels of professional burnout had high propensity to comply with high quality of implementation](experienced-low-burnout-teachers-high-compliance-propensity.md) — related

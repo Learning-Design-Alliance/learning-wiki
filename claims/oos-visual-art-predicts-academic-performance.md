@@ -52,4 +52,4 @@ Structural equation model (AMOS 21.0) on survey data from 1624 primary students 
 - [SES predicts parent-supported visual art participation but not participation in private training centers](ses-predicts-vap2-not-vap1.md) — related
 - [Parent-supported visual art participation correlates strongly with academic performance, SES, and private-center participation](vap2-correlations-academic-ses.md) — a narrower finding that bears on this claim
 - [SES does not mediate the effect of private-center visual art participation on academic performance, challenging the social inequality gap reduction model](ses-mediation-visual-art-effects.md) — related
-- [Parental SES components differentially relate to parent-supported art participation and academic performance](parental-ses-components-vap2-academic.md) — related
+- Parental SES components differentially relate to parent-supported art participation and academic performance — related

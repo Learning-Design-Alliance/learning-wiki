@@ -47,11 +47,11 @@ Interpretive description analysis of the same 17 interviews. Rural educators exp
 - [Faculty reluctance and limited expertise are common challenges in implementing IPE, which can harm interprofessional relationships if poorly planned](faculty-reluctance-ipe-challenge.md) — related
 - [Key barriers to SBE implementation are lack of knowledge or training, lack of awareness of resources, limited time and resources, and limited institutional support](sbe-barriers-knowledge-time-institutional-support.md) — related
 - [Structural and institutional constraints — time limitations, large class sizes, and dense curricular content — restrict implementation of active learning in nursing education](structural-institutional-constraints-active-learning-nursing.md) — related
-- [Qualitative interviews revealed benefits gained through interprofessional socialisation among healthcare educators](benefits-gained-through-interprofessional-socialisation.md) — related
-- [Work environment contexts strongly influenced whether healthcare educators identified as interprofessional, uniprofessional or dual in their educator role](dual-identity-work-environment-influences-educator-identity.md) — related
+- Qualitative interviews revealed benefits gained through interprofessional socialisation among healthcare educators — related
+- Work environment contexts strongly influenced whether healthcare educators identified as interprofessional, uniprofessional or dual in their educator role — related
 - [Contextual constraints — time pressure, facilitator variability, limited clinical exposure and lack of visual aids — moderate CBL effectiveness in resource-limited settings](cbl-constrained-by-resource-limited-context.md) — related
 - [Focus groups identified four themes of interprofessional learning: awareness of perspective and expertise, growing communication and collaboration competence, professional identity, and reduced hierarchy](four-qualitative-ipe-simulation-themes.md) — related
 - [Senior faculty influence, limited institutional technology support, variable trainee competence, and time constraints are perceived barriers to adopting preferred teaching styles](barriers-to-teaching-style-change.md) — related
 - [Awareness of respiratory etiquette (58.6%) and of WHO guidance permitting COVID-19 mothers to breastfeed (53.6%) was incomplete among respondents](respiratory-etiquette-breastfeeding-knowledge-gaps.md) — related
-- [The COVID-19 pandemic was the main barrier to implementing intervention content in general practices](covid-pandemic-main-barrier-implementation.md) — related
+- The COVID-19 pandemic was the main barrier to implementing intervention content in general practices — related
 - [Students perceived the COVID-19 pandemic as positively influencing their views of medical profession values, teamwork, and the decision to pursue a medical career](pandemic-positively-shaped-students-profession-values.md) — related

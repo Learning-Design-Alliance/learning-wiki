@@ -46,9 +46,9 @@ This article reports, citing Fox et al. (reference 17), results from in-depth in
 
 
 ## Related Claims
-- [Higher education feeds the quantum industry mainly through physics degrees, with most companies reporting at least one physics Ph.D. employee who often moves into engineering roles](physics-phd-dominant-quantum-workforce-pipeline.md) — related
+- Higher education feeds the quantum industry mainly through physics degrees, with most companies reporting at least one physics Ph.D. employee who often moves into engineering roles — related
 - [Deep knowledge of quantum information science theory is not a necessary or sufficient requirement to work in the quantum industry; classical physics and engineering skills are highly valued](classical-skills-valued-over-deep-qis-theory.md) — related
-- [Quantum companies report difficulty hiring quantum information theorists with application understanding (33%), engineers with analog electronics experience (29%), and experienced senior-level employees (19%)](quantum-workforce-hiring-gaps.md) — related
+- Quantum companies report difficulty hiring quantum information theorists with application understanding (33%), engineers with analog electronics experience (29%), and experienced senior-level employees (19%) — related
 - [Coding skills and statistical data-analysis experience are the most widely valued skills across the quantum industry, with laboratory experience, electronics, troubleshooting, materials knowledge, and quantum algorithms also frequently cited](quantum-industry-coding-data-analysis-skills-valued.md) — possibly the same claim (merge candidate)
 - [Quantum industry employers value coding, statistics, laboratory experience, electronics, problem-solving, materials properties, and quantum algorithms](industry-quantum-employer-skill-set.md) — possibly the same claim (merge candidate)
 - [Industry leaders identified foundational skills — linear algebra, programming and software engineering, lab skills, statistics, and introductory quantum information — plus teamwork and communication as workforce essentials](industrial-skill-needs-for-qise-workforce.md) — related
@@ -64,5 +64,5 @@ This article reports, citing Fox et al. (reference 17), results from in-depth in
 - [Managers foresee a growing need for technicians and manufacturing-side roles as quantum technologies move from laboratory proof-of-concepts to deployed manufactured units](growing-need-technicians-manufacturing-roles.md) — related
 - [Quantum KSAs required for QISE industry tasks fall into three categories: experimental; theory and knowledge of experiment; and theory only](qise-task-knowledge-three-categories.md) — related
 - [Semi-structured interviews with 22 non-PhD quantum industry positions identify experimental skills organized into four categories: instrumentation; computation and data analysis; experimental and project design; and communication and collaboration](non-phd-quantum-positions-four-experimental-skill-categories.md) — related
-- [Industry surveys find quantum job roles span PhD-level technical work and substantial numbers of bachelor- and master-level positions](quantum-industry-jobs-require-varied-degree-levels.md) — related
+- Industry surveys find quantum job roles span PhD-level technical work and substantial numbers of bachelor- and master-level positions — related
 - [Interviews with QISE company managers and employees identify job roles tiered by quantum requirement: awareness, conversational, proficient, and expert](quantum-job-roles-four-requirement-levels.md) — related

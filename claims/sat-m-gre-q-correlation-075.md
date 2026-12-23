@@ -46,4 +46,4 @@ Correlational analysis of UO student records linking SAT-M and GRE-Q scores for 
 
 
 ## Related Claims
-- [SAT and GRE scores correlate at roughly 0.75, consistent with both measuring a stable trait](sat-gre-correlation-075.md) — possibly the same claim (merge candidate)
+- SAT and GRE scores correlate at roughly 0.75, consistent with both measuring a stable trait — possibly the same claim (merge candidate)

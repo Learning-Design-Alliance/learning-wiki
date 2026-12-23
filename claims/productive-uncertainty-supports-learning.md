@@ -45,4 +45,4 @@ The review attributes this position to Manz (2015a) in its section on uncertaint
 
 
 ## Related Claims
-- [Five themes characterized K-12 teachers' perspectives of the post-COVID 'new normal', including more online or blended learning and uncertainty about what it would look like](new-normal-perspectives-five-themes.md) — related
+- Five themes characterized K-12 teachers' perspectives of the post-COVID 'new normal', including more online or blended learning and uncertainty about what it would look like — related

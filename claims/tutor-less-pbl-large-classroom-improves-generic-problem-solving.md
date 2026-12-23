@@ -65,7 +65,7 @@ Blinded marking of the three control courses' tests by a single independent mark
 
 ## Related Claims
 - [The two PISA-based generic problem-solving tests were of equal difficulty, as beginning-of-term scores on test 1 versus test 2 did not differ significantly](parallel-pisa-problem-solving-tests-equal-difficulty.md) — related
-- [The improvement in the PBL course was unlikely due to BIOC students starting behind their peers, as their beginning-of-term scores were second highest among the four courses](pbl-gain-not-attributable-to-lagging-students.md) — related
+- The improvement in the PBL course was unlikely due to BIOC students starting behind their peers, as their beginning-of-term scores were second highest among the four courses — related
 - [Problem-based learning shows null or negative effects on basic knowledge acquisition but positive effects on conceptual understanding and transfer relative to direct instruction](pbl-null-basic-knowledge-positive-transfer.md) — a broader claim this one bears on
 - [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](pbl-overall-effect-modest-large-heterogeneity.md) — a broader claim this one bears on
 - [PBL teaching improves problem-solving, independent learning, teamwork, communication and clinical reasoning abilities more than traditional teaching in orthopaedics education](pbl-improves-process-abilities-orthopaedics.md) — related

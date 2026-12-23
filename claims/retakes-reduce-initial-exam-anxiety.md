@@ -50,5 +50,5 @@ Pooled post-exam surveys in Courses 1 and 2 analyzed with generalized linear mix
 - [Identity](../learner-variables/identity.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [Students overwhelmingly liked optional exam retakes and perceived them as helping their learning, with most retakers reporting substantial study effort](retakes-popular-perceived-learning-benefit.md) — related
+- Students overwhelmingly liked optional exam retakes and perceived them as helping their learning, with most retakers reporting substantial study effort — related
 - [Racial/ethnic and socioeconomic score disparities increased from before to after optional exam retakes in one group with no comparison group; differences in participation were also reported](retakes-exacerbate-score-disparities.md) — related

@@ -45,6 +45,6 @@ Wilcoxon tests on usefulness ratings. Pre-to-post training showed a significant 
 
 
 ## Related Claims
-- [Physiotherapists rated MECC HCS training highly valuable and found the intervention acceptable across all Theoretical Framework of Acceptability constructs](mecc-hcs-acceptability-tfa.md) — related
+- Physiotherapists rated MECC HCS training highly valuable and found the intervention acceptable across all Theoretical Framework of Acceptability constructs — related
 - [Physiotherapists' self-rated perceived importance of supporting behaviour change did not change from pre-training to post-training in one group with no comparison group, and was already very high pre-training](mecc-hcs-importance-null-ceiling.md) — related
 - [Physiotherapists' self-reported confidence in supporting patient behaviour change rose from pre-training to post-training and remained higher at 6-month follow-up in one uncontrolled pre-post study](mecc-hcs-increased-physiotherapist-confidence.md) — related

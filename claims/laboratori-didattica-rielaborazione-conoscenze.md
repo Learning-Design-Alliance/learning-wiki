@@ -46,4 +46,4 @@ Gli autori descrivono il ruolo dei laboratori di didattica della fisica e della 
 
 ## Related Claims
 - [Il confronto fra laureati di aree disciplinari differenti si è rivelato utile per l'acquisizione di competenze relazionali](confronto-discipline-competenze-relazionali.md) — related
-- [Il ritardo nelle attività didattiche ha determinato una situazione di emergenza e uno sfalsamento delle attività di tirocinio e laboratori](ritardo-attivita-tfa-criticita.md) — related
+- Il ritardo nelle attività didattiche ha determinato una situazione di emergenza e uno sfalsamento delle attività di tirocinio e laboratori — related

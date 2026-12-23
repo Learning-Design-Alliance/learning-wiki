@@ -50,5 +50,5 @@ Survey of physiotherapy clinical educators rated confidence and comfort on 10-po
 - [Years of clinical experience significantly increase educator confidence in supporting FTP issues but not comfort](experience-increases-confidence-not-comfort-ftp.md) — related
 - [Lower self-reported 'confidence' at entry is the only independent predictor of a health-related fitness-to-practise declaration](low-confidence-independent-predictor-health-declarations.md) — related
 - [Educators report student FTP issues affect client care, most commonly through increased length of stay and reduced quality of care](ftp-issues-affect-client-care.md) — related
-- [Most educators report work satisfaction is affected by supervising students with FTP issues](ftp-issues-reduce-educator-work-satisfaction.md) — related
+- Most educators report work satisfaction is affected by supervising students with FTP issues — related
 - [Educators perceive roughly half of student FTP issues as avoidable through early disclosure, education, competency preparation and resourcing](half-of-ftp-issues-perceived-avoidable.md) — related

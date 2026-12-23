@@ -46,6 +46,6 @@ Baseline comparison on the 13-item knowledge pretest using the Wilcoxon rank sum
 
 ## Related Claims
 - [Experimental and control groups did not differ significantly in listening comprehension achievement before the intervention](iwb-study-pretest-equivalence.md) — a broader claim this one bears on
-- [Before treatment, the experimental and control groups showed no significant difference in overall language proficiency](portfolio-idiom-study-pretest-proficiency-homogeneity.md) — a broader claim this one bears on
+- Before treatment, the experimental and control groups showed no significant difference in overall language proficiency — a broader claim this one bears on
 - [Dramatization alone produced immediate posttest scores equal to lecture followed by dramatization in first-year medical students](dramatization-alone-equals-lecture-plus-dramatization-posttest.md) — related
-- [The lecture and academic controversy groups showed no significant difference in TUCE pretest scores, indicating equivalent prior economic knowledge](tuce-pretest-equivalence-controversy-lecture.md) — a broader claim this one bears on
+- The lecture and academic controversy groups showed no significant difference in TUCE pretest scores, indicating equivalent prior economic knowledge — a broader claim this one bears on

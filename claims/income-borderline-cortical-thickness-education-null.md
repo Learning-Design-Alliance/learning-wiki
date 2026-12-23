@@ -72,5 +72,5 @@ In the same adjusted thickness models, parental education was "not associated wi
 - [Parental education is linearly associated with children's cortical surface area, invariant across child age and genetic ancestry group](parental-education-linear-cortical-surface-area.md) — related
 - [Family income, but not parental education, accounted for unique variance in cortical surface area when both socioeconomic factors were modeled together](income-unique-variance-surface-area.md) — related
 - [Family income and parental education show regionally specific positive relationships with children's cortical surface area, strongest at the lowest SES levels](ses-cortical-surface-area-strongest-at-low-ses.md) — related
-- [Exploratory whole-sample cortical thickness analysis found no relation between arithmetic score and cortical thickness](no-cortical-thickness-arithmetic-relation.md) — related
-- [The authors hypothesize that brain-reading cortical thickness correlations are positive in early reading acquisition and negative at later, consolidated stages](developmental-sign-flip-ct-reading-correlation-hypothesis.md) — related
+- Exploratory whole-sample cortical thickness analysis found no relation between arithmetic score and cortical thickness — related
+- The authors hypothesize that brain-reading cortical thickness correlations are positive in early reading acquisition and negative at later, consolidated stages — related

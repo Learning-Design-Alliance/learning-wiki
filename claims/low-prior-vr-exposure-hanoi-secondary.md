@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Nguyen Thi Thuy Quynh 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` 70.0% of teachers had never heard of VR, 95.0% had never used VR software in teaching, 100% had never used a VR headset in teaching, and 94.0% of students had never experienced VR in learning. [→ Nguyen Thi Thuy Quynh 2026](#nguyen-thi-thuy-quynh-2026)

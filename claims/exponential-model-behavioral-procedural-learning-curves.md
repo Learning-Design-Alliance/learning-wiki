@@ -45,12 +45,12 @@ Group-level curve fitting of error rates across sessions s1-s5 of a modified Ste
 
 
 ## Related Claims
-- [In the practiced condition, 23 brain parcels showed genotype differences in exponential model fit, mostly favoring the Met group and concentrated in frontal and striatal regions](bdnf-genotype-brain-model-fit-frontal-striatal-parcels.md) — related
-- [BDNF Val66Met genotype is associated with behavioral learning curves: Met-allele carriers show higher learning gain and, per the authors, less efficient early learning](bdnf-val66met-behavioral-learning-gain.md) — related
+- In the practiced condition, 23 brain parcels showed genotype differences in exponential model fit, mostly favoring the Met group and concentrated in frontal and striatal regions — related
+- BDNF Val66Met genotype is associated with behavioral learning curves: Met-allele carriers show higher learning gain and, per the authors, less efficient early learning — related
 - [Repeated procedural training produces exponential decay of brain activation in a distributed set of regions including fronto-striatal circuits, paralleling exponential improvement in task performance](exponential-brain-activation-decay-fronto-striatal-procedural-learning.md) — related
 - [Behavioral self-regulation development between ages three and seven is best described by an exponential (nonlinear) growth curve](exponential-growth-behavioral-self-regulation-early-childhood.md) — related
 - [Quadratic latent growth fits MAP longitudinal achievement data better than linear growth across ten states](quadratic-growth-fits-map-better-than-linear.md) — related
-- [Growth models show substantial variability in the shape and rate of learning, but no statistically significant EAPGS associations with that variation](growth-models-pgs-null-shape-rate.md) — related
+- Growth models show substantial variability in the shape and rate of learning, but no statistically significant EAPGS associations with that variation — related
 - [Trial-by-trial performance rose consistently in the MT-ITS condition while Standard-condition training curves stayed mostly flat](mt-its-training-trials-steady-increase.md) — related
 - [The reported benefit and confidence gain of RESS support decay over consecutive thrombectomies, indicating increasing trainee autonomy](ress-benefit-decays-with-trainee-autonomy.md) — a narrower finding that bears on this claim
 - [Laparoscopic learning curves follow an exponential decay shape, with efficiency learned faster than precision](laparoscopic-learning-curves-exponential-decay.md) — a narrower finding that bears on this claim

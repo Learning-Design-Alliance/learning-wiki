@@ -90,14 +90,14 @@ Same national student survey (n = 1,008, weighted sample 23% Hispanic, 15% Black
 - [GenAI-mediated digital inequality in higher education extends beyond access to tool capability, skills, and pedagogical support](genai-digital-inequality-beyond-access.md) — related
 - [Distributing hardware without capable software produced no measurable effect on mathematics or language scores in a large randomized evaluation, as the article reports citing Cristia et al.](olpc-randomized-hardware-null-no-score-effect.md) — related
 - [Individual internet penetration in rural Bangladesh (36.5%) is about half the urban rate (71.4%), which one case-study preprint argues puts cloud-dependent AI tools out of reach for rural learners](rural-urban-connectivity-exclusion-bangladesh.md) — related
-- [Global inclusion gaps persist despite large EdTech investment](inclusion-gap-persists-despite-edtech-investment.md) — related
+- Global inclusion gaps persist despite large EdTech investment — related
 - [San Diego regional data show STEM access and pay remain inequitable by race, socioeconomic status, and gender](san-diego-stem-access-inequities.md) — related
 - Children with poorer parents suffer more, and children of high school educated parents experience the largest welfare losses — related
-- [Internet connection rates in Canada differ sharply by income, with 97% of the highest income quartile connected versus 58% of the lowest](income-internet-connection-gap.md) — related
+- Internet connection rates in Canada differ sharply by income, with 97% of the highest income quartile connected versus 58% of the lowest — related
 - [Low-income households make significant sacrifices to maintain Internet access, which can account for almost 8% of monthly household expenses](low-income-households-sacrifice-internet.md) — related
-- [The article asserts that excellent accountability management systems and digital transformation capabilities guarantee equal access to education for all students](accountability-and-digitalization-equal-access-assertion.md) — reports the opposite
+- The article asserts that excellent accountability management systems and digital transformation capabilities guarantee equal access to education for all students — reports the opposite
 - [Learning deficits are appreciably larger in middle-income countries than in high-income countries, with no evidence available from low-income countries](covid-deficits-larger-middle-income-countries.md) — related
-- [Remote interventions were being considered as a means to support equity and inclusion during COVID disruptions](remote-interventions-equity-inclusion-covid.md) — related
+- Remote interventions were being considered as a means to support equity and inclusion during COVID disruptions — related
 - [The multilevel digital divide presents multiple challenges for parents in technology-integrated family–school partnerships](multilevel-digital-divide-challenges-parents-partnerships.md) — related
 - [The second-level digital divide (skills and usage gaps) limits the benefits of technology-integrated family–school partnerships for many parents](second-level-digital-divide-limits-partnership-benefits.md) — related
 - [Digital technology in family–school partnerships provides new opportunities but raises concerns for families with limited access or digital skills](digital-technology-opportunities-and-access-concerns.md) — related
@@ -123,7 +123,7 @@ Same national student survey (n = 1,008, weighted sample 23% Hispanic, 15% Black
 - [Minoritized race/ethnicity college students in the US were more likely to experience frequent internet connectivity problems than non-minoritized students during remote learning](minoritized-students-connectivity-problems-us-remote-learning.md) — possibly the same claim (merge candidate)
 - [The technology domain received the lowest Hybrid satisfaction rating, and Hybrid participants reported technological problems accessing videos due to limited internet](technology-barriers-dilute-hybrid-learning.md) — related
 - [In 16 of 17 comparable courses, the pandemic online cohort was equally or more likely to earn an A grade than the pre-pandemic face-to-face cohort](online-cohort-equivalent-or-better-a-grades-16-of-17.md) — related
-- [The remote study recruited a lower frequency of white participants than in-lab comparison studies, another online study, and the 2020 US Census](remote-rct-lower-white-participant-frequency.md) — related
+- The remote study recruited a lower frequency of white participants than in-lab comparison studies, another online study, and the 2020 US Census — related
 - [Digital inequality and student data privacy concerns pose significant barriers to technology adoption in physical education](digital-divide-data-privacy-barriers-pe-technology.md) — related
 - [Digital inequity during online-only teaching risks widening gaps of inequality for less affluent students](digital-divide-widens-inequality-online-crisis.md) — related
-- [In Australia and the Caribbean, First Nations communities are the most marginalized in educational internet access due to lasting effects of colonialism](first-nations-digital-divide-australia-caribbean.md) — related
+- In Australia and the Caribbean, First Nations communities are the most marginalized in educational internet access due to lasting effects of colonialism — related

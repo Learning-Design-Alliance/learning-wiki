@@ -51,6 +51,6 @@ Prospective observational QI cohort of volunteer critical care nurses at a singl
 - [Ultrasound-guided PIV placement required significantly fewer sticks than the anatomy approach](us-guided-piv-fewer-sticks.md) — a narrower finding that bears on this claim
 - [Ultrasound-guided PIV attempts by trained nurses succeeded more often than anatomy-based attempts (77.4% vs 35.9%)](us-guided-piv-higher-success-than-anatomy.md) — a narrower finding that bears on this claim
 - [Most asynchronous training (81.0%) occurred outside traditional Monday–Friday 9AM–5PM work hours](training-occurred-outside-work-hours.md) — a narrower finding that bears on this claim
-- [No included comparative study assessed patient-based clinical outcomes, patient acceptability of care, or staff resource time](no-patient-outcomes-assessed.md) — related
+- No included comparative study assessed patient-based clinical outcomes, patient acceptability of care, or staff resource time — related
 - [Simulation training for ultrasound‐guided regional anaesthesia most often shows significant improvement at Kirkpatrick level 2 outcomes](usra-simulation-improves-kirkpatrick-level-2.md) — a broader claim this one bears on
 - [At Kirkpatrick Level 1, satisfaction, perceptions, anxiety, and learning flow did not differ significantly between roles, but emotional arousal favored active participants](level-1-reactions-emotional-arousal-advantage.md) — related

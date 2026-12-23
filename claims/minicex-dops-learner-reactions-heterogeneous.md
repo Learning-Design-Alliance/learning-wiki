@@ -47,7 +47,7 @@ Narrative synthesis of 18 Mini-CEX and 7 DOPS studies assessing user experiences
 ## Related Claims
 - [Quality of implementation is positively associated with the educational impact of Mini-CEX](implementation-quality-associated-minicex-educational-impact.md) — related
 - [Mini-CEX shows a small positive effect on trainee performance (Kirkpatrick level 2b), pooled SMD = 0.26](mini-cex-positive-effect-trainee-performance-smd-026.md) — related
-- [No studies report Mini-CEX or DOPS effects on Kirkpatrick levels 2a, 3, 4a, or 4b](no-studies-higher-kirkpatrick-levels-minicex-dops.md) — related
+- No studies report Mini-CEX or DOPS effects on Kirkpatrick levels 2a, 3, 4a, or 4b — related
 - [DOPS shows a large positive effect on trainee performance (Kirkpatrick level 2b), pooled SMD = 3.33](dops-large-positive-effect-trainee-performance-smd-333.md) — related
 - [Participant responsiveness is associated with the educational impact of Mini-CEX, but the association may stem from overlapping definitions](participant-responsiveness-associated-minicex-impact-definition-overlap.md) — related
 - [Experimental-group residents' Mini-CEX scores on all six assessed competencies rose significantly from admission to two and four weeks of training](minicex-scores-improve-two-four-weeks-ultrasound.md) — related

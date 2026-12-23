@@ -45,6 +45,6 @@ Regression analysis from research question 3 in the quasi-experimental online st
 
 
 ## Related Claims
-- [Academics' advice focused mainly on resource management (34% of advice), with surface and deep strategies together under 30%](advice-dominated-by-resource-management.md) — related
+- Academics' advice focused mainly on resource management (34% of advice), with surface and deep strategies together under 30% — related
 - [Soft-discipline academics give reasons for self-learning containing fewer external motivators than hard-discipline academics](soft-discipline-fewer-external-motivators.md) — related
 - [Academics with a higher student focus (ATI-R CCSF) advise more deep learning strategies in out-of-class email advice](student-focus-deep-learning-strategy-advice.md) — related

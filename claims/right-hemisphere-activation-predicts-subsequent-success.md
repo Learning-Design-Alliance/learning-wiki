@@ -66,7 +66,7 @@ ROI subsequent memory analysis of first-test trials in the SST-T condition, back
 ## Related Claims
 - [After repeated correct recall, higher left PFC activation during testing predicts subsequent failure rather than success](left-pfc-subsequent-failure-effect-overlearning.md) — related
 - [Initial study trials show subsequent memory effects in left-hemisphere ROIs, but restudy trials after initial study show none](restudy-trials-no-subsequent-memory-effects.md) — related
-- [fMRI subsequent memory analyses show testing engages encoding-like and retrieval-unique neural processes](distinct-neural-correlates-of-retrieval-and-re-encoding.md) — related
+- fMRI subsequent memory analyses show testing engages encoding-like and retrieval-unique neural processes — related
 - [The left PFC subsequent memory effect is larger for long-delay than short-delay testing, suggesting re-encoding matters more for long-term retention](left-pfc-effect-larger-long-delay.md) — related
 - [Activation during unsuccessful retrieval did not predict later recall, but re-study following an error showed subsequent-memory effects including caudate and putamen](restudy-after-error-predicts-later-recall.md) — related
 - [Brain activation during successful retrieval predicts whether the same word pair will be recalled correctly on a later test](retrieval-activation-predicts-later-recall.md) — related
