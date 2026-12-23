@@ -51,3 +51,5 @@ CFA comparison of middle school (n=229) and high school (n=195) samples. Median 
 - [Children's ability self-concepts and subjective task values are domain-specific and differentiated from first grade, with gender differences in math fading over time](cab-domain-specific-beliefs-first-grade.md) — related
 - [Performance-avoidance goals relate positively to adaptive motivation in middle school but are largely unrelated in high school](performance-avoidance-goal-age-difference.md) — related
 - [Within-domain relations among motivation constructs are consistent across academic domains and age groups](within-domain-motivation-relations-consistent.md) — reports the opposite
+- [The correlation between AI use and learning motivation was larger among middle school students (r = 0.52) than high school students (r = 0.34), with no test of the difference reported](ai-motivation-association-stronger-middle-school.md) — related
+- [AI use for learning is positively correlated with learning motivation among Israeli secondary students (r = 0.41)](ai-use-learning-motivation-positive-correlation.md) — related

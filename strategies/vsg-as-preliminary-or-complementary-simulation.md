@@ -95,6 +95,7 @@ The authors recommend integrating well-designed VSGs into nursing education as p
 - [Combine targeted formative OSCE simulation with complementary didactic and active-learning activities in a staged blended design](staged-simulation-plus-didactic-blend-strategy.md)
 - [Deploy metaverse-based clinical training where placement capacity is limited or access to high-risk units is restricted](metaverse-training-for-limited-clinical-placements.md)
 - [Deploy the serious video game as a scalable, preventive first step in a stepped-care approach for the general population aged 45 and older](stepped-care-video-game-first-step-strategy.md)
+- [Use gamified clinical case resolution with immediate feedback videos as a complementary tool for reinforcing previously acquired knowledge](gamified-clinical-case-feedback-video-strategy.md)
 
 ## Examples
 -

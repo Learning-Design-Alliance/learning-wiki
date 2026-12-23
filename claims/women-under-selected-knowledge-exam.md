@@ -69,3 +69,4 @@ The multivariate ANOVA on the six profile facets found no selection-by-gender in
 - [Women tend to shy away from competition, contributing to gender gaps in math-related educational choices](women-shy-away-from-competition-education-choices.md) — related
 - [Growth mindset interacts with gender for health major choice — men's chances decline 3.9 percentage points per unit increase — but no gender difference appears in how ability beliefs influence PEMC major choice](gender-growth-mindset-interaction-health-not-pemc.md) — related
 - [Male and younger TMGs scored significantly higher on the knowledge test, and men scored higher on the physical exam, at follow-up](demographic-factors-knowledge-physical-exam-scores.md) — related
+- [Gender was significantly associated with teachers' self-rated information literacy level after training, with men over-represented at the C2 expert level](gender-association-post-test-information-literacy.md) — related

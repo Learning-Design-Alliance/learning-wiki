@@ -36,7 +36,7 @@ sources:
 > **Currency** · newest study 2015 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Average fall-to-spring gains in the percentage of students at benchmark were positive for reading (largest in kindergarten and first grade) and for math except third grade, with the largest math gain in kindergarten. [→ Kristin Reedy 2015](#kristin-reedy-2015)
+`q2 i?` Average fall-to-spring gains in the percentage of students at benchmark were positive for reading (largest in kindergarten, then first grade) and for math except third grade, with the largest math gain in kindergarten. [→ Kristin Reedy 2015](#kristin-reedy-2015)
 `q2 i?` Behavior benchmark data for grades 6–8 show a loss of progress over the school year, and the small number of reporting schools makes the Building-Level Status Form data inconclusive. [→ Kristin Reedy 2015 (2)](#kristin-reedy-2015-2)
 
 ## Evidence

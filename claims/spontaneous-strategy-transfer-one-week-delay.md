@@ -9,6 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-23
 sources:
   - id: ariel-2018
     resource: "https://doi.org/10.1037/xap0000133"
@@ -31,8 +32,8 @@ sources:
 # Students given retrieval practice instructions spontaneously used a repeated retrieval strategy on new materials one week later without further instructions
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2`–`i3`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i1`–`i2`
+> **Currency** · newest study 2018 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` In the Experiment 2 transfer session with neutral instructions and new Swahili materials, the previously instructed group recalled items about three times on average, more than controls. [→ Ariel 2018](#ariel-2018)

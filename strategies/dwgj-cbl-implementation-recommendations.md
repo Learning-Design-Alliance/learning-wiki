@@ -56,6 +56,7 @@ The article's forward-looking recommendations for implementing the combined appr
 - [Train lecturers in the good-judgement debriefing model to ensure consistent, non-punitive debriefing](good-judgement-debriefing-lecturer-training.md)
 - [Integrate multiple simulations and case-based discussions into the clerkship curriculum and prospectively evaluate randomized groups](integrate-multiple-simulations-and-case-discussions.md)
 - [Allocate at least double the session time and favor oral questions and peer instruction](double-time-oral-questions-peer-instruction.md)
+- [Enhance CBL courses with real-time feedback, AI-powered virtual simulation cases, diversified assessment, and instructor training](cbl-enhancement-recommendations-strategy.md)
 
 ## Examples
 -

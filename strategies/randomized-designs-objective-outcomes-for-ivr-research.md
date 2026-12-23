@@ -43,6 +43,8 @@ The article recommends strengthening future evaluation of IVR training: "Future 
 - [Prioritize randomized controlled trials, established validity frameworks, and protocol publication in future VRS simulation research](future-vrs-simulation-research-recommendations.md)
 - [Future active-learning research should use randomised controlled designs with larger samples and standardised outcome measures](rigorous-rct-design-future-active-learning-research.md)
 - [Future HFS trials for practising nurses need larger samples, rigorous randomised design and standardised, fully reported measures](hfs-nurse-research-quality-recommendations.md)
+- [Adopt rigorous designs and validated instruments in future gamification research](future-gamification-research-validated-instruments-strategy.md)
+- [Future research should use mixed-method, quasi-experimental, or experimental designs to evaluate the pedagogy's impact on learning outcomes and professional identity](future-research-designs-role-play-gamification.md)
 
 ## Examples
 -

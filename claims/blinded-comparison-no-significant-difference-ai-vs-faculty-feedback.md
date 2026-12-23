@@ -56,3 +56,4 @@ An exploratory blinded review in which 25% of student responses were double mark
 - [In a small blinded human pilot, ToST receives the strongest learner self-ratings on helpfulness, clarity, willingness to continue, and manageability](tost-human-pilot-learner-ratings.md) — related
 - [Increased expressiveness did not differ significantly between the GPT and control groups](expressiveness-no-group-difference.md) — related
 - [AI-generated feedback was statistically equivalent to teacher feedback on revised-essay quality within a prespecified ±0.35 SD margin](ai-feedback-equivalent-to-teacher-on-performance.md) — related
+- [LLM-generated and teacher-written hints produced no statistically detectable difference on either immediate correction or next-problem success](llm-hints-equivalent-teacher-written-hints.md) — related

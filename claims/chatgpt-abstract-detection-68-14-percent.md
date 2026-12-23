@@ -55,3 +55,4 @@ Study reported in the review's Table 2: Gao et al. evaluated ChatGPT's ability t
 - [Independent evaluation found commercial AI-text detectors neither sufficiently accurate nor sufficiently reliable for high-stakes use](detectors-insufficient-accuracy-high-stakes.md) — a broader claim this one bears on
 - [GPTZero misclassified 8 of 50 human-written essays as AI, a 16% false positive rate](gptzero-false-positives-human-essays-16-percent.md) — related
 - [Nearly all tested tools misclassify at least some unmodified AI-generated text as human-written, and none detects all obfuscated AI-generated text](ai-detector-false-negatives-undetected-cases.md) — related
+- [AI text detectors frequently misclassify human writing and disproportionately target non-native English speakers](ai-text-detectors-bias-against-non-native-english-writers.md) — related

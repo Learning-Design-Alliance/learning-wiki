@@ -133,3 +133,5 @@ Braun and Clarke thematic analysis of two post-course focus groups (five and six
 - [Thematic analysis of cadets' reflections yields three themes: theory–practice integration, confidence and professional readiness, and safety awareness and teamwork](onboard-training-reflections-three-themes.md) — related
 - [Participants valued peer-to-peer discussion in the tutorials, reporting that peer exchange promoted reflection and engagement](peer-discussion-valued-in-ppi-tutorials.md) — related
 - [Social work students in a class using a 15-minute immersive VR home-visit scenario rated their empathic concern higher afterwards than students in a class reading the same case as text](vr-training-greater-empathic-concern-gains.md) — related
+- [Qualitative analysis identified five recurring themes describing learners' experiences: affective engagement, cognitive reinforcement, social learning, implementation barriers, and supplemental role](medimon-lcg-five-qualitative-themes.md) — related
+- [Focus groups identified four qualitative themes: perspective enhancement, enabling self, dialogic reflection, and strengthening axiology](proper-four-qualitative-themes.md) — related

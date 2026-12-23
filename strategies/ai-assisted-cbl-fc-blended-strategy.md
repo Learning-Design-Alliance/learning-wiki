@@ -72,6 +72,7 @@ The article implements a blended instructional model in which foundational conte
 - [Use AI-handled simulation mechanics to shift class time and assessment toward reflection on parameter choices](ai-simulation-reflection-assessment-strategy.md)
 - [Deploy AI-assisted pre-consultation nutrition questioning in clinic waiting rooms to prepare patients and focus dietitian time on specialized guidance](ai-preconsultation-tablet-nutrition-strategy.md)
 - [Extend the blended laboratory model (micro-lectures, quizzes, station rotations, case discussions, reflections) to other foundational medical courses](extend-blended-lab-model-other-medical-courses-strategy.md)
+- [Enhance CBL courses with real-time feedback, AI-powered virtual simulation cases, diversified assessment, and instructor training](cbl-enhancement-recommendations-strategy.md)
 
 ## Examples
 -

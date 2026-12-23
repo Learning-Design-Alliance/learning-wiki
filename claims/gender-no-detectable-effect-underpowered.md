@@ -69,3 +69,4 @@ Mann-Whitney U tests compared male (n=7) and female (n=15) students across all 8
 ## Related Claims
 
 - [No statistically significant gender differences in perceived learning outcomes across any dimension among higher vocational students](no-gender-differences-perceived-learning-outcomes-vocational.md) — related
+- [No outcome differed between socially-oriented and goal-oriented framings of learner participation feedback, though this comparison was underpowered](framing-comparison-null-underpowered.md) — related

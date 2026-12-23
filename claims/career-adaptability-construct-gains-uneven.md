@@ -69,3 +69,4 @@ Post-intervention theme analysis. The article states confidence increased in Mth
 - [Participants at the independent school reported negative experiences of the intervention, including frustration, confusion and difficulty completing tasks](intervention-negative-experiences-penryn.md) — related
 - [Participants at the independent school valued the intervention's non-judgmental stance and being positioned as experts of their own lives](nonjudgmental-expert-position-benefit.md) — related
 - [Students' self-rated career adaptability (CAAS) did not change significantly from before to after a CURE course](cure-no-career-adaptability-gains.md) — related
+- [Student-rated coaching gains were uneven across skill areas, with the Questioning for Understanding subscale descriptively lower after the program](coach-program-uneven-subscale-gains.md) — related

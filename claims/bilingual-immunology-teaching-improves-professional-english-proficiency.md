@@ -53,3 +53,5 @@ Meta-analysis of five non-randomized studies (727 participants) assessing profes
 - [Evidence for bilingual immunology teaching rests on few, mostly moderate-quality non-randomized studies with substantial heterogeneity](bilingual-immunology-evidence-base-limited-heterogeneous.md) — related
 - [Bilingual immunology teaching significantly increases the percentage of Chinese undergraduates achieving course scores above 80](bilingual-immunology-teaching-improves-course-performance.md) — related
 - [Bilingual immunology teaching significantly improves undergraduates' competence in English application](bilingual-immunology-teaching-improves-english-application.md) — related
+- [Students in the bilingual endocrinology course reported previewing before class and reviewing after class more often than Chinese-only students](bilingual-course-higher-preview-review-rates.md) — related
+- [Students in the bilingual Chinese-English endocrinology course scored higher on theoretical tests than students in the Chinese-only course](bilingual-endocrinology-higher-theoretical-scores.md) — related

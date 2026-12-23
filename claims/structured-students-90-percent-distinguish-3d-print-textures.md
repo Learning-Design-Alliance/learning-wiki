@@ -47,3 +47,5 @@ Qualitative usability testing with structured student groups at the Maryland Sch
 ## Related Claims
 - [At least 80% of structured-group students understood the materials and concepts despite knowing little about galaxies or star clusters](80-percent-students-understood-materials-concepts.md) — related
 - [The majority of volunteers could identify and trace each texture type across both star cluster and galaxy prints, transferring the texture vocabulary between object types](texture-translation-across-star-cluster-galaxy-prints.md) — related
+- [BLV participants extracted the intended planetary characteristics from the tactile models when guided by facilitators](blv-participants-extracted-intended-lessons-tactile-models.md) — related
+- [Directed by a facilitator to compare tactile models, five blind and low vision adults were observed to grasp the difference between giant and rocky planets](tactile-contrast-giant-vs-rocky-planets.md) — related

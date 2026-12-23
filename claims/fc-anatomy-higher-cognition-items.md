@@ -49,3 +49,4 @@ The review reports, citing a preclinical anatomy FC study compared against a pri
 - [Six months after flipped seminars, students retained more topic knowledge than conventionally taught students](fc-six-month-long-term-retention.md) — related
 - [Flipped classroom students achieved significantly higher mean pharmacology exam grades than traditional classroom students](fc-higher-mean-exam-grade-dental-pharmacology.md) — related
 - [Medical students taught with a flipped classroom using clinical scenarios and educational technology scored significantly higher on theoretical post-tests than students taught with subject-based lectures](flipped-classroom-clinical-scenarios-higher-theory-posttest.md) — related
+- [Six months after a plant taxonomy course, the flipped cohort scored higher on a field practical assessment than the previous year's lecture cohort (d = 0.35), but not on specimen collection](flipped-classroom-six-month-skill-retention.md) — related

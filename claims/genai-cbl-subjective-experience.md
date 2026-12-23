@@ -9,11 +9,12 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
-  - id: waseem-j-2026
+  - id: su-2026
     resource: "https://doi.org/10.2196/103584"
-    title: "Waseem J, Ritter Nicola L, McMordie J, Su P, Hu M, Chen C, Xu S. (2026). Generative AI–Assisted Progressive-Disclosure Case-Based Learning for Clinical Reasoning in Occupational Medicine: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/103584"
-    author: Waseem J, Ritter Nicola L, McMordie J, Su P, Hu M, Chen C, Xu S.
+    title: "Su P, Hu M, Chen C, Xu S. (2026). Generative AI–Assisted Progressive-Disclosure Case-Based Learning for Clinical Reasoning in Occupational Medicine: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/103584"
+    author: Su P, Hu M, Chen C, Xu S.
     q: 2
     i: "?"
     kind: causal
@@ -24,16 +25,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` All 5 self-reported learning experience domains were significantly higher in the intervention group (all P<.001 after Holm correction). [→ Waseem J 2026](#waseem-j-2026)
+`q2 i?` All 5 self-reported learning experience domains were significantly higher in the intervention group (all P<.001 after Holm correction). [→ Su 2026](#su-2026)
 
 ## Evidence
 
-### Waseem J 2026
+### Su 2026
 
-Waseem J, Ritter Nicola L, McMordie J, Su P, Hu M, Chen C, Xu S. (2026). Generative AI–Assisted Progressive-Disclosure Case-Based Learning for Clinical Reasoning in Occupational Medicine: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/103584
+Su P, Hu M, Chen C, Xu S. (2026). Generative AI–Assisted Progressive-Disclosure Case-Based Learning for Clinical Reasoning in Occupational Medicine: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/103584
 
 `q2 · i?` · `causal · r2`
 

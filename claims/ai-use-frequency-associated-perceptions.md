@@ -9,11 +9,12 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
-  - id: ciğercci-fm-and-uygun-n-2026
+  - id: ciğerci-fm-and-uygun-n-2026
     resource: "https://doi.org/10.3389/fpsyg.2026.1741116"
-    title: "Ciğercci FM and Uygun N (2026). Evaluation of primary school teachers' use and perceptions of artificial intelligence in primary school mathematics instruction: a mixed-methods study. Front. Psychol. 17:1741116. https://doi.org/10.3389/fpsyg.2026.1741116"
-    author: Ciğercci FM and Uygun N
+    title: "Ciğerci FM and Uygun N (2026). Evaluation of primary school teachers' use and perceptions of artificial intelligence in primary school mathematics instruction: a mixed-methods study. Front. Psychol. 17:1741116. https://doi.org/10.3389/fpsyg.2026.1741116"
+    author: Ciğerci FM and Uygun N
     q: 2
     i: "?"
     kind: associational
@@ -24,16 +25,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Teachers who reported using AI more frequently tended to report more positive perception scores across all dimensions, especially in the total score and personal-experiences dimension; the relationship is an association, not a demonstrated directional effect. [→ Ciğercci FM and Uygun N 2026](#cigercci-fm-and-uygun-n-2026)
+`q2 i?` Teachers who reported using AI more frequently tended to report more positive perception scores across all dimensions, especially in the total score and personal-experiences dimension; the relationship is an association, not a demonstrated directional effect. [→ Ciğerci FM and Uygun N 2026](#cigerci-fm-and-uygun-n-2026)
 
 ## Evidence
 
-### Ciğercci FM and Uygun N 2026
+### Ciğerci FM and Uygun N 2026
 
-Ciğercci FM and Uygun N (2026). Evaluation of primary school teachers' use and perceptions of artificial intelligence in primary school mathematics instruction: a mixed-methods study. Front. Psychol. 17:1741116. https://doi.org/10.3389/fpsyg.2026.1741116
+Ciğerci FM and Uygun N (2026). Evaluation of primary school teachers' use and perceptions of artificial intelligence in primary school mathematics instruction: a mixed-methods study. Front. Psychol. 17:1741116. https://doi.org/10.3389/fpsyg.2026.1741116
 
 `q2 · i?` · `associational · r2`
 

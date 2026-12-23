@@ -54,3 +54,4 @@ Preliminary descriptive results from the forethought phase of the classroom stud
 - [The intervention increases students' intention to choose complex tasks and shifts goal orientation toward learning goals](intervention-increases-complex-task-intention-and-learning-goals.md) — related
 - [The prototype offers more comprehensive support to diverse learners than existing AI tutors such as Quizlet's Q-Chat](prototype-more-comprehensive-than-qchat.md) — related
 - [Thematic analysis of reflection chats identified four LLM support behaviors: positive affirmations, expanding on answers, offering guidance, and encouraging reflection](llm-reflection-interaction-themes.md) — related
+- [Student-GPT-5 dialogue episodes shifted from predominantly procedural answer-making requests in discussion sessions to more sensemaking-oriented interactions on the end-of-term assignment.](dialogue-episodes-shift-answer-making-to-sensemaking.md) — related

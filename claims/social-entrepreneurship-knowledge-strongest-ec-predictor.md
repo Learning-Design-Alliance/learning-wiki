@@ -66,3 +66,4 @@ Significance testing accompanying the same regression model; the article reports
 ## Related Claims
 - [Participation in a practical entrepreneurship education program is strongly positively correlated with San Quintín children's entrepreneurial competences (r = 0.804)](practical-ee-correlates-entrepreneurial-competences.md) — related
 - [Program participants differ significantly in entrepreneurial mindset and business competences, but not in entrepreneurship's relationship with the labor market](cesq-anova-mindset-skills-significant-labor-market-not.md) — related
+- [Among future special educators, more participation in problem-based learning and pedagogical simulations best predicted self-rated competence gains, while participation in mobile learning was not a significant predictor](regression-format-contributions-competence.md) — related

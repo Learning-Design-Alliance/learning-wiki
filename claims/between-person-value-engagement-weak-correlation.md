@@ -51,3 +51,4 @@ Sample-size-weighted between-person correlations from 197–204 participants rep
 - [Vocabulary engagement measured by app logs varies mostly within students across days](app-log-engagement-mostly-within-person-variability.md) — related
 - [Within-person correlations between log-based vocabulary engagement and appraisals and subjective engagement are positive but very small](small-within-person-links-engagement-appraisals-subjective.md) — related
 - [The three-phase model received partial support with weak self-report–behaviour correspondence in fifth graders' mobile vocabulary learning](partial-support-three-phase-model-weak-selfreport-links.md) — a broader claim this one bears on
+- App-recorded cumulative vocabulary learning days serve as a behavioral indicator of vocabulary learning grit, complementing self-report measures — related

@@ -9,11 +9,12 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
-  - id: waseem-j-2026
+  - id: su-2026
     resource: "https://doi.org/10.2196/103584"
-    title: "Waseem J, Ritter Nicola L, McMordie J, Su P, Hu M, Chen C, Xu S. (2026). Generative AI–Assisted Progressive-Disclosure Case-Based Learning for Clinical Reasoning in Occupational Medicine: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/103584"
-    author: Waseem J, Ritter Nicola L, McMordie J, Su P, Hu M, Chen C, Xu S.
+    title: "Su P, Hu M, Chen C, Xu S. (2026). Generative AI–Assisted Progressive-Disclosure Case-Based Learning for Clinical Reasoning in Occupational Medicine: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/103584"
+    author: Su P, Hu M, Chen C, Xu S.
     q: 2
     i: 3
     kind: causal
@@ -24,17 +25,17 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
-> **Design limits** · Waseem J 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-04)
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Su 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-04)
 
 ## Subclaims
-`q2 i3` The intervention group scored significantly higher on the case-analysis assignment (mean 88.41 vs 82.51; P<.001; d=1.51). [→ Waseem J 2026](#waseem-j-2026)
+`q2 i3` The intervention group scored significantly higher on the case-analysis assignment (mean 88.41 vs 82.51; P<.001; d=1.51). [→ Su 2026](#su-2026)
 
 ## Evidence
 
-### Waseem J 2026
+### Su 2026
 
-Waseem J, Ritter Nicola L, McMordie J, Su P, Hu M, Chen C, Xu S. (2026). Generative AI–Assisted Progressive-Disclosure Case-Based Learning for Clinical Reasoning in Occupational Medicine: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/103584
+Su P, Hu M, Chen C, Xu S. (2026). Generative AI–Assisted Progressive-Disclosure Case-Based Learning for Clinical Reasoning in Occupational Medicine: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/103584
 
 `q2 · i3` · `causal · r2`
 
@@ -54,3 +55,4 @@ Nonrandomized posttest quasi-experimental study of 224 undergraduates assigned b
 - [The GenAI-integrated group outperformed controls across course assessment components, with Cohen's d ranging from 0.65 to 0.88, and a higher proportion earning B+ or higher](genai-group-better-course-performance.md) — related
 - [PBL-CBL combined teaching improves post-class case analysis scores compared with traditional lecture-based teaching in gynecology residents](pbl-cbl-improves-case-analysis-scores-gynecology-residents.md) — related
 - [Multidisciplinary integration of basic science courses improved pharmacology understanding, retention and performance](multidisciplinary-integration-pharmacology-understanding.md) — related
+- [On two case-oriented assignments, homework reports written jointly by teams scored higher than reports written individually (Cohen's d = 1.20, from six team reports)](collaborative-homework-case-assignments-performance.md) — related

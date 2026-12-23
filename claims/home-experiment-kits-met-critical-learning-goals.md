@@ -72,3 +72,4 @@ Authors' interpretive statement in the remote implementation section: at-home ex
 - [Research indicates typical physics lab courses do not reach desired learning goals](typical-lab-courses-do-not-reach-goals.md) — related
 - [The article reports, citing Corter and colleagues, that remote hands-on lab experiments are at least as effective as traditional brick-and-mortar labs for student learning](remote-hands-on-labs-at-least-as-effective-corter.md) — related
 - [Students who engaged with the home-kit activities reported improved confidence in practical skills and maintained or enhanced motivation and interest in the subject](student-reflections-confidence-motivation-gains.md) — related
+- [Well-designed online physics laboratories can provide learning experiences comparable to face-to-face laboratories, according to research cited in the Guidelines](well-designed-online-labs-comparable-learning-experiences.md) — related

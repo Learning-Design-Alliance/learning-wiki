@@ -48,3 +48,4 @@ Paired-sample t-test on pre/post CCI-21 self-report scores of 23 English-speakin
 - [Four of the five targeted competencies (critical thinking, communication, collaboration, curiosity) increased significantly, while ethics did not](targeted-competencies-four-significant-ethics-null.md) — a narrower finding that bears on this claim
 - [Students showed a significant pre-to-post increase in global citizenship (GC) scores after the program](be-global-citizen-gc-gain.md) — related
 - [Two non-targeted competencies, self-reported creativity and leadership, increased significantly from pre-test to post-test in one group with no comparison group](unexpected-creativity-leadership-gains.md) — a narrower finding that bears on this claim
+- [Students rated their civic competence higher after a semester of Project Citizen Digital than before it, in one group with no comparison](project-citizen-digital-overall-civic-competence-gain.md) — related

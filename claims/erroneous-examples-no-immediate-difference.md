@@ -57,3 +57,4 @@ Same randomized study's immediate posttest analysis: "a marginally significant e
 - [Contrasting examples, correct examples, erroneous examples, and practice problems produced no differences in learning gains or transfer of unbiased-reasoning skills](no-condition-differences-ct-practice-formats.md) — related
 - [Immediate explanatory feedback prevents consolidation of erroneous concepts in interactive tutoring](immediate-explanatory-feedback-prevents-error-consolidation.md) — related
 - [Erroneous examples in the game did not improve posttest performance, failing to replicate the prior intelligent-tutor finding](errex-game-no-posttest-advantage.md) — related
+- [Feedback advantages on the second and third subsequent problems did not reach statistical significance](llm-feedback-benefit-fades-second-third-problems.md) — related

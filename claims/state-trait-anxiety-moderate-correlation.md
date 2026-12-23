@@ -48,3 +48,4 @@ Linear regression analysis of STAI-Y state and trait scores among 176 students w
 - [Trait anxiety is only weakly associated with final national ranking in a high-stakes medical examination.](trait-anxiety-weakly-associated-with-ranking.md) — related
 - [Non-learners show higher state anxiety than learners, but trait anxiety does not differ between groups](non-learners-higher-state-anxiety-trait-unchanged.md) — related
 - [Examination periods are associated with elevated physiological stress and self-reported anxiety](exam-periods-elevated-physiological-stress-anxiety.md) — related
+- [IMIP did not correlate with trait anxiety, MIQ-R imagery ability, or perceived stress level](imip-uncorrelated-with-anxiety-and-imagery-ability.md) — related

@@ -50,6 +50,7 @@ The article's core strategy is to shift assessment from a punctual standardized 
 - [Require process transparency artefacts: process logs, prompt records, reflective commentaries and oral defences](process-transparency-artefacts-strategy.md)
 - [Assess process over product using staged, connected tasks with iterative evidence](assess-process-over-product-staged-tasks.md)
 - [Replace detector-centred assessment with a four-stage process-oriented model: declared starting point, versioned drafting, process artefacts, and targeted oral verification](process-oriented-assessment-four-stage-model.md)
+- [Process-oriented evaluation requiring documented AI-work trails (prompts, outlines, drafts) to reduce shortcutting](process-oriented-ai-work-trail-strategy.md)
 
 ## Examples
 -

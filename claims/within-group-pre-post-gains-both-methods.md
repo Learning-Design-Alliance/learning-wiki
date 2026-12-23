@@ -52,3 +52,4 @@ Paired t-tests within each of the two 50-student groups in the quasi-experiment.
 - [Both groups improved significantly from pre-test to post-test, but the treatment group's mean gain (32.95) exceeded the control group's (14.09)](disney-nlp-gain-difference.md) — related
 - [Both MyDispense online simulation and traditional classroom learning produce significant within-group knowledge gains](significant-within-group-knowledge-gains-both-groups.md) — related
 - [Medical students' clinical-vignette test scores rose significantly from pre-test to post-test under both the flipped classroom and the traditional lecture](both-models-significant-within-group-gains.md) — related
+- [Knowledge score improved significantly only in the flipped classroom group (p = 0.034, Cohen's d = 1)](knowledge-gain-only-flipped-classroom.md) — related

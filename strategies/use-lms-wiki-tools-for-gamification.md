@@ -47,7 +47,8 @@ Design gamified activities using "readily available collaborative tools (e.g., w
 - [Only medium-level incongruity between individual knowledge and wiki information causes cognitive conflict that motivates equilibration](../claims/medium-incongruity-inverted-u-cognitive-conflict.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Implement gamification as non-evaluative informational feedback under otherwise identical assessment conditions](nonevaluative-informational-gamification-feedback-strategy.md)
 
 ## Examples
 -

@@ -92,6 +92,8 @@ Literature circles combine [Collaborative Learning](../principles/collaborative-
 - [Offer high-interest text alternatives and choice alongside short stories to sustain engagement during strategy instruction](high-interest-text-alternatives-and-choice-strategy-instruction.md)
 - [Collaborative Strategic Reading](../products/collaborative-strategic-reading.md) — applies similar group structures to strategy instruction in content-area text
 - [Model-then-present cycle: teacher models the presentation strategy, students orally present passages with peer discussion, then complete exercises](presentation-strategy-instructional-cycle.md)
+- [Recommendations: target weak CRSE dimensions (difficulty, research) and low reading-culture habits through clubs, research activities, group/project work and post-reading questioning](reading-culture-crse-support-recommendations.md)
+- [Embed reflective journals, guided self-assessment, peer review, group debates, literary circles, and collaborative annotations in literature curricula](reflective-collaborative-curriculum-strategies.md)
 
 ## Examples
 - A sixth-grade teacher offers six novel choices; students pick a book, a discussion theme, and a final project — producing maps, acrostic poems, and timelines tied to their texts

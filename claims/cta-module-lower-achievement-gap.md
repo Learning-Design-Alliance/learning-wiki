@@ -50,3 +50,4 @@ Post-test results in Table 4 for 27 students per group show the experimental gro
 - [Applying critical thinking aspects on the module makes an effective contribution of 64% to students' academic achievement enhancement](cta-module-64-percent-contribution.md) — related
 - [Post-test scores of the supplementary-reading group were more homogeneous and covered a higher range than control-group scores](posttest-score-range-homogeneity.md) — related
 - [Post-test scores were less spread out in an intact class taught with DCI than in a conventionally taught class, an untested difference the authors read as a narrower gap between high and low achievers](dci-reduces-achievement-gap-cv.md) — possibly the same claim (merge candidate)
+- [The PhET experimental group was more homogeneous and had no failing students on the post-test, while about 33% of the control group failed](phet-homogeneity-failure-rates.md) — related

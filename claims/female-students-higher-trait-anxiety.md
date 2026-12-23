@@ -59,3 +59,4 @@ Mixed-effects regression on trait anxiety in the study sample; gender was the on
 - [Women reported lower self-efficacy and higher test anxiety than men in an active-learning introductory physics course](women-lower-self-efficacy-higher-test-anxiety.md) — related
 - [Female medical students report higher Year-1 stress perception than male students](female-students-higher-year1-stress.md) — related
 - [Satisfaction with the VR experience differed significantly by gender, with female students reporting higher satisfaction than male students](vr360-satisfaction-gender-difference.md) — related
+- [Trait test anxiety is negatively associated with final course grade and first exam performance in introductory biology and chemistry courses](trait-test-anxiety-negatively-predicts-stem-course-performance.md) — related

@@ -50,3 +50,4 @@ Pre/post Likert-scale survey (1–5) of both groups on programming, project, and
 - [Experimental-group test scores rose 15.3% over the semester versus 5.8% in the control group](cl-pbl-cloud-test-score-gains.md) — related
 - [Participants rated the BOPPPS-PBL teaching model highly, with a mean teaching-effectiveness score of 56.43 ± 5.17 out of 60](boppps-pbl-high-teaching-effectiveness-ratings.md) — related
 - [PBL with professional cloud tools produced significantly higher post-test programming scores than traditional instruction](cl-pbl-cloud-posttest-significant.md) — related
+- [Broadcasting and hosting students in a project-based class produced cross-platform content rated higher than that of students in a lecture-based class, after controlling for pretest scores](pbl-improves-cross-platform-content-creation.md) — related

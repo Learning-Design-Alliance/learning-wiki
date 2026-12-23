@@ -68,3 +68,4 @@ In its drawbacks and challenges section, the review states that web-based simula
 - [Digital inequity during online-only teaching risks widening gaps of inequality for less affluent students](digital-divide-widens-inequality-online-crisis.md) — related
 - [Simulated encounters with older adults of different ages raise students' awareness of individualized needs, including the digital divide](sp-awareness-real-world-geriatric-challenges.md) — related
 - [DCI implementation faced barriers of unstable connectivity, device limitations, and an initial cognitive-load 'heaviness' requiring scaffolding](dci-implementation-barriers-friction-cognitive-load.md) — related
+- [TSCL implementation faced connectivity barriers, data access problems and uneven online participation, though most learners wanted continued exposure](tscl-connectivity-barriers.md) — a narrower finding that bears on this claim

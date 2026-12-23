@@ -405,6 +405,7 @@ Long-term memory holds information, such as words, facts, events, concepts and p
 - [Six-month skill retention, measured by the retention index, did not differ significantly between surgical and percutaneous cricothyroidotomy after simulation-based training](../claims/no-ri-difference-surgical-percutaneous-6month-retention.md) [-W] — measured as an outcome of the instruction studied
 - [High and low contextual diversity did not differ significantly on meaning recall at either posttest, although raw gains slightly favoured low diversity immediately and high diversity a week later](../claims/cd-timing-encoding-versus-retention-recall.md) [~W] — measured as an outcome of the instruction studied
 - [IVR-supported pupils performed better on delayed recall and transfer tests than the traditional-instruction group](../claims/ivr-delayed-recall-transfer-advantage.md) [+M] — measured as an outcome of the instruction studied
+- [Students taught English without AI tools did best on short-term memory (83% above average) but trailed the AI-tool group on long-term memory (56% vs 95%) and speaking scores](../claims/ai-tools-short-term-memory-limited-communication.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Wechsler Memory Scale (WMS)** (Wechsler, 2010): its logical memory subtest asks for details of a story heard once, as a measure of declarative memory.

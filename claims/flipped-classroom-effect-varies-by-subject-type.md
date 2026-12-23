@@ -52,3 +52,4 @@ Moderator analysis across the 20 included studies (Table 2): between-group effec
 - [The effect of academic interest on academic performance varies across disciplines, largest in natural sciences and smallest in social sciences](academic-interest-effect-varies-by-discipline.md) — related
 - [Intervention effects on LPCFL were significantly positive in all three discipline groups, largest for humanities and smallest for science and engineering students](discipline-heterogeneity-lpcfl-intervention.md) — related
 - [Educational discipline significantly moderates gamification effects, with science showing the strongest effect and business the weakest](gamification-discipline-moderator.md) — related
+- [Student-perceived integration is weak overall and varies significantly by discipline, with humanities students reporting higher perceived integration than engineering and business peers](disciplinary-variation-student-perceived-integration.md) — related

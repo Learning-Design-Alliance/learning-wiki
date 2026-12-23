@@ -63,3 +63,4 @@ Reliability and validity analysis in Sample 2 (N = 1226): Cronbach's alphas all 
 - [The instrument differentiates students' digital literacy skills between low and high academic ability levels](instrument-discriminates-academic-ability.md) — related
 - [The ECAQ total score correlates highly with related socioemotional measures and negatively with emotional lability, supporting convergent and discriminant validity](ecaq-convergent-discriminant-validity.md) — related
 - [The study's 50-item learning self-efficacy scale showed high reliability (Cronbach's α > 0.8) and acceptable validity](self-efficacy-scale-reliability-validity.md) — related
+- CIMLQ reliability, convergent and discriminant validity were strong (Cronbach's α 0.835–0.891 by dimension, AVE 0.510–0.624, HTMT all below 0.85) — related

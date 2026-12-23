@@ -57,3 +57,4 @@ Problems in the article itself, found on checking this page against it: abstract
 - [Prior reviews report PBL does not improve knowledge acquisition or test scores but may increase long-term retention and critical thinking](pbl-reviews-retention-not-acquisition.md) — possibly the same claim (merge candidate)
 - [Project-based learning improves learning attitudes, long-term retention, and skill development, often in interdisciplinary environments](pbl-improves-attitudes-retention-skills.md) — a broader claim this one bears on
 - [Most studies measuring learning and knowledge acquisition report PBL superior or equal to traditional methods, with heterogeneous designs](pbl-academic-performance-mostly-favorable.md) — related
+- [Meta-analytic evidence indicates project-based learning improves achievement, attitudes, and thinking skills, with effects conditional on design factors](pbl-meta-analytic-gains-conditional.md) — a broader claim this one bears on

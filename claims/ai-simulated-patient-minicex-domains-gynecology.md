@@ -86,3 +86,4 @@ Null Mini-CEX domains in the same RCT: the trial reports "No statistically signi
 - [The segmented and traditional teaching groups did not differ significantly in Mini-CEX clinical judgment scores](segmented-teaching-no-mini-cex-clinical-judgment-difference.md) — related
 - [Two further trials' skill outcomes, which could not be pooled, both favoured AI assistance](unpooled-skill-outcomes-favour-ai.md) — related
 - [In the group taught with the flipped classroom and Mini-CEX, Mini-CEX ratings rose from first to final encounter on every dimension except humanistic qualities and professionalism, where the rise was not significant](mini-cex-dimension-gains-humanistic-null.md) — related
+- [Performance-based sequencing does not significantly improve physical examination, clinical reasoning or overall clinical competency relative to randomized sequencing](performance-based-sequencing-null-for-physical-exam-reasoning-competency.md) — related

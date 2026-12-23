@@ -71,3 +71,4 @@ Cross-size comparison on the current test set (Section 5.5). The article reports
 - [LoRA adaptation significantly increases closed-book accuracy on the PhysicsMate test set at all three Qwen3 scales](lora-adaptation-raises-bengali-physics-qa-accuracy-all-scales.md) — related
 - [Cluster membership showed a strong multivariate effect on standard text-similarity metrics (Pillai's trace = 0.85, F(12, 248) = 15.31, p < 0.001)](manova-cluster-effect-text-metrics.md) — related
 - [Adaptation gains grow monotonically with model capacity under the same LoRA recipe, though three data points cannot establish a scaling law](adaptation-gains-grow-with-model-capacity.md) — related
+- [LoRA fine-tuning chiefly closed the formal-representation gap: 84.9% versus 17.3% for the base model, against a smaller semantic-correctness gain (82.0% vs. 70.4%)](formal-representation-gap-closed.md) — related

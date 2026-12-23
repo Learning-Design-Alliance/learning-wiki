@@ -52,3 +52,5 @@ Problems in the article itself, found on checking this page against it: Printed 
 ## Related Claims
 - [Students using GMCLMS scored significantly higher than Moodle controls on the post-test total achievement score in an OOP course](gmclms-post-achievement-total-score-significant.md) — related
 - [GMCLMS students significantly outperformed Moodle controls on each OOP concept — inheritance, polymorphism, and encapsulation — at post-test](gmclms-oop-concept-post-test-gains.md) — related
+- [Students in a gamified Moodle-based ESP course reported significantly stronger motivation to participate in all course activities than control-group students](gamified-esp-motivation-participate.md) — related
+- [Students in a gamified Moodle-based ESP course reported significantly higher engagement and enjoyment than students in a non-gamified format](gamified-esp-higher-engagement-enjoyment.md) — related

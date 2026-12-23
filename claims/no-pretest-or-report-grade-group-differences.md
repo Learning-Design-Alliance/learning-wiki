@@ -48,3 +48,4 @@ Mann-Whitney U comparisons of report grades and PAT pretest scores between group
 - [Computer-assisted mathematics instruction through a computer algebra system at the transformation level produces higher parabola achievement than traditional teaching with ICT at the replacement level](cami-cas-transformation-beats-replacement-parabola-achievement.md) — related
 - [The parabola achievement test used was a 27-item open-ended instrument with high internal consistency (Cronbach's alpha 0.942) and near-perfect inter-rater agreement](pat-27-item-reliable-achievement-test.md) — related
 - [The control and experimental groups were equivalent in academic achievement at pretest](sags-groups-equivalent-pretest.md) — related
+- Experimental and control groups were statistically equivalent before the intervention (Cramér's V 0.049–0.122 across Q-sort blocks) — related

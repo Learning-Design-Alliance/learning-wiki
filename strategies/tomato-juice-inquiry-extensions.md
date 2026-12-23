@@ -47,6 +47,7 @@ The article recommends extending the activity into inquiry-based projects in whi
 - [Pair-work 90-minute classroom session emphasizing teamwork, safe practice, and error discussion](pair-work-90-minute-spectroscopy-session.md)
 - [Discuss the soft 'feet' of filters' passing-band curves as an essential teacher intervention when teaching partial absorption](passing-band-curves-feet-intervention.md)
 - [Extend the lab to two weeks so students connect intensity measurements to quantitative birefringence via the phase-shift relation](two-week-birefringence-quantification-extension.md)
+- [Comparing transfer curves acquired at different gate-voltage sweep rates as a classroom activity on ionic gating dynamics](sweep-rate-comparison-teaching-activity.md)
 
 ## Examples
 -

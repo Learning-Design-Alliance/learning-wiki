@@ -103,3 +103,4 @@ The review reports, in its section on adult learning theory and AI integration, 
 - [Assistive technology extends access to biliteracy instruction when aligned with instructional goals, while evidence for AI tools is still preliminary](assistive-ai-technology-extends-access.md) — related
 - [Review finds VR enables personalized learning by adapting academic content to individual students' needs and paces](vr-personalizes-content-for-inclusion.md) — related
 - [Qualitative findings indicate AI chatbots facilitated immediate feedback, contextualized practice, and enhanced learner engagement](ai-chatbot-qualitative-benefits-medical-english.md) — a narrower finding that bears on this claim
+- [AI-enhanced instruction was associated with stronger self-reported gains in opportunity recognition and business model innovation](ai-enhanced-self-reported-competence-gains.md) — related

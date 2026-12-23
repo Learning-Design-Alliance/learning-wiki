@@ -74,6 +74,7 @@ The article recommends that EBP educational interventions be embedded in institu
 - [Introduce PBL gradually with clear guidelines, mentorship, and institutional backing, supported by dedicated teacher training workshops and preparation time](pbl-physics-gradual-introduction-teacher-support.md)
 - [Implement core teacher-education and continuing education courses on student interest development processes](teacher-education-course-interest-development.md)
 - [Adopt mentorship as a supplementary strategy in resource-constrained perioperative education, adapted to institutional needs, with peer mentoring as a promising model](peer-mentoring-supplementary-strategy-resource-constrained-perioperative.md)
+- [Build a sustained peer learning community and mentorship network to support professional development beyond the formal program](peer-learning-community-sustains-cpd.md)
 
 ## Examples
 -

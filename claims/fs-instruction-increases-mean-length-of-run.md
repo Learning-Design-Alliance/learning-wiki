@@ -48,3 +48,4 @@ Same 5-week quasi-experiment (control n = 8, treatment n = 11). The between-grou
 - [FS treatment group significantly increased its ratio of formulaic syllables to total syllables (d = 1.2); between-group difference not statistical (p = .07, d = 1.0)](fs-instruction-increases-fs-use-ratio.md) — related
 - [Explicitly taught FS treatment group significantly increased speech rate over 5 weeks while the control group did not (d = 1.3)](fs-instruction-increases-speech-rate.md) — related
 - [Posttest FS use correlates with fluency: r = 0.54 with speech rate and r = 0.28 with mean length of run](fs-use-correlates-with-fluency-measures.md) — related
+- [A1 EFL adults' mean length of run in speech rose from 1.38 to 2.19 words over a course with spaced retrieval practice (eight learners, no control group)](srp-increased-mlr-a1-efl-adults.md) — related

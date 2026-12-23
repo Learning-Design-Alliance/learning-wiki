@@ -47,6 +47,7 @@ From their implementation experience the authors recommend supplementing the ten
 - [Deploy the diagnostic module as a supplement to any instruction strategy, from traditional to highly interactive](diagnostic-module-as-instruction-supplement.md)
 - [Use modern web-based or app-based teaching aids, such as video guides and smartphone training apps, to speed GPs' uptake of vestibular techniques](web-app-teaching-aids-vestibular-uptake.md)
 - [Provide training and scaffolding (tutorial or partially in-person course) alongside self-directed MALL app use](training-scaffolding-for-mall-app-use.md)
+- [Offer an optional interpretation guide plus a short instructional video alongside the screener data report](optional-interpretation-guide-with-instructional-video-strategy.md)
 
 ## Examples
 -

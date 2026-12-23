@@ -50,3 +50,4 @@ Chi-squared comparison of Overall Grade outcomes in the same randomised trial (n
 - [The economic advantage of GTA teaching is less pronounced for basic pass-level competency, where nearly one in four students in both groups failed the minimum threshold](gta-advantage-less-pronounced-pass-level.md) — related
 - [Students who learned with an AISP received significantly more distinction grades than controls (6 vs 1)](aisp-more-distinction-grades.md) — related
 - [Video demonstration teaching of paediatric abdominal examination is non-inferior to bedside tutorial teaching within a 10% margin on all assessed clinical examination domains](video-noninferior-bedside-paediatric-examination.md) — related
+- [Video-based feedback did not significantly change theory exam scores (P = 0.060), but all 12 video-feedback students passed against 5 of 11 controls](video-feedback-theoretical-pass-rate-advantage.md) — related

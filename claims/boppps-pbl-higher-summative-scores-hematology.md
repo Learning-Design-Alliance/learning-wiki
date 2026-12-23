@@ -63,3 +63,6 @@ Non-randomized controlled trial comparing 19 control-grade students (2015–2016
 - [Online feedback practice yielded higher average final exam scores than face-to-face practice in engineering laboratory courses](online-feedback-practice-higher-final-scores.md) — related
 - [Nursing students in BOPPPS-based blended classes had higher final exam grades than those in lecture-based classes (78.18 vs 73.09)](boppps-blended-higher-semester-performance.md) — related
 - [Nursing students taught with BOPPPS scored higher on the final theoretical examination than an earlier cohort taught with traditional lectures in a blood purification nursing course](boppps-improves-theoretical-exam-scores-blood-purification-nursing.md) — related
+- [Under the “BOPPPS + PAD” blended learning model, surgical nursing students achieved significantly higher overall course grades than students under traditional blended learning](boppps-pad-higher-overall-course-grades.md) — related
+- [PBL produced higher student feedback ratings than traditional teaching on 10 of 11 course-evaluation items among Chinese master's students](pbl-higher-student-feedback-graduate-course-china.md) — related
+- [Students taught with the “BOPPPS + PAD” blended learning model report higher course satisfaction than students under traditional blended learning](boppps-pad-course-satisfaction.md) — related

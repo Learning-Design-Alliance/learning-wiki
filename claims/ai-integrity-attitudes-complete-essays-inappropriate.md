@@ -61,3 +61,4 @@ The review reports that Yavich and Davidovitch (2024) "found that academic disho
 
 ## Related Claims
 - [Cheating tendency significantly predicts AI-assisted academic dishonesty, and the association is stronger at higher levels of AI use](cheating-tendency-predicts-ai-dishonesty-moderated-by-ai-use.md) — related
+- [Higher AI-literacy is associated with lower propensity for academic dishonesty among undergraduates](ai-literacy-negatively-correlated-with-academic-dishonesty.md) — related

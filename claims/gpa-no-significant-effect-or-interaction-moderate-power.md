@@ -47,3 +47,4 @@ Two-way ANOVA of suturing scores by GPA category and group in the quasi-experime
 ## Related Claims
 - [Group assignment retains a significant effect on total suturing scores after ANCOVA adjustment for GPA (partial eta squared = 0.248)](ancova-group-effect-suturing-gpa-adjusted.md) — related
 - [Group assignment retains a significant effect on post-test patient interaction scores after ANCOVA adjustment for GPA (partial eta squared = 0.197)](ancova-group-effect-patient-interaction-gpa-adjusted.md) — related
+- [GPA does not moderate the sequencing–performance relationship, but GPA has a significant main effect on MCQ performance](gpa-main-effect-no-moderation-mcq-sequencing.md) — related

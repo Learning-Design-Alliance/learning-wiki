@@ -72,3 +72,4 @@ From the same regression (Table 6), the no-prior-chemistry coefficient was −19
 - [Students in online practice systems differ widely in initial knowledge but very little in learning rate per practice opportunity](students-differ-in-initial-knowledge-not-learning-rate.md) — related
 - [Prior science experience and science interest related less strongly to quiz performance in intervention than comparison classrooms](cooperative-learning-levels-playing-field-achievement.md) — related
 - [Gender gaps in introductory physics post-test scores are associated with factors present prior to taking the course (Kost et al.)](gender-gaps-associated-with-pre-course-factors.md) — related
+- [First-generation and PEER students scored significantly lower on the first exam, with no performance differences by institution type or gender](fgc-peer-students-lower-first-exam-performance.md) — related

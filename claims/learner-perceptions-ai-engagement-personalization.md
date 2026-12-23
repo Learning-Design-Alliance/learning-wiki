@@ -72,3 +72,6 @@ Qualitative thematic analysis of semi-structured interviews with 14 purposively 
 - [Qualitative findings indicate AI chatbots facilitated immediate feedback, contextualized practice, and enhanced learner engagement](ai-chatbot-qualitative-benefits-medical-english.md) — related
 - [Students using AI-based chatbots report higher motivation, confidence, and classroom engagement, attributed to interactive and immediate feedback](chatbot-efl-motivation-engagement.md) — related
 - [Students using the chatbot reported interactive, personalized, and clarifying instructional experiences across four interview themes](students-report-chatbot-engagement-personalization-clarity.md) — related
+- [Learners perceived the Siri and CAPE integration as motivating and an effective tool for speaking development](siri-cape-learners-perceive-motivation-speaking-gains.md) — a narrower finding that bears on this claim
+- [EFL learners said that AI-assisted dynamic assessment made them more confident and more positive about reading challenges](ai-da-confidence-positive-mindset.md) — a narrower finding that bears on this claim
+- [Post-test pass rates in speaking were substantially higher for the CAPE+Siri group than for the PPP+Siri group](cape-siri-higher-speaking-pass-rates-than-ppp-siri.md) — a narrower finding that bears on this claim

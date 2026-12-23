@@ -13,7 +13,7 @@ generated:
 # Flipped classroom model
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 33 claims (31 for, 2 mixed) · 20 studies (17 causal, 1 quant-synthesis, 1 review, 1 design), `q1`–`q3` · 9 of 20 report an effect size · 33 claims rest on one study
+> **Evidence** · 34 claims (32 for, 2 mixed) · 22 studies (19 causal, 1 quant-synthesis, 1 review, 1 design), `q1`–`q3` · 11 of 22 report an effect size · 33 claims rest on one study
 
 ## Description
 A student-centered instructional framework that moves initial content exposure outside class and uses facilitated in-class time for collaborative application and higher-order learning.
@@ -82,6 +82,7 @@ A student-centered instructional framework that moves initial content exposure o
 - [Medical students in undergraduate medical education generally express strong satisfaction with flipped classroom applications, especially pre-class online resources and interactive small-group activities](../claims/medical-students-strong-satisfaction-flipped-classroom.md) [+M]
 - [Medical students raise caveats about the flipped classroom: time-intensive pre-class material, misaligned resource difficulty, inadequate student preparation, and insufficient structure and faculty direction in active learning sessions](../claims/fc-student-caveats-preparation-structure.md) [~M]
 - [Female Educational Technology students taught with Camtasia-supported flipped learning reported stronger self-learning habits and motivation at post-test than traditionally taught students](../claims/camtasia-flipped-learning-beats-traditional-self-achievement.md) [+M]
+- [Pre-service teachers taught with a flipped classroom reported more positive cooperative learning attitudes afterwards than those taught with web-based or traditional instruction](../claims/flipped-classroom-beats-web-instruction-cl-attitudes.md) [+M]
 
 ## Related Products and Programmes
 -
@@ -116,3 +117,4 @@ A student-centered instructional framework that moves initial content exposure o
 - Rogers Jeremy R, Hohnen Harry, Bartle Emma, Spencer Sascha K. R., Razavi Hessom. (2026). Novel versus didactic teaching of an ophthalmic clinical skill to medical students: the eyeballs made easy study. BMC Medical Education. https://doi.org/10.1186/s12909-026-09870-9
 - Hui Lin, Xiaoping Zeng, Jun Zhu, Zhenzhen Hu, Ying Ying, Yonghong Huang, Hongmei Wang. (2021). Application of the Inverted Classroom Model for Teaching Pathophysiology to Chinese Undergraduate Medical Students: Usability Study. JMIR Medical Education. https://doi.org/10.2196/24358
 - Al-Eidan AA and Almisad BM (2026) Effectiveness of Camtasia-supported flipped learning on improving self-learning achievement among female students at the college of basic education. Front. Educ. 11:1755916. https://doi.org/10.3389/feduc.2026.1755916
+- Tabaru Örnek G, Yildiz N and Erol M (2026) The role of flipped classroom models and web-based instruction in developing collaborative learning attitudes and learning strategies. Front. Psychol. 17:1792842. https://doi.org/10.3389/fpsyg.2026.1792842

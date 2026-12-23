@@ -8,10 +8,10 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-03
 sources:
-  - id: waseem-j-2026
+  - id: su-2026
     resource: "https://doi.org/10.2196/103584"
-    title: "Waseem J, Ritter Nicola L, McMordie J, Su P, Hu M, Chen C, Xu S. (2026). Generative AI–Assisted Progressive-Disclosure Case-Based Learning for Clinical Reasoning in Occupational Medicine: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/103584"
-    author: Waseem J, Ritter Nicola L, McMordie J, Su P, Hu M, Chen C, Xu S
+    title: "Su P, Hu M, Chen C, Xu S. (2026). Generative AI–Assisted Progressive-Disclosure Case-Based Learning for Clinical Reasoning in Occupational Medicine: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/103584"
+    author: Su P, Hu M, Chen C, Xu S
 ---
 
 # Use GenAI on the instructor side only, with students barred from AI tools during reasoning assessments
@@ -53,4 +53,4 @@ The study used GenAI solely on the instructor side for instructional material de
 -
 
 ## Key Sources
-- Waseem J, Ritter Nicola L, McMordie J, Su P, Hu M, Chen C, Xu S. (2026). Generative AI–Assisted Progressive-Disclosure Case-Based Learning for Clinical Reasoning in Occupational Medicine: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/103584
+- Su P, Hu M, Chen C, Xu S. (2026). Generative AI–Assisted Progressive-Disclosure Case-Based Learning for Clinical Reasoning in Occupational Medicine: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/103584

@@ -84,3 +84,5 @@ Review synthesis of Maboe and Tomas's (2023) qualitative study (n = 17) in South
 - [Personal device access is the strongest differentiator of digital reading behaviors](device-access-differentiates-digital-reading-behaviors.md) — related
 - [Metaverse implementation gaps reveal inequalities: developed-economy universities adopt advanced solutions while peripheral-region institutions face technical and training limitations](metaverse-digital-divide-higher-education.md) — a broader claim this one bears on
 - [Rural participants attended 23% fewer live webinars than urban peers, indicating infrastructure-related inequity in virtual CPD access](rural-webinar-attendance-gap.md) — related
+- [AI-powered remote learning significantly reduced anxiety among students in resource-scarce contexts](ai-platform-reduced-anxiety.md) — related
+- [In 2021, teachers identified the learning process as unequal among students, with those attending school benefiting more in pronunciation and speaking](unequal-learning-process-attendance-2021.md) — related

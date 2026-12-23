@@ -66,6 +66,7 @@ The brief recommends that districts address AI literacy gaps through comprehensi
 - [Institutional adoption strategy for ABCD assessments: infrastructure, policy, faculty development, audits, and hybrid human-AI grading](abcd-assessment-institutional-adoption-strategy.md)
 - [Train education stakeholders on benefits, limitations, and risks of AI tools and implement data-protection policies](responsible-ai-use-training-and-policies.md)
 - [Phased, multi-tiered implementation of CHIN-SKIP from teacher training through pilot testing to policy-level scaling](chin-skip-phased-implementation-strategy.md)
+- [Mandatory first-year AI-literacy modules plus universal AI disclosure policy and institutional licences for premium AI models](mandatory-first-year-ai-literacy-and-disclosure-policy.md)
 
 ## Examples
 -

@@ -47,3 +47,4 @@ Per-course computation of changepoint, autocorrelation, SCR peak, and SCR peak a
 - [PE shows the highest physiological synchrony score (195.3) and Assembly the lowest (3.3), with other courses scoring similarly](pe-highest-assembly-lowest-synchrony.md) — related
 - [Frequency-domain HRV features differ by course: Assembly shows high VLF and HF activation while PE has the lowest HF value](frequency-domain-hrv-course-differences.md) — related
 - [Students' physiological synchrony differs statistically significantly across academic courses, with all significant pairwise differences involving PE](physiological-synchrony-varies-across-courses.md) — related
+- [Skin conductance responses increased during the first 30 minutes of VRAPT-ID sessions, indicating rising sympathetic arousal](scr-increases-during-vrapid-id-sessions.md) — related

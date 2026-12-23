@@ -55,3 +55,4 @@ Bootstrap mediation analysis (5000 iterations) in the Mplus SEM of 398 female ar
 - [Achievement goals and grit sequentially chain-mediate the growth mindset–mathematics achievement relationship](chain-mediation-goals-grit-math.md) — related
 - [Academic grit mediates a positive indirect effect of growth math mindset on math achievement](grit-mediation-growth-math-mindset-achievement.md) — related
 - [Growth mindset is positively associated with academic performance among Chinese female art majors (direct effect 0.25, p < .001)](growth-mindset-positive-direct-effect-female-art-majors.md) — related
+- [Growth mindset was indirectly associated with lower exam cheating through the mindset meaning system](mindset-meaning-system-indirect-pathway-cheating.md) — related

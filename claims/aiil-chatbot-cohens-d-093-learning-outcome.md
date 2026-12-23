@@ -25,7 +25,7 @@ sources:
 # The difference in normalized gain between students using a physics chatbot and a control group was large (d = 0.93), in groups that started 17 points apart
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q2` · `i3` large · n=64 (32 per group)
+> **Evidence** · 1 study · causal `r?` · `q2` · `i3` large
 > **Currency** · newest study 2024 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

@@ -48,3 +48,4 @@ Problems in the article itself, found on checking this page against it: Not retr
 - [Undergraduates taught with a scenario-based, Polya-integrated Go approach did not score significantly higher on a problem-solving posttest than those given conventional instruction](sbl-polya-go-posttest-control-difference-not-significant.md) — related
 - [Online problem posing students scored highest on the understand-the-problem and devise-a-plan steps of Polya's framework](step-scores-favor-online-problem-posing.md) — related
 - [Polya Method students outscore Dahmus Method students on the equation criterion for verbal problems](polya-method-beats-dahmus-on-equation-criterion.md) — related
+- [After a 16-week Polya-based STEM problem-solving intervention, first-year nursing students' overall research competency scores were significantly higher at posttest than pretest (W = 122, p < 0.001, r = 0.896).](polya-stem-intervention-overall-research-competency-increase.md) — related

@@ -49,3 +49,4 @@ Mann-Whitney U comparison of assessment-task completion times in the randomized 
 - [No statistically significant differences between face-to-face and distance learners on any individual suturing checklist item](dl-suturing-checklist-items-no-differences.md) — related
 - [Distance learners report similar satisfaction to face-to-face learners but nearly half cite visuospatial and connectivity difficulties](dl-suturing-satisfaction-visuospatial-difficulties.md) — related
 - [Distance-learning suturing sessions took somewhat longer than face-to-face sessions, without statistical significance](dl-suturing-session-duration.md) — related
+- [Total infiltration procedure duration does not differ significantly between distance-learning and face-to-face learners](dl-ffl-procedure-duration-no-difference.md) — related

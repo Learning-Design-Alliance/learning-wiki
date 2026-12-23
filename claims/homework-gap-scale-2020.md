@@ -72,3 +72,4 @@ The report cites the late-2020 Common Sense Media and Boston Consulting Group do
 - [Under-connectivity limits educational internet use: children with mobile-only access use the internet for interest-driven learning less than those with desktop or laptop access](under-connectivity-limits-interest-driven-learning.md) — related
 - [Resource inequalities disadvantaged low-achieving students during virtual learning](resource-inequalities-la-students.md) — a narrower finding that bears on this claim
 - [Rural participants attended 23% fewer live webinars than urban peers, indicating infrastructure-related inequity in virtual CPD access](rural-webinar-attendance-gap.md) — related
+- [Teachers adopted WhatsApp as a low-tech communication ally after Microsoft Teams proved unworkable in scenarios 3 and 4](whatsapp-ally-after-teams-unworkable.md) — a narrower finding that bears on this claim

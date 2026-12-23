@@ -51,3 +51,4 @@ LSD post-hoc comparison following ANCOVA in the same quasi-experiment. Adjusted 
 - [RICOSRE yields larger pretest-to-posttest critical thinking gains than conventional learning in both ability groups](ricosre-larger-gains-both-ability-groups.md) — related
 - [Learning model and academic ability interact in their effect on critical thinking skills](ricosre-academic-ability-interaction.md) — related
 - [High academic ability students show higher critical thinking skills than low academic ability students](academic-ability-critical-thinking-gap.md) — related
+- [The control group receiving conventional instruction showed no statistically significant gains across three measurements in self-rated historical critical thinking](conventional-instruction-no-significant-hct-gains.md) — related

@@ -47,3 +47,4 @@ Text-linguistic evaluation of narrative episodes in the cluster-randomized study
 ## Related Claims
 - [Strategy-focused planning instruction improves first-graders' narrative structure, coherence, and holistic quality immediately after intervention](planning-strategy-instruction-first-grade-holistic-gains.md) — related
 - [Holistic writing gains from first-grade planning-strategy instruction persist at 7-week follow-up](planning-instruction-gains-sustained-follow-up.md) — related
+- [Intervention students developed more complex oral narrative episodes, including more settings, problems, sequences, plans/attempts, and consequences](visual-narrative-intervention-episode-complexity.md) — related

@@ -91,3 +91,4 @@ The review's single physical activity intervention (Abós et al., 2021, quantita
 - [Most teacher well-being interventions target individual actions rather than community well-being](teacher-wellbeing-interventions-individual-focused.md) — related
 - [Professional development interventions showed mixed outcomes, with 14 of 20 studies supportive and 6 non-supportive](professional-development-interventions-mixed-outcomes.md) — related
 - [Rational emotive behavior therapy shows larger total-burnout effects than mindfulness, psychoeducation, and exercise](rebt-larger-burnout-effects-than-other-types.md) — related
+- [Professional development training was linked to lower emotional exhaustion among Syrian teachers, according to a narrative review](cpd-training-lowered-emotional-exhaustion-syria.md) — related

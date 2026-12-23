@@ -48,3 +48,4 @@ Problems in the article itself, found on checking this page against it: The over
 - [Interviews revealed six themes: enhanced efficiency, improved quality, facilitated reflection, increased interaction, improved collaboration, and concerns about over-reliance](gai-dst-interview-six-themes.md) — related
 - [Faculty concerns centered on academic integrity (80%) and over-reliance on AI by students or faculty (70%), and their most requested development topic was AI ethics and academic integrity (70%)](faculty-ai-concerns-integrity-ethics-training-demand.md) — related
 - [Faculty members and students identify both user-related and algorithm-related ethical risks in AI use in education](user-and-algorithm-related-ethical-risks-ai-education.md) — related
+- [Student-teacher groups reported that ChatGPT made work more efficient and technology-focused, while some described less peer-to-peer idea-building and less creativity](ai-collaboration-tensions.md) — related

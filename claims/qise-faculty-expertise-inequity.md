@@ -52,3 +52,4 @@ Program-level Curriculum findings from the interview study. Two educators highli
 - [Barriers to integrating physics into the pharmacy curriculum include lack of interdisciplinary collaboration, limited faculty physics expertise, and insufficient laboratory resources](physics-pharmacy-integration-barriers.md) — a broader claim this one bears on
 - [Administrative and bureaucratic approval hurdles impede both new QISE courses and new QISE programs](qise-course-program-approval-bureaucracy.md) — related
 - [QISE program representatives reported shared concerns about student and industry demand, unknown industry needs, and admitting students from broad majors](qise-program-shared-concerns.md) — related
+- [Silo manifestations vary by institutional type, and newly established interdisciplinary programs show markedly higher integration quality than traditional programs](institutional-variation-silo-null-instances.md) — related

@@ -62,3 +62,4 @@ Narrative review attributing this second-hand finding to Rahmani et al. (2022); 
 - [Digital flashcard instruction improved Thai primary school students' receptive word form (spelling) more than traditional teaching](digital-flashcards-improve-receptive-word-form-thai-primary.md) — related
 - [Digital flashcard instruction improved Thai primary school students' receptive word meaning more than traditional teaching](digital-flashcards-improve-receptive-word-meaning-thai-primary.md) — related
 - [Flashcard application users showed no significant difference in 6-month infectiology test scores compared with slideshow-only controls](flashcards-no-significant-difference-6-month-infectiology.md) — reports the opposite
+- [Prolonged digital device exposure is reported to be associated with lower mimic-gestural and language skills in toddlers](prolonged-screen-exposure-lower-mimic-gestural-language.md) — related

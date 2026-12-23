@@ -57,6 +57,7 @@ The article argues that much mindset research changed students' beliefs outside 
 - [Growth Mindset Framing](growth-mindset-framing.md)
 - [Promote a Growth Mindset in Math](promote_a_growth_mindset_in_math.md)
 - [Promote a Growth Mindset](promote_a_growth_mindset.md)
+- [Design dimension-specific mindset interventions rather than generic growth-mindset messaging](dimension-specific-mindset-intervention-strategy.md)
 
 ## Examples
 -

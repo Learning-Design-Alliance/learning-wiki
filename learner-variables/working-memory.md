@@ -259,6 +259,9 @@ How much a learner can hold and manipulate at once. It is the best-evidenced dim
 - [VR induces higher extraneous cognitive load than video, and extraneous load is negatively associated with self-efficacy](../claims/vr-higher-extraneous-cognitive-load-than-video.md) [+M] — measured as an outcome of the instruction studied
 - [Primary students taught with worked examples reported lower extraneous cognitive load than a class taught with question prompts, with no significant difference in intrinsic load](../claims/worked-examples-lower-extraneous-cognitive-load.md) [+M] — measured as an outcome of the instruction studied
 - [Grade 12 EFL learners in classes taught with gesture-based Leap Motion activities scored higher on working memory after six weeks than those in traditionally taught classes, in a non-randomised comparison (d = 0.99)](../claims/gesture-based-efl-working-memory-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Higher spatial working memory capacity is associated with longer reaction times in tennis players' offensive tactical decision-making](../claims/high-swm-slower-tactical-reaction-time.md) [+S] — learners who differ on it differ in outcomes
+- [Phonological and central executive working memory predicted elementary students' control-of-variables performance after pre-test scores were controlled; visuospatial working memory did not significantly predict it](../claims/working-memory-components-predict-cvs-performance.md) [+S] — learners who differ on it differ in outcomes
+- [Spatial working memory capacity has a negligible influence on tennis players' offensive tactical decision-making accuracy](../claims/swm-capacity-no-accuracy-effect-tennis.md) [-M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

@@ -397,6 +397,8 @@ The Learner Variability Navigator's Core Academic Literacies factor belongs here
 - [Domain-specific knowledge gains did not differ significantly across the six HI domains in the BPH group](../claims/no-domain-gain-differences-hi471.md) [-M] — measured as an outcome of the instruction studied
 - [Exploratory post-hoc analysis: novice and non-novice residents differed significantly on ORSIM scenario 4 but not on scenarios 3 and 5](../claims/novice-nonnovice-orsim-scenario4-difference.md) [~M] — learners who differ on it differ in outcomes
 - [Students with lower sentence-copying pretest scores benefited more from Sentences on that outcome](../claims/sentences-copying-pretest-moderation.md) [+M] — an instructional effect differs with it
+- [In the high expertise condition, entropy for role O2 was significantly lower than in the low expertise after the tips condition, opposite to the pattern for role O3](../claims/o2-entropy-opposite-pattern-basketball.md) [~M] — learners who differ on it differ in outcomes
+- [The coefficient of variation in the distance between the key player and each other player is significantly larger in the high expertise condition than in the low expertise before the tips condition](../claims/cv-distance-key-player-higher-expertise.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does knowing more beforehand mean learning more from the instruction?* [Prior Knowledge Determines New Learning](../claims/prior-knowledge-determines-new-learning.md) [+M]

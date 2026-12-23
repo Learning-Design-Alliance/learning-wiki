@@ -64,6 +64,8 @@ The article recommends integrating AI models into dental education and clinical 
 - [Deploy the chatbot as a support tool alongside human teaching, with teachers using conversation logs to diagnose student weaknesses](chatbot-as-support-tool-teacher-logs.md)
 - [Combine educational chatbots with teaching methods to enable a dynamic, hands-on, learner-driven acquisition of STEM skills](combine-chatbots-teaching-methods-stem.md)
 - [Human-computer collaborative teaching model for work-integrated learning with planning and reflecting modes](human-computer-collaborative-teaching-work-integrated-learning.md)
+- [Teacher-supervised AI integration emphasizing feedback and competence-supportive task design in vocational instruction](teacher-supervised-competence-supportive-ai-strategy.md)
+- [Integrate chatbots as supplementary science instruction with teacher training and safeguards against overreliance](chatbot-supplementary-science-instruction-strategy.md)
 
 ## Examples
 -

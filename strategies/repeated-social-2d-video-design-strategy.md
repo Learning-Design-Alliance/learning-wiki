@@ -43,7 +43,8 @@ To support 2-year-olds learning from screen demonstrations, the article's video 
 - [When the pairing of target and competitor repeats, toddlers look significantly longer at the target before hearing its name](../claims/toddlers-anticipatory-look-repeated-context.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Exclude inappropriate, disturbing, and health-endangering content characteristics when creating toddler digital media](exclude-inappropriate-content-characteristics-toddlers.md)
 
 ## Examples
 -

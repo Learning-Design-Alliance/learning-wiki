@@ -43,6 +43,7 @@ The article's findings point to support structures timed to program phases: ment
 - [Extend college support services over the summer through simple, cost-effective near-age mentor outreach](summer-near-age-mentor-outreach-strategy.md)
 - [Provide post-graduation mentorship, publication support and alumni engagement to further graduates' competence and employment](mph-post-graduation-mentorship-and-employment-advocacy.md)
 - [Involve undergraduate and summer students in building small outreach programs as induction projects](student-built-processing-outreach-sketches-strategy.md)
+- [Build a sustained peer learning community and mentorship network to support professional development beyond the formal program](peer-learning-community-sustains-cpd.md)
 
 ## Examples
 -

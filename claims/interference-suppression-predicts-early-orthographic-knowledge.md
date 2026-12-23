@@ -50,3 +50,4 @@ Hierarchical linear regression on the whole sample with the early orthographic k
 - [In toddlerhood, interference suppression correlates with expressive vocabulary after controlling for age, whereas response inhibition does not](toddler-interference-suppression-correlates-vocabulary.md) — related
 - [ERP interference suppression amplitude predicts mathematics grades even after controlling for fluid intelligence](erp-interference-suppression-predicts-math-after-intelligence-control.md) — related
 - [Interference suppression, but not response inhibition, relates to academic achievement and schooling skills](interference-suppression-not-response-inhibition-predicts-school-competence.md) — related
+- [Board readability remains the only significant predictor of the composite survey score after controlling for class size, course grade and study year](readability-unique-predictor-after-covariates.md) — possibly the same claim (merge candidate)

@@ -84,3 +84,4 @@ Interview finding from the concerns subcategory; participants noted that "connec
 - [Students report lack of community, technical problems, and difficulty understanding instructional goals as major barriers to online learning](student-perceived-barriers-online-learning.md) — related
 - [Students interviewed about dynamic visualization said its challenges (limited ICT skills, device access, technical problems) eased as they became familiar with the software](dynamic-visualization-challenges-transitional-with-practice.md) — related
 - [Teachers saw pedagogical potential in chatbots but reported limited technical preparedness and infrastructure barriers](teacher-readiness-barriers-chatbot-integration.md) — related
+- [Technical constraints and connectivity problems disrupted the Kahoot! session for some students and groups](kahoot-connectivity-technical-constraints-limited-implementation.md) — a narrower finding that bears on this claim

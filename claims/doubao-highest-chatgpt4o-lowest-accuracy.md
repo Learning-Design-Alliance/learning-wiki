@@ -62,3 +62,4 @@ Benchmark evaluation of six LLMs answering 198 bilingual licensing-exam question
 - [DeepSeek performance does not differ significantly across the four NMLE units for either model](deepseek-nmle-no-unit-differences.md) — related
 - [DeepSeek-R1-0528 and DeepSeek-V3-0324 show no significant difference in annual average accuracy on the Chinese NMLE (91.2% vs 91.1%)](deepseek-r1-v3-nmle-no-accuracy-difference.md) — related
 - [DeepSeek-V3 answered 96.2% of 104 undergraduate art history questions correctly, just ahead of Qwen2.5-Plus (95.2%) and ChatGPT-4o (92.6%)](deepseek-v3-highest-stable-ahtqs-accuracy.md) — related
+- [Six LLMs differ significantly in total scores, forming three performance tiers with distinct consistency levels](llm-tier-differentiation-dental-attending-exam.md) — related

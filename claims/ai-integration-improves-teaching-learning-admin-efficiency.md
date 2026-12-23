@@ -81,3 +81,4 @@ Thematic synthesis of 155 studies (2019–2024) retrieved via PRISMA procedures;
 - [Six antecedents must precede LLM use in nursing education, including technological infrastructure and AI acceptance](llm-nursing-education-antecedents.md) — related
 - [Digital assessment offers transparency, security, flexibility and efficiency, but paper exams cannot merely be transferred to digital form](digital-assessment-benefits-and-barriers.md) — related
 - [Successful AI feedback adoption is conditional on teacher preparedness, institutional support and governance, pedagogical fit, and infrastructure](conditional-ai-feedback-implementation-conditions.md) — related
+- [AI-enhanced instruction was associated with stronger self-reported gains in opportunity recognition and business model innovation](ai-enhanced-self-reported-competence-gains.md) — a narrower finding that bears on this claim

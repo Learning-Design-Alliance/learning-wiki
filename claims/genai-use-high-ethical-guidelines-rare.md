@@ -53,3 +53,4 @@ Institutional-context statistics stated in the article's framing of the problem.
 - [Most U.S. colleges had adopted written generative AI policies by late 2024, with 69% defining appropriate versus inappropriate AI use in coursework](review-69-percent-colleges-genai-policies.md) — reports the opposite
 - [Institutional AI policy formation lags behind practical AI presence in coursework, leaving many faculty in policy vacuums](institutional-ai-policy-maturity-lags-adoption.md) — related
 - [Most higher education educators report lacking institutional support and feeling unequipped for GenAI integration](educators-lack-institutional-genai-support.md) — related
+- [A majority of undergraduate students use GenAI tools with little or no formal institutional guidance on ethical and effective AI use](undergraduates-use-genai-without-institutional-guidance.md) — related

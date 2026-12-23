@@ -85,3 +85,6 @@ Survey finding (120 respondents): over 70% reported campus provision of paid gen
 - [Medical students showed low objectively assessed AI knowledge but self-reported knowledge varied widely across countries, and formal AI course availability was inconsistent](low-objective-ai-knowledge-medical-students.md) — related
 - [In most reviewed studies, students were not instructed on how to use generative AI](most-studies-lacked-guidance-on-genai-use.md) — related
 - [A large majority of faculty perceive their institutions' AI guidelines for teaching as incomprehensive and unclear.](faculty-find-institutional-ai-guidelines-unclear.md) — related
+- [Poorly defined national policies and chronic resource deficits consistently undermine practical application of inclusive education across global contexts](policy-vagueness-underfunding-impede-inclusion.md) — related
+- [A majority of undergraduate students use GenAI tools with little or no formal institutional guidance on ethical and effective AI use](undergraduates-use-genai-without-institutional-guidance.md) — related
+- [AI literacy supports judgement but cannot neutralize strategic misconduct](ai-literacy-necessary-not-sufficient-for-integrity.md) — related

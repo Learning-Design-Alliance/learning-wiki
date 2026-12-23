@@ -71,3 +71,4 @@ The review reports countervailing evidence: citing Woodfield et al. (2005), "wom
 - [Women score lower than men in high-stakes final exams across advanced undergraduate STEM courses, with mean differences of 2.5 to ~7 points on a 100-point scale](gender-gap-high-stakes-exams-advanced-stem.md) — related
 - [Undergraduate women earned slightly but significantly higher course grades than men in both life and physical science STEM courses](women-higher-course-grades-stem-courses.md) — related
 - [No gender gap in exam points, but women earned more non-exam points, in the control section](no-gender-gap-exam-points-women-more-nonexam-points.md) — related
+- [Trait test anxiety is negatively associated with final course grade and first exam performance in introductory biology and chemistry courses](trait-test-anxiety-negatively-predicts-stem-course-performance.md) — related

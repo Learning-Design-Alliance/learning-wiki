@@ -92,3 +92,4 @@ Resource utilization showed "no statistically significant difference", which the
 - [PBL-CBL-RISE integrated teaching raised post-internship practical assessment scores significantly higher than traditional instruction](pbl-cbl-rise-higher-practical-scores-pharmacy-interns.md) — related
 - [PBL-CBL-RISE integrated teaching raised post-internship theoretical knowledge scores significantly higher than traditional instruction in pharmacy interns](pbl-cbl-rise-higher-theoretical-scores-pharmacy-interns.md) — related
 - [Nurses trained with the cloud-platform phased model rated their clinical reasoning higher after one year than an earlier traditionally trained cohort](nephased-model-greater-clinical-reasoning-gains.md) — related
+- [Item-level self-efficacy analyses showed differential improvement in patient communication, technology utilization, critical thinking, and management skills favoring RITBE](ritbe-item-level-self-efficacy-improvements.md) — related

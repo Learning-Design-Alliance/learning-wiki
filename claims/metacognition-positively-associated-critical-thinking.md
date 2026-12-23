@@ -55,3 +55,4 @@ SEM Model 2 tested metacognition against the five W-GCTA critical thinking subte
 - [Metacognitive strategies and prior coding experience significantly predict CT profile membership, with metacognition contributing more strongly](metacognition-coding-experience-predict-ct-profile.md) — related
 - [Metacognition is significantly and positively related to EFL students' academic writing performance (Model 1)](metacognition-positively-related-efl-academic-writing.md) — related
 - [Academic motivation positively predicts metacognitive strategies and critical thinking, which positively predict academic performance](motivation-predicts-strategies-thinking-which-predict-performance.md) — related
+- [Scientific thinking and critical thinking skills correlate positively with each other and with school grades in fifth-grade primary students](sct-crt-positive-correlation-school-grades.md) — related

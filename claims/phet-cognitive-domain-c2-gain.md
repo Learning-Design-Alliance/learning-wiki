@@ -48,3 +48,4 @@ Descriptive comparison of average N-gain per revised-Bloom cognitive domain from
 - [Learning the Solar System with PhET simulation produced significantly higher normalized-gain improvement in conceptual understanding than learning with PowerPoint slides](phet-solar-system-higher-understanding-gain.md) — a broader claim this one bears on
 - [Students learning with PhET simulation reported slightly higher motivation than the PowerPoint control group on computer-attitude and self-determination aspects](phet-solar-system-motivation-gain.md) — related
 - [Students' conceptual understanding and motivation correlate moderately (score correlation 0.46) when learning the Solar System with PhET simulation](phet-understanding-motivation-correlation.md) — related
+- [Domain-specific post-test gains favored the experimental group across all four DigComp domains (d = 0.52–1.34), with content creation largest and safety smallest](pbl-domain-specific-digcomp-gains.md) — related

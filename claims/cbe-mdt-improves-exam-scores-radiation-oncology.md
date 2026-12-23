@@ -60,3 +60,5 @@ Non-randomised comparison of two year cohorts, 128 trainees (64 from the 2023 co
 - [PDPG trainees scored significantly higher than RE trainees on the end-of-year knowledge examination](pdpg-higher-knowledge-examination.md) — related
 - [Student satisfaction was higher after simulator-based teaching than after traditional teaching](simulator-teaching-higher-student-satisfaction.md) — related
 - [Standardized residency trainees' knowledge scores rose from 74.47 +/- 7.99 to 92.80 +/- 5.19 over a 2-week integrated hematology rotation, in one single-group pre-post study](srt-knowledge-gain-integrated-hematology-package.md) — related
+- [Remote MDT teaching raises theoretical knowledge scores in urology postgraduate trainees relative to conventional teaching](remote-mdt-higher-theoretical-knowledge-urology.md) — related
+- [Remote MDT teaching raises clinical decision-making scores in urology postgraduate trainees relative to conventional teaching](remote-mdt-higher-clinical-decision-making.md) — related

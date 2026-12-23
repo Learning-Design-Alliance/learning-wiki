@@ -213,6 +213,10 @@ Spatial ability covers mental rotation, visualising objects from other viewpoint
 - [Mental rotation skill (MRTA) is positively and moderately correlated with the quality of VR sketches across all three tasks](../claims/mental-rotation-skill-correlates-vr-sketch-quality.md) [+M] — learners who differ on it differ in outcomes
 - [Visuospatial WM was associated with changes in imagined walking time but not consistently with actual walking time](../claims/wm-associated-with-mwt-changes-not-awt.md) [~W] — learners who differ on it differ in outcomes
 - [Within the Matched-E group, verbal WM-dominant trainees taught by text-only NICE instruction achieved lower adenoma/intramucosal-cancer accuracy than visuospatially taught trainees, suggesting a modality-task mismatch](../claims/verbal-instruction-mismatch-polyp-diagnosis.md) [+M] — an instructional effect differs with it
+- [Student teachers' normalized gain in spatial literacy averaged 0.78 over seven weeks with an AI-based digital textbook, highest for reasoning (0.86), with no comparison group](../claims/ai-textbook-high-n-gain-spatial-literacy.md) [+W] — measured as an outcome of the instruction studied
+- [Student teachers' spatial communication scores rose over seven weeks with an AI-based digital textbook (r = 0.86, no comparison group), most on spatial argumentation (r = 0.82)](../claims/ai-textbook-communication-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Student teachers' spatial reasoning scores rose on all four indicators (r = 0.84–0.87) over seven weeks with an AI-based digital textbook, with no comparison group](../claims/ai-textbook-reasoning-dimension-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Student teachers' total spatial literacy scores rose over seven weeks of learning with an AI-based digital textbook (r = 0.86), with no comparison group](../claims/ai-textbook-total-spatial-literacy-gain.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

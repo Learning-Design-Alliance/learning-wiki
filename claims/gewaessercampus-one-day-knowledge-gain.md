@@ -49,3 +49,4 @@ Pre/post knowledge comparison in the quasi-experimental study of 231 German seco
 - [Comprehensive-school pupils scored lower on water knowledge and gained less than grammar-school pupils](school-type-knowledge-gap-gewaessercampus.md) — related
 - [Female pupils reported higher Preservation and male pupils higher Utilization of nature](gender-preservation-utilization-gewaessercampus.md) — related
 - [Interest, probability of success, and prior knowledge each correlated positively with knowledge scores or knowledge change](motivation-prior-knowledge-knowledge-correlations.md) — related
+- [Eighth graders rated their cancer literacy higher after a school cancer lesson than before it, with no significant difference between physician-led and student-led lessons](pupil-literacy-physician-vs-student-led-equivalent.md) — related

@@ -47,7 +47,8 @@ The review's forward-looking recommendations: future studies should evaluate man
 - [Prebrief disclosure that the manikin may die was not reported by participants as essential for psychological safety](../claims/prebrief-death-disclosure-not-essential.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Protect simulated parents' wellbeing by using lower-acuity bad-news scenarios instead of death notifications](sp-wellbeing-lower-acuity-scenario-strategy.md)
 
 ## Examples
 -

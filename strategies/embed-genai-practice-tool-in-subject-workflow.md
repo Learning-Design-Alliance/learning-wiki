@@ -44,6 +44,7 @@ The authors distil six transferable recommendations for educators adopting the a
 - [Extend AI-assisted grading with LLM ensembles, richer prompts, and full-length essays](extend-llm-grading-ensembles-richer-prompts-essays.md)
 - [Add human-in-the-loop capabilities so practitioners can edit or choose among LLM-generated tutoring script components](human-in-the-loop-cts-authoring-strategy.md)
 - [Implementation guidance for educators adopting GCI approaches in engineering courses](gci-implementation-guidance-strategy.md)
+- [Practical implementation sequence for instructors building a similar multi-tool introductory course](instructor-sequence-organize-access-to-faded-scaffold.md)
 
 ## Examples
 -

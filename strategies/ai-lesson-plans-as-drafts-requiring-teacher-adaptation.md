@@ -50,6 +50,7 @@ The article recommends that educators treat AI-generated lesson plans as startin
 - [Treat GenAI output as a starting point requiring critical evaluation, personalization, and verification of original sources](genai-as-starting-point-not-endpoint.md)
 - [Use LLMs to improve and proofread your own writing while keeping your voice, define prompts carefully, and treat all LLM output as a draft to edit critically](llm-assisted-proposal-writing-strategy.md)
 - [Use AI to support iterative project development and reflection within authentic vocational tasks, not direct answer generation](use-ai-for-iteration-reflection-not-answers.md)
+- [Use LLMs with detailed, structured prompts as assistive drafting tools for high-acuity low-occurrence (HALO) simulation scenarios, with iterative expert feedback](llm-assistive-drafting-halo-scenarios.md)
 
 ## Examples
 -

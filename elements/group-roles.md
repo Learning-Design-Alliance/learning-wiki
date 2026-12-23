@@ -13,7 +13,7 @@ generated:
 # Group Roles
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 6 claims (3 for, 3 mixed) · 9 studies (2 causal, 2 review, 2 design, 1 quant-synthesis, 1 associational, 1 theoretical), `q2`–`q3` · 2 of 9 report an effect size · 4 claims rest on one study
+> **Evidence** · 7 claims (3 for, 4 mixed) · 10 studies (3 causal, 2 review, 2 design, 1 quant-synthesis, 1 associational, 1 theoretical), `q2`–`q3` · 3 of 10 report an effect size · 5 claims rest on one study
 
 ## Description
 Group roles are assigned or negotiated responsibilities — such as facilitator, recorder, checker, or resource manager — that structure how members of a small group contribute to a shared task. Roles function as a form of procedural scaffolding: they specify who does what, reduce coordination overhead, and prevent the free-riding and status hierarchies that undermine collaborative work.
@@ -58,6 +58,7 @@ Roles improve the quality of collaboration when they distribute *cognitive* work
 - [Technology affordance conditions, manipulated via device-to-student ratio and scripts, shape role emergence, role coordination, and group structure in collaboration](../claims/device-ratio-affordances-role-interaction.md) [~W]
 - [Scripted roles scaffold students' cognitive responsibility for building common knowledge in knowledge-building environments](../claims/scripted-roles-scaffold-cognitive-responsibility-knowledge-building.md) [+W]
 - [Scripting collaboration via role-assigned interfaces produced little difference in learning outcomes compared with an unscripted self-organized condition in a semester-long course](../claims/scripting-little-difference-learning-outcomes.md) [~W]
+- [In the experimental group, higher engagement in the problem poser role was strongly correlated with post-test creativity (r = .63), other roles less so, and no role was an independent predictor](../claims/role-participation-associates-with-creativity-problem-poser.md) [~W] — attached 2026-12-23 from Yermatov S et al. (2026), which proposed "Four rotational roles (problem poser, model developer, analyst, presenter) aligned with modelling-cycle stages".
 
 ## Related Elements
 - [Assigned Positions](assigned-positions.md) — the physical/positional counterpart used in whole-class and lab settings
@@ -90,6 +91,7 @@ Roles improve the quality of collaboration when they distribute *cognitive* work
 - [Run in-class group assignments with rotating member roles, ID-integrated problems, and JEDI ground rules reinforced by role holders](../strategies/rotating-roles-jedi-ground-rules-group-work.md)
 - [Randomly rotate peer educator duties among all members of a small group rather than selecting educators](../strategies/randomly-rotate-peer-educator-duties.md)
 - [Assign students into groups of four with distinct roles during XR labs to reduce inactive waiting time](../strategies/xr-lab-group-roles-reduce-inactive-time.md)
+- [Use rotational role-based collaboration as a practical strategy for structuring student engagement in modelling-centred project-based learning](../strategies/rotational-roles-structuring-collaborative-modelling-strategy.md)
 
 ## Key Sources
 - Johnson, D. W., & Johnson, R. T. (2009). An educational psychology success story: Social interdependence theory and cooperative learning. *Educational Researcher, 38*(5), 365–379. [doi:10.3102/0013189X09339057](https://doi.org/10.3102/0013189X09339057)

@@ -90,3 +90,4 @@ Thematic analysis found overload and resistance codes more prevalent in directiv
 - [Socratic questioning is the most frequently used ED teaching method, with broadening, targeting, and up-the-ladder question types most effective for learning](socratic-questioning-types-effective.md) — related
 - [A proactive Proberbot (VoiceViz) that intervenes with open-ended questions when teams appear stuck engendered more collaborative interactions, deeper discussions and more hypotheses](proberbot-probing-engenders-deeper-discussion.md) — related
 - [Student perceptions of self-assessment are more positive when it is formative, with higher-education students finding it useful for revision, responsibility, and self-regulation](student-perceptions-formative-self-assessment.md) — related
+- 90.9% of experimental students demonstrated medium or high reflective-evaluative competencies in self-assessment — related

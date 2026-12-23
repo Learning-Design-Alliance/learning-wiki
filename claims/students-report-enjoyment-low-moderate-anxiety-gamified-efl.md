@@ -69,3 +69,4 @@ Grammar-practice study using Kahoot and Quizizz reported by the review: "most in
 - [A problem-based English listening game significantly elevated ninth-grade students' motivation and achievement versus conventional instruction, with higher-anxiety students improving more](gamified-listening-game-motivation-achievement-anxiety-hwang.md) — related
 - [Gamified approaches contribute to enhancements in English language skill proficiency and overall linguistic capability](gamification-enhances-english-skill-proficiency.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
+- [Learners who used Kahoot rated it as more engaging than worksheets, and as enjoyable and motivating](kahoot-high-engagement-enjoyment-attitudes.md) — related

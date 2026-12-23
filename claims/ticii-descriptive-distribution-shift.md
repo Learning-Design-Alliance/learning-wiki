@@ -46,3 +46,4 @@ Descriptive (non-inferential) baseline-to-final change in aggregate group-level 
 ## Related Claims
 - [In non-randomised classes, the share of students at the low performance level fell more in the GeoGebra-supported group than in the conventional group](geogebra-level-shift-lower-to-higher.md) — related
 - [At the final stage, the TICII-informed experimental group's AI competence-level distribution differed significantly from the control group's, with a medium association (Cramér's V = 0.332)](ticii-final-stage-between-group-difference.md) — a broader claim this one bears on
+- [Among IT students in project-based teams, the share describing themselves at low or very low levels on independence from group opinion fell from 47.9% to 4.3%, against 40.4% to 36.2% in the control group](eg-teamwork-level-shifts-qsort.md) — related

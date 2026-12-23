@@ -53,3 +53,4 @@ Descriptive results from the practice items (P1–P5); P2 and P3 were analyzed o
 - [Intervention-group students with knowledge about simulation, desire for simulation education, or belief in its usefulness reported higher satisfaction and self-confidence](simulation-attitudes-linked-satisfaction.md) — related
 - [Most early-career bariatric surgeons want formal endoscopy training but most have never attended a formal upper endoscopy course](endoscopy-course-interest-participation-gap.md) — related
 - [Students reacted favourably to HPOT: most wanted to continue using the techniques despite mixed perceived anxiety benefit](student-acceptance-of-hpot.md) — related
+- [In a preliminary survey (n = 221), visitors' willingness to use AR and VR in museums was associated with their prior experience with such technologies](museum-survey-ar-vr-prior-experience.md) — related

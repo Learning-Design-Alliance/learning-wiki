@@ -56,3 +56,4 @@ Mixed-design ANOVA in the two-section quasi-experiment (SCALE-UP n = 34; Traditi
 - [CURE students showed significantly greater Pre-to-Post gains in statistical reasoning on the SRBCI than matched traditional students](cure-srbci-statistical-reasoning-gains.md) — related
 - [The instructional mode × assessment time interaction in the 2×3 mixed-design ANOVA was not statistically significant](vr-traditional-interaction-not-significant-fidic.md) — related
 - [Student-teachers whose university built the e-book into weekly lectures gained more physical literacy knowledge than those at universities using autonomous study or a mixed approach](curricular-integration-best-learning-gains.md) — related
+- [Self-reported general course engagement rose over the semester in both sections, with no significant difference in gain between aligned and traditional framing](general-course-engagement-increased-over-time.md) — reports the opposite

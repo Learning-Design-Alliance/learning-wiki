@@ -70,3 +70,4 @@ Same mediation analysis: the residual direct path from humour to engagement cont
 - [Direct effect of autonomy-supportive teaching on agentic engagement is significant but small relative to the indirect path](ast-direct-effect-small-partial-mediation.md) — related
 - [Positive-low arousal academic emotions (calmness and relaxation) partially mediate the relationship between online presence and learning performance](positive-low-arousal-emotions-partially-mediate-presence-performance.md) — related
 - [Perceived teaching effectiveness is a strong positive predictor of student academic engagement](pte-strong-predictor-engagement.md) — a narrower finding that bears on this claim
+- The direct association between AI-supported teaching and engagement remained significant after both mediators, indicating partial mediation — related

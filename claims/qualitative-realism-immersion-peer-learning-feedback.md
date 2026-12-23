@@ -91,3 +91,4 @@ Qualitative arm: written responses to open questions after training were coded a
 - [Most participants prefer VR for investigative interview training, with 76% rating it the most realistic environment](participants-prefer-vr-most-realistic.md) — related
 - [Qualitative interviews attribute VR knowledge retention to embodied participation](qualitative-embodied-participation-retention.md) — related
 - [Learners in the peer-questioning VR condition reported higher engagement and perceived the presence of other students as making the classroom feel more realistic](vr-peer-questioning-engagement-realism.md) — related
+- [Students perceived OSCE-based dispute-prevention training as more realistic and confidence-building, and the single group interview precluded group-by-group attribution](osce-perceived-realism-confidence-themes.md) — related

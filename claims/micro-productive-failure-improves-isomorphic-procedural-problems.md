@@ -82,3 +82,4 @@ Same ANCOVA with a time factor (one-day vs one-week posttest); the article repor
 - [Problem solving after acquisition outperformed example study at a one-week delayed posttest but not immediately](problem-solving-beats-example-study-at-delay.md) — related
 - [Order of exploration and instruction did not affect procedural knowledge](procedural-knowledge-unaffected-by-order.md) — reports the opposite
 - [Solving unfamiliar problems before explicit instruction improves children's conceptual knowledge of mathematical equivalence at posttest and 2-week retention](solve-before-instruct-better-conceptual-knowledge.md) — related
+- [ANCOVA shows a significant posttest advantage in algebra problem-solving for the visualization-based worked example group after controlling for pretest scores (η² = 0.147)](visualization-worked-examples-ancova-algebra-effect.md) — related

@@ -78,3 +78,4 @@ Objective outcome measure: pairs of trained, condition-blind raters visited clas
 - [Disengagement decreased after playful service-learning and increased after the traditional methodology](playful-sl-reduced-disengagement-versus-traditional.md) — related
 - [A 12-session game-based learning program raised secondary students' self-reported engagement and lowered self-reported disengagement, compared with control classes in socially deprived communities](gbl-improves-engagement-znts.md) — a narrower finding that bears on this claim
 - [Experimental-group test scores rose 15.3% over the semester versus 5.8% in the control group](cl-pbl-cloud-test-score-gains.md) — related
+- [Mean self-reported confidence rose from 1.86 to 3.18 (effect size = 2.48) in the intervention group while remaining largely unchanged (2.35 to 2.38, effect size = 0.10) in the control group](jigsaw-workshop-confidence-gains.md) — related

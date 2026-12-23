@@ -55,3 +55,4 @@ Theme 4 of the thematic analysis of postcourse open-ended survey responses; stud
 - [High school students report they learn best through interactive, hands-on projects, real-world applications, and discussions rather than lectures, note-taking, and worksheets](students-report-hands-on-learning-most-effective.md) — related
 - [Learning AI is argued to motivate students in STEM subjects by letting them meaningfully explore real-world applications of what they study](ai-learning-motivates-stem-students.md) — related
 - [Participants made connections to the learning material quicker because the basketball scenario was familiar and relevant](sport-c-relevancy-quicker-connections.md) — a narrower finding that bears on this claim
+- [In end-of-course reflections, students said the narrative raised the stakes of their projects, describing work to satisfy their client and represent their company](narrative-raised-stakes-motivation-engagement.md) — related

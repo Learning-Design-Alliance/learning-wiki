@@ -101,3 +101,4 @@ Theme from the same focus group thematic analysis with intervention participants
 - [High-fidelity simulation improves team collaboration, communication and leadership in pediatric emergency scenarios](hfs-teamwork-communication-narrative-synthesis.md) — related
 - [Three interconnection patterns among collaboration elements: goal–communication reciprocity, role clarity as foundation, and mutual respect mediating structural elements](collaboration-element-interconnections.md) — related
 - [Fifteen core collaboration elements emerged from open coding, with three primary elements appearing in over 80% of studies](fifteen-collaboration-elements-three-tiers.md) — related
+- [Students described collaborative homework as shared conceptual work, perspective-taking, and manageable coordination costs](collaborative-homework-qualitative-themes.md) — related

@@ -31,3 +31,5 @@ A universal, teacher-delivered social and emotional learning curriculum for chil
 
 ## Key Sources
 - Neil Humphrey, Jan R. Boehnke, Joao Santos, Melek Alemdar, Margarita Panayiotou, Annie O'Brien, Lauren Burke, Suzanne Hamilton, Pamela Qualter, Ola Demkowicz, Yizhuo Lu, and Alexander Thompson (2025). The Effect of a Universal, School-Based Social and Emotional Learning Intervention (Passport: Skills for Life) on Internalizing Symptoms and Related Outcomes During the Transition From Childhood to Adolescence: A Cluster-Randomized Controlled Trial. Journal of Educational Psychology. https://doi.org/10.1037/edu0000963
+- [Children and teachers reported improved emotional literacy and a wider repertoire of coping strategies following Passport, including use outside school](../claims/passport-emotional-literacy-coping-gains.md) [+M]
+- [Passport was not differentiated for children with SEND, lower attainment or EAL, and where activities were not adaptable pupils could not participate fully](../claims/passport-limited-differentiation-send-eal.md) [-M]

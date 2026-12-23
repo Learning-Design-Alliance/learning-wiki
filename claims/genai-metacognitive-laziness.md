@@ -71,3 +71,4 @@ The report attributes to cited research (Fan et al., 2024; Gerlich, 2025; Kosmyn
 - [Deployed LLM-based systems risk overreliance because users may anthropomorphize conversational agents](anthropomorphization-overreliance-deployed-llms.md) — related
 - [Previously identified metacognitive difficulties persist among novices using GenAI tools and can be compounded by them](genai-compounds-existing-metacognitive-difficulties.md) — related
 - [Struggling students expressed cognitive dissonance, overestimated their performance, and finished with an illusion of competence](genai-illusion-of-competence.md) — related
+- [Two students with little computer experience and negative attitudes to technology struggled to use an AI-supported mathematics platform](ai-literacy-barriers-to-benefit.md) — related

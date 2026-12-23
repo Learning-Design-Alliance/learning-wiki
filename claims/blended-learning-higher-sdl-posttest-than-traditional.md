@@ -63,3 +63,4 @@ Kruskal-Wallis comparison of self-directed learning post-test scores across the 
 - [Traditionally taught students showed no significant pre-post change in self-rated self-directed learning ability in any behavior type (comprehensive, interactive, or passive)](cg-no-sdl-gains-any-type.md) — related
 - [The experimental group scored significantly higher than the control group on the posttest of self-directed learning](chatbot-posttest-between-group-difference.md) — related
 - [At post-test, Spaced Learning classes significantly outperformed traditionally taught control classes at both grade levels](sl-posttest-outperforms-control-both-grades.md) — related
+- [Control-group learners taught by traditional teacher-directed instruction showed no statistically significant change in self-rated self-directed learning in either cycle](control-group-no-sdl-change.md) — a narrower finding that bears on this claim

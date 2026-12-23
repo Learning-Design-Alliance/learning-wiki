@@ -51,6 +51,7 @@ The article recommends a hybrid model that balances gamified engagement with ind
 - [Design gamified learning experiences tied to learning objectives with adaptive difficulty, narrative, and refreshed mechanics](gamification-design-for-sustainable-engagement.md)
 - [Provide stronger scaffolding for less-experienced learners before rapid-response competition activities](scaffolding-before-rapid-response-competition.md)
 - [In future comparative research, vary gamification strategies—adaptive difficulty levels, team-based competition, and social collaboration—and measure effects on motivation, cognitive load, and skill acquisition](comparative-gamification-strategy-research-strategy.md)
+- [Blend gamified and worksheet activities: use Kahoot to spark motivation and worksheets for sustained text interaction](blended-gamified-worksheet-reading-strategy.md)
 
 ## Examples
 -

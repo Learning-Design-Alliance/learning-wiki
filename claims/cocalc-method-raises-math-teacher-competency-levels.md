@@ -50,3 +50,4 @@ Pedagogical experiment in 2017 at the Pedagogical Institute of the Kryvyi Rig Na
 - [CoCalc use in pre-service mathematics teacher training affects first of all the formation of special professional competencies](cocalc-affects-special-professional-competencies.md) — related
 - [Initial formation levels are predominantly low and medium in both experimental and control groups, with the high level absent in the experimental group](predominantly-low-medium-initial-formation-levels.md) — related
 - [A model-and-methodology intervention significantly improves pre-service primary teachers' skills in using conceptual tables and graphic organizers compared with traditional instruction](model-forms-organizer-skills-quasi-experiment.md) — related
+- An innovative teacher-training model was more effective than a traditional model in developing pre-service teachers' professional competencies — related

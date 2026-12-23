@@ -49,3 +49,5 @@ Paired t-test comparisons at baseline and four weeks post-intervention in the sa
 ## Related Claims
 - [Midwifery students at a flipped-classroom campus reported higher post-intervention attitude, perceived behavioral control and behavioral intention toward sexual counseling than students at a microlearning campus](flipped-beats-microlearning-tpb-midwifery.md) — a broader claim this one bears on
 - [Midwifery students' self-reported perceived behavioral control scores did not change significantly from pre-test to post-test in the microlearning group](microlearning-no-pbc-effect.md) — related
+- [No other Theory of Planned Behaviour construct changed significantly from before to after the professionalism workshops](proper-other-constructs-non-significant.md) — related
+- [Medical students' perceived behavioural control over self-care rose from before to after an online professionalism workshop, with no comparison group at that point](proper-pbc-self-care-improvement.md) — related

@@ -59,3 +59,4 @@ Post-training perception question administered to all 37 participants after both
 - [All participants reported satisfaction and perceived gains in knowledge and skills, and 78% judged the simulator effective at replicating anatomical structures](oasis-simulator-satisfaction-and-anatomical-fidelity.md) — related
 - [Dental students report positive perceptions of Mirrosistant training, especially improved direction and distance perception](student-positive-perceptions-mirrosistant.md) — related
 - [Students were significantly more satisfied with high-fidelity simulation than with case-based discussion](simulation-higher-student-satisfaction.md) — related
+- [Four of six instructors doubted that an inexperienced instructor could implement active-learning elements effectively without training, and none said no training was needed](instructors-say-minimum-training-necessary.md) — related

@@ -13,7 +13,7 @@ generated:
 # Phonological Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 164 claims (100 show a difference, 27 mixed, 37 no difference) · 108 studies (50 causal, 32 associational, 12 quant-synthesis, 10 review, 2 design, 2 theoretical), `q1`–`q4` · 32 of 108 report an effect size · 159 claims rest on one study
+> **Evidence** · 168 claims (105 show a difference, 27 mixed, 36 no difference) · 109 studies (51 causal, 32 associational, 12 quant-synthesis, 10 review, 2 design, 2 theoretical), `q1`–`q4` · 34 of 109 report an effect size · 163 claims rest on one study
 
 ## Description
 Phonological awareness is the ability to hear and manipulate the sound structure of spoken words: recognising rhymes, splitting words into syllables and individual sounds (phonemes), and blending sounds into words. The broader term phonological processing, which this page also covers, includes detecting and handling speech sounds rapidly in both spoken and written words and holding sound information briefly in memory. These skills are measured with tasks such as rhyming, blending (combining separate sounds into a word), elision (saying what remains when a sound is removed) and phoneme manipulation.
@@ -205,6 +205,10 @@ It sits within the wiki's broader [reading and language](reading-and-language.md
 - [Rhythm enhancement did not add measurable benefit over PA-only instruction for tone awareness or phoneme-level awareness in children with ADHD](../claims/no-rhythm-benefit-tone-phoneme-awareness.md) [-M] — measured as an outcome of the instruction studied
 - [Within a shared AI-supported, human-facilitated delivery model, both rhythm-enhanced and PA-only interventions produced greater gains in PA-related skills than an oral-storybook control in kindergarten children with ADHD](../claims/ai-supported-pa-training-beats-storybook-control-adhd.md) [+M] — measured as an outcome of the instruction studied
 - [Only alphabet knowledge and decoding showed significant Training Type x Time interactions; phoneme matching, phoneme segmenting, vocabulary and narrative measures did not](../claims/null-interactions-other-behavioral-measures.md) [-W] — measured as an outcome of the instruction studied
+- [Phoneme identification scores rose from 2.95 to 14.05 in the multisensory phonics class and from 3.05 to 11.35 in the textbook-taught class](../claims/multisensory-group-phoneme-identification-within-gain.md) [+M] — measured as an outcome of the instruction studied
+- [Phoneme segmentation scores rose from 2.10 to 14.15 in the multisensory phonics class and from 2.05 to 11.40 in the textbook-taught class](../claims/multisensory-group-phoneme-segmentation-within-gain.md) [+M] — measured as an outcome of the instruction studied
+- [Thai first-grade EFL students taught with multisensory phonics instruction significantly outperformed control students on a phoneme identification post-test](../claims/multisensory-phonics-improves-phoneme-identification-thai-efl.md) [+M] — measured as an outcome of the instruction studied
+- [Thai first-grade EFL students taught with multisensory phonics instruction significantly outperformed control students on a phoneme segmentation post-test](../claims/multisensory-phonics-improves-phoneme-segmentation-thai-efl.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **The Phonological Awareness Test 2 (PAT 2)** (Robertson & Salter, 2007): covers rhyming and detecting and manipulating phonemes, ages 5 to 9.

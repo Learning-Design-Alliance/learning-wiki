@@ -51,3 +51,4 @@ Logistic regression on transcript data from 1909 community college astronomy stu
 - [A logistic regression model using SNA indicators classifies high versus low achievers with 93.3% accuracy (AUC 0.92) in the study dataset](logistic-regression-classifies-achievement-93-percent.md) — related
 - [Machine learning methods outperformed logistic regression in classification accuracy across reviewed studies](ml-outperforms-logistic-regression-aied.md) — related
 - [The type of physics-related course taken was the most significant factor correlated with students' physics course grades and with passing versus failing](physics-course-type-predicts-grades.md) — related
+- [In a two-student case study, instructional setting, student identity, and their interaction significantly predicted active engagement in advanced mathematics (model explaining ~42% of variance)](setting-and-student-predict-active-engagement-advanced-math.md) — related

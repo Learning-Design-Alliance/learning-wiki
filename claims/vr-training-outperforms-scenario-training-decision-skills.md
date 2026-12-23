@@ -9,6 +9,7 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: sich-2026
     resource: "https://doi.org/10.46502/issn.1856-7576/2026.20.02.15"

@@ -50,3 +50,4 @@ Radar-plot analysis aggregating the 19 items into five pedagogical dimensions fo
 - [Flipped classroom residents report higher perceived teaching effectiveness in clinical skills, learning interest, self-learning, problem-solving, and team collaboration, but not theoretical knowledge](fc-higher-perceived-effectiveness-domains.md) — related
 - [Residents rated all learning-experience and satisfaction dimensions significantly above neutral, and satisfaction with technological implementation was the strongest predictor of overall satisfaction](resident-satisfaction-technology-implementation-predictor.md) — related
 - [Student satisfaction with assessment & feedback and organization & management markedly improved after LiftUpp's introduction](liftupp-nss-satisfaction-improvement.md) — related
+- Students reported a high overall level of satisfaction with the integrated 7E–KWDL instructional approach — related

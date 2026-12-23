@@ -10,6 +10,7 @@ generated:
   at: 2026-11-03
 evidence_strength: weak
 newest_evidence: 2018
+source_checked: 2026-12-23
 sources:
   - id: doabler-2018
     resource: "https://doi.org/10.1177/0731948718756040"
@@ -24,8 +25,8 @@ sources:
 # A second year of ELM experience showed moderate but non-significant advantages for teacher demonstrations, group responses, and academic feedback, with no advantage for individual responses
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible
+> **Currency** · newest study 2018 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 

@@ -79,3 +79,4 @@ Medical Emotion Scale self-reports before, during, and after training, analyzed 
 - [The posited learning mechanisms (knowledge gap awareness, state curiosity, germane cognitive load, affect) did not differ between groups](learning-mechanisms-no-group-differences.md) — related
 - [Relief shows atypical correlational links: negative with relaxation and positive with anxiety (Study 1)](relief-atypical-correlations-study1.md) — related
 - [Across both training conditions, positive affect increased and negative affect decreased from before to after instruction](positive-affect-increased-negative-decreased-after-instruction.md) — related
+- [Negative social-comparison feedback shows no significant difference in learning performance from standard feedback in this field experiment](negative-feedback-no-difference-standard-feedback.md) — related

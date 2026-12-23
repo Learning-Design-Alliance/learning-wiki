@@ -47,7 +47,7 @@ sources:
 # Game-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 157 claims (97 for, 57 mixed, 3 against) · 123 studies (68 causal, 19 quant-synthesis, 19 review, 9 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 38 of 123 report an effect size · 148 claims rest on one study
+> **Evidence** · 159 claims (99 for, 57 mixed, 3 against) · 124 studies (69 causal, 19 quant-synthesis, 19 review, 9 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 39 of 124 report an effect size · 150 claims rest on one study
 
 ## Conditional relationship
 
@@ -220,6 +220,8 @@ Claims read against this model that do not change it. Each says what it is and w
 - [76.2% of intervention students reported positive perceptions of the puzzle-based GBL experience](../claims/positive-perceptions-puzzle-gbl-cardiology.md) [+W] — attached 2026-12-17 from Tafti Faezeh Dehghani et al. (2026), which proposed "Educational games are most effective when game mechanics reflect the cognitive demands of the target practice rather than relying primarily on motivational features".
 - [The serious mini-game platform increased adolescents' flow more than an informational booklet, but did not significantly raise enjoyment or perceived learning except indirectly through flow](../claims/mini-game-platform-raises-flow-enjoyment-perceived-learning.md) [+W] — attached 2026-12-23 from De Jans et al. (2019), which proposed "Balance game challenge with player skill to induce flow in game-based learning".
 - [Grade 1 classes gained in math and geography with either online or offline games, and post-test scores did not differ significantly between the two formats](../claims/grade1-game-format-no-significant-difference.md) [~W] — attached 2026-12-23 from Arif et al. (2026), which proposed "Integrate digital and non-digital games complementarily in early-grade instruction rather than treating them as competing formats".
+- [Post-primary students taught with non-digital GBL showed a statistically significant pre-to-post knowledge improvement with a large effect size (d = 0.87), while the control group showed none](../claims/gbl-astronomy-cognitive-gain-large-effect.md) [+W] — attached 2026-12-23 from Cardinot et al. (2026), which proposed "Non-digital game sequence aligning game mechanics with targeted learning objectives, feedback and collaboration"; tests this page's relationship.
+- [Between-group comparisons confirmed that knowledge gains in the GBL intervention group were significantly greater than in the control group across cohorts](../claims/gbl-between-group-gains-greater.md) [+W] — attached 2026-12-23 from Cardinot et al. (2026), which proposed "Non-digital game sequence aligning game mechanics with targeted learning objectives, feedback and collaboration"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

@@ -63,3 +63,4 @@ Pearson correlation analysis (Table 3) of MAWSQ, W-GCTA, and writing test scores
 - [Critical thinking is teachable in L2 classes, and longer integration periods may yield stronger outcomes](ct-teachable-in-l2.md) — related
 - [Learning attitude, metacognition, and critical thinking were strongly positively correlated among nursing students](attitude-metacognition-critical-thinking-correlated.md) — related
 - [The positive effect of creative thinking on critical thinking is stronger at higher levels of metacognitive thinking](gai-metacognition-simple-slopes.md) — related
+- [Scientific thinking and critical thinking skills correlate positively with each other and with school grades in fifth-grade primary students](sct-crt-positive-correlation-school-grades.md) — related

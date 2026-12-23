@@ -55,3 +55,4 @@ Pre-post paired comparison of the experimental group (N = 209) reported in Resul
 - [In the Vaccination scenario, involving a core idea related to genetic variation, students' perceived self-efficacy towards cognitive and problem-solving skills was significantly higher after the intervention](vaccination-scenario-boosted-problem-solving-self-efficacy.md) — a narrower finding that bears on this claim
 - [Expanding DCI and ICI maps significantly raised students' perceived self-efficacy in Life Science over an 18-month intervention](dci-ici-maps-raise-life-science-self-efficacy.md) — related
 - [Perceived self-efficacy towards Models and Systems rose significantly for all sub-components after the intervention](dci-ici-maps-raise-models-systems-self-efficacy.md) — related
+- [Students' self-assessed 21st-century skills rose significantly after teachers applied the learning outcomes in practice](student-21st-century-skills-self-assessment-gains.md) — related

@@ -49,3 +49,4 @@ Quasi-experimental pretest–posttest study with two intact classes (experimenta
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [Descriptive engagement differences favored the experimental group on all three perception-scale dimensions](engagement-dimension-differences-descriptive.md) — related
 - [Within-group pretest–posttest improvement was statistically significant in the PBL–STEAM–UDL group but not in the ERCA-with-UDL control group](within-group-significant-exp-not-control.md) — related
+- [Experimental-group students gained substantially more than control-group students in cognitive competencies over one semester](udl-differentiated-lesson-cognitive-gains.md) — related

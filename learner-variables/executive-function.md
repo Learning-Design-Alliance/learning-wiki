@@ -272,6 +272,7 @@ Executive function covers inhibitory control, updating working memory, and shift
 - [Music intervention produces smaller and less robust gains in preschool cognitive flexibility than in inhibitory control or working memory](../claims/music-intervention-modest-cognitive-flexibility-gains.md) [~M] — measured as an outcome of the instruction studied
 - [Inhibitory control and cognitive flexibility reaction times were better after 12 weeks in all three PE programs than before, and cognitive flexibility gains were largest in the interdisciplinary program](../claims/pe-improved-ic-cf-ig-cf-gains.md) [+W] — measured as an outcome of the instruction studied
 - [The nursery rhyme group showed a significant inhibitory-control advantage over control only at follow-up, possibly reflecting its simple, repetitive rhythmic structure](../claims/nursery-rhyme-inhibitory-control-follow-up-effect.md) [~M] — measured as an outcome of the instruction studied
+- [The class taught a Fiqh unit on jurisprudential differences rated itself higher than the control class on all four cognitive flexibility dimensions (d = 2.02 to 2.41)](../claims/fiqh-unit-all-four-flexibility-dimensions-improved.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a child's executive function predict achievement, and through what?* [Children's executive function at the beginning of pre-kindergarten predicts growth in mathematics achievement across the pre-kindergarten year](../claims/ef-predicts-preschool-math-growth.md) [+M]

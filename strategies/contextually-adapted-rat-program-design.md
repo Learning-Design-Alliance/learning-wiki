@@ -58,6 +58,7 @@ This strategy addresses the review's geographic-gap finding: Western-designed Ra
 - [Tailor physician leadership training program content to the specific needs and cultural aspects of each region](tailor-leadership-training-to-regional-culture.md)
 - [Address common cross-border CPD gaps through international educational designs adapted to each country's healthcare system](international-cpd-educational-design-strategy.md)
 - [Use a cost-free, contextually adapted LMS with culturally responsive assessments as a scalable CPD model for LLMICs](scalable-llmic-cpd-model-strategy.md)
+- [Localize dementia care competency indicators through culturally based development rather than adopting foreign frameworks directly](culturally-localized-dementia-competency-development.md)
 
 ## Examples
 -

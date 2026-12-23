@@ -51,6 +51,7 @@ The author closes the meta-analysis with recommendations for researchers: becaus
 - [Test, track and extend readiness support programs for disadvantaged children](readiness-support-program-research-agenda-strategy.md)
 - [Evaluate microlearning effectiveness with an RCT adding objective outcomes to self-report measures](planned-rct-microlearning-evaluation-strategy.md)
 - [Progress TTT-delivered Paired Reading to an RCT with a larger sample, wider contexts, and pre-test minimisation before regional scale-up](ttt-paired-reading-rct-next-step-strategy.md)
+- [Future research should use mixed-method, quasi-experimental, or experimental designs to evaluate the pedagogy's impact on learning outcomes and professional identity](future-research-designs-role-play-gamification.md)
 
 ## Examples
 -

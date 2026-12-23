@@ -96,3 +96,4 @@ Dimension-level teaching satisfaction results in the same assessor-blinded RCT o
 - [BOPPPS-CBL interns reported significantly higher total teaching satisfaction and higher scores in all five satisfaction subdomains after Bonferroni correction](boppps-cbl-higher-teaching-satisfaction-all-subdomains.md) — related
 - [PBL combined with skeletal simulation training yields higher teaching evaluation (satisfaction) scores than conventional PBL among orthopedic interns](pbl-skeletal-simulation-higher-teaching-evaluation.md) — related
 - [Nursing students taught with BOPPPS reported higher course satisfaction across knowledge, skills and emotional domains than an earlier cohort taught with traditional lectures](boppps-raises-course-satisfaction-blood-purification-nursing.md) — related
+- [Trainees evaluate the remote MDT teaching model more favourably than conventional teaching on a 100-point questionnaire scale](remote-mdt-higher-model-evaluation-score.md) — related

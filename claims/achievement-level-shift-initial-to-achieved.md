@@ -49,3 +49,4 @@ Descriptive analysis of achievement-level frequencies (Table 3, n = 128) before 
 - [Low-scoring experimental-group students moved from 25% scoring below 25% at pre-test to none scoring below 25% at post-test, with scores reaching as much as 56.8%](lowest-scorers-crossed-25-percent-threshold.md) — related
 - [Students' self-assessed vaccination knowledge shifted significantly after the seminar, from 46% to 5% rating it poor/insufficient and 54% to 95% rating it sufficient or higher](self-assessed-vaccination-knowledge-rose-after-seminar.md) — related
 - [A twelve-week neurodidactic strategies programme is associated with statistically significant pretest-posttest gains in mathematical competencies in upper secondary students](neurodidactic-program-significant-math-gains.md) — related
+- [Students shifted from lower achievement levels at pretest to higher achievement levels at posttest in research competencies.](achievement-level-shift-pre-post.md) — related

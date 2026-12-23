@@ -71,3 +71,4 @@ Sensitivity analysis using a generalized linear model with normal distribution, 
 - [Flexibility in thinking scores rose significantly from pre-test to post-test, while structure in memory subscale scores did not change significantly, in one group with no comparison group](ft-improved-sm-did-not-illness-script-flipped.md) — related
 - [Both high and low baseline-ability groups improved significantly, with larger raw gains in the low group but no statistically significant between-group difference](low-group-gained-more-than-high-group-dti.md) — related
 - [Diagnostic Thinking Inventory for Optometry scores improved significantly after studying for the Clinical Diagnosis Assessment](dti-o-significant-improvement-after-cda.md) — related
+- [The group effect on exam scores remained significant after adjusting for baseline diagnostic performance, which itself did not predict performance](h5p-group-effect-significant-adjusted-for-baseline.md) — related

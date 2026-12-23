@@ -49,7 +49,7 @@ Reisslein, J., Atkinson, R. K., & Reisslein, M. (2004). Exploring the Presentati
 
 `q2 · i?` · `causal · r2`
 
-In the 51-participant experiment, far-transfer posttest means were low in all four conditions (e.g., 1.04 and 1.00 of 12); the authors state "we encountered a floor effect on this measure".
+In the 51-participant experiment, far-transfer posttest means were low for every prompt format and presentation (1.04 textual, 1.00 pictorial, 1.29 self-regulated, 0.78 externally regulated, each averaged over the other factor); the authors state "we encountered a floor effect on this measure".
 
 > "The results suggest that all the learners, regardless of the treatment condition, encountered difficulties when attempting to solve the far -transfer problems. Essentially, we encountered a floor effect on this measure."
 

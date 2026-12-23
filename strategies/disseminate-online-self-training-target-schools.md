@@ -10,8 +10,8 @@ generated:
 sources:
   - id: panida-kratumnok-2024
     resource: "https://doi.org/10.5430/wje.v14n2p1"
-    title: "Panida Kratumnok, Phrakhrusutheejariyawattana Phrakhrusutheejariyawattana. (2024). Empowering Teachers' Learning to Strengthen Students' Teamwork Skills. World Journal of Education, 14(2). https://doi.org/10.5430/wje.v14n2p1"
-    author: Panida Kratumnok, Phrakhrusutheejariyawattana Phrakhrusutheejariyawattana
+    title: "Panida Kratumnok, Phrakhrusutheejariyawattana. (2024). Empowering Teachers' Learning to Strengthen Students' Teamwork Skills. World Journal of Education, 14(2). https://doi.org/10.5430/wje.v14n2p1"
+    author: Panida Kratumnok, Phrakhrusutheejariyawattana
 ---
 
 # Disseminate the validated online self-training program for teacher and student development in target schools
@@ -54,4 +54,4 @@ The authors' forward-looking recommendation is that the validated innovation be 
 -
 
 ## Key Sources
-- Panida Kratumnok, Phrakhrusutheejariyawattana Phrakhrusutheejariyawattana. (2024). Empowering Teachers' Learning to Strengthen Students' Teamwork Skills. World Journal of Education, 14(2). https://doi.org/10.5430/wje.v14n2p1
+- Panida Kratumnok, Phrakhrusutheejariyawattana. (2024). Empowering Teachers' Learning to Strengthen Students' Teamwork Skills. World Journal of Education, 14(2). https://doi.org/10.5430/wje.v14n2p1

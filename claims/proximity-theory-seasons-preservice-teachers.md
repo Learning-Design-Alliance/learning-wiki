@@ -61,3 +61,4 @@ Results from Q3 of the questionnaire on simple astronomical concepts: the study 
 - [Students' astronomical misconceptions persist and they revert to them unless the alternative ideas are directly confronted while teaching](astronomy-misconceptions-persist-unless-confronted.md) — related
 - [Only 26% of Boyacá secondary students correctly link Earth's translation to the seasons and the months of solstices and equinoxes in the southern hemisphere](boyaca-students-seasons-solstices-26-percent-correct.md) — related
 - [Only 41% of Boyacá secondary students correctly identify the layers of the Sun](boyaca-students-solar-layers-41-percent-correct.md) — related
+- [Seasons was the astronomy topic with the greatest improvement among students taught with games, whose use of the distance model fell significantly while the non-randomised control group's did not](gbl-seasons-distance-model-reduction.md) — related

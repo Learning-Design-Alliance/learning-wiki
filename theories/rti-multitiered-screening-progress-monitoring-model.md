@@ -66,6 +66,8 @@ The article describes the response-to-intervention (RTI) model as a multitiered 
 - [Eight-week tier movement cycles with fast-tracking and exit rules aligned to report card periods](../designs/eight-week-tier-movement-fast-tracking.md)
 - [Schools should conduct systematic progress monitoring and small-group Tier 2 early mathematics instruction for struggling first-graders](../strategies/systematic-progress-monitoring-small-group-tier2-math-strategy.md)
 - [Early identification, continued screening and supportive counselling for children with congenital anomalies, especially those of lower socioeconomic background](../strategies/early-screening-counselling-congenital-anomalies-strategy.md)
+- [Systematic intermediate follow-up screening of children near the TOCA-RR cut-off point](../strategies/intermediate-followup-screening-near-cutoff.md)
+- [Repeated letter-sound assessment three times in first grade to track progress and tailor reading instruction](../strategies/repeated-lsk-assessment-first-grade.md)
 
 ## Key Sources
 - He, W., & Meyer, P. (2021). MAP Growth universal screening benchmarks: Establishing MAP Growth as an effective universal screener. NWEA. https://www.nwea.org

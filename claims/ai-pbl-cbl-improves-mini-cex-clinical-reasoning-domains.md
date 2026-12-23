@@ -119,3 +119,5 @@ Same Mini-CEX assessment in the RCT. Two domains showed "no statistically signif
 - [FC-SNAPPS showed no significant advantage over lecture-based teaching in doctor-patient communication or professional behavior](fc-snapps-no-gain-communication-professionalism.md) — related
 - [No significant SBL-LBL difference in Mini-CEX pre-procedure preparation or communication and humanistic care](minicex-no-difference-communication-preparation.md) — related
 - [SBL interns scored significantly higher than LBL interns in six Mini-CEX technical and professional domains](sbl-higher-minicex-technical-domains.md) — related
+- [Medical students trained with formative OSCE-based simulation scored higher across all five summative OSCE communication domains than students receiving traditional lecture instruction (pilot, non-randomised)](osce-simulation-higher-communication-domain-scores.md) — related
+- [Performance-based sequencing does not significantly improve physical examination, clinical reasoning or overall clinical competency relative to randomized sequencing](performance-based-sequencing-null-for-physical-exam-reasoning-competency.md) — related

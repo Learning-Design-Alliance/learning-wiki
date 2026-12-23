@@ -51,3 +51,5 @@ Second-hand research finding reported in the review's innovation-versus-developm
 - [After crossover to the non-familiar viewing mode, 3D-trained and 2D-4 K-trained novices do not differ significantly in time or success rate on a precision transfer task](crossover-nonfamiliar-system-no-performance-difference.md) — related
 - [Immersive HMD viewing of a 360° video improves incidental cued recall compared to non-immersive touchscreen viewing](ivr-360-video-hmd-incidental-recall-advantage.md) — related
 - [JME groups recalled more target actions than children passively viewing the identical 2D videos with a silent parent](jme-outperforms-passive-2d-viewing-toddlers.md) — a narrower finding that bears on this claim
+- [Prolonged digital device exposure is reported to be associated with lower mimic-gestural and language skills in toddlers](prolonged-screen-exposure-lower-mimic-gestural-language.md) — related
+- [The literature identifies a video deficit: toddlers struggle to transfer knowledge from screens to real-world applications, particularly between 15 and 30 months](video-deficit-toddlers-screen-transfer.md) — possibly the same claim (merge candidate)

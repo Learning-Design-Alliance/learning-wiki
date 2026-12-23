@@ -62,3 +62,5 @@ Descriptive posttest result for the navigation, search and filtering mini-compet
 - [Mooc Flipped Classroom Improved Teacher Information Literacy](mooc-flipped-classroom-improved-teacher-information-literacy.md)
 - [All three information and information literacy mini-competency scores rose from pre-test to post-test after the MOOC, in one group with no comparison group](all-three-information-literacy-mini-competencies-improved.md) — a broader claim this one bears on
 - [Students' competency scores concerning search strategy design and conducting a search rose from pre-test to post-test in one uncontrolled pre-post study](training-improves-search-strategy-design.md) — related
+- DigComp Area 1 provided a workable structure for assessing teacher information literacy across three sub-competencies — related
+- [Primary teachers in all three UGELs of Lambayeque rated their information and digital literacy higher after Flipped Classroom MOOC training than before it (no control group)](flipped-classroom-mooc-improved-teacher-information-literacy.md) — a broader claim this one bears on

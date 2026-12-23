@@ -49,6 +49,8 @@ Drawing on its findings that artistic interventions were most effective, the rev
 
 - [Design targeted empathy training that reduces affective empathy and improves cognitive empathy within an appropriate range](targeted-empathy-training-reduce-affective-improve-cognitive.md)
 - [Offer a weekly transversal-competences seminar at the start of the university course](strategy-weekly-transversal-competences-seminar.md)
+- [Structured direct experience with guided discussion to train inclusive attitudes](structured-direct-experience-guided-discussion.md)
+- [Deliver postgraduate well-being content through structured, standardized weekly sessions combining exposition, guided experiential activity, and group discussion](structured-weekly-wellbeing-session-strategy.md)
 
 ## Examples
 -

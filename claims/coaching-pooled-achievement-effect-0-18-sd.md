@@ -91,3 +91,4 @@ Supplemental analysis restricted to the ten studies using state standardized tes
 - [Prior meta-analysis reports a pooled mean effect size of 0.21 SD on student achievement for mathematics and science teacher PD and curriculum improvement interventions](pd-student-achievement-pooled-021-lynch-2019.md) — related
 - [Mathematics and science PD interventions causally improve in-service teachers' knowledge and classroom instruction, with a pooled average impact estimate of +0.52 SD across randomized studies](pd-teacher-outcomes-pooled-052-sd.md) — related
 - [Rigorously evaluated K–12 mathematics teacher PD programs show a statistically significant small effect (g = 0.228) on students' math achievement.](pd-math-pooled-effect-g-0-228.md) — related
+- [Students rated their teachers' coaching behavior significantly higher after teachers applied the program](coach-program-student-ratings-significantly-higher.md) — related

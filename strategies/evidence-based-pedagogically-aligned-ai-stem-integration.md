@@ -51,6 +51,7 @@ The article advocates an "evidence-based and pedagogically aligned integration o
 - [Design composite STEAM tasks that jointly evidence technical fluency, ethical reasoning, collaborative practice and design iteration](composite-tasks-jointly-evidence-technical-ethical-collaborative-design.md)
 - [Strategies for integrating GenAI in STEAM teaching: outcome-anchored lesson planning, differentiation, inquiry and project variants, assessment redesign, and integrity as pedagogy](genai-steam-integration-strategies.md)
 - [Invest in sustained, role-specific, discipline-specific professional learning and structured student AI literacy pathways across PK16](role-specific-sustained-ai-professional-learning-pathways.md)
+- [Developmentally differentiated integration of AI tools across grade levels](developmentally-differentiated-ai-integration.md)
 
 ## Examples
 -

@@ -50,3 +50,4 @@ Reflexive thematic analysis of audio-recorded interviews with 12 experimental-gr
 - [Most 3-year-olds deployed a demonstrated external marking strategy, but none modified it to solve a conceptually similar transfer task](three-year-olds-copy-but-do-not-modify-external-strategy.md) — related
 - [Automatization is item-based: learning is specific to trained stimuli and transfers poorly to different stimuli](automatization-item-based-poor-transfer.md) — related
 - [Interviews show students used scores to trigger action but reflected shallowly, derived planning from previous scores, and diverged emotionally](interviews-shallow-reflection-score-derived-planning.md) — related
+- [Self-regulation techniques can impair performance when misapplied, including paralysis by analysis and under-arousal](self-regulation-pitfalls-misapplied-techniques.md) — related

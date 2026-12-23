@@ -56,3 +56,5 @@ Inductive thematic analysis (following Maguire & Delahunt and Braun & Clarke) of
 - [Open-ended student feedback on SIREN yielded four major themes: hands-on learning, collaboration and mentorship, program structure, and personal growth](siren-qualitative-four-themes.md) — related
 - [Students perceive metacognitive questioning as fostering collaboration and deepened understanding in the biology course](student-perceptions-collaboration-understanding-themes.md) — related
 - [Deductive content analysis of students' free-description responses identified four themes: expertise and collaboration, learning strategies, clinical skills, and medical systems](four-themes-free-description-content-analysis.md) — related
+- [Students described collaborative homework as shared conceptual work, perspective-taking, and manageable coordination costs](collaborative-homework-qualitative-themes.md) — related
+- [Qualitative analysis identified five recurring themes describing learners' experiences: affective engagement, cognitive reinforcement, social learning, implementation barriers, and supplemental role](medimon-lcg-five-qualitative-themes.md) — related

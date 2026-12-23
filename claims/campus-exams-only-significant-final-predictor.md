@@ -55,3 +55,4 @@ Linear regression on course and survey variables for all 221 participants, disca
 - [Course learners' final-exam scores correlated positively with the percentage of course items visited (R² = 0.27 in a linear regression).](openhpi-quantum-mooc-score-correlates-items-visited.md) — related
 - [Voluntary tutor usage is positively correlated with Unit 1 assessment grades among adult learners (Transactions coefficient 0.26, p < 0.001)](tutor-transactions-positive-grade-correlation.md) — related
 - [Quiz participation late in the course and Quiz 1 score predict final exam participation among MOOC students](quiz-participation-and-score-predict-final-participation.md) — related
+- [In a surgical nursing course, course participation correlated positively with post-assessment, final exam, and overall course grades](boppps-pad-participation-grade-correlations.md) — related

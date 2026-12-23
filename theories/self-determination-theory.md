@@ -19,7 +19,7 @@ moved_from: [principle/self-determination-theory]
 # Self-Determination Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 196 claims (145 for, 46 mixed, 5 against) · 131 studies (53 associational, 31 causal, 15 review, 11 quant-synthesis, 11 qualitative, 6 theoretical, 4 design), `q1`–`q4` · 35 of 131 report an effect size · 188 claims rest on one study
+> **Evidence** · 200 claims (147 for, 48 mixed, 5 against) · 134 studies (53 associational, 34 causal, 15 review, 11 quant-synthesis, 11 qualitative, 6 theoretical, 4 design), `q1`–`q4` · 35 of 134 report an effect size · 192 claims rest on one study
 
 ## Description
 Self-Determination Theory (SDT) explains motivation in terms of the degree to which behavior is experienced as autonomous, competent, and socially connected. Developed by Edward Deci and Richard Ryan, the theory argues that learners are more likely to engage deeply and persist when three basic psychological needs are supported: autonomy, competence, and relatedness.
@@ -252,6 +252,10 @@ These tactics are not unconditionally beneficial, however. Offering choice can h
 - [Students and their teacher described more interest, understanding, and personalized guidance in Gen-AI integrated reading, which the authors interpret as support for autonomy, competence, and relatedness](../claims/gen-ai-reading-sdt-needs-mechanisms.md) [+W] — attached 2026-12-23 from Wang X et al. (2026), which proposed "Self-determination theory as the explanatory framework for Gen-AI’s effect on intrinsic reading motivation".
 - [Competence need satisfaction first dips under developmental feedback, then breaks through from Week 8](../claims/developmental-feedback-competence-initial-dip-late-leap.md) [~W] — attached 2026-12-23 from Cai L et al. (2026), which proposed "Teacher Developmental Feedback Strategies (TDFS) across three need-supportive dimensions".
 - [Relatedness need satisfaction shows a four-week latency and late-stage eruption under developmental feedback](../claims/developmental-feedback-relatedness-latency-late-eruption.md) [~W] — attached 2026-12-23 from Cai L et al. (2026), which proposed "Teacher Developmental Feedback Strategies (TDFS) across three need-supportive dimensions".
+- [Perceived competence statistically accounted for part of the association between AI-supported teaching and student engagement](../claims/competence-mediation-ai-teaching-engagement.md) [+W] — attached 2026-12-23 from Yin L et al. (2026), which proposed "Competence-oriented SDT mediation framework for AI-supported teaching in vocational education".
+- [Perceived autonomy did not significantly mediate the AI-supported teaching–engagement association in this structured vocational context](../claims/autonomy-mediation-non-significant-vocational.md) [~W] — attached 2026-12-23 from Yin L et al. (2026), which proposed "Competence-oriented SDT mediation framework for AI-supported teaching in vocational education".
+- [Self-rated competence satisfaction statistically accounted for the difference in learning performance between positive and negative social-comparison feedback](../claims/competence-satisfaction-mediation-feedback-performance.md) [+W] — attached 2026-12-23 from Fang et al. (2026), which proposed "Self-determination theory account of feedback styles in process assessment: social-comparison feedback acts through competence satisfaction, bounded by mastery goal orientation"; tests this page's relationship.
+- [Gamified ESP course showed directional but non-significant differences on perceived competence and support for individual learning after correction](../claims/gamified-esp-competence-individual-learning-non-significant.md) [~W] — attached 2026-12-23 from Iva Grubješić et al. (2026), which proposed "Self-Determination Theory as the interpretive framework for gamified course design".
 
 ## The evidence by question
 

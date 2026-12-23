@@ -56,3 +56,4 @@ Mann–Whitney U comparison of final exam scores (Rating = Hits × 0.25, identic
 - [The writing skill showed the only significant post-test skill-level difference, favouring the gamified group](amonglish-writing-skill-significant-gain.md) — related
 - [University students who played a gamified bingo activity after a lecture scored higher on a newspaper-terms test than a class given the lecture only](csls-gamified-bingo-improves-news-english-performance.md) — related
 - [Nurses in the Kahoot! gamification group showed significantly better post-intervention medication performance than the lecture control group (p < 0.001)](kahoot-gamified-cme-higher-medication-performance.md) — related
+- [Students with access to a structured multiple-choice H5P resource for two months obtained significantly higher summative exam scores than a historical control cohort](h5p-mcq-intervention-higher-summative-scores-motor-control.md) — related

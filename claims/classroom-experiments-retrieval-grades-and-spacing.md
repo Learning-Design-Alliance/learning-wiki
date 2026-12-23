@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2024 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Teachers' lessons that included retrieval practice, compared to re-reading statements or lessons without retrieval practice, benefitted students' long-term learning and raised course grades from a C to an A level (Roediger et al., 2011). [→ Pooja K. Agarwal 2024](#pooja-k-agarwal-2024)

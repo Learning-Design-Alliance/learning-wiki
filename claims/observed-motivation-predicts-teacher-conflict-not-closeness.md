@@ -77,3 +77,4 @@ Regression on STRS conflict scores (R2 = .19); "less persistence predicted great
 - [Teacher–student conflict correlated negatively with math achievement, and closeness correlated positively in third grade](conflict-closeness-math-correlations.md) — related
 - [The researcher observed social-skill gains (communication, responsibility, motivation) in the jigsaw group](observed-social-skill-gains-jigsaw-preschool.md) — related
 - [The experimental group's conflict level increased by 6.4 points (20%), which the authors interpret as greater readiness to resist asocial actions rather than heightened interpersonal conflict](conflict-increase-eg-positive-interpretation.md) — related
+- [During the intervention, slow learners showed greater persistence and willingness to revise incorrect responses after receiving adaptive scaffolding prompts](scaffolding-prompts-increase-persistence-observation.md) — related

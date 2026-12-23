@@ -91,3 +91,4 @@ Same survey's technology-access items; 96% of students used home internet access
 - [Distance learners report similar satisfaction to face-to-face learners but nearly half cite visuospatial and connectivity difficulties](dl-suturing-satisfaction-visuospatial-difficulties.md) — related
 - [Technical issues were among the most common barriers to remote facilitation, and technical problems declined after the first session](technical-issues-barrier-remote-facilitation.md) — related
 - [Digital NCD education faces implementation challenges including time constraints, outdated hardware, connectivity limits and low uptake](digital-hpe-implementation-challenges.md) — related
+- [TSCL implementation faced connectivity barriers, data access problems and uneven online participation, though most learners wanted continued exposure](tscl-connectivity-barriers.md) — related

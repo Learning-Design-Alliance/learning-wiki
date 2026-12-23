@@ -55,3 +55,4 @@ Theme from thematic analysis of focus groups with 21 postgraduate nursing studen
 - [Problem-based learning shows null or negative effects on basic knowledge acquisition but positive effects on conceptual understanding and transfer relative to direct instruction](pbl-null-basic-knowledge-positive-transfer.md) — related
 - [Self-directed learning in postgraduate PBL develops along a trajectory from initially triggered motivation to sustained reinforcement through reflection](pbl-self-directed-learning-trajectory.md) — related
 - [Facilitators report no personal identity shift but gains in confidence, teaching skills, and perceptions of themselves as teachers](cbl-facilitator-confidence-gains-no-identity-shift.md) — related
+- [Instructor observation suggests that grouping undergraduate and postgraduate pharmacy students together let postgraduates mentor undergraduates through greenness-assessment games](mixed-cohort-peer-mentoring-mitigated-knowledge-gap.md) — related

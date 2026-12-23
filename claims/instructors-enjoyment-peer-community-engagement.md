@@ -79,3 +79,4 @@ Study 1 thematic network analysis (Attride-Stirling method) of instructor interv
 - [Undergraduate students who produced the relativistic videos report learning research, creative-production and communication skills beyond a normal course](student-video-production-learning.md) — related
 - [In interviews, students said PBL gave them deeper and more meaningful learning, more specialty knowledge, and more enjoyable and active learning](pbl-deeper-meaningful-enjoyable-learning-interviews.md) — related
 - [Students attributed CSG-supported 4 Cs skills development to enjoyment, relevance, and increased self-confidence](csg-skills-factors-enjoyment-relevance-confidence.md) — related
+- [Students in history-integrated lessons report increased interest, enjoyment, engagement and confidence](history-lessons-motivational-dispositions.md) — related

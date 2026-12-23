@@ -49,6 +49,7 @@ Because certification level showed no significant association with competence, t
 - [Dementia care training for LTC staff should address attitudes and organizational context, not knowledge delivery alone](attitude-oriented-dementia-care-training-strategy.md)
 - [Advance PMSC training through explicit competency definitions, structured workplace-based learning, competency-oriented assessment, national training modules, and faculty development.](strategy-advance-pmsc-cbme-framework.md)
 - [Provide competency-based in-service training through the CPD system for OBE-trained nurses and supervisors](cpd-in-service-cbe-training-for-obe-staff.md)
+- [Localize dementia care competency indicators through culturally based development rather than adopting foreign frameworks directly](culturally-localized-dementia-competency-development.md)
 
 ## Examples
 -

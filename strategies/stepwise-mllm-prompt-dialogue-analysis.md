@@ -48,6 +48,7 @@ For AI-assisted analysis of mini-lab data, the article recommends a staged promp
 - [Use iterative prompt engineering mirroring human coders' labeling processes to refine LLM classification prompts](iterative-prompt-engineering-mirroring-human-coder-refinement.md)
 - [Teachers iteratively refine LLM-simulated student ideas with classroom context before instructional use](iterative-teacher-llm-refinement-strategy.md)
 - [Use structured multi-stage prompts with clearly defined constructs when eliciting LLM topic labels for qualitative coding](structured-prompts-clear-construct-definitions-llm-labeling.md)
+- [Integrate AI tools through structured pre-class, in-class, and after-class workflows while keeping the teacher in a filtering and adaptation role](structured-ai-workflow-teacher-filtering-strategy.md)
 
 ## Examples
 -

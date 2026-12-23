@@ -50,3 +50,5 @@ The document's argument section on moving past piecemeal policies asserts this c
 - [Disconnected educator data systems are a common implementation challenge; a unified talent data system can generate prioritization insights](unified-talent-data-system-generates-prioritization-insights.md) — related
 - [Mentoring strongly influences new teachers' decisions to stay in or leave teaching (review attribution)](mentoring-influences-new-teacher-retention.md) — related
 - [California's ECE system is a fragmented patchwork of programs accountable to multiple uncoordinated agencies](california-ece-fragmented-multi-agency-patchwork.md) — related
+- [Decentralized gifted education prioritizes flexibility but tends to generate fragmentation and unequal access, especially for underrepresented students](decentralized-model-fragmentation-unequal-access.md) — a narrower finding that bears on this claim
+- [GCC universities show fragmented talent policies, lacking unified definitions, identification tools, and teacher preparation](gcc-fragmented-talent-policies-challenges.md) — related

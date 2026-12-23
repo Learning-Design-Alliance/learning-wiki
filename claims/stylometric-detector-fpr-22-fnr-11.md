@@ -52,3 +52,4 @@ Confusion-matrix results on the 36 held-out documents using the median window-pr
 - [Independent evaluation found commercial AI-text detectors neither sufficiently accurate nor sufficiently reliable for high-stakes use](detectors-insufficient-accuracy-high-stakes.md) — a broader claim this one bears on
 - [Detection-centered academic integrity regimes are unreliable and potentially biased, making sole reliance on AI detectors unsuitable for high-stakes decisions](ai-detection-unreliable-biased-high-stakes.md) — a broader claim this one bears on
 - [Instructors and teaching assistants detect AI-generated code with only 69% accuracy and a 22% false positive rate, with large variability between raters](instructor-ai-detection-insufficient.md) — related
+- [The Gen-AI detector classifies assisted responses robustly within and across semesters and flags 20.87% of post-Gen-AI responses as potentially assisted](gen-ai-detector-detection-rates.md) — related

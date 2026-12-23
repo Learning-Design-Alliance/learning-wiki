@@ -47,3 +47,4 @@ Qualitative thematic analysis in the ten-educator online PD study. The article n
 ## Related Claims
 - [Instruction in STEAM AI literacy is predominantly technology-enhanced (82.1% of studies) rather than unplugged (17.9%)](steam-ai-literacy-instruction-technology-enhanced-dominant.md) — related
 - [An online PD program using unplugged explainable machine-learning activities increased K–12 educators' AI self-efficacy from below-moderate to above-moderate levels](unplugged-ml-pd-raises-teacher-ai-self-efficacy.md) — related
+- [MindShield AI project students developed data handling, AI literacy, research, and teamwork competencies, including explaining LSTM architecture (10 of 12)](mindshield-stem-competency-gains.md) — related

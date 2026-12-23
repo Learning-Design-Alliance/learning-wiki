@@ -57,6 +57,7 @@ Based on the null workshop effect, the authors recommend broader, longitudinally
 - [Design RaT programs as longitudinal, integrated curricula with structured instruction, direct practice, formative feedback, and ongoing coaching](longitudinal-integrated-rat-program-design.md)
 - [Implement structured cognitive tools such as PEST repeatedly across training using a spiral curriculum with spaced repetition and successive deepening](spiral-curriculum-repeated-pest-implementation.md)
 - [Implement single-encounter assessment instruments by integrating them into the curriculum and routine practice, using workshops rather than written instructions](integrate-work-based-assessment-in-curriculum-routine.md)
+- [Deliver the curriculum as a single 3-hour workshop with pretest, didactics, deliberate practice, and posttest](single-3-hour-workshop-delivery-strategy.md)
 
 ## Examples
 -

@@ -52,6 +52,7 @@ A design recommendation from the study’s implications: treat AI tools not as i
 
 - [Engage students in active learning assignments using generative AI with structured reflection and critique of AI outputs](active-genai-assignments-structured-reflection.md)
 - [Embed structured planning and targeted-generation supports in AI writing tools so students engage with cognition-preserving scaffolds](cognition-preserving-scaffolds-ai-writing-strategy.md)
+- [Embed reflective journals, guided self-assessment, peer review, group debates, literary circles, and collaborative annotations in literature curricula](reflective-collaborative-curriculum-strategies.md)
 
 ## Examples
 -

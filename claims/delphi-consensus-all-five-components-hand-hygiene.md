@@ -47,3 +47,4 @@ Delphi round 2, in which a purposive panel of 12 experts (five IPC specialists, 
 ## Related Claims
 - [Thematic analysis of round 1 expert feedback yielded six themes on the intervention's strengths and suitability: interactive learning, clinical contextualisation, immediate feedback, regular reinforcement, institutional culture and leadership support, and sustainability.](six-expert-themes-hand-hygiene-intervention.md) — related
 - [Among the intervention components, handwashing technique and the WHO five moments of hand hygiene received the highest mean importance ratings (4.9), while educational materials and peer learning received the lowest (4.5 importance, 4.1 effectiveness) but remained above threshold.](handwashing-five-moments-highest-rated-components.md) — a narrower finding that bears on this claim
+- Expert validators rated the MEDIFA model as pedagogically feasible, with mean scores from 4.50 to 4.84 on a five-point scale — related

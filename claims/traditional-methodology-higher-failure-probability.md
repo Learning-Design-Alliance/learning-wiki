@@ -10,6 +10,7 @@ generated:
   at: 2026-10-28
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-23
 sources:
   - id: torres-martín-2022
     resource: "https://doi.org/10.1007/s11423-022-10095-y"
@@ -33,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r1`, 1 quant-synthesis `r3` · `q3`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 
@@ -89,3 +90,5 @@ Meta-analysis of 45 samples reporting pass/fail or DFW rates. The article report
 - [The final exam score distribution shifted upward under flipped classroom, with more excellent and fewer fair or failing students than traditional teaching](flipped-classroom-better-qualitative-grade-distribution-social-work.md) — related
 - [Course performance rate and success rate were significantly higher under gamification, with most effect sizes in the large range](gamification-raises-performance-success-rates.md) — related
 - [The grade-category distribution did not differ significantly between the traditional and three-step teaching cohorts](grade-distribution-no-significant-difference.md) — related
+- Students taught speaking with Siri and the traditional PPP framework still mostly failed the post-test — related
+- [Post-test pass rates in speaking were substantially higher for the CAPE+Siri group than for the PPP+Siri group](cape-siri-higher-speaking-pass-rates-than-ppp-siri.md) — related

@@ -47,3 +47,4 @@ Same t-test analysis of coded revisions across the remaining revision types. Del
 ## Related Claims
 - [Learners told that feedback came from AI made significantly more replacements when revising than learners told the same feedback came from a teacher, though their ratings of the feedback did not differ significantly](ai-label-more-revisions-dissociation.md) — related
 - [Learners' ratings of identical feedback did not differ significantly whether it was labeled teacher-generated or AI-generated, though six of seven dimensions leaned toward the teacher label](teacher-label-favorable-perceptions-non-significant.md) — related
+- [Posttest differences favoring the substantive and combined revision groups over rewriting practice appeared in content addition but not in deletion, change, or reorganization](content-addition-gains-but-not-deletion-change-reorganization.md) — related

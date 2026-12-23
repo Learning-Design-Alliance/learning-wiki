@@ -51,3 +51,4 @@ Automated problem-solving evaluation of the full 30-question FCI: 53 LLM transla
 - [GPT-4o accuracy on image-required FCI questions (36–38%) is substantially weaker than on text-only and image-optional questions (97–100%)](image-required-questions-low-llm-accuracy.md) — related
 - [OpenAI o1 achieved the highest aggregated mean score among the five LLMs, followed by Copilot, DeepSeek, Gemini, and GPT-4o](openai-o1-highest-aggregated-mean-five-llms.md) — related
 - [Translation and back-translation subtly shift FCI terminology, with \"speed\" appearing 1,514 times and \"velocity\" 702 times in back-translations](speed-velocity-terminology-shift-back-translation.md) — related
+- [Only 13 of 120 occupational therapy students played the English version of a clinical case game that rewarded playing in English, and score gains did not differ detectably by language](english-version-adoption-low-no-language-effect.md) — related

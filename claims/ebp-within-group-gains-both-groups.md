@@ -53,3 +53,4 @@ Repeated measures ANOVAs in the cluster RCT (n = 74 per group) tested change fro
 - [Students' reading and writing scores improved significantly from pre-test to post-tests in all three classes](cle-peer-teaching-reading-writing-gains.md) — related
 - [Communication self-confidence improved significantly over time in both groups, with a significant group-by-time interaction favoring the experimental group](communication-confidence-time-effect-and-interaction.md) — related
 - [Both experimental and control groups improved significantly from pre-test to post-test](eds-prepost-gains-both-groups.md) — related
+- [Poetry writing scores rose significantly in both classes over six weeks, by about 30 points with ChatGPT-supported feedback and revision and about 7 points without](within-group-poetry-writing-gains-both-groups.md) — related

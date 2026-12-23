@@ -45,6 +45,7 @@ The project treats Instagram as a training ground for science communication, a s
 
 - [Crowd-sourcing content from a whole research group distributes workload and sustains an outreach account over time](crowd-sourced-outreach-content-strategy.md)
 - [Student-produced social-media science-communication posts as a mandatory concluding activity](student-social-media-scicomm-posts-strategy.md)
+- [Four-principle science-communication training for scientists delivered through contributing to a shared Instagram account](four-principle-instagram-scicomm-training-strategy.md)
 
 ## Examples
 -

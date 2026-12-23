@@ -66,3 +66,4 @@ Descriptive frequency analysis of primary barriers in the RQ1/RQ2 subset (N = 15
 - [Mathematics educators face limited subject-specific professional development, insufficient time and institutional support, and varying levels of technological proficiency when developing TPACK](tpack-mathematics-implementation-obstacles.md) — related
 - [Professional development access is the institutional factor most strongly correlated with competency integration](professional-development-strongest-integration-correlate.md) — related
 - [Teachers saw pedagogical potential in chatbots but reported limited technical preparedness and infrastructure barriers](teacher-readiness-barriers-chatbot-integration.md) — related
+- [A systematic review identifies cultural misconceptions about play, limited infrastructure, and insufficient teacher training as the primary barriers to gamification integration in developing countries](gamification-barriers-developing-countries-review.md) — related

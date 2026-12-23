@@ -54,3 +54,4 @@ The article reports Boulton & Cobb's (2017) meta-analytic conclusions on the con
 - [Corpus-based DDL shows large effects on L2 learning outcomes in meta-analytic evidence](ddl-meta-analysis-large-effects.md) — a broader claim this one bears on
 - [Sufficient training time led to better vocabulary acquisition results in DDL programs for secondary students](ddl-secondary-training-time.md) — related
 - [Teaching semantic prosody of English verbs through the DDL approach significantly improves EFL learners' vocabulary choice appropriateness compared with traditional instruction](ddl-semantic-prosody-improves-vocabulary-choice.md) — a narrower finding that bears on this claim
+- [Ethiopian learners use past simple habitual expressions less frequently than native speakers, with particularly limited interrogative use of used to and overuse of would in negative contexts](ethiopian-learner-corpus-frequency-patterns.md) — related

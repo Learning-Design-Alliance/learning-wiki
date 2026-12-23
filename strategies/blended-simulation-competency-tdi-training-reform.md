@@ -47,6 +47,7 @@ The article recommends a package of curricular reforms for TDI education: blende
 - [Use multiple teaching methodologies — case- or team-based learning, flipped classrooms, simulation, augmented reality, and interactive virtual patients — to build TDI competence](multiple-teaching-methods-tdi-confidence.md)
 - [Diversify learners' virtual clinical exposure with alternative virtual learning experiences such as virtual patients and virtual OSCEs](alternative-virtual-learning-experiences-vc.md)
 - [Extend the blended laboratory model (micro-lectures, quizzes, station rotations, case discussions, reflections) to other foundational medical courses](extend-blended-lab-model-other-medical-courses-strategy.md)
+- [Adopt interactive multi-guideline knowledge graph platforms with case simulations in CAP curricula, adding progressively complex cases](kg-platform-case-simulation-strategy.md)
 
 ## Examples
 -

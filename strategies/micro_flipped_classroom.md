@@ -97,6 +97,7 @@ The micro flipped approach combines first exposure outside class with active lea
 - [Use Camtasia Studio to produce pre-class interactive videos that free class time for active learning](camtasia-pre-class-videos-strategy.md)
 - [Use e-learning preparation within a blended-learning flipped classroom, retaining hands-on training under direct instructor supervision](elearning-flipped-classroom-blended-strategy.md)
 - [Run a flipped teacher-education course with pre-class digital materials plus in-class active learning activities using LMS and interactive tools](flipped-iep-course-implementation-strategy.md)
+- [Pair flipped pre-class videos with structured in-class collaborative techniques (station, jigsaw, creative drama, concept mapping, project-based learning)](flipped-preclass-video-in-class-collaborative-techniques.md)
 
 ## Examples
 - **[Khan Academy](https://www.khanacademy.org)** — short single-concept videos with embedded practice; a ready-made micro-content library teachers assign before class.

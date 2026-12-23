@@ -115,3 +115,5 @@ Study 2 thematic analysis of twelve student interviews produced Global Theme 1 f
 - [Cooperative Learning in physical education develops interpersonal skills, empathy, and leadership, occurring alongside academic gains](cl-pe-social-learning-outcomes.md) — related
 - [Across four small studies of reverse mentoring, participants described broadened perspectives, which the review attributes to experiential dialogue rather than knowledge transfer](reverse-mentoring-perspective-transformation.md) — related
 - [Students and teachers described new relationships across the class and fewer static subgroups during a Baskin programme built on role rotation and cooperative play](baskin-reduces-static-subgroups.md) — related
+- [Reviewed studies linked sustained engagement with nature and community in NbS-based learning to social-emotional competencies such as stewardship and care](nbs-social-emotional-competencies.md) — related
+- [In a review of 24 studies, learning environments built on nature-based solutions were associated with cognitive, social-emotional and behavioral sustainability competencies](nbs-support-three-competency-domains.md) — related

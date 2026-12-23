@@ -62,3 +62,6 @@ Pilot cluster-randomized controlled study (3 clusters; 32 experimental, 52 contr
 - [Students taught with a progressive blended case-based model scored significantly higher on the post-test than lecture-taught students in an integrated urology module](blended-cbl-higher-posttest-urology.md) — related
 - [Urology interns taught with ChatGPT-assisted PBL scored significantly higher on the post-course theoretical exam than interns taught with traditional teaching](pbl-chatgpt-higher-post-course-theory-exam-than-traditional.md) — related
 - [Cohorts exposed to integrated teaching models performed significantly better than traditional teaching cohorts on theoretical knowledge exams and clinical case analyses (P < 0.05)](integrated-teaching-outperforms-traditional-neurology.md) — reports the opposite
+- [Remote MDT teaching raises theoretical knowledge scores in urology postgraduate trainees relative to conventional teaching](remote-mdt-higher-theoretical-knowledge-urology.md) — related
+- [Remote MDT teaching raises clinical decision-making scores in urology postgraduate trainees relative to conventional teaching](remote-mdt-higher-clinical-decision-making.md) — related
+- [Remote MDT teaching shows no significant difference in practical skills compared with conventional teaching](remote-mdt-no-practical-skills-gain.md) — related

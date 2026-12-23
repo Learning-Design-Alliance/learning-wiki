@@ -13,7 +13,7 @@ generated:
 # Metacognition
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 232 claims (156 show a difference, 44 mixed, 32 no difference) · 172 studies (90 causal, 27 associational, 19 review, 12 qualitative, 12 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 45 of 172 report an effect size · 229 claims rest on one study
+> **Evidence** · 235 claims (156 show a difference, 45 mixed, 34 no difference) · 174 studies (92 causal, 26 associational, 20 review, 12 qualitative, 12 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 45 of 174 report an effect size · 232 claims rest on one study
 
 ## Description
 Metacognition is knowing about and managing one's own cognition. It has two sides: knowledge (what a learner knows about how they learn, what they do and do not understand, and which strategies suit a task) and regulation (planning an approach, monitoring progress and comprehension, and adjusting when it is not working). It is usually measured by self-report inventories of strategy awareness, by parent and teacher rating scales, and by comparing a learner's confidence judgements with their actual performance (calibration).
@@ -274,6 +274,10 @@ It overlaps heavily with [self-regulation](self-regulation.md), of which monitor
 - [Self-reported metacognitive regulation at week 9 mediates the intervention effect on motivation and color-work achievement at week 18 in a four-wave trial](../claims/metacognitive-regulation-longitudinal-mediation-t3.md) [+M] — learners who differ on it differ in outcomes
 - [The differences in children's self-reported metacognitive awareness and social–emotional learning after chess training persisted after adjusting for baseline age differences](../claims/chess-effects-persist-age-adjusted.md) [+M] — measured as an outcome of the instruction studied
 - [Successful learners of lexical collocations employed varied cognitive and metacognitive strategies, with notable emphasis on metacognitive strategies](../claims/successful-collocation-learners-use-metacognitive-strategies.md) [+M] — learners who differ on it differ in outcomes
+- [Flipped classroom environments support self-regulated learning when explicit guidance in planning, monitoring, and evaluation is provided](../claims/flipped-classroom-self-regulated-learning-scaffolds.md) [~W] — measured as an outcome of the instruction studied
+- [GIEB students rated their own metacognitive self-regulation significantly higher after instruction than the traditional-lecture group, adjusting for pretest](../claims/gieb-greater-msr-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Pretest problem-solving scores, not metacognitive awareness, significantly predict posttest problem-solving ability (β = 0.45)](../claims/pretest-strongest-predictor-metacognition-not-predictive.md) [-M] — learners who differ on it differ in outcomes
+- [Self-reported metacognitive awareness declined in both the worked-example and control groups, with no significant difference in change between them](../claims/metacognitive-awareness-no-significant-gain.md) [-M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Behavior Rating Inventory of Executive Function (BRIEF)** (Gioia et al., 2000): parent and teacher questionnaires whose metacognition index covers ages 5 to 18.

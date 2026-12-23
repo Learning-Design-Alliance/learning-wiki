@@ -60,6 +60,7 @@ A concrete implementable recipe drawn from what students themselves requested an
 - [Author hint messages that tell the same information the scaffolding questions ask](tell-hints-matched-to-scaffold-questions.md)
 - [Configure a course-specific AI learning agent as a Socratic scaffold that withholds direct answers and adjusts support across instructional stages](ai-agent-socratic-scaffold-configuration-strategy.md)
 - [Integrate ChatGPT or Gemini AI chatbot sessions into secondary mathematics lessons under teacher supervision to build independence and critical thinking](chatbot-integrated-math-lessons-supervision-strategy.md)
+- [Use Socratic questioning AI designs that withhold direct answers to reshape the trust-reliance relationship](socratic-withhold-answers-reshape-trust-reliance.md)
 
 ## Examples
 -

@@ -60,6 +60,7 @@ The article recommends that chatbot-based ICT methods aim "not to replace human 
 - [Integrate pedagogically designed speech chatbots as supplementary, curriculum-aligned oral practice for less commonly taught languages](speech-chatbot-supplementary-l2-speaking-strategy.md)
 - [Use AI chatbots such as ChatGPT as practice partners to supplement traditional grammar instruction on persistent problem areas like subject-verb agreement](chatgpt-practice-partner-supplement-grammar-instruction.md)
 - [Deploy a gamified chatbot as a mobile cognitive content instructor to sustain motivation and alleviate teacher workload in certification-oriented education](gamified-chatbot-mobile-cognitive-content-instructor.md)
+- [Integrate chatbots as supplementary science instruction with teacher training and safeguards against overreliance](chatbot-supplementary-science-instruction-strategy.md)
 
 ## Examples
 -

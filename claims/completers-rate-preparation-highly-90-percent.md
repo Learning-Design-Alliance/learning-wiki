@@ -52,3 +52,4 @@ Analysis of CTC program completer survey responses from almost 60,000 completers
 - [Participants rated the liver model positively and 93% deemed it helpful preparation for clinical practice](participants-rate-liver-model-helpful.md) — related
 - [Students responded very positively to the course's content arrangement, with progression as the guiding design principle](progression-principle-well-received.md) — related
 - [Instructors rate current instructional methods weakest for student engagement and workforce preparation](instructors-rate-engagement-workforce-prep-weakest.md) — related
+- 87.5% of surveyed students judged the course very effective in addressing research and design challenges, and 72.5% always received timely instructor feedback — related

@@ -51,3 +51,5 @@ Chi-square comparison of survey responses between cohorts: across six metrics th
 - [The ARCS + BOPPPS blended learning model significantly improves practical skills, innovative ability, and overall comprehensive competency but not theoretical knowledge](arcs-boppps-blended-model-improves-competencies-not-theoretical-knowledge.md) — related
 - [Course objective attainment degrees were higher for the experimental group across all three BSE course objectives](wfc-boppps-course-objective-attainment-higher.md) — related
 - [Experimental-group residents report significantly higher satisfaction than control-group residents across the seven measured teaching dimensions](boppps-flipped-higher-teaching-satisfaction.md) — related
+- [Surgical nursing students taught with “BOPPPS + PAD” blended learning reported more active collaborative learning than the previous year's cohort under traditional blended learning](boppps-pad-active-collaborative-learning.md) — reports the opposite
+- [Students taught with the “BOPPPS + PAD” blended learning model report higher course satisfaction than students under traditional blended learning](boppps-pad-course-satisfaction.md) — related

@@ -69,3 +69,7 @@ Same questionnaire analysis (Table 2): proactivity 3.86 (control) vs 3.97 (exper
 - [In a pilot RCT on a neonatology rotation, students using a stamp collecting game scored higher on total self-evaluation than standard-education controls](stamp-game-higher-total-self-evaluation.md) — related
 - [Instructors rated the stamp-game group as more proactive across both clinical courses during the rotation](instructor-rated-proactivity-higher-both-courses.md) — related
 - [Participants' sense of proactiveness in responding to suspected abuse cases rose from pre-test to post-test after the e-learning program, in one single-group pre-post study with no comparison group](elearning-abuse-program-raises-proactiveness.md) — related
+- [Intervention-group students report a higher sense of achievement than conventional-group students (Cohen's d = 1.55)](stamp-rally-higher-sense-of-achievement.md) — related
+- [Intervention-group students report higher self-directed learning than conventional-group students (Cohen's d = 1.15)](stamp-rally-higher-self-directed-learning.md) — related
+- [Intervention-group students report higher self-efficacy than conventional-group students (Cohen's d = 0.75)](stamp-rally-higher-self-efficacy.md) — related
+- [Students using a paper-based stamp rally had a higher documented clinical task completion rate than conventional-clerkship students (Cohen's d = 1.73), though completion was recorded differently](stamp-rally-higher-task-completion.md) — related

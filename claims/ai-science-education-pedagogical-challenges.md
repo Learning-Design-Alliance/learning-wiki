@@ -72,3 +72,4 @@ RQ4 synthesis reports, citing Kieser et al. (2023), "ethical issues regarding st
 - [AI-assisted scientific writing assignments risk fabricated references and altered chemical meaning](genai-writing-fabricated-references.md) — a narrower finding that bears on this claim
 - [Faculty focus groups raised concerns about authenticity, validity, and reliability of ChatGPT-generated SBMCQs, including cultural and linguistic bias](faculty-fgd-concerns-chatgpt-sbmcq-quality.md) — related
 - [Large language models can produce fluent but factually inaccurate or fabricated outputs (AI hallucination), posing risks for uncritical users in science education](llm-hallucination-risk-science-education.md) — a broader claim this one bears on
+- [Students reported difficulties with ChatGPT output accuracy, comprehension of dense content, and technology access when using GPT-mediated mind mapping](chatgpt-mind-mapping-perceived-difficulties.md) — related

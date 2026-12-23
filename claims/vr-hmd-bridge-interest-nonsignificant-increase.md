@@ -46,3 +46,4 @@ One-sided dependent-sample t-tests on the full sample found the topic-specific m
 - [Self-rated interest in VR for learning rose from pretest to posttest in the full sample while exploring an educational VR environment via HMD](vr-hmd-increases-situational-interest-in-vr-learning.md) — related
 - [Presence explains additional variance in posttest bridge interest beyond pretest interest and group, while representation fidelity does not](presence-predicts-posttest-bridge-interest.md) — related
 - [Presence explains additional variance in posttest interest in VR for learning beyond pretest interest and group](presence-predicts-posttest-vr-interest.md) — related
+- [Perceived relation to reality showed a small significant pre/post gain in the whole sample (d = 0.29), while interest did not change significantly](mde-relation-to-reality-small-gain-interest-unchanged.md) — related

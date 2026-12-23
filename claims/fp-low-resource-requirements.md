@@ -48,3 +48,4 @@ The authors' practical account of program resource needs: they started with an a
 - [Departmental graduation numbers rose substantially in the period after the Freshman Projects program began](fp-coincided-with-large-increase-graduates.md) — related
 - [ASSISTments achieved a long-term effect comparable to high-dosage tutoring at a small fraction of the cost](assistments-cost-comparison-saga-tutoring.md) — related
 - [Cadaver-based colonoscopy simulation is presented as a low-cost alternative to commercial endoscopy simulators, whose high cost and low accessibility hinder training](cadaver-simulator-cost-advantage.md) — related
+- [More fourth-year physics students presented posters at the college-wide Research Showcase as communication was emphasised in the curriculum and presenting became required, and several third-years now present too](research-showcase-poster-presentation-increase.md) — related

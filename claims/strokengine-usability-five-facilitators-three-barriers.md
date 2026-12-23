@@ -25,7 +25,7 @@ sources:
 # Clinicians testing a stroke e-learning site were hindered by a hard-to-see link, content split across separate pages, and a broken search function
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q1` · n=14
+> **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2012 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

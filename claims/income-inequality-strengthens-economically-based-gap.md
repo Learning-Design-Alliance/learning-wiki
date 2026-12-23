@@ -56,3 +56,4 @@ Multilevel interaction models on PISA 2012 and 2015 data with family economic ca
 - [Home computer access, linguistic capital, socioeconomic status, and years of computer experience are the most important factors in Chilean 10th graders' digital skills test performance](hlm-factors-chilean-digital-skills.md) — related
 - [Family income is the strongest positive predictor of good academic performance among Haor secondary students](family-income-strongest-predictor-haor-academic-performance.md) — related
 - [Absolute economic disparity between a doctor's country of nationality and country of qualification predicted less satisfactory ARCP outcomes, regardless of direction](gdp-disparity-country-nationality-qualification-predicts-arcp.md) — related
+- [Gross explanatory power of family social capital for reading literacy varies widely across economies and is mostly lower than that of demographic factors](fsc-gross-explanatory-power-model-02.md) — related

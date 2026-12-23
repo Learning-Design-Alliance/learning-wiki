@@ -72,3 +72,4 @@ Skill-type contrast from the same 1-2-year interaction model: cognitive post-tes
 - [Post-test impacts predicted 6- to 12-month follow-up impacts at a similar conditional persistence rate across outcome types (slope 0.45; outcome-type interaction non-significant)](similar-conditional-persistence-6-12-months.md) — related
 - [Conditional persistence rates varied substantially across studies, and this heterogeneity was not explained by outcome type](heterogeneous-conditional-persistence-unexplained.md) — related
 - [Post-test impacts are equally predictive of follow-up impacts for cognitive and social-emotional skills at 6- to 12-month follow-up](equal-persistence-cognitive-se-6-12-months.md) — related
+- [Follow-up levels of social competences and emotional intelligence are predicted more strongly by baseline (pre-test) levels than by post-workshop gains](baseline-predicts-followup-better-than-workshop-gain.md) — related

@@ -45,6 +45,7 @@ The article recommends collaborations with minority-serving institutions (HBCUs,
 - [Grow-your-own and recruitment initiatives: alternative programs, Minority Serving Institutions, high-school pipeline programs, and district human-capital efforts to diversify the teacher workforce.](toc-pipeline-recruitment-practices.md)
 - [Create collaborative cross-institutional research partnerships between four-year colleges and under-resourced institutions, facilitated by a professional researcher and a community college instructor](cross-institutional-cc-research-partnership-creation.md)
 - [Departments and instructors should transform physics culture through holistic, evidence-based recommendations for equitable and inclusive learning environments](department-instructor-equity-recommendations-physics.md)
+- [Replicate psychosocial interventions across institution types, including minority-serving institutions and community colleges](multi-institution-type-intervention-replication-strategy.md)
 
 ## Examples
 -

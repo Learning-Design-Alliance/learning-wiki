@@ -51,3 +51,4 @@ Cross-sectional observational comparison of three models on 227 image-containing
 - [GPT-4V's accuracy was inconsistent across medical subdomains, high in some (e.g. immunology 100%) and low in others (e.g. anatomy 25%)](gpt4v-subdomain-performance-inconsistent.md) — related
 - [GPT-4 achieves passing accuracy on USMLE Steps 1–3 (mean 86%), significantly exceeding GPT-3.5 (mean 56%)](gpt4-usme-passing-accuracy-exceeds-gpt35.md) — related
 - [Newer OpenAI LLM versions achieve significantly higher pooled accuracy on biomedical MCQs than earlier versions (GPT‐4o–o1: 90%; GPT‐4: 82%; GPT‐3/3.5: 59%)](openai-llm-accuracy-improves-across-versions-biomedical-mcq.md) — related
+- [GPT-5 achieves significantly higher item correctness than GPT-4 on the TUG-K, with a mean item improvement from 43% to 84%.](gpt5-outperforms-gpt4-tugk-item-correctness.md) — a narrower finding that bears on this claim

@@ -74,3 +74,4 @@ Bivariate correlations (Table 3) in the same sample. The article reports r = 0.2
 - [Autonomous extrinsic motivation correlated positively with intrinsic motivation and CBT, with a general positive attitude toward computer-based testing among Iranian paramedical students](autonomous-extrinsic-motivation-positive-cbt-attitude.md) — related
 - [Sport motivation dimensions correlate negatively with academic performance, most strongly external regulation in training and demotivation in competition](negative-motivation-academic-performance-correlations.md) — reports the opposite
 - [Baseline burnout correlates with fewer MTP coaching cycles, but the association does not hold in regression models](burnout-bivariate-fewer-coaching-cycles.md) — related
+- [AI use correlates similarly with intrinsic motivation (r = 0.38) and with extrinsic motivation and self-efficacy (r = 0.39)](ai-use-both-motivation-dimensions-similarly.md) — related

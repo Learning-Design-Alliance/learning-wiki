@@ -49,6 +49,7 @@ The article recommends that interns, who may have less clinical experience and s
 - [Hybrid gamification design combining traditional instruction with gamified elements that emphasize individual progress and feedback over intense competition](hybrid-gamification-individual-progress-strategy.md)
 - [Discussing Potential Emotions in Advance](discussing_potential_emotions_in_advance.md)
 - [Add structured theoretical summaries and targeted moderator training to case-discussion courses](ccd-improvements-summaries-moderator-training.md)
+- [Assign lower-practical-scorers to inpatient-first rotations and stronger-practical-scorers to outpatient-first placements, with scaffolding across rotations](performance-based-placement-allocation-strategy.md)
 
 ## Examples
 -

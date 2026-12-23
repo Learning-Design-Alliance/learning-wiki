@@ -64,3 +64,4 @@ The primer's social-and-cognitive-benefits section reports, citing Clarke et al.
 - [Students in project-based lab teams most often described functional team dynamics, though self-formed friend teams were not always functional](project-team-dynamics-functional.md) — related
 - [Empathy is co-constructed through communication, a reciprocal dynamic the individual-faculty model does not capture](empathy-co-constructed-dynamic.md) — related
 - [Students and teachers reported a better classroom climate during a Baskin programme, and several students said it carried over to other subjects](baskin-climate-transfer-other-subjects.md) — related
+- [Classroom observations showed students working in small groups with GeoGebra were actively engaged, shared and critiqued ideas, and sought extra access to the software](geogebra-small-group-engagement-observation.md) — related

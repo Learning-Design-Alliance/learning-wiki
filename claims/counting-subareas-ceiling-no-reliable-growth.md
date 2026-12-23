@@ -48,3 +48,4 @@ Descriptive results discussion from the randomized trial: set enumeration exceed
 ## Related Claims
 - [An 8-week small-group number sense intervention produces significantly higher Number Sense Brief scores than business-as-usual at posttest and delayed posttest in low-income kindergartners](number-sense-intervention-nsb-gains-low-income-kindergarten.md) — related
 - [Checklists show reasonable validity and reliability but have an early ceiling effect and are most appropriate for novice learners in formative settings](checklists-valid-but-ceiling-effect-novice-formative.md) — a broader claim this one bears on
+- [Posttest knowledge scores do not differ significantly between conditions, likely due to ceiling effects](posttest-ceiling-no-significant-difference.md) — related

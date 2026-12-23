@@ -232,6 +232,7 @@ Accuracy with help, unaided accuracy, speed, delayed retention, choice among pro
 - [Structured simulation practice session: teacher demonstration, group case practice, individual reporting, and peer-informed revision](../strategies/demonstrate-group-practice-report-revision-simulation-session.md)
 - [Use Peyton's 4-step teaching approach during the guided teaching phase of skills practice](../strategies/peytons-4-step-approach-in-laparoscopic-teaching-phase.md)
 - [Use interactive stepwise learning algorithms to guide novices through procedures and prevent missed steps](../strategies/algorithm-driven-stepwise-procedure-algorithms.md)
+- [Knowledge-adaptive reading method: keep three records of evidence apart, tie tasks to the source, contract every executable check, and test with delayed unaided tasks](../strategies/knowledge-adaptive-reading-three-records-strategy.md)
 
 ### Illustrative
 

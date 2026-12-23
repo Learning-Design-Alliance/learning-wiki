@@ -27,7 +27,7 @@ sources:
 # Within the experimental group, physics scores rose from pretest to posttest, with a statistically significant change and a large effect; within the control group, the change was not statistically significant
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 causal `r1`–`r2` · `q3` · `i2`–`i3`
+> **Evidence** · 2 studies · 2 causal `r1`–`r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
@@ -64,3 +64,4 @@ Wilcoxon signed-rank test on paired pretest–posttest scores in the control cla
 - [Personalized quiz generation produced significant pretest-to-posttest gains within the experimental group, while the two groups did not differ significantly on the posttest](personalized-quiz-pre-post-gains-not-posttest-group-difference.md) — related
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — related
 - [Within-group pretest–posttest improvement was statistically significant in the PBL–STEAM–UDL group but not in the ERCA-with-UDL control group](within-group-significant-exp-not-control.md) — possibly the same claim (merge candidate)
+- [Rubric scores rose significantly from pretest to posttest in all five competency dimensions under both PBL and conventional instruction](within-group-gains-both-instructional-approaches.md) — related

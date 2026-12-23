@@ -48,3 +48,4 @@ Problems in the article itself, found on checking this page against it: Printed 
 ## Related Claims
 - [Iranian health professions students using PharmaQuest plus lectures scored higher on immediate cardiovascular pharmacology recall than the previous year's lecture-only cohort (d = 1.02)](pharmaquest-mcq-recall-gain.md) — related
 - [Gamification-based teaching produced higher MCQ test scores than lecture-based teaching on infertility and abortion topics in a randomized trial of health professions students](gamification-higher-mcq-scores-than-lecture-infertility-abortion.md) — a narrower finding that bears on this claim
+- [The gamified online group significantly outperformed the traditional control group on the end-of-semester second midterm with a large effect](gamified-group-outperformed-second-midterm-number-theory.md) — a narrower finding that bears on this claim

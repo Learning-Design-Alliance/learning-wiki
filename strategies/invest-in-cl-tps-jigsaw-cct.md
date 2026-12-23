@@ -46,7 +46,8 @@ The article recommends, in line with most of the studies it reviews, that higher
 - [Collaborating the Jigsaw cooperative model with problem-based learning is followed by significantly higher critical-thinking test scores in VHS accounting students](../claims/jigsaw-pbl-collaboration-critical-thinking-gain.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Pair flipped pre-class videos with structured in-class collaborative techniques (station, jigsaw, creative drama, concept mapping, project-based learning)](flipped-preclass-video-in-class-collaborative-techniques.md)
 
 ## Examples
 -

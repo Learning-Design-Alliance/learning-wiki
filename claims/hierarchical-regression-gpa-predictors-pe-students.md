@@ -62,3 +62,4 @@ Hierarchical multiple regression in the 424-student survey: Step 1 (gender, coun
 - [Conscientiousness and intrinsic motivation jointly predicted achievement, with school belonging as partial mediator](individual-factors-predict-achievement-belonging-partial-mediation.md) — related
 - [Adding Conscientiousness to high school GPA yields only marginal incremental validity for predicting university grades, so its admission benefit is fairly small](conscientiousness-small-incremental-validity-over-school-gpa.md) — related
 - [Cross-country comparisons of self-reported conscientiousness on PISA show paradoxical patterns attributed to reference bias](pisa-conscientiousness-reference-bias-paradox.md) — related
+- [Board readability remains the only significant predictor of the composite survey score after controlling for class size, course grade and study year](readability-unique-predictor-after-covariates.md) — related

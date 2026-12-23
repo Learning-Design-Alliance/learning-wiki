@@ -55,3 +55,4 @@ Correlation matrix (Table 2) and discussion of the 250-student sample; the print
 - [Academic performance correlates positively with intrinsic knowledge motivation, intrinsic achievement motivation, and self-efficacy](performance-correlates-intrinsic-motivation-self-efficacy.md) — related
 - [Extrinsic motivation was not significantly correlated with online learning outcomes in two of six studies](extrinsic-motivation-null-online.md) — related
 - [Self-regulation, intrinsic motivation, and self-efficacy were significantly positively correlated at the follow-up measurement](self-regulation-motivation-self-efficacy-correlated-follow-up.md) — related
+- [AI use correlates similarly with intrinsic motivation (r = 0.38) and with extrinsic motivation and self-efficacy (r = 0.39)](ai-use-both-motivation-dimensions-similarly.md) — related

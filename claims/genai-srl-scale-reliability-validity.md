@@ -77,3 +77,8 @@ Reliability and validity analysis of the 34-item scale on Sample two (N = 342). 
 - [The ten-item interferometry test showed acceptable reliability: average α = 0.675 with post-test discriminations within accepted limits except item 10 in fall 2016](interferometry-test-alpha-0-675-reliability.md) — related
 - [The German collective orientation questionnaire is reliable and applicable to fourth-year medical students](co-questionnaire-applicable-fourth-year-medical-students.md) — related
 - [The study's 50-item learning self-efficacy scale showed high reliability (Cronbach's α > 0.8) and acceptable validity](self-efficacy-scale-reliability-validity.md) — related
+- CIMLQ reliability, convergent and discriminant validity were strong (Cronbach's α 0.835–0.891 by dimension, AVE 0.510–0.624, HTMT all below 0.85) — related
+- The study's environmental knowledge, affect, and behavior instruments showed excellent internal consistency — related
+- All four MUPWAM scales show satisfactory internal consistency (α 0.82–0.94) with adequate convergent validity — related
+- SECEL subscales show good reliability, convergent validity, and discriminant validity — related
+- Triangulated evidence from tests, observation and formative products converged for all three competency clusters — related

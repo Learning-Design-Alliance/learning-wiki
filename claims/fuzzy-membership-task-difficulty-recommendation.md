@@ -48,3 +48,4 @@ Numerical worked example from the cluster analysis of test data: for the user-se
 - [Fuzzy membership functions correctly determine students' cluster membership even when clusters are not clearly separated](fuzzy-membership-correct-borderline-assignment.md) — related
 - [A near-normal distribution of cluster sizes indicates the chosen task difficulty level is appropriate](normal-cluster-size-distribution-difficulty-check.md) — related
 - [K-12 students and teachers both consider AI imperfect at detecting students' knowledge and assigning appropriate tasks, and therefore prefer more human control over AI decisions](students-teachers-see-ai-imperfect-prefer-human-control.md) — related
+- [Preservice mathematics teachers assessed with fuzzy logic were classified as Expert more often than those assessed with traditional weighted aggregation](fla-greater-differentiation-than-aggregation.md) — related

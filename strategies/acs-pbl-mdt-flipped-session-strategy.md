@@ -63,6 +63,7 @@ An implementable session recipe drawn from the article's experimental group proc
 - [Run the MF + CBL course as a two-period sequence: teacher-led CBL discussion first, student micro-film presentations with expert comments second](two-period-cbl-then-micro-film-presentation.md)
 - [PBL-CBL session structure: pre-class preparation, in-class group case analysis, post-class independent learning](pbl-cbl-icd-encoding-classroom-process.md)
 - [Use an AI-generated Group Clinical Deficiency Report to drive deficiency-focused MDT discussions](ai-deficiency-report-driven-mdt-strategy.md)
+- [Implement a deeply integrated online-offline cycle: online case analysis and pre-assessment before class, then half-class discussion-assimilation-presentation offline, then post-class quizzes and forum reflection](boppps-pad-online-offline-cycle-strategy.md)
 
 ## Examples
 -

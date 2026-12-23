@@ -50,3 +50,4 @@ Mixed-methods study reported in the review: Alami et al. considered challenges t
 - [Time constraints are the most frequently cited physician barrier to SDL engagement, within the environmental context and resources domain](time-constraints-top-physician-sdl-barrier.md) — related
 - [Dissemination and policy change efforts fail in isolation because they omit beliefs, culture, and incentives](dissemination-policy-efforts-fail-in-isolation.md) — related
 - [Assessment process challenges include limited assessment time within a long implementation process and lack of assessment of specialized skills](ac-process-time-and-specialized-skill-challenges.md) — related
+- [Poorly defined national policies and chronic resource deficits consistently undermine practical application of inclusive education across global contexts](policy-vagueness-underfunding-impede-inclusion.md) — related

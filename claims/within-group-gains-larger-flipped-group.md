@@ -60,3 +60,6 @@ Paired-samples t-tests within each group showed significant pre- to post-test ga
 - [The flipped classroom group showed a significant pre-to-post improvement in practical performance scores while the lecture group's improvement was not significant](flipped-classroom-practical-performance-gain.md) — reports the opposite
 - [Both groups improved from pre-test to post-test, but the experimental group's gain was much larger](blended-learning-larger-prepost-gain.md) — related
 - [Medical students' clinical-vignette test scores rose significantly from pre-test to post-test under both the flipped classroom and the traditional lecture](both-models-significant-within-group-gains.md) — related
+- [Students in a flipped class gained more on an oral idiom test than students in a lecture-based class (gain-score d = 0.63), in two non-randomised classes](flipped-classroom-idiom-gain-scores.md) — related
+- [Knowledge score improved significantly only in the flipped classroom group (p = 0.034, Cohen's d = 1)](knowledge-gain-only-flipped-classroom.md) — related
+- [All three groups improved significantly from pre-test to post-test, with large within-group effects.](within-group-prepost-gains-all-groups.md) — related

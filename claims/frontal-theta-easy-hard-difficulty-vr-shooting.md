@@ -50,3 +50,4 @@ Repeated-measures characterization study of ten police officers shooting in the 
 - [Heart rate and HRV parameters (RMSSD, VLF) differed significantly between baseline resting and all active shooting difficulty levels](hr-hrv-baseline-versus-shooting-difficulties.md) — related
 - [VR-based language learning significantly increases EFL learners' cognitive absorption measured by EEG alpha/beta ratio](vr-increases-efl-cognitive-absorption-eeg.md) — related
 - [VR learners showed significantly lower relative theta power and significantly higher relative beta power at Fp1 than PC learners](vr-theta-down-beta-up-fp1.md) — related
+- [Motor imagery temporal congruency (IMIP) remained stable across graded acute-stress conditions in trained police officers](motor-imagery-imip-stable-under-acute-stress-police.md) — related

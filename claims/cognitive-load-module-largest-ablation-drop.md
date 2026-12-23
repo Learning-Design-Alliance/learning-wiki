@@ -67,3 +67,4 @@ Ablation study on four datasets (Table 3) comparing full LT-MKT with w/o CL, w/o
 - [Joint training of the feature encoders contributes the largest single-module ablation loss in AAM-TSA](joint-training-crucial-aam-tsa-ablation.md) — related
 - [Omitting the class-weighted loss causes the most pronounced recall degradation among ablation variants, and removing temporal attention also substantially lowers early recall](class-weighted-loss-temporal-attention-ablations.md) — related
 - [Ablations show textual initialization, GAT structural encoding, jumping knowledge, and the GPT-4 concept graph each contribute to SINKT's performance](sinkt-ablation-module-contributions.md) — related
+- [Cognitive supervision remains effective as the historical training window grows, with a stable component ordering across semesters](cognitive-supervision-cross-semester-robustness.md) — related

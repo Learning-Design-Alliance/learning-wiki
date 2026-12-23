@@ -52,3 +52,4 @@ Detailed post-treatment analysis (Table 4) of six motivation elements in the sam
 - [The Smartboard-taught experimental group showed a significant within-group increase in motivation from pre- to post-treatment](smartboard-group-within-group-motivation-gain.md) — related
 - [Seven weeks of Smartboard instruction produced significantly higher post-treatment motivation than traditional whiteboard instruction in Saudi preparatory-year EFL learners](smartboard-raises-efl-motivation-saudi-pyp.md) — related
 - [In the L2MSS, the L2 learning experience predicts intended effort most strongly, while the ideal L2 self is weaker than the theory argues](l2-learning-experience-beats-ideal-l2-self.md) — related
+- [Ought-to L2 Self motivation did not change significantly in the DSTNCA group](dstnca-ought-to-self-no-change.md) — related

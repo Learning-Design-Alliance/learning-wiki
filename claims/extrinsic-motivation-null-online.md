@@ -52,3 +52,4 @@ The review's synthesis of non-significant factors reports that "extrinsic motiva
 - [Extrinsic motivation correlates weakly with self-regulation, critical thinking, and achievement compared with intrinsic motivation](extrinsic-motivation-weak-correlations-higher-order-outcomes.md) — related
 - [Intrinsic and extrinsic motivation each positively predict academic success, while amotivation shows no significant direct effect](motivation-predicts-academic-success-nursing-gpa.md) — reports the opposite
 - [Extrinsic motivation is negatively correlated with both GPA and standardized test scores](extrinsic-motivation-negatively-correlated-achievement.md) — related
+- [AI use correlates similarly with intrinsic motivation (r = 0.38) and with extrinsic motivation and self-efficacy (r = 0.39)](ai-use-both-motivation-dimensions-similarly.md) — related

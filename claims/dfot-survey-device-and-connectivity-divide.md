@@ -69,3 +69,4 @@ Survey finding listed among DFOT's principal results: "nearly 40% get disconnect
 - [Smartphones were the most common device for accessing VM among University of Ghana histology learners](smartphones-primary-vm-device.md) — related
 - [Under-connectivity limits educational internet use: children with mobile-only access use the internet for interest-driven learning less than those with desktop or laptop access](under-connectivity-limits-interest-driven-learning.md) — related
 - [All video adjunct participants accessed the video at least once, mostly on desktop devices](video-access-analytics-full-viewing-desktop.md) — related
+- [In 2021, teachers identified the learning process as unequal among students, with those attending school benefiting more in pronunciation and speaking](unequal-learning-process-attendance-2021.md) — related

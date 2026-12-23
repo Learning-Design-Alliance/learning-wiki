@@ -92,3 +92,4 @@ Affect scoring of reflection prompt 5 (how thinking changed about undergraduate 
 - [CURE students give higher overall LCAS total ratings than traditional lab students](lcas-total-score-cures-higher.md) — related
 - [CURE students reported greater Pre-to-Post gains in research confidence across 14 skills than matched traditional students](cure-research-confidence-gains.md) — related
 - [CURE students showed significantly greater Pre-to-Post gains in statistical reasoning on the SRBCI than matched traditional students](cure-srbci-statistical-reasoning-gains.md) — related
+- [More end-of-semester reflections from muon-detector lab sections (PEPPER) than from standard-equipment sections (SALT) described understanding real research (37.9% vs. 28.4%), which accounted for most of their higher rate of authenticity statements](pepper-understanding-real-research-increase.md) — related

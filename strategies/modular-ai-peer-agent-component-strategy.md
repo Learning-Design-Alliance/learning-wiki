@@ -40,6 +40,7 @@ The authors' forward-looking design strategy is to package the peer agent as a r
 
 - [Develop open, reusable, generalizable CBL platforms for specific learning contexts instead of building closed systems from scratch](reusable-open-cbl-platforms-strategy.md)
 - [Develop and validate a reusable, cost-effective, high-fidelity training platform and build homogeneous assessment tools for aneurysm clipping simulation](develop-validated-reusable-cost-effective-aneurysm-training-platform.md)
+- [Streamline gamified interventions by identifying core game elements and delegating tasks to digital platforms](streamline-gamification-core-elements-workload-reduction.md)
 
 ## Examples
 -

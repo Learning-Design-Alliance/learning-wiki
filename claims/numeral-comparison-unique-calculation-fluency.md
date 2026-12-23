@@ -52,3 +52,4 @@ Fixed-order regression analyses for basic calculation fluency in 258 third grade
 - [Inhibition does not uniquely predict arithmetic fact retrieval above numerical magnitude processing](inhibition-no-unique-contribution-fact-retrieval.md) — related
 - [ANS acuity correlates with later number sets fluency but does not emerge as a unique predictor once symbolic knowledge is controlled](ans-acuity-not-unique-predictor-of-number-sets.md) — related
 - [Different domain-general factors uniquely account for variation in different arithmetic skills](domain-general-factors-skill-specific.md) — related
+- [Enumerated audit: counting logic matched the oracle in all 5,456 configurations, yet 4,141 of 5,278 recommendations crossed a category between extreme completions of unknown outcomes](audit-arithmetic-correct-recommendation-unstable.md) — related

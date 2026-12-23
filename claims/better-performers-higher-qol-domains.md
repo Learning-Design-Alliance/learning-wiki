@@ -67,3 +67,4 @@ Within-group pre/post comparison for the simple-pass subgroup; the Results repor
 - [Students who passed the examination had significantly higher baseline quality-of-life scores in every WHOQOL-BREF domain than referred students](baseline-qol-higher-in-pass-students.md) — related
 - [Lower-performing students report poorer health-related quality of life in five of eight RAND-36 domains](lower-aps-poorer-rand36-domains.md) — related
 - [Medical students' quality of life is significantly lower before a major examination than after it](pre-exam-qol-lower-than-post-exam-med-students.md) — related
+- [Overall quality of life increased from pre-test to post-test after the same curriculum-integrated course, in one uncontrolled pre-post study (d = 0.30)](curriculum-integrated-course-increased-overall-quality-of-life.md) — related

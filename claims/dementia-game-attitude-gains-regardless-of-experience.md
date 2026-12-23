@@ -48,3 +48,4 @@ Subgroup analysis (Table 3) of dichotomous baseline responses within the same pr
 - [Dementia Game Prepost Adq Total Improvement](dementia-game-prepost-adq-total-improvement.md)
 - [Self-rated Hope subscale scores on the ADQ rose significantly from pretest to posttest after playing the digital dementia game, in one uncontrolled pre-post study](dementia-game-hope-subscale-improvement.md) — related
 - [Playing the digital dementia game significantly improved the Recognition of Personhood subscale of the ADQ](dementia-game-personhood-subscale-improvement.md) — related
+- [Prior caregiving experience, prior contact with people with dementia, and recent dementia training each associated with higher self-perceived competency](prior-experience-contact-training-higher-dementia-competency.md) — related

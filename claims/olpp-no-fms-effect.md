@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-23
 sources:
   - id: caldwell-hat-2023
     resource: "https://doi.org/10.1186/s12889-023-16030-x"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The PLEY intervention produced no effect on any fundamental movement skill variable measured by the TGMD-3, while all FMS variables increased across baseline, 3-month and 6-month time points in both intervention and control children. [→ Caldwell HAT 2023](#caldwell-hat-2023)
@@ -58,3 +59,4 @@ Quantitative assessment using the Test of Gross Motor Development-3 (with balanc
 - [Children aged 4–6 in classes using a 10-week gamified AR mobile app made larger fundamental motor skill gains than children in standard kindergarten activities](gamified-ar-app-larger-fms-gains-than-standard-activities.md) — reports the opposite
 - [A 10-week motion recognition-based exercise intervention improved overall fundamental motor skills (TGMD-3 Total) in children with intellectual disability with a large effect](motion-recognition-intervention-tgmd3-total-large-effect.md) — related
 - [The physical literacy intervention produced no significant effects on locomotor, object control, or total motor competency scores in preschoolers](pl-intervention-null-locomotor-object-motor.md) — related
+- [A 6-week aquatic movement skills course improves FMS (locomotor and object control) and AC in preschool children aged 4–6 more than control, after adjusting for baseline, age and gender](aquatic-course-improves-fms-and-ac-preschool.md) — related

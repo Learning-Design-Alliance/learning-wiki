@@ -117,3 +117,4 @@ Completion-sample participants answered the 5-question NASA-TLX after each task.
 - [IVR-based 3D modeling reduced students' cognitive load, including both mental load and mental effort, compared with CVR-based 3D modeling](ivr-3d-modeling-reduces-cognitive-load.md) — related
 - [Higher NASA-TLX mental load is associated with longer completion times and more collisions in VR](mental-load-predicts-time-and-collisions-vr.md) — related
 - [Interactive support features reduce perceived cognitive load, with the full-feature interface lowest and the control highest on NASA-TLX](interface-features-reduce-cognitive-load-nasatlx.md) — a narrower finding that bears on this claim
+- [Socratic tutoring lowered perceived cost and frustration despite the extra time, contrary to the preregistered prediction](socratic-tutoring-lowers-cost-frustration.md) — related

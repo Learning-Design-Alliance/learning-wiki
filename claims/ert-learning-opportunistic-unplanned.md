@@ -50,3 +50,4 @@ Observational reflection (SF1 section) on the conditions of teacher support from
 - [Schools that had previously invested in technology and professional development for digital learning responded more quickly to the shift to online teaching during COVID-19 closures](prior-digital-investment-greater-ert-capacity.md) — related
 - [Level of preparedness was not a direct indicator of a simple transition to ERT](preparedness-not-direct-indicator-ert-transition.md) — related
 - [The shift to e-learning substantially increased instructors' workload and caused psychological stress for a minority of teachers](e-learning-increased-instructor-workload-stress.md) — related
+- [MEP teacher training was irrelevant for connectivity-poor scenarios 3 and 4, so teachers self-directed their professional development](training-mismatch-rural-scenarios-teacher-self-development.md) — related

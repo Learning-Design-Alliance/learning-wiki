@@ -68,3 +68,5 @@ Same regression model, standardized coefficient as printed: "for every 1-unit ch
 - [Average daily screen time of left-behind children increases with age, with >2 h/d detection rates ranging from 22.43% to 33.73%](screen-time-increases-with-age-left-behind-children.md) — related
 - [Lower total screen time at baseline predicts better school grades in Mathematics 12 months later, independently of physical activity and baseline grades](screen-time-predicts-lower-mathematics-grades-longitudinally.md) — related
 - [More than 60 min of daily time spent interacting with children was associated with lower odds of gross motor developmental delay, marginal after adjustment (OR = 0.496, p = 0.0513)](child-interaction-time-gmd-delay-marginal-or-0-496.md) — related
+- [Gross motor coordination decreased with increasing age among children aged 5–9 regardless of nutritional status](age-negative-motor-coordination-children.md) — related
+- [An eight-week non-immersive VR exergame protocol did not significantly improve gross motor coordination in children aged 5–9, whatever their nutritional status](nivr-exergame-no-significant-motor-coordination-effect.md) — related

@@ -85,3 +85,4 @@ Qualitative case-study analysis of conversational interactions of 7 dyads workin
 - [The authors conclude that exposure to correct information is not always necessary for cognitive growth, since conflicting but equally erroneous beliefs also stimulated change](incorrect-conflicting-information-stimulates-growth.md) — related
 - [Secondary students' climate-change knowledge and inquiry skills rose from before to after a computer-supported collaborative inquiry lesson series](cscl-lesson-series-improves-climate-knowledge-inquiry-skills.md) — related
 - [In the Reflective Observation stage, digital simulation should stimulate reflection in and on actions, both individually and collaboratively with peers](ds-reflective-observation-reflection-in-on-action.md) — related
+- 90.9% of experimental students demonstrated medium or high reflective-evaluative competencies in self-assessment — related

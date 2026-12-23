@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Gofurova 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-01)
 
 ## Subclaims
@@ -59,3 +59,4 @@ Quasi-experimental pretest–posttest design with non-equivalent control groups 
 - [In the experimental group, the share of students at a high graphic digital competence level rose to 40.9% while the low-level share declined to 9.1% after the intervention](cl-eg-level-redistribution.md) — related
 - [A modular three-component instructional framework produced a statistically significant pre–post gain in graphic digital competence in the experimental group, while the control group showed no significant change](cl-eg-prepost-gdc-gain.md) — related
 - [Students taught with a chatbot-supported system that included a new distance course showed larger gains in digital-culture levels than a traditionally taught control group](chatbot-system-effective-digital-culture.md) — related
+- An innovative teacher-training model was more effective than a traditional model in developing pre-service teachers' professional competencies — related

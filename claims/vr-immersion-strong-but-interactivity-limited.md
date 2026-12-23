@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Participants reported realistic clinical environments and step-by-step procedural replication in VR, while noting limited tactile realism and limited patient interaction reduced authenticity. [→ Sharma et al. 2026](#sharma-et-al-2026)
@@ -89,3 +89,4 @@ Thematic analysis of 11 interview transcripts under the ITEM immersion domain. P
 - [IVR implementation in health sciences education faces challenges of cybersickness, limited haptic feedback, high costs and inconsistent outcome measures](ivr-implementation-challenges-cybersickness-cost-outcome-measures.md) — related
 - [Thematic analysis showed olfactory-enhanced IVR was reported far more often as delivering an authentic immersive experience, while knowledge-processing comments were mixed and similar between groups](thematic-immersion-experience-olfactory-ivr.md) — related
 - [The article reports environmental distractions, limits in realism, and potential memory distortion as challenges to iVR-based heritage reconstruction warranting further study.](ivr-heritage-challenges-memory-distortion-limits.md) — related
+- [Active pedagogy supports practical development when students face authentic tasks requiring decision justification, revision, and consequence evaluation](authentic-tasks-practical-transfer-conditions.md) — related

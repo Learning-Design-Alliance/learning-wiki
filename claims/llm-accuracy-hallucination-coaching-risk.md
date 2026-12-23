@@ -89,3 +89,4 @@ The review cites task- and model-specific accuracy investigations (Ding et al.; 
 - [ChatGPT showed high answer-explanation concordance, with concordance significantly greater among accurate than inaccurate responses](chatgpt-high-answer-explanation-concordance.md) — a narrower finding that bears on this claim
 - [Expert reviewers found more factual inaccuracies, irrelevance, inappropriate difficulty and duplication in AI-generated MCQs than human-generated MCQs](expert-review-ai-mcq-quality-flaws.md) — a narrower finding that bears on this claim
 - [Teacher guidance remained essential to ensure the accuracy and appropriate use of AI-generated content](teacher-guidance-essential-ai-chatbot-content.md) — related
+- [AI hallucination scores did not differ between ChatGPT-4o and DeepSeek-R1, and both LLMs exhibited NRP algorithm deviations](llm-hallucination-no-difference-both-deviate.md) — a narrower finding that bears on this claim

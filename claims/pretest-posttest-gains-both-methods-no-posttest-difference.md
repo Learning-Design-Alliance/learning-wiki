@@ -72,3 +72,4 @@ Unpaired comparison of posttest knowledge scores between the two arms found no s
 - [Scores in all three experimental groups rose significantly from pretest to posttest, with gains between 25% and 35%](proof-blocks-within-group-induction-gains.md) — related
 - [Both lecture and VRBSG instruction produced significant pretest-to-posttest knowledge gains about the approach to coma](both-methods-significant-prepost-gains-coma.md) — related
 - [Both groups improved significantly from pretest to posttest, with no significant baseline difference between groups](grs-pretest-no-difference-both-improved.md) — related
+- [First-year medical students scored higher on a 10-item test of PRA methods after a day of PRA training than before it (3.47 to 8.80), in one group with no comparison](pratham-pretest-posttest-knowledge-gain.md) — related

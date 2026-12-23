@@ -43,6 +43,7 @@ Beyond one-off events, the article describes sustained models in which schools a
 ## Related Strategies
 
 - [Mount a continuously counting cosmic-ray detector on the classroom wall to raise interest in physics among students and visitors](wall-mounted-muon-telescope-interest.md)
+- [Deploy a single PicoMuon detector for demonstrations, lab activities, and outreach; network multiple detectors for comparative studies](picomuon-single-versus-multi-detector-deployment.md)
 
 ## Examples
 -

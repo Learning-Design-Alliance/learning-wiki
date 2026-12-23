@@ -87,3 +87,4 @@ Far-transfer GLM in Experiment 1 with prior knowledge as covariate: "no signific
 - [Prior knowledge moderates the effectiveness of erroneous and contrasting erroneous examples, with low-prior-knowledge learners benefiting in several studies but findings contradictory](prior-knowledge-moderates-errex-effectiveness.md) — related
 - [Incorrect solutions in worked examples did not affect near transfer in either experiment](incorrect-solutions-no-near-transfer-effect.md) — related
 - [When learning with incorrect solutions, the quality of self-explanations was strongly related to transfer performance](self-explanation-quality-transfer-incorrect-solutions.md) — related
+- [Preservice teachers correctly highlight far more low-scope errors than high-scope errors](low-scope-errors-highlighted-more-often.md) — related

@@ -54,3 +54,4 @@ Cross-exam transfer evaluation of per-exam LoRA adapters on held-out students of
 - [Supervised ML/DL Bloom question classifiers trained on one dataset drop substantially in weighted F1 when tested on unseen datasets](supervised-bloom-classifiers-degrade-cross-dataset.md) — related
 - [The retention-versus-transfer performance difference between learner groups is stable across exams after the first exam](transfer-advantage-stable-across-exams-after-exam-one.md) — related
 - [Fine-tuned Flan-T5 models perform very poorly on held-out Socratic debugging dialogues](flan-t5-finetuning-poor-socratic-debugging.md) — related
+- [Model performance is stable under five-fold cross-validation (mean r = 0.918) but degrades modestly on unseen academic genres (r = 0.891), with L1 generalization untested](cross-validation-stability-cross-domain-degradation.md) — related

@@ -10,6 +10,7 @@ generated:
   at: 2026-09-25
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-23
 sources:
   - id: ariel-2018
     resource: "https://doi.org/10.1037/xap0000133"
@@ -41,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 2 causal `r2` · `q3` · `i1`–`i2`
-> **Currency** · newest study 2018 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-23 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 
@@ -101,3 +102,4 @@ Problems in the article itself, found on checking this page against it: Experime
 - [Errors of commission on the first test predicted better final-test recall than errors of omission](commission-errors-better-final-recall-than-omission.md) — related
 - [The number of reflection questions a student answered correctly predicted posttest performance and recall of the examples](question-answering-quality-predicts-learning.md) — related
 - [Exploratory: across conditions, students' number of (correct) recall attempts in the transfer session positively correlated with final course grade](recall-attempts-correlate-final-grade.md) — related
+- [Within the Socratic condition, each resolved error was associated with better learning and motivation, though its association with learning was smaller than that of a first-attempt success](resolved-errors-associate-better-outcomes-socratic.md) — a narrower finding that bears on this claim

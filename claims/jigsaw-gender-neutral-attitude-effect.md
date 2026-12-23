@@ -63,3 +63,4 @@ ANCOVA treatment*gender analysis in the same quasi-experiment (Table 3) failed t
 - [Male and female students held similar overall biology attitudes both before and after GIBLEI, while the female advantage already present in the traditional group persisted](giblei-gender-equity-in-attitudes.md) — related
 - [The significant pre-to-post accuracy gain held for male, female, British and international students alike](accuracy-gain-across-gender-and-nationality-subgroups.md) — related
 - [Male secondary students showed higher critical thinking N-gain than female students in both experimental and control groups](gender-gap-critical-thinking-n-gain.md) — reports the opposite
+- Among students taught mathematics with ASIM, female students significantly outperform male students in posttest retention — related

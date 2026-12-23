@@ -57,3 +57,4 @@ The third-round survey of the modified Delphi process, completed by 31 KOLs, "re
 - [The Delphi panel selected 15 situations as starting points for priority use in emergency medicine residency simulation scenarios](delphi-selected-15-ssps-priority-simulation-scenarios.md) — related
 - [A two-step needs assessment (faculty nomination then intern prioritization) identified 15 common diseases for the mobile curriculum](faculty-intern-needs-assessment-15-diseases.md) — related
 - [A Delphi study identified 18 skills for Advanced Access and 22 skills for Process Redesign logistics improvement projects](delphi-18-22-skills-logistics-improvement.md) — related
+- [Expert interviews identified patient assessment and prioritization, basic and advanced resuscitation, and injury management as the priority content for a mobile trauma-education tool](trauma-education-needs-three-domains.md) — related

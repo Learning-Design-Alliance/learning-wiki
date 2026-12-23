@@ -13,7 +13,7 @@ generated:
 # Belonging
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 238 claims (164 show a difference, 51 mixed, 23 no difference) · 169 studies (45 causal, 35 associational, 32 review, 25 qualitative, 14 design, 9 quant-synthesis, 9 theoretical), `q1`–`q4` · 22 of 169 report an effect size · 232 claims rest on one study
+> **Evidence** · 241 claims (166 show a difference, 52 mixed, 23 no difference) · 171 studies (47 causal, 35 associational, 32 review, 25 qualitative, 14 design, 9 quant-synthesis, 9 theoretical), `q1`–`q4` · 22 of 171 report an effect size · 235 claims rest on one study
 
 ## Description
 Whether a learner expects to be treated as a full participant here — and how much attention the question itself consumes. It is measured by self-report scales of social belonging, by stereotype-threat manipulations, and by behavioural proxies such as help-seeking and persistence after failure. Belonging is not a proxy for motivation: a learner can want the outcome badly and still spend working memory monitoring whether they are welcome, which is why brief interventions that change the *interpretation* of difficulty can move outcomes without changing the instruction at all [+M].
@@ -271,6 +271,9 @@ Whether a learner expects to be treated as a full participant here — and how m
 - [At one-month follow-up, nominally significant unadjusted within-group increases in relatedness and overall basic psychological need satisfaction in the intervention group](../claims/psychoeducational-program-followup-needs-increases.md) [~W] — measured as an outcome of the instruction studied
 - [Relatedness need satisfaction shows a four-week latency and late-stage eruption under developmental feedback](../claims/developmental-feedback-relatedness-latency-late-eruption.md) [~M] — measured as an outcome of the instruction studied
 - [The intervention is associated with higher school belonging and higher academic self-efficacy than usual support](../claims/synergistic-intervention-belonging-self-efficacy.md) [+M] — measured as an outcome of the instruction studied
+- [Campus sports peer model improves urban belonging and peer acceptance and reduces perceived discrimination versus routine PE](../claims/peer-sports-model-improves-social-integration.md) [+M] — measured as an outcome of the instruction studied
+- [Neurodiverse EFL learners in a traditional literacy class also gained from pretest to posttest on engagement, social belonging and oral communication, by less than learners in a multimodal storytelling class](../claims/traditional-literacy-control-gains.md) [~M] — measured as an outcome of the instruction studied
+- [Neurodiverse middle school EFL learners in a multimodal storytelling class had higher posttest engagement, social belonging and oral communication ratings than learners in a traditional literacy class](../claims/multimodal-storytelling-posttest-outcomes-neurodiverse.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Do brief interventions that address belonging uncertainty improve achievement and persistence, and for whom?* [Belonging Interventions Improve Outcomes](../claims/belonging-interventions-improve-outcomes.md) [+S]

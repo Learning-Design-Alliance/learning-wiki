@@ -58,3 +58,4 @@ Cohort-comparison trend analysis of CPS students facing the promotional test cut
 - [Second graders' multiplication performance improved substantially in both accuracy and speed across a school year of learning](multiplication-learning-overall-speed-accuracy-gains.md) — related
 - [In Philadelphia's first implementation year, 3,932 fourth graders failed at least one promotion standard, 2,185 attended summer school, and the citywide test rescued nearly half in each subject](philadelphia-first-year-promotion-outcomes.md) — related
 - [Second-chance examination with project resubmission raised pass rates after fewer than half of students passed at the first chance](cl-second-chance-pass-rate-improvement.md) — related
+- [State summative Reading Gate first-attempt pass rates for below-cutoff students increased over the study period at the Indianola Promise Community school](literacy-fellows-state-pass-rate-increase.md) — related

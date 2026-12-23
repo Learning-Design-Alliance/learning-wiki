@@ -71,3 +71,6 @@ Simple main effects breaking down the self-regulation interaction in the same mi
 - [Students in the MLP-SRL program reported improved metacognitive monitoring and more realistic time planning](mlp-srl-metacognitive-monitoring-gains.md) — related
 - [Overall intervention effects on self-regulation were limited: hypotheses were only partially confirmed and effect sizes ranged from very small to moderate](srl-intervention-partial-confirmation-small-effects.md) — related
 - [Vocational students rated their self-regulated learning higher after a 20-session metacognitive and social cognitive strategy intervention than before it](integrated-cognitive-strategies-improved-vocational-srl.md) — related
+- [AI self-study rooms raised primary-school students' self-reported self-regulation relative to traditional self-study rooms over 10 weeks](ai-self-study-rooms-raise-self-regulation.md) — related
+- [AI self-study rooms raised primary-school students' self-reported enjoyment relative to traditional self-study rooms over 10 weeks](ai-self-study-rooms-raise-enjoyment.md) — related
+- [AI self-study rooms raised primary-school students' self-reported motivation relative to traditional self-study rooms over 10 weeks](ai-self-study-rooms-raise-motivation.md) — related

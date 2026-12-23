@@ -58,3 +58,4 @@ The article reports, citing its reference [12], that introductory physics studen
 - [Students invoke relationships between only two of the three first-law variables (variable-exclusion reasoning), leading to incorrect inferences](variable-exclusion-reasoning-first-law.md) — related
 - [Gravitational definitions of weight leave students with misconceptions about weight and weightlessness](gravitational-weight-definitions-mislead-students.md) — related
 - [Students hold misconceptions about weight and struggle to apply weight concepts in weightlessness and accelerated environments](student-misconceptions-weight-weightlessness.md) — a broader claim this one bears on
+- [In a classroom balancing lab, moving the added mass to 80 cm on the meterstick typically gives a t' above 3 between top-heavy and bottom-heavy balancing times](t-prime-above-three-top-heavy-longer.md) — related

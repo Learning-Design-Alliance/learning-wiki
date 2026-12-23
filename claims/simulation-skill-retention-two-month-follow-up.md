@@ -90,3 +90,4 @@ RCT of 120 medical and nursing students comparing VR with live simulation, asses
 - [Recent representative publications report mixed VR learning outcomes: gains on some measures and non-significant results on others](recent-vr-studies-mixed-outcomes.md) — related
 - [Self-efficacy gains from VR-based emergency nursing training were no longer significant at three weeks in one quasi-experimental study](vr-affective-gain-attenuation-follow-up.md) — related
 - [Emergency nurses trained with VR simulation reported larger gains in air-to-ground patient handoff preparedness than nurses trained with a traditional drill, still larger at 8 weeks](vr-simulation-air-to-ground-handoff-preparedness.md) — related
+- [Post-intervention outcomes were sustained at the six-month follow-up within the intervention group, except co-regulation teaching.](ror-gains-sustained-six-month-followup.md) — related

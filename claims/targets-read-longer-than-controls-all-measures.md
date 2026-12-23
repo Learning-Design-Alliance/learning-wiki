@@ -54,3 +54,4 @@ Nonparametric Kruskal-Wallis tests comparing L2 participants' (n = 23) reading o
 - [L1 and L2 readers achieve comparable reading comprehension accuracy, though L2 readers read more slowly with more fixations](l2-comparable-accuracy-longer-reading-time.md) — related
 - [After DED education, children classified unknown foods as accurately as known foods under time pressure, but decided more slowly on unknown foods](kop-ded-application-time-pressure.md) — related
 - [Thirteen eye-tracking indicators were sensitive to reading ability, while fixation position Y and regression length were not](thirteen-sensitive-eye-tracking-indicators.md) — related
+- [Preservice teachers fixate longer on low-scope spelling errors than on the same words in correct form, but high-scope errors receive no extra fixation](low-scope-errors-attract-longer-fixation.md) — related

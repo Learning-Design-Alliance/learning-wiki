@@ -17,7 +17,7 @@ sources:
 # VR as a pedagogical approach integrating cognitive and affective dimensions of learning in history education
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article frames immersive VR as a pedagogical approach for history education in which cognitive and affective dimensions of learning operate together. It argues that VR enables "immersive learning experiences, particularly in history education where contextual understanding and perspective-taking are essential", and that emotional engagement supports "deeper understanding and long-term retention". The account positions empathy and immersion as mechanisms connecting experience to memory outcomes.

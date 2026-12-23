@@ -55,3 +55,4 @@ ANCOVA with post-test scores as dependent variables and pre-test scores as covar
 - [Traditionally taught control students showed no significant pre-to-post gains in patient preparation or drug preparation skills](control-group-limited-skill-gains.md) — related
 - [Instructional design using the MIND model produced significantly higher post-test learning outcomes than design using the ADDIE model](mind-model-outperforms-addie-learning-outcomes.md) — related
 - [Interactive learning students significantly outperformed traditional learning students on the post-test after adjusting for pre-test scores](interactive-posttest-outperforms-traditional.md) — related
+- [After adjusting for pretest scores, the experimental group significantly outperformed the control group on post-test research competence (ANCOVA partial η² = .25)](ancova-posttest-instructional-condition-effect.md) — related

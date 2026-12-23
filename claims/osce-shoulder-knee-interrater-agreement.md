@@ -53,3 +53,4 @@ Internal structure evidence: two faculty members independently rated 10% of case
 - [Trained SPs achieved moderate-to-substantial inter-rater reliability across history-taking subscales, with lowest agreement for Professionalism & Communication](sp-inter-rater-reliability-kappa.md) — related
 - [Inter-rater agreement on the criterion-referenced sociolinguistic competence test was moderate, with a Cohen Kappa coefficient of .721](sociolinguistic-test-cohen-kappa-moderate.md) — related
 - [Blinded dual assessment of shoulder examination performance showed strong inter-rater agreement (κ = .839)](strong-inter-rater-reliability-blinded-shoulder-assessment.md) — related
+- Inter-rater reliability of the procedural checklist was highest for direct injection steps and lowest for cartridge insertion and syringe withdrawal — related

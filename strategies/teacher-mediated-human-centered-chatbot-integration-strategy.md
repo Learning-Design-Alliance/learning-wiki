@@ -53,6 +53,7 @@ The review recommends treating generative AI chatbots as "complementary pedagogi
 - [Deploy chatbots strategically as first-line support for factual course content while training teachers to integrate them into course design](strategic-chatbot-deployment-first-line-support.md)
 - [Adopt systematic AI-chatbot practice sessions combined with guided pedagogical practices and adequate minimum technological conditions](systematic-chatbot-sessions-oral-expression-strategy.md)
 - [Human-computer collaborative teaching model for work-integrated learning with planning and reflecting modes](human-computer-collaborative-teaching-work-integrated-learning.md)
+- [Integrate structured GenAI speaking practice as a supplementary tool alongside human interaction, with prompt templates and critical digital literacy training for teachers](genai-supplementary-speaking-practice-strategy.md)
 
 ## Examples
 -

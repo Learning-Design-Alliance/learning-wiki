@@ -64,6 +64,8 @@ The article recommends that teachers treat LLM output as a starting point for co
 - [Use AI to support iterative project development and reflection within authentic vocational tasks, not direct answer generation](use-ai-for-iteration-reflection-not-answers.md)
 - [ChatGPT-driven misconception-to-experiment workflow: converse to clarify the misconception, then request a targeted experiment design](chatgpt-misconception-experiment-workflow.md)
 - [Expert-supervised AI-assisted virtual patient authoring via constrained prompting and iterative follow-up prompting](expert-supervised-iterative-prompting-vp-authoring.md)
+- [Use LLMs with detailed, structured prompts as assistive drafting tools for high-acuity low-occurrence (HALO) simulation scenarios, with iterative expert feedback](llm-assistive-drafting-halo-scenarios.md)
+- [Integrate AI tools through structured pre-class, in-class, and after-class workflows while keeping the teacher in a filtering and adaptation role](structured-ai-workflow-teacher-filtering-strategy.md)
 
 ## Examples
 -

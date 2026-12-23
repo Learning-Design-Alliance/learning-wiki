@@ -50,3 +50,4 @@ Randomized experiment in an operations research course; the paper test was admin
 - [Binomial modeling of the 50-question offline paper test indicates students knew at most 40% of the material and realistically closer to 20% or lower, with knowledge levels down at least 20 percentage points.](paper-test-knowledge-near-random-guessing.md) — related
 - [A diagnostic test of seven randomly chosen True/False questions per concept category makes random guessing across a category less than one per cent likely](seven-tf-questions-per-category-guessing-below-one-percent.md) — related
 - [Students received significantly higher homework scores during GenAI-evaluation periods, but this advantage did not transfer to downstream exams](genai-homework-advantage-no-transfer.md) — related
+- [The treatment advantage held in direction at every randomized site, but only one site reached significance on its own](vantage-effect-consistent-across-sites.md) — related

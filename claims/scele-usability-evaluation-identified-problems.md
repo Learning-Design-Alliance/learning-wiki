@@ -26,7 +26,7 @@ sources:
 # Students rated a Moodle-based university platform lowest on freedom from technical problems and on making learning engaging and motivating
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r2` · `q1` · n=42 students (questionnaire), 5 students and 5 lecturers (interviews)
+> **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2015 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
 
 ## Subclaims

@@ -67,3 +67,4 @@ A review of open-text responses from the same survey identified two advantages s
 - [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — a broader claim this one bears on
 - [Students in one small course reported that worksheets and computer exercises helped them understand the lecture's content, and they scored about two-thirds of the points on the worksheet-supported exam question versus usually well under half on similar questions](interactive-elements-improve-content-understanding-atomistic-modeling.md) — related
 - [Students describe structured reflection and journaling as supporting self-awareness, recognition of behavioral patterns, and reoriented future actions](structured-reflection-self-awareness-growth.md) — related
+- [EFL learners said that reflective prompts in AI-assisted dynamic assessment helped them see difficulties as temporary and mistakes as part of learning](ai-da-reflective-learning-motivation.md) — related

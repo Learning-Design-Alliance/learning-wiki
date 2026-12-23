@@ -50,3 +50,4 @@ Teacher survey with 8 of 11 participating teachers replying, using multiple choi
 - [Teachers report high satisfaction and willingness to recommend We Have Skills!](whs-high-social-validity-satisfaction.md) — related
 - [In a recent survey, 100 percent of polled Academy graduates said they would recommend participation to a colleague](academy-graduates-recommend-survey.md) — related
 - [The fully online iteration maintained uniformly positive participant feedback and reached teachers who could not have joined an in-person program](sattaa-online-format-reach.md) — related
+- 95% of surveyed TCM postgraduates were willing to recommend the OBE experimental science course, and 95% liked or very much liked the team competition format — related

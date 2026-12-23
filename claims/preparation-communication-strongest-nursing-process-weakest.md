@@ -50,3 +50,4 @@ Descriptive statistics for the six-component Hickey-adapted preparation question
 - [First-year nursing students reported moderate-to-high readiness for clinical practice, highest for recognition of the practice area](readiness-moderate-high-recognition-area-highest.md) — related
 - [Nurse interns feel most ready in clinical problem solving and least ready in trials and tribulations](readiness-domain-profile-clinical-problem-solving-highest.md) — related
 - [Half of nurse interns report a moderate level of clinical preparation, and 28.5% report a low level](nurse-interns-moderate-clinical-preparation-level.md) — related
+- [A competency-based instructional model is associated with predominantly moderate gains in teacher education students' self-rated professional readiness, strongest in the communicative and reflective–value components](competency-based-model-improves-professional-readiness.md) — related

@@ -63,3 +63,4 @@ Score-wise error analysis (RMSE, MAE, mean signed bias per ETS score level) on t
 - [A shared-backbone framework with task-specific LoRA adapters achieves average QWK of 0.848 across 27 scoring tasks versus 0.888 for fully fine-tuned models](shared-backbone-lora-qwk-0-848-vs-0-888.md) — related
 - [RNE and RNI computed from predicted scores closely match actual cognitive effort values, with Pearson r > 0.94 across tested participants](predicted-rne-rni-match-actual-trends.md) — related
 - [Visual diagnostics show CatBoost predictions align tightly with actual scores, with regression-to-the-mean errors at the score extremes, while ANN predictions show greater scatter](catboost-hexbin-tight-alignment-tail-errors.md) — related
+- [A LoRA fine-tuned Gemma 2 2B model earned 83.4% of the maximum rubric score on a 200-task held-out benchmark versus 43.8% for the base model](lora-gemma2-spec-benchmark-gain.md) — related

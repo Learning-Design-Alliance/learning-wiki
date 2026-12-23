@@ -93,3 +93,5 @@ Wilcoxon signed-rank tests within each group (Tables 5-7); self-efficacy and per
 - [Feedback-enhanced reflective journaling produced higher post-test perceived performance beliefs than journaling alone](feedback-enhanced-journaling-perceived-performance-taekwondo.md) — related
 - [Female college students trained by microlearning reported higher post-test digital self-efficacy than students taught traditionally (d = 0.86)](microlearning-higher-digital-self-efficacy.md) — related
 - [Generative learning students scored higher on five of six motivation dimensions (self-efficacy, active learning strategies, value of learning, performance goals, stimulating learning environment), but not on science achievement goals](generative-learning-motivation-dimensions-mixed.md) — reports the opposite
+- [The modeling intervention did not significantly change reported strategy use, task performance, self-efficacy, or utility beliefs](modeling-video-no-effects-strategy-use-performance.md) — related
+- The traditional-lecture group showed no significant gains on any of the three outcome measures — related

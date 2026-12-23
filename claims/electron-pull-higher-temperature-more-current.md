@@ -50,3 +50,4 @@ Interview excerpt from phase 2 in which Sarah revisited her temperature answer a
 - [Advanced physics students spontaneously create atom-based models of the source of free electrons in conductors](spontaneous-atom-based-conduction-models.md) — related
 - [An interviewer prompt inviting the student to find any explanation shifted her epistemological stance from reciting memorized knowledge to constructing explanations](prompt-any-explanation-shifts-stance.md) — related
 - [When a student treats knowledge as memorized material from authority, interview data reveal little about her conceptual reasoning about current](memorized-knowledge-limits-interview-access.md) — related
+- [Story-based imaginative tasks prompted students to reason about physical and ecological constraints, engaging in basic hypothesis generation and causal reasoning](narrative-tasks-emerging-scientific-reasoning.md) — related

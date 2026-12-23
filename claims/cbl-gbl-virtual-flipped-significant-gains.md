@@ -53,3 +53,4 @@ Repeated-measures ANOVA with LSD post hoc tests on 56 fourth-year PharmD student
 - [Students preferred face-to-face delivery over virtual delivery for both CBL and GBL](face-to-face-preferred-over-virtual.md) — related
 - [Both groups improved significantly from pre- to post-test, with a larger within-group gain in the flipped classroom group (d = 1.87 vs. d = 0.86)](within-group-gains-larger-flipped-group.md) — related
 - [Knowledge scores improved over time in both groups, with a stronger overall effect in the collaborative learning group](knowledge-gains-over-time-both-groups-collaborative-stronger.md) — related
+- [Between-group comparisons confirmed that knowledge gains in the GBL intervention group were significantly greater than in the control group across cohorts](gbl-between-group-gains-greater.md) — related

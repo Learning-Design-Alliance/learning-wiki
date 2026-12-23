@@ -54,3 +54,4 @@ Mixed-effects regression on exam scores across 33 courses at seven institutions 
 - [Ethnicity stigma consciousness did not significantly mediate URM performance gaps at any institution type, though URM students at selective institutions reported higher ESC](esc-not-mediator-urm-gap.md) — related
 - [Course scores showed no differences across gender or culture/ethnicity in the inclusivity-driven astronomy course](no-score-differences-gender-ethnicity-inclusive-astronomy.md) — related
 - [Required-course status predicts behavioral and cognitive engagement and science course type predicts social engagement, while gender and URM status show no significant associations](covariate-effects-engagement-required-science.md) — related
+- [First-generation and PEER students scored significantly lower on the first exam, with no performance differences by institution type or gender](fgc-peer-students-lower-first-exam-performance.md) — related

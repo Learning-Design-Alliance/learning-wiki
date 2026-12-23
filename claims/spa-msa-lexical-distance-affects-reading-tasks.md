@@ -47,3 +47,5 @@ Narrative review synthesis of 12 studies of native Arabic speakers educated in A
 ## Related Claims
 - [The impact of phonological awareness and lexical distance between MSA and SpA on reading tasks lessens, and in some cases disappears, by late elementary school](diglossia-distance-effect-lessens-late-elementary.md) — related
 - [MSA elements can be beneficial in specific task conditions: participants performed better with MSA words in deletion tasks, and MSA phoneme isolation moderately predicted reading fluency](msa-advantage-deletion-tasks-fluency-prediction.md) — related
+- [Among kindergarteners, girls tended to perform better than boys on Arabic receptive and expressive vocabulary in both varieties](girls-outperform-boys-arabic-vocabulary.md) — related
+- [ADMIN produced greater gains than business-as-usual in Spoken Arabic metalinguistic and lexical skills among Palestinian-Arabic-speaking kindergarteners](admin-improves-spa-language-metalinguistic-skills.md) — related

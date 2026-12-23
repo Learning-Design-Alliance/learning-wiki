@@ -47,6 +47,7 @@ Because habitual activity quantity and intensity did not predict motor competenc
 - [Free Play](free-play.md)
 - [Future research should compare simple aerobic exercise with cognitively demanding physical activities and examine how intensity bouts are accumulated](future-research-cognitively-demanding-activity-bouts.md)
 - [Future research should test whether physical tasks with heavier cognitive loads produce greater cognitive gains than low-cognitive-demand activity](cognitive-load-movement-directionality-research-strategy.md)
+- [School-based strategies providing regular motor stimulation and physical activity opportunities in early childhood](school-based-regular-motor-stimulation-strategy.md)
 
 ## Examples
 -

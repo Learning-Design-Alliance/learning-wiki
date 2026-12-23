@@ -65,3 +65,4 @@ Cluster randomized controlled trial of 61 childcare centres; adjusted mixed-effe
 - [A 10-week motion recognition-based exercise intervention improved overall fundamental motor skills (TGMD-3 Total) in children with intellectual disability with a large effect](motion-recognition-intervention-tgmd3-total-large-effect.md) — related
 - [CHIN-SKIP intervention produced greater improvement than standard activities in total motor quotient in 5–6-year-old preschoolers](chin-skip-tmq-greater-gains.md) — related
 - [The physical literacy intervention produced no significant effects on locomotor, object control, or total motor competency scores in preschoolers](pl-intervention-null-locomotor-object-motor.md) — related
+- [A 6-week aquatic movement skills course improves FMS (locomotor and object control) and AC in preschool children aged 4–6 more than control, after adjusting for baseline, age and gender](aquatic-course-improves-fms-and-ac-preschool.md) — related

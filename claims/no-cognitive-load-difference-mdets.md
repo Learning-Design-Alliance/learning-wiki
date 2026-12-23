@@ -52,3 +52,4 @@ Main-study comparison of cognitive-load and process measures (Tab. 8); the t-tes
 - [Adding a second writing agent increased reported cognitive load, and writing confidence did not increase monotonically with support, with the Single condition reporting the lowest confidence](second-agent-increases-cognitive-load-writing.md) — related
 - [Focus group participants identified attention switches and cognitive overload from caption designs as key disruptions, with needs depending on situation and learner](focus-group-caption-disruption-requirements.md) — related
 - [MDETs use did not outperform conventional teaching on conceptual learning in a regular high-school mechanics course](mdets-no-outperformance-conceptual-learning.md) — related
+- [No difference in cognitive load during experiments between groups learning with and without MDETs](mde-no-cognitive-load-difference.md) — possibly the same claim (merge candidate)

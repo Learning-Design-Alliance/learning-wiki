@@ -63,6 +63,7 @@ The activity runs as timed segments: a 25-minute introduction with slideshow, a 
 - [Use landmark occultations of bright stars and planets, filmed with ordinary cameras, as an adaptable classroom introduction to occultation astronomy and astrometry](landmark-occultation-classroom-strategy.md)
 - [Implement inquiry lessons through the stages of problem orientation, formulation, exploration, investigation, and conclusion](inquiry-syntax-five-stages-strategy.md)
 - [Sequence blended-learning stages of problem organization, field investigation, and development to build learning-media design innovation](blended-stages-problem-investigation-development-media-design.md)
+- [Run a roughly 90-minute first-day meterstick-balancing lab that reviews the t' framework and seeds a critique-and-refinement discussion](first-day-broomstick-t-prime-review-lab.md)
 
 ## Examples
 -

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-23
 sources:
   - id: kaeedi-2023
     resource: "https://doi.org/10.53761/1.20.5.07"

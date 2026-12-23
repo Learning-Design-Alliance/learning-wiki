@@ -54,3 +54,4 @@ Independent samples t-test on post-intervention survey data; composite Likert-sc
 - [LLM-assisted self-study yields higher post-intervention exam performance than traditional resources among early-career knowledge workers](llm-self-study-beats-traditional-resources-exam-performance.md) — related
 - [Midterm self-efficacy (comfort and confidence) did not differ between conditions after three assignments, though both varied significantly across algorithmic topics](genai-condition-no-self-efficacy-difference.md) — related
 - [SOPHIE participants report higher confidence in communication skills than controls](sophie-higher-confidence-vs-reading.md) — related
+- [Intervention students reported significantly higher satisfaction in knowledge integration (4.5 vs 3.2), decision confidence (4.3 vs 3.1), and guideline comprehension (4.6 vs 2.9) on a 5-point Likert scale](kg-cap-learner-satisfaction.md) — related

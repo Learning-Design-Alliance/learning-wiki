@@ -54,3 +54,4 @@ Preliminary independent test using several handwritten old exam papers and assig
 - [Automated grading was substantially less reliable for graphical solutions than mathematical derivations, and showed high precision but low recall in identifying passing exam solutions](ethel-grading-reliability-format-precision-recall.md) — related
 - [In API-based evaluation, ChatGPT's assessment of technical and conceptual content is irregular and often inaccurate](chatgpt-api-unreliable-technical-assessment.md) — related
 - [Open-ended survey feedback praised real-time stepwise feedback and reduced instructor reliance while flagging handwriting input, interface lag, and unreliable AI responses](open-ended-feedback-strengths-usability-issues.md) — related
+- [The 2024 dispersion-based confidence filter retained 84.1% of exams, but repeatability was not sufficient evidence of scoring correctness](repeatability-not-evidence-of-correctness.md) — related

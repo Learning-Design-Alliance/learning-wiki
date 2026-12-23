@@ -9,11 +9,12 @@ generated:
   at: 2026-10-10
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
-  - id: ciğercci-fm-and-uygun-n-2026
+  - id: ciğerci-fm-and-uygun-n-2026
     resource: "https://doi.org/10.3389/fpsyg.2026.1741116"
-    title: "Ciğercci FM and Uygun N (2026). Evaluation of primary school teachers' use and perceptions of artificial intelligence in primary school mathematics instruction: a mixed-methods study. Front. Psychol. 17:1741116. https://doi.org/10.3389/fpsyg.2026.1741116"
-    author: Ciğercci FM and Uygun N
+    title: "Ciğerci FM and Uygun N (2026). Evaluation of primary school teachers' use and perceptions of artificial intelligence in primary school mathematics instruction: a mixed-methods study. Front. Psychol. 17:1741116. https://doi.org/10.3389/fpsyg.2026.1741116"
+    author: Ciğerci FM and Uygun N
     q: 2
     i: "?"
     kind: qualitative
@@ -24,16 +25,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Teachers expressed reservations about accuracy and reliability of AI applications, infrastructure and accessibility barriers, age appropriateness for primary students, insufficient teacher competencies, and students' possible over-reliance on ready-made responses. [→ Ciğercci FM and Uygun N 2026](#cigercci-fm-and-uygun-n-2026)
+`q2 i?` Teachers expressed reservations about accuracy and reliability of AI applications, infrastructure and accessibility barriers, age appropriateness for primary students, insufficient teacher competencies, and students' possible over-reliance on ready-made responses. [→ Ciğerci FM and Uygun N 2026](#cigerci-fm-and-uygun-n-2026)
 
 ## Evidence
 
-### Ciğercci FM and Uygun N 2026
+### Ciğerci FM and Uygun N 2026
 
-Ciğercci FM and Uygun N (2026). Evaluation of primary school teachers' use and perceptions of artificial intelligence in primary school mathematics instruction: a mixed-methods study. Front. Psychol. 17:1741116. https://doi.org/10.3389/fpsyg.2026.1741116
+Ciğerci FM and Uygun N (2026). Evaluation of primary school teachers' use and perceptions of artificial intelligence in primary school mathematics instruction: a mixed-methods study. Front. Psychol. 17:1741116. https://doi.org/10.3389/fpsyg.2026.1741116
 
 `q2 · i?` · `qualitative · r2`
 
@@ -105,3 +106,5 @@ Negative-perceptions sub-theme from thematic analysis of interviews with 10 trai
 - [Some reviewed EFL studies warn that heavy reliance on AI chatbots might hold back interpersonal communication and pragmatic language use](studies-caution-against-chatbot-over-reliance-efl.md) — a broader claim this one bears on
 - [Teacher guidance remained essential to ensure the accuracy and appropriate use of AI-generated content](teacher-guidance-essential-ai-chatbot-content.md) — related
 - [Teachers saw pedagogical potential in chatbots but reported limited technical preparedness and infrastructure barriers](teacher-readiness-barriers-chatbot-integration.md) — possibly the same claim (merge candidate)
+- [Students reported difficulties with ChatGPT output accuracy, comprehension of dense content, and technology access when using GPT-mediated mind mapping](chatgpt-mind-mapping-perceived-difficulties.md) — related
+- [A systematic review identifies cultural misconceptions about play, limited infrastructure, and insufficient teacher training as the primary barriers to gamification integration in developing countries](gamification-barriers-developing-countries-review.md) — related

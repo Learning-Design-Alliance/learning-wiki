@@ -107,3 +107,4 @@ Content analysis of the same focus group discussions; the article reports the co
 - [Interviews revealed six themes: enhanced efficiency, improved quality, facilitated reflection, increased interaction, improved collaboration, and concerns about over-reliance](gai-dst-interview-six-themes.md) — related
 - [Friedman test indicated significant differences in self-efficacy across pre-test, post-test, and follow-up in the CoP plus LS group](cop-ls-se-friedman-omnibus.md) — related
 - [Peer tutors' reflective journals raised four recurring challenges: communication barriers, managing group discussion, uncertainty about content and low early confidence](pal-fa-reflective-journal-four-themes.md) — related
+- [Students reported increased preparedness for real-world engineering challenges, though a small minority expressed skepticism about the narrative's value](preparedness-gains-with-minority-skepticism.md) — related

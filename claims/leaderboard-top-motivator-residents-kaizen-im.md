@@ -51,3 +51,4 @@ Four focus groups of 17 residents who participated in round 1 of Kaizen-IM, audi
 - [Weekly leaderboard competitions in week 3 produced a clear peak in engagement, suggesting competitive elements can reignite student interest](weekly-leaderboard-competition-engagement-peak.md) — related
 - [Before using a competitive quiz game, most surveyed students in one elective evidence-based-medicine course said they did not enjoy competing with fellow students (31 of 42)](students-rejected-competition-mc-duell.md) — reports the opposite
 - [Students perceived the leaderboard as a source of controlled motivation and self-competition rather than autonomy](students-perceive-leaderboard-controlled-motivation-self-competition.md) — related
+- [Most students valued anonymous participation in Kahoot!, reporting reduced embarrassment and greater safety](kahoot-anonymity-valued-by-students.md) — reports the opposite

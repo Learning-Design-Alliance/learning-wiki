@@ -37,7 +37,7 @@ Asha, I. K., & AL Hawi, A. M. (2016). The Impact of Cooperative Learning on Deve
 
 `q3 · i?` · `causal · r2`
 
-Quasi-experiment with 48 sixth-grade female students in an UNRWA school, randomly distributed into experimental and control groups, analyzed by ANCOVA on Abu Latifa's 30-item decision-making scale (total score 120). The article reports statistically significant group differences favoring the experimental group, whose adjusted mean was 69.12 versus 60.05 for the control group.
+Experiment with 48 sixth-grade female students in an UNRWA school, randomly distributed into experimental and control groups, analyzed by ANCOVA on Abu Latifa's 30-item decision-making scale (total score 120). The article reports statistically significant group differences favoring the experimental group, whose adjusted mean was 69.12 versus 60.05 for the control group.
 
 > "Hence, table (2) displays that there were statistic ally significant differences at the p-value (α = 0. 05) between the experimental and control groups regardi ng the decision making skill."
 

@@ -49,3 +49,4 @@ Descriptive comparison of learning gains reported in the Discussion from the sam
 - [The experimental group's RCT mean-score increment exceeded the control group's increment (53.26 to 59.63 versus 54.14 to 55.34)](elbrcs-larger-mean-increment-than-control.md) — related
 - [The experimental group's average achievement enhancement (28.14 points) exceeded the control group's (19.27 points) despite a lower pre-test mean](cta-module-greater-score-enhancement.md) — related
 - [The mentoring class showed a large post-test gain while the conventional class showed little gain.](mentoring-class-large-posttest-gain.md) — related
+- [Gain scores from pre-test to post-test are significantly larger in the PhET experimental group (≈4.26 net points)](phet-gain-score-advantage-functions.md) — related

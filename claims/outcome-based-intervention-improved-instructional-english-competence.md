@@ -48,3 +48,4 @@ A one-group pretest–posttest quasi-experiment with 60 first-year pre-service P
 - [Explicit phonological awareness instruction significantly improved adult Saudi EFL learners' oral reading literacy from pretest to posttest](pa-instruction-improves-adult-arab-efl-literacy-prepost.md) — related
 - [After a four-week intervention, pre-service teachers in the experimental group demonstrated significantly higher mathematics teaching competence than the control group](ict-pedagogy-posttest-higher-teaching-competence.md) — related
 - [Both blended and traditionally trained teacher groups improved significantly on all four TPACK-based ICT knowledge dimensions from pretest to posttest](both-groups-pre-post-tpack-gains.md) — related
+- [Pre-service computer science teachers in a blended course scored higher on a subject competence test than a non-randomised face-to-face group after 30 weeks (d = 0.43)](blended-learning-significant-subject-competence-gain.md) — related

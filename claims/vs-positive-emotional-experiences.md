@@ -96,3 +96,5 @@ Synthesized finding from the meta-synthesis of 17 qualitative studies, drawing o
 - [Students qualitatively preferred the VR experience over the traditional lecture as more engaging, tangible, and confidence-building](students-preferred-vr-immersive-career-exploration.md) — a narrower finding that bears on this claim
 - [Participants rated immersive VR training as more engaging and confidence-building than video training](vr-bess-higher-engagement-confidence.md) — related
 - [VR-group students qualitatively perceived greater understanding, motivation, immersion, and reduced anticipatory anxiety for LP OSCE preparation](vr-positive-perceived-educational-value-qualitative.md) — a narrower finding that bears on this claim
+- The gamified immersive information-contextual intervention positively affected pre-service teachers' motivation, engagement, and confidence in using English in professional contexts — related
+- [Reviewed studies report socio-emotional and attitudinal outcomes of transmedia digital narratives, including greater motivation, self-confidence, participation, and reduced mathematics anxiety](tdn-socioemotional-outcomes-math.md) — related

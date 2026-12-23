@@ -49,3 +49,4 @@ Likert survey of 188 students; the application item averaged 4.8±0.5 with 100.0
 - [82%–89% of students agreed experiential learning courses gave them chances to think creatively and judge data and arguments, and improved their ability to apply knowledge to new problems](el-critical-thinking-gains-82-89-percent.md) — a broader claim this one bears on
 - [Research protocol writing in small groups enhanced medical students' critical thinking skills, as perceived by most participants](protocol-writing-enhanced-critical-thinking-perceptions.md) — related
 - [Collaborative research protocol writing enhanced medical students' team working skills, as perceived by participants](protocol-writing-enhanced-teamwork-perceptions.md) — related
+- Transferring knowledge to unfamiliar situations was the hardest aspect for students, with the highest proportion of neutral responses (30%) on the knowledge-application item. — related

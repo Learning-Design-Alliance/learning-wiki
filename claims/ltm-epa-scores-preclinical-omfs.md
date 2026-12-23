@@ -48,3 +48,5 @@ One-way ANCOVAs on post-PTC EPA scores with pre-PTC professional assessment as c
 - [Live-video teaching significantly boosts students' self-evaluated learning outcomes across all five measured aspects](ltm-self-evaluated-learning-outcomes.md) — a narrower finding that bears on this claim
 - [A 4K live-video teaching model produces significantly higher preclinical procedural skill scores than traditional chairside teaching in oral surgery simulation training](ltm-procedural-skills-preclinical-omfs.md) — related
 - [Teacher evaluations of PTC outcomes are significantly higher for live-video-taught students (21.37 vs 18.93, p<0.001)](ltm-teacher-evaluation-ptc-outcomes.md) — related
+- [Video-based feedback raises overall practical skills scores in OK lens fitting training compared with traditional verbal feedback](video-feedback-higher-ok-fitting-practical-skills.md) — related
+- [Video-based feedback shows no significant advantage for protocol-based OK lens fitting components (documentation, selection, adjustment, overall procedure quality)](video-feedback-null-protocol-based-components.md) — related

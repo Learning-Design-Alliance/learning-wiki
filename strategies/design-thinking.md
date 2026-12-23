@@ -84,6 +84,7 @@ Design Thinking situates learning in ill-structured, authentic problems, which s
 - [Enhancement approaches per WoT4EDP element for instructors](wot4edp-enhancement-approaches-strategy.md)
 - [Sequence blended-learning stages of problem organization, field investigation, and development to build learning-media design innovation](blended-stages-problem-investigation-development-media-design.md)
 - [Iterative prototyping of clinical skill-practice chatbots by clinicians without extensive programming knowledge](iterative-clinician-prototyping-strategy.md)
+- [Full-cycle Design Thinking process with two playtesting rounds for designing and refining a serious educational game](design-thinking-five-phase-serious-game-process.md)
 
 ## Examples
 - **Stanford d.school K12 Lab** (https://dschool.stanford.edu) — publishes design challenge curricula and the "wallet project" sprint used widely in schools and universities

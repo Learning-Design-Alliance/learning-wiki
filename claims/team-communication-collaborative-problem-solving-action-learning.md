@@ -54,3 +54,4 @@ Content analysis of the same reflective journals. Teams of approximately six stu
 - [Teamwork is valued as essential in simulated basic-care scenarios, but students experienced coordination and role-definition difficulties, especially at the start](teamwork-valued-but-coordination-difficulties.md) — related
 - [Groups that are gender balanced, ethnically diverse, and mixed in problem-solving approaches exhibit enhanced collaboration.](diverse-group-composition-enhances-collaboration.md) — related
 - [Participants enjoyed communication across diverse backgrounds while recognizing the difficulty of understanding different values](enjoyed-communication-recognizing-value-difficulty.md) — related
+- Students reported that the renovation simulation practice improved practical operational skills, team collaboration, and problem-solving abilities — related

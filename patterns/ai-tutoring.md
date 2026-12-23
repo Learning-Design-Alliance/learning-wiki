@@ -14,7 +14,7 @@ grain_size: course
 # AI Tutoring
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 460 claims (210 for, 193 mixed, 57 against) · 324 studies (140 causal, 60 review, 42 design, 27 theoretical, 21 quant-synthesis, 17 associational, 17 qualitative), `q1`–`q4` · 71 of 324 report an effect size · 443 claims rest on one study
+> **Evidence** · 468 claims (214 for, 197 mixed, 57 against) · 323 studies (137 causal, 60 review, 43 design, 28 theoretical, 22 quant-synthesis, 17 associational, 16 qualitative), `q1`–`q4` · 71 of 323 report an effect size · 451 claims rest on one study
 
 ## Description and scope
 
@@ -347,6 +347,8 @@ Claims linked to this pattern that the model above does not use. All were read a
 - [EFL students using AI-based chatbots show significantly greater improvement than control-group students, with post-test speaking scores increasing by approximately 18%](../claims/chatbot-efl-speaking-gains.md) [+W] — attached 2026-12-23 from Rasmita et al. (2026), which proposed "Use AI-based chatbots to complement conventional EFL teaching and create more interactive, student-centered learning environments"; tests this page's relationship.
 - [Grade 11 students using AI chatbots with adaptive feedback outscored a control group on recall, understanding and application in mathematics and probability](../claims/chatbot-adaptive-feedback-significant-gains-probability-skills.md) [+W] — attached 2026-12-23 from Mohamed Ali Issa Musa (2025), which proposed "Integrate generative AI tools into mathematics instruction to support reasoning and problem-solving development"; tests this page's relationship.
 - [Indonesian grade XI students who used an AI chatbot as a practice partner scored higher on a foreign language posttest than a conventionally taught group](../claims/ai-chatbot-interactive-companion-posttest-gain.md) [+W] — attached 2026-12-23 from Jihad et al. (2025), which proposed "Integrate AI chatbots into the formal high school language curriculum as interactive companions to enrich the foreign language learning experience"; tests this page's relationship.
+- [Socratic LLM tutoring improved learning on practice-aligned transfer questions by 0.24 SD relative to explanation-only feedback conditions](../claims/socratic-tutoring-practice-aligned-transfer-benefit.md) [+W] — attached 2026-12-23 from Asher et al. (2026), which proposed "Build AI tutors proactively into the feedback cycle so students resolve their errors through scaffolded practice rather than reading explanations"; tests this page's relationship.
+- [Adding personalized LLM explanations to generic ones showed no learning benefit, and explaining the correct answer did not reliably outperform showing the correct answer](../claims/no-personalization-or-explanation-learning-benefit.md) [~W] — attached 2026-12-23 from Asher et al. (2026), which proposed "Build AI tutors proactively into the feedback cycle so students resolve their errors through scaffolded practice rather than reading explanations".
 
 ## Illustrative design instance and observation record
 

@@ -46,6 +46,7 @@ The article's implementable recipe is to sequence unit contents into levels (bas
 
 - [Gamified Practice](gamified-practice.md)
 - [Gamification](gamification.md)
+- [Implement gamification as non-evaluative informational feedback under otherwise identical assessment conditions](nonevaluative-informational-gamification-feedback-strategy.md)
 
 ## Examples
 -

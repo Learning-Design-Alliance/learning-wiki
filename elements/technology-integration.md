@@ -13,7 +13,7 @@ generated:
 # Technology Integration
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 201 claims (106 for, 81 mixed, 14 against) · 171 studies (48 causal, 28 review, 27 associational, 25 qualitative, 22 quant-synthesis, 16 design, 5 theoretical), `q1`–`q4` · 33 of 171 report an effect size · 197 claims rest on one study
+> **Evidence** · 194 claims (100 for, 80 mixed, 14 against) · 165 studies (43 causal, 28 review, 27 associational, 24 qualitative, 22 quant-synthesis, 16 design, 5 theoretical), `q1`–`q4` · 31 of 165 report an effect size · 190 claims rest on one study
 
 ## Description
 Technology integration is the element in which digital tools are used in direct service of learning goals, feedback, access, or collaboration.
@@ -226,6 +226,7 @@ Technology integration is the element in which digital tools are used in direct 
 - [Fifth-grade science students in KANA-chatbot blended learning had higher posttest scores than a control class (76.94 vs 54.05), but had also started higher (45 vs 31.62)](../claims/kana-chatbot-blended-learning-significant-outcome-effect.md) [~W] — attached 2026-12-23 from Sumiati et al. (2025), which proposed "KANA chatbot application as support for blended learning in fifth-grade science".
 - [Low-achieving Grade 6 students' English writing scores rose more over one semester in a class taught with technology integration than in a class taught traditionally](../claims/technology-integrated-teaching-improves-grade6-writing-achievement.md) [+W] — attached 2026-12-23 from Yanping Li et al. (2025), which proposed "Technology-integrated Grade 6 English writing course compared against traditional instruction"; tests this page's relationship.
 - [Vocational students using a WhatsApp-integrated Meta AI chatbot scored significantly higher on critical thinking than students receiving conventional instruction](../claims/whatsapp-meta-ai-chatbot-raises-vocational-critical-thinking.md) [+W] — attached 2026-12-23 from Sumardi et al. (2026), which proposed "WhatsApp-integrated Meta AI chatbot as a learning companion in vocational automotive instruction".
+- [Undergraduates in AI-enhanced EFL classes scored higher on an EFL proficiency test after 12 weeks than before (74.2 to 85.6)](../claims/ai-efl-academic-gain-significant.md) [+W] — attached 2026-12-23 from Yassin B et al. (2026), which proposed "Blended AI-enhanced instructional condition for undergraduate EFL (ChatGPT, Grammarly Premium, pronunciation apps, AI discussion board)".
 
 ## The evidence by question
 - *Does building AI tools into instruction raise achievement over teaching the same content without them, and in which settings?* [AI-supported instruction has a moderate positive effect on student achievement in STEM education (g = 0.670 under a random effects model)](../claims/ai-instruction-stem-moderate-positive-effect.md) [+M]

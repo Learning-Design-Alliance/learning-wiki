@@ -83,6 +83,7 @@ Gamification reliably increases short-term engagement and activity completion, b
 - [Design gamified EFL/ESL environments around an accumulative points-based or stratified levels system with feedback, progress indicators, and rewards for demonstrated knowledge](points-levels-reward-paradigm-gamified-efl-design.md)
 - [Use reward-based incentives such as points and badges to sustain motivation in grammar practice](ai-reward-incentives-grammar-motivation.md)
 - [Integrate assessment questions subtly into gameplay environments instead of explicit question-and-reward formats to preserve immersion and autonomy](subtle-question-integration-game-strategy.md)
+- [Implement gamification as non-evaluative informational feedback under otherwise identical assessment conditions](nonevaluative-informational-gamification-feedback-strategy.md)
 
 ## Related Elements
 - [Provide feedback](../elements/provide-feedback.md) — points and badges are feedback delivery mechanisms; their instructional value depends on informational content

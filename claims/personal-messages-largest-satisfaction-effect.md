@@ -78,3 +78,4 @@ Survey analysis compared the prevalence of motivation as a major problem across 
 - [Most blended learning participants were satisfied with online materials, but few interacted with other students' online postings](bl-satisfaction-high-online-interaction-low.md) — related
 - [Making the remote class as similar to the in-person version as possible was the most common challenge instructors reported](instructor-challenges-remote-similarity.md) — related
 - [Students preferred learning by doing over observational learning and reflecting over not reflecting for satisfaction with the learning activities](satisfaction-learning-by-doing-and-reflection-preferred.md) — related
+- 87.5% of surveyed students judged the course very effective in addressing research and design challenges, and 72.5% always received timely instructor feedback — related

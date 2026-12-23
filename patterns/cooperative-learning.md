@@ -30,7 +30,7 @@ sources:
 # Cooperative Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 105 claims (71 for, 33 mixed, 1 against) · 87 studies (48 causal, 19 quant-synthesis, 7 review, 6 design, 4 theoretical, 2 associational, 1 qualitative), `q1`–`q4` · 29 of 87 report an effect size · 95 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 4 studies (2 review, 2 design), `q1`–`q2` · 0 of 4 report an effect size · 3 claims rest on one study
 
 ## Description and scope
 
@@ -154,6 +154,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [6th graders' self-reported self-efficacy in Portuguese rose significantly from pre-test to post-test in a class taught creative writing with cooperative learning](../claims/cooperative-learning-raises-portuguese-self-efficacy.md) [+W] — attached 2026-12-11 from Silva et al. (2024), which proposed "Use cooperative graffiti and roundtable to increase creative writing skills and self-efficacy beliefs"; tests this page's relationship.
 - [Students scored higher on a cognitive test after a semester course taught with QR-code-supported cooperative learning than before it, with no comparison group](../claims/qr-cooperative-learning-cognitive-gains.md) [+W] — attached 2026-12-12 from Rakha AH (2025), which proposed "Lesson-level design pattern: five cooperative learning techniques each supported by QR code technology".
 - [A structured, tech-supported Cooperative Learning intervention produced greater improvement in observed cooperative behaviour than business-as-usual instruction (significant time × group interaction).](../claims/tech-supported-cl-increases-observed-cooperative-behaviour.md) [+W] — attached 2026-12-17 from Zagni et al. (2026), which proposed "Three Cooperative Learning lesson formats (group inquiry, group project, jigsaw) each embedding all key design principles".
+- [Grade 8 learners rated their self-directed learning higher in mathematics on all four dimensions after a six-week technology-supported cooperative learning intervention (Cycle 1)](../claims/tscl-cycle1-significant-sdl-gains.md) [+W] — attached 2026-12-23 from Sekano G et al. (2026), which proposed "Structured small-group TSCL design built on Johnson and Johnson's cooperative learning principles with assigned roles and digital tools".
 
 ## Illustrative design instance and observation record
 
@@ -362,7 +363,7 @@ Lesson to unit — a single cooperative activity can run 15–40 minutes; longer
 # Jigsaw structures (within-team and expert jigsaw) create positively interdependent teams with individually accountable members
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 4 studies (2 review, 2 design), `q1`–`q2` · 0 of 4 report an effect size · 3 claims rest on one study
 
 ## Description
 The manual's activities are built on two jigsaw variants. In Within Team Jigsaw, "adult learners within home teams master material to be shared with the team": each student works independently to master material, then shares it with teammates in a Roundrobin. In Expert Jigsaw, individuals become experts on a particular topic in expert teams and then return to home teams to share their knowledge to complete a new assignment. The manual states that jigsaw structures ensure the instructor can create a positively interdependent team with individually accountable team members, for each team member has a task to complete and the team is dependent on that individual's task completion.
@@ -405,7 +406,7 @@ The manual's activities are built on two jigsaw variants. In Within Team Jigsaw,
 # Design laboratories to satisfy all five cooperative-learning conditions
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (3 quant-synthesis), `q2`–`q4` · 2 of 3 report an effect size · 1 claim rests on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 4 studies (2 review, 2 design), `q1`–`q2` · 0 of 4 report an effect size · 3 claims rest on one study
 
 ## Description
 The authors organize laboratory work so that "cooperative learning is implemented", and report that "all requests for achieving a cooperative learning are satisfied (Curseo 1992, Johnson 1999), such as positive interdependence, individual accountability, face-to-face promotive interaction, social skills and group processing." Groups are deliberately inhomogeneous and formed following teachers' suggestions to promote the best collaboration.

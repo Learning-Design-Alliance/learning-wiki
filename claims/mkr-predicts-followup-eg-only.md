@@ -50,3 +50,4 @@ Model 3 hierarchical regression explained 45% of follow-up summarizing variance 
 - [General reading competency is the strongest predictor of 4th graders' summarizing achievement before and right after the intervention](grc-strongest-summarizing-predictor.md) — related
 - [The summarizing training advantage did not persist at three-month follow-up](summarizing-training-effect-fades-followup.md) — related
 - [Teacher-led summarizing training raised 4th graders' summarizing achievement immediately after the intervention, with a small effect size](summarizing-training-posttest-advantage.md) — related
+- [Pretest problem-solving scores, not metacognitive awareness, significantly predict posttest problem-solving ability (β = 0.45)](pretest-strongest-predictor-metacognition-not-predictive.md) — related

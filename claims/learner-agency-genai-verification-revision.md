@@ -62,3 +62,4 @@ This is the article's own statement of its second contribution, derived from a f
 - [Human judgement is central to accurate and ethical human-AI knowledge building](human-judgement-central-ai-knowledge-building.md) — related
 - [Prompt engineering is an emerging essential skill — a new computational literacy — for AI-augmented programming environments](prompt-engineering-emerging-computational-literacy.md) — related
 - [LLMs almost never revise their initial bias judgments when prompted to self-verify, revising in only 0.1% of cases](llms-rarely-revise-bias-judgments-self-verification.md) — related
+- [HDL students showed markedly higher rates of constructive AI critique, double-loop reflection, and negotiated learning agency than control students in interviews](hdl-qualitative-themes-differ-from-control.md) — a narrower finding that bears on this claim

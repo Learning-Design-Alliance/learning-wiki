@@ -59,3 +59,4 @@ In the same randomized cluster trial with a wait-list control, ANCOVAs controlli
 - [School-based PSC programs improve students' self-esteem, relationships, school performance and reduce stress, anxiety, depression, bullying and violence compared to controls](psc-programs-improve-mental-health-and-school-outcomes.md) — a broader claim this one bears on
 - [P4C pupils chose the empathy/generosity vignette response more often than comparator pupils after 18 months (odds ratio 1.56)](p4c-improves-empathy-vignette-or-1-56.md) — related
 - [Philosophy for Children produces reasoning gains in primary students that persist at two-year follow-up while control scores deteriorate](p4c-reasoning-gains-maintained-follow-up.md) — related
+- [Campus sports peer model improves migrant children's self-rated self-esteem and lowers anxiety and depression ratings compared with routine physical education](peer-sports-model-improves-psychological-adaptation.md) — related

@@ -57,6 +57,7 @@ A specific implementable teaching recipe for clinical rotations: teams of 8–10
 - [Implement an ACS case teaching session combining pre-class self-study, small-group PBL, and simulated MDT role discussion](acs-pbl-mdt-flipped-session-strategy.md)
 - [Implement a two-stage integrated PBL process: pre-class preparation, in-class group case discussion, self-study, and next-class group reporting](integrated-pbl-session-implementation-strategy.md)
 - [Organize PPOL teams of 3–4 students per solution method with staged data collection](ppol-team-organization-data-collection-strategy.md)
+- [Implement a 16-week, three-hour-weekly PBL course sequence mirroring professional media production workflow](16-week-pbl-media-production-course-strategy.md)
 
 ## Examples
 -

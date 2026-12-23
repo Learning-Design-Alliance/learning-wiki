@@ -45,3 +45,4 @@ Thematic analysis of open-ended surveys with a 100% response rate in both quasi-
 - [Leaderboards prompt upward comparison with group members, continued effort, and forum-based opinion comparison in fully online courses](leaderboard-upward-comparison-and-effort-perceptions.md) — related
 - [On an absolute leaderboard, course engagement does not differ significantly across top, middle, and bottom ranked students](absolute-leaderboard-no-engagement-difference.md) — related
 - [On a relative leaderboard, intrinsic motivation is equal across top, middle, and bottom ranked students](relative-leaderboard-equal-intrinsic-motivation.md) — related
+- [Most students valued anonymous participation in Kahoot!, reporting reduced embarrassment and greater safety](kahoot-anonymity-valued-by-students.md) — related

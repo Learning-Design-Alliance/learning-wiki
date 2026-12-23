@@ -13,7 +13,7 @@ generated:
 # Team Formation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 15 claims (8 for, 7 mixed) · 11 studies (4 causal, 2 associational, 2 design, 1 quant-synthesis, 1 review, 1 qualitative), `q1`–`q3` · 0 of 11 report an effect size · 15 claims rest on one study
+> **Evidence** · 17 claims (9 for, 8 mixed) · 13 studies (5 causal, 3 design, 2 associational, 1 quant-synthesis, 1 review, 1 qualitative), `q1`–`q3` · 1 of 13 report an effect size · 17 claims rest on one study
 
 ## Description
 
@@ -58,6 +58,7 @@ The designer chooses a method (random, instructor-assigned, self-formed, or algo
 - No claim in this wiki tests a shared cumulative team score or a flat-hierarchy team structure. Guidance on those two features is a proposal. Make the score or goal explicit, and keep roles to what the task needs.
 
 ### Claims
+
 - [Greedy equity-score formation gave a narrower range of team equity scores than self-formed teams](../claims/equity-score-teams-narrower-range-than-self-formed.md) [+M]. Deliberate formation can produce more balanced teams.
 - [Class TBL assessment performance declined when students self-formed teams compared with equity-driven formation](../claims/self-formed-teams-lower-tbl-marks.md) [+M]. This favors designed formation over self-selection in the setting studied.
 - [An algorithm produced assignments in milliseconds where manual formation took over 20 hours](../claims/algorithm-reduces-instructor-workload-milliseconds.md) [+M]. Automation can cut the instructor workload of formation.
@@ -69,6 +70,7 @@ The designer chooses a method (random, instructor-assigned, self-formed, or algo
 - [Teams judged CTF-based initial role assignments accurate, with at most one role swap](../claims/teams-confirmed-ctf-role-assignment-accuracy.md) [+W]. This is weak evidence from two teams.
 - All teams rated a team management plan above average, with middle-grade teams lowest [~M]. The plan is a usable add-on, but its value varies by team.
 - [The article treats group composition, friendship and similarity as central antecedents of team formation](../claims/friendship-similarity-antecedents-team-formation.md) [~W]. It names the topic only and reports no findings here.
+- [Cross-disciplinary teams show greater XR technical knowledge gains than same-branch teams in a progressive AR/VR engineering course](../claims/cross-disciplinary-teams-greater-xr-learning-gains.md) [+M] — attached 2026-12-23 from Nanade S et al. (2026), which proposed "Python-based systematic team-formation algorithm and open GitHub repository".
 
 ## Related Elements
 - [Group Work](../elements/group-work.md): the activity teams carry out once formed.

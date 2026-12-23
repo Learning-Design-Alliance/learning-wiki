@@ -51,3 +51,4 @@ Paired-samples t-test comparing each writing-instructed group's pre- and post-te
 - [Iranian intermediate EFL learners taught writing through backward design improved significantly from pre-test to post-test, but not significantly more than a randomly assigned forward-design control group](backward-design-improves-efl-writing-pre-post.md) — related
 - [Experimental-group students improved significantly from pre-test to post-test in short story writing after story-mapping instruction](story-mapping-pretest-posttest-gain.md) — related
 - [Processing instruction significantly improves Iranian EFL learners' writing ability from pre-test to post-test](pi-significant-pre-post-writing-gain-iranian-efl.md) — related
+- [Argumentative writing quality rose overall from pretest through cycle 2 of a yearlong genre-based curriculum, with the timing of gains differing by grade](argumentative-writing-quality-yearlong-genre-instruction.md) — related

@@ -43,6 +43,7 @@ Digital Promise adapted an existing micro-credential for Haitian educators in fi
 - [Use Five Key Questions to stress-test proposed micro-credential competencies before drafting](five-key-questions-micro-credential-development.md)
 - [Adapt existing professional research tools for education instead of building separate educational software](adapt-professional-tools-for-education.md)
 - [Culturally localize gamified learning tools beyond language translation, aligning with local pedagogical values](culturally-localize-gamification-strategy.md)
+- [Build portability infrastructure for micro-credentials: NQF/ECTS alignment, RPL procedures, quality assurance, and verifiable digital credentials](portability-infrastructure-nqf-ects-rpl-qa-vdc.md)
 
 ## Examples
 -

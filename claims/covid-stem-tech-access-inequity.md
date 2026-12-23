@@ -116,3 +116,4 @@ Same national student survey (n = 1,008, weighted sample 23% Hispanic, 15% Black
 - [In 16 of 17 comparable courses, the pandemic online cohort was equally or more likely to earn an A grade than the pre-pandemic face-to-face cohort](online-cohort-equivalent-or-better-a-grades-16-of-17.md) — related
 - [Digital inequality and student data privacy concerns pose significant barriers to technology adoption in physical education](digital-divide-data-privacy-barriers-pe-technology.md) — related
 - [Digital inequity during online-only teaching risks widening gaps of inequality for less affluent students](digital-divide-widens-inequality-online-crisis.md) — related
+- [In 2021, teachers identified the learning process as unequal among students, with those attending school benefiting more in pronunciation and speaking](unequal-learning-process-attendance-2021.md) — related

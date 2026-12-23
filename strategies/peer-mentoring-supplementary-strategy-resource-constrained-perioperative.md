@@ -53,6 +53,7 @@ Based on its AORN evidence appraisal, the review issues a "conditional recommend
 - [Implement teaching-focused workplace-based peer teaching placements with mentorship, repetition, and role modeling](anatomy-ems-implementation-recommendations.md)
 - [Support EBP education with mentorship, protected time, and continuity of initiatives rather than isolated courses](ebp-institutional-support-strategy.md)
 - [Build supportive organizational structures — clear career pathways, mentorship programs, and leadership development — to enhance nurses' EBHC competence](organizational-structures-care-pathways-mentorship-leadership-ebhc.md)
+- [Provide structured mentoring, feedback mechanisms, and role clarity during internships to reduce evaluation-context variation](structured-mentoring-feedback-role-clarity-internships.md)
 
 ## Examples
 -

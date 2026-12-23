@@ -83,3 +83,5 @@ Repeated-measures ANOVA across the three conditions (total N = 70) showed a sign
 - [Competence valuation decreases from before to after the task regardless of feedback type](competence-valuation-decreases-over-task.md) — related
 - [Argumentative essay scores rose from draft to revision after online peer feedback, in a study where every condition received peer feedback](online-peer-feedback-improves-argumentative-essay-quality.md) — a narrower finding that bears on this claim
 - [Both AI-generated and teacher feedback produced higher revised-essay quality than a no-feedback control in undergraduate argumentative writing](ai-and-teacher-feedback-beat-control-revised-essay-quality.md) — related
+- [Experimental-group students revised far more often (4.7 vs 1.8 iterations per assignment) and 67.3% of revisions addressed syntactic features highlighted by the automated feedback](revision-behavior-automated-feedback-engagement.md) — related
+- [During the intervention, slow learners showed greater persistence and willingness to revise incorrect responses after receiving adaptive scaffolding prompts](scaffolding-prompts-increase-persistence-observation.md) — related

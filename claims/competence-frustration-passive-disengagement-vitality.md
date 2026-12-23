@@ -77,3 +77,4 @@ Primary structural model path from the SEM of pupil and teacher questionnaires: 
 - [Teachers completing astronomy research PD report needing step-by-step guidance and support, without which they may disengage](research-pd-support-prevents-disengagement.md) — related
 - [Control features positively influence engagement; an RCT found participants disengaged more when content was delivered sequentially](control-features-sequential-delivery-disengagement.md) — related
 - [Inclusive elementary teachers report that students with special educational needs often experience anxiety, passivity, or frustration when dealing with abstract numeracy tasks](sen-anxiety-abstract-numeracy-tasks.md) — related
+- [Active learning can produce anxiety, resistance, or disengagement when students are moved to complex tasks without preparation](active-learning-anxiety-risk-without-preparation.md) — related

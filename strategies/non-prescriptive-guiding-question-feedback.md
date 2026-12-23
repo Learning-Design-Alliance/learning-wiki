@@ -49,6 +49,7 @@ The article recommends that instead of offering direct answers or evaluation out
 - [Combine GAI tools with traditional methods in a hybrid approach to balance efficient collaboration and critical evaluation](hybrid-gai-traditional-dst-approach.md)
 - [Use AI-based assessment periodically for formative feedback while avoiding AI in summative assessment](ai-formative-not-summative-assessment-strategy.md)
 - [Use structured reflection with guided question cues for observing, processing and future action](structured-reflection-question-cues.md)
+- [Use Socratic questioning AI designs that withhold direct answers to reshape the trust-reliance relationship](socratic-withhold-answers-reshape-trust-reliance.md)
 
 ## Examples
 -

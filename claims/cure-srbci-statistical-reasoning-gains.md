@@ -77,3 +77,4 @@ Same matched two-semester comparison on the SRBCI: the CURE group's larger Pre-t
 - [Students in the Pathways over Time CURE showed large content-knowledge gains (d = 1.85) over the semester.](pathways-over-time-content-knowledge-gain.md) — related
 - [Within both lab conditions, scores rose from pre-test to post-test on all five constructs, with the largest Cohen's d for self-efficacy (d > 0.8)](prepost-gains-all-constructs-both-labs.md) — related
 - [GenAI-enhanced instruction is associated with substantially greater legal reasoning gains than traditional instruction in property law, though the effect size warrants cautious interpretation](genai-instruction-greater-legal-reasoning-gains.md) — related
+- [Self-reported general course engagement rose over the semester in both sections, with no significant difference in gain between aligned and traditional framing](general-course-engagement-increased-over-time.md) — related

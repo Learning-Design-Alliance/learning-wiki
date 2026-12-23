@@ -69,3 +69,4 @@ Dependent-samples t-test for the 40-student CA group in the same 12-week interve
 - [English proficiency gains from self-directed learning activities occur across all four Honey-and-Mumford learning styles in both BA and CA groups](proficiency-gains-across-all-learning-styles.md) — a narrower finding that bears on this claim
 - [The experimental group's Business English Writing performance improved significantly from pre-test to post-test under WPP-based instruction](wpp-experimental-group-significant-writing-gain.md) — related
 - [Three weeks of chatbot-assisted practice produced a statistically significant pre-to-post score gain in the experimental group](chatbot-practice-significant-gain-experimental-group.md) — related
+- [Undergraduates in AI-enhanced EFL classes scored higher on an EFL proficiency test after 12 weeks than before (74.2 to 85.6)](ai-efl-academic-gain-significant.md) — related

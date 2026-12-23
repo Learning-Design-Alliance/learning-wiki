@@ -54,3 +54,4 @@ Randomized controlled trial of three ICT interventions in Kisumu County, Kenya, 
 - [The TAC tutor tablet intervention was by far the most cost-effective of the three PRIMR ICT interventions](tac-tutor-tablet-most-cost-effective.md) — related
 - [Frequency of TAC tutors' classroom visits was positively associated with learning outcomes, though the relationship is noncausal](tac-tutor-visit-frequency-associated-with-outcomes.md) — related
 - [Pupils with hearing impairment taught reading with the embossed picture technique significantly outperformed pupils taught with the look-and-say method](embossed-picture-technique-beats-look-and-say-reading.md) — related
+- [Eighth graders rated their cancer literacy higher after a school cancer lesson than before it, with no significant difference between physician-led and student-led lessons](pupil-literacy-physician-vs-student-led-equivalent.md) — related

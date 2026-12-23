@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` After the intervention, the experimental group scored 3.66 points higher than the control group on the punctuation posttest; the article calls this significant, but its table gives t(101) = 1.960 and a 95% confidence interval of -0.04 to 7.37. There was no significant pretest difference between groups. [→ Vázquez-Cano 2021](#vazquez-cano-2021)
@@ -54,3 +54,5 @@ Problems in the article itself, found on checking this page against it: The main
 - [Omani EFL learners given extra punctuation practice through a WhatsApp chatbot still scored higher than the control group on a delayed posttest](chatbot-punctuation-gains-retained-delayed-posttest.md) — related
 - [Omani EFL learners given extra punctuation practice through a WhatsApp chatbot, on top of in-class instruction, scored higher on a punctuation posttest than learners given in-class instruction only](whatsapp-chatbot-improves-efl-punctuation.md) — a broader claim this one bears on
 - [Students taught AI terminology with the CLIL-based chatbot system scored higher on the terminology posttest than students taught with traditional PPT materials.](chatbot-clil-higher-terminology-posttest.md) — related
+- [Chatbot-based instruction produced higher post-test scientific concept scores than traditional instruction in third-grade intermediate students, with a large effect size](chatbot-instruction-improves-scientific-concepts.md) — related
+- [Chatbot-based instruction produced higher post-test scientific passion than traditional instruction, including its harmonious and obsessive subscales, with large effect sizes](chatbot-instruction-improves-scientific-passion.md) — related

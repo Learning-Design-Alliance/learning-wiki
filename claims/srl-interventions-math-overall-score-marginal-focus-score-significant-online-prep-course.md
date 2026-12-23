@@ -95,3 +95,4 @@ Problems in the article itself, found on checking this page against it: The time
 - [Group-by-time interaction effects were statistically significant for all four outcome measures in repeated-measures ANOVA](flipped-simulation-group-time-interaction-significant.md) — related
 - [Correctly solved math exercises also increased significantly in the intervention group over 2 weeks while the control group showed no significant change](token-game-improved-math-correctness.md) — related
 - [University students taught with interactive online tools scored higher on a combined results and self-rating index than students taught with traditional online tools](interactive-online-tools-more-effective-remote-regions.md) — related
+- [Mathematics achievement increased substantially during a semester-long AI-supported intervention, with the largest gains between the second and third measurement occasions](ai-supported-math-achievement-increase-plateau.md) — related

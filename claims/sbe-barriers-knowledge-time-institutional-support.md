@@ -80,3 +80,4 @@ Survey of 114 dietitians; Table 3 lists barriers including "Lack of knowledge/tr
 - [Barriers to GbL integration are primarily institutional while enablers are primarily individual](institutional-barriers-individual-enablers-gbl.md) — related
 - [Organizational constraints (resource availability, workload, time) are key barriers to implementing NIV training programs](organizational-barriers-niv-training-implementation.md) — related
 - [Instructors most frequently request evidence of effectiveness and demonstration-based training to increase GbL adoption](instructors-request-evidence-and-demonstration-training.md) — related
+- [Chinese faculty who do not use PBL most often cite habitual pedagogical dependence and insufficient instructional resources (each 76.19%) as reasons for not adopting it](teacher-non-adoption-barriers-pbl-china.md) — related

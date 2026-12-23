@@ -53,3 +53,4 @@ Skill-level comparison of the post-test linguistic competence data (reading, wri
 - [Gamified group achieved significantly better final-exam performance than the control group](gamification-better-final-exam-performance-university-pe.md) — related
 - [Posttest speaking and writing achievement was significantly higher for students taught through short stories than for control-group students](short-stories-posttest-mean-difference.md) — related
 - [Gamified approaches contribute to enhancements in English language skill proficiency and overall linguistic capability](gamification-enhances-english-skill-proficiency.md) — a broader claim this one bears on
+- [Pre-service English teachers taught with gamified tourism scenarios scored higher than a traditionally taught cohort on linguistic competence, communicative effectiveness and interaction skills, but not overall](gamified-immersive-contextual-improved-linguistic-communicative-interaction.md) — related

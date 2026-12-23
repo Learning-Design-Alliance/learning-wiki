@@ -50,6 +50,7 @@ Based on the finding that instructor-related factors caused the most student str
 - [Reduce clinical group sizes and strengthen mentoring and feedback structures](reduce-group-sizes-strengthen-mentoring.md)
 - [Provide workshops, training, and counseling sessions to help students overcome communication apprehension, and train instructors to handle stress and CA during educational activities](workshops-counseling-overcome-communication-apprehension-strategy.md)
 - [Improve standardised nurse training through scheduled feedback mechanisms, planned rotation schedules, standardised examinations and supportive communication culture](scheduled-feedback-rotation-and-exam-improvements-strategy.md)
+- [Provide structured mentoring, feedback mechanisms, and role clarity during internships to reduce evaluation-context variation](structured-mentoring-feedback-role-clarity-internships.md)
 
 ## Examples
 -

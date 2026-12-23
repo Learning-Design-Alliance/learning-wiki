@@ -49,3 +49,4 @@ General linear model (MIXED procedure) on biweekly POPE observations of the expe
 
 ## Related Claims
 - [Girls in Playworks schools were less likely to be sedentary and more likely to engage in jumping, tag, and playground games during recess](playworks-girls-recess-activity-types.md) — related
+- [Higher-quality outdoor spaces, with varied and well-distributed resources, are associated with more sustained social proximity and less solitary behaviour](outdoor-quality-social-proximity.md) — related

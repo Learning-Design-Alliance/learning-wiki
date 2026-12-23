@@ -69,3 +69,4 @@ Single-factor repeated-measures ANOVA for the 32 experimental-group students; me
 - [The EmpowerTeach program significantly improved all six teacher self-efficacy factors in the experimental group compared to the control group](empowerteach-improves-teacher-self-efficacy-factors.md) — related
 - [Self-rated self-achievement scores did not differ significantly between post-test and two-week follow-up in the experimental group](self-achievement-sustained-two-week-follow-up.md) — related
 - [Exposure knowledge, self-efficacy, and beliefs showed no significant change from post-experiential to 1-month follow-up in both delivery conditions](setvr-gains-maintained-one-month-followup.md) — related
+- [Within the experimental group, life skills and TechCheck-K scores did not change significantly between posttest and a three-week follow-up; the article states this does not constitute evidence of sustained effects](seep-three-week-follow-up-null.md) — related

@@ -65,3 +65,4 @@ Conceptual argument citing fairness and AI-literature (e.g., Barocas et al., 202
 - [Early prompt versions produced diagnostically unusable outputs through severe hallucinations (V0) and keyword-driven over-tagging (V1)](early-prompt-versions-hallucination-overtagging.md) — a narrower finding that bears on this claim
 - [Structured AI integration can promote critical thinking while biased outputs and limited transparency raise ethical concerns](structured-ai-integration-critical-thinking.md) — related
 - [Science communication in the AI era must actively counteract bias in AI outputs to remain inclusive](ai-bias-inclusive-science-communication.md) — related
+- [Unverified AI-generated text contains significant rates of hallucinated or inaccurate references and confidently declared errors](unverified-ai-text-hallucinated-references.md) — related

@@ -57,6 +57,7 @@ An implementable classroom routine: the teacher introduces the topic to the whol
 - [Bounce Cards](bounce_cards.md)
 - [KWL](kwl.md)
 - [Reciprocal Teaching](reciprocal_teaching.md)
+- [Assign each student a peer-expert role with mini-lessons to scaffold cross-disciplinary collaboration](peer-expert-role-mini-lessons-strategy.md)
 
 ## Examples
 -

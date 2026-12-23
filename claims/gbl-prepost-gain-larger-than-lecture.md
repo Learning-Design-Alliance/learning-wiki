@@ -44,3 +44,4 @@ RCT with 57 surgical nursing students assessed one week before and two weeks aft
 
 ## Related Claims
 - [Digital game-based learning produced significantly higher clinical reasoning scores than conventional lecture-based education in surgical nursing students](dgl-higher-reasoning-than-lecture-surgical-nursing.md) — a broader claim this one bears on
+- [Between-group comparisons confirmed that knowledge gains in the GBL intervention group were significantly greater than in the control group across cohorts](gbl-between-group-gains-greater.md) — related

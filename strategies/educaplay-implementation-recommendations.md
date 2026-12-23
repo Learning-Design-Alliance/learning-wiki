@@ -55,6 +55,7 @@ The authors recommend that initial implementation of gamified digital assessment
 - [Sustain technology integration through ongoing professional development, technical support, and sharing of best practices](sustained-institutional-support-digital-pedagogy.md)
 - [Design gamified learning experiences tied to learning objectives with adaptive difficulty, narrative, and refreshed mechanics](gamification-design-for-sustainable-engagement.md)
 - [Implement CBL successfully by ensuring pre-class preparation, authentic progressive cases, dual-competence facilitators, adequate time, and process-plus-outcome assessment](cbl-implementation-success-conditions.md)
+- [Implement gamification as non-evaluative informational feedback under otherwise identical assessment conditions](nonevaluative-informational-gamification-feedback-strategy.md)
 
 ## Examples
 -

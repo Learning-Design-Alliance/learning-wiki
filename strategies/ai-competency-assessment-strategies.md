@@ -51,6 +51,7 @@ The chapter recommends continuous evaluation of AI competencies to track student
 - [Use supplementary workshops, learning portfolios and formative testing to promote engagement with clinical skills SDL](workshops-portfolios-formative-testing-promote-sdl.md)
 - [Use technology platforms such as Blogger as self-directed portfolio systems for personalized performance tasks](blogger-self-directed-portfolio-system.md)
 - [Assess and iterate the program through faculty review, end-of-semester project review, and senior exit interviews](fp-formative-assessment-and-iteration.md)
+- [Design IT curricula around long-term team projects with industry-defined tasks, Belbin-informed team formation, industry involvement, and comprehensive competency assessment](it-curriculum-team-project-design-strategy.md)
 
 ## Examples
 -

@@ -47,3 +47,4 @@ Descriptive transition-matrix analysis of early survey responses (Table 2, 1–5
 ## Related Claims
 - [Outreach participants showed significant pre/post gains in data-analysis comfort and AI explanation confidence with large effect sizes (r = .80 and .84, n = 10 matched pairs)](self-efficacy-gains-outreach-workshop.md) — related
 - [JIT in situ simulation produced statistically significant improvements in perioperative staff's perceived knowledge of and comfort with new COVID-19 workflows](jit-in-situ-simulation-improves-knowledge-comfort-covid-workflows.md) — related
+- The largest within-cohort gains occurred in educational technologies and interactive methods, described as consistent with a practice-oriented module design — related

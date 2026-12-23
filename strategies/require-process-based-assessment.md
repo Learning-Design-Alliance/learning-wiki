@@ -47,6 +47,7 @@ The third framework component shifts assessment from final products to process. 
 - [Realign: deploy Socratic withholding protocols that delay direct answers for conceptual or diagnostic queries](realign-socratic-withholding-protocol.md)
 - [Refine: use inherent LLM limitations as organic adversarial examples for critique exercises](refine-adversarial-hallucination-critique.md)
 - [Restrict: preserve AI-free cognitive sanctuaries where unassisted capability is practiced and assessed](restrict-ai-free-cognitive-sanctuaries.md)
+- [Mandate a structured GenAI use protocol that forbids direct AI output as a final deliverable and requires documented critique](structured-genai-critique-protocol-strategy.md)
 
 ## Examples
 -

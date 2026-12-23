@@ -86,3 +86,4 @@ Same correlational intent-enactment analysis, reporting null associations for le
 - [Achievement goal scores did not predict use of the Little Help or Step By Step strategies.](achievement-goals-not-predict-little-help-or-step-by-step.md) — related
 - [Task goals increased requests for instrumental hints but did not affect requests for executive solutions](task-goal-increases-hint-requests-not-solutions.md) — related
 - [Children who requested help for early unsolved puzzles solved more later puzzles on their own](early-help-seeking-predicts-later-independent-solving.md) — related
+- [Student-GPT-5 dialogue episodes shifted from predominantly procedural answer-making requests in discussion sessions to more sensemaking-oriented interactions on the end-of-term assignment.](dialogue-episodes-shift-answer-making-to-sensemaking.md) — related

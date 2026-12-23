@@ -57,6 +57,7 @@ Because "the high cost of LTM equipment limits scalability in low-income areas",
 - [Provide low-cost VR hardware and software accessible via personal computers and mobiles, and use educational video games more widely](low-cost-accessible-vr-dental-strategy.md)
 - [Use asymmetric VR-plus-desktop collaboration to involve more learners with the same number of VR kits](asymmetric-vr-desktop-more-learners-fewer-kits.md)
 - [Prioritize scalable, offline-capable digital solutions and teacher training in self-directed pedagogies over high-cost hardware infrastructure in resource-constrained schools](offline-capable-frugal-steam-tech-strategy.md)
+- [Implement low-cost AI video feedback with existing public-school resources in PE](low-cost-ai-video-feedback-strategy.md)
 
 ## Examples
 -

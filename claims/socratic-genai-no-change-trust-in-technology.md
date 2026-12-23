@@ -47,3 +47,6 @@ Wilcoxon signed-rank test on the faith-and-trust subscale across all participant
 ## Related Claims
 - [No significant GenAI-literacy-by-agent-condition interaction emerged, so the formal models did not support different literacy slopes across designs](no-literacy-by-agent-interaction.md) — related
 - [Participants trusted that the sonifications were faithful to the science data, with no evidence of a difference between BLV and sighted groups](sonification-trust-no-group-difference.md) — related
+- [Students' perceived ease of use of the Socratic agent decreased significantly while trust did not decline](socratic-agent-ease-of-use-decreased.md) — related
+- [Students' self-reported reliance on the Socratic agent did not change significantly over eight weeks, while their trust rose without reaching significance](socratic-agent-trust-without-reliance-increase.md) — related
+- [In an eight-week Socratic-questioning AI agent intervention, students' trust in the agent showed an increasing trend that did not reach significance](socratic-agent-trust-increasing-trend.md) — related

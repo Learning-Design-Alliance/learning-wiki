@@ -49,3 +49,4 @@ Descriptive analysis of the same post-intervention Satisfaction Survey (n = 256 
 - [Participants rated the EBP course highly on materials, methods, relevance, clarity and applicability, with course duration rated lowest](ebp-course-high-satisfaction-ratings.md) — related
 - [Students rated content relevance and inter-university comparison most highly in post-intervention satisfaction](cblc-satisfaction-highest-items.md) — related
 - [Learners and instructors reported high satisfaction with the Team FIRST curriculum, with composite reaction scores lowest in Module 1](team-first-high-reaction-satisfaction.md) — related
+- Learner satisfaction with the simulation-based difficult-conversation curriculum is high — related

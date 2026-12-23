@@ -59,6 +59,7 @@ The article prescribes a concrete three-phase implementation recipe for each cas
 - [Flipped case-preparation protocol: distribute case and protocol a week ahead, then discuss in timed phases](flipped-case-preparation-seminar-protocol.md)
 - [Run TBL case resolution through a four-phase individual preparation, evaluation, testing, and peer-feedback cycle](tbl-four-phase-case-resolution-strategy.md)
 - [QR-coded jigsaw session structure: split a real problem into five encoded parts, run expert groups, then recombine experts](qr-coded-jigsaw-pbl-session-structure.md)
+- [Implement a deeply integrated online-offline cycle: online case analysis and pre-assessment before class, then half-class discussion-assimilation-presentation offline, then post-class quizzes and forum reflection](boppps-pad-online-offline-cycle-strategy.md)
 
 ## Examples
 -

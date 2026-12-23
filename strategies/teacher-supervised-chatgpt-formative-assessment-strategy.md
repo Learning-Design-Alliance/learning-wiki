@@ -58,6 +58,7 @@ The article recommends integrating AI-generated evaluations as "new forms of int
 - [Use LLM grading for programmatic assessment and triage, not for unreviewed student-facing feedback](llm-grading-programmatic-assessment-triage.md)
 - [Deploy AI writing assistants as supplementary formative feedback between instructor evaluations](aigc-supplementary-formative-feedback-strategy.md)
 - [Integrate GAI tools like ChatGPT with technical support, pedagogical balance, and instructor guidance](strategy-gai-classroom-integration-support-balance.md)
+- [Teacher-supervised AI integration emphasizing feedback and competence-supportive task design in vocational instruction](teacher-supervised-competence-supportive-ai-strategy.md)
 
 ## Examples
 -

@@ -51,3 +51,4 @@ Paired pre-post analysis of the student study group (n=48) in a prospective cont
 - [The simulator-trained group achieves a significantly larger objective theory-test increase from T1 to T2 than the human-trained group](fatesim-simulator-group-larger-theory-gain.md) — related
 - [Paramedics' theoretical POCUS competence improved significantly across the digital preparation and on-site phases, from 41.3% at T1 to 82.7% at T3](paramedics-theoretical-pocus-gains-three-timepoints.md) — related
 - [Theory test scores did not differ significantly between e-learning and lecture-notes preparation at any of three time points, and rose in both groups except in anatomy](theory-test-equivalent-elearning-analogue.md) — a broader claim this one bears on
+- [All three groups improved significantly from pre-test to post-test, with large within-group effects.](within-group-prepost-gains-all-groups.md) — a narrower finding that bears on this claim

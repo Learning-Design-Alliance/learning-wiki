@@ -47,3 +47,4 @@ Conditional process models (Hayes Model 7, bootstrap CIs) in the same cross-sect
 ## Related Claims
 - [The indirect association through social motivation is model-dependent: negative in the unconditional model but positive and attenuating with higher perceived AI literacy in the moderated model](social-motivation-model-dependent-indirect-pathway.md) — related
 - [Self-directed learning correlates positively with conscientiousness, openness, self-esteem, AI cognition, and subjective norms, while self-control correlates negatively with subjective norms](spearman-correlations-sdl-personality-ai-dimensions.md) — related
+- [Attitudes and subjective norms were positively associated with academic integration among Peruvian scholarship students with low academic performance](psychological-factors-significant-academic-integration-peruvian-scholarship.md) — related

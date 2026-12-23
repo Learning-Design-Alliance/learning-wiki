@@ -58,3 +58,4 @@ Gender-differentiated analysis of the AI-enhanced experimental group (Table 7; 3
 - [Male students reported higher e-learning readiness than female students, with no difference by age](e-learning-readiness-higher-males.md) — reports the opposite
 - [Male students reported greater persuasion and commitment to active learning than female students, with no gender difference in identification or self-regulated learning](gender-differences-in-buy-in-persuasion-commitment.md) — related
 - [Blended learning outcomes did not differ by gender among Thai EFL students](blended-learning-outcomes-no-gender-difference.md) — related
+- [Perceptions of AI-supported learning were highly similar across genders (overall M = 3.25 for females, M = 3.22 for males)](ai-perceptions-similar-across-genders.md) — related

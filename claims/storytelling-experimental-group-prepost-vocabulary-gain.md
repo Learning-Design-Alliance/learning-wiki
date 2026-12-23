@@ -59,3 +59,5 @@ Matched (paired) t test on the experimental group's pretest and posttest vocabul
 - [The cooperative learning group improved significantly from pretest to posttest](cooperative-group-pretest-posttest-gain.md) — a narrower finding that bears on this claim
 - [Educational digital storytelling significantly improved HIV/AIDS knowledge among English language speaking children in rural Nigeria at post-treatment compared with a no-intervention control group](edsi-improves-hiv-knowledge-rural-children.md) — related
 - [Both the experimental and control groups improved significantly from pretest to posttest on the study's second vocabulary measure, and the experimental group scored significantly higher at posttest](multimodal-vocabulary-posttest-advantage-thai-primary.md) — a broader claim this one bears on
+- Elementary students with English language difficulties taught with digital storytelling had higher adjusted post-test total speaking scores than a non-randomised group taught with printed stories — related
+- Digital storytelling did not produce a statistically significant vocabulary advantage over printed-story instruction, despite a higher adjusted mean — related

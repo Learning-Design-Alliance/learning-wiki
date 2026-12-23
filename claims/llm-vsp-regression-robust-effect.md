@@ -73,3 +73,6 @@ Multivariate linear regression on the matched sample (n=80) adjusting for baseli
 - [The group effect on post-test CFS remained significant after ANCOVA adjustment for baseline scores, department, and academic year](pk-ancova-group-effect.md) — related
 - [ANCOVA adjustment for baseline imbalance left significant post-test group differences on every outcome but did not remove design concerns](ppa-ancova-adjusted-robustness.md) — related
 - [Gains in perceived self-defense capacity after psychological skills training remained significant after baseline-adjusted ANCOVA in elite female wrestlers](pst-effects-robust-to-baseline-adjustment.md) — related
+- [Between-group comparisons confirmed that knowledge gains in the GBL intervention group were significantly greater than in the control group across cohorts](gbl-between-group-gains-greater.md) — related
+- [The group effect on exam scores remained significant after adjusting for baseline diagnostic performance, which itself did not predict performance](h5p-group-effect-significant-adjusted-for-baseline.md) — related
+- [The systemic video advantage remained significant after adjusting for theoretical knowledge, practical experience, interest in psychotherapy, empathy subscales, and psychological mindedness](systemic-video-advantage-survives-covariate-adjustment.md) — a narrower finding that bears on this claim

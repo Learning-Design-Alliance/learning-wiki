@@ -53,3 +53,4 @@ Problems in the article itself, found on checking this page against it: The easy
 - [In a physiology course, student performance declined as exam-question Bloom's level rose (80% knowledge, 70% comprehension, 55% application points earned)](physiology-exam-performance-declines-with-bloom-level.md) — related
 - [Students gain the most from peer instruction when questions are difficult and higher-order rather than easy recall questions](pi-difficult-questions-greatest-gains.md) — related
 - [Gains are largest on application/analysis questions, with smaller but significant gains in comprehension and knowledge/recall](mcq-generation-largest-application-analysis-gains.md) — related
+- [No significant CBL-control difference on two examination items (easy and hard detection-knowledge questions)](cbl-null-items-q3-q5-no-difference.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Most active learning college science conditions contain a substantial lecture component despite the active-learning-versus-lecture dichotomy
-description: Most active learning college science conditions contain a substantial lecture component despite the active-learning-versus-lecture dichotomy
+title: "Most active learning conditions in college science courses contain some lecture, and most with a main class session spend at least 20% of it on lecture"
+description: "Most active learning conditions in college science courses contain some lecture, and most with a main class session spend at least 20% of it on lecture"
 id: active-learning-courses-retain-lecture-component
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Most active learning college science conditions contain a substantial lecture component despite the active-learning-versus-lecture dichotomy
+# Most active learning conditions in college science courses contain some lecture, and most with a main class session spend at least 20% of it on lecture
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -39,7 +39,7 @@ Martella, A. M., Lovett, M. C., & Ramsay, L. (2021). Implementing active learnin
 
 `q2 · i?` · `review · r2`
 
-Systematic review of 57 comparison studies (88 active learning conditions) from three DBER journals, 2014-2018. The review reports that "79.5% of active learning conditions contained a lecture component" and that 72.4% devoted at least 20% of main class time to lecture; percentages are descriptive, no effect size.
+Systematic review of 57 articles reporting 59 comparison studies (88 active learning conditions) from three DBER journals, 2014-2018. The review reports that "79.5% of active learning conditions contained a lecture component" and that 72.4% devoted at least 20% of main class time to lecture; percentages are descriptive, no effect size.
 
 > "We also found that despite the “active learning versus lecture” dichotomy, 79.5% of active learning conditions contained a lecture component (in the class, at home, or both)."
 

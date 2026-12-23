@@ -15,7 +15,7 @@ grain_size: unit, course
 # Team Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 128 claims (84 for, 40 mixed, 4 against) · 73 studies (27 causal, 18 quant-synthesis, 10 review, 7 associational, 6 design, 3 theoretical, 2 qualitative), `q1`–`q4` · 22 of 73 report an effect size · 118 claims rest on one study
+> **Evidence** · 141 claims (92 for, 45 mixed, 4 against) · 75 studies (28 causal, 18 quant-synthesis, 10 review, 8 design, 7 associational, 3 theoretical, 1 qualitative), `q1`–`q4` · 22 of 75 report an effect size · 131 claims rest on one study
 
 ## Description and scope
 
@@ -160,6 +160,9 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Studies comparing TBL with traditional lectures consistently reported better learning outcomes and knowledge retention in Iranian medical universities, with three exceptions](../claims/tbl-iran-better-learning-outcomes-vs-lecture.md) [+W] — attached 2026-12-17 from Firouzabadi Maryam et al. (2026), which proposed "Adapt TBL implementation to learner characteristics, instructional duration, and assessment methods, using it as a complementary rather than replacement approach".
 - [TBL shows mixed results against other active learning methods: no difference versus standardized patients, better short-term gains than seminars, but task-based learning outperformed TBL on clinical evaluation](../claims/tbl-iran-mixed-vs-other-active-methods.md) [~W] — attached 2026-12-17 from Firouzabadi Maryam et al. (2026), which proposed "Adapt TBL implementation to learner characteristics, instructional duration, and assessment methods, using it as a complementary rather than replacement approach".
 - [WBVE-delivered TBL produced postclass anesthesia knowledge similar to F2F delivery in a cluster-randomized trial (mean difference 0.88, P=.12)](../claims/wbve-tbl-knowledge-equivalent-f2f.md) [~W] — attached 2026-12-23 from Brini Stefano et al. (2026), which proposed "Use WBVE delivery of TBL when physical space, learner volume, or scheduling constraints limit F2F instruction, since knowledge gains are comparable".
+- [Discordant tRAT votes are submitted more frequently in temporary than in permanent TBL teams, for both correct and incorrect majority decisions](../claims/discordant-trat-more-frequent-temporary-teams.md) [~W] — attached 2026-12-23 from Wagner-Menghin M. et al. (2026), which proposed "Use temporary teams strategically in preclinical TBL to prepare relational team competencies, since low familiarity does not harm motivation or cognitive gain".
+- [Learning climate is rated lower in temporary than in permanent TBL teams, while intrinsic motivation and iRAT/tRAT correctness are similar](../claims/temporary-teams-poorer-climate-similar-motivation.md) [~W] — attached 2026-12-23 from Wagner-Menghin M. et al. (2026), which proposed "Use temporary teams strategically in preclinical TBL to prepare relational team competencies, since low familiarity does not harm motivation or cognitive gain".
+- [Team composition does not affect knowledge gain from iRAT to tRAT; the assembly bonus effect appears in both permanent and temporary teams](../claims/assembly-bonus-effect-in-unfamiliar-teams.md) [~M] — attached 2026-12-23 from Wagner-Menghin M. et al. (2026), which proposed "Use temporary teams strategically in preclinical TBL to prepare relational team competencies, since low familiarity does not harm motivation or cognitive gain".
 
 ## Illustrative design instance and observation record
 

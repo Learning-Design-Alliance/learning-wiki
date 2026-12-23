@@ -13,7 +13,7 @@ generated:
 # Learning Disabilities and Developmental Differences
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 226 claims (155 show a difference, 43 mixed, 28 no difference) · 129 studies (61 associational, 35 causal, 14 review, 10 quant-synthesis, 5 theoretical, 3 design, 1 qualitative), `q1`–`q4` · 31 of 129 report an effect size · 224 claims rest on one study
+> **Evidence** · 224 claims (154 show a difference, 42 mixed, 28 no difference) · 128 studies (61 associational, 34 causal, 14 review, 10 quant-synthesis, 5 theoretical, 3 design, 1 qualitative), `q1`–`q4` · 30 of 128 report an effect size · 221 claims rest on one study
 
 ## Description
 Identified differences in how a learner learns: specific learning disabilities such as dyslexia and dyscalculia, autism, intellectual disability, and the special educational needs (an IEP in the United States, an EHC plan in England) that formally record them. In the research it appears as a population a design targets, as a moderator (an approach that works differently for these learners), and as a predictor of outcomes. It is distinct from [access](access.md), which is about perceiving and operating the material (sensory and motor impairments, devices); a learner can need both. Attention-related differences such as ADHD sit on [attention](attention.md).

@@ -87,3 +87,4 @@ Qualitative thematic finding from focus group discussions with 40 nursing studen
 - [Trainee satisfaction is very high for both VR and role-playing BLS training, with minimal difference between them](high-satisfaction-vr-and-role-playing-bls-training.md) — related
 - [Peer-led and instructor-led groups showed no significant differences in knowledge, debriefing experience, satisfaction, or self-confidence after simulation](no-group-differences-debriefing-outcomes.md) — related
 - [Student-centred learning yields higher overall satisfaction, perceived facilitator expertise, and interaction quality than self-directed learning](scl-higher-satisfaction-facilitator-expertise.md) — related
+- [Instructor qualitative feedback found ChatGPT strong in objectives and structured debriefing but deficient in consistent provision of dynamic vital signs](chatgpt-vital-signs-provision-deficiency.md) — related

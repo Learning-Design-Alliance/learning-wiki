@@ -87,3 +87,4 @@ The author's interpretive conclusion from the UC Davis comparison, noting SJSU s
 - [Instructor interaction types during small group time vary widely, from explaining to student-shared dialogue](small-group-interaction-type-variation.md) — related
 - [Instructor-student interactions vary greatly across instructors teaching the same interactive-engagement physics course](vast-instructor-interaction-variation-clasp.md) — a broader claim this one bears on
 - [Traditional lab and recitation students rarely presented work or built on each other's ideas, unlike CLASP students](no-student-presentations-traditional-sections.md) — related
+- [Classroom observations showed students working in small groups with GeoGebra were actively engaged, shared and critiqued ideas, and sought extra access to the software](geogebra-small-group-engagement-observation.md) — related

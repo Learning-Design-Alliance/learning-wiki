@@ -49,3 +49,4 @@ Moderation analysis (RQ2) found a timepoint × prompt condition × DRC score int
 - [Lower-prior-knowledge apprentices experienced higher germane cognitive load when learning with retrospective prompts than with anticipatory prompts](retrospective-prompts-higher-germane-load-low-prior-knowledge.md) — related
 - [Anticipatory self-explanation prompts induced lower extraneous cognitive load than retrospective prompts](anticipatory-prompts-lower-extraneous-load.md) — related
 - [Long video-based modelling examples did not improve diagnostic strategy knowledge, skills, self-efficacy, or cognitive load relative to independently practising in a computer simulation](modelling-examples-no-effect-complex-diagnostic-strategy.md) — related
+- [The self-efficacy advantage of a project-based class over a lecture-based class was larger for students with more prior media production experience](prior-media-experience-moderates-pbl-effect.md) — related

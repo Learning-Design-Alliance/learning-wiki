@@ -81,3 +81,4 @@ Independent-samples t-test (Hypothesis 5) on the delayed posttest after the full
 - [VR-supported physiology students significantly outperformed dissection-lab controls in post-practice assessment and 15-day retention (p < 0.001)](vr-physiology-outperformed-dissection-post-and-retention.md) — related
 - [IVR-supported pupils performed better on delayed recall and transfer tests than the traditional-instruction group](ivr-delayed-recall-transfer-advantage.md) — related
 - [Patients awaiting coronary angiography who watched an educational video in VR reported lower anxiety afterwards than patients who watched it in 2D on a tablet](vr-video-reduces-pre-cag-anxiety-more-than-2d-video.md) — related
+- [The literature identifies a video deficit: toddlers struggle to transfer knowledge from screens to real-world applications, particularly between 15 and 30 months](video-deficit-toddlers-screen-transfer.md) — related

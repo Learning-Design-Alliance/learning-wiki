@@ -61,3 +61,4 @@ Quasi-experimental post-test comparison of two intact Grade 10 classes (EG N=46,
 - [GIBLEI students' largest attitude advantage over traditionally taught students was on viewing biology as a process](giblei-biology-as-process-posttest-advantage.md) — related
 - [At post-test, Spaced Learning classes significantly outperformed traditionally taught control classes at both grade levels](sl-posttest-outperforms-control-both-grades.md) — related
 - [Experimental-group students using the inquiry laboratory manual scored significantly higher on the biology achievement post-test than control-group students using existing textbooks](inquiry-manual-improves-biology-achievement.md) — related
+- [Grade 11 students taught astronomy through inquiry with a VBA model scored much higher on research-skill tasks than a traditionally taught class (d = 1.35)](vba-modeling-large-effect-research-skills.md) — related

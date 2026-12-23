@@ -56,3 +56,4 @@ The review reports a Pakistani 8-day TBA training where intervention-arm TBAs "s
 - [Intervention group staff rated job satisfaction better over time for personal development and position in the group](e-training-improves-job-satisfaction-factors.md) — a narrower finding that bears on this claim
 - [A 3-day non-residential on-the-job training course successfully trained ten health workers to place and remove the PrePex device](three-day-prepex-training-feasible.md) — related
 - [ASHAs gained self-efficacy through job-derived knowledge, social capital, and family and community support, which improved their service delivery](asha-self-efficacy-enablers-qualitative.md) — a narrower finding that bears on this claim
+- [Higher educational attainment is positively associated with CHW knowledge scores after adjustment](education-predicts-chw-knowledge.md) — related

@@ -44,6 +44,7 @@ The article recommends two concrete remedies for the high nonengagement it obser
 
 - [Broaden a cognitive-distortion serious game with emotional, behavioral, and relaxation elements to counter monotony and increase engagement](broaden-serious-game-feelings-relaxation.md)
 - [Reduce institutional barriers through cross-department coordination, low-barrier review models, and faculty-based outreach](coordination-and-faculty-outreach-emergency-aid.md)
+- [Streamline gamified interventions by identifying core game elements and delegating tasks to digital platforms](streamline-gamification-core-elements-workload-reduction.md)
 
 ## Examples
 -

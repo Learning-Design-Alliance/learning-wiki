@@ -51,3 +51,5 @@ Within-group t tests for dependent means on the two intact classes (40 analyzed 
 - [Anesthesiology residents' anesthetic-drug knowledge scores rose significantly from pretest to posttest around a card-game session, in a single-group study with no control group](card-game-improves-anesthesiology-resident-pharmacology-knowledge.md) — related
 - [Game-based learning significantly increased knowledge outcomes for both groups](gamedevdojo-significant-knowledge-gains.md) — possibly the same claim (merge candidate)
 - [The herpes-cure item (item 26) showed the worst post-test performance and its increase was not significant, although the game addressed herpes through 4 cards](herpes-cure-item-worst-post-test-non-significant.md) — related
+- [The Card group scored significantly higher than the control group on the delayed posttest, with no baseline difference on the pretest](medimon-lcg-posttest-significant-control-not.md) — related
+- [Course examination scores did not differ significantly between medical students who chose to play the Medimon card game and those who did not](medimon-lcg-no-course-exam-difference.md) — related

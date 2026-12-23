@@ -48,3 +48,5 @@ Pearson partial correlation analysis after the intervention, controlling for hea
 ## Related Claims
 - [Object control skills positively predict achievement in both Chinese and mathematics, stability skills predict mathematics only, and locomotor skills predict neither after controls](object-control-stability-predict-achievement-locomotor-not.md) — related
 - [Open physical games did not improve the other three dimensions of attention quality relative to closed games](open-games-no-effect-other-attention-dimensions.md) — related
+- [Post-intervention AC gains correlate significantly with total FMS in boys (r = 0.388) and show only a non-significant positive trend overall (r = 0.224, p = 0.085)](fms-correlates-with-aquatic-gains-boys.md) — related
+- [After aquatic training, children's AC gains correlate positively with object control skills (boys: r = 0.419; overall: r = 0.280), but before the intervention FMS showed no significant correlation with AC](object-control-correlates-with-aquatic-competence-gains.md) — related

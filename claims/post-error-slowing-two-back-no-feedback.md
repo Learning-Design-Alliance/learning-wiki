@@ -52,3 +52,4 @@ Paired t-test comparing median response times on correct target trials following
 - [Response acceleration occurs in adaptive testing: response time is reduced for responses occurring later in the assessment](response-acceleration-later-adaptive-assessment.md) — related
 - [Working memory load degrades discrimination accuracy and slows responses in youth](load-degrades-discrimination-and-slows-responses.md) — related
 - [The VS correct-greater-than-incorrect response is present for both target and foil trials and is not a motor confound](vs-effect-present-targets-foils-not-motor.md) — related
+- [During the intervention, slow learners showed greater persistence and willingness to revise incorrect responses after receiving adaptive scaffolding prompts](scaffolding-prompts-increase-persistence-observation.md) — related

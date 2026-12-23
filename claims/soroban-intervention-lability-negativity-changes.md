@@ -44,3 +44,4 @@ Problems in the article itself, found on checking this page against it: The arti
 
 ## Related Claims
 - [The combined intervention improves teacher-rated emotional regulation in young primary school children](soroban-motor-games-intervention-improves-emotional-regulation.md) — related
+- [Children's emotion regulation did not significantly differ between intervention and control groups after RoR.](ror-no-effect-children-emotion-regulation.md) — related

@@ -70,3 +70,4 @@ Same appendix analysis using TOEFL reading scores; the scatter plot shows two di
 - [FCI normalized gains at KU are strongly modulated by English language proficiency, converging on Hake's averages only at high IELTS scores](fci-gain-modulated-by-language-proficiency.md) — related
 - [Hake's survey found interactive-engagement courses achieved average normalized gains about two standard deviations greater than traditional courses, with overall gain–pretest correlation of +0.02](hake-ie-gains-two-sd-greater.md) — related
 - [In the CWP pilot at KU, FCI normalized gain improved substantially for students with high English proficiency, from 0.16 pre-reform to 0.47](cwp-high-proficiency-fci-gain-0-47.md) — related
+- [Only 13 of 120 occupational therapy students played the English version of a clinical case game that rewarded playing in English, and score gains did not differ detectably by language](english-version-adoption-low-no-language-effect.md) — related

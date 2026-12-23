@@ -59,3 +59,4 @@ Adjusted logistic regression models (Table 4) in the national survey of 1371 stu
 - [Teacher-mediated interaction in the online laboratory did not encourage constant active student participation, with students fearing teacher judgement](teacher-mediated-interaction-limited-participation.md) — related
 - [User experience is a major intervening condition: positive experiences increase GenAI usage while poor experiences decrease it](user-experience-intervening-condition-genai-usage.md) — related
 - [A minority of students preferred the offline task over the online task because of poor internet access](quarter-preferred-offline-due-poor-internet.md) — related
+- [Most students valued anonymous participation in Kahoot!, reporting reduced embarrassment and greater safety](kahoot-anonymity-valued-by-students.md) — a narrower finding that bears on this claim

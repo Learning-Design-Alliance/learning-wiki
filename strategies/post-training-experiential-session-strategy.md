@@ -59,6 +59,7 @@ This strategy schedules a three-to-three-and-a-half-hour experiential learning s
 - [Pair online lectures with virtual role-play or simulation sessions to add experiential learning](online-lecture-virtual-roleplay-simulation.md)
 - [Select short, entertaining films and allocate four sessions per theme to sustain motivation](short-entertaining-films-four-sessions-strategy.md)
 - [Combined lecture plus simulated video-scenario sessions for teaching non-technical skills](lecture-plus-video-scenario-nts-training-strategy.md)
+- [Add goal-internalization coaching (group discussion of the personal meaning of learning content) so short-term motivation gains become sustainable](goal-internalization-coaching-strategy.md)
 
 ## Examples
 -

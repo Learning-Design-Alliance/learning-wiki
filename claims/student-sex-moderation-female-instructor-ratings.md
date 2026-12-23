@@ -53,3 +53,4 @@ Ordered logit models splitting treatment effects by self-reported student sex (T
 - [Neither student sex nor the anti-bias treatment changed evaluations of male instructors, though female students rated male instructors less positively](no-treatment-effect-male-instructors-by-student-sex.md) — related
 - [Ordered logit models confirm significant positive treatment effects on overall instructor and course ratings for female faculty, but not on teaching effectiveness](ordered-logit-female-faculty-treatment-effects.md) — related
 - [Male students showed a larger descriptive effect size (ES = +0.36) than female students (ES = +0.22), but the difference was not statistically significant](air-reading-gender-difference-not-significant.md) — related
+- [Accreditation-performance associations are larger and more precisely estimated for female students than for male students](gender-heterogeneity-internship-association.md) — related

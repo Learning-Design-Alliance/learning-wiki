@@ -52,3 +52,4 @@ Within-group pre/post comparison: all 60 full-category participants took the sam
 - [Effects of TBL on clinical decision-making and clinical reasoning are mixed across studies and seminar topics](tbl-clinical-decision-making-mixed-effects.md) — related
 - [Knowledge test performance rose significantly from pre- to post-VR training (46.7% to 86.7%) in one uncontrolled pre-post study](vr-chest-tube-knowledge-gains-significant.md) — related
 - [Medication knowledge and performance improved significantly from before to after the education program (P < 0.001)](pre-post-knowledge-performance-gains-both-groups.md) — related
+- [First-year medical students scored higher on a 10-item test of PRA methods after a day of PRA training than before it (3.47 to 8.80), in one group with no comparison](pratham-pretest-posttest-knowledge-gain.md) — related

@@ -134,6 +134,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Science Scholars Learning Community: a two-course, writing-intensive, team-taught interdisciplinary cluster comparing scientific and pseudoscientific thinking](../designs/science-scholars-lc-cluster-design.md)
 - [Just-in-time education (JITE) as a framework for integrating technosciences and humanities in pre-university education](../designs/just-in-time-education-framework.md)
 - [Our Place in the Universe: an interdisciplinary common core course using astronomy history to teach rational thinking](../designs/our-place-in-universe-hku-course.md)
+- [Integrated-education lesson design organized around one shared problem across five disciplinary contributions](../designs/integrated-education-quantum-tunneling-lesson-design.md)
 
 ## Key Sources
 - Benoit Tonnetti and Vanessa Lentillon-Kaestner. (2023). Interdisciplinarity in Physical Education: Effect on Students' Situational Interest. Educ. Sci. 13(4), 373. https://doi.org/10.3390/educsci13040373

@@ -58,3 +58,4 @@ One-way ANCOVA on SRL (seven-item scale) with pretest as covariate in the quasi-
 - [Post-test SRL scores do not differ significantly between intervention and control groups](srl-posttest-no-group-difference.md) — related
 - [Self-directed GenAI use does not significantly differ from traditional instruction on posttest GenAI literacy](self-directed-genai-no-literacy-gain.md) — related
 - [Pre-service teachers in a class given teacher-guided GenAI use had higher adjusted GenAI literacy test scores than classes with self-directed GenAI use or traditional instruction](teacher-guided-genai-higher-literacy.md) — related
+- [GenAI-supported and reading-based flipped classes did not differ significantly in self-reported posttest self-regulated learning](no-srl-difference-ai-fl-r-fl.md) — related

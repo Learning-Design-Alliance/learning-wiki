@@ -67,3 +67,4 @@ The report cites a study of rural Michigan school districts: "students with no h
 - [The Super Divya platform was largely accessible on phones, but internet connectivity and device capability were cited concerns for distribution to Nurse Mentors](super-divya-accessibility-connectivity-concerns.md) — related
 - [A minority of students preferred the offline task over the online task because of poor internet access](quarter-preferred-offline-due-poor-internet.md) — related
 - [EIA's mobile-technology scheme ignored contextual constraints: teachers could not charge devices due to insufficient electricity supply](eia-technology-electricity-mismatch.md) — related
+- [In a 2024 Los Angeles County sample, 46% of third graders and 70% of sixth graders had their own phone, higher than 2021 national rates](elementary-phone-ownership-risen-2024.md) — related

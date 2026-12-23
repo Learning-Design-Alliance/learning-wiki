@@ -48,3 +48,4 @@ Learning-domain item from the 91-student survey of 22 gamified microbiology TP s
 - [Medical students rated friendly peer competition and focus on the activity highest among the engagement features of gamified TurningPoint games, and focus on the prize lowest](peer-competition-focus-top-engagement-aspects.md) — a broader claim this one bears on
 - [Students most highly rated gamified TP games for practicing application of theoretical knowledge to clinical scenarios, prioritizing review concepts, and connecting complex concepts.](tp-games-foster-application-prioritization-connections.md) — related
 - [91% of treatment-group AI interactions were rated by students as fairly or very helpful](ai-peer-interactions-rated-helpful.md) — related
+- In every active lecture spanning three instructors and three topics, 82–100% of graduate-student respondents reported that interactive segments helped them stay engaged and check their understanding — related

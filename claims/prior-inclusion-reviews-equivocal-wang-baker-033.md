@@ -47,3 +47,4 @@ The review attributes this to Wang and Baker (1985), a meta-analysis of 11 studi
 ## Related Claims
 - [Inclusion in general is very unlikely to increase or decrease learning and psychosocial adjustment of children with special needs](inclusion-general-no-increase-or-decrease-learning-psychosocial.md) — related
 - [Inclusion shows a small, non-significant pooled advantage over segregated placement for overall psychosocial adjustment of children with SEN](inclusion-psychosocial-adjustment-smd-020-nonsignificant.md) — related
+- [Inclusion of students with SEN does not negatively impact typically developing peers, while outcomes for SEN students themselves are inconsistent across reviews](inclusion-peers-not-harmed-sen-outcomes-inconsistent.md) — related

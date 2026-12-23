@@ -68,3 +68,4 @@ Mixed-model analyses of accumulated minutes of MVPA found "there were no signifi
 - [Intervention troops spent a greater percentage of troop meeting time in physically active content than control troops](snap-intervention-troops-more-active-meeting-content.md) — related
 - [The SNAP intervention produced no significant effects on girls' BMI z-score, parent BMI, or reported behavioral outcomes beyond the troop meeting environment](snap-no-individual-bmi-or-behavior-effects.md) — related
 - [Intervention troops provided more healthful snack opportunities (fruit, vegetables, water) and fewer unhealthful ones (candy, cakes and cookies, sugar-sweetened beverages) than control troops](snap-intervention-snack-environment-healthful.md) — related
+- Sedentary behavior time was high and did not differ between nutritional-status and treatment groups in children aged 5–9 — related

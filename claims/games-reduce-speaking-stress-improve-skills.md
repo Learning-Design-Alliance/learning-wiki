@@ -71,3 +71,4 @@ Content analysis of semi-structured focus-group interviews with 30 undergraduate
 - [The authors interpret Duolingo users' confident speaking as reflecting reduced anxiety from becoming accustomed to speaking English with natives](duolingo-anxiety-reduction-confidence.md) — related
 - [Qualitative data indicate structured peer interactions supported students' shift from speaking hesitation to confidence in group discussions](tbl-qualitative-interactional-confidence.md) — related
 - [Interviewed English students said voice chatbots let them practise speaking more, at their own pace and without fear of being judged](vbc-student-perceptions-interviews-explored.md) — related
+- [Student self-assessments are in tension: most see gaming as balanced or beneficial, yet 81.4% would reduce gaming to improve academic performance](gaming-attitudes-tension-would-reduce.md) — related

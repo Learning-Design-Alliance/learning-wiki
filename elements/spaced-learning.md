@@ -13,7 +13,7 @@ generated:
 # Spaced Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 27 claims (15 for, 11 mixed, 1 against) · 25 studies (15 causal, 5 review, 4 quant-synthesis, 1 design), `q2`–`q4` · 4 of 25 report an effect size · 25 claims rest on one study
+> **Evidence** · 30 claims (17 for, 12 mixed, 1 against) · 27 studies (16 causal, 6 review, 4 quant-synthesis, 1 design), `q2`–`q4` · 5 of 27 report an effect size · 28 claims rest on one study
 
 ## Description
 Spaced learning is the element in which practice or review is distributed over time rather than massed together.
@@ -48,6 +48,8 @@ Spaced learning is the element in which practice or review is distributed over t
 - [At three-month follow-up, the spaced training group scores significantly higher than the concentrated group on total score and all three subscales](../claims/spaced-training-higher-followup-all-scores.md) [+W] — attached 2026-11-07 from Yan Xinjian et al. (2024), which proposed "Spaced training protocol of three 40-minute sessions with 20-minute active breaks for cosmetic suturing instruction"; tests this page's relationship.
 - [Adding spaced education to face-to-face lectures leads students to spend significantly more time on the learning content](../claims/spaced-education-increases-time-on-learning-content.md) [+W] — attached 2026-11-10 from Nkenke Emeka et al. (2012), which proposed "E-mail-delivered spaced education intervention with delayed multiple-choice questions and explanatory feedback".
 - [Students accepted the 14-day e-mail interval and did not perceive the spaced education e-mails as an intrusion](../claims/spaced-education-emails-accepted-14-day-interval.md) [~W] — attached 2026-11-10 from Nkenke Emeka et al. (2012), which proposed "E-mail-delivered spaced education intervention with delayed multiple-choice questions and explanatory feedback".
+- [A1 EFL adults' mean length of run in speech rose from 1.38 to 2.19 words over a course with spaced retrieval practice (eight learners, no control group)](../claims/srp-increased-mlr-a1-efl-adults.md) [+W] — attached 2026-12-23 from Dávila-Bajaña T et al. (2026), which proposed "Teacher-led Spaced Retrieval Practice intervention with varied retrieval activities for EFL vocabulary"; tests this page's relationship.
+- [Target Vocabulary Usage increased after SRP but not statistically significantly (medium effect size)](../claims/srp-target-vocabulary-usage-nonsignificant-increase.md) [~W] — attached 2026-12-23 from Dávila-Bajaña T et al. (2026), which proposed "Teacher-led Spaced Retrieval Practice intervention with varied retrieval activities for EFL vocabulary"; tests this page's relationship.
 
 ## The evidence by question
 - *Does spreading study or practice over sessions improve later retention more than massing the same amount of it?* [Spaced Practice Improves Retention](../claims/spaced-practice-improves-retention.md) [+S]

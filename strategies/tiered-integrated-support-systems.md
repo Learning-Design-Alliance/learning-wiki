@@ -51,6 +51,8 @@ The report recommends organizing integrated supports in tiers because all studen
 - [Multi-level institutional response to problematic internet use: digital wellbeing policies, psychoeducational curriculum programs, peer-led initiatives, and screening services](ia-multi-level-institutional-response-strategy.md)
 - [Pair universal SEL programs with targeted individual instruction for students with more intense needs](tiered-sel-universal-plus-targeted.md)
 - [Multi-level, context-sensitive student support combining mental-health services, academic mentoring, and disruption contingency policies in conflict-affected medical schools](multi-level-context-sensitive-medical-student-support.md)
+- [Context-responsive teacher recommendations: tailor supports to classroom conditions and learner needs, use deliberate peer-focused social strategies for autistic students, and embed students' intense interests to support engagement](context-responsive-teacher-inclusion-strategies.md)
+- [Contingent design principles for adapting multi-stakeholder workforce governance: tiered coordination, performance-based policy toolboxes, and graded model adaptation](gsea-contingent-design-principles-strategy.md)
 
 ## Examples
 -

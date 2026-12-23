@@ -51,7 +51,7 @@ sources:
 # Peer Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 69 claims (40 for, 28 mixed, 1 against) · 71 studies (24 causal, 13 quant-synthesis, 10 review, 9 qualitative, 6 design, 5 associational, 4 theoretical), `q1`–`q4` · 16 of 71 report an effect size · 58 claims rest on one study
+> **Evidence** · 16 claims (7 for, 9 mixed) · 22 studies (8 causal, 3 quant-synthesis, 3 associational, 3 qualitative, 2 review, 2 theoretical, 1 design), `q1`–`q4` · 4 of 22 report an effect size · 12 claims rest on one study
 
 ## Conditional relationship
 
@@ -183,6 +183,7 @@ Claims that bear on peer learning but do not change the model above, each with w
 - [Improvement from midterm to final exam was larger for the peer-reflection group, while final exam scores showed essentially no difference between groups](../claims/peer-reflection-larger-midterm-to-final-gain.md) [~W] — attached 2026-11-17 from Andrew J. Mason et al. (2015), which proposed "Instructors should promote effective problem-solving approaches through structured peer reflection with expert feedback"; tests this page's relationship.
 - [Serving as a peer educator improves medical students' exam performance on the clinical presentations they taught (Cohen's d = 0.33)](../claims/peer-educator-role-improves-exam-performance.md) [+W] — attached 2026-12-01 from Peets AD et al. (2009), which proposed "Involve all students in teaching small-group sessions as a 'win-win' strategy that improves both preparation and learning"; tests this page's relationship.
 - [Dyad practice yields higher patient-encounter performance test scores than single practice 2 weeks after training](../claims/dyad-training-higher-patient-encounter-performance.md) [+M] — attached 2026-12-13 from Tolsgaard MG et al. (2013), which proposed "Deliver basic clinical skills training in skills labs through dyad practice to reduce costs and train more students simultaneously"; tests this page's relationship.
+- [Undergraduate nursing students who received structured peer tutoring alongside lectures scored significantly higher on nursing research knowledge than students receiving lectures only (Cohen's d = 0.63)](../claims/peer-tutoring-higher-nursing-research-knowledge-oman.md) [+M] — attached 2026-12-23 from Jansi Rani Natarajan et al. (2026), which proposed "Integrate structured peer tutoring into theoretically demanding nursing courses to support understanding and academic self-confidence"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

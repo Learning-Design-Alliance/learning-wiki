@@ -46,3 +46,4 @@ Systematic review following Shulruf's five methodological steps, synthesizing tw
 
 ## Related Claims
 - [Cooperative Learning in physical education develops interpersonal skills, empathy, and leadership, occurring alongside academic gains](cl-pe-social-learning-outcomes.md) — a narrower finding that bears on this claim
+- [Cooperative learning meta-analysis documents significant positive effects across affective, cognitive, physical, and social learning domains](cooperative-learning-multidomain-meta-effects.md) — related

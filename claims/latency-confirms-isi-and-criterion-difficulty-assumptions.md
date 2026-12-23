@@ -70,3 +70,4 @@ Experiment 2 paired comparisons of first versus tenth correct retrieval latencie
 - [Relearning-to-criterion designs confound distribution of practice with amount of second-session practice](relearning-confound-distributed-practice-designs.md) — related
 - [First key-press latencies were longer for items correctly recalled on the first trial of a relearning session than on a later trial](first-trial-retrieval-latencies-longer-relearning.md) — a narrower finding that bears on this claim
 - [Successful retrieval during practice was more effortful for difficult than for easy items, as indexed by first-keypress latencies](retrieval-effort-longer-latencies-difficult-items.md) — related
+- [Experts show shorter model-estimated perception-to-control intervals with more focused temporal integration](expertise-shorter-perception-control-interval.md) — related

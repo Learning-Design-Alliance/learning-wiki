@@ -49,3 +49,4 @@ Paired t-tests within the randomized quasi-experimental pilot (SB-VLS group, n =
 - [Between-group effect sizes favoring SB-VLS over traditional lecture plus video lab demonstration were large for motivation, self-efficacy, and knowledge](sb-vls-between-group-large-effects-vs-vld.md) — related
 - [Self-efficacy and performance goal motivation did not change significantly in any of the three groups](no-change-self-efficacy-performance-goal.md) — reports the opposite
 - [Experimental and control groups were equivalent at pre-test on all motivation dimensions except test anxiety](grid-model-pretest-equivalence-except-anxiety.md) — related
+- [All three groups improved significantly from pre-test to post-test, with large within-group effects.](within-group-prepost-gains-all-groups.md) — related

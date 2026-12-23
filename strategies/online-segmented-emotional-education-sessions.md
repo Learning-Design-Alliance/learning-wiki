@@ -51,6 +51,8 @@ An implementable programme recipe: 32 hours of training over eight weekly sessio
 - Group Segmentation Emotional Education
 - [Implement guided reflective diary writing with weekly entries and individualized teacher feedback](guided-reflective-diary-writing-strategy-nursing.md)
 - [Sustained teacher professional development with coaching and professional learning communities](sustained-pd-coaching-plc-teacher-training.md)
+- [Use a three-module ERTL course sequence of context, situations, and individual with peer exchange, case discussion, and physiological relaxation practice](ertl-module-sequence-strategy.md)
+- [Deliver postgraduate well-being content through structured, standardized weekly sessions combining exposition, guided experiential activity, and group discussion](structured-weekly-wellbeing-session-strategy.md)
 
 ## Examples
 -

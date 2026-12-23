@@ -50,3 +50,4 @@ Survey descriptive statistics (Table 4): medians of 45 min per session (range 15
 - [An interactive forum organized in six 120-minute sessions produced a median pre-post overall score difference of 13% (P<0.001) among medical students](interactive-forum-score-improvement.md) — related
 - [Most surveyed UK therapists (59%) had received some form of selective mutism training, but only 15% received it during their professional qualification](sm-training-received-59-percent-15-percent-qualification.md) — related
 - [VR intervention dosage varied enormously across CRC studies, reflecting the absence of an evidence-based dose-recommendation system](vr-dosing-heterogeneity-no-dose-recommendation.md) — related
+- [A yearlong, high-dose (five days per week, 45-minute sessions, September-to-April) intervention may have been optimal for fostering meaningful reading growth in struggling third graders](high-dose-yearlong-dosage-reading-growth.md) — related

@@ -70,3 +70,4 @@ Episode from the “Cylinders” volume activity (Table 10): Dennis said filling
 - [Young children with limited vocabulary express metacognitive knowledge through behavioral and nonverbal expressions as well as verbalizations](nonverbal-behavioral-metacognitive-expressions.md) — related
 - [Children develop and demonstrate task-specific strategies through peer interaction, including instructing others and explaining why strategies work](task-specific-strategies-scaffolded-peer-interaction.md) — related
 - [Five-year-old children reveal metacognitive knowledge of self, others, universal properties of cognition, and task-specific strategies during peer interactions in mathematical measurement activities](metacognitive-knowledge-expressions-peer-interactions-measurement-activities.md) — a broader claim this one bears on
+- 90.9% of experimental students demonstrated medium or high reflective-evaluative competencies in self-assessment — related

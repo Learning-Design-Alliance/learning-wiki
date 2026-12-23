@@ -52,3 +52,4 @@ Setting comparison averaging across all 22 challenges in the survey. The report 
 - [The study's generalizability is limited by its rural, small, relatively homogeneous context](ai-helper-case-study-generalizability-limits.md) — related
 - [ITS effects are lower in studies including rural schools than urban or suburban settings](its-lower-effects-rural-schools.md) — related
 - [Technology use in high school physics classrooms is similar across rural, suburban and urban schools and increases with teacher experience and engagement indices](technology-use-similar-across-school-types.md) — related
+- [Urban CHWs scored significantly higher than rural CHWs after adjustment](urban-location-predicts-chw-knowledge.md) — related

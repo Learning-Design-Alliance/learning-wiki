@@ -51,3 +51,5 @@ Quasi-experiment comparing an experiment class (35 students, open-ended VBA for 
 - [The article reports that PBL raised average creative thinking ability above a class taught with the ATI model, which it calls the control class](pbl-above-control-creative-thinking.md) — related
 - [Students show fear of solving problems outside taught methods, limiting creative thinking performance](student-fear-of-untaught-methods-limits-creativity.md) — related
 - [Experimental-group students more often produced complete learning-media packages (basic competencies, teaching materials, media, and evaluation) than control-group students](complete-learning-media-packages-experimental-higher.md) — related
+- [Students' confidence in applying mathematical models rose from 2.45 to 4.05 of 5 over a unit using a VBA modeling environment in a single-group pre-post study](vba-modeling-confidence-gain.md) — related
+- [Grade 11 students taught astronomy through inquiry with a VBA model scored much higher on research-skill tasks than a traditionally taught class (d = 1.35)](vba-modeling-large-effect-research-skills.md) — related

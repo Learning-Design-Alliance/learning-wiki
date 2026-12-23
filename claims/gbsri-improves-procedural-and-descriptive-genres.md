@@ -51,3 +51,4 @@ Genre-level comparison of pre-test and post-test means in the same one-group pre
 - [Students expressed positive overall opinions of GBSRI, rating Independent Practicing highest and Post-writing lowest](gbsri-positive-student-opinions-stage-ratings.md) — related
 - [Students' PHP test scores increased significantly from pre-test to post-test (p < 0.001)](php-its-significant-learning-gains.md) — related
 - [Both groups improved significantly from pre-test to post-test with no pre-existing difference between them](significant-pre-post-gains-both-esp-groups.md) — related
+- [Argumentative writing quality rose overall from pretest through cycle 2 of a yearlong genre-based curriculum, with the timing of gains differing by grade](argumentative-writing-quality-yearlong-genre-instruction.md) — related

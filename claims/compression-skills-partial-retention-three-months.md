@@ -70,3 +70,4 @@ The same mixed-effects sensitivity model estimated a statistically significant d
 - [CPR feedback devices improve skill retention at 3 months for compliance and overall metrics, but not for mean depth or mean rate](feedback-devices-skill-retention-three-months.md) — related
 - [A brief 25-minute progressive chest-compression training session immediately improved overall compression scores among primary health care personnel](phc-compression-score-improved-post-training.md) — related
 - [Three months after an AI-literacy course, its students still scored above the comparison classes, and the share at the high level had slipped from 34.9% to 30.1%](delayed-post-test-86-percent-retention.md) — related
+- [Six learners' expert-rated skill levels rose by 1.23 levels from pre-test to post-test after mechanism-guided feedback over three sessions, with partial loss between sessions, in one single-group pre-post study](mechanism-guided-cumulative-gains-retention.md) — related

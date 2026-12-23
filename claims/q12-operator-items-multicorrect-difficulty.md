@@ -71,3 +71,4 @@ Item-analysis finding from the first MC implementation: on multi-correct items, 
 - [Upper-level students show inconsistent reasoning about the position-space wave function across consecutive questions](qm-inconsistent-reasoning-position-representation.md) — related
 - [QMAT data reveal widespread student difficulties relating the Hamiltonian to time evolution of quantum states](qmat-hamiltonian-time-evolution-difficulties.md) — related
 - [Graduate students recall Ehrenfest's theorem as a memorized fact but many do not understand how it is derived mathematically](ehrenfest-theorem-recalled-by-rote-not-understood.md) — related
+- [A Boolean-logic episode combined immediate feedback, teacher explanation and a fresh item, with most students subsequently applying the operators correctly](boolean-logic-episode-feedback-explanation-fresh-item.md) — related

@@ -79,3 +79,4 @@ Controlled before-and-after study (Binnie et al.) evaluating undergraduate denta
 - [K-12 flipped classrooms yield neutral or positive effects on student achievement compared with traditional classrooms, with no reported detrimental effect](k12-flipped-classroom-achievement-neutral-or-positive.md) — related
 - [Students in the flipped section reported higher satisfaction and perceived learning despite equivalent exam grades](flipped-section-higher-perceived-learning-satisfaction.md) — related
 - [Medical students typically indicate a preference for flipped classroom active learning environments over traditional lecture-based instruction](students-prefer-flipped-over-lecture.md) — related
+- [Plant taxonomy students in a smart-platform-supported flipped classroom scored slightly higher on the theory exam than the previous year's lecture cohort (d = 0.33)](flipped-classroom-theory-exam-advantage-plant-taxonomy.md) — related

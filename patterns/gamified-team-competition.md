@@ -105,8 +105,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Peer Instruction](../patterns/peer-instruction.md): a short question-and-discussion routine within a lecture, with committed individual answers. This pattern is a longer event with persistent teams, cumulative points and standings.
 
 ## Examples
+
 - [SonoGames: a competitive game-based simulation workshop for radiology residents](../designs/sonogames-workshop-format-element.md)
 - [CRUSH: team-based competition gamification layered over a conventional 2-day POCUS workshop](../designs/crush-team-competition-gamified-pocus-workshop.md)
+- [Three-round elevator-pitch team competition with multi-source formative assessment and immediate feedback](../strategies/three-round-pitch-competition-formative-assessment-strategy.md)
 
 ## Key Sources
 - Kirsch J, Spreckelsen C. (2023). Caution with competitive gamification in medical education: unexpected results of a randomised cross-over study. BMC Medical Education 23:259. https://doi.org/10.1186/s12909-023-04258-5

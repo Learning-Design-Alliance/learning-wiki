@@ -76,3 +76,4 @@ The review reports studies of the effect of stimulus on thought processes in ope
 - [K2 MCQs under Bloom's taxonomy rose from 84 (35.0%) to 123 (51.3%) and K1 items fell from 156 to 117 from pre-training to post-training, in one uncontrolled pre-post study](fdp-increases-k2-cognitive-level-items.md) — related
 - [ChatGPT-3.5's performance was largely unaffected by question format, but it did poorly on critical-thinking questions](chatgpt-performance-unaffected-question-format.md) — related
 - [ChatGPT use showed negligible effects on undergraduate higher-order critical thinking (analyzing, evaluating, creating)](chatgpt-negligible-higher-order-effects.md) — related
+- On Bloom's-mapped post-test items, students scored highest on Analyze (88.89% ± 19.60), with the Create item showing a ceiling effect (100.00% ± 0.00) — related
