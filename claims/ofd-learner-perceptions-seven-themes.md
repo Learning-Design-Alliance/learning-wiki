@@ -61,3 +61,4 @@ Qualitative semi-structured interviews with four OFD participants (S1–S4), ana
 - [Interview themes indicated PBL increased students' thesis-project skills, enhanced their autonomy and independence, and promoted their dignity and status](pbl-thesis-skills-autonomy-dignity-interviews.md) — related
 - [Students and teachers reported improved autonomous learning, participation, and peer interaction in interviews after the integrated course](wfc-boppps-interviews-autonomous-learning.md) — related
 - [EFL learners report positive attitudes toward chatbot-assisted vocabulary learning, citing autonomy, motivation, and reduced boredom](efl-learner-attitudes-chatbot-vocabulary.md) — related
+- [Student interviews identified visualization, iterative feedback, and teacher scaffolding as mechanisms of the unit's motivational benefits, alongside cognitive overload and technical challenges](kortam-2026-interview-themes.md) — related

@@ -50,6 +50,7 @@ The article's respondents judged current school initiatives insufficient and rec
 - [Strengthen school-based mental health services, special educators and early-detection awareness programmes for depression and learning disorders](strengthen-school-mental-health-and-educator-services.md)
 - [Community mobilization through sensitization campaigns, monthly meetings, and VDC/SMC involvement](score-community-mobilization-vdc-smc.md)
 - [Implement school-wide bullying interventions involving the entire school community](school-wide-bullying-intervention-strategy.md)
+- [Deploy 'Tuberculosis Alert' beyond classrooms in community outreach, awareness campaigns, and screening-related educational activities](tb-alert-community-outreach-deployment.md)
 
 ## Examples
 -

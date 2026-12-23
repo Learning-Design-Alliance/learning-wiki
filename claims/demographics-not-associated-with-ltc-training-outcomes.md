@@ -70,3 +70,4 @@ Multivariate linear regression in the 90-student study, controlling for gender, 
 - [No significant univariate relationship existed between nurses' demographic characteristics and total QR-code acceptance score](no-univariate-demographic-acceptance-relationship.md) — related
 - [Final-tertile mean score and practice frequency independently predict exam score after adjusting for demographics](regression-tertile3-frequency-predict-exam.md) — related
 - [Knowledge scores at two months differed significantly by gender, with no significant relationship between personal characteristics and knowledge before or immediately after the program](gender-knowledge-two-month-difference.md) — reports the opposite
+- [In multivariable regression, group membership remained a significant positive predictor of post-test scores on five of six outcomes after demographic covariates](regression-confirms-group-predictor.md) — related

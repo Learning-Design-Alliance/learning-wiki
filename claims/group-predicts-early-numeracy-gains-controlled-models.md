@@ -50,3 +50,4 @@ Mixed-effect linear regression models of pre-post early numeracy scale differenc
 - [Child characteristics and group did not influence verbal comprehension change comparisons in regression models](no-covariate-effects-verbal-comprehension-gains.md) — related
 - [Child characteristics moderated PD effects on number concepts: boys, children from high-income families and children whose first language was not English received higher number concepts scores](child-characteristics-moderate-number-concepts-pd-effects.md) — related
 - [Seminar group membership remained a significant predictor of improvement after controlling for pretest scores (η²p = 0.075)](seminar-ancova-group-effect.md) — related
+- [In multivariable regression, group membership remained a significant positive predictor of post-test scores on five of six outcomes after demographic covariates](regression-confirms-group-predictor.md) — related

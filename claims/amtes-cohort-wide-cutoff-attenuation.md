@@ -50,3 +50,4 @@ Sensitivity analysis excluding 391 of 3004 practices (13.02%) time-stamped on or
 - [Adding the AMTES platform score to two prior physical-examination course scores increases cross-validated prediction of OSCE scores (ΔR2=0.096)](amtes-incremental-prediction-prior-exams.md) — related
 - [Adding practice volume and case breadth does not improve cross-validated prediction of OSCE scores beyond the platform score](amtes-practice-dose-no-predictive-gain.md) — related
 - [The AMTES score associates more strongly with the OSCE history-content subscore than with the communication block](amtes-content-vs-communication-association.md) — related
+- [Voluntary extracurricular AMTES use is associated with a 2.09-point higher final history-taking examination score in propensity score-matched comparisons](amtes-voluntary-use-att-2-points.md) — related

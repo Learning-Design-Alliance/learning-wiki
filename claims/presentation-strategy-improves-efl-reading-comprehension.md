@@ -56,3 +56,4 @@ Quasi-experiment with 61 intermediate EFL learners at Chabahar Maritime Universi
 - Nine of ten scored treatment-group participants performed at high-intermediate or advanced ESL reading comprehension levels on the TABE-CLAS-E posttest — related
 - Intertextuality-aware instruction improves reading comprehension of intermediate EFL learners versus control instruction — related
 - [Dynamic assessment produced significantly higher EFL reading comprehension scores than non-dynamic assessment on an immediate non-dynamic post-test](dynamic-assessment-outperforms-non-dynamic-reading-posttest.md) — related
+- [Learning-oriented assessment significantly improves Iranian EFL learners' reading comprehension compared with traditional assessment (d = 1.26)](loa-improves-efl-reading-comprehension-iran.md) — related

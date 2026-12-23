@@ -54,3 +54,4 @@ ANCOVA on combined 2017–2018 data from a sophomore molecular biology class of 
 - [Prior science experience and science interest related less strongly to quiz performance in intervention than comparison classrooms](cooperative-learning-levels-playing-field-achievement.md) — related
 - [Incoming cumulative college GPA significantly and positively predicts exam performance in introductory biology](incoming-gpa-predicts-intro-biology-exam-performance.md) — related
 - [The participant group outperformed the comparison group on final exams by 6–8% and achieved more A and B course grades](participant-group-outperformed-comparison-group.md) — related
+- [GPA distributions differed significantly between the intervention and control cohorts at baseline and were therefore adjusted for in analysis](baseline-gpa-imbalance-covariate.md) — related

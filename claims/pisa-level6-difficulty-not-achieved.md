@@ -48,3 +48,4 @@ Within the level 3 proficiency analysis of the percentage-of-success comparison,
 - [Percentage of correct answers improved over OECD and Spain references at all three PISA proficiency levels: 57% at level 1, 63.6% at level 2, and 100% at level 3](pisa-proficiency-level-success-improvements.md) — related
 - [First-grade gifted 'physicists' pupils overwhelmingly reach the highest PISA science proficiency levels, unlike their grammar-school counterparts](gifted-first-graders-top-pisa-levels.md) — related
 - [4th-grade gifted 'physicists' perform on average at grammar-school level on PISA science but with roughly three times the concentration of top performances](physicists-top-performance-concentration-pisa.md) — related
+- [Students' formulating difficulties concentrate in transforming real-life situations into mathematical structures, identifying relationships and variables, and constructing representations](formulating-is-hardest-literacy-process.md) — related

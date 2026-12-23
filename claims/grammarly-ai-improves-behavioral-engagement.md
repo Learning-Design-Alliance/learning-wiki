@@ -52,3 +52,4 @@ ANCOVA analysis of the two-arm randomized controlled trial (N = 120 postgraduate
 - [AI-equipped writing instruction improves self-efficacy for writing relative to non-equipped instruction at post-intervention](grammarly-ai-improves-writing-self-efficacy.md) — related
 - [AI-assisted instruction produced significantly larger writing score gains than conventional instruction, with an effect size of d = 1.03](ai-writing-gains-pakistani-esl.md) — related
 - [ChatGPT-integrated instruction produced significantly higher post-test writing motivation scores than conventional instruction among EFL learners, with a medium effect size](chatgpt-instruction-enhanced-efl-writing-motivation.md) — related
+- [AI-assisted microlearning significantly raised all four engagement components, with η2 ranging from 0.327 (social) to 0.849 (behavioral) as printed by the article.](ai-microlearning-engagement-components.md) — related

@@ -50,3 +50,4 @@ Independent-samples t-test comparing two groups of 30 pre-intermediate EFL learn
 - [Elementary EFL learners taught through web-based instruction significantly outperform traditionally taught learners in reading comprehension](web-based-instruction-outperforms-traditional-reading.md) — related
 - [Flipped model of instruction has a significant positive effect on Iranian EFL learners' reading comprehension](flipped-instruction-improves-efl-reading-comprehension.md) — related
 - [Supplementary textbook use (Khate Sefid) improves reading comprehension of Iranian female high school EFL learners compared with the national textbook alone](khate-sefid-supplementary-textbook-improves-reading-comprehension.md) — related
+- [Learning-oriented assessment significantly improves Iranian EFL learners' reading comprehension compared with traditional assessment (d = 1.26)](loa-improves-efl-reading-comprehension-iran.md) — related

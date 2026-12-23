@@ -41,6 +41,7 @@ The article derives three design directions for future LLM-generated feedback sy
 ## Related Strategies
 
 - [Upgrade retrieval to Agentic RAG and adopt context-aware emotive narration to reduce cognitive load](agentic-rag-and-context-aware-audio-upgrades.md)
+- [Help learners develop an informed understanding of AI feedback affordances and limitations, and moderate feedback quantity and tone](address-ai-feedback-attitudes-strategy.md)
 
 ## Examples
 -

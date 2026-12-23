@@ -62,4 +62,4 @@ Pairwise moderator comparisons of presentation modality (audio-tape, computer sc
 - [Virtual patient simulations were delivered via immersive systems (nine studies) or desktop-based platforms (ten studies), all as single-session interventions](vp-technology-modalities-single-session.md) — related
 - Screen reading is slower than reading from printed out material according to prior literature reviewed — related
 - [Consumer-technology headset displays can improve learners' immersion in virtual-world learning activities](consumer-headset-improves-vw-immersion.md) — a broader claim this one bears on
-- [Later meta-analysis finds small positive effect of headset immersive VR versus non-immersive instruction, moderated by learner level and domain](immersive-vr-small-average-benefit-wu-2020.md) — related
+- Later meta-analysis finds small positive effect of headset immersive VR versus non-immersive instruction, moderated by learner level and domain — related

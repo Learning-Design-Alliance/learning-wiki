@@ -49,6 +49,7 @@ The article describes a multi-phase quality-assurance approach for GP supervisor
 - [Maintain qualifications through stroke-specific continuing education, quality assurance review, and minimum outcome benchmarks](maintenance-qualifications-cme-qa-benchmarks.md)
 - [Supervisor modelling of pharmacological reasoning with patient-pertinent questions between meetings](supervisor-modelling-psychotropic-reasoning.md)
 - [Structure school excursions with preparation before, educational activities during, and evaluation after the trip](excursion-preparation-action-evaluation-cycle.md)
+- [Structure simulated clinical sessions with a dedicated post-session supervision and accompaniment phase](simulated-session-supervision-accompaniment-phase-strategy.md)
 
 ## Examples
 -

@@ -70,3 +70,4 @@ Table 4 row for the post-intervention SRSSDL total score: experimental 218.89 ±
 - [SDL improvement held in learning motivation, planning and implementation, and self-management, but not in interpersonal communication](sdl-dimensions-mixed-oamas.md) — related
 - [The blended group's total independent learning ability score and its learning motivation, learn-and-collaborate, and self-management dimensions were significantly higher than the control group's](independent-learning-ability-dimensions-higher-blended-group.md) — related
 - [Before the internship, the experiment and control groups did not differ significantly on SRSSDL self-directed learning dimensions or in gender and educational background composition](srsdl-baseline-equivalence-ed-intern-groups.md) — related
+- [I3E intervention raises nursing interns' academic self-efficacy, including learning ability and learning behaviour subdomains](i3e-intervention-raises-academic-self-efficacy.md) — related

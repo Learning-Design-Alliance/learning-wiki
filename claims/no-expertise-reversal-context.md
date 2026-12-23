@@ -59,3 +59,4 @@ Secondary analysis in the ANCOVA of 145 first-year medical students, with pretes
 - [Performance on word-meaning scaffolding strongly predicts global understanding, providing diagnostic information on instructional needs](word-meaning-scaffolding-predicts-global-understanding.md) — related
 - [Learning effects differ strongly across individual learners, with a subgroup overgeneralizing refutation information to congruent items, and prior knowledge does not moderate the text effect](individual-differences-refutation-overgeneralization.md) — related
 - [Experiment 1 found no significant interaction between treatment condition and prior knowledge on posttest scores](exp1-no-prior-knowledge-interaction.md) — related
+- [Year-2 students with less prior clinical exposure showed larger pretest-to-posttest knowledge gains than year-3 students, regardless of instructional method](year-2-students-larger-knowledge-gains.md) — related

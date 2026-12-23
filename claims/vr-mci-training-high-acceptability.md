@@ -48,3 +48,4 @@ Mixed-methods evaluation with 95 Swedish healthcare professionals and nursing st
 - [Physical symptoms such as dizziness and nausea are common during VR MCI training and can degrade training quality for some users](vr-mci-training-physical-symptoms.md) — a narrower finding that bears on this claim
 - [Participants express high satisfaction with VR MCI training and motivation to repeat it](vr-mci-training-satisfaction-motivation-repeat.md) — related
 - [MR-MCI training shows promise in preparing medical first responders for mass casualty incidents and may increase training frequency](mr-mci-training-shows-promise.md) — related
+- [VR-trained trainees report greater confidence and perceived competence in mass casualty tasks, but not higher ratings of session structure or overall management understanding](vr-training-questionnaire-confidence-mixed.md) — related

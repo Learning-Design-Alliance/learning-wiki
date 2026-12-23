@@ -51,3 +51,4 @@ Subgroup analysis of the RCT (Table 6) showed 'Younger participants (7–9 years
 - [Training benefits in character reading and rapid naming were greater for children younger than 10 years old than for older children](age-under-10-moderates-phonological-training-benefits.md) — related
 - [Age moderates exercise effects in opposite directions: adolescents benefit more for inhibitory control, younger children more for working memory](age-moderates-exercise-effects-opposite-directions.md) — related
 - [Mindfulness training improves EFs most in 7–9 year-olds with initially poorer EFs, and yoga improves EFs where physical training alone does not](mindfulness-yoga-ef-gains-poorest-gain-most.md) — related
+- [Age moderated the intervention effect on the Decision Performance Index: younger participants were more responsive to individualised training](age-moderates-decision-performance-gains.md) — related

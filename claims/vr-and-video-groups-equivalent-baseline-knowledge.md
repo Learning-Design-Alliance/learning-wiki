@@ -49,3 +49,4 @@ Independent t test comparing pretest knowledge of AT between the 30-student VR g
 - [In the same RCT, no significant between-group differences were observed in baseline theoretical knowledge or clinical skills scores before teaching](pbl-virtual-simulation-no-baseline-differences-trauma-orthopedics.md) — a broader claim this one bears on
 - [The VR group scored significantly higher (+2.17 points) than the 2D video group on residential environment evaluation skills](vr-group-higher-rea-evaluation-skills.md) — related
 - [Oral placement therapists viewing unmodified 2D lecture video scored higher on a knowledge test than those viewing modified stereoscopic 3D VR video (92.00% vs 77.80% average)](vr-video-lower-knowledge-test-than-2d-lecture.md) — related
+- [WBVE and F2F groups had comparable pretest knowledge scores (mean difference –0.17, P=.70), confirming baseline equivalence](wbve-f2f-comparable-pretest-knowledge.md) — related

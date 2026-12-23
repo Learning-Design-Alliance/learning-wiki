@@ -50,6 +50,7 @@ The review's forward-looking design recommendation: because motivation declines 
 - [Pace and vary gamified activities, and offer self-directed options, to mitigate learner fatigue](pace-and-vary-gamified-activities-to-mitigate-learner-fatigue.md)
 - [Design gamified learning experiences tied to learning objectives with adaptive difficulty, narrative, and refreshed mechanics](gamification-design-for-sustainable-engagement.md)
 - [Future fire safety games should add difficulty levels and multi-touch interaction for young learners](future-fire-games-difficulty-levels-multi-touch.md)
+- [In future comparative research, vary gamification strategies—adaptive difficulty levels, team-based competition, and social collaboration—and measure effects on motivation, cognitive load, and skill acquisition](comparative-gamification-strategy-research-strategy.md)
 
 ## Examples
 -

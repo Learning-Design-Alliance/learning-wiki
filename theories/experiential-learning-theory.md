@@ -109,6 +109,7 @@ In response to the last two criticisms, some accounts propose a **revised experi
 - [The P-A.I.R. framework: a four-step structured AI-use cycle of identify, explain, replicate, and reflect](../designs/pair-framework-identify-explain-replicate-reflect.md)
 - [Use style-specific clinical teaching designs for the four Kolb learner types during internship](../strategies/style-specific-clinical-teaching-designs.md)
 - [Holistic Reflection Model (Bass et al., 2017): six measurable domains structuring reflective writing](../designs/bass-holistic-reflection-model-six-domains.md)
+- [Transferable STEAM-PE template: identify a signature technique, map it onto STEAM questions, and embed low-cost sensing in an experiential cycle](../strategies/signature-technique-steam-inquiry-template.md)
 
 ## Key Sources
 - Kolb, D. A. (1984). *Experiential learning: Experience as the source of learning and development*. Prentice-Hall.

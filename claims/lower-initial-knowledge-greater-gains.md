@@ -50,3 +50,4 @@ A correlational analysis of the combined sample of children who played the game 
 - [Initial level and growth were negatively related within phonological awareness and letter-name knowledge, consistent with a compensatory pattern](negative-intercept-slope-within-code-related-skills.md) — possibly the same claim (merge candidate)
 - [Prior Knowledge Determines New Learning](prior-knowledge-determines-new-learning.md) — related
 - [Children with lower prior certainty beliefs benefited more from the intervention than those with higher prior certainty beliefs](lower-prior-certainty-benefited-more.md) — related
+- [Number sense scores rose significantly from pretest to posttest among fourth-grade students with low initial number sense in the experimental group (d = 0.59)](number-talks-improve-low-number-sense-students.md) — related

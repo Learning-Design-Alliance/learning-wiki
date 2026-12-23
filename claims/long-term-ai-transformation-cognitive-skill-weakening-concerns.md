@@ -94,3 +94,5 @@ Student long-term-effects sub-theme from the interviews. A participant described
 - [The article classifies unmediated GenAI's pedagogical risks in physics education as two illusions and two erosions](genai-illusions-erosions-physics-education.md) — related
 - [Reviewed studies flag deskilling, plagiarism, and erosion of human agency as risks of AI in creative education](ai-creativity-deskilling-plagiarism-risks.md) — a broader claim this one bears on
 - [Pre-service teachers' perceptions of GAI in instructional training are dual-edged: two-thirds intend to continue use while one-third is reluctant](gai-interviews-dual-edged-perceptions.md) — related
+- [Thematic analysis of student reflections shows independence-in-learning growing sharply while new concerns about overreliance, foundational erosion, and superficial understanding emerged](a3-thematic-shift-independence-vs-overreliance.md) — related
+- [Faculty focus groups identified AI's benefits (personalised, multimodal, efficient learning) alongside concerns about credibility, overreliance, and limits in practical medical training](faculty-fgd-themes-ai-learning.md) — related

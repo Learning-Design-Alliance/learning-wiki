@@ -14,7 +14,7 @@ generated:
 # Simulation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 806 claims (568 for, 209 mixed, 29 against) · 529 studies (266 causal, 97 design, 83 review, 39 quant-synthesis, 22 associational, 19 qualitative, 3 theoretical), `q1`–`q4` · 83 of 529 report an effect size · 792 claims rest on one study
+> **Evidence** · 807 claims (569 for, 209 mixed, 29 against) · 530 studies (267 causal, 97 design, 83 review, 39 quant-synthesis, 22 associational, 19 qualitative, 3 theoretical), `q1`–`q4` · 83 of 530 report an effect size · 793 claims rest on one study
 
 ## Description
 A simulation is an interactive model of a real or hypothetical system — physical, biological, economic, social, or procedural — in which learners take actions, observe the consequences, and adjust their approach. Unlike a [Demonstration](demonstration.md), which presents expert performance for observation, a simulation makes the learner the actor, embedding practice inside a simplified environment where errors are safe and consequences are visible.
@@ -873,6 +873,7 @@ Simulations support learning by making system dynamics explorable: learners buil
 - [VR simulation produces larger increments in triggered interest in classroom management than a video viewing task among student teachers](../claims/vr-higher-triggered-interest-than-video-classroom-management.md) [+M] — attached 2026-12-23 from Yizhen Huang et al. (2023), which proposed "Immersive VR classroom simulation for classroom management training".
 - [VR simulation produces larger increments in self-efficacy in classroom management than a video viewing task](../claims/vr-higher-self-efficacy-than-video-classroom-management.md) [+M] — attached 2026-12-23 from Yizhen Huang et al. (2023), which proposed "Immersive VR classroom simulation for classroom management training".
 - [Immersion level moderates the model: IVR showed a stronger control–presence effect and stronger flow effects on motivation, interest, and self-efficacy, while Desktop VR reduced extraneous cognitive load more effectively](../claims/ivr-desktop-vr-moderating-effects.md) [~W] — attached 2026-12-23 from Choon-Hoon Hii et al. (2025), which proposed "VR nasogastric tube feeding training system in immersive and desktop variants".
+- [Post-test newborn-care knowledge was significantly higher among mothers who received the PTM with newborn simulation than among controls](../claims/ptm-simulation-higher-posttest-knowledge.md) [+W] — attached 2026-12-23 from Kavya C et al. (2026), which proposed "Prenatal Training Module (PTM) with newborn simulation model for primipara mothers' newborn-care education".
 
 ## Design Decisions
 <!-- Decision section (2026-09-30 pilot): drafted from the linked claim pages only; every choice

@@ -51,6 +51,7 @@ The article recommends that preventative Tier 2 for at-risk first graders be int
 
 - [Deliver high-dosage tutoring as recurring 30-minute sessions two to three times per week over 12 weeks](high-dosage-tutoring-30-minute-sessions-12-weeks.md)
 - [Use two-stage gated screening: an early reading screen followed by several weeks of progress monitoring before confirming at-risk status](two-stage-gated-screening-at-risk-readers.md)
+- [Deliver math interventions with small instructor–student ratios and adequate session dosage, monitoring both as fidelity dimensions](small-group-and-dosage-monitoring-math-intervention.md)
 
 ## Examples
 -

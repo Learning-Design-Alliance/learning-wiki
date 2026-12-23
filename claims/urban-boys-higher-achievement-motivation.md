@@ -52,3 +52,4 @@ Multivariate ANOVA found a significant gender-by-region interaction in achieveme
 - [Demographics predict school belonging: girls, urban youth, immigrants, and high-SES youth report higher belonging, while achievement is trivially related](demographic-predictors-of-school-belonging.md) — related
 - [Self-efficacy is higher in girls and amotivation higher in boys among primary students](gender-differences-self-efficacy-amotivation-primary.md) — related
 - [Findings on gender differences in engagement with adaptive learning platforms are mixed, with some studies showing higher engagement among girls and others among boys](gender-engagement-adaptive-platforms-mixed.md) — related
+- [Intervention effects did not differ significantly by gender or urban–rural residence](legal-publicity-effects-no-demographic-moderation.md) — related

@@ -55,3 +55,5 @@ Quasi-experimental pre-post study of eight primary schools in Sonora, Mexico (18
 - [Boys and girls in both groups developed fitness similarly, showing no significant gender differences in pre-to-post developmental slopes on any component](tgfu-fitness-gender-similar-slopes.md) — related
 - [An eight-month physical education program produced a statistically significant physical activity difference between experimental and control groups of primary school children](pe-program-increased-primary-pa.md) — related
 - [Cardiorespiratory endurance showed no significant pre-post change in either the control or the experimental group](cardiorespiratory-endurance-unchanged-both-groups.md) — related
+- [IFT outperformed conventional PE on all six individual health-related fitness indicators after adjustment for baseline](ift-superior-all-six-indicators.md) — related
+- [Sports skill instruction produced greater physical fitness gains, with a significant gender difference in physical fitness](sports-skill-pe-greater-physical-fitness-gains.md) — related

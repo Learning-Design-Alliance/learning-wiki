@@ -69,3 +69,4 @@ Independent-samples t-test of post-test problem-solving accuracy by gender in th
 - [Men reported higher monitoring judgments on health math problems than women, even accounting for performance accuracy](gender-difference-monitoring-judgments-health-math.md) — reports the opposite
 - [Participation in the CPSSM module was associated with modest pre-post gains in problem-solving accuracy, significant overall and largest among students with high baseline metacognitive awareness](cpssm-gains-problem-solving-accuracy.md) — related
 - [The significant pre-to-post accuracy gain held for male, female, British and international students alike](accuracy-gain-across-gender-and-nationality-subgroups.md) — related
+- [Male and female students showed no statistically significant difference in diagnostic decision-making accuracy in the VPAR study](no-gender-difference-vpar-accuracy.md) — reports the opposite

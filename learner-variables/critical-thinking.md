@@ -13,7 +13,7 @@ generated:
 # Critical Thinking
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 276 claims (204 show a difference, 40 mixed, 32 no difference) · 193 studies (105 causal, 28 review, 21 associational, 12 design, 10 quant-synthesis, 9 theoretical, 8 qualitative), `q1`–`q3` · 39 of 193 report an effect size · 274 claims rest on one study
+> **Evidence** · 279 claims (207 show a difference, 40 mixed, 32 no difference) · 195 studies (107 causal, 28 review, 21 associational, 12 design, 10 quant-synthesis, 9 theoretical, 8 qualitative), `q1`–`q3` · 40 of 195 report an effect size · 277 claims rest on one study
 
 ## Description
 Critical thinking is purposeful, reasoned evaluation: asking who is presenting information, in what context and on what evidence, considering several perspectives and kinds of evidence before drawing an inference, and using that to make decisions and solve problems. It combines a set of reasoning skills with a disposition to use them. It is often measured by questionnaires about attitudes toward critical thinking, as well as by reasoning tasks.
@@ -334,6 +334,9 @@ It draws on [metacognition](metacognition.md) (monitoring one's own reasoning), 
 - [Overall critical thinking disposition category shifted from 100% unsatisfactory at baseline to 80% satisfactory immediately after the VR program](../claims/ctd-category-shift-80-percent-satisfactory.md) [+M] — measured as an outcome of the instruction studied
 - [Total VR knowledge scores correlated positively and significantly with critical thinking disposition scores both immediately after and two months after the program](../claims/knowledge-ctd-positive-correlation.md) [+M] — learners who differ on it differ in outcomes
 - [LLM chatbots enhance conceptual understanding and feedback efficiency when used as metacognitive tools but may suppress higher-order thinking when used for answer generation and task completion](../claims/chatbots-metacognitive-tools-vs-answer-generators.md) [~M] — measured as an outcome of the instruction studied
+- [AI-assisted feedback and assessment significantly improved design students' critical thinking dispositions relative to a no-AI control after controlling for pre-test scores](../claims/ai-feedback-improves-design-students-critical-thinking.md) [+M] — measured as an outcome of the instruction studied
+- [Culturally integrated TEE-model Pancasila and Civic Education teaching materials significantly improve secondary students’ critical thinking skills compared with conventional materials](../claims/tee-cultural-materials-improve-critical-thinking.md) [+M] — measured as an outcome of the instruction studied
+- [The AI-assisted experimental group improved significantly from pre-test to post-test on critical thinking dispositions (Wilcoxon p < 0.001)](../claims/ai-group-significant-pre-post-gain.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **California Critical Thinking Disposition Inventory** (Facione et al., 2001): learner questionnaire on attitudes and dispositions toward critical thinking.

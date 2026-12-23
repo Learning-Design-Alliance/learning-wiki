@@ -51,3 +51,4 @@ Reaction-level survey of the gamification participants using the 18-item GUESS s
 - [Student satisfaction with the gamified radiology training exceeds the acceptance cutoff across all seven TAM components, with enjoyment among the highest-rated dimensions](tam-satisfaction-above-cutoff-all-components.md) — related
 - [In a pilot with 54 ninth-grade students, MEEGA+ responses were largely positive across design, challenge, perceived learning, and social interaction](missionmotion-pilot-meega-positive-ratings.md) — related
 - [Gamification did not increase behavioral engagement, enjoyment, usability, or satisfaction in a single session](gamification-no-behavioral-engagement-effect.md) — related
+- [Users reported good overall satisfaction with the Co-Surgeon game, with the highest scores in the software learnability domain](quis-good-satisfaction-learnability-highest.md) — related

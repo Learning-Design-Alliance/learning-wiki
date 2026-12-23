@@ -46,6 +46,7 @@ A specific implementable recipe: required weekly support sessions led by TAs wor
 - [Clarify the role of targeted TA-led interventions within a broader teacher-led literacy strategy](clarify-targeted-intervention-within-teacher-led-strategy.md)
 - [Make teaching assistant tutorial training more explicit: provide checkpoint learning outcomes and suggested checkpoint questions](explicit-ta-tutorial-training-checkpoint-outcomes.md)
 - [Allow lead-in time for schools, provide ongoing TA support beyond initial training, and segment comprehension material into shorter, more varied pieces.](reach-implementation-improvement-strategies.md)
+- [Teach formulating through a 6-hour, 3-week cycle of strategy-specific worked-example lessons balancing cognitive load](worked-example-strategy-training-formulating.md)
 
 ## Examples
 -

@@ -47,3 +47,4 @@ A 3 (groups) × 5 (sessions) ANOVA on the percentage of erroneous judgments cons
 ## Related Claims
 - [On length-consistent conservation problems, accuracy did not differ by training condition and declined over sessions](no-group-effect-length-consistent-decline.md) — related
 - [Being asked to explain the experimenter's reasoning produced larger accuracy gains on length-inconsistent conservation problems than explaining one's own reasoning or feedback alone](explain-experimenter-reasoning-improves-conservation-learning.md) — related
+- [In Study 2, inference training shifted children's error patterns toward context-based deduction: context-related errors increased and other-meaning errors decreased relative to the reading control](study2-error-type-shift-toward-context-use.md) — related

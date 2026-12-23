@@ -74,3 +74,4 @@ SLRT-II-L2 spelling of 48 monosyllabic and polysyllabic words; dyslexic learners
 - [Reading deficiencies in higher-education students with dyslexia are most pronounced in speed measures, with smaller but substantial accuracy effects](dyslexia-he-reading-speed-deficit.md) — related
 - [Reading speed of poor readers improved from pretest to posttest after the flashcard training](reading-speed-improved-pre-to-posttest-flashcard-training.md) — related
 - [One month of daily QMT improved speeded reading in dyslexic and control adults and increased cerebellar alpha power in dyslexics](qmt-reading-cerebellar-alpha-dyslexics.md) — related
+- [Visual spelling, phonetic spelling, and total spelling scores rose significantly from pre-test to post-test in the experimental group after the remedial spelling program](remedial-spelling-program-significant-gains-experimental-group.md) — related

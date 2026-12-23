@@ -52,3 +52,4 @@ Sex-related secondary analysis of all 473 students (307 male, 166 female). At th
 - [Men estimated higher performance than women on both examinations, yet women outperformed men, particularly on the OSCE](gender-gap-in-estimates-favours-men-women-outperform.md) — related
 - [Pre-exam anxiety did not correlate with OSCE score, and women reported higher pre-exam anxiety than men](pre-exam-anxiety-no-score-link-gender-difference.md) — related
 - [Adding the AMTES platform score to two prior physical-examination course scores increases cross-validated prediction of OSCE scores (ΔR2=0.096)](amtes-incremental-prediction-prior-exams.md) — related
+- [Voluntary extracurricular AMTES use is associated with a 2.09-point higher final history-taking examination score in propensity score-matched comparisons](amtes-voluntary-use-att-2-points.md) — related

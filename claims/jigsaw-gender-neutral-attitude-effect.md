@@ -70,4 +70,5 @@ ANCOVA treatment*gender analysis in the same quasi-experiment (Table 3) failed t
 - [No statistically significant gender main effect on EFL reading comprehension post-test scores in the Libyan blended learning study](no-gender-main-effect-reading-posttest-libya.md) — related
 - [GIBLEI promoted gender equity in biology attitudes while gender gaps persisted under traditional instruction](giblei-gender-equity-in-attitudes.md) — related
 - [The significant pre-to-post accuracy gain held for male, female, British and international students alike](accuracy-gain-across-gender-and-nationality-subgroups.md) — related
-- [Volume's molecular biology chapter reports a male-only gain resting on unplanned gender-by-treatment pattern with internal statistical inconsistencies](molecular-biology-chapter-inconsistencies.md) — related
+- Volume's molecular biology chapter reports a male-only gain resting on unplanned gender-by-treatment pattern with internal statistical inconsistencies — related
+- [Male secondary students showed higher critical thinking N-gain than female students in both experimental and control groups](gender-gap-critical-thinking-n-gain.md) — reports the opposite

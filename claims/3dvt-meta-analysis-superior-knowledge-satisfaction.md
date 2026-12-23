@@ -73,4 +73,4 @@ The article cites this meta-analysis as context. "a 2015 meta-analysis by Yammin
 - [Students reported that the 3D simulation improved their visualization and understanding of satellite motion](ejs-3d-simulation-improved-student-visualization.md) — a narrower finding that bears on this claim
 - [Prior study: VR metric visualization yielded accuracy comparable to 2D dashboards with an edge on intricate tasks (as reported by the article, citing Moreno-Lumbreras et al.)](prior-vr-comparable-accuracy-intricate-task-advantage.md) — related
 - [VR-based medical education with interactive 3D visualization enhances spatial comprehension of anatomy](vr-3d-visualization-enhances-anatomical-spatial-comprehension.md) — a narrower finding that bears on this claim
-- [Volume's geometry chapter reports no advantage for the 3D program on spatial visualization while concluding a positive result](geometry-chapter-null-result-positive-conclusion.md) — related
+- Volume's geometry chapter reports no advantage for the 3D program on spatial visualization while concluding a positive result — related

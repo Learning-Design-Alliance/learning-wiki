@@ -89,3 +89,4 @@ Between-group posttest comparison on the civic and social competence scale: "no 
 - [Service-learning within integrated projects is associated with improvements in students' self-efﬁcacy, self-esteem, social responsibility, and community participation](service-learning-improves-civic-and-personal-outcomes.md) — related
 - [The course produced no measurable increase in civic engagement or political action, and scores on both were low](sis-course-no-civic-engagement-effect.md) — related
 - [Service-Learning in higher education is reported to foster pro-social attitudes, civic engagement, well-being, and competences beyond mastery of a body of knowledge](sl-pathways-attitudes-competences-wellbeing.md) — related
+- [Descriptive outcomes of service-learning diverge by country: Chilean experimental group higher than controls on all six dimensions, Ecuadorian results mixed](sl-descriptive-outcomes-diverge-by-country.md) — related

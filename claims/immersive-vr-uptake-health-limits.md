@@ -50,5 +50,5 @@ Uptake measured as proportion of participants completing the training session of
 - [Computer-based simulation and immersive VR platforms differ in their primary limitations: feedback timeliness versus physiological discomfort](vs-platform-specific-limitations.md) — related
 - [VR/AR implementation challenges fall on three fronts: learner distraction and discomfort, teacher classroom-management and design burdens, and school cost and infrastructure limits](vr-ar-challenges-learners-teachers-schools.md) — related
 - [Immersive VR and AR hand hygiene training show good usability while non-immersive VR shows borderline poor usability in care home staff](vr-ar-hand-hygiene-usability-care-homes.md) — related
-- [Later meta-analysis finds small positive effect of headset immersive VR versus non-immersive instruction, moderated by learner level and domain](immersive-vr-small-average-benefit-wu-2020.md) — related
+- Later meta-analysis finds small positive effect of headset immersive VR versus non-immersive instruction, moderated by learner level and domain — related
 - [A systematic review and meta-analysis of fifty-two empirical studies (2014–2024) concluded VR offers teacher education immersive, interactive, repeatable environments, while noting the evidence base remains fragmented](vr-teacher-ed-meta-analysis-52-studies.md) — related

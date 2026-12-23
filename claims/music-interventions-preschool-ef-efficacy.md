@@ -56,3 +56,5 @@ Synthesis of six music intervention studies (average sample 77.17; average durat
 - The study's evidence is limited by a small sample, particularly the low-EF group, and a short intervention period — related
 - [Greater exercise intensity, not merely increased frequency, is associated with larger academic gains](exercise-intensity-moderates-academic-gains.md) — related
 - [Self-selected motivational music during repetitive aerobic exercise improves affective responses, with effects most pronounced for self-paced exercise](motivational-music-improves-affective-responses.md) — related
+- [The Latin music group showed the most evident maintenance of executive-function gains at follow-up, including continued within-group improvement from posttest to follow-up in working memory](latin-music-gain-maintenance-follow-up.md) — a narrower finding that bears on this claim
+- [Four weeks of music listening with rhythm-based clapping improves preschool children's inhibitory control relative to a quiet-activity control, with gains maintained at one-month follow-up](music-clapping-improves-preschool-inhibitory-control.md) — a narrower finding that bears on this claim

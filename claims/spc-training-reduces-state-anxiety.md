@@ -46,3 +46,4 @@ Parallel-group randomized controlled trial of 60 operating room nursing students
 
 ## Related Claims
 - [Surgical preference card training reduces trait anxiety among operating room nursing students compared with usual lecture training](spc-training-reduces-trait-anxiety.md) — related
+- [Game-based education reduced anxiety more than lecture-based education, with a large effect size (partial η² = 0.14)](game-based-education-reduces-anxiety-insulin-initiation.md) — related

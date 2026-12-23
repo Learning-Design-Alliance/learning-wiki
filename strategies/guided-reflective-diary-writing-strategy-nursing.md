@@ -62,6 +62,7 @@ This is the article's own implementable intervention recipe: students write one 
 - [Deliver written patient feedback as an intervention pack with Pendleton-framework guided self-reflection before the final consultation](pendleton-reflection-on-written-patient-feedback.md)
 - [Deliver teacher emotional education online in weekly four-hour sessions combining guided work, self-guided work and an emotional diary](online-segmented-emotional-education-sessions.md)
 - [Incorporate eight-week weekly Gibbs-based narrative writing-reflection sessions into nursing clinical education](eight-week-gibbs-narrative-writing-reflection-sessions.md)
+- [Provide structured written feedback on journal entries within 48 hours using a feed-up–feedback–feedforward cycle](structured-feedback-reflective-journaling-strategy.md)
 
 ## Examples
 -

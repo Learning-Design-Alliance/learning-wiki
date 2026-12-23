@@ -69,3 +69,4 @@ Simple-effects decomposition of the interaction in the same ANOVA: "the interven
 - [Only cognitive reconstruction, alternative activities, and self-comfort showed significant between-group differences among the strategy sub-dimensions](picture-book-positive-strategy-subdimension-differences.md) — related
 - [The structured picture-book intervention reshaped the ability–negative-strategy link: significantly negative posttest correlation in the intervention group, significantly positive in the passive-exposure control group](ability-negative-strategy-correlation-reshaped.md) — related
 - [MIRACLE shows no significant quantitative effect on Emotion Regulation after the 120-minute intervention](miracle-no-emotion-regulation-gains.md) — related
+- [A 12-week traditional culture picture book intervention improves preschool children's emotional regulation indicators versus routine teaching](picture-book-intervention-improves-emotion-regulation.md) — related

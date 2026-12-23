@@ -115,6 +115,7 @@ Blended designs outperform either mode alone when the two components are deliber
 - [Use virtual training as a complement or alternative to in-person training for staff who cannot attend face-to-face courses](virtual-training-complement-for-non-attenders.md)
 - [Adopt online blended flipped case-study teaching when distance delivery is required](online-flipped-case-study-blended-recommendation-pandemic.md)
 - [Post-pandemic teaching recommendations: recorded videos, online flexibility for part-time students, weighted continuous assessment, and small interactive face-to-face classes](post-pandemic-teaching-recommendations-statistics.md)
+- [Shift theoretical ultrasound instruction to structured self-directed online preparation to expand access while reducing tutor face-to-face time](shift-ultrasound-theory-to-online-preparation.md)
 
 ## Related Elements
 - [Lectures](../elements/lectures.md) — typically relocated to the online strand as recorded video

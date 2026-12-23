@@ -67,3 +67,4 @@ Difficulty–accuracy analysis (Fig. 5) of the 30-iteration accuracy data across
 - [ChatGPT group's advantage on the orthopedics test holds for A1, A2, and A3/4 questions but not for case analysis questions](chatgpt-gains-by-question-type-mixed.md) — related
 - [ChatGPT accuracy decreases significantly as AMBOSS question difficulty increases on Step 1 without the Attending Tip](chatgpt-accuracy-declines-with-question-difficulty.md) — a narrower finding that bears on this claim
 - [In a physiology course, student performance declined as exam-question Bloom's level rose (80% knowledge, 70% comprehension, 55% application points earned)](physiology-exam-performance-declines-with-bloom-level.md) — related
+- [Gains are largest on application/analysis questions, with smaller but significant gains in comprehension and knowledge/recall](mcq-generation-largest-application-analysis-gains.md) — related

@@ -86,6 +86,7 @@ Completion problems reduce the unguided search that makes early problem solving 
 - [Use fill-in-the-blank and copy-paste-modify coding prompts so students can complete programming exercises without prior coding knowledge](fill-in-blank-copy-paste-modify-coding-prompts.md)
 - [Scaffolded code stubs with TODO markers for novice programmers](scaffolded-todo-code-stubs-strategy.md)
 - [Present worked examples to novices and gradually fade them out as knowledge increases](fade-worked-examples-with-increasing-expertise.md)
+- [Gradually fade worked examples into question prompts in primary scientific argumentation instruction](fade-worked-examples-into-question-prompts.md)
 
 ## Examples
 - **van Merriënboer's 4C/ID task sequences** — complex-skill curricula (e.g., technical training) begin each task class with completion tasks and fade to conventional tasks ([Four-Component Instructional Design](../patterns/4cid-four-component-instructional-design.md))

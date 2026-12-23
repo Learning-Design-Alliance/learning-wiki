@@ -77,3 +77,4 @@ Questionnaire study with 30 participants, all with prior STEM teaching experienc
 - [Students rated the usability of the VRBSG instruction as high, with a mean of 126.78 ± 10.34 out of 150](vrbsg-usability-high-rating.md) — related
 - [Students, teachers, and one parent rated CICO highly acceptable, with an overall mean of 5.6 out of 6](cico-high-social-validity.md) — related
 - [Participants rate the AR childbirth simulator favorably on usability and educational value](positive-perception-ar-birth-simulator.md) — related
+- [Students rated RhythmPath highly across six usability dimensions, with Ease of Use highest (4.56 ± 0.48) and Visual Design lowest (4.17 ± 0.80), and an overall satisfaction score of 4.45 ± 0.67](rhythmpath-high-satisfaction-ease-of-use-highest-visual-design-lowest.md) — related

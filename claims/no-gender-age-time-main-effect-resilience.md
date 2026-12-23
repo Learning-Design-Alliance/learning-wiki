@@ -63,3 +63,4 @@ The same model showed the time main effect on resilience was not significant (F(
 - [Near-peer mentoring participation is associated with a significant increase in resilience scores among medical students compared to controls](near-peer-mentoring-increases-resilience-medical-students.md) — related
 - [Resilience changed differently over time by group: the mentoring group increased while the control group significantly decreased](mentoring-resilience-interaction-case-up-control-down.md) — related
 - [Older age and male gender were associated with greater resilience to the negative effects of mental health problems on academic performance](age-gender-moderate-mental-health-academic-impact.md) — related
+- [IA increases resilience adaptability in middle school students (CD-RISC-2) relative to controls, with a small post hoc effect](ia-increases-resilience-cd-risc-2.md) — related

@@ -88,3 +88,4 @@ Xu Shuzi, Chen Yiyang, and Wu Juanjuan. (2025). Practical Exploration of Medical
 - [Semi-flipped classroom students achieved significantly higher weighted final-exam scores than traditional-course controls](sfc-improved-final-exam-scores-oral-medicine.md) — related
 - [Preventive medicine undergraduates in a MOOC-based flipped classroom cohort achieved higher mean final examination scores than the lecture-based cohort](mooc-flipped-higher-mean-exam-score.md) — related
 - [Cohorts exposed to integrated teaching models performed significantly better than traditional teaching cohorts on theoretical knowledge exams and clinical case analyses (P < 0.05)](integrated-teaching-outperforms-traditional-neurology.md) — related
+- [Engineering students under an intensive learning model achieved significantly higher final grades in mathematics courses than students under the traditional parallel-course model](intensive-model-higher-final-grades.md) — related

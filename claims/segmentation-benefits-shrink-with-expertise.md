@@ -147,3 +147,4 @@ The review reports Spanjers et al.'s (2010) experiment on probability calculatio
 - [Isolated-interacting elements instruction yielded higher instructional efficiency for novices (Experiment 1)](exp1-instructional-efficiency-advantage.md) — related
 - [No performance benefit of isolated-interacting elements instruction for expert learners with conceptual material (Experiment 4)](exp4-no-benefit-expert-learners.md) — related
 - [Continuous presentation produced significantly higher Objective Knowledge than segmented presentation, contradicting the segmenting principle](continuous-beats-segmented-objective-knowledge.md) — related
+- [Worked examples benefit low-prior-knowledge primary students more, supporting the expertise reversal effect](worked-examples-advantage-low-prior-knowledge-students.md) — related

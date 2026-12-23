@@ -75,3 +75,4 @@ Two-way ANOVA on enhancement of MPSA by MPK category (Table 3): interaction F = 
 - [Mathematics ability differed across initial-ability groups, with lower and middle groups differing from the upper group but not from each other](initial-ability-group-differences-online-math.md) — related
 - [A significant group-by-ability interaction on mathematics learning motivation, with high-ability students reporting higher motivation than medium-ability students](kara-module-motivation-group-ability-interaction.md) — related
 - [The groups * learningmodel interaction on final-test mathematics ability was not statistically significant](nonsignificant-group-learningmodel-interaction.md) — related
+- [Prior academic background (high school mathematics units and matriculation type) did not significantly predict achievement, alone or in interaction with learning model](prior-background-no-differential-effect.md) — related

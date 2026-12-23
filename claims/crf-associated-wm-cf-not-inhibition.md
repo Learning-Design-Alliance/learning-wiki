@@ -50,3 +50,4 @@ Pearson correlations between cardiorespiratory fitness and executive function la
 - [Cardiorespiratory fitness (VO2max) is the physical fitness measure most strongly correlated with cognitive functioning in adolescents](vo2max-best-correlated-cognition.md) — a broader claim this one bears on
 - [Working memory did not mediate the association between CRF and academic achievement](working-memory-does-not-mediate-crf-achievement.md) — related
 - [A 9-month afterschool physical activity intervention significantly increases cardiorespiratory fitness (VO2max) in preadolescent children relative to a waitlist control](pa-intervention-increases-vo2max-preadolescents.md) — related
+- [Physical fitness correlates positively with working memory, while motor cognition shows a negative association with it](pf-positive-mc-negative-wm-correlations.md) — a broader claim this one bears on

@@ -50,6 +50,7 @@ The article proposes a concrete teaching recipe: students or teachers converse w
 
 - [Teachers iteratively refine LLM-simulated student ideas with classroom context before instructional use](iterative-teacher-llm-refinement-strategy.md)
 - [Use ChatGPT to break case scripts into scenes, prompt Midjourney for animation, and generate and place question-bank items in scenario simulation videos](chatgpt-midjourney-scenario-video-production-strategy.md)
+- [Transferable STEAM-PE template: identify a signature technique, map it onto STEAM questions, and embed low-cost sensing in an experiential cycle](signature-technique-steam-inquiry-template.md)
 
 ## Examples
 -

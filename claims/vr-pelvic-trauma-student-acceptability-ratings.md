@@ -85,3 +85,4 @@ Descriptive questionnaire results in the same pilot; Table 2 prints Q3 means of 
 - [Both groups rated the topic as highly meaningful in real life (situational interest-value), with no significant difference between simulation and control conditions](si-value-high-both-groups-no-difference.md) — related
 - [Realism and validity ratings correlated positively with self-reported learning and engagement within both scenarios](realism-correlations-learning-engagement-vp-scenarios.md) — related
 - [Patient and doctor satisfaction were extremely high in both education groups, with VR showing higher percentages of extremely satisfied ratings](vr-education-egd-satisfaction.md) — related
+- [Experts and VR students rated the module highly for technology acceptance and satisfaction, and the knowledge test received maximal content validity](high-acceptance-satisfaction-validity-vr-module.md) — related

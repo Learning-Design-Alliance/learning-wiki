@@ -46,6 +46,7 @@ The article's intervention strategy has primary caregivers instructed to try an 
 - [Teach-Model-Coach-Review caregiver coaching with mastery-timed workshops](tmcr-caregiver-coaching-workshops.md)
 - [Family-involvement strategy: pair child experiential nutrition activities with caregiver participation and home recording tasks](family-involvement-nutrition-experiential-activities.md)
 - [Weekly home visits by trained community health workers teaching parenting skills as an early childhood stimulation strategy for disadvantaged children in developing countries](weekly-community-health-worker-home-visit-stimulation.md)
+- [Combine in-person and remote delivery to scale early childhood development parenting programs through government health systems](blended-delivery-scaling-ecd-parenting-programs.md)
 
 ## Examples
 -

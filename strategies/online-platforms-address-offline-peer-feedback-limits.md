@@ -46,6 +46,7 @@ The review recommends leveraging online platforms and instructional supports whe
 ## Related Strategies
 
 - [Phased implementation with shared video library and peer-assisted feedback to scale micro-skills training](microskills-cptm-scaling-strategy.md)
+- [Extend PE learning beyond the classroom with short instructional videos on a collaborative social platform](extend-pe-learning-with-short-videos-social-platform.md)
 
 ## Examples
 -

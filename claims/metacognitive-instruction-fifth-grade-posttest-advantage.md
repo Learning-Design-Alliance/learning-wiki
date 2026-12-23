@@ -70,3 +70,4 @@ T-test comparison of fifth-grade groups: pre-test groups were equivalent (p=0.51
 - [A problem-solving based self-regulated learning strategy significantly affected tenth graders' metacognitive ability in simple harmonic motion compared with Discovery Learning](srl-problem-solving-metacognitive-effect.md) — a narrower finding that bears on this claim
 - [Metacognitive instruction improved eighth graders' near-transfer problem solving across both intervention rounds](metacognitive-instruction-near-transfer-packet-problems.md) — related
 - [Metacognitive instruction increased students' declarative knowledge of the taught metacognitive skills](metacognitive-instruction-declarative-knowledge-gains.md) — related
+- [Strategy-based instruction in Finding Relationships, Using Variables, Drawing Diagrams and Simplification significantly improves tenth-graders' formulating skills compared with normal instruction](strategy-training-improves-formulating-skills.md) — related

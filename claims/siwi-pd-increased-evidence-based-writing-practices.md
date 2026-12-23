@@ -82,3 +82,5 @@ Teacher survey and interview data from the trial showed the treatment group "sho
 - [SIWI PD strengthened deaf education teachers' belief that writing develops through effort and process, with a significant group difference and large effect size](siwi-pd-effort-process-belief-growth.md) — related
 - [SIWI PD did not significantly change teachers' attitudes toward writing, and innate, expert, and certain epistemological beliefs showed no notable group differences](siwi-pd-no-change-attitude-most-epistemological-beliefs.md) — related
 - [Teachers implemented interactive instruction principles more faithfully than strategic or linguistic/metalinguistic principles in their first year of SIWI professional development](siwi-fidelity-interactive-first.md) — related
+- [No statistically significant SIWI effect on the Woodcock–Johnson IV broad written language composite (d = 0.27), unlike the first RCT](siwi-no-effect-broad-written-language.md) — related
+- [SIWI raises deaf students' genre-specific writing motivation for both recounts and information reports](siwi-raises-writing-motivation.md) — related

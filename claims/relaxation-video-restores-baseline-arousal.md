@@ -49,3 +49,4 @@ Three-way ANOVA comparing pre- and post-exposure SAM arousal across conditions i
 - [A 30-minute pre-OSCE HPOT session of relaxation, breathing and positive reinforcement significantly reduces medical students' pre-exam anxiety](hpot-reduces-pre-osce-anxiety.md) — related
 - [Heart rate did not differ between VR and 2D video groups, but skin conductance responses were significantly more frequent in the 2D video group](scr-higher-in-2d-video-group-hr-no-difference.md) — related
 - [In the 2012 study, SAM calibration showed participants understood the emotion scale, with valence decreasing and arousal increasing across standardized images](sam-calibration-understood-2012-study.md) — related
+- [Heart rate decreased across the 20-minute VR learning session while blood pressure remained stable, indicating the session was well tolerated](hr-decreased-stable-bp-vr-session.md) — related

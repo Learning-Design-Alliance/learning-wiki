@@ -56,3 +56,4 @@ Independent-samples t-test comparing post-test scores of the DA experimental gro
 - [Contemplative teaching with transformative instruction significantly improved EFL reading comprehension compared with a conventional reading program](contemplative-teaching-improves-reading-comprehension.md) — related
 - [Dynamic assessment significantly improves ESP learners' incidental vocabulary learning.](da-improves-esp-incidental-vocabulary.md) — related
 - [Dynamic assessment produced significantly higher EFL reading comprehension scores than non-dynamic assessment on an immediate non-dynamic post-test](dynamic-assessment-outperforms-non-dynamic-reading-posttest.md) — possibly the same claim (merge candidate)
+- [Learning-oriented assessment significantly improves Iranian EFL learners' reading comprehension compared with traditional assessment (d = 1.26)](loa-improves-efl-reading-comprehension-iran.md) — related

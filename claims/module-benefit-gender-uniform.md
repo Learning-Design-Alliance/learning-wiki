@@ -56,3 +56,4 @@ Gender-stratified analysis of the quasi-experiment found "significantly higher n
 - [Students who used the VCell meiosis online-learning module as their only instruction scored significantly higher on a meiosis assessment than students who received traditional lecture alone (d = 0.40)](vcell-meiosis-module-outperforms-lecture.md) — a broader claim this one bears on
 - [The RCI shows a gender bias absent from the same course's homework, exam, and ATAR measures](rci-gender-bias-not-in-other-assessment.md) — related
 - [Female and male participants scored similarly on quantum outreach satisfaction measures](gender-similar-scores-quantum-outreach.md) — related
+- [The instructional advantage of AI-assisted assessment held for both female and male students on cognitive load and achievement](aaam-simple-main-effects-gender.md) — related

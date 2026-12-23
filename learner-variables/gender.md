@@ -13,7 +13,7 @@ generated:
 # Gender
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 783 claims (412 show a difference, 208 mixed, 163 no difference) · 561 studies (308 associational, 161 causal, 32 review, 23 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 79 of 561 report an effect size · 772 claims rest on one study
+> **Evidence** · 785 claims (412 show a difference, 208 mixed, 165 no difference) · 563 studies (308 associational, 163 causal, 32 review, 23 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 79 of 563 report an effect size · 774 claims rest on one study
 
 ## How to read this page
 
@@ -915,6 +915,8 @@ Gender is recorded in most education studies, usually as a binary category taken
 - [Female students scored better than male students in empathy in the immersive VR learning experience](../claims/female-students-higher-empathy-vr.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Perceived sociability and distance learning motivation in synchronous distance courses do not differ by gender](../claims/sociability-motivation-no-gender-difference.md) [-W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [The show reduced the 'clever' perception of scientists for girls and boys, with a greater reduction among girls](../claims/show-reduced-clever-perception.md) [+M] — an instructional effect differs by group
+- [No significant group × gender interaction on posttest cognitive load: the effect of assessment type did not vary by gender](../claims/aaam-no-group-gender-interaction-cognitive-load.md) [-M] — an instructional effect differs by group
+- [The intervention's motivational effects did not differ by gender: no significant Group × Gender interactions on interest, attitudes, or self-efficacy](../claims/kortam-2026-no-gender-moderation.md) [-M] — an instructional effect differs by group
 
 ## The evidence by question
 - *Do girls and boys differ in mathematics and reading achievement, by how much, and where in the distribution?* [Across nations, boys outperform girls in mathematics by a small average margin while girls outperform boys in reading by a margin three times larger](../claims/pisa-sex-differences-math-small-reading-three-times-larger.md) [+M]

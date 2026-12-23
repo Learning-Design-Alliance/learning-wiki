@@ -70,6 +70,7 @@ Jigsaw operationalizes cooperative learning by combining individual accountabili
 - [Use inter-group Jigsaw participation so each group member teaches his topic to other groups and returns to teach his initial group.](jigsaw-inter-group-participation-strategy.md)
 - [Team Assisted Individualised (TAI) instruction combining cooperative learning with individualised programmed instruction](tai-cooperative-individualised-strategy.md)
 - [Implement jigsaw learning through the article's eight-step sequence of home groups, expert jigsaw groups, peer teaching, and whole-class presentation](eight-step-jigsaw-implementation-sequence.md)
+- [Three-session cooperative learning sequence with topic-assigned concept maps for teaching symptom management](three-session-cooperative-concept-map-sequence.md)
 
 ## Examples
 - **Aronson's original design (1971, Austin, TX)**: fifth-grade history lessons split into segments; documented reductions in prejudice and increases in minority students' achievement ([jigsaw.org](https://www.jigsaw.org)).

@@ -71,3 +71,4 @@ Multilevel regression of five persuasive language measures. The authors suspect 
 - [SIWI improved discourse-level writing traits in both personal narrative and persuasive genres among grade 3-5 d/hh students](siwi-writing-trait-gains-elementary-dhh.md) — related
 - [SIWI showed no substantial effect on word identification (SORT-R3) among grade 3-5 d/hh students](siwi-no-word-identification-effect.md) — related
 - [Treatment and comparison groups differed significantly at pretest on most writing and language measures, favoring comparison](siwi-pretest-differences-limitation.md) — related
+- [SIWI improves grammatical clarity of deaf students' recount writing (WER, d = 0.64), but the effect was not observed for information reports](siwi-improves-recount-grammatical-clarity.md) — related

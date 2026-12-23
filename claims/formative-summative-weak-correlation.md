@@ -50,3 +50,4 @@ Correlational analysis in the COVID-year cohort of students meeting 80% attendan
 - [Student satisfaction with the competitive experience correlates weakly but significantly with academic improvement (r = 0.292)](weak-correlation-satisfaction-improvement-competition.md) — possibly the same claim (merge candidate)
 - [Online formative test scores correlated positively and significantly with summative scores in the online group (r2 = +0.328, p = 0.008)](online-formative-summative-correlation.md) — a narrower finding that bears on this claim
 - [Usual performance correlated with final exam scores in the flipped classroom but not in the traditional teaching group](fc-online-final-exam-correlation-physiology.md) — related
+- [Formative and summative assessment scores correlate moderately (r = 0.683), with dimension-level correlations ranging from 0.583 (communication) to 0.725 (spatial composition)](formative-summative-moderate-correlation.md) — reports the opposite

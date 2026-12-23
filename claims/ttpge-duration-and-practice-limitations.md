@@ -48,3 +48,4 @@ Open-ended questionnaire responses coded qualitatively. Twenty-five participants
 - [Participants reported the TTPGE increased their awareness and knowledge of gifted students' characteristics, needs, and curriculum implementation](ttpge-awareness-and-knowledge-gains.md) — related
 - [Teachers rated all five evaluated aspects of the TTPGE positively, with theme means between 5.60 and 5.82 on a 6-point scale](ttpge-positive-ratings-all-themes.md) — related
 - [Teachers rated the instructors' field-related and pedagogical qualifications very positively (M = 5.72 and M = 5.82)](ttpge-instructor-qualifications-positive.md) — related
+- [Participating teachers perceived the DilDav program as useful, applicable, and instructive, reporting gains in awareness, behavior analysis, and language-sensitive interaction](dildav-pilot-qualitative-teacher-perceptions.md) — related

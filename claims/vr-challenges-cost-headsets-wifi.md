@@ -98,3 +98,4 @@ Focus-group findings (Further development theme, 11 codes). Teachers cited Wi-Fi
 - [VR in pharmacy education remains limited for practical skills and faces standardization, technical, and accessibility constraints](vr-pharmacy-education-limitations.md) — related
 - [First-time low-cost VR users report predominantly positive initial impressions alongside technical challenges and physiological problems](first-time-low-cost-vr-mixed-initial-impressions.md) — related
 - [Teachers noted occasional technical issues and a lack of personal connection as limitations of AIvaluate compared with face-to-face assessment](aivaluate-teacher-noted-limitations.md) — related
+- [Qualitative feedback identified physical discomfort, logistical barriers and usability problems for immersive video, and content-quality and camera-angle concerns for non-immersive video](qualitative-modality-challenges-themes.md) — related

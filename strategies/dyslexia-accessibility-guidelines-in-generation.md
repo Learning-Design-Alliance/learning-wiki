@@ -43,6 +43,7 @@ The article recommends building research-based accessibility guidelines directly
 ## Related Strategies
 
 - [Standards-by-design: embed compliance checklists and audit hooks into data and MLOps pipelines](standards-by-design-ai-pipelines.md)
+- [Embed GenAI-generated visual supports into reading comprehension instruction for students with dyslexia](embed-genai-visual-supports-reading-instruction-strategy.md)
 
 ## Examples
 -

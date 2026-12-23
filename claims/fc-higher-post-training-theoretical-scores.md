@@ -67,3 +67,4 @@ Pre- and post-training 20-question multiple-choice examinations (100 points) dra
 - [Before training, the experimental and control groups did not differ significantly on the baseline theoretical examination](virtual-simulation-pulpotomy-baseline-equivalence.md) — related
 - [Adherence to the flipped classroom pre-reading was 83% (40/48), and non-readers were not excluded](flipped-classroom-adherence-83-percent.md) — related
 - [Excellence rates (score ≥ 85) did not differ significantly between the flipped classroom and lecture-based groups](mooc-flipped-excellence-rate-null.md) — related
+- [Pre-training OSCE and knowledge-test performance did not differ significantly between the VR and lecture groups](vr-lecture-baseline-comparable-mci.md) — related

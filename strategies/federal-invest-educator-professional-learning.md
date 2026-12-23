@@ -51,6 +51,7 @@ The brief calls for increasing funding under ESSA and the Higher Education Act t
 - [Seven-policy comprehensive approach to equalizing student access to certified and experienced teachers](comprehensive-policies-equitable-teacher-access.md)
 - [Establish a professional development training center for multiple intelligences-based teacher training](mi-professional-development-center-strategy.md)
 - [Prioritize consistent staff training, equitable resource access, and students' self-confidence with technology in PE](staff-training-equal-access-self-esteem-pe-technology.md)
+- [Scaling elective PE in high schools: teacher development, resource matching, cross-class scheduling, and fidelity supports](scaling-epe-implementation-strategy.md)
 
 ## Examples
 -

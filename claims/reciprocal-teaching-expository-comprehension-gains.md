@@ -51,3 +51,4 @@ Pre-test-post-test control group experiment with 26 experiment and 28 control fo
 - [Most experiment students judged reciprocal teaching more effective than their previous comprehension activities, citing ease, effectiveness and fun](student-opinions-reciprocal-teaching-effectiveness.md) — related
 - [A 14-week digital writing workshop produced significantly greater story-writing gains than regular curriculum lessons in fourth-grade students](digital-writing-workshop-improves-story-writing.md) — related
 - [Combined strategy instruction under inclusion is effective for narrative texts but not for expository texts](narrative-effective-expository-not.md) — reports the opposite
+- [Fourth-grade control classes showed a statistically significant but small improvement over time, indicating gains partly independent of the intervention](sl-control-grade4-small-gain.md) — related

@@ -68,3 +68,4 @@ Post hoc independent-samples t-tests on the same RCT showed mindfulness scores "
 - [MAIC training improved self-rated sport training performance relative to control at post-training and follow-up](maic-improves-self-rated-training-performance.md) — related
 - [MAIC increased mindfulness (FFMQ) scores in sprinters](maic-increases-ffmq-mindfulness-sprinters.md) — related
 - [Observing and non-reacting FFMQ dimensions showed significant group effects under MAIC](maic-observing-nonreacting-dimensions-significant.md) — related
+- [Mindfulness increased significantly in MT and CT groups but slightly decreased in the RFB group, with a large group × time interaction](mindfulness-gains-mt-ct-rfb-decrease.md) — related

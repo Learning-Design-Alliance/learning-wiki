@@ -73,3 +73,4 @@ The essay reports, citing Szpunar et al. (2013), a comparison of interpolated-qu
 - [Heart-rate-based engagement returned to the lecture average after active learning interludes, with no post-interlude attention reset, in one uncontrolled pre-post study of lectures](no-attention-reset-after-al.md) — related
 - [Mind wandering increases and retention decreases across a 1-hour video lecture](mind-wandering-increases-across-long-lecture.md) — related
 - [Participants mind-wandered about 10% of module time (Q3: on-screen, off-task)](online-module-ten-percent-mind-wandering-q3.md) — related
+- [Within the experimental group, mind wandering scores decreased significantly from pre-test to post-test after the counseling program](mind-wandering-decrease-pre-to-post-experimental-group.md) — related

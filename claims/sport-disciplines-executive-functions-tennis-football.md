@@ -72,3 +72,4 @@ The review reports an intervention in which children attending a Football Exerci
 - [Slow 50 bpm bimanual tapping in the solo condition is selectively associated with inhibitory control, working memory, and overall EF, though associations do not survive FDR correction](slow-solo-tapping-executive-function-link.md) — related
 - [Cross-sectional studies associate soccer participation with superior cognitive performance over non-athletes and some other-sport athletes](cross-sectional-soccer-players-superior-cognition.md) — related
 - [Structured soccer sessions improved attention, working memory, planning, and inhibition in children relative to sedentary controls](soccer-intervention-cognitive-gains-children.md) — related
+- [Training-group gains extended to higher-order planning as measured by the Tower of Hanoi, beyond core EF components typically examined in football-based PA research](tower-of-hanoi-planning-gains-football-program.md) — related

@@ -14,7 +14,7 @@ generated:
 # Rubrics
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 54 claims (25 for, 23 mixed, 6 against) · 47 studies (17 causal, 12 design, 7 review, 6 associational, 3 quant-synthesis, 2 qualitative), `q1`–`q3` · 7 of 47 report an effect size · 51 claims rest on one study
+> **Evidence** · 55 claims (26 for, 23 mixed, 6 against) · 48 studies (18 causal, 12 design, 7 review, 6 associational, 3 quant-synthesis, 2 qualitative), `q1`–`q3` · 7 of 48 report an effect size · 52 claims rest on one study
 
 ## Description
 Rubrics are the element in which criteria and performance levels are made explicit to guide quality work and evaluation.
@@ -84,6 +84,7 @@ Rubrics are the element in which criteria and performance levels are made explic
 - [Ranking qualified applicants by a race-neutral holistic review rubric showed no significant racial/ethnic difference between the interview-invited and waitlisted pools](../claims/hr-rubric-ranking-no-racial-ethnic-difference-iti-wli.md) [~M] — attached 2026-11-22 from Eikenberry Megan PT et al. (2025), which proposed "Race-neutral holistic review rubric with equally weighted academic and experiences categories".
 - [gpt-4.1-mini can detect stereotypical features in AI-generated scientist images with 79% average human-machine agreement on the same 100 images](../claims/gpt-mini-detects-dast-stereotypes-79-mha.md) [+W] — attached 2026-11-23 from Gyeonggeon Lee (2025), which proposed "DAST-C 15-feature checklist used as the scoring rubric for AI-generated scientist images"; tests this page's relationship.
 - [Inter-rater agreement for REFLECT-based reflection assessment was very low despite preliminary harmonization training](../claims/very-low-interrater-agreement-reflect-assessment.md) [-M] — attached 2026-12-17 from Lépine Camille et al. (2026), which proposed "REFLECT rubric (French version) for assessing reflection levels in medical reflective writing"; tests this page's relationship.
+- [After the intervention, rubric-based behavioral assessment showed a high overall level of instructional English competence, with confidence in using English the strongest dimension](../claims/high-rubric-rated-instructional-english-behaviors-post-intervention.md) [+W] — attached 2026-12-23 from Pongsakorn Sangngeon et al. (2026), which proposed "Four-dimension performance-based rubric for instructional English competence (five-point scale)".
 
 ## The evidence by question
 - *Does giving learners the criteria, and having them apply them to their own or peers' work, improve the work?* [Self-assessing against a rubric improved the quality of student work in two non-randomised studies, one of which also found more stress and performance-avoidance](../claims/rubrics-improve-student-work.md) [+M]

@@ -64,3 +64,4 @@ The study hypothesized an aptitude-treatment interaction with higher-proficiency
 - [The negative Cognitive Tutor effect did not vary significantly by school discipline environment, school mathematics proficiency, students' prior achievement, or teachers' accumulating experience with the curriculum](cognitive-tutor-effect-no-significant-moderators.md) — related
 - [Prior knowledge does not moderate the effect of integrated presentation on knowledge application](prior-knowledge-no-moderation-integration.md) — related
 - [Aptitude-by-treatment interaction favored the haptic MR condition for titration-specific knowledge among students with average or higher prior knowledge](ati-haptic-titration-prior-knowledge.md) — related
+- [Exploratory aptitude-treatment interaction: benefits of high-intensity AMTES practice appear concentrated among students with higher baseline ability](ati-baseline-ability-moderates-amtes-intensity-benefit.md) — related

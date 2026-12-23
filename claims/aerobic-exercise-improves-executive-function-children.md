@@ -112,3 +112,5 @@ Cross-over trial in which 552 children aged 8–12 were randomized by school int
 - [Exercise training shows little effect on children's global IQ, with early positive IQ results confounded by attention controls](exercise-little-effect-children-global-iq.md) — related
 - [Aerobic exercise or resistance training without a cognitive component produces little or no EF benefit](mindless-aerobic-exercise-little-ef-benefit.md) — reports the opposite
 - [Randomized controlled trials of chronic PA programs show significant improvements in executive function, with dose-response relationships for attendance and PA amount](rct-chronic-pa-executive-function-dose-response.md) — a narrower finding that bears on this claim
+- [The program group showed greater baseline-adjusted improvements than controls in response inhibition, reaction time, planning/problem-solving, and working-memory outcomes](11-for-health-executive-function-gains.md) — a narrower finding that bears on this claim
+- [PE interventions improved inhibitory control and cognitive flexibility, with greater cognitive flexibility gains in the interdisciplinary group](pe-improved-ic-cf-ig-cf-gains.md) — related

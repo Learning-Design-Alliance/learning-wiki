@@ -50,3 +50,4 @@ Comparing acted-on versus ignored AI assistance in a stratified sample, the stud
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](ai-math-risks-overreliance-errors-uncritical-trust.md) — related
 - [Uptake of AI assistance in peer feedback was low, with just 9% of AI suggestions leading to revisions](low-uptake-ai-assistance-peer-feedback.md) — related
 - [Subgroup analysis revealed a significant effect in low-complexity cases (p = 0.007) but not in medium–high complexity cases (p = 0.798)](subgroup-significant-low-complexity-only.md) — related
+- [Feedback responsiveness under AI-assisted assessment varied widely across 10 students, with high responders revising most flagged items and low responders showing overload signs](fref-responsiveness-case-analysis.md) — related

@@ -51,3 +51,4 @@ Descriptive subgroup analysis of the cohort's pre- and post-test OSCE scores (n 
 - [Score gains from before to after the lecture did not differ significantly by sex or GPA category in a single-group pre-post study](no-sex-gpa-differences-in-score-gains.md) — related
 - [No GPA difference between male and female older learners, or across faculties](no-gender-faculty-gpa-difference-older-learners.md) — related
 - [Female students had higher math course grades than male students, with no interactions between gender, math anxiety, and intervention group](female-students-higher-grades-no-gender-moderation.md) — related
+- [Linear mixed models show a significant positive time effect on both dimensions, with women, older students, and Medicine students scoring higher](mixed-model-time-and-covariate-effects.md) — related

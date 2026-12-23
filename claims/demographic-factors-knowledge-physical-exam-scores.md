@@ -58,3 +58,4 @@ Linear regression of demographic factors on follow-up exam scores (Table 4). The
 - [In-person superiority varied by subgroup: significant for men, participants over 31, bachelor-level education, and 4+ years of experience, but not significant for women, younger participants, or less-experienced providers](in-person-advantage-subgroup-pattern.md) — related
 - [Post-test scientific-writing knowledge differences by gender and age were not statistically significant in the gamified platform study](no-gender-age-differences-writing-knowledge-gains.md) — reports the opposite
 - [Satisfaction with the VR experience differed significantly by gender, with female students reporting higher satisfaction than male students](vr360-satisfaction-gender-difference.md) — related
+- [Linear mixed models show a significant positive time effect on both dimensions, with women, older students, and Medicine students scoring higher](mixed-model-time-and-covariate-effects.md) — related

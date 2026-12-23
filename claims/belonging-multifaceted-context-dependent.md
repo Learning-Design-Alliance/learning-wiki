@@ -56,3 +56,4 @@ Expert interview with Richard Lee in this qualitative narrative-analysis study. 
 - Jingle-jangle fallacies plague motivation constructs, requiring explicit justification of construct distinctions — a broader claim this one bears on
 - [Loose use of movement-based learning language risks conflating evidence-based embodied learning with debunked neuromyths](embodiment-terminology-neuromyth-conflation-risk.md) — related
 - [Assessment, evaluation, and research are distinct activities that leadership programs should not conflate](assessment-evaluation-research-distinction.md) — related
+- [Baskin participation markedly increased autonomous school motivation, particularly self-determination and sense of belonging](baskin-autonomous-motivation-increase.md) — related

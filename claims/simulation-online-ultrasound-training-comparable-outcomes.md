@@ -57,3 +57,5 @@ Prospective randomized blinded trial with 68 physiotherapy students (n=34 per gr
 - [Undergraduate physiotherapy students in a guided self-study program scored significantly better on the OSCE and written exam than control-group students in an intention-to-treat analysis](gss-better-osce-mc-exam-scores.md) — related
 - [Mobile app group shows better patient positioning and probe handling in ultrasound skills](mobile-app-better-ultrasound-item-scores.md) — reports the opposite
 - [Simulation-based POCUS training mostly produced outcomes without significant difference from traditional teaching](simulation-pocus-training-comparable-traditional.md) — related
+- [Theoretical knowledge did not differ significantly between blended-learning and conventional ultrasound course groups](blended-ultrasound-knowledge-no-difference.md) — related
+- [A blended-learning ultrasound curriculum with 4-hour face-to-face teaching is non-inferior to a conventional 8-hour course in OSCE performance](blended-ultrasound-non-inferior-osce.md) — related

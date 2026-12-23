@@ -61,3 +61,4 @@ Two-group comparison of 128 third-year medical undergraduates (66 experimental, 
 - [AI-assisted PET/CT training produces higher total image interpretation scores on an AI-free postintervention examination than conventional workstation-based training among undergraduate medical imaging students](ai-assisted-petct-training-higher-ai-free-exam-scores.md) — related
 - [Virtual laboratory training produced higher theoretical knowledge scores than traditional instruction in the randomized trial](virtual-lab-higher-theory-score-rct.md) — related
 - [No significant difference between VR-assisted and conventional teaching groups on written examination scores](no-written-exam-difference-vr-vs-conventional.md) — reports the opposite
+- [AI-based learning produced higher assessment scores than traditional-resource-based learning among undergraduate medical students](ai-based-learning-higher-scores-than-traditional-resources.md) — related

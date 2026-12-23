@@ -53,3 +53,4 @@ Authors' interpretation in the Discussion, extrapolating from cited adult yoga r
 - [Physical well-being — exercise, sleep, and nutrition — impacts learning](physical-wellbeing-impacts-learning.md) — a broader claim this one bears on
 - [12 weeks of Kindergarten-based yoga reduces teacher-rated inattention and hyperactivity behavior compared with both PE and control, with all effects surviving correction](yoga-reduces-inattention-hyperactivity.md) — related
 - [Physical activity and fitness relate to brain structure and function in regions supporting executive function and memory, with selective rather than global effects](pa-fitness-brain-structure-function-selective.md) — related
+- [Mechanisms of feedback-enhanced journaling (self-monitoring, self-evaluation, behavioral adjustment) were not directly measured](journaling-feedback-mechanisms-untested.md) — related

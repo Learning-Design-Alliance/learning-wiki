@@ -68,3 +68,4 @@ Directional Wilcoxon-Mann-Whitney tests on agreement statements with FDR correct
 - [Students using Learn Your Way scored significantly higher on an immediate recall assessment than students using a digital textbook](learn-your-way-better-immediate-recall.md) — related
 - [Learners rated the assessment's difficulty similarly across conditions, with no statistically significant difference between Learn Your Way and the Digital Reader](assessment-difficulty-rating-no-significant-difference.md) — related
 - [Learn Your Way students also scored significantly higher on a delayed long-term recall assessment 3-7 days after learning](learn-your-way-better-long-term-recall.md) — related
+- [Secondary learner-experience outcomes (visual comfort, perceived professionalism, willingness to recommend, perceived superiority over textbook learning) consistently favored AI-enhanced videos](ai-enhanced-videos-secondary-outcomes-favored.md) — related

@@ -93,3 +93,4 @@ Hierarchical regression analyses of pre- and post-intervention math scores contr
 - [A short mediation phase within dynamic assessment produced a significant Treatment X Time interaction on the STI-R self-regulation, planning and efficiency measures](sti-r-treatment-time-interaction.md) — related
 - [Mediation shifted children across the four clinical subgroups, with control-group impulsive children most likely to remain impulsive](sti-r-clinical-subgroup-shifts.md) — related
 - [Planning measurements increased after teaching but fell back toward transfer, with the group difference confined to the post-teaching phase](sti-r-nmes-gain-not-maintained-at-transfer.md) — related
+- [Mediated seriation teaching within computerized dynamic assessment improves seriation performance more than unmediated practice in kindergarten and Grade 1 children](mediation-cda-improves-seriation-kindergarten-grade1.md) — related

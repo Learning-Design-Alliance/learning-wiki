@@ -15,6 +15,13 @@ the first pass screened and did not read, 1,916 were queued, ordered syntheses f
 
 - `j-ref202612-3` (syntheses): 92 ingested, 5 rejected for invalid extractions; 379 claims, 20 designs, 17 products,
   71 strategies. Three load-bearing failures settled.
+- `j-ref202612-4`: 102 ingested, 9 rejected for invalid extractions; 491 claims, 52 designs, 43 products, 69 strategies.
+  Five claims corrected against their sources. One source was taken back out with its eight pages: a company's own web
+  summary of a 2013 book, deposited on Zenodo, which repeats other people's studies second-hand (E3).
+- **Batch budgets raised** (`run_scrape_batch.py`): the study-validity judge stopped at its $1 budget before the second
+  judge ran, so entries the first judge flagged stayed unread. Budgets on the per-batch judges are now ceilings
+  against a runaway, and those steps ask 16 at a time.
+- `stat_checks.anova_rows` no longer reads a "mean n SD t" row with a negative t as an ANOVA row.
 
 ## 2026-12-23 · Published pooled estimates side by side; the rest of the HCI queue turned away
 

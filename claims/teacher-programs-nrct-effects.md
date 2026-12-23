@@ -75,3 +75,4 @@ Short-term (1-6 month) follow-up meta-analysis of the nRCTs found no statistical
 - [Generalized stress-directed resiliency training programs improve resilience within 3 months of follow-up (pooled SMD 0.37)](resiliency-training-improves-resilience-three-months.md) — related
 - [Occupational status moderates the associations: educational staff show the highest burnout–depression effect sizes, healthcare professionals the lowest for burnout–anxiety](occupation-moderator-burnout.md) — related
 - [Prevention effects on depression and anxiety symptoms persist at reduced magnitude up to 12-month follow-up](prevention-effects-persist-12-month-followup.md) — related
+- [Learning to Lead student Leaders' self-reported wellbeing improved significantly versus control (d = 0.07)](l2l-leader-wellbeing-improved.md) — a narrower finding that bears on this claim

@@ -1,0 +1,55 @@
+---
+type: claim
+title: BOPPPS-based blended teaching yields higher learning engagement than conventional lecture-based teaching across vigor, dedication, and concentration
+description: BOPPPS-based blended teaching yields higher learning engagement than conventional lecture-based teaching across vigor, dedication, and concentration
+id: boppps-blended-higher-learning-engagement
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: moderate
+newest_evidence: 2026
+sources:
+  - id: yehua-dai-2026
+    resource: "https://doi.org/10.1038/s41598-026-37120-x"
+    title: "Yehua Dai, Qi He & Lixia Lei. (2026). Effect of the BOPPPS-based blended teaching model in undergraduate nursing education: a quasi-experimental study. Scientific Reports. https://doi.org/10.1038/s41598-026-37120-x"
+    author: "Yehua Dai, Qi He & Lixia Lei"
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# BOPPPS-based blended teaching yields higher learning engagement than conventional lecture-based teaching across vigor, dedication, and concentration
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q2`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` The BOPPPS group reported higher total learning engagement, with higher vigor, dedication, and concentration scores (P < 0.001 for total). [→ Yehua Dai 2026](#yehua-dai-2026)
+
+## Evidence
+
+### Yehua Dai 2026
+
+Yehua Dai, Qi He & Lixia Lei. (2026). Effect of the BOPPPS-based blended teaching model in undergraduate nursing education: a quasi-experimental study. Scientific Reports. https://doi.org/10.1038/s41598-026-37120-x
+
+`q2 · i?` · `causal · r2`
+
+Secondary outcome measured post-semester with the 17-item Learning Engagement Scale (Cronbach's α 0.843) in the same quasi-experimental cohort. The printed Table 2 row shows "Total learning engagement score 89.75 ± 13.81[86.97, 92.88] 77.22 ± 23.99[72.36, 82.08] < 0.001"; dedication reached P = 0.005 and concentration P = 0.004. No effect size is printed.
+
+> "Total learning engagement score 89.75 ± 13.81[86.97, 92.88] 77.22 ± 23.99[72.36, 82.08] < 0.001"
+
+## Discussion
+
+
+## Related Claims
+- [Attendance does not differ significantly between BOPPPS-based blended and conventional lecture-based teaching groups](boppps-blended-attendance-no-difference.md) — related
+- [BOPPPS-based blended teaching yields higher academic self-efficacy than conventional lecture-based teaching, in both learning-ability and learning-behavior domains](boppps-blended-higher-academic-self-efficacy.md) — related
+- [BOPPPS-based blended teaching yields higher total semester performance than conventional lecture-based teaching in undergraduate nursing students](boppps-blended-higher-semester-performance.md) — related
+- [BOPPPS-based workshop training yielded higher written-exam total scores than traditional lecture-based training for community pharmacists](boppps-workshop-higher-written-exam-scores.md) — related
+- [Nursing undergraduates in the smart-classroom blended group scored significantly higher on theoretical assessment, experimental assessment, and subjective questions than the lecture-based control group](smart-classroom-blended-higher-theory-and-practical-scores.md) — related
+- [BOPPPS with virtual simulation yields significantly higher total internship performance scores than traditional teaching (d = 3.12)](boppps-virtual-simulation-higher-internship-performance.md) — related
+- [BOPPPS-based blended teaching produces significantly higher overall course scores than traditional lecture-based teaching](boppps-higher-overall-course-scores.md) — related
+- [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — related

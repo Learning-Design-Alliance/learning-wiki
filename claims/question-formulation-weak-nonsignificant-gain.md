@@ -48,3 +48,4 @@ Table 2 shows Q1 Formulate Question passing 22.9% before and 28.3% after, 95% CI
 - [Challenging students to formulate an extra written question during small-group work does not significantly improve overall tumour pathology examination scores](written-question-intervention-no-overall-score-effect.md) — related
 - [Advantage of game-based blended learning increases with cognitive complexity of EBM tasks, with no significant difference for question formulation](effect-size-gradient-ebm-task-complexity.md) — related
 - [Searching and appraisal skills show only modest gains compared with calculation skills after the course](modest-search-appraisal-gains.md) — related
+- [The control group showed no significant pre-test to post-test change in formulating skill (d = 0.190)](control-group-no-significant-gain.md) — related

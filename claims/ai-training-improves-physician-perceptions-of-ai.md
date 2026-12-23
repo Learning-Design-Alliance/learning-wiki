@@ -71,3 +71,5 @@ Moderator analysis of perception shifts (Table S6) in the same study. No signifi
 - [Students rated AI most valuable for time-efficient information gathering and complex mechanism explanation, while remaining cautious about AI information accuracy.](student-ai-perceptions-efficiency-versus-accuracy-caution.md) — related
 - [Qualitative themes: efficiency and peer influence drive AI use, while confidence and rule ambiguity shape students' perceptions of dependence](qualitative-themes-ai-writing-motivation-dependence.md) — related
 - [Junior physicians adopted 65% of DeepSeek-R1 suggestions and modified 35%](65-percent-adoption-of-deepseek-suggestions.md) — related
+- [User competencies positively predicted adoptability of AI-based learning among medical students](user-competencies-predict-ai-adoptability.md) — related
+- [User perception was the strongest positive correlate of adoptability of AI-based learning](user-perception-strongest-adoptability-correlate.md) — related

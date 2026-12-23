@@ -67,3 +67,4 @@ Simple effects of groups on FFMQ in the same trial were non-significant before a
 - [Observing and non-reacting FFMQ dimensions showed significant group effects under MAIC](maic-observing-nonreacting-dimensions-significant.md) — related
 - [Seven-week MAIC mindfulness training reduced cognitive state anxiety in sprinters](maic-reduces-cognitive-state-anxiety-sprinters.md) — related
 - [MAIC reduced total CSAI-2 competition anxiety scores in sprinters](maic-reduces-csai2-total-sprinters.md) — related
+- [Mindfulness increased significantly in MT and CT groups but slightly decreased in the RFB group, with a large group × time interaction](mindfulness-gains-mt-ct-rfb-decrease.md) — related

@@ -13,7 +13,7 @@ generated:
 # Geometric Reasoning
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 71 claims (53 show a difference, 11 mixed, 7 no difference) · 46 studies (28 causal, 6 qualitative, 3 associational, 3 design, 2 quant-synthesis, 2 review, 2 theoretical), `q1`–`q3` · 7 of 46 report an effect size · 71 claims rest on one study
+> **Evidence** · 70 claims (53 show a difference, 10 mixed, 7 no difference) · 45 studies (28 causal, 6 qualitative, 3 associational, 3 design, 2 quant-synthesis, 2 theoretical, 1 review), `q1`–`q3` · 7 of 45 report an effect size · 70 claims rest on one study
 
 ## Description
 Geometric reasoning is the abstract thinking used to define shapes, analyse their properties and relationships, and argue about them; in the secondary grades it extends to formalising those arguments as written proofs. The Learner Variability Navigator notes that geometric knowledge gives concrete representations and models for abstract mathematical ideas, which can serve as an entry point to higher-order mathematical thinking. It is assessed with short geometry tasks that ask learners to explain their reasoning in writing or diagrams, which also reveal misconceptions, and with the geometry subtests of diagnostic batteries.
@@ -117,7 +117,7 @@ LVN follows it from grade 3 to grade 10. It is distinct from, but draws on, [spa
 - [Brainstorming-taught students significantly outperformed conventionally taught controls on geometry posttest scores](../claims/brainstorming-outperforms-conventional-geometry-posttest.md) [+M] — measured as an outcome of the instruction studied
 - [CADOP students significantly outperformed Monge-taught students across all five rubric criteria, with exercise-level standardized mean differences exceeding d = 1.8](../claims/cadop-outperforms-monge-all-rubric-criteria.md) [+M] — measured as an outcome of the instruction studied
 - [On Exercise 10 (shortest distance between two skew lines), CADOP students scored higher than Monge students in Spatial Reasoning (3.17 vs. 2.60) and Completion and Consistency (3.60 vs. 3.07)](../claims/cadop-higher-scores-exercise-10-skew-lines.md) [+M] — measured as an outcome of the instruction studied
-- [Volume's geometry chapter reports no advantage for the 3D program on spatial visualization while concluding a positive result](../claims/geometry-chapter-null-result-positive-conclusion.md) [~M] — measured as an outcome of the instruction studied
+- Volume's geometry chapter reports no advantage for the 3D program on spatial visualization while concluding a positive result [~M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Geometry Tasks with Explanation** (e.g., Carroll, 1998): Short geometry tasks that elicit reasoning and argumentation through writing, diagrams, and other representations can be used to assess students' understanding and misconceptions of basic geometric properties while giving insight into students' thinking.

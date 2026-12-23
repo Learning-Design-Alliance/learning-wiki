@@ -14,7 +14,7 @@ grain_size: course
 # Spaced Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 102 claims (46 for, 51 mixed, 5 against) · 77 studies (43 causal, 14 review, 7 quant-synthesis, 5 associational, 4 theoretical, 3 design, 1 qualitative), `q1`–`q4` · 17 of 77 report an effect size · 97 claims rest on one study
+> **Evidence** · 103 claims (47 for, 51 mixed, 5 against) · 78 studies (44 causal, 14 review, 7 quant-synthesis, 5 associational, 4 theoretical, 3 design, 1 qualitative), `q1`–`q4` · 18 of 78 report an effect size · 98 claims rest on one study
 
 ## Description
 
@@ -134,6 +134,7 @@ Twenty-one more were linked to this page by the orphan-claim linker after that a
 - [MCM's parameter-free predictions match the peaks of seven spacing functions, with the optimal ISI increasing with the retention interval](../claims/mcm-parameter-free-spacing-function-predictions.md) [+W] — attached 2026-11-28 from Mozer et al. (2008), which proposed "Use empirically measured forgetting functions with MCM to prescribe optimal study schedules for educators"; tests this page's relationship.
 - [The number of relearning sessions had a marked effect on retention (ηp2 = .57 in Experiment 1; ηp2 = .71 in Experiment 2)](../claims/relearning-sessions-marked-retention-gains.md) [+M] — attached 2026-12-01 from Vaughn et al. (2016), which proposed "When relearning will follow, devote study time to spaced relearning sessions rather than to a high initial learning criterion"; tests this page's relationship.
 - [Over the whole course, the cumulative assessment group spent 69 hours more on self-study than the end-of-course group, though the control group spent 7 hours more in the final week](../claims/cumulative-assessment-69-hours-more-self-study.md) [~W] — attached 2026-12-02 from Kerdijk et al. (2015), which proposed "Use cumulative (spaced) assessment across a course to distribute student learning activities and prevent procrastination"; tests this page's relationship.
+- [At post-test, Spaced Learning classes significantly outperformed traditionally taught control classes at both grade levels](../claims/sl-posttest-outperforms-control-both-grades.md) [+W] — attached 2026-12-23 from Gabriella Ferrara et al. (2026), which proposed "Motor-integrated Spaced Learning session structure: three didactic inputs of decreasing length separated by two 10-minute movement intervals"; tests this page's relationship.
 
 ## Elements
 

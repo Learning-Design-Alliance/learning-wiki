@@ -50,3 +50,4 @@ Within-group pre-post comparison in the same 56-professional cohort using a 25-i
 - [After retraining nine months after first training, theoretical knowledge and practical skills declined less over nine months than after first training among nursing professionals, in a single-group pre-post study](cpr-retraining-greater-retention-than-first-training.md) — related
 - [Both self-training modalities improved CPR theoretical and practical scores from baseline](both-modalities-improve-cpr-scores.md) — related
 - [No statistically significant difference between post-test and 2 months post-training scores for theoretical knowledge or practical skills](no-difference-post-test-2-month-pocus-scores.md) — related
+- [A short answer-explanation video significantly increases commercial divers' OSH knowledge scores immediately after viewing (mean correct answers 6.1 to 8.6, p < 0.0001)](correct-response-rate-46-6-to-66-3.md) — related

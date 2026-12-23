@@ -71,3 +71,4 @@ The review reports that teacher training "has a marked impact on teachers' defin
 - [Classroom activities and targeted interventions—peer collaboration, mind mapping, storytelling, and perspective-taking—improve children's divergent thinking](classroom-activities-interventions-improve-divergent-thinking.md) — a narrower finding that bears on this claim
 - [Children exhibited creative and communicative ways of thinking and working in collaborative tasks](preschoolers-creative-communicative-collaborative-tasks.md) — related
 - [Open inquiry enhances students' scientific and thinking skills, including metacognitive and creative thinking](open-inquiry-scientific-thinking-skills.md) — related
+- [A trained classroom teacher delivering the mindfulness program achieved outcomes comparable to researcher-led implementation, with no significant difference between the two conditions](teacher-led-comparable-to-researcher-led.md) — related

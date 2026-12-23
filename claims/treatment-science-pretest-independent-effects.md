@@ -54,3 +54,4 @@ General linear model 2x2x10 ANOVA on achievement in the quasi-experiment. All th
 - [For recall performance, the study found no significant three-way interaction between modeling condition, prior knowledge activation and domain knowledge, so the model-observer similarity hypotheses were not supported.](no-three-way-interaction-recall-emme.md) — related
 - [Learning style and form of teaching show no statistically significant interaction effect on university students' academic achievement](no-learning-style-form-interaction-on-achievement.md) — related
 - [Achievement groups differ significantly in Computational Concepts and Perspectives but not in Computational Practices](anova-pcts-achievement-groups.md) — related
+- [Prior academic background (high school mathematics units and matriculation type) did not significantly predict achievement, alone or in interaction with learning model](prior-background-no-differential-effect.md) — related

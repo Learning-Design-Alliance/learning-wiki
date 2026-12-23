@@ -49,3 +49,4 @@ Quasi-experimental study with 90 NICU nurses. The quote confirms "all nurses in 
 - [Mobile learning shows better one-month knowledge retention than face-to-face training for NICU nurses' positioning performance](mlearning-better-one-month-retention.md) — related
 - [Achievement declined significantly from post-test to one-month follow-up in both groups, with no significant between-group difference in the decline](jigsaw-followup-decline-no-between-group-difference.md) — related
 - [Game-based training with precision teaching improved disaster knowledge and behavioral fluency more than case-based training, with no significant fluency decline at one month](game-based-precision-teaching-improved-fluency.md) — related
+- [E-learning and face-to-face disaster medicine training both significantly improve knowledge and 1-month retention with no significant difference between modalities](elearning-f2f-comparable-disaster-medicine-knowledge.md) — related

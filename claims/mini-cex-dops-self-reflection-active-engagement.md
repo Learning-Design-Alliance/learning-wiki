@@ -51,3 +51,4 @@ Interview finding from the novice nurse growth theme; one novice reported a habi
 - [GenAI's immediate answers reduce engineering students' teacher-student interactions for generalizable tasks, while teachers remain preferred for complex problem-solving](genai-immediacy-reduces-teacher-interactions.md) — related
 - [Using CMODS is argued to shift teaching from passive to active methods and activate students' learning activity](cmods-passive-to-active-shift.md) — related
 - [The authors observed a qualitative shift toward self-driven, on-the-spot data analysis during experimentation after introducing computation](on-the-spot-data-analysis-engagement.md) — related
+- [DCI shifted classroom engagement from passive reception to active, data-driven inquiry](dci-shifts-passive-to-active-inquiry.md) — related

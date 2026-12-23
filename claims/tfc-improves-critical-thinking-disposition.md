@@ -57,3 +57,4 @@ California Critical Thinking Disposition Inventory (70 items, 7 subscales) in th
 - [Structured PEARLS debriefing is associated with higher critical thinking disposition across all seven CTDI-CV dimensions](debriefing-higher-critical-thinking-disposition.md) — related
 - [Sandwich teaching significantly improved nursing students' total critical thinking disposition, with significant gains in systematization ability and cognitive maturity](sandwich-teaching-improved-critical-thinking-nursing.md) — related
 - [TFC improved problem-solving skills on the PSI, with the improvement not extending to the Negative Problem Orientation subscale](tfc-improves-problem-solving-skills.md) — related
+- [The AI-assisted experimental group improved significantly from pre-test to post-test on critical thinking dispositions (Wilcoxon p < 0.001)](ai-group-significant-pre-post-gain.md) — related

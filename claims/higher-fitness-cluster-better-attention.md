@@ -84,3 +84,4 @@ d’ Cohen = 0.58, 95% CI [0.21, 0.95])"
 - [Students with better aerobic fitness present better-processed elements and smaller omission errors, and girls and older students show better cognitive functioning scores](better-fitness-better-attention-scores.md) — related
 - [Intergroup fitness differences appear in boys but not girls](fitness-mobile-use-differences-boys-only.md) — related
 - [TOT changes following the lessons were unrelated to fitness, BMI or sex categories](tot-change-unrelated-to-fitness-bmi-sex.md) — related
+- [Life Kinetik training significantly improves attention, concentration, psychomotor speed, and error rates on the d2 test relative to regular physical education](life-kinetik-d2-attention-improvements-mid.md) — related

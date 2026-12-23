@@ -57,3 +57,4 @@ Confirmatory factor analysis (maximum likelihood, Amos 17.0) of the ten Performa
 - [Confirmatory factor analysis supports the two-dimensional structure of the Spanish SCLS with good fit indices](scls-spanish-cfa-two-dimensional-fit.md) — related
 - [Independent raters score the sCPEP-3 Performance Test consistently, with mean and median polychoric correlation coefficients from 0.64 to 0.93 across subtests](scpep3-interrater-reliability.md) — related
 - [The validated sCPEP-3 supports individualized educational program planning, early identification, and treatment-effect evaluation for mandarin-speaking children with ASD](scpep3-practical-implications-mainland-china.md) — related
+- [The LDSS two-factor model (visual and phonetic spelling) achieved acceptable fit and significant factor loadings, supporting the scale's reliability](ldss-two-factor-structure-validated.md) — a narrower finding that bears on this claim

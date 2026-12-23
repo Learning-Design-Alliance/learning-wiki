@@ -68,3 +68,4 @@ Analytics from Blackboard and SmartSparrow captured module usage across the 13-w
 - [Both video-based tools and interactive modules show beneficial effects on assessment outcomes, with interactive modules showing the larger pooled mean difference](videos-versus-interactive-modules-pooled-effects.md) — related
 - [The adaptive gamified group spent more time on task and completed more modules than the control group](adaptive-gamified-engagement-metrics-higher.md) — related
 - [Intervention students spent longer completing the Phase 2 tutorial and quiz than control students](3d-ear-model-group-spent-more-time-on-tutorial.md) — related
+- [Students with non-immersive videos spent significantly longer viewing the material than students with immersive videos (142.27 vs 47.63 minutes)](non-immersive-longer-viewing-time.md) — related

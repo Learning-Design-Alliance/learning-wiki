@@ -66,3 +66,5 @@ Pre-test/post-test analysis within each faculty showed "a significant increase (
 ## Related Claims
 - [A year of curricular individual mentoring significantly improved first-year students' intrapersonal competences from pre-test to post-test](ufv-mentoring-improved-intrapersonal-competences-prepost.md) — related
 - [Students perceived the mentoring program as strongly impacting their integral formation, most often naming self-awareness, self-acceptance and search for meaning in life as most developed](ufv-mentoring-student-perceived-impact-interviews.md) — related
+- [Cohorts differ significantly in competence scores and in progress, with moderate effect sizes for progress differences](cohort-differences-in-progress.md) — related
+- [Intrapersonal self-perception improves significantly in four faculties including Health Sciences, Experimental Sciences, Law/Business/Government and Medicine](faculty-intrapersonal-significant-gains.md) — related

@@ -50,6 +50,7 @@ The article proposes that "A coherent policy agenda for LMICs should focus on th
 - [Robust governance frameworks, faculty development, equitable access, and rigorous validation required for successful AI integration](governance-faculty-development-equitable-access-ai-integration.md)
 - [Institutions should respond to GenAI with clear governance frameworks and structured professional training programs for staff.](genai-governance-frameworks-and-professional-training.md)
 - [Threefold planning agenda for embedding VR in sustainable education: teacher development, low-cost scalable solutions, and sustainability criteria](vr-sustainable-education-planning-agenda.md)
+- [Adopt BOPPPS-based blended teaching in foundational nursing courses with institutional technology and faculty-development support](adopt-boppps-blended-nursing-with-institutional-support.md)
 
 ## Examples
 -

@@ -60,3 +60,4 @@ Correlational analyses examined professor-student NRI-SPV relationship variables
 - [Positive reinforcement and praise correlate positively with learning while criticism correlates negatively](praise-positive-criticism-negative-learning.md) — related
 - [The course produced no measurable increase in civic engagement or political action, and scores on both were low](sis-course-no-civic-engagement-effect.md) — related
 - [Serving as mentors benefits students, including normalising academic challenges and building relationships, communication skills, and commitment to university](mentoring-benefits-mentors-normalising-challenges.md) — related
+- [Item-level analysis shows Civic Action gains reflect intentions for future civic activity rather than current participation, and Social Justice shifts concern structural inequality](sl-gains-driven-by-future-civic-intentions.md) — related

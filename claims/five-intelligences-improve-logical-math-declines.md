@@ -72,3 +72,4 @@ Authors' interpretation of the logical-mathematical decrease: the MI instrument'
 - [Traditional teaching strategies dominated the classroom (87%) with no multiple intelligences activities before the intervention](traditional-strategies-dominated-baseline.md) — related
 - [Prospective teachers flexibly adopt interactive and innovative tools and laboratory or musical instruments, yet remain anchored to traditional mathematical and graphical descriptions and give little attention to evaluation instruments](tool-flexibility-traditional-anchoring.md) — related
 - [Polytechnic students' self-perceived intelligence strengths lie in Interpersonal, Visual-Spatial and Verbal-Linguistic intelligences](polytechnic-students-strengths-interpersonal-visual-verbal.md) — related
+- [The Advanced Polytechnic School shows significantly lower self-perceived interpersonal competence after the intervention](polytechnic-school-interpersonal-decline.md) — related

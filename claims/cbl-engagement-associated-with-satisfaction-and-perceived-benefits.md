@@ -101,3 +101,4 @@ Chi-squared tests on survey data from 327 students compared perceptions across f
 - [Students rated learning motivation, understanding, interaction, and clinical skills significantly higher in the PBL–CBL group than in the traditional group](pbl-cbl-higher-survey-ratings-than-lecture.md) — related
 - [Exposure to PBL is associated with enhanced clinical reasoning, critical thinking, and problem-solving in pharmacy students](pbl-enhances-clinical-reasoning-critical-thinking-pharmacy.md) — related
 - [PBL is associated with increased engagement, motivation, and learning management skills such as organization and accountability](pbl-raises-engagement-motivation-learning-management.md) — related
+- [Instructor-rated learning performance differed among the three groups in course engagement, teamwork collaboration, problem-solving ability, and overall performance](mdtbl-instructor-rated-engagement-teamwork-problem-solving-differences.md) — related

@@ -53,6 +53,7 @@ The article recommends that teacher trainers integrate corpus consultation into 
 
 - [Corpus-based group discovery of word collocations using KWIC concordance lines](corpus-kwic-group-discovery-lexical-learning.md)
 - [Use classroom action research and teacher–researcher collaboration to bridge the DDL research–practice gap](ddl-classroom-action-research-recommendation.md)
+- [Implement corpus-based ESP instruction via BYOD smartphones, instructor corpus-literacy training, and bite-sized DDL micro-tasks](dci-implementation-recommendations-strategy.md)
 
 ## Examples
 -

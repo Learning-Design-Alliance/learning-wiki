@@ -56,3 +56,4 @@ Cohort study of 51 first-year dental students quasi-randomized by serial number 
 - [Live lectures and videos produce similar learning outcomes in dental ergonomics, with no statistically significant difference between formats](live-lectures-videos-similar-ergonomics-outcomes.md) — related
 - [Procedural video and live demonstration produce equivalent blind-assessed Adam's Clasp fabrication scores in fourth-year dental students](procedural-video-equivalent-live-demonstration-adams-clasp.md) — related
 - [CBT knowledge scores were significantly higher in the on-demand video lectures cohort, with a small effect size (d = 0.411)](cbt-scores-higher-video-lectures-cohort.md) — related
+- [Student MCQ generation after a didactic lecture yields higher post-test scores than additional study time in dental restorative composites (Phase 1)](student-mcq-generation-higher-posttest-phase1.md) — related

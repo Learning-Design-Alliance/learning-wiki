@@ -9,6 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-23
 sources:
   - id: ali-kürşat-erümit-2025
     resource: "https://doi.org/10.1007/s44217-025-00622-3"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Ethical issues are the most frequently reported risk/limitations theme (n = 3), including gender and racial biases in generated visuals, hallucinations, copyright infringement, and plagiarism and biased information production. [→ Ali Kürşat Erümit 2025](#ali-kursat-erumit-2025)

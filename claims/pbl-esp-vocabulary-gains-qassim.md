@@ -93,3 +93,4 @@ Eta Square computed from the t value for differences between means; the reported
 - [Task-based teaching of technical vocabulary produces significantly better post-test performance than traditional translation-based teaching in Iranian ESP courses](tblt-beats-traditional-esp-vocabulary.md) — related
 - Spanish B1 learners taught equivocal words through joke-telling retained more vocabulary on a two-week delayed post-test than learners taught the same items conventionally — related
 - [Cooperation between English instructors and subject-matter instructors in co-teaching supports ESP project work](team-teaching-esp-project-work-qassim.md) — related
+- [The DCI model produced a statistically significant between-group difference in ESP post-test scores over conventional instruction, with a very large effect size (Cohen's d = -1.933)](dci-model-improves-esp-posttest-scores.md) — related

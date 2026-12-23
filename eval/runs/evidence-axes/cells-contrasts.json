@@ -150074,5 +150074,9 @@
  "?\tvoice\tnot stated": {
   "label": "Voice vs unspecified comparison",
   "treatment_is_a": true
+ },
+ "?\tposttest score on one EFL writing subskill\tposttest score on another EFL writing subskill": {
+  "label": "one EFL writing subskill vs another EFL writing subskill",
+  "treatment_is_a": true
  }
 }

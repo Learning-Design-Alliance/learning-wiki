@@ -71,3 +71,4 @@ Same randomized trial, Kirkpatrick level 1 domain satisfaction with course facil
 - [No significant differences between online and face-to-face students on the written assignment, electronic test, or examination](no-mode-differences-identical-assessments.md) — related
 - [Qualitative data identified the facilitator as a key learning resource across delivery modes, with face-to-face and videoconference participants describing the facilitator's value most explicitly](facilitator-key-resource-all-training-modes.md) — related
 - [In-person workshop participants reported statistically significantly higher satisfaction than web-based participants at posttest](in-person-dlw-workshop-higher-satisfaction.md) — reports the opposite
+- [WBVE-delivered TBL produced postclass anesthesia knowledge similar to F2F delivery in a cluster-randomized trial (mean difference 0.88, P=.12)](wbve-tbl-knowledge-equivalent-f2f.md) — related

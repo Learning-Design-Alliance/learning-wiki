@@ -107,3 +107,4 @@ Post-hoc comparison following the ANCOVA on post-test AT scores in the quasi-exp
 - [Students using GMCLMS scored significantly higher than Moodle controls on the post-test total achievement score in an OOP course](gmclms-post-achievement-total-score-significant.md) — related
 - [Skills learned from examples and problems were retained well over one year, with some advantage for the experimental groups](one-year-retention-example-learned-factoring-geometry.md) — related
 - [A seven-week soft skills program produced statistically significant large group effects on all four soft skills outcomes in gifted high school students](soft-skills-program-large-group-effects-gifted.md) — related
+- [Parent-reported school readiness after ANCOVA adjustment favored the intervention groups with a very large effect size (ηp2 = 0.791), which the authors flag for response-bias caution](parent-reported-gains-ancova-caution.md) — related

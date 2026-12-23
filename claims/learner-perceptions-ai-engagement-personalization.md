@@ -68,3 +68,4 @@ Qualitative thematic analysis of semi-structured interviews with 14 purposively 
 - [AI chatbot use in EFL is associated with increased learner confidence and reduced language anxiety](ai-chatbots-reduce-language-anxiety-raise-confidence-efl.md) — related
 - [Personalization, feedback, learner autonomy, and adaptive learning pathways are reported as core mechanisms by which AI enhances EFL learning across skills, per Kundu & Bej (2025)](ai-personalization-feedback-autonomy-core-mechanisms-efl.md) — a broader claim this one bears on
 - [Educational chatbots offer continuous interaction with instructional support and feedback tailored to individual needs](chatbots-continuous-interaction-tailored-feedback.md) — related
+- [Student interviews identified visualization, iterative feedback, and teacher scaffolding as mechanisms of the unit's motivational benefits, alongside cognitive overload and technical challenges](kortam-2026-interview-themes.md) — related

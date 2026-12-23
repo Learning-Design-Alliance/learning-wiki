@@ -83,3 +83,4 @@ The review reports the Alemán et al. (2017) randomized trial of El Sistema in V
 - [Music training shows mixed effects on cognitive flexibility: positive in some preschool DCCS studies, null in ten others](music-training-cognitive-flexibility-mixed.md) — related
 - [Twelve weeks of pom cheerleading training improves preschool children's inhibitory control and working memory but not cognitive flexibility](pom-cheerleading-improves-inhibitory-control-working-memory.md) — related
 - [Effects on preschool executive function were mixed across measures](ymp-executive-function-mixed-results.md) — a broader claim this one bears on
+- [Four weeks of music listening with rhythm-based clapping improves preschool children's inhibitory control relative to a quiet-activity control, with gains maintained at one-month follow-up](music-clapping-improves-preschool-inhibitory-control.md) — a narrower finding that bears on this claim

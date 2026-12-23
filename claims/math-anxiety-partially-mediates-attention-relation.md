@@ -61,3 +61,4 @@ Exploratory SEM pathway in 330 children; the article describes this as an explor
 - [Mathematics anxiety for learning is indirectly related to seventh-grade mathematics achievement through reduced in-class attention](math-anxiety-indirect-effect-through-attention.md) — related
 - [Processing speed is a single mediator of the relation between inattention symptom severity and mathematics and spelling performance, but not reading performance](ps-single-mediator-math-spelling-not-reading.md) — related
 - [Mathematics anxiety correlates negatively with mathematics performance, plausibly through avoidance and working-memory overload](math-anxiety-negative-performance-working-memory.md) — related
+- [An exploratory structural model supported a motivational pathway from Interest through Attention and Understanding to Passion, with an additional direct path from Cultural Awareness to Passion (β = 0.29)](ai-sbl-sem-motivational-cascade.md) — related

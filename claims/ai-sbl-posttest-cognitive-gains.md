@@ -1,0 +1,51 @@
+---
+type: claim
+title: Grade 5 students taught circle geometry via AI-enhanced cultural storytelling scored significantly higher on a posttest than traditionally taught controls (d = 1.18)
+description: Grade 5 students taught circle geometry via AI-enhanced cultural storytelling scored significantly higher on a posttest than traditionally taught controls (d = 1.18)
+id: ai-sbl-posttest-cognitive-gains
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: moderate
+newest_evidence: 2026
+sources:
+  - id: nguyen-huu-hau-2026
+    resource: "https://doi.org/10.3390/educsci16040588"
+    title: "Nguyen Huu Hau, Pham Sy Nam, Trinh Cong Son, Dao Chung Lan Anh, Nguyen Thuy Van, Pham Thi Thanh Tu, Tran Thuy Nga and Vo Xuan Mai. (2026). Integrating Generative AI and Cultural Storytelling to Enhance Geometry Learning in Vietnamese Primary Classrooms: A Quasi-Experimental Study. Educ. Sci. https://doi.org/10.3390/educsci16040588"
+    author: Nguyen Huu Hau, Pham Sy Nam, Trinh Cong Son, Dao Chung Lan Anh, Nguyen Thuy Van, Pham Thi Thanh Tu, Tran Thuy Nga and Vo Xuan Mai
+    q: 3
+    i: 3
+    kind: causal
+    rigour: 1
+---
+
+# Grade 5 students taught circle geometry via AI-enhanced cultural storytelling scored significantly higher on a posttest than traditionally taught controls (d = 1.18)
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i3` The experimental group's posttest scores on a 10-item circle geometry test significantly exceeded the control group's, with d = 1.18. [→ Nguyen Huu Hau 2026](#nguyen-huu-hau-2026)
+`q3 i?` Pretest scores showed no significant difference between groups, supporting baseline equivalence. [→ Nguyen Huu Hau 2026](#nguyen-huu-hau-2026)
+
+## Evidence
+
+### Nguyen Huu Hau 2026
+
+Nguyen Huu Hau, Pham Sy Nam, Trinh Cong Son, Dao Chung Lan Anh, Nguyen Thuy Van, Pham Thi Thanh Tu, Tran Thuy Nga and Vo Xuan Mai. (2026). Integrating Generative AI and Cultural Storytelling to Enhance Geometry Learning in Vietnamese Primary Classrooms: A Quasi-Experimental Study. Educ. Sci. https://doi.org/10.3390/educsci16040588
+
+`q3 · i3` · `causal · r1`
+
+Quasi-experimental pretest–posttest control group study of two intact Grade 5 classes (N = 30) learning circumference and area of a circle. The same 10-item test was used for pretest and posttest; the article reports "t(28) = 4.56, p < 0.001, d = 1.18" for the between-group posttest difference. Baseline pretest difference was non-significant (p = 0.72).
+
+> "Posttest scores showed a statistically significant improvement for the experimental group (M exp = 8.13, SD = 1.19) compared to the control group (M ctrl = 6.47, SD = 1.60; t(28) = 4.56, p < 0.001, d = 1.18)."
+
+## Discussion
+
+
+## Related Claims
+- [AI-enhanced storytelling produced significantly higher scores than traditional instruction across all five affective/engagement constructs, with the largest effect on Cultural Preservation Awareness (d = 3.17)](ai-sbl-five-constructs-large-effects.md) — related
+- [Mastery learning approach significantly improves senior school students' achievement in circle geometry compared with conventional teaching](mastery-learning-improves-circle-geometry-achievement.md) — related
+- [Geometry achievement and retention showed no significant gender differences in either the GSP or the traditional teaching group](no-gender-difference-geometry-achievement-retention.md) — related

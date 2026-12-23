@@ -47,6 +47,7 @@ Because interpretation and diagnosis scores were uncorrelated, the authors recom
 ## Related Strategies
 
 - [Pair agent-based tools with instructor-provided cognitive scaffolding to bridge the gap between efficient retrieval and higher-order cognition](scaffold-agents-toward-higher-order.md)
+- [Integrate short, case-based digital modules with instant feedback into radiology teaching](short-case-based-digital-modules-radiology-teaching.md)
 
 ## Examples
 -

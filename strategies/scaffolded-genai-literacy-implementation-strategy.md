@@ -54,6 +54,7 @@ The article recommends urgent, scaffolded implementation of GenAI literacy in de
 - [Staged institutional implementation: audit interactions, map to teaming levels, build AI literacy, co-design, and evaluate iteratively](staged-teacher-ai-teaming-implementation.md)
 - [Four-phase AI-integrated programming curriculum moving from novelty trigger to collaborative co-creation](four-phase-ai-integrated-programming-curriculum.md)
 - [Conduct more empirical studies on pre-service teachers' AI use to build AI awareness and skills for future classrooms](more-research-preservice-teacher-ai-use.md)
+- [Position AI in teacher training as an auxiliary scaffold with explicit cultivation of critical audit ability](ai-auxiliary-scaffold-critical-audit-strategy.md)
 
 ## Examples
 -

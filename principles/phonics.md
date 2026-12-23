@@ -200,6 +200,7 @@ Decoding taught words, decoding new words, spelling, fluency, comprehension and 
 - [Fresh Start phonics catch-up literacy programme](../products/fresh-start-phonics-catch-up-literacy-programme.md)
 - [Examine longitudinal impact of phonics interventions on reading comprehension and study phonological awareness instruction at the prekindergarten level](../strategies/phonics-interventions-longitudinal-comprehension-outcomes.md)
 - [Develop blending-skills training combined with direct vocabulary instruction for struggling beginner readers](../strategies/blending-plus-vocabulary-training-programme.md)
+- [Sequence literacy intervention so stable decoding is established first in the primary instructional language, then targeted support in the second language](../strategies/sequential-bilingual-literacy-intervention-model.md)
 
 ### Validated
 - Ehri, Nunes, Stahl & Willows (2001) meta-analyzed 38 studies and found systematic phonics instruction significantly outperformed unsystematic or no phonics on word reading, decoding, and comprehension, with the largest effects in kindergarten and first grade [Ehri et al. (2001) meta-analysis of systematic phonics instruction.](https://doi.org/10.3102/00346543071003393) [+S]

@@ -76,3 +76,4 @@ Repeated-measures ANOVA on accuracy data from the same training task showed "a s
 - [Repeated test examples are answered faster and more accurately than unique examples, supporting retrieval of specific examples](repeated-example-advantage-skill-acquisition.md) — related
 - [Knowledge components with longer descriptions correspond with slower execution times in tutor learning-curve data](kc-description-length-execution-time.md) — related
 - [Repeated test examples were answered faster and more accurately than unique examples, with effects depending on the repetition conditions](repeated-example-retrieval-advantage.md) — related
+- [Decision latency decreased over time with a more favourable trajectory in the individualised training group than in standard training](decision-latency-reduced-individualised-training.md) — a narrower finding that bears on this claim

@@ -56,6 +56,7 @@ The strategy opens each flipped classroom seminar with a short individual quiz t
 - [Use ungraded pre-class quizzes to unlock module content and focus learning, paired with graded post-quizzes with feedback](pre-quiz-unlocks-module-post-quiz-feedback.md)
 - [Retrieval Practice Openers](retrieval-practice-openers.md)
 - [Use start-of-class quizzes on pre-class video content as a regular part of flipped in-class sessions](start-of-class-quiz-strategy-flipped-classroom.md)
+- [Use gamified tools for retrieval-based strategy practice, feedback-driven diagnosis, and formative comparison rather than entertainment](quizizz-formative-translation-use-strategy.md)
 
 ## Examples
 -

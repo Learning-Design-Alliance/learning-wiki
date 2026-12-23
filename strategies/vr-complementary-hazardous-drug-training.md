@@ -55,6 +55,7 @@ The article recommends treating VR as a complementary component within a broader
 - [Use VR simulation as a primer or distance-learning complement to mannequin simulation in a blended approach](vr-as-primer-or-distance-complement-to-mannequin.md)
 - [Integrate simulation-based ultrasound training into peer-teaching programs rather than treating them as rivals](integrate-simut-into-peer-teaching-programs.md)
 - [Use the VR simulator as a safe, repeatable complement to real-circuit PWC driving training, preferring real-life practice first](simulator-complement-pwc-training-strategy.md)
+- [Adapt rare, high-risk clinical scenarios into self-paced VR training modules for continuing nursing education](rare-high-risk-scenario-vr-modules-strategy.md)
 
 ## Examples
 -

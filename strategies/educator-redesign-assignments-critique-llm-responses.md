@@ -56,6 +56,7 @@ The article recommends that medical educators embrace LLMs, upskill in their use
 - [Redesign assessment toward progressive, authentic, and reflective methods rather than intensive paperwork](redesign-assessment-authentic-progressive-methods.md)
 - [Enable phase: update ethics, privacy and academic integrity guidelines, upskill staff and students, and make evaluation GenAI-friendly](genai-enable-phase-guidelines-and-upskilling.md)
 - [Academic institutions should develop LLM-use guidelines, subscribe to detection tools, provide training, and favor assessment for learning](institutional-guidelines-training-llm-use.md)
+- [Establish institutional AI governance guidelines and redesign assessments to prioritize critical thinking and oral presentations over the final report](ai-governance-assessment-redesign-strategy.md)
 
 ## Examples
 -

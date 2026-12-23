@@ -61,3 +61,4 @@ Log data from 63 participants showed the experimental group spent on average 48 
 - [Students with performance goals answer tutor steps more slowly and make fewer errors, completing the same number of steps](performance-goals-slow-fewer-errors.md) — related
 - [The experimental group was more significant in adopting answers to the dropped-objects problem](experimental-group-adopted-dropped-object-answers.md) — related
 - [In the SE-Coach evaluation, the experimental group's average time on task significantly exceeded the control group's, and time on task showed no significant correlation with post-test scores](se-coach-time-on-task-difference.md) — related
+- [App users spent more time on the intervention and more often learned collaboratively than script users](app-group-more-time-collaborative-use.md) — related

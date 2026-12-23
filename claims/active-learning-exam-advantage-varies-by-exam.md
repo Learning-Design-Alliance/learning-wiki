@@ -46,3 +46,4 @@ Per-exam comparison from the same quasi-experiment (Figure 1A): treatment vs con
 
 ## Related Claims
 - [Flipped classroom combined with active-learning activities yields higher pooled exam scores than flipped classroom with minimal discussion in introductory A&P](flipped-active-learning-higher-pooled-exam-scores-ap.md) — a broader claim this one bears on
+- [The AI-vs-traditional score advantage held in each academic year's combined sessions but was not significant in one of the four individual sessions](ai-advantage-holds-per-year-mixed-per-session.md) — related

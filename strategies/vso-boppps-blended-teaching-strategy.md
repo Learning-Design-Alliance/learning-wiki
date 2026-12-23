@@ -55,6 +55,7 @@ The article's implementable recipe: combine offline scenario-based practical tea
 
 - [Implement blended BOPPPS teaching by combining online platform phases with the six BOPPPS steps](blended-boppps-implementation-strategy.md)
 - [Adopt BOPPPS integrated with Rain Classroom as a blended approach for clinical clerkship teaching](adopt-boppps-rain-classroom-clerkship-strategy.md)
+- [Adopt BOPPPS-based blended teaching in foundational nursing courses with institutional technology and faculty-development support](adopt-boppps-blended-nursing-with-institutional-support.md)
 
 ## Examples
 -

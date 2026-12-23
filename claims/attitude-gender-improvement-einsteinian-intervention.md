@@ -70,3 +70,4 @@ Attitudinal item 4 ("I would like to have a career in science") showed little ch
 - [Female students show greater increases in interest and performance than male students, closing initial gender gaps](einstein-first-gender-equity-gains.md) — related
 - [The Einstein-First programme improved students' interest in physics, with female students' interest rising from 50% to nearly match males' initial 80%](einstein-first-female-interest-increase.md) — related
 - [Girls' interest in physics increased significantly more than boys' during the Year 9 Einsteinian physics program, moving from 50% to 80%](girls-attitude-gains-exceed-boys-year9.md) — related
+- [Girls scored significantly higher than boys on all attitude dimensions after the intervention](girls-higher-awareness-all-dimensions.md) — related

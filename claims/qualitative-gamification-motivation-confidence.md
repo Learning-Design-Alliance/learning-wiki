@@ -74,3 +74,4 @@ A recurring theme in the same content analysis of open-ended responses: "Several
 - [Students rated the game positively, most often citing fun/interactive features, visuals, and new information learned](losing-the-lake-positive-student-feedback.md) — related
 - [Qualitative thematic analysis yielded three categories — motivation, group cohesion, and engagement — linked to the escape-room experience](escape-room-qualitative-motivation-cohesion-engagement.md) — related
 - [In the experimental group, interest rose significantly in learning methodology, active participation, and general attitude, but not in content interest or course relevance](interest-dimensions-methodology-participation-attitude-significant.md) — related
+- [Students in the MDTBL group reported greater motivation to participate, with mixed reactions by experience level](mdtbl-course-feedback-motivation-and-stress.md) — related

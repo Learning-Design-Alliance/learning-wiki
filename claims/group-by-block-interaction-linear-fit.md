@@ -52,3 +52,4 @@ Omnibus repeated-measures ANOVA over the four conditions and four trial blocks i
 - [Without feedback, children relying on a logarithmic representation continued to generate logarithmic estimates](no-feedback-logarithmic-stability.md) — related
 - [A single feedback trial on the number 150 shifted most children from logarithmic to linear estimation abruptly](single-trial-feedback-abrupt-shift.md) — related
 - [A significant interaction effect was observed between group status and trajectory of score differences across IGT trial blocks](significant-interaction-group-status-igt-trajectory.md) — related
+- [Decision latency decreased over time with a more favourable trajectory in the individualised training group than in standard training](decision-latency-reduced-individualised-training.md) — related

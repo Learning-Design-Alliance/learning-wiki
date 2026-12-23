@@ -54,3 +54,4 @@ Cluster-randomized (by classroom) RCT of 68 preschoolers comparing the Kindness 
 - [A 24-week teacher-delivered mindfulness-based SEL program reduces preschoolers' mental health difficulties and teacher-child conflict versus wait-list control](mindfulness-sel-reduces-preschool-mental-health-difficulties.md) — related
 - [Preschool PATHS increased observer-rated prosocial skills during play relative to wait-list control](paths-preschool-prosocial-play-gain.md) — related
 - [A socio-emotional competences program significantly increases social skills in male inmates relative to a waiting-list control group](socio-emotional-program-increases-social-skills-inmates.md) — related
+- [An eight-week school-based mindfulness program improves child-assessed school readiness in preschool children, with a significant Group × Time interaction (ηp2 = .342)](sbmp-improves-school-readiness-interaction.md) — related

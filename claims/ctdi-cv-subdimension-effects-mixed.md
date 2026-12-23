@@ -97,3 +97,4 @@ Same randomized study; Table 2 shows critical thinking self-confidence d = 0.21,
 - [TFC improved critical thinking disposition on the CTDI, with no significant improvement on the systematicity subscale](tfc-improves-critical-thinking-disposition.md) — related
 - [All evaluated critical-thinking disposition domains and the total score were higher in the CBL-SS group and remained significant after FDR correction](cbl-ss-critical-thinking-disposition-higher.md) — related
 - [Immediately after the program, 52.1% of students exhibited truth-seeking behaviors while only 10.5% demonstrated open-mindedness among the critical thinking disposition subdimensions](ctd-subdimension-distribution-posttest.md) — related
+- [Improvement in critical thinking disposition does not directly equate to improvement in actual critical thinking skills, per the article's own limitation](inclination-not-skills-limitation.md) — related

@@ -47,6 +47,7 @@ Because this study could not verify which students watched the pre-class videos 
 - [Use quizzes or assignments due at the beginning of class to ensure students review materials and come prepared.](beginning-of-class-quizzes-assignments-preparation.md)
 - [Use start-of-class quizzes on pre-class video content as a regular part of flipped in-class sessions](start-of-class-quiz-strategy-flipped-classroom.md)
 - [Recommendations for flipped classroom implementation: preparation responsibility, out-of-class materials, and further testing](flipped-classroom-implementation-recommendations-ceylaner.md)
+- [Pair interactive videos with teacher-led grammar practice and adopt multi-session, multi-school designs](pair-interactive-video-teacher-grammar-workshops.md)
 
 ## Examples
 -

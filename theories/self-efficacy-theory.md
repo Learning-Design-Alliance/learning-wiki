@@ -13,7 +13,7 @@ generated:
 # Self-Efficacy Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 195 claims (125 for, 65 mixed, 5 against) · 147 studies (62 associational, 46 causal, 23 review, 7 quant-synthesis, 6 design, 2 qualitative, 1 theoretical), `q1`–`q4` · 39 of 147 report an effect size · 193 claims rest on one study
+> **Evidence** · 196 claims (126 for, 65 mixed, 5 against) · 148 studies (62 associational, 47 causal, 23 review, 7 quant-synthesis, 6 design, 2 qualitative, 1 theoretical), `q1`–`q4` · 39 of 148 report an effect size · 194 claims rest on one study
 
 ## Description
 Self-efficacy is "people's beliefs in their ability to perform a course of action required to achieve a specific task" ([Bandura, 1977](https://doi.org/10.1037/0033-295x.84.2.191)). The theory's central claim is specificity: self-efficacy is not a general trait like self-confidence or self-concept, and it is not the same as documented ability. A learner's self-efficacy for "correctly subtracting fractions" is a distinct belief from their self-efficacy for "writing a persuasive essay," even though both might contribute to a broader (and much less predictive) sense of being "good at school" ([Seifert & Sutton, 2018](https://edtechbooks.org/lidtfoundations/motivation_theories_on_learning)). Because self-efficacy beliefs are self-constructed rather than measured, they can diverge from true capability in either direction; the most functional level is at or slightly above actual capacity (Bandura, 1997).
@@ -243,6 +243,7 @@ High self-efficacy for a task produces three effects, each with an upside and a 
 - [Integrated PBL-CBL-CTTM residents score highest on all four Bandura self-efficacy sources, while PBL+LBL does not differ from control](../claims/integrated-arm-highest-self-efficacy-sources.md) [~M] — attached 2026-12-17 from Zhao Jianyong et al. (2026), which proposed "Bandura's four sources of self-efficacy as an organizing framework for teaching-efficacy pathways in endocrine critical-care training".
 - [Focus groups identify five themes mapped onto Bandura's four self-efficacy sources, converging on three sources with partial divergence on verbal persuasion](../claims/focus-group-themes-self-efficacy-sources.md) [~W] — attached 2026-12-17 from Zhao Jianyong et al. (2026), which proposed "Bandura's four sources of self-efficacy as an organizing framework for teaching-efficacy pathways in endocrine critical-care training".
 - [Self‐efficacy significantly mediates the relationship between palliative care knowledge and practice among ICU nurses in Timor‐Leste, with a significant indirect effect and a non‐significant total effect](../claims/selfefficacy-mediated-knowledge-practice-indirect-effect.md) [~W] — attached 2026-12-17 from Haroen et al. (2026), which proposed "Social Cognitive Theory framing of self‐efficacy as the mechanism translating knowledge into clinical practice"; tests this page's relationship.
+- [BOPPPS-based blended teaching yields higher academic self-efficacy than conventional lecture-based teaching, in both learning-ability and learning-behavior domains](../claims/boppps-blended-higher-academic-self-efficacy.md) [+W] — attached 2026-12-23 from Yehua Dai et al. (2026), which proposed "Bandura's Social Cognitive Theory account of self-efficacy sources in BOPPPS-based blended learning".
 
 ## The evidence by question
 

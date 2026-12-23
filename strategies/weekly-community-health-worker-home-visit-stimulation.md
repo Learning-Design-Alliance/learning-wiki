@@ -49,6 +49,7 @@ The intervention consisted of two years of weekly one-hour play sessions at home
 
 - [Use coached, developmentally appropriate play activities with caregivers to promote responsive parenting in low-resource settings](coached-play-activities-responsive-parenting.md)
 - [Cost-effective, home-based parent-delivered early stimulation for infants](cost-effective-home-based-parent-infant-stimulation.md)
+- [Combine in-person and remote delivery to scale early childhood development parenting programs through government health systems](blended-delivery-scaling-ecd-parenting-programs.md)
 
 ## Examples
 -

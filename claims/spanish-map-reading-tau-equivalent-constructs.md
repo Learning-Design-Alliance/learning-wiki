@@ -52,3 +52,4 @@ Internal-structure validity analysis (Chapter 8) of goodness-of-fit indices for 
 - [The authors conclude that MAP reading and mathematics CAT constructs are invariant across five time points in ten states (except Indiana mathematics), though their mathematics tables show strong-invariance CFI drops above 0.01 in most states](map-cat-longitudinal-construct-invariance-ten-states.md) — related
 - [Most Spanish test items show negligible differential item functioning across gender and Hispanic–White comparisons](spanish-dif-negligible-most-items.md) — related
 - [TRC-Spanish is the assessment least correlated with the others, though strongly correlated with TRC-English](trc-spanish-least-correlated-with-other-assessments.md) — related
+- [Neither intervention effects nor timing differences are moderated by home language background, and Welsh and English show parallel growth trajectories](no-moderation-home-language-parallel-growth.md) — related

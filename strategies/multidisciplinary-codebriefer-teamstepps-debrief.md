@@ -50,7 +50,8 @@ Debriefing sessions of 15 minutes immediately after each simulation are delivere
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
 
 ## Related Strategies
-- 
+
+- [Run structured interprofessional co-debriefing with the gather, analyze, summarize model after simulation](gather-analyze-summarize-co-debriefing.md)
 
 ## Examples
 -

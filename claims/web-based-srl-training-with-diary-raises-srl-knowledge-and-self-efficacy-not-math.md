@@ -140,3 +140,4 @@ Planned gain contrasts on the seven SRL questionnaire subscales. "Group TD showe
 - [An SRL-enhanced LMS raised college students' overall self-reported SRL compared with a conventional LMS in a blended mathematics course](srl-lms-raises-self-reported-srl.md) — related
 - [First-year students taught by intervention-group tutors showed significantly greater increases in academic motivation and academic self-efficacy than control students](pal-fa-student-motivation-self-efficacy.md) — related
 - [A cognitive-behavioral intervention targeting pre-exam anxiety significantly increased university students' academic self-efficacy compared with both control groups](cbt-anxiety-intervention-increases-academic-self-efficacy.md) — related
+- [Feedback-enhanced reflective journaling produced higher post-test self-regulation than reflective journaling alone among Taekwondo athletes](feedback-enhanced-journaling-self-regulation-taekwondo.md) — related

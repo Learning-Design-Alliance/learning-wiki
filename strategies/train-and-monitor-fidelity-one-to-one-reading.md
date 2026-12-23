@@ -46,6 +46,7 @@ The evaluation found the intervention was delivered by teaching assistants after
 - [Train paraprofessionals to deliver Sound Partners lessons using a local trainer plus manual and video-based professional development](sound-partners-paraprofessional-training-strategy.md)
 - [Pair guideline-implementation education with dedicated implementation leaders who identify local barriers, in-service new staff and audit advice delivery](implementation-leaders-beyond-education-strategy.md)
 - [Assisted delivery rollout with staged researcher support to improve intervention adherence](acti-break-assisted-delivery-rollout.md)
+- [Deliver school-based PA programs with autonomy-supportive coaching and standardized session plans to support fidelity](autonomy-supportive-standardized-delivery-strategy.md)
 
 ## Examples
 -

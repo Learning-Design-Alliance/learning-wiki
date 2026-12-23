@@ -66,3 +66,5 @@ Nine-month daily afterschool physical activity program study by Kamijo et al. in
 - [Nine months of after-school aerobic exercise increased VO2max percentile in preadolescent children relative to wait-list controls](cl-vo2max-group-time-interaction-fitkids.md) — related
 - [The physical activity intervention improves overall Sternberg task response accuracy in preadolescent children, with no such change in the waitlist group](pa-intervention-improves-sternberg-accuracy.md) — related
 - [A 9-month afterschool physical activity intervention significantly increases cardiorespiratory fitness (VO2max) in preadolescent children relative to a waitlist control](pa-intervention-increases-vo2max-preadolescents.md) — related
+- [The program group showed greater baseline-adjusted improvements than controls in response inhibition, reaction time, planning/problem-solving, and working-memory outcomes](11-for-health-executive-function-gains.md) — related
+- [Physical fitness correlates positively with working memory, while motor cognition shows a negative association with it](pf-positive-mc-negative-wm-correlations.md) — related

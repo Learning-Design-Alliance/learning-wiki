@@ -89,3 +89,4 @@ Mann–Whitney U comparison on the active learning dimension between the experim
 - [Teacher education workshop paired with robot curriculum improves teachers' relevance and self-efficacy beliefs](teacher-workshop-improves-relevance-and-self-efficacy.md) — related
 - [Children aged 3-6 in a seven-session educational robotics program showed significantly greater computational-thinking gains than a non-equivalent, non-randomised control group](robotics-program-greater-ct-gains-early-childhood.md) — related
 - [Post-hoc mean-rank comparisons located the activation and absence-of-negative-effect differences between the control group and the two experimental groups](mann-whitney-posthoc-mean-ranks.md) — related
+- [Control-group students declined significantly from pre-test to post-test in Awareness, Advocacy, and CCPS Total, while the intervention group improved in Health and Climate, CCPS Total, and Willingness to Act](within-group-change-contrasting-cohorts.md) — related

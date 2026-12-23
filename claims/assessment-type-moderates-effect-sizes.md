@@ -47,3 +47,4 @@ Conditional meta-regression (Table 3) across the 258 effect sizes, controlling f
 ## Related Claims
 - [World of Words showed no statistically significant effects on the Woodcock-Johnson Picture Vocabulary Subtest or the PPVT-IV](world-of-words-null-standardized-vocabulary-measures.md) — related
 - [Fast Track produced a positive, statistically significant effect on reading achievement/literacy after one year, significant on the Spache DRS but not on the Woodcock-Johnson Letter-Word Identification subtest](fast-track-positive-reading-achievement-mixed-measures.md) — related
+- [No statistically significant SIWI effect on the Woodcock–Johnson IV broad written language composite (d = 0.27), unlike the first RCT](siwi-no-effect-broad-written-language.md) — a narrower finding that bears on this claim

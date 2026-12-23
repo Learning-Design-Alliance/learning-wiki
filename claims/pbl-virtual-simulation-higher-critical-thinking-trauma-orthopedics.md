@@ -70,3 +70,4 @@ Same assessor-blinded RCT of 50 clinical medical students. Critical thinking was
 - [Student satisfaction with the metaverse virtual reality course reached 88.46%, with 100% approval of improved control over learning time and location and comfort lowest at 69.23%](metaverse-emergency-training-student-satisfaction-88.md) — related
 - [Online PBL tutoring with academic supervision raised vigor among master's students relative to standard online courses (EC M = 23.18 vs CC M = 19.76)](pbl-tutoring-online-raised-vigor-masters.md) — related
 - [PBL combined with skeletal simulation training yields higher teaching evaluation (satisfaction) scores than conventional PBL among orthopedic interns](pbl-skeletal-simulation-higher-teaching-evaluation.md) — related
+- [AI-based learning produced higher assessment scores than traditional-resource-based learning among undergraduate medical students](ai-based-learning-higher-scores-than-traditional-resources.md) — related

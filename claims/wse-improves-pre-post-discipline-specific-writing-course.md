@@ -52,3 +52,4 @@ Repeated measures ANOVA/dependent t tests on the one-group quasi-experimental st
 - [APA and grammar knowledge improved significantly across all three time periods in full participants, and also improved during the time-control period](apa-grammar-knowledge-improved-all-periods.md) — related
 - [Students entering nursing with only high school credits earn the lowest writing grades while reporting similar WSE and anxiety, suggesting inexperienced students over-inflate self-assessed writing self-efficacy](high-school-entry-lowest-grades-similar-wse.md) — related
 - [At-risk writers reported lower writing self-efficacy than developing writers, stable over time and unaffected by feedback type](at-risk-writers-lower-stable-self-efficacy.md) — related
+- [The control group showed no statistically significant change in spelling scores from pre-test to post-test](control-group-spelling-no-change.md) — related

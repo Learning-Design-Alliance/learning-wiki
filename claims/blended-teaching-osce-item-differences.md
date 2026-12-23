@@ -54,3 +54,4 @@ Randomized controlled comparison of the same 6-station OSCE between Group A (ble
 - [Experimental group outperformed control group at specific individual OSCE stations](osce-station-level-differences.md) — related
 - [Blended learning showed no benefit for practical clinical examination skills: OSCE scores did not differ between NESTOR users and non-users](osce-no-difference-nestor-users-nonusers.md) — reports the opposite
 - [On CORE sub-station scores, the control group scored higher on physical examination findings but no sub-station difference was statistically significant](jigsaw-core-substations-null.md) — reports the opposite
+- [Blended-learning students scored lower than conventional-course students in the device handling OSCE domain](blended-lower-device-handling-osce.md) — reports the opposite

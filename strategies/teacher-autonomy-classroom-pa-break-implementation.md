@@ -51,6 +51,7 @@ An implementation recipe for classroom active breaks: after a 1 day training ses
 - [Process evaluation and adherence supports for classroom PA break programs](movi-process-evaluation-adherence-strategy.md)
 - [Involve school staff in developing PA interventions and support implementation with a workshop, a PA coordinator, and team exchange of ideas](staff-involvement-pa-implementation-strategy.md)
 - [Mini Classroom Exercise Breaks](mini_classroom_exercise_breaks.md)
+- [Deliver school-based PA programs with autonomy-supportive coaching and standardized session plans to support fidelity](autonomy-supportive-standardized-delivery-strategy.md)
 
 ## Examples
 -

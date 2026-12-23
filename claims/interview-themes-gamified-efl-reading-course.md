@@ -71,3 +71,4 @@ Same interview study: one participant reported, "sometimes I felt the competitio
 - [Competitive gamification elements produced mixed motivation: badges and trophies demotivated some students and awards did not provide equal opportunities](leaderboard-badges-mixed-motivation-efl-gamification.md) — related
 - [Experimental-group students perceived Duolingo's gamified elements as significant contributors to their motivation and engagement in reading](duolingo-gamified-elements-motivation-engagement-perceived.md) — related
 - [Students report gamified EFL/ESL activities as enjoyable and motivating, with low-to-moderate anxiety](students-report-enjoyment-low-moderate-anxiety-gamified-efl.md) — related
+- [Students and teachers perceived number talks as distinctive, engaging, instructive, stimulating, and enjoyable](students-view-number-talks-enjoyable.md) — related

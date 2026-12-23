@@ -48,3 +48,4 @@ Between-group comparison of Quigley–Hein plaque index change at three months i
 - [In a randomized controlled trial, the Happy Teeth gamified app produced significantly greater gains in children's oral health knowledge than conventional education alone, with a similar pattern among boys](happy-teeth-greater-knowledge-gain-vs-control.md) — related
 - [Both educational methods significantly improved oral health knowledge and reduced plaque and gingival scores within clusters over 12 weeks.](both-methods-improved-knowledge-and-oral-hygiene.md) — related
 - [Plaque index improved in trained groups while gingival index showed no statistically significant change](plaque-improved-gingival-unchanged-after-oral-health-education.md) — related
+- [Oral Health–specific perceptions did not differ significantly between the intervention and control groups at adjusted post-test despite a borderline within-group rise](oral-health-domain-null-between-group.md) — related

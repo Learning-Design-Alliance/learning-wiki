@@ -54,3 +54,4 @@ Exploratory interaction analysis as described by Brankovic et al., visualized in
 - [No significant interaction between experience level and training effect was observed, suggesting video and AR training benefits across residency years](no-experience-training-interaction.md) — related
 - The intervention showed no evidence of differentially benefiting pupils eligible for free school meals in any of the schools — related
 - [No significant difference in recall between video podcast and live lecture holds across topics, genders and prior academic performance subgroups](recall-equivalence-robust-across-subgroups.md) — related
+- [Educational benefits of AI-enhanced videos held across training levels, with no significant interaction between video condition and training level](ai-enhanced-benefits-consistent-across-training-levels.md) — related

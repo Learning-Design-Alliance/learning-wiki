@@ -83,3 +83,4 @@ Narrative attribution in the discussion: the article reports, citing reference 2
 - [Among executive function and attention outcomes, only inhibition showed a differential effect of enriched vs traditional PE, favoring the enriched intervention](enriched-pe-differential-inhibition-effect.md) — related
 - [Non-linguistic cognitive training could be expected to boost language learning and linguistic skills](cognitive-training-could-boost-language-learning.md) — related
 - [Intervention duration of at least 24 academic hours had negligible impact on reported positive outcomes, except a low-medium association with social-domain outcomes](intervention-duration-negligible-impact-except-social.md) — a narrower finding that bears on this claim
+- [Training-group gains extended to higher-order planning as measured by the Tower of Hanoi, beyond core EF components typically examined in football-based PA research](tower-of-hanoi-planning-gains-football-program.md) — related

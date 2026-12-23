@@ -59,6 +59,7 @@ Based on the identified importance-performance gap in faculty competence, the ar
 - [Establish a dedicated medical education centre to sustain faculty development gains and combine workplace-based with conventional assessment](dedicated-medical-education-centre-strategy.md)
 - [Design subject-specific TPACK professional development for mathematics teachers, supported by institutional backing and equitable technology access](subject-specific-tpack-professional-development-math.md)
 - [Integrate innovative digital methodological strategies with institutional professional development and technological resources](institutional-support-digital-tools-science-teaching.md)
+- [Adopt BOPPPS-based blended teaching in foundational nursing courses with institutional technology and faculty-development support](adopt-boppps-blended-nursing-with-institutional-support.md)
 
 ## Examples
 -

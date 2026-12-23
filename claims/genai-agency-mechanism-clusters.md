@@ -53,3 +53,4 @@ Descriptive mapping of the mechanism-related construct theme family (116 of 123 
 - [Learners learning with generative AI risk offloading monitoring and control of learning to the AI, suppressing learner agency](generative-ai-offloading-suppresses-srl-agency.md) — a narrower finding that bears on this claim
 - [Reliance, trust, and dependency are distinct constructs requiring separate measurement from AI-literacy totals](reliance-trust-dependency-separate-constructs.md) — related
 - [GenAI literacy is positively associated with GenAI-assisted self-regulated learning behaviors among special education undergraduates](genai-literacy-positive-srlb-special-education-undergraduates.md) — a narrower finding that bears on this claim
+- [Mechanisms of feedback-enhanced journaling (self-monitoring, self-evaluation, behavioral adjustment) were not directly measured](journaling-feedback-mechanisms-untested.md) — related

@@ -50,3 +50,4 @@ Checklist development phase: 350 competencies extracted from literature, reduced
 - [Expert consultation yields high content validity for the scale: item CVI 0.78–1.00 and overall scale CVI 0.91](palliative-communication-scale-cvi-091-content-validity.md) — related
 - [Face validity assessment with 10 ICU nurses using the Impact Score formula led to removal of two items that demonstrated inconsistent interpretations of abstract concepts or partial conceptual overlap.](crcdc-face-validity-impact-score.md) — related
 - [Content validation reduced 44 candidate items to 14, with scale-level CVR of .89 and CVI of .92](bsec-content-validity-cvr-cvi.md) — related
+- [Key Feature examination items met validity criteria and showed acceptable internal consistency for assessing surgical nursing reasoning](kf-exam-validated-reasoning-measure.md) — related

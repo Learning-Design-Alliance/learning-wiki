@@ -71,6 +71,6 @@ Systematic review synthesis of 29 experimental or quasi-experimental studies com
 - [HMD VR and 3D desktop VR assessments show no significant difference in concurrent validity for predicting training transfer](hmd-vs-desktop-vr-transfer-validity-null.md) — reports the opposite
 - [A large majority of participants report higher engagement in VR training than in traditional training methods](vr-training-higher-engagement-reports.md) — a narrower finding that bears on this claim
 - [Desktop VR can be more efficient and less uncomfortable than immersive HMD VR, though HMDs enhance perceived control and immersion](dt-vr-greater-efficiency-less-discomfort-than-hmd.md) — reports the opposite
-- [Later reviews find the immersive-VR evidence base thin: short interventions, few retention measures, evaluation focused on usability](immersive-vr-evidence-base-thin-reviews.md) — related
+- Later reviews find the immersive-VR evidence base thin: short interventions, few retention measures, evaluation focused on usability — related
 - [IVR can raise motivation, interest, and engagement without necessarily producing superior conceptual learning outcomes versus well-designed non-immersive formats](ivr-motivation-gains-not-conceptual-superiority.md) — reports the opposite
 - [Umbrella reviews report VR learning benefits with small to moderate effects on student motivation and academic performance, while research quality varies a great deal](vr-learning-small-moderate-effects-umbrella-reviews.md) — related

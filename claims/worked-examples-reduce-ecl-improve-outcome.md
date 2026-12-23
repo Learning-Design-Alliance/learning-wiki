@@ -63,3 +63,4 @@ Posttest results from study 1 (36-point maximum across analog and transfer tasks
 - [In study 2, split-source material raised extraneous load relative to integrated material, with no ICL differences](split-source-material-raises-ecl.md) — related
 - [In study 1, prompting raised GCL unexpectedly only in its absence, and the passive item showed an interaction not matching ICL or ECL patterns](study1-prompting-gcl-passive-interaction.md) — related
 - [Variations in material design are reflected in the extraneous cognitive load scale: worked examples and integrated formats lower ECL](design-variations-reflected-in-ecl-scale.md) — possibly the same claim (merge candidate)
+- [Worked examples impose lower extraneous cognitive load than question prompts, with equal intrinsic load](worked-examples-lower-extraneous-cognitive-load.md) — related

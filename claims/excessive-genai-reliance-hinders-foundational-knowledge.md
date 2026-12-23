@@ -63,3 +63,4 @@ Finding from the Assessment Strategies theme of the thematic analysis, reported 
 - [AI programming tools are fundamentally changing the concept of plagiarism in Computer Science and shifting teaching toward computational thinking and theory](ai-code-generators-shift-cs-teaching.md) — related
 - [Unconstrained chat interfaces are recurrently associated with solution dumping, reduced productive struggle, integrity concerns, and over-reliance](unconstrained-chat-negative-patterns.md) — related
 - [Over-reliance on genAI led to false model assumptions, wasted time, and skipped learning of modeling fundamentals](genai-over-reliance-risks-modeling-fundamentals.md) — related
+- [Thematic analysis of student reflections shows independence-in-learning growing sharply while new concerns about overreliance, foundational erosion, and superficial understanding emerged](a3-thematic-shift-independence-vs-overreliance.md) — related

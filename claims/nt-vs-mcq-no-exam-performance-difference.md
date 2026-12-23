@@ -53,3 +53,4 @@ Cluster-randomised controlled crossover trial of 173 first-year physiotherapy st
 - [Using the audience response system eduVote during seminars does not affect students' summative assessment performance in a controlled crossover study](ars-eduvote-no-summative-assessment-effect.md) — a narrower finding that bears on this claim
 - [Randomized and comparison studies show null or module-specific effects of MCQ writing on exam performance](mcq-writing-null-rct-results.md) — related
 - [Higher-order MCQ scores rose from pre-test to post-test after physical exhibit creation in physiology, in one single-group pre-post study](physical-exhibit-posttest-hocs-improvement.md) — related
+- [The MCQ-generation advantage replicates in Phase 2 on glass ionomer cements after crossover (d = 1.22)](student-mcq-generation-higher-posttest-phase2.md) — related

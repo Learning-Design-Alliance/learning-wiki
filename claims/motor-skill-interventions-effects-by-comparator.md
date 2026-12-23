@@ -73,3 +73,4 @@ Narrative review statement about S4 (Koutsandreou et al.), a multiarm after-scho
 - [A multisport enriched PE intervention improves fundamental motor skill competence in fifth graders while traditional PE shows deterioration](multisport-enriched-pe-improves-motor-competence-grade5.md) — a narrower finding that bears on this claim
 - [Enriched, cognitively demanding physical activity is expected to yield greater improvements in cognitive processes and motor competence than standardized and repetitive exercises (MOVI-da10! rationale)](enriched-pa-breaks-greater-cognitive-motor-gains-rationale.md) — related
 - [Vigorous aerobic exercise interventions report cognitive gains while moderate school PE programs consistently fail to show them](vigorous-aerobic-dose-yields-cognitive-gains.md) — related
+- [PE intervention type did not significantly affect motor skill or motor cognition outcomes](pe-type-no-effect-ms-mc.md) — related

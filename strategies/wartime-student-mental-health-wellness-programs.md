@@ -67,6 +67,7 @@ The article recommends that universities develop and implement activities and pr
 - [Integrate CBI stress-coping principles into university curricula and student support services](integrate-cbi-stress-coping-university-curriculum-policy.md)
 - [Medical schools should destigmatize mental illness, promote help-seeking, and offer structured anxiety-reduction programs](medical-school-destigmatize-help-seeking-anxiety-programs.md)
 - [Multi-level, context-sensitive student support combining mental-health services, academic mentoring, and disruption contingency policies in conflict-affected medical schools](multi-level-context-sensitive-medical-student-support.md)
+- [Activate counseling and guidance programs and train educational-sector staff to address technology-related student problems](activate-counseling-programs-and-train-educators-digital-problems.md)
 
 ## Examples
 -

@@ -51,6 +51,7 @@ Because students often do not understand tutor feedback comments and feedback-as
 - [Class Discussion Norms](class-discussion-norms.md)
 - [Active Listening](active-listening.md)
 - [Sentence Frames](sentence-frames.md)
+- [Implement LOA in reading and speaking classes through self-assessment, feedback cycles, and student-selected criteria](loa-classroom-implementation-strategy.md)
 
 ## Examples
 -

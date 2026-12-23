@@ -59,6 +59,8 @@ In the discussion, the authors recommend that, to reduce triage time in high-unc
 - [Integrate student-centred global health and disaster preparedness courses into undergraduate medical curricula at both pre-clinical and clinical stages](integrate-global-health-disaster-preparedness-curricula.md)
 - [Integrate the mapped competencies into scenario-based simulation training with resource-casualty mismatch, time-pressured dispatch tasks, and structured debriefing](scenario-based-simulation-traffic-collision-competencies.md)
 - [Design disaster drills and simulations to test adaptation and collective functioning under disruption, not only correct clinical procedure performance](drills-incorporate-disruption-and-scarcity.md)
+- [Adapt rare, high-risk clinical scenarios into self-paced VR training modules for continuing nursing education](rare-high-risk-scenario-vr-modules-strategy.md)
+- [Integrate immersive VR simulation with OSCE-based evaluation into emergency-medicine curricula for mass casualty preparedness](vr-with-osce-integration-strategy.md)
 
 ## Examples
 -

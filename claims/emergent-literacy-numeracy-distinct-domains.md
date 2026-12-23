@@ -65,3 +65,5 @@ Correlational analysis of the total sample (Table 5) showed all variables interc
 - [Experimental and control groups were statistically equivalent in ICT knowledge before the intervention](groups-equivalent-pretest-tpack.md) — related
 - [Experimental and control groups were equivalent in vocabulary before the glossing treatment](gloss-study-groups-equivalent-at-pretest.md) — related
 - [Experimental and control groups did not differ significantly on pre-test NOS or SK scores](pretest-equivalence-noss-sks-groups.md) — related
+- [EPE and conventional PE groups showed no baseline differences in CCPE or any domain before the intervention](epe-study-baseline-equivalence-ccpe.md) — related
+- [Groups did not differ significantly at baseline on any outcome measure, while between-group differences emerged after treatment](pa-ct-no-baseline-differences-post-treatment-differences.md) — related

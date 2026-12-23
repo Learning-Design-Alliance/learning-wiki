@@ -81,3 +81,4 @@ In the fourth-grade peer-relations analyses, an interaction "favoring the CG, wa
 - [In the overall sample the intervention group showed lower peer conflict and isolation and an interactive advantage in conflict and cooperation, while comfort and mutual affection favored the comparison group](overall-peer-conflict-cooperation-improvement.md) — related
 - [Fourth-grade students gained in child-reported self-regulation and teacher-reported emotional control, but teacher-reported sociability favored the comparison group](fourth-grade-self-regulation-emotional-control-gains.md) — related
 - [Third-grade students in the program gained in child-reported assertiveness and teacher-reported sociability](third-grade-assertiveness-sociability-gains.md) — related
+- [Baskin acted as a social bridge, significantly increasing willingness to cooperate, solidarity and mutual respect among class members](baskin-social-bridge-cohesion.md) — related

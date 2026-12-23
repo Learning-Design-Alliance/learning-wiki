@@ -140,3 +140,5 @@ One-group pre-test/post-test study of 106 preregistration pharmacist trainees us
 - [Confidence gains from the simulation course remained significantly above baseline at 6 months for all five procedures](ohns-simulation-confidence-sustained-6-months.md) — related
 - [In one single-group pre-post study, self-rated confidence in all five taught procedures rose significantly from before to immediately after a one-day regional OHNS simulation course](simulation-course-immediate-confidence-gains-ohns.md) — related
 - [Memorization improved from pretest to posttest but declined significantly by the 7-day retention test](poem-recall-gain-then-decline.md) — related
+- [Active mediation scores in the trained group continued rising from posttest to follow-up, a pattern the authors call a sleeper effect](parent-training-sleeper-effect.md) — related
+- [Sustained knowledge gains at 4-week follow-up were observed only in the intervention group; the control group's improvement was temporary and strongly dependent on baseline scores](sustained-followup-gains-only-intervention.md) — related

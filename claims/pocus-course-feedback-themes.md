@@ -49,3 +49,4 @@ Thematic analysis of open-ended evaluation responses from the 122 course evaluat
 - [Thematic analysis identified hands-on practice, contextualization, educator variety, and clinical application as key student-perceived themes](thematic-themes-scenario-feedback.md) — related
 - [Test-group students reported that the simulator's hands-on experience was easy to use, useful, and increased their confidence in performing hearing screenings](hss-qualitative-hands-on-confidence.md) — related
 - [Instructor and student feedback indicated the experiment was turn-key, stable, and a rare undergraduate exposure to ultrafast spectroscopy](turn-key-stable-experiment-positive-feedback.md) — related
+- [Blended-learning students' open-ended feedback requested more practice time, more pathological cases, and a brief review of online theory at the session start](blended-student-feedback-themes.md) — related

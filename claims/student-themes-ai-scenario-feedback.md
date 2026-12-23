@@ -47,3 +47,4 @@ Thematic content analysis of open-ended student responses, coded independently b
 ## Related Claims
 - [Qualitative themes: efficiency and peer influence drive AI use, while confidence and rule ambiguity shape students' perceptions of dependence](qualitative-themes-ai-writing-motivation-dependence.md) — related
 - [Students' primary concerns about AI videos are inaccurate information, reduced interaction with educators, and diminished educational value](student-concerns-ai-videos-quality-interaction-value.md) — related
+- [Student reflections indicated high motivation (80%), engagement (92%), and grammar difficulty (48%) after the interactive video session](student-reflections-motivation-engagement-grammar-challenge.md) — related

@@ -71,3 +71,4 @@ One-month follow-up in the 45-nurse trial showed between-group differences remai
 - [Delayed post-test scores remained significantly higher than pre-test scores after C-IVAL, in one group with no comparison group](c-ival-long-term-gains.md) — related
 - [Students who used the iLearnTech AI chatbot retained Basic Technology content better four weeks after the intervention](chatbot-improves-retention-jss.md) — related
 - [Gymnasium students retained and continued improving knowledge at one month while comprehensive school students' scores remained at pre-test levels](school-type-retention-difference-delayed-posttest.md) — related
+- [TB knowledge scores at 3–5-month follow-up remained above baseline, though not all follow-up comparisons reached statistical significance](tuberculosis-alert-knowledge-retention-follow-up.md) — related

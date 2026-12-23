@@ -60,3 +60,4 @@ GEE analysis of the paper-and-pencil d2 test of attention pre/post in the cluste
 - [The experimental group showed significant pre-to-post improvements in D2 total effectiveness (d = 0.62) and concentration (d = 0.48)](d2-tet-con-improved-experimental-group.md) — reports the opposite
 - [Selective attention and total attention scores rose from pre-test to post-test within the group of second-year Physiotherapy students using Kahoot! more than 60 min daily](kahoot-over-60-min-improves-attention.md) — reports the opposite
 - [Rope-skipping improved d2 attention accuracy (TN-E) relative to control, with a medium interaction effect](rope-skipping-improves-d2-tn-e-accuracy.md) — related
+- [Life Kinetik training significantly improves attention, concentration, psychomotor speed, and error rates on the d2 test relative to regular physical education](life-kinetik-d2-attention-improvements-mid.md) — reports the opposite

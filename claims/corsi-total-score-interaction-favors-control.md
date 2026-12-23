@@ -55,3 +55,4 @@ GEE analysis of Corsi block-tapping pre/post in the cluster-controlled trial (in
 - [A 16-week classroom standing desk intervention did not improve cognitive performance or academic achievement in 6th-grade students more than traditional sitting classes](standing-desk-16wk-no-cognitive-academic-advantage.md) — a broader claim this one bears on
 - [ER-Lab training showed no significant effects on Forward/Backward Corsi Block Tapping or Pippo Says](er-lab-no-effect-corsi-pippo-says.md) — reports the opposite
 - [A 12-week coordinative ability training program improves adolescent visuospatial working memory more than general wellness training (Corsi span, large effect)](coordinative-training-improves-corsi-span-adolescents.md) — reports the opposite
+- [Visuospatial memory improved over time in both groups, with no significant time × group interaction for the Corsi Block Test](life-kinetik-corsi-visuospatial-memory-non-significant.md) — reports the opposite

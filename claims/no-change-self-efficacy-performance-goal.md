@@ -93,3 +93,6 @@ Wilcoxon signed-rank tests within each group (Tables 5-7); self-efficacy and per
 - [Within-group knowledge scores improved significantly from pre- to post-test in both the intervention and control groups, while self-efficacy did not change significantly](within-group-knowledge-gains-both-conditions.md) — related
 - [RA knowledge did not change significantly during the intervention in any experimental condition](ra-knowledge-unchanged-all-conditions.md) — related
 - [No significant difference in self-efficacy change between VR and textbook conditions, though both groups improved](no-self-efficacy-difference-vr-textbook.md) — related
+- [In the routine-instruction control group, total shooting score rose slightly but significantly from pre-test to post-test, while static, rapid, and tactical scores showed no significant pre–post change](control-group-no-task-specific-shooting-gains.md) — related
+- [Feedback-enhanced reflective journaling produced higher post-test perceived performance beliefs than journaling alone](feedback-enhanced-journaling-perceived-performance-taekwondo.md) — related
+- [Microlearning-based training produced higher post-test digital self-efficacy than traditional instruction (moderate-to-large effect d = 0.86)](microlearning-higher-digital-self-efficacy.md) — related

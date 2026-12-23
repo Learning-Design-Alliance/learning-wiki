@@ -49,6 +49,7 @@ A staff development program combining mastery learning principles with research-
 ## Examples
 
 - [Design professional development that is intensive, on-site, peer-based, responsive, and grounded in teachers' real classroom experiences](../strategies/tefa-pd-design-strategy.md)
+- [Design online teacher PD around needs-analysis-identified challenges with modular mastery-based progression](../strategies/dildav-needs-based-modular-mastery-pd-strategy.md)
 
 ## Key Sources
 - Fitzpatrick, Kathleen A. (1985). Group-Based Mastery Learning: A Robin Hood Approach to Instruction? Paper presented at the annual meeting of the American Educational Research Association, Chicago, Illinois. https://eric.ed.gov/?id=ED255556

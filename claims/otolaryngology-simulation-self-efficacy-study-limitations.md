@@ -57,3 +57,4 @@ Authors' own stated limitations in the Discussion. They note structured observat
 - [Generalizability of the blended teaching effects is limited to a single-university nursing context](blended-teaching-single-university-generalizability-limit.md) — related
 - [The index system's generalizability and rating quality are limited by tertiary-hospital-only experts, convenience sampling, and a possible ceiling effect](delphi-index-system-limitations-maxillofacial.md) — a narrower finding that bears on this claim
 - [The evidence for PBL plus skeletal simulation is preliminary: single-center, short-term, with unvalidated self-designed scales](pbl-skeletal-simulation-evidence-preliminary-limits.md) — a narrower finding that bears on this claim
+- [The picture book intervention's long-term stability and generality are unestablished: regional convenience sample, no active control, and uncontrolled confounders](picture-book-intervention-evidence-limits.md) — related

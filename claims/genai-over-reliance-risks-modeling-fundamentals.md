@@ -68,3 +68,4 @@ The authors' analysis of implementation practices states that a student who does
 - [Students given AI assistance in peer feedback tended to rely on the AI-generated feedback and struggled to perform the task when the assistance was removed](ai-assistance-peer-feedback-overreliance.md) — related
 - [Excessive GenAI reliance risks undermining foundational ICT knowledge, supporting supervised in-person assessment of foundational content](excessive-genai-reliance-hinders-foundational-knowledge.md) — related
 - [Learning is cumulative, so foundational knowledge assessment cannot be skipped even when GenAI can pass such tests](cumulative-learning-foundational-knowledge-assessment.md) — related
+- [Student reliance on AI increased with the upgraded tools while perceived difficulty applying knowledge decreased](a3-reliance-up-difficulty-down.md) — related

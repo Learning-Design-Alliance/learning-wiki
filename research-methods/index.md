@@ -2,7 +2,7 @@
 
 Methods for studying learning and evaluating education that are specific to it or especially useful in it. General social-science methods are not listed.
 
-**1883 entries** · 0 stable · 1883 in review · 0 drafts
+**1884 entries** · 0 stable · 1884 in review · 0 drafts
 
 ---
 
@@ -282,6 +282,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [CONSORT-EHEALTH reporting checklist](consort-ehealth-reporting-checklist.md) - The principle holds that eHealth and mHealth interventions are complex interventions requiring more reporting detail than a drug name and dosage.
 * [Constrained latent structured prediction for dynamic Bayesian-network parameter learning](constrained-latent-structured-prediction-for-dynamic-bayesian-network-parameter-learning.md) - The parameter-learning method applied to the DBN models: constrained latent structured prediction, which extends an unconstrained optimization approach by imposing constraint sets (C1-C4) bounding guessing, slipping, learning and forgetting probabilities so fitted parameters remain interpretable.
 * [Constraint-Based Modelling (CBM)](constraint-based-modelling-cbm.md) - The article uses \"Constraint-Based Modelling (CBM) to model the domain knowledge and generate student models\".
+* [Constraints-based Task Analysis (CTA)](constraints-based-task-analysis-cta.md) - CTA translates Dynamic Systems Theory and constraint-manipulation strategies into practical activity design, introducing scientific rigor into identifying, selecting and manipulating constraints.
 * [Construct evaluation framework](construct-evaluation-framework.md) - A framework for evaluating the characteristics of psychological constructs prior to automated coding, grounded in educational psychology measurement practices and validity theories (Cronbach & Meehl, 1955; Kane, 2013; Messick, 1995).
 * [Construct-level predictive validity (CLPV) framework for interpreting selection-measure validity](construct-level-predictive-validity-clpv-framework-for-interpreting-selection-measure-vali.md) - The article develops and applies the construct-level predictive validity framework following Hunter, Schmidt and Le (2006): the estimate of the \"true predictor-outcome correlation\" between the underlying construct measured by a selection test and the underlying knowledge measured in later examinatio
 * [Constructivist three-role taxonomy of learner-generated questions](constructivist-three-role-taxonomy-of-learner-generated-questions.md) - The article organises learner-generated questions through a constructivist framework drawing on Piaget and Vygotsky's theories, in which student inquiries are categorised into three roles: \"knowledge transmitter, facilitator and co-learner\".

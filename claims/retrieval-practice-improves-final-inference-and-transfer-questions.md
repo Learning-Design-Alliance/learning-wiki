@@ -123,3 +123,4 @@ The chapter reports Eglington and Kang (2016), who reused Tran et al.'s material
 - [In Koh et al.'s experiment, instructional video and free-recall groups outperformed teaching-script and filler-task groups in comprehension, but did not differ from each other](koh-2018-video-recall-outperform-script-filler.md) — related
 - [In Experiment 1, retrieval practice enhanced children's performance on a transfer final test more than study alone (26% vs. 11%)](testing-effect-transfer-final-test-experiment-1.md) — possibly the same claim (merge candidate)
 - [Increased retrieval practice use did not translate into better final exam performance; no significant condition differences on key concept or transfer scores](no-performance-effect-delayed-test.md) — reports the opposite
+- [The brief inference intervention did not transfer to inference with novel words in Study 2](study2-no-transfer-novel-word-inference.md) — related

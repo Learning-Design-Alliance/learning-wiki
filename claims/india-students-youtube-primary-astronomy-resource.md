@@ -68,3 +68,4 @@ Authors' interpretation of the resource findings: the quote notes the misinforma
 - [YouTube is the most used online video platform overall, but reliance shifts toward specialized platforms as students enter clinical years](youtube-dominant-shift-to-specialized-platforms.md) — related
 - [Only 26.6% of students used credible scientific sources in the open-book stage, revealing limited information-seeking skills even within a gamified high-engagement environment](limited-information-seeking-skills-open-book-stage.md) — related
 - [For young people, the internet, specifically YouTube, is the major source of learning astronomy content in India](youtube-major-source-astronomy-learning-young-indians.md) — possibly the same claim (merge candidate)
+- [After viewing the video, participants reported increased motivation for information seeking and shifted toward video-based information sources](motivation-and-information-source-shift-after-video.md) — related

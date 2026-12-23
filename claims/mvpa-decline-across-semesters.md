@@ -50,3 +50,4 @@ Descriptive analysis of accelerometer data from 4,936 students across three seme
 - [Within-semester school-day MVPA shows small negative cross-sectional associations with Grade 4 course grades, strongest in Grade 4 Fall](mvpa-cross-sectional-negative-grade-associations.md) — related
 - [A 10-minute increase in daily school-day MVPA has a significant positive indirect association with math, writing, and spelling grades through cardiorespiratory fitness](mvpa-indirect-positive-cardiorespiratory-fitness.md) — related
 - [The TPSR-based basketball program increases students' average daily steps while usual physical education does not](cl-tpsr-increases-daily-steps.md) — related
+- [Learning to Lead Peers' school-based MVPA and cardiorespiratory fitness improved significantly versus control (d = 0.10 and d = 0.14)](l2l-peer-mvpa-and-fitness-improved.md) — related

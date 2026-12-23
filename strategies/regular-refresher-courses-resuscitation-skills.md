@@ -76,6 +76,7 @@ Because the study observed that resuscitation skills and patient safety attitude
 - [Integrate brief patient safety e-learning modules longitudinally in the curriculum as learning boosters alongside hands-on training](elpas-longitudinal-learning-booster-strategy.md)
 - [Schedule recurring, posting-targeted IPC refresher training throughout internship rather than a single entry-level session](recurring-posting-targeted-ipc-refresher-training.md)
 - [Spaced, low-dose high-frequency refresher sessions to strengthen long-term retention of BLS skills in paramedical staff](strategy-spaced-low-dose-high-frequency-bls-refresher.md)
+- [Provide long-term post-training support mechanisms such as online forums or booster sessions to maintain parents' mediation skills](post-training-booster-support-for-parents.md)
 
 ## Examples
 -

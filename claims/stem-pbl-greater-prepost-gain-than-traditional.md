@@ -87,3 +87,4 @@ Effect size for the EG's pre-post change: the article reports Cohen's d = 1.02, 
 - [Both groups showed statistically significant improvements in attitudes toward mathematics from pre-test to post-test](both-groups-attitude-gains-significant.md) — related
 - [Both the VM-enriched ePBL group and the traditional PBL group showed statistically significant achievement gains from pre-test to post-test](both-pbl-groups-significant-achievement-gains.md) — related
 - [The astronomy curriculum improved scientific ability in both EG and CG, with larger gains in EG](astronomy-curriculum-improves-scientific-ability-both-groups.md) — related
+- [Fourth-grade control classes showed a statistically significant but small improvement over time, indicating gains partly independent of the intervention](sl-control-grade4-small-gain.md) — related

@@ -51,3 +51,4 @@ Two-tailed t-tests comparing 207 female and 36 male students' post-assessment su
 - [Psychological safety and simulation design features remain significant predictors of satisfaction within both gender subgroups, with predictors explaining more variance among male students](subgroup-predictors-consistent-across-genders.md) — related
 - [Male nursing students report lower perceived simulation fidelity than female students, despite no overall gender difference in perceived design features](male-students-lower-perceived-fidelity.md) — related
 - [Male and female participants showed no difference in Overall Score on the simulator](no-gender-difference-overall-score.md) — related
+- [After training, nurses taught with VR scored higher than drill-trained nurses on dealing with uncertainty, being exposed and being unsupported, but not on interpersonal risk](vr-psychological-safety-domain-level-effects.md) — related

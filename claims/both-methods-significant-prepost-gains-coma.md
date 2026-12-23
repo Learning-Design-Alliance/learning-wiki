@@ -49,3 +49,4 @@ Paired t-tests within each group of the randomized trial (25 students per group)
 - [Both intervention and control groups improved significantly from pre-test to post-test, with larger absolute and relative gains in the crossword group](crossword-group-larger-learning-gain.md) — related
 - [Both teaching methods produced statistically significant pretest-to-posttest knowledge gains, with no significant difference in posttest scores between groups](pretest-posttest-gains-both-methods-no-posttest-difference.md) — related
 - [Most medical students were eager to be instructed through VRBSG despite low prior familiarity with e-learning and virtual reality serious games](student-willingness-vrbsg-despite-low-familiarity.md) — related
+- [Year-2 students with less prior clinical exposure showed larger pretest-to-posttest knowledge gains than year-3 students, regardless of instructional method](year-2-students-larger-knowledge-gains.md) — related

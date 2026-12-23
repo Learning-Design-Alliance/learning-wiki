@@ -61,3 +61,4 @@ Qualitative interviews with intervention teachers, thematically coded by the mai
 - [89% of interviewed PARLO teachers reported that reassessment opportunities led directly to better student learning of mathematics content.](parlo-reassessment-teacher-theme.md) — related
 - [Emotional regulation is a prerequisite for deep and sustained learning because emotional disturbances hinder cognitive engagement](emotional-regulation-prerequisite-deep-learning.md) — related
 - [Qualitative teacher reports corroborate quantitative findings, describing increased emotional awareness, reduced reactivity, and use of mindfulness practices in daily life](qualitative-teacher-reports-emotion-regulation.md) — related
+- [Qualitative findings from teachers, parents, and field notes support improvements in emotional regulation, attention, self-awareness, and home transfer of practices](qualitative-themes-support-regulatory-gains.md) — related

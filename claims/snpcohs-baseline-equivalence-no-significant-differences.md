@@ -51,3 +51,5 @@ Independent t-tests on baseline outcome scores for 60 NPs (30 per group); Table 
 - [NPs in the SNPCOHS program scored significantly higher than the comparison group on professional attributes, knowledge, skills, and perceived self-efficacy at both week 4 and week 8](snpcohs-higher-than-comparison-week4-week8.md) — related
 - [Virtual and F2F teaching groups showed no significant baseline differences in characteristics or prior laparoscopic experience](no-baseline-differences-groups.md) — related
 - [Propensity score matching on respondent characteristics shows significantly different mean outcomes between trained and untrained groups, mitigating selection bias](psm-mitigates-selection-bias.md) — related
+- [Groups did not differ significantly at baseline on any outcome measure, while between-group differences emerged after treatment](pa-ct-no-baseline-differences-post-treatment-differences.md) — related
+- [WBVE and F2F groups had comparable pretest knowledge scores (mean difference –0.17, P=.70), confirming baseline equivalence](wbve-f2f-comparable-pretest-knowledge.md) — a narrower finding that bears on this claim

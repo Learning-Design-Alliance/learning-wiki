@@ -51,6 +51,7 @@ The article recommends positioning online patient simulations within the curricu
 - [Embed resilience and coherence-strengthening interventions into existing curricular structures rather than standalone courses](embed-soc-interventions-existing-frameworks.md)
 - [Improve announcements and cross-link related e-learning to increase voluntary uptake of an e-learning supplement](announcements-and-crosslinking-boost-elearning-uptake.md)
 - [Use immersive novellas and embedding in existing student tracking systems to raise engagement with serious game interventions](novellas-and-tracking-system-embedding-for-game-engagement.md)
+- [Embed AR-based virtual patient tools as supplementary clinical reasoning modules within relevant courses](embed-vpar-supplementary-module-strategy.md)
 
 ## Examples
 -

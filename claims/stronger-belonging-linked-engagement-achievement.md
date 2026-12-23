@@ -84,3 +84,4 @@ Narrative review attribution: the article reports Pedler et al.'s (2022) finding
 - [Student well-being and self-worth are linked to academic achievement and engagement](well-being-linked-achievement.md) — related
 - [Adding a logistic limit on sense of belonging in the simulation leaves confidence, personal growth, motivation, and learning increasing faster than baseline while need for validation decreases to a floor](logistic-limit-belonging-accelerates-other-outcomes.md) — related
 - [School happiness is promoted by a sense of belonging, interpersonal relationships, academic self-efficacy and teachers' personal and pedagogical skills](school-happiness-dimensions-synthesis.md) — related
+- [Baskin participation markedly increased autonomous school motivation, particularly self-determination and sense of belonging](baskin-autonomous-motivation-increase.md) — a narrower finding that bears on this claim

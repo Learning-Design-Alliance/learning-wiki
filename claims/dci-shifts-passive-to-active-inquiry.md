@@ -1,0 +1,47 @@
+---
+type: claim
+title: DCI shifted classroom engagement from passive reception to active, data-driven inquiry
+description: DCI shifted classroom engagement from passive reception to active, data-driven inquiry
+id: dci-shifts-passive-to-active-inquiry
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: moderate
+newest_evidence: 2026
+sources:
+  - id: misnawati-m-2026
+    title: Misnawati M 2026
+    q: 3
+    i: "?"
+    kind: qualitative
+    rigour: 2
+---
+
+# DCI shifted classroom engagement from passive reception to active, data-driven inquiry
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · qualitative `r2` · `q3`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` Observation and interview data showed the experimental class exhibiting proactive engagement (verifying corpus data, debating with peers) versus the control class's reactive pattern. [→ Misnawati M 2026](#misnawati-m-2026)
+
+## Evidence
+
+### Misnawati M 2026
+
+Misnawati M, Bin Tahir SZ, Masriadi M, Hidayahni Amin F and Sibali A (2026) Bridging the usability gap in ESP: enhancing engagement and lexical competence through digital corpus-based instruction. Front. Educ. 11:1773277. https://doi.org/10.3389/feduc.2026.1773277
+
+`q3 · i?` · `qualitative · r2`
+
+Qualitative strand of the convergent mixed-methods design: classroom observation logs and FGD data from the experimental group (FGD subsample of 10 students). One participant reported becoming "more active and not shy" when video assignments were delivered via smartphone. No effect size is printed.
+
+> "The control class exhibited a “reactive” engagement pattern, where interaction was largely limited to note-taking and responding to direct instructor prompts. In contrast, the experimental class demonstrated “proactive” engagement."
+
+## Discussion
+
+
+## Related Claims
+- [DCI fostered metalinguistic lexical sensitivity and reduced foreign-language anxiety by letting students validate choices with corpus data](dci-lexical-sensitivity-and-confidence.md) — related
+- [Immediate feedback and self-reflection-driven engagement shifted novice nurses from passive to active participation in learning](mini-cex-dops-self-reflection-active-engagement.md) — related

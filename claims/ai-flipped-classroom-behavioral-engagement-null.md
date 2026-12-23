@@ -56,3 +56,4 @@ The review reports, citing Hava (2021), that "behavioral engagement showed no si
 - [Flipped classroom shows significant positive effects across class sizes, with the largest reported effect for medium-sized classes](flipped-classroom-class-size-moderation.md) — related
 - [PBL and flipped classrooms frequently show better post-test performance and knowledge retention than traditional methods](pbl-flipped-better-post-test-performance.md) — related
 - [A little-and-often assessment approach enhances learner engagement and achievement in flipped classrooms](little-and-often-assessment-enhances-engagement-achievement.md) — related
+- [AI-assisted microlearning significantly raised all four engagement components, with η2 ranging from 0.327 (social) to 0.849 (behavioral) as printed by the article.](ai-microlearning-engagement-components.md) — related

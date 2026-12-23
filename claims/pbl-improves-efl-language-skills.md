@@ -96,3 +96,4 @@ Second-hand report of Yimwilai (2020) on reading comprehension, focusing on how 
 - [Debate contributed 96.1% to speaking skill achievement, with fluency the largest contributing aspect (67.4%)](debate-contribution-speaking-aspects.md) — related
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — related
 - [Flipped instruction is most effective for writing outcomes and least conclusively effective for vocabulary/grammar outcomes](flipped-instruction-writing-speaking-strongest.md) — related
+- [The PBL group demonstrated stronger application of budgeting vocabulary to real-world scenarios than the SBL group, per the authors' interpretation](pbl-stronger-vocabulary-application-interpretation.md) — related

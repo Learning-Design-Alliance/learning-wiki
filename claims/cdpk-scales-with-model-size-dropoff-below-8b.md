@@ -71,3 +71,4 @@ Numerical analysis of CDPK accuracy against parameter count for open-weight mode
 - Scaling model parameters brings only marginal gains in logical reasoning, and even the largest base models fall short of reasoning models — related
 - [INSTRUCTKG performance improves with model size, with the largest gains between 8B and 14B](instructkg-performance-improves-with-model-size.md) — related
 - [On LectureBank, LECDPR's two-stage prompting retains strong performance with a 1.5B LLM, while marginal gains vanish once the Qwen2 family exceeds 7B parameters](two-stage-prompting-robust-across-llm-scales.md) — related
+- [Reward weight ratio of logic 0.6 to load 0.4 yields a Pareto-optimal trade-off between text quality and load safety](reward-weight-logic-load-pareto-optimal.md) — related

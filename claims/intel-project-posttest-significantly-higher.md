@@ -49,3 +49,4 @@ Post-test comparison in the pedagogical experiment (155 ninth-grade pupils; EG 8
 - [Ninth-grade students taught Newton's Laws through project-based learning game techniques scored significantly higher on a concept achievement post-test than students taught by traditional methods](pbl-game-techniques-higher-physics-posttest.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [The experimental group's average post-test score was approximately 24% higher than the control group's](eg-posttest-24-percent-higher-than-cg.md) — related
+- [At post-test, Spaced Learning classes significantly outperformed traditionally taught control classes at both grade levels](sl-posttest-outperforms-control-both-grades.md) — related

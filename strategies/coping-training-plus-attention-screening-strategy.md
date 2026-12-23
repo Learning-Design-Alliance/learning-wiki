@@ -69,6 +69,7 @@ The article recommends that low-resource universities support achievement throug
 - [Raise future competence levels through health-focused and early-environmental interventions including pre-school education, reading to children, and cognitive training](health-and-preschool-interventions-competence.md)
 - [Faculty should consider assessment impact on student stress and provide coping support such as counselling and stress management programmes](faculty-support-student-assessment-coping.md)
 - [Integrate CBI stress-coping principles into university curricula and student support services](integrate-cbi-stress-coping-university-curriculum-policy.md)
+- [Explicitly incorporate coping skill development into legal education programs rather than focusing solely on knowledge transmission](coping-skill-development-in-legal-education.md)
 
 ## Examples
 -

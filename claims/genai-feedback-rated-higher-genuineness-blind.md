@@ -60,3 +60,5 @@ Mann–Whitney U comparison of post-intervention perception questionnaire scores
 - [Students rate AI-generated and student-generated learning resources as statistically equivalent in code correctness, explanation correctness and helpfulness after blind peer review](ai-resources-rated-equivalent-to-student-resources.md) — related
 - [The AI-supported group rated all six perception metrics more positively, but no difference was significant after multiple-comparison correction](perception-advantage-non-significant.md) — related
 - [In a small blinded human pilot, ToST receives the strongest learner self-ratings on helpfulness, clarity, willingness to continue, and manageability](tost-human-pilot-learner-ratings.md) — related
+- [Intention to receive additional feedback was the only perception dimension on which the AI-label group reported a higher mean](intention-higher-for-ai-label.md) — related
+- [Identical feedback labeled as teacher-generated is rated more favorably than when labeled AI-generated across all seven perception dimensions, though differences do not reach statistical significance](teacher-label-favorable-perceptions-non-significant.md) — related

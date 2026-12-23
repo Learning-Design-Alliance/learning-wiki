@@ -52,3 +52,4 @@ Subgroup analysis stratifying the pooled studies by gender. The article reports 
 - [No statistically significant difference in anxiety prevalence between pre-clinical and clinical medical students](medical-student-anxiety-preclinical-clinical-no-difference.md) — related
 - [The global pooled prevalence of anxiety among medical students is 33.8% based on 69 studies](medical-students-global-anxiety-prevalence-33-8.md) — related
 - [No statistically significant difference in anxiety prevalence between medical and non-medical students (pooled OR 0.948)](medical-vs-nonmedical-students-anxiety-or-0-948.md) — related
+- [Male and female students showed no statistically significant difference in diagnostic decision-making accuracy in the VPAR study](no-gender-difference-vpar-accuracy.md) — related

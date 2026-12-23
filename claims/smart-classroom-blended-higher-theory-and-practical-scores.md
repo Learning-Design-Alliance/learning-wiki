@@ -81,3 +81,5 @@ Table 1 prints theoretical-assessment means of "82.54 ± 8.08" versus "77.58 ± 
 - [BOPPPS-based workshop training yielded higher written-exam total scores than traditional lecture-based training for community pharmacists](boppps-workshop-higher-written-exam-scores.md) — a narrower finding that bears on this claim
 - [Biotechnology PBL experimental groups scored significantly higher than the control group on mathematical functions assessment (p < 0.001)](pbl-biotech-math-higher-scores.md) — related
 - [Blended task-oriented flipped classroom students achieved significantly higher final-exam academic performance than traditional-lecture students in the Fundamentals of Nursing course](tfc-higher-academic-performance-nursing.md) — related
+- [BOPPPS-based blended teaching yields higher learning engagement than conventional lecture-based teaching across vigor, dedication, and concentration](boppps-blended-higher-learning-engagement.md) — related
+- [BOPPPS-based blended teaching yields higher total semester performance than conventional lecture-based teaching in undergraduate nursing students](boppps-blended-higher-semester-performance.md) — related

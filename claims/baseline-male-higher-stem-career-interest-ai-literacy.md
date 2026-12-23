@@ -65,3 +65,4 @@ Baseline OLS regression on pre-workshop survey data from Npre = 199 Australian s
 - [Math interest and recognition positively predict engineering career choice, with a recognition-by-gender interaction stronger for females](math-interest-recognition-predict-engineering-choice.md) — related
 - [Gendered people-versus-things occupational values contribute to female underrepresentation in math-intensive STEM fields](people-versus-things-occupational-values-gender-stem.md) — related
 - [Single-sex schooling shows mixed academic benefits for girls and no demonstrated advantage in STEM enrollment, advanced course placement, or STEM career choice](single-sex-schooling-mixed-stem-outcomes.md) — related
+- [Male secondary students showed higher cultural literacy N-gain than female students in both experimental and control groups](gender-gap-cultural-literacy-n-gain.md) — related

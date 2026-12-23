@@ -51,7 +51,8 @@ The article's implementable training recipe: a course "based on Dezorilla and Go
 - [Staged Problem-Solving Heuristic Instruction](../patterns/staged-problem-solving-heuristic-instruction.md): carries out the whole pattern
 
 ## Related Strategies
-- 
+
+- [Teach formulating through a 6-hour, 3-week cycle of strategy-specific worked-example lessons balancing cognitive load](worked-example-strategy-training-formulating.md)
 
 ## Examples
 -

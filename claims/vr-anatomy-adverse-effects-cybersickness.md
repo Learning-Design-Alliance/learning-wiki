@@ -81,6 +81,7 @@ Adverse-effect reporting within the meta-analysis's review of the five satisfact
 - [Most VR-group students reported cybersickness symptoms, most commonly dizziness and headaches](cybersickness-middle-school-vr.md) — related
 - [First-time low-cost VR users report predominantly positive initial impressions alongside technical challenges and physiological problems](first-time-low-cost-vr-mixed-initial-impressions.md) — related
 - [Using low-cost cardboard VR headsets increased negative 360°-video experiences compared with watching without a headset](low-cost-vr-headset-increases-negative-experience.md) — related
-- [Later meta-analysis finds small positive effect of headset immersive VR versus non-immersive instruction, moderated by learner level and domain](immersive-vr-small-average-benefit-wu-2020.md) — related
+- Later meta-analysis finds small positive effect of headset immersive VR versus non-immersive instruction, moderated by learner level and domain — related
 - [The most frequent potential challenges of IVR in physics education are discomfort, unreliable interaction, orchestration issues, high costs, and extraneous cognitive load](ivr-challenges-physics-learning-review.md) — a broader claim this one bears on
 - [IVR implementation in health sciences education faces challenges of cybersickness, limited haptic feedback, high costs and inconsistent outcome measures](ivr-implementation-challenges-cybersickness-cost-outcome-measures.md) — a broader claim this one bears on
+- [Qualitative feedback identified physical discomfort, logistical barriers and usability problems for immersive video, and content-quality and camera-angle concerns for non-immersive video](qualitative-modality-challenges-themes.md) — related

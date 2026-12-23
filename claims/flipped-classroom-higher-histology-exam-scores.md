@@ -90,3 +90,4 @@ Randomized educational trial (permuted block randomization, CONSORT) with 120 me
 - [Preventive medicine undergraduates in a MOOC-based flipped classroom cohort achieved higher mean final examination scores than the lecture-based cohort](mooc-flipped-higher-mean-exam-score.md) — related
 - [The pass rate (score ≥ 60) was significantly higher in the MOOC-based flipped classroom group than in the lecture-based group](mooc-flipped-higher-pass-rate.md) — related
 - [Poll Everywhere in an online practical histology course yielded significantly higher exam scores than traditional methods](poll-everywhere-histology-higher-exam-scores.md) — related
+- [BOPPPS-based blended teaching yields higher total semester performance than conventional lecture-based teaching in undergraduate nursing students](boppps-blended-higher-semester-performance.md) — related

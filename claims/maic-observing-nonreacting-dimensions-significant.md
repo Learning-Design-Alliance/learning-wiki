@@ -66,3 +66,4 @@ Repeated-measures ANOVA of the FFMQ non-reacting subscale in the same trial show
 - [MAIC training significantly enhanced elite adolescent athletes' mindfulness, with elevated levels persisting at follow-up though declining from post-training levels](maic-enhances-mindfulness-adolescent-athletes.md) — related
 - [Seven-week MAIC mindfulness training reduced cognitive state anxiety in sprinters](maic-reduces-cognitive-state-anxiety-sprinters.md) — related
 - [MAIC reduced total CSAI-2 competition anxiety scores in sprinters](maic-reduces-csai2-total-sprinters.md) — related
+- [Mindfulness increased significantly in MT and CT groups but slightly decreased in the RFB group, with a large group × time interaction](mindfulness-gains-mt-ct-rfb-decrease.md) — related

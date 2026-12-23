@@ -53,3 +53,4 @@ Meta-analysis of Fisher's z-transformed discrimination indices across 12 data po
 - [Students' entrepreneurial-intention attributes differ across three pocket-money groups, though the discriminant model shows low discrimination power](pocket-money-groups-entrepreneurial-intention-profiles.md) — related
 - [In IJSO 2013 data, 21 questions had very high DI (0.5 to 0.8) and 17 questions had reasonable DI (0.1 to 0.4)](ijso-2013-di-question-level-distribution.md) — related
 - [VSAQs discriminated between students better than parallel MCQs in both courses](vsaq-higher-discrimination-than-mcq.md) — a narrower finding that bears on this claim
+- [Discriminatory power rises with formative assessment weight but with diminishing marginal returns; the process-oriented configuration achieves the highest discrimination index (D = 0.435)](discrimination-rises-with-formative-weight-diminishing-returns.md) — related

@@ -70,3 +70,4 @@ Interaction rate, computed as interaction posts divided by total posts, across t
 - [Students communicate more frequently but with lower-quality content in the synchronous chat room than in the asynchronous discussion forum](synchronous-vs-asynchronous-communication-quality.md) — related
 - [In interviews, most MIM students acknowledged a positive emotional impact of WeChat while hardly any AOD students recognized an emotional effect of the forum](mim-interviews-emotional-intimacy-aod-neutral.md) — related
 - [The Facebook group's post-test paragraphs contained significantly more words than the Moodle group's](facebook-post-test-fluency-exceeds-moodle.md) — related
+- [Forum and interview analysis identified cognitive, emotional, social, and behavioral engagement themes with six subthemes, with cognitive engagement the most frequent theme (85%).](ai-microlearning-engagement-themes.md) — related

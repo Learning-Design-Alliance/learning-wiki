@@ -53,3 +53,4 @@ Exploratory multivariable logistic regression in the survey of 100 PCPs, adjuste
 - [Male health care professionals were 7.05 times more likely than females to have adequate ACLS knowledge and skills](male-gender-higher-acls-adequate-odds.md) — related
 - [Male medical students report higher confidence in anatomy knowledge than female students](male-gender-anatomy-confidence.md) — related
 - [Awareness of MoH travel procedures (34%) and Preventive Medicine notification requirements (24%) was low, and both were higher among PCPs with more than 20 years working in Kuwait](low-awareness-moh-procedures-notification.md) — related
+- [Male and female students showed no statistically significant difference in diagnostic decision-making accuracy in the VPAR study](no-gender-difference-vpar-accuracy.md) — related

@@ -47,7 +47,8 @@ The article recommends that health authorities supply the prerequisites for QR-c
 - [In multivariate regression, head nurses and nurses with previous QR-code experience scored significantly higher on acceptance, though characteristics explained only 6.1% of variance](../claims/head-nurse-prior-qr-use-higher-acceptance.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Adopt microlearning-based training to support digital skill acquisition and learner autonomy in higher education](adopt-microlearning-training-digital-skills-higher-education.md)
 
 ## Examples
 -

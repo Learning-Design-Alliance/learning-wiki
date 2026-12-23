@@ -14,7 +14,7 @@ grain_size: course
 # Service-Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (22 for, 6 mixed, 2 against) · 22 studies (14 causal, 3 design, 2 review, 2 qualitative, 1 associational), `q1`–`q3` · 3 of 22 report an effect size · 26 claims rest on one study
+> **Evidence** · 32 claims (22 for, 8 mixed, 2 against) · 23 studies (15 causal, 3 design, 2 review, 2 qualitative, 1 associational), `q1`–`q3` · 3 of 23 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -107,6 +107,7 @@ The pattern is scoped to a course-length design with community partners. It is n
 6. **Evaluation & dissemination** (assess): [Performance-Based Assessment](../elements/performance-based-assessment.md). Students present and evaluate project outcomes to community partners, peers, and the institution.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Participation in the A-BASE-DE-PROS service-learning project increased students' knowledge of the SDGs, which before participation was around 50%](../claims/aps-sdg-knowledge-increase-abase-de-pros.md) [+M]
 - [Most secondary-school participants valued the service-learning collaboration positively: 60% liked collaborating with university students, 65% liked the activities, and 72% considered they had learned interesting things](../claims/secondary-students-positive-evaluation-abase-de-pros.md) [+M]
@@ -118,6 +119,8 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [External expert rubric assessment rated the service-learning project favorably, with all items scoring 3 or 4 and six items at the maximum](../claims/sl-project-rubric-favorable-all-items.md) [+M]
 - [Dental students' self-reported norms regarding community service rose slightly from pre-test to post-test after service-learning participation, in one single-group pre-post study](../claims/service-learning-norms-increase-small-effect.md) [+M]
 - [Perceived professional learning scores rose significantly from pre-test to post-test in four of six IMAPS-AFD-FI dimensions in the experimental group after service learning](../claims/sl-improves-professional-learning-pete.md) [+M]
+- [The impact of service-learning on civic competencies differs across institutional contexts: significant institution × group interactions](../claims/sl-effects-context-dependent-institution-interaction.md) [~M] — attached 2026-12-23 from Díaz K et al. (2026), which proposed "Service-learning should be designed with high-quality reflection and curriculum integration rather than relying on service intensity alone".
+- [Descriptive outcomes of service-learning diverge by country: Chilean experimental group higher than controls on all six dimensions, Ecuadorian results mixed](../claims/sl-descriptive-outcomes-diverge-by-country.md) [~W] — attached 2026-12-23 from Díaz K et al. (2026), which proposed "Service-learning should be designed with high-quality reflection and curriculum integration rather than relying on service intensity alone".
 
 ## Related Patterns
 - [Learning by Producing](../patterns/learning-by-producing-pattern.md): the learner makes an artefact as the route to learning, but it need not answer a community partner's need or involve diagnosis, partner planning and reflection on civic values.

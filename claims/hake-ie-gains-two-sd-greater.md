@@ -130,3 +130,4 @@ The article reports (Introduction) Hake's large multi-course survey as backgroun
 - [Pretest scores contributed little to posttest scores under narrative feedback (r about 0.11) but were highly correlated under the e-learning module (r = 0.56)](pretest-contribution-varies-by-treatment.md) — related
 - [Normalized gain is correlated with pretest mean and pretest standard deviation while Cohen's d is not, indicating bias in favor of high pretest populations](g-correlated-with-pretest-statistics.md) — reports the opposite
 - [Combining peer discussion with instructor explanation yields larger learning gains than peer discussion alone](pi-instructor-explanation-adds-gains.md) — related
+- [Students using the integrated STM32Lab platform reported greater perceived conceptual improvement (40.09% Hake gain) than students using traditional breadboard methods (16.22%)](stm32lab-higher-hake-gain-than-breadboard.md) — a narrower finding that bears on this claim

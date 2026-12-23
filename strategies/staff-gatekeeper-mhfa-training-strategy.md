@@ -49,6 +49,7 @@ The article recommends structured, ongoing professional development so staff can
 
 - Whole University Approach Student Mental Health
 - [Implement simulation-based education for suicide prevention training across health students and gatekeepers, with complexity adapted to trainee level](implement-simulation-suicide-prevention-training.md)
+- [Deliver universal prevention through trained non-clinical sport psychology practitioners in school sport settings](non-clinician-sport-based-universal-prevention-strategy.md)
 
 ## Examples
 -

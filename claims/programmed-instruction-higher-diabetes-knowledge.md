@@ -54,3 +54,4 @@ In the randomised controlled trial (n = 80, 40 per group), post-intervention kno
 - [Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction](youtube-integration-higher-efl-posttest-scores.md) — related
 - [A brief interactive training improves medical students' total diabetes knowledge scores by five percentage points](interactive-training-improves-total-diabetes-knowledge.md) — related
 - [No statistically significant difference in intramuscular injection knowledge between peer-educated and lecturer-taught nursing students at posttest](pe-no-posttest-knowledge-difference-imi.md) — reports the opposite
+- [Occupational therapy students taught with an AR-based virtual patient app were nearly four times more likely to answer diagnostic questions correctly than students receiving traditional lecture instruction](vpar-intervention-beats-lecture-nerve-diagnosis.md) — related

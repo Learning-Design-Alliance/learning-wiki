@@ -57,6 +57,7 @@ Based on the trial findings of equivalent diagnostic outcomes, higher digital us
 - [Combine digital assessment systems with traditional teaching methods rather than replacing them](combine-digital-and-traditional-dental-teaching.md)
 - [Deploy the diagnostic module as a supplement to any instruction strategy, from traditional to highly interactive](diagnostic-module-as-instruction-supplement.md)
 - [Use PB-ARS as an adjunctive interactive tool in orthodontic lectures while awaiting stronger effectiveness evidence](pb-ars-adjunct-orthodontic-lectures-strategy.md)
+- [Integrate short, case-based digital modules with instant feedback into radiology teaching](short-case-based-digital-modules-radiology-teaching.md)
 
 ## Examples
 -

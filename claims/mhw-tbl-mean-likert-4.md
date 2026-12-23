@@ -75,3 +75,5 @@ Descriptive statistical analysis of the pilot's 5-point Likert questionnaire (1 
 - [Learners report high satisfaction with the VR system, highest for cognitive ease of use and user satisfaction](vr-relativity-system-high-satisfaction.md) — related
 - [Students rate an immersive VR chemistry class better than neutral on interest, understanding, preference, and remembering, with the highest ratings for remembering](vr-chemistry-class-high-perceived-learning-effects.md) — related
 - [A seven-participant pilot evaluation of a MITE-designed metaverse environment reports positive usability, educational effectiveness and multi-user experience](mite-pilot-seven-participants-positive-feedback.md) — related
+- [Students rated the MCQ-generation activity positively, with about 87% reporting enhanced understanding of dental materials concepts](student-mcq-generation-positive-feedback.md) — related
+- [The intervention was positively received, with 65.7% of responding students rating the game five out of five](tuberculosis-alert-high-satisfaction.md) — related

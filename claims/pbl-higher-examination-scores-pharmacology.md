@@ -86,3 +86,4 @@ Meta-analysis of 30 comparative studies involving 4119 participants reporting ex
 - [Pharmacy students achieved high learning scores on the project-based business canvas examination](high-project-based-learning-scores-canvas-exam.md) — related
 - [Online feedback practice yielded higher average final exam scores than face-to-face practice in engineering laboratory courses](online-feedback-practice-higher-final-scores.md) — related
 - [PBL produces significantly higher examination scores than lecture-based learning in Iranian undergraduate medical courses (pooled SMD=0.80)](pbl-outperforms-lbl-iranian-undergraduate-smd-080.md) — related
+- [I3E intervention improves comprehensive clinical assessment and theoretical examination scores](i3e-intervention-improves-clinical-performance-and-theoretical-scores.md) — related

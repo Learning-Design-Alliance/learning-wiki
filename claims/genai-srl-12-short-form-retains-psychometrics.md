@@ -82,3 +82,4 @@ p < 0.001) followed the correlational pattern of the full scale."
 - [Confirmatory factor analysis supports STRICT's construct validity with acceptable fit indices](strict-cfa-acceptable-fit.md) — related
 - [Factor analysis of GLBCC implementation identified four factors from ten retained variables](glbcc-four-implementation-factors.md) — related
 - [Three-item short forms of academic anxiety and academic self-concept scales show satisfactory reliability (omega .75-.89)](three-item-short-forms-satisfactory-reliability-motivational-affective.md) — related
+- [The LDSS two-factor model (visual and phonetic spelling) achieved acceptable fit and significant factor loadings, supporting the scale's reliability](ldss-two-factor-structure-validated.md) — a narrower finding that bears on this claim

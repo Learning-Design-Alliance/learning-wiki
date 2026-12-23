@@ -55,3 +55,4 @@ Mixed-method (quasi-experimental and qualitative) study by Stinchcomb et al. in 
 - [Frequent RJ use by teachers shows preliminary indications of reducing the racial discipline gap, though disparities persist](rj-reduces-racial-discipline-gap-preliminary.md) — related
 - [Shifting to restorative practices reduced exclusionary discipline and its racial disparities while improving climate and achievement](restorative-practices-reduce-exclusionary-discipline.md) — a broader claim this one bears on
 - [WSRA based on the International Institute of Restorative Practices model improve teacher-student relationships and reduce exclusionary discipline, but one RCT found no student benefits over control](iirp-wsra-relationships-discipline-mixed-rct.md) — related
+- [Qualitative analysis identified improvement of the classroom climate that transferred from Baskin sessions to other disciplines](baskin-climate-transfer-other-subjects.md) — related

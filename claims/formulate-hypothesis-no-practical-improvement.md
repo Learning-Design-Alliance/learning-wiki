@@ -47,3 +47,5 @@ Per-skill result for Formulate hypothesis, a higher-order inquiry skill, in the 
 ## Related Claims
 - [Consistent IBSE implementation across STEM disciplines significantly improved upper-secondary students' inquiry skills with a medium effect (Cohen's d = 0.48)](ibse-consistent-stem-implementation-improves-inquiry-skills.md) — a broader claim this one bears on
 - [The six measured inquiry-skill scores rose from pre-test to post-test in one group with no comparison group (Hotelling T2 = 605.24)](ibse-omnibus-improvement-all-inquiry-skills.md) — a broader claim this one bears on
+- [After strategy training, more experimental-group students moved into higher formulating achievement levels](achievement-level-shifts-strategy-training.md) — related
+- [The experimental group's formulating scores rose significantly from pre-test to post-test (d = 1.081)](strategy-training-within-group-gain.md) — related
