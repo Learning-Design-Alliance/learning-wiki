@@ -34,7 +34,7 @@ sources:
 # Feedback Loops
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 45 claims (28 for, 15 mixed, 2 against) · 61 studies (20 causal, 12 review, 11 quant-synthesis, 5 associational, 5 qualitative, 5 design, 3 theoretical), `q1`–`q4` · 10 of 61 report an effect size · 36 claims rest on one study
+> **Evidence** · 45 claims (28 for, 15 mixed, 2 against) · 62 studies (21 causal, 12 review, 11 quant-synthesis, 5 associational, 5 qualitative, 5 design, 3 theoretical), `q1`–`q4` · 10 of 62 report an effect size · 36 claims rest on one study
 
 ## Conditional relationship
 

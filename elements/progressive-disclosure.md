@@ -13,7 +13,7 @@ generated:
 # Progressive Disclosure
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 4 claims (2 for, 2 mixed) · 11 studies (5 review, 3 causal, 2 quant-synthesis, 1 theoretical), `q1`–`q4` · 3 of 11 report an effect size · 1 claim rests on one study
+> **Evidence** · 4 claims (2 for, 2 mixed) · 12 studies (5 review, 4 causal, 2 quant-synthesis, 1 theoretical), `q1`–`q4` · 3 of 12 report an effect size · 1 claim rests on one study
 
 ## Description
 Progressive disclosure structures content so that learners see a simplified or partial view first, with additional layers of detail, options, or complexity revealed only after the foundational material is mastered. It functions as a sequencing element: the design decision is not *what* to teach but *when* each piece becomes visible, keeping the learner's working-memory load matched to their current competence.

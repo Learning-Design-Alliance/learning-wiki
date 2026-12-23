@@ -187,8 +187,13 @@ def process(path: Path, check: tuple, kind, apply: bool, today) -> dict | None:
     n_entries = len(re.findall(r"(?m)^### ", evidence))
 
     old_checked = read_field(fm_text, "source_checked")
+    # The page's own partial count ("1 of 2 entries checked"). The verdicts behind it are not committed, so a
+    # checkout without them must keep it: a merge in a fresh worktree reset 148 claims to "not yet checked"
+    # (2026-12-23).
+    partial = re.search(r"(?m)^> \*\*Currency\*\* .*?· (\d+) of \d+ entries checked against their sources", body)
+    old_ok = min(int(partial.group(1)), n_entries) if partial else 0
     if check is None:
-        checked, n_ok = old_checked, (n_entries if old_checked else 0)
+        checked, n_ok = old_checked, (n_entries if old_checked else old_ok)
     else:
         total, ok, latest, unknown = check
         if ok == total and latest:
@@ -196,7 +201,7 @@ def process(path: Path, check: tuple, kind, apply: bool, today) -> dict | None:
         elif unknown and old_checked:
             checked, n_ok = old_checked, n_entries   # cannot see every entry here: keep
         else:
-            checked, n_ok = None, ok
+            checked, n_ok = None, (max(ok, old_ok) if unknown else ok)
     recheck = (newest + RECHECK_YEARS[kind]) if (newest and kind in RECHECK_YEARS) else None
 
     values = {"newest_evidence": newest, "source_checked": checked, "recheck_by": recheck}

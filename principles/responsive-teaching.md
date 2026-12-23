@@ -24,7 +24,7 @@ sources:
 # Responsive Teaching
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 28 claims (15 for, 11 mixed, 2 against) · 45 studies (12 review, 10 qualitative, 9 quant-synthesis, 8 causal, 3 associational, 2 theoretical, 1 design), `q1`–`q4` · 5 of 45 report an effect size · 19 claims rest on one study
+> **Evidence** · 28 claims (15 for, 11 mixed, 2 against) · 46 studies (12 review, 10 qualitative, 9 causal, 9 quant-synthesis, 3 associational, 2 theoretical, 1 design), `q1`–`q4` · 5 of 46 report an effect size · 19 claims rest on one study
 
 ## Conditional relationship
 

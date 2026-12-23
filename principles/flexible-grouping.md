@@ -31,7 +31,7 @@ sources:
 # Flexible Grouping
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 47 claims (23 for, 21 mixed, 3 against) · 50 studies (17 causal, 11 quant-synthesis, 9 review, 4 qualitative, 3 associational, 3 design, 3 theoretical), `q1`–`q4` · 9 of 50 report an effect size · 36 claims rest on one study
+> **Evidence** · 47 claims (23 for, 21 mixed, 3 against) · 51 studies (18 causal, 11 quant-synthesis, 9 review, 4 qualitative, 3 associational, 3 design, 3 theoretical), `q1`–`q4` · 9 of 51 report an effect size · 36 claims rest on one study
 
 ## Conditional relationship
 
