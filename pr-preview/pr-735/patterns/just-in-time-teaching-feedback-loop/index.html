@@ -1,0 +1,1449 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Students complete web-based pre-class assignments whose responses the instructor reviews just before class and uses to select in-class activities targeting the difficulties those responses reveal, closing the loop when students revisit the ideas.">
+      
+      
+      
+        <link rel="canonical" href="https://wiki.learningdesignalliance.org/patterns/just-in-time-teaching-feedback-loop/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../branding/lda-monogram-dawn.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Just-in-Time Teaching Feedback Loop - Learning Design Wiki</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../branding/lda-theme.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#just-in-time-teaching-feedback-loop" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="https://www.learningdesignalliance.org" title="Learning Design Wiki" class="md-header__button md-logo" aria-label="Learning Design Wiki" data-md-component="logo">
+      
+  <img src="../../branding/lda-monogram-lapis.svg" alt="logo">
+
+    </a>
+    <a class="lda-home" href="../../">Learning Design Wiki</a><label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Learning Design Wiki
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Just-in-Time Teaching Feedback Loop
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+    
+      <form class="lt-header-search" action="../../search/" role="search"><input name="q" type="search" placeholder="Search" aria-label="Search the wiki" ></form><nav class="lda-out" aria-label="Learning Design Alliance sites and source"><a href="https://reports.learningdesignalliance.org">Reports <span aria-hidden="true">↗</span></a><a href="https://sim.learningdesignalliance.org">Simulator <span aria-hidden="true">↗</span></a><a href="https://github.com/Learning-Design-Alliance/learning-wiki">GitHub <span aria-hidden="true">↗</span></a></nav></nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="https://www.learningdesignalliance.org" title="Learning Design Wiki" class="md-nav__button md-logo" aria-label="Learning Design Wiki" data-md-component="logo">
+      
+  <img src="../../branding/lda-monogram-lapis.svg" alt="logo">
+
+    </a>
+    Learning Design Wiki
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Learning-Design-Alliance/learning-wiki" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Learning-Design-Alliance/learning-wiki
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../situations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design for a Situation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Application
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Application
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../principles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Principles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Patterns
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../elements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Elements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Strategies
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../designs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Designs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../products/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Products & Programmes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Research
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Research
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../claims/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Claims
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../theories/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Theories
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../learner-variables/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Learner Variables
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Methods
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Methods
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../processes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design Processes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../methods/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design Methods
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../research-methods/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Research Methods
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    About
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../evidence/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    State of the Evidence
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../pooled-estimates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Published Pooled Estimates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../checks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How Claims Are Checked
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../CLAUDE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schema & Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#description-and-scope" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Description and scope
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#inputs-establish-the-design-brief" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Inputs: establish the design brief
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sequence-and-conditional-policy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sequence and conditional policy
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#choosing-configurations-from-evidence" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Choosing configurations from evidence
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fitting-the-design-to-a-situation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fitting the design to a situation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#elements-and-limits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Elements and limits
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#phases-and-elements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phases and elements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#further-evidence-not-yet-read-against-this-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Further evidence, not yet read against this model
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-patterns" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Patterns
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-sources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Sources
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+              
+              <article class="md-content__inner md-typeset" data-pagefind-body data-pagefind-filter="kind:Pattern"><span data-pagefind-filter="tier:canonical"></span>
+                
+                  
+
+
+
+<h1 id="just-in-time-teaching-feedback-loop">Just-in-Time Teaching Feedback Loop<a class="headerlink" href="#just-in-time-teaching-feedback-loop" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>Pattern</strong> · <a href="../">All patterns</a><br />
+<strong>Evidence</strong> · 23 claims (13 for, 10 mixed) · 17 studies (6 causal, 6 design, 3 review, 2 qualitative), <code>q2</code>–<code>q3</code> · 1 of 17 report an effect size · 23 claims rest on one study</p>
+</blockquote>
+<h2 id="description-and-scope">Description and scope<a class="headerlink" href="#description-and-scope" title="Permanent link">&para;</a></h2>
+<p>A reusable lesson-level policy for a feedback loop between preparation and class: <strong>pre-class conceptual questions with explained reasoning → instructor review of responses shortly before class → in-class active work chosen to target the difficulties found → students revisit or re-answer the questions after instruction</strong>. It instantiates the <a href="../../principles/feedback-loops/">Feedback Loops</a> and <a href="../../principles/responsive-teaching/">Responsive Teaching</a> principles. It is also a form of <a href="../../principles/assessment-for-learning/">Assessment for Learning</a>. The distinctive feature is that the class plan is not fixed in advance. What learners wrote shortly before class decides what the session spends time on.</p>
+<p>Two designs in the wiki illustrate it. One combines a five-phase Inquiry Training model with JiTT (IT-JITT) in physics. The other is a ten-phase JiTT sequence for English reading and writing with vocational students. Both are longer sequences than the four-phase core below, so neither can be read as a test of the core alone.</p>
+<p><strong>No claim in this wiki tests the four-phase loop as a whole, or its individual phases as components.</strong> That covers the instructor's pre-class review, choosing in-class activities from responses, and the post-instruction re-answer. The offered claims compare JiTT courses with lecture or cooperative-learning courses, or report participation, perception and retention figures. The response-dependent policy below is an <strong>untested design proposal</strong>. Use it to gather better observations of what learners think before class, not to certify that a class understood because the session felt responsive.</p>
+<h2 id="inputs-establish-the-design-brief">Inputs: establish the design brief<a class="headerlink" href="#inputs-establish-the-design-brief" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Record or elicit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Learner and starting observation</td>
+<td>What learners can already say about the topic, from earlier assignments or a pre-test. Prior instruction, reading level and language, and whether learners have done web-based pre-class work before. Preserve unknowns rather than labelling learners <code>novice</code> or "unprepared".</td>
+</tr>
+<tr>
+<td>Context and activities</td>
+<td>Setting (<code>classroom</code>, <code>online-instructor-led</code>, <code>online-self-paced</code>), class size, the platform that collects responses, the deadline relative to class, and how many minutes the instructor has to read responses. Also which in-class activities are available (discussion, <a href="../../elements/conceptest/">ConcepTest</a> votes, short tasks) and how the follow-up is delivered.</td>
+</tr>
+<tr>
+<td>Learner-valued goal</td>
+<td>Ask what learners want from the pre-class work and why. Record disagreement with the designer's objective. Completing an assignment for credit is not the same as wanting its feedback.</td>
+</tr>
+<tr>
+<td>Designer objective</td>
+<td>A <code>concept</code> to be revised, a <code>skill</code> such as writing, or wider preparation and participation. Each needs a different question type and a different follow-up instrument.</td>
+</tr>
+<tr>
+<td>Outcome</td>
+<td>The observation that will show it: an individual re-answer with reasoning, a new question answered alone, course-level retention, and the horizon (<code>immediate</code> after the lesson or <code>delayed</code>).</td>
+</tr>
+</tbody>
+</table>
+<p>A request to "make class respond to what students know" does not specify these inputs. Ask for them before prescribing question counts, deadlines or an expected gain. Check that the questions invite an explanation and not a one-word answer, since a recall item gives the instructor nothing to diagnose.</p>
+<h2 id="sequence-and-conditional-policy">Sequence and conditional policy<a class="headerlink" href="#sequence-and-conditional-policy" title="Permanent link">&para;</a></h2>
+<ol>
+<li><strong>Pre-class assignment (surface thinking).</strong> Students answer a small set of web-based conceptual questions and explain their reasoning, using <a href="../../elements/pre-class-preparation/">Pre-Class Preparation</a>. Untested proposal for dose: two to four questions, about 15–30 minutes of work, due a fixed interval before class (for example the evening before) so review is possible. Record the question wording and deadline. Say in advance that answers are read for ideas, not only for correctness.</li>
+<li><strong>Just-in-time review (diagnose difficulties).</strong> Shortly before class the instructor scans responses, using <a href="../../elements/just-in-time-information/">Just-in-Time Information</a>. Group answers by the reasoning shown, not only by right and wrong. Pick the one to three most prevalent or most consequential difficulties, and pick a few anonymous quotations to show. Untested proposal for dose: a fixed review window of about 20–30 minutes. If the class is too large to read in full, sample and sort. The instructor's response to student input has been described as the "linchpin" of formative assessment, and <a href="../../claims/instructor-response-linchpin-formative-assessment/">one synthesis notes that this response is often poorly documented or inconsistently done</a> [~W], so record what was found and what was chosen.</li>
+<li><strong>Tailored active class (remediate and apply).</strong> Use <a href="../../elements/addressing-student-misconceptions/">Addressing Student Misconceptions</a> inside <a href="../../elements/in-class-activities/">In-Class Activities</a>. Open with the anonymous responses, then give active work aimed at the identified difficulty, such as a <a href="../../elements/conceptest/">ConcepTest</a>, a discussion task or a short problem answered individually first. Untested proposal for dose: one to three targeted activities per session, with the plan held loosely enough to drop a prepared item when responses show it is not needed.</li>
+<li><strong>Follow-up revision (consolidate).</strong> Learners revisit or re-answer the pre-class questions, using <a href="../../elements/reassessment/">Reassessment</a>, with their reasoning, at a stated horizon (the same day, or before the next session). Compare the new answers with the originals. If the difficulty persists, change the activity or the question rather than assuming the learners did not try.</li>
+</ol>
+<p><strong>Changing support across sessions (untested proposal).</strong> In early sessions, give models of a good explained answer, use sentence starters, grade for completion, and say explicitly how the responses were used in class. In later sessions, fade the starters, let learners add their own questions, and re-answer only the items that were difficult. If pre-class completion falls, increase visible use of responses before adding grade pressure.</p>
+<table>
+<thead>
+<tr>
+<th>Observation</th>
+<th>Discriminating probe</th>
+<th>Proposed action, with its uncertainty</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Responses are blank, one word or guesses</td>
+<td>Ask a few learners privately what they took the question to ask; check that the needed idea was available before the assignment.</td>
+<td>Revise the question to ask for reasoning, or add the missing material. Graded completion may raise participation without raising the quality of reasoning.</td>
+</tr>
+<tr>
+<td>Responses scatter with no dominant difficulty</td>
+<td>Sort them by the reasoning shown.</td>
+<td>Choose the most consequential difficulty, or open class with one question answered individually, then adjust. Untested.</td>
+</tr>
+<tr>
+<td>The common difficulty is a missing prerequisite, not a misconception</td>
+<td>Ask a follow-up probe that tests the prerequisite.</td>
+<td>Give a short explanation or example before the active task. Untested.</td>
+</tr>
+<tr>
+<td>Completion falls across weeks</td>
+<td>Ask learners about time cost, and whether they see their responses used in class.</td>
+<td>Shorten the assignment and show the use of responses. <a href="../../claims/fc-student-caveats-preparation-structure/">A scoping review of medical students' feedback on flipped classrooms reports concerns about time-intensive preparatory material and inadequate student preparation</a> [~W]. It reviews flipped-classroom studies in medical education, so applying it to this loop is an inference, not a tested branch.</td>
+</tr>
+<tr>
+<td>Learners with weaker course grades skip the work or answer thinly</td>
+<td>Compare completion with course standing.</td>
+<td>Reach out individually. <a href="../../claims/jitt-improves-study-habits-self-report/">Self-reported study habits improved for A–C students in one JiTT course, but not for D and F students</a> [~W].</td>
+</tr>
+<tr>
+<td>Class discussion sounded strong, but re-answers still show the original difficulty</td>
+<td>Compare individual re-answers with the pre-class set.</td>
+<td>Treat the discussion as evidence about the speakers only. Add another activity and another individual check.</td>
+</tr>
+<tr>
+<td>The instructor cannot review all responses in time</td>
+<td>Count the minutes available against the number of responses.</td>
+<td>Reduce the question count or sample responses. Untested.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="choosing-configurations-from-evidence">Choosing configurations from evidence<a class="headerlink" href="#choosing-configurations-from-evidence" title="Permanent link">&para;</a></h2>
+<ul>
+<li>For JiTT courses in physics, <a href="../../claims/jitt-larger-fci-gains-than-lecture/">a quasi-experimental comparison of 222 students over five semesters</a> [+W] found overall Force Concept Inventory gains of 37.6%±2.0% for JiTT against 17.9%±2.5% for lecture, with no standardized effect size. <a href="../../claims/jitt-newtons-third-law-question-gains/">On Newton's Third Law questions the gains were 50.8%±4.1% against 6.6%±5.2%</a> [+W]. These compare whole JiTT courses with lecture courses at one institution. They do not isolate the review step, the tailoring or the follow-up, they do not show that those courses matched this page's four-phase loop, and they say nothing about subjects other than introductory physics.</li>
+<li><a href="../../claims/jitt-improves-gains-decreases-failure-attrition/">A report's summary of the JiTT literature</a> [+W] states significant cognitive-gain improvement in undergraduate courses across three disciplines, using Hake's normalized gain over introductory physics students. It also states decreased failure and attrition rates. No effect sizes or sample sizes are printed there. <a href="../../claims/jitt-decreased-dfw-rate-n100/">One course-level report</a> [+W] shows the DFW rate in Contemporary Biology falling from 27% to 20% after JiTT implementation, with no statistical test printed. Both are weaker than a controlled comparison.</li>
+<li>For the physics inquiry variant, <a href="../../claims/it-jitt-higher-problem-solving-than-cooperative/">IT-JITT students showed higher problem-solving ability than cooperative-learning students</a> [+W] in a quasi-experiment, with an ANOVA on posttest scores (F = 55.725) and no effect size printed. It supports the combined design as a whole, not the JiTT element alone.</li>
+<li>For a language <code>skill</code>, <a href="../../claims/jitt-web-writing-ability-significant/">vocational students taught with JiTT through web technologies wrote significantly better than conventionally taught students</a> [+W] (post-test means 14.9 against 12.7, .01 level). <a href="../../claims/jitt-web-attitudes-significant/">Their attitudes toward English learning were also significantly more positive</a> [+W] (3.91 against 3.58). The design was a randomized experiment with 40 students in two classes over ten weeks, so it is small, and the result is for that setting.</li>
+<li>For the pre-class phase alone, <a href="../../claims/preclass-assignment-learning-gains/">a single-group pre-post study</a> [+W] found significant pre-test to post-test rises on all three topics after pre-class assignments (for example 21% to 43% on one topic). With no comparison group, it shows learning during that phase, not that the instructor's use of responses added anything.</li>
+<li>For participation and perception, <a href="../../claims/flip-jitt-83-percent-participation/">graded flip-JiTT warm-ups reached 83.1% participation among 69 E&amp;M students</a> [+W], with no comparison condition. <a href="../../claims/students-rate-warmup-discussions-useful/">In a biology course, 87% of students (n = 485) rated class discussion of Warm Up responses very useful</a> [+W], a self-report rating with no inferential test printed.</li>
+<li>For workload and implementation, <a href="../../claims/dbr-revisions-resolve-flipped-implementation-problems/">a design-based flipped-course study found concept maps, platform-based pre-class tests, time limits, bonus points and a discussion board resolved the problems it had identified</a> [~W], and <a href="../../claims/three-round-iteration-reduced-preclass-time-raised-accuracy/">pre-class time fell from 2–3 hours to 30–50 minutes with test accuracy around 90%</a> [~W], self-reported. These are flipped-course findings, not JiTT findings. Treat them as prompts for revising a heavy assignment.</li>
+</ul>
+<p>Do not read the 83% participation figure as learning, rank the physics gains against the biology DFW figure, or predict delayed retention from in-class discussion quality. The comparisons above do not break the loop into its phases. A precise abstention names the missing comparison, for example the same course with and without instructor review of responses, and the way to resolve it, which is to collect pre-class responses, in-class plans and individual re-answers together.</p>
+<h2 id="fitting-the-design-to-a-situation">Fitting the design to a situation<a class="headerlink" href="#fitting-the-design-to-a-situation" title="Permanent link">&para;</a></h2>
+<p>Ask for three facts when the brief omits them: <strong>what the learners can already say about the topic</strong> (from earlier responses or a pre-test), <strong>what the loop is for</strong> (revising a concept, building a skill such as writing, or securing preparation), and <strong>how many minutes the instructor has to read responses before class, at this class size</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>If the brief says…</th>
+<th>Then change…</th>
+<th>Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>classroom</code>, <code>concept</code> goal in introductory physics</td>
+<td>Consider a JiTT course approach and observe gains with a concept inventory, as the cited comparison did. Treat this page's four-phase loop as an untested proposal for how to run it, and do not attribute any gain to a single phase</td>
+<td><a href="../../claims/jitt-larger-fci-gains-than-lecture/">Larger FCI gains than lecture</a> [+W]</td>
+</tr>
+<tr>
+<td><code>skill</code> goal, such as writing with vocational students</td>
+<td>Consider JiTT through web technologies and measure writing directly with a post-test. Whether the review step, or a longer sequence, is what matters is untested</td>
+<td><a href="../../claims/jitt-web-writing-ability-significant/">Higher writing ability with web JiTT</a> [+W]</td>
+</tr>
+<tr>
+<td>A large class, so reading every response is not possible</td>
+<td>Sample and sort responses, or reduce the question count</td>
+<td>untested proposal</td>
+</tr>
+<tr>
+<td><code>online-self-paced</code>, with no live session</td>
+<td>Replace the active class with a posted response to the common difficulties plus a task, and keep the re-answer</td>
+<td>untested proposal</td>
+</tr>
+<tr>
+<td><code>online-instructor-led</code></td>
+<td>Collect responses on the platform, review before the session, use breakout or poll activities aimed at the difficulty</td>
+<td>untested proposal</td>
+</tr>
+<tr>
+<td>Learners are new to active, self-directed preparation (<code>novice</code> to this format)</td>
+<td>Introduce the routine with its rationale and some practice before relying on it</td>
+<td><a href="../../claims/pfl-introduction-reduced-teach-themselves-resistance/">Preparation for future learning introduction: far fewer complaints about teaching themselves</a> [~W]</td>
+</tr>
+<tr>
+<td>Graded, <code>classroom</code> course where completion matters</td>
+<td>Grade for completion and say how responses are used; consider small incentives</td>
+<td><a href="../../claims/flip-jitt-83-percent-participation/">Graded flip-JiTT warm-ups: 83.1% participation</a> [+W]; <a href="../../claims/dbr-revisions-resolve-flipped-implementation-problems/">bonus points in a revised flipped design</a> [~W]</td>
+</tr>
+<tr>
+<td>Pre-class work is taking too long</td>
+<td>Cut the number of items and set time limits; check the load with learners</td>
+<td><a href="../../claims/three-round-iteration-reduced-preclass-time-raised-accuracy/">Pre-class time fell from 2–3 hours to 30–50 minutes</a> [~W]</td>
+</tr>
+<tr>
+<td>Coverage pressure leaves little room to change the plan after reading responses</td>
+<td>Plan a flexible slot, and expect some instructors to see a tension between coverage and depth</td>
+<td><a href="../../claims/some-instructors-not-goal-iteration-breadth-depth-tension/">Some instructors saw coverage against depth</a> [~W]</td>
+</tr>
+<tr>
+<td><code>advanced</code> learners or <code>workplace</code> training with limited time for review</td>
+<td>Fewer questions, fewer scaffolds, and re-answer only items that were difficult</td>
+<td>untested proposal</td>
+</tr>
+</tbody>
+</table>
+<h2 id="elements-and-limits">Elements and limits<a class="headerlink" href="#elements-and-limits" title="Permanent link">&para;</a></h2>
+<p>Core elements: <a href="../../elements/pre-class-preparation/">Pre-Class Preparation</a>, <a href="../../elements/just-in-time-information/">Just-in-Time Information</a>, <a href="../../elements/addressing-student-misconceptions/">Addressing Student Misconceptions</a> and <a href="../../elements/reassessment/">Reassessment</a>. Supporting elements: <a href="../../elements/in-class-activities/">In-Class Activities</a>, <a href="../../elements/individual-response/">Individual Response</a>, <a href="../../elements/submission/">Submission</a>, <a href="../../elements/provide-feedback/">Provide Feedback</a>, <a href="../../elements/conceptest/">ConcepTest</a> and <a href="../../elements/formative-assessment/">Formative Assessment</a>. Principles the loop draws on: <a href="../../principles/feedback-loops/">Feedback Loops</a>, <a href="../../principles/responsive-teaching/">Responsive Teaching</a>, <a href="../../principles/assessment-for-learning/">Assessment for Learning</a>, <a href="../../principles/flipped-learning/">Flipped Learning</a> and <a href="../../principles/active-learning/">Active Learning</a>.</p>
+<p>This pattern is scoped to a lesson-level cycle that needs an instructor who can read responses before each session. It needs a platform to collect them, and it does not replace explanation of new material from scratch. The offered evidence is mostly from physics and biology courses plus one vocational English course. No claim in this wiki tests the loop in other subjects, with younger learners, or at a delayed horizon. The effect of review timing, of the number of questions, and of the follow-up re-answer remains an open design question to settle with local observations of learners.</p>
+<h2 id="phases-and-elements">Phases and elements<a class="headerlink" href="#phases-and-elements" title="Permanent link">&para;</a></h2>
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
+<ol>
+<li><strong>Pre-class assignment</strong> (surface thinking): <a href="../../elements/pre-class-preparation/">Pre-Class Preparation</a>. Students answer web-based conceptual questions, explaining their reasoning, before class.</li>
+<li><strong>Just-in-time review</strong> (diagnose difficulties): <a href="../../elements/just-in-time-information/">Just-in-Time Information</a>. The instructor scans the responses shortly before class to identify prevalent student difficulties.</li>
+<li><strong>Tailored active class</strong> (remediate and apply): <a href="../../elements/addressing-student-misconceptions/">Addressing Student Misconceptions</a>. In-class active-learning work is chosen to target the difficulties the responses revealed.</li>
+<li><strong>Follow-up revision</strong> (consolidate): <a href="../../elements/reassessment/">Reassessment</a>. Students revisit or re-answer the pre-class questions after instruction to confirm the gaps are closed.</li>
+</ol>
+<h2 id="further-evidence-not-yet-read-against-this-model">Further evidence, not yet read against this model<a class="headerlink" href="#further-evidence-not-yet-read-against-this-model" title="Permanent link">&para;</a></h2>
+<p>Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
+- <a href="../../claims/jitt-better-newtons-third-law-understanding/">The authors conclude that students in Just-in-Time Teaching courses better understand Newton's Third Law after instruction than students in traditional lecture courses</a> [+M]
+- <a href="../../claims/formative-assessment-interface-increased-pst-performance/">An online-based formative assessment interface with feedback and adaptive assignments helped increase pre-service teachers' performance in a sustainable and flipped STEM course</a> [+M]
+- <a href="../../claims/feedback-effects-emerge-by-week-three/">Instructional changes from automated feedback emerge with delay, peaking in week 3 of the five-week course</a> [~M]
+- <a href="../../claims/qualitative-interviews-support-learning-support/">Qualitative interviews with 23 students support the survey results, indicating the digital tutor supported students' learning processes</a> [+M]
+- <a href="../../claims/evaluate-my-work-dominant-formative-usage/">Students predominantly used iterative formative feedback (Evaluate My Work) over more solution-revealing tools, with participation declining across assignment problems</a> [~M]
+- <a href="../../claims/quilt-student-survey-effectiveness/">Students rated QuILTs highly effective and 10 of 12 preferred completing them in class rather than as homework</a> [~M]</p>
+<h2 id="related-patterns">Related Patterns<a class="headerlink" href="#related-patterns" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../peer-instruction/">Peer Instruction</a>: centres on committed votes on in-class conceptual questions with a revote. It can serve as the in-class activity here, but it has no pre-class phase and no instructor review of responses to decide what to teach.</li>
+<li><a href="../team-based-learning/">Team Based Learning</a>: a longer course structure with fixed teams and readiness checks. The loop here is a lighter lesson-level cycle with no fixed teams.</li>
+<li><a href="../formative-assessment/">Formative Assessment</a>: the general policy of checking understanding and acting on it. This pattern fixes the checkpoint before class and the follow-up after it.</li>
+</ul>
+<h2 id="examples">Examples<a class="headerlink" href="#examples" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../../designs/extensive-course-structure-biol101/">Extensive course structure: a flipped, group-based Biology 101 design with consistent formative assessment and explicit metacognition</a></li>
+<li><a href="../../designs/fl-three-phase-nursing-theory-course-pattern/">Flipped learning model for a theoretical nursing course: pre-class assignment, in-class activity, post-class assignment per topic</a></li>
+<li><a href="../../designs/jitt-ten-phase-english-lesson-pattern/">Ten-phase JiTT lesson sequence for English reading and writing with vocational students</a></li>
+<li><a href="../../designs/jitt-web-classroom-feedback-loop/">JiTT: a feedback loop between Web-based pre-class assignments and classroom instruction</a></li>
+<li><a href="../../designs/jitt-web-feedback-loop-framework/">Just-in-time teaching as a web-mediated feedback loop between out-of-class preparation and classroom instruction</a></li>
+<li><a href="../../designs/mbcl-deep-learning-triangle/">MBCL deep learning triangle: visible thinking enables timely instructor advice that promotes additional cooperative study toward deep learning</a></li>
+<li><a href="../../designs/mooc-blended-three-link-process/">Three-link MOOC-based blended teaching process: pre-class video self-study, in-class flipped application, post-class group homework</a></li>
+<li><a href="../../designs/omp-fc-four-phase-session-structure/">Four-phase OMP/FC clinical teaching session: pre-class gap identification, pre-class case preparation, in-class flipped discussion, post-class personalized feedback</a></li>
+<li><a href="../../designs/pitds-flipped-classroom-model/">P-I-T-D-S extended flipped classroom model</a></li>
+<li><a href="../../designs/three-phase-flipped-efl-unit/">Three-phase flipped learning unit: pre-class online tasks, in-class problem-solving, post-class self-assessment</a></li>
+<li><a href="../../designs/chaoxing-spoc-ophthalmology-course/">SPOC (Chaoxing platform) online course for undergraduate ophthalmology</a></li>
+</ul>
+<h2 id="key-sources">Key Sources<a class="headerlink" href="#key-sources" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Rewadee Chantoem &amp; Saowalak Rattanavich. (2016). Just-In-Time Teaching Techniques through Web Technologies for Vocational Students' Reading and Writing Abilities. English Language Teaching, 9(1). http://dx.doi.org/10.5539/elt.v9n1p65</li>
+<li>Betty Turnip, Ida Wahyuni, Yul Ifda Tanjung. (2016). The Effect of Inquiry Training Learning Model Based on Just in Time Teaching for Problem Solving Skill. Journal of Education and Practice, Vol.7, No.15. https://eric.ed.gov/?id=EJ1103095</li>
+<li>Burkholder, E. W., Sake, M., &amp; Zhang, J. (2022). Preparation for future active learning. Originally published 2019. <a href="https://doi.org/10.48550/arXiv.2204.09021">doi:10.48550/arXiv.2204.09021</a></li>
+<li>Dimitri R. Dounas-Frazer, Jacob T. Stanley, and H. J. Lewandowski (2017). Instructor perspectives on iteration during upper-division optics lab activities. <a href="https://doi.org/10.1119/perc.2017.pr.024">doi:10.1119/perc.2017.pr.024</a></li>
+<li>Frank V. Kowalski and Susan E. Kowalski. (2014). Embedded Formative Assessment in the Undergraduate Engineering Classroom. <a href="https://doi.org/10.1109/tale.2014.7062618">doi:10.1109/tale.2014.7062618</a></li>
+<li>Jared B. Stang, Megan Barker, Sarah Perez, Joss Ives, and Ido Roll. (2016). Active learning in pre-class assignments: Exploring the use of interactive simulations to enhance reading assignments. <a href="https://doi.org/10.1119/perc.2016.pr.078">doi:10.1119/perc.2016.pr.078</a></li>
+<li>Marrs, K.A., and Novak, G. (2004). Just-in-Time Teaching in Biology: Creating an Active Learner Classroom Using the Internet. Cell Biology Education 3, 49–61. https://doi.org/10.1187/cbe.03-11-0022</li>
+<li>Montemayor VJ, Bossart EL, Burmeister JW, Cetnar A, Deeley MA, Fagerstrom JM, Harper JM, Homann KL, James JR, Lee TK, Malhotra HK, Mamalui M, Popovic M, Stanley DN. (2025). AAPM WGTEACH Report 366: Best practices in the teaching and mentoring of medical physics. J Appl Clin Med Phys. https://doi.org/10.1002/acm2.70259</li>
+<li>Nathaniel Lasry, Michael Dugdale &amp; Elizabeth Charles. (2012). Just in Time to Flip Your Classroom. <a href="https://doi.org/10.48550/arXiv.1309.0852">doi:10.48550/arXiv.1309.0852</a></li>
+<li>Ramnanan Christopher J, Pound Lynley D. (2017). Advances in medical education and practice: student perceptions of the flipped classroom. Advances in Medical Education and Practice. https://doi.org/10.2147/AMEP.S109037</li>
+<li>S. P. Formica, J. L. Easley, and M. C. Spraker. (2010). Transforming common-sense beliefs into Newtonian thinking through Just-In-Time Teaching. Phys. Rev. ST Phys. Educ. Res. 6(2), 020106. https://doi.org/10.1103/PhysRevSTPER.6.020106</li>
+<li>Zhao L, He W and Su Y-S (2021). Innovative Pedagogy and Design-Based Research on Flipped Learning in Higher Education. Front. Psychol. 12:577002. https://doi.org/10.3389/fpsyg.2021.577002</li>
+</ul>
+<details class="info">
+<summary>Page metadata</summary>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>type</code></td>
+<td><code>pattern</code></td>
+</tr>
+<tr>
+<td><code>id</code></td>
+<td><code>just-in-time-teaching-feedback-loop</code></td>
+</tr>
+<tr>
+<td><code>title</code></td>
+<td><code>Just-in-Time Teaching Feedback Loop</code></td>
+</tr>
+<tr>
+<td><code>description</code></td>
+<td><code>Students complete web-based pre-class assignments whose responses the instructor reviews just before class and uses to select in-class activities targeting the difficulties those responses reveal, closing the loop when students revisit the ideas.</code></td>
+</tr>
+<tr>
+<td><code>status</code></td>
+<td><code>review</code></td>
+</tr>
+<tr>
+<td><code>grain_size</code></td>
+<td><code>lesson</code></td>
+</tr>
+<tr>
+<td><code>canonical</code></td>
+<td><code>True</code></td>
+</tr>
+<tr>
+<td><code>generated</code></td>
+<td>by <code>claude/unspecified</code> on <code>2026-12-15</code></td>
+</tr>
+<tr>
+<td><code>trust</code></td>
+<td>unverified — no one has confirmed this page's content</td>
+</tr>
+</tbody>
+</table>
+<p>Frontmatter is the page's machine-readable record — see the <a href="../../CLAUDE/">Schema &amp; Guide</a>.</p>
+</details>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      <span class="lda-footer-links"><a href="https://www.learningdesignalliance.org">Learning Design Alliance</a> · <a href="https://reports.learningdesignalliance.org">Research reports</a> · <a href="https://sim.learningdesignalliance.org">Simulator</a> · <a href="https://wiki.learningdesignalliance.org">Wiki</a> · <a href="https://lazuli.design">Lazuli</a></span> &copy; Learning Design Alliance — content licensed CC BY-SA 4.0 where copyright applies; pages are written largely by AI (<a href="https://wiki.learningdesignalliance.org/checks/#who-wrote-this-and-the-license">who wrote this, and the license</a>)
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "navigation.tracking", "navigation.path", "navigation.prune", "toc.follow", "content.code.copy", "content.tooltips"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,1436 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Run a course as a repeating cycle in which each new chunk of content is followed within days or weeks by a low-stakes test that also retrieves material from all earlier units, with immediate feedback and later reassessment of missed items.">
+      
+      
+      
+        <link rel="canonical" href="https://wiki.learningdesignalliance.org/patterns/frequent-cumulative-testing-cycle/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../branding/lda-monogram-dawn.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Frequent Cumulative Testing Cycle - Learning Design Wiki</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../branding/lda-theme.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#frequent-cumulative-testing-cycle" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="https://www.learningdesignalliance.org" title="Learning Design Wiki" class="md-header__button md-logo" aria-label="Learning Design Wiki" data-md-component="logo">
+      
+  <img src="../../branding/lda-monogram-lapis.svg" alt="logo">
+
+    </a>
+    <a class="lda-home" href="../../">Learning Design Wiki</a><label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Learning Design Wiki
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Frequent Cumulative Testing Cycle
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+    
+      <form class="lt-header-search" action="../../search/" role="search"><input name="q" type="search" placeholder="Search" aria-label="Search the wiki" ></form><nav class="lda-out" aria-label="Learning Design Alliance sites and source"><a href="https://reports.learningdesignalliance.org">Reports <span aria-hidden="true">↗</span></a><a href="https://sim.learningdesignalliance.org">Simulator <span aria-hidden="true">↗</span></a><a href="https://github.com/Learning-Design-Alliance/learning-wiki">GitHub <span aria-hidden="true">↗</span></a></nav></nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="https://www.learningdesignalliance.org" title="Learning Design Wiki" class="md-nav__button md-logo" aria-label="Learning Design Wiki" data-md-component="logo">
+      
+  <img src="../../branding/lda-monogram-lapis.svg" alt="logo">
+
+    </a>
+    Learning Design Wiki
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Learning-Design-Alliance/learning-wiki" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Learning-Design-Alliance/learning-wiki
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../situations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design for a Situation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Application
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Application
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../principles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Principles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Patterns
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../elements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Elements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Strategies
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../designs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Designs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../products/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Products & Programmes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Research
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Research
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../claims/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Claims
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../theories/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Theories
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../learner-variables/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Learner Variables
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Methods
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Methods
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../processes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design Processes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../methods/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design Methods
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../research-methods/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Research Methods
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    About
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../evidence/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    State of the Evidence
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../pooled-estimates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Published Pooled Estimates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../checks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How Claims Are Checked
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../CLAUDE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schema & Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#description-and-scope" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Description and scope
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#inputs-establish-the-design-brief" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Inputs: establish the design brief
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sequence-and-conditional-policy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sequence and conditional policy
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#choosing-configurations-from-evidence" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Choosing configurations from evidence
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fitting-the-design-to-a-situation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fitting the design to a situation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#elements-and-limits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Elements and limits
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#phases-and-elements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phases and elements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#further-evidence-not-yet-read-against-this-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Further evidence, not yet read against this model
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-patterns" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Patterns
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-sources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Sources
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+              
+              <article class="md-content__inner md-typeset" data-pagefind-body data-pagefind-filter="kind:Pattern"><span data-pagefind-filter="tier:canonical"></span>
+                
+                  
+
+
+
+<h1 id="frequent-cumulative-testing-cycle">Frequent Cumulative Testing Cycle<a class="headerlink" href="#frequent-cumulative-testing-cycle" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>Pattern</strong> · <a href="../">All patterns</a><br />
+<strong>Evidence</strong> · 30 claims (18 for, 9 mixed, 3 against) · 26 studies (10 causal, 5 review, 3 quant-synthesis, 3 qualitative, 3 design, 1 associational, 1 theoretical), <code>q1</code>–<code>q4</code> · 10 of 26 report an effect size · 29 claims rest on one study</p>
+</blockquote>
+<h2 id="description-and-scope">Description and scope<a class="headerlink" href="#description-and-scope" title="Permanent link">&para;</a></h2>
+<p>A course-level policy for running a whole course as a repeating cycle: <strong>teach a chunk → low-stakes quiz within days or weeks → cumulative items that retrieve earlier units → immediate feedback with explanations → restudy of missed material, with missed items recurring on later tests</strong>. It combines three principles: <a href="../../principles/retrieval-practice/">Retrieval Practice</a>, <a href="../../principles/spaced-learning/">Spaced Learning</a> and corrective feedback. The unit of design is the course calendar, not a single lesson. Each quiz tests the newest unit and also carries items from every earlier unit, with comprehensiveness and difficulty rising over the term. The cycle is format-neutral about instruction. Lecture, reading, flipped preparation or online modules can all fill the first phase.</p>
+<p><strong>No claim in this wiki tests the cycle as a whole.</strong> None tests the five phases together, the rule that cumulative coverage grows from unit to unit, or a particular quiz frequency within the one-to-four-week range. The claims below bear on its parts: testing against restudying, feedback, repetition and spacing of tests, cumulative against end-of-course assessment, and classroom quizzing. Several of them are laboratory studies, and some are single studies with small samples. Treat the schedule and dose below as an <strong>untested design proposal</strong> assembled from those parts. Use it to gather observations of what learners retain, not to certify retention because quiz averages look good.</p>
+<h2 id="inputs-establish-the-design-brief">Inputs: establish the design brief<a class="headerlink" href="#inputs-establish-the-design-brief" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Record or elicit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Learner and starting observation</td>
+<td>What learners can already retrieve on each unit's content before the first quiz, such as a diagnostic or an earlier course's results. Prior courses, study habits and any history of high-stakes testing anxiety. Preserve unknowns rather than labelling learners <code>novice</code> or <code>advanced</code>.</td>
+</tr>
+<tr>
+<td>Context and activities</td>
+<td>Setting (<code>classroom</code>, <code>online-self-paced</code>, <code>online-instructor-led</code>, <code>workplace</code>), course length, class size, how content is chunked, who marks and returns quizzes, how quickly feedback can arrive, and what is graded.</td>
+</tr>
+<tr>
+<td>Learner-valued goal</td>
+<td>Ask what learners want from the course (passing, a licensing exam, durable knowledge) and why. Record disagreement with the designer's objective. Studying harder for a quiz is not the same as wanting retention.</td>
+</tr>
+<tr>
+<td>Designer objective</td>
+<td>What the cycle is for: retention to a later comprehensive exam, fluent access to foundational <code>concept</code>s or <code>procedure</code>s, steady study across the term, or diagnosis of weak units. These need different quiz items and different outcome measures.</td>
+</tr>
+<tr>
+<td>Outcome</td>
+<td>The observation that will show it: scores on a later comprehensive test, performance on new items from old units, self-study time, and the horizon (<code>immediate</code>, end of course, or <code>delayed</code>). Decide in advance which items are matched across tests, so that improvement is not just familiarity with repeated wording.</td>
+</tr>
+</tbody>
+</table>
+<p>A request to "add more quizzes" does not specify these inputs. Ask for them before fixing a quiz interval, the cumulative share or the grade weight. Check that the course content can be split into chunks that each support a short quiz, and that someone can return feedback while it still matters.</p>
+<h2 id="sequence-and-conditional-policy">Sequence and conditional policy<a class="headerlink" href="#sequence-and-conditional-policy" title="Permanent link">&para;</a></h2>
+<ol>
+<li><strong>Teach new content (<a href="../../elements/direct-instruction/">Direct instruction</a>).</strong> Present the next chunk in whatever format the course already uses. Size the chunk so that a quiz can follow within one to four weeks. Record what was taught, because the quiz must map to it.</li>
+<li><strong>Run a low-stakes quiz (<a href="../../elements/quizzes/">Quizzes</a>).</strong> Every one to four weeks, give a short test over the just-taught material, with low or no grade weight. Prefer items where learners produce an answer over items they only recognise (untested proposal). Keep the quiz short enough to mark and return promptly. Record each item's source unit.</li>
+<li><strong>Add cumulative retrieval (<a href="../../elements/spaced-repetition/">Spaced Repetition</a>).</strong> Embed items that require retrieving material from all earlier units. Start with a small share, for example a few items from the previous unit. Widen coverage and raise difficulty as the term proceeds, until late quizzes sample the whole course. The proportions are an untested proposal. Tag every cumulative item with its unit so that you can see where forgetting concentrates.</li>
+<li><strong>Give immediate feedback (<a href="../../elements/immediate-feedback/">Immediate Feedback</a>).</strong> Reveal correct answers with explanations right after the quiz, in class or by automated response. Early in the course, give a worked explanation for every item. Later, ask learners to commit to a corrected answer or a short reason before the explanation is shown (untested proposal).</li>
+<li><strong>Restudy and reassess (<a href="../../elements/reassessment/">Reassessment</a>).</strong> Have learners restudy missed material with <a href="../../elements/self-testing/">self-testing</a> routines rather than rereading alone. Missed items recur on later quizzes, in the same or varied form. Early on, give a list of missed items and the unit to revisit. Later, have learners build their own list and self-test. Check on the next quiz whether recurring items are now answered correctly.</li>
+</ol>
+<p>Dose and fading (all untested proposals): one quiz per chunk, with the interval inside the one-to-four-week range the pattern specifies. Early quizzes lean on new content, and the cumulative share grows each cycle. Feedback is fully scaffolded early and moves toward learner-generated correction. Keep a last cumulative quiz or exam as the observation of the whole.</p>
+<table>
+<thead>
+<tr>
+<th>Observation</th>
+<th>Discriminating probe</th>
+<th>Proposed action, with its uncertainty</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scores on earlier-unit items are lower than on new items</td>
+<td>Compare the same items when first quizzed with their later scores. Ask learners which units they re-studied.</td>
+<td>Expect this: <a href="../../claims/delayed-midterm-items-lower-scores/">students tested right after learning scored higher than students tested on the same items after a delay</a> [~M]. Do not treat a drop as failure or raise the stakes in response. Feed the missed items into step 5. Whether the delayed lower score reflects more learning later is not shown by this claim.</td>
+</tr>
+<tr>
+<td>New-unit scores fall as the cumulative share grows</td>
+<td>Compare time spent and self-reported study across units. Check whether cumulative items crowd out new-unit items.</td>
+<td>Cut the cumulative share or length for a cycle, or add a short revisit of new content. This is a proposal. One <a href="../../claims/spaced-recall-improves-posttest-without-harming-new-learning/">spaced recall design</a> [+M] found no significant difference on the exam covering current material, but it covered fundamental mathematics concepts, and equivalence was not formally tested.</td>
+</tr>
+<tr>
+<td>The same items are missed again after feedback</td>
+<td>Ask a learner to explain the item without notes. Check whether the feedback explanation was read and understood.</td>
+<td>Reteach the idea and vary the item form, rather than only repeating the item (untested proposal). Two laboratory results are cautions about repeated testing: <a href="../../claims/no-testing-advantage-24h-all-trials/">without feedback, restudy outperformed repeated testing when all trials were analyzed</a> [-W], and in an analysis conditional on initial retrieval success, <a href="../../claims/testing-effect-conditional-on-retrieval-success/">a second test added no reliable benefit</a> [~W]. Failed retrieval and an unread explanation are different problems.</td>
+</tr>
+<tr>
+<td>Quiz scores are high but a later comprehensive test is weak</td>
+<td>Give a new question on an old unit, answered alone and without notes. Compare with quiz items.</td>
+<td>Treat quiz scores as evidence of what was retrievable at quiz time. Add more items from old units and vary their wording. A <a href="../../claims/testing-effect-limited-to-comprehensive-tests/">commentary argues</a> [-W] that frequent retrieval's benefit shows up on later comprehensive tests, not in other courses.</td>
+</tr>
+<tr>
+<td>Study effort is bunched just before each quiz</td>
+<td>Ask for brief study logs, or compare attempts on cumulative items across weeks.</td>
+<td>Make cumulative items a standing part of every quiz, so that studying old units is always relevant. <a href="../../claims/cumulative-assessment-more-self-study-time/">Cumulative assessment</a> [+M] went with more self-reported weekly self-study than end-of-course assessment in one course. Weeks 5, 9 and 10 showed no significant difference.</td>
+</tr>
+<tr>
+<td>Learners report anxiety or avoid quizzes</td>
+<td>Ask privately what makes the quiz feel risky. Check the weight and how results are shown.</td>
+<td>Lower the weight, return results privately, or drop the lowest score. No claim in this wiki tests these options within this cycle.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="choosing-configurations-from-evidence">Choosing configurations from evidence<a class="headerlink" href="#choosing-configurations-from-evidence" title="Permanent link">&para;</a></h2>
+<ul>
+<li>For why quiz at all, <a href="../../claims/retrieval-practice-improves-retention/">retrieval practice improves long-term retention</a> [+S] records a random-effects meta-analysis of 159 effect sizes from 61 studies comparing tested with restudied material (mean g = 0.50). The effect was larger at retention intervals of a day or more and with successful initial retrieval, and it was also larger when feedback was given. These are testing-versus-restudy comparisons, not a course-wide cycle. They bear on the quiz phase and on giving feedback, not on the schedule.</li>
+<li>For quizzes in real courses, <a href="../../claims/testing-benefits-extend-to-classroom/">benefits of testing extend to classroom settings</a> [+M] reports that a review describes a daily-exam introductory psychology course scoring higher on an end-of-semester retention test than a course with exams over large blocks, and a randomized trial in which medical residents' test condition averaged 13% higher than a study condition at six months. <a href="../../claims/classroom-quizzing-improves-exam-performance-across-grades-and-content/">Classroom quizzing</a> [+M] is reported by a review to improve classroom exam performance, citing eighth-grade science clicker quizzing and daily end-of-lecture quizzes in a college statistics class. <a href="../../claims/low-stakes-regular-tests-beat-final-exams-for-retention/">Regular low-stakes tests</a> [+M] are said by a review's synthesis to outperform a single end-of-semester examination for retention, with no effect sizes printed. All three are review-reported.</li>
+<li>For quizzes inside one course, <a href="../../claims/testing-effect-endodontics-final-exam/">post-lecture testing in endodontics</a> [+M] compared tested and non-tested lecture material within 81 third-year dental students, with higher final-exam scores on tested material and η² = 0.575. <a href="../../claims/repeated-testing-improves-re-c-achievement-blended/">Repeated testing in a blended course</a> [+M] is a randomized trial of 114 medical students, with d = .94 on risk estimation and communication achievement. <a href="../../claims/repeated-review-raises-exam-scores-letter-grade/">Repeated review</a> [+M] raised exam scores by about a letter grade on reviewed against unreviewed items, with an exception on the first exam, and the flipped section had no significant effect. These are single courses in particular subjects.</li>
+<li>For repetition and spacing, <a href="../../claims/test-repetitions-positive-relationship-classroom/">more test repetitions on the same content</a> [+M] go with a larger classroom testing effect in a meta-analysis. <a href="../../claims/spaced-recall-quizzes-improve-long-term-retention-fundamental-math-concepts/">Weekly spaced recall quizzes</a> [+M] on fundamental concepts, cycling every 28 days, improved six-month retention in a precalculus course (N = 128, no effect size printed). <a href="../../claims/longer-lags-improve-delayed-final-test-recall/">Longer lags between tests</a> [+W] raised recall at one day or one week in a laboratory experiment, although lag lowered accuracy on the second test the same day. Do not read a lower score on spaced items as a failed cycle. An author's <a href="../../claims/classroom-experiments-retrieval-grades-and-spacing/">summary of classroom experiments</a> [+W] reports three spaced retrieval opportunities as optimal, even nine months later, but it is a commentary summary with no effect size printed.</li>
+<li>For cumulative against end-of-course tests, the evidence is mixed. In one randomised study, <a href="../../claims/cumulative-assessment-slightly-higher-last-part-scores/">cumulative assessment</a> [+M] went with slightly higher scores on questions about the last part of the course, with no statistic printed. The same study found <a href="../../claims/no-short-term-effect-overall-knowledge-gain/">no evidence for a short-term effect on overall knowledge gain</a> [-W]. In an introductory biology course with frequent assessment, <a href="../../claims/cumulative-midterms-no-final-exam-effect-frequent-testing/">cumulative against non-cumulative midterms</a> [~M] showed no difference in final exam performance. Moving between the first and second subtests, <a href="../../claims/cumulative-assessment-low-scorers-improve-subtest-1-2/">initially low scorers' gains</a> [~M] exceeded high scorers' decreases in three of four modules (the reverse in the fourth). That analysis is observational. Between subtests two and three the effects were <a href="../../claims/cumulative-assessment-subtest-2-3-inconsistent/">inconsistent across modules</a> [~M]. Cumulative coverage is a reason to expect more study effort, not a demonstrated gain in overall retention.</li>
+<li>For feedback and its limits, <a href="../../claims/testing-with-feedback-enhances-recall-over-restudy/">testing with feedback</a> [+M] beat restudying for cued recall of obscure facts and Swahili–English pairs at intervals up to 42 days in laboratory experiments. <a href="../../claims/testing-effect-conditional-on-retrieval-success/">Conditional on retrieval success</a> [~W], testing beat restudy at 24 hours but a second test added no reliable benefit. <a href="../../claims/repeated-recall-without-feedback-beats-repeated-study-at-one-week-but-not-five-minutes/">Repeated recall without feedback</a> [~M] gave the best one-week retention, while repeated studying led on a test at the end of the session. The first of these supports pairing tests with feedback in those laboratory settings. The set also warns against reading same-session scores as retention. No claim in this wiki tests feedback timing (immediate against delayed) or restudy of missed items as a phase, so those parts of the cycle rest on the design proposal.</li>
+<li>For the mechanism and its limits, <a href="../../claims/testing-as-learning-event-enhances-retention/">tests as learning events</a> [+W] is a chapter's synthesis that retrieval beats rereading in the long term, with metacognitive diagnostic benefits. <a href="../../claims/testing-effect-learning-performance-dissociation/">Retrieval often looks no better than restudy in the short term</a> [~M], with a delayed advantage reported in the reviewed studies. Expect the benefit to appear later than the quiz.</li>
+<li>For what learners think of repetition, <a href="../../claims/repetition-not-stricter-assessment-promotes-anatomy-retention/">senior anatomy students</a> [~W] judged in focus groups (78 students) that revisiting topics more than twice would help retention more than stricter assessment. This is perception, not a measured effect.</li>
+<li>For using quiz data, <a href="../../claims/peerguided-course-prepost-mcq-gain-international-students/">peer-guided course results</a> [+W] show a rise from 55.9% on weekly pre-tests to 78.7% on a post-test that reused the same questions (d = 1.95). It is a single-group evaluation, and repeated items mean familiarity cannot be separated from learning.</li>
+</ul>
+<p>Do not convert a review's "positive" label into a dose, add effect sizes across different outcomes, or predict delayed course retention from first-quiz scores. A precise abstention names the missing comparison: no claim in this wiki tests growth in cumulative share across a term against a fixed cumulative share, or a one-week quiz interval against a four-week one.</p>
+<h2 id="fitting-the-design-to-a-situation">Fitting the design to a situation<a class="headerlink" href="#fitting-the-design-to-a-situation" title="Permanent link">&para;</a></h2>
+<p>Ask for three facts when the brief omits them: <strong>what the later comprehensive outcome is</strong> (a final exam, a licensing exam or a workplace task, and when), <strong>how quickly feedback can reach learners</strong> (in class, automated or days later), and <strong>how much time per week a quiz and its follow-up can take</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>If the brief says…</th>
+<th>Then change…</th>
+<th>Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A <code>classroom</code> course of lectures with a final exam</td>
+<td>Quiz after each chunk and add earlier-unit items to each quiz; review the answers in class</td>
+<td><a href="../../claims/classroom-quizzing-improves-exam-performance-across-grades-and-content/">Classroom quizzing improves exam performance</a> [+M]; <a href="../../claims/testing-effect-endodontics-final-exam/">post-lecture testing in endodontics</a> [+M]</td>
+</tr>
+<tr>
+<td>A blended course that combines online work with teaching sessions</td>
+<td>Add repeated online tests with feedback to the existing course; the supporting trial was a blended medical course, and other subjects were not studied</td>
+<td><a href="../../claims/repeated-testing-improves-re-c-achievement-blended/">Repeated testing in a blended course</a> [+M]</td>
+</tr>
+<tr>
+<td><code>online-self-paced</code> with no live instructor, or feedback cannot arrive quickly (large class, manual marking)</td>
+<td>Use auto-marked or self-marked quizzes with explanations and a posted key, and schedule the return of missed items; reserve open items for fewer, larger checks</td>
+<td>untested proposal</td>
+</tr>
+<tr>
+<td><code>novice</code> learners who often cannot retrieve items on the first quiz</td>
+<td>Keep the cumulative share small, give full explanations and put a reteach step before the retest of failed items</td>
+<td>untested proposal</td>
+</tr>
+<tr>
+<td>A course in fundamental mathematics <code>concept</code>s that later units build on, such as precalculus</td>
+<td>Recycle the foundational concepts in short recall quizzes on a fixed cycle; the studied course cycled 12 concepts every 28 days. Other subjects were not studied</td>
+<td><a href="../../claims/spaced-recall-quizzes-improve-long-term-retention-fundamental-math-concepts/">Weekly spaced recall quizzes</a> [+M]</td>
+</tr>
+<tr>
+<td>The aim is end-of-course comprehensive recall in a course that already tests frequently</td>
+<td>Keep the frequent quizzes, but do not expect a cumulative midterm format alone to raise final exam scores</td>
+<td><a href="../../claims/cumulative-midterms-no-final-exam-effect-frequent-testing/">Cumulative against non-cumulative midterms</a> [~M]</td>
+</tr>
+<tr>
+<td>The brief wants to raise stakes or make exams stricter to drive retention</td>
+<td>Prefer more repetition of topics over stricter grading; use cumulative items to spread study effort</td>
+<td><a href="../../claims/repetition-not-stricter-assessment-promotes-anatomy-retention/">Students judged repetition, not stricter assessment, promotes retention</a> [~W]; <a href="../../claims/cumulative-assessment-more-self-study-time/">cumulative assessment and self-study time</a> [+M]</td>
+</tr>
+<tr>
+<td>A short intensive course (a few weeks)</td>
+<td>Keep the cycle, quiz after each chunk and shorten the chunk; check retention at the end. One course showed similar retention for a four-week and a 15-week schedule</td>
+<td><a href="../../claims/ttr-retention-similar-across-semester-lengths/">Retention was similar for four-week and 15-week schedules</a> [~W]</td>
+</tr>
+<tr>
+<td><code>workplace</code> training with a task to perform</td>
+<td>Quiz on the task knowledge that must persist and recycle it on later modules; confirm with a performance observation</td>
+<td>untested proposal</td>
+</tr>
+<tr>
+<td><code>advanced</code> learners with strong prior knowledge</td>
+<td>Quiz less often and put more of each quiz on earlier units</td>
+<td>untested proposal</td>
+</tr>
+</tbody>
+</table>
+<h2 id="elements-and-limits">Elements and limits<a class="headerlink" href="#elements-and-limits" title="Permanent link">&para;</a></h2>
+<p>Elements: <a href="../../elements/direct-instruction/">Direct instruction</a>, <a href="../../elements/quizzes/">Quizzes</a>, <a href="../../elements/spaced-repetition/">Spaced Repetition</a>, <a href="../../elements/immediate-feedback/">Immediate Feedback</a>, <a href="../../elements/reassessment/">Reassessment</a>, <a href="../../elements/continuous-review/">Continuous Review</a>, <a href="../../elements/practice-testing/">Practice Testing</a>, <a href="../../elements/retrieval/">Retrieval</a>, <a href="../../elements/formative-assessment/">Formative Assessment</a>, <a href="../../elements/self-testing/">Self-Testing</a>, <a href="../../elements/review-and-summarizing/">Review And Summarizing</a>, <a href="../../elements/midterm-exam/">Midterm Exam</a>, <a href="../../elements/final-exam/">Final Exam</a> and <a href="../../elements/duolingo-review-exercises/">Review Exercises</a>. Principles the cycle draws on: <a href="../../principles/retrieval-practice/">Retrieval Practice</a>, <a href="../../principles/spaced-learning/">Spaced Learning</a>, <a href="../../principles/mastery-learning/">Mastery Learning</a>, <a href="../../principles/memory-consolidation/">Memory Consolidation</a> and <a href="../../principles/active-learning/">Active Learning</a>.</p>
+<p>The pattern is scoped to courses where content arrives in chunks and quiz results can be returned with explanations. It does not teach new material, and it does not replace explanation, practice or projects. Most supporting studies measure retention of facts, vocabulary or concept items. For <code>skill</code> outcomes, quizzes are one observation and need a performance task beside them. The cumulative element is the least supported part. The offered claims on cumulative assessment are mixed (some positive, some null, one inconsistent across modules), and no claim in this wiki tests growing comprehensiveness across a term. The cycle supports design reasoning and observation. The effect of the whole cycle, of any quiz interval and of the cumulative share on learning in a given course is not established by any claim here and would need to be checked with those learners.</p>
+<h2 id="phases-and-elements">Phases and elements<a class="headerlink" href="#phases-and-elements" title="Permanent link">&para;</a></h2>
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
+<ol>
+<li><strong>Teach new content</strong> (initial instruction): <a href="../../elements/direct-instruction/">Direct instruction</a>. Present the next chunk of new material in any format the course already uses.</li>
+<li><strong>Low-stakes quiz</strong> (frequent testing): <a href="../../elements/quizzes/">Quizzes</a>. Every one to four weeks give a short, low- or no-stakes test over the just-taught material.</li>
+<li><strong>Cumulative retrieval</strong> (spaced review): <a href="../../elements/spaced-repetition/">Spaced Repetition</a>. Embed items that require retrieving material from all previous units, gradually increasing difficulty and comprehensiveness.</li>
+<li><strong>Immediate feedback</strong> (corrective feedback): <a href="../../elements/immediate-feedback/">Immediate Feedback</a>. Reveal correct answers with explanations right after the test, in class or via automated response.</li>
+<li><strong>Restudy and reassess</strong> (repair and retest): <a href="../../elements/reassessment/">Reassessment</a>. Have students restudy missed material using self-testing routines, with missed items recurring on later tests.</li>
+</ol>
+<h2 id="further-evidence-not-yet-read-against-this-model">Further evidence, not yet read against this model<a class="headerlink" href="#further-evidence-not-yet-read-against-this-model" title="Permanent link">&para;</a></h2>
+<p>Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
+- <a href="../../claims/dtech-teachers-adopt-retrieval-interleaving/">After training, d.tech teachers adopted low-stakes practice tests and spaced, interleaved practice in their classrooms</a> [+M]</p>
+<h2 id="related-patterns">Related Patterns<a class="headerlink" href="#related-patterns" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../spaced-learning/">Spaced Learning</a>: centred on the schedule of repeated exposure. This pattern adds a quiz tied to each content chunk, feedback after each quiz and recurrence of missed items.</li>
+<li><a href="../mastery-learning/">Mastery Learning</a>: learners advance when they demonstrate mastery of a unit. Here the course moves on a calendar, and unmastered items return on later quizzes instead of gating progress.</li>
+<li><a href="../programmed-instruction/">Programmed Instruction</a>: small steps with response and feedback inside self-paced material. This cycle works at the scale of weeks, around whole chunks of content, with cumulative items drawn from earlier units.</li>
+</ul>
+<h2 id="examples">Examples<a class="headerlink" href="#examples" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../../designs/spiral-curriculum-adult-learning-design/">Spiral curriculum design for pre-clerkship medical education grounded in spaced repetition, active recall, and the testing effect</a></li>
+<li><a href="../../designs/weekly-formative-midterm-course-pattern/">Weekly formative midterm course pattern with creative grading, feedback, and metacognitive pep talks</a></li>
+</ul>
+<h2 id="key-sources">Key Sources<a class="headerlink" href="#key-sources" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Adesope, O. O., Trevisan, D. A., &amp; Sundararajan, N. (2017). Rethinking the use of tests: A meta-analysis of practice testing. <em>Review of Educational Research, 87</em>(3), 659–701. <a href="https://doi.org/10.3102/0034654316689306">doi:10.3102/0034654316689306</a></li>
+<li>Rowland, C. A. (2014). The effect of testing versus restudy on retention: A meta-analytic review of the testing effect. <em>Psychological Bulletin, 140</em>(6), 1432–1463. <a href="https://doi.org/10.1037/a0037559">doi:10.1037/a0037559</a></li>
+<li>Yang, C., Luo, L., Vadillo, M. A., Yu, R., &amp; Shanks, D. R. (2021). Testing (Quizzing) Boosts Classroom Learning: A Systematic and Meta-Analytic Review. Psychological Bulletin. https://doi.org/10.1037/bul0000309</li>
+<li>Bailey Elizabeth G., Greenall Rebeka F., Tullis Madeleine M., Williams Kurt R. (2021). The retention benefits of cumulative versus non-cumulative midterms in introductory biology may depend on students’ reasoning skills. PLoS ONE. https://doi.org/10.1371/journal.pone.0250143</li>
+<li>Kalyva, M., Kavvadia, K., Louca, L., Televantou, I., &amp; Michaelides, M. P. (2026). The “Testing Effect” in Undergraduate Endodontic Education: The Impact of Regular Low Stakes Testing on Learning Outcomes and Student Engagement. International Endodontic Journal, 59(6), 1227–1235. https://doi.org/10.1111/iej.70022</li>
+<li>Kerdijk Wouter, Tio René A, Mulder B Florentine, Cohen-Schotanus Janke. (2013). Cumulative assessment: strategic choices to influence students’ study effort. BMC Medical Education. https://doi.org/10.1186/1472-6920-13-172</li>
+<li>Kerdijk, W., Cohen-Schotanus, J., Mulder, B. F., Muntinghe, F. L. H., &amp; Tio, R. A. (2015). Cumulative versus end-of-course assessment: effects on self-study time and test performance. Medical Education, 49(7), 709-716. https://doi.org/10.1111/medu.12756</li>
+<li>Lindquist, D. S., Sparrow, B. E., &amp; Lindquist, J. M. (2024). Spaced recall reduces forgetting of fundamental mathematical concepts in a post high school precalculus course. Instructional Science, 52, 859-878. https://doi.org/10.1007/s11251-024-09680-w</li>
+<li>Liu, X. L., &amp; Reder, L. M. (2016). fMRI exploration of pedagogical benefits of repeated testing: when more is not always better. Brain and Behavior. https://doi.org/10.1002/brb3.476</li>
+<li>Pashler, H., Zarow, G., &amp; Triplett, B. (2003). Is Temporal Spacing of Tests Helpful Even When It Inflates Error Rates? Journal of Experimental Psychology: Learning, Memory, and Cognition, 29(6), 1051–1057. https://doi.org/10.1037/0278-7393.29.6.1051</li>
+<li>Pitt J, Huebner B. (2022). Dependence of learning outcomes in flipped and lecture classrooms on review questions: A randomized controlled trial and observational study. PLoS ONE 17(12): e0279296. https://doi.org/10.1371/journal.pone.0279296</li>
+<li>Rebecca A. Markovits and Yana Weinstein. (2018). Can cognitive processes help explain the success of instructional techniques recommended by behavior analysts? npj Science of Learning 3:2. https://doi.org/10.1038/s41539-017-0018-1</li>
+<li>Roediger, H. L., &amp; Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. <em>Psychological Science, 17</em>(3), 249–255. <a href="https://doi.org/10.1111/j.1467-9280.2006.01693.x">doi:10.1111/j.1467-9280.2006.01693.x</a></li>
+<li>S. K. Carpenter, H. Pashler, J. T. Wixted, &amp; E. Vul. (2008). The effects of tests on learning and forgetting. Memory &amp; Cognition, 36(2), 438-448. https://doi.org/10.3758/MC.36.2.438</li>
+<li>Spreckelsen C., Juenger J. (2017). Repeated testing improves achievement in a blended learning approach for risk competence training of medical students: results of a randomized controlled trial. BMC Medical Education. https://doi.org/10.1186/s12909-017-1016-y</li>
+</ul>
+<details class="info">
+<summary>Page metadata</summary>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>type</code></td>
+<td><code>pattern</code></td>
+</tr>
+<tr>
+<td><code>id</code></td>
+<td><code>frequent-cumulative-testing-cycle</code></td>
+</tr>
+<tr>
+<td><code>title</code></td>
+<td><code>Frequent Cumulative Testing Cycle</code></td>
+</tr>
+<tr>
+<td><code>description</code></td>
+<td><code>Run a course as a repeating cycle in which each new chunk of content is followed within days or weeks by a low-stakes test that also retrieves material from all earlier units, with immediate feedback and later reassessment of missed items.</code></td>
+</tr>
+<tr>
+<td><code>status</code></td>
+<td><code>review</code></td>
+</tr>
+<tr>
+<td><code>grain_size</code></td>
+<td><code>course</code></td>
+</tr>
+<tr>
+<td><code>canonical</code></td>
+<td><code>True</code></td>
+</tr>
+<tr>
+<td><code>generated</code></td>
+<td>by <code>claude/unspecified</code> on <code>2026-12-15</code></td>
+</tr>
+<tr>
+<td><code>trust</code></td>
+<td>unverified — no one has confirmed this page's content</td>
+</tr>
+</tbody>
+</table>
+<p>Frontmatter is the page's machine-readable record — see the <a href="../../CLAUDE/">Schema &amp; Guide</a>.</p>
+</details>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      <span class="lda-footer-links"><a href="https://www.learningdesignalliance.org">Learning Design Alliance</a> · <a href="https://reports.learningdesignalliance.org">Research reports</a> · <a href="https://sim.learningdesignalliance.org">Simulator</a> · <a href="https://wiki.learningdesignalliance.org">Wiki</a> · <a href="https://lazuli.design">Lazuli</a></span> &copy; Learning Design Alliance — content licensed CC BY-SA 4.0 where copyright applies; pages are written largely by AI (<a href="https://wiki.learningdesignalliance.org/checks/#who-wrote-this-and-the-license">who wrote this, and the license</a>)
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "navigation.tracking", "navigation.path", "navigation.prune", "toc.follow", "content.code.copy", "content.tooltips"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
