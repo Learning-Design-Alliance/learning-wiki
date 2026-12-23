@@ -88,3 +88,4 @@ Pre–post analysis of the experimental group: the total percentile score improv
 - [The structured preschool intervention produced statistically significant motor-skill advantages at six months in two of four MABC-2 outcomes](mips-six-month-motor-skill-advantage.md) — related
 - [Martial arts sensory teaching (MAST) improves preschool children's manual dexterity more than traditional teaching and free activity](mast-improves-manual-dexterity.md) — related
 - [A 10-week coordination-based movement education model produced significantly higher post-test Y Balance Test reach distances in 5-year-old children than standard desk-based preschool education](cbme-higher-posttest-ybt-reach-than-control.md) — related
+- [The combined intervention produced significant group×time interactions for manual dexterity, balance, and total MABC-2 score](dcd-combined-intervention-grouptime-interactions.md) — related

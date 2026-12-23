@@ -52,3 +52,4 @@ Internal-consistency analysis of station scores from 36 students in the 15-stati
 - [A seven-station virtual OSCE showed Cronbach's alpha of 0.67 across stations, with no station deletion improving alpha](virtual-osce-cronbach-alpha-067.md) — related
 - [The OSCE performance measure showed acceptable internal consistency (Cronbach's alpha = 0.858)](osce-performance-measure-cronbach-alpha-0858.md) — related
 - [The basic thoracic ultrasound OSCE shows high internal consistency reliability (Cronbach's alpha 0.87 across practical stations)](osce-tus-internal-consistency-alpha-087.md) — related
+- [Total v-OSCE internal consistency via Cronbach's alpha is 0.66, and all stations except the electrocardiogram station correlate significantly with total score](vosce-cronbach-alpha-ecg-station-exception.md) — related

@@ -75,6 +75,9 @@ The article recommends that GAI-based teaching be adopted as a complement to, no
 - [Use 3D-printed patient-specific models as a complementary tool within CBL sessions on complex orthopaedic conditions](3d-models-as-complement-to-cbl-strategy.md)
 - [Combine E-learning with traditional teaching methods so each benefits from the other](combine-elearning-with-traditional-teaching-gp-residency.md)
 - [Use computerized fact-fluency training to complement, not substitute, classroom teaching](computerized-fluency-training-complements-classroom-teaching.md)
+- [Combine AI interventions with traditional pedagogical approaches to balance cognitive benefits against over-reliance](balance-ai-integration-with-traditional-pedagogy.md)
+- [Systematically integrate AI chatbot-assisted learning into English for Medical Purposes instruction in Vietnamese medical education](integrate-ai-chatbots-emp-instruction.md)
+- [Adopt systematic AI-chatbot practice sessions combined with guided pedagogical practices and adequate minimum technological conditions](systematic-chatbot-sessions-oral-expression-strategy.md)
 
 ## Examples
 -

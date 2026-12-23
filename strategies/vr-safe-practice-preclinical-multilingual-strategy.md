@@ -66,6 +66,7 @@ The article recommends immersive VR simulation as a strategy for settings where 
 - [Use metaverse-based simulation as a partial supplement replacing limited clinical psychiatric practice](metaverse-simulation-partial-clinical-practice-replacement.md)
 - [Use the VR simulator as a safe, repeatable complement to real-circuit PWC driving training, preferring real-life practice first](simulator-complement-pwc-training-strategy.md)
 - [Capitalize on VR's benefits for self-reflection within interpersonal settings, and carefully validate gamified translations of neurocognitive tasks before implementation](vr-self-reflection-and-validate-gamified-translation.md)
+- [Deploy metaverse-based clinical training where placement capacity is limited or access to high-risk units is restricted](metaverse-training-for-limited-clinical-placements.md)
 
 ## Examples
 -

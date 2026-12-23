@@ -60,3 +60,4 @@ The review's synthesis of the 69 included studies on ChatGPT use in higher educa
 - [Teachers agreed AI can assist with planning tasks such as preparing lessons and activities before class and improving professional training](teachers-agree-ai-assists-planning-tasks.md) — a narrower finding that bears on this claim
 - [AI tools in science education serve varied pedagogical purposes: engagement, test generation, scoring with personalized feedback, and performance prediction](ai-purposes-science-education-taxonomy.md) — related
 - [ChatGPT serves as a writing assistant in academic and scientific writing, highlighted by more than 70% of reviewed statements](chatgpt-writing-assistant-highlighted-by-70-percent-of-statements.md) — a narrower finding that bears on this claim
+- Chatbots and virtual assistants served as cognitive and methodological support for academic writing and research — related

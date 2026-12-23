@@ -50,3 +50,4 @@ Expert evaluation of the OTIL Model using a researcher-designed form with 8 five
 - [The experimental class taught with OTIL lessons in Moodle scored significantly higher on the listening post-test than the control class](otil-moodle-significant-posttest-advantage.md) — related
 - [Expert judges rated all 12 evaluation questions on the gamified platform at the High level, with content and instructional-quality items scoring highest](expert-judgment-high-validation-gamified-platform.md) — related
 - [Experts and VR students rated the module highly for technology acceptance and satisfaction, and the knowledge test received maximal content validity](high-acceptance-satisfaction-validity-vr-module.md) — related
+- Five biology experts rated the developed inquiry-based laboratory manual as highly acceptable across five evaluation aspects with an overall mean of 4.89 — related

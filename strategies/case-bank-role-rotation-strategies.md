@@ -52,6 +52,7 @@ To address foreseeable hurdles, the article recommends building a dynamic case b
 - [Continuously optimize BOPPPS-simulation training by refining objectives, personalizing scenario difficulty, and tracking long-term outcomes](optimize-boppps-training-objectives-difficulty-tracking.md)
 - [Prepare standardized PBL cases ahead of time and store them in a PBL case bank](standardized-pbl-case-bank-strategy.md)
 - [Tutor carousel rotation to reduce tutor variation in multi-tutor online courses](tutor-carousel-rotation-strategy.md)
+- [Continuously and case-related integrate theoretical knowledge with specific challenging situations across seminar and internship, linking selected video cases to self-experienced teaching situations](case-related-integration-theory-practice-pete-strategy.md)
 
 ## Examples
 -

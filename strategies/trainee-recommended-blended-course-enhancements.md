@@ -49,6 +49,7 @@ Post-course open-ended feedback from the blended group yielded concrete design r
 
 - [Collect student feedback via online surveys and act on it: prioritize live video-lectures over posted presentations, manageable task loads, and extended thesis deadlines](strategy-student-suggestions-improve-e-learning.md)
 - [Implementation strategies for flipped clinical reasoning courses: manage pre-learning load, simplify quizzes, orient thoroughly, and use reflective journals for assessment](flipped-reasoning-implementation-strategies.md)
+- [Extend the SPOC + BOPPPS blended model to other nursing specialties and professional hierarchies](spoc-boppps-extend-other-specialties-strategy.md)
 
 ## Examples
 -

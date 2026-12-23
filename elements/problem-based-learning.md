@@ -18,7 +18,7 @@ sources:
 # Problem-Based Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 47 claims (35 for, 11 mixed, 1 against) · 26 studies (19 causal, 4 quant-synthesis, 2 design, 1 qualitative), `q1`–`q3` · 10 of 26 report an effect size · 47 claims rest on one study
+> **Evidence** · 49 claims (36 for, 12 mixed, 1 against) · 27 studies (20 causal, 4 quant-synthesis, 2 design, 1 qualitative), `q1`–`q3` · 11 of 27 report an effect size · 49 claims rest on one study
 
 ## Description
 Problem-based learning, as an element, refers to the use of an authentic or ill-structured problem as the immediate driver of inquiry, information seeking, and solution development inside a larger design. This page serves as the canonical short-form target for element links that point to PBL-style problem framing.
@@ -94,6 +94,8 @@ Problem-based learning, as an element, refers to the use of an authentic or ill-
 - [A 14-week community-pharmacy PBL intervention was associated with a significantly different pattern of change in social problem-solving scores than lecture-based instruction](../claims/pbl-social-problem-solving-interaction-pharmacy.md) [+W] — attached 2026-12-17 from Ulutas Deniz Elif (2026), which proposed "14-week community-pharmacy PBL intervention with small-group case sessions and facilitator-guided discussion".
 - [Students experienced PBL as an active, experience-based process that supported transfer of theory to practice and more systematic, multifaceted problem-solving](../claims/pbl-student-experiences-pharmacy-qualitative.md) [+W] — attached 2026-12-17 from Ulutas Deniz Elif (2026), which proposed "14-week community-pharmacy PBL intervention with small-group case sessions and facilitator-guided discussion".
 - [Engagement with authentic community health issues supported students' perceived growth in community health nursing competencies](../claims/authentic-community-issues-competency-growth.md) [+W] — attached 2026-12-17 from An Soomin (2026), which proposed "Action learning-based Public Health Program Development course for undergraduate nursing students".
+- [Nautical cadets' learning-outcome scores rose significantly from pre-test to post-test after contextualized PBL in spherical trigonometry, in a one-group pre-post study](../claims/pbl-spherical-trigonometry-outcome-increase.md) [+W] — attached 2026-12-23 from Yudhiyono Yudhiyono et al. (2026), which proposed "Contextualized PBL intervention for spherical trigonometry in maritime navigation"; tests this page's relationship.
+- [Cadets rated contextualized PBL slightly above conventional learning for understanding, motivation, self-direction and collaboration, but slightly below it for problem-solving (descriptive, untested)](../claims/pbl-perception-four-positive-one-decline.md) [~W] — attached 2026-12-23 from Yudhiyono Yudhiyono et al. (2026), which proposed "Contextualized PBL intervention for spherical trigonometry in maritime navigation".
 
 ## Related Elements
 - [Problem Scenario](problem-scenario.md)

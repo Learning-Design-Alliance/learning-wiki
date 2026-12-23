@@ -63,3 +63,4 @@ Survey analysis by gender; the article reports 80% of male students scored above
 - [Male students reported higher e-learning readiness than female students, with no difference by age](e-learning-readiness-higher-males.md) — related
 - [Gender differences in self-assessment were not significant for general programme questions, but only female students showed a significant pre-programme gap between female and male examination skill ratings](gender-analysis-mixed-significance.md) — related
 - [GRAS-DK score differed slightly by gender and by highest-taxonomy-level elective, but not by age, study progression, or extracurricular activity](gras-dk-background-variable-correlates.md) — related
+- [Male faculty reported higher baseline self-efficacy for designing a study than female faculty, with no other significant self-efficacy differences by gender or URM status](male-faculty-higher-study-design-self-efficacy.md) — related

@@ -49,3 +49,4 @@ Paired t-tests comparing pretest and posttest measures for the whole sample and 
 - [High prior Biology achievers showed more global warming awareness, decreasing behavior and critical thinking than low achievers, but did not differ significantly in global warming knowledge](high-biology-achievers-more-awareness-behavior-critical-thinking.md) — related
 - [Grade 11 students taught environmental education with the Four Noble Truths method plus metacognitive techniques scored higher than traditionally taught students on pretest-adjusted posttests of global warming knowledge, awareness, decreasing behavior and critical thinking, except in the deduction aspect](fnt-metacognitive-outperforms-traditional-global-warming.md) — related
 - Both experimental and control groups improved significantly from pretest to posttest over the four-month period — related
+- All four groups showed very low pretest performance but improved by posttest — related

@@ -57,3 +57,4 @@ Repeated-measures ANCOVA of the pilot intervention; the gross quotient is the co
 - [The I-MovE motor intervention significantly increased gross motor (locomotor) skills in children aged 13–43 months, with similar gains for indoor and outdoor delivery](i-move-motor-gains-level2.md) — related
 - [FMS interventions produce large effects on object control skills (SMDbetween 1.36) and locomotor skills (SMDbetween 0.94) in young children](fms-interventions-large-effects-ocs-lms.md) — related
 - [The intervention improved locomotor skills with a large effect, supported across ANCOVA, change-score t-test, and Mann–Whitney analyses despite a slope-homogeneity violation](motion-recognition-intervention-locomotor-effect.md) — related
+- At baseline, intervention-center boys scored lower than control boys on stationary, object manipulation and gross motor quotient, while final stationary and GMQ differences favored intervention girls — related

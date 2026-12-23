@@ -59,3 +59,4 @@ Anonymous voluntary 11-item 5-point Likert survey run by the RCSI Quality Enhanc
 - Most students who completed the feedback survey rated the peri-simulation educational intervention as beneficial to their learning — related
 - [Video-based interventions improved trainee satisfaction, with 3 of 22 studies scoring LOE 1 and 6 of 7 survey studies favourable](video-surgical-education-trainee-satisfaction.md) — related
 - [Instructors’ checking of automated feedback is suggestively linked to higher student assignment completion and course satisfaction](automated-feedback-student-completion-satisfaction.md) — related
+- [Students critiqued the tutorials for lacking practical resources and tangible strategies for building resilience and professionalism](tutorials-lacked-practical-tangible-strategies.md) — related

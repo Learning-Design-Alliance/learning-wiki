@@ -50,3 +50,4 @@ Blinded rubric-based assessment of four wire components (maximum overall score 4
 - [Pre-service teachers taught with flipped learning scored significantly higher than lecture-taught peers on the first, second and final exams, but not on final grade](flipped-learning-higher-exam-scores-preservice-teachers.md) — reports the opposite
 - [Female participants outperformed males in appliance quality across all three courses (p = 0.0207)](female-students-better-orthodontic-appliance-quality.md) — related
 - [Flipping an undergraduate epidemiology course produced no significant difference between pre-test and final exam scores](flipped-epidemiology-no-score-difference.md) — related
+- [Live demonstration produces higher manual construction scores than video-recorded demonstration in orthodontic wire bending](live-demonstration-higher-bcr-construction-scores-than-video.md) — related

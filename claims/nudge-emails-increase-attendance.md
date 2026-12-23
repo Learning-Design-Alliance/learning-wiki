@@ -52,3 +52,5 @@ The article reports this quasi-natural experiment, citing Cortinhas, as validati
 - [Email nudges referencing personalized data about a teacher's own students outperform nudges without personalized data, boosting math progress by 2.26%](personalized-data-emails-outperform.md) — related
 - [Intervention effects were larger for teachers with paid (vs. free) Zearn Math accounts, including a larger personalized-data effect and larger social-comparison gains](paid-account-moderator-nudge-effects.md) — related
 - [Intervention effects on student math progress persisted without fadeout through the 8-week post-intervention period](nudge-effects-persist-8-weeks.md) — related
+- [Open distance learners sent WhatsApp reminders attended more e-tutorials than a non-randomised comparison group with standard notifications only (3.63 vs 1.39 of eight sessions)](whatsapp-nudges-increase-etutorial-attendance-odl.md) — related
+- [The attendance gap between WhatsApp-reminded and non-reminded distance learners was largest in the first two of eight sessions and not significant in three later ones](nudge-attendance-effects-strongest-early-sessions.md) — related

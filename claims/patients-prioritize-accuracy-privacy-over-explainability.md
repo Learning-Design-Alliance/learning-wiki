@@ -51,3 +51,4 @@ Authors' viewpoint assertion in the patient-interaction section, attributed to p
 - [Privacy and data protection was a critical governance theme, raised by over half the expert panel](privacy-data-protection-genai-governance-theme.md) — related
 - [Universities converge on privacy-oriented data guardrails, warning against entering sensitive data into consumer AI tools and encouraging institutionally approved services](genai-privacy-data-guardrails-convergence.md) — related
 - [Institutional approval processes, privacy regulations, technology access, and limited classroom time constrained chatbot adoption beyond instructional value](institutional-privacy-practical-barriers-chatbot-adoption.md) — related
+- [Students raise ethical and professional concerns about accountability, patient privacy, and dehumanization of care](ai-ethical-concerns-accountability-privacy.md) — related

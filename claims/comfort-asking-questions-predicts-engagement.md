@@ -56,3 +56,4 @@ Agreement: Felt comfortable asking questions in class 0.22 0.02 ***"
 - PBL students experienced the dynamic interplay of lecture and group work as providing security and comfort, and highlighted realistic project tasks as motivating — related
 - [Most students in a hybrid PA programme agreed that live online classes, questions, and breakout rooms encouraged engagement, but only half felt connected to other class members](hybrid-pa-survey-connection-engagement.md) — related
 - [Perceived engagement with faculty and classmates positively predicted perceived effectiveness of online courses](engagement-predicts-online-effectiveness.md) — related
+- [Learners in the peer-questioning VR condition reported higher engagement and perceived the presence of other students as making the classroom feel more realistic](vr-peer-questioning-engagement-realism.md) — related

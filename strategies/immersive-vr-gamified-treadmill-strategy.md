@@ -54,7 +54,8 @@ The article recommends combining treadmill training with immersive VR presented 
 - [Presentation order of the VR conditions had no effect on walking speed in either group](../claims/no-presentation-order-effect-walking-speed.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Combine motion capture, real-time feedback, and adaptive training protocols in an immersive VR rehabilitation environment](vr-motion-capture-feedback-adaptive-protocol-strategy.md)
 
 ## Examples
 -

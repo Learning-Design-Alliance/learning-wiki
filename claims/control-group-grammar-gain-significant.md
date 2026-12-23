@@ -57,3 +57,4 @@ Paired-samples t-test within the control group (n=40); the article reports the p
 - Unsupported low-achieving students showed only a slight achievement increase (d = 0.19) under traditional instruction — related
 - Conventional grammar teaching produced no significant pre-to-post change in the control group — reports the opposite
 - The experimental group showed a significant pretest-to-posttest gain in writing scores — related
+- The conventional-instruction control group also improved from pretest to posttest (31.62 to 54.05) — related

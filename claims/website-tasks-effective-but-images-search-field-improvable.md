@@ -9,7 +9,7 @@ generated:
   at: 2026-12-22
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: julia-lamberz-2018
     resource: "https://doi.org/10.2478/bsrj-2018-0002"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Most tasks on the educational institute website were accomplished effectively and efficiently with positive user feedback, while potential for improvement was detected particularly regarding the images and the location of the search field. [→ Julia Lamberz 2018](#julia-lamberz-2018)
@@ -48,4 +48,4 @@ Eye-tracking study with test persons asked to search for particular courses at t
 ## Related Claims
 - [Combining task-oriented eye tracking with a subsequent questionnaire yields tangible indications of test users' search patterns and their appraisal of usability and web design](eye-tracking-survey-yields-search-pattern-indications.md) — a broader claim this one bears on
 - [Library website users who took long on tasks or quit them were hindered, in the authors' account, by its complex design](design-complexity-increases-task-time-and-quit.md) — related
-- [Educational websites deliver users' needs better than e-commerce websites, which the authors attribute to fewer distracting images](education-sites-deliver-needs-better-than-ecommerce.md) — related
+- [Students made fewer fixations on an education portal homepage with few images than on an image-heavy e-commerce homepage, which they found overloaded](education-sites-deliver-needs-better-than-ecommerce.md) — related

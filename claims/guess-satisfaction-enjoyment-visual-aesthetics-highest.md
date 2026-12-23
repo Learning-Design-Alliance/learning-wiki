@@ -52,3 +52,4 @@ Reaction-level survey of the gamification participants using the 18-item GUESS s
 - [In a pilot with 54 ninth-grade students, MEEGA+ responses were largely positive across design, challenge, perceived learning, and social interaction](missionmotion-pilot-meega-positive-ratings.md) — related
 - [Gamification did not increase behavioral engagement, enjoyment, usability, or satisfaction in a single session](gamification-no-behavioral-engagement-effect.md) — related
 - [Users reported good overall satisfaction with the Co-Surgeon game, with the highest scores in the software learnability domain](quis-good-satisfaction-learnability-highest.md) — related
+- Students rated the usability of the gamified learning tool at a desirable level, well above the scale's cutoff point — related

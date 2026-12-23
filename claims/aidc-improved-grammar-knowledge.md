@@ -65,3 +65,4 @@ Mixed ANOVA in the Results section reports a significant time-by-group interacti
 - [Foreign learners of Turkish taught grammar with personalized texts scored significantly higher on the post-test than learners taught with ordinary textbook examples](personalized-texts-higher-turkish-grammar-achievement.md) — related
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — a broader claim this one bears on
 - [AI-generated corpus instruction increased EFL learners' willingness to communicate in writing more than traditional textbook instruction](aidc-improved-willingness-to-write.md) — related
+- [Students learning Ukrainian with an AI chatbot scored higher on grammatical and lexical competence than students taught by traditional methods](chatbot-ukrainian-competence-gains.md) — related

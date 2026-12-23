@@ -44,6 +44,7 @@ The article recommends that educators progressively introduce unpredictability i
 
 - [Embed repeated exposure to diverse disaster triage scenarios in training to build adaptive decision-making](repeated-diverse-scenario-exposure-triage-strategy.md)
 - [Introduce SBL strategies for critical thinking early in the nursing programme and apply them consistently throughout education](early-consistent-sbl-ct-strategies-nursing-programme.md)
+- [Design accompanying measures such as gradual immersion progressions or adaptive systems regulating cognitive load in real time](gradual-immersion-adaptive-cognitive-load-regulation-vr.md)
 
 ## Examples
 -

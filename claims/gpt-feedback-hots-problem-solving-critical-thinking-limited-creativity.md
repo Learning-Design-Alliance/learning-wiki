@@ -63,3 +63,4 @@ Outcome measures from the RCT comparing GPT-feedback-supported and traditional-f
 - [Intervention cohort scored significantly higher on creativity thinking, design skills, and problem solving, but not on presentation or attendance](rubric-dimension-gains-creativity-design-problem-solving.md) — reports the opposite
 - [Students report the exercise enhanced creative problem-solving (80% agree or strongly agree)](pbl-enhanced-problem-solving-perceptions.md) — related
 - [High-impact participants used more HOTS and showed stronger evaluation–reflection–information-gathering connections than low-impact participants after AI use](high-impact-participants-more-hots-richer-connections.md) — related
+- Focus groups reported AI helped decompose complex problems (80%) and think more creatively (70%), with critical thinking gains rated 4.0/5 — reports the opposite

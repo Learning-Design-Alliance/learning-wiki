@@ -52,3 +52,5 @@ Pre-post prevalence comparison within the 4-month intervention, reported in the 
 - [The SBEP intervention group scored significantly higher than controls on total health-related quality of life and most Kid-KINDL sub-dimensions, but not on the friends sub-dimension](sbep-higher-hrql-subdimensions.md) — related
 - [Four months of school-based exercise practices significantly reduced body weight and BMI in 9-11 year old girls compared with a control group](sbep-reduced-weight-bmi-girls.md) — possibly the same claim (merge candidate)
 - [Among students overweight or obese at baseline who received both Get Fit and Prevention, BMI z-scores and overweight/obesity prevalence were reduced](healthy-harlem-bmi-reduction-baseline-overweight-get-fit-prevention.md) — related
+- [MQ physical fitness training reduces BMI in obese 7–8-year-old children compared with regular school physical education](mq-training-reduces-bmi-obese-children.md) — related
+- [Boys and girls in an MQ training group both had lower BMI and faster shuttle runs after the programme, with other fitness changes differing by gender](mq-training-gender-specific-improvements.md) — related

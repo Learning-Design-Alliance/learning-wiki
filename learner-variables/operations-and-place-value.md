@@ -13,7 +13,7 @@ generated:
 # Operations and Place Value
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 124 claims (90 show a difference, 20 mixed, 14 no difference) · 80 studies (42 causal, 19 associational, 6 design, 4 quant-synthesis, 4 review, 4 theoretical, 1 qualitative), `q1`–`q4` · 19 of 80 report an effect size · 120 claims rest on one study
+> **Evidence** · 125 claims (91 show a difference, 20 mixed, 14 no difference) · 81 studies (43 causal, 19 associational, 6 design, 4 quant-synthesis, 4 review, 4 theoretical, 1 qualitative), `q1`–`q4` · 19 of 81 report an effect size · 121 claims rest on one study
 
 ## Description
 This page brings together two factors from the Learner Variability Navigator. Operations covers addition, subtraction, multiplication and division: at first learners treat an operation as an instruction about which calculation to do, and LVN stresses that they also need a conceptual understanding of what each operation means, which lets them estimate an approximate answer as well as calculate an exact one quickly and accurately. Place value is understanding that in the base-ten system the same digit stands for different values (ones, tens, hundreds) depending on its position, which children work out as they explore the size of numbers and how numbers relate.
@@ -171,6 +171,7 @@ Operations are assessed with standardised numerical operations subtests that ask
 - [Procedural/estimation tutoring, whether alone or combined with fact retrieval tutoring, enhanced computational estimation skill at posttest](../claims/fuchs-2008-procedural-estimation-tutoring-estimation-gain.md) [+M] — measured as an outcome of the instruction studied
 - [A calculation strategy intervention improved calculation fluency on multi-digit, derived-fact problems in children with comorbid fluency problems](../claims/calculation-intervention-improves-calculation-fluency-comorbid.md) [+M] — measured as an outcome of the instruction studied
 - [Neither strategy intervention produced cross-domain effects on the untrained domain's fluency](../claims/no-cross-domain-effects-strategy-interventions.md) [-M] — measured as an outcome of the instruction studied
+- [Experimental students outperform control students by 35–40 percentage points on facet-based items probing comparison and operational manipulation of the sum](../claims/dmr-facet-item-itemlevel-advantage.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Numerical Operations Subtest of the Wechsler Individual Achievement Test (WIAT-III)** (Wechsler, 2009): Standardized test of procedural knowledge of Operations: writing numbers, counting and solving arithmetic problems, up to fractions and negative integers.

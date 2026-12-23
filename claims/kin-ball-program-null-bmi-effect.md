@@ -50,3 +50,4 @@ Body-composition outcome of the same pre-post study; the article reports a "null
 - Participants reported high levels of satisfaction and motivation towards the Kin-Ball program — related
 - [A 12-week classroom-based physical activity break program with nutritional education reduces BMI in adolescents, with the percentage of overweight children falling from 46% to 28% in the experimental group](active-breaks-reduce-bmi-adolescents.md) — related
 - [The aerobic intervention produced no additional gains beyond natural maturation in speed, strength, coordination, flexibility, balance, or body composition](aerobic-morning-run-null-effects-other-fitness-dimensions.md) — related
+- [The 7-week active breaks program produced no significant improvement in the knowledge and understanding domain and no change in BMI](active-breaks-no-knowledge-or-bmi-change.md) — related

@@ -53,6 +53,7 @@ The article's future directions call for "formalized training curricula that int
 - [Integrate experiential learning activities — community outreach projects, collaborative policy simulations, and applied research opportunities — into dental hygiene curricula](dh-experiential-learning-policy-research-advocacy.md)
 - [Fund AI literacy initiatives integrating AI ethics into curricula and adapting assessments](ai-literacy-ethics-curricula-assessment-strategy.md)
 - [Integrate structured, tailored AI training into medical education and continuing professional development](structured-ai-training-in-medical-education-strategy.md)
+- [Integrate AI formally into medical curricula with faculty training and hybrid learning models](formal-ai-integration-medical-curriculum-strategy.md)
 
 ## Examples
 -

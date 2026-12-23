@@ -87,3 +87,4 @@ Same repeated-measures analysis of the total sample: self-efficacy "14.70 ± 2.3
 - [Attitude and teamwork gains after the dyspnea simulation program were significantly larger for NPGY nurses than for pre-clinical nurses](npgy-attitude-teamwork-gains-exceed-preclinical.md) — related
 - [Cognition and self-efficacy gains did not differ significantly between NPGY and pre-clinical nurses after the dyspnea simulation program](no-group-difference-cognition-selfefficacy-gains.md) — related
 - [Skill gains after the dyspnea simulation program were significantly larger for NPGY nurses than for pre-clinical nurses](npgy-skill-gains-exceed-preclinical-gee.md) — related
+- [Self-efficacy (SESS) scores did not differ significantly between or within the high-fidelity and simulation laboratory groups](sess-self-efficacy-no-difference.md) — reports the opposite

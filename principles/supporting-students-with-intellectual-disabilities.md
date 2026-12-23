@@ -156,6 +156,7 @@ Assisted success in practice, unaided performance in class, performance in the r
 - [Acronyms and Acrostics](../strategies/acronyms_and_acrostics.md) — memory cues for facts and vocabulary
 - [Communication Boards](../strategies/communication_boards.md) — a way to respond for students with limited speech
 - [Adapt age-appropriate texts by shortening and simplifying them, and enrich them with pictures, objects, and vocabulary definitions during shared reading](../strategies/adapt-and-enrich-texts-shared-reading-id.md)
+- [Pair hands-on materials with replayable prompts and teacher guidance to make elementary science investigations accessible to students with moderate intellectual disabilities](../strategies/pair-hands-on-replayable-prompts-teacher-guidance.md)
 
 ## Key Sources
 - American Association on Mental Retardation. (2002). *Mental retardation: Definition, classification, and systems of supports* (10th ed.).

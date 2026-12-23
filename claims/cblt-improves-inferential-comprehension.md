@@ -56,3 +56,4 @@ Univariate ANCOVA on adjusted posttest inferential comprehension for the CBLT (a
 - [Within the CBLT group, literal and inferential comprehension improved significantly from pretest to posttest while critical comprehension did not](cblt-within-group-gains-mixed-across-levels.md) — related
 - [Reading strategies training also improves inferential reading comprehension of elementary-proficiency EFL vocational students](strategies-training-improves-inferential-comprehension-efl.md) — related
 - [Reading strategies training improves literal reading comprehension of elementary-proficiency EFL vocational students relative to conventional teaching](strategies-training-improves-literal-comprehension-efl.md) — related
+- [A Voscreen-taught EFL section outscored a traditionally taught section on literal, inferential and critical reading, with the largest differences at the inferential and critical levels](voscreen-reading-subskills-effects.md) — related

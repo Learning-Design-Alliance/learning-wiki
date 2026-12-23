@@ -88,3 +88,4 @@ Tutee interview data in the hesitancy and emotional issues subtheme; participant
 - [Students in three courses reported generally positive reactions to oral exams after initial anxiety](oral-exam-student-feedback-positive.md) — related
 - [Focus group interviews confirm that peer tutoring reduced students' learning and evaluation anxiety](focus-groups-confirm-anxiety-reduction.md) — related
 - [Students in the peer-led group reported positive experiences with peer-led simulated teaching, citing a better atmosphere but a lack of professional authority](positive-student-experience-peer-led-debriefing.md) — related
+- [Qualitative data indicate structured peer interactions supported students' shift from speaking hesitation to confidence in group discussions](tbl-qualitative-interactional-confidence.md) — related

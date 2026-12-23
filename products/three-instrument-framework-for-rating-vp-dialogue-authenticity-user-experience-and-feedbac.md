@@ -29,4 +29,4 @@ A researcher-developed suite of three rating instruments for assessing virtual-p
 -
 
 ## Key Sources
-- Coristine A, Li D, Foroutan DB, Ojo TF, Menon NP, Aditya I, Cook DA, Overgaard J, Pankratz VS, Del Fiol G, Aakre CA. (2025). Virtual Patients Using Large Language Models: Scalable, Contextualized Simulation of Clinician-Patient Dialogue With Feedback. Journal of Medical Internet Research. https://doi.org/10.2196/68486
+- Cook, D. A., Overgaard, J., Pankratz, V. S., Del Fiol, G., & Aakre, C. A. (2025). Virtual Patients Using Large Language Models: Scalable, Contextualized Simulation of Clinician-Patient Dialogue With Feedback. Journal of Medical Internet Research. https://doi.org/10.2196/68486

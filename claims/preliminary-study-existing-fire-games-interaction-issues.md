@@ -48,3 +48,4 @@ Preliminary study in which two existing fire safety games were tested on prescho
 ## Related Claims
 - [Expert evaluators judged APi's features suitable for preschool children in colour, fonts and buttons, but button position and background theme needed changes](api-features-suitable-button-position-changes.md) — related
 - [A Cognitive Walkthrough with six expert evaluators identified interface design and functionality problems in the low-fidelity APi fire safety game prototype](cognitive-walkthrough-six-experts-api-prototype.md) — related
+- [Teachers and students report that existing biology textbooks and inquiry-based materials pose identifiable challenges: simplistic inquiry steps, missing safety warnings, weak student self-learning and experimental skills, and limited life experience](inquiry-biology-teaching-challenges-teachers-students.md) — related

@@ -58,3 +58,4 @@ The review reports, citing Schneider and Pea (2015), a methodological study comb
 - [High joint visual attention can hide a free-rider effect in collaborative dyads](high-jva-hides-free-rider-effect.md) — related
 - [Current interaction analysis shows a gap between collecting and visualizing mined data and interpreting it in terms of the learning process](gap-mined-data-learning-interpretation.md) — related
 - [The meaning-making process was characterised by shared management, joint attention, mutual influence and reciprocal positioning](meaning-making-shared-management-joint-attention.md) — related
+- [Joint visual attention during training predicted practical and dynamic-image scores, and words spoken predicted dynamic-image scores, across both conditions; neither predicted static image interpretation](jva-and-words-spoken-predict-sonography-learning.md) — related

@@ -54,3 +54,4 @@ Repeated measures ANOVA on 82 students (35 traditional, 47 professional developm
 - Change in communication skills over time differed by cohort depending on the specific Interview Rating Scale item (three-way interaction) — related
 - Year 1 communication ratings inversely predicted year 5 OSCE performance for traditional curriculum students only — related
 - [Professional development curriculum students scored higher on use of silence and frequency of interruptions, and showed a large increase in keeping the discussion relevant](pd-cohort-higher-silence-interruptions-relevance.md) — related
+- [Medical students' self-rated communication confidence rose over time after in-person, VR and combined training, with no significant differences between groups](confidence-improved-all-groups-no-differences.md) — possibly the same claim (merge candidate)

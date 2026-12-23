@@ -130,3 +130,4 @@ Critical-reflection items of the post-course questionnaire (n=29 respondents). S
 - [Student perceptions showed no significant group differences in comfort with the assigned resource or perceived retention, while ChatGPT users reported high satisfaction but mixed confidence in AI reliability](student-perceptions-survey-mixed-confidence.md) — related
 - [The article asserts ChatGPT can act as an intelligent tutor within problem-based learning while patient-based learning remains the cornerstone](chatgpt-intelligent-tutor-pbl-assertion.md) — related
 - [Nursing students expect AI training in advanced functions, discipline-specific applications, and case-based guidance, plus teacher support for AI-resourced course design and critical-thinking guidance](ai-training-and-teacher-support-expectations.md) — related
+- Chatbots and virtual assistants served as cognitive and methodological support for academic writing and research — related

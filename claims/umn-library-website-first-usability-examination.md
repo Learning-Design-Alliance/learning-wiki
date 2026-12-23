@@ -48,5 +48,5 @@ The abstract states the evaluation gap: "The website has never been examined wit
 ## Related Claims
 - [A redesigned user-interface prototype for the UMN library website was rated by students as easier to use and easier to understand than the old version](umn-library-prototype-easier-than-old-version.md) — related
 - [The authors report that the user-based heuristic evaluation method is an easier and more cost-effective way to evaluate the usability of educational websites](heuristic-evaluation-cost-effective-educational-websites.md) — related
-- [Heuristic evaluation and usability study findings were applied in an iterative redesign of an LIS library Web site to better serve its special academic library population](ucd-lis-site-iterative-redesign.md) — related
+- [Expert review of a library website before user testing led to clearer menu labels, a home link placed first and the same menu on every page](ucd-lis-site-iterative-redesign.md) — related
 - [After the Double Diamond redesign, the Digilib Unsri website prototype reached a webuse satisfaction score of 0.85, at the excellent usage level](digilib-unsri-redesign-satisfaction-085.md) — related

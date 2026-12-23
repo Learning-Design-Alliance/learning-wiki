@@ -49,3 +49,4 @@ The review reports Frew's (2023) intervention implementing "a hybrid methodology
 - [Flipped learning significantly improves motivation and autonomy in physical education in both educational stages, with a medium-low association](flipped-pe-motivation-autonomy-significant.md) — related
 - [The flipped classroom model has been proposed to support high-level cognitive skills, critical thinking, motivation, and interactions in nursing education](flipped-classroom-high-level-cognitive-skills-nursing.md) — related
 - [Student engagement in learning and motivation were significantly higher in the intervention group than in the control group after the needs-based hybrid model](experimental-hybrid-group-higher-student-engagement-motivation.md) — related
+- The hybrid E-PjBL model was practical in implementation, with high student participation and engagement — related

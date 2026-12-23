@@ -51,3 +51,4 @@ Paired t-tests within each group of the three-group randomized experiment found 
 - [Experimental group's critical thinking disposition improved significantly from pre-test to post-test](experimental-group-cctdi-pre-post-gain.md) — related
 - [PBL teaching significantly improves the critical thinking temperament dimensions of analysis, openness and justice in English-major sophomores](pbl-improves-analysis-openness-justice-temperament.md) — related
 - Both experimental and control groups improved significantly from pretest to posttest over the four-month period — related
+- [A class using the SIMBBIOSIS WhatsApp chatbot gained more on a virus critical-thinking test than a conventionally taught class (N-Gain 82.35% vs 23.02%)](simbbiosis-critical-thinking-ngain-82-35.md) — related

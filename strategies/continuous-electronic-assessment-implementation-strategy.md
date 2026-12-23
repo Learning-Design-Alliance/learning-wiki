@@ -48,7 +48,8 @@ The article recommends institutionalizing electronic tests through rules and reg
 - [Most focus-group students wanted the electronic test repeated and suggested practice, prior explanation, and immediate final scores](../claims/students-favor-repeating-electronic-testing.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Model classroom research data collection on standardized-test administration procedures and train participants on electronic forms beforehand.](standardized-test-style-data-collection-strategy.md)
 
 ## Examples
 -

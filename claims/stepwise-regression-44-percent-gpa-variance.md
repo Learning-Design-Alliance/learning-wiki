@@ -64,3 +64,4 @@ Stepwise multiple linear regression on 256 students, with entry threshold p < 0.
 - [The final regression model predicting exam points included non-biology GPA, ethnicity/nationality, and treatment, explaining roughly 44% of adjusted variance](regression-model-exam-points-gpa-ethnicity-treatment.md) — related
 - [Social anxiety is negatively associated with college students' academic performance (GPA)](social-anxiety-negative-academic-performance.md) — related
 - [Bronchopulmonary dysplasia explains 44% of between-study variance in academic performance](bpd-explains-44-percent-academic-variance.md) — related
+- Satisfaction, clinical adaptation, clinical success evaluation, and stress predicted state anxiety (R² = 0.63) and stress (R² = 0.14) in multiple linear regression models — related

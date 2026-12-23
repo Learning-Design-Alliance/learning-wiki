@@ -50,3 +50,4 @@ Cross-sectional psychometric study of 489 nursing students (2018–19, convenien
 - [Nursing students rated satisfaction and self-confidence above 4 on the 5-point scale, with satisfaction (4.2) slightly higher than self-confidence (4.1)](scls-spanish-high-satisfaction-selfconfidence-scores.md) — related
 - [The DIGISOC questionnaire shows acceptable validity and reliability, including CFA data and favorable Cronbach's alpha coefficients](digisoc-acceptable-validity-reliability.md) — related
 - [The ad hoc pre/post questionnaire on biosphere reserves shows good internal consistency, with a Cronbach's alpha of 0.838](br-questionnaire-cronbach-alpha-0-838.md) — related
+- The deep understanding test showed acceptable reliability, with dimension coefficients of 0.71–0.81 and a total-score coefficient of 0.82 — related

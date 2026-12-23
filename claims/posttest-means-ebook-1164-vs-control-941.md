@@ -74,3 +74,5 @@ Descriptive statistics from Table 2 of the quasi-experiment (experimental n = 30
 - [Control-group students following the standard textbook curriculum showed no significant pretest-to-posttest change in self-rated critical thinking](control-group-no-ctss-gain.md) — reports the opposite
 - The size of the e-book condition's advantage did not differ significantly between the two universities (group-by-campus interaction not significant) — related
 - [Undergraduate students taught research proposal writing with a project-based interactive e-book scored higher on the posttest than students taught conventionally, with a large standardized difference (d = 1.49)](pjbl-interactive-ebook-posttest-proposal-writing.md) — related
+- A significant interaction emerged between test repetition (pretest–posttest) and group on critical thinking scores — related
+- [Eleventh graders who learned with AI chatbots under Socratic prompting rules scored higher on a mathematical critical thinking test than a conventionally taught class (posttest M=82.67 vs 68.90)](ai-chatbots-increase-math-critical-thinking-grade-11.md) — related

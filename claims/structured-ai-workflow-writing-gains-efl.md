@@ -9,6 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: alshehri-oao-2026
     resource: "https://doi.org/10.3389/fpsyg.2026.1830103"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Alshehri OAO 2026: groups were assigned but students were analysed as independent · Alshehri OAO 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
@@ -106,3 +107,15 @@ Baseline equivalence analysis using independent-samples t-tests on pretest score
 - [The AI-integrated LMS pedagogical model produced greater pre-post improvement in overall independently assessed communicative performance than conventional LMS-supported instruction](ai-lms-model-greater-overall-communicative-gains.md) — related
 - [A statistically significant rise in overall writing scores was observed from pre-test to post-test after a 16-week scaffolded corpus-based high-frequency word intervention, in one group of Grade 11 EFL learners with no comparison group](corpus-high-frequency-scaffolding-overall-writing-gain.md) — related
 - [The 8-week WETA intervention is associated with significantly higher posttest IELTS Writing Task 2 total scores than traditional instruction, with a large adjusted effect](weta-improves-ielts-writing-task-2-total-scores.md) — related
+- [Essays that students wrote with AI chatbot assistance scored significantly higher than essays by students writing without it](ai-assisted-students-higher-posttest-than-unassisted.md) — related
+- [Students who wrote a timed essay with an AI chatbot scored well above students writing without one, after adjusting for pretest scores (partial η² = .435)](ai-chatbot-assistance-large-ancova-effect-writing.md) — related
+- [In a Vietnamese quasi-experimental study, first- and second-year undergraduates taught mathematics with AI-chatbot-supported prompt-engineering training achieved higher post-test problem-solving scores than the control group (Cohen’s d = 1.36).](ai-chatbot-prompt-training-higher-problem-solving-scores.md) — related
+- [University students using the AI-CreWLi writing app rose from 73.91 to 85.59 in creative writing over eight weeks, and a conventionally taught group from 66.09 to 75.13](aicrewli-greater-creative-writing-gains.md) — related
+- [Chatbot-assisted groups showed larger descriptive score gains and more consistent posttest performance than conventional-instruction groups](chatbot-group-descriptive-gains-consistency.md) — related
+- [Nigerian secondary students taught with GenAI-chatbot-supported differentiated instruction scored higher on an adjusted English post-test than students given conventional differentiated instruction, in a quasi-experiment](genai-chatbot-support-raises-english-achievement.md) — related
+- Overall academic writing performance improved significantly from pretest to posttest after the AI-assisted writing intervention — related
+- [Vocational students using a WhatsApp-integrated Meta AI chatbot scored significantly higher on critical thinking than students receiving conventional instruction](whatsapp-meta-ai-chatbot-raises-vocational-critical-thinking.md) — related
+- [Early childhood learners using AI chatbots showed significantly higher English learning engagement and achievement than control groups in a quasi-experiment at RA Labschool IIQ Jakarta](ai-chatbot-higher-engagement-outcomes-early-childhood.md) — related
+- [Fourth-graders taught narrative writing with a deep learning-based chatbot scored higher on narrative writing literacy than peers taught conventionally](chatbot-improves-narrative-writing-literacy-elementary.md) — related
+- [University students given chatbot-assisted support did moderately better on academic writing quality, organization and argument logic than a control group](chatbot-support-improves-academic-writing-quality.md) — related
+- [Low-achieving Grade 6 students' English writing scores rose more over one semester in a class taught with technology integration than in a class taught traditionally](technology-integrated-teaching-improves-grade6-writing-achievement.md) — related

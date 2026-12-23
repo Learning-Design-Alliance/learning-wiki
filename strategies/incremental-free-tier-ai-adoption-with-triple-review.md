@@ -48,6 +48,7 @@ This strategy packages the article's operational recommendations for public unit
 - [Govern tutor knowledge through teacher-curated document corpora with RAG and document-driven adaptation](teacher-curated-knowledge-governance-rag.md)
 - [Develop complex simulations incrementally, testing each stage before adding the next feature](incremental-llm-simulation-development.md)
 - [Phased implementation of AI in nursing education: simulation for emergency care, adaptive platforms for at-risk learners, automated formative feedback, and multi-site pilots](phased-ai-implementation-nursing-education-strategy.md)
+- [Phased, multi-tiered implementation of CHIN-SKIP from teacher training through pilot testing to policy-level scaling](chin-skip-phased-implementation-strategy.md)
 
 ## Examples
 -

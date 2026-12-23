@@ -11,14 +11,16 @@ evidence_strength: weak
 newest_evidence: 2026
 sources:
   - id: shan-li-2026
-    title: "Shan Li, Juan Zheng. (2026). Generativism: Toward a Learning Theory for the Age of Generative Artificial Intelligence. (No DOI or URL: the ORCID link recorded at ingest was malformed, and no record was found on Crossref or DataCite, 2026-10-15.)"
+    resource: "https://doi.org/10.48550/arxiv.2606.12441"
+    title: "Shan Li, Juan Zheng. (2026). Generativism: Toward a Learning Theory for the Age of Generative Artificial Intelligence. https://doi.org/10.48550/arxiv.2606.12441"
     author: Shan Li, Juan Zheng
     q: 2
     i: "?"
     kind: theoretical
     rigour: 3
   - id: shan-li-2026-2
-    title: "Shan Li, Juan Zheng. (2026). Generativism: Toward a Learning Theory for the Age of Generative Artificial Intelligence. (No DOI or URL: the ORCID link recorded at ingest was malformed, and no record was found on Crossref or DataCite, 2026-10-15.)"
+    resource: "https://doi.org/10.48550/arxiv.2606.12441"
+    title: "Shan Li, Juan Zheng. (2026). Generativism: Toward a Learning Theory for the Age of Generative Artificial Intelligence. https://doi.org/10.48550/arxiv.2606.12441"
     author: Shan Li, Juan Zheng
     q: 2
     i: "?"
@@ -41,7 +43,7 @@ sources:
 
 ### Shan Li 2026
 
-Shan Li, Juan Zheng. (2026). Generativism: Toward a Learning Theory for the Age of Generative Artificial Intelligence. (No DOI or URL: the ORCID link recorded at ingest was malformed, and no record was found on Crossref or DataCite, 2026-10-15.)
+Shan Li, Juan Zheng. (2026). Generativism: Toward a Learning Theory for the Age of Generative Artificial Intelligence. https://doi.org/10.48550/arxiv.2606.12441
 
 `q2 · i?` · `theoretical · r3`
 
@@ -51,7 +53,7 @@ The article reports, citing Gerlich (2025), a significant negative correlation b
 
 ### Shan Li 2026 (2)
 
-Shan Li, Juan Zheng. (2026). Generativism: Toward a Learning Theory for the Age of Generative Artificial Intelligence. (No DOI or URL: the ORCID link recorded at ingest was malformed, and no record was found on Crossref or DataCite, 2026-10-15.)
+Shan Li, Juan Zheng. (2026). Generativism: Toward a Learning Theory for the Age of Generative Artificial Intelligence. https://doi.org/10.48550/arxiv.2606.12441
 
 `q2 · i?` · `causal · r?`
 

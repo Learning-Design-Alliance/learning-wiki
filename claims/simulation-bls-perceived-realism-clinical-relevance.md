@@ -74,3 +74,5 @@ Qualitative thematic finding from focus group discussions with 40 undergraduate 
 - [Experimental-group students' reflective journals associate case-based discussions and situational simulations with understanding humanistic care and professional ethics](7e-ipe-ent-reflective-feedback-values.md) — related
 - [AR/VR hand hygiene training triggers the learning mechanisms of repeated practice, task realism, feedback and reminding, and interactivity](ar-vr-learning-mechanisms-hand-hygiene.md) — related
 - [Patients reported that playing the VR game gave them insight into their own behavior, their triggers, and the behavior of others](vr-game-fostered-self-reflection-insight.md) — related
+- The SAM is perceived by students as contributing to a realistic environment with high satisfaction (pilot study) — related
+- [Qualitative interviews highlighted the VR street view component as added value: it let therapists observe the adolescent's real-life situation and let adolescents revisit places they could not physically access.](vr-street-view-added-value-forensic-therapy.md) — related

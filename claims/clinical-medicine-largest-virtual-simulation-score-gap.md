@@ -60,3 +60,5 @@ Results section of the multispecialty RCT; Table 1 lists clinical medicine with 
 - [AI-based learning produced higher assessment scores than traditional-resource-based learning among undergraduate medical students](ai-based-learning-higher-scores-than-traditional-resources.md) — related
 - [A larger share of blended-arm students scored 4 or higher and achieved full marks (88.7% vs. 61.9%; exploratory chi-square 18.71, p < 0.001)](high-mcq-score-proportions-blended-arm.md) — related
 - [VR-based instruction produced significantly higher procedural skill scores than lecture-based instruction in powder bed fusion learning among undergraduates](vr-procedural-skills-pbf-quasi-experiment.md) — related
+- [Blended laboratory instruction improves laboratory skills scores versus traditional teaching in a biochemistry laboratory course](blended-lab-instruction-improves-biochemistry-laboratory-skills.md) — related
+- [A larger proportion of VR-group students (89%) than lecture-group students (62%) achieved good post-test knowledge (≥ 9/12)](vr-group-larger-proportion-good-knowledge-89-vs-62.md) — related

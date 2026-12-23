@@ -48,3 +48,4 @@ Multidimensional pre–post analysis of writing subskills from the same 47-stude
 - [Teaching the textual metafunction significantly improved Iranian EFL learners' essay coherence and cohesion ratings compared with essay-writing instruction alone](textual-metafunction-instruction-improves-efl-writing.md) — related
 - [Corpus-based collocation instruction on lexical collocations improved collocational knowledge more than learning individual words](collocation-chunks-beat-individual-words.md) — related
 - [Corpus-tool instruction significantly improves EFL student teachers' production of verb-noun collocations in writing, with a medium-to-large effect](corpus-tools-improve-collocation-production-writing.md) — related
+- [A Voscreen-taught EFL section outscored a traditionally taught section on all three writing dimensions reported, with large differences](voscreen-writing-subskills-effects.md) — related

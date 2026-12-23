@@ -84,3 +84,5 @@ Sign-test analysis of 66 Phase 1 follow-up respondents found pre-to-follow-up qu
 - [Gains from the AI-literacy intervention were 86% retained at a three-month delayed post-test, with the between-group difference remaining significant (t = 6.82, p < 0.01)](delayed-post-test-86-percent-retention.md) — related
 - [Video-prepared students showed no statistically significant performance decline one week later](instructional-video-skills-retained-one-week.md) — related
 - [The indicator 'instructions for medication use' showed reduced performance at delayed follow-up despite overall gains](instructions-for-medication-use-declined-at-followup.md) — a narrower finding that bears on this claim
+- [Two weeks after Merrill-based training most of the knowledge gain had faded, and the difference from conventional training was no longer statistically significant](merrill-group-two-week-retention-between-group-difference-nonsignificant.md) — related
+- [QI knowledge and attitude scores were higher one month after the workshop than before it, in one uncontrolled pre-post study](qi-workshop-gains-persist-one-month.md) — related

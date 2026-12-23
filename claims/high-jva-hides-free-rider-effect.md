@@ -55,3 +55,4 @@ Qualitative case analysis of two dyads with high JVA levels drawn from the eye-t
 - [Linguistic coherence predicts productive collaboration, strengthened by joint visual attention data](linguistic-coherence-predicts-productive-collaboration.md) — related
 - [Running PD PL over several sessions lets students counter free riders by negotiating or changing teammates](pd-pl-free-rider-prevention-via-session-iteration.md) — related
 - [Higher joint visual attention during a collaborative anatomy activity is positively associated with team post-test scores](jva-ratio-positively-associated-team-post-test-scores.md) — reports the opposite
+- [Joint visual attention during training predicted practical and dynamic-image scores, and words spoken predicted dynamic-image scores, across both conditions; neither predicted static image interpretation](jva-and-words-spoken-predict-sonography-learning.md) — reports the opposite

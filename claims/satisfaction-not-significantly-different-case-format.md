@@ -51,3 +51,4 @@ In the same randomized trial's ANCOVA, satisfaction was the exception: "except f
 - [Achievement groups differ significantly in Attention, Relevance, and Confidence but not Satisfaction on the IMMS](anova-imms-achievement-groups.md) — related
 - [Each of the four ARCS motivational components (attention, relevance, confidence, satisfaction) was rated significantly higher in the e-learning group](arcs-components-all-higher-ecme.md) — related
 - [VRS teaching produced significantly higher posttest learning attention than traditional teaching, with no between-group differences in overall motivation or relevance and satisfaction](vrs-higher-learning-attention-posttest.md) — related
+- [High video users scored significantly higher on the motivation/learning satisfaction factor than low users (d = 0.744)](motivation-factor-higher-high-usage.md) — related

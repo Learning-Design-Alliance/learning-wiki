@@ -14,7 +14,7 @@ grain_size: lesson
 # Video-Based Instruction Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (16 for, 12 mixed, 2 against) · 30 studies (21 causal, 3 review, 2 associational, 2 qualitative, 2 design), `q1`–`q3` · 7 of 30 report an effect size · 29 claims rest on one study
+> **Evidence** · 31 claims (17 for, 12 mixed, 2 against) · 31 studies (22 causal, 3 review, 2 associational, 2 qualitative, 2 design), `q1`–`q3` · 7 of 31 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 
@@ -118,6 +118,7 @@ This pattern is scoped to one shared video within a lesson. It does not cover ma
 3. **Post-viewing response** (consolidate): [Discussion Prompt](../elements/discussion-prompt.md). Learners discuss, answer questions, or produce output grounded in what the video showed.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Vicarious learners hearing deep-level questions before every content sentence outperformed interactive AutoTutor learners and other vicarious conditions](../claims/full-questions-vicarious-outperforms-interactive-autotutor.md) [+S]
 - [The design of video modeling examples strongly affects training success: screen-recording examples were ineffective while writing-out examples were effective](../claims/modeling-example-design-affects-training-success.md) [~M]
@@ -127,6 +128,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Supervisors engage students more actively during video-based feedback sessions than during direct observation feedback sessions](../claims/video-based-feedback-greater-student-engagement.md) [+M]
 - [Teachers reported improved mathematical and graphical understanding of motion and judged video modeling suitable for active and deep learning](../claims/teachers-report-improved-understanding-video-modeling.md) [+M]
 - [In a Web-based teacher education course, screen-capture videos and Flash animations modeling the instructor's internal problem-solving processes were the elements students most strongly associated with cognitive apprenticeship modeling](../claims/oms-videos-animations-most-impactful-modeling.md) [+M]
+- [Video instruction plus facilitated peer discussion outperformed collaborative 360° VR on immediate abdominal-examination checklist performance](../claims/video-discussion-outperforms-collaborative-vr-checklist.md) [+W] — attached 2026-12-23 from Krishnasamy R et al. (2025), which proposed "Pair high-quality instructional video with structured facilitated group discussion to build early clinical procedural competence"; tests this page's relationship.
 
 ## Related Patterns
 - [Think-Pair-Share](../patterns/think-pair-share.md): a short discussion routine that can serve as the post-viewing phase. It has no shared video or preparation phase of its own.

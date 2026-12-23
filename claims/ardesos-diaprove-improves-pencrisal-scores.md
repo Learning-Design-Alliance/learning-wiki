@@ -58,3 +58,4 @@ Pre-post comparison on the PENCRISAL test (35 open-answer items across five fact
 - [Critical thinking scores improved significantly over time across both conditions](critical-thinking-improved-over-time-both-conditions.md) — related
 - [Mind mapping produced no significant changes in critical thinking as measured by HSRT total scores and subscores](mind-mapping-no-hsrt-critical-thinking-change.md) — related
 - [Students' self-rated gains in critical thinking, logical reasoning and decision-making did not differ significantly between PBL and traditional instruction](pbl-no-significant-gain-critical-thinking-logical-reasoning-decision-making.md) — reports the opposite
+- [Preschool-education students' critical thinking (PENCRISAL) scores rose from pre-test to post-test in both a direct-teaching and a semi-directed workshop, but not in a non-randomised control cohort](workshops-significantly-improved-critical-thinking-prepost.md) — related

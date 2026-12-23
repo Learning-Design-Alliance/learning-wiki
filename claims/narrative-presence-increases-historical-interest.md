@@ -50,4 +50,4 @@ SEM path models in both experiments tested Hypothesis 3. Emotional response pred
 - [Immersive modalities, particularly virtual reality, are associated with higher perceived presence, engagement, and realism than less immersive formats](vr-immersion-higher-presence-engagement.md) — related
 - [VR tour-based English lessons enhanced adult online learners' motivation, with spatial presence a key driver of situational interest](vr-tours-boost-adult-online-language-motivation.md) — related
 - [Narrative presence positively affects moral orientation only in the media player condition](narrative-presence-moral-orientation-media-player.md) — related
-- [Immersive experience, emotional engagement, and improved memory outcomes are strongly related in VR history learning](immersion-emotion-memory-relationship.md) — related
+- [In a history study comparing VR with traditional teaching, students who reported more immersion also reported more empathy and scored higher on historical knowledge](immersion-emotion-memory-relationship.md) — related

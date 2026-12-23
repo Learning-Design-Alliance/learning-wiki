@@ -59,3 +59,4 @@ Paired samples T test of the control group receiving conventional classroom teac
 - [Comparison-group students showed a statistically significant decrease in emotional engagement from pretest to posttest](comparison-group-emotional-engagement-decrease.md) — related
 - [Traditional teaching did not improve vocational students' learning strategies over the same period (all four p-values over 0.05)](traditional-teaching-no-strategy-gain.md) — related
 - Before the intervention, the blended and traditional groups showed no statistically significant difference in CET4 scores — related
+- [A class using the SIMBBIOSIS WhatsApp chatbot gained more on a virus critical-thinking test than a conventionally taught class (N-Gain 82.35% vs 23.02%)](simbbiosis-critical-thinking-ngain-82-35.md) — related

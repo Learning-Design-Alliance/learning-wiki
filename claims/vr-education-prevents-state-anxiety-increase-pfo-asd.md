@@ -50,3 +50,4 @@ Randomized controlled trial at Amsterdam UMC: 60 patients randomized 1:1, 50 com
 - [The proportion of patients above the state-anxiety cut-off rose during the waiting period in controls but fell in the VR group](anxious-threshold-proportions-shift.md) — a narrower finding that bears on this claim
 - [STAI trait anxiety scores differed between groups at baseline and follow-up, but were stable within both groups](trait-anxiety-stable-within-groups.md) — related
 - [Need for information (APAIS) was unchanged by VR education in both groups](need-for-information-unchanged-vr.md) — related
+- [The remote social support program prevents the rise in state anxiety seen in unsupported students](remote-support-prevents-state-anxiety-increase.md) — related

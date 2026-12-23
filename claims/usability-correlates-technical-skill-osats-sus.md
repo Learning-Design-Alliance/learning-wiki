@@ -46,3 +46,6 @@ Spearman rank correlation analysis in the secondary analysis (n = 22) relating p
 
 ## Related Claims
 - [No significant differences between VR-based and conventional training in operational understanding, technical skills, or system usability](no-difference-operational-skills-usability.md) — related
+- [Exploratory analysis found no significant link between usability and learning gain (Spearman's ρ = 0.22, p = 0.37)](sirkulasiku-usability-gain-no-significant-link.md) — reports the opposite
+- [Perceived usability (SUS) is not correlated with the quality of VR sketches](sus-usability-not-correlated-vr-sketch-quality.md) — related
+- [Mental rotation skill (MRTA) is positively and moderately correlated with the quality of VR sketches across all three tasks](mental-rotation-skill-correlates-vr-sketch-quality.md) — related

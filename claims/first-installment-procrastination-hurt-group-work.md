@@ -11,10 +11,10 @@ evidence_strength: weak
 newest_evidence: 2023
 recheck_by: 2026
 sources:
-  - id: mavragani-amaryllis-2023
+  - id: bälter-et-al-2023
     resource: "https://doi.org/10.2196/43977"
-    title: "Mavragani Amaryllis, Alshawaf Hamza, Ab Malik Normaliza, Bälter Olle, Jemstedt Andreas, Javan Abraham Feben, Persson Osowski Christine, Mugisha Reuben, Bälter Katarina. (2023). Effect of Personalized Email-Based Reminders on Participants' Timeliness in an Online Education Program: Randomized Controlled Trial. JMIR Formative Research. https://doi.org/10.2196/43977"
-    author: Mavragani Amaryllis, Alshawaf Hamza, Ab Malik Normaliza, Bälter Olle, Jemstedt Andreas, Javan Abraham Feben, Persson Osowski Christine, Mugisha Reuben, Bälter Katarina
+    title: "Bälter, O., Jemstedt, A., Javan Abraham, F., Persson Osowski, C., Mugisha, R., & Bälter, K. (2023). Effect of Personalized Email-Based Reminders on Participants' Timeliness in an Online Education Program: Randomized Controlled Trial. JMIR Formative Research. https://doi.org/10.2196/43977"
+    author: "Bälter, O., Jemstedt, A., Javan Abraham, F., Persson Osowski, C., Mugisha, R., & Bälter, K."
     q: 1
     i: "?"
     kind: causal
@@ -28,13 +28,13 @@ sources:
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person · recheck by 2026: local conditions change quickly
 
 ## Subclaims
-`q1 i?` The authors report that procrastination in the first OneLearns installment in 2021 affected group work assignments negatively, prompting the comparison of personal and general reminders. [→ Mavragani Amaryllis 2023](#mavragani-amaryllis-2023)
+`q1 i?` The authors report that procrastination in the first OneLearns installment in 2021 affected group work assignments negatively, prompting the comparison of personal and general reminders. [→ Bälter et al. 2023](#balter-et-al-2023)
 
 ## Evidence
 
-### Mavragani Amaryllis 2023
+### Bälter et al. 2023
 
-Mavragani Amaryllis, Alshawaf Hamza, Ab Malik Normaliza, Bälter Olle, Jemstedt Andreas, Javan Abraham Feben, Persson Osowski Christine, Mugisha Reuben, Bälter Katarina. (2023). Effect of Personalized Email-Based Reminders on Participants' Timeliness in an Online Education Program: Randomized Controlled Trial. JMIR Formative Research. https://doi.org/10.2196/43977
+Bälter, O., Jemstedt, A., Javan Abraham, F., Persson Osowski, C., Mugisha, R., & Bälter, K. (2023). Effect of Personalized Email-Based Reminders on Participants' Timeliness in an Online Education Program: Randomized Controlled Trial. JMIR Formative Research. https://doi.org/10.2196/43977
 
 `q1 · i?` · `causal · r2`
 

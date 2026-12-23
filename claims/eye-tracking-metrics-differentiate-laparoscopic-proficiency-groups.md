@@ -78,3 +78,4 @@ One-way Welch ANOVA across the three novice clusters and the expert group in the
 - [Expert surgeons move faster and more smoothly than naive controls overall in the laparoscopic peg-transfer task](experts-faster-and-smoother-than-controls-overall.md) — related
 - [Eye-tracking metrics correlated with local anesthesia success and identified ergonomic design improvements](eye-tracking-anesthesia-ergonomics.md) — related
 - [Eye-tracking feedback improved dental students' clinical skills and radiograph interpretation](eye-tracking-dental-education-skill-gains.md) — related
+- [Extended modelling and extended coaching produced no significant differences in eye-movement metrics or joint visual attention](no-eye-movement-differences-between-training-groups.md) — related

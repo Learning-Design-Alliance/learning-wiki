@@ -46,8 +46,8 @@ The authors' stated method-selection judgment, reported in the abstract with no 
 
 
 ## Related Claims
-- [The authors conclude that a usability test using the Nielsen's Attributes of Usability model can be applied to find the quality level of a website](nau-model-applicable-website-quality-level.md) — related
-- [Heuristic evaluation and usability study findings were applied in an iterative redesign of an LIS library Web site to better serve its special academic library population](ucd-lis-site-iterative-redesign.md) — related
+- The authors conclude that a usability test using the Nielsen's Attributes of Usability model can be applied to find the quality level of a website — related
+- [Expert review of a library website before user testing led to clearer menu labels, a home link placed first and the same menu on every page](ucd-lis-site-iterative-redesign.md) — related
 - [Expert heuristic evaluation identified interface and content improvements before the student pilot](heuristic-evaluation-expert-feedback-improvements.md) — related
 - [The UMN library website had never previously been examined for usability, motivating new interface recommendations](umn-library-website-first-usability-examination.md) — related
 - [Expert heuristic inspection finds that the user interfaces of FluentU, Duolingo, Livemocha, and Hello English adhere to most usability heuristics](four-language-apps-adhere-most-heuristics.md) — related

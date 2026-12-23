@@ -70,3 +70,4 @@ Omnibus fit of the same multiple linear regression on N = 1000 nursing students.
 - [Smoking and snuffing are inversely associated with high academic achievement in both adolescent girls and boys](smoking-snuffing-inversely-associated-academic-achievement.md) — related
 - [Academic achievement correlated inversely with depression, anxiety, stress, and hyperarousal, most strongly with stress (r = −0.632)](inverse-correlation-mental-health-gpa-wartime-students.md) — related
 - [High-risk students (high stress plus elevated cortisol) show increased risk of lower GPA in both semesters (RR 3.10 and 2.54)](high-risk-profile-lower-gpa-two-semesters.md) — related
+- Satisfaction, clinical adaptation, clinical success evaluation, and stress predicted state anxiety (R² = 0.63) and stress (R² = 0.14) in multiple linear regression models — related

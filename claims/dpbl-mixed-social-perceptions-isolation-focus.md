@@ -57,3 +57,4 @@ Thematic synthesis of 108 quotes under social design found that "Some felt isola
 - [Video lectures are rated significantly better than live lectures on learning atmosphere, concentration, presence of other students and acoustic intelligibility](video-rated-better-on-atmosphere-concentration-acoustics.md) — related
 - [Focus-group participants attributed online PBL's benefits to group interaction, mutual accountability and feelings of togetherness during quarantine](fgd-pbl-togetherness-interaction.md) — related
 - [Video-conferencing platforms make it difficult to observe and interact with other groups, isolating in-group from out-group online](online-inter-group-isolation-boundary.md) — related
+- [The peer-questioning condition reported stronger socially supported focus and rated instructor delivery as clearer despite identical instructor explanations](vr-peer-questioning-focus-clarity.md) — related

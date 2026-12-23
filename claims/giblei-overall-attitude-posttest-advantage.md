@@ -72,3 +72,5 @@ Independent-samples t-tests on pretest Biology Attitude Questionnaire scores sho
 - [GIBLEI promoted gender equity in biology attitudes while gender gaps persisted under traditional instruction](giblei-gender-equity-in-attitudes.md) — related
 - [Overall attitudes improved significantly within the GIBLEI group from pretest to posttest but remained unchanged within the traditional-instruction group](giblei-prepost-attitude-gain-control-stagnation.md) — related
 - [The metacognitively guided unit improves climate-change attitudes more than traditional instruction](metacognitive-unit-climate-attitudes-gains.md) — related
+- [Students using the inquiry laboratory manual showed a significantly more positive attitude toward biology after the intervention than the control group](inquiry-manual-improves-biology-attitude.md) — related
+- [Students using the inquiry laboratory manual showed significantly higher interest in biology after the intervention than the control group](inquiry-manual-improves-biology-interest.md) — related

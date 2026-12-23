@@ -82,3 +82,6 @@ A Perspective article arguing for mobile interventions in education, which summa
 - Learners' written reports identify fragmented-time use, convenience, and reminder effects as advantages of SMS vocabulary learning — related
 - Strategy transfer to social studies content was incomplete without teacher reminders. — related
 - [Reminders may be essential to colonoscopy app effectiveness: a cited randomized controlled trial found equal bowel cleanliness when the app could not send reminders](reminders-essential-colonoscopy-app-effectiveness.md) — related
+- A micro-randomized trial tested the within-person effect of a mobile planning intervention on children's app engagement over 42 days — related
+- Evening planning prompts increased fifth- and sixth-graders' likelihood of studying with a vocabulary learning app the next day — related
+- [The effectiveness of planning prompts depended on plan quality: the higher the plan quality, the more likely children were to study the next day](plan-quality-moderates-prompt-effectiveness.md) — related

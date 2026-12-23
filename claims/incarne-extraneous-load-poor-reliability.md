@@ -51,3 +51,4 @@ Internal consistency analysis of the adapted Leppink Cognitive Load Questionnair
 - [Preceding worked-example demonstrations lower extraneous cognitive load in technology-enhanced learning of sectional anatomy](worked-example-demonstrations-lower-extraneous-cognitive-load.md) — related
 - [Immersive VR chest tube training shows a theoretically favourable cognitive load profile: low extraneous load, high germane load](immersive-vr-cognitive-load-profile-favourable.md) — related
 - [The recall disadvantage of multisensory VR is attributed to undesired cognitive load from manually handling low-cost VR goggles and the olfactory stimulus](vr-goggle-handling-undesired-cognitive-load.md) — related
+- [The article attributes the VR group's lower novice performance to extraneous cognitive load from interface learning and unconstrained perspective switching](vr-extraneous-cognitive-load-novices.md) — related

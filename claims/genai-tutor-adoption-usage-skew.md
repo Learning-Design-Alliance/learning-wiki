@@ -53,3 +53,4 @@ Descriptive analysis of Spring 2025 interaction logs from the ten institutions a
 - [Cumulative engagement showed staircase growth with deadline-driven peaks of 348 events on April 4th and 205 events around April 9th](cumulative-engagement-staircase-deadline-peaks.md) — related
 - [Students showed only modest engagement with GenAI functionalities during in-semester use of the feedback tool](modest-in-semester-engagement-genai-feedback-tool.md) — related
 - [Newly developed digital learning tools increase student motivation, enjoyment and engagement, but participation is usually voluntary and skewed toward senior students](digital-tools-increase-motivation-engagement-voluntary-participation.md) — related
+- [When use of a course-specific chatbot was voluntary, every sport science student who opted in tried it, but 46% used it only once and the median was two sessions over six weeks](voluntary-course-chatbot-low-repeat-use.md) — related

@@ -47,6 +47,7 @@ The review's forward-looking pedagogical recommendation is to integrate AI-power
 - [Scaffolded AI integration with teacher training and reflective tasks to reduce over-reliance](scaffolded-ai-integration-teacher-training-reflective-tasks.md)
 - [Frame learner and automated feedback as complementary rather than conflicting](frame-feedback-sources-as-complementary.md)
 - [Balance AI assistance with human tutoring to optimize learning outcomes](balance-ai-assistance-human-tutoring.md)
+- [Combine AI interventions with traditional pedagogical approaches to balance cognitive benefits against over-reliance](balance-ai-integration-with-traditional-pedagogy.md)
 
 ## Examples
 -

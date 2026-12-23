@@ -54,3 +54,5 @@ Independent-samples t-tests on a self-developed questionnaire (Cronbach's α = 0
 - [Experimental-group students rated satisfaction, learning enthusiasm, comprehension, interaction, and interest in nephrology more favorably than control students](boppps-rain-classroom-favorable-student-evaluations.md) — related
 - [Students taught with the 5E+AI model reported significantly higher learning interest, self-perceived communication competence, and course satisfaction](5e-ai-model-improved-self-report-questionnaire-dimensions.md) — related
 - [SDTM raised trainee engagement and enjoyment ratings with large effect sizes](sdtm-higher-engagement-and-enjoyment-ratings.md) — related
+- [Swimming students taught with an AI-driven wearable model had higher psychomotor scores than a conventionally taught group in a quasi-experiment (8.8 vs. 7.1)](ai-wearable-model-higher-psychomotor-swimming-scores.md) — related
+- [Blended laboratory instruction raises student-reported engagement, self-regulated learning, and satisfaction on 5-point Likert questionnaires](blended-lab-instruction-raises-engagement-srl-satisfaction.md) — related

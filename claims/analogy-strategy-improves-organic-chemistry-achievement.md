@@ -78,3 +78,4 @@ Quasi-experimental pre-test/post-test study with one experimental group (n=38) t
 - Students learning organic chemistry with the OCRA mobile prototype scored significantly higher on the post-test than students taught by traditional methods — related
 - [Scaffolding instruction produces significantly higher learning achievement than traditional instruction in undergraduate emergency language courses.](scaffolding-higher-achievement-emergency-language.md) — related
 - [Analogies in science teaching are implemented through verbal instructions, videos, and images or illustrations, often combined within one analogy](analogy-didactic-resources-verbal-video-images.md) — related
+- [Experimental-group students significantly outperformed control-group students on post-test academic achievement](integrated-strategies-post-test-achievement-advantage.md) — related

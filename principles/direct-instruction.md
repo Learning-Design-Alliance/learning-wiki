@@ -19,7 +19,7 @@ sources:
 # Direct Instruction
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 54 claims (28 for, 20 mixed, 6 against) · 63 studies (31 causal, 12 quant-synthesis, 10 review, 7 theoretical, 2 qualitative, 1 associational), `q1`–`q4` · 13 of 63 report an effect size · 44 claims rest on one study
+> **Evidence** · 55 claims (29 for, 20 mixed, 6 against) · 64 studies (32 causal, 12 quant-synthesis, 10 review, 7 theoretical, 2 qualitative, 1 associational), `q1`–`q4` · 12 of 64 report an effect size · 45 claims rest on one study
 
 ## Conditional relationship
 
@@ -100,6 +100,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [In Study 3, implicit-group students showed greater pressure consistency across tests and more often applied bandages within the 40–60 mmHg range during multitasking transfer](../claims/implicit-group-consistency-pressure-range-study3.md) [-M] — attached 2026-11-06 from Van Brakel-Van Lobenstein et al. (2025), which proposed "Favor instructional methods that facilitate implicit learning over detailed step-by-step protocols when teaching complex nursing psychomotor skills to novices"; tests this page's relationship.
 - [Explicit CVS training combined with probe questions increased children's use of unconfounded experimental designs across hands-on phases, with transfer gains sustained in both transfer tasks.](../claims/cvs-training-probe-improves-cvs-use.md) [+M] — attached 2026-11-23 from Zhe Chen et al. (1999), which proposed "Teach difficult domain-general strategies through explicit instruction combined with probe questions rather than probes or discovery alone."; tests this page's relationship.
 - [Children trained with explicit instruction and probes became good experimenters at transfer more often than untrained children (44% vs. 22% and 13%).](../claims/cvs-training-produces-good-experimenters.md) [+M] — attached 2026-11-23 from Zhe Chen et al. (1999), which proposed "Teach difficult domain-general strategies through explicit instruction combined with probe questions rather than probes or discovery alone."; tests this page's relationship.
+- [Preschool-education students' critical thinking (PENCRISAL) scores rose from pre-test to post-test in both a direct-teaching and a semi-directed workshop, but not in a non-randomised control cohort](../claims/workshops-significantly-improved-critical-thinking-prepost.md) [+W] — attached 2026-12-23 from Cornejo CO et al. (2025), which proposed "Use direct instruction with modeling and self-instruction exercises to promote critical thinking in university teacher training"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

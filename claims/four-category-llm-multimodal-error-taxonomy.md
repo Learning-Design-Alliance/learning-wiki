@@ -104,3 +104,4 @@ Descriptive observation from the error analysis of the same question sets: compu
 - [AI performance on AP Physics FRQs degrades substantially on tasks requiring visual extraction, spatial inference, or integration across sub-parts, despite strong algebraic performance](llm-physics-errors-cluster-visual-spatial-tasks.md) — a broader claim this one bears on
 - [LLM failures on the CRCI stem predominantly from visual misinterpretation rather than deficits in physics knowledge](llm-crcl-errors-predominantly-visual.md) — possibly the same claim (merge candidate)
 - [Enabling reasoning in GPT-5.2 resolves physics-error items but not visual-error items, with non-monotonic degradation on visually demanding items](reasoning-depth-interaction-error-type.md) — related
+- [Informational errors account for more than 95% of LLM incorrect responses on the TMLSE, exceeding logical and statistical errors](informational-errors-dominant-llm-failure-mode.md) — related

@@ -75,6 +75,7 @@ Well-implemented SEL programs produce measurable gains in social-emotional skill
 - [Sequence SEL intervention content by developmental stage, targeting skills most salient to each grade or age that serve as building blocks for later complex skills](developmentally-sequenced-sel-skills.md)
 - [Deliver EI workshops through a sequence covering self-awareness, empathy, and emotional detection](ei-workshop-sequence-self-awareness-empathy-detection.md)
 - [Design SEL interventions following the CASEL features of sequenced, active, focused and explicit activities](casel-sequenced-active-focused-explicit-design.md)
+- [Integrate SEL programs and teacher training into special education curricula for students with SLD](integrate-sel-and-teacher-training-special-education-sld.md)
 
 ## Examples
 - **[PATHS (Promoting Alternative Thinking Strategies)](https://www.pathseducation.com)** — sequenced elementary curriculum teaching emotion vocabulary and self-control; among the most heavily evaluated universal SEL programs.

@@ -50,5 +50,5 @@ Quasi-experimental pre-test–post-test control-group study of 44 6th graders (2
 - [Technology-supported teaching of global-education attainments produced higher post-test academic achievement than teacher-centered direct instruction in 6th-grade social studies](technology-supported-global-education-higher-posttest-achievement.md) — related
 - [A combination of learning approaches can significantly improve students' STEM learning and performance](combination-approach-improves-stem-learning.md) — related
 - [Both constructivist and teacher-centered groups improved significantly from pre-test to post-test, with a larger mean gain under the constructivist approach](both-groups-significant-gains-critical-reading.md) — related
-- [Using virtual reality in 6th-grade cell-topic teaching has a significant effect on students' academic achievement, per the authors' conclusion](vr-cell-topic-significant-achievement-effect.md) — related
+- [Sixth graders whose cell-topic lessons added a VR video scored higher on the cell achievement test than peers in classes taught without it](vr-cell-topic-significant-achievement-effect.md) — related
 - [Chatbot-assisted instruction produced significantly higher corrected permanency test scores than constructivist teaching in two control groups, with a large effect size (η² = .196)](chatbot-higher-permanency-social-studies.md) — related

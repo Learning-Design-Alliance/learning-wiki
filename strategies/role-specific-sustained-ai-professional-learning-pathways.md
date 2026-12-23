@@ -66,6 +66,7 @@ The brief recommends ongoing, collaborative, subject-specific professional learn
 - [Tailor AI literacy instructional modalities to each audience: interactive K-12 activities, discipline-specific higher-ed applications, and workflow-focused workforce workshops](tailor-ai-literacy-modalities-by-audience.md)
 - [Use one-off AI literacy workshops as entry points supported by sustained, systemic curriculum integration](workshops-as-entry-points-with-sustained-integration.md)
 - [Design subject-specific TPACK professional development for mathematics teachers, supported by institutional backing and equitable technology access](subject-specific-tpack-professional-development-math.md)
+- [Design teacher training programs for generative AI use and extend future research to other subjects and regions](teacher-training-and-expanded-research-generative-ai.md)
 
 ## Examples
 -

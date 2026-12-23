@@ -17,7 +17,7 @@ sources:
 # Design interfaces without excessive ad content and with properly formatted navigation items
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 design), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 design), `q1` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends that "interface designs should be void of the display of excessive ad contents and include proper formatting of navigation items to contribute towards an enhanced user experience". This follows from its finding that the education site served users better because it presented fewer distracting images than the e-commerce site. The strategy is implementable by removing excessive advertisements and structuring navigation items clearly.
@@ -38,7 +38,7 @@ The article recommends that "interface designs should be void of the display of 
 
 ## Claims
 
-- [Educational websites deliver users' needs better than e-commerce websites, which the authors attribute to fewer distracting images](../claims/education-sites-deliver-needs-better-than-ecommerce.md) [+W]
+- [Students made fewer fixations on an education portal homepage with few images than on an image-heavy e-commerce homepage, which they found overloaded](../claims/education-sites-deliver-needs-better-than-ecommerce.md) [+W]
 - [Interface changes based on the heuristic evaluation added user feedback, an exit option, and a help mechanism](../claims/pemt-revision-feedback-exit-help.md) [+W]
 
 ## Related Strategies

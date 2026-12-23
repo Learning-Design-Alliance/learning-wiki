@@ -13,7 +13,7 @@ generated:
 # Cognitive Apprenticeship
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 16 claims (10 for, 4 mixed, 2 against) · 12 studies (6 causal, 3 qualitative, 2 theoretical, 1 associational), `q1`–`q3` · 0 of 12 report an effect size · 16 claims rest on one study
+> **Evidence** · 17 claims (11 for, 4 mixed, 2 against) · 13 studies (7 causal, 3 qualitative, 2 theoretical, 1 associational), `q1`–`q3` · 1 of 13 report an effect size · 17 claims rest on one study
 
 ## Description
 Cognitive apprenticeship is the theory that complex thinking is learned through modeled expert performance, coached participation, scaffolding, articulation, reflection, and gradual fading in authentic tasks.
@@ -36,6 +36,7 @@ Cognitive apprenticeship is the theory that complex thinking is learned through 
 - [Level of scaffolding significantly affects introductory physics students' physics self-diagnosis performance, with outline-plus-rubric support yielding the highest diagnosis grades](../claims/scaffolding-level-affects-physics-self-diagnosis.md) [+W] — attached 2026-11-17 from E. Cohen et al. (2008), which proposed "Cognitive apprenticeship framing of scaffolded self-diagnosis tasks"; tests this page's relationship.
 - [Rubric scaffolding specifically improves diagnosis of presentation mistakes: the outline-plus-rubric group outperformed both other groups, which did not differ from each other](../claims/rubric-improves-presentation-self-diagnosis.md) [+W] — attached 2026-11-17 from E. Cohen et al. (2008), which proposed "Cognitive apprenticeship framing of scaffolded self-diagnosis tasks".
 - [Instructors' reported troubleshooting teaching practices largely align with the cognitive apprenticeship model (asking questions, coaching, verbalizing reasoning, modeling, fading support)](../claims/troubleshooting-teaching-aligns-cognitive-apprenticeship.md) [+W] — attached 2026-11-17 from Dimitri R. Dounas-Frazer et al. (2016), which proposed "Cognitive apprenticeship as a framework for troubleshooting instruction in electronics labs".
+- [Extended coaching outperformed extended modelling in interpreting dynamic sonographic imagery, a small-to-medium effect](../claims/extended-coaching-beats-modelling-dynamic-image-interpretation.md) [+W] — attached 2026-12-23 from Darici D et al. (2025), which proposed "Cognitive apprenticeship framework as the organising theory of the modelling–coaching trade-off".
 
 ## Related Theories
 

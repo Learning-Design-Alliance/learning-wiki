@@ -73,3 +73,4 @@ Qualitative thematic analysis of 112 student reflections from the 12-week course
 - [AI use raised ethical dilemmas about empathy and academic integrity while fostering metacognitive reflection through fact-checking](ai-ethics-dilemmas-metacognitive-fact-checking.md) — related
 - [Interviews indicate GenAI use followed a stage-related cognitive-load pattern (initially higher effort, then reduced) and raised concerns about thinking depth and ownership](interviews-genai-load-pattern-ownership.md) — related
 - [Students reported three mechanisms by which AI-supported feedback fostered critical thinking: cognitive participatory evaluation, feedback-driven reflection, and scaffolded analytical reasoning](ai-feedback-mechanisms-three-themes.md) — related
+- [Students in the AI-assisted model reported anxiety about loss of epistemic authority, heightened cognitive load, and difficulty interpreting chatbot responses](chatbot-cognitive-epistemic-concerns.md) — related

@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2026
 sources:
-  - id: chartash-david-2026
+  - id: sharma-et-al-2026
     resource: "https://doi.org/10.2196/74301"
-    title: "Chartash David, Jones Geraint, Mergen Marvin, Sanverdi Mustafa, Sharma Vanshika, Park Sohee, Voinescu Alexandra, Jacobs Chris. (2026). Medical Students’ Experiences With Virtual Reality Simulation Training: Qualitative Study. JMIR Medical Education. https://doi.org/10.2196/74301"
-    author: Chartash David, Jones Geraint, Mergen Marvin, Sanverdi Mustafa, Sharma Vanshika, Park Sohee, Voinescu Alexandra, Jacobs Chris
+    title: "Sharma, V., Park, S., Voinescu, A., & Jacobs, C. (2026). Medical Students’ Experiences With Virtual Reality Simulation Training: Qualitative Study. JMIR Medical Education. https://doi.org/10.2196/74301"
+    author: "Sharma, V., Park, S., Voinescu, A., & Jacobs, C."
     q: 2
     i: "?"
     kind: qualitative
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Participants reported that VR training required active decision-making, supported applying theory to practice, and increased their sense of preparedness and confidence for real clinical scenarios. [→ Chartash David 2026](#chartash-david-2026)
+`q2 i?` Participants reported that VR training required active decision-making, supported applying theory to practice, and increased their sense of preparedness and confidence for real clinical scenarios. [→ Sharma et al. 2026](#sharma-et-al-2026)
 
 ## Evidence
 
-### Chartash David 2026
+### Sharma et al. 2026
 
-Chartash David, Jones Geraint, Mergen Marvin, Sanverdi Mustafa, Sharma Vanshika, Park Sohee, Voinescu Alexandra, Jacobs Chris. (2026). Medical Students’ Experiences With Virtual Reality Simulation Training: Qualitative Study. JMIR Medical Education. https://doi.org/10.2196/74301
+Sharma, V., Park, S., Voinescu, A., & Jacobs, C. (2026). Medical Students’ Experiences With Virtual Reality Simulation Training: Qualitative Study. JMIR Medical Education. https://doi.org/10.2196/74301
 
 `q2 · i?` · `qualitative · r3`
 

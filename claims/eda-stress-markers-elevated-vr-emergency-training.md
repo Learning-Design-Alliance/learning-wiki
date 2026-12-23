@@ -94,3 +94,4 @@ Significance testing of the EDA phase differences in the same analysis: "The dif
 - [Firefighters trained under VR-simulated stress achieved lower accuracy scores during the training phase than firefighters trained under routine conditions](vr-stress-training-lower-accuracy.md) — related
 - [Negative affect increases after the scenario in the sample as a whole, with no significant difference between immersive and desktop VR groups](negative-affect-increased-no-group-difference.md) — related
 - [The effect of VR interaction modality on cognitive-load physiology in an IVR serious game is phase-dependent, with no uniform main effect on blink rate or EDA peaks](ivr-interaction-modality-cognitive-load-phase-dependent.md) — related
+- [Nursing students' mean heart rate fell and several heart rate variability measures changed during a short VR game or relaxation session, with no comparison group](ivr-ecg-hrv-relaxed-state.md) — related

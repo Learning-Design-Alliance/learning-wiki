@@ -55,3 +55,5 @@ Dependent-sample t-tests within each arm of the RCT showed significant pretest-t
 - [Both game-based and self-study learning significantly improved diabetes knowledge from pretest to post-test](both-conditions-improved-diabetes-knowledge.md) — related
 - [Scores rose significantly from pre-test to post-test in both groups, with a larger mean gain in the flipped classroom group](within-group-pre-post-gains-both-methods.md) — related
 - [Self-efficacy for patient safety did not differ between the game, e-module, and control groups](no-group-difference-patient-safety-self-efficacy.md) — related
+- [Both VR and lecture groups improved fire-safety knowledge significantly from pre- to post-test](both-groups-prepost-knowledge-gains-fire-safety.md) — related
+- [Nursing students rated their patient safety competency higher after both metaverse-based and conventional operating room training](patient-safety-nursing-gains-both-training-modes.md) — related

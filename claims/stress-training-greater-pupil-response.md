@@ -47,3 +47,4 @@ Mixed ANOVAs on pupillometry during familiarization, using a novel analysis appr
 - [Stress-trained firefighters showed lower stationary gaze entropy than control-trained firefighters during familiarization, especially in initial trials](stress-training-lower-gaze-entropy.md) — related
 - [Firefighters trained under VR-simulated stress achieved lower accuracy scores during the training phase than firefighters trained under routine conditions](vr-stress-training-lower-accuracy.md) — related
 - [Perceived workload and state anxiety rose from familiarization to training, and the stress group reported worse perceived performance and greater frustration](vr-stress-workload-anxiety.md) — related
+- [Neither distractor modality nor condition altered pupil-dilation-based cognitive alertness in the VR cup-stacking task](pupil-dilation-alertness-unaffected-by-distractors.md) — related

@@ -59,3 +59,4 @@ Descriptive UEQ and IPQ results from the feasibility study (n = 32), scored per 
 - PXI results indicate moderately high player experience with audiovisual appeal highest — related
 - [Personalization did not improve Attractiveness ratings, and no significant effects were found on the Stimulation subscale](personalization-no-enjoyment-benefit.md) — related
 - [The IVR application performed better than average on all IPQ subscales compared to igroup database reference data](ivr-ipq-above-average-presence.md) — reports the opposite
+- Quality of Experience for the olfactory IVR system was high, with all dimensions above 4.0 except distraction — related

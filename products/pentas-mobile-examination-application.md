@@ -13,7 +13,7 @@ generated:
 # PENTAS mobile examination application
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A mobile examination application operated by SMK 5 Kota Tangerang for administering semester-change assessment tests to vocational high-school students.
@@ -23,7 +23,6 @@ A mobile examination application operated by SMK 5 Kota Tangerang for administer
 - **PENTAS mobile examination application at SMK 5 Kota Tangerang**: PENTAS is a mobile application used by SMK 5 Kota Tangerang for answering exam questions during semester-change assessment tests, which the school conducts "to see the development of students in learning activities". The article evaluates its usability with the SUS method and finds the average score of 46.00 falls into the Unacceptable category, so the application is judged not good for use. (A. Saputra (2019))
 
 ### Claims
-- [The PENTAS examination application receives an average SUS score of 46.00, which falls into the Unacceptable category](../claims/pentas-sus-score-46-unacceptable.md) [+M]
 
 ## Related Products and Programmes
 -

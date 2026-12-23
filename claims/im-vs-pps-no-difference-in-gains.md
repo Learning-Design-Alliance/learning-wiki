@@ -54,3 +54,4 @@ Between-group comparison in the randomized trial (30 students per module, matche
 - [Simulator-based teaching produced higher overall knowledge scores than traditional PowerPoint-based teaching in medical students](simulator-teaching-higher-total-score-than-lecture.md) — related
 - Web-based multimedia virtual simulation embedded in PowerPoint teaching increases Form Four students' achievement on the Islamic Studies pilgrimage topic compared with PowerPoint teaching without simulation — related
 - [The eBook and PowerPoint groups did not differ in pre-test cell identification scores](no-pretest-difference-ime-tpp.md) — related
+- [Gamification-based teaching produced higher MCQ test scores than lecture-based teaching on infertility and abortion topics in a randomized trial of health professions students](gamification-higher-mcq-scores-than-lecture-infertility-abortion.md) — related

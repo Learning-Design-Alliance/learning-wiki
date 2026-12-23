@@ -66,3 +66,4 @@ Descriptive results from the quasi-experimental study (intervention n = 31, cont
 - [In Phase 3 of the FireGuard program, contextual VR training achieved larger post-test learning gains than non-contextual VR training on the same hardware and facts](contextual-vr-larger-gains-noncontextual-fireguard.md) — a narrower finding that bears on this claim
 - [The experimental group started with a lower pre-test mean but achieved a higher post-test mean than the control group](smrpg-pre-post-descriptives-law-groups.md) — related
 - VR training increased reflective thinking and decision-making more than traditional training in ECE trainees — related
+- [Descriptive knowledge gains of 42% in the Merrill group versus 25% in the control group at post-test](merrill-group-42-percent-versus-control-25-percent-gain.md) — related

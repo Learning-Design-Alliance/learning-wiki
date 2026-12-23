@@ -48,3 +48,4 @@ Results-by-institution analysis computed from Table 5 and shown in Figure 1; the
 ## Related Claims
 - [The experimental group showed large gains in high-level performance on every component, with the largest rises on the operational and motivational components](component-level-gains-experimental-group.md) — related
 - [Teachers who achieve high-dosage CAL practice show strong initial buy-in, a clear implementation strategy for practice timing, and close monitoring with follow-up](high-dosage-cal-teachers-buy-in-strategy-monitoring.md) — related
+- [The share of future teachers self-rated at the high communicative-tolerance level rose from 11% to 43% in a chatbot-design group and stayed at 14% in the control group](high-tolerance-level-gain-experimental-group.md) — related

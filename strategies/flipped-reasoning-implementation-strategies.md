@@ -57,6 +57,7 @@ The article's discussion offers concrete implementation recommendations: upload 
 - [Upload more concise pre-class materials and provide presentation tutorial guidance when running the WeChat flipped-TBL blended model](wechat-blended-concise-materials-presentation-guidance.md)
 - [Trainee-recommended enhancements to the blended BOPPPS–SPOC course](trainee-recommended-blended-course-enhancements.md)
 - [Reinforce student accountability and preparedness in flipped classrooms via in-class review of pre-class formative quizzes, low-stakes readiness quizzes, and trained small-group facilitators](fc-accountability-facilitator-training-strategy.md)
+- [Extend the blended laboratory model (micro-lectures, quizzes, station rotations, case discussions, reflections) to other foundational medical courses](extend-blended-lab-model-other-medical-courses-strategy.md)
 
 ## Examples
 -

@@ -45,3 +45,4 @@ Paired t-tests on the Morgan-Jinks scale sub-dimensions showed talent, context, 
 ## Related Claims
 - [Student academic self-efficacy is significantly and positively correlated with self-esteem and general self-efficacy among left-behind children](cl-ase-correlated-self-esteem-gse.md) — related
 - [In one single-group pre-post study with no comparison group, left-behind children's self-rated academic self-efficacy, self-esteem, and general self-efficacy scores rose significantly from pre-test to post-test after the Latino Dance intervention](cl-latino-dance-increases-lbc-self-efficacy.md) — a broader claim this one bears on
+- [The Sustaining Effort & Persistence self-rated self-efficacy sub-dimension increased significantly from pre-test to post-test after peer-assisted simulation in one uncontrolled pre-post study (10.48 to 11.59, p = 0.026)](sustaining-effort-persistence-increased-peer-simulation.md) — related

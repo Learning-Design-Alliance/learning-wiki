@@ -54,6 +54,11 @@ The article's implications section recommends concrete steps for schools adoptin
 - [Foster communities of practice for AI governance instead of rigid top-down policies](communities-of-practice-for-ai-governance.md)
 - [Train education stakeholders on benefits, limitations, and risks of AI tools and implement data-protection policies](responsible-ai-use-training-and-policies.md)
 - [Implementation recommendations: teacher training in prompt design, syllabus use rules, gradual topic-by-topic rollout, and combined traditional controls](gradual-chatbot-implementation-recommendations.md)
+- [Recommendations for integrating chatbots into Ukrainian language teaching](chatbot-integration-recommendations-ukrainian.md)
+- [Integrate AI-based chatbots into curriculum gradually with teacher training as part of differentiated learning](gradual-chatbot-curriculum-integration-teacher-training.md)
+- [Guidance strategies for responsible, critical, and AI-literate student use of writing chatbots](responsible-ai-literacy-chatbot-strategies.md)
+- [Deploy chatbots strategically as first-line support for factual course content while training teachers to integrate them into course design](strategic-chatbot-deployment-first-line-support.md)
+- [Strengthen technological tool training, guide internet resource use, and optimize course difficulty based on student feedback](technology-integration-support-recommendations-writing.md)
 
 ## Examples
 -

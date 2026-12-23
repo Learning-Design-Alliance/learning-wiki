@@ -75,3 +75,4 @@ Same review-of-reviews synthesis, drawing on the included systematic reviews. It
 - [ITS adoption is limited by instructors' lack of programming skills and high outsourcing costs](its-barriers-programming-skills-and-cost.md) — a narrower finding that bears on this claim
 - During the COVID-19 closure of educational institutions in Burkina Faso, the National Public Health School was unable to maintain teaching continuity using ICTs, suspending educational activities for approximately 2.5 months — a narrower finding that bears on this claim
 - Assisted clustering grouped the professors into three clusters strongly influenced by the pedagogical factor — related
+- [Teachers saw pedagogical potential in chatbots but reported limited technical preparedness and infrastructure barriers](teacher-readiness-barriers-chatbot-integration.md) — a narrower finding that bears on this claim

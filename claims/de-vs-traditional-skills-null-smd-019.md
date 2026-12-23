@@ -10,10 +10,10 @@ generated:
 evidence_strength: weak
 newest_evidence: 2019
 sources:
-  - id: marusic-ana-2019
+  - id: kyaw-et-al-2019
     resource: "https://doi.org/10.2196/12967"
-    title: "Marusic Ana, Gartmeier Martin, Dogas Varja, Vidak Marin, Bedard Chloe, Giordano Andrea, Kyaw Bhone Myint, Posadzki Pawel, Paddock Sophie, Car Josip, Campbell James, Tudor Car Lorainne. (2019). Effectiveness of Digital Education on Communication Skills Among Medical Students: Systematic Review and Meta-Analysis by the Digital Health Education Collaboration. Journal of Medical Internet Research. https://doi.org/10.2196/12967"
-    author: Marusic Ana, Gartmeier Martin, Dogas Varja, Vidak Marin, Bedard Chloe, Giordano Andrea, Kyaw Bhone Myint, Posadzki Pawel, Paddock Sophie, Car Josip, Campbell James, Tudor Car Lorainne
+    title: "Kyaw, B. M., Posadzki, P., Paddock, S., Car, J., Campbell, J., & Tudor Car, L. (2019). Effectiveness of Digital Education on Communication Skills Among Medical Students: Systematic Review and Meta-Analysis by the Digital Health Education Collaboration. Journal of Medical Internet Research. https://doi.org/10.2196/12967"
+    author: "Kyaw, B. M., Posadzki, P., Paddock, S., Car, J., Campbell, J., & Tudor Car, L."
     q: 2
     i: 0
     kind: quant-synthesis
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i0` Meta-analysis of three studies comparing digital education with traditional learning found no statistically significant difference in postintervention communication skills scores (SMD=–0.19; 95% CI –0.9 to 0.52; I2=86%). [→ Marusic Ana 2019](#marusic-ana-2019)
+`q2 i0` Meta-analysis of three studies comparing digital education with traditional learning found no statistically significant difference in postintervention communication skills scores (SMD=–0.19; 95% CI –0.9 to 0.52; I2=86%). [→ Kyaw et al. 2019](#kyaw-et-al-2019)
 
 ## Evidence
 
-### Marusic Ana 2019
+### Kyaw et al. 2019
 
-Marusic Ana, Gartmeier Martin, Dogas Varja, Vidak Marin, Bedard Chloe, Giordano Andrea, Kyaw Bhone Myint, Posadzki Pawel, Paddock Sophie, Car Josip, Campbell James, Tudor Car Lorainne. (2019). Effectiveness of Digital Education on Communication Skills Among Medical Students: Systematic Review and Meta-Analysis by the Digital Health Education Collaboration. Journal of Medical Internet Research. https://doi.org/10.2196/12967
+Kyaw, B. M., Posadzki, P., Paddock, S., Car, J., Campbell, J., & Tudor Car, L. (2019). Effectiveness of Digital Education on Communication Skills Among Medical Students: Systematic Review and Meta-Analysis by the Digital Health Education Collaboration. Journal of Medical Internet Research. https://doi.org/10.2196/12967
 
 `q2 · i0` · `quant-synthesis · r3`
 

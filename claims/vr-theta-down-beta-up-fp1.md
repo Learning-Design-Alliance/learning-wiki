@@ -67,3 +67,4 @@ Same Fp1 relative-power t-test analysis during initial viewing; theta power was 
 ## Related Claims
 - [VR-based language learning significantly increases EFL learners' cognitive absorption measured by EEG alpha/beta ratio](vr-increases-efl-cognitive-absorption-eeg.md) — related
 - [Frontal theta activity differed significantly between easy and hard VR shooting difficulty levels in trained police officers](frontal-theta-easy-hard-difficulty-vr-shooting.md) — related
+- [Immersive condition showed 0.38 higher normalized learning gain and lower theta-band EEG power indicating less overload](immersive-metaverse-learning-gain-theta-eeg.md) — related

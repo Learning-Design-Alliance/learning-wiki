@@ -61,3 +61,4 @@ Benchmark of 600 stratified-sampled CDLE multiple-choice questions submitted ind
 - [GPT-4o-RAG significantly outperformed GPT-4o in Applied Nutrition and Clinical Nutrition categories but was non-significantly lower in the other five categories it trailed in](gpt4o-rag-category-advantage-clinical-nutrition.md) — related
 - Scaling test-time compute improves LLM reasoning but shows diminishing returns and steeply escalating costs — related
 - [Overall accuracy on DUS Clinical Sciences questions differs significantly across eight deployed LLM-based systems, with ChatGPT-5 Thinking highest (94.26%) and DeepSeek-v3.1 lowest (80.92%)](dus-llm-accuracy-varies-by-model.md) — related
+- [GPT-5.2 and Gemini 3 Pro significantly outperformed GPT-4o and GPT-3.5 on the TMLSE](gpt-5-2-gemini-outperform-earlier-llms-tmlse.md) — related

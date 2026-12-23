@@ -11,18 +11,18 @@ evidence_strength: weak
 newest_evidence: 2024
 recheck_by: 2027
 sources:
-  - id: lesselroth-blake-2024
+  - id: yamamoto-et-al-2024
     resource: "https://doi.org/10.2196/58753"
-    title: "Lesselroth Blake, Berg Helen, Komasawa Nobuyasu, Hui Vanessa W, Leung Doris G, Lo Chi Ngai, Yamamoto Akira, Koda Masahide, Ogawa Hiroko, Miyoshi Tomoko, Maeda Yoshinobu, Otsuka Fumio, Ino Hideo. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753"
-    author: Lesselroth Blake, Berg Helen, Komasawa Nobuyasu, Hui Vanessa W, Leung Doris G, Lo Chi Ngai, Yamamoto Akira, Koda Masahide, Ogawa Hiroko, Miyoshi Tomoko, Maeda Yoshinobu, Otsuka Fumio, Ino Hideo
+    title: "Yamamoto, A., Koda, M., Ogawa, H., Miyoshi, T., Maeda, Y., Otsuka, F., & Ino, H. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753"
+    author: "Yamamoto, A., Koda, M., Ogawa, H., Miyoshi, T., Maeda, Y., Otsuka, F., & Ino, H."
     q: 2
     i: "?"
     kind: causal
     rigour: 1
-  - id: lesselroth-blake-2024-2
+  - id: yamamoto-et-al-2024-2
     resource: "https://doi.org/10.2196/58753"
-    title: "Lesselroth Blake, Berg Helen, Komasawa Nobuyasu, Hui Vanessa W, Leung Doris G, Lo Chi Ngai, Yamamoto Akira, Koda Masahide, Ogawa Hiroko, Miyoshi Tomoko, Maeda Yoshinobu, Otsuka Fumio, Ino Hideo. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753"
-    author: Lesselroth Blake, Berg Helen, Komasawa Nobuyasu, Hui Vanessa W, Leung Doris G, Lo Chi Ngai, Yamamoto Akira, Koda Masahide, Ogawa Hiroko, Miyoshi Tomoko, Maeda Yoshinobu, Otsuka Fumio, Ino Hideo
+    title: "Yamamoto, A., Koda, M., Ogawa, H., Miyoshi, T., Maeda, Y., Otsuka, F., & Ino, H. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753"
+    author: "Yamamoto, A., Koda, M., Ogawa, H., Miyoshi, T., Maeda, Y., Otsuka, F., & Ino, H."
     q: 2
     i: "?"
     kind: causal
@@ -37,14 +37,14 @@ sources:
 > **Design limits** · Lesselroth Blake 2024: no comparison group (read from the study by two models, 2026-12-13)
 
 ## Subclaims
-`q1 i?` No excessive tension or anxiety was observed, and no GPT responses contained statements that could harm learners' safety. [→ Lesselroth Blake 2024](#lesselroth-blake-2024)
-`q1 i?` Fabrications were common during alpha-testing with GPT-3.5 Turbo but the change to GPT-4 and GPT-4 Turbo significantly reduced them to a practical level. [→ Lesselroth Blake 2024 (2)](#lesselroth-blake-2024-2)
+`q1 i?` No excessive tension or anxiety was observed, and no GPT responses contained statements that could harm learners' safety. [→ Yamamoto et al. 2024](#yamamoto-et-al-2024)
+`q1 i?` Fabrications were common during alpha-testing with GPT-3.5 Turbo but the change to GPT-4 and GPT-4 Turbo significantly reduced them to a practical level. [→ Yamamoto et al. 2024 (2)](#yamamoto-et-al-2024-2)
 
 ## Evidence
 
-### Lesselroth Blake 2024
+### Yamamoto et al. 2024
 
-Lesselroth Blake, Berg Helen, Komasawa Nobuyasu, Hui Vanessa W, Leung Doris G, Lo Chi Ngai, Yamamoto Akira, Koda Masahide, Ogawa Hiroko, Miyoshi Tomoko, Maeda Yoshinobu, Otsuka Fumio, Ino Hideo. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753
+Yamamoto, A., Koda, M., Ogawa, H., Miyoshi, T., Maeda, Y., Otsuka, F., & Ino, H. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753
 
 `q2 · i?` · `causal · r1`
 
@@ -52,9 +52,9 @@ Safety evaluation based on the authors' review of conversation logs and learner 
 
 > "No excessive tension or anxiety associated with learning was observed during the simulations. Furthermore, responses from the GPT throughout the study period did not contain any statements that could harm learners' safety, and no students reported such concerns"
 
-### Lesselroth Blake 2024 (2)
+### Yamamoto et al. 2024 (2)
 
-Lesselroth Blake, Berg Helen, Komasawa Nobuyasu, Hui Vanessa W, Leung Doris G, Lo Chi Ngai, Yamamoto Akira, Koda Masahide, Ogawa Hiroko, Miyoshi Tomoko, Maeda Yoshinobu, Otsuka Fumio, Ino Hideo. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753
+Yamamoto, A., Koda, M., Ogawa, H., Miyoshi, T., Maeda, Y., Otsuka, F., & Ino, H. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753
 
 `q2 · i?` · `causal · r1`
 

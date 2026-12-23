@@ -76,3 +76,4 @@ Univariate meta-regression investigating sources of the moderate heterogeneity i
 - [Cronbach's alpha is below 0.7 for every competency scale, which the authors attribute to the heterogeneity of SJT domains](sjt-cronbach-alpha-below-07-per-competency.md) — related
 - [First impression ratings formed a moderately internally consistent scale across MMI stations (α = 0.71), about equal to the internal consistency of MMI performance ratings (α = 0.69)](fir-internal-consistency-alpha-071.md) — related
 - [The OSCE total score correlates moderately with the post-course knowledge test (r = 0.38), supporting combined use of OSCE and MCQ](osce-total-score-correlates-with-knowledge-test.md) — related
+- [Total v-OSCE internal consistency via Cronbach's alpha is 0.66, and all stations except the electrocardiogram station correlate significantly with total score](vosce-cronbach-alpha-ecg-station-exception.md) — related

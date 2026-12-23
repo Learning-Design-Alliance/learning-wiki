@@ -58,3 +58,4 @@ A 12-item 5-point Likert satisfaction questionnaire (Cronbach's alpha 0.93) was 
 - [Students expressed high satisfaction with the flipped classroom methodology across theoretical and practical credits, teaching quality and organisation](flipped-classroom-student-satisfaction-credits-teaching.md) — related
 - [Flipped-classroom students showed no greater satisfaction, preference, or interest in ocular trauma than lecture-based students](flipped-classroom-no-satisfaction-preference-interest-gain.md) — reports the opposite
 - [Medical students typically indicate a preference for flipped classroom active learning environments over traditional lecture-based instruction](students-prefer-flipped-over-lecture.md) — related
+- 72% of students preferred CBPD-CM over didactic lectures, with majorities reporting increased interest, satisfaction, and active learning — related

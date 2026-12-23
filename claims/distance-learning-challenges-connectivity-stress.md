@@ -70,4 +70,4 @@ Effectiveness-domain survey item on stress (Table 2). The article reports stress
 - [Legal and technical issues are described as the main challenges of developing and using virtual patients](vp-challenges-legal-technical.md) — related
 - [Students describe HoloPatient simulation positively (concentration, edutainment, practical learning) but report Wi-Fi instability and cybersickness as barriers](holopatient-qualitative-themes-experiences-barriers.md) — related
 - [Staying motivated was the most pervasive challenge of learning remotely, and students missed instructor feedback, peer collaboration, and hands-on experiences](motivation-and-lost-interaction-challenges-remote.md) — related
-- [Students and teachers using online platforms encounter challenges including unstable internet connections and the need to self-organise the learning process](online-learning-challenges-connectivity-self-organisation.md) — related
+- Students and teachers using online platforms encounter challenges including unstable internet connections and the need to self-organise the learning process — related

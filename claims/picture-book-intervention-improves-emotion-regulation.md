@@ -74,3 +74,4 @@ Post-intervention comparison in the Discussion section of the same cluster rando
 - [The picture-book intervention increased positive emotion-regulation strategy use relative to control, while the negative-strategy between-group difference did not reach significance](picture-book-strategy-type-group-interaction.md) — related
 - [Descriptive perception-scale results indicated more favorable student engagement in the PBL–STEAM–UDL condition across emotional engagement, cognitive persistence, and emotional regulation](descriptive-engagement-favorable-pbl-steam-udl.md) — related
 - [Mixed ANOVA shows significant Group × Time interactions for the primary outcomes in the randomized controlled trial](soroban-intervention-group-time-interaction-primary-outcomes.md) — related
+- [Descriptive engagement differences favored the experimental group on all three perception-scale dimensions](engagement-dimension-differences-descriptive.md) — related

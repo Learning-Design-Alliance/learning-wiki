@@ -120,3 +120,4 @@ Random effects meta-analysis of intraclass correlation coefficients between OSCE
 - [Assessment instruments for value attitudes and achievement showed acceptable internal consistency and scoring reliability](geogebra-study-assessment-instrument-reliability.md) — related
 - [Graduation-project rubric assessment mapped four dimensions onto key sustainability competencies and achieved excellent interrater reliability (ICC = 0.87), though reviewers could not be blinded to cohort](graduation-rubric-assessment-icc-0-87.md) — a narrower finding that bears on this claim
 - [Inter-rater reliability of physical exam checklist scores was excellent (ICC = 0.965)](pe-checklist-icc-0-965-excellent.md) — related
+- [Inter-rater agreement across the four practical v-OSCE stations is good to excellent (ICC 0.83–0.93)](vosce-inter-rater-agreement-practical-stations.md) — a narrower finding that bears on this claim

@@ -17,7 +17,7 @@ sources:
 # Use interactive online tools (interactive video lectures, virtual laboratories, AR/VR, chatbots, forums, online conferences) to provide education access in remote regions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 associational), `q1` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends deploying interactive online tools rather than standard online tools when providing education in isolated areas. Its conclusion is that the comparison of learning outcomes and self-assessment "has revealed the effectiveness of the latter", naming interactive video lectures and online courses, virtual laboratories and mobile applications, AR and VR explanations, chatbots, forums, and online conferences. The strategy targets situations where conventional educational institutions are unavailable or ineffective.
@@ -39,10 +39,7 @@ The article recommends deploying interactive online tools rather than standard o
 
 ## Claims
 
-- [Interactive online tools were more effective than traditional online tools for learning outcomes and self-assessment of higher education students studying mathematics and English](../claims/interactive-online-tools-more-effective-remote-regions.md) [+W]
-- [Online learning offers flexible scheduling, access to educational content, and communication with instructors and other students via the Internet](../claims/online-learning-advantages-flexibility-access-communication.md) [+W]
-- [Students and teachers using online platforms encounter challenges including unstable internet connections and the need to self-organise the learning process](../claims/online-learning-challenges-connectivity-self-organisation.md) [~W]
-- [Educational test simulators and gamified tasks serve as the means of monitoring the results of higher education students in online learning](../claims/test-simulators-gamified-tasks-monitor-results.md) [+W]
+- [University students taught with interactive online tools scored higher on a combined results and self-rating index than students taught with traditional online tools](../claims/interactive-online-tools-more-effective-remote-regions.md) [+W]
 
 ## Related Strategies
 

@@ -55,3 +55,4 @@ In the same RCT of 120 students, ANCOVA with baseline scores as covariates found
 - [Experiential learning produces smaller increases in systolic blood pressure and pulse rate after pit and fissure sealant than Tell-Show-Do](el-smaller-sbp-pr-increases-vs-tsd.md) — related
 - [Systolic and diastolic blood pressure show no significant change after 3 or 6 months of either education intervention](blood-pressure-unchanged-education.md) — related
 - [Heart rate decreased across the 20-minute VR learning session while blood pressure remained stable, indicating the session was well tolerated](hr-decreased-stable-bp-vr-session.md) — related
+- [Immersive VR education reduces preoperative heart rate but not systolic blood pressure relative to attention-matched in-person education](vr-preop-education-physiological-stress-laminectomy.md) — related

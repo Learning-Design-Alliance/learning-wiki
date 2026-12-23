@@ -1,6 +1,6 @@
 ---
 type: claim
-title: A multifaceted information-skills elective produced pre-post gains across search-related tasks among medical students, including assessing reliability/validity of web information (2.59 to 3.77)
+title: "After a multifaceted information-skills elective, medical students scored higher on search-related tasks than before it, including assessing reliability/validity of web information (2.59 to 3.77)"
 description: A multifaceted information-skills elective produced pre-post gains across search-related tasks among medical students, including assessing reliability/validity of web information (2.59 to 3.77)
 id: information-skills-elective-task-gains
 status: review
@@ -9,26 +9,26 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-11-01
+source_checked: 2026-12-23
 sources:
   - id: kyriakoulis-konstantinos-2016
     resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/"
     title: "Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki. (2016). Educational strategies for teaching evidence-based practice to undergraduate health students: systematic review. Journal of Educational Evaluation for Health Professions. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/"
     author: Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki
-    q: 3
+    q: 2
     i: "?"
     kind: review
     rigour: 2
 ---
 
-# A multifaceted information-skills elective produced pre-post gains across search-related tasks among medical students, including assessing reliability/validity of web information (2.59 to 3.77)
+# After a multifaceted information-skills elective, medical students scored higher on search-related tasks than before it, including assessing reliability/validity of web information (2.59 to 3.77)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2016 · checked against its sources 2026-11-01 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · review `r2` · `q2`
+> **Currency** · newest study 2016 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` A multifaceted course (exercises, small group discussion, didactic lecture) produced pre-post mean score gains across tasks including defining the topic (3.06 to 3.87), finding evidence-based information (3.03 to 3.87), and assessing reliability/validity of information on the web (2.59 to 3.77). [→ Kyriakoulis Konstantinos 2016](#kyriakoulis-konstantinos-2016)
+`q2 i?` In one pre-post study without a control group, a multifaceted course (exercises, small group discussion, didactic lecture) was followed by higher mean scores across tasks including defining the topic (3.06 to 3.87), finding evidence-based information (3.03 to 3.87), and assessing reliability/validity of information on the web (2.59 to 3.77). [→ Kyriakoulis Konstantinos 2016](#kyriakoulis-konstantinos-2016)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou Chrysoula, Patelarou Evridiki. (2016). Educational strategies for teaching evidence-based practice to undergraduate health students: systematic review. Journal of Educational Evaluation for Health Professions. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/
 
-`q3 · i?` · `review · r2`
+`q2 · i?` · `review · r2`
 
-Pre-post evaluation of a multifaceted information-skills elective for 2nd and 3rd year medical students (n=51) in the US. Table 2 reports pre-post mean gains including "Defining the topic: 3.06 vs. 3.87", "Finding evidence-based information: 3.03 vs. 3.87", and "Assessing the reliability/validity of information on the web: 2.59 vs. 3.77".
+This systematic review summarises one included study (Morley et al., 2012), a pre-post evaluation without a control group of a multifaceted information-skills elective for 2nd and 3rd year medical students (n=51) in the US. Table 2 reports pre-post mean gains including "Defining the topic: 3.06 vs. 3.87", "Finding evidence-based information: 3.03 vs. 3.87", and "Assessing the reliability/validity of information on the web: 2.59 vs. 3.77".
 
 > "Defining the topic: 3.06 vs. 3.87"
 

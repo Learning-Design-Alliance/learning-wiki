@@ -74,4 +74,4 @@ Student feedback quoted verbatim in the open-ended questions analysis; some stud
 - [A small number of MF + CBL students did not favour the model because it was more time consuming and energy consuming than self-study](mf-cbl-time-energy-dissatisfaction.md) — related
 - Most TFC students found pre-class preparation efficient and reported improved teamwork, communication, presentation, clinical problem-solving and accountability — related
 - [Flipped classroom approaches do not significantly, consistently, or meaningfully improve medical student examination performance, despite positive student perceptions of learning gains](fc-inconsistent-exam-performance-gains.md) — related
-- [Most students perceive CCM-FC as helpful for understanding, organizing, and reviewing course content, though some report practical and collaborative challenges](ccm-fc-student-perceptions-qualitative.md) — related
+- [About two thirds of students would use collaborative concept mapping in flipped classes again, while others cited workload and group arrangements](ccm-fc-student-perceptions-qualitative.md) — related

@@ -48,5 +48,5 @@ Dimensional analysis of the two cognitive-load subscales in the same quasi-exper
 - [Working Memory](../learner-variables/working-memory.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Learning engagement (emotional and cognitive) is higher in a VR-based teaching group than in a control group](vr-environment-higher-engagement.md) — related
+- [Engineering students taught in VR rated their emotional and cognitive engagement slightly higher than classmates taught with PowerPoint, with no significance test reported](vr-environment-higher-engagement.md) — related
 - [Learning special relativity with the VR system incurs significantly lower cognitive load than learning with textbooks](vr-relativity-lower-cognitive-load.md) — a broader claim this one bears on

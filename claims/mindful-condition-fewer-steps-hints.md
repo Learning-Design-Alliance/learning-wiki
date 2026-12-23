@@ -82,3 +82,4 @@ Log-data analysis of hint use per completed step (three hints available per step
 - [Students with performance goals answer tutor steps more slowly and make fewer errors, completing the same number of steps](performance-goals-slow-fewer-errors.md) — related
 - [In a four-student pilot with the Help Tutor, one session produced a statistically significant reduction in students' meta-cognitive error rate](pilot-significant-reduction-metacognitive-error-rate.md) — related
 - [Student model changes can modify a tutoring system beyond problem selection, driving the creation of new problems and hint messages](student-model-changes-drive-tutor-content.md) — related
+- [No recorded behavioral-log measure differed significantly among three agent conditions and a no-agent control](behavioral-logs-nonsignificant-across-conditions.md) — reports the opposite

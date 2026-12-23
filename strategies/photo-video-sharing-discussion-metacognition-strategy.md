@@ -51,6 +51,7 @@ The article recommends that teachers record children's play with photos and vide
 - [Implement Photovoice with team-based learning as a two-stage activity: individual photo documentation with SHOWeD reflection, then group discussion and class presentation](photovoice-tbl-two-stage-activity-strategy.md)
 - [Use video-recorded practical teaching episodes, selected by the pre-service teachers themselves, to stimulate reflection on inclusive teaching experiences and feelings](video-stimulated-reflection-inclusive-pe-practicum.md)
 - [Use video-recorded simulation sessions followed by instructor-led structured self-reflection and peer review to enable reflection-on-action](video-feedback-structured-reflection-strategy.md)
+- [Grounding metacognitive strategy training in authentic vocational tasks with teacher modeling and structured peer feedback](authentic-vocational-tasks-metacognitive-training-strategy.md)
 
 ## Examples
 -

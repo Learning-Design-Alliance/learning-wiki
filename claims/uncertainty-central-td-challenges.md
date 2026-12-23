@@ -52,3 +52,4 @@ The review's synthesis across 36 studies characterizes the challenge landscape. 
 - [Students enact agency toward the self by maintaining motivation through embracing uncertainty and learning from mistakes, and by taking time for reflection and serendipity](agency-toward-self-actions.md) — related
 - [Reflexivity, perspective taking, analogical reasoning, and tolerance of ambiguity and uncertainty each positively relate to knowledge integration in inter- and transdisciplinary work](four-competencies-predict-knowledge-integration.md) — related
 - [Emotional regulation, especially tolerance of uncertainty, supports physicians' management of clinical uncertainty](emotion-regulation-supports-uncertainty-management.md) — related
+- [Medical students report higher clinical self-efficacy for uncertainty and routine-task items than for social-aspect items involving hierarchy, needing help, and social comparison](cses-ms-item-mean-pattern-task-vs-social-aspects.md) — related

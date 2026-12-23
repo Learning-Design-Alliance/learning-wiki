@@ -47,3 +47,4 @@ Time was notated per group and cost analysis used purchase orders and New York M
 ## Related Claims
 - [A single VR training session before a tibial nailing synthetic-bone exercise significantly reduces completion time (about 5 minutes faster, P=.007)](vr-pretraining-faster-tibia-nailing.md) — related
 - [The VR training dose was under 60 cumulative minutes across two sessions, with no reported cybersickness](vr-training-dose-under-60-minutes.md) — related
+- [The authors report VR rehabilitation sessions 32% shorter than conventional ones, though the trial protocol set the same session length for both groups](vr-rehab-session-time-reduction.md) — related

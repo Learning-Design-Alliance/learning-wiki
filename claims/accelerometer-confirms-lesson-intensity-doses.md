@@ -49,3 +49,4 @@ Manipulation check using Actigraph GT1M accelerometers worn during lessons, with
 - [Situational interest ratings differed across lesson conditions, but interest did not moderate the TOT outcome](situational-interest-no-moderation-of-tot.md) — related
 - [Adding physical activity to competitive academic lessons yields a further benefit for time on task beyond the sedentary competitive game](physical-activity-benefit-beyond-enjoyable-break.md) — related
 - [PAL lessons elicit moderate-to-vigorous heart-rate responses (73% HRmax) versus very light-to-light intensity in NAL lessons (51% HRmax)](pal-moderate-vigorous-heart-rate.md) — related
+- Accelerometer monitoring confirmed the intervention sessions produced substantially higher physical activity than regular teaching — related

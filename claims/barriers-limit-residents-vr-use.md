@@ -64,3 +64,4 @@ Theme 2 of the reflexive thematic analysis of seven interviews with ten first-ye
 - [VR in nursing education presents inclusivity challenges for users who wear glasses, left-handed users, elderly users, and women](vr-inclusivity-challenges-glasses-handedness-age-sex.md) — a narrower finding that bears on this claim
 - [Qualitative feedback identified physical discomfort, logistical barriers and usability problems for immersive video, and content-quality and camera-angle concerns for non-immersive video](qualitative-modality-challenges-themes.md) — a narrower finding that bears on this claim
 - [VR intervention delivered through Sharecare YOU VR across four physiology practical sessions in dedicated ITEVR classrooms](sharecare-you-vr-physiology-session-setup.md) — related
+- Participants agreed that the Merge headset added to the learning experience and aided critical thinking, though it provoked cybersickness in some — related

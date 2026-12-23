@@ -93,3 +93,4 @@ Randomised trial of 38 general-practice residents (19 per group) in one hospital
 - [Students rated learning motivation, understanding, interaction, and clinical skills significantly higher in the PBL–CBL group than in the traditional group](pbl-cbl-higher-survey-ratings-than-lecture.md) — related
 - [Teaching satisfaction was significantly higher under the PBL-CBL-RISE model across all seven evaluated aspects](pbl-cbl-rise-higher-teaching-satisfaction.md) — related
 - [Students in peer-led swimming instruction reported higher satisfaction, learning initiative, collaborative communication and self-rated swimming skill than students in traditional instruction](peer-led-higher-satisfaction-and-learning-experience.md) — related
+- [FC-CBL does not significantly improve several theoretical and skill subdomains, including clinical application, safety awareness, and dynamic parameter adjustment](fc-cbl-null-subdomains.md) — related

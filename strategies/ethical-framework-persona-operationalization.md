@@ -45,6 +45,7 @@ The authors found that instructing LLMs with naive ethical frameworks (e.g., "ad
 
 - [Generate multiple concise LLM perspectives for learners to select from, and explore relevance-driven diversity aligned with learner interests](multiple-concise-llm-perspectives-learner-selection.md)
 - [Adopt ethical safeguards and pedagogically grounded frameworks when deploying GenAI assessment tools](ethical-safeguards-pedagogical-frameworks-genai-deployment.md)
+- [Use structured prompt engineering, teacher-guided contextualization, and source-verification pathways when deploying AI historical personas](structured-prompt-verification-ai-history-strategy.md)
 
 ## Examples
 -

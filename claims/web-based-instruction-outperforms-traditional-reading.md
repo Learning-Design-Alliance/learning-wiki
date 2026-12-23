@@ -58,3 +58,4 @@ Quasi-experiment with 20 web-based and 20 traditional-group elementary learners 
 - [The online pre-reading flipped format (Format B) produced significantly higher reading comprehension outcomes than the in-class pre-reading format (Format A)](format-b-online-prereading-outperformed-format-a.md) — related
 - [Google Translate-supported instruction improves Thai EFL Grade 10 students' English reading fluency more than traditional instruction](google-translate-improves-efl-reading-fluency.md) — related
 - [Natural Reader-supported instruction improves Thai EFL Grade 10 students' English reading fluency more than traditional instruction](natural-reader-improves-efl-reading-fluency.md) — related
+- [EFL learners in a game-based online class scored higher on end-of-term language achievement than a traditionally taught class in an 8-week quasi-experiment](gbl-improves-efl-language-achievement-quasi-experiment.md) — related

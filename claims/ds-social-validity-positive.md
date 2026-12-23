@@ -70,3 +70,4 @@ A separate three-question form and one-on-one interviews were administered to th
 - [Pupils reported high satisfaction with the children-literature program](pupil-satisfaction-children-literature-program.md) — related
 - [Experimental-group students reported enjoying learning Newton's Laws through game-based projects and wanted the method used in other lessons](pbl-game-student-enjoyment-interviews.md) — related
 - The Splash and Bubbles show was positively received, with most families reporting children enjoyed it and learned ocean science concepts — related
+- Social validity of the RR intervention was positive among teachers and mixed among students — related

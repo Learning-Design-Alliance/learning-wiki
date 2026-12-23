@@ -53,3 +53,4 @@ Null results from the one-way ANOVA on seven GEQ metrics with 39 participants in
 - [In an immersive VR dual-task search-and-learning environment, both a pedagogical agent cue and a light cue produced faster search times than no cueing](vr-agent-light-cues-reduce-search-time.md) — related
 - [Dynamic tailoring produced no differences on subjective game engagement, competence, or narrative involvement measures](no-geq-engagement-differences-tailoring.md) — related
 - [Among VR completers, game experience favored VR: higher competence, higher flow, and lower tension versus the Video Group](vr-game-experience-competence-flow-tension-older-adults.md) — related
+- [Playing a VR barrier game on a headset rather than a laptop did not significantly change special education students' self-rated enjoyment, so the authors do not see immersion as key to engagement](immersion-not-key-factor-engagement-vr-barrier-game.md) — related

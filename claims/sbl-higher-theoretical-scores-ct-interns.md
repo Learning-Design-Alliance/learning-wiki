@@ -46,3 +46,4 @@ Randomized comparative study of 60 CT interns (30 per group). Table 1 reports me
 
 ## Related Claims
 - [CBL is the highest-ranked strategy for enhancing medical students' theoretical test scores, with CBL, PBL, SBL and FC each significantly outperforming LBL](cbl-highest-ranked-theoretical-test-scores-nma.md) — a broader claim this one bears on
+- [The two classes scored comparably on the pre-graduation theoretical final examination](osbc-theory-exam-no-difference.md) — related

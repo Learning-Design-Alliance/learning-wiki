@@ -49,3 +49,4 @@ Mixed measures ANOVA (Table 5) for the kinesthetic domain in the randomized tria
 - [Significant group × time interactions favor the GBL intervention for visual, tactile, and auditory learning strategy domains](gbl-group-time-interactions-visual-tactile-auditory.md) — related
 - [Game-based learning intervention produces higher post-intervention visual and kinesthetic learning strategy scores than standard curriculum in physiotherapy students](gbl-higher-visual-kinesthetic-posttest-scores.md) — reports the opposite
 - [Within-group learning strategy scores increase in all domains in the GBL group but show no significant change in the control group](gbl-within-group-learning-strategy-increases.md) — related
+- [Visual-motor integration did not differ between CHIN-SKIP and control groups and showed no group × time interaction](chin-skip-no-vmi-group-effect.md) — related

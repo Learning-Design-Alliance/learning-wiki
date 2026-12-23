@@ -17,7 +17,7 @@ sources:
 # Apply the cognitive style-based usability framework as a case-study evaluation of any online lecture platform
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article demonstrates an implementable evaluation strategy: conduct a case study that uses the suggested evaluation framework to assess the usability of an online lecturing platform in higher education lecturing activities. The authors state that the findings of this study can be applied to almost any online lecture platform, making the case-study procedure a reusable recipe for platform evaluation.
@@ -41,8 +41,6 @@ The article demonstrates an implementable evaluation strategy: conduct a case st
 
 ## Claims
 
-- [Zoom and Teams fail to meet learning effectiveness criteria despite enhancements and updates](../claims/zoom-teams-fail-learning-effectiveness-criteria.md) [+W]
-- [Platforms not originally developed for education reduced learning effectiveness, especially in STEM](../claims/non-educational-platforms-reduced-stem-learning-effectiveness.md) [+W]
 
 ## Related Strategies
 

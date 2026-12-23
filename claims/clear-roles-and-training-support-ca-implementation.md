@@ -73,3 +73,4 @@ Cross-case qualitative finding (RQ1-3) from documents, interviews, and walkthrou
 - [AI-based tools substantially lighten instructor workload by automating grading, feedback analysis, and adaptive teaching support](ai-automation-lightens-instructor-workload.md) — related
 - [A bottom-up approach giving community nurses ownership and flexibility to adapt the innovation facilitated implementation](bottom-up-ownership-flexibility-facilitator.md) — related
 - [Perceived administrative workload is not significantly associated with competency integration despite being widely reported as a barrier](administrative-workload-no-association.md) — related
+- 83.33% of faculty reported CBPD-CM bridged learning gaps and improved engagement, and 50% reported reduced workload — related

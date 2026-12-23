@@ -86,6 +86,7 @@ The article's training protocol provides a replicable sequence for simulation-ba
 - [Video assignment with rubric-based instructor feedback for self-reflection on clinical procedures](video-assignment-self-reflection-strategy.md)
 - [Guided-then-unassisted three-attempt simulation protocol with expert reference postures for hands-on procedural skills](guided-unassisted-three-attempt-protocol.md)
 - [Sequential prerequisite learning path with feedback at each step](prerequisite-learning-path-with-feedback.md)
+- [Deliver Behavioural Skills Training as a six-step sequence: describe the skill, provide a written description, demonstrate, have the trainee practise, give feedback during practice, and repeat practice and feedback to mastery](bst-six-step-staff-training.md)
 
 ## Examples
 -

@@ -13,7 +13,7 @@ generated:
 # Collaboration
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 243 claims (186 show a difference, 37 mixed, 20 no difference) · 211 studies (84 causal, 34 review, 28 qualitative, 23 associational, 21 design, 13 quant-synthesis, 8 theoretical), `q1`–`q3` · 24 of 211 report an effect size · 241 claims rest on one study
+> **Evidence** · 246 claims (188 show a difference, 38 mixed, 20 no difference) · 214 studies (86 causal, 34 review, 28 qualitative, 23 associational, 22 design, 13 quant-synthesis, 8 theoretical), `q1`–`q3` · 24 of 214 report an effect size · 244 claims rest on one study
 
 ## Description
 Collaboration is the ability to work with a diverse group toward a common goal: putting forward one's own ideas, listening to others' thoughts and needs, being flexible and compromising, and sharing responsibility for the result. It is measured in several ways, including observation, self-report, rating scales, standardised measures and performance tasks.
@@ -299,6 +299,9 @@ It overlaps with [social awareness and relationship skills](social-awareness-and
 - [Instructor-rated learning performance differed among the three groups in course engagement, teamwork collaboration, problem-solving ability, and overall performance](../claims/mdtbl-instructor-rated-engagement-teamwork-problem-solving-differences.md) [+W] — measured as an outcome of the instruction studied
 - [Students in peer-led swimming instruction reported higher satisfaction, learning initiative, collaborative communication and self-rated swimming skill than students in traditional instruction](../claims/peer-led-higher-satisfaction-and-learning-experience.md) [+W] — measured as an outcome of the instruction studied
 - [Students in the AI–VR+peer configuration more frequently described collaborative sense-making, normalization of uncertainty, and reduced emotional threat in qualitative reflections](../claims/peer-config-reflections-collaborative-sensemaking.md) [+W] — measured as an outcome of the instruction studied
+- [After a short podcast-based leadership course, residents rated themselves higher than before on personal qualities and working with others, with no control group](../claims/leadership-course-increased-personal-qualities-working-with-others.md) [+M] — measured as an outcome of the instruction studied
+- [Cadets rated contextualized PBL slightly above conventional learning for understanding, motivation, self-direction and collaboration, but slightly below it for problem-solving (descriptive, untested)](../claims/pbl-perception-four-positive-one-decline.md) [+W] — measured as an outcome of the instruction studied
+- [Natural science students in CURE courses reported significant gains in group work, presenting posters and critiquing peers' work; the smaller social science group's changes were not significant](../claims/discipline-split-collaborative-presentation-skills.md) [~M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Measuring Student Collaboration** (Evans et al., 2020): a guide to collaboration measures of several types: observation, self-report, rating scales, standardised measures and performance assessments.

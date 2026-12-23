@@ -52,3 +52,4 @@ One-way ANCOVA on the experimental group's pre- and post-test scores, controllin
 - Paired sample t-test confirms significantly higher post-test scores for the experimental group — related
 - [The teaching quality advantage remained significant after covariate adjustment, intention-to-treat, and mixed-effects sensitivity analyses](patient-in-classroom-sensitivity-analyses.md) — related
 - [Pretest and posttest metacognitive scores correlated significantly (r = 0.359), supporting use of the pretest as covariate](pretest-posttest-correlation-metacognitive-covariate.md) — related
+- [After adjusting for pre-test scores, students in VR-supported sports training still had higher test scores and self-reported motivation and engagement than traditionally taught students (p < .001)](ancova-vr-training-significant-controlling-pretest.md) — related

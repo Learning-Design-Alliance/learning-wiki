@@ -50,3 +50,4 @@ Quasi-experimental semester study of 72 future-teaching students (36 experimenta
 - [Experimental-group students improved on all four measured prosocial-tolerance qualities, with the largest gain in courage in upholding position (~20%) and the smallest in independence (~10%)](eg-gains-four-tolerance-qualities.md) — related
 - [Ranks of ethical and individualistic values rose in the experimental group but changed little in the control group](value-ranks-rose-eg-not-cg.md) — related
 - [A compulsory specialized course on religions of the region increased students' confessional tolerance over a four-year teaching experiment](specialized-religion-course-increased-confessional-tolerance.md) — related
+- [The share of future teachers self-rated at the high communicative-tolerance level rose from 11% to 43% in a chatbot-design group and stayed at 14% in the control group](high-tolerance-level-gain-experimental-group.md) — related

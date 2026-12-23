@@ -48,3 +48,4 @@ Omnibus repeated-measures ANOVA in the Results section of the cluster randomized
 - [The intervention produces a significant multivariate group x time interaction effect on classroom engagement overall](srl-intervention-multivariate-engagement-interaction.md) — related
 - [Group×time interactions were significant for all four outcomes in two-way repeated measures ANOVA](snpcohs-group-time-interaction-significant.md) — related
 - [Mixed ANOVA shows significant Group × Time interactions for the primary outcomes in the randomized controlled trial](soroban-intervention-group-time-interaction-primary-outcomes.md) — possibly the same claim (merge candidate)
+- [Student-teachers whose university built the e-book into weekly lectures gained more physical literacy knowledge than those at universities using autonomous study or a mixed approach](curricular-integration-best-learning-gains.md) — related

@@ -51,6 +51,7 @@ An expert-supervised AI-assisted workflow for authoring virtual patient scenario
 - [Hybrid pedagogical framework: AI-generated cases refined through expert review and supplemented with curated imaging data](hybrid-ai-expert-case-generation-framework.md)
 - [Teachers iteratively refine LLM-simulated student ideas with classroom context before instructional use](iterative-teacher-llm-refinement-strategy.md)
 - [Use GPT-4o to assist instructors in drafting lesson plans and generating test questions around specific clinical knowledge points, with expert oversight](gpt4o-lesson-plan-and-item-generation-strategy.md)
+- [Iterative prototyping of clinical skill-practice chatbots by clinicians without extensive programming knowledge](iterative-clinician-prototyping-strategy.md)
 
 ## Examples
 -

@@ -54,6 +54,7 @@ The article concludes that tool selection should be guided by classroom context,
 - [Equip schools with technology infrastructure and provide professional development before implementing flipped classroom instruction](flipped-classroom-technology-and-pd-recommendations.md)
 - [Implement gamified digital assessment with orientation, facilitator preparation, and experience monitoring](educaplay-implementation-recommendations.md)
 - [Provide teachers an operational DIF-PBL implementation guide with lesson plans, differentiated worksheets, and inclusive assessment rubrics](dif-pbl-operational-teacher-guide.md)
+- [Strengthen technological tool training, guide internet resource use, and optimize course difficulty based on student feedback](technology-integration-support-recommendations-writing.md)
 
 ## Examples
 -

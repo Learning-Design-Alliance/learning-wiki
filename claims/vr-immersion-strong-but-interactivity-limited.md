@@ -9,12 +9,12 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-05
+source_checked: 2026-12-23
 sources:
-  - id: chartash-david-2026
+  - id: sharma-et-al-2026
     resource: "https://doi.org/10.2196/74301"
-    title: "Chartash David, Jones Geraint, Mergen Marvin, Sanverdi Mustafa, Sharma Vanshika, Park Sohee, Voinescu Alexandra, Jacobs Chris. (2026). Medical Students’ Experiences With Virtual Reality Simulation Training: Qualitative Study. JMIR Medical Education. https://doi.org/10.2196/74301"
-    author: Chartash David, Jones Geraint, Mergen Marvin, Sanverdi Mustafa, Sharma Vanshika, Park Sohee, Voinescu Alexandra, Jacobs Chris
+    title: "Sharma, V., Park, S., Voinescu, A., & Jacobs, C. (2026). Medical Students’ Experiences With Virtual Reality Simulation Training: Qualitative Study. JMIR Medical Education. https://doi.org/10.2196/74301"
+    author: "Sharma, V., Park, S., Voinescu, A., & Jacobs, C."
     q: 2
     i: "?"
     kind: qualitative
@@ -25,16 +25,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Participants reported realistic clinical environments and step-by-step procedural replication in VR, while noting limited tactile realism and limited patient interaction reduced authenticity. [→ Chartash David 2026](#chartash-david-2026)
+`q2 i?` Participants reported realistic clinical environments and step-by-step procedural replication in VR, while noting limited tactile realism and limited patient interaction reduced authenticity. [→ Sharma et al. 2026](#sharma-et-al-2026)
 
 ## Evidence
 
-### Chartash David 2026
+### Sharma et al. 2026
 
-Chartash David, Jones Geraint, Mergen Marvin, Sanverdi Mustafa, Sharma Vanshika, Park Sohee, Voinescu Alexandra, Jacobs Chris. (2026). Medical Students’ Experiences With Virtual Reality Simulation Training: Qualitative Study. JMIR Medical Education. https://doi.org/10.2196/74301
+Sharma, V., Park, S., Voinescu, A., & Jacobs, C. (2026). Medical Students’ Experiences With Virtual Reality Simulation Training: Qualitative Study. JMIR Medical Education. https://doi.org/10.2196/74301
 
 `q2 · i?` · `qualitative · r2`
 
@@ -86,7 +86,9 @@ Thematic analysis of 11 interview transcripts under the ITEM immersion domain. P
 - [Focus group participants described VR as realistic, interactive and immersive, enabling safe practice and learning from mistakes, but noted haptics limitations and distraction for VR novices](qualitative-vr-safe-practice-haptics-limits.md) — related
 - [In resource-limited settings, learners use simulation as guided rehearsal of competence under constraint, valuing orientation and readiness over high-fidelity realism](guided-rehearsal-competence-under-constraint.md) — related
 - [AR/VR hand hygiene training triggers the learning mechanisms of repeated practice, task realism, feedback and reminding, and interactivity](ar-vr-learning-mechanisms-hand-hygiene.md) — related
-- [Metaverse has significant potential for transforming higher education through immersive, interactive environments and digital twins](metaverse-potential-higher-education-transformation.md) — related
+- [A review of 31 publications judges the Metaverse promising for higher education, while finding evidence that it improves learning limited and mixed](metaverse-potential-higher-education-transformation.md) — related
 - [Most participants prefer VR for investigative interview training, with 76% rating it the most realistic environment](participants-prefer-vr-most-realistic.md) — related
 - IVR in undergraduate health sciences education has been applied across procedural training, anatomy learning, clinical reasoning, patient care and interprofessional education, mostly in nursing, radiography and medicine — related
 - [IVR implementation in health sciences education faces challenges of cybersickness, limited haptic feedback, high costs and inconsistent outcome measures](ivr-implementation-challenges-cybersickness-cost-outcome-measures.md) — related
+- [Thematic analysis showed olfactory-enhanced IVR was reported far more often as delivering an authentic immersive experience, while knowledge-processing comments were mixed and similar between groups](thematic-immersion-experience-olfactory-ivr.md) — related
+- [The article reports environmental distractions, limits in realism, and potential memory distortion as challenges to iVR-based heritage reconstruction warranting further study.](ivr-heritage-challenges-memory-distortion-limits.md) — related

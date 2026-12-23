@@ -54,3 +54,4 @@ Paired-samples t-tests (n = 84) in a one-group pre-test-post-test quasi-experime
 - [Educational interventions including reflective learning, peer counselling and attribution training can improve nursing students' professional self-concept](self-concept-interventions-effective.md) — related
 - [Pre-course motivation to learn predicts post-course SEPCQ scores, supporting self-regulated learning theory](motivation-predicts-sepcq-gains.md) — related
 - [The intervention had no main effect on course-specific motivation (self-concept, self-efficacy, intrinsic and utility values)](no-intervention-effect-course-specific-motivation.md) — related
+- [Eighth graders' science test scores nearly doubled from before to after a year of platform-supported STEAM units (d = 3.04), in one group with no control](student-achievement-gains-d3-04.md) — related

@@ -47,6 +47,7 @@ Based on the study findings, the authors recommend that future work focus on "de
 ## Related Strategies
 
 - [Use AI chatbots to assist human-led coaching with routine support between sessions while humans retain challenge and goal clarification](hybrid-human-ai-coaching-division-of-labor.md)
+- [Recommendations for integrating chatbots into Ukrainian language teaching](chatbot-integration-recommendations-ukrainian.md)
 
 ## Examples
 -

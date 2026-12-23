@@ -75,3 +75,4 @@ The review reports, citing [3], that explicitly teaching students about the stat
 - [Review warns excessive dependence on AI-generated feedback may reduce opportunities for critical thinking and independent problem solving](llm-feedback-overreliance-critical-thinking.md) — possibly the same claim (merge candidate)
 - [Restorative conversations empower students to solve their own problems constructively and provide a safe place for communication](restorative-conversations-empower-problem-solving.md) — related
 - [AI use raises concerns of excessive dependence and decline in deep comprehension, critical thinking, and autonomous learning](ai-dependence-deep-comprehension-decline-concerns.md) — possibly the same claim (merge candidate)
+- [Students identify over-reliance, hallucinated outputs, and cognitive dependency as key limitations of AI in medical training](ai-limitations-overreliance-hallucination-dependency.md) — a narrower finding that bears on this claim

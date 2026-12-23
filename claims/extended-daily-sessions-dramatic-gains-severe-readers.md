@@ -67,3 +67,4 @@ The review reports Denton et al. (2006), who delivered a phonologically based de
 - [Doubling daily intervention time in first grade was not associated with an increase in adequate intervention response](double-dose-time-not-increase-adequate-response.md) — related
 - [Neither treatment nor typical-practice students with severe reading difficulties demonstrated significant standard-score growth over the 13-week study](no-significant-growth-severe-adolescent-readers-either-condition.md) — related
 - [In Wanzek and Vaughn (2008), doubling Tier 3 dosage to two daily 30-min sessions did not produce positive effects, while one daily session showed mixed effects for grade 1 inadequate responders versus at-risk controls](wanzek-vaughn-2008-tier3-dosage-mixed.md) — related
+- [The TTT Paired Reading programme was implemented at recommended dosage (16 weeks, 40-minute sessions) despite 84% student attendance](ttt-paired-reading-feasible-dosage-fidelity.md) — related

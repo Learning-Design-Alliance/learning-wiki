@@ -47,6 +47,7 @@ The article's conclusions section lists concrete recipes for teachers. For game 
 
 - [Train teachers to create educational games with iPad applications through school workshops and an application-specific teacher manual](teacher-training-ipad-game-workshops.md)
 - [Invite learners to create their own games with the same free tools the designers used](diy-escape-room-learner-creation.md)
+- [Schedule three 30-minute open digital game sessions per week in kindergarten curricula and extend virtual creativity through parent–child story creation](three-30-min-weekly-creative-game-sessions.md)
 
 ## Examples
 -

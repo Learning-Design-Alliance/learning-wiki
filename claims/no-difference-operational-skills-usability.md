@@ -80,5 +80,5 @@ Primary outcome domains B and E in the within-participants comparison of 20 stud
 - [Surveys of FCT knowledge and confidence did not favor the VR-trained group over controls](vr-fct-knowledge-confidence-no-group-advantage.md) — related
 - [Teaching sequence (simulation-first vs. conventional-first) was not associated with self-perceived endoscopy-related competence](endoscopy-sbme-sequence-not-associated-competence.md) — related
 - The VR group rated engagement and usability higher than the traditional training group — reports the opposite
-- [VR-supported physics laboratory instruction produced significantly higher conceptual comprehension than conventional laboratory instruction in secondary physics](vr-sims-higher-conceptual-comprehension-secondary-physics.md) — reports the opposite
+- [Secondary physics students in a class using VR simulations scored higher on a conceptual post-test than a class doing conventional laboratory work](vr-sims-higher-conceptual-comprehension-secondary-physics.md) — reports the opposite
 - VR-based immersive training produced higher post-test practical teaching skill scores than pre-test in higher vocational ECE students — related

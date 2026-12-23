@@ -73,3 +73,4 @@ RQ4 theme on concerns about overreliance and degradation of core scientific abil
 - Teachers express support for improved PBL, with over 83.3% reporting improved clinical teaching quality and student autonomous learning — related
 - [Critical thinking and clinical judgment are identified as central indicators of readiness for autonomous dental hygiene practice](critical-thinking-clinical-judgment-readiness-indicator.md) — related
 - [Thematic analysis of student reflections shows independence-in-learning growing sharply while new concerns about overreliance, foundational erosion, and superficial understanding emerged](a3-thematic-shift-independence-vs-overreliance.md) — related
+- [Vocational students whose humanities course added an AI chatbot scored higher on critical thinking, communication expression and autonomous learning ability than a traditionally taught group in a quasi-experiment](chatbot-improves-professional-core-competencies.md) — related

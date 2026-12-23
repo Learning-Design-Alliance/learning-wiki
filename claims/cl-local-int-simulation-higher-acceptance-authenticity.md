@@ -10,18 +10,18 @@ generated:
 evidence_strength: weak
 newest_evidence: 2023
 sources:
-  - id: leung-tiffany-2023
+  - id: musa-et-al-2023
     resource: "https://doi.org/10.2196/40040"
-    title: "Leung Tiffany, Lerner Dieter, Gibson Bryan, Girishan Prabhu Vishnunarayan, Musa Dahlia, Gonzalez Laura, Penney Heidi, Daher Salam. (2023). Technology Acceptance and Authenticity in Interactive Simulation: Experimental Study. JMIR Medical Education. https://doi.org/10.2196/40040"
-    author: Leung Tiffany, Lerner Dieter, Gibson Bryan, Girishan Prabhu Vishnunarayan, Musa Dahlia, Gonzalez Laura, Penney Heidi, Daher Salam
+    title: "Musa, D., Gonzalez, L., Penney, H., & Daher, S. (2023). Technology Acceptance and Authenticity in Interactive Simulation: Experimental Study. JMIR Medical Education. https://doi.org/10.2196/40040"
+    author: "Musa, D., Gonzalez, L., Penney, H., & Daher, S."
     q: 2
     i: 1
     kind: causal
     rigour: 1
-  - id: leung-tiffany-2023-2
+  - id: musa-et-al-2023-2
     resource: "https://doi.org/10.2196/40040"
-    title: "Leung Tiffany, Lerner Dieter, Gibson Bryan, Girishan Prabhu Vishnunarayan, Musa Dahlia, Gonzalez Laura, Penney Heidi, Daher Salam. (2023). Technology Acceptance and Authenticity in Interactive Simulation: Experimental Study. JMIR Medical Education. https://doi.org/10.2196/40040"
-    author: Leung Tiffany, Lerner Dieter, Gibson Bryan, Girishan Prabhu Vishnunarayan, Musa Dahlia, Gonzalez Laura, Penney Heidi, Daher Salam
+    title: "Musa, D., Gonzalez, L., Penney, H., & Daher, S. (2023). Technology Acceptance and Authenticity in Interactive Simulation: Experimental Study. JMIR Medical Education. https://doi.org/10.2196/40040"
+    author: "Musa, D., Gonzalez, L., Penney, H., & Daher, S."
     q: 2
     i: 1
     kind: causal
@@ -35,14 +35,14 @@ sources:
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i1` Technology acceptance of the INT simulation was significantly higher in the local study than in the earlier remote study (P=.007, effect size 0.39). [→ Leung Tiffany 2023](#leung-tiffany-2023)
-`q2 i1` Authenticity of the INT simulation was significantly higher in the local study than in the earlier remote study (P=.027, effect size 0.32). [→ Leung Tiffany 2023 (2)](#leung-tiffany-2023-2)
+`q2 i1` Technology acceptance of the INT simulation was significantly higher in the local study than in the earlier remote study (P=.007, effect size 0.39). [→ Musa et al. 2023](#musa-et-al-2023)
+`q2 i1` Authenticity of the INT simulation was significantly higher in the local study than in the earlier remote study (P=.027, effect size 0.32). [→ Musa et al. 2023 (2)](#musa-et-al-2023-2)
 
 ## Evidence
 
-### Leung Tiffany 2023
+### Musa et al. 2023
 
-Leung Tiffany, Lerner Dieter, Gibson Bryan, Girishan Prabhu Vishnunarayan, Musa Dahlia, Gonzalez Laura, Penney Heidi, Daher Salam. (2023). Technology Acceptance and Authenticity in Interactive Simulation: Experimental Study. JMIR Medical Education. https://doi.org/10.2196/40040
+Musa, D., Gonzalez, L., Penney, H., & Daher, S. (2023). Technology Acceptance and Authenticity in Interactive Simulation: Experimental Study. JMIR Medical Education. https://doi.org/10.2196/40040
 
 `q2 · i1` · `causal · r1`
 
@@ -50,9 +50,9 @@ Exploratory Mann-Whitney U comparison of INT-condition TAM scores between the ea
 
 > "The mean TAM scores were 76.06 (SD 23.60) for study 1 and 89.72 (SD 11.76) for study 2. The results were statistically significant for the TAM scores from studies 1 and 2 (P=.007)."
 
-### Leung Tiffany 2023 (2)
+### Musa et al. 2023 (2)
 
-Leung Tiffany, Lerner Dieter, Gibson Bryan, Girishan Prabhu Vishnunarayan, Musa Dahlia, Gonzalez Laura, Penney Heidi, Daher Salam. (2023). Technology Acceptance and Authenticity in Interactive Simulation: Experimental Study. JMIR Medical Education. https://doi.org/10.2196/40040
+Musa, D., Gonzalez, L., Penney, H., & Daher, S. (2023). Technology Acceptance and Authenticity in Interactive Simulation: Experimental Study. JMIR Medical Education. https://doi.org/10.2196/40040
 
 `q2 · i1` · `causal · r1`
 

@@ -63,4 +63,4 @@ The article's conclusions recommend concrete steps for low-resource settings: "i
 -
 
 ## Key Sources
-- de Azevedo Cardoso T, Aung H H, Yeh W-Y, Ozdamli F, Ignjatovic A, Spaic D, Bukumiric Z, Rajovic N, Markovic K, Savic M, Milin-Lazovic J, Grubor N, Milic N, Stanisavljevic D, Despotovic A, Bokonjic D, Vladicic Masic J, Janicijevic V, Masic S, Milic N. (2025). The Flipped Classroom in Medical Education: Systematic Review and Meta-Analysis. Journal of Medical Internet Research. https://doi.org/10.2196/60757
+- Spaic, D., Bukumiric, Z., Rajovic, N., Markovic, K., Savic, M., Milin-Lazovic, J., Grubor, N., Milic, N., Stanisavljevic, D., Despotovic, A., Bokonjic, D., Vladicic Masic, J., Janicijevic, V., Masic, S., & Milic, N. (2025). The Flipped Classroom in Medical Education: Systematic Review and Meta-Analysis. Journal of Medical Internet Research. https://doi.org/10.2196/60757

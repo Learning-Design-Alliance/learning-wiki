@@ -55,3 +55,4 @@ Subgroup paired t-tests reported in Table 3: males (n = 66) improved significant
 - [Communication skills attitudes improved after an SRL-based curriculum](csas-improvement-after-srl-communication-curriculum.md) — related
 - [No statistically significant gender difference in students' attitudes towards physics at pre- or post-test](no-gender-difference-physics-attitude.md) — related
 - [Landscape design students’ CSES-Feelings empathy scores increased significantly from pre-test to post-test for both female and male participants](landscape-students-significant-empathy-increase-interdisciplinary-refuge-project.md) — related
+- [Female students reported more favorable attitudes toward people with disabilities than male students after watching a short video (p = 0.033), a gap that was not significant beforehand (p = 0.059); gender did not change the effect of the video type](gender-posttest-attitude-difference.md) — reports the opposite

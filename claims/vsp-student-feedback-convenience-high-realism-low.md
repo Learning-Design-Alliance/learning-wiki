@@ -70,4 +70,4 @@ Anonymous postencounter online questionnaire completed by 63 of 92 students (68.
 - [Post-case questionnaires showed stable perceived realism and emotional interaction of the AI-simulated patients, with case difficulty rated \"appropriate\" most commonly](ai-patient-realism-difficulty-ratings.md) — reports the opposite
 - [Medical students report high satisfaction, perceived helpfulness and relevance for an AI-based simulated patient exercise, with mean ratings above 5 on a 1–6 scale](ai-simulated-patient-high-feasibility-ratings.md) — related
 - [Residents most valued repeatable practice convenience (82.9%) and targeted feedback (71.4%), while insufficient emotional realism was the most cited limitation (60.0%)](qualitative-themes-vsp-acceptability.md) — related
-- [Learner satisfaction with VR teaching media on the human body organ system is at a high level](vr-media-high-satisfaction-fifth-grade.md) — related
+- Learner satisfaction with VR teaching media on the human body organ system is at a high level — related

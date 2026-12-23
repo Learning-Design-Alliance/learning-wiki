@@ -52,3 +52,4 @@ The 2×4 mixed ANOVA on STAI scores found "a significant interaction between tim
 - [Test anxiety remained static across time points and did not differ between VR and control groups](test-anxiety-static-no-vr-effect.md) — related
 - [Immersive VR simulation of a clinical exam reduced state anxiety in OT students at the time point one week before the OSCE compared to controls](vr-reduces-state-anxiety-before-osce.md) — a narrower finding that bears on this claim
 - [State anxiety measured before the OSCE decreased after completing the test in both cohorts, suggesting exam-related rather than persistent anxiety](state-anxiety-decreases-after-osce.md) — related
+- [Anxiety trajectories diverge over time between VR and control groups, with a significant group × time interaction and immediate, sustained VR-group reduction](mrmr-group-time-interaction-anxiety-trajectory.md) — related

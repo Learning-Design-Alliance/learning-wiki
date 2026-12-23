@@ -52,6 +52,7 @@ The review recommends allocating more time and resources for nutrition within cl
 - [Increase dedicated women's nutrition training hours and interventions in ObGyn specialty programs](dedicated-nutrition-training-obgyn-residency.md)
 - [Pair ObGyn nutrition training with multidisciplinary dietitian support while building residents' own counseling capacity](multidisciplinary-nutrition-support-obgyn-counseling.md)
 - [Deploy AI-assisted pre-consultation nutrition questioning in clinic waiting rooms to prepare patients and focus dietitian time on specialized guidance](ai-preconsultation-tablet-nutrition-strategy.md)
+- [Extend time for training during patient visits and align educational methods and duration with each subject and specialty](align-icu-educational-methods-with-subject-and-specialty.md)
 
 ## Examples
 -

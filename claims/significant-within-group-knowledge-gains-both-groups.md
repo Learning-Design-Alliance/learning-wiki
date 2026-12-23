@@ -49,3 +49,4 @@ Within-group pre-post knowledge comparisons in the multicentre randomized contro
 - [Within-group knowledge gains from pre-test to post-test are statistically significant in both the intervention and control groups](within-group-knowledge-gains-both-groups-immunohematology.md) — possibly the same claim (merge candidate)
 - [Scores rose significantly from pre-test to post-test in both groups, with a larger mean gain in the flipped classroom group](within-group-pre-post-gains-both-methods.md) — related
 - [Both teaching methods significantly improved quiz scores from pre- to post-quiz within each group](both-methods-improve-quiz-scores-pre-to-post.md) — related
+- [Overall student success in drug information exercises was comparable between MyDispense virtual simulation and in-person simulation in both exercises](overall-student-success-comparable-md-inperson.md) — related

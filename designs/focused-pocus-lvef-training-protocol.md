@@ -64,4 +64,4 @@ A structured training intervention for teaching noncardiologist physicians three
 -
 
 ## Key Sources
-- de Azevedo Cardoso Taiane, Tatli Mehmet, Ozdemir Serdar, Tangpaisarn Thanat, Serewiwattana Nattapat, Kotruchin Praew, Siritanont Patpitchaya, Abdul Salim Noor Hafizah, Phungoen Pariwat. (2026). Accuracy of Left Ventricular Ejection Fraction Assessment by Noncardiologists E-Point Septal Separation and Teichholz Methods: Simulation-Based Pre-Post Training Study. JMIR Medical Education. https://doi.org/10.2196/94486
+- Tangpaisarn, T., Serewiwattana, N., Kotruchin, P., Siritanont, P., Abdul Salim, N. H., & Phungoen, P. (2026). Accuracy of Left Ventricular Ejection Fraction Assessment by Noncardiologists E-Point Septal Separation and Teichholz Methods: Simulation-Based Pre-Post Training Study. JMIR Medical Education. https://doi.org/10.2196/94486

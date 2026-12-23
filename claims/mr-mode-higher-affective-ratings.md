@@ -48,3 +48,4 @@ Survey administered after each VR experience with items from the Intrinsic Motiv
 - [On the eight most difficult milestones, students in MR mode needed fewer retries (1.19 vs 1.76) than in VR mode](mr-mode-fewer-retries-difficult-milestones.md) — related
 - [Students completed most pipette-calibration milestones faster and with fewer retries in MR mode than VR mode, though differences were not statistically significant](mr-mode-faster-milestones-fewer-retries.md) — related
 - [In 3D mode, RiNeo MR showed good to excellent SUS usability and UEQ scores above 1 on all scales, with a trend toward residents rating attractiveness higher (p = 0.067)](rineo-3d-usability-user-experience.md) — related
+- Participants rated the pseudo-hologram 3D visualization highest for learning motivation (Q10 mean 4.80) among the surveyed items — related

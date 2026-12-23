@@ -50,3 +50,4 @@ RM-ANOVA and post-test comparison on the cognitive competence subscale of the se
 - [The aerobic program promotes more positive global self-concept in preschoolers (medium effect)](aerobic-morning-run-raises-total-self-concept-preschoolers.md) — related
 - Cardiorespiratory endurance correlates most broadly with preschoolers' self-concept, while anthropometric indices correlate with none — related
 - [Cardiorespiratory endurance and bilateral hopping significantly predict preschoolers' total self-concept (exploratory regression)](fitness-predictors-preschool-self-concept-regression.md) — related
+- [Story-based priming raises preschoolers' state self-esteem in targeted domains without changing mood](story-prime-raises-state-self-esteem-pilot.md) — related

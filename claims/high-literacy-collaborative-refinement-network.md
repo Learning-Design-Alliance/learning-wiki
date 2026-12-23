@@ -50,3 +50,4 @@ ENA model of the HG group's (n = 89) interaction logs. The authors report HG stu
 - [The Most Improved profile showed an integrated AI-support pattern with strong ENA connections among coaching, modeling, and reflection and frequent model uptake in group discussion](most-improved-profile-integrated-ai-support-pattern.md) — related
 - [Dashboard use shifts learner-GenAI dialogue toward reflective, evaluative questioning rather than transactional information-seeking](srl-lad-shifts-dialogue-reflective-evaluative.md) — related
 - [Recall networks differed by condition: ENA showed stronger connections in the high-embodied group centering on the hand-turning gesture](ena-recall-networks-differ-embodiment.md) — related
+- [Managed GenAI chatbot support was associated with a significantly different CPS epistemic network structure, with stronger sharing-related connections in the experimental group](genai-chatbot-changes-cps-network-structure-ena.md) — related

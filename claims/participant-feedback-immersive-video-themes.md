@@ -53,3 +53,4 @@ Descriptive thematic summary of optional open-ended written responses collected 
 - [Immersive 180° video-based VR instruction yields higher learning satisfaction than conventional 2D video instruction in undergraduate physical therapy students](vr-180-video-higher-learning-satisfaction-vs-2d-video.md) — related
 - [Technology acceptance is higher after immersive 180° video-based VR instruction than after 2D video instruction in an exploratory secondary analysis](vr-180-video-higher-technology-acceptance-exploratory.md) — related
 - [Immersive 180° VR video instruction shows no significant advantage over 2D video on quiz-based learning achievement in a single-day trial](vr-180-video-quiz-achievement-no-difference.md) — related
+- [In open comments, participants called VR-based emergency training more fun and engaging than static video, and asked for clearer buttons, a more natural voice and better pacing](heal-for-baby-qualitative-feedback.md) — related

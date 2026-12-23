@@ -47,3 +47,5 @@ The review's qualitative thematic synthesis (sentence-level coding across affect
 ## Related Claims
 - [AR technologies may facilitate physics learning by providing complementary visualizations, optimizing cognitive load, allowing haptic learning, reducing task completion time and promoting collaborative inquiry](ar-facilitates-physics-learning-five-mechanisms.md) — related
 - [The most frequent potential challenges of IVR in physics education are discomfort, unreliable interaction, orchestration issues, high costs, and extraneous cognitive load](ivr-challenges-physics-learning-review.md) — related
+- [The haptic-immersive group scored higher on the Embodied Thermodynamics Scale and reported lower cognitive load on the Paas scale than the visual-only group](hvis-higher-embodiment-lower-cognitive-load.md) — a narrower finding that bears on this claim
+- [Secondary students learning thermodynamics with haptic-plus-visual immersive simulations outperformed visual-only immersive simulation peers on immediate and delayed post-tests](hvis-outperforms-vois-thermodynamics-posttests.md) — a narrower finding that bears on this claim

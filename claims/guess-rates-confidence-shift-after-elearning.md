@@ -52,3 +52,4 @@ Descriptive analysis of guess rates and Likert confidence items across the three
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — related
 - [Medical students' self-rated confidence improved across all five key communication skills after completing the virtual learning module on angry conversations](vl-module-confidence-improved-five-skills.md) — related
+- [Explanations using benchmark comparison rose with both highly structured (7% to 28%) and regular scaffolds (7% to 23%) on one mass-estimation item; guessing fell significantly only with highly structured scaffolds](highly-structured-scaffolds-explanation-quality-mcnemar.md) — related

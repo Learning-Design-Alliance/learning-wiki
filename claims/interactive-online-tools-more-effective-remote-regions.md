@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Interactive online tools were more effective than traditional online tools for learning outcomes and self-assessment of higher education students studying mathematics and English
-description: Interactive online tools were more effective than traditional online tools for learning outcomes and self-assessment of higher education students studying mathematics and English
+title: "University students taught with interactive online tools scored higher on a combined results and self-rating index than students taught with traditional online tools"
+description: "University students taught with interactive online tools scored higher on a combined results and self-rating index than students taught with traditional online tools"
 id: interactive-online-tools-more-effective-remote-regions
 status: review
 generated:
@@ -16,18 +16,19 @@ sources:
     author: Deichakivska O, Moroz M, Koliada A, Hetmanenko L, Butenko V.
     q: 2
     i: "?"
+    n: 120 (60 per group)
     kind: associational
     rigour: 1
 ---
 
-# Interactive online tools were more effective than traditional online tools for learning outcomes and self-assessment of higher education students studying mathematics and English
+# University students taught with interactive online tools scored higher on a combined results and self-rating index than students taught with traditional online tools
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r1` · `q2`
+> **Evidence** · 1 study · associational `r1` · `q2` · n=120 (60 per group)
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` A comparison of learning outcomes and self-assessment of higher education students studying mathematics and English revealed the effectiveness of interactive online tools over traditional ones. [→ Deichakivska O 2024](#deichakivska-o-2024)
+`q2 i?` Over one semester, the index was 87% with interactive tools against 73% with traditional online tools in English, and 83% against 70% in mathematics; no significance test is reported. [→ Deichakivska O 2024](#deichakivska-o-2024)
 
 ## Evidence
 
@@ -35,9 +36,9 @@ sources:
 
 Deichakivska O, Moroz M, Koliada A, Hetmanenko L, Butenko V. (2024). Utilising digital education to enhance learning accessibility in isolated areas. Salud, Ciencia y Tecnología - Serie de Conferencias. https://doi.org/10.56294/sctconf2024.1238
 
-`q2 · i?` · `associational · r1`
+`q2 · i?` · `n=120 (60 per group)` · `associational · r1`
 
-Observational study over an academic semester in higher education, using analytical literature review, meta-analysis, quality of education analysis, learning effectiveness determination, and descriptive statistical analysis. The article reports that the comparison "has revealed the effectiveness of the latter"; no effect sizes or test statistics are printed.
+Observational comparison over one semester of 120 higher education students, 60 taught with traditional online methods and 60 with interactive ones (interactive video lectures, virtual laboratories, mobile apps, AR and VR explanations, chatbots, test simulators). The "effectiveness" percentage combines course results with students' own ratings of the tools, so it is not a pure measure of learning. It was 73% against 87% in English and 70% against 83% in mathematics. The article does not say how students were allocated, reports no test statistic or effect size, and does not say that the students lived in remote regions.
 
 > "A comparison of learning outcomes and self-assessment of higher education students studying mathematics and English using traditional and interactive online tools has revealed the effectiveness of the latter"
 

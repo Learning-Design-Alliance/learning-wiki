@@ -53,3 +53,5 @@ At the end of the exchanges, 564 participants completed a four-item satisfaction
 - [Students rated the ChatGPT-based virtual bedside teaching positively, with 75.6% satisfied with its impact on learning efficacy and 73.3% with learning experience](chatbot-bedside-teaching-positive-ratings.md) — related
 - [Cross-territory virtual bedside teaching with patient case exchange expanded students' disease exposure, with 82.2% agreement](cross-territory-case-exchange-disease-exposure.md) — related
 - [Students report the digital SP cases were realistic and would recommend the course to others](digital-sp-cases-realistic-recommendable.md) — related
+- Participants reported high satisfaction with the virtual CPD program's content alignment, delivery, and facilities (Kirkpatrick Level 1) — related
+- Students' expectations of the virtual exchange program were met in academic experience, scientific learning skills, and group interactions, with mean evaluation scores from 3.8 to 4.9 (SD 0.67) — related

@@ -59,3 +59,4 @@ Cognitive-ethnographic analysis of one video-recorded nursing debriefing (Excerp
 - [Educators used social networks to guide reflection on engagement, roles, and shared mindset during debriefing](educators-used-social-networks-for-engagement-roles-reflection.md) — related
 - [Self-operating IVR scenarios offer scalability and resource efficiency, but their rigidity reduces debriefer engagement](self-operating-ivr-scenarios-rigidity-reduces-debriefer-engagement.md) — related
 - [During the debrief, most students reported noticing wrong turns but very few spoke up, illustrating authoritative bias, bandwagon effect and halo effect first-hand](deliberate-getting-lost-evoked-biases-first-hand.md) — related
+- [Participants in the JaiAlive iVR pilot reported strong presence and nostalgia and shared stories, especially those with lived experience of the Jai-Alai](jaialive-ivr-presence-nostalgia-lived-experience.md) — related

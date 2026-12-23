@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2025
 sources:
-  - id: coristine-a-2025
+  - id: kitapcioglu-et-al-2025
     resource: "https://doi.org/10.2196/68272"
-    title: "Coristine A, Tanriover O, Cakmakkaya O, Tanriverdi M, Kitapcioglu D, Aksoy ME, Ozkan AE, Usseli T, Cabuk Colak D, Torun T. (2025). Enhancing Immersion in Virtual Reality–Based Advanced Life Support Training: Randomized Controlled Trial. JMIR Serious Games. https://doi.org/10.2196/68272"
-    author: Coristine A, Tanriover O, Cakmakkaya O, Tanriverdi M, Kitapcioglu D, Aksoy ME, Ozkan AE, Usseli T, Cabuk Colak D, Torun T.
+    title: "Kitapcioglu, D., Aksoy, M. E., Ozkan, A. E., Usseli, T., Cabuk Colak, D., & Torun, T. (2025). Enhancing Immersion in Virtual Reality–Based Advanced Life Support Training: Randomized Controlled Trial. JMIR Serious Games. https://doi.org/10.2196/68272"
+    author: "Kitapcioglu, D., Aksoy, M. E., Ozkan, A. E., Usseli, T., Cabuk Colak, D., & Torun, T."
     q: 3
     i: "?"
     kind: causal
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Presence ratings on the Turkish Presence Questionnaire did not differ significantly between the voice command group and the VR controller group. [→ Coristine A 2025](#coristine-a-2025)
+`q3 i?` Presence ratings on the Turkish Presence Questionnaire did not differ significantly between the voice command group and the VR controller group. [→ Kitapcioglu et al. 2025](#kitapcioglu-et-al-2025)
 
 ## Evidence
 
-### Coristine A 2025
+### Kitapcioglu et al. 2025
 
-Coristine A, Tanriover O, Cakmakkaya O, Tanriverdi M, Kitapcioglu D, Aksoy ME, Ozkan AE, Usseli T, Cabuk Colak D, Torun T. (2025). Enhancing Immersion in Virtual Reality–Based Advanced Life Support Training: Randomized Controlled Trial. JMIR Serious Games. https://doi.org/10.2196/68272
+Kitapcioglu, D., Aksoy, M. E., Ozkan, A. E., Usseli, T., Cabuk Colak, D., & Torun, T. (2025). Enhancing Immersion in Virtual Reality–Based Advanced Life Support Training: Randomized Controlled Trial. JMIR Serious Games. https://doi.org/10.2196/68272
 
 `q3 · i?` · `causal · r2`
 

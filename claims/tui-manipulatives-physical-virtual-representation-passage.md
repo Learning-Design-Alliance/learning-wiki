@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Tangible user interfaces' physical manipulatives enhance passage between physical and virtual representations, providing a transition between stages in the reasoning process"
-description: "Tangible user interfaces' physical manipulatives enhance passage between physical and virtual representations, providing a transition between stages in the reasoning process"
+title: "Authors of a review argue that the physical objects of tangible user interfaces help learners move between physical and virtual representations"
+description: "Authors of a review argue that the physical objects of tangible user interfaces help learners move between physical and virtual representations"
 id: tui-manipulatives-physical-virtual-representation-passage
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# Tangible user interfaces' physical manipulatives enhance passage between physical and virtual representations, providing a transition between stages in the reasoning process
+# Authors of a review argue that the physical objects of tangible user interfaces help learners move between physical and virtual representations
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r?` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The manipulative properties of a tangible user interface's physical manipulatives enhance passage between physical and virtual representations and provide a transition between stages in the reasoning process. [→ Istenic Starcic 2015](#istenic-starcic-2015)
+`q2 i?` The authors argue that handling the physical objects eases passage between physical and virtual representations and so between stages of reasoning; most reviewed studies combined enactive, iconic and symbolic representations, but one found that children had difficulty transferring to symbolic ones. [→ Istenic Starcic 2015](#istenic-starcic-2015)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Istenic Starcic, A., Turk, Žiga, & Zajc, M. (2015). Transforming Pedagogical Ap
 
 `q2 · i?` · `review · r?`
 
-The article's synthesis of reviewed literature states that "enhance passage between physical and virtual representations" is a property of tangible user interface physical manipulatives, supporting transitions in reasoning. No effect size is printed.
+Systematic review of empirical articles on tangible user interfaces in education from 1995 to 2013, classified by Bruner's stages of representation and Gagné's learning outcomes. The statement appears in the introduction as well as the findings and is an interpretation: no reviewed result comparing learning with and without tangible objects is reported for it. The review also cites difficulties for children learning physics in transferring to symbolic representations. The text gives no total number of articles and no effect sizes.
 
 > "The manipulative properties of the tangible user interface’s physical manipulatives, for example, enhance passage between physical and virtual representations. It therefore provides a transition between stages in the reasoning process."
 
@@ -45,7 +45,7 @@ The article's synthesis of reviewed literature states that "enhance passage betw
 
 
 ## Related Claims
-- [Physical manipulatives provide assistance in all social modes of learning: individual, pairs, small groups and teacher up front](tui-manipulatives-assist-all-social-modes.md) — related
+- [Authors of a review argue that tangible user interfaces can support individual, pair, small-group and whole-class work, with displays built into the work surface suiting small groups and pairs](tui-manipulatives-assist-all-social-modes.md) — related
 - [Manipulating objects during learning improves comprehension, and virtual manipulation can be as effective as physical manipulation](object-manipulation-improves-comprehension.md) — related
 - [Combining tangible puppets as mediating manipulatives with 3D manipulable animations fostered immediate transfer of imaginary students' perspectives in microteaching role-plays](puppets-3d-manipulatives-perspective-taking-transfer.md) — related
 - [Concreteness fading provides embodied perceptual and physical experiences that can ground abstract thinking](fading-provides-embodied-grounding.md) — a broader claim this one bears on

@@ -57,6 +57,7 @@ The article's implementable recipe: divide trainees into subgroups, then into tw
 
 - [Extend competition benefits beyond participants by sharing excellent works, videos, and operational guidance through open online registration](open-resource-sharing-extend-competition-benefits.md)
 - [Add a professor team to a course review game to heighten healthy competition](professor-team-boosts-competition-strategy.md)
+- [Use an anxiety-scenario simulation with spectator observation, punishment and test stakes to elicit pre-competition anxiety for assessment or training](anxiety-scenario-simulation-strategy.md)
 
 ## Examples
 -

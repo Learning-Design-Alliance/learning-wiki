@@ -70,6 +70,7 @@ Arts integration works when the artistic task forces deep processing of the cont
 - [Use mind mapping, group discussion, music and brain games, and celebration across BBL stages to support conceptual understanding](bbl-stage-activities-strategy.md)
 - [Use 19th-century American landscape painting to demonstrate the link between art and science in teaching](landscape-painting-art-science-link.md)
 - [Adopt Latino Dance in Physical Education or Art courses for left-behind children and target self-esteem improvement to raise both efficacy measures](str-latino-dance-pe-art-courses-lbc.md)
+- [Integrate artistic expression tools in entrepreneurship teaching alongside interdisciplinary activities, flexible tools, active methodologies and constant feedback](artistic-tools-in-entrepreneurship-teaching-strategy.md)
 
 ## Related Elements
 - [Demonstration](../elements/demonstration.md) — exemplar products show learners how artistic choices carry content meaning

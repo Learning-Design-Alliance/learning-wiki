@@ -73,3 +73,4 @@ Descriptive questionnaire finding reported in the Discussion: students held that
 - [Ethical and governance dimensions of AI were less prominent in teachers' narratives than pedagogical opportunities](ai-ethics-less-prominent-teacher-visions.md) — related
 - Legitimate concerns exist about aied rollout regarding datafication, surveillance, and possibly poor pedagogy — related
 - [Review reports ethical concerns of educational AI including algorithmic bias and exploitation of personal data](ethical-concerns-algorithmic-bias-data.md) — related
+- Experts identify the ethical awareness skills postgraduate students should possess, grouped into seven AI ethics principles — related

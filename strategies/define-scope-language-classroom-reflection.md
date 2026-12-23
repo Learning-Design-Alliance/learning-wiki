@@ -49,6 +49,7 @@ The authors recommend that language classrooms identify a particular focus for r
 
 - [Prioritize meaningfulness of reflection over accuracy of language use when assessing learner reflection](prioritize-meaningfulness-over-language-accuracy.md)
 - [Provide scaffolding and a safe space for reflection to ensure depth despite large class sizes](scaffold-safe-space-reflection-depth.md)
+- [Focus VR course design on reflective connections between knowledge and experience](vr-course-design-reflective-connections.md)
 
 ## Examples
 -

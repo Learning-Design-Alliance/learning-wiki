@@ -49,6 +49,7 @@ Participants' open-ended questionnaire answers should drive the next iteration o
 - [Use questionnaire-driven iteration between flipped sessions to adjust difficulty and teacher scaffolding](questionnaire-driven-iteration-between-flipped-sessions.md)
 - [Provide real-time audio feedback during CPR training, supplemented with visualisations and end-of-session dashboards](real-time-audio-feedback-cpr-strategy.md)
 - [Refine AI multimodal feedback by enhancing explanation clarity, building trust mechanisms, adding adaptive scaffolding, and extending feedback channels](refine-ai-multimodal-feedback-clarity-trust-scaffolding.md)
+- [Enhance future mXR co-design iterations with choose-your-own-adventure decision points, reasoning scaffolds, reflective journals and scheduled check-ins](future-mxr-codesign-enhancements-strategy.md)
 
 ## Examples
 -

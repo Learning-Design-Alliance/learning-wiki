@@ -51,3 +51,4 @@ Quasi-experimental, non-randomized, non-equivalent pre-test/post-test control gr
 - [Strategy-trained students significantly outperformed control students on the posttest objective and subjective measures](strategy-training-posttest-group-differences.md) — related
 - [Experimental-group students achieve significantly higher academic performance than controls, with a large effect size](ei-integration-does-not-harm-academic-performance.md) — related
 - [The personalized-learning class scored significantly higher on the post-test mathematics achievement test than the control class (d = 0.76)](posttest-advantage-conflict-personalized.md) — related
+- [Experimental-group students significantly outperformed control-group students on post-test academic achievement](integrated-strategies-post-test-achievement-advantage.md) — related

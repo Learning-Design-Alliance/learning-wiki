@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The review concludes chatbots offer benefits including teaching personalization, self-learning, and real-time feedback
-description: The review concludes chatbots offer benefits including teaching personalization, self-learning, and real-time feedback
+title: "Articles on educational chatbots commonly credit them with personalization, better assessment and real-time feedback, but their effectiveness still needs evaluation"
+description: "Articles on educational chatbots commonly credit them with personalization, better assessment and real-time feedback, but their effectiveness still needs evaluation"
 id: chatbot-benefits-personalization-self-learning-feedback
 status: review
 generated:
@@ -14,20 +14,21 @@ sources:
     resource: "https://doi.org/10.3991/ijep.v14i8.49715"
     title: "Plazas Rosas, R. A., & Avella Rodríguez, E. J. (2024). Chatbots: The Future of Education?. International Journal of Engineering Pedagogy (iJEP), 14(8), pp. 107–119. https://doi.org/10.3991/ijep.v14i8.49715"
     author: "Plazas Rosas, R. A., & Avella Rodríguez, E. J."
-    q: 1
+    q: 3
     i: "?"
+    n: 38 articles
     kind: review
     rigour: "?"
 ---
 
-# The review concludes chatbots offer benefits including teaching personalization, self-learning, and real-time feedback
+# Articles on educational chatbots commonly credit them with personalization, better assessment and real-time feedback, but their effectiveness still needs evaluation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r?` · `q1`
+> **Evidence** · 1 study · review `r?` · `q3` · n=38 articles
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The review concludes that chatbots in education offer benefits such as teaching personalization, self-learning, and real-time feedback. [→ Plazas Rosas 2024](#plazas-rosas-2024)
+`q3 i?` Across 38 articles from one publisher's journals (2011 to March 2024), the benefits authors named included flexibility and personalization, efficient question generation and assessment, and real-time feedback; the review concludes that further evaluation is needed to establish effectiveness. [→ Plazas Rosas 2024](#plazas-rosas-2024)
 
 ## Evidence
 
@@ -35,9 +36,9 @@ sources:
 
 Plazas Rosas, R. A., & Avella Rodríguez, E. J. (2024). Chatbots: The Future of Education?. International Journal of Engineering Pedagogy (iJEP), 14(8), pp. 107–119. https://doi.org/10.3991/ijep.v14i8.49715
 
-`q1 · i?` · `review · r?`
+`q3 · i?` · `n=38 articles` · `review · r?`
 
-The review's own concluding statement about chatbots in education, drawn from its synthesis of articles published from 2011 to 2024. It reports benefits "such as teaching personalization, self-learning, and real-time feedback" as the authors' conclusion; no effect sizes are printed for these benefits.
+Systematic review of 38 English-language articles on chatbots or natural language processing in education, all from the journals of Online-Journals.org (53 found, 15 excluded as not relevant). Its table of benefits lists what the articles' authors claimed, such as flexibility and personalization (8 articles), quiz generation and evaluation (7) and real-time feedback and data analysis (5). The review did not appraise study quality or pool results, and it says that "further research and evaluation is needed to determine the effectiveness of AI-powered educational tools".
 
 > "It was concluded that chatbots are an emerging technology that offers benefits such as teaching personalization, self-learning, and real-time feedback but also poses challenges, such as evaluation and research into their effectiveness for education."
 

@@ -47,3 +47,4 @@ Mixed measures ANOVA of reaction time to correct trials in the FITKids RCT (44 c
 ## Related Claims
 - [Correct retrievals were faster and more accurate than restudied-only items at final test, but response speed did not differ between one and two prior tests](rt-advantage-prior-retrieval.md) — related
 - [No group differences in overt accuracy emerged on relational or item memory conditions after the aerobic exercise intervention](cl-no-group-accuracy-difference-fitkids.md) — related
+- [Both training groups were faster on the critical trials of a visual scanning test after training than before, with no difference between VR and PC training and no untrained group](visual-scanning-time-effect-whole-sample.md) — related

@@ -54,3 +54,4 @@ Author's interpretive analysis in the discussion, drawing on Andrade & Williams 
 - [Feedback improves learning by a medium amount on average, but its effect varies widely with the information it carries, and a substantial share of feedback effects are negative](feedback-improves-learning.md) — related
 - [Language proficiency, beliefs, feedback literacy and learning objectives moderate students' engagement with and uptake of WCF](student-factors-moderate-wcf-engagement.md) — related
 - [Brief expressive writing before a test improves performance by freeing WM resources tied to worries about failure](expressive-writing-frees-wm-from-test-worry.md) — related
+- [Treated students reported more negative attitudes toward school and higher anxiety about assignments and assessments compared to control students](summer-program-negative-school-attitudes-anxiety.md) — related

@@ -53,3 +53,4 @@ Prospective non-randomized historical cohort comparison of two consecutive cohor
 - [Regression confirms robust intervention effect after covariate adjustment (B=3.924)](llm-vsp-regression-robust-effect.md) — related
 - [The iHEC cohort showed higher post-rotation critical thinking disposition than the conventional cohort (Cohen's d = 0.75)](ihec-higher-critical-thinking.md) — related
 - [TAIA produced higher adjusted post-test scientific achievement than worksheet-supported inquiry, controlling for pre-test and ICT competency](taia-higher-posttest-achievement-rural.md) — related
+- [Merrill's First Principles-based training significantly improved healthcare providers' adolescent nutrition knowledge post-test versus conventional training after adjusting for pretest](merrill-principles-training-improved-provider-nutrition-knowledge.md) — related

@@ -46,5 +46,5 @@ The article's abstract reports a series of experiments comparing consumer headse
 
 ## Related Claims
 - [Clunky, unnatural controls and displays in virtual worlds reduce students' opportunity to immerse themselves and focus on experiential learning](clunky-vw-controls-reduce-immersion.md) — related
-- [VR technologies can intensify students' learning experiences toward more immersive and engaging involvement in the learning process in higher education](vr-intensifies-immersive-engaging-learning.md) — a broader claim this one bears on
+- VR technologies can intensify students' learning experiences toward more immersive and engaging involvement in the learning process in higher education — a broader claim this one bears on
 - [In one meta-analysis, modality-effect studies using virtual reality head-mounted displays show larger effects than studies using computer screens or audio-tapes](modality-effect-stronger-in-virtual-reality.md) — a narrower finding that bears on this claim

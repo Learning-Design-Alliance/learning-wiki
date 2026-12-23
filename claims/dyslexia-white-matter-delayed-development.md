@@ -69,3 +69,4 @@ Interpreting findings that both dyslexic and control children showed positive re
 - [Structural abnormalities of the left perisylvian cortex and left arcuate fasciculus present before reading onset are candidate predictors of dyslexia](left-perisylvian-arcuate-precursors-predict-dyslexia.md) — related
 - Typical reading development is accompanied by gray matter decreases and increasing white matter integrity in left-hemispheric language tracts — related
 - Compromised left-hemispheric tract integrity in children at risk for dyslexia may be compensated by higher integrity of homologous right-hemisphere tracts — related
+- Individual improvements in letter knowledge and decoding did not correlate with structural changes of the left arcuate or left ILF after multiple-comparison correction — related

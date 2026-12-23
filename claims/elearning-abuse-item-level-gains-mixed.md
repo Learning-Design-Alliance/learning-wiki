@@ -71,3 +71,4 @@ Same item-level McNemar's analyses (N = 71): seven items showed no significant i
 - [Midwives' IPV knowledge scores rose significantly across all measured domains from pre-test to post-test after the training program, in one single-group pre-post study](ipv-training-increased-knowledge.md) — related
 - [Statistically significant pre-post knowledge gains were concentrated on the questions with the most pre-course errors, while items on sensitivity and specificity remained very low (14.9% correct).](knowledge-gains-concentrated-initially-hard-items.md) — related
 - [The module improved high-prior-knowledge learners' efficiency (SCORE/TIME) in answering questions correctly from pre-test to post-test](score-time-efficiency-improved-pre-to-post.md) — related
+- [The largest knowledge gains occurred in the personal and environmental influences domain of physical literacy](largest-gains-personal-environmental-domain.md) — a narrower finding that bears on this claim

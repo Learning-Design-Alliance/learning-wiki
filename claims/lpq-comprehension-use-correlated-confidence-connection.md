@@ -53,3 +53,4 @@ Pearson correlation analysis of the 12 encoded survey questions (28 valid respon
 - [Students were mixed on whether LPQs should be used more frequently in lectures](lpq-frequency-increase-mixed-overuse-risk.md) — related
 - [93% of surveyed students reported LPQs helped them identify areas needing further study](lpq-identified-focus-study-areas.md) — related
 - [Most students in a large numerical analysis class reported that clicker questions helped them better understand lecture material](clickers-improve-perceived-understanding-numerical-analysis.md) — related
+- [Users' ratings of how effective a sign language system was for learning did not correlate significantly with their user experience ratings](no-significant-correlation-effectiveness-ux.md) — related

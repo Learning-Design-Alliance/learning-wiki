@@ -66,3 +66,4 @@ Developmental review (Annual Review of Psychology) summarizing findings from the
 - [Mothers of low SES children report higher depression and more unhealthy behaviors, while mothers of high SES children report higher work- and family-transition stress](maternal-depression-unhealthy-behaviors-low-ses.md) — related
 - [The effect of positive parenting on executive function at age 3 is partially mediated through cortisol, with no significant mediated effect on IQ](positive-parenting-ef-mediated-cortisol.md) — related
 - [Poverty indicators show no direct effects on executive function or IQ at age 3; their relations run indirectly through parenting and household risk](poverty-indirect-parenting-household-risk.md) — related
+- [The authors interpret the caregiver-rated executive function improvements as mediated learning within structured social contexts, following Vygotsky](vygotskian-mediated-learning-interpretation-sel-ef.md) — related

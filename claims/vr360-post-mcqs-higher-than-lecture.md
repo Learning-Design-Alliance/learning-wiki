@@ -57,3 +57,4 @@ Experimental study of 4th-year medical students at KSAU-HS Jeddah assigned by PB
 - [Grade 10 students taught with a structured BIO-VR intervention scored significantly higher on an immediate post-test of eukaryotic cell structure and function than students receiving conventional instruction](bio-vr-posttest-advantage-cell-biology.md) — related
 - [VR group outperformed lecture group on MCQ learning performance (d = 1.00)](vr-outperformed-mcq-learning.md) — related
 - [VR-360 education did not produce greater RT knowledge gains than conventional nurse-led education when guideline-based structured education was already provided](vr360-education-no-knowledge-advantage-radiation-therapy.md) — related
+- [Video instruction plus facilitated peer discussion outperformed collaborative 360° VR on immediate abdominal-examination checklist performance](video-discussion-outperforms-collaborative-vr-checklist.md) — related

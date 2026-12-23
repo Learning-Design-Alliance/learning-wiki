@@ -47,3 +47,4 @@ Descriptive percentage-improvement comparison reported in text accompanying Figu
 - [IFT outperformed conventional PE on all six individual health-related fitness indicators after adjustment for baseline](ift-superior-all-six-indicators.md) — possibly the same claim (merge candidate)
 - [Conventional PE produced significant improvement in only four of six fitness indicators, with no significant change in sit-and-reach or balance beam](conventional-pe-four-of-six-gains.md) — related
 - [Within the IFT group, all six fitness components improved significantly from pre to post, with large to very large effect sizes](ift-within-group-all-six-gains.md) — related
+- [The experimental curriculum yielded superior fitness change scores to the conventional curriculum in most test-by-age comparisons over 12 weeks](leg-curriculum-outperforms-conventional-change-scores.md) — related

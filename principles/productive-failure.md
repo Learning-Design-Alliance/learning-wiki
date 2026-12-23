@@ -79,7 +79,7 @@ sources:
 # Productive Failure
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 72 claims (34 for, 31 mixed, 7 against) · 43 studies (26 causal, 7 review, 5 theoretical, 2 quant-synthesis, 2 associational, 1 design), `q1`–`q4` · 15 of 43 report an effect size · 68 claims rest on one study
+> **Evidence** · 72 claims (34 for, 31 mixed, 7 against) · 43 studies (26 causal, 7 review, 5 theoretical, 2 quant-synthesis, 2 associational, 1 design), `q1`–`q4` · 14 of 43 report an effect size · 68 claims rest on one study
 
 ## Conditional relationship
 

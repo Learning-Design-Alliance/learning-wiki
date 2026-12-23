@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: weak
 newest_evidence: 2017
+source_checked: 2026-12-23
 sources:
   - id: karpicke-2017
     resource: "https://doi.org/10.1016/B978-0-12-809324-5.21055-9"
@@ -48,7 +49,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (4 entries) · review `r3` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing McDaniel et al. (2011), that clicker quizzes in eighth grade science produced positive effects on all exams, even at the end of the school year. [→ Karpicke 2017](#karpicke-2017)
@@ -189,3 +190,4 @@ The chapter reports Lindsey et al. (2014), whose personalized review system impl
 - [In an actual college course, both short-answer and multiple-choice quizzes raised unit-exam performance relative to unquizzed content, while focused reading of the facts did not](classroom-quizzing-boosts-unit-exams.md) — a narrower finding that bears on this claim
 - [The benefits of short-answer quizzing extended to a cumulative final about 40 days later, whereas the benefits of multiple-choice quizzes did not continue to the final examination](short-answer-benefits-persist-to-cumulative-final.md) — a narrower finding that bears on this claim
 - [Grading clicker questions for right/wrong answers improved performance on the clicker questions themselves but did not carry over to written exam performance](right-wrong-grading-clicker-questions-no-exam-carryover.md) — reports the opposite
+- [Learners in a VR lecture where virtual peers asked pre-generated questions scored higher on an immediate quiz than learners in a passive VR lecture with the same instructor explanations](vr-peer-questioning-quiz-performance.md) — a narrower finding that bears on this claim

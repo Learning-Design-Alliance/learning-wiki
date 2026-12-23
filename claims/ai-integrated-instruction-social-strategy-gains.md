@@ -48,3 +48,4 @@ ANCOVA of post-test social strategy scores (SILL) controlling for pre-test score
 - [AI-integrated instruction yields moderate-to-large gains in undergraduate EAP students’ metacognitive strategy use compared with conventional instruction](ai-integrated-instruction-metacognitive-strategy-gains.md) — related
 - [The four profiles differ in academic self-efficacy, time/study management, and effort regulation, with HL highest, but not in help seeking](profiles-differ-in-self-regulatory-resources-except-help-seeking.md) — related
 - [Effective AI help-seeking is itself a skill unevenly distributed among students, and access to an assistant is not equivalent to effective help-seeking](ai-help-seeking-is-a-skill.md) — related
+- [Among five self-rated components of self-directed learning, students' ratings rose most for help-seeking (d = 0.93) and reflection and evaluation (d = 0.92) after a STEAM platform programme](help-seeking-reflection-largest-sdl-gains.md) — related

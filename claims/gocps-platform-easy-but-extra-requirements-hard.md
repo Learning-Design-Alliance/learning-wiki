@@ -73,3 +73,4 @@ Same study: students noted confusion about differing requirements for essays, te
 - [Students overwhelmingly relied on GoCPS, CPS, and school websites to learn about potential high schools, but found websites out of date and lacking student-voice information](students-relied-on-online-sources-school-research.md) — related
 - [One-on-one adult support at school, such as a coach or counselor, helped students prioritize and complete college applications](one-on-one-adult-support-college-applications.md) — related
 - [Small additions of research-specific procedures can shift a study out of exempt review](small-procedure-additions-change-review-path.md) — related
+- [Few students, parents or school counselors opened the full course notification, although most eligible students had someone log in to the course planner](notification-tool-low-engagement-fidelity.md) — related

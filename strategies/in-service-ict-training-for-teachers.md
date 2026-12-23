@@ -59,6 +59,8 @@ The article recommends ongoing professional development so teachers can handle I
 - [Strengthen organisational support for teachers through professional workshops, intervention and training programmes, workload review, and socioemotional competence enhancement](organisational-support-teacher-wellbeing-strategy.md)
 - [Provide video-guided educational technology interventions in physical education courses for students with hearing impairment](video-guided-interventions-physical-education-hearing-impairment.md)
 - [Organize in-service teacher training seminars to increase classroom use of VR as a training tool](vr-in-service-teacher-training-seminars.md)
+- [Adopt PjB2L for outcome-oriented subjects with school support in facilities, teacher training, and student collaboration](implement-pjbl-with-facilities-and-teacher-training.md)
+- [Strengthen technological tool training, guide internet resource use, and optimize course difficulty based on student feedback](technology-integration-support-recommendations-writing.md)
 
 ## Examples
 -

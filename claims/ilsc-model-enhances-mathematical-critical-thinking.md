@@ -77,3 +77,5 @@ Descriptive comparison of mean pretest and posttest MCTA scores between the ILSC
 - [RICOSRE produces higher critical thinking skills than conventional learning in eleventh-grade biology](ricosre-beats-conventional-critical-thinking.md) — related
 - [Students learning chemistry with project-based e-learning show higher critical thinking skills than students learning with direct e-learning](pjbel-higher-critical-thinking-than-del.md) — related
 - [Normalized gain for the VR class was 0.5 (medium category) versus 0.2 (low category) for the conventional class](vr-medium-n-gain-medium-vs-control-low.md) — related
+- [Eleventh graders who learned with AI chatbots under Socratic prompting rules scored higher on a mathematical critical thinking test than a conventionally taught class (posttest M=82.67 vs 68.90)](ai-chatbots-increase-math-critical-thinking-grade-11.md) — related
+- [The chatbot class's average normalized gain in critical thinking was 37.8%, against 29.6% in the conventionally taught class, over four sessions](chatbot-group-moderate-n-gain-critical-thinking.md) — related

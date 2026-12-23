@@ -49,4 +49,4 @@ Symptom-level ordered logistic regressions (Table 3, Model 2) examining each of 
 - [Female students with positive mental health symptoms show higher odds of poor academic performance, while male students show no significant association](female-mental-health-poorer-gpa-males-null.md) — related
 - [Excessive and problem technology use are highly prevalent among Ontario secondary students, with higher problem-use prevalence in females than males](problem-technology-use-prevalence-ontario-adolescents.md) — related
 - [Sex moderated the associations between specific sedentary behavior types and mathematics ability, prompting sex-stratified analyses](sex-by-sedentary-behavior-interaction-math.md) — related
-- [Male participants were more familiar with mobile device use than female participants](boys-more-familiar-mobile-devices-than-girls.md) — related
+- Male participants were more familiar with mobile device use than female participants — related

@@ -60,3 +60,4 @@ Dependent-samples t-tests (Holm-Bonferroni corrected) on three attitude scales i
 - [Neither the virtual art-based nor the conventional program changed participants' handling of uncertainty](no-effect-on-uncertainty-competence.md) — related
 - [Neither empathy nor compassion changed significantly from pre-test to post-test in single-group measurements with no comparison group after the VR experience](vr-no-empathy-compassion-change.md) — related
 - [Change rates of all psychological and psychophysiological measures before and after 3-week self-training do not significantly differ between VR and worksheet groups](no-group-difference-change-rates-pre-post.md) — related
+- [Environmental-attitude gains were significant within both VR conditions after correction, but the between-condition Medium effect on attitude gain remained inconclusive](vr-attitude-gain-within-vr-only.md) — reports the opposite

@@ -49,3 +49,4 @@ Theoretical argument in the review about the developmental role of schooling: ch
 - [The creativity-related component of flexibility is spontaneous flexibility, the ability to generate diverse responses driven by internal stimuli](spontaneous-flexibility-creativity-children.md) — related
 - [Preschoolers constrain exploration after direct instruction and after overhearing instruction to another child, but not after overhearing instruction to an adult or a non-pedagogical intentional action](pedagogical-inference-extends-to-overheard-child-instruction.md) — related
 - The study's theoretical framework anchored gardening-based entrepreneurship instruction in Vygotsky's theory of social influence on cognitive development — related
+- [The authors interpret the caregiver-rated executive function improvements as mediated learning within structured social contexts, following Vygotsky](vygotskian-mediated-learning-interpretation-sel-ef.md) — related

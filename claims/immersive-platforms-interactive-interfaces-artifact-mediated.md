@@ -75,3 +75,4 @@ Findings on artifact-mediated interaction; learners expected interfaces encompas
 - [Students reported that D-VSim provided multi-sensory (visual and auditory) immersive opportunities for repeated activity, while the authors caution gamification can undermine motivation](dvsim-multisensory-immersion-gamification-caveat.md) — related
 - [The authors expect the immersive interactive learning setting to significantly improve learning outcomes, pending rigorous user studies](immersive-qc-learning-outcome-expectation.md) — related
 - AI-enhanced VR platforms offer immersive learning environments in three-dimensional space — related
+- [Most adults who read brochures and watched a video inside VR were dissatisfied with the interface, while users of the contextual VR game gave mostly positive feedback](noncontextual-interface-dissatisfaction-feedback.md) — related

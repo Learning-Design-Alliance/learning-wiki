@@ -51,3 +51,4 @@ Item-level McNemar analysis in Table 1 of the pilot study; the article reports p
 - [Residents' theoretical knowledge scores for shoulder dystocia management rose from pre-test to post-test after simulation training, in a single-group pre-post study](simulation-improved-theoretical-knowledge-shoulder-dystocia.md) — related
 - [Knowledge gains were largest in domains with low baseline knowledge: humidifier change frequency, suction systems, patient positioning and subglottic secretion drainage](item-level-vap-knowledge-gains-largest-low-baseline-domains.md) — related
 - [In the full-intervention group the largest item-level gain in correct responses was 68%, for the item on bacterial transmission from mother to child](group-a-largest-item-gain-68-percent.md) — related
+- [Knowledge gains varied by domain, with the largest improvements in GTN management and CIN staging and only modest, non-significant gains in vulvar cancer](cpd-domain-dependent-gains.md) — related

@@ -50,6 +50,6 @@ Dean-requested usability tests with three subjects (a librarian, an employee wit
 - [Peer research coaches trained in library research still struggled with some usability tasks, and presenting these findings shocked staff into engaging with usability work](peer-coach-usability-findings-generated-staff-interest.md) — related
 - [Pharmacy students relied primarily on Google rather than specialized sources such as the Saudi Digital Library for self-study](google-over-sdl-self-study.md) — related
 - [Usability tests with ten UNLV students found the library website was not as conducive to discovery of resources and services as hoped](unlv-student-usability-tests-site-hindered-discovery.md) — related
-- [Special libraries within larger academic library settings have distinct Web site design implications](special-libraries-web-design-implications.md) — related
-- [Heuristic evaluation and usability study findings were applied in an iterative redesign of an LIS library Web site to better serve its special academic library population](ucd-lis-site-iterative-redesign.md) — related
+- [Users of a specialised library website had trouble getting back when links took them to the differently designed main library site](special-libraries-web-design-implications.md) — related
+- [Expert review of a library website before user testing led to clearer menu labels, a home link placed first and the same menu on every page](ucd-lis-site-iterative-redesign.md) — related
 - [Library website users who took long on tasks or quit them were hindered, in the authors' account, by its complex design](design-complexity-increases-task-time-and-quit.md) — related

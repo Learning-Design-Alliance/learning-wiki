@@ -72,3 +72,4 @@ Review synthesis of six non-randomized interventions (946 participants per GRADE
 - [A 16-week physical education program significantly raises preschoolers' locomotor skills compared with a control group](pep-improves-preschool-locomotor-skills.md) — a narrower finding that bears on this claim
 - [The HSDS intervention increases preschoolers' locomotor skill scores more than usual practice in childcare centres](hsds-increases-locomotor-skills-preschoolers.md) — a narrower finding that bears on this claim
 - [Physical activity interventions show no significant difference in BMI versus control in a meta-analysis of four early-years studies](pa-interventions-null-bmi-meta-analysis-early-years.md) — related
+- [A 12-week dance program of 2 × 35 min per week improves fine motor precision (drawing lines through paths) in preschool children more than standard physical education](dance-2x35-fine-motor-precision-improvement.md) — a narrower finding that bears on this claim

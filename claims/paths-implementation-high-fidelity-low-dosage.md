@@ -52,3 +52,4 @@ Structured observations of PATHS lessons in treatment schools, rated on 0–10 i
 - [Teachers implemented Preschool PATHS with high fidelity and positive engagement in the trial](paths-preschool-high-implementation-fidelity.md) — related
 - Teachers used the comparison materials less than once a week on average, well below the requested twice-weekly dosage — related
 - [Teachers implemented the REDI program components with high fidelity and quality throughout the year](redi-high-implementation-fidelity.md) — related
+- Teacher- and student-rated practicality reached 91.8% and 89.1%, and implementation fidelity reached 91.7% — related

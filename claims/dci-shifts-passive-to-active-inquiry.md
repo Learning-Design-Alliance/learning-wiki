@@ -45,3 +45,7 @@ Qualitative strand of the convergent mixed-methods design: classroom observation
 ## Related Claims
 - [Students taught with DCI reported attending more to sentence patterns in the corpus and feeling less anxious because they could validate choices with corpus data](dci-lexical-sensitivity-and-confidence.md) — related
 - [Immediate feedback and self-reflection-driven engagement shifted novice nurses from passive to active participation in learning](mini-cex-dops-self-reflection-active-engagement.md) — related
+- [Students in a corpus-based (DCI) class reported moving from direct translation to checking sentence patterns and collocations in the corpus](dci-lexical-sensitivity-pattern-noticing.md) — related
+- [Observers described students in a corpus-based (DCI) class as checking corpus data and debating it with peers, while a conventional class mostly took notes and answered prompts](dci-shift-passive-to-active-inquiry.md) — possibly the same claim (merge candidate)
+- [Some students in a corpus-based (DCI) class said that having corpus data behind their word choices made them less afraid of errors and more confident](dci-corpus-data-reduces-anxiety-builds-agency.md) — related
+- [Non-English majors in a class taught with corpus-based instruction (DCI) scored higher on an ESP post-test than a conventionally taught class, a very large difference](dci-higher-posttest-esp-scores-large-effect.md) — related

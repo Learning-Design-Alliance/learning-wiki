@@ -54,3 +54,4 @@ Per-topic analysis over the 179-question test set (Table 2, Fig. 2). NP-complete
 - [Sciences-oriented students assimilated the studied sorting algorithm at a higher rate than humanities-oriented students during the black-box task](s-students-higher-algorithm-assimilation-rate-than-h-students.md) — related
 - [ROUGE overall performance is quite poor compared with LSA, BLEU and n-gram co-occurrence for summary assessment](rouge-poor-summary-assessment.md) — related
 - [Automatic text-similarity metrics do not correlate with manual evaluation for Socratic utterance generation](automatic-metrics-uncorrelated-socratic-manual-eval.md) — related
+- [The Ukrainian-T5-based chatbot achieved high automated and human-evaluated response quality in deployed use](ukrainian-chatbot-high-response-quality.md) — related

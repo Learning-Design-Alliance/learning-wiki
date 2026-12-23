@@ -66,6 +66,7 @@ The article's implementable session recipe: an orientation introducing the study
 - [Implement XR case simulations with a simulation checklist, fiction contract, structured debriefing, and a competence-oriented approach delivered by a competent simulation faculty](xr-simulation-checklist-fiction-contract-debriefing-strategy.md)
 - [Add an active sandbox familiarisation phase before formal VR scenarios](sandbox-familiarisation-before-formal-vr-scenarios.md)
 - [Wrap the VR video observation in a structured 10-minute pre-briefing and 15-minute reflective debriefing following simulation standards](vr-prebriefing-debriefing-structure-strategy.md)
+- [Small-group turn-taking IVR session structure with post-activity worksheet discussion](small-group-turn-taking-ivr-session-strategy.md)
 
 ## Examples
 -

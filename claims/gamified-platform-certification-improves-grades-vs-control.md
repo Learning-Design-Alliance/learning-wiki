@@ -51,4 +51,4 @@ Aspin-Welch t-test on final average grades in a quasi-experimental three-semeste
 - Students expressed satisfaction, engagement and motivation with all three systems, with final average assessments of 4.28, 4.61 and 4.47 out of 5. — related
 - [Second-year nursing students taught with blended learning combined with a flipped classroom design achieved significantly higher course grades than students taught by traditional teacher-centred learning](blended-flipped-learning-higher-nursing-course-grades.md) — related
 - [Medical students taught histology with a flipped-classroom blended model scored significantly higher on the end-of-course exam than students taught conventionally in a randomized trial](flipped-classroom-higher-histology-exam-scores.md) — related
-- [Metaverse-enhanced learning produced 15% higher average final exam scores than traditional digital methods in a randomized controlled trial](metaverse-15-percent-higher-exam-scores.md) — related
+- Metaverse-enhanced learning produced 15% higher average final exam scores than traditional digital methods in a randomized controlled trial — related

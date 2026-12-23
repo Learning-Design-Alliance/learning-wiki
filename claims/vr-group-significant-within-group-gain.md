@@ -51,3 +51,4 @@ Within-group Wilcoxon signed-rank test for the 17 experimental students; mean sc
 - [The experimental group's achievement scores rose significantly from pre-test to post-test under the technology-supported program](experimental-group-significant-pretest-posttest-gain.md) — related
 - Both experimental and control students showed significant pre-to-post gains on the Newton's Laws achievement test — related
 - [Personalized quiz generation produced significant pretest-to-posttest gains within the experimental group, while the two groups did not differ significantly on the posttest](personalized-quiz-pre-post-gains-not-posttest-group-difference.md) — related
+- [Knowledge scores in gynecological oncology were higher after a virtual CPD course than before it among 104 specialists and fellows, a small-to-moderate difference with no comparison group](virtual-cpd-gyn-onc-knowledge-gain.md) — related

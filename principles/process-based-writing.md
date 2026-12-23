@@ -142,7 +142,7 @@ Claims this page cited before it was rewritten, and claims found for it that bea
 - [Under the BW intervention the two student subgroups grew similarly (no significant difference), whereas under PW general education students outperformed special education/at-risk students](../claims/bw-closes-subgroup-gap-pw-does-not.md) [~W] — attached 2026-11-03 from Fontenot et al. (2015), which proposed "Embed research-validated teaching strategies into a standard writing-process curriculum rather than replacing it".
 - [Strategy-focused planning instruction improves first-graders' narrative structure, coherence, and holistic quality immediately after intervention](../claims/planning-strategy-instruction-first-grade-holistic-gains.md) [+M] — attached 2026-12-02 from María Arrimada et al. (2019), which proposed "Teach explicit planning strategies for content and structure from the start of writing instruction, before transcription automaticity"; tests this page's relationship.
 - [Holistic writing gains from first-grade planning-strategy instruction persist at 7-week follow-up](../claims/planning-instruction-gains-sustained-follow-up.md) [+M] — attached 2026-12-02 from María Arrimada et al. (2019), which proposed "Teach explicit planning strategies for content and structure from the start of writing instruction, before transcription automaticity"; tests this page's relationship.
-- [Writing Instagram captions through a process approach has a positive effect on vocational high school students' English writing skill in recount text](../claims/instagram-caption-process-approach-writing-effect.md) [+W] — attached 2026-12-22 from Mauliya Avivi et al. (2020), which proposed "Process-approach writing cycle embedded in social media posting"; tests this page's relationship.
+- [Vocational high school students who wrote Instagram captions through a process approach scored higher on English recount writing than a comparison class](../claims/instagram-caption-process-approach-writing-effect.md) [+W] — attached 2026-12-22 from Mauliya Avivi et al. (2020), which proposed "Process-approach writing cycle embedded in social media posting"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 
@@ -221,6 +221,7 @@ Better drafts with help, better final versions, better unaided writing on the ne
 - [For children, keep editing separate from composing: revise during writing, edit grammar after content is complete](../strategies/separate-composing-from-editing.md)
 - [Add peer review and revision cycles to computational essay courses to supply feedback and correctness checking](../strategies/peer-review-revision-for-computational-essays.md)
 - [Revise proposals by removing dead wood, avoiding generic opening statements, writing short clear sentences, and playing the critical reviewer of your own draft](../strategies/proposal-revision-strategy.md)
+- [Implement a roughly two-week source-based inquiry unit in which students draft, receive feedback, self-assess and set goals, then revise through staged teacher-led instruction](../strategies/uclaims-mid-year-revision-unit-strategy.md)
 
 ## Key Sources
 - Hayes, J. R., & Flower, L. S. (1980). Identifying the organization of writing processes. In *Cognitive processes in writing* (pp. 3-30). Lawrence Erlbaum.

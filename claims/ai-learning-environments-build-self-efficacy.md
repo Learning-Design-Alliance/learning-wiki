@@ -54,3 +54,4 @@ Narrative synthesis in the review's affective-domain section, drawing on include
 - [Simulation-based BLS training evokes strong emotional engagement and builds nursing students' confidence through repeated practice in a safe, mistake-tolerant environment](simulation-bls-emotional-engagement-confidence.md) — related
 - [Clinical simulation is perceived as a safe environment that allows learning from mistakes without risk to patients](simulation-safe-environment-learning-from-errors.md) — related
 - [Clinical simulation allows student nurses to gain self-confidence to perform community work](simulation-confidence-community-work.md) — related
+- [Students perceive AI simulations as transforming clinical skills training by enabling low-pressure repeated practice](ai-simulations-transform-skills-training-perceived.md) — possibly the same claim (merge candidate)

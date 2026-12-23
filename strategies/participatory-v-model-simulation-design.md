@@ -50,6 +50,7 @@ The development approach engages clinical end-users throughout an iterative prot
 - [Six-step design methodology: elicit values, minimal intervention, multi-level multi-outcome evaluation, iterate, simulate scale, sunset](six-step-emancipatory-aied-design-methodology.md)
 - [Meaningfully engage end-users and experts as partners throughout e-learning co-development and evaluation using the IKT Guiding Principles](ikt-partner-engagement-elearning-codevelopment-strategy.md)
 - [Iterative teacher–researcher focus-group co-design of progress-monitoring tools](iterative-teacher-researcher-focus-group-co-design.md)
+- [Iterative prototyping of clinical skill-practice chatbots by clinicians without extensive programming knowledge](iterative-clinician-prototyping-strategy.md)
 
 ## Examples
 -

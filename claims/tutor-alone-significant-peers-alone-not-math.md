@@ -55,3 +55,4 @@ Exploratory pairwise chi-square tests on unassisted test accuracy in the pre-reg
 - [A synergistic effect between tutor and tutee roles may explain the peer agent's advantage](tutor-tutee-synergistic-effect.md) — related
 - [In a within-subjects study (N=24), learners using DBox achieved significantly higher correctness scores on unassisted test problems than learners using freely chosen baseline tools](dbox-higher-test-correctness-than-baseline.md) — related
 - [Open-ended LLM-feedback self-explanation shows no significant advantage over control or menu-based conditions on ordinary post-test problem-solving accuracy in calculus.](no-condition-difference-post-test-problem-solving-accuracy.md) — related
+- [Control-group posts received more peer likes on Day 1 (p < .001) but not Day 2 (n.s.)](peer-likes-higher-control-mixed-across-days.md) — related

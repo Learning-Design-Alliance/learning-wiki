@@ -46,7 +46,7 @@ Theoretical analysis and the author's generalization of teaching experience, pre
 
 
 ## Related Claims
-- [AI chatbot use fostered students' learning independence, with students becoming more accustomed to finding answers and solutions independently](ai-chatbot-use-fostered-learning-independence.md) — reports the opposite
+- [High school students who used AI chatbots reported greater learning independence afterwards, though no scores or group comparison are given](ai-chatbot-use-fostered-learning-independence.md) — reports the opposite
 - [Unguided use of AI chatbots lets students complete assignments without engaging critical thinking because chatbots are designed to be helpful, not to promote learning.](unguided-ai-chatbots-bypass-critical-thinking.md) — possibly the same claim (merge candidate)
 - [Prompting is a major source of AI-assisted cognitive effort: copying prompts reduces effort but not time, and verbose model responses can make AI-assisted completion slower than predicted](prompting-effort-and-verbose-response-costs.md) — related
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](ai-math-risks-overreliance-errors-uncritical-trust.md) — a broader claim this one bears on
@@ -54,3 +54,4 @@ Theoretical analysis and the author's generalization of teaching experience, pre
 - [In unguided GenAI collaboration, ethnic minority preparatory students’ strategy talk co-occurred with passive sharing and uncritical acceptance, forming a plan-and-paste loop](unguided-strategy-talk-plan-and-paste-loop.md) — a narrower finding that bears on this claim
 - [Adult learners perceive conversational AI as thinking partners that support problem exploration without direct instruction](ai-thinking-partners-support-problem-exploration.md) — related
 - [Gen-AI hallucinates sources and values and produces convincing but incorrect explanations, risking student misinformation](genai-hallucination-convincing-incorrect-explanations.md) — related
+- Without structured inquiry scaffolds, some students accepted AI-generated answers uncritically, short-circuiting analytical reasoning — possibly the same claim (merge candidate)

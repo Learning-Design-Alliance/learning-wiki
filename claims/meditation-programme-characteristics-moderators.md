@@ -55,3 +55,4 @@ The review's percentage-of-significant-effects analysis of programme characteris
 - [Longer total intervention time is associated with greater learning gains, especially for low achievers](longer-time-on-task-greater-gains.md) — related
 - [Achievement effects of cooperative learning are similar across experiment durations of 3–8, 9–14, and 15–20 weeks](cooperative-learning-achievement-duration-moderator.md) — related
 - [Course durations within one week yield significantly greater informal PjBL effects than longer durations](within-a-week-duration-greater-pjbl-effect.md) — related
+- [Two 35-minute and three 25-minute dance sessions per week give preschool children similar motor competence gains](longer-sessions-beat-shorter-frequent-dance-sessions.md) — related

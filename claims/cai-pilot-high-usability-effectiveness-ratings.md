@@ -57,5 +57,5 @@ Two-phase pilot evaluation: a heuristic evaluation with 8 nutrition experts foll
 - [Expert heuristic evaluation identified interface and content improvements before the student pilot](heuristic-evaluation-expert-feedback-improvements.md) — related
 - Students reported overall high satisfaction with the application (2.84, S.D. 0.13), with enjoyment rated highest — related
 - High learning experience and engagement scores from WBLT questionnaire — related
-- [mBRAILLE met the five usability criteria of learnability, memorability, efficiency, error, and satisfaction in a first-stage evaluation with VI children and teachers](mbraille-meets-five-usability-criteria.md) — related
+- mBRAILLE met the five usability criteria of learnability, memorability, efficiency, error, and satisfaction in a first-stage evaluation with VI children and teachers — related
 - [Effectiveness, efficiency, learnability, and user satisfaction are the top four usability dimensions used in evaluating m-learning apps for children](top-four-usability-dimensions-children-mlearning.md) — related

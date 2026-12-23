@@ -55,3 +55,4 @@ Independent t-test comparing aggregated 12-item attitudinal survey means (coeffi
 - [Second-year medical students improve their intercultural and interprofessional communication performance between first and second run-throughs of MPathic-VR scenarios](mpathic-vr-repeat-runthrough-improvement.md) — related
 - [Students generally favored the interactive simulation over the paper-based method in attitudinal survey responses](students-favor-simulation-attitudinal-survey.md) — related
 - [Medical students who trained with the MPathic-VR virtual human simulation scored significantly higher on an OSCE than control students](mpathic-vr-improves-osce-communication-scores.md) — related
+- [Farmers trained with VR reported higher satisfaction with the training experience than farmers trained with conventional methods](vr-training-higher-satisfaction-farmers.md) — related

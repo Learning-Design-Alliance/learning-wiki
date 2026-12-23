@@ -48,3 +48,4 @@ Thematic analysis with MAXQDA 2022 of free-text feedback; two researchers coded 
 - [Students most valued the safe simulated learning environment, hands-on practice, and learning EFAST indications in the curriculum](simulated-environment-valued-efast-training.md) — related
 - [Open-ended feedback themes highlighted course quality, instructor teaching, hands-on experience, and requests for advanced and refresher sessions](pocus-course-feedback-themes.md) — related
 - [Thematic analysis of open-ended responses identified four themes: enhanced skill development and safe learning environment, bridging theory with practice, barriers, and looking ahead](four-themes-sbl-oral-radiology-qualitative.md) — related
+- [Interns' qualitative feedback recommended adding practice questions in SLLE format, an online platform, blended learning, and extended time for complex topics](intern-feedback-recommends-more-practice-questions-and-blended-learning.md) — related

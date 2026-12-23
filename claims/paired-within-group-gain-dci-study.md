@@ -48,3 +48,5 @@ Paired-samples t-test on the full sample's pre/post total scores in the quasi-ex
 - [Both instructed and regular listening classes produce significant within-group gains in general listening comprehension over a 10-week course](both-groups-gain-listening-over-course.md) — related
 - [First-year medical students' quiz scores on decision-making biases and decision science concepts rose from pre-test to post-test after an outdoor experiential learning workshop, in one uncontrolled pre-post study](outdoor-experiential-workshop-improved-decision-making-quiz-scores.md) — related
 - [The experimental group's speaking fluency scores rose significantly from pre-test to post-test after lexical chunks treatment](experimental-group-pre-post-fluency-gain.md) — related
+- [Non-English majors in a class taught with corpus-based instruction (DCI) scored higher on an ESP post-test than a conventionally taught class, a very large difference](dci-higher-posttest-esp-scores-large-effect.md) — related
+- Within-group ESP scores rose significantly from pre-test to post-test across the six-week intervention — possibly the same claim (merge candidate)

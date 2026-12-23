@@ -50,3 +50,4 @@ The review reports, citing Nykänen et al., that "VR -based safety training enha
 - [Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — a broader claim this one bears on
 - [Trainee teachers who receive voice training with VR classroom simulations show greater improvement in communication self-efficacy in noise than those receiving an information session only](vr-voice-training-greater-self-efficacy-gains-than-information-only.md) — related
 - [Virtual-reality delirium training increased nurses' empathy and knowledge, with larger empathy gains when VR preceded didactic instruction](vr-delirium-empathy-order-effect.md) — related
+- [VR technology facilitates learning of navigation rules more than traditional lectures](vr-greater-navigation-rules-gains.md) — related

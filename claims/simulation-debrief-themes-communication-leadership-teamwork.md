@@ -94,3 +94,4 @@ Teamwork theme from the same analysis; participants described communication as s
 - [Students reported that ASSC developed leadership and communication skills, which they saw as built on earlier collaboration skills](assc-leadership-communication-skill.md) — related
 - Students' open-ended reports most frequently cited collaboration and teamwork, perseverance and intrinsic motivation, and community and global citizenship as program learnings — related
 - [Simulation temporarily reconfigures social and professional roles, enabling junior learners to practice explicit communication, leadership, and collaboration](simulation-social-reconfiguration-collaborative-learning.md) — related
+- [Thematic analysis of cadets' reflections yields three themes: theory–practice integration, confidence and professional readiness, and safety awareness and teamwork](onboard-training-reflections-three-themes.md) — related

@@ -51,3 +51,4 @@ Connoisseurship-style expert evaluation of the CBLMM by nine purposively sampled
 - [Eleven experts rated the tentative STEM-ICT instructional model as appropriate at a high level](stem-ict-model-expert-evaluation-high.md) — related
 - [Expert focus group rated the model appropriate at the highest level](expert-evaluation-model-appropriateness.md) — related
 - [After learning with the CBLMM, Thai undergraduates' mobile website design skills significantly exceeded the 60% proficiency benchmark, with a moderate effect size (d = 0.44)](cblmm-skills-exceed-60-benchmark.md) — related
+- Expert validation rated the AI-CBL model as highly feasible, with an average validation score of 4.25 — related

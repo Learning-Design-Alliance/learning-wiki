@@ -51,3 +51,5 @@ Post-test 10-item Likert questionnaire (KMO = 0.83, Cronbach's alpha = 0.89) com
 - [Emotionally enriched AI feedback reduces students' anger toward receiving feedback, particularly annoyance at having to address AI suggestions](enriched-ai-feedback-reduces-anger.md) — related
 - [Emotionally enriched AI feedback has no significant impact on the quality of students' authored learning resources](enriched-ai-feedback-no-quality-impact.md) — related
 - [Students receiving emotionally enriched AI feedback rate the feedback as more useful than students receiving neutral feedback, in both moderation and creation tasks](enriched-ai-feedback-rated-more-useful.md) — related
+- [Undergraduate students rated AI-generated items significantly higher than authentic TMLSE questions on overall satisfaction and utility for examination review](students-prefer-ai-generated-items-over-tmlse.md) — related
+- [Students receiving AI-mediated formative feedback rated assessment higher on clarity, utility, accessibility, and equity than controls](ai-feedback-higher-perceived-clarity-utility-accessibility-equity.md) — related

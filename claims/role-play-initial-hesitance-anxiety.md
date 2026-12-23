@@ -58,3 +58,4 @@ Theme 2, sub-theme 2 finding from the qualitative interviews; a participant repo
 - [Access to clinical supervision was identified as necessary for clinicians to build confidence and embed self-management facilitation skills after brief training](clinical-supervision-embeds-self-management-skills.md) — related
 - [Initial stress about the electronic test dissipated over time, with some students finding the computer-lab environment reduced test anxiety](electronic-test-stress-dissipates.md) — related
 - [Nursing students' initial uncertainty about action learning was reduced by structured, sequential completion of learning tasks](structured-sequential-steps-reduce-initial-uncertainty.md) — related
+- [Qualitative data indicate structured peer interactions supported students' shift from speaking hesitation to confidence in group discussions](tbl-qualitative-interactional-confidence.md) — related

@@ -47,3 +47,4 @@ Hartung-Knapp random-effects meta-analysis of randomized controlled trials in he
 - [Exercise training yields a very large pooled effect on object control skills compared with free play and PE curriculum in preschool children](exercise-training-object-control-very-large-effect.md) — related
 - [All three gross motor outcomes show high heterogeneity across included intervention studies](high-heterogeneity-gross-motor-outcomes.md) — related
 - [The authors interpret that exercise training yields larger effects for object control than for locomotor skills](object-control-larger-effects-than-locomotor.md) — related
+- At baseline, intervention-center boys scored lower than control boys on stationary, object manipulation and gross motor quotient, while final stationary and GMQ differences favored intervention girls — a narrower finding that bears on this claim

@@ -120,7 +120,7 @@ def load_claims() -> dict:
             continue
         m = okf_lib.FRONTMATTER_RE.match(path.read_text(encoding="utf-8"))
         try:
-            fm = yaml.safe_load(m.group(1)) if m else {}
+            fm = yaml.load(m.group(1), Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader)) if m else {}
         except yaml.YAMLError:
             fm = {}
         fm = fm if isinstance(fm, dict) else {}

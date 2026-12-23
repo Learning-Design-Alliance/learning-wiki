@@ -47,7 +47,8 @@ Undergraduate research falls into four categories: independent study, course-emb
 - [Interdisciplinary Course-Based Research Experience](../principles/inquiry-based-learning.md)
 
 ## Examples
--
+
+- [Embed CURE-type courses across humanities, social science, and natural science disciplines to broaden equitable access to research experiences](../strategies/expand-cures-across-disciplines-strategy.md)
 
 ## Key Sources
 - Fischer, A. E., Immel, K. R., Wilkum, K., & Lee, L. (2021). A Taxonomy for Developing Undergraduate Research Experiences as High-Impact Practices. Journal of the Scholarship of Teaching and Learning. https://doi.org/10.14434/josotl.v21i1.30564

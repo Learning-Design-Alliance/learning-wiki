@@ -49,3 +49,4 @@ Pre-post analysis of 4894 DKAS respondents from the 2016–2017 UDMOOCs using mu
 - [The UDMOOC shows an equalising effect: participants with the least dementia exposure gain the most knowledge](udmooc-equalising-effect-least-exposed-gain-most.md) — related
 - [The probability of achieving a high DKAS target score (45–50) rises for all education and exposure groups after the UDMOOC](udmooc-raises-probability-of-target-score-all-groups.md) — related
 - [The UDMOOC reaches a learner demographic unlike typical MOOC cohorts, with a 42% completion rate](udmooc-reaches-underserved-demographics-42-percent-completion.md) — related
+- [Unregulated care providers' dementia knowledge scores (DKAS) were on average 9.98 points of 50 higher after the web-based Dementia Foundations Program than before it, in a study with no control group](dementia-foundations-program-increases-dkas-knowledge.md) — related

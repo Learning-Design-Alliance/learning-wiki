@@ -58,3 +58,5 @@ The review reports, citing Bergman (2014), a randomly selected treatment in whic
 - Teacher-to-parent communication did not affect teachers' assessments of student effort or in-class behavior — reports the opposite
 - Implementation of assigned communication was incomplete but high for weekly messages — related
 - [Email reminder messages increase average homework performance by about 4 percentage points](email-reminders-increase-homework-performance.md) — a narrower finding that bears on this claim
+- [Few students, parents or school counselors opened the full course notification, although most eligible students had someone log in to the course planner](notification-tool-low-engagement-fidelity.md) — related
+- [Parent consent for a classroom study was 77% in two classrooms where teachers sent reminders and 40% in two classrooms without them](teacher-reminders-improve-parent-recruitment.md) — related

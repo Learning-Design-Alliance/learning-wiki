@@ -52,6 +52,7 @@ The article's intervention delivery strategy combines a 40–50 minute hospital 
 - [Brief initial training with extensive follow-up coaching and on-site facilitation for whole-school program implementation](brief-initial-training-extensive-coaching-facilitation.md)
 - [Embed tailored e-learning in blended, multimodal delirium training that combines face-to-face interaction with regular repetition](blended-multimodal-delirium-training-strategy.md)
 - [Combine in-person and remote delivery to scale early childhood development parenting programs through government health systems](blended-delivery-scaling-ecd-parenting-programs.md)
+- [Deliver combined motor interventions through a kindergarten training plus home extension model with parental coaching](kindergarten-home-extension-combined-motor-intervention.md)
 
 ## Examples
 -

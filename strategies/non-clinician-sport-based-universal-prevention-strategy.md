@@ -51,6 +51,7 @@ The article recommends positioning sport-based skill instruction as a scalable T
 - [Deliver school-based PA programs with autonomy-supportive coaching and standardized session plans to support fidelity](autonomy-supportive-standardized-delivery-strategy.md)
 - [Deliver structured, ongoing gatekeeper and Mental Health First Aid training so staff can recognize distress and refer, not treat](staff-gatekeeper-mhfa-training-strategy.md)
 - [Implement a tiered, prevention-first approach to reducing chronic absence that invests in positive conditions for learning](tiered-prevention-first-attendance-approach.md)
+- [Coach supervision and dual-rater fidelity ratings to safeguard intervention integrity in youth sports programs](coach-supervision-fidelity-rating-strategy.md)
 
 ## Examples
 -

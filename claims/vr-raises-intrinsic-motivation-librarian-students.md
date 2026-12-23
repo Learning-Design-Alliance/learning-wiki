@@ -54,3 +54,5 @@ Fourteen students per group completed a 14-item short Intrinsic Motivation Inven
 - [In one single-group pre-post study, self-reported intrinsic motivation scores rose from pre-test to post-test across perceived competence, interest, and effort after Metaverse-based Lanna Dance learning](metaverse-lanna-intrinsic-motivation.md) — related
 - [Intrinsic motivation did not differ between VR and video instruction across interest/enjoyment, perceived competence, and pressure/tension](imi-null-vr-video-older-adults.md) — related
 - [VR group reported higher intrinsic motivation than the lecture group](vr-higher-intrinsic-motivation.md) — related
+- VR-enhanced instruction significantly increased students' intrinsic motivation measured with the Intrinsic Motivation Inventory — related
+- [Students taught sailing with VR reported higher post-test intrinsic motivation and identified regulation than lecture students, but their gains over time did not differ significantly](vr-raises-intrinsic-motivation-identified-regulation.md) — related

@@ -66,3 +66,4 @@ Model comparison within the same hierarchical regression on the 144-participant 
 ## Related Claims
 - Perceived acceptance from family and friends, and academic self-efficacy, were not significant incremental predictors of intention to complete studies — related
 - [Six psychological predictors jointly explain 19.5% of the variance in first-year Romanian psychology students' intention to complete their studies](six-predictors-explain-intention-romanian-psychology.md) — related
+- Satisfaction, clinical adaptation, clinical success evaluation, and stress predicted state anxiety (R² = 0.63) and stress (R² = 0.14) in multiple linear regression models — related

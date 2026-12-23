@@ -57,3 +57,4 @@ VRSQ administered before and after the MR activity to the eight MR-condition par
 - [Team-based mixed reality CPR simulation increased nurses' communication confidence compared with written CPR materials](mr-team-cpr-simulation-communication-confidence-increase.md) — related
 - [VR sickness was minimal and unchanged by training (pretest and posttest means both 0.44)](vr-sickness-minimal-unchanged.md) — possibly the same claim (merge candidate)
 - [Cybersickness was low among VR completers, but motion-sickness and technical exclusions were non-trivial and qualify the safety profile](vrsq-low-completers-attrition-limits-feasibility.md) — related
+- [Delivery of VR fire-safety training was feasible, with only two mild transient adverse-symptom reports and one minor technical issue](vr-fire-safety-delivery-feasible-mild-adverse-events.md) — related

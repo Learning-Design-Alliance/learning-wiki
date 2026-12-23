@@ -49,6 +49,7 @@ The article's forward-looking research agenda calls for empirical validation bef
 - [Prioritize rigorous VR training studies with larger samples, validated outcome measures, immersive designs, and LLM integration in mental health education research](future-vr-mental-health-research-recommendations.md)
 - [Future direction: integrate large language models into branching virtual simulations for realistic dialogue generation and adaptive feedback](llm-integration-branching-simulation-future-strategy.md)
 - [Prioritize longitudinal, equity-focused, and comparative research on AI-driven micro-credentialing](ai-microcredential-research-agenda.md)
+- [Future evaluation needs: psychometrically validated scales, systematic safety testing, and platform-enforced conversation limits](future-evaluation-needs-strategy.md)
 
 ## Examples
 -

@@ -17,7 +17,7 @@ sources:
 # Metaversities: integrated metaverse-enhanced higher-education learning environments
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article introduces the concept of "Metaversities" — higher-education institutions or learning environments operating in the Metaverse with immersive, integrated virtual learning. The study "examines the Metaverse's impact on higher education and finance, introducing the concept of 'Metaversities' and virtual financial services." The concept frames the randomized controlled trial, in which an integrated metaverse-enhanced learning approach was compared against traditional digital methods across two semesters.
@@ -40,10 +40,6 @@ The article introduces the concept of "Metaversities" — higher-education insti
 - collaboration
 
 ### Claims
-- [Metaverse 15 Percent Higher Exam Scores](../claims/metaverse-15-percent-higher-exam-scores.md) [+M]
-- [Metaverse 41 Percent More Learning Time](../claims/metaverse-41-percent-more-learning-time.md) [+M]
-- [Metaverse 19 5 Percent Knowledge Retention](../claims/metaverse-19-5-percent-knowledge-retention.md) [+M]
-- [Metaverse 110 Percent More Peer Interactions](../claims/metaverse-110-percent-more-peer-interactions.md) [+M]
 
 ## Related Designs
 - 

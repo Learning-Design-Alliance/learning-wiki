@@ -46,3 +46,4 @@ Paired pre-post analysis of the student study group's anatomy subtest. The artic
 
 ## Related Claims
 - [Medical students' theoretical FOCUS competencies rose significantly from pre-test to post-test, with a large pre-post difference, in the student group of a controlled study after e-learning preparation](elearning-large-gain-student-focus-theory.md) — a broader claim this one bears on
+- [Theory test scores did not differ significantly between e-learning and lecture-notes preparation at any of three time points, and rose in both groups except in anatomy](theory-test-equivalent-elearning-analogue.md) — related

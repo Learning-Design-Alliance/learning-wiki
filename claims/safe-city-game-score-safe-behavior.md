@@ -10,10 +10,10 @@ generated:
 evidence_strength: weak
 newest_evidence: 2024
 sources:
-  - id: de-azevedo-cardoso-taiane-2024
+  - id: wong-et-al-2024
     resource: "https://doi.org/10.2196/51908"
-    title: "de Azevedo Cardoso Taiane, Baranowski Tom, Chen Yanbing, Wong Rosa S, Tung Keith T S, Ho Frederick K W, Wong Wilfred H S, Chow Chun Bong, Chan Ko Ling, Fu King Wa, Ip Patrick. (2024). Effect of a Mobile Game–Based Intervention to Enhance Child Safety: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/51908"
-    author: de Azevedo Cardoso Taiane, Baranowski Tom, Chen Yanbing, Wong Rosa S, Tung Keith T S, Ho Frederick K W, Wong Wilfred H S, Chow Chun Bong, Chan Ko Ling, Fu King Wa, Ip Patrick
+    title: "Wong, R. S., Tung, K. T. S., Ho, F. K. W., Wong, W. H. S., Chow, C. B., Chan, K. L., Fu, K. W., & Ip, P. (2024). Effect of a Mobile Game–Based Intervention to Enhance Child Safety: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/51908"
+    author: "Wong, R. S., Tung, K. T. S., Ho, F. K. W., Wong, W. H. S., Chow, C. B., Chan, K. L., Fu, K. W., & Ip, P."
     q: 2
     i: "?"
     kind: causal
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In generalized additive models, cumulative game scores showed a significant and linear relationship with improvements in safe behaviors at T3 (P=.03). [→ de Azevedo Cardoso Taiane 2024](#de-azevedo-cardoso-taiane-2024)
+`q2 i?` In generalized additive models, cumulative game scores showed a significant and linear relationship with improvements in safe behaviors at T3 (P=.03). [→ Wong et al. 2024](#wong-et-al-2024)
 
 ## Evidence
 
-### de Azevedo Cardoso Taiane 2024
+### Wong et al. 2024
 
-de Azevedo Cardoso Taiane, Baranowski Tom, Chen Yanbing, Wong Rosa S, Tung Keith T S, Ho Frederick K W, Wong Wilfred H S, Chow Chun Bong, Chan Ko Ling, Fu King Wa, Ip Patrick. (2024). Effect of a Mobile Game–Based Intervention to Enhance Child Safety: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/51908
+Wong, R. S., Tung, K. T. S., Ho, F. K. W., Wong, W. H. S., Chow, C. B., Chan, K. L., Fu, K. W., & Ip, P. (2024). Effect of a Mobile Game–Based Intervention to Enhance Child Safety: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/51908
 
 `q2 · i?` · `causal · r2`
 

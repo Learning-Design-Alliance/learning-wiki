@@ -13,7 +13,7 @@ generated:
 # Reading Fluency
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 194 claims (123 show a difference, 33 mixed, 38 no difference) · 119 studies (66 causal, 18 associational, 15 review, 14 quant-synthesis, 4 design, 2 theoretical), `q1`–`q4` · 38 of 119 report an effect size · 189 claims rest on one study
+> **Evidence** · 197 claims (125 show a difference, 34 mixed, 38 no difference) · 120 studies (67 causal, 18 associational, 15 review, 14 quant-synthesis, 4 design, 2 theoretical), `q1`–`q4` · 38 of 120 report an effect size · 192 claims rest on one study
 
 ## Description
 Reading fluency is reading text accurately, at an appropriate rate and smoothly, whether silently or aloud. It rests on the word-level skills beneath it: [decoding](decoding.md), orthographic processing, phonological processing, [morphological awareness](morphological-awareness.md) and an understanding of [syntax](syntax.md). It is measured by counting words read correctly within a time limit and by having students read passages aloud, scored for accuracy and rate.
@@ -234,7 +234,7 @@ It is part of the wiki's broader [reading and language](reading-and-language.md)
 - [Accuracy gains from repeated reading generalize and maintain less well than rate and comprehension gains, and increasing rate may trade off against accuracy](../claims/rr-accuracy-generalization-tradeoff.md) [~W] — measured as an outcome of the instruction studied
 - [Assisted reading with audiobooks produced greater oral reading fluency gains than sustained silent reading](../claims/assisted-audiobook-reading-fluency-gains.md) [+M] — measured as an outcome of the instruction studied
 - [Methylphenidate increases the number of reading items attempted (medium effect, d = .47) but not reading accuracy](../claims/mph-reading-speed-not-accuracy.md) [-M] — measured as an outcome of the instruction studied
-- [Performance criteria, easier-level text, and more repeated readings are associated with greater fluency gains, with stated limits on maintenance and generalization](../claims/rr-moderators-criterion-text-difficulty.md) [~W] — measured as an outcome of the instruction studied
+- [Easier-level text and more repeated readings are associated with greater fluency gains, with stated limits on generalization; a performance criterion is recommended on thin evidence](../claims/rr-moderators-criterion-text-difficulty.md) [~W] — measured as an outcome of the instruction studied
 - [Providing a model of fluent reading (adult, proficient peer, or video self-modeling) improved reading rates, and video self-modeling outperformed video peer modeling](../claims/fluent-reading-modeling-improves-rr.md) [+W] — measured as an outcome of the instruction studied
 - [Repeated reading is associated with positive outcomes in reading rate, accuracy, and comprehension for elementary students with LD](../claims/rr-positive-outcomes-students-with-ld.md) [+W] — measured as an outcome of the instruction studied
 - [Repeated reading outperformed continuous reading and no-treatment comparison on standardized fluency and comprehension measures in the O'Connor et al. group study](../claims/rr-outperforms-continuous-reading-oconnor.md) [+M] — measured as an outcome of the instruction studied
@@ -246,6 +246,9 @@ It is part of the wiki's broader [reading and language](reading-and-language.md)
 - [RAN is more strongly associated with word reading fluency than with accuracy, whereas phonological awareness shows the converse pattern](../claims/ran-fluency-pa-accuracy-task-moderation.md) [+M] — learners who differ on it differ in outcomes
 - [A 15-week Welsh structured literacy intervention significantly improves Welsh word reading efficiency at posttest in bilingual children with poor reading skills (d = 0.21)](../claims/welsh-intervention-improves-welsh-word-reading-posttest.md) [+W] — measured as an outcome of the instruction studied
 - [A reading strategy intervention focusing on sublexical and contextual cues did not improve text or sentence reading fluency in children with comorbid fluency problems](../claims/reading-strategy-intervention-no-reading-fluency-effect.md) [-M] — measured as an outcome of the instruction studied
+- [Reading automaticity (CWPM) rose from pre-test to post-test on trained texts after an adapted repeated reading intervention in one group of adolescents with intellectual disability without a comparison group](../claims/rr-intervention-increases-cwpm-trained-texts-id.md) [+W] — measured as an outcome of the instruction studied
+- [Automaticity gains from repeated reading generalize and are maintained on untrained texts with large effect sizes](../claims/rr-automaticity-gains-generalize-untrained-texts.md) [+W] — measured as an outcome of the instruction studied
+- [Errors per minute fell moderately during repeated reading in adolescents with intellectual disability but returned toward baseline on untrained texts](../claims/rr-epm-accuracy-small-or-null-generalization.md) [~W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Test of Word Reading Efficiency (TOWRE)** (Torgesen et al., 1999): number of printed words read correctly in 45 seconds.

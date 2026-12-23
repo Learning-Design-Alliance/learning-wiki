@@ -49,4 +49,4 @@ Theoretical argument stated by the authors in the introduction: digital planetar
 - The authors speculate that the fulldome's large screen size interacting with peripheral visual motion increased audience arousal and attention, explaining the retention advantage — related
 - [The authors report that visitors to public computation spaces, many strangers to science, can engage creatively and authentically with scientific work](public-computation-visitors-engage-creatively-and-authentically.md) — related
 - [The authors hypothesize, without reported evidence, that VR techniques significantly increase students' level of understanding of mathematics](vr-hypothesis-increases-math-understanding.md) — related
-- [Immersive environments can support experiential learning processes when pedagogically structured and aligned with curricular goals](immersive-environments-support-experiential-learning-when-structured.md) — related
+- Immersive environments can support experiential learning processes when pedagogically structured and aligned with curricular goals — related

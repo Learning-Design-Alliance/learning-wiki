@@ -118,3 +118,4 @@ Manual error analysis found missed nuanced evidence mainly in long learning acti
 - [The quality of retrieval errors changed over the year: operand errors increased while operation and operand-repetition errors nearly disappeared, and errors shifted toward the multiplication odd-even pattern](retrieval-error-quality-shift-multiplication.md) — related
 - [Hallucinations in GenAI occur with non-negligible frequency and increase with the complexity and specificity of queries](genai-hallucination-frequency-increases-with-query-complexity.md) — related
 - [Omission is the characteristic failure mode of AI-generated hospital summaries and is invisible to page-only review](omission-characteristic-error-ai-summaries.md) — related
+- [Informational errors account for more than 95% of LLM incorrect responses on the TMLSE, exceeding logical and statistical errors](informational-errors-dominant-llm-failure-mode.md) — related

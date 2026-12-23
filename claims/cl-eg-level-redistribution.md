@@ -47,3 +47,4 @@ Descriptive redistribution of competence levels in the experimental group (n = 4
 ## Related Claims
 - [A model-and-methodology intervention significantly improves pre-service primary teachers' skills in using conceptual tables and graphic organizers compared with traditional instruction](model-forms-organizer-skills-quasi-experiment.md) — related
 - [Over the experiment, the share of students reaching a high self-regulation level rose on average by 14% in experimental groups versus 4% in control groups](high-self-regulation-share-rose-more-in-experimental-groups.md) — related
+- [Experimental-group students show significant changes in the high level of digital competence formation after a chatbot-integrated formative stage in higher education](chatbot-integration-significant-digital-competence-gains.md) — related

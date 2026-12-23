@@ -55,6 +55,7 @@ The article supports integrating low-barrier virtual simulators into structured 
 
 - [Combine background theory, video demonstrations, and simulator training in an integrated endoscopy curriculum (GATE model)](gate-integrated-endoscopy-training-concept.md)
 - [Sequence laparoscopic training from box trainers and simulators with preset proficiency benchmarks before cadaver training](simulator-benchmarks-before-cadaver-training.md)
+- [Adopt VR-based training as an alternative in beginner scuba diving programs](vr-alternative-beginner-diving-programs.md)
 
 ## Examples
 -

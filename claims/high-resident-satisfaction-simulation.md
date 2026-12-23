@@ -79,3 +79,5 @@ Post-simulation reaction survey (Kirkpatrick level 1) completed anonymously by 2
 - Process and outcome qualities of the PD modules, coaching, and school consultancy were rated positively by participants — related
 - Simulated virtual consultation training received high learner satisfaction ratings, with items such as practical utility rated 100% — related
 - [MTB-based oncology seminars received high student satisfaction, with average survey scores of 75 to 92 out of 100 and no validated learning-outcome measure](high-student-satisfaction-mtb-oncology-seminars.md) — related
+- Students held very positive perceptions of the gamified CEFR-aligned program, with an overall mean of 4.50 on a 5-point scale — related
+- Participants reported high satisfaction with the virtual CPD program's content alignment, delivery, and facilities (Kirkpatrick Level 1) — related

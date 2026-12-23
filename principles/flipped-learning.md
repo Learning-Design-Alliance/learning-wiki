@@ -28,7 +28,7 @@ sources:
 # Flipped Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 268 claims (171 for, 91 mixed, 6 against) · 173 studies (113 causal, 24 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 50 of 173 report an effect size · 256 claims rest on one study
+> **Evidence** · 270 claims (173 for, 91 mixed, 6 against) · 174 studies (114 causal, 24 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 50 of 174 report an effect size · 258 claims rest on one study
 
 ## Conditional relationship
 
@@ -309,6 +309,8 @@ Claims from the calculus study behind a core claim, read on 2026-10-15 and left 
 - [The pass rate (score ≥ 60) was significantly higher in the MOOC-based flipped classroom group than in the lecture-based group](../claims/mooc-flipped-higher-pass-rate.md) [+W] — attached 2026-12-17 from Ding Haofeng et al. (2026), which proposed "Three-phase MOOC-based flipped classroom model: knowledge transfer before class, internalization during class, expansion after class"; tests this page's relationship.
 - [Inverted classroom students scored slightly higher on pathophysiology quizzes and final exams than traditional lecture-based students, but the differences were not statistically significant](../claims/inverted-classroom-pathophysiology-scores-not-significant.md) [~W] — attached 2026-12-22 from Hui Lin et al. (2021), which proposed "Inverted classroom pattern for pathophysiology: pre-class videos and team presentations followed by in-class discussion"; tests this page's relationship.
 - [Most inverted classroom students reported increased learning motivation, better content understanding, and improved self-learning and problem-solving abilities](../claims/inverted-classroom-improves-motivation-self-learning.md) [+W] — attached 2026-12-22 from Hui Lin et al. (2021), which proposed "Inverted classroom pattern for pathophysiology: pre-class videos and team presentations followed by in-class discussion".
+- [FC-CBL raises total theoretical assessment scores in ventilator management among non-anesthesiology undergraduates, driven by the basic knowledge module](../claims/fc-cbl-higher-theoretical-scores-ventilator.md) [+W] — attached 2026-12-23 from Su-Mei Liu et al. (2026), which proposed "Shift foundational knowledge to pre-class self-study and devote in-class time to case-based application with immediate feedback"; tests this page's relationship.
+- [FC-CBL raises total ventilator operational skill scores, specifically safety verification and mode selection, with no differences in other skill items](../claims/fc-cbl-higher-operational-skills-safety-mode-selection.md) [+W] — attached 2026-12-23 from Su-Mei Liu et al. (2026), which proposed "Shift foundational knowledge to pre-class self-study and devote in-class time to case-based application with immediate feedback"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

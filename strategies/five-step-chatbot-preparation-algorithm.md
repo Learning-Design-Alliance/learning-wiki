@@ -49,6 +49,7 @@ The article prescribes a five-step preparation procedure so that the chatbot's a
 
 - [Use a Socratic-type prompting script that asks the AI to provoke reflection rather than deliver ready-made answers](socratic-agent-to-think-with-prompting-strategy.md)
 - [Implementation recommendations: teacher training in prompt design, syllabus use rules, gradual topic-by-topic rollout, and combined traditional controls](gradual-chatbot-implementation-recommendations.md)
+- [Five-stage chatbot-design activity sequence with intercultural content choices](five-stage-didactic-chatbot-design-strategy.md)
 
 ## Examples
 -

@@ -53,3 +53,4 @@ Repeated measures ANOVA across four measurement rounds in the randomized study o
 - [Video tutorials produced large learning gains from pre-test to training test, with significant decline at later post-tests and no condition effect](video-tutorials-learning-gains-decline-no-condition-effect.md) — related
 - [Scenario-based training produced higher post-test BLS knowledge scores than video training and control in nurse anesthesia students](sg-posttest-bls-knowledge-exceeds-vg-cg.md) — related
 - [Scenario-based training produced higher post-test BLS skill scores than video training and control in nurse anesthesia students](sg-posttest-bls-skill-exceeds-vg-cg.md) — related
+- [Student-teachers whose university built the e-book into weekly lectures gained more physical literacy knowledge than those at universities using autonomous study or a mixed approach](curricular-integration-best-learning-gains.md) — related

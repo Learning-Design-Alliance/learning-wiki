@@ -198,12 +198,14 @@ Claims this page cited before it was rewritten as a conditional model, and other
 - [Clear Structure](clear-structure.md) — a predictable place for the break between lesson segments.
 
 ## Examples
+
 - **Short movement breaks**: Learners stand, stretch, walk, or reset between dense instructional segments.
 - **Walk-and-talk discussion**: Pairs discuss a prompt while moving, then return to record insights.
 - **Optional movement stations**: Learners choose a physically active way to reset before resuming work.
 - **Embodied concept routines**: Learners use gesture or movement to represent a process, sequence, or relation.
 - Strategies applying this principle: [Physical Activity Breaks](../strategies/physical-activity-breaks.md), [Classroom Physical Activity Breaks](../strategies/classroom-physical-activity-breaks.md), [Physical Activity & Recess](../strategies/physical-activity-recess.md), [GoNoodle: Physical Activity & Movement Breaks](../strategies/gonoodle-physical-activity-movement-breaks.md).
 - A programme: [Playworks](../products/playworks.md) (organised active recess with full-time coaches).
+- [Use active breaks during school recess as a delivery setting for physical literacy development](../strategies/active-breaks-recess-delivery-strategy.md)
 
 ## Key Sources
 - Opprezzo, M., & Schwartz, D. L. (2014). Give your ideas some legs: The positive effect of walking on creative thinking. *Journal of Experimental Psychology: Learning, Memory, and Cognition, 40*(4), 1142-1152. [https://doi.org/10.1037/a0036577](https://doi.org/10.1037/a0036577)

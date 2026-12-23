@@ -54,4 +54,4 @@ SEM path models in both experiments tested Hypothesis 2. Narrative presence pred
 - [VR glasses produce higher spatial presence self-location and narrative presence than a media player, with small effects](vr-glasses-increase-presence-over-media-player.md) — related
 - [VR does not significantly increase narrative transportation compared with non-VR platforms](vr-no-effect-narrative-transportation.md) — related
 - [Immersive modalities, particularly virtual reality, are associated with higher perceived presence, engagement, and realism than less immersive formats](vr-immersion-higher-presence-engagement.md) — related
-- [Immersive experience, emotional engagement, and improved memory outcomes are strongly related in VR history learning](immersion-emotion-memory-relationship.md) — related
+- [In a history study comparing VR with traditional teaching, students who reported more immersion also reported more empathy and scored higher on historical knowledge](immersion-emotion-memory-relationship.md) — related

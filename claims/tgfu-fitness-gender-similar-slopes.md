@@ -50,3 +50,4 @@ Secondary gender analysis of the quasi-experimental study (188 pupils) using ANC
 - [The SEM-based intervention's effects did not differ between boys and girls on any study variable](sem-effects-similar-boys-girls.md) — related
 - [Science process skills post-test scores did not differ significantly by gender in either the guided-inquiry or the traditional instruction group](no-gender-difference-in-sps-posttest.md) — related
 - [Boys and girls showed no significant differences in GPA or any motor competence or fitness measure](no-gender-differences-gpa-motor-fitness.md) — related
+- [The digital game intervention's effects on creative expression showed no gender differences among children aged 4–6](digital-games-creative-expression-no-gender-difference.md) — related

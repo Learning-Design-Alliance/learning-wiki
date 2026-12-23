@@ -74,3 +74,4 @@ Mixed within-between ANCOVA comparing pre-test Unusual Uses Task (solved without
 - [Free ChatGPT use boosts originality on the assisted creative task but the advantage disappears when assistance is removed](chatgpt-free-use-originality-gains-vanish-unassisted.md) — related
 - [The regulated 'think first, ChatGPT later' group outperformed both other groups in independent originality on the unassisted task despite no assisted-task advantage](regulated-ai-outperforms-independent-originality.md) — related
 - [Nasty task environments increased negative affect and improved complex problem solving performance relative to nice environments](nasty-environments-improve-cps-performance.md)
+- [Students' ratings of solutions to a social-media crisis task rose from 2.5 to 4.0 out of 5 from unaided to AI-assisted solutions in a single-group pre-post study](ai-assisted-problem-solving-creativity-gain.md) — related

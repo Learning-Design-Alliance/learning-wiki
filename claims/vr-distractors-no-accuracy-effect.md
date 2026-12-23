@@ -71,3 +71,5 @@ Eye-tracking RM-ANOVA interaction in the eye-tracking subsample; the printed F(2
 - [Age negatively predicts VR emotion recognition accuracy, while sex and education predict accuracy in none of the three tasks](age-predicts-vr-emotion-accuracy.md) — related
 - [Per-emotion accuracy differs across tasks: disgust is least accurately recognized in VR, while anger and surprise are rated better in VR than video](vr-per-emotion-accuracy-differences.md) — related
 - [Confusion patterns for virtual faces strongly resemble those for real faces, with disgust most commonly confused with anger across all tasks](vr-confusion-patterns-resemble-real-faces.md) — related
+- [Participants looked at the instruction easel proportionally less in five of six VR distractor conditions than in the no-distractor condition, which always came first; gaze at the task table did not differ significantly](distractors-reduce-easel-not-table-gaze.md) — related
+- [High visual demand shifts gaze away from task-relevant shelves toward distracting elements in immersive VR shopping, with no significant drop in performance](visual-high-redistributes-gaze-without-performance-cost.md) — related

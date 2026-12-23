@@ -54,3 +54,4 @@ Kruskal-Wallis test across phase conditions among the 140 observed cases, follow
 - [PND is sensitive to the number of baseline sessions, observation session length, and recording system, but not to the number of treatment sessions](pnd-sensitive-to-baseline-sessions-session-length-recording-system.md) — related
 - The review did not summarize evidence on the retention phase, so maintenance of motor skills after observational learning interventions is unclear — related
 - [Personalized VR heatmap-plus-verbal feedback produces an immediate, strong improvement in novice visual scanning, with PND exceeding 70% in many participants and phases](vr-eye-tracking-feedback-improves-novice-scanning.md) — related
+- [Visual analysis showed improvement in the intervention phase relative to baseline for all three participants across the ADLs, with no overlapping data (PND = 100%) for ADL1 and ADL3](visual-analysis-pnd-bst-adls.md) — related

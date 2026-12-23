@@ -1,6 +1,6 @@
 ---
 type: claim
-title: "The attention-guiding effect of narration-plus-animation is phase-dependent: target-language attention drops significantly after the animation ends"
+title: "The attention-guiding effect of narration-plus-animation is phase-dependent: children look more at the other language's text once the animation ends, though the target text still draws more looking"
 description: "The attention-guiding effect of narration-plus-animation is phase-dependent: target-language attention drops significantly after the animation ends"
 id: animation-phase-dependent-attention-to-print
 status: review
@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-23
 sources:
   - id: yow-2019
     resource: "https://doi.org/10.1177/2332858419878126"
@@ -20,11 +21,11 @@ sources:
     rigour: 1
 ---
 
-# The attention-guiding effect of narration-plus-animation is phase-dependent: target-language attention drops significantly after the animation ends
+# The attention-guiding effect of narration-plus-animation is phase-dependent: children look more at the other language's text once the animation ends, though the target text still draws more looking
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i1` small
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` In the enhanced English condition, a significant Text Language × Phase interaction, F(1, 30) = 7.18, p = .012, partial η2 = .19, showed English attention remained higher in both phases but Mandarin looking increased post-animation, t(31) = −2.62, p = .014, d = 0.45. [→ Yow 2019](#yow-2019)

@@ -49,3 +49,4 @@ Vote counting of the 12 studies evaluating learning experience (satisfaction, pe
 - [For procedural skill outcomes, most studies showed similar skill acquisition between IVR and other teaching methods, with no significant vote-count advantage for IVR](ivr-procedural-skills-mostly-similar.md) — related
 - [Residents rated IVR training as more enjoyable, easier to use, and with greater teaching capacity than video training, except for implant-specific steps](resident-experience-ratings-ivr-vs-video.md) — related
 - [IVR showed a greater effect than passive control on theoretical knowledge in one of only two studies assessing that domain](ivr-theoretical-knowledge-two-studies.md) — related
+- [Students reported higher engagement with the iVR Krebs cycle experience than with the video (total 4.60 vs 4.33), with most engagement items favoring iVR.](ivr-higher-engagement-than-video.md) — related

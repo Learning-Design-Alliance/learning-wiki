@@ -72,3 +72,4 @@ Independent t test in the quasi-experimental study found "The experimental group
 - [Interactive 3D stereoscopic video produced higher post-test scores on anatomical relationships and clinical reasoning than 2D video (Bernard et al.)](bernard-3d-stereoscopy-relationships-reasoning.md) — related
 - [No significant difference in self-efficacy change between VR and textbook conditions, though both groups improved](no-self-efficacy-difference-vr-textbook.md) — related
 - [VR-based learning does not significantly improve learning competency of librarian students compared to traditional text-based learning](vr-no-competency-gain-librarian-metadata.md) — related
+- [Embodied interactive VR produced no significant difference in factual knowledge gain compared with lecture-style informational video, though all four conditions showed significant pre–post knowledge gains](vr-no-medium-knowledge-gain.md) — related

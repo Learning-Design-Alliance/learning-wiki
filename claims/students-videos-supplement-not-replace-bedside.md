@@ -53,3 +53,4 @@ Thematic analysis of six focus group discussions (five students per intervention
 - [Most students in the electronic ward round cohort reported a subjective knowledge gain from the streamed bedside teaching](e-visite-subjective-knowledge-gain.md) — related
 - [Video demonstration teaching of paediatric abdominal examination is non-inferior to bedside tutorial teaching within a 10% margin on all assessed clinical examination domains](video-noninferior-bedside-paediatric-examination.md) — related
 - [E-mentoring supplements but cannot replace face-to-face mentoring, while enhancing access to support and feedback](e-mentoring-supplements-not-replaces-face-to-face.md) — related
+- [Students view video recordings as a useful aid to live demonstrations but not a replacement](video-useful-aid-not-replacement-live-demonstration.md) — possibly the same claim (merge candidate)

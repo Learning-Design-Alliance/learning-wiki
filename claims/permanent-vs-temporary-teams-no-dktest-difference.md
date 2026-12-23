@@ -69,3 +69,5 @@ Negative-control analysis of dkTest questions referring to the TBL topic student
 - [No sex differences in team-composition effects or in the TBL benefit on dkTest scores](no-sex-moderation-team-composition-or-tbl-benefit.md) — related
 - [A topic-matched online TBL session before the test improved topic-specific domain knowledge test scores](online-tbl-improves-topic-specific-dktest.md) — related
 - [The online TBL knowledge benefit was topic-specific, with no difference on untaught-topic test items](tbl-knowledge-benefit-topic-specific-negative-control.md) — related
+- [In online TBL, temporary teams submit discordant tRAT votes more frequently than permanent teams](temporary-teams-more-discordant-trat-votes.md) — related
+- [Temporary teams report a poorer learning climate than permanent teams, with intrinsic motivation similar between team types](temporary-teams-poorer-learning-climate-similar-motivation.md) — related

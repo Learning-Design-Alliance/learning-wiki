@@ -46,7 +46,7 @@ Before-and-after study of a short multifaceted EBM course for 5th-year medical s
 
 ## Related Claims
 - [A longitudinal multifaceted EBM curriculum for medical students significantly increased Berlin questionnaire and Fresno test knowledge scores over two and three years](west-longitudinal-ebm-curriculum-knowledge-gains.md) — related
-- [A multifaceted information-skills elective produced pre-post gains across search-related tasks among medical students, including assessing reliability/validity of web information (2.59 to 3.77)](information-skills-elective-task-gains.md) — related
+- [After a multifaceted information-skills elective, medical students scored higher on search-related tasks than before it, including assessing reliability/validity of web information (2.59 to 3.77)](information-skills-elective-task-gains.md) — related
 - [A multifaceted EBM course for pharmacy students significantly improved overall EBM test scores (11.4 vs. 12.6, P<0.0001)](pharmacy-ebm-workshop-test-score-gain.md) — related
 - [A three-session EBM and critical appraisal course produced a highly statistically significant overall pre-post score difference (Z-score=-3.398, P=0.001) among medical students](three-session-course-significant-pre-post-difference.md) — related
 - [Exposure to a 14-session EBM intervention was associated with higher confidence in critical appraisal skills among medical students (M5 EBM 17.1 vs. M5 non-EBM 8.4, P<0.001)](ebm-exposure-higher-appraisal-confidence.md) — related

@@ -49,3 +49,5 @@ Kruskal-Wallis one-way ANOVA on post-test scores of the experimental group by ag
 - [No significant difference in reading performance across degrees of hearing loss when taught with the embossed picture technique](no-hearing-loss-degree-effect-embossed-reading.md) — related
 - [Adolescents with cochlear implants spell significantly less accurately than hearing peers, though 55% spell within one standard deviation of them and 45% two or more below](ci-adolescents-spelling-poorer-than-hearing-peers.md) — related
 - Gender does not influence the mean reading achievement of children with hearing impairment. — related
+- [Post-test reading scores did not differ significantly by age or gender among ARAL participants](aral-posttest-no-age-gender-differences.md) — related
+- [Grade 1 pupils' mean reading score increased from 8.56 at pre-test to 15.02 at post-test after implementation of the ARAL Reading Program](aral-reading-pre-post-mean-increase.md) — related

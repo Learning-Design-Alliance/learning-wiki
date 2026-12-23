@@ -64,3 +64,4 @@ Theoretical neurobiological argument in the review: rising catecholamines and co
 - [In the 2012 study, SAM calibration showed participants understood the emotion scale, with valence decreasing and arousal increasing across standardized images](sam-calibration-understood-2012-study.md) — related
 - [Avatar choice and immersion level shape embodiment, agency, and physiological arousal in Envisioning Corals](avatar-embodiment-envisioning-corals.md) — related
 - [Highly motivated subjects perform worse than moderately motivated subjects on anagram solving](overmotivation-worse-anagram-performance.md) — a narrower finding that bears on this claim
+- [Violent crowd behavior in a virtual train station shifts self-reported affect toward a more negative and aroused profile compared to non-violent crowd behavior, regardless of immersion](violent-virtual-crowd-negative-affect.md) — a narrower finding that bears on this claim

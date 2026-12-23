@@ -60,3 +60,4 @@ Descriptive survey results from the same 318-student cross-sectional study, repo
 - [The quality of educational content matters most to online learners, more than interactivity or website design](content-quality-matters-most-to-learners.md) — related
 - [Participants reported high satisfaction with the e-learning course](high-satisfaction-elearning-course.md) — related
 - [Students rated all feedback types positively, with perceived quality higher than perceived motivational impact and no condition or achievement-level differences](feedback-quality-rated-higher-than-motivational-impact.md) — related
+- Participants reported high satisfaction with the virtual CPD program's content alignment, delivery, and facilities (Kirkpatrick Level 1) — related

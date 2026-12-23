@@ -73,3 +73,5 @@ Analysis of Global Rating Scale communication and interaction items via multiple
 - [Female raters scored residents significantly lower than male raters on the ICAR (6.12 vs 6.82), the only significant rater-characteristic main effect](rater-gender-effect-icar-scores.md) — related
 - [QualityIQ scores differed by sex, specialty, practice type, region, and number of participation rounds](qualityiq-score-subgroup-and-dose-differences.md) — related
 - [Female graduating medical students had significantly higher clinical competence scores than male students](female-medical-students-higher-competence-ethiopia.md) — related
+- [Female students outperformed male students on post-test performance after using generative chatbots](chatbot-female-students-outperformed-males-post-test.md) — related
+- [OSCE gender differences: males scored higher on theory, females scored higher on Medical History Collection, Basic Operational Skills and total OSCE score](osbc-osce-gender-differences.md) — related

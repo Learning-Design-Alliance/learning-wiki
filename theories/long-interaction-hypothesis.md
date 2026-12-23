@@ -65,7 +65,7 @@ The articles disagree about how far interaction explains acquisition. Ellis foun
 - [Closed meaning-focused tasks foster more negotiation of meaning and negative feedback than open tasks in CMC](../claims/closed-tasks-foster-more-negotiation-than-open-tasks.md) [+M]
 - [Videoconferencing was conducive to more negotiation of meaning than text chat and discussion board, measured as proportion of negotiated turns](../claims/videoconferencing-more-negotiated-turns-than-chat-and-board.md) [~M]
 - [In one study, discussion board interactions produced no negative feedback, which the author attributes to their asynchrony](../claims/discussion-board-no-negative-feedback-synchrony-required.md) [~M]
-- [Unprompted self-correction dominates negative feedback in NNS-NNS CMC interaction, interpreted as a face-saving preference](../claims/self-correction-dominates-negative-feedback-face-saving.md) [~M]
+- [Among 48 French biology master's students working online with each other, unprompted self-correction made up almost all negative feedback, interpreted as a face-saving preference](../claims/self-correction-dominates-negative-feedback-face-saving.md) [~M]
 - [Content-related problems trigger most negotiation routines, and syntactic triggers are absent from text chat where turns are short](../claims/content-triggers-dominate-syntactic-triggers-absent-text-chat.md) [~M]
 - [Mixed dyads outperform matched dyads in meaning negotiation only in the L2 (proficiency pairing × language interaction)](../claims/pairing-language-interaction-nom-l2-only.md) [+W]
 - [All meaning negotiation strategies appear in child EFL peer interaction except comprehension checks, which are absent](../claims/no-comprehension-checks-child-efl-nom.md) [~W]

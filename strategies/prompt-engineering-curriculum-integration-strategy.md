@@ -54,6 +54,7 @@ The review recommends integrating prompt engineering instruction into the progra
 - [Introduce prompt-engineering training before students use Gen AI for structured self-study techniques](prompt-engineering-training-before-gen-ai-self-study.md)
 - [Guided Inquiry](guided_inquiry.md)
 - [Teachers should diagnose students' prompting purposes and provide tailored, scaffolded prompt-engineering instruction](tailored-prompt-engineering-instruction.md)
+- [Integrate prompt-engineering instruction into AI-supported mathematics teaching in higher education.](prompt-engineering-instruction-ai-mathematics-teaching.md)
 
 ## Examples
 -

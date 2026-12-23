@@ -59,3 +59,4 @@ Authors' own stated limitations in the Discussion: restricted sample size, inabi
 - [Simulation-based and practice-oriented NIV training frequently report improvements in knowledge, self-efficacy, and perceived competence, though designs cannot attribute outcomes to specific components](simulation-niv-training-self-efficacy-competence.md) — a broader claim this one bears on
 - The picture book intervention's long-term stability and generality are unestablished: regional convenience sample, no active control, and uncontrolled confounders — related
 - [E2R effects reflect the combined format and cannot be attributed to any single visual or typographic adaptation](e2r-combined-format-attribution-limit.md) — related
+- Limitations of the RTCi-OSBC trial: sample size, participant homogeneity, and short research duration may limit findings — possibly the same claim (merge candidate)

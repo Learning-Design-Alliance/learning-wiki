@@ -48,3 +48,4 @@ Exploratory subgroup meta-analyses grouped by traditional teaching method used a
 - [Virtual patients show larger advantages over passive traditional learning (lectures, reading) than over active learning](vp-passive-versus-active-comparison.md) — related
 - [VR-based training significantly improves procedural/technical performance compared with traditional teaching methods in health professions education (SMD = 0.90), with considerable heterogeneity](vr-procedural-outcomes-meta-analysis-smd-090.md) — related
 - [Exploratory subgroup analyses suggest larger pooled VR effects for residents (SMD = 1.06) than students (SMD = 0.37), but this is confounded by outcome-domain distribution](vr-subgroup-residents-students-exploratory.md) — related
+- [VR shows no advantage over traditional lectures for learning sailboat structure](vr-no-advantage-sailboat-structure.md) — related

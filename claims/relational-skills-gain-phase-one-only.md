@@ -50,3 +50,7 @@ Phase Two repeated-measures analysis of B-LRI:mini scores at T1, T2, T3. "the ma
 ## Related Claims
 - [Holistic care competence scores rose from pre-test to post-test across all four dimensions in one uncontrolled pre-post study](baseline-relational-skills-predict-learning-gains.md) — related
 - [Self-reported holistic care competence and therapeutic relationship skills rose from T1 to T2 after online dialogic seminars, in one group with no comparison group (N=337)](dialogic-seminars-improved-hcci-and-blri-t1-t2.md) — a broader claim this one bears on
+- [Healthcare professionals rated their holistic care competence and therapeutic relationship skills higher after four hours of online dialogic seminars than before (N = 337)](phase-one-dialogic-seminars-gains-holistic-competence.md) — related
+- [Self-rated therapeutic relationship skills rose after online seminars, with no further significant rise after a simulation workshop](therapeutic-relationship-skills-phase-one-limited-gains.md) — possibly the same claim (merge candidate)
+- [Oncology nursing professionals rated their holistic care competence higher again after an online simulation workshop that followed introductory seminars (n = 34)](phase-two-simulation-improved-holistic-competence.md) — related
+- [Subjective competence rose continuously and significantly in both groups, with transducer handling, visual perception and spatial orientation improving only during the in-person phase](subjective-competence-increase-both-groups.md) — related

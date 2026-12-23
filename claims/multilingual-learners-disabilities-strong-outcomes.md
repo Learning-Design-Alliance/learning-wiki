@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Multilingual learners with disabilities achieve strong outcomes under systematic, scaffolded, accessible instruction
-description: Multilingual learners with disabilities achieve strong outcomes under systematic, scaffolded, accessible instruction
+title: "Multilingual learners with disabilities can develop biliteracy in dual language programmes when instruction is coordinated, scaffolded and sustained, a conceptual review concludes"
+description: "Multilingual learners with disabilities can develop biliteracy in dual language programmes when instruction is coordinated, scaffolded and sustained, a conceptual review concludes"
 id: multilingual-learners-disabilities-strong-outcomes
 status: review
 generated:
@@ -16,18 +16,19 @@ sources:
     author: "Oramas Sosa, I., & Zarzalejo, C."
     q: 1
     i: "?"
+    n: about 35 sources
     kind: theoretical
     rigour: 2
 ---
 
-# Multilingual learners with disabilities achieve strong outcomes under systematic, scaffolded, accessible instruction
+# Multilingual learners with disabilities can develop biliteracy in dual language programmes when instruction is coordinated, scaffolded and sustained, a conceptual review concludes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r2` · `q1`
+> **Evidence** · 1 study · theoretical `r2` · `q1` · n=about 35 sources
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Multilingual learners with disabilities achieve strong outcomes when instruction is systematic, scaffolded, and accessible. [→ Oramas Sosa 2026](#oramas-sosa-2026)
+`q1 i?` The review reports strong academic and language outcomes for these learners when instruction is coordinated and supported, citing one source, and lists the effect of accessible design on their reading as still to be tested. [→ Oramas Sosa 2026](#oramas-sosa-2026)
 
 ## Evidence
 
@@ -35,9 +36,9 @@ sources:
 
 Oramas Sosa, I., & Zarzalejo, C. (2026). Accessibility meets the Science of Reading in Spanish English Dual language classrooms. Latin American Business and Sustainability Review, 3(1), 29–41. https://doi.org/10.70469/labsreview.v3i1.39
 
-`q1 · i?` · `theoretical · r2`
+`q1 · i? · n=about 35 sources` · `theoretical · r2`
 
-Integrative review synthesis reported as a general condition: outcomes are attributed to "systematic, scaffolded, accessible instruction" for learners with disabilities. No effect size, sample, or study detail is printed in the available text.
+Integrative review synthesis reported as a general condition: outcomes are attributed to "systematic, scaffolded, accessible instruction" for learners with disabilities. The statement rests on one cited work (Genesee et al., 2022); no effect size, sample or study detail is given, and the authors note that students with disabilities are underrepresented in the research.
 
 > "that multilingual learners with disabilities achieve strong outcomes under systematic, scaffolded, accessible instruction"
 

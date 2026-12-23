@@ -67,3 +67,4 @@ Descriptive report of overweight classification (international BMI cutoff points
 - [A 12-week classroom-based physical activity break program significantly improves physical fitness on standing long jump, Harvard step, push-up and sit-and-reach tests](active-breaks-improve-physical-fitness.md) — related
 - [Fitness associations with academic achievement are attenuated or disappear after adjustment for BMI and cardiorespiratory fitness, indicating inter-dependence](fitness-academic-associations-interdependent-bmi-crf.md) — related
 - [The Kin-Ball program produced no meaningful change in BMI (null effect, d = 0.034)](kin-ball-program-null-bmi-effect.md) — related
+- [The 7-week active breaks program produced no significant improvement in the knowledge and understanding domain and no change in BMI](active-breaks-no-knowledge-or-bmi-change.md) — reports the opposite

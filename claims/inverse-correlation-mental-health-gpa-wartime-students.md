@@ -90,3 +90,4 @@ Pearson correlation analysis of GPA (n = 1,304) against DASS-21 and IES-R scores
 - [Operating room students entered internship with high stress, anxiety and depression and low self-confidence](or-students-high-stress-low-confidence-at-internship-start.md) — related
 - [Autonomous motivation is associated with better affective outcomes, while amotivation is associated with worse ones](autonomous-motivation-affective-outcomes.md) — related
 - [Higher academic GPA, good computer skills, and prior information about the pre-licensure examination predicted lower post-intervention perceived stress, while smoking predicted higher stress, in a regression explaining 54% of variance](regression-predictors-post-intervention-stress-nursing.md) — related
+- [Perceived social support is strongly negatively correlated with state anxiety](social-support-negative-correlation-state-anxiety.md) — related

@@ -144,3 +144,8 @@ One-group pre-test/post-test study of 106 preregistration pharmacist trainees us
 - [Sustained knowledge gains at 4-week follow-up were observed only in the intervention group; the control group's improvement was temporary and strongly dependent on baseline scores](sustained-followup-gains-only-intervention.md) — related
 - [The indicator 'instructions for medication use' showed reduced performance at delayed follow-up despite overall gains](instructions-for-medication-use-declined-at-followup.md) — a narrower finding that bears on this claim
 - [Self-rated self-achievement scores did not differ significantly between post-test and two-week follow-up in the experimental group](self-achievement-sustained-two-week-follow-up.md) — related
+- [Parents' self-rated empowerment was nearly unchanged three months after the activity books ended, and remained well above baseline](empowerment-declines-from-peak-at-three-months.md) — a narrower finding that bears on this claim
+- [TST-trained residents showed better 2-month skill retention, with smaller score declines between post-training and follow-up assessments](tst-better-two-month-retention.md) — related
+- [BSE knowledge rose after both AI-assisted and standardized-patient training and stayed higher at one month](both-interventions-sustained-bse-knowledge-gains.md) — a narrower finding that bears on this claim
+- [QI knowledge and attitude scores were higher one month after the workshop than before it, in one uncontrolled pre-post study](qi-workshop-gains-persist-one-month.md) — related
+- [Recall decayed significantly between immediate and one-month delayed testing](recall-decay-immediate-to-delayed.md) — reports the opposite

@@ -53,3 +53,4 @@ Qualitative transcript analysis (RQ4). Illustrative cases include student D poin
 - [MAPS-guided critique preparation led students to identify more expert-aligned weaknesses in an AI solution than independent problem-solving preparation](maps-guided-critique-supports-expert-aligned-evaluation-of-ai-solutions.md) — a narrower finding that bears on this claim
 - [Using the given criteria, students identified deficiencies in ChatGPT’s answers on clarity, correctness, appropriateness, and precision for a grade-7 energy-and-power task](criteria-reveal-chatgpt-didactic-deficiencies.md) — a narrower finding that bears on this claim
 - [GenAI services can be used to verify the quality of generated isomorphic problems, identifying and correcting erroneous items](genai-verification-of-generated-item-quality.md) — related
+- Without structured inquiry scaffolds, some students accepted AI-generated answers uncritically, short-circuiting analytical reasoning — related

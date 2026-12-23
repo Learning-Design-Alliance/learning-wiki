@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2019
 sources:
-  - id: marusic-ana-2019
+  - id: bajpai-et-al-2019
     resource: "https://doi.org/10.2196/12912"
-    title: "Marusic Ana, Gallagher Steve, Haldane Victoria, Buljan Ivan, Bajpai Shweta, Semwal Monika, Bajpai Ram, Car Josip, Ho Andy Hau Yan. (2019). Health Professions' Digital Education: Review of Learning Theories in Randomized Controlled Trials by the Digital Health Education Collaboration. J Med Internet Res. https://doi.org/10.2196/12912"
-    author: Marusic Ana, Gallagher Steve, Haldane Victoria, Buljan Ivan, Bajpai Shweta, Semwal Monika, Bajpai Ram, Car Josip, Ho Andy Hau Yan
+    title: "Bajpai, S., Semwal, M., Bajpai, R., Car, J., & Ho, A. H. Y. (2019). Health Professions' Digital Education: Review of Learning Theories in Randomized Controlled Trials by the Digital Health Education Collaboration. J Med Internet Res. https://doi.org/10.2196/12912"
+    author: "Bajpai, S., Semwal, M., Bajpai, R., Car, J., & Ho, A. H. Y."
     q: 3
     i: "?"
     kind: review
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Problem-based learning, social learning theory, Mayer's cognitive theory of multimedia learning, and adult learning theory were the most commonly applied learning theories. [→ Marusic Ana 2019](#marusic-ana-2019)
+`q3 i?` Problem-based learning, social learning theory, Mayer's cognitive theory of multimedia learning, and adult learning theory were the most commonly applied learning theories. [→ Bajpai et al. 2019](#bajpai-et-al-2019)
 
 ## Evidence
 
-### Marusic Ana 2019
+### Bajpai et al. 2019
 
-Marusic Ana, Gallagher Steve, Haldane Victoria, Buljan Ivan, Bajpai Shweta, Semwal Monika, Bajpai Ram, Car Josip, Ho Andy Hau Yan. (2019). Health Professions' Digital Education: Review of Learning Theories in Randomized Controlled Trials by the Digital Health Education Collaboration. J Med Internet Res. https://doi.org/10.2196/12912
+Bajpai, S., Semwal, M., Bajpai, R., Car, J., & Ho, A. H. Y. (2019). Health Professions' Digital Education: Review of Learning Theories in Randomized Controlled Trials by the Digital Health Education Collaboration. J Med Internet Res. https://doi.org/10.2196/12912
 
 `q3 · i?` · `review · r2`
 

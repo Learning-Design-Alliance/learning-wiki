@@ -49,3 +49,4 @@ Hypothesis 4 tested with independent-sample t tests at posttreatment (PTSS, α =
 - [IVR trainees rate the educational module higher than control trainees on enjoyment, ease of use, repetitivity, perceived improvement, and overall satisfaction](ivr-higher-perceived-benefits-ratings.md) — related
 - [Students in both SP-TCM groups reported higher satisfaction, confidence, motivation, and perceived skill gains than TT students](sp-tcm-student-feedback-advantage.md) — related
 - [VSP training improves reflective listening skills on the Helpful Responses Questionnaire more than academic study across all time points](vsp-hrq-reflective-listening-gains.md) — related
+- [Participant satisfaction was significantly higher in the Merrill-based training group](merrill-training-higher-satisfaction.md) — related

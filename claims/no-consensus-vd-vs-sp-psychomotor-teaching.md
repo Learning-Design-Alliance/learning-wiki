@@ -10,10 +10,10 @@ generated:
 evidence_strength: weak
 newest_evidence: 2026
 sources:
-  - id: steenstra-ivan-2026
+  - id: gayan-et-al-2026
     resource: "https://doi.org/10.2196/78701"
-    title: "Steenstra Ivan, Flanagan Octavia, Benni Jyoti M, Schreckenbach Teresa, Gayan Mondeep MS, Shrivastava Sandeep MS, Sonowal Kiran MS, Gogoi Amilee MD, Goswami Hrishikesh MS, Pathak Prasenjit MS, Kumar Bhawesh MS. (2026). Standardized Patient vs Video Demonstration for Teaching Psychomotor Skills in Spinal Injury Management to Undergraduate Medical Students: Prospective Interventional Comparative Study. JMIR Formative Research. https://doi.org/10.2196/78701"
-    author: Steenstra Ivan, Flanagan Octavia, Benni Jyoti M, Schreckenbach Teresa, Gayan Mondeep MS, Shrivastava Sandeep MS, Sonowal Kiran MS, Gogoi Amilee MD, Goswami Hrishikesh MS, Pathak Prasenjit MS, Kumar Bhawesh MS
+    title: "Gayan, M., Shrivastava, S., Sonowal, K., Gogoi, A., Goswami, H., Pathak, P., & Kumar, B. (2026). Standardized Patient vs Video Demonstration for Teaching Psychomotor Skills in Spinal Injury Management to Undergraduate Medical Students: Prospective Interventional Comparative Study. JMIR Formative Research. https://doi.org/10.2196/78701"
+    author: "Gayan, M., Shrivastava, S., Sonowal, K., Gogoi, A., Goswami, H., Pathak, P., & Kumar, B."
     q: 1
     i: "?"
     kind: causal
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The article states there is no conclusive evidence on whether VD or SP is the better teaching-learning method for psychomotor skills, and prior comparative work is scarce or based on self-report. [→ Steenstra Ivan 2026](#steenstra-ivan-2026)
+`q1 i?` The article states there is no conclusive evidence on whether VD or SP is the better teaching-learning method for psychomotor skills, and prior comparative work is scarce or based on self-report. [→ Gayan et al. 2026](#gayan-et-al-2026)
 
 ## Evidence
 
-### Steenstra Ivan 2026
+### Gayan et al. 2026
 
-Steenstra Ivan, Flanagan Octavia, Benni Jyoti M, Schreckenbach Teresa, Gayan Mondeep MS, Shrivastava Sandeep MS, Sonowal Kiran MS, Gogoi Amilee MD, Goswami Hrishikesh MS, Pathak Prasenjit MS, Kumar Bhawesh MS. (2026). Standardized Patient vs Video Demonstration for Teaching Psychomotor Skills in Spinal Injury Management to Undergraduate Medical Students: Prospective Interventional Comparative Study. JMIR Formative Research. https://doi.org/10.2196/78701
+Gayan, M., Shrivastava, S., Sonowal, K., Gogoi, A., Goswami, H., Pathak, P., & Kumar, B. (2026). Standardized Patient vs Video Demonstration for Teaching Psychomotor Skills in Spinal Injury Management to Undergraduate Medical Students: Prospective Interventional Comparative Study. JMIR Formative Research. https://doi.org/10.2196/78701
 
 `q1 · i?` · `causal · r1`
 

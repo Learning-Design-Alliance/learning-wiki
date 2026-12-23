@@ -46,3 +46,4 @@ Descriptive distribution of adaptive-learning activation indicators across the 6
 
 ## Related Claims
 - [Moodle and McGraw-Hill Connect LearnSmart were the most prevalent adaptive learning platforms (n = 6 each, 9%), followed by Smart Sparrow and Realizeit (n = 3 each, 4%)](moodle-learnsmart-most-prevalent-adaptive-platforms.md) — related
+- Evidence of personalization rests on the rule-based architecture and student reports, because pathway-level interaction analytics were not retained — related

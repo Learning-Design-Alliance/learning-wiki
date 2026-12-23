@@ -66,3 +66,4 @@ Post-program satisfaction questionnaire (N = 71, five-point scale) covering desi
 - Participants evaluated the Microsim pre-course programme favourably, with 79% willing to recommend it to colleagues — related
 - [Participants rate the AR childbirth simulator favorably on usability and educational value](positive-perception-ar-birth-simulator.md) — related
 - [Course satisfaction was high in both groups with no significant between-group differences, and 71.67% of students said blended teaching most helped knowledge integration and clinical transformation](high-satisfaction-knowledge-integration.md) — related
+- Teachers responded positively to TTT training and delivery, with three of four reporting they would continue and recommend the programme — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-22
 evidence_strength: moderate
 newest_evidence: 2012
-source_checked: 2026-12-05
+source_checked: 2026-12-23
 sources:
   - id: fred-paas-john-sweller-2011
     resource: "https://doi.org/10.1007/s10648-011-9179-2"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q2`
-> **Currency** · newest study 2012 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A theoretical review reports two studies of human motor skills (origami; knot-tying and puzzle rings) in which observing a dynamic animation and imitating it led to better performance than a static representation, and concludes that animations showing human movement can be superior to static graphics despite their transient information. [→ Fred Paas & John Sweller 2011](#fred-paas-john-sweller-2011)
@@ -61,3 +61,4 @@ A theoretical review in cognitive load theory, which reports two studies by othe
 - [Physics teachers at the surveyed schools rely on static, non-interactive media and have not widely adopted interactive multimedia](static-media-dominance-teacher-barriers.md) — related
 - [Motion graphic animation video produces significantly higher fifth-grade science cognitive achievement than still-picture media](motion-graphic-video-improves-science-achievement.md) — related
 - [Students engaging with a virtual tutor imitating human-like emotional behavior showed superior learning outcomes to those with a non-emotional tutor, per a cited study](emotional-virtual-tutor-superior-learning-outcomes.md) — related
+- [Movement condition made no significant difference to VR sketch quality overall; for one of three chair models, sketches made standing still were rated lower than those made while moving](static-condition-impairs-vr-sketch-quality-forced-motion-no-gain.md) — related

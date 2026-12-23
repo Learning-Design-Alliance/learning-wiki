@@ -11,18 +11,18 @@ evidence_strength: moderate
 newest_evidence: 2024
 recheck_by: 2027
 sources:
-  - id: lesselroth-blake-2024
+  - id: yamamoto-et-al-2024
     resource: "https://doi.org/10.2196/58753"
-    title: "Lesselroth Blake, Berg Helen, Komasawa Nobuyasu, Hui Vanessa W, Leung Doris G, Lo Chi Ngai, Yamamoto Akira, Koda Masahide, Ogawa Hiroko, Miyoshi Tomoko, Maeda Yoshinobu, Otsuka Fumio, Ino Hideo. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753"
-    author: Lesselroth Blake, Berg Helen, Komasawa Nobuyasu, Hui Vanessa W, Leung Doris G, Lo Chi Ngai, Yamamoto Akira, Koda Masahide, Ogawa Hiroko, Miyoshi Tomoko, Maeda Yoshinobu, Otsuka Fumio, Ino Hideo
+    title: "Yamamoto, A., Koda, M., Ogawa, H., Miyoshi, T., Maeda, Y., Otsuka, F., & Ino, H. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753"
+    author: "Yamamoto, A., Koda, M., Ogawa, H., Miyoshi, T., Maeda, Y., Otsuka, F., & Ino, H."
     q: 2
     i: "?"
     kind: causal
     rigour: 1
-  - id: lesselroth-blake-2024-2
+  - id: yamamoto-et-al-2024-2
     resource: "https://doi.org/10.2196/58753"
-    title: "Lesselroth Blake, Berg Helen, Komasawa Nobuyasu, Hui Vanessa W, Leung Doris G, Lo Chi Ngai, Yamamoto Akira, Koda Masahide, Ogawa Hiroko, Miyoshi Tomoko, Maeda Yoshinobu, Otsuka Fumio, Ino Hideo. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753"
-    author: Lesselroth Blake, Berg Helen, Komasawa Nobuyasu, Hui Vanessa W, Leung Doris G, Lo Chi Ngai, Yamamoto Akira, Koda Masahide, Ogawa Hiroko, Miyoshi Tomoko, Maeda Yoshinobu, Otsuka Fumio, Ino Hideo
+    title: "Yamamoto, A., Koda, M., Ogawa, H., Miyoshi, T., Maeda, Y., Otsuka, F., & Ino, H. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753"
+    author: "Yamamoto, A., Koda, M., Ogawa, H., Miyoshi, T., Maeda, Y., Otsuka, F., & Ino, H."
     q: 2
     i: "?"
     kind: causal
@@ -37,14 +37,14 @@ sources:
 > **Design limits** · Lesselroth Blake 2024: no comparison group · Lesselroth Blake 2024 (2): no comparison group (read from the study by two models, 2026-12-13)
 
 ## Subclaims
-`q2 i?` Median ratings remained stable throughout training, ranging from 7 to 9 for reproducibility and 7 to 8 for emotional interaction on 10-point scales. [→ Lesselroth Blake 2024](#lesselroth-blake-2024)
-`q2 i?` In the first case instance (n=32), 75% (n=24) rated difficulty as "appropriate" and 0% (n=0) as "very difficult"; "appropriate" remained most common (50%-100%) throughout the training period. [→ Lesselroth Blake 2024 (2)](#lesselroth-blake-2024-2)
+`q2 i?` Median ratings remained stable throughout training, ranging from 7 to 9 for reproducibility and 7 to 8 for emotional interaction on 10-point scales. [→ Yamamoto et al. 2024](#yamamoto-et-al-2024)
+`q2 i?` In the first case instance (n=32), 75% (n=24) rated difficulty as "appropriate" and 0% (n=0) as "very difficult"; "appropriate" remained most common (50%-100%) throughout the training period. [→ Yamamoto et al. 2024 (2)](#yamamoto-et-al-2024-2)
 
 ## Evidence
 
-### Lesselroth Blake 2024
+### Yamamoto et al. 2024
 
-Lesselroth Blake, Berg Helen, Komasawa Nobuyasu, Hui Vanessa W, Leung Doris G, Lo Chi Ngai, Yamamoto Akira, Koda Masahide, Ogawa Hiroko, Miyoshi Tomoko, Maeda Yoshinobu, Otsuka Fumio, Ino Hideo. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753
+Yamamoto, A., Koda, M., Ogawa, H., Miyoshi, T., Maeda, Y., Otsuka, F., & Ino, H. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753
 
 `q2 · i?` · `causal · r1`
 
@@ -52,9 +52,9 @@ Descriptive analysis of post-case questionnaires administered after each practic
 
 > "The responses regarding the AI-simulated patients' reproducibility and interaction through emotions remained stable throughout, with median scores ranging from 7 to 9 for reproducibility and 7 to 8 for emotional interaction"
 
-### Lesselroth Blake 2024 (2)
+### Yamamoto et al. 2024 (2)
 
-Lesselroth Blake, Berg Helen, Komasawa Nobuyasu, Hui Vanessa W, Leung Doris G, Lo Chi Ngai, Yamamoto Akira, Koda Masahide, Ogawa Hiroko, Miyoshi Tomoko, Maeda Yoshinobu, Otsuka Fumio, Ino Hideo. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753
+Yamamoto, A., Koda, M., Ogawa, H., Miyoshi, T., Maeda, Y., Otsuka, F., & Ino, H. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753
 
 `q2 · i?` · `causal · r1`
 

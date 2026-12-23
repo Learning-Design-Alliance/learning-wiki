@@ -76,3 +76,4 @@ Secondary stratified analysis of the same pre-post survey, splitting scores into
 - [Both computer-based and paper-based instruction produced statistically significant pre-to-post gains in newly acquired prenatal ultrasound knowledge](both-cbl-and-pbm-significant-prepost-gains.md) — related
 - [Knowledge test scores increased from the beginning to the end of the one-day simulation-based obstetric training, for each study year](knowledge-gain-one-day-obstetric-simulation-uganda.md) — related
 - [Structured ultrasound training produces immediate improvements in knowledge and practical skills across healthcare learner populations](ultrasound-training-immediate-gains.md) — a broader claim this one bears on
+- [Scores rose significantly from pretest to immediate posttest after both the case-based panel sessions and the didactic lectures (p < 0.0001)](cbpd-cm-and-dl-pre-post-gains.md) — related

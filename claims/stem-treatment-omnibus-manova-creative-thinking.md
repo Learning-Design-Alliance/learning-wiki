@@ -58,3 +58,4 @@ MANOVA of the four TTCT metrics with instruction method (STEM-based vs non-STEM-
 - [A STEM-based physics curriculum produced significantly higher TTCT fluency, flexibility, and originality than a traditional curriculum in UAE high-school students](stem-curriculum-higher-fluency-flexibility-originality.md) — a narrower finding that bears on this claim
 - The curriculum effect interacted with grade level for fluency and elaboration but not for flexibility or originality — related
 - [MANOVA confirmed PBL had a significant positive impact across multiple learning outcomes, with moderate effect sizes observed](pbl-physics-manova-significant-across-outcomes.md) — related
+- [QR-supported PBL improved flexibility and originality sub-skills of creative thinking but not fluency, details, or overall CT](pbl-qr-codes-flexibility-originality-only.md) — related

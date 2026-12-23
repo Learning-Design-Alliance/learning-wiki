@@ -119,6 +119,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Course features implementing the CREDE Five Standards for Effective Pedagogy for students challenged by language or cultural barriers](../designs/msos-crede-standards-course-features.md)
 - [MSSELL literacy-infused science curriculum and bi-weekly professional learning for sixth-grade treatment teachers](../designs/mssell-literacy-infused-science-curriculum.md)
 - [Project-based CLIL model integrating language form practice with subject-matter projects](../designs/project-based-clil-model-yufrizal.md)
+- [CLIL-TC dual-track terminology-cognition framework](../designs/clil-tc-dual-track-framework.md)
 
 ## Key Sources
 - Avijit Roy, Proma Roy. (2026). Structural Silence: When AI Infrastructure Fails Speakers of Underrepresented Languages — A Case Study in Bengali, the Digital Divide, and the Hidden Cost of English-Centric Design. arXiv preprint. https://arxiv.org/abs/2608.12278

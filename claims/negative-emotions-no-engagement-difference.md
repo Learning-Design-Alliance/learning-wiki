@@ -47,3 +47,6 @@ Null result from the same randomized experiment: SCES self-ratings after reading
 ## Related Claims
 - [Residents in the negative-emotion condition recall significantly fewer concepts from a scientific text than controls](negative-emotions-impair-resident-recall.md) — related
 - [Residents primed with negative emotions spend significantly less time studying a scientific text than controls](negative-emotions-reduce-resident-study-time.md) — related
+- [Novice medical students who watched mistreatment did not differ significantly from controls in study time or self-reported cognitive engagement](mistreatment-no-difference-engagement-study-time.md) — related
+- [Negative effects of mistreatment on learning extend to novice students who only witness the mistreatment of a more senior colleague](mistreatment-effect-extends-to-novice-observers.md) — related
+- [Vicarious exposure to mistreatment lowers novice medical students' free recall of a scientific text](vicarious-mistreatment-lowers-novice-recall.md) — related

@@ -74,6 +74,7 @@ Response devices convert passive audiences into active respondents and give inst
 - [Add a peer instruction (think–pair–share) component after the initial clicker poll to build student connection](peer-instruction-after-clicker-poll.md)
 - [Use anonymous electronic response polling with discuss-and-repoll cycles and before-and-after topic polls](anonymous-response-polling-discuss-repoll.md)
 - [Peer instruction with Concept Questions to surface and resolve conceptual confusions](peer-instruction-concept-questions.md)
+- [Embed an AI-based response dashboard in inquiry-based science lessons to give students immediate interactive feedback](embed-ai-dashboard-feedback-in-ibl-strategy.md)
 
 ## Related Elements
 - [Practice](../elements/practice.md) — each question is a retrieval practice opportunity

@@ -46,3 +46,4 @@ Descriptive analysis of pre-test/post-test interest scores (Table 1): experiment
 
 ## Related Claims
 - [Round-robin instructional strategy produces higher student interest in electrochemistry than conventional teaching among Nigerian senior secondary students](round-robin-raises-electrochemistry-interest.md) — possibly the same claim (merge candidate)
+- [High school students who used an interactive simulation gained slightly more on an electrochemistry test than students doing paper exercises](simulation-improves-electrochemistry-gains.md) — related

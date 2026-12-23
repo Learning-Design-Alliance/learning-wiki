@@ -49,3 +49,4 @@ Independent-samples t-test on the 8-item Hwang et al. (2013) cognitive-load ques
 - [IVR-based social studies lessons lowered both Mental Load and Mental Effort dimensions of cognitive load relative to conventional teaching](ivr-lower-mental-load-and-effort.md) — a narrower finding that bears on this claim
 - [Learning with the SV-IVR system did not significantly change students' cognitive load compared with conventional technology-supported learning](sv-ivr-no-cognitive-load-difference.md) — reports the opposite
 - [An immersive virtual reality classroom in Primary Education significantly improved students’ academic performance and motivation while reducing cognitive load](ivr-classroom-primary-science-motivation-performance.md) — related
+- [Pupils in IVR-supported lessons reported higher mental effort and lower ease of use than pupils in conventional lessons, in a non-randomised comparison](ivr-cognitive-load-usability-costs.md) — reports the opposite

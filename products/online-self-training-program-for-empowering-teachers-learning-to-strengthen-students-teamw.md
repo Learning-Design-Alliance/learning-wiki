@@ -22,7 +22,7 @@ A researcher-developed online programme combining seven self-training modules fo
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Teachers completing the online self-training modules achieved 90/90 post-test scores significantly higher than their pre-test scores](../claims/teacher-self-training-modules-posttest-gains.md) [+M]
+- [Teachers completing online self-training modules scored significantly higher after than before, meeting the 90/90 criterion as a group](../claims/teacher-self-training-modules-posttest-gains.md) [+M]
 - [Students in the target group obtained statistically significantly higher post-test than pre-test scores after the student development project](../claims/student-teamwork-posttest-gains-300.md) [+M]
 
 ## Related Products and Programmes

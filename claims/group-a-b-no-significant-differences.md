@@ -56,3 +56,4 @@ Independent-sample t-test comparison of the two randomly assigned presentation b
 - The two groups were equivalent in overall prior knowledge before the experiment, but their baseline component scores differed significantly in knowledge and skills — related
 - [No statistically significant score differences between the SimOL-first and lecture-first groups in any assessment](no-score-difference-simol-versus-prerecorded-lecture.md) — related
 - [Pre- and post-test scores did not differ significantly between Group A and Group B, the two teams assigned different physiological topics](no-topic-group-difference-model-making.md) — a narrower finding that bears on this claim
+- Experimental and control groups were statistically equivalent on the deep understanding pretest before the intervention — related

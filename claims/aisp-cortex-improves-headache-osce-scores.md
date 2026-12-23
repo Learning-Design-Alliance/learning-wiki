@@ -76,3 +76,4 @@ Single-group pre-post study of 25 third-year medical students completing a one-w
 - [A 12-week communication course measurably improved third-year medical students' history-taking and communication skills on all 28 CCOG items](communication-course-improves-medical-student-ccog-scores.md) — related
 - [Twenty-two of 23 reviewed studies reported an improvement in medical students' history-taking skills after educational interventions](22-of-23-studies-improved-history-taking.md) — a broader claim this one bears on
 - [Medical students' communication skills OSCE scores increased modestly but nonsignificantly over one academic year](osce-communication-gain-nonsignificant-one-year.md) — related
+- [Vocational students scored higher on a programming and robotics test after using an AI question-answering assistant than before, in a study with no comparison group](nlp-assistant-significant-posttest-gain-vocational.md) — related

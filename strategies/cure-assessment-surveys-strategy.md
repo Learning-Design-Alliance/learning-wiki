@@ -44,6 +44,7 @@ The article recommends assessing each CURE to inform improvement after each clas
 - [Pathway-based collective program for CURE assessment](pathway-based-cure-assessment-recommendations.md)
 - [In future online CURE iterations, introduce Python coding early, extend course length, and assign individual reports with phased feedback](online-cure-python-early-longer-course-strategy.md)
 - [Balancing a defined protocol with student agency through a property-choice exploratory phase](student-property-choice-agency-strategy.md)
+- [Embed CURE-type courses across humanities, social science, and natural science disciplines to broaden equitable access to research experiences](expand-cures-across-disciplines-strategy.md)
 
 ## Examples
 -

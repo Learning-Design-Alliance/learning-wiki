@@ -71,3 +71,4 @@ Post-hoc pairwise (Tukey-adjusted) analyses from the same ANOVA on learning gain
 - [Process mining showed LPK students began with preparatory tasks and achieved a higher proportion of correct decisions, while HPK students skipped preparation and increasingly took advanced tasks](process-mining-correct-decision-lpk.md) — related
 - [Students with low prior knowledge achieved the greatest learning gains in the multi-agent AI course, with a significant main effect of prior knowledge on gain](low-prior-knowledge-greatest-gains-multi-agent.md) — related
 - [Marginal time × condition and time × condition × pretest interactions indicate schedule effects vary by test timing and prior knowledge](time-condition-pretest-interactions.md) — related
+- [Knowledge post-test scores and gains differed among agent and no-agent versions of a heritage game, with the highest means for Companion and Friendly Mentor agents](knowledge-gains-favorable-style-dependent-trends.md) — related

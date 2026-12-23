@@ -49,3 +49,4 @@ Single-group pretest–posttest study of 89 senior nursing students; scores were
 - [Nursing students reported high satisfaction and acceptance of 360-degree VR, with 97.8% satisfied and 88.8% willing to repeat the experience](vr-high-satisfaction-acceptance-nursing-students.md) — related
 - [Glove-wearing and needle-withdrawal steps showed no statistically significant change, reflecting near-ceiling baseline safety competencies sustained through the 2-month interval](vr-gloves-needle-withdrawal-ceiling-sustained.md) — related
 - [An intravenous injection VR simulator program improved nursing students' knowledge, acceptance, and motivation](ivr-injection-vr-simulator-nursing-knowledge.md) — related
+- [Second-year physiotherapy students' overall critical thinking (HSRT-N) scores rose from before to after six weeks of co-designing 360-degree clinical virtual environments, with no comparison group](hsrt-overall-improved-360-codesign.md) — related

@@ -48,4 +48,4 @@ The authors recommend a classroom size of approximately 20-40 students, with sma
 -
 
 ## Key Sources
-- de Azevedo Cardoso Taiane, Waleed Muhammad, Ogut Eren, Marques da Cruz Manuel, Thiesmeier Robert, Orsini Nicola. (2024). Rolling the DICE (Design, Interpret, Compute, Estimate): Interactive Learning of Biostatistics With Simulations. JMIR Medical Education. https://doi.org/10.2196/52679
+- Thiesmeier, R., & Orsini, N. (2024). Rolling the DICE (Design, Interpret, Compute, Estimate): Interactive Learning of Biostatistics With Simulations. JMIR Medical Education. https://doi.org/10.2196/52679

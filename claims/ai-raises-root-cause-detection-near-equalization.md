@@ -55,3 +55,4 @@ Preregistered "detected root cause" indicator analysis in the results section of
 - [Hardware debugging with an LLM assistant takes multiple prompts and more patience than software debugging](hardware-debugging-takes-multiple-prompts.md) — related
 - [ChatGPT performed at or near the passing threshold on the United States Medical Licensing Exam without domain fine-tuning (reported from Kung et al.)](chatgpt-near-passing-threshold-usmle.md) — related
 - [Twenty-six Year 12 students with no engineering background achieved 100% root-cause identification across two adapted scenarios, replicating the undergraduate convergence pattern](transferability-non-specialist-root-cause.md) — related
+- [Students flagged 70% more discrepancies in news articles when working with AI tools than in their earlier unaided analyses](ai-assisted-bias-identification-increased-70-percent.md) — related

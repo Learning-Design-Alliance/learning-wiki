@@ -88,3 +88,4 @@ Effect size for the EG's pre-post change: the article reports Cohen's d = 1.02, 
 - [Both the VM-enriched ePBL group and the traditional PBL group showed statistically significant achievement gains from pre-test to post-test](both-pbl-groups-significant-achievement-gains.md) — related
 - [The astronomy curriculum improved scientific ability in both EG and CG, with larger gains in EG](astronomy-curriculum-improves-scientific-ability-both-groups.md) — related
 - [Fourth-grade control classes showed a statistically significant but small improvement over time, indicating gains partly independent of the intervention](sl-control-grade4-small-gain.md) — related
+- [Digital game intervention did not significantly improve painting composition complexity in children aged 4–6](digital-games-no-effect-composition-complexity.md) — related

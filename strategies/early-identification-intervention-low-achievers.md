@@ -42,6 +42,7 @@ Based on evidence that achievement gaps widened most between first and third gra
 - [Targeted investments in early literacy and math programs for the youngest students](targeted-investments-early-literacy-math-programs.md)
 - [Use kindergarten-entry test data for early identification so educators can intervene before third grade](early-identification-kindergarten-intervention-before-third-grade.md)
 - [Use KEAs to strengthen early learning systems: family engagement, p–3 alignment, and aggregated data for equitable investment](kea-system-strengthening-family-engagement-alignment.md)
+- [Strengthen and sustain early-grade reading intervention programs](strengthened-reading-intervention-recommendation.md)
 
 ## Examples
 -

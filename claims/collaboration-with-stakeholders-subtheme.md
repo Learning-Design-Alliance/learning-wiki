@@ -47,4 +47,4 @@ The review's C1 synthesis reports that 'Four of the eight sources reviewed discu
 
 ## Related Claims
 - [Digital education innovations are an interplay of technological, pedagogical, organisational and governance-related dimensions](digital-education-innovation-four-dimension-interplay.md) — related
-- [Changing, digitalised working life requires new and modified competences that education must respond to](industry-4-0-competence-requirements-education.md) — a broader claim this one bears on
+- Changing, digitalised working life requires new and modified competences that education must respond to — a broader claim this one bears on

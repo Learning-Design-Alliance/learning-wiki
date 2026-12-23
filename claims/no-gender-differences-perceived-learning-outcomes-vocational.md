@@ -114,3 +114,4 @@ Independent-samples t-test comparing male (n = 388) and female (n = 722) student
 - [Detection rates of >2 h/d screen time differ significantly by gender among left-behind children aged 3–6](screen-time-gender-difference-detection-rate-left-behind-children.md) — related
 - [No significant differences in students' learning or self-efficacy scores by gender, academic year, or age](no-gender-year-age-differences-learning-self-efficacy.md) — related
 - [Group differences in perceived scientific inquiry competence did not vary by gender in this study](dmg-stem-pbl-no-gender-moderation.md) — related
+- [Male faculty reported higher baseline self-efficacy for designing a study than female faculty, with no other significant self-efficacy differences by gender or URM status](male-faculty-higher-study-design-self-efficacy.md) — related

@@ -50,3 +50,4 @@ Theoretical motivation stated in the abstract and introduction: guided tours of 
 - [Thematic analysis identified immersion as the dominant theme, with teachers reporting VR could remove physical barriers and provide authentic practice settings for ML2](vr-themes-immersion-barriers-tours.md) — related
 - [Indy is designed to target four spatial navigation skills: landmark navigation, map reading, map-to-space conversion, and communicating route information](indy-targets-four-navigation-skills.md) — related
 - [Focus group participants reported the virtual tour felt game-like and immersive and helped them understand the manufacturing process](vt-focus-group-motivation-immersion-comprehension.md) — related
+- The evaluated VR barrier game is potentially suitable for creating additional practice opportunities for exchange of information in special schools — related

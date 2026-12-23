@@ -64,6 +64,7 @@ Virtual embodiment works through the body ownership illusion: synchronous multis
 - [Acting-Role-Play](acting-role-play.md) — the non-virtual analogue; physical role-play produces perspective-taking effects but without the perceptual first-person illusion
 - [Act It Out](act_it_out.md) — embodied enactment for younger learners or lower-resource settings
 - [Use immersive VR with virtual agents and eye-tracking to isolate and manipulate specific social factors (gaze, feedback, embodiment, multimodality) in L2 learning experiments](immersive-vr-social-l2-experiments.md)
+- [Strengthen VR embodiment before assessing empathy, behaviour, and attitude outcomes](strengthen-vr-embodiment-before-outcome-assessment.md)
 
 ## Examples
 - **[The Machine to Be Another](http://themachinetobeanother.org)** — an open-source body-swap system using synchronized head tracking between two participants, used in conflict-resolution and disability-awareness workshops.

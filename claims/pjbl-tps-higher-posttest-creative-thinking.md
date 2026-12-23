@@ -54,3 +54,4 @@ Independent-samples t-test in a quasi-experimental pre-test–post-test control-
 - [Originality showed the largest post-test difference between the PjBL-TPS and control groups](pjbl-tps-originality-largest-posttest-gap.md) — a narrower finding that bears on this claim
 - [Students self-reported improvements in all four creative thinking skills after the PjBL-TPS course](pjbl-tps-self-perceived-creativity-gains.md) — related
 - [Hybrid-PjBL produces significantly higher creative thinking skills than conventional instruction in preservice teacher education](hybrid-pjbl-higher-creative-thinking.md) — related
+- [Student groups using SIMBBIOSIS made more varied types of virus-related educational media than control-class groups (five types vs two)](simbbiosis-creativity-more-varied-media.md) — related

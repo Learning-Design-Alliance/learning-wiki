@@ -53,3 +53,4 @@ Independent Groups T-Test on baseline CTSS scores of both classes (n = 44): expe
 - [Experimental and control groups of pre-school children did not differ in pattern recognition skills at pre-test](preschool-pattern-groups-equivalent-at-pretest.md) — related
 - The two groups did not differ significantly in writing quality before the treatment — related
 - [Post-test knowledge scores of experimental group teachers were significantly higher than control group teachers, after baseline equivalence was established](dildav-pilot-posttest-between-group-difference.md) — related
+- A significant interaction emerged between test repetition (pretest–posttest) and group on critical thinking scores — related

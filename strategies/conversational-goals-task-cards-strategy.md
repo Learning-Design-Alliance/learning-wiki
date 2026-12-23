@@ -51,6 +51,7 @@ The article describes an implementable recipe for student-led collaborative work
 - [Bounce Cards](bounce_cards.md)
 - [Discussion Protocols](discussion-protocols.md)
 - [Peer Tutoring With Structured Materials](peer-tutoring-with-structured-materials.md)
+- [Use project-based learning with a conversational chatbot (Microsoft Copilot) for A1 oral fluency practice](abp-copilot-speaking-practice-strategy.md)
 
 ## Examples
 -

@@ -51,3 +51,4 @@ Topographic hemisphere-wise comparisons of EEG relative PSD across the semester-
 - [Printing training increases letter response in right anterior fusiform but produces no change in right posterior fusiform](printing-training-right-fusiform-asymmetric-change.md) — related
 - [Relative PSD shows stage- and task-specific band patterns, including higher high-beta in Stage 3 of labs and quizzes](relative-psd-band-stage-patterns.md) — related
 - Per TCO, hemisphere dominance in children's math follows a right-left-right pattern: right hemisphere for automatized (easy) or over-capacity (too difficult) processing, left for novel demand within mental-attentional capacity — related
+- During the VR flood driving task, females showed predominant right-hemisphere activation and males left-hemisphere activation, with a freezing pattern in males during peak danger — related

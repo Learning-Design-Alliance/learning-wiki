@@ -72,3 +72,4 @@ In the same cross-over trial, after both groups had experienced both formats, th
 - [Live demonstrations yield higher postdemonstration knowledge than prerecorded video demonstrations in first-year dental students learning a class II amalgam restoration](live-demo-beats-video-demo-postknowledge-dental.md) — related
 - [Third-year dental students' implementation of ergonomic knowledge into practice is poor despite good theoretical learning outcomes](poor-implementation-ergonomics-practice.md) — related
 - [Flipped classroom and lecture-based teaching showed no significant difference in learning scores](fc-vs-lbt-no-learning-difference.md) — related
+- [Theoretical knowledge scores did not differ significantly across live, video and combined demonstration groups](theoretical-essay-scores-no-difference-three-groups.md) — related

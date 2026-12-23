@@ -54,4 +54,4 @@ The article supports using AI voice cloning to generate audio for prerecorded co
 -
 
 ## Key Sources
-- Kanzow Philipp, Fukuzawa Fumitoshi, Wilkinson Jenny, Gavoille Antoine, Subtil Fabien, Nourredine Mikaïl. (2026). Voice Cloning Using AI vs Traditional Audio Recording for Prerecorded Courses in Medical Pedagogy: Randomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/86569
+- Gavoille, A., Subtil, F., & Nourredine, M. (2026). Voice Cloning Using AI vs Traditional Audio Recording for Prerecorded Courses in Medical Pedagogy: Randomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/86569

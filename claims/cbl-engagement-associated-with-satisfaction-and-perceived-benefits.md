@@ -103,3 +103,4 @@ Chi-squared tests on survey data from 327 students compared perceptions across f
 - [PBL is associated with increased engagement, motivation, and learning management skills such as organization and accountability](pbl-raises-engagement-motivation-learning-management.md) — related
 - [Instructor-rated learning performance differed among the three groups in course engagement, teamwork collaboration, problem-solving ability, and overall performance](mdtbl-instructor-rated-engagement-teamwork-problem-solving-differences.md) — related
 - Student interviews reported increased interest, participation, confidence, and perceived critical thinking gains across subjects — related
+- [Content knowledge scores and self-rated competence in scientific search and academic content dissemination were higher after a 12-week TBL course than before it, with no control group](tbl-improves-knowledge-and-transversal-competences.md) — related

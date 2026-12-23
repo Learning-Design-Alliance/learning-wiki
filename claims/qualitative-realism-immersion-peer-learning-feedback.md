@@ -91,3 +91,4 @@ Qualitative arm: written responses to open questions after training were coded a
 - [AR/VR hand hygiene training triggers the learning mechanisms of repeated practice, task realism, feedback and reminding, and interactivity](ar-vr-learning-mechanisms-hand-hygiene.md) — related
 - [Most participants prefer VR for investigative interview training, with 76% rating it the most realistic environment](participants-prefer-vr-most-realistic.md) — related
 - [Qualitative interviews attribute VR knowledge retention to embodied participation](qualitative-embodied-participation-retention.md) — related
+- [Learners in the peer-questioning VR condition reported higher engagement and perceived the presence of other students as making the classroom feel more realistic](vr-peer-questioning-engagement-realism.md) — related

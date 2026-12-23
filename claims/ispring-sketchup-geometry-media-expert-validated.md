@@ -77,3 +77,4 @@ Material experts' judgement with three validators. Scores of 3.16, 3.04 and 3.64
 - [Quality ratings placed the Hess' Law multiple-representation multimedia in the good criterion in both small-group and field trials](hess-law-multimedia-quality-good-ratings.md) — a narrower finding that bears on this claim
 - Expert panels rated the historical VR media very appropriate, with total scores of 90/96, 94/100, and 88/92 — related
 - [Content, media, and language experts rated the project-based e-book highly valid, with all percentages above the 81% threshold and minor-revision recommendations](expert-validation-project-based-ebok-high.md) — related
+- Expert validation rated the AI-CBL model as highly feasible, with an average validation score of 4.25 — related

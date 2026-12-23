@@ -9,7 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-12-12
+source_checked: 2026-12-23
 sources:
   - id: gohar-rahman-2025
     resource: "https://doi.org/10.53761/srkt0510"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q1`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-12 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Students and the analysis identified fabricated AI outputs, digital literacy gaps, and cultural biases as challenges pointing to risks of over-reliance and superficial engagement. [→ Gohar Rahman 2025](#gohar-rahman-2025)
@@ -59,3 +59,4 @@ Qualitative survey findings: 'challenges such as AI "hallucinations" (fabricated
 - [Challenges with chatbot-integrated IDLE differed by achievement level, with digital literacy a barrier across both groups](chatbot-idle-challenges-by-achievement-level.md) — related
 - [Interviews with ChatBot-group students highlighted increased confidence, motivation, and engagement, alongside concerns about over-reliance and plagiarism](chatbot-interviews-confidence-motivation-engagement.md) — related
 - [Empirical studies report overreliance and shortcut learning as high-evidence cognitive risks of chatbot use, with plagiarism and loss of metacognition at medium evidence](chatbot-cognitive-risks-overreliance-shortcut-learning.md) — related
+- [Students identify over-reliance, hallucinated outputs, and cognitive dependency as key limitations of AI in medical training](ai-limitations-overreliance-hallucination-dependency.md) — a narrower finding that bears on this claim

@@ -55,3 +55,4 @@ MANOVA on the two dependent variables (SHME and SME scores) in the quasi-experim
 - [Power Point game has a significant simultaneous effect on students' learning motivation and English achievement in MANOVA](powerpoint-game-simultaneous-effect-manova.md) — related
 - [The time-of-day × treatment interaction on game performance is non-significant, indicating the format and time-of-day effects operated independently](cl-tod-treatment-interaction-non-significant.md) — related
 - [The overall multivariate group-by-wave interaction did not reach significance, and interactions for depression, anxiety, stress, and teamwork perceptions were not statistically significant](null-interactions-distress-teamwork.md) — related
+- [Mixed ANOVA found no significant interaction between serious game and session and no significant main effects for session or group](no-interaction-or-main-effects-serious-game-session.md) — related

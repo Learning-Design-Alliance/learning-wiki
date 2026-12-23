@@ -43,6 +43,7 @@ The article recommends classroom action research as a way to fill the gap betwee
 - [Integrate corpus consultation into EFL teacher training and collocation teaching](integrate-corpus-consultation-efl-teacher-training.md)
 - [Involve teachers in action research and collaborative inquiry with higher-education academics to improve science teaching](teacher-action-research-collaborative-inquiry-strategy.md)
 - [Implement corpus-based ESP instruction via BYOD smartphones, instructor corpus-literacy training, and bite-sized DDL micro-tasks](dci-implementation-recommendations-strategy.md)
+- [Three implementation recommendations for DCI: BYOD, corpus-literacy training, and bite-sized DDL tasks](dci-three-recommendations-byod-training-microtasks.md)
 
 ## Examples
 -

@@ -75,3 +75,7 @@ fromthecorpus."
 - [Review-reported experiment found output performed noticing and hypothesis-testing functions but no apparent metalinguistic function in L2 writing](zhao-ping-output-functions-writing-experiment.md) — related
 - [Extensive reading reduced Japanese EFL learners' anxiety about foreign-language reading (r = .34)](er-reduced-anxiety-efl-reading-attitude.md) — related
 - WETA's motivational-affective benefits are implied but hypothesis-generating, without direct psychometric measurement — related
+- [Some students in a corpus-based (DCI) class said that having corpus data behind their word choices made them less afraid of errors and more confident](dci-corpus-data-reduces-anxiety-builds-agency.md) — possibly the same claim (merge candidate)
+- [DCI implementation faced barriers of unstable connectivity, device limitations, and an initial cognitive-load 'heaviness' requiring scaffolding](dci-implementation-barriers-friction-cognitive-load.md) — related
+- [Students in a corpus-based (DCI) class reported moving from direct translation to checking sentence patterns and collocations in the corpus](dci-lexical-sensitivity-pattern-noticing.md) — possibly the same claim (merge candidate)
+- [Observers described students in a corpus-based (DCI) class as checking corpus data and debating it with peers, while a conventional class mostly took notes and answered prompts](dci-shift-passive-to-active-inquiry.md) — related

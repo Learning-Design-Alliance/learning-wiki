@@ -13,7 +13,7 @@ generated:
 # Inferencing
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 69 claims (53 show a difference, 9 mixed, 7 no difference) · 46 studies (29 causal, 6 associational, 4 review, 3 design, 2 qualitative, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 11 of 46 report an effect size · 68 claims rest on one study
+> **Evidence** · 71 claims (54 show a difference, 9 mixed, 8 no difference) · 48 studies (31 causal, 6 associational, 4 review, 3 design, 2 qualitative, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 12 of 48 report an effect size · 70 claims rest on one study
 
 ## Description
 Inferencing is the work a reader does to supply meaning a text does not state outright: linking one sentence to another, connecting the text to what the reader already knows or has experienced, and adding what is learned to existing knowledge. It supports reading comprehension, and the Learner Variability Navigator notes that it develops with age, moving from inferences drawn from within the text towards deeper inferences that draw on the reader's own knowledge. It is usually assessed through comprehension questions that ask for information the text implies rather than states; LVN lists no dedicated measure for it.
@@ -108,6 +108,8 @@ It matters most in middle and high school, where subject-specific texts assume b
 - [CBLT significantly improves inferential reading comprehension relative to conventional instruction after controlling for pretest scores](../claims/cblt-improves-inferential-comprehension.md) [+M] — measured as an outcome of the instruction studied
 - [Within the CBLT group, literal and inferential comprehension improved significantly from pretest to posttest while critical comprehension did not](../claims/cblt-within-group-gains-mixed-across-levels.md) [+M] — measured as an outcome of the instruction studied
 - [Receptive knowledge of homonyms and inference skill with homonyms each predicted unique variance in children's reading comprehension](../claims/homonym-knowledge-inference-predict-reading-comprehension.md) [+W] — learners who differ on it differ in outcomes
+- [A Voscreen-taught EFL section outscored a traditionally taught section on literal, inferential and critical reading, with the largest differences at the inferential and critical levels](../claims/voscreen-reading-subskills-effects.md) [+M] — measured as an outcome of the instruction studied
+- [TTS gains are largest for literal recall and vocabulary questions and smallest for inferential questions, with no significant group × condition interaction for inference items](../claims/tts-gain-question-type-pattern.md) [-M] — measured as an outcome of the instruction studied
 
 ## Measures
 <!-- The Learner Variability Navigator lists no measures for this factor. -->

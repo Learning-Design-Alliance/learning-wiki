@@ -56,3 +56,4 @@ The editorial reports, citing Haake and Pfister, a semester-long computer-scienc
 - [Structured CSCL communication interfaces produced more communicative acts and more symmetrical participation than free chat](structured-cscl-interface-acts-and-symmetry.md) — related
 - [Structured collaboration did not influence assignment completion time compared to free collaboration](structured-dpp-no-completion-time-effect.md) — related
 - [A structured prompting interface produced no significant differences in learning or performance compared with free ChatGPT use in graduate robotics labs](structured-prompting-interface-no-learning-performance-difference.md) — a narrower finding that bears on this claim
+- [Phased collaboration instructions conferred no advantage over role assignment only for improving task-oriented reading](phasing-no-advantage-over-role-assignment.md) — related

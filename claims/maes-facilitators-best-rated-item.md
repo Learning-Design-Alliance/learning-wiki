@@ -49,3 +49,4 @@ Survey results (n = 174) on the opinion-about-facilitators dimension; the printe
 - Tutors received high ratings across all ten facilitation behaviors (all items above 4.2), with the highest scores for professional preparation and open-ended questioning, and the lowest for fostering an inclusive climate. — related
 - [Students reported high-to-highest satisfaction with the clinical PBL model, with the facilitator role of the teacher rated highest](high-satisfaction-clinical-pbl-pharmacy-facilitator-role.md) — related
 - [Nursing students trained with MAES© scored high on all five questionnaire dimensions, including perception of simulation performance (M = 73.52)](maes-high-scores-all-five-dimensions.md) — a broader claim this one bears on
+- Participants rated the pseudo-hologram 3D visualization highest for learning motivation (Q10 mean 4.80) among the surveyed items — related

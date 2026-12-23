@@ -154,6 +154,8 @@ The authors recommend a sequenced implementation model: "It is recommended to ac
 - [Stratify curriculum design by empirically derived skill acquisition half-lives: short half-life skills as early milestones, intermediate as recurring objectives, prolonged as capstone competencies](half-life-informed-staged-curriculum-design.md)
 - [Use active, interactive learning strategies including case-based learning, simulation, scenarios, and AI-assisted activities in sustainability education](active-learning-strategies-sustainability-education.md)
 - [Stage-tailored platform design: instructor modeling and structured scenarios for pre-clinical students; mobile access, case libraries, and adaptive assessment for interns](stage-tailored-platform-design-strategy.md)
+- [Design accompanying measures such as gradual immersion progressions or adaptive systems regulating cognitive load in real time](gradual-immersion-adaptive-cognitive-load-regulation-vr.md)
+- [Integrate CBPD-CM alongside other active learning methods: before or after lectures, during early clinical exposure, and as revision before assessments](integrate-cbpd-cm-active-learning.md)
 
 ## Examples
 -

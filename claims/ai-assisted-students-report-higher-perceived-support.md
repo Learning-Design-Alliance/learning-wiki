@@ -50,3 +50,4 @@ Perceived-support comparison reported in section 3.4: the pattern reversed for s
 - [Self-evaluation favored the traditionally taught control group while confidence favored the AI-assisted experimental group](self-evaluation-and-confidence-mixed-pattern-ai-versus-traditional.md) — related
 - [Students taught through traditional lecture-based instruction reported significantly higher engagement than students learning with AI assistants](traditional-lecture-students-show-higher-engagement.md) — related
 - [Instructor-designed AI showed no statistically significant effect on student satisfaction measured by course evaluations](no-satisfaction-effect-instructor-ai.md) — related
+- [Student satisfaction was generally higher in the AI-assisted 2024 class than in the 2023 lecture-based group](chatbot-cohort-higher-satisfaction.md) — related

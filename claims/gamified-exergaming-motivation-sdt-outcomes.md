@@ -103,3 +103,4 @@ Simple ANOVA follow-up on amotivation within each group; the article reports amo
 - [Amotivation was lower under game-based PE, with significant group and learning effects](gbl-pe-amotivation-lower.md) — related
 - [Group-specific correlation patterns: Involvement negatively correlates with External Regulation and Amotivation only in the VR group, while VR sickness negatively correlates with Intrinsic Motivation and Usability only in the MR group](group-specific-correlation-patterns-vr-mr.md) — related
 - [Amotivation decreased over time in both groups with no significant Time × Group interaction, so the reduction was not attributable to the intervention](amotivation-decrease-not-intervention-specific.md) — related
+- [Students taught sailing with VR reported lower post-test external regulation and amotivation than lecture students, but the reductions over time did not differ significantly](vr-reduces-external-regulation-amotivation.md) — related

@@ -53,3 +53,4 @@ Thematic analysis of reflective essays from all 29 participants using NVivo 14, 
 - [New dental-specific themes include practical guidance, a safe training environment, resident–patient relationships, career education and comprehensive treatment planning](new-dental-specific-teacher-themes.md) — related
 - [Involving apprentices in handmaking the simulators deepened knowledge and taught extracurricular skills, an innovation the authors report finding in no similar literature](apprentice-involvement-in-simulator-making.md) — related
 - [Students experienced deeper learning through teaching peers, reflecting on their own understanding and bridging theory and practice](deeper-learning-by-teaching-theme.md) — related
+- [Thematic analysis of cadets' reflections yields three themes: theory–practice integration, confidence and professional readiness, and safety awareness and teamwork](onboard-training-reflections-three-themes.md) — related

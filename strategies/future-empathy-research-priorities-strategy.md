@@ -49,6 +49,7 @@ The review's discussion sets out four research priorities for the field: longitu
 - [Prioritise longitudinal research and cost analysis when evaluating digital clinical skills modalities](longitudinal-cost-research-digital-clinical-skills.md)
 - [Future research should use standardized validated outcome measures, longitudinal follow-up designs, and methods linking learner gains to patient-relevant outcomes](vp-communication-future-research-validated-longitudinal.md)
 - [Future offline digital education research should evaluate cost-effectiveness, adverse effects, longer-term retention, and interactivity in low- and middle-income countries](offline-digital-education-future-research-agenda.md)
+- [Strengthen VR embodiment before assessing empathy, behaviour, and attitude outcomes](strengthen-vr-embodiment-before-outcome-assessment.md)
 
 ## Examples
 -

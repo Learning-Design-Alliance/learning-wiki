@@ -65,6 +65,7 @@ The brief recommends that districts address AI literacy gaps through comprehensi
 - [Implement GenAI literacy in teacher education through a scaffolded four-step approach](scaffolded-genai-literacy-implementation-strategy.md)
 - [Institutional adoption strategy for ABCD assessments: infrastructure, policy, faculty development, audits, and hybrid human-AI grading](abcd-assessment-institutional-adoption-strategy.md)
 - [Train education stakeholders on benefits, limitations, and risks of AI tools and implement data-protection policies](responsible-ai-use-training-and-policies.md)
+- [Phased, multi-tiered implementation of CHIN-SKIP from teacher training through pilot testing to policy-level scaling](chin-skip-phased-implementation-strategy.md)
 
 ## Examples
 -

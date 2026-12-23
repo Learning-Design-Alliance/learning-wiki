@@ -49,3 +49,6 @@ Same 42-student questionnaire sample; Table 4 reports non-significant t-tests fo
 - [Students tended to prefer the teaching method they received, with live-demonstration students more likely to prefer their method](students-prefer-method-they-received-live-demo-leaning.md) — related
 - [Students taught by procedural video rated the clarity of the teaching method's steps higher than live-demonstration students](video-group-rated-steps-clearer-than-live-demonstration.md) — reports the opposite
 - [Dental students' feedback reveals distinct preferences: video demonstrations commended for repeatability and clarity, live demonstrations valued for real-time interaction and guidance](student-feedback-split-preferences-video-live-demonstrations.md) — related
+- [Exercise (crown preparation performance) scores show no significant variation among video, live-demonstration, and hybrid training groups](crown-prep-exercise-scores-no-group-differences.md) — related
+- [Perceptions show no significant differences between the hybrid group and either the video or live-demonstration groups](hybrid-perceptions-no-significant-differences.md) — related
+- [Live-demonstration students reported lower stress and greater adequacy of preclinical training than video-only students](live-demo-lower-stress-adequacy-vs-video.md) — reports the opposite

@@ -47,3 +47,4 @@ Preliminary analysis (Table 1) of baseline scores in the quasi-experimental desi
 - [Baseline pretest scores did not differ significantly between the experimental and control groups](proteus-study-baseline-pretest-equivalence.md) — related
 - [Experiment and control groups were equivalent on all RCES dimensions before the intervention](pretest-equivalence-rces-groups.md) — related
 - [Before the intervention, the control and experimental groups showed no significant difference in overall writing performance.](pretest-equivalence-whatsapp-writing-groups.md) — related
+- Experimental and control groups were statistically equivalent on the deep understanding pretest before the intervention — related

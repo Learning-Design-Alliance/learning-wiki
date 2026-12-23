@@ -69,3 +69,4 @@ Observational log analysis of video accesses by GPA quartile in the flipped cour
 - [Counting questions students procrastinate, practicing little until late in the semester, while counting days spreads practice across the term](counting-questions-procrastination-pattern.md) — related
 - [Flipped-format students score significantly higher on exams than standard-format students, by an average of 11.6% across three exams in an upper-division physical chemistry course](flipped-format-exam-scores-improve-upper-division.md) — related
 - [Student video-accessing behaviors showed little correlation with course performance in the blended mechanics course](video-accessing-uncorrelated-with-performance.md) — reports the opposite
+- [Whether nursing students had passed the first anatomy exam was not significantly associated with how much or when they later watched the course videos](video-usage-timing-no-significant-first-exam-association.md) — reports the opposite

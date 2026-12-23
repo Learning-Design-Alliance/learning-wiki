@@ -50,3 +50,4 @@ Descriptive usability ratings (Table 3) and free-text comments from the 44-parti
 - [Health care professionals prefer practical, case-based examples (workflow integration, PRO-based clinical actions, implementation cases, self-management, case vignettes) as e-learning content](preference-practical-examples-pro-e-learning.md) — related
 - [Participants rated the EBP course highly on materials, methods, relevance, clarity and applicability, with course duration rated lowest](ebp-course-high-satisfaction-ratings.md) — related
 - [Users rate chatbots easy to use with clear, relevant, largely accurate responses, but the intrusive pop-up design is the largest annoyance](chatbot-ux-clear-relevant-popup-annoyance.md) — related
+- [Students critiqued the tutorials for lacking practical resources and tangible strategies for building resilience and professionalism](tutorials-lacked-practical-tangible-strategies.md) — related

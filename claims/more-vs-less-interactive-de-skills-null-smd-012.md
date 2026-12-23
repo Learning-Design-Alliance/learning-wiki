@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2019
 sources:
-  - id: marusic-ana-2019
+  - id: kyaw-et-al-2019
     resource: "https://doi.org/10.2196/12967"
-    title: "Marusic Ana, Gartmeier Martin, Dogas Varja, Vidak Marin, Bedard Chloe, Giordano Andrea, Kyaw Bhone Myint, Posadzki Pawel, Paddock Sophie, Car Josip, Campbell James, Tudor Car Lorainne. (2019). Effectiveness of Digital Education on Communication Skills Among Medical Students: Systematic Review and Meta-Analysis by the Digital Health Education Collaboration. Journal of Medical Internet Research. https://doi.org/10.2196/12967"
-    author: Marusic Ana, Gartmeier Martin, Dogas Varja, Vidak Marin, Bedard Chloe, Giordano Andrea, Kyaw Bhone Myint, Posadzki Pawel, Paddock Sophie, Car Josip, Campbell James, Tudor Car Lorainne
+    title: "Kyaw, B. M., Posadzki, P., Paddock, S., Car, J., Campbell, J., & Tudor Car, L. (2019). Effectiveness of Digital Education on Communication Skills Among Medical Students: Systematic Review and Meta-Analysis by the Digital Health Education Collaboration. Journal of Medical Internet Research. https://doi.org/10.2196/12967"
+    author: "Kyaw, B. M., Posadzki, P., Paddock, S., Car, J., Campbell, J., & Tudor Car, L."
     q: 2
     i: 0
     kind: quant-synthesis
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i0` Meta-analysis of four studies comparing more interactive forms of digital education with less interactive forms reported similar effectiveness or no difference in postintervention skills (SMD=0.12; 95% CI –0.09 to 0.33; I2=40%). [→ Marusic Ana 2019](#marusic-ana-2019)
+`q2 i0` Meta-analysis of four studies comparing more interactive forms of digital education with less interactive forms reported similar effectiveness or no difference in postintervention skills (SMD=0.12; 95% CI –0.09 to 0.33; I2=40%). [→ Kyaw et al. 2019](#kyaw-et-al-2019)
 
 ## Evidence
 
-### Marusic Ana 2019
+### Kyaw et al. 2019
 
-Marusic Ana, Gartmeier Martin, Dogas Varja, Vidak Marin, Bedard Chloe, Giordano Andrea, Kyaw Bhone Myint, Posadzki Pawel, Paddock Sophie, Car Josip, Campbell James, Tudor Car Lorainne. (2019). Effectiveness of Digital Education on Communication Skills Among Medical Students: Systematic Review and Meta-Analysis by the Digital Health Education Collaboration. Journal of Medical Internet Research. https://doi.org/10.2196/12967
+Kyaw, B. M., Posadzki, P., Paddock, S., Car, J., Campbell, J., & Tudor Car, L. (2019). Effectiveness of Digital Education on Communication Skills Among Medical Students: Systematic Review and Meta-Analysis by the Digital Health Education Collaboration. Journal of Medical Internet Research. https://doi.org/10.2196/12967
 
 `q2 · i0` · `quant-synthesis · r3`
 

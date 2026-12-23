@@ -70,3 +70,4 @@ Independent-sample t test comparing post-test semester grades between the experi
 - [With facilitating feedback, cognitive engagement levels of original postings increased over time, while they gradually declined without it](feedback-cognitive-engagement-trajectory-over-time.md) — related
 - [Control-group students' academic performance means significantly decreased over the same period while the experimental group's increased](control-group-means-decreased-during-intervention-period.md) — possibly the same claim (merge candidate)
 - [Knowledge item scores rose post-intervention in the experimental group while falling in the control group](ipsshaic-knowledge-scores-divergence.md) — related
+- [Widening scores fell significantly in the prescriptively taught control group, while the exploratory group's scores did not change significantly](control-group-widening-declined.md) — related

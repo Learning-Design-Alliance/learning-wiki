@@ -32,8 +32,8 @@ sources:
     resource: "https://arxiv.org/abs/2606.26181"
     title: "Mario Brcic, Stjepan Frljic. (2026). The Effortless Trap: Productive Struggle, AI, and the Illusion of Learning. Preprint. https://arxiv.org/abs/2606.26181"
     author: Mario Brcic, Stjepan Frljic
-    q: 2
-    i: 1
+    q: 1
+    i: "?"
     kind: theoretical
     rigour: 2
   - id: manu-kapur-2016
@@ -49,8 +49,8 @@ sources:
 # Productive Failure Improves Conceptual Learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 4 studies · 2 theoretical `r2`–`r3`, 1 causal `r2`, 1 quant-synthesis `r?` · `q2`–`q4` · `i1`–`i3`
-> **Currency** · newest study 2026 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 4 studies · 2 theoretical `r2`–`r3`, 1 causal `r2`, 1 quant-synthesis `r?` · `q1`–`q4` · `i1`–`i3`
+> **Currency** · newest study 2026 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 When learners attempt to solve novel problems *before* receiving canonical instruction, they often perform worse on those attempts but learn more from the subsequent instruction than learners who receive instruction first.
 
@@ -62,7 +62,7 @@ The claim is scoped to *conceptual* outcomes (understanding of underlying princi
 
 `q3 i3` In two randomized studies of standard deviation with ninth-graders (n = 75 and 111), solving a problem before instruction beat instruction first on conceptual understanding (d = 2.00 and 2.25) and transfer (d = 1.52 and 1.29) on an immediate post-test, with no difference on procedural knowledge, which sat near ceiling. [→ Kapur 2014](#kapur-2014)
 
-`q2 i1` Problem-solving before instruction (productive failure) yields a measured learning benefit of about d = 0.36, rising to about 0.58 at high design fidelity, as the article reports citing Kapur (2008) and Sinha and Kapur (2021). [→ Mario Brcic 2026](#mario-brcic-2026)
+`q1 i?` Problem-solving before instruction (productive failure) yields a measured learning benefit of about d = 0.36, rising to about 0.58 at high design fidelity, as the article reports citing Kapur (2008) and Sinha and Kapur (2021). [→ Mario Brcic 2026](#mario-brcic-2026)
 
 `q3 i?` In a randomized-controlled experiment with ninth-graders learning standard deviation, students who generated solutions before instruction performed significantly better on conceptual understanding and transfer than those instructed first, with no difference on procedural knowledge. [→ Manu Kapur 2016](#manu-kapur-2016)
 
@@ -88,7 +88,7 @@ Two randomized experiments in one private school in India taught ninth-graders (
 
 Mario Brcic, Stjepan Frljic. (2026). The Effortless Trap: Productive Struggle, AI, and the Illusion of Learning. Preprint. https://arxiv.org/abs/2606.26181
 
-`q2 · i1` · `theoretical · r2`
+`q1 · i?` · `theoretical · r2`
 
 The article reports, citing Kapur (2008) and the Sinha and Kapur (2021) review, that productive failure shows a measured benefit of "d≈0.36 rising to about 0.58 at high design fidelity". The effect sizes are second-hand attributions in this synthesis, so support is weak.
 

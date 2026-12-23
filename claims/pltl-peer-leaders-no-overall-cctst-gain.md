@@ -52,3 +52,4 @@ Quasi-experimental pre/post study of PLTL peer leaders in introductory biology a
 - [Recent studies found LSAT-measured effect sizes three times smaller than CCTST-measured effect sizes for critical-thinking training](lsat-effect-sizes-smaller-than-cctst.md) — related
 - [Mind mapping produced no significant changes in critical thinking as measured by HSRT total scores and subscores](mind-mapping-no-hsrt-critical-thinking-change.md) — related
 - [One-way ANOVA confirmed the post-test difference in overall critical thinking in favor of the interventional group](anova-confirms-posttest-difference.md) — related
+- [HSRT-N subscale scores for evaluation, explanation and induction showed no statistically significant change over the six-week co-design activity](hsrt-null-subcales-evaluation-explanation-induction.md) — related

@@ -62,3 +62,6 @@ Thematic analysis of an optional electronic survey with two open-ended questions
 - Nurses valued the simulation most for its relevance to practice, instructional strategies, and fostering problem solving — related
 - [Content analysis of participant messages found mostly appreciation, plus questions, requests for more interventions, and improvement feedback](whatsapp-content-analysis-participant-themes.md) — related
 - [Mapping of Nepal's standard SBA curriculum against the 2024 ICM benchmarks found only 45% of content met the benchmarks, with underperformance in decision-making and practical skill execution](sba-curriculum-45-percent-icm-gap.md) — related
+- [Thematic analysis of cadets' reflections yields three themes: theory–practice integration, confidence and professional readiness, and safety awareness and teamwork](onboard-training-reflections-three-themes.md) — related
+- [Participants enjoyed communication across diverse backgrounds while recognizing the difficulty of understanding different values](enjoyed-communication-recognizing-value-difficulty.md) — related
+- [Student responses to the intervention fell into accepting, rejecting, and mixed categories, with 75% of coded responses accepting mentor perspectives](mixed-internalization-accepting-rejecting-mixed.md) — related

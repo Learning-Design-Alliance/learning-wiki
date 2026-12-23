@@ -54,3 +54,4 @@ ANCOVA on collocation posttest scores in the same 187-learner quasi-experiment; 
 - [Corpus-tool instruction significantly improves EFL student teachers' production of verb-noun collocations in writing, with a medium-to-large effect](corpus-tools-improve-collocation-production-writing.md) — related
 - [Corpus-based DDL activities outperformed traditional activities for learning verb-adverb collocations in a Macedonian university study](ddl-collocations-daskalovska.md) — related
 - [Input flood treatment improves EFL learners' collocation knowledge relative to regular instruction in both immediate and delayed post-tests](input-flood-improves-collocation-knowledge-short-and-long-term.md) — related
+- [Students taught with chatbots showed larger gains in grammatical correctness and weekly vocabulary learning than students taught traditionally](chatbot-gains-grammar-vocabulary-ukrainian.md) — related

@@ -54,3 +54,4 @@ Cross-group comparison within the qualitative case study of fifteen participants
 - [Stakeholders view application of scientific knowledge to clinical care as a core attribute of prepared dental hygiene graduates](scientific-knowledge-application-core-preparedness-attribute.md) — related
 - [Qualitative findings identify a gap between theoretical instruction and clinical practice, with students seeking experiential and simulation-based learning](cl-theory-practice-gap-qualitative-pi.md) — related
 - [Role differences in readiness emphasis: clinicians highlight triage, adaptation of care, and functional endurance while leaders highlight command, coordination, and operational order](role-differences-readiness-emphasis.md) — related
+- [Dental educators' assessment beliefs are centered on patient safety and graduate readiness for independent practice](dental-educator-assessment-beliefs-centered-on-patient-safety.md) — related

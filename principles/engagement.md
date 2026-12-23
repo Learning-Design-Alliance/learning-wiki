@@ -22,7 +22,7 @@ sources:
 # Engagement
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 43 claims (22 for, 20 mixed, 1 against) · 62 studies (24 causal, 11 review, 9 quant-synthesis, 8 associational, 5 theoretical, 4 qualitative, 1 design), `q1`–`q4` · 9 of 62 report an effect size · 31 claims rest on one study
+> **Evidence** · 44 claims (23 for, 20 mixed, 1 against) · 63 studies (25 causal, 11 review, 9 quant-synthesis, 8 associational, 5 theoretical, 4 qualitative, 1 design), `q1`–`q4` · 9 of 63 report an effect size · 32 claims rest on one study
 
 ## Conditional relationship
 
@@ -139,6 +139,7 @@ Claims that bear on the relationship but are not part of the model above.
 - [Academic engagement and study processes each have a statistically significant positive effect on the GPA of physical education and sport university students](../claims/engagement-and-study-process-predict-gpa-pes-students.md) [+W] — attached 2026-11-07 from Tannoubi Amayra et al. (2023), which proposed "Prioritize student engagement as a determinant of academic outcomes when reforming physical education and sport curriculum modules".
 - [Live teaching produced the highest levels of concentration, anticipation, liking and desire to reuse compared with Live-stream, Vodcast and Podcast](../claims/live-teaching-highest-promoting-factors.md) [+W] — attached 2026-11-07 from Tolonen M et al. (2024), which proposed "Design teaching to support students’ ability to concentrate, using different delivery modalities and their special features".
 - [Computational activities added stress that students perceived as uncalled for, prompting some to disengage by copying others' solutions](../claims/computation-uncalled-stress-disengagement.md) [+W] — attached 2026-11-19 from Hamerski et al. (2022), which proposed "Attend to student affect when integrating computation into science class, because affective responses shape whether students engage".
+- [Observers rated grade VIII students' emotional involvement higher in a hybrid class built on emotional design than in a conventionally taught class (4.31 vs 3.12 out of 5)](../claims/emotional-design-hybrid-learning-engagement-observation.md) [+W] — attached 2026-12-23 from Ria Kristia Fatmasari (2025), which proposed "Design hybrid digital literacy learning to attend to students' emotional involvement, not only technical effectiveness."; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

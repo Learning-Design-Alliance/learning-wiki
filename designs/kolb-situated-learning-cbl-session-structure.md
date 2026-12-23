@@ -20,7 +20,7 @@ sources:
 > **Evidence** · no claims cited
 
 ## Description
-The study operationalizes CBL through two theoretical frameworks. Situated learning theory (Lave & Wenger, 1991) is realized by embedding authentic, anonymized hospital cases in small-group facilitated discussions of six students; Kolb's experiential learning cycle structures each session's four phases. As printed: "concrete experience (case presentation), reflective observation (individual reflection), abstract conceptualization (group discussion of differential diagnoses and management linked to theoretical principles), and active experimentation (instructor-led debriefing and application to clinical practice)". Cases were selected by a faculty member with a PhD in reproductive health using predefined criteria including confirmed benign breast disease diagnoses and complete anonymization.
+The study operationalizes CBL through two theoretical frameworks. Situated learning theory ([Lave & Wenger, 1991](https://doi.org/10.1017/cbo9780511815355)) is realized by embedding authentic, anonymized hospital cases in small-group facilitated discussions of six students; Kolb's experiential learning cycle structures each session's four phases. As printed: "concrete experience (case presentation), reflective observation (individual reflection), abstract conceptualization (group discussion of differential diagnoses and management linked to theoretical principles), and active experimentation (instructor-led debriefing and application to clinical practice)". Cases were selected by a faculty member with a PhD in reproductive health using predefined criteria including confirmed benign breast disease diagnoses and complete anonymization.
 
 ## Design Implications
 

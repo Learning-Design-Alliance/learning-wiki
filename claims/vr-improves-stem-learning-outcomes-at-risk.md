@@ -67,3 +67,4 @@ Descriptive pre/post comparison in the same quasi-experiment: VR group mean gain
 - [VR-based instruction significantly increases at-risk secondary students' engagement in STEM learning compared with traditional instruction](vr-increases-engagement-at-risk-stem-students.md) — related
 - [VR-based methods significantly increase at-risk students' interest in hands-on skills during STEM laboratory practicals](vr-increases-interest-hands-on-skills.md) — related
 - [VRS teaching produced significantly higher posttest learning attention than traditional teaching, with no between-group differences in overall motivation or relevance and satisfaction](vrs-higher-learning-attention-posttest.md) — related
+- [The VR group's posttest mean basic diving skills score (94.56) exceeded the traditional group's (78.84)](vr-posttest-mean-95-vs-75.md) — a narrower finding that bears on this claim

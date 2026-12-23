@@ -106,3 +106,4 @@ Psychometric analysis of the study's 12-item, 5-point Likert reflection instrume
 - [SSKT items showed internal consistency, with Cronbach's alpha of 0.701 in the study's reliability test](sskt-cronbach-alpha-0701.md) — related
 - [The ad hoc pre/post questionnaire on biosphere reserves shows good internal consistency, with a Cronbach's alpha of 0.838](br-questionnaire-cronbach-alpha-0-838.md) — related
 - [Cronbach's alpha does not provide evidence of scale unidimensionality, and overall alpha for multi-scale instruments can exceed the alphas of their component scales](alpha-not-unidimensionality-evidence.md) — related
+- The scoring checklist showed very good internal consistency with this sample (Cronbach's alpha 0.861) — related

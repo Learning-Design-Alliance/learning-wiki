@@ -20,6 +20,7 @@ EMERGE is a computer-based virtual Accident & Emergency department serious game 
 
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
+- **Two emergency-department serious games with chat-based virtual patients (EMERGE and DIVINA)**: EMERGE and DIVINA are two serious games, each representing an emergency department in which students act as a virtual doctor on shift. The article states that "both serious games employ virtual patients, whose medical histories can be obtained through chat systems," and that they support actions such as taking medical histories, conducting examinations, initiating treatments, and discharging virtual patients. They differ in chatbot query entry: EMERGE uses a long menu format, DIVINA free-text question entry. (Aster A et al. (2025))
 
 ### Claims
 - [Fifth-year medical students who chose training with the Serious Game EMERGE scored significantly higher on a key feature examination than those who chose small-group PBL](../claims/emerge-higher-key-feature-exam-than-pbl.md) [+M]
@@ -30,3 +31,4 @@ EMERGE is a computer-based virtual Accident & Emergency department serious game 
 
 ## Key Sources
 - Middeke Angélina, Anders Sven, Schuelper Madita, Raupach Tobias, Schuelper Nikolai. (2018). Training of clinical reasoning with a Serious Game versus small-group problem-based learning: A prospective study. PLoS ONE. https://doi.org/10.1371/journal.pone.0203851
+- Aster A, Lotz A, Laupichler MC, Raupach T. (2025). Impact of providing a customized guideline on virtual medical history taking in two serious games for medical education. Medical Education Online. https://doi.org/10.1080/10872981.2025.2527175

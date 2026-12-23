@@ -48,3 +48,4 @@ Between-subjects experiment with 62 university students randomly assigned to lon
 - [Number of video revisits did not differ significantly between the reels and long-form conditions](reelsed-video-revisits-not-significant.md) — related
 - [Students scored an average of 4.3 out of 5 on a Markdown quiz after watching the AI-generated videos, suggesting short-term learning](ai-video-viewing-yields-quiz-scores-4-3.md) — related
 - [The redesign significantly improved learning outcomes, with mean quiz and assignment scores rising from 72.4 to 85.3](redesign-learning-outcomes-improved.md) — related
+- [Undergraduate students showed greater quiz-score improvement after an iVR Krebs cycle experience than after a popular biochemistry video (0.72-point mean difference).](ivr-krebs-cycle-quiz-gains-exceed-video.md) — related

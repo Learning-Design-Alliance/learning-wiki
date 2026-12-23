@@ -48,3 +48,4 @@ Thematic analysis of trainee focus groups in the cross-specialty assessment stud
 - [Trainees perceived a contextual threshold limiting what cross-specialty assessors can appropriately assess](contextual-threshold-cross-specialty-assessment.md) — related
 - [Trainees judged assessor credibility by domain expertise and the credibility and constructiveness of feedback, not by whether they knew the assessor](credibility-depends-on-domain-expertise-and-feedback-quality.md) — related
 - [Surgical trainees more often questioned the feedback and practicality of cross-specialty assessment than found it motivating](trainees-question-cross-specialty-assessment-value.md) — related
+- [Without deliberate instructional support, educators formed synthetic models blending naïve and scientific assessment ideas](educator-synthetic-models-blend-naive-and-scientific-ideas.md) — related

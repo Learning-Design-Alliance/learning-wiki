@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2014
+source_checked: 2026-12-23
 sources:
   - id: sirpa-kärkkäinen-2014
     resource: "https://eric.ed.gov/?id=EJ1129505"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The scaffolded presentation model helped progressive inquiry learning especially in information seeking, and that group gave more argumentation about flu treatment and prevention suggestions. [→ Sirpa Kärkkäinen 2014](#sirpa-karkkainen-2014)
@@ -46,6 +47,6 @@ Qualitative discourse analysis of the Decision-making Stage discussions and pres
 
 ## Related Claims
 - [Scaffolded and unscaffolded groups showed few differences in knowledge of flu symptoms, home resources and self-care medicines during the Inquiry Stage](few-group-differences-inquiry-stage-knowledge.md) — related
-- [Self- and peer-assessment showed no big differences between groups except a more intensive inquiry process in the scaffolded group](self-peer-assessment-inquiry-process-scaffolded-advantage.md) — related
+- [Self- and peer-assessment showed no big differences between groups except a more intensive inquiry process and better argumentation in the scaffolded group](self-peer-assessment-inquiry-process-scaffolded-advantage.md) — related
 - [Scaffolded student teachers were more effective in searching for information for their presentation, while the unscaffolded group had difficulties finding relevant information](scaffolding-improves-information-seeking-in-collaborative-inquiry.md) — related
 - [Open inquiry enhances students' science literacy and related skills such as environmental literacy, argumentation, autonomy and reflection](open-inquiry-science-literacy-skills.md) — a broader claim this one bears on

@@ -42,7 +42,8 @@ A forward-looking practice recommendation for medical education: because clinica
 - [No permanent-team benefit in either TBL-topic subgroup; permanent teams tended to perform worse after the cardiovascular TBL](../claims/no-permanent-team-benefit-either-topic-subgroup.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use temporary teams strategically in preclinical TBL, with instructional strategies promoting a cooperative climate](temporary-teams-strategic-preclinical-tbl.md)
 
 ## Examples
 -

@@ -58,4 +58,5 @@ Narrative synthesis within the systematic review, drawing on cited studies of Ch
 - [Self-diagnosis by consulting own books and notes yielded 46% better follow-up exam performance than being provided a detailed solution](self-diagnosis-books-notes-46-percent-better.md) — related
 - [JACK provides both evaluative and descriptive feedback, with descriptive feedback referring to the student's input and reusing previous values](jack-evaluative-descriptive-feedback.md) — related
 - [A review of 220 articles on personalized language learning identifies seven AI-supported benefits, including multimodal feedback, chatbot speaking practice, and real-time personalized feedback](seven-ai-benefits-personalized-language-learning.md) — related
-- [The review concludes chatbots offer benefits including teaching personalization, self-learning, and real-time feedback](chatbot-benefits-personalization-self-learning-feedback.md) — related
+- [Articles on educational chatbots commonly credit them with personalization, better assessment and real-time feedback, but their effectiveness still needs evaluation](chatbot-benefits-personalization-self-learning-feedback.md) — related
+- The chatbot provided broader, more flexible, personalized practice opportunities and instant feedback unavailable in conventional learning — a broader claim this one bears on

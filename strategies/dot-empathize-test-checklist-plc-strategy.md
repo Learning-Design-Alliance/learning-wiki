@@ -8,8 +8,8 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-10-10
 sources:
-  - id: gibson-2025
-    title: "Gibson, D., Azukas, M. E., & Knezek, G. (2025). Practitioner Beliefs and Behaviors in AI-Enhanced Education: DOT Framework Survey Evidence."
+  - id: gibson-2026
+    title: "Gibson, D., Azukas, M. E., & Knezek, G. (2026). Practitioner Beliefs and Behaviors in AI-Enhanced Education: DOT Framework Survey Evidence."
     author: "Gibson, D., Azukas, M. E., & Knezek, G"
 ---
 
@@ -57,4 +57,4 @@ The article recommends that instructors treat the design thinking stages, partic
 -
 
 ## Key Sources
-- Gibson, D., Azukas, M. E., & Knezek, G. (2025). Practitioner Beliefs and Behaviors in AI-Enhanced Education: DOT Framework Survey Evidence.
+- Gibson, D., Azukas, M. E., & Knezek, G. (2026). Practitioner Beliefs and Behaviors in AI-Enhanced Education: DOT Framework Survey Evidence. https://doi.org/10.70725/242738ommhue

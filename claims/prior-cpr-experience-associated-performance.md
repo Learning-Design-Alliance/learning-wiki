@@ -74,3 +74,4 @@ Same manikin study comparing students who had administered real-life compression
 - [Previous attendance at a BLS or AED course had no significant effect on knowledge test scores, and the test is applicable regardless of baseline knowledge](prior-bls-course-no-effect-on-test-score.md) — related
 - Most Kenyan university midwifery educators had no recent hands-on basic EmONC training before the workshop — related
 - [Previous postgraduate BLS/ALS training was associated with higher baseline compression scores but not with larger training gains](prior-bls-training-higher-baseline-not-greater-gains.md) — related
+- Group B participants (ALS >12 months) were older and had greater prior resuscitation experience than Group A at baseline — related

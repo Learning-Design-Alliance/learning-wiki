@@ -52,3 +52,4 @@ Repeated-measures ANOVA on the 10-item relaxation-related self-efficacy scale (�
 - [Each VR training session increased momentary relaxation from pre-session to post-session, equally across sessions](vr-biofeedback-game-sessions-increase-momentary-relaxation.md) — related
 - [In one uncontrolled pre-post study, objective diaphragmatic breathing measures—including relative shares and durations of inhalation and exhalation movements—rose across six sessions](vr-biofeedback-game-increases-objective-diaphragmatic-breathing.md) — related
 - [Both VR groups reach comparable confidence levels after training, with Group A's gains maintained over follow-up](vr-confidence-gains-maintained-followup.md) — related
+- [Muscle relaxation (APRT) before motor imagery increased anxious young adults' self-rated ease of imagining movements compared with neutral audio](aprt-boosts-global-mi-capacity-anxious.md) — related

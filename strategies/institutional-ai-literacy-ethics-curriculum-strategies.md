@@ -17,7 +17,7 @@ sources:
 # Institutions should implement AI literacy training, ethical guidelines, and curriculum redesign for generative AI adoption
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q1` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The study proposes institutional responses to generative AI in higher education: 'institutional strategies for AI literacy training, ethical guidelines, and curriculum redesign', aimed at preserving cognitive rigor while enabling the beneficial student uses of AI the study documents, so that AI complements rather than replaces instruction.

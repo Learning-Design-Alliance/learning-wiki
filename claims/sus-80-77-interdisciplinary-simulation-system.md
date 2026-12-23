@@ -58,3 +58,4 @@ Modified SUS questionnaire interviews with 71 fourth-year clinical medical stude
 - [The AR learning environment achieved excellent usability among secondary school students, with an average SUS score of 80.18 (SD: 12.06).](ar-lorentz-force-sus-80-excellent-usability.md) — related
 - [The IVR prototype achieved a high System Usability Scale score of 85.88, superior to over 96 percent of evaluated systems](ivr-prototype-sus-85-88.md) — related
 - [The contextual VR condition was rated far more usable than the non-contextual condition on a modified SUS-style scale](contextual-vr-usability-4-62-noncontextual-2-96.md) — related
+- The AI-powered NLP digital assistant achieved a System Usability Scale score of 71.05, which the study interprets as good usability, among 100 Indonesian vocational school students. — related

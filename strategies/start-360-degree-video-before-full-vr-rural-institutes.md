@@ -50,6 +50,8 @@ The paper recommends that teacher education institutes adopting immersive techno
 - [Pair technology access with targeted investments in infrastructure, staffing, and support, and pilot initiatives with dedicated budgets](pair-access-with-infrastructure-investment.md)
 - [Prioritize scalable, low-cost simulation solutions and phased implementation so resource-limited settings can adopt the RT competency framework](scalable-low-cost-simulation-phased-implementation-rt.md)
 - [Deploy low-cost smartphone-based VR with structured teacher guidance as a scalable, equitable route to improving STEM learning in resource-limited rural schools](low-cost-smartphone-vr-rural-stem-strategy.md)
+- [Offer both immersive VR and flattened 360° video delivery of educational content to improve implementation feasibility](flexible-vr-flattened-video-delivery-strategy.md)
+- [Prioritize scalable, offline-capable digital solutions and teacher training in self-directed pedagogies over high-cost hardware infrastructure in resource-constrained schools](offline-capable-frugal-steam-tech-strategy.md)
 
 ## Examples
 -

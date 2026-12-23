@@ -51,3 +51,4 @@ Quasi-experimental study of 111 sixth-grade primary students (68 SELF, 43 CON) o
 - [Neither the VR application nor the traditional lesson produced a significant positive change in pro-environmental attitudes](no-attitude-change-either-condition.md) — related
 - [School type significantly predicted change in environmental-protection attitudes, with academic-track students changing more than combined-school students](school-type-predicts-uss-attitude-change.md) — related
 - [A brief VR Moon-phases activity did not affect students' environmental attitudes compared with desktop and hands-on conditions](vr-no-effect-environmental-attitudes.md) — related
+- The study evaluated whether ecology learning extended beyond immediate recall through observation accuracy, environmental attitude, and delayed retention measures — related

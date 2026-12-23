@@ -57,3 +57,4 @@ Descriptive SUS result from the healthy sample (n = 111) after one session; the 
 - [System usability was high overall but significantly lower with the omnidirectional treadmill than with the gamepad](vronsite-sus-lower-with-treadmill.md) — related
 - [Healthy participants show a significantly more positive stress mindset after one 1-hour Stressjam session](stressjam-one-session-improves-stress-mindset-healthy.md) — related
 - [Users rated the gesture-learning totem as highly usable, with a System Usability Scale median of 82.5, above the threshold of 68](sus-median-82-5-gesture-totem.md) — related
+- The educational game received an average System Usability Scale score of 64.4, described as functionally viable with high user independence — related

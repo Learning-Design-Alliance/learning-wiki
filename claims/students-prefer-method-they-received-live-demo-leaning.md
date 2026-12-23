@@ -49,3 +49,6 @@ Descriptive percentages reported in the Discussion for the 42 questionnaire resp
 - [Student perceptions of the two demonstration methods do not differ significantly, though the video group tended to prefer its assigned method](no-perception-differences-ld-vd-survey.md) — reports the opposite
 - [Students taught by procedural video rated the clarity of the teaching method's steps higher than live-demonstration students](video-group-rated-steps-clearer-than-live-demonstration.md) — related
 - [Dental students' feedback reveals distinct preferences: video demonstrations commended for repeatability and clarity, live demonstrations valued for real-time interaction and guidance](student-feedback-split-preferences-video-live-demonstrations.md) — related
+- [Fewer than a quarter of students prefer watching video recordings over live demonstrations](minority-prefer-video-over-live-demonstration.md) — related
+- [Students who watched video demonstrations rate video more favorably than live-group peers](video-group-rates-video-more-favorably.md) — related
+- [Live demonstration produces higher manual construction scores than video-recorded demonstration in orthodontic wire bending](live-demonstration-higher-bcr-construction-scores-than-video.md) — related

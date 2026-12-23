@@ -78,3 +78,4 @@ The article asserts as its framing premise that "Student engagement increases st
 - The review defines online learner satisfaction as fulfillment of a student's needs and perceptions of contentment with learner, instructor, course, program, and organizational factors — related
 - [Social support features of DBCIs positively influence engagement, with baseline social support moderating use of social elements](social-support-features-increase-engagement.md) — related
 - [Instructors’ checking of automated feedback is suggestively linked to higher student assignment completion and course satisfaction](automated-feedback-student-completion-satisfaction.md) — a narrower finding that bears on this claim
+- [The peer-questioning condition reported stronger socially supported focus and rated instructor delivery as clearer despite identical instructor explanations](vr-peer-questioning-focus-clarity.md) — a narrower finding that bears on this claim

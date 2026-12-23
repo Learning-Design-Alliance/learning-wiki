@@ -50,3 +50,4 @@ Observational comparison within the 2017-18 Waves class (68 enrolled, 21 returne
 - [Homework participants scored sensibly higher on the initial level test (0.39 vs 0.31), suggesting self-selection into the scheme](sst-level-test-self-selection-039-vs-031.md) — related
 - [Participants of a voluntary key-feature examination did not differ significantly in course-examination performance from the rest of the cohort](kfp-participants-mcq-performance-comparable-to-cohort.md) — related
 - [Homework and reading completion predicted final exam performance more strongly under the formative format](homework-reading-predictors-formative-format.md) — related
+- [Voluntary Labster simulation participation predicted higher final grades among first-year Psychology students after controlling for baseline performance](labster-predicts-higher-final-grades-psychology.md) — related

@@ -78,3 +78,4 @@ Descriptive category counts across sessions from the 830-prompt dataset. Instrum
 - [Question categories relate differently to performance, though no significant overall score differences by category were detected](question-categories-performance-relation.md) — related
 - [Collaboration-related challenges increased across successive PBCL projects although the overall between-task distribution difference was not significant](pbcl-challenge-profile-shift-across-projects.md) — related
 - [CPS professionals ask a higher proportion of open-ended questions than non-professionals, and interview quality does not differ across training environments](cps-professionals-higher-open-ended-questions.md) — related
+- [The program's effect on Connecting (idea association) scores did not reach conventional or Bonferroni-adjusted significance, though a same-direction trend was observed](ecological-dynamics-pe-connecting-not-significant.md) — related

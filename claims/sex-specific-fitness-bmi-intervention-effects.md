@@ -62,3 +62,4 @@ Stratified analysis of the cluster randomized trial's BMI outcome (interaction p
 ## Related Claims
 - [A+PAAC produced no significant between-group changes in BMI percentile, waist circumference, or cardiovascular fitness over 3 years](apaac-no-secondary-outcome-effects.md) — related
 - [The intervention's effect on composite scores appeared larger for girls than boys before baseline adjustment, but this gender interaction was not significant after adjustment](stripes-gender-interaction-composite.md) — related
+- [Boys and girls in an MQ training group both had lower BMI and faster shuttle runs after the programme, with other fitness changes differing by gender](mq-training-gender-specific-improvements.md) — related

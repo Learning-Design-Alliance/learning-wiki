@@ -43,6 +43,7 @@ Session participants reached consensus on administrative procedures for HLS deli
 ## Related Strategies
 
 - [Decision-rule guidelines for interpreting HLS responses, including weighted thresholds and preponderance-of-evidence profiles](hls-decision-rule-guidelines.md)
+- [Model classroom research data collection on standardized-test administration procedures and train participants on electronic forms beforehand.](standardized-test-style-data-collection-strategy.md)
 
 ## Examples
 -

@@ -62,3 +62,4 @@ Cross-sectional survey (N = 231), Table 1 t tests/ANOVA: gender (P = .570), age 
 - [Health care staff in a regional Australian health district show moderate overall dementia knowledge, averaging 79% correct on the ADKS](health-staff-moderate-dementia-knowledge-adks-79.md) — related
 - [Self-rated dementia knowledge correlates positively with measured ADKS performance](self-rated-knowledge-correlates-adks.md) — related
 - [Longer dementia care experience is associated with higher self-assessed dementia care competence](dementia-care-experience-associated-competence.md) — related
+- Baseline gender, age, and major showed no significant variation with CT competence scores in this sample — related

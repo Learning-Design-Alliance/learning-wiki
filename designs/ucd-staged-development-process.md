@@ -17,7 +17,7 @@ sources:
 # User Centered Design (UCD) method as a staged process for developing UI/UX to fit user needs
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 design), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 design), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The article uses the UCD method as an organizing framework for developing a system's UI/UX around user needs. Its stages proceed from planning agreements with related parties, through context determination and needs determination, to prototype design and evaluation. As the article states, the research "develops the UI/UX of AIS to better suit the needs of users with the UCD method", with evaluation using the same method as the baseline assessment to test whether improvement occurred.

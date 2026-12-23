@@ -60,5 +60,5 @@ System Usability Scale ratings in the 42-student experiment: Mindful M=55.56 (D 
 - [Students gave positive feedback on DPP and rated guided problem solving highly, but hints, chat, and participation-rate display were rated less useful](student-feedback-dpp-sceppsys.md) — related
 - [Learning gain, educational experience and adjective ratings did not differ by year of study; only SUS usability was significantly higher for current-year students](ethics-game-no-year-of-study-differences-except-sus.md) — related
 - [Students who engaged in LLM-guided reflection reported higher willingness to interact with the LLM tutor again (Study 1)](llm-reflection-willingness-interact-again.md) — related
-- [SUS scores that remain marginal can still accompany a statistically significant difference between two system versions](marginal-sus-significant-difference-caveat.md) — related
+- [A redesign can score significantly higher on usability than the old version and still fall short of an acceptable score](marginal-sus-significant-difference-caveat.md) — related
 - [All three formats received acceptable System Usability Scale scores with no significant between-group difference](dbt-digital-formats-sus-acceptable-null.md) — related

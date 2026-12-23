@@ -51,6 +51,7 @@ A partnership recipe for equitable access to AI-driven micro-credentialing: gove
 - [Future directions for equitable AI-driven education: privacy, digital divide, and adoption through training and support](equitable-aied-future-directions-strategy.md)
 - [Four strategic recommendations for supporting AI literacy across settings](strategic-recommendations-ai-literacy-across-settings.md)
 - [Plan for teacher assistance, training, interface design and the digital divide when deploying classroom digital technologies](address-teacher-training-digital-divide-classroom-tech.md)
+- [Deploy low-cost and offline-adaptive AI learning models to maintain equitable access in low-connectivity rural classrooms](offline-adaptive-ai-models-rural-access-strategy.md)
 
 ## Examples
 -

@@ -62,3 +62,4 @@ Synthesis of the Bangladesh Bureau of Statistics ICT Access and Use Survey FY202
 - [Radio broadcasts have tremendous penetration among general publics without access to the internet in Latin America and other developing regions](radio-penetration-reaches-audiences-without-internet.md) — related
 - [Free or low-cost robotic telescope access equalises instrumentation access across socioeconomic and physical barriers](robotic-telescope-equity-access.md) — related
 - [One year after ChatGPT's release, introductory physics students still mostly use traditional internet resources rather than AI tools for homework](traditional-sites-beat-ai-in-help-seeking.md) — related
+- [Rural participants attended 23% fewer live webinars than urban peers, indicating infrastructure-related inequity in virtual CPD access](rural-webinar-attendance-gap.md) — related

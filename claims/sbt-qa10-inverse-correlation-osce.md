@@ -10,18 +10,18 @@ generated:
 evidence_strength: mixed
 newest_evidence: 2024
 sources:
-  - id: lesselroth-blake-2024
+  - id: yamamoto-et-al-2024
     resource: "https://doi.org/10.2196/58753"
-    title: "Lesselroth Blake, Berg Helen, Komasawa Nobuyasu, Hui Vanessa W, Leung Doris G, Lo Chi Ngai, Yamamoto Akira, Koda Masahide, Ogawa Hiroko, Miyoshi Tomoko, Maeda Yoshinobu, Otsuka Fumio, Ino Hideo. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753"
-    author: Lesselroth Blake, Berg Helen, Komasawa Nobuyasu, Hui Vanessa W, Leung Doris G, Lo Chi Ngai, Yamamoto Akira, Koda Masahide, Ogawa Hiroko, Miyoshi Tomoko, Maeda Yoshinobu, Otsuka Fumio, Ino Hideo
+    title: "Yamamoto, A., Koda, M., Ogawa, H., Miyoshi, T., Maeda, Y., Otsuka, F., & Ino, H. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753"
+    author: "Yamamoto, A., Koda, M., Ogawa, H., Miyoshi, T., Maeda, Y., Otsuka, F., & Ino, H."
     q: 2
     i: "?"
     kind: causal
     rigour: 1
-  - id: lesselroth-blake-2024-2
+  - id: yamamoto-et-al-2024-2
     resource: "https://doi.org/10.2196/58753"
-    title: "Lesselroth Blake, Berg Helen, Komasawa Nobuyasu, Hui Vanessa W, Leung Doris G, Lo Chi Ngai, Yamamoto Akira, Koda Masahide, Ogawa Hiroko, Miyoshi Tomoko, Maeda Yoshinobu, Otsuka Fumio, Ino Hideo. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753"
-    author: Lesselroth Blake, Berg Helen, Komasawa Nobuyasu, Hui Vanessa W, Leung Doris G, Lo Chi Ngai, Yamamoto Akira, Koda Masahide, Ogawa Hiroko, Miyoshi Tomoko, Maeda Yoshinobu, Otsuka Fumio, Ino Hideo
+    title: "Yamamoto, A., Koda, M., Ogawa, H., Miyoshi, T., Maeda, Y., Otsuka, F., & Ino, H. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753"
+    author: "Yamamoto, A., Koda, M., Ogawa, H., Miyoshi, T., Maeda, Y., Otsuka, F., & Ino, H."
     q: 2
     i: "?"
     kind: causal
@@ -36,14 +36,14 @@ sources:
 > **Design limits** · Lesselroth Blake 2024: no comparison group · Lesselroth Blake 2024 (2): no comparison group (read from the study by two models, 2026-12-13)
 
 ## Subclaims
-`q2 i?` In multiple regression, the SBT-QA10 item "I felt part of the team" was significantly negatively associated with pre-CC OSCE total scores both pre- (coefficient -1.8, SE 0.77; P=.047; R2=0.41) and post- (coefficient -3.2, SE 0.54; P<.001; R2=0.81). [→ Lesselroth Blake 2024](#lesselroth-blake-2024)
-`q2 i?` The total SBT-QA10 scores showed a negative but non-significant correlation with pre-CC OSCE scores (pre: coefficient -2.0, P=.25; post: coefficient -2.1, P=.25). [→ Lesselroth Blake 2024 (2)](#lesselroth-blake-2024-2)
+`q2 i?` In multiple regression, the SBT-QA10 item "I felt part of the team" was significantly negatively associated with pre-CC OSCE total scores both pre- (coefficient -1.8, SE 0.77; P=.047; R2=0.41) and post- (coefficient -3.2, SE 0.54; P<.001; R2=0.81). [→ Yamamoto et al. 2024](#yamamoto-et-al-2024)
+`q2 i?` The total SBT-QA10 scores showed a negative but non-significant correlation with pre-CC OSCE scores (pre: coefficient -2.0, P=.25; post: coefficient -2.1, P=.25). [→ Yamamoto et al. 2024 (2)](#yamamoto-et-al-2024-2)
 
 ## Evidence
 
-### Lesselroth Blake 2024
+### Yamamoto et al. 2024
 
-Lesselroth Blake, Berg Helen, Komasawa Nobuyasu, Hui Vanessa W, Leung Doris G, Lo Chi Ngai, Yamamoto Akira, Koda Masahide, Ogawa Hiroko, Miyoshi Tomoko, Maeda Yoshinobu, Otsuka Fumio, Ino Hideo. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753
+Yamamoto, A., Koda, M., Ogawa, H., Miyoshi, T., Maeda, Y., Otsuka, F., & Ino, H. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753
 
 `q2 · i?` · `causal · r1`
 
@@ -51,9 +51,9 @@ Multiple regression analysis within the AI group (n=10 completing both surveys) 
 
 > "the item "I felt part of the team" showed this trend statistically significant in both pre- (coefficients –1.8, SE 0.77; P=.047; R2=0.41) and postevaluations (coefficients –3.2, SE 0.54; P<.001; R2=0.81; Figure 4)"
 
-### Lesselroth Blake 2024 (2)
+### Yamamoto et al. 2024 (2)
 
-Lesselroth Blake, Berg Helen, Komasawa Nobuyasu, Hui Vanessa W, Leung Doris G, Lo Chi Ngai, Yamamoto Akira, Koda Masahide, Ogawa Hiroko, Miyoshi Tomoko, Maeda Yoshinobu, Otsuka Fumio, Ino Hideo. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753
+Yamamoto, A., Koda, M., Ogawa, H., Miyoshi, T., Maeda, Y., Otsuka, F., & Ino, H. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753
 
 `q2 · i?` · `causal · r1`
 

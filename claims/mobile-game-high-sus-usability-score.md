@@ -89,3 +89,5 @@ Subjective satisfaction evaluation of the prototype using the SUS scoring approa
 - [The evaluated Blackboard system achieved an overall usability score of 343 out of 500, which students considered usable](blackboard-overall-usability-score-343.md) — related
 - [VLEYE receives an average SUS score of about 85.67, corresponding to an adjective rating of about Excellent](vleye-sus-score-85-67-excellent.md) — related
 - [The IVR prototype achieved a high System Usability Scale score of 85.88, superior to over 96 percent of evaluated systems](ivr-prototype-sus-85-88.md) — related
+- The educational game received an average System Usability Scale score of 64.4, described as functionally viable with high user independence — related
+- Adolescent athletes rated the VR-EBTM application usable, with SUS scores reported as (89.70 / 84.20) out of 100 — related

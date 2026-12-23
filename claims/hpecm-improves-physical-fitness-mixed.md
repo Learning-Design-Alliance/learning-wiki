@@ -55,3 +55,6 @@ Covariance analysis of physical fitness in the 12-week basketball quasi-experime
 - [Control-group students gained hand grip strength more than TPSR-based basketball students](cl-control-greater-grip-strength-gain.md) — related
 - [Sports skill instruction produced greater physical fitness gains, with a significant gender difference in physical fitness](sports-skill-pe-greater-physical-fitness-gains.md) — related
 - Physical fitness indicators — height, vital capacity, standing long jump and 50-m sprint time — are significantly correlated with 25-m breaststroke kick time at baseline in university students — related
+- [MQ training improves cardiovascular endurance and core strength measures (shuttle run, plank, 20 m backward run) relative to control](mq-training-improves-endurance-core-strength.md) — related
+- [Over 12 weeks of regular kindergarten activity, children's grip strength, standing long jump and locomotor scores rose, but steeplechase times got slower and sit-and-reach fell, and only proprioception rose among parent-rated sensory integration domains](regular-activity-limited-sensory-integration-effects.md) — related
+- [Boys and girls in an MQ training group both had lower BMI and faster shuttle runs after the programme, with other fitness changes differing by gender](mq-training-gender-specific-improvements.md) — related

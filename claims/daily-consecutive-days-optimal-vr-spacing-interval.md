@@ -50,3 +50,4 @@ Review synthesis across the limited sample of included studies comparing massed,
 - [Short-interval (2.5-minute) spaced practice outperformed massed practice on a laparoscopic transfer task in Mackay et al.](mackay-short-interval-spaced-outperformed-massed.md) — related
 - [Spaced trainees completed endoscopic exercises 18.7% faster than massed trainees in Verdaasdonk et al.](verdaasdonk-spaced-18-7-percent-faster-endoscopic.md) — related
 - [Distributed preclinical practice is associated with higher plaque-removal effectiveness than massed block training in dental students](distributed-preclinical-training-higher-esp.md) — a narrower finding that bears on this claim
+- Students used ChatGPT for one hour per day over five consecutive days to answer subject-verb agreement exercise questions — a narrower finding that bears on this claim

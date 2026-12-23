@@ -54,6 +54,7 @@ Based on the moderate observed relationship between positive emotions and person
 - [Integrate mindfulness training programs into nursing curricula to support focus, self-awareness, and emotional regulation](mindfulness-training-in-nursing-curricula-strategy.md)
 - [PE teachers should design programs that develop emotional recognition, relationships and interpersonal communication alongside physical skills](pe-programs-emotion-focused-design.md)
 - [Provide preschool teachers with relaxation-based intervention programs and training to develop their social–emotional competence](teacher-relaxation-programs-social-emotional-competence.md)
+- [Integrate SEL programs and teacher training into special education curricula for students with SLD](integrate-sel-and-teacher-training-special-education-sld.md)
 
 ## Examples
 -

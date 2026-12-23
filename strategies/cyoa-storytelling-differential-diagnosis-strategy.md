@@ -46,6 +46,7 @@ The article proposes adapting the choose-your-own-adventure (CYOA) story-telling
 
 - [Populate VP collections with multiple cases per key symptom to enable comparing and contrasting, and treat the blueprint as a dynamic document](comparing-contrasting-vp-collection-strategy.md)
 - [Interactive Storytelling](interactive_storytelling.md)
+- [Enhance future mXR co-design iterations with choose-your-own-adventure decision points, reasoning scaffolds, reflective journals and scheduled check-ins](future-mxr-codesign-enhancements-strategy.md)
 
 ## Examples
 -

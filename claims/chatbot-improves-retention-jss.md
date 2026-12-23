@@ -51,3 +51,4 @@ Retention measured with the Students' Retention Test, a modified BTAT administer
 - [Phase 1 participants retained their knowledge gains at a 4-week follow-up, with a slight nonsignificant decline from post-test.](venomventure-4week-retention.md) — related
 - [Knowledge gains persisted one month post-intervention despite a slight decline, remaining above pre-intervention levels](knowledge-gains-persisted-one-month-post-intervention.md) — related
 - [Knowledge gained through performing-arts teaching persisted: permanence-test scores four weeks later showed no significant drop from posttest and remained higher than the control group](performing-arts-knowledge-permanence.md) — related
+- [Vocational students taught with an LLM-based chatbot and its teaching model scored higher on processual competence than a traditionally taught group after four weeks](vet-chatbot-improved-processual-competence.md) — related

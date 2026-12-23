@@ -48,3 +48,4 @@ Sensitivity analysis of the same retrospective dataset including random-intercep
 - [All 4 principal between-group comparisons remain statistically significant after exploratory Holm correction, and bootstrap confidence intervals are consistent with conventional estimates](spoc-blended-package-sensitivity-analyses-robust.md) — related
 - [The narrative advantage is robust to leave-one-out sensitivity analyses at the effect-size and study levels](narrative-advantage-robust-sensitivity-analyses.md) — related
 - Sensitivity analyses were consistent for clinical skills and critical-thinking disposition total score but not fully consistent for clinical theory or emergency competence total score — related
+- Effects of the VR intervention were stable across analytical specifications, with high adherence and no significant implementation difficulties observed — related

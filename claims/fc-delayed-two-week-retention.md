@@ -51,3 +51,4 @@ Analysis of delayed 15-question tests two weeks after seminars (Mann-Whitney); t
 - [Pre-seminar preparation did not clearly determine flipped-classroom test gains, and unprepared students were noninferior to conventional students](fc-preparation-noninferior-unprepared.md) — related
 - [After introducing flipped classroom seminars, students showed higher activity, engagement and attendance and evaluated the seminars as very good learning activities](flipped-seminars-higher-engagement-dental.md) — related
 - [Short-term learning was significantly worse in the flipped classroom group on two of the five topics, contrary to the initial prediction](flipped-classroom-worse-short-term-learning-topics-3-4.md) — reports the opposite
+- [Five months after instruction, CBPD-CM showed better long-term retention for the hemolytic anemia topic but not for congestive cardiac failure](cbpd-cm-delayed-retention-topic-specific.md) — related

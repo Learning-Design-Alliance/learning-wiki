@@ -48,4 +48,4 @@ Descriptive adoption statistics from the two-year deployment where tutors were o
 - [Adult learners use voluntary tutors predominantly on Thursdays and during evening and late-night hours](adult-tutor-temporal-usage-thursday-evening.md) — related
 - [Only 14.2% of students offered the course GPT-4 interface chose to use it](low-gpt4-adoption-rate-14-percent.md) — related
 - [A quarter of students offered a free AI tutor never tried it once, making first-session adoption a deployment problem](first-session-adoption-problem-free-ai-tutor.md) — related
-- [Few first-year students voluntarily participated in the gamified online learning activities despite being nudged toward them](low-voluntary-gamified-participation.md) — related
+- [Few lower-scoring first-year students used optional gamified practice quizzes despite repeated email nudges](low-voluntary-gamified-participation.md) — related

@@ -48,3 +48,4 @@ Qualitative fieldnote, artifact, and video analysis coded per the computational 
 - [Material choice shapes conceptual learning and who feels invited to learn](material-choice-shapes-conceptual-learning-and-participation.md) — related
 - [In fabric manipulation, the algorithmic performance was contingent on repeated combinations of components paired with steps of the craft](fabric-manipulation-algorithm-component-confluence.md) — related
 - [Teachers support interdisciplinary curriculum integration but identify resource limitations, not curricular constraints, as the main barrier](e-textile-steam-integration-attitudes-barriers.md) — related
+- [Teachers and students report that existing biology textbooks and inquiry-based materials pose identifiable challenges: simplistic inquiry steps, missing safety warnings, weak student self-learning and experimental skills, and limited life experience](inquiry-biology-teaching-challenges-teachers-students.md) — related

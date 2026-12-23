@@ -52,3 +52,4 @@ Participant opinion survey after the learning modules, asking how confident stud
 - [MLM-script presentations fall between the other two groups: above the Textbook group but below the MLM group, as multimedia learning theory predicts](mlm-script-intermediate-between-mlm-and-textbook.md) — related
 - [Learners value classroom listening practice and prefer video or equal weighting over audio-only materials](learners-prefer-video-over-audio-materials.md) — related
 - [Treatment-group students rated Osmosis above the textbook for information retention, concept learning, and test-score improvement](osmosis-rated-above-textbook-perceptions.md) — related
+- [Students with AI-facilitated discussions reported significantly higher confidence in understanding the course material](gpt-facilitator-higher-learning-confidence.md) — related

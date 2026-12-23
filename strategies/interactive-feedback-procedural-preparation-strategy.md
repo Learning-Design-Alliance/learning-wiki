@@ -55,6 +55,8 @@ The article recommends designing immersive simulations that embed goal-oriented,
 - [Use virtual simulation games as a preliminary or complementary method to face-to-face simulation and clinical practice](vsg-as-preliminary-or-complementary-simulation.md)
 - [Design virtual simulations with ease-of-use features, haptic technology, moderate immersion, and postscenario feedback](vs-design-features-strategy.md)
 - [Design and implement VS teaching with simplified interfaces, multimodal feedback, multilingual diverse case libraries, pre-training, and controlled VR session lengths](vs-design-recommendations-strategy.md)
+- [Combine motion capture, real-time feedback, and adaptive training protocols in an immersive VR rehabilitation environment](vr-motion-capture-feedback-adaptive-protocol-strategy.md)
+- [Use immersive VR preparation with simulated scanner noise and procedural instructions before MRI to reduce patient anxiety](vr-pre-scan-preparation-strategy.md)
 
 ## Examples
 -

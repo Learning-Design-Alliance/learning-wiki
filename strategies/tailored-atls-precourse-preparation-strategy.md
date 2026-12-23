@@ -55,6 +55,7 @@ The article recommends adapting the ATLS course to its diverse participants rath
 - [Differentiate the training program by surgeon experience level: synthetic exercises for young residents, biological exercises for senior groups](tes-experience-tiered-exercise-allocation.md)
 - [Provide separate training programmes tailored to different provider groups to improve refresher attendance and performance](provider-role-tailored-separate-training.md)
 - [Provide stronger scaffolding for less-experienced learners before rapid-response competition activities](scaffolding-before-rapid-response-competition.md)
+- [Extend time for training during patient visits and align educational methods and duration with each subject and specialty](align-icu-educational-methods-with-subject-and-specialty.md)
 
 ## Examples
 -

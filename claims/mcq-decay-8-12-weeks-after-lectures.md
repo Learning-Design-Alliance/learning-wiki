@@ -56,3 +56,4 @@ In the randomised EVS trial, repeated MCQ testing immediately before, immediatel
 - [Using an electronic voting system in large group lectures produces no difference in topic-related MCQ scores compared with traditional lectures](no-mcq-difference-evs-vs-traditional-lectures.md) — related
 - [Tutorial learning gains occurred regardless of whether the tutorial included the electronic voting system](tutorial-gains-regardless-of-evs.md) — related
 - [Traditional-classroom students reported a skill gap from a two-day delay between lecture and hands-on coding practice](lecture-lab-delay-skill-gap-traditional-classroom.md) — related
+- [Recall decayed significantly between immediate and one-month delayed testing](recall-decay-immediate-to-delayed.md) — related

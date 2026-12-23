@@ -58,4 +58,4 @@ Post-hoc subgroup observation from the RCT, not a randomized subgroup comparison
 - [Training with four digital learning app games improved preschoolers' mathematical competence gains compared to a control group](app-training-improves-tema3-gains-preschoolers.md) — related
 - [The intervention showed no significant effect on mathematics skills overall, despite a significant gender-by-school-type interaction](school-pa-intervention-null-mathematics.md) — related
 - [Targeted instruction matched to the child's learning level improves place value and fractions relative to control, though targeted and non-targeted instruction do not differ significantly](targeted-instruction-place-value-fractions-gains.md) — related
-- [Children aged 8–10 in Palestinian schools showed more excitement and interest using a math app than a science app](children-more-excited-math-app-than-science-app.md) — related
+- Children aged 8–10 in Palestinian schools showed more excitement and interest using a math app than a science app — related

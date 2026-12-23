@@ -29,4 +29,4 @@ Unity 3D software developed by Leung Tiffany et al. that lets facilitators deliv
 -
 
 ## Key Sources
-- Leung Tiffany, Lerner Dieter, Gibson Bryan, Girishan Prabhu Vishnunarayan, Musa Dahlia, Gonzalez Laura, Penney Heidi, Daher Salam. (2023). Technology Acceptance and Authenticity in Interactive Simulation: Experimental Study. JMIR Medical Education. https://doi.org/10.2196/40040
+- Musa, D., Gonzalez, L., Penney, H., & Daher, S. (2023). Technology Acceptance and Authenticity in Interactive Simulation: Experimental Study. JMIR Medical Education. https://doi.org/10.2196/40040

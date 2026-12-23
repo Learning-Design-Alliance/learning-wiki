@@ -47,3 +47,4 @@ Repeated measures ANOVA on the topic interest survey (modified from Broughton et
 - [Direct instruction increases boredom toward ELA essay content, while authentic 5E instruction produces no change in boredom](direct-instruction-increases-boredom-ela.md) — related
 - [In an out-of-school lab for social sciences, the authenticity level of the learning activity (Productive Failure vs. Direct Instruction) did not affect students' perceived authenticity or situational interest](pf-vs-di-no-effect-perceived-authenticity-situational-interest.md) — related
 - [Perceived authenticity of the observed models significantly affects triggered but not maintained situational interest](perceived-authenticity-affects-triggered-not-maintained-interest.md) — related
+- [Self-rated situational interest rose more among students who used an electrochemistry simulation than among students doing paper exercises](simulation-interaction-situational-interest.md) — related

@@ -83,3 +83,4 @@ Same follow-up analysis of checklist and TEMA-3 effect sizes. The author notes t
 - [Declarative knowledge of pre- and post-earthquake actions rose from 0–10% at pretest to 100% at posttest and was maintained at 100% at all follow-ups, reported descriptively](declarative-knowledge-gain-earthquake-actions-descriptive.md) — a narrower finding that bears on this claim
 - [The intervention produced a large increase in digital literacy itself, confirming successful manipulation](digital-literacy-training-manipulation-check.md) — related
 - [Self-rated self-achievement scores did not differ significantly between post-test and two-week follow-up in the experimental group](self-achievement-sustained-two-week-follow-up.md) — related
+- [Gains from the basic skills program on quantitative reasoning and mathematical performance are maintained five weeks after the final session](basic-skills-program-gains-maintained-five-week-follow-up.md) — related

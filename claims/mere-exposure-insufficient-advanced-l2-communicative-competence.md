@@ -66,3 +66,4 @@ Diary-based self-study: the author, an advanced learner with 1.5 years in Englis
 - [Student mobility alone is insufficient for developing intercultural competence in student teachers](student-mobility-insufficient-intercultural-competence.md) — related
 - [Negative feedback combined with opportunities to modify output improved Thai learners' English question development](feedback-plus-modified-output-question-development.md) — related
 - [Retirement migrants adopt a pragmatic, goal-oriented language-learning approach focused on vocabulary for daily needs rather than fluency](pragmatic-goal-oriented-vocabulary-learning-retirement-migrants.md) — related
+- [In one EFL class, students who practised fillers, circumlocution and paraphrasing were observed managing communication breakdowns and speaking more smoothly in spontaneous situations](tbl-strategic-filler-paraphrase-gains.md) — related

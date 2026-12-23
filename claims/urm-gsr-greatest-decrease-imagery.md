@@ -45,3 +45,5 @@ Repeated-measures experiment with 12 elite air pistol shooters performing imager
 ## Related Claims
 - [Electromyography gain scores differ significantly across music conditions, with unfamiliar relaxing music reducing arousal while both arousing conditions showed slight increases](emg-gain-urm-reduction-arousal.md) — related
 - [Shooters rate unfamiliar relaxing music as their highest preference for imagery, followed by unfamiliar and familiar arousing music](urm-highest-preference-imagery.md) — related
+- [APRT produced a physiological relaxation response: reduced skin conductance and sympathetic dominance in the relaxation group](aprt-physiological-relaxation-response.md) — related
+- [Muscle relaxation (APRT) before motor imagery increased anxious young adults' self-rated ease of imagining movements compared with neutral audio](aprt-boosts-global-mi-capacity-anxious.md) — related

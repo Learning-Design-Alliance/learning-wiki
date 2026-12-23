@@ -55,3 +55,4 @@ ANCOVA on post-test total CFS in the three-arm RCT with baseline CFS, department
 - [A significant Group × Time interaction (η2p = 0.062) indicated that carbon footprint awareness changed differently across the three groups over time](pk-gxtime-total-cfs.md) — related
 - [Within-group improvement in total CFS was statistically significant only in the conventional presentation group, with a positive but non-significant trend in the Pecha Kucha group](pk-within-group-only-conventional.md) — related
 - [ANCOVA adjustment for baseline imbalance left significant post-test group differences on every outcome but did not remove design concerns](ppa-ancova-adjusted-robustness.md) — related
+- [Group differences in critical thinking persisted after controlling for age and academic performance (PAES)](group-effect-persists-covariate-control.md) — possibly the same claim (merge candidate)

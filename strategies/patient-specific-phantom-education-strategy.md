@@ -55,6 +55,7 @@ The authors recommend deploying the reusable patient-specific phantom across sev
 - [Have students practise on the osteotomy model before their first clinical treatment and before assisting oral surgeons](practice-on-model-before-first-clinical-treatment.md)
 - [Incorporate 3D-printed temporal bone models into surgical training programs to accelerate the learning curve](3d-printed-temporal-bone-training-programs.md)
 - [Scheduled simulation- or cadaver-based rehearsal at defined intervals plus brief preoperative warm-up before infrequently performed procedures](scheduled-rehearsal-preoperative-warm-up-strategy.md)
+- [Design 3D-printed phantoms with graded vascular difficulty levels to prepare trainees for challenging scenarios](graded-difficulty-vascular-morphologies-strategy.md)
 
 ## Examples
 -

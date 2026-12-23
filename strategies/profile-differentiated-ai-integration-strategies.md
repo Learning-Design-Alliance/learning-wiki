@@ -56,6 +56,7 @@ The article recommends tailoring AI-integration support to the four latent learn
 - [Design differentiated professional development resources targeting prioritized personas rather than one-size-fits-all materials](persona-targeted-pd-design-strategy.md)
 - [Differentiate AI integration guidance by educational level (primary, secondary, undergraduate, graduate)](caiaf-educational-level-differentiation.md)
 - [Adopt a Cluster-First approach: use AI to target dynamic subgroups rather than attempting one-to-one personalization](cluster-first-ai-subgroup-scalability.md)
+- [Integrate AI-based chatbots into curriculum gradually with teacher training as part of differentiated learning](gradual-chatbot-curriculum-integration-teacher-training.md)
 
 ## Examples
 -

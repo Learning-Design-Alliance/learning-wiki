@@ -54,3 +54,4 @@ PROCESS Model 14 mediation analysis with bias-corrected bootstrap confidence int
 - [Affect, motivation, and cognitive load did not mediate the relationship between error condition and CVS learning](no-mediation-affect-motivation-cognitive-load.md) — related
 - [Digital informal learning partially mediates the relationship between digital competence and academic performance](dil-partial-mediator-competence-performance.md) — related
 - [Support-seeking partially mediates the relationship between resilience resources and university adjustment](support-seeking-partially-mediates-adjustment.md) — related
+- [Self-rated cognitive load statistically accounted for part of the difference in conceptual post-test scores between dynamic-representation and traditional instruction](cognitive-load-partial-mediation-dmr.md) — related

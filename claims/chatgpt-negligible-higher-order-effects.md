@@ -9,14 +9,14 @@ generated:
   at: 2026-12-12
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-12
+source_checked: 2026-12-23
 sources:
   - id: gohar-rahman-2025
     resource: "https://doi.org/10.53761/srkt0510"
     title: "Gohar Rahman, Eqab Ali A. Almutairi, Mohammad Almutairi, and Badri Abdulhakim Mudhsh. (2025). The Impact of AI-Powered Text Generation Tools on the Critical Thinking Skills of Undergraduate Students. https://doi.org/10.53761/srkt0510"
     author: Gohar Rahman, Eqab Ali A. Almutairi, Mohammad Almutairi, and Badri Abdulhakim Mudhsh
     q: 2
-    i: "?"
+    i: 0
     kind: causal
     rigour: 1
 ---
@@ -24,11 +24,11 @@ sources:
 # ChatGPT use showed negligible effects on undergraduate higher-order critical thinking (analyzing, evaluating, creating)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-12 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · causal `r1` · `q2` · `i0` negligible
+> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The same pre/post assessments showed negligible effects of ChatGPT use on the higher-order Bloom levels of analyzing, evaluating, and creating. [→ Gohar Rahman 2025](#gohar-rahman-2025)
+`q2 i0` The same pre/post assessments showed negligible effects of ChatGPT use on the higher-order Bloom levels of analyzing, evaluating, and creating. [→ Gohar Rahman 2025](#gohar-rahman-2025)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Gohar Rahman, Eqab Ali A. Almutairi, Mohammad Almutairi, and Badri Abdulhakim Mudhsh. (2025). The Impact of AI-Powered Text Generation Tools on the Critical Thinking Skills of Undergraduate Students. https://doi.org/10.53761/srkt0510
 
-`q2 · i?` · `causal · r1`
+`q2 · i0 · negligible, d = 0.09 to 0.20` · `causal · r1`
 
-The same pre- and post-test assessments revealed the contrasting outcome: ChatGPT use 'showed negligible effects on higher-order critical thinking (analyzing, evaluating, creating)'. No effect size is printed, so the magnitude is unquantified.
+The same pre- and post-test assessments revealed the contrasting outcome: ChatGPT use 'showed negligible effects on higher-order critical thinking (analyzing, evaluating, creating)'. The full text's Table 1 prints small, non-significant changes: Cohen's d = 0.20 for analysing, 0.10 for evaluating and 0.09 for creating.
 
 > "while ChatGPT significantly enhanced foundational skills (remembering, understanding, applying), it showed negligible effects on higher-order critical thinking (analyzing, evaluating, creating)"
 

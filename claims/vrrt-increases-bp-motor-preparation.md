@@ -49,3 +49,4 @@ ERP analysis of pre-stimulus activity in the RCT showed a significant Group × T
 - [Five weeks of VR reaction training shortens sprint reaction time in young healthy adults](vrrt-improves-sprint-reaction-time.md) — related
 - [VR reaction training shows a trend toward increased prefrontal pN amplitude, reflecting cognitive top-down preparation](vrrt-pn-prefrontal-trend.md) — related
 - [The intervention group exhibits larger initial CNV amplitude at post-test, with the group difference in pre–post change significant at the frontal site Fz](intervention-larger-frontal-icnv-posttest.md) — related
+- [VR pursuit training in the Helix-Arena produced a significantly greater pre-to-post reaction-time improvement than PC training on the TAP attention-shift invalid-instructor subtest in healthy adults](helix-vr-attention-shift-invalid-instructor-improvement.md) — related

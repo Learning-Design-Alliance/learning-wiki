@@ -67,3 +67,4 @@ Same two-way ANOVA in the pilot non-randomized study: the article reports non-si
 - [Lecture Main Effect Understanding Confidence Gains](lecture-main-effect-understanding-confidence-gains.md)
 - [Satisfaction with strengthening theoretical understanding was lower in the online mode but the difference was not statistically significant](theoretical-understanding-satisfaction-lower-not-significant.md) — related
 - [No statistically significant difference in self-rated confidence or knowledge outcomes across face-to-face, videoconference, online and blended training modes](four-modes-comparable-training-outcomes.md) — a broader claim this one bears on
+- [In a 14-student pilot, self-identification as a leader rose in both the online leadership module and the lecture group, with no sign of an advantage for the module](online-module-increases-leader-self-identification-nursing-students.md) — related

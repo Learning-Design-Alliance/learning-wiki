@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2026
 sources:
-  - id: de-azevedo-cardoso-taiane-2026
+  - id: tangpaisarn-et-al-2026
     resource: "https://doi.org/10.2196/94486"
-    title: "de Azevedo Cardoso Taiane, Tatli Mehmet, Ozdemir Serdar, Tangpaisarn Thanat, Serewiwattana Nattapat, Kotruchin Praew, Siritanont Patpitchaya, Abdul Salim Noor Hafizah, Phungoen Pariwat. (2026). Accuracy of Left Ventricular Ejection Fraction Assessment by Noncardiologists E-Point Septal Separation and Teichholz Methods: Simulation-Based Pre-Post Training Study. JMIR Medical Education. https://doi.org/10.2196/94486"
-    author: de Azevedo Cardoso Taiane, Tatli Mehmet, Ozdemir Serdar, Tangpaisarn Thanat, Serewiwattana Nattapat, Kotruchin Praew, Siritanont Patpitchaya, Abdul Salim Noor Hafizah, Phungoen Pariwat
+    title: "Tangpaisarn, T., Serewiwattana, N., Kotruchin, P., Siritanont, P., Abdul Salim, N. H., & Phungoen, P. (2026). Accuracy of Left Ventricular Ejection Fraction Assessment by Noncardiologists E-Point Septal Separation and Teichholz Methods: Simulation-Based Pre-Post Training Study. JMIR Medical Education. https://doi.org/10.2196/94486"
+    author: "Tangpaisarn, T., Serewiwattana, N., Kotruchin, P., Siritanont, P., Abdul Salim, N. H., & Phungoen, P."
     q: 2
     i: "?"
     kind: causal
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Pretraining absolute LVEF error was significantly lower for EPSS (median 5 percentage points) than for Teichholz long-axis (17) and Teichholz short-axis (13). [→ de Azevedo Cardoso Taiane 2026](#de-azevedo-cardoso-taiane-2026)
+`q2 i?` Pretraining absolute LVEF error was significantly lower for EPSS (median 5 percentage points) than for Teichholz long-axis (17) and Teichholz short-axis (13). [→ Tangpaisarn et al. 2026](#tangpaisarn-et-al-2026)
 
 ## Evidence
 
-### de Azevedo Cardoso Taiane 2026
+### Tangpaisarn et al. 2026
 
-de Azevedo Cardoso Taiane, Tatli Mehmet, Ozdemir Serdar, Tangpaisarn Thanat, Serewiwattana Nattapat, Kotruchin Praew, Siritanont Patpitchaya, Abdul Salim Noor Hafizah, Phungoen Pariwat. (2026). Accuracy of Left Ventricular Ejection Fraction Assessment by Noncardiologists E-Point Septal Separation and Teichholz Methods: Simulation-Based Pre-Post Training Study. JMIR Medical Education. https://doi.org/10.2196/94486
+Tangpaisarn, T., Serewiwattana, N., Kotruchin, P., Siritanont, P., Abdul Salim, N. H., & Phungoen, P. (2026). Accuracy of Left Ventricular Ejection Fraction Assessment by Noncardiologists E-Point Septal Separation and Teichholz Methods: Simulation-Based Pre-Post Training Study. JMIR Medical Education. https://doi.org/10.2196/94486
 
 `q2 · i?` · `causal · r1`
 

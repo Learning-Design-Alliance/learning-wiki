@@ -63,3 +63,5 @@ GEE analysis of the paper-and-pencil d2 test of attention pre/post in the cluste
 - [Life Kinetik training significantly improves attention, concentration, psychomotor speed, and error rates on the d2 test relative to regular physical education](life-kinetik-d2-attention-improvements-mid.md) — reports the opposite
 - The control group showed no statistically significant change over time on either outcome, though its confidence intervals did not exclude small changes — related
 - [Participation in a 12-week sports-based cognitive game development program produced a greater improvement in selective attention (d2 TN-E) than no intervention in active athletes](sports-cognitive-game-program-improves-selective-attention.md) — related
+- [A fifth-grade class given a 12-week fancy rope-skipping program scored higher on attention allocation than a class in standard physical education](fancy-rope-skipping-improves-attention-allocation.md) — reports the opposite
+- [Fancy rope-skipping produced no significant improvement in attention span, stability, or shifting relative to standard physical education](rope-skipping-no-effect-span-stability-shifting.md) — related

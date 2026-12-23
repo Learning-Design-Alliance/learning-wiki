@@ -62,3 +62,4 @@ Cross-sectional survey of 400 students analyzed with independent T-test and one-
 - Demographic composition of the trial sample: no significant gender difference, but significant differences in age and tribe — related
 - [Age had a significant effect on total socio-emotional competence, with 11-year-olds scoring lower than younger participants](age-effect-total-sec-eleven-year-olds-lower.md) — related
 - [Student evaluations did not differ significantly by gender, prior peer evaluation experience, group leader role, after-class study approach, or learning style](plam-evaluation-null-across-student-characteristics.md) — reports the opposite
+- [Male faculty reported higher baseline self-efficacy for designing a study than female faculty, with no other significant self-efficacy differences by gender or URM status](male-faculty-higher-study-design-self-efficacy.md) — related

@@ -77,3 +77,4 @@ Bivariate correlation and linear regression in the same 18-physician study, rela
 - [Objective performance correlates with subjective ratings of enjoyment, presence and self-efficacy items in the movement and feedback tasks](performance-subjective-rating-correlations-abi.md) — related
 - [Immersive presence and perceived cultural authenticity correlate with knowledge and attitude gains in VR participants](presence-authenticity-correlate-outcomes.md) — related
 - [VR group reported higher intrinsic motivation than the lecture group](vr-higher-intrinsic-motivation.md) — related
+- [Nursing students taught anatomy with immersive VR reported higher situational motivation than those taught traditionally (η²=0.256)](vr-simulation-increases-anatomy-motivation-nursing.md) — related

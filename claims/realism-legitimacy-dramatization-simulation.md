@@ -53,3 +53,4 @@ The review's discussion reports that learners perceived simulated patients as ve
 - [VR/XR enables psychological assessment combining ecological validity with full experimental control](vr-xr-assessment-ecological-validity-with-control.md) — related
 - [AR/VR hand hygiene training triggers the learning mechanisms of repeated practice, task realism, feedback and reminding, and interactivity](ar-vr-learning-mechanisms-hand-hygiene.md) — related
 - [Students rated real-time VR as more replaceable by actual clinical practice (Q12), and text mining extracted 'realistic' as the VR group's characteristic word](vr-more-realistic-clinical-experience.md) — related
+- The mistreatment priming video successfully triggered more negative emotions without differing in realism — related

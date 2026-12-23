@@ -72,3 +72,4 @@ Correlational analysis across all three conditions using evaluator-rated PSCR ch
 - [Age, gender, developmental status, SES, and sample region do not significantly moderate the inhibitory control–mathematical ability correlation](no-demographic-moderation-inhibitory-control-math.md) — related
 - [Learning disability status, gender, reading domain, and age do not significantly moderate the reading anxiety–achievement correlation](reading-anxiety-moderators-null.md) — related
 - [Sample characteristics (immigrant/minority status, L2 status, age) show no significant moderator effects, and several program and delivery features are also nonsignificant](flp-nonsignificant-moderators.md) — related
+- [IEP quality scores are not significantly correlated with academic achievement or IEP efficacy among pre-service special education teachers](iep-quality-uncorrelated-achievement-efficacy.md) — related

@@ -60,3 +60,4 @@ Pre- and post-course knowledge test of ten identical MC questions answered via a
 - [Knowledge scores rose significantly in each of the three specialized e-learning courses](per-course-knowledge-gains-webapp-elearning.md) — related
 - [TBL shows mixed results against other active learning methods: no difference versus standardized patients, better short-term gains than seminars, but task-based learning outperformed TBL on clinical evaluation](tbl-iran-mixed-vs-other-active-methods.md) — related
 - [Interaction with the VR gesture-learning totem produced a statistically significant short-term learning gain in gesture-meaning recognition (r = 0.81)](significant-learning-gain-gesture-meaning-recognition.md) — related
+- [Knowledge scores in gynecological oncology were higher after a virtual CPD course than before it among 104 specialists and fellows, a small-to-moderate difference with no comparison group](virtual-cpd-gyn-onc-knowledge-gain.md) — related

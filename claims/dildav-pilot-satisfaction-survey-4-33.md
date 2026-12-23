@@ -52,3 +52,4 @@ Descriptive analysis of a 13-item five-point Likert Program Satisfaction Survey 
 - [Across all survey items, learners rated the CME modules highly, with median Likert scores of 4 and means above 4.0 for content quality, clarity, motivation, competence, and perceived educational value](espe-cme-high-likert-satisfaction.md) — related
 - Participants reported high satisfaction with the micro-feedback workshop, rating all 22 workshop feedback items at 4 or higher on a 5-point scale — related
 - [Students rated the gamified board game very positively, with all survey items averaging above 4.21 out of 5](board-game-survey-items-above-4-21.md) — related
+- Students held very positive perceptions of the gamified CEFR-aligned program, with an overall mean of 4.50 on a 5-point scale — related

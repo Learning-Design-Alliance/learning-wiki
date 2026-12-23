@@ -50,6 +50,7 @@ Descriptive analysis of the Student Satisfaction Table for Virtual Reality Techn
 - [In the same RCT, PBL combined with virtual simulation produced significantly higher total critical thinking scores than lecture-based teaching (314.12 ± 10.68 vs. 270.28 ± 19.76, p < 0.05)](pbl-virtual-simulation-higher-critical-thinking-trauma-orthopedics.md) — related
 - [In the same RCT, PBL combined with virtual simulation received significantly higher student evaluations of teaching effectiveness (17.72 ± 1.24 vs. 12.72 ± 1.02, p < 0.01) and teaching satisfaction (86.96 ± 6.46 vs. 70.24 ± 8.71, p < 0.05)](pbl-virtual-simulation-higher-satisfaction-trauma-orthopedics.md) — related
 - [In the same RCT, the experimental group reported higher scores than the control group across all five dimensions of teaching satisfaction (all P < 0.05)](pbl-virtual-simulation-satisfaction-all-dimensions-trauma-orthopedics.md) — related
-- [Metaverse-enhanced learning produced 19.5% higher knowledge retention one month after course completion](metaverse-19-5-percent-knowledge-retention.md) — related
-- [Students in the metaverse-enhanced group spent 41% more time on learning activities than the control group](metaverse-41-percent-more-learning-time.md) — related
+- Metaverse-enhanced learning produced 19.5% higher knowledge retention one month after course completion — related
+- Students in the metaverse-enhanced group spent 41% more time on learning activities than the control group — related
 - [Lecturers and students rated the e-book as workable for regular instruction (overall student rating 69.89%, lecturer rating 86.88%), with indicator gaps of 12.3 to 21.1 points](practicality-ratings-ebook-lecturer-student-gap.md) — related
+- Nanshan class students reported consistently high satisfaction with the curriculum, with the lowest average score reaching 4.24 on a 0-5 scale — related

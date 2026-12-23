@@ -64,3 +64,4 @@ Qualitative content analysis of one-on-one interviews with 30 students (five per
 - [All four interviewed ENGsp05 students held a previously unreported misconception that the plotted U(x) is not the potential energy of the electron itself but an external energy](external-potential-energy-misconception-engsp05.md) — related
 - [All students in the study held buoyancy misconceptions at pretest, and misconceptions were reduced or eliminated after instruction in both groups](buoyancy-misconceptions-prevalent-reduced.md) — related
 - [Despite the large effect of error analysis-based learning, major conceptual errors in proportional reasoning persisted in students' test responses](conceptual-errors-persist-error-analysis.md) — a narrower finding that bears on this claim
+- [Common electrochemistry misconceptions persist after students use an interactive simulation](simulation-does-not-eliminate-misconceptions.md) — a narrower finding that bears on this claim

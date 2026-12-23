@@ -49,3 +49,4 @@ Multivariable linear regression on study and control group 2 test results, with 
 - [Dynamic group allocation, prior experience above 30 ultrasound examinations, and internal medicine employment predict theory test performance](predictors-ultrasound-theory-test-performance.md) — reports the opposite
 - [Prior ultrasound experience predicted early theoretical performance but its influence was no longer measurable after the tailored curriculum](prior-experience-influence-fades-after-curriculum.md) — reports the opposite
 - [Total number of practice steps is positively associated with post-test performance after controlling for pre-test](more-practice-steps-better-posttest.md) — related
+- [Students with prior ultrasound or echocardiography experience, and those who used the teaching materials for more than four hours, scored higher on objective tests](experience-and-study-time-influence-objective-results.md) — related

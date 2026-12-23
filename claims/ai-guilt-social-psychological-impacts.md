@@ -49,3 +49,4 @@ Same qualitative questionnaire of 97 secondary students; RQ2 analysis of open re
 - [Qualitative narratives reveal temporal guilt patterns, authenticity concerns, and skill-atrophy fears among academics using AI](ai-guilt-qualitative-themes.md) — related
 - [AI guilt among secondary students arises from three dimensions: perceived laziness/inauthenticity, fear of judgment, and identity/self-efficacy concerns](three-dimensions-ai-guilt-secondary-students.md) — related
 - [Among academics, anticipatory AI guilt (credibility and cheating concerns) exceeds post-use guilt (remorse after AI use)](anticipatory-ai-guilt-exceeds-experienced-guilt.md) — related
+- [Students in the AI-assisted model reported anxiety about loss of epistemic authority, heightened cognitive load, and difficulty interpreting chatbot responses](chatbot-cognitive-epistemic-concerns.md) — related

@@ -50,6 +50,7 @@ The article recommends that sustained follow-up effects call for support that co
 - [Provide regular refresher sessions and periodic reassessment to sustain caregiver emergency-response skills over time](refresher-sessions-sustain-caregiver-skills.md)
 - [Include regular refresher or booster courses to maintain and advance resuscitation and teamwork competencies](regular-refresher-courses-resuscitation-skills.md)
 - [Add a reinforcing booster counseling session after a personalized risk reduction plan to help sustain safer sex behavior change](ciss-booster-session-sustain-behavior-change.md)
+- [Extend follow-up and add parental involvement and environmental reinforcement to sustain physical activity gains from health game interventions](parental-support-extended-followup-for-pa-games.md)
 
 ## Examples
 -

@@ -51,3 +51,4 @@ RSRSPE total scores in the same quasi-experiment showed "a significant increase 
 - [TPSR-based basketball improves the Caring, Leadership, Self-direction, and Value responsibility subscales, but not Effort, Goal, Responsibility, or Respect](cl-tpsr-responsibility-subscales-mixed.md) — related
 - [The TPSR-based basketball program increases students' average daily steps while usual physical education does not](cl-tpsr-increases-daily-steps.md) — related
 - [The TPSR-based basketball program did not significantly improve Knowledge and Understanding or Motivation and Confidence relative to usual physical education](cl-tpsr-null-knowledge-motivation.md) — related
+- [Junior high students in a 12-week values-guided basketball program reported more prosocial behavior than a class in conventional physical education](basketball-intervention-improves-prosocial-behavior.md) — related

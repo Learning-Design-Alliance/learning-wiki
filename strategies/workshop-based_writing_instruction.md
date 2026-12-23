@@ -69,6 +69,7 @@ Writing workshops improve text quality by shifting instruction from product feat
 - [Break the writing process into explicit components students move among flexibly](writing-process-components-planning-through-publishing.md)
 - [Alternate conferencing with grouping and incorporate peer review and editing in collaborative writing tasks](alternate-conferencing-grouping-writing-strategy.md)
 - [Guide students to write Instagram captions through a process approach: draft, receive teacher feedback, edit and revise, then publish](instagram-caption-process-approach-strategy.md)
+- [Descriptive-writing task sequence: students post idol photos on Instagram with a class hashtag, draft captions, give peer feedback, and publish revised captions](instagram-caption-idol-task-sequence.md)
 
 ## Examples
 - **Teachers College Reading & Writing Project (Calkins Units of Study)** — the most widely implemented K–8 workshop curriculum, with scripted mini-lessons, mentor texts, and conferring guides (https://readingandwritingproject.org)

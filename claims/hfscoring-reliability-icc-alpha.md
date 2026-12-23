@@ -113,3 +113,5 @@ Reliability analysis of simulation scoring reported in Results (Table 3), based 
 - [Assessment instruments for value attitudes and achievement showed acceptable internal consistency and scoring reliability](geogebra-study-assessment-instrument-reliability.md) — related
 - [Graduation-project rubric assessment mapped four dimensions onto key sustainability competencies and achieved excellent interrater reliability (ICC = 0.87), though reviewers could not be blinded to cohort](graduation-rubric-assessment-icc-0-87.md) — a narrower finding that bears on this claim
 - [The administered instruments showed high internal consistency within the sample](nln-instrument-internal-consistency-sample.md) — related
+- ANTS and MHPTS show high inter-rater reliability for video-based CRM assessment of pediatric resuscitation simulations (ICC 0.83 and 0.79) — related
+- [Inter-rater agreement across the four practical v-OSCE stations is good to excellent (ICC 0.83–0.93)](vosce-inter-rater-agreement-practical-stations.md) — a narrower finding that bears on this claim

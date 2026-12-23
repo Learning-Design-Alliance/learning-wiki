@@ -76,3 +76,4 @@ NASA-TLX experienced-performance subscale comparison between groups using the Wi
 - [Participants required approximately 36% perceived work effort (NASA TLX) to perform the VR scenario activities, with performance the highest-weighted subscale](nasa-tlx-36-percent-workload.md) — related
 - [Skin conductance response amplitude correlates moderately with temporal demand during VR training](scramp-temporal-demand-correlation.md) — related
 - [Cognitive workload (NASA-TLX) did not differ significantly between conventional and VR-based 3D modelling, though the VR mean was higher](nasa-tlx-no-significant-difference-vr-modelling.md) — related
+- [Students using haptic immersive simulations rated their performance higher and their effort and frustration lower on the NASA-TLX than a visual-only group, though no significance test is printed](hvis-nasa-tlx-performance-effort-frustration.md) — related

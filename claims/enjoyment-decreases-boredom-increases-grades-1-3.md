@@ -61,3 +61,4 @@ Univariate latent growth curve models fitted to four waves of AEQ-ES emotion dat
 - [Academic performance declined significantly from grade 1 to grade 7, with mathematics falling from 76.90% to 51.26% and GPA from 74.45% to 59.21%](academic-decline-grade1-to-grade7.md) — related
 - [Math boredom remained stable while learning-related anxiety decreased from Year 2 to 3, counter to hypotheses](boredom-stable-anxiety-decreased-elementary.md) — reports the opposite
 - [Adolescents' mathematics interest declines curvilinearly from grades 5 to 9, decreasing steeply through grade 7 and then plateauing](math-interest-quadratic-decline-grades-5-9.md) — related
+- [Children's self-reported mathematics boredom rose slightly across the school year, while enjoyment, anger, and anxiety did not change significantly](boredom-increased-across-school-year.md) — related

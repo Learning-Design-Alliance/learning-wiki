@@ -104,6 +104,7 @@ The flipped model's advantage comes from spending scarce synchronous time on act
 - [Replace traditional course logistics with synchronous and collaborative activities on a virtual world island](second-life-island-activity-redesign-strategy.md)
 - [Pair interactive videos with teacher-led grammar practice and adopt multi-session, multi-school designs](pair-interactive-video-teacher-grammar-workshops.md)
 - [Use synchronous flipped-classroom delivery for teaching sensitive, value-laden counseling topics such as sexual health during pregnancy](flipped-classroom-sensitive-counseling-strategy.md)
+- [Run a flipped teacher-education course with pre-class digital materials plus in-class active learning activities using LMS and interactive tools](flipped-iep-course-implementation-strategy.md)
 
 ## Examples
 - **Michigan State University's fully online flipped calculus courses** — students watch short videos and complete online checks before live problem-solving sessions; published studies report improved pass rates over lecture-based online sections.

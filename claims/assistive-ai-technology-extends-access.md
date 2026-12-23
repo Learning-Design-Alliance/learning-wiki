@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Assistive and AI-mediated technology extends access when aligned with instructional goals
-description: Assistive and AI-mediated technology extends access when aligned with instructional goals
+title: "Assistive technology extends access to biliteracy instruction when aligned with instructional goals, while evidence for AI tools is still preliminary"
+description: "Assistive technology extends access to biliteracy instruction when aligned with instructional goals, while evidence for AI tools is still preliminary"
 id: assistive-ai-technology-extends-access
 status: review
 generated:
@@ -16,18 +16,19 @@ sources:
     author: "Oramas Sosa, I., & Zarzalejo, C."
     q: 1
     i: "?"
+    n: about 35 sources
     kind: review
     rigour: 2
 ---
 
-# Assistive and AI-mediated technology extends access when aligned with instructional goals
+# Assistive technology extends access to biliteracy instruction when aligned with instructional goals, while evidence for AI tools is still preliminary
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q1`
+> **Evidence** · 1 study · review `r2` · `q1` · n=about 35 sources
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Assistive and AI-mediated technology extends access to biliteracy instruction when aligned with instructional goals. [→ Oramas Sosa 2026](#oramas-sosa-2026)
+`q1 i?` Text-to-speech, read-aloud and speech recognition have the strongest evidence, improving access to grade-level content for students with reading and language disabilities; AI tools offer only potential so far, and technology used on its own does not produce lasting literacy gains. [→ Oramas Sosa 2026](#oramas-sosa-2026)
 
 ## Evidence
 
@@ -35,9 +36,9 @@ sources:
 
 Oramas Sosa, I., & Zarzalejo, C. (2026). Accessibility meets the Science of Reading in Spanish English Dual language classrooms. Latin American Business and Sustainability Review, 3(1), 29–41. https://doi.org/10.70469/labsreview.v3i1.39
 
-`q1 · i?` · `review · r2`
+`q1 · i? · n=about 35 sources` · `review · r2`
 
-Integrative review synthesis drawing on accessibility research and educational technology. The access benefit is conditional: technology "extends access when aligned with instructional goals". No measured outcome is printed in the available text.
+Integrative review synthesis drawing on accessibility research and educational technology. The access benefit is conditional: technology "extends access when aligned with instructional goals". The authors call the evidence base for AI-mediated tools preliminary and require technology to be teacher-mediated. No measured outcome is printed.
 
 > "that assistive and AI-mediated technology extends access when aligned with instructional goals"
 

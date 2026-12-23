@@ -49,3 +49,4 @@ Validator assessment of the NGSS-oriented worksheet by expert lecturers and scie
 - [Two-stage expert validation raised the NGSS-oriented lesson plan assessment from 3.65 to 3.82, deeming it feasible](ngss-lesson-plan-two-stage-validation.md) — related
 - [Grade 8 students using NGSS-oriented learning tools scored higher on developing-and-using-models skill than students using the teacher's learning tools](ngss-tools-higher-developing-using-models-skill.md) — related
 - Preliminary field testing with nine students of mixed ability rated the NGSS worksheet 3.22, indicating it could be understood across ability levels — related
+- Expert validation rated the AI-CBL model as highly feasible, with an average validation score of 4.25 — related

@@ -17,7 +17,7 @@ sources:
 # Positive-design model for chatbots in mobile learning environments
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article proposes a positive-design model for building chatbots in mobile learning environments, aimed at developing skills while also improving digital well-being. It states the study "adopted a positive-design for a chatbot to be used in a mobile learning environment" and that the chatbot app was developed "according to the proposed model". The model is offered so that "Instructional designers may benefit from the proposed positive design model when designing positive learning environments based on artificial intelligence (AI)."
@@ -41,7 +41,6 @@ The article proposes a positive-design model for building chatbots in mobile lea
 
 ### Claims
 - [Positive Design Chatbot Increased Referencing Knowledge](../claims/positive-design-chatbot-increased-referencing-knowledge.md) [+M]
-- [Positive Design Chatbot Improved Digital Well Being](../claims/positive-design-chatbot-improved-digital-well-being.md) [+M]
 
 ## Related Designs
 - 

@@ -17,7 +17,7 @@ sources:
 # AIS university academic information system UI/UX redesign prototype
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The artifact of this study is a redesigned UI/UX prototype for AIS, a university academic information system of which students are one of the main user groups. The prototype was designed after needs were established: the article describes "designing a prototype based on the results of the third step", following questionnaire-based needs determination. Its quality was compared against the running AIS using SUS-based evaluation.

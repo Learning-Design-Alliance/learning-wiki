@@ -48,4 +48,4 @@ A weekly email recipe telling each participant the pace needed to stay on track,
 -
 
 ## Key Sources
-- Mavragani Amaryllis, Alshawaf Hamza, Ab Malik Normaliza, Bälter Olle, Jemstedt Andreas, Javan Abraham Feben, Persson Osowski Christine, Mugisha Reuben, Bälter Katarina. (2023). Effect of Personalized Email-Based Reminders on Participants' Timeliness in an Online Education Program: Randomized Controlled Trial. JMIR Formative Research. https://doi.org/10.2196/43977
+- Bälter, O., Jemstedt, A., Javan Abraham, F., Persson Osowski, C., Mugisha, R., & Bälter, K. (2023). Effect of Personalized Email-Based Reminders on Participants' Timeliness in an Online Education Program: Randomized Controlled Trial. JMIR Formative Research. https://doi.org/10.2196/43977

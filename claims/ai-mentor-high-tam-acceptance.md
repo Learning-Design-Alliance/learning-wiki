@@ -56,3 +56,4 @@ Cross-sectional usability and acceptance evaluation of 43 students using a 15-it
 - [Participants who completed VRPST report high technology acceptance across usefulness, ease of use, and behavioral intention](vrpst-high-technology-acceptance.md) — a narrower finding that bears on this claim
 - [Intervention-group students rated the 3D body anatomy software favorably on both technology acceptance model dimensions of perceived usefulness and perceived ease of use](3d-body-software-tam-perceived-usefulness-ease-of-use.md) — related
 - [AI-CAS-PBL students reported high perceived usefulness and ease of use of the AI agent and positive cognitive apprenticeship experience](ai-cas-pbl-high-tam-mctq-descriptives.md) — related
+- Students responded positively to the WriteMate Chatbot across usefulness, ease of use, attitude, intention, and actual use — related

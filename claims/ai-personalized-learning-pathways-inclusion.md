@@ -51,3 +51,4 @@ A descriptive synthesis statement in the article's findings section on personali
 - [GenAI can provide personalised feedback in group work, but the depth of personalisation is contested](genai-personalised-feedback-contested-depth.md) — related
 - [Intelligent tutoring systems are a mature, technologically sophisticated implementation of AI-driven personalized learning with mostly positive outcomes in programming, mathematics, and STEM](its-mature-implementation-personalized-learning.md) — a narrower finding that bears on this claim
 - [Adaptive learning functions as the algorithmic engine that operationalizes personalized learning](adaptive-learning-engine-of-personalization.md) — possibly the same claim (merge candidate)
+- The chatbot provided broader, more flexible, personalized practice opportunities and instant feedback unavailable in conventional learning — a narrower finding that bears on this claim

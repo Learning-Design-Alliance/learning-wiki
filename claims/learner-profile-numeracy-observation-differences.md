@@ -56,3 +56,4 @@ Descriptive case observation of three students with different learner profiles (
 - [Enacting support—gestures and manipulatives—facilitates explanation quality and problem-solving, partly by adding strategies to verbal explanations](enacting-support-facilitates-explaining.md) — related
 - [Interactive visual grounding helped children interpret word problems by making hidden relational constraints manipulable and visible](interactive-visual-grounding-relational-interpretation.md) — related
 - [Inclusive elementary teachers report that students with special educational needs often experience anxiety, passivity, or frustration when dealing with abstract numeracy tasks](sen-anxiety-abstract-numeracy-tasks.md) — related
+- Lengthy verbal instructions and abstract representations without concrete examples hinder participation of students with moderate intellectual disabilities in conventional science lessons — related

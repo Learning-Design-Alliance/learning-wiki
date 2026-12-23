@@ -56,3 +56,5 @@ Open-ended responses from the 33 first-time VR users were openly coded into them
 - [Students reported mostly positive experiences with video-based assignments, but technical issues posed a barrier to embracing this approach](vba-positive-experience-technical-barriers.md) — related
 - [Using low-cost cardboard VR headsets increased negative 360°-video experiences compared with watching without a headset](low-cost-vr-headset-increases-negative-experience.md) — related
 - [Participant feedback favors the VR format for engagement and realism while noting discomfort, and favors 2D video for familiarity](participant-feedback-immersive-video-themes.md) — related
+- Participants agreed that the Merge headset added to the learning experience and aided critical thinking, though it provoked cybersickness in some — related
+- [Most adults who read brochures and watched a video inside VR were dissatisfied with the interface, while users of the contextual VR game gave mostly positive feedback](noncontextual-interface-dissatisfaction-feedback.md) — related

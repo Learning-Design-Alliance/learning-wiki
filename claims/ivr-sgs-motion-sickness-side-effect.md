@@ -67,3 +67,5 @@ The review reports that only one eligible study (Smith & Ericson, 2009) used a q
 - [VR tour participants described positive experiences of autonomy and immersiveness, desired a wider range of actions, and at times reported motion sickness and discomfort](vr-tour-perceptions-autonomy-immersion.md) — related
 - [Serious adverse events were comparable between the intensive and regular training groups](roleplay-training-serious-adverse-events-comparable.md) — related
 - [TPV did not reduce motion sickness and was less preferred than FPV despite higher global usefulness ratings for FPV](tpv-no-sickness-reduction-lower-preference.md) — related
+- [A minority of pupils permanently discontinued headset use because of discomfort in IVR lessons](ivr-discomfort-discontinuation.md) — a narrower finding that bears on this claim
+- [Technical problems with Second Life were the most frequent disadvantage in open comments, though most were mild or occasional and 10 of the 12 serious ones were resolved](technical-problems-dominant-disadvantage.md) — related

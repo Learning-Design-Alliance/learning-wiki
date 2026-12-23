@@ -19,7 +19,7 @@ sources:
 # CASEL 5
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (5 for) · 6 studies (4 quant-synthesis, 1 causal, 1 associational), `q3`–`q4` · 4 of 6 report an effect size · 4 claims rest on one study
+> **Evidence** · 7 claims (7 for) · 7 studies (4 quant-synthesis, 2 causal, 1 associational), `q2`–`q4` · 5 of 7 report an effect size · 6 claims rest on one study
 
 ## Description
 A framework developed by the Collaborative for Academic, Social, and Emotional Learning (CASEL) that organizes social and emotional competence into five interrelated areas: self-awareness, self-management, social awareness, relationship skills, and responsible decision-making.
@@ -37,6 +37,7 @@ A framework developed by the Collaborative for Academic, Social, and Emotional L
 - **Five-component social and emotional learning framework with self-regulation as central to social-emotional performance**: The article organizes social and emotional learning as the development of five components: self-awareness; self-management, "that is, self-regulatory capacity linked to emotions, impulse control, delay of gratification, stress management and goal attainment"; social awareness (empathy, social perspective-taking, understanding of social norms); relationship skills; and responsible decision-making. It argues self-regulation strategies are central because the person must plan, supervise, and adjust behavior in changing social and emotional circumstances, citing a positive association between self-regulation and social skills and a negative relationship with externalizing problems. The framework motivates the AC1 program's focus on social-emotional competence as prevention of behavioral problems. (Justicia-Arráez et al. (2021))
 - **Framework of five social-emotional competencies taught through structured SEL lessons in Japanese schools**: The article organizes universal school-based SEL around five competencies. SEL programs involve "providing structured lessons that help students develop SE skills", spanning self-awareness, self-management, social awareness, relationship skills, and responsible decision-making. In Japan these competencies are delivered through program families such as social skills training, group CBT programs, and stress management education, typically by school staff. (Takizawa Y et al. (2023))
 - **Social and emotional learning framework with five interrelated competencies**: Social and emotional learning (SEL) is defined as the process through which children and adults acquire and effectively apply knowledge, skills and attitudes for understanding and managing emotions, empathising, and developing positive relationships. At its core are "five interrelated social and emotional competencies (self-awareness, self-management, social awareness, relationship skills, and responsible decision-making) that support learning and development". The article argues teachers play a major role in acquiring these skills in the school environment. (Özdemir Cihan M et al. (2024))
+- **CASEL framework of five core social-emotional competencies**: The Collaborative for Academic, Social, and Emotional Learning (CASEL) framework defines SEL as teaching "core competencies—self-awareness, self-management, social awareness, relationship skills, and responsible decision-making" to enhance emotional regulation and social integration. In this article the framework organizes the content of the 12-session intervention, with each session mapped to specific CASEL competencies (e.g., anger management to self-management, perspective-taking stories to social awareness). The authors attribute the program's observed effects to this alignment between activities and competencies. (Nemati S et al. (2025))
 
 ### Claims
 - [SEL programs improve social emotional skills](../claims/sel-programs-improve-social-emotional-skills.md) [+M]
@@ -44,6 +45,8 @@ A framework developed by the Collaborative for Academic, Social, and Emotional L
 - [Year 6 Self-Management is significantly and meaningfully associated with Year 7 reading and numeracy achievement in bivariate multi-level models](../claims/self-management-predicts-year7-reading-numeracy-bivariate.md) [+M]
 - [Universal school-based SEL programs show a small significant overall effect (ES = 0.26) at post-intervention among Japanese children](../claims/japanese-sel-small-overall-post-intervention-effect.md) [+M]
 - [A 10-week SEL-oriented emotional intelligence training program significantly increased pre-service primary teachers' emotional intelligence scores relative to the existing program, with a large effect size](../claims/eq-training-sel-ancova-large-effect.md) [+M]
+- [A 12-session school-based social-emotional learning program reduces emotional dysregulation in female students with Specific Learning Disorders](../claims/sel-program-reduces-emotional-dysregulation-sld-female-students.md) [+M]
+- [A 12-session school-based social-emotional learning program reduces psychological distress in female students with Specific Learning Disorders](../claims/sel-program-reduces-psychological-distress-sld-female-students.md) [+M]
 
 ## Related Products and Programmes
 -
@@ -62,6 +65,7 @@ A framework developed by the Collaborative for Academic, Social, and Emotional L
 - Justicia-Arráez, A.; Pichardo, M.C.; Romero-López, M.; Alba, G. (2021). Can We Manage Behavioral Problems through the Development of Children's Social-Emotional Regulated Behavior? Longitudinal Study of a Preschool Program. Int. J. Environ. Res. Public Health, 18(16), 8447. https://doi.org/10.3390/ijerph18168447
 - Takizawa Y, Bambling M, Matsumoto Y, Ishimoto Y and Edirippulige S (2023) Effectiveness of universal school-based social-emotional learning programs in promoting social-emotional skills, attitudes towards self and others, positive social behaviors, and improving emotional and conduct problems among Japanese children: a meta-analytic review. Front. Educ. 8:1228269. https://doi.org/10.3389/feduc.2023.1228269
 - Özdemir Cihan M and Dilekmen M (2024). Emotional intelligence training for pre-service primary school teachers: a mixed methods research. Front. Psychol. 15:1326082. https://doi.org/10.3389/fpsyg.2024.1326082
+- Nemati S, Badri Gargari R, Rasi M, Mahmoudi E. (2025). Effectiveness of social-emotional learning program on psychological distress and dysregulation in students with specific learning disorders. BMC Psychology. https://doi.org/10.1186/s40359-025-03662-4
 
 # The CASEL 5: five interrelated areas of social and emotional competence
 

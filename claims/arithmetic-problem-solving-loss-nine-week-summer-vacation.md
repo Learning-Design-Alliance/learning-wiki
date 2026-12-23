@@ -69,3 +69,4 @@ Same three-wave repeated-measures design in the vacation-effect group; at the th
 - [Reading skills improved over the nine-week summer vacation and continued to improve nine weeks after school restarted](reading-gain-nine-week-summer-vacation.md) — related
 - [Mother's educational background modestly predicted post-vacation arithmetic achievement, while gender and a stimulating vacation predicted reading achievement](mothers-education-predicts-arithmetic-summer-loss.md) — related
 - [Prior achievement was the only measured predictor of achievement nine weeks after the re-start of school](prior-achievement-only-t3-predictor.md) — related
+- [Treated students did not lose ground over the summer and gained slightly in reading, while control students' mathematics scores slipped by about 0.09 SD](summer-program-compensated-learning-loss.md) — related

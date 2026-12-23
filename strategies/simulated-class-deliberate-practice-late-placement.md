@@ -47,6 +47,7 @@ The article recommends a simulated class as a low-stakes setting for deliberate 
 - [Structured pre-simulation briefing, hands-on practice, and model-based debriefing sequence](briefing-practice-debriefing-sequence-sbl.md)
 - [Use regular low-stakes testing with individualised feedback and learning-trajectory tracking to increase engagement in procedural simulation training](regular-testing-individualised-feedback-procedural-simulation.md)
 - [Design debriefing with awareness of sociomaterial dimensions so intended learning outcomes are not blocked out](attend-to-sociomaterial-dimensions-in-debriefing-design.md)
+- [Pair VR with brief orientation, low-stakes acclimatization, and structured debriefing for learners new to VR](orientation-acclimatization-debriefing-for-vr-naive-learners.md)
 
 ## Examples
 -

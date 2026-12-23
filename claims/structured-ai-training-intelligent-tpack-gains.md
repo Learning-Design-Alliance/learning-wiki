@@ -50,3 +50,4 @@ Pretest-posttest quasi-experiment with 259 pre-service EFL teachers in four inta
 - [AI-TPACK positively predicts science teaching self-efficacy among Chinese pre-service science teachers](ai-tpack-predicts-science-teaching-self-efficacy.md) — related
 - [Structured AI training raised perceived usefulness and reduced perceived pressure toward AI integration, while self-directed exploration changed neither](ai-training-usefulness-pressure-effects.md) — related
 - [Both blended and traditionally trained teacher groups improved significantly on all four TPACK-based ICT knowledge dimensions from pretest to posttest](both-groups-pre-post-tpack-gains.md) — related
+- [Lesson planning skills rose significantly from pre-test to post-test among pre-service teachers in the chatbot-pedagogy group, in a within-group pre-test–post-test comparison](chatbot-group-pre-post-lesson-planning-gain.md) — related

@@ -94,3 +94,4 @@ A conceptual framework paper (a five-stage AI-literacy continuum, with a design-
 - [Pedagogical agent communication enhances learning through intrapersonal processes of motivation, self-regulation, self-efficacy, and metacognition](pa-communication-intrapersonal-processes.md) — related
 - [Chatbot usage improves tenth-grade students' knowledge quality in physics self-study](chatbot-usage-improves-physics-knowledge-quality.md) — related
 - [The SRL training did not improve essay performance, domain-knowledge gains, or learning transfer relative to the control training](srl-training-no-outcome-benefits-adolescents.md) — related
+- [Self-rated cognitive engagement rose with AI chatbot-assisted instruction but was higher among students given standard instruction](cognitive-engagement-higher-under-standard-instruction.md) — related

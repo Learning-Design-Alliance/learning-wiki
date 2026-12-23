@@ -74,3 +74,4 @@ Qualitative thematic finding from five focus group discussions with 40 nursing s
 - [AI-supported tutoring and simulation environments develop nursing students' clinical self-efficacy by providing psychologically safe, risk-free practice settings](ai-learning-environments-build-self-efficacy.md) — related
 - [Virtual patient simulations enhance nursing students' critical thinking and clinical reasoning by enabling independent high-stakes clinical judgments in safe scenarios](virtual-simulations-enhance-clinical-reasoning.md) — related
 - [Clinical simulation training increases student nurses' self-confidence to work in teams](simulation-confidence-teamwork.md) — related
+- [Students perceive AI simulations as transforming clinical skills training by enabling low-pressure repeated practice](ai-simulations-transform-skills-training-perceived.md) — related

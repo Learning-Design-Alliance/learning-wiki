@@ -49,3 +49,5 @@ Bonferroni-adjusted pairwise comparisons in the 3×3 mixed ANOVA (n = 80 analyse
 - [A one-hour VR exposure significantly enhances intercultural sensitivity immediately after exposure, in both within-subject and between-subject comparisons](vr-exposure-enhances-intercultural-sensitivity.md) — related
 - [Knowledge scores decrease significantly four weeks after VR training but remain significantly higher than before training across all knowledge categories](vr-lv-knowledge-retention-four-weeks.md) — related
 - [VR-trained participants retain more knowledge after four weeks (89%) than traditionally trained participants (72%)](vr-training-knowledge-retention-four-weeks.md) — related
+- [Employees trained with the VRICA virtual reality programme retained more IP knowledge at 90 days than matched e-learning employees, while the article contradicts itself on blended training](vrica-superior-90-day-retention-with-decay.md) — related
+- [Employees trained with the VRICA virtual reality programme reported higher engagement than matched employees given e-learning, while the article contradicts itself on blended training](vrica-post-training-engagement-higher.md) — related

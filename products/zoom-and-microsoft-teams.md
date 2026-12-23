@@ -13,7 +13,7 @@ generated:
 # Zoom and Microsoft Teams
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 against) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Zoom and Microsoft Teams are commercial videoconferencing and collaboration platforms used by higher-education institutions for online meetings, classes, and lectures.
@@ -24,8 +24,6 @@ Zoom and Microsoft Teams are commercial videoconferencing and collaboration plat
 
 ### Claims
 
-- [Zoom and Teams fail to meet learning effectiveness criteria despite enhancements and updates](../claims/zoom-teams-fail-learning-effectiveness-criteria.md) [-W]
-- [Platforms not originally developed for education reduced learning effectiveness, especially in STEM](../claims/non-educational-platforms-reduced-stem-learning-effectiveness.md) [-W]
 
 ## Related Products and Programmes
 

@@ -77,3 +77,4 @@ The article argues from its literature synthesis, citing established digital-ine
 - [Digital inequality and student data privacy concerns pose significant barriers to technology adoption in physical education](digital-divide-data-privacy-barriers-pe-technology.md) — related
 - [Master's students with elementary baseline digital skills showed the largest competence gains](elementary-baseline-students-largest-dc-gains.md) — related
 - [Digital inequity during online-only teaching risks widening gaps of inequality for less affluent students](digital-divide-widens-inequality-online-crisis.md) — related
+- AI chatbots improve student engagement in under-resourced rural schools, supporting equitable technology-enhanced learning — reports the opposite

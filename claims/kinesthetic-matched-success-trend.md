@@ -53,3 +53,4 @@ In the randomized study's kinesthetic arm, matched kinesthetic learners were "mo
 - [Matching medical students' self-perceived learning style to instructor teaching style does not significantly improve IV catheter placement success or reduce attempts](learning-style-matching-no-procedural-benefit.md) — a broader claim this one bears on
 - [Matched students rated their assigned teaching style higher than unmatched students, suggesting matching may affect satisfaction rather than performance](matching-raises-satisfaction-not-performance.md) — related
 - [Students rated visual instruction significantly higher than auditory or kinesthetic instruction for IV catheter teaching](visual-instruction-rated-highest.md) — related
+- [Exploratory player-type–agent-style matching showed a higher user-experience mean for matched participants, limited to UEQ](exploratory-player-type-matching-ueq-advantage.md) — related

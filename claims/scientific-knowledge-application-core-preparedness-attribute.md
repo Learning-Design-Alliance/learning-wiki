@@ -52,3 +52,4 @@ Qualitative interview study with fifteen stakeholders (students, graduates, educ
 - [Communication is identified as a core preparedness attribute shaping patient trust, clinical confidence, and interprofessional collaboration](communication-core-preparedness-attribute.md) — related
 - [Policy awareness and professional advocacy are identified as part of preparedness for safe, accountable practice](policy-awareness-advocacy-preparedness.md) — related
 - [Students, recent graduates, and educators emphasize different aspects of preparedness, with graduates highlighting a theory–practice gap](stakeholder-groups-differ-in-preparedness-emphasis.md) — related
+- [Dental educators' assessment beliefs are centered on patient safety and graduate readiness for independent practice](dental-educator-assessment-beliefs-centered-on-patient-safety.md) — related

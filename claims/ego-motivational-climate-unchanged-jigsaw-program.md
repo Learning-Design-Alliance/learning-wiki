@@ -47,3 +47,5 @@ Same quasi-experimental pretest–post-test study; the ego-motivational climate 
 ## Related Claims
 - [A jigsaw and digitally supported task program produced significant pre-to-post increases in all measured psychological and motivational variables](jigsaw-digital-program-prepost-psychological-gains.md) — related
 - [Only previous transversal competences influenced pre-to-post changes, favoring students with greater awareness of digitally supported tools and bibliographic searches](transversal-competences-covariate-favors-gains.md) — related
+- [Sport Sciences students rated task- and ego-oriented motivational climate and their autonomy, competence and relatedness higher after a 12-week TBL course with digital tasks than before it, with no control group](tbl-digital-intervention-improves-motivational-climate-and-psychological-needs.md) — related
+- [Sex moderated the pre-post changes in task orientation, autonomy, relatedness, and intrinsic motivation, while project mark and prior transversal competences did not](sex-moderates-tbl-psychological-changes.md) — related

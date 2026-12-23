@@ -22,7 +22,7 @@ sources:
 # Social Emotional Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 89 claims (61 for, 23 mixed, 5 against) · 86 studies (41 causal, 18 review, 16 quant-synthesis, 5 associational, 4 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 30 of 86 report an effect size · 75 claims rest on one study
+> **Evidence** · 91 claims (62 for, 24 mixed, 5 against) · 88 studies (43 causal, 18 review, 16 quant-synthesis, 5 associational, 4 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 31 of 88 report an effect size · 76 claims rest on one study
 
 ## Description and scope
 
@@ -166,6 +166,8 @@ Claims this page cited before the 2026-10-05 rewrite, or that bear on it, which 
 - [The Calmamente SEL program improved family-reported assertiveness in the overall elementary sample](../claims/calmamente-family-reported-assertiveness-gain.md) [+W] — attached 2026-12-11 from Coelho V et al. (2023), which proposed "Embed SEL into the curriculum and daily classroom practices when strengthening SEL in elementary school settings"; tests this page's relationship.
 - [Experimental-group students achieve significantly higher academic performance than controls, with a large effect size](../claims/ei-integration-does-not-harm-academic-performance.md) [+W] — attached 2026-12-13 from Gilar-Corbi et al. (2018), which proposed "Develop emotional intelligence within the regular curriculum rather than as a separate course".
 - [An eight-session curriculum-integrated EI programme produces significantly higher post-test self-reported EI (EQ-i) than control, with a large effect size](../claims/ei-programme-improves-eq-i-posttest-trainee-teachers.md) [+W] — attached 2026-12-13 from Gilar-Corbi et al. (2018), which proposed "Develop emotional intelligence within the regular curriculum rather than as a separate course"; tests this page's relationship.
+- [Caregiver-rated executive function scores improved over time in the SEL intervention group compared to the control group in a pilot cluster-randomized trial](../claims/sel-program-caregiver-rated-ef-gains-pilot-rct.md) [+M] — attached 2026-12-23 from Antunes R et al. (2025), which proposed "Embed SEL into daily classroom practice with teacher training and teacher–caregiver feedback to strengthen detection of socio-emotional and cognitive gains"; tests this page's relationship.
+- [No significant change in teacher-rated executive function scores between the SEL intervention and control groups](../claims/sel-program-teacher-rated-ef-no-effect.md) [~M] — attached 2026-12-23 from Antunes R et al. (2025), which proposed "Embed SEL into daily classroom practice with teacher training and teacher–caregiver feedback to strengthen detection of socio-emotional and cognitive gains"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

@@ -13,7 +13,7 @@ generated:
 # Phonological Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 164 claims (101 show a difference, 27 mixed, 36 no difference) · 108 studies (50 causal, 32 associational, 12 quant-synthesis, 10 review, 2 design, 2 theoretical), `q1`–`q4` · 33 of 108 report an effect size · 159 claims rest on one study
+> **Evidence** · 165 claims (101 show a difference, 27 mixed, 37 no difference) · 109 studies (51 causal, 32 associational, 12 quant-synthesis, 10 review, 2 design, 2 theoretical), `q1`–`q4` · 33 of 109 report an effect size · 160 claims rest on one study
 
 ## Description
 Phonological awareness is the ability to hear and manipulate the sound structure of spoken words: recognising rhymes, splitting words into syllables and individual sounds (phonemes), and blending sounds into words. The broader term phonological processing, which this page also covers, includes detecting and handling speech sounds rapidly in both spoken and written words and holding sound information briefly in memory. These skills are measured with tasks such as rhyming, blending (combining separate sounds into a word), elision (saying what remains when a sound is removed) and phoneme manipulation.
@@ -220,6 +220,7 @@ It sits within the wiki's broader [reading and language](reading-and-language.md
 - [Phonics only and Phonics+GL groups improved more than a business-as-usual control group on phonological awareness and reading measures over five months](../claims/phonics-intervention-groups-outgain-control-grade1-esl.md) [+M] — measured as an outcome of the instruction studied
 - [Rhythm enhancement did not add measurable benefit over PA-only instruction for tone awareness or phoneme-level awareness in children with ADHD](../claims/no-rhythm-benefit-tone-phoneme-awareness.md) [-M] — measured as an outcome of the instruction studied
 - [Within a shared AI-supported, human-facilitated delivery model, both rhythm-enhanced and PA-only interventions produced greater gains in PA-related skills than an oral-storybook control in kindergarten children with ADHD](../claims/ai-supported-pa-training-beats-storybook-control-adhd.md) [+M] — measured as an outcome of the instruction studied
+- [Only alphabet knowledge and decoding showed significant Training Type x Time interactions; phoneme matching, phoneme segmenting, vocabulary and narrative measures did not](../claims/null-interactions-other-behavioral-measures.md) [-W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **The Phonological Awareness Test 2 (PAT 2)** (Robertson & Salter, 2007): covers rhyming and detecting and manipulating phonemes, ages 5 to 9.

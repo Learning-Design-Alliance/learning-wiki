@@ -56,3 +56,4 @@ A randomized controlled trial with 275 fourth-year undergraduate dental students
 - Students in the blended model reported uniformly high satisfaction across course content, teaching effectiveness, and course application dimensions — related
 - [Blended learning raises student engagement and satisfaction with electronic contents without reducing satisfaction with the face-to-face lecture](blended-engagement-satisfaction-gains.md) — related
 - [VRS teaching produced significantly higher posttest learning attention than traditional teaching, with no between-group differences in overall motivation or relevance and satisfaction](vrs-higher-learning-attention-posttest.md) — related
+- [Nursing students taught with BOPPPS reported higher overall learning engagement than an earlier cohort taught with traditional lectures, though vigor did not differ significantly](boppps-raises-learning-engagement-blood-purification-nursing.md) — related

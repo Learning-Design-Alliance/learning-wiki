@@ -46,6 +46,7 @@ The article recommends an implicit, task-based approach to vocabulary teaching c
 
 - [Future research should compare different game types and learner characteristics such as proficiency, age, and background](future-research-game-types-and-learner-characteristics.md)
 - [Design GBA according to educational needs and game features, integrating ECD by identifying competences, deciding on evidence, and designing in-game tasks](design-gba-by-needs-and-game-features.md)
+- [Integrate gamified interactive language tasks into EFL lesson plans](integrate-gamified-language-tasks-into-lessons.md)
 
 ## Examples
 -

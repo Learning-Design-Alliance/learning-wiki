@@ -56,3 +56,4 @@ Partial dependence plot for type-token ratio (Figure 2) from the random forest. 
 - [Text experience offers unique lexical learning opportunities: most new vocabulary after reading onset is learned via reading, and children's text is more lexically diverse than speech](text-experience-unique-lexical-learning.md) — related
 - The most predictive linguistic features differ across datasets, overlapping only in lexical diversity measures — related
 - Feature operationalization can reverse the direction of the relationship with essay score, as with document length and TTR variants — related
+- [Dialogue quality, indexed by Type-Token Ratio, increases with the number of AI interaction rounds](ttr-increases-with-interaction-rounds.md) — reports the opposite

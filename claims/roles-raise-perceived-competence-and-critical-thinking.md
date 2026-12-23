@@ -51,3 +51,4 @@ ANOVA on the IMI Perceived Competence subscale (α = .922) in the N=96 study. Th
 - [Agent pedagogical role does not significantly affect objective learning outcomes: post-test scores did not differ across Tutee, Peer, Challenger, and Control conditions](no-role-effect-objective-posttest.md) — related
 - [The Tutee and Control roles induce significantly higher perceived pressure than the Peer and Challenger roles](tutee-and-control-induce-high-pressure.md) — related
 - [The Peer role fosters the deepest learning absorption, exceeding the Tutee role, and Peer and Challenger roles exceed Control in absorption and fluency](peer-role-fosters-absorption-and-fluency.md) — related
+- [Story-based priming raises preschoolers' state self-esteem in targeted domains without changing mood](story-prime-raises-state-self-esteem-pilot.md) — related

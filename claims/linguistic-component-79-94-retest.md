@@ -54,3 +54,4 @@ End-of-year re-testing of the linguistic component, the component the authors ca
 - The RS group scored significantly lower on grammar posttests — related
 - [Culture-based activities improve EFL learners' communicative and linguistic competence](culture-based-activities-improve-communicative-linguistic-competence.md) — a broader claim this one bears on
 - Experimental group exceeded control group in high-level knowledge component of communicative competence — related
+- [All four oral performance competencies (strategic, interactional, discourse, paralinguistic) rose significantly from pre- to post-test in one uncontrolled pre-post study, with η² ranging from 0.910 to 0.937](tbl-four-competency-gains.md) — related

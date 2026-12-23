@@ -56,3 +56,4 @@ The article applies Self-Determination Theory to interpret self-reactiveness in 
 - [Positive teacher-student relationships fulfill relatedness needs and support internalization of learning](relatedness-care-support-internalization.md) — related
 - [Competence is the strongest independent psychological predictor of AI literacy performance, followed by autonomy; relatedness has no significant independent effect](competence-strongest-predictor-relatedness-null.md) — related
 - [Students and teacher reported that Gen-AI integrated reading supported autonomy, competence, and relatedness needs underlying intrinsic motivation](gen-ai-reading-sdt-needs-mechanisms.md) — related
+- [Sex moderated the pre-post changes in task orientation, autonomy, relatedness, and intrinsic motivation, while project mark and prior transversal competences did not](sex-moderates-tbl-psychological-changes.md) — related

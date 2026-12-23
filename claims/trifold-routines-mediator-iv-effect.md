@@ -53,3 +53,4 @@ Multi-site instrumental variables analysis (Table 3) using classroom-by-treatmen
 - [Self-reported amount of summer book reading showed essentially zero mediator effects on delayed reading comprehension in the instrumental variables analysis.](self-reported-books-null-mediator.md) — related
 - [Assignment to READS increased children's self-reported summer book reading by about 1.1 books, with a larger increase in high poverty than moderate poverty schools.](reads-increased-self-reported-summer-reading.md) — related
 - [About half of children in each treatment condition returned a postcard indicating they read part or all of at least one book](postcard-return-half-treatment-children.md) — related
+- [Elementary students participating in the Kids Read Now summer book program scored significantly higher in fall reading achievement than matched non-participating peers, with an effect size of d = 0.145](krn-participants-outperform-matched-peers-reading.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-23
 sources:
   - id: mendoza-muñoz-2022
     resource: "https://doi.org/10.3390/ijerph19137597"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Mendoza-Muñoz 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
@@ -39,7 +40,7 @@ Mendoza-Muñoz, M.; Calle-Guisado, V.; Pastor-Cisneros, R.; Barrios-Fernandez, S
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental pilot with pre/post CAPL-2 assessments; 57 schoolchildren (29 control, 28 experimental) completed a 4-week AB program of playful games. The study reports "a significant improvement was found between the experimental and control groups after the intervention ( p = 0.017)"; no effect size is printed.
+Quasi-experimental pilot with pre/post CAPL-2 assessments; of 57 schoolchildren, 28 took part in a 4-week program of playful-game active breaks while 29 controls kept their usual recess. The study reports "a significant improvement was found between the experimental and control groups after the intervention ( p = 0.017)"; no effect size is printed.
 
 > "Concerning total PL, a significant improvement was found between the experimental and control groups after the intervention ( p = 0.017). Furthermore, within-group, the experimental group also reported a significant improvement between the pre and post assessment ( p < 0.001), which was not the case in the control group ( p = 0.344)."
 
@@ -53,3 +54,6 @@ Quasi-experimental pilot with pre/post CAPL-2 assessments; 57 schoolchildren (29
 - [A 12-week classroom-based physical activity break program significantly improves physical fitness on standing long jump, Harvard step, push-up and sit-and-reach tests](active-breaks-improve-physical-fitness.md) — related
 - [Classroom active breaks show no statistically significant effect on attention in schoolchildren](active-breaks-no-significant-effect-attention.md) — related
 - [A 12-week TPSR-based basketball program increases primary school students' total physical literacy more than usual physical education](cl-tpsr-improves-physical-literacy-total.md) — related
+- [The active breaks program significantly improved the motivation and confidence domain within the experimental group and relative to control at post-test, except intrinsic motivation](active-breaks-improve-motivation-confidence.md) — a narrower finding that bears on this claim
+- [Physical competence scores (CAMSA, plank, PACER) rose in children given active breaks, but did not differ significantly from control classes at post-test](active-breaks-improve-physical-competence-domain.md) — a narrower finding that bears on this claim
+- [Total physical literacy rose over 7 weeks in children aged 8–12 given active breaks and not in control classes, but the groups did not differ significantly at post-test](active-breaks-improve-total-physical-literacy.md) — related

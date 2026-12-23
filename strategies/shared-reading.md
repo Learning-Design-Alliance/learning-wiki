@@ -96,6 +96,7 @@ Shared reading works because it makes expert reading behavior observable and imi
 - [Use a staged picture-story-book procedure: whole-picture stimulus, picture-text matching in groups, ordering, then individual retelling](staged-picture-story-book-reading-procedure.md)
 - [Train parents to use paired reading supplemented with comprehension, fluency, and vocabulary strategies during summer book reading](parent-paired-reading-multi-strategy-summer-program.md)
 - [Use video chat storytime with dialogic reading prompts as a viable option for shared book reading with preschoolers](video-chat-dialogic-storytime-strategy.md)
+- [Interactive story session procedure: predict from cover, read with picture-pointing, retell, dialogue questions, act out roles, draw events](interactive-story-session-procedure.md)
 
 ## Examples
 - A parent points to each word while reading a picture book, pausing to ask "What do you think happens next?" — classic print-referencing shared reading.

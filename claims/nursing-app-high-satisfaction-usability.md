@@ -69,3 +69,5 @@ Self-report satisfaction questionnaire completed by the 60 intervention-group st
 - [Students rated the ELPAS course as usable and were satisfied with all three modules](elpas-usability-satisfaction.md) — related
 - [First-year medical students accept app-based anonymous peer assessment in PBL, with over two-thirds agreeing to implementation and finding the app easy to use](peera-student-acceptance-pbl.md) — related
 - [Participants rate the AR childbirth simulator favorably on usability and educational value](positive-perception-ar-birth-simulator.md) — a narrower finding that bears on this claim
+- Teachers responded positively to TTT training and delivery, with three of four reporting they would continue and recommend the programme — related
+- [Primary-education student-teachers were less satisfied with the app than both Sport Science groups, and rated its usability and playfulness lower than one of them](primary-teachers-lower-app-usability-playfulness.md) — related

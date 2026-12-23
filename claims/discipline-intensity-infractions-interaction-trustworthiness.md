@@ -49,3 +49,4 @@ A 3 (disciplinary intensity) × 2 (number of infractions) between-subjects ANOVA
 - [Mild discipline produced higher perceived teacher trustworthiness than both severe discipline and no discipline](mild-discipline-higher-trustworthiness.md) — related
 - [Participants judged third infractions as more deserving of punishment and perceived the severity manipulation as intended](manipulation-check-infractions-deservedness.md) — related
 - [Severe discipline elicited higher bystander trust intention than mild discipline, contradicting the authors' Hypothesis 1](severe-discipline-higher-trust-intention.md) — related
+- [In hypothetical scenarios, student violation severity moderated how punishment affected perceived teacher trustworthiness, with the advantage of punishing over not punishing larger for high-severity violations](violation-severity-moderates-punishment-trustworthiness.md) — related

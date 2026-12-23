@@ -71,4 +71,4 @@ Fisher's LSD post hoc tests on the Study 1 follow-up showed "students in the Cha
 - [In Study 1, ChatTutor produced significantly higher trust, enjoyment, and behavioral intentions than ChatGPT, while students were blind to condition](chattutor-trust-enjoyment-intentions-study1.md) — related
 - [Role-script support (TAU) during generation led university relearning students to outperform direct instruction in all weeks but the first](tau-role-script-outperformed-di-relearning.md) — related
 - [Technology-enhanced adaptive teaching improves delayed but not immediate learning outcomes compared with business-as-usual teaching](adaptive-teaching-delayed-learning-benefit.md) — related
-- [Mobile AI-powered ChatGPT post-lesson review fosters increased motivation, perceived learning, and trust](chatgpt-mobile-review-motivation-trust.md) — related
+- [Pre-service teachers who reviewed lessons with ChatGPT on mobile devices rated their motivation, perceived learning and trust higher than a class that reviewed with the teacher](chatgpt-mobile-review-motivation-trust.md) — related

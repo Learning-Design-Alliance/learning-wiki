@@ -51,3 +51,4 @@ Thematic analysis of open-ended question responses from all 21 SP-condition stud
 - [Students perceived community care simulation scenarios as realistic and valuable for applying theory, clinical reasoning and communication](ccs-perceived-strengths-realism-reasoning-communication.md) — related
 - [VR communication training faces challenges of scenario realism, lack of clinical urgency in virtual characters, and language barriers](vr-communication-training-challenges-realism-urgency-language.md) — related
 - [Novice medical students reported three themes about home simulation: initial simulator challenges that improve with exposure, perceived skill transfer from the kit, and kit fidelity needing improvement](qualitative-themes-home-simulation-experience.md) — related
+- The SAM is perceived by students as contributing to a realistic environment with high satisfaction (pilot study) — related

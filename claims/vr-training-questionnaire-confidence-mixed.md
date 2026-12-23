@@ -72,3 +72,4 @@ Null questionnaire results from the same RCT: structure/timing ratings did not d
 - [Immersive virtual reality disaster training improved emergency nurses' preparedness and self-efficacy with short-term retention](immersive-vr-training-improved-preparedness-self-efficacy.md) — related
 - [VR training for mass casualty incidents shows high overall acceptability and applicability for most users, with exceptions for users experiencing obstacles](vr-mci-training-high-acceptability.md) — related
 - VR training increased reflective thinking and decision-making more than traditional training in ECE trainees — related
+- [XR users felt more confident using the learning system than Desktop users (SUS9, Cohen's d = −0.9)](xr-users-more-confident-sus9.md) — related

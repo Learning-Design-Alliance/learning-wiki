@@ -47,6 +47,7 @@ For programme structure, the review recommends a blended design: "a blended prog
 
 - [Research recommendations: broaden program descriptions, account for prior experience and context, define outcomes, and use longitudinal mixed-methods designs](principal-learning-research-agenda.md)
 - [Blend virtual ed-tech practice with regular in-person meetings and check-ins in summer learning programs](blended-summer-edtech-in-person-checkins.md)
+- [Use a quasi-experimental mixed-methods design with pre-tests, post-tests, and mixed instruments to evaluate chatbot-supported mathematics learning](quasi-experimental-mixed-methods-chatbot-evaluation-strategy.md)
 
 ## Examples
 -

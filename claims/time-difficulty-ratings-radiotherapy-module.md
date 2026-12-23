@@ -75,3 +75,4 @@ Technical-level item from the same evaluation: median 4 with IQR 0 on the six-po
 - [Students judged activity difficulty as balanced overall, but a minority found the topics hard and interest gains were higher for high-energy astrophysics than for solar system work](ssdc-outreach-difficulty-and-interest-patterns.md) — related
 - [The vast majority of module participants consider the module effective, especially for digital skills](educator-satisfaction-competency-module.md) — related
 - [Focus group participants found the game useful in education and everyday life but judged its academic level slightly too low](focus-group-found-game-useful-but-academic-level-too-low.md) — related
+- [Students in a short virtual exchange rated its pace slightly too demanding and asked for more lecturer support and a better internet connection](lower-satisfaction-support-schedule-pace.md) — related

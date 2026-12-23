@@ -55,3 +55,5 @@ Exploratory Mann-Whitney U subgroup comparisons in the same N=37 classroom study
 - [Aligning instructional modality with learner-stated VARK preference does not significantly improve short-term learning gains](preference-alignment-no-significant-learning-gains.md) — reports the opposite
 - [Preferred VARK learning style did not affect shoulder examination scores](vark-learning-style-no-effect-shoulder-examination.md) — related
 - [Effects are larger when practice and test modalities match; cross-modality transfer is limited](modality-matching-larger-effects.md) — related
+- [Exploratory player-type–agent-style matching showed a higher user-experience mean for matched participants, limited to UEQ](exploratory-player-type-matching-ueq-advantage.md) — related
+- [Imagery modalities differ: kinesthetic imagery scores are lower than internal and external visual imagery in anxious young adults](ki-lower-than-ivi-evi-miq3.md) — related

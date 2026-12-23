@@ -50,3 +50,5 @@ Pre-post survey comparison in the same pilot cohort using a one-tailed Wilcoxon 
 - [Patients reported high satisfaction with the program's timing, clarity, relevance, and support](flipped-classroom-patient-education-high-satisfaction.md) — related
 - [Flipped classroom students spent more time preparing before class but less time reviewing after class than lecture students](flipped-classroom-shifts-study-time-pre-post.md) — related
 - [A flipped-classroom email program achieved high patient engagement, with 77.1% of emails opened and education material accessed 4.6 times on average](flipped-classroom-patient-education-high-engagement.md) — related
+- [Adding an immersive-video education program to the usual consultation raised patients' self-reported understanding of radiation therapy more than the consultation alone in a small pilot](ipep-greater-understanding-gain-pilot.md) — related
+- [Adding an immersive-video education program to the usual consultation reduced radiation oncology patients' self-reported care plan anxiety more than the consultation alone in a small pilot](ipep-greater-care-plan-anxiety-reduction-pilot.md) — related

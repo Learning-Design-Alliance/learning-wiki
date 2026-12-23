@@ -52,3 +52,4 @@ Self-reported confidence questionnaire in the same rotation-sequence quasi-exper
 - [TBL + peer teaching cohort outperformed the traditional cohort on complex OSCE procedures (pulpotomy, tooth preparation, incision and suturing, curettage, patient intake) but not on routine skills (rubber dam, periodontal probing)](tbl-pt-osce-complex-not-routine-skills.md) — related
 - [Students trained by peer tutors reported significantly higher confidence in performing suturing in the skill lab and on real patients than faculty-trained students](pal-higher-confidence-suturing.md) — related
 - [VSE students reported higher experimental interest, confidence, and willingness to participate than traditionally taught students](vse-higher-motivation-engagement.md) — related
+- [TST participants reported higher proficiency, willingness, confidence, and teaching satisfaction than traditionally taught participants](tst-higher-subjective-effects-satisfaction.md) — related

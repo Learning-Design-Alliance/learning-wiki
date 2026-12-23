@@ -46,3 +46,4 @@ Social validity survey (6-point scale) administered at the end of training in th
 
 ## Related Claims
 - [Participants positively accept both VR-based and computer-based pedagogical agents across UTAUT dimensions, with no significant group differences](positive-utaut-acceptance-both-pa-modalities-no-difference.md) — related
+- [Students who returned to the chatbot did not differ from one-time users in prior AI use or pre-test scores on any of the 15 scales](returners-resemble-one-time-users.md) — related

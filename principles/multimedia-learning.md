@@ -27,7 +27,7 @@ sources:
 # Multimedia Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 142 claims (67 for, 71 mixed, 4 against) · 112 studies (66 causal, 18 review, 15 quant-synthesis, 5 associational, 5 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 26 of 112 report an effect size · 132 claims rest on one study
+> **Evidence** · 143 claims (68 for, 71 mixed, 4 against) · 113 studies (67 causal, 18 review, 15 quant-synthesis, 5 associational, 5 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 27 of 113 report an effect size · 133 claims rest on one study
 
 ## Conditional relationship
 
@@ -165,6 +165,7 @@ Claims linked to this page later go here until they are read against the model. 
 - [Medical students taught with 3D animations plus surgical videos outperformed video-only peers in topographical understanding by 16% (p<0.0001).](../claims/3d-animation-topographical-understanding-gain.md) [+W] — attached 2026-12-13 from A Prinz et al. (2005), which proposed "Accompany surgical videos with 3D animated sequences of the same operations, keeping narration identical, to improve students' understanding."; tests this page's relationship.
 - [Medical students taught with 3D animations plus surgical videos outperformed video-only peers in theoretical understanding by 7% (p<0.003).](../claims/3d-animation-theoretical-understanding-gain.md) [+W] — attached 2026-12-13 from A Prinz et al. (2005), which proposed "Accompany surgical videos with 3D animated sequences of the same operations, keeping narration identical, to improve students' understanding."; tests this page's relationship.
 - [Women in the 3D animation group gained most, by 19% over the video-only control group (p<0.0001).](../claims/3d-animation-largest-gain-among-women.md) [+W] — attached 2026-12-13 from A Prinz et al. (2005), which proposed "Accompany surgical videos with 3D animated sequences of the same operations, keeping narration identical, to improve students' understanding."; tests this page's relationship.
+- [RPT-guided PowerPoint DMRs produce higher conceptual understanding of infinite geometric series than traditional instruction after controlling for pretest scores](../claims/ppt-dmr-infinite-series-conceptual-gains.md) [+M] — attached 2026-12-23 from Tu et al. (2026), which proposed "High-design, low-barrier pattern: theory-guided animation design in ubiquitous software rather than specialized dynamic mathematics tools"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

@@ -72,3 +72,4 @@ Simple-effect between-group comparisons at each time point showed "the total sco
 - [An 8-week intensive motor skill intervention produces significantly greater locomotor skill gains than no intervention in young children with ASD](motor-intervention-improves-locomotor-asd-preschoolers.md) — related
 - [Physical activity interventions significantly increase motor development in infants and preschoolers in most randomized and non-randomized intervention studies](pa-interventions-improve-motor-development-early-years.md) — a broader claim this one bears on
 - [A 4-week computer game intervention produces significantly greater total gross motor development gains in preschool children than the standard curriculum](computer-games-gross-motor-gains-preschool.md) — related
+- [CHIN-SKIP intervention produced greater improvement than standard activities in total motor quotient in 5–6-year-old preschoolers](chin-skip-tmq-greater-gains.md) — related

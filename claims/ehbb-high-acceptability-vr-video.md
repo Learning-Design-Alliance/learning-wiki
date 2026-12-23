@@ -51,3 +51,4 @@ Follow-up survey of trial participants using a 5-point Likert scale. VR particip
 - [Students reported high satisfaction with the practice tool (M = 4.1/5 ease of use), and 76.3% said they would use it again, validated by a 76% voluntary adoption rate](high-satisfaction-voluntary-adoption-practice-tool.md) — related
 - [Faculty rated the CCD format highly, with all faculty willing to participate again and most reporting knowledge gains above expectations](ccd-oncology-faculty-evaluation-positive.md) — related
 - [Educators and parents rated the ASAP intervention as highly acceptable, with similar ratings across PD conditions](asap-high-social-acceptability.md) — related
+- [Adults rated one HEAL for Baby mobile VR session as more useful and easier to use than their previous non-VR learning](heal-for-baby-technology-acceptance-increase.md) — related

@@ -49,3 +49,5 @@ Per-lesion percentages from Table 2 of the three-timepoint study. The article al
 - [Diagnostic accuracy is higher for oral conditions with recognizable clinical features and lower for conditions with non-specific presentations](recognizable-features-higher-oral-diagnostic-accuracy.md) — related
 - [Confidence is not a reliable indicator of diagnostic competency for certain lesion types, notably facial nerve palsy (case 7)](overconfidence-on-difficult-oral-cancer-cases.md) — related
 - [Training produces its largest lesion-level gains on initially poorly recognized lesions (cutaneous lymphoma, AK, mucosal SCC, BCC, and several benign lesions)](training-largest-gains-poorly-recognized-lesions.md) — related
+- [Knowledge gains varied by domain, with the largest improvements in GTN management and CIN staging and only modest, non-significant gains in vulvar cancer](cpd-domain-dependent-gains.md) — related
+- [The full-feature interface produces the largest pre-test to post-test learning gain among the six interface conditions](full-feature-interface-largest-learning-gain.md) — related

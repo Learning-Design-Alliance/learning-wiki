@@ -48,6 +48,7 @@ The authors used structured free-text feedback after simulator sessions to ident
 - [Provide preparatory VR tutorials and video podcasts before the VR course session](preparatory-tutorials-podcasts-before-vr-course.md)
 - [Use post-experiment surveys each round to identify problems and revise the flipped design in the next iteration](post-experiment-survey-driven-flipped-redesign-strategy.md)
 - [No-code lab content development via structured Lab Module Generator spreadsheets](lab-module-generator-no-code-content.md)
+- [Add an embedded tutorial and optional voice narration when refining a children's visual novel learning game](sirkulasiku-embedded-tutorial-voice-narration-refinements.md)
 
 ## Examples
 -

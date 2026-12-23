@@ -47,5 +47,5 @@ Descriptive analysis of UEQ-S in the 20-participant within-subjects study: pragm
 ## Related Claims
 - [In a CAVE-based VR sales simulation, experimental condition (customer personality × environmental atmosphere) had no significant effect on user experience (UEQ-S pragmatic, hedonic, or total)](cave-sales-vr-no-ueq-condition-effect.md) — related
 - [Presence remained stable across friendly and unfriendly conditions in the CAVE sales simulation, with the highest IPQ score in the unfriendly-user, unfriendly-environment condition](presence-stable-unfriendly-conditions.md) — related
-- [Children's UX descriptions with tablet and math application split into pragmatic aspects (functionality, technical, ease of use) and hedonic experiences (enjoyable, exciting, confusing, upsetting)](children-ux-pragmatic-hedonic-categorisation.md) — related
-- [An experimental user study was carried out to measure user experience (UX) in immersive virtual learning environments in higher education](ux-user-study-immersive-vle.md) — a broader claim this one bears on
+- Children's UX descriptions with tablet and math application split into pragmatic aspects (functionality, technical, ease of use) and hedonic experiences (enjoyable, exciting, confusing, upsetting) — related
+- An experimental user study was carried out to measure user experience (UX) in immersive virtual learning environments in higher education — a broader claim this one bears on

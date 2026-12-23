@@ -51,3 +51,4 @@ Paired t-tests run in SPSS on pretest-posttest scores for each of the four class
 - [Sport science students' analytical thinking scores rose from pre-test to post-test after a Context Based Learning physics model, with a high-category N-gain of 0.78, in a single-group pre-post study](cbl-sport-context-improves-analytical-thinking-n-gain-078.md) — related
 - [Sport science students' baseline analytical thinking skills are very low, at 8.27% in this study and 3.24% mastery in prior research](sport-science-students-baseline-analytical-thinking-very-low.md) — related
 - All four groups showed statistically significant pretest-to-posttest achievement gains, but gains differed greatly in size — related
+- All four groups showed very low pretest performance but improved by posttest — related

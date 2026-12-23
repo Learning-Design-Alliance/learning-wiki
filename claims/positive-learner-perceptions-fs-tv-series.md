@@ -51,3 +51,5 @@ Semi-structured interviews with seven experimental-group participants (four fema
 - Judicious use of technology, video, film and TV with captions can support FL learning, but technology use for its own sake is not advantageous — related
 - [Qualitative findings show EFL teachers frequently relied on non-authentic listening materials in integral lessons](efl-teachers-rely-on-non-authentic-listening-materials.md) — related
 - [The experimental teacher reported positive perceptions of the hybrid methodology, highlighting methodological innovation and curriculum adaptability, with strengths (44 mentions) far outweighing weaknesses (8 mentions) in the interview analysis](ab-tpsr-teacher-perceptions-interview.md) — related
+- [Saudi female EFL students perceived captioned films as practical vocabulary-learning tools providing authentic language exposure and motivation](students-perceive-films-practical-authentic-motivating.md) — related
+- [Saudi female EFL students taught with captioned film clips showed greater incidental learning of lexical collocations than a control group](captioned-film-clips-improve-incidental-collocation-learning.md) — related

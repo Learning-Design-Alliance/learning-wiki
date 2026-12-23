@@ -49,3 +49,4 @@ Exploratory (non-confirmatory) comparison between the two intervention arms of t
 - [Guaranteed one-on-one counseling with nudging increases academic plan completion by about 23 percentage points over control](one-on-one-nudging-increases-academic-plan-completion.md) — related
 - [Guaranteed workshop counseling with nudging increases academic plan completion by about 20 percentage points over a business-as-usual control group](workshop-nudging-increases-academic-plan-completion.md) — related
 - [Group workshop counseling is the most cost-effective option, with the lowest cost per academic plan completed](workshop-most-cost-effective-counseling-format.md) — related
+- [The attendance gap between WhatsApp-reminded and non-reminded distance learners was largest in the first two of eight sessions and not significant in three later ones](nudge-attendance-effects-strongest-early-sessions.md) — related

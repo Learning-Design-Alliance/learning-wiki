@@ -54,7 +54,8 @@ The digest presents ARCS as a two-level taxonomy for designing motivating instru
 - [ARCS Motivational Design Model as a diagnostic framework for computer-based learning motivation](arcs-model-motivational-design-framework-m-tutor.md)
 
 ## Examples
--
+
+- [Structure a short virtual exchange as synchronized country lectures plus small multicultural group work with presentations, designed with the ARCS motivation model](../strategies/arcs-structured-lecture-groupwork-virtual-exchange.md)
 
 ## Key Sources
 - Small, Ruth V. (1997). Motivation in Instructional Design. ERIC Digest. ERIC Clearinghouse on Information and Technology. https://eric.ed.gov/?id=ED409895

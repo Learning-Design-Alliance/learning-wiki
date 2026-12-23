@@ -48,3 +48,4 @@ Narrative review of the Engvig et al. (2011) pre-post DTI memory-training study 
 - [Soccer training-related cognitive gains were accompanied by neural adaptations in P300 amplitude and white matter integrity](soccer-training-neural-adaptations-cognition.md) — related
 - [Exercise Increases Hippocampal Volume](exercise-increases-hippocampal-volume.md) — related
 - [Training novel activities such as piano instruction in elderly produces transfer to attention and planning tasks and structural brain changes](novel-activity-training-transfer-elderly.md) — related
+- [Two weeks of Letter or Language training produced no statistically significant changes in FA or MD of 18 white matter pathways, despite high scan-rescan reliability](no-fa-md-white-matter-change-two-week-literacy-training.md) — reports the opposite

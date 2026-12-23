@@ -13,7 +13,7 @@ generated:
 # Communication Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 235 claims (161 show a difference, 44 mixed, 30 no difference) · 187 studies (75 causal, 32 review, 26 associational, 21 quant-synthesis, 15 design, 10 qualitative, 8 theoretical), `q1`–`q4` · 30 of 187 report an effect size · 231 claims rest on one study
+> **Evidence** · 239 claims (163 show a difference, 45 mixed, 31 no difference) · 190 studies (78 causal, 32 review, 26 associational, 21 quant-synthesis, 15 design, 10 qualitative, 8 theoretical), `q1`–`q4` · 32 of 190 report an effect size · 235 claims rest on one study
 
 ## Description
 Communication is expressing one's thoughts, ideas and emotions and understanding those of others. Language is its main medium (spoken and signed language, reading and writing, listening), but it also includes gesture, drawing, numbers and technology, and the use of more than one language. Using several modes, and mixing languages when a learner's vocabularies do not overlap, is described as extending thinking and making ideas easier for others to engage with. It is measured through vocabulary and language tests, self-assessments of oral competence, and, in mathematics, by coding the detail and soundness of students' spoken explanations and their participation in discussion.
@@ -298,6 +298,10 @@ It overlaps with [reading and language](reading-and-language.md) and [English-le
 - [Global oral language scores increased significantly from 41.50 to 46.01 after a systematic rhymes, chants, and tongue twisters intervention in children aged 3–5](../claims/oral-language-global-gain-rhymes-chants-tongue-twisters.md) [+M] — measured as an outcome of the instruction studied
 - [Multimodal AI-supported simulation produced higher baseline-adjusted communication self-efficacy than conventional role-play](../claims/ai-simulation-higher-communication-self-efficacy.md) [+M] — measured as an outcome of the instruction studied
 - [Thematic analysis of student interviews identified five themes covering empathy awareness, emotional immersion, communication confidence, multimodal feedback, and adaptation to AI-mediated interaction](../claims/five-themes-ai-empathy-simulation-interviews.md) [~W] — measured as an outcome of the instruction studied
+- [Baseline language skills moderate the intervention effect: children with poorer initial expressive language show stronger and more persistent effects](../claims/initial-language-skills-moderate-intervention-effect.md) [+W] — an instructional effect differs with it
+- [Parents rated typically developing children higher on six of seven SES-DCD domains after the program than before, but not on language expression, with no control-group ratings](../claims/td-ses-dcd-language-expression-null.md) [-W] — measured as an outcome of the instruction studied
+- [Preschool language-intervention effects on expressive language persist at a 7-month follow-up (d = 0.493) but fade completely by 4 years (d = 0.100)](../claims/preschool-language-intervention-effects-fade-by-fourth-grade.md) [~M] — measured as an outcome of the instruction studied
+- [Third-level EFL students who practiced with AI chatbots scored significantly higher than control students on post-test oral expression across fluency, lexical variety, pronunciation, and communicative interaction](../claims/chatbot-raises-efl-oral-expression-posttest.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Expressive One-Word Picture Vocabulary Test, Fourth Edition (EOWPVT-4)** (Martin & Brownell, 2011): expressive vocabulary across all age groups.

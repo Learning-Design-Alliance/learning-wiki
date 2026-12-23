@@ -59,3 +59,5 @@ Descriptive statistics (means and SDs) on the perception subscale, assessed only
 - [GenAI-generated question-specific and overall test feedback is rated 98-99% positive, helpful, and accurate by both model and expert evaluators](genai-feedback-high-quality-ratings.md) — related
 - [Prior AI experience was associated with more favorable learning-related perceptions after P-A.I.R. engagement](pair-prior-ai-experience-moderators.md) — related
 - [The Cognitive Tutor Geometry curriculum showed no statistically significant effects on students' confidence in mathematics, perceived utility of mathematics, or attitudes toward technology](cognitive-tutor-geometry-no-attitude-effects.md) — related
+- [Students receiving AI-mediated formative feedback rated assessment higher on clarity, utility, accessibility, and equity than controls](ai-feedback-higher-perceived-clarity-utility-accessibility-equity.md) — related
+- [Within the GenAI-supported group, overall engagement varied significantly across prior proficiency tiers, with high-proficiency learners reporting the highest engagement](engagement-varies-by-proficiency-tier-genai-group.md) — related

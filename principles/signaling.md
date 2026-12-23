@@ -66,7 +66,7 @@ sources:
 # Signaling Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 46 claims (26 for, 19 mixed, 1 against) · 40 studies (21 causal, 11 review, 5 quant-synthesis, 2 qualitative, 1 theoretical), `q1`–`q4` · 12 of 40 report an effect size · 42 claims rest on one study
+> **Evidence** · 48 claims (28 for, 19 mixed, 1 against) · 42 studies (23 causal, 11 review, 5 quant-synthesis, 2 qualitative, 1 theoretical), `q1`–`q4` · 12 of 42 report an effect size · 42 claims rest on one study
 
 ## Conditional relationship
 
@@ -186,6 +186,8 @@ Each question below links a general claim that gathers the studies behind it int
 - [In an IVR laboratory, signaling and prior knowledge interact significantly on cognitive load, with signals reducing load for low-prior-knowledge learners and increasing it for high-prior-knowledge learners (expertise reversal)](../claims/ivr-signaling-prior-knowledge-cognitive-load-interaction.md) [~M] — attached 2026-12-22 from Han J et al. (2023), which proposed "Tailor signaling in IVR laboratories to learners' prior knowledge: provide text annotations and color-change signals for low-prior-knowledge learners and only necessary signals for high-prior-knowledge learners"; tests this page's relationship.
 - [Signaling has no significant main effect on cognitive load, intrinsic motivation, or learning performance in an IVR laboratory](../claims/ivr-signaling-no-main-effect.md) [~M] — attached 2026-12-22 from Han J et al. (2023), which proposed "Tailor signaling in IVR laboratories to learners' prior knowledge: provide text annotations and color-change signals for low-prior-knowledge learners and only necessary signals for high-prior-knowledge learners".
 - [Full-width spaces provided a stronger facilitative effect on lexical recognition for low-proficiency Tibetan readers](../claims/full-width-spaces-stronger-facilitation-low-proficiency-readers.md) [+W] — attached 2026-12-23 from Zhang C et al. (2026), which proposed "Provide explicit external word-boundary cues (full-width interword spaces) when readers have weak word-segmentation skills in an unspaced script"; tests this page's relationship.
+- [Only text cue-based action observation shortens novices' decision-making response time relative to all other groups; graphic cues do not beat plain action observation](../claims/text-cue-action-observation-fastest-response-time.md) [+W] — attached 2026-12-23 from Jang D et al. (2025), which proposed "Use text keyword cues embedded in action observation when training novices' tactical decision-making"; tests this page's relationship.
+- [Text and graphic cue-based action observation improve novices' working-memory accuracy for badminton tactical decisions more than plain action observation or control](../claims/cued-action-observation-improves-working-memory-accuracy-novices.md) [+W] — attached 2026-12-23 from Jang D et al. (2025), which proposed "Use text keyword cues embedded in action observation when training novices' tactical decision-making"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

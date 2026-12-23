@@ -49,7 +49,7 @@ Expert heuristic review (Usability Review I) of the second prototype against the
 - [Total errors in the five-step usability task remained similar between website versions v1.1 and v1.2 despite other improvements](diapason-errors-remained-similar-across-versions.md) — related
 - [Prioritized redesign based on an expert usability review raised the website's overall Travis-guideline usability score from 63% to 73%](usability-score-improved-63-to-73.md) — related
 - [Some missing checklist items represented important usability aspects, notably the absence of search functionality on the site](missing-search-functionality-usability-gap.md) — a narrower finding that bears on this claim
-- [Heuristic evaluation and usability study findings were applied in an iterative redesign of an LIS library Web site to better serve its special academic library population](ucd-lis-site-iterative-redesign.md) — related
-- [Special libraries within larger academic library settings have distinct Web site design implications](special-libraries-web-design-implications.md) — related
+- [Expert review of a library website before user testing led to clearer menu labels, a home link placed first and the same menu on every page](ucd-lis-site-iterative-redesign.md) — related
+- [Users of a specialised library website had trouble getting back when links took them to the differently designed main library site](special-libraries-web-design-implications.md) — related
 - [A redesigned user-interface prototype for the UMN library website was rated by students as easier to use and easier to understand than the old version](umn-library-prototype-easier-than-old-version.md) — related
 - [Usability tests with ten UNLV students found the library website was not as conducive to discovery of resources and services as hoped](unlv-student-usability-tests-site-hindered-discovery.md) — related

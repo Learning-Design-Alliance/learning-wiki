@@ -60,4 +60,4 @@ DICE is an engaging learning method that enables students to use simple simulati
 -
 
 ## Key Sources
-- de Azevedo Cardoso Taiane, Waleed Muhammad, Ogut Eren, Marques da Cruz Manuel, Thiesmeier Robert, Orsini Nicola. (2024). Rolling the DICE (Design, Interpret, Compute, Estimate): Interactive Learning of Biostatistics With Simulations. JMIR Medical Education. https://doi.org/10.2196/52679
+- Thiesmeier, R., & Orsini, N. (2024). Rolling the DICE (Design, Interpret, Compute, Estimate): Interactive Learning of Biostatistics With Simulations. JMIR Medical Education. https://doi.org/10.2196/52679

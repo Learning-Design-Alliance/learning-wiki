@@ -52,3 +52,4 @@ Quasi-experimental comparison of experimental vs. control class post-test scores
 - The control group showed no significant pre-test to post-test difference under conventional teaching — related
 - [GBSRI significantly improved Thai undergraduates' overall English paragraph writing scores after eight weeks](gbsri-improves-thai-undergraduate-writing-scores.md) — related
 - [Writing teaching materials for secondary students produced larger conceptual-mastery gains than writing a paper for the lecturer in modern physics](teaching-material-writing-larger-conceptual-gains.md) — related
+- [Pre-service teachers taught with chatbot-integrated pedagogy scored higher on a lesson planning rubric at post-test than those given conventional guidance in a quasi-experiment](chatbot-pedagogy-better-post-test-lesson-planning.md) — related

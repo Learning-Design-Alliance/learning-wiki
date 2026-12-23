@@ -127,3 +127,4 @@ Longitudinal multilevel analysis (HLM) of weekly self-reports from 194 universit
 - [Induced positive emotions broaden thought-action repertoires while induced negative emotions narrow them](positive-emotions-broaden-thought-action-repertoires.md) — related
 - [Academic self-efficacy increased over time for both groups and correlated inversely with peak state anxiety](self-efficacy-increases-inversely-related-to-peak-anxiety.md) — related
 - [At baseline, motivational engagement was the strongest behavioral component while attention, persistence, and learning strategies were weaker; individual interest, persistence, and learning strategies were the most vulnerable components](baseline-engagement-motivation-strong-persistence-strategies-weak.md) — related
+- [Descriptive engagement differences favored the experimental group on all three perception-scale dimensions](engagement-dimension-differences-descriptive.md) — related

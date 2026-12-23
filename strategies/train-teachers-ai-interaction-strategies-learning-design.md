@@ -40,6 +40,7 @@ The article describes a teacher training aimed at "fostering pedagogically-groun
 ## Related Strategies
 
 - [Train teachers in prompt engineering, evaluating AI-generated responses, ethical and privacy considerations, and integrating AI outputs into pedagogical decision-making](teacher-training-ai-tools-prompt-evaluation-ethics.md)
+- [Adopt chatbot-assisted blended learning in elementary classrooms to foster interactive and student-centered learning](adopt-chatbot-assisted-blended-learning-elementary-strategy.md)
 
 ## Examples
 -

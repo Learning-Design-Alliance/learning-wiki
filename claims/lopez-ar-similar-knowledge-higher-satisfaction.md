@@ -101,3 +101,6 @@ A systematic review of nine studies; this entry gives its account of one include
 - [VR-based 3D visualisation significantly enhanced CRC patients' comprehension of surgical procedures in preoperative education](vr-3d-visualisation-improves-surgical-comprehension.md) — related
 - [Secondary learner-experience outcomes (visual comfort, perceived professionalism, willingness to recommend, perceived superiority over textbook learning) consistently favored AI-enhanced videos](ai-enhanced-videos-secondary-outcomes-favored.md) — related
 - [Participants rated immersive VR training as more engaging and confidence-building than video training](vr-bess-higher-engagement-confidence.md) — related
+- [Skill-test results correlated positively with satisfaction and engagement, with more involved VR participants showing better learning outcomes](engagement-satisfaction-correlate-with-vr-skill-gains.md) — related
+- Most iVR participants reported that manipulating 3D objects and changing their viewpoint enhanced their learning and interest in the material. — related
+- [Embodied interactive VR produced no significant difference in factual knowledge gain compared with lecture-style informational video, though all four conditions showed significant pre–post knowledge gains](vr-no-medium-knowledge-gain.md) — related

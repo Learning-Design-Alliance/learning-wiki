@@ -43,6 +43,7 @@ The authors' forward-looking recommendation is to integrate artificial intellige
 - [Integrate GAI-based teaching into medical curricula with robust curricular integration, technological support, and systematic training for educators and students](gai-curricular-integration-training-strategy.md)
 - [Adapt the blended online-PBL-CBL framework to other surgical disciplines and incorporate AI-assisted learning](adapt-blended-framework-other-disciplines-ai-future.md)
 - [Integrate AI-based feedback systems to personalize instruction alongside the Jigsaw method](ai-feedback-personalization-future-direction.md)
+- [Extend the blended laboratory model (micro-lectures, quizzes, station rotations, case discussions, reflections) to other foundational medical courses](extend-blended-lab-model-other-medical-courses-strategy.md)
 
 ## Examples
 -

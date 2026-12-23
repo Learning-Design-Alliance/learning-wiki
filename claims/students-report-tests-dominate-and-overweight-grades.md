@@ -78,3 +78,4 @@ Same assessment findings section: students advocate diverse assessment options i
 - [Teachers in high-performing learner-centered schools more frequently considered career goals in personalized learning plans, shared project outcomes with the community, and assessed non-academic outcomes](high-performing-schools-plp-career-goals-community-sharing.md) — related
 - Ghana's teacher education courses weight continuous assessment at 60 percent (subject portfolio 30%, subject project 30%) against a 40 percent end-of-semester exam — related
 - [Students in a graduate electromagnetic theory course reported learning more from project-based take-home exams than from any other assessment](project-exams-student-reported-more-learning.md) — a narrower finding that bears on this claim
+- [Educators hold core assessment ideals that align with Vosniadou's naïve theories, including reliance on high-stakes stressful examinations](educator-core-ideals-as-naive-theories.md) — related

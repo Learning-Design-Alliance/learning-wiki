@@ -59,3 +59,4 @@ Process evaluation using monthly coordinator ratings on 13 items rated on a 4-po
 - [Teachers implemented the GBL model by following its learning process and were satisfied with the instruction and student engagement](teachers-followed-gbl-learning-process.md) — a narrower finding that bears on this claim
 - [Teachers implemented SEE Learning with high completion and fidelity and minimal preparation time](see-learning-high-implementation-fidelity-feasibility.md) — related
 - [Teachers implemented the REDI program components with high fidelity and quality throughout the year](redi-high-implementation-fidelity.md) — related
+- Teacher- and student-rated practicality reached 91.8% and 89.1%, and implementation fidelity reached 91.7% — related

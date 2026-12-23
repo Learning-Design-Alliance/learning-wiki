@@ -48,3 +48,4 @@ Primary outcome of a three-year cluster randomized controlled trial with 24 scho
 - [A+PAAC produced no significant between-group changes in BMI percentile, waist circumference, or cardiovascular fitness over 3 years](apaac-no-secondary-outcome-effects.md) — possibly the same claim (merge candidate)
 - [Schools delivering at least 75 minutes per week of PAAC lessons showed significantly smaller BMI increases than schools delivering less](paac-dose-75-minutes-attenuates-bmi.md) — related
 - [BMI percentile category shifts favored PAAC, with the overweight-to-at-risk shift approaching significance](paac-favorable-bmi-percentile-shifts.md) — related
+- [Naji Iriano produces no significant change in BMI relative to control across the trial's three time points](naji-iriano-no-bmi-change.md) — related

@@ -69,3 +69,4 @@ Postpolicy hazard models show retained students about 3 to 4 percent more likely
 - [The postpolicy retention effect on dropout was smaller than the prepolicy retention relationship, but its systemwide impact was larger](postpolicy-retention-effect-smaller-but-larger-impact.md) — related
 - [Suspension is associated with long-term harms including higher risk of grade retention, dropout, and juvenile justice involvement](suspension-long-term-harms-retention-dropout.md) — related
 - [Retention in grades 1-5 increases the odds of dropping out of high school rather than graduating, above propensity to be retained](early-retention-increases-dropout-odds.md) — related
+- [Community school students exhibited significantly fewer eighth-grade high school dropout risk factors than matched comparison students](community-school-fewer-dropout-risk-factors.md) — related

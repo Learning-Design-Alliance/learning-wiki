@@ -52,3 +52,4 @@ Anonymous online survey of 24 of 29 participants using a five-point Likert scale
 - [92% of students agreed or strongly agreed they learned something from the course](physics-in-films-learned-something-92-percent.md) — related
 - [Student ratings of constructivist aspects were lower for relating assignments to future practice and for knowing end-of-course expectations than for other items](constructivist-aspects-lower-ratings-practice-relevance.md) — related
 - [Students reported identifying knowledge gaps using CBM's automatic feedback](cbm-automatic-feedback-identifies-gaps.md) — related
+- After the reflection exercise, 36% of students changed their statements on how certain they felt about their capacity to handle the case — related

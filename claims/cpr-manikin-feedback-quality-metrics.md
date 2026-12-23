@@ -66,3 +66,4 @@ Objective manikin-based metrics recorded during the 2-minute compression task in
 - [Manikin-based training produced greater and more guideline-aligned chest compression depth than mixed reality at 1 month](manikin-greater-compression-depth-than-mr.md) — related
 - [Real-time feedback improved total CC score and CC rate compliance in simulated pediatric resuscitation](cc-quality-improved-real-time-feedback.md) — related
 - [Post-test chest compression rates and depths were mostly within ERC recommended ranges, with no significant differences between group sizes](post-test-compression-quality-within-recommended-ranges.md) — related
+- [No significant difference in overall resuscitation quality was found with the SAM environment, though fewer compressions had correct hand position and checklist errors rose](sam-stress-does-not-reduce-resuscitation-quality-overall.md) — related

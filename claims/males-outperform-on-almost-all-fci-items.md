@@ -56,3 +56,4 @@ Item-level analysis plotting the fraction of male versus female students answeri
 - [Pre- and post-test FCI scores showed a moderate positive correlation (r = 0.504) overall, with a stronger correlation for male than female students](fci-pre-post-moderate-positive-correlation-uj.md) — related
 - [No statistically significant difference between male and female students in FCI pre-test % correct or %nDM means](fci-pretest-gender-no-significant-difference.md) — reports the opposite
 - [UJ cohorts departed significantly from Spanish cohorts on Q2 (displacement time depends on mass) and Q14 (ego-centred reference frame)](uj-q2-q14-departure-from-spanish-cohorts.md) — related
+- [Female students outperformed male students on post-test performance after using generative chatbots](chatbot-female-students-outperformed-males-post-test.md) — related

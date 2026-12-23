@@ -14,7 +14,7 @@ grain_size: lesson
 # Prebrief-Enact-Debrief Simulation Session
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (23 for, 6 mixed, 1 against) · 26 studies (13 qualitative, 6 causal, 5 design, 1 review, 1 theoretical), `q1`–`q3` · 2 of 26 report an effect size · 30 claims rest on one study
+> **Evidence** · 33 claims (26 for, 6 mixed, 1 against) · 27 studies (13 qualitative, 7 causal, 5 design, 1 review, 1 theoretical), `q1`–`q3` · 2 of 27 report an effect size · 33 claims rest on one study
 
 ## Description and scope
 
@@ -97,6 +97,7 @@ The arc fits a single session built around a case. It does not replace direct te
 3. **Debrief** (consolidate): [Debrief](../elements/debrief.md). Leads a structured reflective discussion linking performance and decisions to underlying principles.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Participants regard post-simulation debriefing, role allocation, and interprofessional knowledge-sharing as critical to learning CRM skills](../claims/fgd-debriefing-role-allocation-knowledge-sharing-crm.md) [+M]
 - [Scenario-based simulation ward rounds combined with video feedback increase teaching satisfaction among gastroenterology residents](../claims/simulation-ward-rounds-video-feedback-increase-teaching-satisfaction.md) [+M]
@@ -104,6 +105,9 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Filmed simulation validation showed briefing actions matched the checklist and the debriefing domain received 100% favorable expert responses](../claims/filmed-simulation-validation-briefing-debriefing.md) [~M]
 - [Students identified hands-on learning, debriefing and facilitator continuity as the key beneficial features of the pre-foundation simulation course](../claims/simulation-course-features-hands-on-debriefing-continuity.md) [+W]
 - [The authors argue SL simulation via video conference is a flexible debriefer-training model adaptable across expertise levels and professions, enabling deliberate hands-on practice regardless of distance or time](../claims/sl-simulation-flexible-distance-independent-training.md) [~W]
+- [Debriefing-based scenario simulation produces higher posttest theoretical knowledge scores in bone marrow aspiration training than traditional teaching](../claims/debriefing-simulation-higher-theoretical-posttest.md) [+W] — attached 2026-12-23 from Zhu P et al. (2025), which proposed "Combine scenario-based simulation with structured debriefing to improve clinical skills training outcomes"; tests this page's relationship.
+- [Debriefing-based scenario simulation produces higher practical skills scores in bone marrow aspiration training than traditional teaching](../claims/debriefing-simulation-higher-practical-skills.md) [+W] — attached 2026-12-23 from Zhu P et al. (2025), which proposed "Combine scenario-based simulation with structured debriefing to improve clinical skills training outcomes"; tests this page's relationship.
+- [Debriefing-based scenario simulation produces higher OSCE scores than traditional teaching in bone marrow aspiration training](../claims/debriefing-simulation-higher-osce.md) [+W] — attached 2026-12-23 from Zhu P et al. (2025), which proposed "Combine scenario-based simulation with structured debriefing to improve clinical skills training outcomes"; tests this page's relationship.
 
 ## Related Patterns
 - [Experiential Learning Cycle](../patterns/experiential-learning-cycle.md): a general cycle of experience, reflection, conceptualization and experimentation. This pattern fixes a simulated case and a prebrief–debrief frame around the experience.

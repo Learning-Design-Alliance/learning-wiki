@@ -17,7 +17,7 @@ sources:
 # Use an interactive chatbot to supply additional reading instructions and exercises for EFL learners
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The authors conclude that "chatbots could be beneficial within the learning process, particularly for improving reading skills", and describe the results as promising for teachers and students who use technological devices in learning and teaching. The implementable recipe is to design an interactive messaging-platform bot that delivers additional reading instructions and exercises over several weeks while regular curriculum instruction continues.
@@ -38,7 +38,7 @@ The authors conclude that "chatbots could be beneficial within the learning proc
 
 ## Claims
 
-- [EFL learners using an interactive WhatsApp chatbot for three weeks outperformed control-group learners on reading comprehension post-test and delayed post-test](../claims/whatsapp-chatbot-reading-comprehension-outperformed-control.md) [+M]
+- [EFL learners given three weeks of extra reading practice through a WhatsApp chatbot outscored learners with regular lessons only on immediate and delayed post-tests](../claims/whatsapp-chatbot-reading-comprehension-outperformed-control.md) [+M]
 - [Experimental-group EFL learners had significantly higher reading-comprehension scores in the post-test and delayed post-test than in the pre-test](../claims/chatbot-group-significant-within-group-gains.md) [+W]
 
 ## Related Strategies

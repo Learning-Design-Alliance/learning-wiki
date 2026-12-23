@@ -9,6 +9,7 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: díaz-k-2026
     title: Díaz K 2026
@@ -22,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i1` small
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` Controlling for pretest scores and age, ANCOVA identified significant group differences in Civic Action (F = 5.14, p = .014, η2 = .023) and Interpersonal Skills (F = 2.93, p = .045, η2 = .003), with no significant differences for other factors. [→ Díaz K 2026](#diaz-k-2026)

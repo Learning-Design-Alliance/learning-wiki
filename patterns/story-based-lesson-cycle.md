@@ -115,6 +115,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Three-round repeated read-aloud with vocabulary teaching in round one and strategy-specific activities in rounds two and three](../designs/three-round-embedded-read-aloud-pattern.md)
 - [Three-stage storytelling lesson plan: preteaching, while-teaching, and postteaching stages](../designs/three-stage-storytelling-lesson-plan.md)
 - [Blended text-processing intervention pattern: knowledge building, inference practice, summarization with oral feedback, and cross-text integration scaffolded by listening comprehension](../designs/blended-listening-comprehension-text-processing-pattern.md)
+- [30-week preschool language-comprehension program combining dialogical reading and explicit language training](../designs/dialogical-reading-explicit-language-training-program.md)
 
 ## Key Sources
 - Chien HY (2020). Effects of Two Teaching Strategies on Preschoolers' Oral Language Skills: Repeated Read-Aloud With Question and Answer Teaching Embedded and Repeated Read-Aloud With Executive Function Activities Embedded. Front. Psychol. 10:2932. https://doi.org/10.3389/fpsyg.2019.02932

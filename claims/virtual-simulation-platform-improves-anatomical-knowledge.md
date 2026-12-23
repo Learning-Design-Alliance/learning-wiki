@@ -62,3 +62,4 @@ Two-group comparison of 128 third-year medical undergraduates (66 experimental, 
 - [Virtual laboratory training produced higher theoretical knowledge scores than traditional instruction in the randomized trial](virtual-lab-higher-theory-score-rct.md) — related
 - [No significant difference between VR-assisted and conventional teaching groups on written examination scores](no-written-exam-difference-vr-vs-conventional.md) — reports the opposite
 - [AI-based learning produced higher assessment scores than traditional-resource-based learning among undergraduate medical students](ai-based-learning-higher-scores-than-traditional-resources.md) — related
+- [Undergraduate art students taught with the VirtuArt VR platform reported higher overall learning motivation at post-test than students taught with conventional instruction](virtuart-higher-overall-learning-motivation.md) — related

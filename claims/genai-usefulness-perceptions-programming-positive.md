@@ -68,3 +68,4 @@ Descriptive statistics from the same questionnaire: the highest-rated item was "
 - Students express strong behavioral intention to continue using GenAI in programming — related
 - [Students in a hybrid flipped medical terminology course rated all positive intrinsic motivation dimensions significantly above the neutral midpoint, with perceived tension significantly below it](positive-imi-hybrid-flipped-medical-terminology.md) — related
 - [Student satisfaction with the online flipped classroom course was significantly above the neutral point](ofc-student-satisfaction-above-neutral.md) — related
+- [In a 20-participant usability study, 3D visualization items scored well above the neutral midpoint for clarity, intuitiveness, motivational value, and comparative efficiency](3d-visualization-usability-above-midpoint.md) — related

@@ -90,3 +90,4 @@ ANCOVA row from Table 10 for the critical thinking dimension in the same RCT, sh
 - [ChatGPT-supported structured exercises significantly enhanced undergraduate foundational cognitive skills (remembering, understanding, applying)](chatgpt-enhanced-foundational-bloom-skills.md) — related
 - [ChatGPT use showed negligible effects on undergraduate higher-order critical thinking (analyzing, evaluating, creating)](chatgpt-negligible-higher-order-effects.md) — reports the opposite
 - [The digital game-based AI chatbot fostered problem-solving tendency and computational thinking more than the traditional chatbot, but not creativity tendency](game-based-ai-chatbot-higher-order-thinking.md) — related
+- Focus groups reported AI helped decompose complex problems (80%) and think more creatively (70%), with critical thinking gains rated 4.0/5 — related

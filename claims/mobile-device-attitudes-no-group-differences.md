@@ -70,4 +70,4 @@ Mann-Whitney U test comparing scientific- and literary-baccalaureate BEES studen
 - [Pre-service teachers with a scientific baccalaureate hold significantly more positive attitudes toward integrated STEM education than those with a literary baccalaureate](scientific-baccalaureate-more-positive-stem-attitudes.md) — related
 - [Moroccan pre-service elementary teachers hold generally neutral attitudes toward integrated STEM education, with low self-confidence in implementing it](bees-students-neutral-attitudes-integrated-stem.md) — related
 - [Posttest attitude differences between experimental and control groups did not vary by gender](mesnevi-values-education-no-gender-difference.md) — related
-- [Male participants were more familiar with mobile device use than female participants](boys-more-familiar-mobile-devices-than-girls.md) — reports the opposite
+- Male participants were more familiar with mobile device use than female participants — reports the opposite

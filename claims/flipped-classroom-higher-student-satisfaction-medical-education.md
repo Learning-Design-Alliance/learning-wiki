@@ -9,12 +9,12 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-05
+source_checked: 2026-12-23
 sources:
-  - id: de-azevedo-cardoso-t-2025
+  - id: spaic-et-al-2025
     resource: "https://doi.org/10.2196/60757"
-    title: "de Azevedo Cardoso T, Aung H H, Yeh W-Y, Ozdamli F, Ignjatovic A, Spaic D, Bukumiric Z, Rajovic N, Markovic K, Savic M, Milin-Lazovic J, Grubor N, Milic N, Stanisavljevic D, Despotovic A, Bokonjic D, Vladicic Masic J, Janicijevic V, Masic S, Milic N. (2025). The Flipped Classroom in Medical Education: Systematic Review and Meta-Analysis. Journal of Medical Internet Research. https://doi.org/10.2196/60757"
-    author: de Azevedo Cardoso T, Aung H H, Yeh W-Y, Ozdamli F, Ignjatovic A, Spaic D, Bukumiric Z, Rajovic N, Markovic K, Savic M, Milin-Lazovic J, Grubor N, Milic N, Stanisavljevic D, Despotovic A, Bokonjic D, Vladicic Masic J, Janicijevic V, Masic S, Milic N.
+    title: "Spaic, D., Bukumiric, Z., Rajovic, N., Markovic, K., Savic, M., Milin-Lazovic, J., Grubor, N., Milic, N., Stanisavljevic, D., Despotovic, A., Bokonjic, D., Vladicic Masic, J., Janicijevic, V., Masic, S., & Milic, N. (2025). The Flipped Classroom in Medical Education: Systematic Review and Meta-Analysis. Journal of Medical Internet Research. https://doi.org/10.2196/60757"
+    author: "Spaic, D., Bukumiric, Z., Rajovic, N., Markovic, K., Savic, M., Milin-Lazovic, J., Grubor, N., Milic, N., Stanisavljevic, D., Despotovic, A., Bokonjic, D., Vladicic Masic, J., Janicijevic, V., Masic, S., & Milic, N."
     q: 3
     i: 2
     kind: quant-synthesis
@@ -25,16 +25,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Across 27 observational and randomised studies with 5,842 participants, students in flipped classrooms reported significantly higher satisfaction than students taught traditionally (SMD 0.82, 95% CI 0.45-1.19, P<.001; RCTs alone 0.69), but heterogeneity was very high (I² = 97.8%) and the trim-and-fill adjustment for publication bias attenuated the estimate to SMD 0.07 (95% CI −0.40 to 0.54; P = .76). [→ de Azevedo Cardoso T 2025](#de-azevedo-cardoso-t-2025)
+`q3 i2` Across 27 observational and randomised studies with 5,842 participants, students in flipped classrooms reported significantly higher satisfaction than students taught traditionally (SMD 0.82, 95% CI 0.45-1.19, P<.001; RCTs alone 0.69), but heterogeneity was very high (I² = 97.8%) and the trim-and-fill adjustment for publication bias attenuated the estimate to SMD 0.07 (95% CI −0.40 to 0.54; P = .76). [→ Spaic et al. 2025](#spaic-et-al-2025)
 
 ## Evidence
 
-### de Azevedo Cardoso T 2025
+### Spaic et al. 2025
 
-de Azevedo Cardoso T, Aung H H, Yeh W-Y, Ozdamli F, Ignjatovic A, Spaic D, Bukumiric Z, Rajovic N, Markovic K, Savic M, Milin-Lazovic J, Grubor N, Milic N, Stanisavljevic D, Despotovic A, Bokonjic D, Vladicic Masic J, Janicijevic V, Masic S, Milic N. (2025). The Flipped Classroom in Medical Education: Systematic Review and Meta-Analysis. Journal of Medical Internet Research. https://doi.org/10.2196/60757
+Spaic, D., Bukumiric, Z., Rajovic, N., Markovic, K., Savic, M., Milin-Lazovic, J., Grubor, N., Milic, N., Stanisavljevic, D., Despotovic, A., Bokonjic, D., Vladicic Masic, J., Janicijevic, V., Masic, S., & Milic, N. (2025). The Flipped Classroom in Medical Education: Systematic Review and Meta-Analysis. Journal of Medical Internet Research. https://doi.org/10.2196/60757
 
 `q3 · i2` · `quant-synthesis · r2`
 

@@ -48,3 +48,4 @@ Subgroup analysis of teacher-rated SDQ Emotional Symptoms among at-risk children
 - [Paths Secondary Sel Gains At Risk Children](paths-secondary-sel-gains-at-risk-children.md)
 - [Usual school provision outperformed PATHS on the primary outcomes of teacher-rated peer problems and emotional symptoms](paths-primary-effects-favoring-usual-provision.md) — related
 - [Usual school provision outperformed PATHS on cooperation and conduct problems among children classified as at-risk at baseline](paths-secondary-effects-favoring-usual-provision-at-risk.md) — related
+- [The universal SEL program Passport showed no statistically significant intention-to-treat effect on children's internalizing symptoms compared with the usual school curriculum](passport-no-effect-internalizing-symptoms.md) — related

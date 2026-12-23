@@ -54,3 +54,4 @@ Authors' discussion of the same retrospective cohort results: the class with uni
 - Overfilling-related inadequacy was most frequent in the Class of 2022 (30.3%) and underfilling-related inadequacy in the Class of 2024 (27.4%) — related
 - [Adequacy of root canal treatments differed statistically significantly across graduation years (p = 0.049, Cramér's V = 0.156)](rct-adequacy-differs-across-graduation-cohorts.md) — a broader claim this one bears on
 - [The 2020 COVID-19 cohort with reduced simulation exposure scored among the lowest on the summative exam, but reduced practice alone cannot be blamed](covid-2020-reduced-simulation-lowest-exam.md) — related
+- [Descriptively, more hybrid-group students agreed that training prepared them for clinical practice, but the live-demonstration group most often rated training duration sufficient](hybrid-highest-readiness-perceptions-descriptive.md) — related

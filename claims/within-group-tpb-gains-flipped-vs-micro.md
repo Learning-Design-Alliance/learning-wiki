@@ -9,6 +9,7 @@ generated:
   at: 2026-12-23
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: maryam-dehghanipour-2026
     resource: "https://doi.org/10.1038/s41598-026-77875-x"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Maryam Dehghanipour 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
@@ -38,7 +39,7 @@ Maryam Dehghanipour, Atefeh Ahmadi, Firoozeh Mirzaee, Masaudeh Babakhanian, Masu
 
 `q2 · i?` · `causal · r1`
 
-Paired t-test comparisons at baseline and four weeks post-intervention in the same two-campus study. The paired analyses showed "significant increases in all TPB construct scores in the flipped classroom group," while microlearning's gains were limited to attitude and behavioral intention; only p-values are printed.
+Paired t-test comparisons at baseline and four weeks post-intervention in the same two-campus study. The paired analyses showed "significant increases in all TPB construct scores in the flipped classroom group," while microlearning's gains were limited to attitude and behavioral intention; means, standard deviations, t and p values are printed, but no effect size.
 
 > "Within-group comparisons using paired t-tests showed significant increases in all TPB construct scores in the flipped classroom group, whereas significant increases in the microlearning group were observed only for attitude and behavioral intention."
 

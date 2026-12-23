@@ -102,6 +102,7 @@ Self-regulation instruction has consistent positive effects on academic performa
 - [Embed McR monitoring-and-evaluation practice in the last 10 minutes of each subject-matter session](mcr-end-of-session-monitoring-evaluation-strategy.md)
 - [Embed or non-embed support devices based on evidence about device functionality and learner self-regulation](embed-non-embed-support-devices-by-self-regulation.md)
 - [Structure chatbot vocabulary sessions around explicit self-regulated learning strategies](chatbot-srl-session-structure-strategy.md)
+- [Grounding metacognitive strategy training in authentic vocational tasks with teacher modeling and structured peer feedback](authentic-vocational-tasks-metacognitive-training-strategy.md)
 
 ## Examples
 **Zimmerman & Campillo's cycle in writing instruction** — Students plan (set goals for audience and structure), draft with self-monitoring checklists, and revise after self-evaluation against criteria; the Self-Regulation Strategy Development model (SRSD) for writing has strong experimental support across grade levels.

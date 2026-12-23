@@ -71,3 +71,4 @@ Pearson correlations (Table 3) in the same survey; the obstacles–achievement c
 - [Learning outcome correlates positively with learning flow and distance e-learning satisfaction and negatively with social-evaluative anxiety in nursing students](correlations-learning-outcome-flow-satisfaction-anxiety.md) — related
 - [Distance e-learning satisfaction mediates the relationship between learning flow and learning outcomes in nursing students during the COVID-19 pandemic](de-ls-mediation-learning-flow-outcomes-nursing.md) — related
 - [Perceived learning achievement during COVID-19 online physics study is positively correlated with self-organization skills and communication abilities](communication-self-organization-correlate-with-perceived-achievement.md) — related
+- [Satisfaction with morning training correlated negatively with pharmacokinetics score gains but positively with ultrasound score gains](morning-satisfaction-score-gain-mixed-correlation.md) — related

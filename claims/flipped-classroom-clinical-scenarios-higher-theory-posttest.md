@@ -57,3 +57,4 @@ Semi-experimental pre-test/post-test study with two groups of 30 medical student
 - [Flipped learning effects are significantly larger in practical subjects than in theoretical subjects (Q = 13.59, p < 0.001)](subject-type-moderates-flipped-learning-effect.md) — related
 - [Flipped classroom teaching significantly improves medical students' physiology final exam scores compared with traditional lecture teaching](fc-improves-physiology-exam-scores.md) — a broader claim this one bears on
 - [In a flipped anatomy course, students outperformed conventionally taught peers on assessment items assessing higher levels of cognition but not on knowledge items](fc-anatomy-higher-cognition-items.md) — related
+- [Classroom-setting ECE with physician involvement produced no significant difference in gastrointestinal physiology posttest scores or excellence rates versus flipped-classroom teaching](ece-classroom-posttest-no-difference.md) — related

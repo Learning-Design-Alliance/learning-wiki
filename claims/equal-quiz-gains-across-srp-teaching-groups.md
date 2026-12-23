@@ -65,3 +65,4 @@ Analysis of identical pre- and after-class quizzes for all 178 participants in a
 - [Within-group paired comparisons showed statistically significant knowledge and attitude gains in the online education group but no statistically significant improvement in the traditional learning group.](online-group-significant-gains-traditional-no-gains-standard-precautions.md) — reports the opposite
 - [Post-test and final scores showed no statistically significant difference between the design thinking and traditional learning groups](dt-tl-posttest-final-no-significant-difference.md) — related
 - [Analysis competence improved significantly from pretest to posttest across all three reflection formats](global-analysis-competence-gains-praxissemester.md) — related
+- [Scores rose significantly from pretest to immediate posttest after both the case-based panel sessions and the didactic lectures (p < 0.0001)](cbpd-cm-and-dl-pre-post-gains.md) — related

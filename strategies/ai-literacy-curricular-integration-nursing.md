@@ -58,6 +58,7 @@ The article recommends that nursing curricula address specific educational needs
 - [Integrate digital health and informatics longitudinally into a compulsory course throughout nursing education, tailored by year and competency framework](longitudinal-digital-health-integration-nursing-curriculum.md)
 - [Embed digital intelligence competencies throughout authentic clinical learning activities rather than as a separate technical module](embed-digital-intelligence-in-authentic-clinical-activities.md)
 - [Integrate the automated Kano classification tool into UX design curricula as a complement to the affinity diagram](integrate-kano-tool-into-ux-curricula.md)
+- [Add targeted instructional modules focused on AI responsibility and accountability frameworks](targeted-ai-accountability-training-modules-strategy.md)
 
 ## Examples
 -

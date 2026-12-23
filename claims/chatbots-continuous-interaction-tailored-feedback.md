@@ -50,3 +50,4 @@ The review reports, from the literature it surveys, that chatbots "have been rec
 - [AI chatbots enable flexible personalized learning by adapting teaching strategies to individual student needs](chatbot-flexible-personalized-learning.md) — possibly the same claim (merge candidate)
 - [EFL learners perceive AI-mediated instruction as engaging, personalized, anxiety-reducing, and empowering for autonomous learning](learner-perceptions-ai-engagement-personalization.md) — related
 - [Students experienced chatbot-integrated IDLE as more interactive, engaging, and personalized than traditional out-of-class resources](chatbot-idle-interactivity-personalization-experience.md) — a narrower finding that bears on this claim
+- The chatbot provided broader, more flexible, personalized practice opportunities and instant feedback unavailable in conventional learning — possibly the same claim (merge candidate)

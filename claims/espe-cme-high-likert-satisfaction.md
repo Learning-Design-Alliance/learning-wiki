@@ -93,3 +93,5 @@ Descriptive analysis of 5-point Likert responses from the mandatory postcourse s
 - Participants reported high satisfaction with the micro-feedback workshop, rating all 22 workshop feedback items at 4 or higher on a 5-point scale — related
 - Process and outcome qualities of the PD modules, coaching, and school consultancy were rated positively by participants — related
 - [Teachers rated the DilDav program highly on a 13-item satisfaction survey, with an overall mean of 4.33 on a five-point scale](dildav-pilot-satisfaction-survey-4-33.md) — related
+- Students held very positive perceptions of the gamified CEFR-aligned program, with an overall mean of 4.50 on a 5-point scale — related
+- [In a 20-participant usability study, 3D visualization items scored well above the neutral midpoint for clarity, intuitiveness, motivational value, and comparative efficiency](3d-visualization-usability-above-midpoint.md) — related

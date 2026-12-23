@@ -55,6 +55,7 @@ The article's forward-looking design recommendations for immersive co-creation: 
 
 - [Improve UI consistency and network system before scaling VR classroom use](improve-ui-consistency-vr-classroom.md)
 - [Engage students as co-authors, co-researchers, and co-designers of educational praxis with staff](students-as-co-authors-co-researchers-co-designers.md)
+- [Design accompanying measures such as gradual immersion progressions or adaptive systems regulating cognitive load in real time](gradual-immersion-adaptive-cognitive-load-regulation-vr.md)
 
 ## Examples
 -

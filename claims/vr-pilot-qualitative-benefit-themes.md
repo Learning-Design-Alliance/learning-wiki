@@ -134,3 +134,9 @@ Braun and Clarke thematic analysis of two post-course focus groups (five and six
 - [VR-group students qualitatively perceived greater understanding, motivation, immersion, and reduced anticipatory anxiety for LP OSCE preparation](vr-positive-perceived-educational-value-qualitative.md) — related
 - Qualitative focus-group themes on immersion, interaction, and conceptual clarity converged with the quantitative gains — related
 - VR-group participants reported enhanced realism, professional confidence, reflective thinking, and decision-making in qualitative findings — related
+- [Interviewed blended-group students report three benefits: pre-lab micro-lectures aiding readiness, rotations deepening understanding, and clinical cases increasing motivation](blended-lab-interviews-readiness-rotations-cases.md) — related
+- The SAM is perceived by students as contributing to a realistic environment with high satisfaction (pilot study) — related
+- [Social work students in a class using a 15-minute immersive VR home-visit scenario rated their perspective-taking higher afterwards than students in a class reading the same case as text](vr-training-greater-perspective-taking-gains.md) — related
+- [Thematic analysis of cadets' reflections yields three themes: theory–practice integration, confidence and professional readiness, and safety awareness and teamwork](onboard-training-reflections-three-themes.md) — related
+- [Participants valued peer-to-peer discussion in the tutorials, reporting that peer exchange promoted reflection and engagement](peer-discussion-valued-in-ppi-tutorials.md) — related
+- [Social work students in a class using a 15-minute immersive VR home-visit scenario rated their empathic concern higher afterwards than students in a class reading the same case as text](vr-training-greater-empathic-concern-gains.md) — related

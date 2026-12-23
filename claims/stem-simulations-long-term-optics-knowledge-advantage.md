@@ -51,3 +51,4 @@ Student's t-test for independent samples on post-test II scores, months after in
 - [Practical integrated STEM workshops favour STEM content learning of trainee primary teachers more than traditional expository teaching](stem-workshops-improve-trainee-teacher-knowledge.md) — related
 - [Practical STEM workshops raise trainee primary teachers' teaching self-efficacy more than traditional expository teaching](stem-workshops-raise-trainee-teacher-self-efficacy.md) — related
 - [Trainee primary teachers show low and equivalent prior knowledge of basic optics, with pre-test averages near 4.4 out of 10 in both groups](trainee-teachers-low-prior-optics-knowledge.md) — related
+- [Students taught bio-inspired optics with the LENS activity scored significantly higher on the post-test than students taught with traditional methods](lens-activity-significant-posttest-difference.md) — related

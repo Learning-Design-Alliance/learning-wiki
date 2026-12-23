@@ -50,3 +50,4 @@ Independent samples t-tests on OSCE scores of 3,710 undergraduates at one Guangz
 - [OSCE performance differs by specialty in physical examination, basic operational skills, auxiliary examination analysis, and case analysis, with clinical medicine students outperforming anesthesiology students](osce-specialty-differences-four-modules.md) — related
 - [Female medical undergraduates had higher total EI scores than males](females-higher-ei-scores-medical-undergraduates.md) — related
 - [Female graduating medical students had significantly higher clinical competence scores than male students](female-medical-students-higher-competence-ethiopia.md) — possibly the same claim (merge candidate)
+- [OSCE gender differences: males scored higher on theory, females scored higher on Medical History Collection, Basic Operational Skills and total OSCE score](osbc-osce-gender-differences.md) — reports the opposite

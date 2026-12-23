@@ -87,6 +87,8 @@ The article conceptualizes asynchronous videos not merely as supplementary resou
 - [Nursing educators should build their own online micro-video resources matched to their teaching content and learners](educator-built-online-microvideo-resources.md)
 - [Add structured theoretical summaries and targeted moderator training to case-discussion courses](ccd-improvements-summaries-moderator-training.md)
 - [Schedule 360° video observation before hands-on practice so classroom time is used for supervised practice and feedback (flipped learning)](flipped-360-video-before-hands-on-practice.md)
+- [Use e-learning preparation within a blended-learning flipped classroom, retaining hands-on training under direct instructor supervision](elearning-flipped-classroom-blended-strategy.md)
+- [Deliver QI education as an interactive, hands-on workshop during clinical rotations](interactive-hands-on-qi-workshop-strategy.md)
 
 ## Examples
 -

@@ -51,6 +51,7 @@ A concrete, implementable evaluation recipe drawn from the study: develop a ques
 - [Five-step iterative co-design process for developing edtech evaluation criteria with learners and vendors](five-step-codesign-badge-development-process.md)
 - [Use a designed checklist to compare multiple language learning websites qualitatively and quantitatively before adopting them for autonomous learning](checklist-comparison-of-language-websites-strategy.md)
 - [Evaluate children's mobile learning applications by observing children of different age groups as they respond to, comprehend, and independently use the applications.](observe-children-age-groups-independent-app-use.md)
+- [Evaluate chatbot-supported language learning with pretest–posttest scores plus engagement questionnaires and behavioral observation](evaluate-chatbot-with-pretest-posttest-and-engagement.md)
 
 ## Examples
 -

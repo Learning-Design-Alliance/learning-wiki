@@ -114,6 +114,8 @@ The SFA® staff development model "emphasizes a relatively brief initial trainin
 - [Train classroom teachers through group-matched virtual courses plus weekly in-school monitoring before PAL and PAB delivery](erguer-teacher-training-virtual-courses.md)
 - [Deliver school-based PA programs with autonomy-supportive coaching and standardized session plans to support fidelity](autonomy-supportive-standardized-delivery-strategy.md)
 - [Facility-based peer-to-peer practice with peer cards plus mentorship visits every 3 months after initial training](peer-card-practice-plus-3-month-mentorship-strategy.md)
+- [Design and implement science-teacher professional development as a structured sequence of initial workshops, ongoing learning communities, facilitator feedback, and instructional materials](structured-science-pd-design-sequence.md)
+- [Deliver combined motor interventions through a kindergarten training plus home extension model with parental coaching](kindergarten-home-extension-combined-motor-intervention.md)
 
 ## Examples
 -

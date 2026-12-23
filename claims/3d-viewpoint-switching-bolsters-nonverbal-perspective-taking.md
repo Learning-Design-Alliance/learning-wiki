@@ -52,3 +52,4 @@ Representative excerpt from one triad's discussion of a time-calculation lesson:
 - [The student-centered shift in reflective discussion between Sessions #1 and #3 remained only in the experimental condition, with a medium effect size](student-centered-shift-persisted-only-experimental-group.md) — related
 - [Combining tangible puppets as mediating manipulatives with 3D manipulable animations fostered immediate transfer of imaginary students' perspectives in microteaching role-plays](puppets-3d-manipulatives-perspective-taking-transfer.md) — related
 - Metacognitive tools represent the state of interaction via a set of key indicators — a broader claim this one bears on
+- Most iVR participants reported that manipulating 3D objects and changing their viewpoint enhanced their learning and interest in the material. — related

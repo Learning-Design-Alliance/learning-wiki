@@ -48,3 +48,4 @@ Analysis of the same chat protocols using a score-to-questions ratio, where a ra
 - [Achieved history scores do not differ significantly between the open chatbot and the constrained chat system](history-scores-no-significant-difference.md) — related
 - [Students correctly diagnose significantly more patient cases in the open-chatbot serious game than in the constrained-chat serious game](open-chatbot-more-correct-diagnoses.md) — related
 - [Students ask significantly more history-taking questions in an open chatbot than in a constrained chat system, with a weak effect size](open-chatbot-more-questions-than-constrained.md) — related
+- [Students asked slightly more questions in the second EMERGE session than in the first, which the authors suggest may explain the higher scores; DIVINA question counts did not change significantly](emerge-gain-traced-to-increased-question-amount.md) — related

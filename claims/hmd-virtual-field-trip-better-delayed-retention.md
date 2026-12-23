@@ -80,3 +80,5 @@ Independent-samples t-test (Hypothesis 5) on the delayed posttest after the full
 - [The developed IVR learning object outperformed a certified 2D desktop interactive learning object on all WBLT constructs (learning, design, engagement) with statistically significant differences](ivr-lo-outperforms-2d-lo-wblt.md) — related
 - [Passive 360° video via HMD does not confer a significant physical-exam performance advantage over 2D computer displays in a randomized pilot study of 19 students](360-hmd-no-advantage-over-2d-physical-exam.md) — related
 - [VR-supported physiology students significantly outperformed dissection-lab controls in post-practice assessment and 15-day retention (p < 0.001)](vr-physiology-outperformed-dissection-post-and-retention.md) — related
+- [IVR-supported pupils performed better on delayed recall and transfer tests than the traditional-instruction group](ivr-delayed-recall-transfer-advantage.md) — related
+- [Patients awaiting coronary angiography who watched an educational video in VR reported lower anxiety afterwards than patients who watched it in 2D on a tablet](vr-video-reduces-pre-cag-anxiety-more-than-2d-video.md) — related

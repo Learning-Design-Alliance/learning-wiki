@@ -72,3 +72,4 @@ Repeated measures MANOVA on ODD/CD scales, PedsQL Psychosocial Health, and HSQ s
 - [Teacher-rated executive functioning improved across both groups over the four weeks, a trend the authors attribute to the schoolwide social skills curriculum](ef-main-effect-time-both-groups.md) — related
 - [Parent and teacher ratings of attention problems improved over time in both groups, with no significant group or interaction effects](behavior-problem-ratings-time-effects-no-group-effect.md) — related
 - [OST was superior to the performance-based intervention PATHKO only on parent-rated organizational functioning, with the treatments largely comparable on other outcomes](ost-pathko-differ-only-parent-coss.md) — related
+- [Caregiver-rated executive function scores improved over time in the SEL intervention group compared to the control group in a pilot cluster-randomized trial](sel-program-caregiver-rated-ef-gains-pilot-rct.md) — reports the opposite

@@ -68,6 +68,7 @@ Because RCDP improved immediate but not one-year forceps skill performance, the 
 - [Train nearly all eligible personnel and provide at least yearly refresher training to sustain behavior change](train-near-all-personnel-yearly-refreshers.md)
 - [Combine structured Active learning with spaced reinforcement to support longer-term retention](active-learning-spaced-reinforcement-strategy.md)
 - [Provide long-term post-training support mechanisms such as online forums or booster sessions to maintain parents' mediation skills](post-training-booster-support-for-parents.md)
+- [Extend follow-up and add parental involvement and environmental reinforcement to sustain physical activity gains from health game interventions](parental-support-extended-followup-for-pa-games.md)
 
 ## Examples
 -

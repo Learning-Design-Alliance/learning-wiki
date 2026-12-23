@@ -53,3 +53,4 @@ Semi-structured interviews with 4 standardized patients after their first DRE tr
 - [Most standardized patients experienced no embarrassment during DRE training, attributing this to professional implementation and a pleasant atmosphere](sp-dre-training-low-embarrassment.md) — related
 - [SPs would not change the training concept overall but wished for more repetitions and practice of the DRE](sp-dre-wish-for-more-repetitions.md) — related
 - [SPs feel well prepared for their first student teaching assignment but fear privacy invasion and inauthentic examination situations](sp-dre-assignment-privacy-authenticity-fears.md) — related
+- [Interest in general international affairs was not necessarily why students joined a virtual exchange, and it did not change after the programme](general-international-affairs-interest-unchanged.md) — related

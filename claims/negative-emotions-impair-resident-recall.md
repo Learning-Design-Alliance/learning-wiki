@@ -48,3 +48,5 @@ Learning outcomes measured by a free recall test scored against an 84-item answe
 - [Residents primed with negative emotions spend significantly less time studying a scientific text than controls](negative-emotions-reduce-resident-study-time.md) — related
 - [Emotional valence benefited narrative recall: negative narratives were recalled best and neutral narratives worst (Study 1)](emotional-valence-benefits-narrative-recall-study1.md) — reports the opposite
 - [Negative emotions did not reduce residents' self-reported cognitive engagement with the learning task](negative-emotions-no-engagement-difference.md) — related
+- [Vicarious exposure to mistreatment lowers novice medical students' free recall of a scientific text](vicarious-mistreatment-lowers-novice-recall.md) — a narrower finding that bears on this claim
+- [Negative effects of mistreatment on learning extend to novice students who only witness the mistreatment of a more senior colleague](mistreatment-effect-extends-to-novice-observers.md) — related

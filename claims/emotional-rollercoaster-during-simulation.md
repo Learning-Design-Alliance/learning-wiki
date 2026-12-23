@@ -76,3 +76,4 @@ The review reports, citing Fraser and McLaughlin (2018), a survey study of medic
 - [Students' affective responses to project struggles and successes are complex, making POS emotive scale responses difficult to interpret](complex-affect-complicates-emotive-scales.md) — related
 - [Practical STEM workshops significantly increase positive emotions and decrease negative emotions towards STEM in trainee primary teachers](stem-workshops-improve-trainee-teacher-emotions.md) — related
 - [Across both training conditions, positive affect increased and negative affect decreased from before to after instruction](positive-affect-increased-negative-decreased-after-instruction.md) — related
+- [Positive emotions were slightly more frequent during the VAD session while negative emotions predominated after the scenario, and personal self-reflection rose markedly after VAD](vad-emotional-reactions-pattern.md) — related

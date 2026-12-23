@@ -53,6 +53,7 @@ The authors propose that combining modalities could extend ultrasound education 
 - [Deliver patient communication training virtually and build an institution-independent virtual training network](virtual-training-network-patient-communication-medphys.md)
 - [Use regional simulation centres and in-situ simulation to overcome cost and resource barriers to SBMT](regional-and-in-situ-simulation-cost-sharing-strategy.md)
 - [Design recommendations for a contextually appropriate sim-IPE module in resource-constrained settings](sim-ipe-module-design-recommendations.md)
+- [Delivering a leadership course to busy residents as offline half-hour educational podcasts with follow-up and oral pop quizzes](offline-podcast-leadership-course-strategy.md)
 
 ## Examples
 -

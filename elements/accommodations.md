@@ -13,7 +13,7 @@ generated:
 # Accommodations
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 6 studies (4 review, 1 causal, 1 design), `q2`–`q3` · 0 of 6 report an effect size · 3 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 mixed) · 7 studies (4 review, 2 causal, 1 design), `q2`–`q3` · 1 of 7 report an effect size · 4 claims rest on one study
 
 ## Description
 Accommodations are changes to *how* students access instruction and demonstrate learning — extended time, alternative formats, assistive technology, preferential seating, chunked assignments — that level the playing field without altering the construct being assessed or the learning goal. They are distinguished from *modifications*, which change what is taught or expected. Accommodations function as targeted barrier removal: the designer identifies where a fixed presentation or response format disadvantages a learner and provides an alternate route to the same outcome.
@@ -57,6 +57,7 @@ Accommodations improve access and performance for learners whose needs conflict 
 - [Screen reader choice affects time and effort for accessing math: JAWS users completed a quadratic-equation task faster than NVDA users](../claims/screen-reader-effort-quadratic-equation-bvi.md) [~W]
 - [A blind student using an audio-converting measurement device obtained a linear thermal expansion coeﬃcient for aluminum within the expected range](../claims/blind-student-audio-device-thermal-expansion-within-range.md) [+W] — attached 2026-11-18 from O. Negrete et al. (2020), which proposed "Arduino-based photogate and segmented-disk device converting dial-indicator readings into audible beeps and vocalized millimeters"; tests this page's relationship.
 - [Adaptive laboratory equipment such as 3D models and speech-activated gadgets greatly enhances self-directed learning among students with visual impairments](../claims/adaptive-lab-equipment-enhances-self-directed-learning.md) [+W] — attached 2026-12-23 from Mariappan M et al. (2025), which proposed "Adaptive laboratory equipment: 3D models and speech-activated gadgets for visually impaired students".
+- [TTS produces a significantly larger comprehension gain for autistic children with co-occurring dyslexia (+19.4 points) than for autistic children without dyslexia (+8.6 points)](../claims/tts-larger-gain-asd-dyslexia-than-asd-only.md) [+W] — attached 2026-12-23 from Emer Ní Mhurchú et al. (2026), which proposed "ClaroRead TTS accommodation with synchronised word-by-word highlighting and adjustable speed"; tests this page's relationship.
 
 ## Related Elements
 - [Choice Boards](choice-boards.md) — a structured way to offer response-format accommodations without individual negotiation

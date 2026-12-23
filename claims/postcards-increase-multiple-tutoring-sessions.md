@@ -50,3 +50,4 @@ Same randomized experiment with the outcome redefined as attending more than one
 - [Chatbot outreach increased supplemental instruction tutoring attendance by about two percentage points, mediating a small share of the grade effect](chatbot-increases-tutoring-attendance.md) — related
 - [Attendance at offered SI sessions is low and highly variable: on average 2.3 of 7 sessions, with 29% never attending](si-attendance-low-variable.md) — related
 - [Similar take-up among early and late course registrants suggests the postcard effect was not due to reduced procrastination](no-procrastination-channel-takeup.md) — related
+- Positive attendance correlations within the nudged group suggest a habit-forming effect of consistent reminders — related

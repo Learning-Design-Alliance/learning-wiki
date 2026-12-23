@@ -47,3 +47,4 @@ Simulation evaluation in which one expert thoracic surgeon with over 15 years of
 ## Related Claims
 - [Residents trained on a high-fidelity 3D-printed lung model scored higher on a posttraining thoracic anatomy test than residents trained on an FLS box trainer](lung-model-higher-posttraining-anatomy-scores.md) — related
 - [3D-printed pediatric chest model with embedded force sensors distinguished skill levels where a conventional box trainer did not](takazawa-chest-model-skill-differentiation.md) — related
+- [Health care workers' realism ratings did not differ significantly between a 3D-printed venipuncture arm and a commercial arm](3d-printed-arm-equal-perceived-realism.md) — related

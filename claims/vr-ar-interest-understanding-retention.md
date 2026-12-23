@@ -53,4 +53,4 @@ The review's concluding synthesis of the 33 analyzed articles. The authors state
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — related
 - [The virtual learning resource was feasible and perceived as more engaging than traditional teaching in a 12-student pilot](vr-resource-feasibility-pilot-engagement.md) — related
 - [Students reported that the flipped classroom with clinical scenarios helped them remember material longer and achieve deeper understanding of basic and clinical science concepts](flipped-scenario-deeper-understanding-student-report.md) — related
-- [VR-enhanced physics instruction increased student engagement and conceptual understanding of body acceleration](vr-instruction-engagement-conceptual-understanding.md) — a narrower finding that bears on this claim
+- VR-enhanced physics instruction increased student engagement and conceptual understanding of body acceleration — a narrower finding that bears on this claim

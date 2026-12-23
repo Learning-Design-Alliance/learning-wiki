@@ -68,3 +68,4 @@ Contextual and structural barriers theme from the workshop. References to attend
 - [Technical and infrastructure deficiencies, including unreliable internet, outdated devices, and lack of IT support, hinder consistent digital integration](infrastructure-deficiencies-hinder-digital-integration.md) — related
 - [Unreliable internet connectivity, power outages, and outdated hardware disrupted AI-assisted ESL instruction in under-resourced schools](infrastructure-barriers-ai-esl-pakistan.md) — related
 - [Personal device access is the strongest differentiator of digital reading behaviors](device-access-differentiates-digital-reading-behaviors.md) — related
+- Uneven devices and internet access were reported to make results of AI-supported history lessons inconsistent, with rural students said to gain comparably when tools were accessible — related

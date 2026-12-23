@@ -59,6 +59,7 @@ The article recommends that "academic support systems could integrate psychoeduc
 - [Faculty should consider assessment impact on student stress and provide coping support such as counselling and stress management programmes](faculty-support-student-assessment-coping.md)
 - [Implement support and counseling programs that raise satisfaction and motivation, and integrate engagement-promoting activities into learning experiences](support-counseling-programs-for-engagement-and-retention.md)
 - [Integrate CBI stress-coping principles into university curricula and student support services](integrate-cbi-stress-coping-university-curriculum-policy.md)
+- [Support students' coping after disturbing episodes rather than asking them to suppress emotions](coping-support-after-disturbing-episodes.md)
 
 ## Examples
 -

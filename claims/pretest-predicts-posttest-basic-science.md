@@ -49,3 +49,4 @@ Same pilot randomised ANCOVA study of 30 students. The pretest covariate effect 
 - Pretest (initial achievement) covariate significantly predicted posttest physics achievement — related
 - [Lower pre-test exploratory levels predicted greater gain scores, with the covariate significantly predicting difference scores](inquiry-preschool-science-pretest-covariate-gain.md) — related
 - [Posttest learning outcomes and religious character correlate with pretest scores, with the pretest covariate significant for both outcomes](pretest-covariate-significant-both-outcomes.md) — related
+- Pretest and posttest UDRU-ET scores were strongly positively correlated among the 33 students (r = 0.980) — a narrower finding that bears on this claim

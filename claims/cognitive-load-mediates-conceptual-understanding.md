@@ -54,3 +54,4 @@ Regression-based mediation (PROCESS) with cognitive load as mediator between Too
 - [Self-regulated learning moderates the indirect effect of AI use on critical thinking through cognitive load](srl-moderates-indirect-ai-effect.md) — related
 - [Germane cognitive load fully mediates the effect of information-search tool on justification quality (exploratory analysis)](germane-load-mediates-tool-effect-on-justification-quality.md) — related
 - [Experimentation skills did not mediate the relationship between student characteristics and conceptual knowledge posttest scores](experimentation-skills-no-mediation-posttest.md) — reports the opposite
+- [Self-rated cognitive load statistically accounted for part of the difference in conceptual post-test scores between dynamic-representation and traditional instruction](cognitive-load-partial-mediation-dmr.md) — related

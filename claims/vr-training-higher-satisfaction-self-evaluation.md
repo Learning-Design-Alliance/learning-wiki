@@ -67,4 +67,6 @@ Primary outcome domains F and G in the within-participants comparison of 20 stud
 - [Immersive VR-based teaching significantly improved immediate cognitive learning outcomes for identifying computer hardware components in a single-group study of 12 students](vr-immersive-teaching-improved-hardware-cognition-immediate.md) — related
 - [The VR sample group's scores were significantly higher at post-test than pre-test (mean 5.88 to 9.25), based on a within-group pre-test/post-test comparison](vr-sample-significant-prepost-gain.md) — related
 - [Students rated the immersive VR flight-simulation experience higher than the desktop experience on realism, immersion/usability, satisfaction/value, and overall training quality](vr-flight-sim-favorable-experience.md) — related
-- [Learner satisfaction with VR teaching media on the human body organ system is at a high level](vr-media-high-satisfaction-fifth-grade.md) — related
+- Learner satisfaction with VR teaching media on the human body organ system is at a high level — related
+- [Farmers trained with VR reported higher satisfaction with the training experience than farmers trained with conventional methods](vr-training-higher-satisfaction-farmers.md) — possibly the same claim (merge candidate)
+- [Swiss farmers receiving VR-based agricultural training scored higher on an agricultural skills test than farmers receiving conventional training](vr-training-higher-skills-test-swiss-farmers.md) — related

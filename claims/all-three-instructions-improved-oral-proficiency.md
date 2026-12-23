@@ -47,3 +47,5 @@ Wilcoxon Signed Ranks Tests on IELTS Style Interview pretest-posttest scores for
 ## Related Claims
 - [Flipped classroom instruction produced higher oral proficiency posttest scores than both unplugged and conventional instruction among upper-intermediate EFL learners](fcm-outperforms-ucm-control-oral-proficiency.md) — related
 - [On the paper-based oral comprehension exam, FCM instruction was most successful, and unplugged instruction was more effective than control instruction](fcm-paper-based-exam-outperformed.md) — related
+- [Subject-verb agreement scores were significantly higher after five days of ChatGPT practice than before it, in one group with no comparison (Wilcoxon p < .001)](wilcoxon-significant-improvement-chatgpt-grammar.md) — related
+- [Senior high school students' mean subject-verb agreement scores rose from 15.6 (Fair) to 21.4 (Good) over five days of ChatGPT practice, with no comparison group](chatgpt-practice-mean-score-gain-subject-verb-agreement.md) — related

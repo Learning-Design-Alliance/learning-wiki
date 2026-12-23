@@ -60,9 +60,11 @@ Cultural Exchange Kits are a form of identity-affirming, artifact-based learning
 6. **Reflect**: close with individual reflection or discussion connecting the kits to generalizations about culture — similarity, variation, and change over time.
 
 ## Related Strategies
+
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — kit creation surfaces students' home knowledge as a learning asset
 - [Act It Out](../strategies/act_it_out.md) — an alternative embodied mode for sharing cultural practices such as dances, games, or greetings
 - [Active Listening](../strategies/active-listening.md) — the audience-side skill that makes exchange respectful and substantive
+- [Structure a short virtual exchange as synchronized country lectures plus small multicultural group work with presentations, designed with the ARCS motivation model](arcs-structured-lecture-groupwork-virtual-exchange.md)
 
 ## Related Elements
 - [Check-In](../elements/check-in.md) — establishes the emotional safety needed before identity-relevant sharing

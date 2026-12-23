@@ -60,3 +60,4 @@ Paired t-test in the intervention group (n = 133) of the experimental study, com
 - [Burnout (exhaustion and cynicism) decreased in both the intervened group and the stressed control group, but not the healthy control group](burnout-decreased-in-intervened-and-stressed-controls.md) — related
 - [VR-based preoperative education is associated with statistically significant decreases in emotional exhaustion and increases in personal accomplishment among new nurses](vr-education-reduces-emotional-exhaustion-improves-accomplishment.md) — related
 - [VR-based preoperative education shows no statistically significant change in depersonalization](vr-education-depersonalization-unchanged.md) — related
+- [Focus group students said back-to-back tutorials close to exams left them mentally exhausted and less able to take part](back-to-back-tutorials-fatigue-reduced-efficacy.md) — related

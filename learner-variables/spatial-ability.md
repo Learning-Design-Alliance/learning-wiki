@@ -13,7 +13,7 @@ generated:
 # Spatial Ability
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 173 claims (116 show a difference, 33 mixed, 24 no difference) · 108 studies (52 causal, 29 associational, 13 review, 9 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 29 of 108 report an effect size · 171 claims rest on one study
+> **Evidence** · 177 claims (118 show a difference, 35 mixed, 24 no difference) · 111 studies (55 causal, 29 associational, 13 review, 9 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 30 of 111 report an effect size · 175 claims rest on one study
 
 ## Description
 Spatial ability covers mental rotation, visualising objects from other viewpoints, holding visual-spatial information in memory and reasoning about the relations among shapes. It is measured with timed tasks (mental rotation, paper folding, embedded figures). It correlates moderately with mathematics and science achievement and is strongly associated with entry into and success in STEM fields, and training studies show it can be improved. It overlaps with [general cognitive ability](general-cognitive-ability.md) and with visual-spatial [working memory](working-memory.md).
@@ -219,6 +219,10 @@ Spatial ability covers mental rotation, visualising objects from other viewpoint
 - [Visuospatial memory improved over time in both groups, with no significant time × group interaction for the Corsi Block Test](../claims/life-kinetik-corsi-visuospatial-memory-non-significant.md) [+M] — measured as an outcome of the instruction studied
 - [Gesture-based instruction produced a significant posttest advantage in spatial reasoning for EFL learners over traditional instruction.](../claims/gesture-based-efl-spatial-reasoning-gains.md) [+M] — measured as an outcome of the instruction studied
 - [Spatial ability measured by the paper folding test was not a significant predictor of physical exam performance in either training condition](../claims/pft-not-significant-predictor-pe-performance.md) [-M] — learners who differ on it differ in outcomes
+- [Higher visuospatial WM was associated with less improvement in temporal congruence on narrow paths, exploratorily](../claims/visuospatial-wm-associated-with-worse-imagery-change-narrow-path.md) [~W] — learners who differ on it differ in outcomes
+- [Mental rotation skill (MRTA) is positively and moderately correlated with the quality of VR sketches across all three tasks](../claims/mental-rotation-skill-correlates-vr-sketch-quality.md) [+M] — learners who differ on it differ in outcomes
+- [Visuospatial WM was associated with changes in imagined walking time but not consistently with actual walking time](../claims/wm-associated-with-mwt-changes-not-awt.md) [~W] — learners who differ on it differ in outcomes
+- [Within the Matched-E group, verbal WM-dominant trainees taught by text-only NICE instruction achieved lower adenoma/intramucosal-cancer accuracy than visuospatially taught trainees, suggesting a modality-task mismatch](../claims/verbal-instruction-mismatch-polyp-diagnosis.md) [+M] — an instructional effect differs with it
 
 ## Related Learner Variables
 

@@ -52,4 +52,4 @@ The authors propose a human-in-the-loop workflow, explicitly not tested in the s
 -
 
 ## Key Sources
-- de Azevedo Cardoso Taiane, Depboylu Bengu, Ohira Yoshiyuki, Hudon Alexandre, Zhang Weishan, Liu Yang, Zhu Yiying, Lu Xian, Wu Liping, Yue Minghui, Hong Xiaolin, Xia Oudong, Shi Chujun. (2026). Association of Preexamination AI Virtual-Patient Trainer Scores With Scores on a Local Single-Station History-Taking Objective Structured Clinical Examination: Observational Cohort Study. JMIR Medical Education. https://doi.org/10.2196/109752
+- Zhang, W., Liu, Y., Zhu, Y., Lu, X., Wu, L., Yue, M., Hong, X., Xia, O., & Shi, C. (2026). Association of Preexamination AI Virtual-Patient Trainer Scores With Scores on a Local Single-Station History-Taking Objective Structured Clinical Examination: Observational Cohort Study. JMIR Medical Education. https://doi.org/10.2196/109752

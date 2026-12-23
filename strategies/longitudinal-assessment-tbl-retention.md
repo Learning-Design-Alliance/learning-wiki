@@ -48,6 +48,7 @@ The article recommends that future studies assess knowledge retention and clinic
 - [Evaluate simulation training with pre- and post-simulation objective tests and delayed retention assessment](pre-post-osats-retention-evaluation-strategy.md)
 - [Choose study strategies based on long-term learning, not performance while studying](choose-strategies-based-on-long-term-learning.md)
 - [Assess outcomes of fictional narrative experiences with a temporal design measuring delayed rather than only immediate effects](temporal-design-fiction-narrative-outcomes.md)
+- [Shift from static, score-centric evaluation to multidimensional, developmental, process-based assessment frameworks in competency-based medical education](multidimensional-developmental-assessment-framework-strategy.md)
 
 ## Examples
 -

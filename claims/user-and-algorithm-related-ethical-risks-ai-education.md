@@ -117,3 +117,4 @@ Qualitative theme from student interviews mirroring the faculty structure. Stude
 - [Reviewed studies flag deskilling, plagiarism, and erosion of human agency as risks of AI in creative education](ai-creativity-deskilling-plagiarism-risks.md) — a broader claim this one bears on
 - [AI-enabled personalized learning pathways in the metaverse raise ethical dilemmas, notably biometric data privacy and algorithmic biases](metaverse-ai-ethical-dilemmas-privacy-bias.md) — related
 - [Faculty focus groups identified AI's benefits (personalised, multimodal, efficient learning) alongside concerns about credibility, overreliance, and limits in practical medical training](faculty-fgd-themes-ai-learning.md) — related
+- [Students raise ethical and professional concerns about accountability, patient privacy, and dehumanization of care](ai-ethical-concerns-accountability-privacy.md) — related

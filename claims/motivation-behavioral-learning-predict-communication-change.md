@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2026
 sources:
-  - id: steenstra-ivan-2026
+  - id: wang-et-al-2026
     resource: "https://doi.org/10.2196/91886"
-    title: "Steenstra Ivan, Rubinstein Beny, Dehnert Marco, Thompson Charee, Wang Xining, Duggal Sandhya, Hughes Alun, Murad Sayed, O'Malley Andrew. (2026). Evaluating an AI-Powered Patient Simulator for Communication Skills Training: One-Year Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/91886"
-    author: "Steenstra Ivan, Rubinstein Beny, Dehnert Marco, Thompson Charee, Wang Xining, Duggal Sandhya, Hughes Alun, Murad Sayed, O'Malley Andrew"
+    title: "Wang, X., Duggal, S., Hughes, A., Murad, S., & O’Malley, A. (2026). Evaluating an AI-Powered Patient Simulator for Communication Skills Training: One-Year Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/91886"
+    author: "Wang, X., Duggal, S., Hughes, A., Murad, S., & O’Malley, A."
     q: 2
     i: 3
     kind: associational
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` In a latent change score model (n=37), changes in intrinsic motivation (β=2.847; P=.03; standardized β=0.71) and behavioral learning (β=2.849; P=.001; standardized β=0.78) significantly predicted the latent slope of communication skills change. [→ Steenstra Ivan 2026](#steenstra-ivan-2026)
+`q2 i3` In a latent change score model (n=37), changes in intrinsic motivation (β=2.847; P=.03; standardized β=0.71) and behavioral learning (β=2.849; P=.001; standardized β=0.78) significantly predicted the latent slope of communication skills change. [→ Wang et al. 2026](#wang-et-al-2026)
 
 ## Evidence
 
-### Steenstra Ivan 2026
+### Wang et al. 2026
 
-Steenstra Ivan, Rubinstein Beny, Dehnert Marco, Thompson Charee, Wang Xining, Duggal Sandhya, Hughes Alun, Murad Sayed, O'Malley Andrew. (2026). Evaluating an AI-Powered Patient Simulator for Communication Skills Training: One-Year Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/91886
+Wang, X., Duggal, S., Hughes, A., Murad, S., & O’Malley, A. (2026). Evaluating an AI-Powered Patient Simulator for Communication Skills Training: One-Year Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/91886
 
 `q2 · i3` · `associational · r1`
 

@@ -87,5 +87,6 @@ Interview finding from the concerns subcategory; participants noted that "connec
 - Control-group students most often praised 24/7 availability of digital slides for self-directed learning, while limited server availability and slow internet were the most common problems — a narrower finding that bears on this claim
 - [Hardware and software problems including small screens and system crashes hinder mLearning](hardware-software-problems-hinder-mlearning.md) — related
 - [Students report lack of community, technical problems, and difficulty understanding instructional goals as major barriers to online learning](student-perceived-barriers-online-learning.md) — related
-- [Students and teachers using online platforms encounter challenges including unstable internet connections and the need to self-organise the learning process](online-learning-challenges-connectivity-self-organisation.md) — related
+- Students and teachers using online platforms encounter challenges including unstable internet connections and the need to self-organise the learning process — related
 - [Students' challenges with dynamic visualization (limited ICT skills, device access, technical problems) were largely transitional and diminished with practice](dynamic-visualization-challenges-transitional-with-practice.md) — related
+- [Teachers saw pedagogical potential in chatbots but reported limited technical preparedness and infrastructure barriers](teacher-readiness-barriers-chatbot-integration.md) — related

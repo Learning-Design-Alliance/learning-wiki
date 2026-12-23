@@ -48,3 +48,4 @@ Between-group comparison of knowledge scores reported in Table 2 of the randomiz
 ## Related Claims
 - [Satisfaction and self-confidence scores do not differ significantly between MyDispense and traditional classroom groups](satisfaction-selfconfidence-no-between-group-difference.md) — related
 - [Both MyDispense online simulation and traditional classroom learning produce significant within-group knowledge gains](significant-within-group-knowledge-gains-both-groups.md) — related
+- [Overall student success in drug information exercises was comparable between MyDispense virtual simulation and in-person simulation in both exercises](overall-student-success-comparable-md-inperson.md) — related

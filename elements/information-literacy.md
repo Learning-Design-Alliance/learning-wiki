@@ -59,7 +59,7 @@ Information literacy is the element in which learners identify information needs
 - [At the individual level, most students showed no reliable change in credibility evaluation skills, while 9–18% showed reliable positive change depending on the skill](../claims/individual-level-rci-credibility-change.md) [~W]
 - [Unstructured LLM use is associated with reduced engagement with primary reference texts and lower ability to identify hallucinations](../claims/unguided-llm-use-critical-appraisal-erosion.md) [+W]
 - [Theory-based EBP teaching improved EBP skills, with fluctuations over time and mixed results for distinguishing credibility of online sources](../claims/ebp-skills-gains-fluctuations.md) [~W]
-- [A multifaceted information-skills elective produced pre-post gains across search-related tasks among medical students, including assessing reliability/validity of web information (2.59 to 3.77)](../claims/information-skills-elective-task-gains.md) [+W]
+- [After a multifaceted information-skills elective, medical students scored higher on search-related tasks than before it, including assessing reliability/validity of web information (2.59 to 3.77)](../claims/information-skills-elective-task-gains.md) [+W]
 - [Seven of the 20 included studies reported an overall increase across all EBP domains indicating higher EBP competence, and two studies focused on the searching databases skill](../claims/seven-studies-overall-ebp-domain-increase.md) [+W]
 - [Post-session survey responses indicated students found the session relevant and worthwhile, valuing database search skills and citation management software](../claims/post-session-survey-perceptions-positive.md) [+W]
 

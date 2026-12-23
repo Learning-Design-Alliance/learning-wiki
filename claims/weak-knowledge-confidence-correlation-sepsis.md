@@ -63,3 +63,4 @@ Pearson product-moment correlation in the 355-nurse survey found "a weak yet sta
 - [NBME exam scores correlated weakly with IUD insertion self-assessment (rho = 0.22)](nbme-iud-self-assessment-weak-correlation.md) — related
 - [Pre-existing knowledge correlates weakly and positively with exam performance (r = 0.38)](weak-positive-correlation-pek-exam.md) — related
 - Nurses' osteoporosis knowledge and attitude scores are positively and significantly correlated, while correlations with years of practice are not significant — related
+- [Users' ratings of how effective a sign language system was for learning did not correlate significantly with their user experience ratings](no-significant-correlation-effectiveness-ux.md) — related

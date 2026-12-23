@@ -54,3 +54,5 @@ Repeated measures ANOVA on knowledge test scores at pre, post, and follow-up (ab
 - [VR group showed higher one-week knowledge retention than lecture group (d = 1.53)](vr-higher-one-week-retention.md) — related
 - [Knowledge retention remains at 85.2% four weeks after VR-based weaving training, versus 69.4% for controls](vr-weaving-knowledge-retention-four-weeks.md) — related
 - [Both instructional groups improved significantly from pre-test to immediate post-test and declined significantly by four weeks, with larger gains and larger decline in the VR group](within-group-score-trajectories-fidic-vr-traditional.md) — related
+- [Employees trained with the VRICA virtual reality programme retained more IP knowledge at 90 days than matched e-learning employees, while the article contradicts itself on blended training](vrica-superior-90-day-retention-with-decay.md) — related
+- [Employees trained with the VRICA virtual reality programme reported higher engagement than matched employees given e-learning, while the article contradicts itself on blended training](vrica-post-training-engagement-higher.md) — related

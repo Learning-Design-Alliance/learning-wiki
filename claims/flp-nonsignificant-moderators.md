@@ -74,3 +74,4 @@ Moderator analyses on immediate posttests found no significant effects for immig
 - [No moderator effects of child care setting characteristics or most program characteristics on intervention effectiveness](null-moderators-child-care-program-characteristics.md) — related
 - [Only cognitive conflict and demonstrations were significantly related to student achievement among instruction characteristics](cognitive-conflict-demonstrations-significant-moderators.md) — related
 - [Null findings: no gender differences in training indicators, no correlations among personal characteristics, and no factor correlated with objective improvement](individual-difference-null-findings-vr-reflection.md) — related
+- [Socioeconomic status, multilingual background and immigrant background did not significantly predict fifth graders' mass-estimation scores in a strategy-instruction trial](equitable-gains-across-background-variables.md) — related

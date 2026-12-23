@@ -57,3 +57,4 @@ Exploratory correlation analysis in the pilot (N = 22) linking questionnaire sub
 - [Higher academic rank correlates with lower perceived question quality and increased reported distraction from IRead](academic-rank-correlates-quality-distraction.md) — related
 - [Group-level knowledge scores correlate perfectly and negatively with self-perceived competence across six profession × training strata](knowledge-confidence-spearman-negative-strata.md) — related
 - [Feeling distracted by the game did not correlate with achieved quiz scores](distraction-rating-quiz-score-no-correlation.md) — related
+- [Exploratory analysis found no significant link between usability and learning gain (Spearman's ρ = 0.22, p = 0.37)](sirkulasiku-usability-gain-no-significant-link.md) — related

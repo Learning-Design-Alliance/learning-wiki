@@ -9,6 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-23
 sources:
   - id: abdullah-alenezi-and-abdulhameed-alenezi-2025
     resource: "https://doi.org/10.3390/educsci15091136"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After a three-week chatbot intervention, the experimental group's mean conversation test score rose from 10.40 to 15.64, an average gain of 5.24 points reported at p < 0.001 and supported by a paired-sample t-test, t(14) = 12.78. [→ Abdullah Alenezi and Abdulhameed Alenezi 2025](#abdullah-alenezi-and-abdulhameed-alenezi-2025)
@@ -71,3 +72,5 @@ Paired-sample t-test on the experimental group's pre/post scores, "yielding t(14
 - [Control-group performance showed an insignificant increase during the three weeks without chatbots](control-group-insignificant-increase-traditional-instruction.md) — related
 - [ChatBot-assisted instruction improved EFL students' writing proficiency more than traditional writing instruction, with post-test scores rising from 55.84 to 88.92](chatbot-assisted-instruction-improves-efl-writing-proficiency.md) — related
 - [Decision-tree chatbot support produced no statistically significant improvement in Excel test performance compared with traditional instruction](decision-tree-chatbot-no-significant-achievement-gain.md) — related
+- [Secondary students learning Ukrainian with chatbots showed a larger rise in speech acts per lesson than students taught traditionally](chatbot-increased-speech-acts-secondary-ukrainian.md) — related
+- [EFL students using AI-based chatbots improved more in writing than a traditionally taught group, with their post-test scores rising by approximately 15%](chatbot-efl-writing-gains.md) — related

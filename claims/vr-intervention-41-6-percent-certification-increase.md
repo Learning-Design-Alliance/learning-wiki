@@ -47,3 +47,4 @@ The review reports a comparative user study by Stone et al. using the VRTEX imme
 ## Related Claims
 - [VR-integrated training outperformed full VR training for difficult welding positions in a reviewed comparison](vr-integrated-beats-full-vr-difficult-positions.md) — related
 - [Participants' welding execution time decreased as the number of trials increased in VR welding training systems](vr-welding-execution-time-decreases-with-trials.md) — related
+- [VR-only trainees reached welding competency about 27% faster than traditionally trained trainees (6.4 vs 8.8 hours)](vr-training-competency-time-efficiency.md) — related

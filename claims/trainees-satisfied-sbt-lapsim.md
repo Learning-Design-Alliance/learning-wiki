@@ -72,3 +72,4 @@ Post-training questionnaire completed by all participating trainees and summariz
 - [First-year medical students rated the VR BLS module highly usable, with 96% wanting to use it more frequently](vr-bls-high-system-usability.md) — a narrower finding that bears on this claim
 - [Pilot participants rated the online training highly acceptable, with most agreeing the information was practical and useful (81.8%), that it prompted reflection (75%) and taught additional skills (72.7%)](pilot-high-acceptability-online-training.md) — related
 - [Participants rate the AR childbirth simulator favorably on usability and educational value](positive-perception-ar-birth-simulator.md) — related
+- Teachers responded positively to TTT training and delivery, with three of four reporting they would continue and recommend the programme — related

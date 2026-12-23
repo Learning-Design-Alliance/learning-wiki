@@ -108,3 +108,4 @@ Single cross-sectional simulation study (Silva et al. 2011) comparing a six-stat
 - [Integrative achievement test scores correlated at roughly 0.90 with exam scores, indicating high validity of both context-based and traditional test formats](cbt-traditional-test-validity-correlations.md) — related
 - [Adding the AMTES platform score to two prior physical-examination course scores increases cross-validated prediction of OSCE scores (ΔR2=0.096)](amtes-incremental-prediction-prior-exams.md) — related
 - [The researcher-developed English achievement test shows strong criterion-related validity against prior semester examination scores](achievement-test-criterion-validity-r598.md) — related
+- [v-OSCE scores correlate positively and significantly with students' overall clinical practical skills scores in emergency medicine (criterion validity)](vosce-criterion-validity-clinical-scores.md) — related

@@ -54,3 +54,4 @@ Tertiary endpoint from a 14-item adapted comparative self-assessment completed b
 - [Effects of the AI–VR enhanced flipped classroom on learning motivation and metacognitive self-regulation are preliminary, not surviving multiple-comparison adjustment](ai-vr-flipped-preliminary-motivation-msr-effects.md) — related
 - [First-year students' engagement advantage for differentiated instruction reached nominal significance but did not survive correction for multiple comparisons](di-engagement-first-year-nominal-not-robust.md) — related
 - [No OSCE item-level between-group difference remained significant after false discovery rate adjustment](osce-item-level-no-significant-differences.md) — related
+- [After adjusting for pre-test scores, chatbot users and non-users differed only in attainment value (B = 0.45, p = 0.010), a difference that did not survive Holm correction for 15 outcomes](ancova-attainment-value-only-nonsurviving.md) — related

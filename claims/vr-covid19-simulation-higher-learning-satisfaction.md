@@ -56,3 +56,5 @@ Posttest comparison of learning satisfaction on a 0–10 numerical rating scale 
 - [Virtual problem-based learning increased fourth-year nursing students' teaching satisfaction compared with control, with gains maintained at one month](virtual-pbl-raises-teaching-satisfaction.md) — related
 - [Fourth-year medical students taught with 360° VR videos scored significantly higher on post-session MCQs than students taught by interactive lecture](vr360-post-mcqs-higher-than-lecture.md) — related
 - [Fourth-year medical students taught with 360° VR videos scored significantly higher on an OSCE of communication skills than students taught by interactive lecture](vr360-osce-higher-than-lecture.md) — related
+- [Immersive VR simulation significantly improves anatomy knowledge acquisition in nursing students compared with traditional instruction (η²=0.136)](vr-simulation-improves-anatomy-knowledge-nursing.md) — related
+- [Immersive VR simulation does not significantly change nursing students' learning satisfaction compared with traditional instruction](vr-simulation-no-satisfaction-difference-anatomy-nursing.md) — reports the opposite

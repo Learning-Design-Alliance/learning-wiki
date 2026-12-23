@@ -44,5 +44,9 @@ Non-parametric primary analysis in the quasi-experimental pre-post study, chosen
 
 ## Related Claims
 - [Instructor practice rose from pre-test during unstructured work-based training to post-test during the structured WPMV module, with a statistically significant positive median difference between assessment phases in a single-group pre-post study (p < 0.05)](instructor-practice-positive-shift-structured-module.md) — related
-- [Theoretical knowledge scores among CICU nurses rose from 52.89% to 90.53% after the WPMV pedagogical module, in one uncontrolled pre-post study (Cohen's d = 3.28)](wpmv-module-large-within-group-knowledge-gain.md) — possibly the same claim (merge candidate)
+- [Theoretical knowledge scores among CICU nurses rose from 52.89% to 90.53% after the WPMV pedagogical module, a within-group change not tested against a comparison group (Cohen's d = 3.28)](wpmv-module-large-within-group-knowledge-gain.md) — possibly the same claim (merge candidate)
 - [Instructors and participating nurses strongly agreed the WPMV module (instructor and student versions) was useful and effective for teaching and learning](wpmv-module-perceived-usefulness-interviews.md) — related
+- [Subject-verb agreement scores were significantly higher after five days of ChatGPT practice than before it, in one group with no comparison (Wilcoxon p < .001)](wilcoxon-significant-improvement-chatgpt-grammar.md) — related
+- [Nursing faculty's self-reported willingness to mentor was higher after a 30-minute online session on mentoring than before it (Wilcoxon p=0.013), with no comparison group](wilcoxon-supported-wtm-increase.md) — related
+- [Senior high school students' mean subject-verb agreement scores rose from 15.6 (Fair) to 21.4 (Good) over five days of ChatGPT practice, with no comparison group](chatgpt-practice-mean-score-gain-subject-verb-agreement.md) — related
+- [Seven nursing students' self-rated leadership practice did not change significantly after an online leadership module](eg-quapeel-changes-not-significant.md) — related

@@ -70,3 +70,5 @@ Reliability analysis of the 16-item survey using pooled responses from 102 teach
 - [The ACI's KR-20 fell below the desired range, indicating the concepts tested are highly independent, so the inventory does not meet the internal validity criterion for measuring a single construct](aci-kr20-below-range-single-construct.md) — related
 - [Both versions of DIRECT are reliable and valid for assessing DC circuit conceptual understanding](direct-reliable-and-valid.md) — related
 - [Pre- and post-test scores correlated strongly (r = 0.791), and the instruments showed adequate internal consistency and content validity](pre-post-instrument-reliability-validity-stem-pbl-study.md) — related
+- Instrument reliability was adequate under McDonald's omega (ω = 0.725) but Cronbach's alpha (α = 0.653) fell slightly below the conventional 0.70 threshold — related
+- The 20-item science test used with the SSB achieved KR-20 = 0.746 in an independent pilot (n = 80) — related

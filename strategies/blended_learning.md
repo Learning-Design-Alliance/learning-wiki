@@ -116,6 +116,11 @@ Blended designs outperform either mode alone when the two components are deliber
 - [Adopt online blended flipped case-study teaching when distance delivery is required](online-flipped-case-study-blended-recommendation-pandemic.md)
 - [Post-pandemic teaching recommendations: recorded videos, online flexibility for part-time students, weighted continuous assessment, and small interactive face-to-face classes](post-pandemic-teaching-recommendations-statistics.md)
 - [Shift theoretical ultrasound instruction to structured self-directed online preparation to expand access while reducing tutor face-to-face time](shift-ultrasound-theory-to-online-preparation.md)
+- [Use high-quality asynchronous web-based learning for baseline dementia knowledge, complemented by in-person skills training as part of a blended strategy](asynchronous-web-based-baseline-knowledge-blended-dementia-education.md)
+- [Replace part of an active face-to-face course with asynchronous e-learning followed by a shorter socioconstructivist face-to-face session when teaching capacity is constrained](blended-shortening-socioconstructivist-f2f-strategy.md)
+- [Use e-learning preparation within a blended-learning flipped classroom, retaining hands-on training under direct instructor supervision](elearning-flipped-classroom-blended-strategy.md)
+- [Run a flipped teacher-education course with pre-class digital materials plus in-class active learning activities using LMS and interactive tools](flipped-iep-course-implementation-strategy.md)
+- [Design virtual CPD with modular LMS structure, expert-led case-based webinars, and peer discussion forums](three-design-elements-virtual-cpd.md)
 
 ## Related Elements
 - [Lectures](../elements/lectures.md) — typically relocated to the online strand as recorded video

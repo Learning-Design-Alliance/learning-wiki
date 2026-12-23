@@ -51,3 +51,4 @@ Correlational analysis (Table 6) linking opinions questionnaire scores with Crit
 - [Total Critical Thinking Ability Scale score showed statistically significant improvement from pre- to post-intervention](six-hats-prepost-ct-total-score-improvement.md) — related
 - [Most students agreed the strategy encouraged creative ideas and better lesson understanding, and 71.3% held a satisfactory attitude toward six hats](six-hats-student-opinions-satisfactory.md) — related
 - [The Objectivity subscale showed no statistically significant pre–post change](six-hats-objectivity-subscale-no-significant-change.md) — related
+- Pre–post score stability diverged by teaching approach: Connecting scores were strongly stable in the experimental group but uncorrelated in the control group — related

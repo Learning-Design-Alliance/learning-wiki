@@ -48,3 +48,4 @@ Population moderator analysis of the meta-analysis; Table 5 reports A1 d = 0.68,
 - [Corrective feedback shows a non-significant trend toward higher learning gains in dialogue-based CALL](corrective-feedback-nonsignificant-trend-dcall.md) — related
 - [No statistically significant treatment–contrast differences emerged when students were compared within similar initial CEFR ability sub-groups](no-subgroup-differences-cefr-levels.md) — related
 - [Input-based FFI was more effective than output-based FFI at both beginner and intermediate proficiency levels, and both types showed larger effects for intermediate learners](input-ffi-effective-across-proficiency-levels.md) — related
+- After the program, most of the 33 students placed at A2 level (45.5%) or A1 level (30.3%) on the standardized English Discoveries placement test — related

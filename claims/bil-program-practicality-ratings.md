@@ -66,3 +66,4 @@ Observation-sheet ratings of student activity during the BIL steps; the article 
 
 ## Related Claims
 - [Generic-skill gains after the BIL program varied by indicator: medium n-gains for direct and indirect observation, symbolic language and causal law, but low n-gains for logical frame, modeling and developing concepts](bil-indicator-n-gain-varies.md) — related
+- Teacher- and student-rated practicality reached 91.8% and 89.1%, and implementation fidelity reached 91.7% — related

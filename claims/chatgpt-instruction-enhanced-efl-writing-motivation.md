@@ -67,3 +67,6 @@ Independent-samples t-test comparing the ChatGPT-integrated experimental group w
 - [AI-equipped writing instruction improves behavioral engagement more than the same instruction without the AI tool at post-intervention](grammarly-ai-improves-behavioral-engagement.md) — related
 - [AI-equipped writing instruction improves cognitive engagement relative to non-equipped instruction at post-intervention](grammarly-ai-improves-cognitive-engagement.md) — related
 - [AI-equipped writing instruction improves self-efficacy for writing relative to non-equipped instruction at post-intervention](grammarly-ai-improves-writing-self-efficacy.md) — related
+- [Chatbot-assisted groups showed larger descriptive score gains and more consistent posttest performance than conventional-instruction groups](chatbot-group-descriptive-gains-consistency.md) — related
+- [Vocational students whose humanities course added ChatGPT scored higher on behavioral, cognitive and affective engagement than a traditionally taught group in a 10-week quasi-experiment](chatbot-raises-three-engagement-dimensions-vocational-humanities.md) — related
+- [EFL learners in a game-based class reported stronger directed motivational currents after 8 weeks than a traditionally taught class did](gbl-raises-dmc-levels.md) — related

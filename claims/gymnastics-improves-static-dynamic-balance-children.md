@@ -48,3 +48,5 @@ Paired pre-post comparison within the experimental group of a randomized 12-week
 ## Related Claims
 - [Within the ASD group, statistically significant pre-test to post-test differences were observed in static balance, dynamic balance, coordination and flexibility after 16 weeks of gymnastics training combined with music](asd-gains-gymnastics-music-16-weeks.md) — related
 - [Gymnastics training improved children's balance significantly more than a frequency-matched irregular physical activity control, which showed no significant change](gymnastics-superior-irregular-activity-balance.md) — related
+- [A 12-week dance program of 2 × 35 min per week improves static balance (one-legged standing on a beam, eyes open) in preschool children more than standard physical education](dance-2x35-static-balance-improvement.md) — related
+- [A 12-week dance program of 3 × 25 min per week improves dynamic balance (walking forward on a line) in preschool children more than standard physical education](dance-3x25-dynamic-balance-improvement.md) — related

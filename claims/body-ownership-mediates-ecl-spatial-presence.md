@@ -49,3 +49,4 @@ Mediational analysis using the Hayes PROCESS macro with ECL as independent varia
 - [VR novices report more ECL-related difficulties and diminished spatial presence in qualitative interviews than experienced VR users](vr-novices-qualitative-ecl-presence-difficulties.md) — related
 - [Previous VR experience increases sense of embodiment in IVR safety training, driven by body ownership rather than motor agency](previous-vr-experience-increases-embodiment-body-ownership.md) — related
 - [Interactivity design (high vs limited) does not significantly affect ECL, spatial presence, or embodiment in IVR safety training](ivr-interactivity-condition-no-effect-presence-ecl-embodiment.md) — related
+- [VR tennis training produces larger gains in self-reported embodiment (presence, agency, body ownership) than traditional training (g = 0.67)](vr-tennis-training-greater-embodied-cognition-gains.md) — related

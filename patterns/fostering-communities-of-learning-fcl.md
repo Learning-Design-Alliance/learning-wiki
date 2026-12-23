@@ -176,6 +176,7 @@ This pattern is scoped to a class or cohort that researches the parts of a share
 - [Student-Teams Achievement Divisions (STAD)](../strategies/student-teams-achievement-divisions.md) — another small-team cooperative structure, organized around shared whole-class content and individual testing rather than subtopic specialization
 
 ## Examples
+
 - Science communities where learners investigate subtopics and teach findings back to the class.
 - Humanities courses where groups develop domain expertise and contribute to shared interpretive discussions.
 - Professional learning cohorts that collectively build a shared evidence base around practice problems.
@@ -189,6 +190,7 @@ This pattern is scoped to a class or cohort that researches the parts of a share
 - [Jigsaw weekly session cycle: expert teaching, individual quiz, group mind map, reflective evaluation](../designs/jigsaw-weekly-session-cycle.md)
 - [Team Members Teaching Design: a team-teaching approach in which each member studies a different part of the subject and every learner also teaches](../designs/team-members-teaching-design-tmtd-framework.md)
 - [Jigsaw technique step structure and the Jigsaw II / Jigsaw IV variant differences](../designs/jigsaw-technique-step-structure.md)
+- [QR-coded jigsaw session structure: split a real problem into five encoded parts, run expert groups, then recombine experts](../strategies/qr-coded-jigsaw-pbl-session-structure.md)
 
 ## Key Sources
 - Brown, A. L., & Campione, J. C. (1996). Psychological theory and the design of innovative learning environments: On procedures, principles, and systems. In L. Schauble & R. Glaser (Eds.), *Innovations in learning* (pp. 289-325). Erlbaum.

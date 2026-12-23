@@ -51,3 +51,4 @@ Robust t-test on the total number of unmasked text segments consulted while sear
 - [Post-reading-question students spend more time reading the questions for the first time than inserted-question students](post-reading-longer-task-model-formation.md)
 - [Students in the inserted-question condition spend more time reading the text initially than students in the post-reading condition](inserted-questions-longer-initial-reading.md)
 - [Inserted questions elicit more correct and fewer incorrect elaborations than post-reading questions, with no condition differences in paraphrases](inserted-questions-more-correct-elaborations.md)
+- [After six task-oriented reading lessons, students spent less time reading and answering test questions while scoring higher](less-question-reading-answering-time-posttest.md) — related

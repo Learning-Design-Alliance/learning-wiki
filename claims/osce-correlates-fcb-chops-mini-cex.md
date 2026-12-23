@@ -61,3 +61,5 @@ Exploratory correlation analysis within the intervention cohort relating end-of-
 - [Mini-CEX intervention shows no statistically significant advantage on OSCE or written test performance, though observed means are marginally higher](mini-cex-no-significant-summative-test-effect.md) — related
 - [Some instruments show construct-validity indications from ratings increasing over time, but for most instruments validity evidence remains to be provided](construct-validity-inferred-from-ratings-increasing-over-time.md) — related
 - [Criterion validity of the mini-CEX and the clinical encounter card is supported by strong and significant correlations with other valid assessments](mini-cex-clinical-encounter-card-criterion-validity-correlations.md) — related
+- Rubric-based task ratings correlated moderately-to-strongly with objective post-intervention test scores — related
+- [v-OSCE scores correlate positively and significantly with students' overall clinical practical skills scores in emergency medicine (criterion validity)](vosce-criterion-validity-clinical-scores.md) — related

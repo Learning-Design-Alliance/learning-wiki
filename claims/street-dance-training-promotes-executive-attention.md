@@ -49,3 +49,4 @@ The same 2×2 repeated-measures ANOVA over two intact classes (30 vs. 30) was ru
 - [Folk dance training is associated with a significant difference in physical and social development among 5–6 year old preschool children](folk-dance-training-physical-social-development.md) — related
 - [8 weeks of street-dance training significantly promotes working memory in preschool children on the backward digit span task](street-dance-training-promotes-working-memory.md) — related
 - [Executive network efficiency increased within groups from pre- to post-training on the Child ANT, for both experimental conditions and for all four performance groups except HPG INT](executive-network-efficiency-increased-within-groups.md) — related
+- [Enjoyment of physical activity increased significantly more in the dance group than in controls](hiphop-dance-enjoyment-increase.md) — related

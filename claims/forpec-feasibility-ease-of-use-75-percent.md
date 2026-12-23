@@ -51,3 +51,4 @@ Feasibility assessment questionnaire completed by 28 test participants (nurses a
 - [Focus group discussion of ForPEC yielded comments categorized as completeness, practicality and usefulness](forpec-focus-group-completeness-practicality-usefulness.md) — related
 - [All ForPEC and Operational Manual items reach adequate content validity, with a total CVI of 0.98 after expert revision rounds](forpec-content-validity-total-cvi-0-98.md) — related
 - [Students disagree that ABCD-based assessment tools are easy to use, with overall Perceived Ease of Use below the agreement threshold](peou-overall-disagreement-abcd-tools.md) — related
+- Treatment-group students reported the chatbot's facilitation messages encouraged their participation and were easy to interact with, with no disagreement expressed — related

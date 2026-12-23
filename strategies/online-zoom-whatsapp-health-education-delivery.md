@@ -47,6 +47,7 @@ When school access is restricted, the module can be delivered fully online: sche
 ## Related Strategies
 
 - [Implement the IMB module in boarding schools with trained teachers or counsellors, embedded in curriculum, with stakeholder collaboration](school-implementation-imodule-trained-counsellors.md)
+- [Deliver single, timely WhatsApp reminders on e-tutorial session days as a low-cost scalable nudging intervention](whatsapp-session-day-reminder-strategy.md)
 
 ## Examples
 -

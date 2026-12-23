@@ -67,3 +67,4 @@ Regression on arousal rating changes (after minus before) across Session 1 trial
 - [Increased physiological arousal and higher physiological synchrony relate to more monitoring with negative valence](arousal-synchrony-negative-valence-monitoring.md) — related
 - [Increased physiological arousal relates to less monitoring with neutral valence](arousal-negative-predictor-neutral-valence.md) — related
 - [Neutral-valence segments show a significant negative relationship with physiological activation](neutral-valence-negative-relationship-activation.md) — related
+- [Olfactory stimulus in IVR significantly increased positive emotional valence and emotional arousal relative to the non-olfactory control](olfactory-ivr-increased-valence-and-arousal.md) — related

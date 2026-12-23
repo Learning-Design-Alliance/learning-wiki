@@ -54,3 +54,4 @@ Paired t-test comparing baseline and one-year OSCE scores among the same 226 pro
 - [ACLS knowledge and skill retention is poor, dropping below 40 percent in physicians and 14 percent in nurses at one year](acls-skill-retention-poor-one-year.md) — related
 - [Resuscitation skills were retained four months after training, with all residents passing the OSCE](osce-four-month-skill-retention.md) — related
 - [Skill decay by 6 months occurred in the cluster without package access, with score losses on ANC, ECEB and BAB OSCEs](skill-decay-without-package-access-6-months.md) — related
+- [CRM performance during simulated pediatric resuscitation shows no significant differences between providers assessed <6 months and >12 months after ALS training](no-crm-difference-time-since-als.md) — related

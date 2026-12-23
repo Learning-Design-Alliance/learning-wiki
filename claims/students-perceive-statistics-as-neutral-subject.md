@@ -12,7 +12,8 @@ newest_evidence: 2025
 source_checked: 2026-10-19
 sources:
   - id: koch-2025
-    title: "Koch, M., & Peters Hinton, V. (2025). Voices of Undergraduate Students Taking Introductory Statistics Courses [Project Report]. Digital Promise."
+    resource: "https://doi.org/10.51388/20.500.12265/242"
+    title: "Koch, M., & Peters Hinton, V. (2025). Voices of Undergraduate Students Taking Introductory Statistics Courses [Project Report]. Digital Promise. https://doi.org/10.51388/20.500.12265/242"
     author: "Koch, M., & Peters Hinton, V."
     q: 2
     i: "?"
@@ -34,7 +35,7 @@ sources:
 
 ### Koch 2025
 
-Koch, M., & Peters Hinton, V. (2025). Voices of Undergraduate Students Taking Introductory Statistics Courses [Project Report]. Digital Promise.
+Koch, M., & Peters Hinton, V. (2025). Voices of Undergraduate Students Taking Introductory Statistics Courses [Project Report]. Digital Promise. https://doi.org/10.51388/20.500.12265/242
 
 `q2 · i?` · `qualitative · r2`
 

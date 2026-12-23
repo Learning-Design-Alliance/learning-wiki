@@ -57,3 +57,4 @@ Pre/post comparison of LLM-assessed essay quality across six cycles, standardize
 - [Frequent generative AI use for essay writing can foster metacognitive laziness, reducing intrinsic motivation and learning autonomy](genai-metacognitive-laziness-and-autonomy.md) — related
 - [Admissions staff rate essays they perceive as AI-generated lower than essays they believe are human-written, even after adjusting for measured essay quality and actual AI authorship](perceived-ai-use-lowers-staff-quality-ratings.md) — related
 - [Using generative AI for summary writing increases writing quality and productivity relative to unassisted manual writing](ai-writing-quality-productivity-gains.md) — related
+- [Students who wrote a timed essay with an AI chatbot scored well above students writing without one, after adjusting for pretest scores (partial η² = .435)](ai-chatbot-assistance-large-ancova-effect-writing.md) — related

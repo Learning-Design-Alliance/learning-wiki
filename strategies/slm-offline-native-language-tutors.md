@@ -61,6 +61,7 @@ The article recommends using SLMs as on-demand, offline virtual tutors on laptop
 - [Expand AI access in underserved STEM environments through open-source models, low-cost platforms, and inconsistency auditing](ai-access-strategies-underserved-environments.md)
 - [Adapt teacher digital-literacy training to low-connectivity contexts using offline or hybrid modalities and expand to new regions and levels](offline-hybrid-adaptation-rural-teacher-training.md)
 - [Deploy offline, self-paced technology-enhanced inquiry packages in low-connectivity school contexts](offline-self-paced-inquiry-package-strategy.md)
+- [Deploy low-cost and offline-adaptive AI learning models to maintain equitable access in low-connectivity rural classrooms](offline-adaptive-ai-models-rural-access-strategy.md)
 
 ## Examples
 -

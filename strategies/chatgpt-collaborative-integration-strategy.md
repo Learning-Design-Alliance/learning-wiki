@@ -58,4 +58,4 @@ The article recommends complementing ChatGPT with collaborative teaching methods
 -
 
 ## Key Sources
-- de Azevedo Cardoso T, Chartash D, Zhang F, Hasnain M, Zhu L, McGowan B, Wu Y, Zheng Y, Feng B, Yang Y, Kang K, Zhao A. (2024). Embracing ChatGPT for Medical Education: Exploring Its Impact on Doctors and Medical Students. JMIR Medical Education. https://doi.org/10.2196/52483
+- Wu, Y., Zheng, Y., Feng, B., Yang, Y., Kang, K., & Zhao, A. (2024). Embracing ChatGPT for Medical Education: Exploring Its Impact on Doctors and Medical Students. JMIR Medical Education. https://doi.org/10.2196/52483

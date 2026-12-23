@@ -48,3 +48,4 @@ In the RCT's secondary outcomes, the MABC total impairment score improved signif
 - [Adapted Taekwondo training does not improve static standing balance, EHC reaction time, or finger-pointing accuracy in children with DCD](adapted-tkd-no-balance-reaction-time-accuracy-gains.md) — related
 - [The TKD group's baseline skeletal development delay relative to controls was significant but resolved by follow-up](tkd-baseline-skeletal-delay-caught-up.md) — related
 - [The direction of intervention effect on MABC-2 favored the intervention group at 6 months, was mixed at 18 months, and favored the control group at 30 months](mips-motor-skill-advantage-reversal-30-months.md) — related
+- [Balance and total scores of DCD intervention children are reported as comparable to typically developing peers after the program, although the results table marks them as significantly different](dcd-intervention-balance-total-reached-td-levels.md) — reports the opposite

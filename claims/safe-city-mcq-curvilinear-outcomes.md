@@ -10,18 +10,18 @@ generated:
 evidence_strength: weak
 newest_evidence: 2024
 sources:
-  - id: de-azevedo-cardoso-taiane-2024
+  - id: wong-et-al-2024
     resource: "https://doi.org/10.2196/51908"
-    title: "de Azevedo Cardoso Taiane, Baranowski Tom, Chen Yanbing, Wong Rosa S, Tung Keith T S, Ho Frederick K W, Wong Wilfred H S, Chow Chun Bong, Chan Ko Ling, Fu King Wa, Ip Patrick. (2024). Effect of a Mobile Game–Based Intervention to Enhance Child Safety: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/51908"
-    author: de Azevedo Cardoso Taiane, Baranowski Tom, Chen Yanbing, Wong Rosa S, Tung Keith T S, Ho Frederick K W, Wong Wilfred H S, Chow Chun Bong, Chan Ko Ling, Fu King Wa, Ip Patrick
+    title: "Wong, R. S., Tung, K. T. S., Ho, F. K. W., Wong, W. H. S., Chow, C. B., Chan, K. L., Fu, K. W., & Ip, P. (2024). Effect of a Mobile Game–Based Intervention to Enhance Child Safety: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/51908"
+    author: "Wong, R. S., Tung, K. T. S., Ho, F. K. W., Wong, W. H. S., Chow, C. B., Chan, K. L., Fu, K. W., & Ip, P."
     q: 2
     i: "?"
     kind: causal
     rigour: 2
-  - id: de-azevedo-cardoso-taiane-2024-2
+  - id: wong-et-al-2024-2
     resource: "https://doi.org/10.2196/51908"
-    title: "de Azevedo Cardoso Taiane, Baranowski Tom, Chen Yanbing, Wong Rosa S, Tung Keith T S, Ho Frederick K W, Wong Wilfred H S, Chow Chun Bong, Chan Ko Ling, Fu King Wa, Ip Patrick. (2024). Effect of a Mobile Game–Based Intervention to Enhance Child Safety: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/51908"
-    author: de Azevedo Cardoso Taiane, Baranowski Tom, Chen Yanbing, Wong Rosa S, Tung Keith T S, Ho Frederick K W, Wong Wilfred H S, Chow Chun Bong, Chan Ko Ling, Fu King Wa, Ip Patrick
+    title: "Wong, R. S., Tung, K. T. S., Ho, F. K. W., Wong, W. H. S., Chow, C. B., Chan, K. L., Fu, K. W., & Ip, P. (2024). Effect of a Mobile Game–Based Intervention to Enhance Child Safety: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/51908"
+    author: "Wong, R. S., Tung, K. T. S., Ho, F. K. W., Wong, W. H. S., Chow, C. B., Chan, K. L., Fu, K. W., & Ip, P."
     q: 2
     i: "?"
     kind: causal
@@ -36,14 +36,14 @@ sources:
 > **Design limits** · de Azevedo Cardoso Taiane 2024 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
-`q2 i?` MCQ performance was curvilinearly associated with improvements in safety knowledge at T2 (P=.008), becoming linear and marginally significant at T3 (P=.053) (self-reported). [→ de Azevedo Cardoso Taiane 2024](#de-azevedo-cardoso-taiane-2024)
-`q2 i?` As the number of correct answers in MCQs increased, improvements in internalizing problems at T3 became more apparent (P=.005). [→ de Azevedo Cardoso Taiane 2024 (2)](#de-azevedo-cardoso-taiane-2024-2)
+`q2 i?` MCQ performance was curvilinearly associated with improvements in safety knowledge at T2 (P=.008), becoming linear and marginally significant at T3 (P=.053) (self-reported). [→ Wong et al. 2024](#wong-et-al-2024)
+`q2 i?` As the number of correct answers in MCQs increased, improvements in internalizing problems at T3 became more apparent (P=.005). [→ Wong et al. 2024 (2)](#wong-et-al-2024-2)
 
 ## Evidence
 
-### de Azevedo Cardoso Taiane 2024
+### Wong et al. 2024
 
-de Azevedo Cardoso Taiane, Baranowski Tom, Chen Yanbing, Wong Rosa S, Tung Keith T S, Ho Frederick K W, Wong Wilfred H S, Chow Chun Bong, Chan Ko Ling, Fu King Wa, Ip Patrick. (2024). Effect of a Mobile Game–Based Intervention to Enhance Child Safety: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/51908
+Wong, R. S., Tung, K. T. S., Ho, F. K. W., Wong, W. H. S., Chow, C. B., Chan, K. L., Fu, K. W., & Ip, P. (2024). Effect of a Mobile Game–Based Intervention to Enhance Child Safety: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/51908
 
 `q2 · i?` · `causal · r2`
 
@@ -51,9 +51,9 @@ In generalized additive models of game use, 'Curvilinear associations were found
 
 > "Curvilinear associations were found between MCQ performance and improvements in safety knowledge at T2 (P=.008; Figure S7A in Multimedia Appendix 1)."
 
-### de Azevedo Cardoso Taiane 2024 (2)
+### Wong et al. 2024 (2)
 
-de Azevedo Cardoso Taiane, Baranowski Tom, Chen Yanbing, Wong Rosa S, Tung Keith T S, Ho Frederick K W, Wong Wilfred H S, Chow Chun Bong, Chan Ko Ling, Fu King Wa, Ip Patrick. (2024). Effect of a Mobile Game–Based Intervention to Enhance Child Safety: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/51908
+Wong, R. S., Tung, K. T. S., Ho, F. K. W., Wong, W. H. S., Chow, C. B., Chan, K. L., Fu, K. W., & Ip, P. (2024). Effect of a Mobile Game–Based Intervention to Enhance Child Safety: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/51908
 
 `q2 · i?` · `causal · r2`
 

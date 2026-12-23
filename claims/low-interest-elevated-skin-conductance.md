@@ -53,3 +53,4 @@ Paired comparisons of GSR metrics across high vs low-interest segments in the la
 - [Background construction noise elevates tonic skin conductance, with intermittent noise producing larger responses than continuous noise](noise-tonic-gsr-intermittent-highest.md) — related
 - [Advanced medical students show significantly elevated skin conductance levels during simulated consultations compared to 1st semester students](skin-conductance-elevated-advanced-medical-students.md) — related
 - [During the personalized-learning phase, skin conductance response frequency was significantly higher in the experimental class than the control class (d = 2.76)](scrf-higher-personalized-phase.md) — related
+- [APRT produced a physiological relaxation response: reduced skin conductance and sympathetic dominance in the relaxation group](aprt-physiological-relaxation-response.md) — related

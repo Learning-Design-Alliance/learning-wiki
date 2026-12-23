@@ -96,3 +96,4 @@ Chi-square test on the 2×4 contingency table of group by van Hiele level (VHL 0
 - [Experimental and control groups were statistically equivalent on critical thinking skills at pretest](ctss-pretest-equivalence-groups.md) — related
 - [Before instruction, pre-service teachers in both groups were predominantly at the lower van Hiele levels of geometric thinking](pst-low-van-hiele-levels-at-entry.md) — related
 - [The experimental group made statistically significant gains in van Hiele geometric thinking after 13 weeks of van Hiele-based instruction](van-hiele-instruction-significant-within-group-gains.md) — related
+- Before the intervention, the emotional-intelligence level distributions of the experimental and control groups did not differ statistically — related

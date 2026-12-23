@@ -69,3 +69,4 @@ The review reports, citing Bus and van IJzendoorn's (1999) meta-analysis of earl
 - [End-of-treatment impacts of skill-targeted interventions fade substantially within months to years, according to multiple meta-analyses](skill-targeted-interventions-show-widespread-fadeout.md) — related
 - [The effect of tracking persisted one year after the program ended, with students in tracking schools scoring 0.16 standard deviations higher](tracking-effect-persists-one-year.md) — related
 - [Cognitive skill impacts faded from 0.40 SD at post-test to 0.22 SD at 6-12 months and 0.16 SD at 1-2 years](cognitive-impacts-fadeout-trajectory-descriptives.md) — related
+- [Preschool language-intervention effects on expressive language persist at a 7-month follow-up (d = 0.493) but fade completely by 4 years (d = 0.100)](preschool-language-intervention-effects-fade-by-fourth-grade.md) — a narrower finding that bears on this claim

@@ -31,7 +31,7 @@ sources:
 # Multimodal Instruction
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 78 claims (45 for, 29 mixed, 4 against) · 68 studies (38 causal, 13 review, 7 quant-synthesis, 3 associational, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 15 of 68 report an effect size · 72 claims rest on one study
+> **Evidence** · 82 claims (48 for, 30 mixed, 4 against) · 70 studies (40 causal, 13 review, 7 quant-synthesis, 3 associational, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 15 of 70 report an effect size · 76 claims rest on one study
 
 ## Conditional relationship
 
@@ -155,6 +155,10 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Thai EFL primary school students reported a high overall level of agreement that audio-visual input helped them learn form-meaning links](../claims/high-overall-perception-audio-visual-input.md) [+W] — attached 2026-12-11 from Chowarat Lampai et al. (2023), which proposed "Incorporate more audio-visual input into classroom vocabulary activities".
 - [AR telestration guidance (iSurgeon) yields higher cumulative global and task-specific OSATS and GOALS scores than verbal-only guidance across ten repeated laparoscopic cholecystectomies](../claims/isurgeon-telestration-higher-osats-goals-scores.md) [+W] — attached 2026-12-13 from Cizmic A et al. (2023), which proposed "Provide visual AR telestration guidance in addition to verbal instruction when training novices in minimally invasive procedures"; tests this page's relationship.
 - [AR telestration guidance reduces intraoperative complications in novice-performed laparoscopic cholecystectomies compared with verbal-only guidance](../claims/isurgeon-fewer-complications.md) [+W] — attached 2026-12-13 from Cizmic A et al. (2023), which proposed "Provide visual AR telestration guidance in addition to verbal instruction when training novices in minimally invasive procedures"; tests this page's relationship.
+- [Secondary students learning thermodynamics with haptic-plus-visual immersive simulations outperformed visual-only immersive simulation peers on immediate and delayed post-tests](../claims/hvis-outperforms-vois-thermodynamics-posttests.md) [+W] — attached 2026-12-23 from Purigay (2025), which proposed "Integrate haptic feedback into immersive STEM simulations to deepen conceptual learning and reduce cognitive effort in abstract domains"; tests this page's relationship.
+- [The haptic-immersive group scored higher on the Embodied Thermodynamics Scale and reported lower cognitive load on the Paas scale than the visual-only group](../claims/hvis-higher-embodiment-lower-cognitive-load.md) [+W] — attached 2026-12-23 from Purigay (2025), which proposed "Integrate haptic feedback into immersive STEM simulations to deepen conceptual learning and reduce cognitive effort in abstract domains".
+- [Adding audio feedback to a haptic-visual MR pulse palpation environment significantly improves task performance on pulse-change sensitivity, pulse-rate error, and classification accuracy in novices](../claims/audio-feedback-improves-mr-pulse-palpation-performance.md) [+W] — attached 2026-12-23 from Nikitha Donekal Chandrashekar et al. (2026), which proposed "Design multimodal MR training feedback to be contextually relevant and cognitively manageable, layering modalities to align with task structure and user cognition"; tests this page's relationship.
+- [Adding audio feedback to a haptic-visual MR pulse palpation environment does not significantly increase task workload (p = 0.563)](../claims/audio-feedback-no-significant-workload-increase-mr-pulse-training.md) [~W] — attached 2026-12-23 from Nikitha Donekal Chandrashekar et al. (2026), which proposed "Design multimodal MR training feedback to be contextually relevant and cognitively manageable, layering modalities to align with task structure and user cognition".
 
 ## Objective and learner-valued goal
 

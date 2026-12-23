@@ -64,7 +64,7 @@ Within-group pre/post comparison in the VR-trained subgroup (n = 22) using a 15-
 - [Medical students scored significantly higher on the post-course multiple-choice test than on the pre-test (P<0.001)](abcs3-posttest-higher-than-pretest.md) — related
 - [Mean multiple-choice scores for declarative knowledge rose from 5 to 7 out of 10 after ALICE use, in one uncontrolled pre-post study (P<.01)](alice-mcq-declarative-knowledge-gain.md) — related
 - [An e-learning course on delirium significantly improved nursing staff's knowledge, with a mean change score of 8.1 points and an effect size of 0.8](e-learning-delirium-course-improved-nurse-knowledge.md) — related
-- [Teachers completing the online self-training modules achieved 90/90 post-test scores significantly higher than their pre-test scores](teacher-self-training-modules-posttest-gains.md) — related
+- [Teachers completing online self-training modules scored significantly higher after than before, meeting the 90/90 criterion as a group](teacher-self-training-modules-posttest-gains.md) — related
 - [The VR sample group's scores were significantly higher at post-test than pre-test (mean 5.88 to 9.25), based on a within-group pre-test/post-test comparison](vr-sample-significant-prepost-gain.md) — related
 - [Mean correct response rate on the 13-item test rose from 46.6% to 66.3% after the educational video](correct-response-rate-46-6-to-66-3.md) — related
 - [Usability testing showed 80% knowledge accuracy, 100% module completion, and about 11.5 minutes mean lesson completion time](epst-knowledge-completion-efficiency.md) — related

@@ -56,3 +56,4 @@ Parallel-group randomized controlled study with 196 students. Satisfaction measu
 - [Students in the P-I-T-D-S flipped classroom reported significantly higher satisfaction than traditional-lecture students across nearly all questionnaire items](pitds-flipped-higher-satisfaction.md) — related
 - [Flipped classroom students reported significantly higher satisfaction than traditional lecture students](flipped-classroom-higher-satisfaction-gondar.md) — related
 - [Instructors reported significantly higher satisfaction teaching the blended approach than the traditional 4-step approach](blended-approach-higher-instructor-satisfaction.md) — related
+- [Participant satisfaction was significantly higher in the Merrill-based training group](merrill-training-higher-satisfaction.md) — related

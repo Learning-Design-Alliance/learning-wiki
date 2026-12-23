@@ -17,7 +17,7 @@ sources:
 # Evaluate newly introduced Braille-learning tools against five usability criteria before implementation in developing countries
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends that newly introduced technological solutions for Braille learning be properly evaluated before implementation, since such tools are very limited in developing countries. Its own evaluation "focused on 5 usability criteria, namely, learnability, memorability, efficiency, error, and satisfaction", with participants rating interfaces through a specific questionnaire after using the application.
@@ -38,8 +38,7 @@ The article recommends that newly introduced technological solutions for Braille
 
 ## Claims
 
-- [mBRAILLE met the five usability criteria of learnability, memorability, efficiency, error, and satisfaction in a first-stage evaluation with VI children and teachers](../claims/mbraille-meets-five-usability-criteria.md) [+W]
-- [mBRAILLE's teaching ability was evaluated positively by five real users in the second evaluation stage](../claims/mbraille-teaching-ability-positive.md) [+W]
+- [Five blind first-graders wrote more Braille letters correctly in the mBRAILLE app after an hour of training and two follow-up sessions than at first use, with no comparison group](../claims/mbraille-teaching-ability-positive.md) [+W]
 
 ## Related Strategies
 

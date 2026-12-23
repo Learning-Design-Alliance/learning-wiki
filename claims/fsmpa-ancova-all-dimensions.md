@@ -49,3 +49,4 @@ ANCOVA of post-test scores controlling for pretest in the quasi-experiment (EG n
 - [The experimental group improved significantly on all five motivation subdomains while the control group showed no significant change](fsmpa-within-group-all-domains.md) — related
 - [FSMPA produced its largest between-group effects in emotional experience and value embodiment](fsmpa-emotional-value-largest-effects.md) — a narrower finding that bears on this claim
 - [A 16-week FSMPA intervention produced significantly greater overall exercise motivation gains than conventional group running in rural high school students](fsmpa-total-motivation-gains.md) — a broader claim this one bears on
+- [Among five self-reported motivation dimensions, self-determination showed the largest gain difference between an immersive VR class and a conventionally taught class](ivr-self-determination-largest-motivation-gain.md) — related

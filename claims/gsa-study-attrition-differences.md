@@ -51,3 +51,4 @@ Attrition analysis comparing retained versus lost participants in the two-wave G
 - [Discussing immigration more frequently than fellow GSA members predicts increased perceived peer validation by year's end](immigration-discussion-in-gsas-predicts-peer-validation.md) — related
 - [Longitudinal subject attrition produces systematic baseline differences among continuing, dropout, and non-participating students](longitudinal-attrition-systematic-baseline-differences.md) — related
 - Participants who dropped out of the four-wave study reported more peer victimization at the first time point than those who participated at all time points — related
+- Attrition differed sharply by group, with much larger survey non-completion among 'resilience first' participants — related

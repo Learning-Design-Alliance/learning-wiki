@@ -51,6 +51,7 @@ The article's forward-looking recommendation is that early-intervention effects 
 
 - [Sustain intervention gains through subsequent high-quality interventions and attention to underlying skills](sustain-gains-subsequent-high-quality-interventions.md)
 - [Plan training periods precisely, support children during training, and add a reward system](plan-support-reward-training-interventions.md)
+- [Design early language interventions from a longitudinal perspective with mechanisms to sustain and build on initial gains](sustained-longitudinal-language-support-strategy.md)
 
 ## Examples
 -

@@ -13,7 +13,7 @@ generated:
 # Critical Thinking
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 285 claims (211 show a difference, 42 mixed, 32 no difference) · 201 studies (113 causal, 28 review, 21 associational, 12 design, 10 quant-synthesis, 9 theoretical, 8 qualitative), `q1`–`q3` · 43 of 201 report an effect size · 283 claims rest on one study
+> **Evidence** · 286 claims (212 show a difference, 42 mixed, 32 no difference) · 202 studies (114 causal, 28 review, 21 associational, 12 design, 10 quant-synthesis, 9 theoretical, 8 qualitative), `q1`–`q3` · 44 of 202 report an effect size · 284 claims rest on one study
 
 ## Description
 Critical thinking is purposeful, reasoned evaluation: asking who is presenting information, in what context and on what evidence, considering several perspectives and kinds of evidence before drawing an inference, and using that to make decisions and solve problems. It combines a set of reasoning skills with a disposition to use them. It is often measured by questionnaires about attitudes toward critical thinking, as well as by reasoning tasks.
@@ -343,6 +343,7 @@ It draws on [metacognition](metacognition.md) (monitoring one's own reasoning), 
 - [Integrated model improves overall critical thinking disposition but not the higher-order subscales open-mindedness, systematicity, truth-seeking, and cognitive maturity](../claims/flipped-mini-cex-ctdi-subscale-limits.md) [~M] — measured as an outcome of the instruction studied
 - [Scaffolded dialogic peer feedback shifted discourse from simple agreement toward evidence-based argumentation relative to the control](../claims/sdf-vs-df-epistemic-network-shift.md) [+M] — measured as an outcome of the instruction studied
 - [Structured AI feedback favored four of five critical thinking dimensions (Evaluation of Arguments, Interpretation, Recognition of Assumptions, Inference) while Deduction showed no significant difference](../claims/critical-thinking-dimension-differences-structured-ai-feedback.md) [~W] — measured as an outcome of the instruction studied
+- [Secondary students in Lima who took the ten-session PIBIAC chatbot programme scored higher on evaluation of arguments than a non-randomised comparison class](../claims/pibiac-significant-argument-evaluation-improvement.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **California Critical Thinking Disposition Inventory** (Facione et al., 2001): learner questionnaire on attitudes and dispositions toward critical thinking.

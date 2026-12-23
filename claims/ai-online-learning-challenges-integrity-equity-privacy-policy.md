@@ -79,4 +79,4 @@ The review reports, citing Rodríguez et al. (2022), systemic inequality issues 
 - [Ethical and legal considerations were emphasized by 71% of included studies on AI competencies for health professionals](ethical-legal-considerations-71-percent-studies.md) — related
 - [Significant barriers to AI implementation include algorithmic bias, lack of transparency, data privacy concerns, unregulated use, and system limitations](ai-implementation-barriers-medical-education.md) — possibly the same claim (merge candidate)
 - [Generative AI in board exam prep emerged as a challenge in interviews but was not captured in the survey](generative-ai-emerging-challenge-board-prep.md) — a narrower finding that bears on this claim
-- [Included EFL chatbot studies raise ethical concerns about data privacy, algorithmic bias, and digital equity](ai-chatbot-efl-ethical-concerns-privacy-bias-equity.md) — related
+- [Eight of 43 reviewed EFL chatbot studies raise ethical concerns about data privacy, algorithmic bias, and digital equity](ai-chatbot-efl-ethical-concerns-privacy-bias-equity.md) — related

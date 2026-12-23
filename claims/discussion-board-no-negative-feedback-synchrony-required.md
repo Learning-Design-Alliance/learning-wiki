@@ -9,7 +9,7 @@ generated:
   at: 2026-09-28
 evidence_strength: moderate
 newest_evidence: 2011
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: sarré-2011
     resource: "https://dx.doi.org/10.14705/rpnet.2011.000012"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2011 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Discussion board interactions produced zero occurrences of explicit correction, recasts and self-correction, and the author suggests the asynchronous nature of the mode accounts for this total absence. [→ Sarré 2011](#sarre-2011)
@@ -51,7 +51,7 @@ Negative feedback counts per mode (Table 11) show 61 occurrences in text chat (2
 - [Social presence shows the strongest association with metacognition in an online case-based course, while teaching presence shows no significant relationship](social-presence-strongest-metacognition-association-cbi.md) — the general claim this finding bears on, with the studies behind it
 - [Closed meaning-focused tasks foster more negotiation of meaning and negative feedback than open tasks in CMC](closed-tasks-foster-more-negotiation-than-open-tasks.md) — related
 - [Completing meaning-focused tasks through CMC fosters negotiated interactions in all three modes (discussion board, text chat, videoconferencing)](cmc-meaning-focused-tasks-foster-negotiated-interactions.md) — related, from the same study: negotiation of meaning occurs on discussion boards even though negative feedback does not
-- [Unprompted self-correction dominates negative feedback in NNS-NNS CMC interaction, interpreted as a face-saving preference](self-correction-dominates-negative-feedback-face-saving.md) — related, from the same study
+- [Among 48 French biology master's students working online with each other, unprompted self-correction made up almost all negative feedback, interpreted as a face-saving preference](self-correction-dominates-negative-feedback-face-saving.md) — related, from the same study
 - [EFL instructors were unaware of most OCF strategy types and did not consider students' cognition when deciding on corrective feedback](teachers-unaware-ocf-strategies-cognition-absent.md) — related
 - [Videoconferencing was conducive to more negotiation of meaning than text chat and discussion board, measured as proportion of negotiated turns](videoconferencing-more-negotiated-turns-than-chat-and-board.md) — related
 - [The feedback sandwich technique is widely used but research suggests it is not effective](feedback-sandwich-not-effective.md) — related

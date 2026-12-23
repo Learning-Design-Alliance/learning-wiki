@@ -46,3 +46,4 @@ Grounded-theory coding of open-ended questionnaire responses from junior student
 
 ## Related Claims
 - [Students' open-ended feedback most frequently praised the ability to annotate, the user-friendly interface, improved understanding, collaboration and engagement](positive-perceptions-annotation-activities.md) — related
+- [Most adults who read brochures and watched a video inside VR were dissatisfied with the interface, while users of the contextual VR game gave mostly positive feedback](noncontextual-interface-dissatisfaction-feedback.md) — related

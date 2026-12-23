@@ -103,3 +103,6 @@ Of 17 completers, 13 (76%) completed the 3-month follow-up. Wilcoxon signed-rank
 - [No consistent pattern links the timing of case-orientation calibration to subsequent scoring outcomes, though one-month follow-ups showed sustained improvements](calibration-timing-no-consistent-pattern.md) — related
 - [Postprogram changes were maintained at 3-month follow-up, with participants reporting ongoing benefits](three-month-followup-maintained-benefits-cand.md) — related
 - [TB knowledge scores at 3–5-month follow-up remained above baseline, though not all follow-up comparisons reached statistical significance](tuberculosis-alert-knowledge-retention-follow-up.md) — related
+- [Parents' self-rated empowerment was nearly unchanged three months after the activity books ended, and remained well above baseline](empowerment-declines-from-peak-at-three-months.md) — a narrower finding that bears on this claim
+- [TST-trained residents showed better 2-month skill retention, with smaller score declines between post-training and follow-up assessments](tst-better-two-month-retention.md) — related
+- [QI knowledge and attitude scores were higher one month after the workshop than before it, in one uncontrolled pre-post study](qi-workshop-gains-persist-one-month.md) — related

@@ -72,3 +72,4 @@ Same exploratory coding of free-text detection reasoning. The article reports hi
 - [After the AST1000F course, students' free associations with 'astronomy' shifted toward more technical concepts taught in the course](free-association-shift-toward-technical-astronomy-concepts.md) — related
 - [Prior AI usage frequency and general attitudes toward AI do not predict AI-text detection accuracy](ai-usage-attitudes-null-detection.md) — related
 - [Without feedback, participants rely on stereotyped stylistic assumptions about AI texts (static, prepared, cohesive, polythematic); feedback weakens these cues](stylistic-stereotype-cues-no-feedback.md) — related
+- [After the program, students shifted from nonspecific motivation to more concrete images of what they learned from an international perspective](concrete-international-perspective-shift-scct.md) — related

@@ -49,3 +49,5 @@ Independent t-tests on post-training scores in the RCT. Table 3 prints Cohen's d
 - [Both groups improved from baseline, with substantially greater gains in the rubric group](rubric-group-greater-pre-post-gains-crown-preparation.md) — possibly the same claim (merge candidate)
 - [Simulation with patient-specific 3D-printed teeth improved crown preparation quality versus traditional patient care](3d-printed-teeth-simulation-crown-preparation.md) — related
 - [Digital feedback improves accuracy across multiple tooth preparation dimensions, particularly taper angle and finish line standardization](digital-feedback-multi-dimension-accuracy-taper-finish-line.md) — a broader claim this one bears on
+- [Exercise (crown preparation performance) scores show no significant variation among video, live-demonstration, and hybrid training groups](crown-prep-exercise-scores-no-group-differences.md) — related
+- [After crown preparation training most students answered bur, margin and cusp-reduction questions correctly, but only a third gave the correct finish line depth](crown-prep-knowledge-misconceptions.md) — related

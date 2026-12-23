@@ -79,3 +79,4 @@ Exit-survey Likert results from the 59 completers of the two-session self-servic
 - [Participants rate the AR childbirth simulator favorably on usability and educational value](positive-perception-ar-birth-simulator.md) — a narrower finding that bears on this claim
 - [Medical students report high satisfaction, perceived helpfulness and relevance for an AI-based simulated patient exercise, with mean ratings above 5 on a 1–6 scale](ai-simulated-patient-high-feasibility-ratings.md) — related
 - [PEMT showed high user acceptance in clinical deployments, with 95% of users finding the program easy to use](pemt-high-user-acceptance-clinical-deployments.md) — related
+- Participants engaged with the intervention materials largely as intended, with 96% completing Session 1 and 84% recalling a negative mentor interaction — related

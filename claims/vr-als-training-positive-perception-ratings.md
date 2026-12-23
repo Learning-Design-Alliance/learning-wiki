@@ -56,4 +56,4 @@ Self-report Likert ratings collected from the 101 participants after the VR simu
 - [Participants rated the NoTSUS course and full immersion simulation highly, with a mean Likert score of 4.5 out of 5 across survey parameters](notsus-course-positive-educational-value.md) — related
 - [Students valued online group discussions positively, with fifth-year students valuing them most](online-group-discussions-positive-value-fifth-year.md) — related
 - Junior residents rated the postthyroidectomy hematoma simulation as useful, realistic, and effective for teaching communication and debriefing — related
-- [Metaverse has significant potential for transforming higher education through immersive, interactive environments and digital twins](metaverse-potential-higher-education-transformation.md) — related
+- [A review of 31 publications judges the Metaverse promising for higher education, while finding evidence that it improves learning limited and mixed](metaverse-potential-higher-education-transformation.md) — related

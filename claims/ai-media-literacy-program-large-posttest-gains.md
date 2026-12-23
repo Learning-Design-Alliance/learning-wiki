@@ -61,3 +61,4 @@ Between-group post-test comparison (Table 5) of the quasi-experimental pre-test�
 - [Adding a teachable agent to the standard science curriculum improved fourth-graders' learning gains on both curriculum tests and researcher-designed hierarchical reasoning tests](ta-improves-basic-and-added-value-gains-fourth-grade.md) — related
 - Both instructional programmes improved children's literacy performance from pre-test to post-test — related
 - [The control group instructed through the traditional method showed no statistically significant improvement in writing from pre-test to post-test](traditional-method-no-significant-writing-gain.md) — related
+- [Fourth-graders taught narrative writing with a deep learning-based chatbot scored higher on narrative writing literacy than peers taught conventionally](chatbot-improves-narrative-writing-literacy-elementary.md) — related

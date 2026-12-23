@@ -83,3 +83,6 @@ Postsession survey of the intern cohort (postsession response rate 94%, 33 of 35
 - [Students viewed the OSCE as more innovative and objective than traditional assessment and supported extending it to the residency exam](students-view-osce-innovative-objective.md) — related
 - [Students overwhelmingly endorsed the format of weekly app-based grading followed by qualitative feedback in the final week](peera-weekly-grading-format-endorsement.md) — related
 - Pilot participants universally confirmed the curriculum's relevance and acceptability, and participants (n=18) endorsed the simulation-rich approach — related
+- More than 95% of students agreed the virtual OSCE case selection, contents, and teamwork were suitable, while under 60% agreed that playing and competing is a better way to learn — related
+- Interns reported high satisfaction with all program sessions, with overall ratings between 94% and 100% — related
+- Teachers responded positively to TTT training and delivery, with three of four reporting they would continue and recommend the programme — related

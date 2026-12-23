@@ -88,3 +88,6 @@ Table 8 comparison of average scores shows the control group began higher (43.91
 - [All 16 students in the STEM PjBL group improved from pre-test to post-test (median gain 27 points), whereas in the control group 14 of 16 improved (median gain 4.5 points)](pjbl-optics-individual-gain-distribution.md) — related
 - [Experimental post-test scores exceed regional normative data with large effect sizes](post-test-exceeds-regional-norms-large-effects.md) — related
 - Classes 11B and 11V were selected as experimental and control groups because their pretest means differed by only 0.4 percentage points — related
+- Control-class students in regular blended learning improved from pretest 47.74 to posttest 71.61 — related
+- [Experimental-group students significantly outperformed control-group students on post-test academic achievement](integrated-strategies-post-test-achievement-advantage.md) — related
+- [Nautical cadets' learning-outcome scores rose significantly from pre-test to post-test after contextualized PBL in spherical trigonometry, in a one-group pre-post study](pbl-spherical-trigonometry-outcome-increase.md) — a narrower finding that bears on this claim

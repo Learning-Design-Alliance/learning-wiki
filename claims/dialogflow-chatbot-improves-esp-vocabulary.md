@@ -45,7 +45,7 @@ Experimental comparison of two groups with pre-tests and post-tests assessing ES
 
 
 ## Related Claims
-- [High school students using AI chatbots during learning showed a significant increase in conceptual understanding compared to students learning without the technology](ai-chatbot-use-increased-conceptual-understanding.md) — related
+- [High school students who used AI chatbots in their learning were reported to score higher on a concept test than students taught traditionally](ai-chatbot-use-increased-conceptual-understanding.md) — related
 - [The study found a statistically significant improvement in ESP vocabulary acquisition from chatbot use](chatbot-use-significant-esp-vocabulary-gains.md) — possibly the same claim (merge candidate)
 - [Chatbot practice differentially favored receptive vocabulary while control instruction favored productive tasks](chatbot-receptive-control-productive-advantage.md) — related
 - [Extra interactive chatbot practice via WhatsApp produces significantly better vocabulary gains than face-to-face classes alone for intermediate EFL learners](whatsapp-chatbot-extra-practice-better-vocabulary-gains.md) — related

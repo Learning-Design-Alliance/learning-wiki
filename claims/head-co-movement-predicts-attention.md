@@ -46,4 +46,4 @@ The article reports, citing Raca et al., an estimation study using two cameras p
 
 
 ## Related Claims
--
+- [Recorded body movement and head pitch/roll rotations are positively correlated with sketch quality, but yaw rotation is not](body-and-head-movement-correlate-vr-sketch-quality.md) — related

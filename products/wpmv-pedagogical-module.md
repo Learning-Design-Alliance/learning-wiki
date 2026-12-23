@@ -22,7 +22,7 @@ A hardcopy instructor-and-student curriculum package for teaching mechanical-ven
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Theoretical knowledge scores among CICU nurses rose from 52.89% to 90.53% after the WPMV pedagogical module, in one uncontrolled pre-post study (Cohen's d = 3.28)](../claims/wpmv-module-large-within-group-knowledge-gain.md) [+M]
+- [Theoretical knowledge scores among CICU nurses rose from 52.89% to 90.53% after the WPMV pedagogical module, a within-group change not tested against a comparison group (Cohen's d = 3.28)](../claims/wpmv-module-large-within-group-knowledge-gain.md) [+M]
 - [Instructors and participating nurses strongly agreed the WPMV module (instructor and student versions) was useful and effective for teaching and learning](../claims/wpmv-module-perceived-usefulness-interviews.md) [+W]
 
 ## Related Products and Programmes

@@ -60,3 +60,4 @@ Online survey of 437 emergency physicians assessing self-perceived competence ac
 - [Residents' prior OR emergency experience varied widely across the 23 scenario topics](resident-emergency-experience-varied-by-topic.md) — related
 - [As a single intervention, high-fidelity simulation is not significantly different from case-based discussion in knowledge acquisition or retention for pediatric emergency topics](simulation-vs-case-discussion-no-knowledge-difference.md) — related
 - [Only 33% of surveyed Russian physicians diagnosed anaphylaxis in a clearly presented paediatric clinical scenario](russian-physicians-33-percent-diagnose-anaphylaxis.md) — related
+- [Adults reported more confidence in handling infant emergencies (febrile seizure, cyanosis, CPR) after one HEAL for Baby mobile VR session than before it](heal-for-baby-performance-confidence-increase.md) — related

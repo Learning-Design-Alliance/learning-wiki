@@ -69,3 +69,4 @@ Interview finding on mentorship: mentors offered real-world examples, consistent
 - [Industry mentors reported learners became comfortable with Python and used ChatGPT as just-in-time support for troubleshooting](mentor-reports-chatgpt-just-in-time-support.md) — related
 - [Underachievement is reinterpreted as insufficient time spent relative to time needed, from perseverance, instruction quality, or opportunity](underachievement-reinterpreted-time-ratio.md) — related
 - [Review reports that 4C/ID design is labor-intensive, support- and mentoring-heavy, and carries expert-projection risks](4cid-design-labor-and-support-burdens.md) — related
+- [After a 30-minute session on mentoring, nursing faculty rated their desire to mentor and mentorship's value as support higher than before, while perceived time burden did not change significantly](item-level-wtm-gains-time-burden-null.md) — related

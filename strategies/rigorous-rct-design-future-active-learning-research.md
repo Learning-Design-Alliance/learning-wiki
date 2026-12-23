@@ -80,6 +80,7 @@ The review recommends that future research adopt more rigorous methodologies, in
 - [Conduct a large, well-designed, preferably multicenter RCT of virtual simulation for competent and safe clinical robotic-assisted surgery](multicenter-rct-robotic-simulator-efficacy.md)
 - [Design recommendations for future school-based curriculum evaluations using cluster designs](future-cluster-design-recommendations-strategy.md)
 - [Future PPE training research should use randomized designs, validated instruments and objective educational outcomes](randomized-designs-objective-outcomes-for-ivr-research.md)
+- [Progress TTT-delivered Paired Reading to an RCT with a larger sample, wider contexts, and pre-test minimisation before regional scale-up](ttt-paired-reading-rct-next-step-strategy.md)
 
 ## Examples
 -

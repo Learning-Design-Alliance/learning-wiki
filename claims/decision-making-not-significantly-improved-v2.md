@@ -52,3 +52,4 @@ In the same 144-student quasi-experiment, the decision-making factor's pre-post 
 - Both instruction groups improved significantly in deductive, inductive and practical reasoning and in decision-making after the ARDESOS-based intervention — reports the opposite
 - [The ARDESOS-DIAPROVE intervention significantly improved critical thinking skills, with higher PENCRISAL medians after intervention in the total score and all five factors](ardesos-diaprove-improves-pencrisal-scores.md) — reports the opposite
 - [Teamwork showed no significant pre-post change in the supervised simulated-patient program, unlike the other nine competencies](teamwork-no-significant-change-simulated-program.md) — related
+- [Preschool-education students' critical thinking (PENCRISAL) scores rose from pre-test to post-test in both a direct-teaching and a semi-directed workshop, but not in a non-randomised control cohort](workshops-significantly-improved-critical-thinking-prepost.md) — related

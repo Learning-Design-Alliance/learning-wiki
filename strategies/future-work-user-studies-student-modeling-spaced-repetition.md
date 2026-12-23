@@ -64,6 +64,7 @@ The authors recommend a forward-looking agenda for the platform: conduct real-wo
 - [Prioritize longitudinal, equity-focused, and comparative research on AI-driven micro-credentialing](ai-microcredential-research-agenda.md)
 - [Future Metaverse heritage platforms should add voice interaction, collaborative multi-user modes, longitudinal assessment, and broader intangible heritage content](metaverse-heritage-future-improvements.md)
 - [Future research agenda for immersive WebVR learning: longitudinal retention studies, sensor analytics, personalization, cross-cultural validation, and ethical frameworks](webvr-future-research-agenda.md)
+- [Future evaluation needs: psychometrically validated scales, systematic safety testing, and platform-enforced conversation limits](future-evaluation-needs-strategy.md)
 
 ## Examples
 -

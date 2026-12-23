@@ -67,3 +67,5 @@ Null mixed-effects result for articulation rate in the same pretest–posttest c
 ## Related Claims
 - [Supplementary practice with a speech-based chatbot was associated with significantly greater pretest-to-posttest gains in lexical complexity (MTLD, HD-D, and lexical density) than classroom instruction alone in beginner Arabic L2 learners](chatbot-supplementary-practice-lexical-complexity-gains.md) — related
 - [Speech rate, but not articulation rate or number of pauses, showed significant differential improvement favoring the chatbot-supplemented group](speech-rate-differential-improvement-chatbot.md) — related
+- [Among fluency measures, only speech rate showed significant differential improvement for the chatbot group; number of pauses and articulation rate did not change differentially](arabibot-speech-rate-fluency-gain.md) — possibly the same claim (merge candidate)
+- [The Maas index changed differentially in the direction of lower lexical diversity for the chatbot group, contrary to MTLD and HD-D](arabibot-maas-divergence.md) — related

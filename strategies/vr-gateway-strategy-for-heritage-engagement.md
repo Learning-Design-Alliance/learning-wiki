@@ -54,6 +54,7 @@ The article recommends deploying interactive VR experiences with real-time trans
 - [Support novice users in VR heritage learning with clear structure, simple interaction patterns, and age-appropriate guidance](novice-vr-support-clear-structure-strategy.md)
 - [Integrate chatbot interactions deeply into the gaming narrative to blend entertainment with learning](chatbot-integrated-game-progression-strategy.md)
 - [Design and implement VS teaching with simplified interfaces, multimodal feedback, multilingual diverse case libraries, pre-training, and controlled VR session lengths](vs-design-recommendations-strategy.md)
+- [Use low-cost immersive virtual reality to elicit oral history and support heritage education around lost or altered places](low-cost-ivr-oral-history-heritage-education-strategy.md)
 
 ## Examples
 -

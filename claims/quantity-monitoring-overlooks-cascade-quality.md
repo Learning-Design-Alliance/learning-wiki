@@ -51,3 +51,4 @@ In the qualitative analysis, monitoring was mainly discussed via organizational 
 - [Active involvement in tailoring MECC training content builds ownership that facilitates cascade responsibility, particularly for trainers whose delivery is not part of their role](ownership-tailoring-facilitates-cascade.md) — related
 - [High informational load of MECC training content, especially statistics and theory, overwhelms trainees and acts as a barrier to cascade](informational-load-mecc-content-barrier.md) — related
 - [A didactic pedagogical approach to MECC TtT and MECC training limits accessibility, particularly for participants outside health care settings](didactic-pedagogy-limits-ttt-accessibility.md) — related
+- TTT delivery was designed around a workshop-and-cascade model with standardised materials and sustained developer support to avoid dilution, quality loss and reduced quality control — related

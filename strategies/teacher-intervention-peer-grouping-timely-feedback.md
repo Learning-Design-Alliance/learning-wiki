@@ -44,6 +44,7 @@ Because familiar residents preferentially form peer support groups, making feedb
 
 - [Support students at the peer-evaluation stage with training and tutoring so all can participate and benefit](training-support-peer-evaluation-stage.md)
 - [Assign small mixed-ability groups and manage group functioning and rotation for collaborative feedback tasks](small-mixed-ability-groups-for-cfts.md)
+- [Train teachers to formulate discussion-provoking task assignments and provide dialogic feedback](train-teachers-dialogic-task-assignments.md)
 
 ## Examples
 -

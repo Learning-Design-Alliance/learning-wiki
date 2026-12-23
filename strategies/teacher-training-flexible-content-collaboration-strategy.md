@@ -17,7 +17,7 @@ sources:
 # Combine teacher training, accessible and flexible content, and collaborative inclusion-oriented pedagogical strategies to address online learning barriers
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 review), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 Based on its review findings, the article proposes a combined set of measures: "teacher training, the creation of accessible and flexible content, and the implementation of pedagogical strategies that promote collaboration and inclusion". The strategy targets the four barrier types by building teacher capability, removing access and design obstacles, and restoring the social dimension of learning. The article argues tackling these barriers boosts online learning effectiveness and opens opportunities for more equitable and accessible education.

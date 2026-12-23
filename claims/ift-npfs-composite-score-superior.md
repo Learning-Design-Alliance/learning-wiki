@@ -49,3 +49,4 @@ In a 14-week parallel-group assessor-blinded RCT with 60 preschoolers (30 per gr
 - [Within the IFT group, all six fitness components improved significantly from pre to post, with large to very large effect sizes](ift-within-group-all-six-gains.md) — related
 - [Conventional PE produced significant improvement in only four of six fitness indicators, with no significant change in sit-and-reach or balance beam](conventional-pe-four-of-six-gains.md) — related
 - [A gain-score sensitivity analysis produced findings consistent with the ANCOVA results, showing greater improvement in the LBP group](gain-score-sensitivity-lbp-consistent.md) — related
+- [The experimental curriculum yielded superior fitness change scores to the conventional curriculum in most test-by-age comparisons over 12 weeks](leg-curriculum-outperforms-conventional-change-scores.md) — related

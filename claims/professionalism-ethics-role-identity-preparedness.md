@@ -53,3 +53,4 @@ Thematic analysis of interviews with students, graduates, and educators. Partici
 - [Communication is identified as a core preparedness attribute shaping patient trust, clinical confidence, and interprofessional collaboration](communication-core-preparedness-attribute.md) — related
 - [Dental hygiene graduates are strong in foundational clinical skills but need more exposure to complex clinical cases during education](dh-complex-case-exposure-gap.md) — related
 - [Independent-practice dental hygienists identify educational gaps in public health knowledge, business management, and communication skills](dh-independent-practice-gaps-business-public-health.md) — related
+- [Dental educators' assessment beliefs are centered on patient safety and graduate readiness for independent practice](dental-educator-assessment-beliefs-centered-on-patient-safety.md) — related

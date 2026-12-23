@@ -114,3 +114,7 @@ Reliability analysis of the four questionnaire domains (perceived learning effec
 - Students rated RhythmPath highly across six usability dimensions, with Ease of Use highest (4.56 ± 0.48) and Visual Design lowest (4.17 ± 0.80), and an overall satisfaction score of 4.45 ± 0.67 — related
 - [Intervention students rated all four domains of the intervention-specific questionnaire above 4.2 on a five-point scale, with peer interaction rated most favourably](boppps-peer-instruction-intervention-specific-ratings-above-4-2.md) — related
 - [MUN participants rated the programme highly on cognition (M = 4.28), skills (M = 4.34) and affect (M = 4.79) on a five-point scale](mun-student-perceptions-favorable.md) — related
+- Grade 9 students rated ChatGPT highly on usefulness, ease of use, ease of learning, and satisfaction in the USE questionnaire — related
+- Students rated the gamified virtual-world experience highly (means above 8.0 on 7 of 9 items), with connectivity lowest and all ratings significantly lower in the second year — related
+- Labster users rated the platform positively on usability, academic relevance, and motivation/satisfaction in an 11-item survey — related
+- Quality of Experience for the olfactory IVR system was high, with all dimensions above 4.0 except distraction — a narrower finding that bears on this claim

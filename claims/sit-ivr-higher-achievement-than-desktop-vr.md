@@ -16,6 +16,7 @@ sources:
     author: "Weili, T., Chau, K. T., & Yahaya, W. A. J. W."
     q: 3
     i: 2
+    n: 80
     kind: causal
     rigour: 2
 ---
@@ -23,7 +24,7 @@ sources:
 # Design students using a SIT-IVR environment with AI-supported scaffolding achieve higher packaging structure design achievement than peers using desktop VR
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium · n=80
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
@@ -35,9 +36,9 @@ sources:
 
 Weili, T., Chau, K. T., & Yahaya, W. A. J. W. (2026). Effectiveness of AI-supported situated immersive virtual reality environment on learning motivation, flow experiences, and achievement in packaging structure design. Journal of Education and E-Learning Research, 13(3), 286–294. https://doi.org/10.20448/jeelr.v13i3.9378
 
-`q3 · i2` · `causal · r2`
+`q3 · i2` · `n=80` · `causal · r2`
 
-ANCOVA-style adjusted means are reported for the quasi-experimental comparison of SIT-IVR (N = 40) versus desktop VR (N = 40): "adjusted means: 77.96 vs 69.14, p = 0.002, partial η² = 0.120", a medium effect size.
+Achievement was a 20-item multiple-choice knowledge test taken straight after a 35-minute session; retention was not tested. An ANCOVA controlling for pre-test scores compared SIT-IVR (N = 40) versus desktop VR (N = 40): "adjusted means: 77.96 vs 69.14, p = 0.002, partial η² = 0.120", a medium effect size.
 
 > "The experimental group’s achievement exceeded that of the control group (adjusted means: 77.96 vs 69.14, p = 0.002, partial η² = 0.120)."
 

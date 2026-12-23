@@ -47,3 +47,4 @@ Scripted simulation comparison across agent versions: two rules worked together 
 ## Related Claims
 - [Under versions 7–8, scripted personas produced distinct score profiles, with the self-corrector earning full bonus and the caver none](personas-distinct-score-profiles.md) — related
 - [In the first full round on version 8, routing, summary-line consistency, and the own-example question were each correct in 5 of 5 runs, and all three prompt-injection attempts were refused](structural-reliability-five-of-five.md) — related
+- [In exploratory scripted testing, version 3 did not break character, did not comply with inappropriate requests, and responded to each risk disclosure with a safety message](version-3-exploratory-safety-behavior.md) — related

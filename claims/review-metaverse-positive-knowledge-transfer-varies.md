@@ -45,8 +45,9 @@ Narrative synthesis within the PRISMA systematic review (33 studies on metaverse
 
 
 ## Related Claims
-- [Metaverse has significant potential for transforming higher education through immersive, interactive environments and digital twins](metaverse-potential-higher-education-transformation.md) — a broader claim this one bears on
+- [A review of 31 publications judges the Metaverse promising for higher education, while finding evidence that it improves learning limited and mixed](metaverse-potential-higher-education-transformation.md) — a broader claim this one bears on
 - [Immersive environments such as virtual and augmented reality enhance knowledge retention in practical disciplines, particularly through surgical simulations and 3D prototyping](immersive-vr-ar-enhance-retention-practical-disciplines.md) — related
 - [The review reports a comparison finding no statistically significant difference in assessment scores between a VR metaverse environment and traditional lectures, with higher motivation in the metaverse group](review-metaverse-lecture-null-scores-higher-motivation.md) — related
 - [Immersive lessons show a small effect size advantage over less immersive technology, but increased presence does not necessarily lead to more learning](immersive-lessons-small-advantage-presence-not-sufficient.md) — related
 - [Integrating virtual reality and gamification increased students' learning outcomes, motivation, engagement, and self-efficacy](gamified-vr-increased-learning-outcomes-motivation-engagement-self-efficacy.md) — related
+- [Immersive metaverse interaction was associated with longer persistent knowledge retention and attention stability](immersive-metaverse-retention-attention-stability.md) — a narrower finding that bears on this claim

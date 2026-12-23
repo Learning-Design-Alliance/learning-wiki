@@ -54,3 +54,4 @@ Same quasi-experimental pre-post control group study with 80 learners in VR (n =
 - [Perceived mental workload does not differ between 3D VR and 2D video acclimatisation groups](nasa-tlx-no-difference-3d-vr.md) — related
 - [Proctor workload is significantly lower for VR sessions than for HFS across all NASA-TLX domains](vr-proctor-workload-lower-than-hfs.md) — related
 - [VR-based instruction lowered NASA-TLX mental demand relative to traditional lecture among senior technical university students](vr-lower-mental-demand-nasa-tlx.md) — related
+- [Students learning with theory-driven PowerPoint DMRs report significantly lower cognitive load than students receiving traditional instruction](ppt-dmr-lower-cognitive-load.md) — related

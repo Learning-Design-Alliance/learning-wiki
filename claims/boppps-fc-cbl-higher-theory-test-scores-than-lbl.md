@@ -62,3 +62,4 @@ Randomized controlled trial with 38 general practice residents (19 per group) ov
 - [FC-EBM students scored significantly higher on every Fresno component, with the largest gap in clinical application](fresno-component-scores-clinical-application-largest-gap.md) — related
 - [BOPPPS-CBL training yields significantly higher total and ECG-interpretation (application) scores than LBL one week after training](boppps-cbl-higher-total-application-scores-post-training.md) — related
 - [AI-CAS-PBL students scored higher on post-test lipid metabolism knowledge and clinical application analysis than conventional PBL and LBL students](ai-cas-pbl-higher-post-test-knowledge-and-application.md) — related
+- [FC-CBL does not significantly improve several theoretical and skill subdomains, including clinical application, safety awareness, and dynamic parameter adjustment](fc-cbl-null-subdomains.md) — related

@@ -48,3 +48,4 @@ In the multivariate logistic regression of the cross-sectional survey (N = 218),
 - [Female gender independently predicts low self-esteem among Saudi medical students](female-gender-predicts-low-self-esteem-medical-students.md) — related
 - [Female students with positive mental health symptoms show higher odds of poor academic performance, while male students show no significant association](female-mental-health-poorer-gpa-males-null.md) — related
 - [Over a quarter of Hail University medical students report high overall burnout, with high emotional exhaustion in 79.4%, high cynicism in 61.0%, and low professional efficacy in 37.6%](hail-medical-students-burnout-prevalence.md) — related
+- [Focus group students said back-to-back tutorials close to exams left them mentally exhausted and less able to take part](back-to-back-tutorials-fatigue-reduced-efficacy.md) — related

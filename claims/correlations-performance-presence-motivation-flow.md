@@ -51,3 +51,4 @@ Pearson correlation analysis of the three latent factors and the experimental ou
 - [Neither motivation nor flow experience mediated the relationship between sense of presence and performance](no-mediation-of-presence-by-motivation-or-flow.md) — related
 - [Sense of presence and motivation together explained 20% of the variance in performance](presence-motivation-explain-20-percent-variance.md) — related
 - [Sense of presence and motivation significantly predicted performance in SEM, but flow experience did not](sem-presence-motivation-significant-flow-not.md) — related
+- The article reports, as prior research, a negative correlation between education level and sense of presence in virtual environments — related

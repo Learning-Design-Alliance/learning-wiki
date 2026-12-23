@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2026
 sources:
-  - id: kanzow-philipp-2026
+  - id: gavoille-et-al-2026
     resource: "https://doi.org/10.2196/86569"
-    title: "Kanzow Philipp, Fukuzawa Fumitoshi, Wilkinson Jenny, Gavoille Antoine, Subtil Fabien, Nourredine Mikaïl. (2026). Voice Cloning Using AI vs Traditional Audio Recording for Prerecorded Courses in Medical Pedagogy: Randomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/86569"
-    author: Kanzow Philipp, Fukuzawa Fumitoshi, Wilkinson Jenny, Gavoille Antoine, Subtil Fabien, Nourredine Mikaïl
+    title: "Gavoille, A., Subtil, F., & Nourredine, M. (2026). Voice Cloning Using AI vs Traditional Audio Recording for Prerecorded Courses in Medical Pedagogy: Randomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/86569"
+    author: "Gavoille, A., Subtil, F., & Nourredine, M."
     q: 3
     i: "?"
     kind: causal
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The proportion of students watching all 4 prerecorded videos entirely did not differ significantly between groups. [→ Kanzow Philipp 2026](#kanzow-philipp-2026)
+`q3 i?` The proportion of students watching all 4 prerecorded videos entirely did not differ significantly between groups. [→ Gavoille et al. 2026](#gavoille-et-al-2026)
 
 ## Evidence
 
-### Kanzow Philipp 2026
+### Gavoille et al. 2026
 
-Kanzow Philipp, Fukuzawa Fumitoshi, Wilkinson Jenny, Gavoille Antoine, Subtil Fabien, Nourredine Mikaïl. (2026). Voice Cloning Using AI vs Traditional Audio Recording for Prerecorded Courses in Medical Pedagogy: Randomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/86569
+Gavoille, A., Subtil, F., & Nourredine, M. (2026). Voice Cloning Using AI vs Traditional Audio Recording for Prerecorded Courses in Medical Pedagogy: Randomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/86569
 
 `q3 · i?` · `causal · r2`
 

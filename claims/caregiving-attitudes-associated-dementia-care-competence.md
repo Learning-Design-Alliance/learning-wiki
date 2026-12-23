@@ -50,3 +50,4 @@ Pearson correlation analysis of C-DKAS, DAS, and SCIDS among 338 care staff in 2
 - [Longer dementia care experience is associated with higher self-assessed dementia care competence](dementia-care-experience-associated-competence.md) — related
 - [Certification level and dementia knowledge scores show no significant association with self-assessed competence after adjustment](certification-level-null-association-competence.md) — related
 - [Care staff with senior middle school education or above report higher dementia care competence than those with primary school education](education-level-associated-dementia-competence.md) — related
+- [Unregulated care providers' dementia attitude scores (DAS) were slightly higher (2.8 points of 140) after the web-based Dementia Foundations Program than before it, in a study with no control group](dementia-foundations-program-small-das-attitude-gain.md) — related

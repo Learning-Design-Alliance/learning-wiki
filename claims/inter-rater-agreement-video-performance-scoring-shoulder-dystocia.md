@@ -62,3 +62,4 @@ Reliability analysis of blinded dual-rater scoring in the 17-case video review, 
 - [Rater agreement on the performance test was moderate (ICC 0.69) and the two raters differed significantly on Reporter and Manager elements](rater-agreement-and-rater-differences-rime-elements.md) — related
 - [Assessment of simulated endoscopy performance shows high inter-rater reliability for success classifications and time measures](high-inter-rater-reliability-endoscopy-assessment.md) — related
 - [Assessment instruments for value attitudes and achievement showed acceptable internal consistency and scoring reliability](geogebra-study-assessment-instrument-reliability.md) — related
+- ANTS and MHPTS show high inter-rater reliability for video-based CRM assessment of pediatric resuscitation simulations (ICC 0.83 and 0.79) — related

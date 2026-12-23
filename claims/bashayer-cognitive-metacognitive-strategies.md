@@ -89,3 +89,4 @@ Independent-samples t-test on post-test MSLQ learning-strategies responses found
 - [Using the chatbot-based journaling system improves self-reported SRL strategy use from pre-survey to 12-week follow-up in all groups, including baseline](journaling-system-improves-srl-all-groups.md) — related
 - [Postgraduate students using the Bashayer chatbot reported higher task value and self-efficacy for learning and performance than control-group peers in traditional instruction](bashayer-higher-task-value-self-efficacy.md) — related
 - [Experimental-group students scored significantly higher than controls on all three MSLQ subscales (cognitive, metacognitive, resource management)](srl-lms-raises-all-mslq-subscale-scores.md) — related
+- The AI-based training system significantly improves postgraduate students' chatbot production performance — related

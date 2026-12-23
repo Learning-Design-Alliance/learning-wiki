@@ -55,7 +55,8 @@ The article's conclusion recommends combining formats: "Adding spaced education 
 - [Spaced Learning](../patterns/spaced-learning.md): carries out the whole pattern
 
 ## Related Strategies
-- 
+
+- [Use chatbot-supported blended learning to increase students' active participation and learning outcomes instead of relying on traditional lecture and question-and-answer formats](chatbot-blended-learning-replaces-lecture-qa-strategy.md)
 
 ## Examples
 -

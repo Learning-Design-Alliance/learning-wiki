@@ -70,3 +70,4 @@ Same CEQ analysis; the two remaining dimensions "did not differ between the FC a
 - Students rate the BLS classroom course very positively, with majorities reporting clear objectives, appropriate difficulty and preparedness to respond to emergencies — related
 - [Student satisfaction was significantly lower in the flipped classroom group than in the lecture group on course content, learning, prepared content, and total satisfaction](flipped-classroom-lower-satisfaction-than-lecture.md) — related
 - [No learning environment scale was associated with occupational therapy students' exam grades](learning-environment-not-associated-grades-ot.md) — related
+- [FC-CBL students report significantly higher overall teaching satisfaction, driven by the knowledge-mastery item, with unchanged workload ratings](fc-cbl-higher-teaching-satisfaction.md) — related

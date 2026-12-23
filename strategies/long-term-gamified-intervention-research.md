@@ -49,6 +49,7 @@ Among the article's future research directions, the authors propose that "it wou
 - [Universities should promote physical activity through innovative motivational teaching strategies such as gamification](universities-promote-pa-innovative-motivational-strategies.md)
 - [Combine gamification with traditional methodology over the long term and select games according to students' feelings](gamification-future-two-methodology-combination.md)
 - [Design gamified experiences with short- and long-term objectives visible from the beginning](visible-short-and-long-term-objectives-gamification.md)
+- [Extend follow-up and add parental involvement and environmental reinforcement to sustain physical activity gains from health game interventions](parental-support-extended-followup-for-pa-games.md)
 
 ## Examples
 -

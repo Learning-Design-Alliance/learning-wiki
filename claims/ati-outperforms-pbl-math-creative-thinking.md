@@ -61,3 +61,4 @@ Quasi-experimental posttest-only comparison of two experimental classes, one tau
 - [Students taught with C-K theory-based lesson plans achieved higher creativity scores than those taught with regular lesson plans](ck-theory-lesson-plans-higher-creativity-scores.md) — related
 - [Students' mathematical creative thinking ability is lowest on complex tasks requiring idea extension and linking facts to mathematical models](creative-thinking-lowest-on-complex-tasks.md) — related
 - [PBL combined with computer simulation significantly improves students’ creative thinking skills compared with PBL only and conventional instruction](pbl-simulation-improves-creative-thinking-physics.md) — related
+- [Students taught with QR-supported PBL produced higher expert-rated creative performance on an individual task](pbl-qr-codes-raised-creative-performance.md) — related

@@ -54,3 +54,4 @@ ANCOVA on SCLS posttest scores in the same quasi-experiment showed "SCLS (F1,35=
 - [The flipped-learning briefing increased nursing students' self-confidence in performing neonatal emergency nursing relative to the control group](flipped-briefing-increased-self-confidence.md) — related
 - [HMD-based VR simulation increases nursing students' satisfaction with self-practice more than handout self-learning](hmd-vrp-increases-self-practice-satisfaction.md) — related
 - [Immersive 180° video-based VR instruction yields higher learning satisfaction than conventional 2D video instruction in undergraduate physical therapy students](vr-180-video-higher-learning-satisfaction-vs-2d-video.md) — related
+- [Immersive VR simulation does not significantly change nursing students' learning satisfaction compared with traditional instruction](vr-simulation-no-satisfaction-difference-anatomy-nursing.md) — reports the opposite

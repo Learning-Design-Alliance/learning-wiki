@@ -9,6 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2021
+source_checked: 2026-12-23
 sources:
   - id: da-yang-tan-jer-ming-chen-2021
     resource: "https://doi.org/10.1119/5.0028641"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` In one online physics course, the authors found that chat and poll avenues encouraged students to express misconceptions and misunderstandings without fear of being perceived as asking trivial questions. [→ Da Yang Tan & Jer-Ming Chen 2021](#da-yang-tan-jer-ming-chen-2021)
@@ -59,3 +60,4 @@ Authors' experiential finding from the 13-week online course, concerning the pla
 - Virtual teams generate more ideas than face-to-face teams due to reduced production blocking — related
 - [Focus group interviews indicated higher engagement in GBL and gamification conditions than in traditional teaching](fgi-higher-engagement-gbl-gamification.md) — related
 - [The researcher observed reduced speaking anxiety and free expression in the voice-message chat rooms](reduced-anxiety-voice-chat-rooms.md) — related
+- [Authors report deeper student engagement with immediate, interactive feedback from Poll Everywhere's dashboard in inquiry-based science, but print no engagement measure](poll-everywhere-feedback-deepened-engagement.md) — related

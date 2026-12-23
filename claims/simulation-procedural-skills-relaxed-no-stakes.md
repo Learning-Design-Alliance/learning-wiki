@@ -75,3 +75,4 @@ Interview finding from Theme 2, sub-theme 3: students reported simulation "enabl
 - Surgical educators and trainees hold an overwhelmingly positive attitude toward simulation as an adjunct to acquiring surgical skills — related
 - [Students perceived the gamified quizzes as a risk-free anonymous environment for practicing histology without fear of judgment](kahoot-risk-free-anonymous-practice-environment.md) — related
 - [A Safe Delivery mHealth application supports continuous learning about childbirth complications without interrupting health services](safe-delivery-mhealth-app-continuous-learning-rwanda.md) — related
+- [Students perceive AI simulations as transforming clinical skills training by enabling low-pressure repeated practice](ai-simulations-transform-skills-training-perceived.md) — related

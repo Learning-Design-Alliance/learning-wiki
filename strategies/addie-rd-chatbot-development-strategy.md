@@ -38,8 +38,8 @@ The article's implementable recipe is to build an educational chatbot via a Rese
 
 ## Claims
 
-- [The AIIL chatbot produced a Cohen's d effect size of 0.93 (high category) for increasing learning outcomes](../claims/aiil-chatbot-cohens-d-093-learning-outcome.md) [+W]
-- [Senior high school students using the AIIL physics chatbot achieved a higher normalized gain (0.87, high category) than control students (0.60, medium category) on global warming learning outcomes](../claims/aiil-chatbot-higher-normalized-gain-global-warming.md) [+W]
+- [The difference in normalized gain between students using a physics chatbot and a control group was large (d = 0.93), in groups that started 17 points apart](../claims/aiil-chatbot-cohens-d-093-learning-outcome.md) [+W]
+- [High school students using a physics chatbot had a higher normalized gain on global warming (0.87) than a control group (0.60), but they started far ahead and gained fewer raw points](../claims/aiil-chatbot-higher-normalized-gain-global-warming.md) [+W]
 
 ## Related Strategies
 

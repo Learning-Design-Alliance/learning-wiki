@@ -47,3 +47,4 @@ The article's own summary of its correlational analysis of temporal and linguist
 ## Related Claims
 - [Explicitly taught FS treatment group significantly increased speech rate over 5 weeks while the control group did not (d = 1.3)](fs-instruction-increases-speech-rate.md) — related
 - [Rhythm-shadowing training produced measurable improvements in mean length of run and pause ratio as fluency indicators](rhythm-shadowing-fluency-gains.md) — related
+- [Among fluency measures, only speech rate showed significant differential improvement for the chatbot group; number of pauses and articulation rate did not change differentially](arabibot-speech-rate-fluency-gain.md) — related

@@ -50,3 +50,4 @@ Cross-sectional randomized-group comparison of 249 valid DIVINA and 456 valid EM
 - [Students correctly diagnose significantly more patient cases in the open-chatbot serious game than in the constrained-chat serious game](open-chatbot-more-correct-diagnoses.md) — related
 - [Students ask more irrelevant questions in an open chatbot than in a constrained chat system, with a moderate effect size](open-chatbot-more-irrelevant-questions.md) — related
 - [Voice modality roughly doubled dialogue turns and question-asking on equal engaged time within the same students](voice-doubles-turns-and-questions-equal-engaged-time.md) — related
+- [Students asked slightly more questions in the second EMERGE session than in the first, which the authors suggest may explain the higher scores; DIVINA question counts did not change significantly](emerge-gain-traced-to-increased-question-amount.md) — related

@@ -48,4 +48,4 @@ Survey item allowing multiple answers about factors impacting examination of the
 ## Related Claims
 - [Female students in Jordan examine patients of the opposite sex more often than males for cardiovascular, abdominal and respiratory examinations](females-examine-opposite-sex-more-cardiovascular.md) — related
 - [Male nursing students felt anxiety and stress during simulation due to cultural, religious and evaluative factors](simulation-anxiety-stress-cultural-evaluative-factors.md) — related
-- [Gender, culture and religion affected children's experience with new technological devices, with three girls reluctant to use the tablet for cultural and religious reasons](gender-culture-religion-affect-children-device-experience.md) — related
+- [Two or three of 26 girls in a Palestinian school study hesitated to use a classroom tablet for religious and cultural reasons](gender-culture-religion-affect-children-device-experience.md) — related

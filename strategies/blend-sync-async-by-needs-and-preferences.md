@@ -62,6 +62,7 @@ The authors recommend that decisions between asynchronous and synchronous delive
 - [Blend synchronous and asynchronous delivery and shift some face-to-face content online post-pandemic](blend-synchronous-asynchronous-delivery-strategy.md)
 - [Combine asynchronous individual sessions with synchronous facilitated group sessions, with human support available on demand, in online competency programs](combine-async-sync-human-support-online-programs.md)
 - [Use synchronous and asynchronous technologies for thinking, reflection, discussion, peer learning, and gamification to promote active learning in OT digital courses](technology-active-learning-strategies-ot-digital.md)
+- [Use high-quality asynchronous web-based learning for baseline dementia knowledge, complemented by in-person skills training as part of a blended strategy](asynchronous-web-based-baseline-knowledge-blended-dementia-education.md)
 
 ## Examples
 -

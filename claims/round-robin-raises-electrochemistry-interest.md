@@ -48,3 +48,4 @@ Quasi-experimental pre-test/post-test control-group study of 210 SSS2 students i
 - [Descriptive interest gains favour Round-robin (mean gain 10.24) over conventional teaching (mean gain 4.61)](round-robin-electrochemistry-interest-mean-gains.md) — possibly the same claim (merge candidate)
 - [No significant difference in interest between male and female students taught electrochemistry with Round-robin](round-robin-electrochemistry-interest-no-gender-difference.md) — related
 - [Jigsaw instruction produced more favourable student attitudes toward ethnic integration than conventional lecture in Nigerian Social Studies classrooms](jigsaw-improves-attitude-ethnic-integration-nigeria.md) — related
+- [High school students who used an interactive simulation gained slightly more on an electrochemistry test than students doing paper exercises](simulation-improves-electrochemistry-gains.md) — related

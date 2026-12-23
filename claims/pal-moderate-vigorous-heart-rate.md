@@ -57,3 +57,4 @@ Heart-rate monitoring (Polar RS400) in a subset of eight participants across all
 - [CLIL Physical Education lessons produce higher moderate-to-vigorous physical activity than non-CLIL lessons](clil-pe-higher-mvpa-than-non-clil.md) — related
 - [F&V lessons generated MVPA during on average 60% of lesson time, with high intensity exercise during only about 1%](fv-lessons-60-percent-mvpa.md) — related
 - [The accelerometer manipulation check confirms physically active lesson conditions produced higher intensity than sedentary conditions, and MVPA exceeded LMPA](accelerometer-confirms-lesson-intensity-doses.md) — related
+- Accelerometer monitoring confirmed the intervention sessions produced substantially higher physical activity than regular teaching — related

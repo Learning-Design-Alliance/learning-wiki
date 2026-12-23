@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "AI chatbot use fostered students' learning independence, with students becoming more accustomed to finding answers and solutions independently"
-description: "AI chatbot use fostered students' learning independence, with students becoming more accustomed to finding answers and solutions independently"
+title: "High school students who used AI chatbots reported greater learning independence afterwards, though no scores or group comparison are given"
+description: "High school students who used AI chatbots reported greater learning independence afterwards, though no scores or group comparison are given"
 id: ai-chatbot-use-fostered-learning-independence
 status: review
 generated:
@@ -14,20 +14,21 @@ sources:
     resource: "https://doi.org/10.47709/educendikia.v4i03.5497"
     title: "Rahmad, I. N., Tukiyo, T., Rista, L., Muhajarah, K., Karyati, Z., & Yuliyani, R. (2025). Analisis Peran Penggunaan AI Chatbot Dalam Proses Pembelajaran Terhadap Pemahaman Konsep Dan Kemandirian Belajar Siswa: Analysis of the Role of Using AI Chatbot in the Learning Process on Students' Concept Understanding and Learning Independence. Edu Cendikia: Jurnal Ilmiah Kependidikan, 4(03), 1726–1732. https://doi.org/10.47709/educendikia.v4i03.5497"
     author: "Rahmad, I. N., Tukiyo, T., Rista, L., Muhajarah, K., Karyati, Z., & Yuliyani, R."
-    q: 2
+    q: 1
     i: "?"
+    n: 100
     kind: causal
     rigour: "?"
 ---
 
-# AI chatbot use fostered students' learning independence, with students becoming more accustomed to finding answers and solutions independently
+# High school students who used AI chatbots reported greater learning independence afterwards, though no scores or group comparison are given
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q2`
+> **Evidence** · 1 study · causal `r?` · `q1` · n=100
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Chatbot use played a role in fostering learning independence because students became more accustomed to finding answers and solutions to their problems independently without relying entirely on teachers or peers. [→ Rahmad 2025](#rahmad-2025)
+`q1 i?` On a questionnaire, students who had used chatbots reported more independent study habits, such as seeking extra information and planning study time; the article gives no scores and no comparison with the control group. [→ Rahmad 2025](#rahmad-2025)
 
 ## Evidence
 
@@ -35,14 +36,14 @@ sources:
 
 Rahmad, I. N., Tukiyo, T., Rista, L., Muhajarah, K., Karyati, Z., & Yuliyani, R. (2025). Analisis Peran Penggunaan AI Chatbot Dalam Proses Pembelajaran Terhadap Pemahaman Konsep Dan Kemandirian Belajar Siswa: Analysis of the Role of Using AI Chatbot in the Learning Process on Students' Concept Understanding and Learning Independence. Edu Cendikia: Jurnal Ilmiah Kependidikan, 4(03), 1726–1732. https://doi.org/10.47709/educendikia.v4i03.5497
 
-`q2 · i?` · `causal · r?`
+`q1 · i?` · `n=100` · `causal · r?`
 
-Same quasi-experiment with one hundred high school students in experimental and control groups. The article reports chatbots "play a role in fostering learning independence"; no effect size or test statistic for this outcome is printed in the available text.
+Same quasi-experiment with one hundred high school students in experimental and control groups. The article reports chatbots "play a role in fostering learning independence"; learning independence was measured by a self-report questionnaire, the improvement is described only for the chatbot group, and no scores, test statistic or effect size are printed.
 
 > "In addition, chatbots also play a role in fostering learning independence because students become more accustomed to finding answers and solutions to their problems independently without relying entirely on teachers or peers."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article prints no means, SDs, test statistics, p values or group sizes for any outcome, so neither remaining claim can be checked.
 
 ## Related Claims
 - [Users report that Disha's Socratic hint-based guidance fosters independent thinking and critical problem-solving](disha-socratic-hints-foster-independent-thinking.md) — related

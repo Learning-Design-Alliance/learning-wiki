@@ -47,6 +47,7 @@ During the three-hour practical training, the trainer used a graduated four-step
 - [Deliver zone 0 preparatory self-directed learning through an interactive video structured on Peyton's 4-step approach](zone0-interactive-video-peyton-four-step-strategy.md)
 - [Structure simulation training in four sequential phases: video instruction, expert demonstration, supervised practice, and formative feedback](four-phase-ldsrs-simulation-training-protocol.md)
 - [Structure a simulation-based mastery learning program as sequential steps: video tutorial, MCQ with feedback, supervised practice, then repeated self-directed practice with video-based assessment](sbml-sequential-training-protocol-probing.md)
+- [Deliver Behavioural Skills Training as a six-step sequence: describe the skill, provide a written description, demonstrate, have the trainee practise, give feedback during practice, and repeat practice and feedback to mastery](bst-six-step-staff-training.md)
 
 ## Examples
 -

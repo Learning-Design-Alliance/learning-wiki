@@ -49,3 +49,4 @@ Repeated measures analysis of direct assessments across six years of testing in 
 - [Among children born 35-36 6/7 weeks gestation, below-grade odds improve with grade in reading but rise with grade in mathematics](late-preterm-divergent-grade-trends.md) — a narrower finding that bears on this claim
 - [Children born 32-36 6/7 weeks gestation have significantly higher learning disability diagnosis rates than term children, with the highest adjusted odds in kindergarten](preterm-higher-learning-disability-odds.md) — related
 - [Children born 32-36 6/7 weeks gestation have significantly higher rates and adjusted odds of individualized education plans than term children](preterm-higher-iep-odds.md) — related
+- [Across tests over six weeks, students who practised with a neurological syndrome card game scored higher overall than students who practised with written case analysis](manova-time-group-interaction-effects.md) — related

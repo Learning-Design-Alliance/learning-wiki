@@ -52,3 +52,4 @@ Before-and-after, single-site observational study of 6 mandatory PERCS-ICU cours
 - [Residents rated PERCS-ICU as very useful and high-quality, rated the case scenario as very realistic, and all would recommend the course](percs-icu-high-satisfaction-ratings.md) — related
 - [Residents did not report significant decreases in anxiety or improvements in management of emotions after PERCS-ICU](percs-icu-no-anxiety-or-emotion-management-gains.md) — related
 - [Training improves self-rated empathy alongside other communication skills items](cst-empathy-item-improvement.md) — related
+- [Residents' mean knowledge scores improved significantly after the ICU training course](icu-rotation-training-improved-resident-scores.md) — related

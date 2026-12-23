@@ -67,6 +67,8 @@ The authors recommend that "screen-based 360° contextual simulation videos may 
 - [Use metaverse-based simulation as a partial supplement replacing limited clinical psychiatric practice](metaverse-simulation-partial-clinical-practice-replacement.md)
 - [Use accessible SV-IVR (360-degree video with cardboard goggles) as a low-cost VR alternative when field visits are impossible](sv-ivr-accessible-alternative-strategy.md)
 - [Adapt the 360-degree VR procedural video as a scalable in-service refresher tool for registered nurses' competency maintenance](vr-in-service-refresher-registered-nurses-strategy.md)
+- [Offer both immersive VR and flattened 360° video delivery of educational content to improve implementation feasibility](flexible-vr-flattened-video-delivery-strategy.md)
+- [Deploy metaverse-based clinical training where placement capacity is limited or access to high-risk units is restricted](metaverse-training-for-limited-clinical-placements.md)
 
 ## Examples
 -

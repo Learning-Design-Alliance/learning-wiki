@@ -49,6 +49,7 @@ As future work, the authors propose replacing the premade script with large lang
 - [Use AI-controlled agents to replace human-controlled avatars for scalable virtual reality team training](ai-agents-replace-human-avatars-scalability.md)
 - [Three-stage API prompt engineering separating session context, decision-tree state, and user utterance to control LLM-driven training dialogue](three-stage-api-prompting-llm-training-dialogue.md)
 - [Have the child avatar respond vaguely to leading questions as implicit negative feedback](vague-reply-to-leading-questions-strategy.md)
+- [Integrate an AI avatar into a virtual reality learning environment to support learning and engagement](ai-avatar-in-vr-learning-environment-strategy.md)
 
 ## Examples
 -

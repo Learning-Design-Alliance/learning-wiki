@@ -90,3 +90,5 @@ Between-group comparison in the receptive-test results of the quasi-experiment. 
 ## Related Claims
 - [Both the experimental and control groups improved significantly from pretest to posttest on the study's second vocabulary measure, and the experimental group scored significantly higher at posttest](multimodal-vocabulary-posttest-advantage-thai-primary.md) — related
 - [Receptive vocabulary scores rose significantly from pre-test to post-test within both paper-flashcard and digital-flashcard groups over 12 weeks](pf-df-significant-rv-gains.md) — related
+- [The self-learning website produced no significant learning-outcome advantage over regular instruction in a Grade 7 TLE-ICT quasi-experiment](no-significant-difference-website-vs-control.md) — related
+- [Both experimental and control groups of Grade 7 TLE-ICT students showed significant learning improvements from pre-test to post-test](both-groups-significant-learning-improvements-tle-ict.md) — related

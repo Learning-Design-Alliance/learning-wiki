@@ -56,3 +56,4 @@ Second macro-transformation reported in Section 4.2 from the observational analy
 - [Learners selectively filtered and adopted AI-generated feedback while maintaining pedagogical agency](learners-selectively-filter-ai-feedback-agency.md) — related
 - [Humanizer sites deploy mystification through opaque algorithm references, scale claims, and unexplained success-rate claims](humanizer-mystification-success-rate-claims.md) — related
 - [AI ghostwriter effect: users do not claim ownership of AI-generated texts yet fail to publicly acknowledge the AI's contribution](ai-ghostwriter-effect-nonacknowledgment.md) — related
+- [The authors argue that measurable AI-assisted writing gains do not resolve, and may sharpen, academic-integrity questions about students' own intellectual contribution](writing-gains-sharpen-integrity-authorship-questions.md) — related

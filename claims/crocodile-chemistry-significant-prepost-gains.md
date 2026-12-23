@@ -50,4 +50,4 @@ Paired-samples comparison of pre- and post-intervention scores in the experiment
 - [Some Crocodile Chemistry item pairings showed minimal progress, suggesting the virtual lab alone may not address all learning gaps](some-crocodile-chemistry-item-pairings-minimal-progress.md) — related
 - [The authors interpret virtual laboratories as substantially increasing student engagement and motivation, though the study reports no engagement measure](virtual-lab-engagement-motivation-interpretation.md) — related
 - [Posttest academic achievement differed significantly among real laboratory, virtual laboratory, and lecture-only instructional groups](vlabs-posttest-group-differences.md) — a broader claim this one bears on
-- [The study's results demonstrated a positive impact of using virtual laboratories in the study of biological disciplines](virtual-labs-positive-impact-biology-study.md) — related
+- [University biology students assigned to virtual laboratories were rated higher on three research skills, but not on teamwork, than students in traditional laboratories](virtual-labs-positive-impact-biology-study.md) — related

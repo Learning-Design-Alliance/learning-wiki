@@ -58,3 +58,4 @@ The article asserts, citing prior literature (Richardson, Morgan, & Fleener; Sou
 - Prior knowledge of AMOLED displays was low and did not differ between the video and text/image groups before instruction — related
 - [Only 9% of surveyed students reported sufficient prior knowledge of the image-formation topics covered by the exhibit](holographic-exhibit-low-prior-knowledge-9-percent.md) — a narrower finding that bears on this claim
 - [Participants with intermediate prior knowledge asked more questions than those with basic knowledge](sam-intermediate-knowledge-more-questions.md) — a narrower finding that bears on this claim
+- Active-condition participants rated the virtual peer questions positively as attentional and metacognitive cues, but did not strongly view them as questions they would have asked — related

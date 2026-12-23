@@ -55,3 +55,4 @@ Summary feedback table (n = 29) reporting the combined percentage agreeing or st
 - [Most staff and students doubt that every student is creative but agree creativity methods do not hinder problem solving](low-belief-every-student-creative.md) — related
 - [During the activity students improved group communication, exercised creativity in problem-solving, and took ownership of the collective investigative process.](nos-activity-communication-creativity-ownership.md) — related
 - [Students’ problem-solving skills and creative thinking skills are strongly positively correlated](problem-solving-creative-thinking-strong-correlation.md) — related
+- Focus groups reported AI helped decompose complex problems (80%) and think more creatively (70%), with critical thinking gains rated 4.0/5 — related

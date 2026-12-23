@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2023
 sources:
-  - id: leung-tiffany-2023
+  - id: musa-et-al-2023
     resource: "https://doi.org/10.2196/40040"
-    title: "Leung Tiffany, Lerner Dieter, Gibson Bryan, Girishan Prabhu Vishnunarayan, Musa Dahlia, Gonzalez Laura, Penney Heidi, Daher Salam. (2023). Technology Acceptance and Authenticity in Interactive Simulation: Experimental Study. JMIR Medical Education. https://doi.org/10.2196/40040"
-    author: Leung Tiffany, Lerner Dieter, Gibson Bryan, Girishan Prabhu Vishnunarayan, Musa Dahlia, Gonzalez Laura, Penney Heidi, Daher Salam
+    title: "Musa, D., Gonzalez, L., Penney, H., & Daher, S. (2023). Technology Acceptance and Authenticity in Interactive Simulation: Experimental Study. JMIR Medical Education. https://doi.org/10.2196/40040"
+    author: "Musa, D., Gonzalez, L., Penney, H., & Daher, S."
     q: 3
     i: 3
     kind: causal
@@ -28,13 +28,13 @@ sources:
 > **Design limits** · Leung Tiffany 2023: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
-`q3 i3` Overall technology acceptance (TAM) scores were significantly higher for the interactive video simulation than for the noninteractive video simulation (P<.001, effect size 0.86). [→ Leung Tiffany 2023](#leung-tiffany-2023)
+`q3 i3` Overall technology acceptance (TAM) scores were significantly higher for the interactive video simulation than for the noninteractive video simulation (P<.001, effect size 0.86). [→ Musa et al. 2023](#musa-et-al-2023)
 
 ## Evidence
 
-### Leung Tiffany 2023
+### Musa et al. 2023
 
-Leung Tiffany, Lerner Dieter, Gibson Bryan, Girishan Prabhu Vishnunarayan, Musa Dahlia, Gonzalez Laura, Penney Heidi, Daher Salam. (2023). Technology Acceptance and Authenticity in Interactive Simulation: Experimental Study. JMIR Medical Education. https://doi.org/10.2196/40040
+Musa, D., Gonzalez, L., Penney, H., & Daher, S. (2023). Technology Acceptance and Authenticity in Interactive Simulation: Experimental Study. JMIR Medical Education. https://doi.org/10.2196/40040
 
 `q3 · i3` · `causal · r2`
 

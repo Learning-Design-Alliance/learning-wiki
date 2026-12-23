@@ -47,3 +47,4 @@ Primary 3 × 2 mixed ANOVA with group as between-subject factor and time as with
 ## Related Claims
 - [Metaverse-based education produced greater Attention-Relevance motivation gains than both synchronous online and face-to-face education](metaverse-attention-relevance-gains-exceed-both-formats.md) — related
 - [Motivation toward instructional materials increased significantly within all three delivery-mode groups after instruction](within-group-imms-increases-all-three-groups.md) — related
+- [Primary students taught science through avatar-based storytelling in a metaverse-type environment improved in learning and engagement over two weeks](avatar-storytelling-improved-learning-engagement-p001.md) — related

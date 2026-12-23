@@ -57,3 +57,5 @@ Results of measurements in the control group (CG) and experimental group (EG) re
 - [Over the experiment, the share of students reaching a high self-regulation level rose on average by 14% in experimental groups versus 4% in control groups](high-self-regulation-share-rose-more-in-experimental-groups.md) — related
 - [The share of experimental-group students at a low critical thinking level decreased by 22.3% by the experiment's end, versus a change of 11.2 in the control group](low-level-cctdi-decrease-experimental-22-3.md) — related
 - [GeoGebra-supported instruction shifted more students from lower to higher performance levels than conventional instruction](geogebra-level-shift-lower-to-higher.md) — related
+- [The share of students at the high level on a digital-culture motivation questionnaire rose more in the chatbot group (12.1%) than in the control group (2.1%)](chatbot-motivational-component-gain-eg.md) — related
+- [The share of future teachers self-rated at the high communicative-tolerance level rose from 11% to 43% in a chatbot-design group and stayed at 14% in the control group](high-tolerance-level-gain-experimental-group.md) — related

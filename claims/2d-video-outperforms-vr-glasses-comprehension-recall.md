@@ -48,3 +48,4 @@ Quasi-experimental comparison of three randomly assigned groups (n=90). The 2D g
 - [Viewing 360° news video through VR glasses produces a higher level of presence than viewing the same content in 2D format](vr-glasses-higher-presence-than-2d-video.md) — related
 - [Non-immersive 360° video viewed on computers shows no statistically significant difference from 2D video in comprehension and recall of news content](360-computer-video-no-recall-comprehension-deficit.md) — related
 - [Immersive HMD viewing of a 360° video improves incidental cued recall compared to non-immersive touchscreen viewing](ivr-360-video-hmd-incidental-recall-advantage.md) — reports the opposite
+- [Patients awaiting coronary angiography who watched an educational video in VR reported lower anxiety afterwards than patients who watched it in 2D on a tablet](vr-video-reduces-pre-cag-anxiety-more-than-2d-video.md) — related

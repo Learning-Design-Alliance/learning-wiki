@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2025
 sources:
-  - id: de-azevedo-cardoso-t-2025
+  - id: spaic-et-al-2025
     resource: "https://doi.org/10.2196/60757"
-    title: "de Azevedo Cardoso T, Aung H H, Yeh W-Y, Ozdamli F, Ignjatovic A, Spaic D, Bukumiric Z, Rajovic N, Markovic K, Savic M, Milin-Lazovic J, Grubor N, Milic N, Stanisavljevic D, Despotovic A, Bokonjic D, Vladicic Masic J, Janicijevic V, Masic S, Milic N. (2025). The Flipped Classroom in Medical Education: Systematic Review and Meta-Analysis. Journal of Medical Internet Research. https://doi.org/10.2196/60757"
-    author: de Azevedo Cardoso T, Aung H H, Yeh W-Y, Ozdamli F, Ignjatovic A, Spaic D, Bukumiric Z, Rajovic N, Markovic K, Savic M, Milin-Lazovic J, Grubor N, Milic N, Stanisavljevic D, Despotovic A, Bokonjic D, Vladicic Masic J, Janicijevic V, Masic S, Milic N.
+    title: "Spaic, D., Bukumiric, Z., Rajovic, N., Markovic, K., Savic, M., Milin-Lazovic, J., Grubor, N., Milic, N., Stanisavljevic, D., Despotovic, A., Bokonjic, D., Vladicic Masic, J., Janicijevic, V., Masic, S., & Milic, N. (2025). The Flipped Classroom in Medical Education: Systematic Review and Meta-Analysis. Journal of Medical Internet Research. https://doi.org/10.2196/60757"
+    author: "Spaic, D., Bukumiric, Z., Rajovic, N., Markovic, K., Savic, M., Milin-Lazovic, J., Grubor, N., Milic, N., Stanisavljevic, D., Despotovic, A., Bokonjic, D., Vladicic Masic, J., Janicijevic, V., Masic, S., & Milic, N."
     q: 3
     i: "?"
     kind: quant-synthesis
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Metaregression showed a significant correlation between course subject and effect size (P=.01), with basic science subjects showing a larger flipped classroom effect than clinical/public health subjects (coefficient -0.609, 95% CI -1.091 to -0.126). [→ de Azevedo Cardoso T 2025](#de-azevedo-cardoso-t-2025)
+`q3 i?` Metaregression showed a significant correlation between course subject and effect size (P=.01), with basic science subjects showing a larger flipped classroom effect than clinical/public health subjects (coefficient -0.609, 95% CI -1.091 to -0.126). [→ Spaic et al. 2025](#spaic-et-al-2025)
 
 ## Evidence
 
-### de Azevedo Cardoso T 2025
+### Spaic et al. 2025
 
-de Azevedo Cardoso T, Aung H H, Yeh W-Y, Ozdamli F, Ignjatovic A, Spaic D, Bukumiric Z, Rajovic N, Markovic K, Savic M, Milin-Lazovic J, Grubor N, Milic N, Stanisavljevic D, Despotovic A, Bokonjic D, Vladicic Masic J, Janicijevic V, Masic S, Milic N. (2025). The Flipped Classroom in Medical Education: Systematic Review and Meta-Analysis. Journal of Medical Internet Research. https://doi.org/10.2196/60757
+Spaic, D., Bukumiric, Z., Rajovic, N., Markovic, K., Savic, M., Milin-Lazovic, J., Grubor, N., Milic, N., Stanisavljevic, D., Despotovic, A., Bokonjic, D., Vladicic Masic, J., Janicijevic, V., Masic, S., & Milic, N. (2025). The Flipped Classroom in Medical Education: Systematic Review and Meta-Analysis. Journal of Medical Internet Research. https://doi.org/10.2196/60757
 
 `q3 · i?` · `quant-synthesis · r3`
 

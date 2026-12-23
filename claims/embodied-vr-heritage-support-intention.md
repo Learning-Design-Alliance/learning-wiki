@@ -47,3 +47,4 @@ Between-group comparison of heritage support intentions (1–5 scale) after the 
 - [Embodied VR yields a larger attitude improvement toward Qiang culture than a content-equivalent slideshow](embodied-vr-cultural-attitude-interaction.md) — related
 - [Embodied VR produces larger cultural knowledge gains than a content-equivalent slideshow among cultural novices](embodied-vr-knowledge-gains-qiang-festival.md) — related
 - [AIGC-supported instruction was associated with stronger sustainable heritage engagement intention than traditional digital learning, while technology proficiency showed no significant main effect on SHEI](aigc-mode-stronger-heritage-engagement-intention.md) — related
+- [VR tennis training produces larger pre-to-post gains in intention to use than traditional training (g = 0.61)](vr-tennis-training-greater-intention-to-use-gains.md) — related

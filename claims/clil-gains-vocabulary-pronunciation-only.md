@@ -51,3 +51,5 @@ Paired t-tests on five oral aspects for 88 students (Table 5): vocabulary p = .0
 - [Immediate task repetition benefits oral performance, including fluency, self-correction and reduced anxiety](immediate-repetition-benefits-oral-performance.md) — related
 - [S&I test scores reflect holistic speaking constructs including language resource, coherence, hesitation and task achievement](si-holistic-speaking-score-constructs.md) — related
 - [GRS-VR outperforms C-VR on four of six English oral dimensions, not accuracy or comprehension](grs-vr-oral-dimension-differences.md) — related
+- Integrating a conversational chatbot into project-based learning enhances oral fluency and communicative self-efficacy in A1 students — related
+- [A1-level students using PBL with Microsoft Copilot show larger oral-fluency gains than students receiving expository teaching](copilot-pbl-greater-fluency-gain-than-expository-teaching.md) — related

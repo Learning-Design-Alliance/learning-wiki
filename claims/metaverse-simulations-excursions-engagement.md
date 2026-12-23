@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Virtual simulations and excursions in the Metaverse help students learn complex concepts and real-world situations more engagingly
-description: Virtual simulations and excursions in the Metaverse help students learn complex concepts and real-world situations more engagingly
+title: "Virtual simulations and excursions in the Metaverse are reported to make complex concepts and real-world situations more engaging to learn"
+description: "Virtual simulations and excursions in the Metaverse are reported to make complex concepts and real-world situations more engaging to learn"
 id: metaverse-simulations-excursions-engagement
 status: review
 generated:
@@ -16,18 +16,19 @@ sources:
     author: "Osadchyi, V., & Osadchа, K."
     q: 2
     i: "?"
+    n: 31 publications
     kind: review
     rigour: "?"
 ---
 
-# Virtual simulations and excursions in the Metaverse help students learn complex concepts and real-world situations more engagingly
+# Virtual simulations and excursions in the Metaverse are reported to make complex concepts and real-world situations more engaging to learn
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r?` · `q2`
+> **Evidence** · 1 study · review `r?` · `q2` · n=31 publications
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Virtual simulations and excursions help students learn complex concepts and real-world situations in a more engaging and interactive way. [→ Osadchyi 2025](#osadchyi-2025)
+`q2 i?` One reviewed study, based on literature and interviews, reports that virtual simulations and excursions help students learn complex concepts and real-world situations in a more engaging and interactive way. [→ Osadchyi 2025](#osadchyi-2025)
 
 ## Evidence
 
@@ -35,9 +36,9 @@ sources:
 
 Osadchyi, V., & Osadchа, K. (2025). The Concept of a Metaverse-Based Tribrid Model of Learning: Examples of Successful Use in Higher Education. Educological discourse, 48(1), 6–20. https://doi.org/10.28925/2312-5829/2025.1.1
 
-`q2 · i?` · `review · r?`
+`q2 · i? · n=31 publications` · `review · r?`
 
-Finding from the authors' analysis of scientific publications on Metaverse use in higher education, offered as an example of successful use for imitation. No effect sizes or study-level statistics are printed for this claim.
+Finding from the authors' analysis of 31 publications on Metaverse use in higher education, offered as an example of successful use for imitation. It rests on one cited study (Onu et al., 2024) that combined a literature review with interviews, so no learning or engagement outcome was tested. No effect sizes or study-level statistics are printed for this claim.
 
 > "virtual simulations and excursions help students learn complex concepts and real-world situations in a more engaging and interactive way"
 

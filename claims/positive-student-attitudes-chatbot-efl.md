@@ -50,3 +50,4 @@ Post-intervention 10-item Likert-scale questionnaire administered to the experim
 - [Students reported positive usability and acceptance of MentorChat](mentorchat-positive-usability-acceptance.md) — related
 - [Using the iLearnTech AI chatbot significantly improves junior secondary students' attitudes toward learning Basic Technology](chatbot-improves-attitude-jss.md) — related
 - [Students appreciated the ease of use and usefulness of the chatbot-based tool for improving English skills](students-appreciated-chatbot-ease-of-use-usefulness.md) — related
+- [High school students rated their attitudes toward AI more positively after a six-lesson AI chatbot-integrated unit than before it, most of all on the behavioral dimension (d = 1.08), with no control group](chatbot-instruction-improved-attitudes-toward-ai.md) — related

@@ -66,3 +66,5 @@ Mann-Whitney U comparison of post-intervention cognitive load in the cluster-ran
 - [Extrinsic cognitive load is significantly lower for students doing smartphone-based experimental exercises than for those doing paper–pencil tests, while intrinsic and germane loads are similar](smartphone-exercises-lower-extrinsic-load.md) — related
 - [In-service personnel using an adaptive microlearning system reported significantly lower cognitive load than those using a conventional microlearning system](aml-lower-cognitive-load-than-cml.md) — related
 - [Using the iLearnTech AI chatbot significantly reduces junior secondary students' cognitive load compared with traditional instruction](chatbot-reduces-cognitive-load-jss.md) — related
+- The authors report that the task-guided, immediate-feedback chatbot system increased learning engagement and reduced cognitive load for AI terminology learners. — reports the opposite
+- [Fourth-graders taught narrative writing with a deep learning-based chatbot had lower cognitive load scores than peers taught conventionally](chatbot-reduces-cognitive-load-narrative-writing.md) — reports the opposite

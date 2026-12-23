@@ -70,3 +70,5 @@ Mixed-model sensitivity analysis accommodating class clustering in the same stud
 - The size of the e-book condition's advantage did not differ significantly between the two universities (group-by-campus interaction not significant) — related
 - [Undergraduate students taught research proposal writing with a project-based interactive e-book scored higher on the posttest than students taught conventionally, with a large standardized difference (d = 1.49)](pjbl-interactive-ebook-posttest-proposal-writing.md) — possibly the same claim (merge candidate)
 - [The Project AIM Fraction Module produced a statistically significant adjusted posttest advantage on the Fraction Module Check, with a Hedges' g difference-in-differences effect size of 0.62](project-aim-fraction-module-check-significant-advantage.md) — related
+- The KANA-chatbot blended learning group's posttest mean (76.94) was substantially higher than the control group's posttest mean (54.05) — related
+- [After adjustment for pretest scores, the SSB group scored 4.49 points higher than the routine-instruction group in a non-randomised comparison](ssb-group-scored-4-49-points-higher-ancova.md) — related

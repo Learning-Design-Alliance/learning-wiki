@@ -52,3 +52,4 @@ Anonymous modified SALG post-lab survey; 68 of 73 test-section students (90.6%) 
 - [Interest in anatomy increased for 73.4% of respondents after the RAT session](rat-increased-interest-in-anatomy.md) — related
 - [Students expressed interest in broader use of simulation across physiology practicals](student-demand-for-broader-simulation-use.md) — related
 - [Students responded positively to the transiting-planet inquiry activity, with 90% writing positive post-activity survey responses](transiting-planets-inquiry-90-percent-positive-feedback.md) — related
+- Students rated AI-assisted learning engagement at 4.3 out of 5, with 60% saying AI made tasks more interesting — related

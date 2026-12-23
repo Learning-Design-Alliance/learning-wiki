@@ -73,3 +73,4 @@ Review synthesis covering 19 studies with primary-school-aged children (18 of th
 - [The board game significantly increased awareness of healthy diet and self-efficacy but not willingness to adjust dietary behaviors](board-game-attitude-gains-partial.md) — a narrower finding that bears on this claim
 - [A 6-week nutrition board game intervention significantly increased grade-7 students' total nutrition knowledge scores](board-game-increased-nutrition-knowledge.md) — a narrower finding that bears on this claim
 - [Game-based play is the most common modality of play-based learning, used in about 30% of reviewed studies](game-based-most-common-pbl-modality.md) — related
+- [Overall nutrition knowledge did not change significantly in either group; Foodbot Factory classes scored higher afterwards on vegetables and fruit (P=.04) and protein foods (P=.03)](within-group-nutrition-knowledge-changes.md) — a narrower finding that bears on this claim

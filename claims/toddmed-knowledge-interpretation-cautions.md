@@ -49,3 +49,4 @@ Authors' stated limitations in the Strengths and limitations section. They also 
 - [Knowledge scores of nursing students increased significantly after the ToddMed® digital escape room, with a large effect size but only a one-point median change on a low-reliability 10-item test](toddmed-escape-room-knowledge-increase.md) — related
 - [The proportion of students scoring 9–10 rose from 41.25% at pretest to 71.25% at posttest](toddmed-high-scorer-proportion-increase.md) — related
 - [Item-level gains after the escape room were significant only for some items (developmentally appropriate communication, medication safety, ibuprofen calculation), not all](toddmed-item-level-improvements.md) — related
+- [Emergency response knowledge scores rose modestly and significantly after one HEAL for Baby session, possibly limited by a ceiling effect](heal-for-baby-knowledge-score-increase.md) — related

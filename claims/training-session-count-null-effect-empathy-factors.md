@@ -50,3 +50,4 @@ Linear mixed-effects analysis treating retrospective pre- and post-training as r
 ## Related Claims
 - [Students showed a modest increase from retrospective pre-training to post-training in perspective taking, compassionate care, and willingness to show empathic behaviour](modest-pre-post-increase-empathy-factors.md) — related
 - [Communication skills training did not shift the relative role of compassionate care versus perspective taking in willingness to show empathic behaviour, contrary to expectation](training-did-not-reduce-compassionate-care-correlation.md) — related
+- [Intention to use AI did not change, and the number of chatbot sessions was unrelated to attitude change on any of the 15 scales (Spearman ρ from −.10 to .19)](no-dose-response-intention-flat.md) — related

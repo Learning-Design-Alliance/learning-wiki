@@ -46,3 +46,4 @@ Independent-samples t-test on post-test scores of 30 experimental and 30 control
 
 ## Related Claims
 - [Fifth-grade students using metacognitive strategy with books of literary quality scored significantly higher in post-test reading comprehension than a control group reading the 100 Basic Works conventionally](metacognitive-strategy-literary-books-posttest-reading-comprehension.md) — related
+- [Teacher-education students scored higher on a task-oriented reading test after six lessons with scripted group discussion, with no untreated comparison group](tele-improved-task-oriented-reading-performance.md) — related

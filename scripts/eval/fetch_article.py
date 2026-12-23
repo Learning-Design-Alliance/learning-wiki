@@ -190,6 +190,12 @@ def _report_pdf_link(html: str, base: str) -> "str | None":
     from urllib.parse import urljoin, urlparse
     from bs4 import BeautifulSoup
     soup = BeautifulSoup(html, "html.parser")
+    # What the journal itself declares as the article's PDF (Highwire tags, on every OJS journal). The
+    # link a reader clicks on an OJS page is a viewer (/article/view/12/34), which sends HTML, so
+    # following it used to leave the landing page's abstract standing in for the article.
+    meta = soup.find("meta", attrs={"name": "citation_pdf_url"})
+    if meta and (meta.get("content") or "").strip():
+        return urljoin(base, meta["content"].strip())
     host = urlparse(base).netloc
     best, best_score = None, 0
     for a in soup.find_all("a", href=True):
@@ -303,6 +309,26 @@ def _fetch_web(fetch_url: str) -> str:
     return _extract_html_text(resp.text)
 
 
+def _label_editors(text: str) -> str:
+    """JMIR's PMC text lists the handling editor and the reviewers above the authors, as bare
+    names in the same block, and a reader took them for the first authors: 24 JMIR articles were
+    cited to "de Azevedo Cardoso" or another editor (2026-12-23). The authors' lines carry a
+    degree, an affiliation number or an ORCID and the editors' do not, so the bare lines before
+    the first such line are labelled for what they are."""
+    if "DOI: 10.2196/" not in text[:3000]:
+        return text
+    lines = text.split("\n")
+    first = next((i for i, l in enumerate(lines[:120]) if "orcid.org/" in l), None)
+    if first is None:
+        return text
+    start = first
+    while start and lines[start - 1].strip() and not any(ch.isdigit() for ch in lines[start - 1]):
+        start -= 1
+    if start < first:
+        lines[start:first] = ["Editor and reviewers, not authors: " + "; ".join(l.strip() for l in lines[start:first])]
+    return "\n".join(lines)
+
+
 def _fetch_pmc_via_aws(entry: dict) -> str:
     """Fetches full text via the PMC Article Datasets on AWS (pmc_aws.py)
     instead of the old BioC-PMC API — see that module's docstring. Uses the
@@ -338,7 +364,7 @@ def _fetch_pmc_via_aws(entry: dict) -> str:
     if len(text.strip()) < 500:
         raise FetchError("Extracted PMC AWS text is suspiciously short (<500 chars) — "
                           "check the PMCID is correct and actually in the PMC OA subset.")
-    return text
+    return _label_editors(text)
 
 
 # Hosts that only list or redirect to the publisher's page: never a copy of the text.

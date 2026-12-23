@@ -48,6 +48,7 @@ A strategy drawn from the end-of-year focus-group evaluation with 14 treatment s
 - [Goal Setting Conferences](goal-setting-conferences.md)
 - [Schedule repeated virtual patient training sessions to achieve sustainable knowledge effects](repeated-vp-sessions-sustainability.md)
 - [Schedule reinforcement follow-up when designing sepsis education interventions to sustain nurses' knowledge](reinforcement-follow-up-sustain-sepsis-knowledge.md)
+- [Improve single-session resilience and professionalism tutorials via interactive small-group methods, meaningful reflection topics, patient-centric content and better scheduling](ppi-tutorial-improvement-recommendations.md)
 
 ## Examples
 -

@@ -43,6 +43,8 @@ The article's ethics section recommends a microethical implementation for the sp
 - [Train teachers in prompt engineering, evaluating AI-generated responses, ethical and privacy considerations, and integrating AI outputs into pedagogical decision-making](teacher-training-ai-tools-prompt-evaluation-ethics.md)
 - [Use audio-only recording (with transcription) for privacy-preserving automated discourse assessment](audio-only-privacy-preserving-discourse-assessment.md)
 - [Integrate generative AI chatbots into ESL/EFL as complementary mediators under teacher-led, instructionally planned, ethically governed practice](teacher-mediated-human-centered-chatbot-integration-strategy.md)
+- [Guidance strategies for responsible, critical, and AI-literate student use of writing chatbots](responsible-ai-literacy-chatbot-strategies.md)
+- [Use AI chatbots as supportive pedagogical tools in teacher education under ethical, reflective, teacher-mediated practices](chatbot-supportive-teacher-mediated-strategy.md)
 
 ## Examples
 -

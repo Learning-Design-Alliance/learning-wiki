@@ -50,3 +50,5 @@ Welch's t-test on posttest enthusiasm dimension scores in the quasi-experiment f
 - [Guided inquiry-based laboratory instruction (GIBLEI) produced significantly higher overall attitudes toward biology than traditional laboratory instruction among Ethiopian grade 10 students](giblei-overall-attitude-posttest-advantage.md) — related
 - [Overall attitudes improved significantly within the GIBLEI group from pretest to posttest but remained unchanged within the traditional-instruction group](giblei-prepost-attitude-gain-control-stagnation.md) — related
 - [GIBLEI promoted gender equity in biology attitudes while gender gaps persisted under traditional instruction](giblei-gender-equity-in-attitudes.md) — related
+- [Students using the inquiry laboratory manual showed a significantly more positive attitude toward biology after the intervention than the control group](inquiry-manual-improves-biology-attitude.md) — related
+- [Students using the inquiry laboratory manual showed significantly higher interest in biology after the intervention than the control group](inquiry-manual-improves-biology-interest.md) — related

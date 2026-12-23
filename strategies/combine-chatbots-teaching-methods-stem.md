@@ -49,6 +49,7 @@ The article recommends pairing educational chatbots with established teaching me
 - [Use AI chatbots as supportive, non-autonomous supplements in dental education and practice, with expert oversight](ai-as-supplementary-non-autonomous-dental-tool.md)
 - [Combine digital assessment systems with traditional teaching methods rather than replacing them](combine-digital-and-traditional-dental-teaching.md)
 - [Use VR simulation as a supplement to, not a replacement for, traditional audiology training](vr-as-supplement-to-traditional-audiology-training.md)
+- [Supplement rule-based writing instruction with an interactive chatbot for extra explanation and practice](chatbot-supplement-rule-based-writing-instruction.md)
 
 ## Examples
 -

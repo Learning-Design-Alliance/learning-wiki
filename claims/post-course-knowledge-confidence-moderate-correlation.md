@@ -67,3 +67,4 @@ The same Pearson correlation analysis found no significant knowledge–confidenc
 - [EBM Confidence Scale scores correlated moderately positively with OSCE Physical Interview performance in the EBM-BOPPPS group](ebm-confidence-osce-physical-interview-correlation.md) — related
 - [Students' self-evaluations of suturing techniques correlate positively with their post-course test scores](self-evaluation-correlates-with-post-test.md) — reports the opposite
 - [At post-course evaluation, lecture-based and PBL knowledge scores did not differ significantly, but lecture-based confidence scores were significantly higher than problem-based confidence scores](post-course-knowledge-parity-confidence-gap.md) — related
+- [Satisfaction scores correlated moderately positively with post-test knowledge scores](satisfaction-correlates-with-posttest-knowledge.md) — related

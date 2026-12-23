@@ -53,3 +53,4 @@ Intention-to-treat analysis of a prospective randomized controlled trial in whic
 - [Higher perceived stress/overload is associated with less hands-on time during simulated CPR](stress-overload-negatively-correlated-hands-on-time.md) — related
 - [Perceived stress/overload rises significantly during the resuscitation period compared with periods before and after](stress-overload-peaks-during-resuscitation.md) — related
 - [Task-focusing stress-coping instruction did not significantly improve CPR performance measures](task-focusing-instruction-no-significant-performance-gain.md) — related
+- [The SAM environment significantly increases objective stress (cardiac reactivity) during 5-minute lay resuscitation](sam-environment-raises-cardiac-reactivity-during-resuscitation.md) — related

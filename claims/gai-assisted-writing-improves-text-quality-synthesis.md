@@ -53,3 +53,5 @@ Systematic review synthesis (PRISMA/SALSA) of studies on generative AI in higher
 - [Students reported recognizing writing improvements after revising in response to AI feedback, with observed rubric-score gains on resubmission](students-recognize-writing-improvement-ai-feedback.md) — related
 - [AWE is more effective for surface-level writing skills than for higher-order skills such as argumentation and coherence](awe-surface-level-stronger-than-higher-order.md) — reports the opposite
 - [AWE effects on writing quality proper are mixed: several systems improved text quality, but PEG Writing showed no significant quality gains](awe-writing-quality-mixed.md) — related
+- [University students given chatbot-assisted support did moderately better on academic writing quality, organization and argument logic than a control group](chatbot-support-improves-academic-writing-quality.md) — possibly the same claim (merge candidate)
+- [Undergraduates rated the response quality of a conversational, feature-rich writing chatbot higher than that of a formal, minimalist one](conversational-chatbot-design-higher-response-quality.md) — a narrower finding that bears on this claim

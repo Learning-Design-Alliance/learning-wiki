@@ -60,3 +60,5 @@ Omnibus MANOVA treating the six benchmark scores as joint dependent variables to
 - [Prompting type shows no significant effect on rated text quality (transfer, validity of conclusions, integration), with low interrater reliability for two criteria](prompting-no-effect-rated-text-quality.md) — related
 - [Automatic text-similarity metrics do not correlate with manual evaluation for Socratic utterance generation](automatic-metrics-uncorrelated-socratic-manual-eval.md) — related
 - [Clusters did not differ significantly in argumentation quality](no-cluster-differences-argumentation-quality.md) — related
+- NLP metrics indicate the chatbot's response quality reached BLEU 75% and ROUGE-L 82% — related
+- [The Ukrainian-T5-based chatbot achieved high automated and human-evaluated response quality in deployed use](ukrainian-chatbot-high-response-quality.md) — related

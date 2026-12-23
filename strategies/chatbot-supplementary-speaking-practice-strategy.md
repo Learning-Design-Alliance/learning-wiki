@@ -53,6 +53,10 @@ The article supports using a speech-based chatbot as an assistive supplementary 
 ## Related Strategies
 
 - [Deploy the chatbot as a support tool alongside human teaching, with teachers using conversation logs to diagnose student weaknesses](chatbot-as-support-tool-teacher-logs.md)
+- [Use project-based learning with a conversational chatbot (Microsoft Copilot) for A1 oral fluency practice](abp-copilot-speaking-practice-strategy.md)
+- [Use chatbots as a supplementary medium for independent and classroom-integrated pronunciation practice](chatbot-supplementary-pronunciation-practice.md)
+- [Integrate pedagogically designed speech chatbots as supplementary, curriculum-aligned oral practice for less commonly taught languages](speech-chatbot-supplementary-l2-speaking-strategy.md)
+- [Pair voice-based chatbot activities with pre-test/post-test measurement and perception interviews when introducing them in a listening-speaking course](vbc-prepost-interviews-evaluation-strategy.md)
 
 ## Examples
 -

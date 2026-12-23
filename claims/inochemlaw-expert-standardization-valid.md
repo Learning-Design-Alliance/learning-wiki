@@ -48,3 +48,4 @@ Expert judgment study with six respondents (chemistry lecturers and experienced 
 - [Existing conventional chemistry laboratory workbooks fell short of BSNP feasibility standards and lacked project-based learning, laboratory skills content and daily-life applications](conchemlaw-needs-analysis-shortcomings.md) — related
 - [Expert lecturers and teachers rated the developed learning material as an excellent learning resource meeting BSNP criteria](exposition-material-validation-rating.md) — related
 - [Students using InoChemLaW showed higher character-chemistry psychomotor skills than students using ConChemLaW, with a significant difference](inochemlaw-higher-psychomotor-skills.md) — related
+- Expert validation rated the AI-CBL model as highly feasible, with an average validation score of 4.25 — related

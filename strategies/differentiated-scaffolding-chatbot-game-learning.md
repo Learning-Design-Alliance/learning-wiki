@@ -49,6 +49,7 @@ Based on the behavioral differences between high- and low-achieving students, th
 - [Provide differentiated scaffolding matched to teachers' behavioral-cognitive profiles when supporting multi-agent AI workflow design](differentiated-scaffolding-teacher-ai-design-profiles.md)
 - [Integrate AI chatbots deeply with digital game-based learning strategies, combining narrative elements with real-world problems](integrate-chatbot-with-game-narrative-strategy.md)
 - [Proficiency-tailored scaffolding and negotiation cues during chatbot interaction](proficiency-tailored-scaffolding-negotiation-cues.md)
+- [Integrate AI chatbot-assisted and traditional instruction to optimize entrepreneurial learning outcomes](integrate-ai-and-traditional-instruction-strategy.md)
 
 ## Examples
 -

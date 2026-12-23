@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Heuristic evaluation identifies interactive learning, assessment and feedback, and quality of learning content as areas needing improvement in the e-learning system
-description: Heuristic evaluation identifies interactive learning, assessment and feedback, and quality of learning content as areas needing improvement in the e-learning system
+title: "Evaluators rated a Nigerian university's Moodle-based e-learning system lowest on interactive learning, assessment and feedback, and flexibility of use"
+description: "Evaluators rated a Nigerian university's Moodle-based e-learning system lowest on interactive learning, assessment and feedback, and flexibility of use"
 id: nigerian-elearning-weaknesses-interactive-assessment-feedback
 status: review
 generated:
@@ -14,20 +14,21 @@ sources:
     resource: "https://doi.org/10.3991/ijet.v12i03.6083"
     title: "Daramola, O., Oladipupo, O., Afolabi, I., & Olopade, A. (2017). Heuristic Evaluation of an Institutional E-learning System: A Nigerian Case. International Journal of Emerging Technologies in Learning (iJET), 12(03), pp. 26–42. https://doi.org/10.3991/ijet.v12i03.6083"
     author: "Daramola, O., Oladipupo, O., Afolabi, I., & Olopade, A."
-    q: 2
+    q: 1
     i: "?"
+    n: 6
     kind: design
     rigour: "?"
 ---
 
-# Heuristic evaluation identifies interactive learning, assessment and feedback, and quality of learning content as areas needing improvement in the e-learning system
+# Evaluators rated a Nigerian university's Moodle-based e-learning system lowest on interactive learning, assessment and feedback, and flexibility of use
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r?` · `q2`
+> **Evidence** · 1 study · design `r?` · `q1` · n=6
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The evaluation found improvements necessary in interactive learning, assessment and feedback, and quality of learning content. [→ Daramola 2017](#daramola-2017)
+`q1 i?` Interactive learning, assessment and feedback, and flexibility and efficiency of use had the lowest median ratings (2.5 each) of 24 heuristics; quality of learning content was rated 3.0. [→ Daramola 2017](#daramola-2017)
 
 ## Evidence
 
@@ -35,9 +36,9 @@ sources:
 
 Daramola, O., Oladipupo, O., Afolabi, I., & Olopade, A. (2017). Heuristic Evaluation of an Institutional E-learning System: A Nigerian Case. International Journal of Emerging Technologies in Learning (iJET), 12(03), pp. 26–42. https://doi.org/10.3991/ijet.v12i03.6083
 
-`q2 · i?` · `design · r?`
+`q1 · i?` · `n=6` · `design · r?`
 
-The same heuristic evaluation of the Nigerian university e-learning system reports that "improvements are necessary in other areas such as interactive learning, assessment and feedback, and quality of learning content". No effect sizes or severity ratings are printed in the supplied text.
+Six evaluators (three computer science students and three IT support staff) rated Covenant University's e-learning system on 24 heuristics after set tasks. Students rated it lower than staff did, especially on support for learning. The abstract reports that "improvements are necessary in other areas such as interactive learning, assessment and feedback, and quality of learning content". The body of the article names flexibility and efficiency of use, interactive learning, and assessment and feedback as the key areas to improve. No effect sizes are printed.
 
 > "improvements are necessary in other areas such as interactive learning, assessment and feedback, and quality of learning content"
 

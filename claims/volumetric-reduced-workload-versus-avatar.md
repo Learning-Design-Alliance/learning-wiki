@@ -56,3 +56,4 @@ NASA-TLX results from the 30-participant Study 1; Friedman tests showed signific
 - [VR-trained students reported mixed workload profiles: less temporal demand but more mental demand, physical demand, and effort than controls, none statistically significant](vr-mixed-nasa-tlx-workload-profile.md) — related
 - [NASA-TLX workload dimensions were significantly intercorrelated, including mental demand with effort (r = 0.768) and performance negatively with frustration (r = −0.443)](nasa-tlx-dimension-correlations-design.md) — related
 - [Combining eye gaze with hand gestures reduced mental load but did not significantly speed task completion compared with either cue alone](combined-gaze-gesture-lower-mental-load-not-faster.md) — related
+- [Avatar editing was the highest cognitive-load task (median 7 of 9), and case-solving cognitive load was significantly lower in the second year](avatar-editing-highest-cognitive-load.md) — related

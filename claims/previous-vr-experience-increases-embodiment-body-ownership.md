@@ -51,3 +51,4 @@ Mann–Whitney comparison of VR-experienced (n = 35) vs novice (n = 31) learners
 - [Experimental condition significantly affects embodiment, with higher embodiment in non-mirror than mirror conditions](vr-mvf-condition-affects-embodiment.md) — related
 - [Interactivity design (high vs limited) does not significantly affect ECL, spatial presence, or embodiment in IVR safety training](ivr-interactivity-condition-no-effect-presence-ecl-embodiment.md) — related
 - [VR novices report more ECL-related difficulties and diminished spatial presence in qualitative interviews than experienced VR users](vr-novices-qualitative-ecl-presence-difficulties.md) — related
+- [VR tennis training produces larger gains in self-reported embodiment (presence, agency, body ownership) than traditional training (g = 0.67)](vr-tennis-training-greater-embodied-cognition-gains.md) — related

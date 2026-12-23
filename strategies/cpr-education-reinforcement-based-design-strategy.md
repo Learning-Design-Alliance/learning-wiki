@@ -84,6 +84,7 @@ The review recommends treating CPR education as an ongoing, reinforcement-based 
 - [Schedule recurring, posting-targeted IPC refresher training throughout internship rather than a single entry-level session](recurring-posting-targeted-ipc-refresher-training.md)
 - [Combine structured Active learning with spaced reinforcement to support longer-term retention](active-learning-spaced-reinforcement-strategy.md)
 - [Provide long-term post-training support mechanisms such as online forums or booster sessions to maintain parents' mediation skills](post-training-booster-support-for-parents.md)
+- [Dual approach: strengthen CRM integration in ALS curricula and add longitudinal, simulation-based reinforcement with deliberate practice, debriefing, and periodic refresher sessions](simulation-crm-reinforcement-lmic-strategy.md)
 
 ## Examples
 -

@@ -69,3 +69,4 @@ Descriptive analysis of a post-game star rating (five stars indicating an excell
 - [Among members of the public, help-seeking intentions rose from pre-test to post-test after playing the pancreatic cancer awareness serious game, in a single-group pre-post study; the rise was statistically significant and had a large effect size (d = 1.10).](serious-game-increased-help-seeking-intentions.md) — related
 - [Pre- to post-test gains in symptom awareness and help-seeking intentions did not differ significantly by previous knowledge or experience of pancreatic cancer, gender, or age group.](no-group-differences-in-game-awareness-gains.md) — related
 - [The mobile game prototype received a high subjective usability score on the System Usability Scale](mobile-game-high-sus-usability-score.md) — related
+- Students rated the usability of the gamified learning tool at a desirable level, well above the scale's cutoff point — related

@@ -96,5 +96,7 @@ The paper cites Basori et al. (2011) for the claim that realistic avatars commun
 - [Learning companion systems extend intelligent tutoring systems by adding social presence through a simulated companion agent](lcs-extends-its-with-social-presence.md) — related
 - [Social presence is associated with positive communication outcomes including trust, enjoyment, persuasion, and attraction](social-presence-positive-outcomes-association.md) — related
 - [Embodied pedagogical agents enhance students' engagement, interest and motivation in virtual-world learning activities](embodied-agents-enhance-engagement-virtual-world.md) — related
-- [Well-designed Metaverse classroom configurations, realistic avatars, and virtual co-learner characters contribute to greater immersion and improved learning experience](metaverse-design-immersion-learning-experience.md) — related
+- [Realistic avatars and restricted movement in Metaverse classrooms were linked to greater immersion and a better class experience, but not to better learning results](metaverse-design-immersion-learning-experience.md) — related
 - [Anthropomorphic features such as avatars, voice interfaces, and conversational tone can enhance trust and engagement](anthropomorphic-features-enhance-trust-engagement.md) — a broader claim this one bears on
+- [Primary students taught science through avatar-based storytelling in a metaverse-type environment improved in learning and engagement over two weeks](avatar-storytelling-improved-learning-engagement-p001.md) — a narrower finding that bears on this claim
+- [Primary students qualitatively perceived avatars as credible and relatable characters that evoked emotions](avatars-perceived-credible-relatable-evoked-emotions.md) — related

@@ -61,3 +61,4 @@ Baseline balance analysis for the full analytic sample (1,049 treatment students
 - [Baseline equivalence checks show treatment and control groups did not differ in prior grades or gender distribution](baseline-equivalence-checks-fa-experiment.md) — related
 - [Baseline demographic balance held except computer gaming history, where the control group had a significantly greater proportion with a gaming history](baseline-balance-gaming-history-imbalance.md) — related
 - Treatment and control groups were statistically equivalent at baseline on math scores, gender, and age — related
+- [History students whose teachers were randomly assigned to their first year of the UCLAIMS writing programme wrote no better at year's end than students of control teachers](uclaims-first-year-treatment-no-significant-writing-gain.md) — related

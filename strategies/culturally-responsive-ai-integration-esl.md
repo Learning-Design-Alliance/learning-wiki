@@ -50,7 +50,8 @@ The article's recommendations for implementing AI in resource-constrained ESL se
 - [Academic integrity and professional-development concerns about AI spanned all surveyed units, though interpreted differently, and several respondents raised equity concerns](../claims/integrity-equity-concerns-span-all-units.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Prioritize scalable, offline-capable digital solutions and teacher training in self-directed pedagogies over high-cost hardware infrastructure in resource-constrained schools](offline-capable-frugal-steam-tech-strategy.md)
 
 ## Examples
 -

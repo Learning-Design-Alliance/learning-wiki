@@ -71,3 +71,4 @@ Overall comparison of T1 baseline with T4 values after both educational sessions
 - [Repeated clinical exposure reduces fear and develops professional self-efficacy in nursing students managing delirium](repeated-exposure-builds-delirium-self-efficacy.md) — related
 - [Simulation training initially triggered fear and anxiety in caregivers of children with special health needs, after which they felt relieved and self-confident (study A2)](caregiver-fear-to-confidence-simulation-a2.md) — related
 - [Simulation-based CARE handover training produces a large increase in nurses' perceived handover competency from pretest to posttest](simulation-care-training-increases-perceived-handover-competency.md) — related
+- [Self-efficacy (SESS) scores did not differ significantly between or within the high-fidelity and simulation laboratory groups](sess-self-efficacy-no-difference.md) — reports the opposite

@@ -50,3 +50,4 @@ Descriptive threshold analysis in the randomized trial using the STAI cut-off of
 - [Pre-procedural 360-degree VR education prevents the increase in STAI state anxiety seen in controls awaiting percutaneous PFO or ASD closure](vr-education-prevents-state-anxiety-increase-pfo-asd.md) — a broader claim this one bears on
 - [At follow-up, STAI state anxiety was significantly lower in the VR group than in the control group](vr-group-lower-state-anxiety-at-follow-up.md) — related
 - [VR education showed no difference on the APAIS anxiety scale between groups at follow-up](apais-anxiety-no-group-difference.md) — related
+- [Self-reported anxiety before cardiac catheterization fell after an educational video in both formats, by about 11 points in VR and 5 points in 2D](vr-video-lowers-sai-scores-within-group.md) — related

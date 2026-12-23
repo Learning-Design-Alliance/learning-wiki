@@ -64,3 +64,6 @@ McNemar tests comparing post-test and retention-test benchmark attainment in the
 - [Skills and knowledge acquired through either simulation fidelity were retained at 3 months with no significant between-group difference](three-month-retention-similar-both-groups.md) — related
 - [Practical examination performance declines significantly from posttest to two-week follow-up while written performance is retained](practical-skill-declines-two-week-follow-up.md) — related
 - [SP-rated sexual health communication competence improved substantially from baseline to six-month follow-up across both treatment and control groups](sexual-health-competence-improved-over-time-both-groups.md) — related
+- [BSE skill scores converged between AIAS and SPS groups at one-month follow-up](aias-sps-skill-convergence-one-month.md) — related
+- [At one-month follow-up, 82.4% of participants reported performing BSE with no significant difference between groups](82-percent-performed-bse-at-follow-up.md) — related
+- [BSE knowledge rose after both AI-assisted and standardized-patient training and stayed higher at one month](both-interventions-sustained-bse-knowledge-gains.md) — related

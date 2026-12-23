@@ -70,3 +70,4 @@ Longitudinal mixed-effects modeling of the PSID-CDS accelerated longitudinal sam
 - [Performance on working memory measures follows broadly similar linear functions of age between 4 and 15 years](linear-age-functions-wm-measures-4-15.md) — reports the opposite
 - [The basic modular structure of working memory is present from 6 years of age and possibly earlier, with each component undergoing sizable expansion in functional capacity through the school years to adolescence](wm-modular-structure-from-6-capacity-expansion.md) — related
 - [Working memory develops linearly from preschool through adolescence, with the age of mastery depending on task complexity rather than content domain](wm-linear-trajectory-complexity-dependent.md) — reports the opposite
+- A standard working-memory profile for endoscopists was established from 79 endoscopists using comparative line span (visuospatial, 20.4 ± 6.2) and backward digit span (verbal, 35.0 ± 7.9) tasks — related

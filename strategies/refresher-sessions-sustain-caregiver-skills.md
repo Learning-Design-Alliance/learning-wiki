@@ -96,6 +96,8 @@ The article recommends that to sustain and extend the benefits of simulation-bas
 - [Spaced, low-dose high-frequency refresher sessions to strengthen long-term retention of BLS skills in paramedical staff](strategy-spaced-low-dose-high-frequency-bls-refresher.md)
 - [Provide long-term post-training support mechanisms such as online forums or booster sessions to maintain parents' mediation skills](post-training-booster-support-for-parents.md)
 - [Schedule cricothyroidotomy retraining at intervals shorter than six months, such as one to three months or flash in-situ sessions](retraining-intervals-shorter-than-six-months-cricothyroidotomy.md)
+- [Extend follow-up and add parental involvement and environmental reinforcement to sustain physical activity gains from health game interventions](parental-support-extended-followup-for-pa-games.md)
+- [Dual approach: strengthen CRM integration in ALS curricula and add longitudinal, simulation-based reinforcement with deliberate practice, debriefing, and periodic refresher sessions](simulation-crm-reinforcement-lmic-strategy.md)
 
 ## Examples
 -

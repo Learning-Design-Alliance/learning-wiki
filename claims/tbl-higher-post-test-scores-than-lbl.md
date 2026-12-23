@@ -74,3 +74,5 @@ Meta-analysis of 28 studies comparing TBL and LBL final examination scores in me
 - [Post-class quiz scores were significantly higher in the DDBOO group than in the LBL group](ddboo-higher-post-quiz-scores.md) — related
 - [TBL and lecture-based learning showed no significant difference in immediate post-class test scores (ITT1)](tbl-itt1-no-immediate-advantage.md) — reports the opposite
 - [Final exam knowledge scores do not differ significantly between students completing PBL only and students completing PBL plus TBL in a first-year postgraduate medical renal block](tbl-pbl-comparable-exam-scores-pilot.md) — related
+- [The two classes scored comparably on the pre-graduation theoretical final examination](osbc-theory-exam-no-difference.md) — related
+- [Eight-year medical program students taught with RTCi had a significantly higher on-schedule graduation rate than those taught with OSBC](rtci-higher-on-schedule-graduation-than-osbc.md) — related

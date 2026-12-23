@@ -93,3 +93,4 @@ Narrative synthesis of 9 USMLE benchmark evaluation studies within the review's 
 - [ChatGPT achieved accuracy at or near the USMLE passing threshold across Steps 1, 2CK, and 3 in open-ended and multiple-choice prompt formats without specialized training](chatgpt-near-passing-usmle-accuracy.md) — related
 - [The authors report ChatGPT outperformed PubMedGPT, a biomedical-domain-trained LLM, on USMLE-style questions (50.3% accuracy)](chatgpt-outperformed-pubmedgpt-authors-report.md) — related
 - [ChatGPT achieves 44-64% accuracy across four USMLE-aligned question sets, exceeding the 60% passing benchmark on NBME-Free-Step1](chatgpt-usmle-accuracy-four-datasets.md) — related
+- [All four evaluated LLMs surpassed the 60% passing threshold on the TMLSE, with accuracy improving across model generations](llms-surpass-tmlse-passing-threshold.md) — related

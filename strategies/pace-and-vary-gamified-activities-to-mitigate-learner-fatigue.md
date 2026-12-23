@@ -47,6 +47,7 @@ The review recommends that "educators can carefully pace gamified activities and
 - [Plan gamified intervention length and reward timing around short-term motivational affordances](short-term-gamified-reward-design-strategy.md)
 - [Vary short daily training games across sessions to keep young children interested and motivated](vary-short-daily-training-games-for-kindergarteners.md)
 - [Vary and add game elements over time to diminish the novelty effect and maintain student interest](vary-game-elements-diminish-novelty-effect.md)
+- [Integrate gamified interactive language tasks into EFL lesson plans](integrate-gamified-language-tasks-into-lessons.md)
 
 ## Examples
 -

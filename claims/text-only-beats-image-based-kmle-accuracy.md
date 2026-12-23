@@ -71,3 +71,4 @@ Within-model comparison for Gemini 1.5 Pro in the same KMLE question-type analys
 - [GPT-4o performs far worse on items requiring image interpretation (49%) than on text-only items (81%)](gpt4o-required-image-items-weaker.md) — related
 - [GLMM shows latest 2024 flagship models had significantly higher accuracy than early 2024 models, with diagram-based questions significantly less accurate than text-only questions and no significant flagship-by-question-type interaction](glmm-latest-models-higher-accuracy-diagrams-lower.md) — related
 - [The top-performing OC-LLM differed by question type: Perplexity Pro overall, ChatGPT o1 preview on text-only, and Claude 3.5 Sonnet (new) on diagram-based questions](top-oc-llm-varies-by-question-type.md) — related
+- [Image-based TMLSE items were more challenging than text-based items, with GPT-5.2 achieving the highest image-based accuracy of 73.3%](image-based-items-challenge-llms-gpt-5-2-best.md) — related

@@ -56,3 +56,4 @@ This evidence comes from the study's first reported finding, a within-condition 
 - [Three sessions of public-speaking practice, in VR or alone in a classroom, significantly reduce high-school students' self-assessed anxiety at post-training](vr-or-classroom-practice-reduces-speaking-anxiety.md) — related
 - [Repeated VR-simulated interviews with personality-differentiated virtual agents significantly reduce interview anxiety in shy college students across training sessions](vr-agent-interview-training-reduces-anxiety-shy-students.md) — related
 - [Students receiving three VRT sessions in an online public speaking course showed a -17% rate of change in public speaking anxiety versus -4% for the control group](vrt-reduces-public-speaking-anxiety-online-course.md) — related
+- [VR-based MRI preparation reduces pre-scan state anxiety more than standard verbal briefing in a randomized trial](vr-preparation-reduces-mri-state-anxiety.md) — related

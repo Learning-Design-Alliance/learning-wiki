@@ -48,6 +48,7 @@ Based on the null training effect but positive qualitative reports, the authors 
 - [Use immersive VR virtual patient scenarios to give pre-clinical and multicultural students safe, repeatable clinical communication practice](vr-safe-practice-preclinical-multilingual-strategy.md)
 - [Deliver neurocognitive training at low frequency within ecologically valid academic contexts rather than as isolated high-frequency sessions](low-frequency-nat-ecological-embedding-strategy.md)
 - [Embed word learning meaningfully into situated VR tasks with social guidance and repeated exposure](embed-words-in-situated-vr-tasks.md)
+- [Refine the VR content and technical setup before wider implementation of Street Temptations](street-temptations-vr-refinement-recommendations.md)
 
 ## Examples
 -

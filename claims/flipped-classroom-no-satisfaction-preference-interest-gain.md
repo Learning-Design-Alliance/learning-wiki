@@ -49,3 +49,4 @@ Mann-Whitney U tests on questionnaire items and on quantified interest scores (F
 - [Students approved the flipped classroom and lecture-based learning to a similar extent](equal-student-approval-flipped-lbl.md) — possibly the same claim (merge candidate)
 - [Students in both the flipped classroom and jigsaw groups reported high satisfaction and preferred these active methods over lecture-based teaching](high-satisfaction-fc-and-jigsaw.md) — reports the opposite
 - [Over 96% of flipped classroom residents express satisfaction, but 32.1% report increased time demands and 28.6% report greater self-presentation pressure](fc-satisfaction-and-implementation-challenges.md) — related
+- 72% of students preferred CBPD-CM over didactic lectures, with majorities reporting increased interest, satisfaction, and active learning — related

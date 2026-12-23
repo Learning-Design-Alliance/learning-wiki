@@ -67,3 +67,5 @@ Complication analysis in the same puncture test: bruising, haematoma, infection 
 - [First-attempt puncture success is comparable between groups, but trained students require significantly more attempts for success](first-attempt-success-comparable-more-attempts-trained.md) — reports the opposite
 - [Puncture-related complication incidence does not differ significantly between the learning and proficiency phases](complications-not-different-pre-post-tp.md) — related
 - [Baseline characteristics did not differ between the simulation and conventional training groups in this retrospective cohort](st-ct-baseline-groups-balanced.md) — related
+- [TST-trained residents completed simulated spinal punctures faster than traditionally taught residents immediately after training](tst-shorter-operational-time-post-training.md) — related
+- [TST-trained residents achieved significantly higher spinal puncture competency scores than traditionally taught residents immediately after training](tst-higher-competency-scores-post-training.md) — related

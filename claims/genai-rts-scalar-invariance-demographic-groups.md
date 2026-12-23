@@ -58,3 +58,4 @@ Multigroup confirmatory models tested configural, metric, and scalar invariance 
 - [Exam performance and High satisfaction showed no clear differences by STEM major status, gender, or race after covariate adjustment](bayes-outcomes-no-demographic-differences.md) — related
 - [The UDA-adapted justification scale was minimally more accessible, showing measurement invariance across gender, reading literacy, socioeconomic status and intelligence groups](uda-assessment-more-accessible-justification-scale.md) — related
 - [Measurement invariance of literacy-skill latent variables held at the metric level but not the scalar level across instructional conditions](metric-invariance-held-scalar-did-not.md) — related
+- [Scale parameters of the CSeS-MS were confirmed in an independent second sample of 189 final-year students, including scalar invariance across samples](cses-ms-confirmed-second-sample-scalar-invariance.md) — related

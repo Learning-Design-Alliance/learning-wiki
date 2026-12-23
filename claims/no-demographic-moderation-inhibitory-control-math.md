@@ -66,3 +66,4 @@ Bivariate moderator analyses of demographic characteristics in the three-level m
 - [Cognitive training programs for preschoolers are significantly more effective for developmentally at-risk children (ADHD or low SES) than for typically developing children](at-risk-children-benefit-more-ef-training.md) — related
 - [Participant characteristics (gender, race/ethnicity, age, comorbidity, delinquency, baseline severity) show no significant association with substance use reduction](participant-characteristics-not-associated-with-reduction.md) — related
 - [Null findings: no gender differences in training indicators, no correlations among personal characteristics, and no factor correlated with objective improvement](individual-difference-null-findings-vr-reflection.md) — related
+- Baseline gender, age, and major showed no significant variation with CT competence scores in this sample — related

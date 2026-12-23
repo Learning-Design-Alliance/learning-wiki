@@ -43,6 +43,7 @@ Because the reviewed papers did not report interview content or specifications, 
 ## Related Strategies
 
 - [Train interviewers and use more structured interviewing, particularly the MMI, to improve interviewer reliability](train-interviewers-structured-interviewing-mmi-reliability.md)
+- [Institutions should establish local MMI validity and reliability before presenting institution-specific predictive-utility data](establish-local-mmi-validity-before-predictive-claims.md)
 
 ## Examples
 -

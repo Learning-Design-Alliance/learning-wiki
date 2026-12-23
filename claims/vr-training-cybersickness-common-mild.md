@@ -54,3 +54,4 @@ Cybersickness assessed with a yes/no question and the 16-item Simulator Sickness
 - [Immersive VR is highly feasible for young adults with Down syndrome, with mild and short-lived cybersickness](vr-feasibility-down-syndrome-mild-cybersickness.md) — related
 - [Cybersickness decreased significantly over time for novice firefighters but not for experts, and individual susceptibility to cybersickness varied widely, with one participant terminating participation](vr-cybersickness-novice-decrease-expert-increase.md) — related
 - [The VRTS receives acceptable usability (SUS above 70 in both groups), tolerable cybersickness (SSQ 43.5) and high presence (PQ 180.3)](vrts-acceptable-usability-cybersickness-presence.md) — related
+- [Technical problems with Second Life were the most frequent disadvantage in open comments, though most were mild or occasional and 10 of the 12 serious ones were resolved](technical-problems-dominant-disadvantage.md) — related

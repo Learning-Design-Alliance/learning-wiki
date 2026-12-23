@@ -87,3 +87,4 @@ Randomised trial of 38 general-practice residents (19 per group) in one hospital
 - [Community pharmacist trainees reported a better learning experience in the BOPPPS-based workshop than in lecture-based training](boppps-workshop-better-trainee-experience.md) — related
 - [BOPPPS-CBL interns reported significantly higher total teaching satisfaction and higher scores in all five satisfaction subdomains after Bonferroni correction](boppps-cbl-higher-teaching-satisfaction-all-subdomains.md) — related
 - [Intervention students reported higher scores than controls across all four questionnaire domains, though unblinded self-report limits interpretation](boppps-peer-instruction-more-positive-learning-experience.md) — related
+- [FC-CBL students report significantly higher overall teaching satisfaction, driven by the knowledge-mastery item, with unchanged workload ratings](fc-cbl-higher-teaching-satisfaction.md) — related

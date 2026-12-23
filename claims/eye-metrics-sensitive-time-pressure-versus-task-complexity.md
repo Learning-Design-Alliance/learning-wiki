@@ -67,3 +67,4 @@ The review reports this as a challenge in eye-metric interpretation (§3.5.2, ci
 ## Related Claims
 - [Fixation parameters correlate with correctness-based task difficulty whereas blink parameters do not](fixation-not-blink-parameters-track-correctness-difficulty.md) — related
 - [Blink parameters did not differentiate task difficulty; blink frequency rose over the session, likely reflecting visual fatigue](blink-parameters-not-difficulty-indicators.md) — related
+- [Eye-tracking loss, putatively reflecting spontaneous blinking, increases significantly under high cognitive load in IVR](eye-tracking-loss-elevated-under-mental-high.md) — related

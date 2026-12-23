@@ -56,4 +56,4 @@ Reported advantages and disadvantages from the trainee and lecturer evaluation o
 - [Tutors and students identified advantages of the fully online format, including participation from across Africa, cost-effectiveness and learning at one's own time and pace](online-ebm-module-advantages-global-access-flexibility.md) — related
 - Digital education carries stated potential advantages and disadvantages for health professions education — a broader claim this one bears on
 - [Evidence that an innovation saves clinical time, is cost-effective and easy to use encourages community nurses to continue implementation](time-saving-ease-of-use-facilitator.md) — related
-- [Online learning offers flexible scheduling, access to educational content, and communication with instructors and other students via the Internet](online-learning-advantages-flexibility-access-communication.md) — related
+- Online learning offers flexible scheduling, access to educational content, and communication with instructors and other students via the Internet — related

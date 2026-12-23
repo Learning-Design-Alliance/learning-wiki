@@ -48,6 +48,6 @@ Behavioral video analysis (The Observer XT) of two usability tests with healthy 
 ## Related Claims
 - [Total errors in the five-step usability task remained similar between website versions v1.1 and v1.2 despite other improvements](diapason-errors-remained-similar-across-versions.md) — related
 - [Iterative usability testing showed a 77.78% decrease in unacceptable task performance and a 150% increase in subjective ease from release 1 to release 2 of Shake Hand](shake-hand-release1-to-2-usability-improvement.md) — related
-- [Heuristic evaluation and usability study findings were applied in an iterative redesign of an LIS library Web site to better serve its special academic library population](ucd-lis-site-iterative-redesign.md) — a broader claim this one bears on
+- [Expert review of a library website before user testing led to clearer menu labels, a home link placed first and the same menu on every page](ucd-lis-site-iterative-redesign.md) — a broader claim this one bears on
 - [Release 1 usability testing identified lack of clarity of the edit button as the cause of task failures and unacceptable completion times](shake-hand-release1-edit-button-problem.md) — related
 - [Health professionals reported no significant usability problems with the website mock-up while end-users encountered visual design issues](website-evaluation-professionals-endusers.md) — related

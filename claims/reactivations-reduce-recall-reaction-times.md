@@ -52,3 +52,5 @@ Experiment 1 repeated-measures ANOVA on RTs showed a significant Session x Group
 - [Brief passive reactivations induce significant learning gains in numeric fact recall at retest 8 days after encoding](reactivations-induce-numeric-fact-learning-gains.md) — related
 - [Weekly brief reactivations during a 30-day retention interval reduce forgetting of numeric facts relative to controls](weekly-reactivations-reduce-long-term-forgetting.md) — related
 - [Accuracy rose significantly and reaction times accelerated significantly from pretest to retest across all three treatment conditions in one uncontrolled pre-post study](all-treatments-significant-gains.md) — related
+- The control group showed no significant pre-to-post change on any reaction time test during the 6-month study — related
+- [Adding VR balance-perception training to standard training cut pilots' response time on a balance-perception test more than simulator training alone (p = 0.024)](vr-training-reaction-time-improvement-pilots.md) — related

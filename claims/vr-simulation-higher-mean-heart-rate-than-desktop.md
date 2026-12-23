@@ -53,3 +53,4 @@ Mixed regression analysis of heart rate data from the same prospective intervent
 - [Experiential learning produces smaller increases in systolic blood pressure and pulse rate after pit and fissure sealant than Tell-Show-Do](el-smaller-sbp-pr-increases-vs-tsd.md) — related
 - [Physiological stress markers (SCL and nsSCR) increased significantly from baseline during VR emergency scenarios, peaking in the repetition phase](eda-stress-markers-elevated-vr-emergency-training.md) — related
 - [VR presence improved windsurfing pumping performance across force, heart rate and cadence](vr-presence-improved-windsurfing-pumping-performance.md) — related
+- [Immersive VR education reduces preoperative heart rate but not systolic blood pressure relative to attention-matched in-person education](vr-preop-education-physiological-stress-laminectomy.md) — related

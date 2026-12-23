@@ -49,7 +49,7 @@ One-way ANCOVA of post-test scores with pre-test as covariate, comparing 24 VR, 
 - [VR, desktop simulation, and hands-on activities produced no significant differences in immediate post-test learning about Moon phases](no-learning-difference-vr-desktop-hands-on-moon-phases.md) — reports the opposite
 - [Students who experienced the virtual field trip via a 3D HMD scored higher on a delayed posttest roughly three weeks later than 2D-video students](hmd-virtual-field-trip-better-delayed-retention.md) — possibly the same claim (merge candidate)
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — related
-- [VR-based teaching produces significantly better one-week-later test performance than the control condition](vr-delayed-test-performance-significant.md) — related
+- [Engineering students taught a structures topic in VR scored higher on a test one week later than students taught with PowerPoint](vr-delayed-test-performance-significant.md) — related
 - [VR serious game students show significantly better delayed post-test academic performance than the webcam lecture group; the desktop group does not differ significantly from the lecture group](vr-game-better-posttest-than-lecture.md) — related
 - [HMD VR and 3D desktop VR assessments show no significant difference in concurrent validity for predicting training transfer](hmd-vs-desktop-vr-transfer-validity-null.md) — related
 - [Undergraduate aeronautical engineering students in an immersive VR flight-simulation condition achieved higher posttest theory scores than students in an instructionally equivalent desktop condition](vr-flight-sim-higher-posttest-theory.md) — related
