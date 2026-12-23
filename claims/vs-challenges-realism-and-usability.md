@@ -97,3 +97,4 @@ Synthesized student-challenges finding; one student described sweating and feeli
 - [Semi-structured interviews identified time and energy demands, lack of realism in simulated scenes, and network connectivity issues as drawbacks of the blended teaching mode](interview-identified-blended-mode-limitations.md) — related
 - [Insufficient integration between virtual and real-life tools causes users to prefer the No VR option](insufficient-vr-integration-prefers-no-vr.md) — related
 - [Students reported realism, deeper understanding, and empathy building from the VR experience, alongside cybersickness and device-weight complaints](vr-experience-student-feedback-empathy-cybersickness.md) — related
+- [First-time low-cost VR users report predominantly positive initial impressions alongside technical challenges and physiological problems](first-time-low-cost-vr-mixed-initial-impressions.md) — related

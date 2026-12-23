@@ -77,3 +77,4 @@ Descriptive category counts across sessions from the 830-prompt dataset. Instrum
 - [Verbal teaching adapts to rotation stage: the first month shows less non-procedural teaching and a trend toward more teaching moments per case](first-month-versus-later-teaching-distribution.md) — related
 - [Question categories relate differently to performance, though no significant overall score differences by category were detected](question-categories-performance-relation.md) — related
 - [Collaboration-related challenges increased across successive PBCL projects although the overall between-task distribution difference was not significant](pbcl-challenge-profile-shift-across-projects.md) — related
+- [CPS professionals ask a higher proportion of open-ended questions than non-professionals, and interview quality does not differ across training environments](cps-professionals-higher-open-ended-questions.md) — related

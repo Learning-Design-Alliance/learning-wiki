@@ -59,3 +59,4 @@ Descriptive secondary outcome from the evaluation study (total group n = 36) usi
 - [Stressjam receives a high usability rating on the System Usability Scale](stressjam-high-sus-usability.md) — related
 - [SUS is valid and reliable for evaluating the perceived usability of LMSs and remains robust even for small sample sizes](sus-valid-reliable-robust-small-samples-lms.md) — related
 - [vIS receives a higher average SUS usability score (76) than 2D video (72) and text manual (62)](vis-sus-score-76-higher-than-comparisons.md) — related
+- [The IVR prototype achieved a high System Usability Scale score of 85.88, superior to over 96 percent of evaluated systems](ivr-prototype-sus-85-88.md) — related

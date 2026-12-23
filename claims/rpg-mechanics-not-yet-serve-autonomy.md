@@ -71,3 +71,4 @@ Authors' interpretation of the questionnaire data: the lowest-ranked items were 
 - [Gamification improves student intrinsic motivation in the majority of reviewed studies](gamification-improves-intrinsic-motivation-review.md) — related
 - [Students rated Quizizz favorably for vocabulary training and autonomy, with all means above 3.5](quizizz-favorable-perception-means-above-3-5.md) — related
 - [Game mechanics mismatched with the learning goal produce worse vocabulary learning than observing the same gameplay](mechanic-goal-mismatch-worse-vocabulary-learning.md) — related
+- [The serious mini-game platform increased adolescents' flow experience more than an informational booklet, which in turn raised enjoyment and perceived learning](mini-game-platform-raises-flow-enjoyment-perceived-learning.md) — related

@@ -46,3 +46,4 @@ Hierarchical regression on motivation from the randomized experiment's questionn
 
 ## Related Claims
 - [Presence explains additional variance in posttest interest in VR for learning beyond pretest interest and group](presence-predicts-posttest-vr-interest.md) — related
+- [In VR learning, immersion, curiosity, and control each significantly predict presence, together explaining 78.6% of its variance](immersion-curiosity-control-predict-presence-vr.md) — related

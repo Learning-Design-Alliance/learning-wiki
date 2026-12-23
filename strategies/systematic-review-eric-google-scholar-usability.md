@@ -42,7 +42,8 @@ The article demonstrates a review procedure for synthesising research on e-learn
 - [A systematic review of 25 articles from ERIC and Google Scholar identified common issues and successes in e-learning platform usability at tertiary institutions](../claims/systematic-review-25-usability-studies-tertiary.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Apply the cognitive style-based usability framework as a case-study evaluation of any online lecture platform](apply-cognitive-style-usability-case-study.md)
 
 ## Examples
 -

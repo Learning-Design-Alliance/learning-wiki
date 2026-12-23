@@ -91,3 +91,4 @@ Survey demographic analysis (Results, Table 4): overall engagement "did not reac
 - [The flipped format alleviates the gender disparity in exam scores: female students underperform males in the standard class but do not differ significantly on two of three exams in the flipped class](flipped-format-alleviates-gender-disparity-exam-scores.md) — reports the opposite
 - [Gender disparities in CT education show a very small but statistically significant overall effect favoring males (g = 0.106)](small-significant-gender-gap-ct-overall.md) — reports the opposite
 - [The same student cohorts show no statistically significant gender gap in end-of-course examination performance](no-exam-gender-gap-same-cohorts.md) — reports the opposite
+- [Female students present more favorable empathy and actual behaviors than male students in environmental education across both teaching methods](female-students-more-favorable-empathy-behaviors.md) — related

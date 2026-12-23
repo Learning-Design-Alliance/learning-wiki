@@ -79,3 +79,5 @@ Adverse-effect reporting within the meta-analysis's review of the five satisfact
 - [Qualitative feedback showed the 360° VR module was fun but caused mild dizziness, while the 2D module was easy to follow but tedious](qualitative-feedback-vr-fun-dizziness-2d-tedious.md) — related
 - [Students reported realism, deeper understanding, and empathy building from the VR experience, alongside cybersickness and device-weight complaints](vr-experience-student-feedback-empathy-cybersickness.md) — related
 - [Most VR-group students reported cybersickness symptoms, most commonly dizziness and headaches](cybersickness-middle-school-vr.md) — related
+- [First-time low-cost VR users report predominantly positive initial impressions alongside technical challenges and physiological problems](first-time-low-cost-vr-mixed-initial-impressions.md) — related
+- [Using low-cost cardboard VR headsets increased negative 360°-video experiences compared with watching without a headset](low-cost-vr-headset-increases-negative-experience.md) — related

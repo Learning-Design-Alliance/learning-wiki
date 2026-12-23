@@ -49,3 +49,4 @@ The review reports, citing Mottelson et al. (2023), a review and meta-analysis s
 - [Motor activities combined with high integration and high relevance produce the largest positive effects on memory, per a meta-analysis cited by the review](high-integration-relevance-motor-activity-memory-effects.md) — related
 - [Avatar choice and immersion level shape embodiment, agency, and physiological arousal in Envisioning Corals](avatar-embodiment-envisioning-corals.md) — related
 - [First-person perspective of a moving virtual body induces significantly stronger subjective body ownership and agency in elderly participants than third-person perspective](1pp-virtual-body-ownership-agency-elderly.md) — related
+- [Previous VR experience increases sense of embodiment in IVR safety training, driven by body ownership rather than motor agency](previous-vr-experience-increases-embodiment-body-ownership.md) — related

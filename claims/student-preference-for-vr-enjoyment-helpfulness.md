@@ -60,3 +60,5 @@ Attitudinal questions administered to the same randomized treatment groups in th
 - [Nurses rated the dynamic scenario-based module significantly higher than the static module on all five engagement and satisfaction domains](dynamic-education-module-higher-nurse-satisfaction.md) — related
 - [Participants in the stereoscopic 3D AR group enjoyed the learning session more than participants in the other two groups, while perceived knowledge gain did not differ](ar-group-enjoyed-session-more-perceived-gain-equal.md) — related
 - [In a stereotypical learning context, 2D video bundled with a congruent scent was rated highest on perceived quality of the learning experience, with plain 2D video rated higher than VR conditions](congruent-scent-2d-video-highest-perceived-quality.md) — reports the opposite
+- [Industrial design students enjoyed VR-based 3D modelling significantly more than conventional 3D modelling software](vr-3d-modelling-higher-enjoyment.md) — related
+- [Engagement did not differ significantly between conventional 3D software and VR-based 3D modelling](no-engagement-difference-conventional-vs-vr-modelling.md) — related

@@ -49,3 +49,4 @@ Follow-up 2x2 ANOVAs with Bonferroni adjustment on pre-post DTW scores found the
 - [During VR training, feedback modality has a large main effect on trajectory quality and crossed obstacles, with feedback groups outperforming the control group throughout](feedback-modality-main-effect-training-performance.md) — related
 - [Visual-haptic feedback increases perceived behavioral interdependence with the expert compared to visual feedback alone](visual-haptic-raises-behavioral-interdependence.md) — related
 - [Haptic simulator trials more frequently show superior accuracy outcomes when force-feedback and structured guidance are included](haptic-simulator-force-feedback-accuracy-gains.md) — reports the opposite
+- [Rudimentary vibrotactile feedback from a commercial data glove does not significantly affect manipulation time compared with acoustic feedback](vibrotactile-feedback-irrelevant-cockpit-vr.md) — related

@@ -101,3 +101,4 @@ Value-added meta-analysis of 40 effect sizes from 20 studies comparing augmented
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — related
 - [Game design, not learner age or linguistic background, determines DGBL effectiveness; adventure games outperform non-adventure games](game-design-moderates-dgbl-effectiveness.md) — related
 - [Added game-design elements enhance STEM learning over base game versions with a small-to-medium pooled effect (g = 0.301)](meta2-added-design-elements-enhancement-effect.md) — possibly the same claim (merge candidate)
+- [Adaptive Memory game showed better but statistically non-significant performance compared with its standard version](adaptive-memory-game-nonsignificant-better-performance.md) — a narrower finding that bears on this claim

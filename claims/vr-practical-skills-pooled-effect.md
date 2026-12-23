@@ -56,3 +56,4 @@ Fixed-effects meta-analysis of four randomized controlled trials assessing VR fo
 - [VR education shows no significant advantage over other education methods for nursing skills (pooled SMD=0.01)](vr-no-advantage-nursing-skills.md) — reports the opposite
 - [VR shows no significant difference from other methods on performance time, with high unexplained heterogeneity (pooled SMD=–0.55, P=.47)](vr-performance-time-no-difference-high-heterogeneity.md) — related
 - [Nursing students practicing ISBAR in desktop VR completed more complete runs of the practice than the paper-based group](desktop-vr-more-complete-practice-runs.md) — related
+- [University students perceived improved academic progress in Second Life-based teaching, with a statistically significant difference favouring VR](second-life-perceived-progress.md) — related

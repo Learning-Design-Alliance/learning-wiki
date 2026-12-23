@@ -53,6 +53,7 @@ Based on participants' free-text evaluation, the authors recommend that future i
 - [Design a blockchain-based trusted achievement record with a friendly user interface to hide blockchain complexity](friendly-ui-blockchain-achievement-record-strategy.md)
 - [Balance online delivery with maximised face-to-face engagement across a distributed multi-campus programme](online-lecture-face-to-face-campus-balance.md)
 - [Integrate VR into online education with user-friendly technology and training to maximize its educational benefits](vr-integration-user-friendly-training-strategy.md)
+- [Design hypermedia language learning tools with fully free trials, multi-platform availability, and interfaces usable by novice and expert users](hypermedia-tool-design-recommendations.md)
 
 ## Examples
 -

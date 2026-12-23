@@ -49,6 +49,7 @@ Based on observed differences in inquiry behavior, the article recommends that "
 - [Support self-reflection through scaffolding, explicit instruction, simplified language, customization, and gamification](scaffold-self-reflection-makerspace-self-assessment.md)
 - [Nudge learners toward active practice and mitigate gaming behavior in LLM-based conversational tutoring](nudge-active-practice-mitigate-gaming.md)
 - [Design adaptive LLM tutors that detect help-seeking situation and state and select response strategies accordingly](adaptive-context-sensitive-response-selection-strategy.md)
+- [Proficiency-tailored scaffolding and negotiation cues during chatbot interaction](proficiency-tailored-scaffolding-negotiation-cues.md)
 
 ## Examples
 -

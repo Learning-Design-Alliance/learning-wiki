@@ -52,3 +52,4 @@ Quasi-experimental pretest–posttest non-equivalent control group study of 86 1
 - [Experimental-group students scored higher on creative thinking skill posttest than control-group students (mean 67.84 vs 58.8)](treffinger-rme-higher-creative-thinking-posttest.md) — related
 - [Brainstorming instruction raised 10th-grade students' total creative-thinking posttest scores in English relative to conventional teaching](brainstorming-improves-creative-thinking-posttest-english.md) — related
 - [Nursing students' critical thinking disposition scores rose from pretest to posttest and two-month follow-up in one uncontrolled pre-post study of a VR-based educational program](vr-program-improves-critical-thinking-disposition-nursing.md) — related
+- [Short-term work in highly immersive VR (vive helmets) produced significant pre-post creativity gains on Johnson, Torrance and Rorschach measures](immersive-vr-creativity-gains.md) — related

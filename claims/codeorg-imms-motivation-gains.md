@@ -72,3 +72,4 @@ Per-dimension paired t-tests on IMMS. Attention (t = -5.24), Relevance (t = -6.1
 - [Primary students' self-reported computational thinking (PCTS) scores rose significantly on every dimension after an 18-lesson Code.org course, in one uncontrolled pre-post group](codeorg-pcts-gains-primary.md) — related
 - [Students rated the program's ARCS confidence component significantly lower than attention, relevance, and satisfaction](arcs-confidence-lower-than-other-components.md) — related
 - [Post-training PCSMN competency scores were higher than pre-training but the difference was not statistically significant](pcsmn-gains-not-significant-military-nurse-cpd.md) — related
+- [Student motivation to learn kinesiology, measured by the IMMS, improved across semesters of increasing XR-immersive lab content, with significant gains in confidence, relevance, and satisfaction](xr-labs-imms-motivation-improved-across-semesters.md) — related

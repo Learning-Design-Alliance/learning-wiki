@@ -46,7 +46,8 @@ The article recommends that "researchers should use tracking or logging services
 - [Self-reports are rarely an accurate reflection of logged media use](../claims/self-reports-rarely-accurate-reflection-of-logged-use.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Place freeze-frame stimuli where they are unavoidable and verify perception with viewpoint logs or eye tracking](stimulus-placement-visibility-verification-strategy.md)
 
 ## Examples
 -

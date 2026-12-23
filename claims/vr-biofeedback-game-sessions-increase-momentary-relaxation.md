@@ -50,3 +50,5 @@ Repeated-measures ANOVA with factors Training Session and Time on a single-item 
 - [In one uncontrolled pre-post study, objective diaphragmatic breathing measures—including relative shares and durations of inhalation and exhalation movements—rose across six sessions](vr-biofeedback-game-increases-objective-diaphragmatic-breathing.md) — related
 - [Self-rated relaxation-related self-efficacy was higher after the six-session VR training than before it, in one uncontrolled pre-post study.](vr-biofeedback-game-increases-relaxation-self-efficacy.md) — related
 - [Individual anxiety items decrease after simulation, but not all significantly in both sessions](anxiety-item-level-changes-mixed.md) — related
+- [In the VR group, outdoor practice trials tend to decrease tension levels, with significant mean decreases after both outdoor breathing and outdoor PMR trials](outdoor-practice-tension-decrease-vr.md) — related
+- [Tension after PMR practice is significantly lower in the VR self-training group than in the worksheet group, while tension after breathing practice shows no group difference](tension-after-pmr-lower-vr-than-worksheet.md) — related

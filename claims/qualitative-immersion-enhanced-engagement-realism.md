@@ -121,3 +121,4 @@ Semistructured interviews with all 54 experimental-group participants, analyzed 
 - [Immersive environments such as virtual and augmented reality enhance knowledge retention in practical disciplines, particularly through surgical simulations and 3D prototyping](immersive-vr-ar-enhance-retention-practical-disciplines.md) — related
 - [Interactive VR teaching yields higher course concentration and knowledge mastery than non-interactive VR and traditional video](interactive-vr-higher-concentration-knowledge-mastery.md) — related
 - [Most VR-group students reported the tour as immersive, confidence-building, and helpful for visualising abstract concepts](vr-tour-qualitative-feedback-themes.md) — related
+- [Qualitative student reflections indicate that perceptions of attention, relevance, confidence, and satisfaction were enhanced by XR-immersive labs](xr-labs-reflections-arcs-enhanced.md) — related

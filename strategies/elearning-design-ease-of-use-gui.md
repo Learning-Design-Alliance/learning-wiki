@@ -47,6 +47,7 @@ The article recommends that "the development of e-learning should focus on ease 
 
 - [Design a blockchain-based trusted achievement record with a friendly user interface to hide blockchain complexity](friendly-ui-blockchain-achievement-record-strategy.md)
 - [Prioritise information quality and navigation when designing or customising an e-learning system for Saudi higher education](prioritise-information-quality-navigation-elearning-design.md)
+- [Design interfaces without excessive ad content and with properly formatted navigation items](avoid-excessive-ads-format-navigation-items.md)
 
 ## Examples
 -

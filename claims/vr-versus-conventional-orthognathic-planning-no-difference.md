@@ -81,3 +81,4 @@ The review reports, from Sakowitz et al.'s randomized controlled trial comparing
 - [VR-supported and control groups show no significant difference in overall normalized learning gain on a 14-item 3D vectors questionnaire](vr-vectors-no-overall-gain-difference.md) — related
 - [Interactive VR teaching yields higher course concentration and knowledge mastery than non-interactive VR and traditional video](interactive-vr-higher-concentration-knowledge-mastery.md) — related
 - [VR-based hand hygiene training performs at least as well as traditional lectures, with one trial showing significantly higher post-test scores for the VR group](vr-at-least-as-effective-as-lectures-hand-hygiene.md) — related
+- [No significant difference between VR drawing and conventional drawing in improving learner behavior](no-difference-vr-conventional-drawing-behavior.md) — related

@@ -50,4 +50,4 @@ First-hypothesis ANCOVA on the self-help eating subscale of Wailand's social gro
 - [Educational games significantly improve socialization skill of 8-12-year-old educable mentally retarded girls](educational-games-improve-socialization-skill.md) — related
 - [Sensory evaluation, games, storybooks, role-modelling, and creative art activities tended to have large effects on food behaviours and attitudes in preschool children](sensory-evaluation-games-storybooks-effective-preschool.md) — related
 - [The game-based learning approach showed no significant gender differences in nutrition knowledge, attitudes, or food and drink habits](no-gender-differences-game-based-nutrition.md) — related
-- [Experiential learning activities improve children's knowledge, attitudes, and behaviors towards healthy eating](experiential-learning-improves-children-healthy-eating-outcomes.md) — related
+- [A review concludes that experiential learning is a useful strategy for children's healthy-eating knowledge, attitudes, and behaviors, though results across its trials are mixed](experiential-learning-improves-children-healthy-eating-outcomes.md) — related

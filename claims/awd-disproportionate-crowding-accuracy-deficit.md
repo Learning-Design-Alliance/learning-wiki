@@ -72,3 +72,4 @@ Post-hoc two-factor ANOVAs split by group in uncued conditions. AwD showed a str
 - [AwD required significantly longer calibrated display durations than controls despite attempts to equate overall accuracy](awd-longer-display-durations.md) — related
 - [The performance gap tied to dyslexia depends on task framing: dyslexia status and academic versus non-academic task type interact](academic-framing-by-dyslexia-interaction.md) — related
 - [Practice in visual search sharply reduces discrimination time, with gains persisting for years, but learning can be specific to trained location and orientation](visual-search-training-gains-and-specificity.md) — related
+- [Environmental distractors (street crowding) do not reduce VR emotion recognition accuracy in healthy adults, though gaze shifts marginally toward the eyes](vr-distractors-no-accuracy-effect.md) — related

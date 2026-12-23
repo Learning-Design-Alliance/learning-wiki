@@ -55,3 +55,5 @@ Quasi-experimental mixed-methods case study in which four young designers comple
 - [Teacher perceived workload did not differ significantly across conditions on any NASA-TLX subscale, though the experimental condition was descriptively lower on most subscales](aied-u-no-significant-workload-difference.md) — related
 - [Personalized paths reduced self-reported cognitive load on all six adapted NASA-TLX dimensions with large effect sizes](personalized-paths-lower-cognitive-load.md) — related
 - [NASA-TLX mental demand was the highest workload subscale, rising from a median of 37.50 in round 1 to 60.00 in round 2](nasa-tlx-mental-demand-highest.md) — related
+- [Participants required approximately 36% perceived work effort (NASA TLX) to perform the VR scenario activities, with performance the highest-weighted subscale](nasa-tlx-36-percent-workload.md) — related
+- [The text classification tool produced significantly lower workload than the affinity diagram method on NASA-TLX overall and all six dimensions](tool-lower-nasa-tlx-workload-than-affinity-diagram.md) — related

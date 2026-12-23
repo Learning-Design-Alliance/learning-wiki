@@ -48,3 +48,4 @@ Secondary correlational analysis from the 30-novice MIST-VR pilot, using the sho
 - [Surgical novices' flow state is correlated with performance in a simulated basic minimally invasive skills task](flow-state-correlated-simulator-performance-novices.md) — related
 - [Types of situational motivation show no statistically significant correlation with MIST-VR simulator performance in surgical novices](situational-motivation-no-correlation-mist-vr-performance.md) — related
 - [Usability correlates negatively with extraneous load and positively with engagement, and flow correlates positively with engagement](correlations-among-usability-load-flow-engagement.md) — related
+- [Flow positively affects intrinsic motivation, situational interest, and self-efficacy in VR nursing training](flow-boosts-motivation-interest-self-efficacy.md) — related

@@ -25,7 +25,8 @@ Two named virtual-reality hand-hygiene training applications, developed by Tork 
 ### Claims
 
 ## Related Products and Programmes
--
+
+- [ORamaVR MAGES platform](oramavr-mages-platform.md)
 
 ## Key Sources
 - Dominika Muršec, Sonja Šostar Turk, Urška Rozman, Mateja Lorber, Nino Fijačko and Dominika Vrbnjak. (2024). Immersive technology and hand hygiene: scoping review. BMC Medical Education. https://doi.org/10.1186/s12909-024-06320-2

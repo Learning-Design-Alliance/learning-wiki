@@ -57,3 +57,4 @@ Welch ANOVA on NASA-TLX subscales in the same experiment; "significant differenc
 - [Fresh frozen cadaver training shows construct validity: experts scored significantly higher than novices on 4 of 5 laparoscopic tasks](ffc-training-construct-validity-four-of-five-tasks.md) — related
 - [Helplessness effects transfer across situations, tasks, and motivational systems](helplessness-transfer-generality.md) — related
 - [Perceived workload did not differ significantly between novice and expert firefighters, though the difference in mental demand approached significance with experts higher](vr-workload-no-group-difference.md) — reports the opposite
+- [Skin conductance response amplitude correlates moderately with temporal demand during VR training](scramp-temporal-demand-correlation.md) — related

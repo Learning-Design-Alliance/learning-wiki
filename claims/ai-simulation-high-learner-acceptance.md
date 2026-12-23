@@ -85,3 +85,6 @@ Synthesis of acceptance evidence from 8 studies using standardized instruments (
 - [Final BeatHealth system rated 78.6 on SUS after three-month field trials with 37 PwPD](final-system-sus-78-6-field-trials.md) — a narrower finding that bears on this claim
 - [Users showed a good level of attitude toward the e-learning environment, indicating satisfaction](positive-attitudes-e-learning-satisfaction.md) — related
 - [vIS receives a higher average SUS usability score (76) than 2D video (72) and text manual (62)](vis-sus-score-76-higher-than-comparisons.md) — related
+- [AIvaluate achieved an overall SUS score in the acceptable usability range, surpassing the face-to-face assessment format](aivaluate-sus-acceptable-usability.md) — related
+- [Redesigning an online learning platform significantly increased overall System Usability Scale scores from 42 to 78](redesign-sus-42-to-78.md) — related
+- [Students rated the EMBAT-VR tool positively on task action, browsing exploration, and satisfaction in a single-group usability evaluation](embat-vr-positive-usability-single-group.md) — a narrower finding that bears on this claim

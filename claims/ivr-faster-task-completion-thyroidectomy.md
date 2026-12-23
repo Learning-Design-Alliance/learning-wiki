@@ -48,3 +48,4 @@ In the same randomized trial, task completion time from neck incision to C-IONM 
 - [Immersive VR training yields higher overall OSATS scores than textbook-and-video training in thyroidectomy steps, driven by knowledge of instruments and flow of operation](ivr-training-higher-osats-thyroidectomy.md) — related
 - [Coronary anastomosis simulation training is associated with faster task completion than no formal simulation training](simulation-improves-coronary-anastomosis-time.md) — a broader claim this one bears on
 - [Time to complete the operating room set-up tasks did not differ between IVR and e-learning groups](no-time-difference-ivr-e-learning-setup.md) — related
+- [Participants completed the IVR skeleton-assembly task averaging 6 min 57 s, 2.5 uses of supplementary material, and 12.5 mistakes](ivr-task-performance-metrics.md) — related

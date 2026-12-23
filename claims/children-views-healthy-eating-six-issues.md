@@ -46,6 +46,6 @@ Results of the thematic synthesis in the children and healthy eating review, whi
 
 ## Related Claims
 - [Interventions in line with suggestions from the children's-views synthesis tended to be more effective](interventions-aligned-with-views-synthesis-more-effective.md) — related
-- [Experiential learning activities improve children's knowledge, attitudes, and behaviors towards healthy eating](experiential-learning-improves-children-healthy-eating-outcomes.md) — related
+- [A review concludes that experiential learning is a useful strategy for children's healthy-eating knowledge, attitudes, and behaviors, though results across its trials are mixed](experiential-learning-improves-children-healthy-eating-outcomes.md) — related
 - [Review findings on intervention characteristics: school-based, hands-on, risk-targeted and single-focus interventions](healthy-eating-intervention-characteristics-findings.md) — related
 - [Sensory evaluation, games, storybooks, role-modelling, and creative art activities tended to have large effects on food behaviours and attitudes in preschool children](sensory-evaluation-games-storybooks-effective-preschool.md) — related

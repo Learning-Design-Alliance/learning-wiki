@@ -64,3 +64,4 @@ Qualitative thematic analysis of semi-structured interviews with 14 purposively 
 - [Students' confidence and autonomy with digital tools improved steadily across the intervention lessons](tablet-autonomy-improved-across-lessons.md) — related
 - [Students report reduced language anxiety and higher confidence when practicing English with AI tools](ai-practice-reduced-language-anxiety-confidence.md) — possibly the same claim (merge candidate)
 - [Students experienced chatbot-integrated IDLE as more interactive, engaging, and personalized than traditional out-of-class resources](chatbot-idle-interactivity-personalization-experience.md) — related
+- [Prior studies report statistically significant positive effects of chatbots on speaking skills and reduced anxiety](chatbots-positive-speaking-and-affective-effects-review.md) — related

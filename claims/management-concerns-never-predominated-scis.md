@@ -50,3 +50,4 @@ Unexpected finding from the longitudinal SCIS SoCQ analyses, where "Management c
 - [Individual teachers' concern profiles vary widely and can diverge from group trends during implementation](individual-concern-profiles-vary-widely.md) — related
 - [The two-week SCIS workshop shifted participants' concerns from lower-stage nonuser patterns toward higher-stage user patterns](workshop-shifts-concerns-toward-user-profile.md) — related
 - [Anticipating a workshop versus having prior workshop experience differentiates teachers' concern profiles](prior-workshop-experience-differentiates-concerns.md) — related
+- [Personal innovativeness was unrelated to acceptance, usability, and preference in students, suggesting VR training may appeal to less innovation-seeking users](innovativeness-unrelated-acceptance-students.md) — related

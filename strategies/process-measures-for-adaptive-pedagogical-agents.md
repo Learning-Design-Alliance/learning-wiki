@@ -48,6 +48,7 @@ The article recommends that research on pedagogical agents move beyond performan
 - [Expand research methodologies to monitor learning processes during multimedia instruction](expand-methodologies-monitor-multimedia-learning-processes.md)
 - [Future eye tracking research in education should examine interacting pairs and groups, emotions, and combinations with other process measures](eye-tracking-future-directions-classroom.md)
 - [Establish a dynamic assessment and early intervention mechanism using learning motivation as a key monitoring indicator](dynamic-motivation-monitoring-early-intervention.md)
+- [Use eye tracking as an objective process measure in video-based learning research, and extend bibliometric mapping to other databases and domains](eye-tracking-vbl-future-research-strategy.md)
 
 ## Examples
 -

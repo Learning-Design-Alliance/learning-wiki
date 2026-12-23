@@ -65,3 +65,5 @@ Mixed repeated-measures ANOVA on the six Flow dimensions found no significant ti
 - [Gamified exergaming shows no intrinsic-motivation harm: intrinsic motivation and amotivation changed adversely only in the control group, and external regulation fell only in the experimental group](gamified-exergaming-motivation-sdt-outcomes.md) — related
 - [A 12-week online self-regulation program significantly increased Flow State in performing musicians (d = 0.36)](hami-program-increased-flow-state-musicians.md) — a broader claim this one bears on
 - [Gamified physical activity improved self-concept across physical, social, family, intellectual, personal, and sense-of-control dimensions in primary students](gamification-improves-self-concept-dimensions.md) — related
+- [Flow experience increased significantly with VRAM, but the flow dimension altered sense of time did not](vram-flow-increased-altered-time-did-not.md) — related
+- [The self-reported altered sense of time flow dimension showed no significant change from pre-test to post-test after VRAM](vram-altered-sense-of-time-null.md) — related

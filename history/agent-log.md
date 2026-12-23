@@ -5,6 +5,13 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-23 · HCI sweep, batch 4
+
+`j-scrhci-4`: 94 ingested, 4 rejected for invalid extractions; 437 claims, 32 designs, 31 products, 6 research methods,
+65 strategies. Settled 6 load-bearing failures. A container restart stopped it part-way; it was finished with
+`--post-only --verified`. This is the last batch of learning studies, syntheses and design comparisons: what remains
+in the queue is single-product usability evaluations and measurement studies, held for the maintainer.
+
 ## 2026-12-22 · HCI sweep, batch 3
 
 `j-scrhci-3`: 92 ingested, 6 rejected for invalid extractions; 381 claims, 28 designs, 21 products, 7 research methods, 76 strategies. Settled:

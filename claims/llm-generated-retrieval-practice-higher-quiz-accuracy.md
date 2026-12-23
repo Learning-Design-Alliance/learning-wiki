@@ -70,3 +70,4 @@ Statistical comparison of Quiz 1 (LLM retrieval practice condition) and Quiz 2 (
 - [LLM-generated retrieval practice was practical to deploy and well received, but high correctness rates (about 70% of items at p=1.0) restricted score variance](llm-generated-retrieval-practice-deployable-but-high-accuracy-limits-variance.md) — related
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — a broader claim this one bears on
 - [Only one statistically significant group difference emerged across the 21 post-intervention assessments, on a Week 6 LLM quiz](single-residual-llm-quiz-gap.md) — related
+- [The redesign significantly improved learning outcomes, with mean quiz and assignment scores rising from 72.4 to 85.3](redesign-learning-outcomes-improved.md) — related

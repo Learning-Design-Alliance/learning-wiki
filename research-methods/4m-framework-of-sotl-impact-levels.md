@@ -25,7 +25,8 @@ The 4M Framework, first described by Weston and colleagues (2008) and expanded b
 - [Institutional (macro) sources currently provide the highest level of SoTL support in CSD, with programs (meso) providing the fewest](../claims/macro-level-highest-sotl-support-csd.md) [+M]
 
 ## Related Research Methods
--
+
+- [Micro–meso–macro eye-tracking impact-assessment framework](micromesomacro-eye-tracking-impact-assessment-framework.md)
 
 ## Key Sources
 - Friberg, Jennifer; Hoepner, Jerry K.; Sauerwein, Allison M.; and Mandulak, Kerry (2023) "The Integration of the Scholarship of Teaching and Learning into the Discipline of Communication Sciences and Disorders," Teaching and Learning in Communication Sciences & Disorders: Vol. 7: Iss. 1, Article 10. https://doi.org/10.30707/TLCSD7.1.1675490380.873306

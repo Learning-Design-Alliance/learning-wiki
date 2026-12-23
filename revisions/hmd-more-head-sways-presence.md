@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/hmd-more-head-sways-presence.md
+---
+
+# Revision history: [claims/hmd-more-head-sways-presence](../claims/hmd-more-head-sways-presence.md)
+
+### 2026-12-23 · ingest · process:wiki-ingest
+Ingested from oa-w3159054148 (Hazard Perception, Presence, and Simulation Sickness—A Comparison of Desktop and Head-Mounted Display for Driving Simulation) via eval_harness.py + ingest_extractions.py

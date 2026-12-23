@@ -58,3 +58,4 @@ Descriptive UEQ and IPQ results from the feasibility study (n = 32), scored per 
 - [Sense of presence in the 3D mode was moderate (involvement, realism, and spatial presence below 5 out of 7) with no differences between groups, attributed to a static virtual world](rineo-3d-presence-moderate-static-world.md) — related
 - [PXI results indicate moderately high player experience with audiovisual appeal highest](gamedevdojo-pxi-audiovisual-appeal.md) — related
 - [Personalization did not improve Attractiveness ratings, and no significant effects were found on the Stimulation subscale](personalization-no-enjoyment-benefit.md) — related
+- [The IVR application performed better than average on all IPQ subscales compared to igroup database reference data](ivr-ipq-above-average-presence.md) — reports the opposite

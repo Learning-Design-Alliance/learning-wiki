@@ -104,6 +104,7 @@ The review recommends a measured adoption strategy: immersive technologies and v
 - [Use simulation-based assessment as one component of a multimodal assessment approach rather than as a stand-alone tool](multimodal-simulation-assessment-strategy.md)
 - [Design AI-enhanced virtual patients starting from the intended reasoning outcome, matching AI role to instructional function](ai-vp-design-outcome-first-strategy.md)
 - [Integrate VR technology into the higher-education renewable energy curriculum](integrate-vr-into-renewable-energy-curriculum.md)
+- [Use the VR simulator as a safe, repeatable complement to real-circuit PWC driving training, preferring real-life practice first](simulator-complement-pwc-training-strategy.md)
 
 ## Examples
 -

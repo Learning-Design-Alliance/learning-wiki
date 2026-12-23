@@ -87,6 +87,7 @@ Integrating text with corresponding graphics reduces extraneous cognitive load i
 **Textbook annotation design** — well-designed science textbooks (e.g., Campbell Biology) place figure callouts and process labels directly on diagrams instead of requiring readers to cross-reference a caption paragraph.
 
 **Slide design practice** — replacing "bullet list on left, screenshot on right" layouts with labeled screenshots, so each point sits on the part of the image it describes.
+- [Design e-magazine articles with succinct, relevant information at the outset and visual and textual elements in close proximity](../strategies/e-magazine-frontload-and-proximity-strategy.md)
 
 ## Key Sources
 - Mayer, R. E. (2021). *Multimedia learning* (3rd ed.). Cambridge University Press. [doi:10.1017/9781316941355](https://doi.org/10.1017/9781316941355)

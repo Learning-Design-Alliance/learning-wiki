@@ -26,7 +26,8 @@ A Unity- and Meta Quest-based immersive Lanna Dance learning platform developed 
 - [Zone-level usage data showed the Interactive Game Zone drew the most engagement time and the Knowledge Exhibition Zone the least](../claims/metaverse-lanna-zone-engagement.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [CAPTURE toolkit](capture-toolkit.md)
 
 ## Key Sources
 - Kannikar Intawong, Perasuk Worragin, Songpon Khanchai, and Kitti Puritat. (2025). Transformative Metaverse Pedagogy for Intangible Heritage: A Gamified Platform for Learning Lanna Dance in Immersive Cultural Education. Educ. Sci. 15(6), 736. https://doi.org/10.3390/educsci15060736

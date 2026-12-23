@@ -29,7 +29,8 @@ AVARES is a 3D virtual-world educational environment developed by the AVARES pro
 - [Students rate the AVARES virtual world with embodied agents as more usable and a better learning experience (SUS 79 vs 72)](../claims/sus-usability-higher-with-agents.md) [+W]
 
 ## Related Products and Programmes
--
+
+- [vAcademia](vacademia.md)
 
 ## Key Sources
 - Foteini Grivokostopoulou, Konstantinos Kovas, Isidoros Perikos. (2020). The Effectiveness of Embodied Pedagogical Agents and Their Impact on Students Learning in Virtual Worlds. Appl. Sci. 10(5), 1739. https://doi.org/10.3390/app10051739

@@ -49,6 +49,6 @@ Observation data across 15 HL sessions (30–60 min) used sustained and growing 
 - [Evidence for effective experiential learning approaches is weaker for preschool children than for primary school children](weaker-evidence-preschool-versus-primary-school.md) — related
 - [Stakeholders perceived the museum-delivered Healthy Living program as feasible, with all 56 planned sessions implemented](hl-program-feasible-museum.md) — related
 - [Caregivers perceived only minimal changes in children's healthy eating and physical activity knowledge, attitudes and behaviour](hl-perceived-impact-minimal.md) — related
-- [Experiential learning activities improve children's knowledge, attitudes, and behaviors towards healthy eating](experiential-learning-improves-children-healthy-eating-outcomes.md) — a broader claim this one bears on
+- [A review concludes that experiential learning is a useful strategy for children's healthy-eating knowledge, attitudes, and behaviors, though results across its trials are mixed](experiential-learning-improves-children-healthy-eating-outcomes.md) — a broader claim this one bears on
 - [Students and teachers perceive increased physical activity inside and outside the classroom and reduced screen time, but observed no changes in children's physical fitness](pal-perceived-pa-gains-no-fitness-change.md) — related
 - [Students consistently report enjoying the observing sessions and learning that measurements can be made from their own images](students-report-enjoyment-and-measurement-learning.md) — related

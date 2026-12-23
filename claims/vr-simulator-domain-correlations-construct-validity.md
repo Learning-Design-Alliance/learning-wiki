@@ -52,3 +52,5 @@ Correlational analysis within the same 31-participant questionnaire validation s
 - [85% of training-model users rated the model as highly effective for skill development](eighty-five-percent-rated-model-highly-effective.md) — related
 - [Outcome measures validated via learning curves and correlations with expert ratings and end-user satisfaction](intent-quality-measures-validated.md) — related
 - [Realism and validity ratings correlated positively with self-reported learning and engagement within both scenarios](realism-correlations-learning-engagement-vp-scenarios.md) — related
+- [Content relevance, visual quality, animation realism, learning-material quality, text clarity and transversal-skill development correlate with learners' intention to adopt VR training](correlates-of-vr-adoption-intention.md) — related
+- [Students' systems thinking skill scores measured via VR scenarios do not differ significantly from scores on the traditional systems skills instrument, supporting construct validity of the VR scenarios](vr-scenario-sts-scores-match-instrument.md) — related

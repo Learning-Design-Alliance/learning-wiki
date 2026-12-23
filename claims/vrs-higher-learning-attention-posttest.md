@@ -78,3 +78,5 @@ IMMS total-score analysis in phase 1 showing a slight pooled pre-to-post motivat
 - [A-5E-STEM raised learning relevance, confidence, and satisfaction, whereas 5E-STEM did not differ from conventional didactic methods](a5e-stem-relevance-confidence-satisfaction-5e-stem-null.md) — related
 - [Students reported high learning satisfaction with the immersive VR experience across fondness, motivation, and resistance dimensions](vr-learning-satisfaction-high-hardware-course.md) — related
 - [VR-based instruction significantly improves at-risk students' STEM learning outcomes compared with traditional teaching](vr-improves-stem-learning-outcomes-at-risk.md) — related
+- [New nurses report statistically higher satisfaction after giving VR-based preoperative education than after traditional verbal education](vr-preoperative-education-higher-nurse-satisfaction.md) — related
+- [Student motivation to learn kinesiology, measured by the IMMS, improved across semesters of increasing XR-immersive lab content, with significant gains in confidence, relevance, and satisfaction](xr-labs-imms-motivation-improved-across-semesters.md) — related

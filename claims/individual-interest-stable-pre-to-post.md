@@ -51,3 +51,4 @@ Paired t test on the experimental sample's individual interest: posttest (M = 6.
 - [Students across competitive-preference levels reported enjoying the Kahoot activities consistently throughout the semester, with no detectable wear-out effect](kahoot-enjoyment-stable-across-groups-and-time.md) — related
 - [Self-rated response confidence rose significantly from pre-test to both post-tests after instruction with visual qubit representations, remained stable between post-tests, and showed no significant group difference in one uncontrolled pre-post study.](confidence-increases-visual-qubit-instruction.md) — related
 - [Brief written utility-value reflections tended to improve situational interest in introductory animal science students](uvr-tended-improve-situational-interest.md) — related
+- [Neither VR nor video significantly changed maintained interest in classroom management](maintained-interest-unchanged-vr-video.md) — related

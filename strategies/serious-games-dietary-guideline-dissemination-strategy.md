@@ -48,6 +48,7 @@ The authors recommend considering serious games as a health promotion tool in pl
 
 - [Use immersive novellas and embedding in existing student tracking systems to raise engagement with serious game interventions](novellas-and-tracking-system-embedding-for-game-engagement.md)
 - [Design future serious gaming/gamification studies as theory-driven, adequately powered RCTs with validated outcome tools, including low- and middle-income settings](future-serious-gaming-research-recommendations.md)
+- [Deploy brief school-based VR nutrition education using inexpensive headsets to supplement health concepts](school-based-vr-nutrition-supplementation-strategy.md)
 
 ## Examples
 -

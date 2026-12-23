@@ -58,6 +58,7 @@ The article recommends embedding EF training within ecologically valid academic 
 - [Design comprehensive AAC intervention protocols that extend beyond requesting to maintenance, generalization, and naturalistic contexts](aac-protocols-beyond-requesting-maintenance-generalization.md)
 - [Design technology-based ASD social skills studies to embed the child's real-world environment and measure generalization and maintenance of skills](real-world-environment-and-generalization-measures-asd-tech-studies.md)
 - [Organizing, defining and prioritizing science-fair project tasks as a way to stimulate ADHD students' executive function](science-fair-task-organization-executive-function.md)
+- [Capitalize on VR's benefits for self-reflection within interpersonal settings, and carefully validate gamified translations of neurocognitive tasks before implementation](vr-self-reflection-and-validate-gamified-translation.md)
 
 ## Examples
 -

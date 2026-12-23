@@ -49,7 +49,8 @@ The article recommends that care homes roll out AR/VR hand hygiene training with
 - [Immersive VR and AR hand hygiene training show good usability while non-immersive VR shows borderline poor usability in care home staff](../claims/vr-ar-hand-hygiene-usability-care-homes.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Choose between a 2D monitor and a real-time VR headset for online clinical practice based on Internet connection speed and teaching style](choose-2d-or-vr-by-connection-and-teaching-style.md)
 
 ## Examples
 -

@@ -57,6 +57,7 @@ The article recommends SV-IVR over 3D model-based VR for courses needing situate
 - [Use screen-based 360° contextual simulation videos as a scalable supplement when supervised practice opportunities are constrained](360-video-scalable-supplement-nursing.md)
 - [Implement 360°-video VFTs with dedicated camera equipment, instructional-design expertise, and adequate design time](vft-360v-implementation-requirements-strategy.md)
 - [Use virtual field trips as a substitute for actual field trips when time, cost, or safety constraints prevent site visits, pairing them with real visits where possible](vft-substitute-when-constrained.md)
+- [Use 360° video rather than 3D object modeling to produce VR education for procedural skills cheaply and quickly](360-video-production-over-3d-modeling.md)
 
 ## Examples
 -

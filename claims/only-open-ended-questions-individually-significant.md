@@ -48,3 +48,4 @@ Secondary analysis of the RCT's checklist items compared each skill between inte
 - [Participation in the simulation based Difficult Conversations Workshop increases neonatal NPs' empathy score in a simulated clinical encounter](dc-workshop-increases-empathy-score-nicu-nps.md) — related
 - [After the communication course, dental students paid significantly more attention to asking open-ended questions of patients](open-ended-questions-attention-increased-after-training.md) — related
 - [Communication skills training improves clinician communication behaviors and confidence in goals-of-care conversations, with effects varying by skill and measure](gopc-training-improves-clinician-communication.md) — a broader claim this one bears on
+- [CPS professionals ask a higher proportion of open-ended questions than non-professionals, and interview quality does not differ across training environments](cps-professionals-higher-open-ended-questions.md) — related

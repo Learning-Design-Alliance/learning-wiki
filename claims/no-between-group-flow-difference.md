@@ -54,3 +54,4 @@ Mann–Whitney U comparison of all flow dimensions between the game-based group 
 - [Affective flow dimensions of challenge and immersion did not reach significance in the trivia-format game-based learning study](affective-flow-dimensions-not-significant-trivia-gbl.md) — related
 - [AR-based application users reported higher flow than web-based users on concentration, sense of control, distorted sense of time, clear feedback, and autotelic experience](ar-higher-flow-five-fss-factors.md) — reports the opposite
 - [VR simulation did not significantly increase overall learning flow, but did increase the action-awareness merging subdomain](vr-simulation-learning-flow-null-action-awareness-significant.md) — related
+- [Flow experience increased significantly with VRAM, but the flow dimension altered sense of time did not](vram-flow-increased-altered-time-did-not.md) — related

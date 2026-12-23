@@ -82,3 +82,11 @@ SSQ administered after the lab session; Table I reports nausea 3.18 (SD 4.77), o
 - [Players reported spatial unawareness and disorientation in VR, with Explorers more likely to experience it](spatial-unawareness-in-vr-explorers.md) — related
 - [Cybersickness decreased significantly over time for novice firefighters but not for experts, and individual susceptibility to cybersickness varied widely, with one participant terminating participation](vr-cybersickness-novice-decrease-expert-increase.md) — related
 - [Patients with M-NCD report moderate-to-high satisfaction with non-immersive VRT and report no adverse events](vrt-satisfaction-moderate-high-mncd.md) — related
+- [Cybersickness in the simulator is low and acceptable across all three circuits](cybersickness-low-acceptable-simulator.md) — related
+- [Immersive VR treadmill training shows no heart-rate increase, low simulator sickness, and high usability (SUS ≈ 83) in both groups](immersive-vr-low-side-effects-high-usability.md) — related
+- [Simulator motion cues at the tested levels induced minimal motion sickness, with 95% of participants scoring low on the MISC scale](minimal-motion-sickness-motion-cues.md) — related
+- [Most participants prefer the physical simulator over VR, and post-exposure simulator sickness moves from minimal to significant symptoms in VR, driven mainly by three participants](pfs-preference-simulator-sickness-vr.md) — related
+- [Post-exposure simulation sickness scores were in an acceptable range and not significantly different from participants' prior simulation sickness scores](vr-ssq-acceptable-range.md) — related
+- [The VRTS receives acceptable usability (SUS above 70 in both groups), tolerable cybersickness (SSQ 43.5) and high presence (PQ 180.3)](vrts-acceptable-usability-cybersickness-presence.md) — related
+- [Immersive VR is highly feasible for young adults with Down syndrome, with mild and short-lived cybersickness](vr-feasibility-down-syndrome-mild-cybersickness.md) — related
+- [VR sickness symptoms at a 'significant' level (SSQ total score 11.43) occur after VR/MR paramedic team training](vr-sickness-significant-ssq-paramedic-training.md) — related

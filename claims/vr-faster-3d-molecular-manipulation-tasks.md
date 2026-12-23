@@ -52,3 +52,4 @@ Controlled user study (n = 32, Latin-square rotation across VR, mouse, touchscre
 - For the methane-through-nanotube task, VR accomplishment rates and times are approximately a factor of two faster than on other platforms — a narrower finding that bears on this claim
 - [Students in virtual environments reached competency benchmarks faster, with instructors reporting reduced preparation time](virtual-lab-competency-time-efficiency.md) — related
 - [Users judge interaction with Oculus Touch controllers in VR significantly more natural than mouse-and-keyboard interaction on desktop](vr-interaction-more-natural-than-desktop.md) — related
+- [Mouse-controlled movement in 3D virtual environments is faster than keyboard-controlled movement for acquired brain injury patients, with no difference in wall collisions](mouse-faster-than-keyboard-navigation-abi.md) — related

@@ -68,3 +68,4 @@ As a result of the eyetracking and other data, the Cognitive Tutor curriculum tr
 - [An IES practice-guide presentation recommends personalized problem contexts, asserting without cited studies that students engage more actively and perform better in them](personalized-problem-contexts-boost-engagement-grades-4-8.md) — related
 - [Personalization to student interests improved accuracy on hard knowledge components involving algebraic expression-writing within the tutoring unit](personalization-improves-hard-kc-accuracy-algebra-its.md) — related
 - [Beginning algebra students performed worse on equations than on matched word problems, revealing expert blind spot](students-verbal-problems-easier-than-symbolic.md) — related
+- [Teachers' beliefs about where students look during math problems do not necessarily match students' actual gaze patterns](teacher-gaze-beliefs-mismatch-student-heatmaps.md) — related

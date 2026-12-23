@@ -53,3 +53,4 @@ In the moderated mediation model, self-location significantly predicted enjoymen
 - [Media presentation alone did not directly affect enjoyment or semantic knowledge performance](no-direct-media-effect-enjoyment-semantic.md) — related
 - [IVR presentation promoted a stronger sense of self-location in the virtual environment than desktop VR](ivr-promotes-self-location.md) — related
 - [The hypothesized sequential mediation model fits better than parallel, single-mediator, and reverse-causality alternatives](sequential-model-better-fit-alternatives.md) — a broader claim this one bears on
+- [Self-location, narrative transportation, and emotional engagement sequentially predict affective empathy, with indirect effects of platform and perspective; VR's direct effect on affective empathy is not significant](sequential-mediation-affective-empathy-vr.md) — related

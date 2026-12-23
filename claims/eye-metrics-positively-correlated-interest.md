@@ -47,3 +47,4 @@ Correlational analysis of eye tracking data from eight Brazilian students learni
 ## Related Claims
 - [Fixation duration ratio, number of fixation ratio, and pupil diameter ratio are negatively correlated with learner boredom](eye-metrics-negatively-correlated-boredom.md) — related
 - [Number of fixations in the out-of-learning area is negatively correlated with learner interest](fixations-out-of-learning-area-negative-interest.md) — related
+- [Mean pupil diameter differs significantly across interest areas, with title and layout areas larger than the font area](aoi-pupil-diameter-differences.md) — related

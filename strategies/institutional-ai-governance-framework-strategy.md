@@ -73,6 +73,7 @@ The brief recommends that postsecondary leaders develop comprehensive AI usage g
 - [Responsible AI measures for tutoring systems: encryption, security audits, access controls, transparency, bias mitigation, and governance oversight](responsible-ai-measures-tutoring-systems.md)
 - [Shift institutional professional development toward Pedagogical AI Orchestration and require human validation filters for AI feedback](pedagogical-ai-orchestration-training-and-guardrails.md)
 - [Three-question clinical governance cycle for deployed AI tools](three-question-ai-clinical-governance-strategy.md)
+- [Train education stakeholders on benefits, limitations, and risks of AI tools and implement data-protection policies](responsible-ai-use-training-and-policies.md)
 
 ## Examples
 -

@@ -68,3 +68,4 @@ Descriptive analysis of per-participant relative execution-time change between r
 - [Control group participants were significantly quicker than the test group on the second trial of the Pick and Place dVSS task](control-quicker-second-trial-pick-and-place.md) — related
 - [The largest unadjusted music-condition effect sizes appeared for inappropriately applied energy in Energy Dissection 1 (ε2 = 0.23) and instrument collisions in Pick and Place (ε2 = 0.20)](largest-unadjusted-music-effect-sizes-energy-collisions.md) — related
 - [Both experimental and control medical students significantly improved within-group on Sea Spikes 1 and Big Dipper Needle Driving measures between the two dVSS sessions](within-group-simnow-improvement-both-groups.md) — related
+- [Patients completed the exercises more quickly in later prototypes, with the largest gains when visual feedback and body trackers were used](vr-dementia-exercise-time-decreased.md) — related

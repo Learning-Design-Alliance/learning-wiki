@@ -46,3 +46,5 @@ Subjective usability measurement using the System Usability Scale administered a
 
 ## Related Claims
 - [Learner acceptance of AI simulations is generally high, with System Usability Scale scores of 61.6 to 78.56 and 72%-93% willingness to recommend](ai-simulation-high-learner-acceptance.md) — related
+- [No statistically significant difference in usability between the Oculus Quest controller and Oculus Quest hand tracking, despite a large printed effect size (Stage 2, n=13)](quest-controller-vs-hand-tracking-sus-null.md) — related
+- [Redesign improvements in SUS scores and learning outcomes did not differ significantly across student, educator, and professional groups](redesign-gains-equal-across-groups-null.md) — related

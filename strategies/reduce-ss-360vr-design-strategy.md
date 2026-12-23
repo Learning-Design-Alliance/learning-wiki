@@ -51,7 +51,8 @@ The article recommends a set of concrete design measures to lower simulator sick
 - [Across HMD studies, the highest pooled SSQ subscale score is disorientation, followed by oculomotor and nausea, differing from the motion-sickness symptom profile](../claims/vr-sickness-symptom-profile-disorientation-highest.md) [~W]
 
 ## Related Strategies
-- 
+
+- [Use 360° video rather than 3D object modeling to produce VR education for procedural skills cheaply and quickly](360-video-production-over-3d-modeling.md)
 
 ## Examples
 -

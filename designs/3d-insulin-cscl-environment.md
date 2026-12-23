@@ -53,6 +53,7 @@ A CSCL environment for gene technology consisting of computer-based 3D models (a
 ## Related Designs
 
 - [cellVIEW VR immersive learning unit on HIV](cellview-vr-hiv-learning-unit.md)
+- [Forensic molecular biology VR prototype: virtual crime scene and three-room DNA lab in a 3DVLE](forensic-molecular-biology-vr-prototype.md)
 
 ## Examples
 -

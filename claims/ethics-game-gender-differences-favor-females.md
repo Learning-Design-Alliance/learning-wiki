@@ -85,3 +85,4 @@ SUS comparison between the same gender groups; the article reports the differenc
 ## Related Claims
 - [CT self-efficacy gains varied by gender, grade, and prior Minecraft experience, with significant increases for female students, Grade 8 students, and students with limited Minecraft experience](gbl-ct-self-efficacy-moderators.md) — related
 - [Students rated the Ethics Game as a useful educational tool, with a mean educational-experience rating of 3.87 out of 5](ethics-game-perceived-useful-educational-tool.md) — related
+- [Females rated system usability significantly lower than males in VR/MR paramedic training](gender-difference-sus-usability.md) — related

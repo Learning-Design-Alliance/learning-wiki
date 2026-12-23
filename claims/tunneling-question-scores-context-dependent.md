@@ -56,3 +56,4 @@ Administration of the Figure 6 question in transformed engineering courses acros
 - [The tunneling question elicited significant cognitive dissonance, and interviewed students often used two or all three types of energy interchangeably within a single explanation](tunneling-question-cognitive-dissonance-mixed-views.md) — related
 - [Students answer essentially identical physics questions inconsistently depending on question context](context-triggers-inconsistent-physics-answers.md) — related
 - [The authors conclude there is still equipoise about flipped classroom effectiveness, with outcomes conditional on context](flipped-classroom-equipoise-context-dependent.md) — a broader claim this one bears on
+- [Self-reported activity preferences are inconsistent across question formats in people with Down syndrome](inconsistent-self-report-choice-paradigm-down-syndrome.md) — a narrower finding that bears on this claim

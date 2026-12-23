@@ -79,3 +79,5 @@ Theme 4 reports that unnecessary environmental elements and unintuitive controll
 - [Students report distraction from learning objectives when exploring VR museums without guidance](vr-uncontrolled-exploration-distracts-from-objectives.md) — related
 - [The VRLE's design scored in hypothesized CAMIL affordance ranges, with embodied learning unexpectedly high and unrelated to knowledge test results](vrle-design-camil-affordance-scores.md) — a narrower finding that bears on this claim
 - [Higher perceived presence and realism are associated with lower extraneous cognitive load, which in turn relates to more aid use and more time spent in VR training](sem-presence-realism-lower-extraneous-load.md) — related
+- [External distractions from other trainees' IVR audio diminish spatial presence and add ECL in group training settings](external-audio-distractions-diminish-presence-group-ivr.md) — related
+- [VR novices report more ECL-related difficulties and diminished spatial presence in qualitative interviews than experienced VR users](vr-novices-qualitative-ecl-presence-difficulties.md) — related

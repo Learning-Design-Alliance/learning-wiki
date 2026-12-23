@@ -69,3 +69,4 @@ Paired-samples t-test within the intervention group (n = 99) at the 20-day post-
 - [High-fidelity simulation produced a significantly larger total self-confidence change score than theoretical instruction alone in senior nursing students](hfs-larger-selfconfidence-change-score-rct.md) — related
 - [No significant difference between groups in self-confidence in learning or total satisfaction-and-confidence scores](no-self-confidence-difference-game-simulation.md) — reports the opposite
 - [Post-test total satisfaction and self-confidence in learning is higher in the FCBS group than the SBE group among third-year nursing students](fcbs-cpr-higher-satisfaction-self-confidence.md) — related
+- [New nurses report statistically higher satisfaction after giving VR-based preoperative education than after traditional verbal education](vr-preoperative-education-higher-nurse-satisfaction.md) — related

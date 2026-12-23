@@ -70,3 +70,4 @@ The article's discussion reports the same trial result descriptively: "the avera
 - [First-year radiography students trained with VR simulation completed an OSCE significantly faster than students trained with physical simulation](vr-simulation-shorter-osce-time-radiography.md) — related
 - [No significant difference between VR and control groups in time spent on ultrasonographic tasks](no-time-difference-vr-ultrasound-tasks.md) — related
 - [Smartphone application users completed the exam simulation faster than controls, significantly in complete-case analyses but not intention-to-treat](smartphone-app-reduces-test-completion-time.md) — related
+- [Task completion time was significantly shorter with VR-based 3D modelling than with conventional 3D software](vr-modelling-faster-task-completion.md) — related

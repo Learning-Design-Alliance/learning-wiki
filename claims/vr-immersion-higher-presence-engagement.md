@@ -54,3 +54,5 @@ Narrative synthesis of comparative studies (Hassan et al. 2023, non-randomized, 
 - [Student interviews attributed distinct perceived strengths to each modality: CI for diagnostic precision, VR for immersive realism, and CI + VR for combining both](interviews-distinct-modality-strengths.md) — related
 - [Higher perceived presence and realism are associated with lower extraneous cognitive load, which in turn relates to more aid use and more time spent in VR training](sem-presence-realism-lower-extraneous-load.md) — related
 - [SEM shows perceived presence and realism are positively and significantly related to motivation (perceived value and enjoyment), supporting CAMIL](sem-presence-realism-motivation.md) — related
+- [Narrative presence, but not spatial presence, increases historical interest in both modalities](narrative-presence-increases-historical-interest.md) — related
+- [Presence and emotional response increase enjoyment of historical VR, with modality-dependent patterns](presence-emotion-increase-enjoyment-historical-vr.md) — related

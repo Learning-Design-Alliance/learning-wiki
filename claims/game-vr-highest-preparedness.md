@@ -55,3 +55,4 @@ Within-subjects study (N=11) with a Preparedness Questionnaire after each sessio
 - [High-immersion VR produced significantly higher enjoyment than video instruction, with a medium effect size](vr-higher-enjoyment-than-video.md) — related
 - [Immersive stereoscopic VR produced stronger learning gains than an equally interactive 2D flatscreen version of Cellverse](stereoscopic-vr-beats-2d-equally-interactive.md) — related
 - [VR immersion did not improve poem memorization; the control group scored significantly higher overall](vr-no-memorization-advantage.md) — related
+- [Students rate an immersive VR chemistry class better than neutral on interest, understanding, preference, and remembering, with the highest ratings for remembering](vr-chemistry-class-high-perceived-learning-effects.md) — related

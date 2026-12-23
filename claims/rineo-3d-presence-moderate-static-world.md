@@ -52,3 +52,4 @@ Igroup Presence Questionnaire after the 3D simulation (Table 1: e.g. involvement
 - [In a CAVE-based VR sales simulation, condition had no significant effect on presence (IPQ) or social presence (SPQ)](cave-sales-vr-no-presence-condition-effect.md) — related
 - [Authenticity-related variables (involvement, realness, spatial presence, representation fidelity) do not differ between educational VR environments with a main object created by photogrammetry versus 3D modeling](photogrammetry-no-authenticity-advantage-hmd.md) — related
 - [Distance education students using a 3D virtual world reported notably higher social presence than students using a traditional video conference environment](3d-virtual-world-higher-social-presence-videoconference.md) — related
+- [Sense of presence in the virtual environment is acceptable, with lower scores for experienced realism and involvement](presence-acceptable-lower-realism.md) — related

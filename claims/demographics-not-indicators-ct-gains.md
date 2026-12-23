@@ -54,3 +54,4 @@ Secondary analyses of the PLTL leader group controlling demographic co-variables
 - [Two-way ANOVA found no statistically significant interaction between gender and undergraduate/science educator status](no-gender-status-interaction-effect.md) — related
 - [Gender differences do not affect students' critical thinking abilities in controversial religious issues learning](gender-no-effect-critical-thinking-controversial-issues.md) — related
 - [Student evaluations did not differ significantly by gender, prior peer evaluation experience, group leader role, after-class study approach, or learning style](plam-evaluation-null-across-student-characteristics.md) — related
+- [Prior VR knowledge significantly affected VR-based systems thinking scores, with above-average VR knowledge students scoring higher than average-knowledge students](prior-vr-knowledge-raises-sts-score.md) — related

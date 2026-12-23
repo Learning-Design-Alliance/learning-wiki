@@ -48,3 +48,5 @@ One-way ANOVA of four usability questions (adapted from Tcha-Tokey et al.) answe
 - [VR users complete the autonomous assembly assignment significantly faster and with fewer errors than desktop users](vr-faster-fewer-errors-assignment.md) — related
 - [Users complete 3d molecular manipulation tasks faster in a co-located interactive VR environment than with mouse or touchscreen interfaces](vr-faster-3d-molecular-manipulation-tasks.md) — related
 - [Immersive VR yields higher user experience, technology acceptance, and presence than desktop VR and slideshow controls in the RHOME-VR study](ivr-higher-ux-acceptance-presence-rhome-vr.md) — related
+- [Mouse-controlled movement in 3D virtual environments is faster than keyboard-controlled movement for acquired brain injury patients, with no difference in wall collisions](mouse-faster-than-keyboard-navigation-abi.md) — related
+- [Acquired brain injury patients rate mouse control as easier, more enjoyable and more presence-inducing than keyboard control, and 90% prefer it](mouse-control-preferred-abi-usability.md) — reports the opposite

@@ -47,3 +47,4 @@ Exploratory Mann-Whitney U test comparing apathetic (N = 23) and non-apathetic (
 ## Related Claims
 - [Patients with MCI and dementia report high satisfaction, interest, security and low discomfort, anxiety and fatigue in both VR and paper attention-task conditions](vr-attention-task-acceptable-mci-dementia.md) — a broader claim this one bears on
 - [No significant effect of condition, diagnosis or apathy on additional time played after the experiment](no-additional-time-differences.md) — related
+- [Older people with MCI and university students significantly prefer simultaneous dual-task VR cycling training over the same training in a lab environment](vrada-vr-condition-preferred-over-lab.md) — related

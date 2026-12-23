@@ -93,3 +93,4 @@ Participants described ASR benefits, including "a safe space to practice speakin
 - [Students perceived text input as superior for accuracy, control, and editability, with transcription errors a key voice drawback](text-perceived-accuracy-control-editability.md) — related
 - [Crowdsourced videos exhibit significant diversity in presentation format, language style, and pedagogical approach](crowdsourced-video-multidimensional-diversity.md) — related
 - [The voice recognition system in the VR module was highly accurate, with incorrect NLP interpretations affecting under 2% of scoring modifications](vr-voice-recognition-high-accuracy.md) — related
+- [Hello English covers all four language skills with voice recognition and mostly works offline, but is mobile-only](hello-english-four-skills-offline.md) — related

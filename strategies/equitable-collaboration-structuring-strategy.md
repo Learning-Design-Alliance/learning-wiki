@@ -50,6 +50,7 @@ The authors describe five approaches they have started to implement to address i
 - [Use a three-part partner agreements intervention of individual reflections, partner agreement forms, and partner reflection forms to scaffold equitable group dynamics](partner-agreements-intervention-strategy.md)
 - [Explicitly assign and rotate lab group roles, with reflection on role participation](assign-rotate-lab-group-roles.md)
 - [Promote gender equity in physics labs through structured role rotation, intentional group composition, instructor facilitation, and bias awareness training](equitable-physics-lab-engagement-strategies.md)
+- [Assign students into groups of four with distinct roles during XR labs to reduce inactive waiting time](xr-lab-group-roles-reduce-inactive-time.md)
 
 ## Examples
 -

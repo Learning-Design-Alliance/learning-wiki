@@ -54,3 +54,5 @@ Preference question asked after both conditions in the within-subjects feasibili
 - [Post-intervention, a majority of students preferred the virtual learning module over traditional teaching and VR headset over desktop delivery](post-intervention-preference-vl-and-vr.md) — related
 - [Medical students rated the standardized patient unit significantly higher than the VR unit on estimated learning success](sp-unit-higher-estimated-learning-success-than-vr.md) — reports the opposite
 - [No significant effect of condition, diagnosis or apathy on additional time played after the experiment](no-additional-time-differences.md) — related
+- [Older people with MCI and university students significantly prefer simultaneous dual-task VR cycling training over the same training in a lab environment](vrada-vr-condition-preferred-over-lab.md) — related
+- [Real-time online clinical practice improves images of the elderly with dementia (IED) in both VR and 2D groups, with no between-group difference](realtime-online-practice-improves-dementia-images.md) — related

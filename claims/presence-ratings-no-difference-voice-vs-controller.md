@@ -49,3 +49,4 @@ Presence was measured with the 29-item Turkish Presence Questionnaire (5 factors
 - [VR-based ACLS serious game training improves knowledge from pretest to posttest equally for voice command and VR controller users](vr-acls-serious-game-pretest-posttest-gain-both-interface-groups.md) — related
 - [VR controller users significantly outperform voice command users on the VR-based ACLS exam despite similar exam time](vr-controller-outperforms-voice-command-vr-exam-score.md) — related
 - [Training with the voice-based synthetic assistant caused no statistically significant loss in task execution time and no significant time difference between groups across testing scenarios](vbsa-no-execution-time-loss.md) — related
+- [A 90-second interactive session yields quality-metric ratings equivalent to unconstrained VR sessions](90-second-session-sufficient-quality-metrics.md) — related

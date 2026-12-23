@@ -99,3 +99,4 @@ Qualitative thematic analysis of open-ended responses independently coded by two
 - [Deductive content analysis of students' free-description responses identified four themes: expertise and collaboration, learning strategies, clinical skills, and medical systems](four-themes-free-description-content-analysis.md) — related
 - [Qualitative findings identify a gap between theoretical instruction and clinical practice, with students seeking experiential and simulation-based learning](cl-theory-practice-gap-qualitative-pi.md) — related
 - [Learners strongly preferred VR training, citing hazard-free practice, repeatability, and embedded step-by-step guidance](learner-preference-vr-hazard-free-repeatable.md) — related
+- [Qualitative student reflections indicate that perceptions of attention, relevance, confidence, and satisfaction were enhanced by XR-immersive labs](xr-labs-reflections-arcs-enhanced.md) — related

@@ -60,3 +60,8 @@ NASA Task Load Index administered after the physical drilling task to both group
 - [Proctor workload is significantly lower for VR sessions than for HFS across all NASA-TLX domains](vr-proctor-workload-lower-than-hfs.md) — related
 - [Participants in the VR condition reported increased self-efficacy and immersion, with marginally significant differences in presence and temporal demand](vr-condition-self-efficacy-immersion-gains.md) — related
 - [VR significantly reduced mental, physical, and effort-related workload compared with the physical lab](vr-reduced-mental-physical-effort-workload.md) — reports the opposite
+- [Cognitive workload (NASA-TLX) did not differ significantly between conventional and VR-based 3D modelling, though the VR mean was higher](nasa-tlx-no-significant-difference-vr-modelling.md) — related
+- [Feedback condition did not change self-efficacy, task load, or presence in VR motor skill training](no-feedback-effect-self-efficacy-task-load-presence.md) — related
+- [Skin conductance response amplitude correlates moderately with temporal demand during VR training](scramp-temporal-demand-correlation.md) — related
+- [Volumetric playback significantly reduced mental workload, effort, and frustration compared with the avatar cue, but not compared with non-embodied cues](volumetric-reduced-workload-versus-avatar.md) — related
+- [VR and physical cockpit training produce equivalent error rates and equivalent Raw TLX subscales except frustration](vrfs-pfs-equivalent-error-workload.md) — related

@@ -51,3 +51,4 @@ Experiment 2 replicated Experiment 1 with 114 undergraduates and a five-question
 - [The multiple-choice practice advantage over true—false practice on comprehension outcomes was consistently observed across Experiments 2, 3, and 4](mc-over-tf-advantage-consistent-across-experiments.md) — related
 - [Rereading Is A Low Utility Study Strategy](rereading-is-a-low-utility-study-strategy.md) — a broader claim this one bears on
 - [Multiple-choice tests are at least as effective as short-answer tests in classroom comparisons, with one study showing an advantage for multiple-choice](multiple-choice-at-least-as-effective-short-answer.md) — related
+- [Video-based instructions are not more effective than text-based instructions for knowledge acquisition in acquired brain injury patients, though patients prefer video](video-instructions-preferred-not-more-effective.md) — related

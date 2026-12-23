@@ -24,7 +24,8 @@ The review frames webcam eye tracking as a new measurement approach that address
 ### Claims
 
 ## Related Research Methods
--
+
+- [Integrated AI and webcam eye-tracking methodology for educational reading research](integrated-ai-and-webcam-eye-tracking-methodology-for-educational-reading-research.md)
 
 ## Key Sources
 - Nicol Dostálová, Lukáš Plch. (2023). A Scoping Review of Webcam Eye Tracking in Learning and Education. Studia paedagogica, 28(3). https://doi.org/10.5817/SP2023-3-5

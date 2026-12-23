@@ -125,3 +125,4 @@ Within the same advantages synthesis, the review cites one reviewed study report
 - [Students in a VR lab with an attentional guidance mechanism achieve higher academic performance than students in a VR lab without it](vr-attentional-guidance-higher-academic-performance.md) — a narrower finding that bears on this claim
 - [VR laboratories enhance learning experiences and knowledge levels, and can match traditional laboratory outcomes](vr-laboratories-enhance-learning.md) — a narrower finding that bears on this claim
 - [The authors conclude VR technology holds significant potential for improving cognitive outcomes and motivation in STEM education](vr-potential-stem-cognitive-outcomes-motivation.md) — related
+- [University students reported high motivation in Second Life-based activities, with a statistically significant difference favouring VR over traditional teaching](second-life-higher-motivation.md) — a narrower finding that bears on this claim

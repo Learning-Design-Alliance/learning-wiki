@@ -53,3 +53,4 @@ In the usability theme of the post-session interviews with VR-group students, on
 - [Mobile phone VR welding training produced cybersickness levels close to the high-end Oculus Quest](mobile-vr-cybersickness-comparable-oculus-quest.md) — related
 - [Users mounted and adjusted the Samsung Odyssey+ about twice as fast as the other two HMDs](odyssey-plus-fastest-hmd-mounting-time.md) — related
 - [Computer-based simulation and immersive VR platforms differ in their primary limitations: feedback timeliness versus physiological discomfort](vs-platform-specific-limitations.md) — related
+- [HMD use produced higher simulation sickness than a triple-monitor set-up in simulated driving](hmd-higher-simulation-sickness.md) — related

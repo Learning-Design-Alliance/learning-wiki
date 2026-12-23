@@ -63,3 +63,6 @@ In the 2x2 between-subjects experiment, 177 high school students learned a pipet
 - [HMD VR produced significantly higher perceived presence than 3D desktop VR, confirming the immersion manipulation](hmd-higher-presence-than-desktop-vr.md) — a narrower finding that bears on this claim
 - [Interactive immersive VR teaching outperforms no-interaction VR and traditional video on students' sense of experience and emotion (immersion, empathy, presence)](interactive-vr-outperforms-video-on-experience-emotion.md) — related
 - [VR-based poetry learning produces a significantly stronger sense of presence than conventional learning](vr-poetry-stronger-presence.md) — related
+- [Students experience a higher sense of presence in immersive VR than in desktop VR when playing an educational conflict scenario (large effect)](immersive-vr-higher-sense-of-presence-than-desktop.md) — a narrower finding that bears on this claim
+- [VR gameplay significantly enhances nursing students' perceived self-location compared with non-VR gameplay](vr-enhances-perceived-self-location-nursing.md) — a narrower finding that bears on this claim
+- [Desktop VR participants had significantly more previous experience with their device than immersive VR participants](desktop-group-higher-previous-device-experience.md) — related

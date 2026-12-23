@@ -50,7 +50,8 @@ A web-based VR game built with Vite and A-Frame, hosted on Vercel, using an Ocul
 3. **Level 2: Ambassador Q&A** (converse): no wiki element named. Move indoors for a Q&A session with the ChatGPT or predefined heritage chatbot.
 
 ## Related Designs
-- 
+
+- [VR go-kart healthy-eating experience with food-as-fuel psychoeducation and episodic future thinking](vr-gokart-healthy-eating-experience.md)
 
 ## Examples
 -

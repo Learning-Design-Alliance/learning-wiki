@@ -50,6 +50,7 @@ Whenever AI-supported teacher-development systems involve affective, behavioral,
 - [Three-level data protection mechanism for AI-SP privacy, informed consent, and legal risk management](ai-sp-three-level-data-protection.md)
 - [Responsible AI measures for tutoring systems: encryption, security audits, access controls, transparency, bias mitigation, and governance oversight](responsible-ai-measures-tutoring-systems.md)
 - [Govern behavioural architecture in education at EU level through three mechanisms: portable inferred data, independent certification, and interoperability standards](eu-level-governance-behavioural-architecture.md)
+- [Safeguard emotional data in AI-supported assessment: anonymise, restrict use to teacher support, and exclude it from grading](aivaluate-emotion-data-ethics-strategy.md)
 
 ## Examples
 -

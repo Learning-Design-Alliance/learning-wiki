@@ -51,3 +51,4 @@ Review results section (RQ7) cataloguing challenges shown in Figure 14. The revi
 - [Medical students reported system usability barriers to VR training involving headset accessibility, technical issues, and limited scenario variability](vr-training-usability-barriers-medical-students.md) — possibly the same claim (merge candidate)
 - [Participants experienced technical problems, limited time, and health problems during immersive virtual reality environments](immersive-vr-problems-technical-time-health.md) — related
 - [Computer-based simulation and immersive VR platforms differ in their primary limitations: feedback timeliness versus physiological discomfort](vs-platform-specific-limitations.md) — related
+- [Participants report hand tracking promotes better understanding through actual handling, while controllers are easier to command](hand-tracking-realism-understanding-interviews.md) — related

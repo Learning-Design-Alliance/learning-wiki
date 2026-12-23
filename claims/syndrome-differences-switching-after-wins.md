@@ -66,3 +66,4 @@ Follow-up pairwise comparisons (Fig. 1) between syndromes after wins, reported i
 ## Related Claims
 - [All groups, including individuals with Down, Fragile X, and Williams syndromes, adapted their choices based on deterministic feedback, staying with rewarded options and switching after losses](feedback-learning-intact-genetic-id-groups.md) — related
 - [On loss trials, smaller pupil dilation predicted response change in TD participants while larger dilation predicted it in FXS participants, with no robust effect in DS or WS](pupil-predicts-response-change-loss-trials.md) — related
+- [Self-reported activity preferences are inconsistent across question formats in people with Down syndrome](inconsistent-self-report-choice-paradigm-down-syndrome.md) — related

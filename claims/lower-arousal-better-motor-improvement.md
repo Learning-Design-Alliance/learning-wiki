@@ -71,3 +71,4 @@ Descriptive examination of EDA values in the same 87-participant study; the arti
 - [Higher physiological synchrony relates to less monitoring with positive valence](synchrony-negative-predictor-positive-valence.md) — related
 - [Neither physiological arousal nor physiological synchrony predicts equality of participation in monitoring interactions](no-physiological-prediction-equality-participation.md) — related
 - [Participants in the VR condition showed on average less physiological arousal during training than those in the physical condition](vr-training-lower-physiological-arousal.md) — related
+- [Feedback condition had no effect on physiological or subjective arousal during VR training](no-feedback-effect-on-arousal-vr-training.md) — related

@@ -46,4 +46,4 @@ The review cites Koens and colleagues describing same-context advantage, whereby
 
 ## Related Claims
 - [In anaesthesia education, e-learning shows no consistent benefit over traditional learning across trials](e-learning-no-consistent-benefit-anaesthesia.md) — related
-- [Topic complexity moderates the simulation advantage: the multidimensional Baltic Sea topic showed a much larger simulation benefit than the one-dimensional ocean acidification topic](complexity-moderates-simulation-advantage.md) — related
+- [The simulation advantage was larger in a study on a complex Baltic Sea topic than in one on a simpler ocean acidification topic, which the authors attribute to complexity](complexity-moderates-simulation-advantage.md) — related

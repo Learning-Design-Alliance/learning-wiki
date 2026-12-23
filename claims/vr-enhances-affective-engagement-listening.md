@@ -50,3 +50,4 @@ Hierarchical regression on RCT data (N = 84) found VR mode predicted affective s
 - [Interaction terms between listening mode and trait flow components did not significantly predict state flow](no-interaction-effects-on-state-flow.md) — related
 - [VR did not directly improve L2 listening comprehension but contributed indirectly by enhancing listening experiences](vr-indirect-effect-on-listening-comprehension.md) — related
 - [VR listening mode significantly increased cognitive absorption during listening tasks](vr-increases-cognitive-absorption-listening.md) — related
+- [Presence positively affects the flow state in VR learning, explaining 65.1% of flow variance](presence-drives-flow-vr-learning.md) — related

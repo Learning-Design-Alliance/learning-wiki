@@ -54,3 +54,5 @@ Authors' interpretive discussion (type e), not a tested comparison in this study
 - [HMD-based VR simulation improves nursing students' post-intervention knowledge of Chemoport insertion surgery nursing more than handout self-learning](hmd-vrp-improves-nursing-knowledge-chemoport.md) — related
 - [HMD VR produces a higher sense of presence than desktop VR in the virtual ecological environment](hmd-vr-higher-presence-than-desktop.md) — a narrower finding that bears on this claim
 - [HMD VR produced significantly higher perceived presence than 3D desktop VR, confirming the immersion manipulation](hmd-higher-presence-than-desktop-vr.md) — related
+- [Students experience a higher sense of presence in immersive VR than in desktop VR when playing an educational conflict scenario (large effect)](immersive-vr-higher-sense-of-presence-than-desktop.md) — a narrower finding that bears on this claim
+- [VR gameplay significantly enhances nursing students' perceived self-location compared with non-VR gameplay](vr-enhances-perceived-self-location-nursing.md) — related

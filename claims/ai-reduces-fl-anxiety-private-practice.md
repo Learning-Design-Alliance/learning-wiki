@@ -127,3 +127,4 @@ Thematic synthesis codes 31 studies to self-efficacy and self-confidence enhance
 - [Students report reduced language anxiety and higher confidence when practicing English with AI tools](ai-practice-reduced-language-anxiety-confidence.md) — possibly the same claim (merge candidate)
 - [AI-driven personalized foreign language learning strengthens college students’ self-efficacy compared with traditional methods](ai-personalized-learning-strengthens-self-efficacy.md) — related
 - [Peer feedback interactions on Facebook and Brightspace produced no statistically significant difference in learners' English public speaking self-efficacy](facebook-brightspace-no-difference-eps-self-efficacy.md) — related
+- [Prior studies report statistically significant positive effects of chatbots on speaking skills and reduced anxiety](chatbots-positive-speaking-and-affective-effects-review.md) — a narrower finding that bears on this claim

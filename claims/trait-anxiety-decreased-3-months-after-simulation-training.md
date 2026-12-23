@@ -50,3 +50,4 @@ Prospective pilot case-control study at Nancy-Brabois University Hospital; withi
 - [No significant difference in trait anxiety immediately after simulation-based training](no-immediate-trait-anxiety-change-after-simulation-training.md) — related
 - [State anxiety significantly improved 3 months after simulation-based training, though trained participants had higher baseline state anxiety than controls](state-anxiety-improved-3-months-after-simulation-training.md) — related
 - [At 3 months, trait anxiety was lower in trained participants than controls but without reaching statistical significance](trait-anxiety-controls-vs-participants-3-months-not-significant.md) — related
+- [Within the VR group, state and trait anxiety decreased significantly from pre-test to post-test, while the control group showed no significant change](vr-group-within-group-anxiety-decrease-control-null.md) — related

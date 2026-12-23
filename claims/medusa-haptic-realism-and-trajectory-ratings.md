@@ -53,3 +53,4 @@ Descriptive questionnaire results from the 40-neurosurgeon external validation: 
 - [Medical students experienced strong immersion in VR simulation due to realistic environments, but reduced interactivity constrained authenticity](vr-immersion-strong-but-interactivity-limited.md) — related
 - [The mixed-reality aneurysm clipping simulator achieved robust face and content validity, with mean questionnaire scores between 3.13 and 4.25 among 40 neurosurgeons](medusa-simulator-face-content-validity.md) — a broader claim this one bears on
 - [A neurosurgeon expert rated the simulation workflow as clear and intuitive and the vessel deformation as plausible](expert-rates-workflow-clear-deformation-plausible.md) — related
+- [Deformable-object interaction feedback produced a greater perceived learning effect than the other feedback types](deformable-object-feedback-greater-learning-effect.md) — related

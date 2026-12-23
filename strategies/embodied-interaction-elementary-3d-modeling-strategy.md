@@ -55,6 +55,7 @@ The article recommends teaching 3D modeling to elementary students through immer
 - [Prefer mixed reality with hand tracking over head-mounted-display controllers for gesture-simulation training](mr-hand-tracking-over-hmd-controllers.md)
 - [Design IVR lessons to leverage presence and agency while managing cognitive load and supporting self-regulation](camil-instructional-design-strategy.md)
 - [Virtual Reality Simulations](virtual-reality-simulations.md)
+- [Combine immersive and conventional 2D authoring ('mixed' or 'asymmetric immersive authoring') according to task suitability](mixed-asymmetric-immersive-authoring-strategy.md)
 
 ## Examples
 -

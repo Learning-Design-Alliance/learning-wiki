@@ -100,3 +100,4 @@ Qualitative synthesis of collaborative small focus groups with approximately 70 
 - [Instructors rate current instructional methods weakest for student engagement and workforce preparation](instructors-rate-engagement-workforce-prep-weakest.md) — related
 - [Engagement with authentic community health issues supported students' perceived growth in community health nursing competencies](authentic-community-issues-competency-growth.md) — a narrower finding that bears on this claim
 - [Virtual simulations and excursions in the Metaverse help students learn complex concepts and real-world situations more engagingly](metaverse-simulations-excursions-engagement.md) — related
+- [Participants report hand tracking promotes better understanding through actual handling, while controllers are easier to command](hand-tracking-realism-understanding-interviews.md) — a narrower finding that bears on this claim
