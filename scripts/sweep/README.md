@@ -17,6 +17,7 @@ State lives in `$SWEEP_DIR` (default `eval/runs/sweep/`, ignored): `drive.log`, 
 `ATTENTION`, the per-tranche batch counters and `PAUSE`.
 
 | `refresh.sh` | The monthly refresh: a dated addition of new sources per universe, screened and recorded, then the queues rebuilt. |
+| `order_refresh.py` | Orders the refresh queue: syntheses, then trials, newest first. Run by `refresh.sh`; run it again after `rebuild_queues.py`, which writes the queue in universe order. |
 
 ## The monthly refresh
 

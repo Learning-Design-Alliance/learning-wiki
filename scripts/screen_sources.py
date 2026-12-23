@@ -336,6 +336,18 @@ def build_pmc(spec):
     return list(members.values())
 
 
+def openalex_windows(base, year):
+    """One OpenAlex filter per year, or per month for a year past its 10,000 results a query."""
+    import calendar
+    import openalex
+    n = (openalex.get("/works", {"filter": f"{base},publication_year:{year}", "per-page": 1}) or {}).get(
+        "meta", {}).get("count", 0)
+    if n <= 10000:
+        return [f"{base},publication_year:{year}"]
+    return [f"{base},from_publication_date:{year}-{m:02d}-01,"
+            f"to_publication_date:{year}-{m:02d}-{calendar.monthrange(year, m)[1]:02d}" for m in range(1, 13)]
+
+
 def build_openalex_hci(spec):
     """The two parts of the HCI universe, one query a year each, kept by the HCI word lists above (a server-side
     text search over-matches, so the server filter stays narrow and the words are matched here)."""
@@ -353,8 +365,9 @@ def build_openalex_hci(spec):
     for subfield, server_text, keep in parts:
         base = (f"primary_topic.subfield.id:{subfield},type:article,has_doi:true,is_oa:true,language:en" + extra
                 + server_text)
-        for year in (spec.get("years") or range(2005, date.today().year + 1)):
-            flt, page = f"{base},publication_year:{year}", 1
+        for flt in [f for year in (spec.get("years") or range(2005, date.today().year + 1))
+                    for f in openalex_windows(base, year)]:
+            page = 1
             while True:
                 data = openalex.get("/works", {"filter": flt, "per-page": 200, "page": page,
                                                "select": "id,doi,title,publication_year,authorships,"
@@ -404,17 +417,7 @@ def build_openalex(spec):
     base = (f"primary_location.source.id:{venues},primary_topic.subfield.id:3304|3204,type:article,has_doi:true,"
             "is_oa:true,language:en" + spec.get("openalex_extra", ",cited_by_count:>9"))
     members, seen = [], 0
-    def windows(year):
-        """One query per year, or per month for a year past OpenAlex's 10,000 results a query."""
-        n = (openalex.get("/works", {"filter": f"{base},publication_year:{year}", "per-page": 1}) or {}).get(
-            "meta", {}).get("count", 0)
-        if n <= 10000:
-            return [f"{base},publication_year:{year}"]
-        import calendar
-        return [f"{base},from_publication_date:{year}-{m:02d}-01,"
-                f"to_publication_date:{year}-{m:02d}-{calendar.monthrange(year, m)[1]:02d}" for m in range(1, 13)]
-
-    for flt in [f for year in (spec.get("years") or range(2005, date.today().year + 1)) for f in windows(year)]:
+    for flt in [f for year in (spec.get("years") or range(2005, date.today().year + 1)) for f in openalex_windows(base, year)]:
         year = flt
         page, count = 1, None
         while True:
