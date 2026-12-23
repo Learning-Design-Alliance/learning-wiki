@@ -50,5 +50,5 @@ Interview thematic analysis: Riley described coursework as the easiest way of ex
 - [Proximal environmental influences — expert, institutional, field, and global factors — affect physics students' subfield interest and choices](proximal-environmental-influences-physics-subfield-interest.md) — related
 - [Remote REU mentees' objectives fell into three categories: gaining research experience and career clarity, learning about physics subfields, and making connections with a broader community](three-mentee-objective-categories-remote-reu.md) — related
 - [Outcome expectations — career-path exploration, skill development, and work-life integration — shape students' subfield choices in physics](outcome-expectations-shape-physics-subfield-choice.md) — related
-- [All five students described at least one graduate course in which they felt minimal learning occurred](minimal-learning-courses-reported.md) — related
+- All five students described at least one graduate course in which they felt minimal learning occurred — related
 - [Physics Ph.D. students found required core coursework generally not relevant to their research](physics-phd-core-coursework-not-relevant-to-research.md) — related

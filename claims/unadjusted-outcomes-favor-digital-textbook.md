@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Chang Lu 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` Unadjusted post-test knowledge was higher in the digital-textbook group (14.70 [2.68] vs 12.28 [2.85]; Cohen's d = 0.873). [→ Chang Lu 2026](#chang-lu-2026)

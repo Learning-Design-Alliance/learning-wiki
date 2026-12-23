@@ -46,6 +46,6 @@ Monte Carlo simulation results (Figure 3) plotting mean uncertainty deviations a
 
 ## Related Claims
 - [The exclude extremes measure crosses zero uncertainty deviation between subsample sizes N = 8 and N = 9, indicating near-perfect average agreement with the reference standard deviation](exclude-extremes-crosses-zero-deviation.md) — related
-- [The middle 50% measure shows sharp kinks at subsample sizes that are multiples of four and converges towards the MAD for higher N](middle50-kinks-converges-mad.md) — related
+- The middle 50% measure shows sharp kinks at subsample sizes that are multiples of four and converges towards the MAD for higher N — related
 - [In the Monte Carlo simulation, statistical quality of the uncertainty measures increases along with mathematical complexity](uncertainty-quality-increases-with-complexity.md) — a broader claim this one bears on
 - [The MAD converges to a mean uncertainty deviation of approximately −.23 and has the smallest spread of all uncertainty measures](mad-converges-negative-point-23.md) — related

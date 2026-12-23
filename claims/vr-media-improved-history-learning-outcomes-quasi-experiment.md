@@ -47,7 +47,7 @@ Paired samples t-test in a non-equivalent control group quasi-experiment (R&D st
 ## Related Claims
 - [Conventional media produced no significant pretest-post-test learning outcome gain in the control class](control-class-no-significant-outcome-gain-conventional-media.md) — related
 - [Experimental and control groups did not differ significantly in pre-test science achievement before the intervention](7e-study-pretest-equivalence.md) — related
-- [Expert panels rated the historical VR media very appropriate, with total scores of 90/96, 94/100, and 88/92](vr-history-media-expert-validation-very-appropriate.md) — related
+- Expert panels rated the historical VR media very appropriate, with total scores of 90/96, 94/100, and 88/92 — related
 - [VR and conventional teaching produce equivalent short-term learning success in a quasi-randomized field experiment](vr-unit-equivalent-short-term-learning-success.md) — related
 - [Student participation rose from low to high across five indicators after VR media use in the experimental class](vr-media-participation-low-to-high-five-indicators.md) — related
 - [The VR sample group's scores were significantly higher at post-test than pre-test (mean 5.88 to 9.25), based on a within-group pre-test/post-test comparison](vr-sample-significant-prepost-gain.md) — related

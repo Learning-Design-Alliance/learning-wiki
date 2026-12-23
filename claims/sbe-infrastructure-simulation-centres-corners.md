@@ -69,9 +69,9 @@ A senior lecturer cited two SBE training sessions and examples from South Africa
 - [Male nursing students recommend more functional mannequins, extended lab hours, real-time feedback technology, and additional supervision](student-suggestions-simulation-resources-and-lab-time.md) — related
 - Missing facilities, infrastructure, and large class sizes impede PBL delivery — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
-- [Student nurses booked and used the clinical simulation laboratory for SSL at far lower rates than other health science students in 2019](nursing-students-low-ssl-booking-rates.md) — related
+- Student nurses booked and used the clinical simulation laboratory for SSL at far lower rates than other health science students in 2019 — related
 - [Perceived barriers to implementing ophthalmic simulation in SSA include cost, inadequate supervision, lack of equipment or facilities, resistance to change and sustainability concerns](sbse-implementation-barriers-ssa.md) — related
 - [Participants identified infrastructure and resource shortages as a barrier to accommodating growing student numbers](infrastructure-shortage-barrier-growing-nursing-intakes.md) — possibly the same claim (merge candidate)
-- [Panel and focus group participants reported a mismatch between the type of nurses trained and service users' expectations](nurse-training-type-mismatch-user-expectations-malawi.md) — related
+- Panel and focus group participants reported a mismatch between the type of nurses trained and service users' expectations — related
 - [Institutional barriers — inadequate training in innovative pedagogies, high course loads, resistance to change, and lacking resources — impede pedagogical modeling in Ghanaian teacher education](institutional-barriers-pedagogical-modeling-ghana.md) — related
 - [Infrastructure, educator, socioeconomic, and gender barriers severely constrain STEM education in underdeveloped regions](stem-infrastructure-barriers-underdeveloped-regions.md) — a narrower finding that bears on this claim

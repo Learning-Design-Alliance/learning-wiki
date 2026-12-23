@@ -65,8 +65,8 @@ Same observational study; the authors compare pre-LLM baseline gaps (LingDis coe
 
 ## Related Claims
 - [Writing improvement after LLM availability was mostly larger for high-SES than low-SES students within linguistically disadvantaged groups](llm-writing-gains-concentrated-high-ses.md) — related
-- [Economic, educational, and geopolitical inequalities structure differential access to AI capabilities, reproducing an epistemic hierarchy](differential-ai-access-reproduces-epistemic-hierarchy.md) — related
+- Economic, educational, and geopolitical inequalities structure differential access to AI capabilities, reproducing an epistemic hierarchy — related
 - [Effects were larger in intervention schools with a higher percentage of economically disadvantaged students or a lower percentage of White students](assistments-school-composition-moderators.md) — related
-- [AI's democratizing capacity is structurally contradictory: it amplifies existing capabilities rather than closing gaps between users](ai-democratization-contradiction-multiplier.md) — reports the opposite
+- AI's democratizing capacity is structurally contradictory: it amplifies existing capabilities rather than closing gaps between users — reports the opposite
 - [Student academic writing quality increased after LLM tools became widely available, rising from slightly higher in Phase 1 to substantially higher in Phase 2](writing-quality-increased-post-llm-availability.md) — related
 - [Robustness checks on longer and more important writing assignments showed larger SES gaps, reinforcing the digital-inequality finding](robustness-longer-submissions-larger-inequality.md) — related

@@ -50,7 +50,7 @@ Multiple linear regression on the 321-nurse survey (R2 = 0.552, adjusted R2 = 0.
 - [Higher educational qualification and longer nursing experience predict self‐reported skills, but demographic factors do not predict perceived knowledge](qualification-experience-predict-skills-not-knowledge.md) — related
 - [Hospital grade, job position, work experience, and teaching experience distinguish core competence levels](demographic-factors-core-competence-nurses.md) — related
 - [Permanent employment is associated with higher patient safety competency scores](permanent-employment-higher-psc.md) — related
-- [Work experience, but not gender, education, or job category, significantly predicts organizational maturity](work-experience-significant-demographic-predictor-maturity.md) — related
+- Work experience, but not gender, education, or job category, significantly predicts organizational maturity — related
 - [Training, drill frequency, formal qualifications and leadership roles are significant predictors of disaster management competencies, explaining 13.7% of variance](logistic-regression-disaster-competency-predictors.md) — related
 - [Participants averaging about 8 skill drills over 3 months achieved effective ventilation, and drill count was associated with effective ventilation (p = 0.032)](eight-skill-drills-effective-ventilation.md) — related
 - [Years of experience as a nurse manager was significantly associated with overall leadership competency](managerial-experience-associated-overall-leadership-competency.md) — related

@@ -48,8 +48,8 @@ In the same interview study, most nurses reported willingness to use AI triage s
 ## Related Claims
 - [Human-machine collaboration raises the demand for emergency nurses' critical thinking in recognizing AI output information](critical-thinking-demand-for-ai-output-recognition.md) — related
 - [Emergency nurses need intelligent device operation, emergency handling, and data security and ethical risk awareness under HMC](device-operation-and-data-ethics-competency-demands.md) — related
-- [Human-machine collaboration enhances the humanistic care role of emergency nurses](hmc-enhances-nurses-humanistic-care-role.md) — related
-- [Emergency nurses report that human-machine collaboration reduces their work pressure and improves clinical work efficiency](hmc-reduces-nurse-workload-improves-efficiency.md) — related
+- Human-machine collaboration enhances the humanistic care role of emergency nurses — related
+- Emergency nurses report that human-machine collaboration reduces their work pressure and improves clinical work efficiency — related
 - [Under human-machine collaboration, emergency nurses transform from experience-based executors to AI collaborative decision-makers](nurse-role-shift-executor-to-ai-collaborative-decision-maker.md) — related
 - [Students remained cautious about relying on GenAI throughout the creative process, citing imperfect outputs and perceived loss of ownership](student-cautions-genai-ownership-and-output-quality.md) — related
 - [Student experiences with GenAI in design thinking fall into four themes: perceived benefits, ethical concerns, hesitance and acceptance, and critical validation](genai-design-thinking-four-themes.md) — related

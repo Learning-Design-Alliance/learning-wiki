@@ -45,5 +45,5 @@ The commentary attributes to Knabe and Vlach (2020) the prediction that developm
 
 
 ## Related Claims
-- [A rehearsal-based deficient-processing account cannot explain the developmental emergence of the spacing effect](rehearsal-account-inconsistent-with-developmental-spacing-pattern.md) — related
+- A rehearsal-based deficient-processing account cannot explain the developmental emergence of the spacing effect — related
 - [Spacing mathematics practice across weeks raised Year 7 students' test scores a month later and made their score predictions more accurate than massed practice](spaced-math-practice-raises-scores-and-calibration.md) — related

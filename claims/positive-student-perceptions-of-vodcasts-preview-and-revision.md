@@ -49,7 +49,7 @@ Likert-scale attitudinal survey (86% response rate) measuring student perception
 - [The vodcast-access cohort showed no significant improvement over the control cohort on the end-of-module exam.](no-vodcast-effect-on-eom-exam-performance.md) — related
 - [Female students previewed significantly fewer vodcasts than male students before lectures.](gender-difference-in-vodcast-previewing.md) — related
 - [Performance on questions from the non-vodcast lecturer's lectures did not differ significantly between the two cohorts.](no-vodcast-effect-on-non-vodcast-lecturer-questions.md) — related
-- [Majorities of surveyed students believed the modules helped their examination performance and preparedness](perceived-exam-benefit-survey.md) — related
+- Majorities of surveyed students believed the modules helped their examination performance and preparedness — related
 - [No statistically significant difference between groups in understanding of teaching objectives, satisfaction with the preview method, or satisfaction with the curriculum](flipped-classroom-null-objectives-preview-curriculum-satisfaction.md) — related
 - [Students perceived distance learning as more efficient and as providing more time to study and review materials than classroom learning](distance-learning-perceived-more-efficient-more-time.md) — related
 - [First results of the revised instruction sheet suggest at least half of students showed better understanding of the experimental procedure and of their measurements](revised-sheet-first-findings-half-better-understanding.md) — related

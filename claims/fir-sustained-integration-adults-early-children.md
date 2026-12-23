@@ -49,7 +49,7 @@ Finite impulse response whole-brain analysis in children and adults. In adults, 
 - [Adults show sustained RLPFC activation for REL-2 problems, whereas children's early RLPFC differentiation of REL-2 from REL-1 is not sustained across the trial](rlpfc-sustained-integration-adults-not-children.md) — possibly the same claim (merge candidate)
 - [Among children, right RLPFC activation for relational integration increases with age, with no relationship to estimated IQ](rlpfc-activation-increases-with-age-children.md) — related
 - [Inferior parietal cortex (BA 39 and 40) shows greater overall activation in adults than children and a more pronounced effect of relational integration in adults](parietal-ipl-greater-activation-adults.md) — related
-- [Meta-analyses identify a distributed frontoparietal network for flexible switching including vlPFC, dlPFC, ACC, right AI, parietal and subcortical regions](frontoparietal-network-flexible-switching.md) — related
+- Meta-analyses identify a distributed frontoparietal network for flexible switching including vlPFC, dlPFC, ACC, right AI, parietal and subcortical regions — related
 - [A graded left superior parietal retrieval-success effect emerges by age 12 but is absent in 8-year-olds](ppc-retrieval-success-effect-emerges-age-12.md) — related
 - [Children aged 8-12 are disproportionately less accurate than adults on REL-2 problems requiring integration of two relations, but not on REL-1 or REL-0 problems](children-disproportionately-worse-rel2-integration.md) — related
 - [Children and adults do not differ in response times on REL-2 problems, despite children's higher error rate on those trials](no-rt-age-difference-rel2.md) — related

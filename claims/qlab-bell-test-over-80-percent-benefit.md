@@ -48,4 +48,4 @@ Chi-square goodness-of-fit test of the 2024–2025 single-choice survey (16 samp
 ## Related Claims
 - [Students' answers to a survey question on a virtual quantum-information laboratory departed significantly from an even spread across its five options (χ²=50.71 in 2022–2023, χ²=43.43 in 2023–2024)](qlab-significant-impact-chi-square.md) — related
 - [Majorities of surveyed students reported the virtual laboratory deepened their understanding of the lectures, with satisfaction rates of 50%, 85.71%, and 81.25% across three semesters](qlab-understanding-satisfaction-rates.md) — related
-- [Comparison of Class 2025 with Classes 2023 and 2024 showed no significant differences in any survey responses](no-significant-difference-class2025-vs-2023-2024.md) — related
+- Comparison of Class 2025 with Classes 2023 and 2024 showed no significant differences in any survey responses — related

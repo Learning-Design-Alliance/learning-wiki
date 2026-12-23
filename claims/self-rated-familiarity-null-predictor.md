@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yang 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Linear regressions of self-rated manufacturing, AM, and PBF familiarity on pre-learning performance were not statistically significant. [→ Yang 2026](#yang-2026)

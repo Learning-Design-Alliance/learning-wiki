@@ -45,8 +45,8 @@ In the mixed-model analysis adjusting for age, sex, and BMI, the article reports
 
 
 ## Related Claims
-- [The association between physical activity and academic performance in Spanish adolescents reversed from positive before the Covid-19 pandemic to negative 1-year into it](physical-activity-academic-performance-association-reversed-pandemic.md) — related
-- [Recreational screen time was not associated with academic performance among Spanish adolescents either before or 1-year into the Covid-19 pandemic](recreational-screen-time-not-associated-academic-performance-pandemic.md) — related
+- The association between physical activity and academic performance in Spanish adolescents reversed from positive before the Covid-19 pandemic to negative 1-year into it — related
+- Recreational screen time was not associated with academic performance among Spanish adolescents either before or 1-year into the Covid-19 pandemic — related
 - [Spanish adolescents assessed 1-year into the Covid-19 pandemic reported lower physical activity, shorter sleep, lower academic performance, and higher recreational screen time than those assessed before it](movement-behaviours-and-academic-performance-worsened-1-year-pandemic.md) — related
-- [Adherence to the 24-Hour Movement Guidelines among Spanish adolescents was significantly lower 1-year into the Covid-19 pandemic than before it, with only 0.2% meeting all three guidelines and 66.3% meeting none](spanish-adolescents-24h-guidelines-adherence-collapsed-1-year-pandemic.md) — related
-- [Meeting sleep guidelines is positively associated, and higher BMI negatively associated, with better academic performance in adolescents](sleep-guidelines-positive-bmi-negative-grades.md) — related
+- Adherence to the 24-Hour Movement Guidelines among Spanish adolescents was significantly lower 1-year into the Covid-19 pandemic than before it, with only 0.2% meeting all three guidelines and 66.3% meeting none — related
+- Meeting sleep guidelines is positively associated, and higher BMI negatively associated, with better academic performance in adolescents — related

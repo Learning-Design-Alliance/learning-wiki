@@ -46,7 +46,7 @@ Narrative review attributing this to Sukor and Sabardin's cross-sectional study 
 
 
 ## Related Claims
-- [Since 2021, advanced life support is no longer a mandatory requirement of the UK Foundation Programme, and preparedness now depends on local opportunity rather than a national threshold.](als-removed-mandatory-foundation-programme-2021.md) — related
+- Since 2021, advanced life support is no longer a mandatory requirement of the UK Foundation Programme, and preparedness now depends on local opportunity rather than a national threshold. — related
 - [Defibrillation-related knowledge had the lowest domain-specific accuracy among BLS knowledge domains.](defibrillation-knowledge-lowest-domain-accuracy.md) — related
 - [Defibrillation-related and CPR-related domain scores are also significantly higher after low-dose high-frequency ALS training](ldhf-als-defibrillation-cpr-domain-gains.md) — related
 - [Time to first defibrillation is numerically shorter in the app group but not statistically significant](app-numerical-earlier-defibrillation-trend.md) — related

@@ -66,5 +66,5 @@ Survey item on usage context reported in the Results section; most students in b
 ## Related Claims
 - [Website analytics showed module traffic spiking in the 1-3 days before examinations and around laboratory sessions](analytics-traffic-spikes-exams-labs.md) — related
 - [Most students (84%) endorse continuing the BPM Essentials module in future curricula, with PA students rating it more favorably](student-endorsement-bpm-module.md) — related
-- [Majorities of surveyed students believed the modules helped their examination performance and preparedness](perceived-exam-benefit-survey.md) — related
+- Majorities of surveyed students believed the modules helped their examination performance and preparedness — related
 - [Qualitative feedback highlighted accessibility, content reinforcement, engagement, and complementarity with the donor, with interface design the most-cited area for improvement](qualitative-feedback-themes-modules.md) — related

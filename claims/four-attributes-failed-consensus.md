@@ -67,11 +67,11 @@ Discussion-section interpretation of the contrast between the failed degree item
 - [Expert consensus was reached on 35 of 39 candidate attributes for nurses' effective participation in in-hospital resuscitation teams](delphi-35-of-39-attributes-consensus.md) — possibly the same claim (merge candidate)
 - [Associations of work experience and age with nurses' EBHC competence are mixed, with both shorter and longer durations and both younger and older age reported as positive](mixed-work-experience-age-associations-ebhc-competence.md) — related
 - [Educational level was significantly associated with total BLS knowledge score, with bachelor's and master's degree holders scoring higher.](education-level-associated-bls-knowledge-score.md) — related
-- [The framework adapts Benner's novice-to-expert model because UK nurses now enter practice at degree level with baseline clinical competencies already attained](benner-model-adapted-degree-entry-nurses.md) — related
+- The framework adapts Benner's novice-to-expert model because UK nurses now enter practice at degree level with baseline clinical competencies already attained — related
 - [Experts rated ALS certification and adaptability highest, with strong consensus also for psychological resilience and closed-loop communication](highest-rated-attributes-als-adaptability-resilience.md) — related
 - [Strongest expert consensus emerged in the non-technical and technical skills domains of the nursing resuscitation attribute framework](strongest-consensus-nts-technical-domains.md) — related
 - [Korean experts and survey respondents favored applied health literacy content over theoretical and contextual items](korean-hlc-applied-content-preference.md) — related
-- [Expert panel was predominantly female, doctoral-level, with healthcare and SCI experience](iafee-ecs-expert-panel-characteristics.md) — related
+- Expert panel was predominantly female, doctoral-level, with healthcare and SCI experience — related
 - [Diploma-qualified nurses self-rated highest across all competence domains, which the discussion attributes inconsistently to bachelor's-degree nurses](education-level-competence-diploma-highest-table-inconsistency.md) — related
 - [Nurses with master's or doctoral degrees scored significantly lower in infectious disease emergency response competence than nurses with diploma or associate degrees](higher-degree-lower-competence.md) — related
 - [Intervention effectiveness is moderated by demographics: younger, less experienced, female, and Bachelor's-degree nurses improved more](demographics-moderate-nontechnical-skill-intervention-effect.md) — related

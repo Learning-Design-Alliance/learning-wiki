@@ -46,5 +46,5 @@ Analysis of Liked ratings within content categories (Table 3, Fig. 6) showed Max
 
 ## Related Claims
 - [Student ratings of hint and feedback content trend negatively at 60% cultural density, likely linked to informal dialect](negative-ratings-60-percent-density-hints-feedback.md) — related
-- [Students rate culturally contextualised educational content positively overall, with the 'Liked' category receiving the largest share of ratings](positive-overall-preferences-cultural-contextualisation.md) — related
+- Students rate culturally contextualised educational content positively overall, with the 'Liked' category receiving the largest share of ratings — related
 - [Student ratings of culturally contextualised content show no statistically significant effects of cultural density level or content type, and no significant interaction](no-significant-density-content-type-effects.md) — related

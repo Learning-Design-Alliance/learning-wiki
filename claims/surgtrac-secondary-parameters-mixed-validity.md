@@ -48,4 +48,4 @@ Mann Whitney U tests of secondary outcome parameters in the same 76-participant 
 ## Related Claims
 - [Finger tracking with SurgTrac shows construct validity for time, distance and smoothness across four basic open suturing tasks, discriminating novices from experts](surgtrac-finger-tracking-construct-validity-suturing.md) — a broader claim this one bears on
 - [In all three groups, time decreased and smoothness values rose significantly from pre-test to later tests, with no significant group differences in handedness or distance between instrument tips](within-group-improvement-all-groups.md) — related
-- [Objective construct validity studies of endourological simulators show large variation in methods, participants, and outcome parameters, with time used in all studies](construct-validity-parameter-variation-endourological.md) — related
+- Objective construct validity studies of endourological simulators show large variation in methods, participants, and outcome parameters, with time used in all studies — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Shalanova 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` For Section B (quantitative problem solving), the experimental group scored 37.0 (SD = 5.0) versus 24.0 (SD = 9.2) in the control group, d = 1.75, Holm-adjusted p < 0.001. [→ Shalanova 2026](#shalanova-2026)

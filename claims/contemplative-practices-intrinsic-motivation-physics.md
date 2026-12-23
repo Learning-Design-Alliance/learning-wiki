@@ -47,7 +47,7 @@ Theme from the qualitative coding of written reflections on the practices. Stude
 ## Related Claims
 - [Carrying out the contemplative practices made undergraduate physics students highly aware of the applicability of formal physics principles to their observations and embodied experience](contemplative-practices-awareness-of-formal-theory-applicability.md) — related
 - [Many students described a naturally emergent sense of curiosity in response to their observations during the contemplative practices](contemplative-practices-emergent-curiosity-observations.md) — related
-- [Evidence for curiosity as an aversive state is inconclusive; an incentive-salience (liking/wanting) account offers a more parsimonious explanation](curiosity-aversive-state-inconclusive-wanting-liking.md) — related
+- Evidence for curiosity as an aversive state is inconclusive; an incentive-salience (liking/wanting) account offers a more parsimonious explanation — related
 - [Students' expectancy, intrinsic value, and utility value decline significantly while perceived psychological and effort costs increase during the first half of gateway math courses](first-half-semester-motivational-decline-gateway-math.md) — related
 - [Students perceive manageable challenge matched to their skills, with a sense of accomplishment, as an intrinsically rewarding element of fun in formal learning](challenge-accomplishment-fun-primary.md) — related
 - [In one case study, a life-science student who began with high physics anxiety later reported using physics to reason through everyday phenomena, in contrast to the common deterioration of relevance beliefs](contrasting-case-student-finds-physics-relevant-in-daily-life.md) — related

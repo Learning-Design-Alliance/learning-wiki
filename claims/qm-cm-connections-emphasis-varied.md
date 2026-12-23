@@ -83,6 +83,6 @@ In written responses and discussions, "tho se who believed that it is important 
 
 
 ## Related Claims
-- [Instructors agree that the primary goals of an upper-division QM course are learning the postulates and formalism and applying the formalism to solve diverse problems](qm-course-goals-postulates-formalism-problem-solving.md) — related
-- [Instructors were divided on the Bohr model, with two-thirds viewing it as misleading for students learning QM](qm-bohr-model-misleading-divided.md) — related
-- [Instructors' approaches to helping students make sense of the wavefunction varied widely](qm-wavefunction-teaching-approaches-varied.md) — related
+- Instructors agree that the primary goals of an upper-division QM course are learning the postulates and formalism and applying the formalism to solve diverse problems — related
+- Instructors were divided on the Bohr model, with two-thirds viewing it as misleading for students learning QM — related
+- Instructors' approaches to helping students make sense of the wavefunction varied widely — related

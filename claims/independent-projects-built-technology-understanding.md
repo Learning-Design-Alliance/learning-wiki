@@ -65,4 +65,4 @@ Authors' interpretation in the discussion, not a tested comparison: they state s
 
 ## Related Claims
 - [Students perceived barriers to quantum careers including the belief that quantum is only accessible to geniuses, a requirement of advanced education, perceived risk, and lack of women in the field](quantum-career-barriers-genius-perception.md) — related
-- [Managers anticipate expansion of the quantum talent pipeline beyond scientists and engineers into soft-skill-based and integration roles](quantum-pipeline-expansion-soft-skill-integration-roles.md) — related
+- Managers anticipate expansion of the quantum talent pipeline beyond scientists and engineers into soft-skill-based and integration roles — related

@@ -48,5 +48,5 @@ Bivariate correlation analysis in the prospective sample. Participants reported 
 - [Affect Regulation](../learner-variables/affect-regulation.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Higher heart rate reactivity to acute psychological stress in final-year high school students is associated with better A-level performance the following year](higher-hr-reactivity-better-a-level-performance.md) — related
+- Higher heart rate reactivity to acute psychological stress in final-year high school students is associated with better A-level performance the following year — related
 - [Team communication, stress management, and task management were not significantly associated with high technical performance](team-communication-stress-task-management-not-associated-technical-performance.md) — related

@@ -46,6 +46,6 @@ Included descriptive study by Soucy K. et al. (Maryland, USA), reported in Table
 
 ## Related Claims
 - [The first Physics Ph.D. cohort reported a weak sense of peer community, linked to credit transfer, few shared courses, few social events, and dispersed physical space](weak-peer-community-first-physics-phd-cohort.md) — related
-- [Nine ASP alumni completed 3-6 month short-term research visits at Brookhaven National Laboratory in 2019, with reported outcomes including completed PhDs and a published paper](asp-short-term-research-visits-bnl-2019.md) — related
+- Nine ASP alumni completed 3-6 month short-term research visits at Brookhaven National Laboratory in 2019, with reported outcomes including completed PhDs and a published paper — related
 - [UAT alumni report increased research interest and self-knowledge, and 91% of alumni with known status pursue STEM careers](uat-alumni-outcomes-interest-and-stem-retention.md) — related
 - [More than 50% of LEAPS participants in almost every cohort subsequently undertook a PhD, with 67% of tracked alumni overall](leaps-majority-progress-to-phd.md) — related

@@ -45,7 +45,7 @@ Quasi-experimental comparison of 50 control nurses (CBL only) and 48 observation
 
 
 ## Related Claims
-- [Baseline characteristics did not differ significantly between the TA+CBL and CBL-only groups before the teaching rounds](ta-cbl-baseline-equivalence.md) — related
+- Baseline characteristics did not differ significantly between the TA+CBL and CBL-only groups before the teaching rounds — related
 - [TA+CBL teaching rounds yield higher overall critical thinking ability scores than CBL-only rounds](ta-cbl-rounds-higher-critical-thinking-total.md) — related
 - [New nurses interviewed about TA+CBL rounds reported enhanced learning proficiency, enthusiasm, and psychological well-being](ta-cbl-rounds-nurse-feedback-themes.md) — related
 - [Critical thinking gains favour TA+CBL rounds on six of seven dimensions, with no significant difference on cognitive maturity](ta-cbl-critical-thinking-dimensions-cognitive-maturity-null.md) — related

@@ -53,8 +53,8 @@ Multiple mediation SEM for the grammar, spelling, and vocabulary outcome in the 
 ## Related Claims
 - [Cognitive flexibility is the only significant executive function mediator when all components are considered simultaneously](cognitive-flexibility-key-mediator-crf-grades.md) — a narrower finding that bears on this claim
 - [Executive functions partially mediate the relationship between cardiorespiratory fitness and mathematics grades](ef-mediate-crf-math-grades.md) — related
-- [Cardiorespiratory fitness is positively associated with mathematics grades in children aged 8–12](crf-associated-math-grades-children.md) — related
-- [No relationship between cardiorespiratory fitness and text comprehension and expression grades was observed](no-crf-text-comprehension-relation.md) — related
+- Cardiorespiratory fitness is positively associated with mathematics grades in children aged 8–12 — related
+- No relationship between cardiorespiratory fitness and text comprehension and expression grades was observed — related
 - [A 10-minute increase in daily school-day MVPA has a significant positive indirect association with math, writing, and spelling grades through cardiorespiratory fitness](mvpa-indirect-positive-cardiorespiratory-fitness.md) — related
 - [Motivation's effect on later mathematical performance is indirect, mediated by executive functioning and early numeracy skills](motivation-indirect-effect-mediated-by-ef-and-numeracy.md) — related
 - [Fitness mediation of the gross motor competence-academic achievement relationship is more relevant in girls, especially through cardiorespiratory fitness and speed/agility](fitness-mediation-more-relevant-girls-gmc-academic-achievement.md) — related

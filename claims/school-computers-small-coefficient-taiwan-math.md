@@ -45,6 +45,6 @@ Conclusion-section interpretation of the final model's school computer coefficie
 
 
 ## Related Claims
-- [School economic background, school location, and school computer resources each significantly predict between-school differences in math achievement](school-level-predictors-math-achievement-taiwan.md) — related
+- School economic background, school location, and school computer resources each significantly predict between-school differences in math achievement — related
 - [Home educational possessions significantly predict eighth-grade mathematics achievement in Taiwan](home-possessions-predict-math-achievement-taiwan.md) — related
 - [Mother's and father's education levels each significantly predict eighth-grade mathematics achievement in Taiwan](parent-education-predicts-math-achievement-taiwan.md) — related

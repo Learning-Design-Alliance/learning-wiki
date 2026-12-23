@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Vasiliki Kokkali 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` For structure and writing-strategy knowledge, the experimental group exceeded the control group at all time points and outperformed the comparison group at midpoint, but the comparison group matched or surpassed it at posttest and maintenance. [→ Vasiliki Kokkali 2026](#vasiliki-kokkali-2026)

@@ -67,5 +67,5 @@ Table 3 subgroup growth estimates show "The white-black difference in growth rat
 ## Related Claims
 - [Black, Hispanic, and poverty-affected charter students grow faster than traditional public school peers but gains remain below those of white peers](charter-minority-poverty-gains-below-white-peers.md) — related
 - [Achievement declines from 2019 to 2022 were smaller for Asian American and White first and second graders than for Hispanic, Black, and AIAN students](early-elementary-covid-losses-racial-ethnic-disparities.md) — related
-- [Projected White-Black and White-Hispanic ability gaps roughly halve by 2060 while the Asian-White gap widens several-fold](naep-gap-projections-2060.md) — related
+- Projected White-Black and White-Hispanic ability gaps roughly halve by 2060 while the Asian-White gap widens several-fold — related
 - [African-American students' disproportionate retention was largely explained by lower prior test scores](retention-racial-disparity-explained-by-scores.md) — related

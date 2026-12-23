@@ -57,4 +57,4 @@ Hierarchical regression (Table 5) on CI-HS measures: step 1 explained 34% (sign 
 - [Age at implantation accounts for significant variance in word-learning performance when pre-CI hearing is in the typical range for CI candidates](age-at-implantation-predicts-word-learning.md) — related
 - [Years of primary schooling and months of language lessons explain 70% of variance in adults' total literacy scores; age and years of residence do not predict](schooling-and-lessons-predict-adult-literacy-score.md) — related
 - [Regression analyses identified oral communication, mainstream placement, younger age at implantation, and bilateral implantation as predictors of positive outcomes, with additional disabilities strongly predicting less positive outcomes](ci-regression-predictors-of-outcomes.md) — related
-- [Working memory is sensorimotor in nature, with parallel modality effects in sign language and speech-based rehearsal](working-memory-sensorimotor-offloading.md) — related
+- Working memory is sensorimotor in nature, with parallel modality effects in sign language and speech-based rehearsal — related

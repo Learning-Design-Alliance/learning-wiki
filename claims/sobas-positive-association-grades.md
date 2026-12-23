@@ -45,5 +45,5 @@ Total-effect path estimates from the parallel mediation model (Fig. 2, panel A) 
 
 
 ## Related Claims
-- [SOBAS is negatively associated with social media addiction but not with overall frequency of social media use](sobas-sma-negative-not-overall-use.md) — related
+- SOBAS is negatively associated with social media addiction but not with overall frequency of social media use — related
 - [SOBAS is indirectly linked to better grades and lower maladjustment through reduced social media addiction, not overall social media use](sobas-indirect-via-reduced-sma.md) — related

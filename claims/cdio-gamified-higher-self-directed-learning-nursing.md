@@ -1,7 +1,7 @@
 ---
 type: claim
-title: CDIO-guided progressive case-based gamified teaching is associated with higher post-course self-directed learning scores than conventional teaching
-description: CDIO-guided progressive case-based gamified teaching is associated with higher post-course self-directed learning scores than conventional teaching
+title: "CDIO-guided progressive case-based gamified teaching is associated with higher self-reported self-directed learning after the course than conventional teaching"
+description: "CDIO-guided progressive case-based gamified teaching is associated with higher self-reported self-directed learning after the course than conventional teaching"
 id: cdio-gamified-higher-self-directed-learning-nursing
 status: review
 generated:
@@ -18,11 +18,12 @@ sources:
     rigour: 1
 ---
 
-# CDIO-guided progressive case-based gamified teaching is associated with higher post-course self-directed learning scores than conventional teaching
+# CDIO-guided progressive case-based gamified teaching is associated with higher self-reported self-directed learning after the course than conventional teaching
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ma X 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` The intervention class had a higher baseline-adjusted post-course self-directed learning score than the control class (adjusted mean difference 7.68, partial η2 = 0.080). [→ Ma X 2026](#ma-x-2026)

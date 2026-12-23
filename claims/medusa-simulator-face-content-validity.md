@@ -47,11 +47,11 @@ External validation study at the Zurich Aneurysm Clipping Course (n = 22) and th
 
 ## Related Claims
 - [Blood flow simulation was the highest-rated simulator component (mean 4.25), and preoperative planning potential was rated 4.20](medusa-blood-flow-simulation-highest-rated.md) — a narrower finding that bears on this claim
-- [Participants perceived the haptic interaction between instrument and artificial anatomy as realistic, with mean scores between 3.13 and 3.93, and rated the surgical trajectory as important (3.95)](medusa-haptic-realism-and-trajectory-ratings.md) — a narrower finding that bears on this claim
+- Participants perceived the haptic interaction between instrument and artificial anatomy as realistic, with mean scores between 3.13 and 3.93, and rated the surgical trajectory as important (3.95) — a narrower finding that bears on this claim
 - [Most participants agreed the simulator can teach basic instrument handling and clip application skills and should be integrated into training and workflows](medusa-basic-skills-and-integration-endorsement.md) — a narrower finding that bears on this claim
 - [Experts rated the haptic interaction between instruments and artificial anatomy as less realistic and less learnable than intermediates and novices did](medusa-expert-haptic-ratings-lower.md) — related
 - [PoLaRS achieved face validity with an average questionnaire score of 6.9 (SD 1.2) on a 1–10 Likert scale](polars-face-validity-questionnaire-6-9.md) — related
 - [A neurosurgeon expert rated the simulation workflow as clear and intuitive and the vessel deformation as plausible](expert-rates-workflow-clear-deformation-plausible.md) — related
 - [In an online survey, the colour map achieved the highest statement scores and rankings among force visualisation concepts for aneurysm clipping simulation](colour-map-best-force-visualisation-clipping-survey.md) — related
 - [Surgeons rated the simulator positively for content validity, with high internal consistency of the questionnaire](positive-content-validity-ratings.md) — related
-- [A pilot qualitative trial with 4 medical students and 6 neurosurgeons reports general satisfaction with the aneurysm simulator](pilot-feedback-neurosurgery-simulator-satisfaction.md) — related
+- A pilot qualitative trial with 4 medical students and 6 neurosurgeons reports general satisfaction with the aneurysm simulator — related

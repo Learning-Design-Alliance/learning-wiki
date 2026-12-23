@@ -47,4 +47,4 @@ Multi-institution study of 12 surgeons in three expertise groups annotating 96 i
 ## Related Claims
 - [Baseline DMP recognition before gAI varies by expertise, with junior trainees scoring significantly lower than trainers in both anatomical areas](baseline-dmp-recognition-expertise-differences.md) — related
 - [Among surgeons with measured score changes, gAI significantly increases DMP recognition scores for junior trainees in the suprapancreatic area and senior trainees in the infrapyloric area](gai-dmp-score-increase-novice-surgeons.md) — related
-- [In the suprapancreatic area, gAI-induced recognition change rates are significantly lower for trainers than junior trainees but not senior trainees](gai-suprapancreatic-recognition-change-expertise-gradient.md) — related
+- In the suprapancreatic area, gAI-induced recognition change rates are significantly lower for trainers than junior trainees but not senior trainees — related

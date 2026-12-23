@@ -64,7 +64,7 @@ Narrative review of literature on student data and blockchain. It reports that r
 
 
 ## Related Claims
-- [A content-analysis literature review identifies blockchain applications in education including smart contracts for courses, digital certificates and transcripts, streamlined fee payments, and open educational content sharing](blockchain-education-applications-review.md) — related
+- A content-analysis literature review identifies blockchain applications in education including smart contracts for courses, digital certificates and transcripts, streamlined fee payments, and open educational content sharing — related
 - [Stakeholders verify CV data mainly by requiring original certificates, and validation takes on average 12 days](cv-validation-methods-and-12-day-delay.md) — related
 - [Respondents want trusted achievement records to store a diversity of documents, with educational certificates seen as essential](achievement-record-essential-contents.md) — related
 - [The article argues global agreement and higher-education-policy commitment are necessary preconditions for the blockchain to be meaningful](global-agreement-policy-commitment-precondition.md) — related

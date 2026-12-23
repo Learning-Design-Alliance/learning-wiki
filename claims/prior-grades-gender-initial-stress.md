@@ -65,4 +65,4 @@ T-test on PSQ scores at the first measuring point (Pre1 focus sample) comparing 
 
 
 ## Related Claims
-- [No significant gender differences in self-efficacy, optimism, resilience, perceived stress or GPA among medical undergraduates](no-gender-differences-psychosocial-variables-gpa.md) — related
+- No significant gender differences in self-efficacy, optimism, resilience, perceived stress or GPA among medical undergraduates — related

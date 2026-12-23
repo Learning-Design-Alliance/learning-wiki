@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Li S 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Li S 2026 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` After training, the intervention group scored higher on all CBI dimensions than at baseline and than the control group, with all differences statistically significant. [→ Li S 2026](#li-s-2026)

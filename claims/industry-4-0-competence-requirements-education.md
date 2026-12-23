@@ -48,5 +48,5 @@ The article's framing argument states that changed circumstances "require new an
 ## Related Claims
 - [Review identifies a sub-theme on educational providers expanding collaboration with other organisations amid digitalisation](collaboration-with-stakeholders-subtheme.md) — a narrower finding that bears on this claim
 - [Students want curriculum connected to real life, careers, and life skills, and report that the majority of the high school curriculum lacks real-world application](students-want-curricular-relevance-and-life-skills.md) — related
-- [Hospital administrators depend on digital technology in their day-to-day work, with self-reported reliance ranging from 50% to full dependency](ha-daily-dependence-on-digital-technology.md) — a narrower finding that bears on this claim
+- Hospital administrators depend on digital technology in their day-to-day work, with self-reported reliance ranging from 50% to full dependency — a narrower finding that bears on this claim
 - [Real-life complex tasks carry high intrinsic cognitive load, requiring new load-management methods](real-life-tasks-high-intrinsic-load-need-management.md) — related

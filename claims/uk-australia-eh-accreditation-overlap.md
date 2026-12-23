@@ -45,4 +45,4 @@ The authors' mapping exercise of UK (CIEH) and Australian (EHA) accreditation cr
 
 
 ## Related Claims
-- [National quality rating systems show divergent operationalisations across countries, and links between ratings and child development are often shielded from scrutiny](national-quality-rating-systems-divergent-and-opaque.md) — related
+- National quality rating systems show divergent operationalisations across countries, and links between ratings and child development are often shielded from scrutiny — related

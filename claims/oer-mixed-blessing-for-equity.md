@@ -50,5 +50,5 @@ The editorial summarizes Veletsianos's response in the special issue, quoting hi
 - [AI in adult education risks reinforcing existing inequalities via the digital divide, particularly for rural, low-income, and marginalized learners](ai-digital-divide-reinforces-inequality.md) — related
 - [Without attention, educational innovations tend to exacerbate rather than reduce learning gaps between well-off and lower-resourced individuals](educational-innovations-exacerbate-learning-gaps-without-attention.md) — a broader claim this one bears on
 - [Renewable assignments such as student-created quiz questions transcend classroom boundaries and can ameliorate economic injustice](renewable-assignments-economic-justice.md) — related
-- [Openness in education shifts the focus from content (OER) to practices (OEP)](openness-shifts-oer-to-oep.md) — related
+- Openness in education shifts the focus from content (OER) to practices (OEP) — related
 - [Some initiatives fit no single generalized structure: the OER for Racial Justice project required a novel generator-plus-catalyzer combination](oer-racial-justice-novel-structure.md) — related

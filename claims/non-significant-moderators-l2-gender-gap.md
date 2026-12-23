@@ -51,7 +51,7 @@ Omnibus moderator tests in the three-level mixed-effects models found no signifi
 ## Related Claims
 - [Sample characteristics (immigrant/minority status, L2 status, age) show no significant moderator effects, and several program and delivery features are also nonsignificant](flp-nonsignificant-moderators.md) — related
 - [Review findings are consistent across study design features; no moderator showed meaningful relationships](sble-findings-consistent-across-design-features.md) — related
-- [No coded study characteristics moderated the emotion–political learning associations in Bayesian regularized meta-analysis](no-moderators-emotion-political-learning.md) — related
+- No coded study characteristics moderated the emotion–political learning associations in Bayesian regularized meta-analysis — related
 - [Several candidate moderators show no reliable effects: retention interval, test type, presentation mode, and publication status](interleaving-null-moderators-retention-test-presentation.md) — related
 - [Age, gender, developmental status, SES, and sample region do not significantly moderate the inhibitory control–mathematical ability correlation](no-demographic-moderation-inhibitory-control-math.md) — related
 - [Population type significantly moderates the gender gap in L2 achievement, largest in secondary schools and smallest at university](population-type-moderates-l2-gender-gap.md) — related

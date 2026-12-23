@@ -46,7 +46,7 @@ Chi-square cross-tabulation of knowledge score against demographic variables in 
 
 ## Related Claims
 - [Trainee nurses in Ho, Ghana showed satisfactory overall knowledge of hepatitis B (mean score 29.6) but with specific gaps in transmission and curability knowledge](ho-trainee-nurses-hepatitis-b-knowledge-satisfactory.md) — related
-- [Knowledge level showed a non-significant association with vaccination status among trainee nurses](knowledge-vaccination-status-non-significant-association.md) — related
+- Knowledge level showed a non-significant association with vaccination status among trainee nurses — related
 - [Vaccination coverage was satisfactory overall but varied significantly by program of study and year of study among trainee nurses](vaccination-status-varies-by-program-and-year.md) — related
 - [Older age, male gender, greater clinical experience, and academic-hospital setting predict satisfactory GDM knowledge among neonatologists](predictors-neonatologist-gdm-knowledge.md) — related
 - [Younger nursing professionals self-assessed RC competence highest, significantly on 4 of 8 subscales](younger-nurses-higher-self-assessed-rc-competence.md) — reports the opposite

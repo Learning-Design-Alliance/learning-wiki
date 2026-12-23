@@ -45,7 +45,7 @@ Interview theme 5, conducted 18–26 months after the RCT: none of the interview
 
 
 ## Related Claims
-- [Treatment uncertainty and concerns about long-term medication use led one participant to discontinue ULT and another to halve the dose](treatment-uncertainty-led-discontinuation-dose-reduction.md) — related
+- Treatment uncertainty and concerns about long-term medication use led one participant to discontinue ULT and another to halve the dose — related
 - [Periodic nurse contact, monitoring and ongoing dialogue encouraged participants to persist with ULT during up-titration](ongoing-dialogue-monitoring-encouraged-persistence.md) — related
 - [Nurse-led patient education improved participants' knowledge of gout causes and long-term effects, which fostered engagement with urate-lowering therapy](nurse-education-knowledge-fostered-ult-engagement.md) — related
 - [Awareness of the up-titration goal increased patients' confidence in ULT efficacy and encouraged them to begin and engage with therapy](uptitration-goal-awareness-increased-confidence.md) — related

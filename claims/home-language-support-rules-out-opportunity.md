@@ -52,5 +52,5 @@ Interview study of CSPP coordinators. One coordinator described asking whether "
 - [Learning behaviors of typical multilingual development can resemble those of disability, complicating accurate identification](language-development-disability-behavior-overlap.md) — related
 - Multidisciplinary team collaboration is the most prominent theme in research on supports for multilingual learners with suspected disabilities — a broader claim this one bears on
 - [Edtech designers rarely make explicit design for multilingual learners central, favoring general universal design](mll-explicit-design-less-prominent-than-universal-design.md) — related
-- [Subgroup analyses indicate school staff identification and referral services and informal networks both contribute to learning-mode differences in children’s SSI applications](school-staff-referral-and-informal-networks-drive-ssi-applications.md) — related
+- Subgroup analyses indicate school staff identification and referral services and informal networks both contribute to learning-mode differences in children’s SSI applications — related
 - [Informed clinical opinion based on available referral information would enroll more than 75% of children in early intervention at younger ages than traditional multidisciplinary assessment](informed-clinical-opinion-earlier-eligibility.md) — related

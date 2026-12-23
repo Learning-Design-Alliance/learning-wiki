@@ -53,13 +53,13 @@ The article argues from its literature synthesis, citing established digital-ine
 - [Equitable access emerged as a prominent governance theme, with one-third of panelists explicitly mentioning equity or inclusion](genai-equitable-access-governance-theme.md) — related
 - [Technology access problems during the COVID shift were more prevalent among minoritized students and students from lower-income households](covid-stem-tech-access-inequity.md) — related
 - [Most staff respondents had used a GAI tool, but few held paid subscriptions, suggesting limited sustained engagement](low-sustained-gai-engagement-staff.md) — related
-- [Capabilities and skills are explicitly addressed in only 3 of 36 reviewed GenAI studies, marking a gap in AI-literacy and educator-capability research](capabilities-skills-addressed-in-only-3-of-36-genai-studies.md) — related
+- Capabilities and skills are explicitly addressed in only 3 of 36 reviewed GenAI studies, marking a gap in AI-literacy and educator-capability research — related
 - [Equitable-access and digital-inclusion themes are minimally represented in HI/HIM AI policies](equitable-access-themes-limited-ai-policies.md) — related
-- [SAIL is designed to address second- and third-level digital divides through scaffolded skills and explicitly embedded equity competencies](sail-addresses-second-third-level-digital-divides.md) — a narrower finding that bears on this claim
-- [Little attention has been paid to the undesirable consequences of indiscriminate AI application, including automation-driven socio-economic inequality](k12-ai-literacy-neglects-undesirable-consequences.md) — related
+- SAIL is designed to address second- and third-level digital divides through scaffolded skills and explicitly embedded equity competencies — a narrower finding that bears on this claim
+- Little attention has been paid to the undesirable consequences of indiscriminate AI application, including automation-driven socio-economic inequality — related
 - [Staff highlight equity concerns about student access to and proficiency with GenAI tools and digital literacy, and are uncertain about staff responsibilities in training students.](staff-equity-concerns-genai-access-uncertain-responsibilities.md) — a narrower finding that bears on this claim
 - [Access and resource disparities in AI usage widen divides among postsecondary students](student-ai-access-disparities.md) — a narrower finding that bears on this claim
-- [GenAI in CS education is argued to enhance student engagement, support equitable learning, and relieve instructional burden](genai-engagement-equity-instructional-burden-benefits.md) — related
+- GenAI in CS education is argued to enhance student engagement, support equitable learning, and relieve instructional burden — related
 - [The second-level digital divide (skills and usage gaps) limits the benefits of technology-integrated family–school partnerships for many parents](second-level-digital-divide-limits-partnership-benefits.md) — related
 - [Digital technology in family–school partnerships provides new opportunities but raises concerns for families with limited access or digital skills](digital-technology-opportunities-and-access-concerns.md) — related
 - [The multilevel digital divide presents multiple challenges for parents in technology-integrated family–school partnerships](multilevel-digital-divide-challenges-parents-partnerships.md) — related
@@ -71,7 +71,7 @@ The article argues from its literature synthesis, citing established digital-ine
 - [Institutional inequity and data governance gaps may widen existing disparities and compromise privacy without explicit safeguards](ai-formative-assessment-equity-data-governance-risk.md) — related
 - [Health equity competencies emphasize inclusivity, cultural safety, and elimination of digital divides](health-equity-digital-health-competencies.md) — related
 - [Robustness checks on longer and more important writing assignments showed larger SES gaps, reinforcing the digital-inequality finding](robustness-longer-submissions-larger-inequality.md) — a narrower finding that bears on this claim
-- [Researchers are divided between those who can and cannot access frontier AI models, raising equity concerns](frontier-ai-access-divide.md) — a narrower finding that bears on this claim
+- Researchers are divided between those who can and cannot access frontier AI models, raising equity concerns — a narrower finding that bears on this claim
 - [An AI equity gap extends beyond device access, with over half of institutions not granting students institutional GenAI access](ai-equity-gap-institutional-access.md) — a narrower finding that bears on this claim
 - [The literature converges on key competencies in sustainability despite apparent terminological disagreement](convergence-on-key-competencies-sustainability.md) — related
 - [Digital inequality and student data privacy concerns pose significant barriers to technology adoption in physical education](digital-divide-data-privacy-barriers-pe-technology.md) — related

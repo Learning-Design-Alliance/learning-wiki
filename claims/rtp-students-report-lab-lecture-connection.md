@@ -47,8 +47,8 @@ Spring 2009 five-point-scale survey responses on lab-lecture coordination, shown
 
 ## Related Claims
 - [Taking both ILD and RTP components did not improve the percentage of students successfully completing introductory physics with a C or better](ild-rtp-no-completion-rate-advantage.md) — related
-- [Interviewed students gave majority-positive feedback on the RTP lab format, reporting modified preconceptions and improved understanding](student-interviews-positive-rtp-feedback.md) — related
-- [Most integrated-course participants reported the format maximized learning time, inspired interest, enhanced understanding of key concepts, and allotted theory-practice time appropriately](integrated-histology-student-feedback.md) — related
+- Interviewed students gave majority-positive feedback on the RTP lab format, reporting modified preconceptions and improved understanding — related
+- Most integrated-course participants reported the format maximized learning time, inspired interest, enhanced understanding of key concepts, and allotted theory-practice time appropriately — related
 - [Students who completed the RTR lab were less likely to regard special relativity as abstract than students who had not done the lab](rtr-reduces-perceived-abstractness.md) — related
 - [In Physics II, gains are lower overall, but students taking any Physics Suite component more than doubled their gain over the traditional-format-only group](physics2-any-suite-component-doubled-gain.md) — related
 - [A polymer-film Stokes-analysis lab can be introduced to non-physics science majors in general physics, and in the authors' experience students responded positively and completed it in the allocated time.](stokes-analysis-lab-for-non-physics-majors.md) — related

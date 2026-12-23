@@ -66,7 +66,7 @@ Bivariate correlation matrix (Table 5) among the six constructs in the sample of
 - Performance expectancy is the second strongest correlate of college students' intention to use GenAI (r = 0.389) — related
 - [Perceived limitations and perceived educational impact correlate strongly and positively, while both correlate negatively with purpose of internet use, confidence, and perceived advantages](ckapq-construct-correlation-pattern.md) — related
 - [Performance expectancy, effort expectancy, facilitating condition, hedonic motivation, and computer literacy each positively predict intention to use eLearning-based CPD](utaut2-positive-predictors-elcpd.md) — related
-- [TAME-ChatGPT construct scores indicated a generally positive attitude towards ChatGPT and its use in the study sample](tame-chatgpt-positive-attitude-descriptive.md) — related
+- TAME-ChatGPT construct scores indicated a generally positive attitude towards ChatGPT and its use in the study sample — related
 - [Students with general anxiety reported lower perceived usefulness, ease of use, attitude, and continuance intention toward e-learning than non-anxious students](anxiety-group-lower-tam-perceptions.md) — related
 - [All six technology-acceptance subscales correlated positively with intention to use, with the strongest correlation between perceived playfulness and intention to use (r = 0.76)](ta-subscales-correlate-intention.md) — related
 - [Computer self-efficacy is positively correlated with all TAM variables in students' use of Zoom for language learning](computer-self-efficacy-positive-correlation-tam-zoom.md) — related
@@ -74,9 +74,9 @@ Bivariate correlation matrix (Table 5) among the six constructs in the sample of
 - [Perceived usefulness of Zoom is strongly positively correlated with students' attitude toward it and their behavioral intention to use it in language learning](pu-strongly-correlated-attitude-behavioral-intention-zoom.md) — related
 - [Perceived ease of use strongly influences perceived usefulness and enjoyment, and exerts significant indirect effects on attitude and usage intention](peu-indirect-effects-attitude-intention.md) — reports the opposite
 - [Perceived Usefulness, Perceived Ease of Use, and Behavioral Intention toward ABCD technologies show no significant relationship among college students](pu-peou-bi-no-relationship-abcd-assessments.md) — reports the opposite
-- [All six TAM/UTAUT construct scores were significantly above the neutral midpoint 3.0 with large effect sizes (r = 0.68 to 0.81)](ai-automation-acceptance-above-midpoint-large-effects.md) — related
+- All six TAM/UTAUT construct scores were significantly above the neutral midpoint 3.0 with large effect sizes (r = 0.68 to 0.81) — related
 - [In Model 3 with all possible relationships, a new direct effect of facilitating conditions on behavioral intention emerges (β= .111)](fc-to-bi-new-effect-model3.md) — related
 - [Science teachers hold high acceptance and positive attitudes toward AI, correlated with self-efficacy, ease of use, and perceived reduced effort](positive-teacher-attitudes-ai-science.md) — related
 - [Ease of use, perceived importance, and interest positively predict students' intention to use ChatGPT frequently](ease-of-use-importance-interest-predict-chatgpt-intention.md) — related
-- [After training, attitude correlated strongly with self-efficacy (r = 0.64) while TPACK showed no significant correlation with behavioral intention (r = 0.14)](attitude-self-efficacy-correlation-tpack-intention-null.md) — related
+- After training, attitude correlated strongly with self-efficacy (r = 0.64) while TPACK showed no significant correlation with behavioral intention (r = 0.14) — related
 - [Interest/Enjoyment correlates strongly with Perceived Usefulness and Behavioral Intention in the 2D video groups](enjoyment-correlates-pu-bi.md) — related

@@ -49,6 +49,6 @@ Self-reported academic metrics in Results §3.2 of the SHoT2022 survey (GPA, exa
 - [Foster care alumni students carry a substantially higher economic burden than their student peers, with more work income, more financial worries and less parental financial support](foster-alumni-economic-burden.md) — related
 - [Foster care alumni students report receiving or needing special academic assistance about twice as often as their general student peers](foster-alumni-unmet-special-assistance.md) — related
 - [Foster care alumni students report poorer mental and somatic health, more loneliness and lower life satisfaction than their peers, with small-to-medium effect sizes](foster-alumni-health-loneliness-life-satisfaction.md) — related
-- [Students in foster care graduate from high school and enroll in college at substantially lower rates than their peers](foster-care-graduation-college-gaps.md) — related
+- Students in foster care graduate from high school and enroll in college at substantially lower rates than their peers — related
 - [CPS alumni college completion (48%) remains below the national average (64%), with 56% of immediate four-year and 32% of immediate two-year enrollees completing within six years](cps-college-completion-below-national.md) — related
 - [Non-users of the app fail the final exam more frequently than intensive users](non-users-fail-exam-more-than-intensive-users.md) — related

@@ -48,5 +48,5 @@ Null result from the same two-way ANOVA on social metacognition dimensions in th
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Argumentation scaffold improved social metacognitive knowledge and judgments, independent of role assignment](scaffold-social-metacognition-knowledge-judgments.md) — reports the opposite
+- [Students given an argumentation scaffold reported higher social metacognitive knowledge and judgments, independent of role assignment](scaffold-social-metacognition-knowledge-judgments.md) — reports the opposite
 - [Interactions kindle similar-level interactions: argumentation triggers high-cognitive exchanges while sharing and discussing without reasoning keep interactions low-cognitive](high-cognitive-kindles-high-cognitive.md) — related

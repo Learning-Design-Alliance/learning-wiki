@@ -45,8 +45,8 @@ Admission exam grade distributions for Unesp students who took Calculus I (Fig. 
 
 
 ## Related Claims
-- [UNESP's admissions process shifts high-performing quota applicants into the universal-system category, so entry-route groups differ systematically in pre-university conditions](unesp-admission-reordering-confounds-entry-route-comparison.md) — related
+- UNESP's admissions process shifts high-performing quota applicants into the universal-system category, so entry-route groups differ systematically in pre-university conditions — related
 - [Across all Unesp STEM programs, Calculus I success follows a systematic hierarchy with SU highest, EP intermediate, and PPI lowest](calculus-i-success-hierarchy-su-ep-ppi.md) — related
-- [Biology graduation rates are significantly higher for SU and EP students than for PPI students at Unesp](biology-graduation-su-ep-above-ppi.md) — related
-- [Approximately 52% of universal-system and public-school Biology students at UNESP graduate within 8 years](biology-su-ep-52-percent-graduate-8-years.md) — related
+- Biology graduation rates are significantly higher for SU and EP students than for PPI students at Unesp — related
+- Approximately 52% of universal-system and public-school Biology students at UNESP graduate within 8 years — related
 - [Physics graduation rates show no statistically significant differences across SU, EP, and PPI admission tracks at Unesp](physics-graduation-no-track-differences.md) — related

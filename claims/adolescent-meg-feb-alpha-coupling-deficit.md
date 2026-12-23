@@ -50,5 +50,5 @@ The review reports a developmental MEG study of the antisaccade preparatory peri
 - [Adolescent anticipatory alpha-band activity lacks the adult-like lateralized suppression pattern, instead showing higher right-parieto-occipital alpha and stronger modulation for cue-left than cue-right](adolescent-alpha-no-lateralized-suppression.md) — related
 - [Impending rewards improve adolescent antisaccade performance toward adult levels, accompanied by greater nucleus accumbens activation](rewards-improve-adolescent-antisaccade-nacc.md) — related
 - [Monkey neurophysiology shows adolescent-to-adult antisaccade improvement reflects enhanced representation of the goal and vector inversion, not stronger filtering of the stimulus](monkey-goal-representation-enhancement-not-filtering.md) — related
-- [Preparatory-period baseline activity before the antisaccade stimulus is higher and ramps faster in adult monkeys and predicts correct trials](preparatory-ramping-predicts-correct-inhibition.md) — related
+- Preparatory-period baseline activity before the antisaccade stimulus is higher and ramps faster in adult monkeys and predicts correct trials — related
 - [Acute exercise increases cortical delta, theta, alpha, and beta EEG power, with a moderately large effect size of 0.38 to 0.75 standard deviations](acute-exercise-increases-eeg-band-power.md) — related

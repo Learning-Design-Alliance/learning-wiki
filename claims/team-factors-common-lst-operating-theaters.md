@@ -49,4 +49,4 @@ Analysis of coded postcourse reports from 21 hospital sites. The results report 
 - [In situ simulation postcourse reports in operating theaters frequently record latent safety threats, with 77 of 103 reports containing codable LSTs across all London Protocol factor types](insitu-sim-reports-frequently-record-lsts.md) — a broader claim this one bears on
 - [A shared mental model, built through briefings and recaps, is the most common protective factor against adverse events in operating theater simulations, reported in 64% of reports and 81% of sites](shared-mental-model-top-protective-factor.md) — related
 - [Individual staff knowledge and skill gaps are the most common latent safety threat in operating theater simulations, reported in 82% of reports and 90% of sites](staff-knowledge-skills-most-common-lst.md) — related
-- [Equipment design, availability, and maintenance threats are common in operating theaters, reported in 58% of reports and 86% of sites](equipment-threats-common-operating-theater-lst.md) — related
+- Equipment design, availability, and maintenance threats are common in operating theaters, reported in 58% of reports and 86% of sites — related

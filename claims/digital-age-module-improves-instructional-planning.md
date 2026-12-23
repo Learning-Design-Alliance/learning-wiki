@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The digital-age teaching module significantly improved pre-service teachers' instructional planning skills after controlling for prior planning ability"
-description: "The digital-age teaching module significantly improved pre-service teachers' instructional planning skills after controlling for prior planning ability"
+title: "Pre-service teachers given a digital-age teaching module rated their instructional planning skills higher than controls did, after controlling for prior ratings"
+description: "Pre-service teachers given a digital-age teaching module rated their instructional planning skills higher than controls did, after controlling for prior ratings"
 id: digital-age-module-improves-instructional-planning
 status: review
 generated:
@@ -18,14 +18,15 @@ sources:
     rigour: "?"
 ---
 
-# The digital-age teaching module significantly improved pre-service teachers' instructional planning skills after controlling for prior planning ability
+# Pre-service teachers given a digital-age teaching module rated their instructional planning skills higher than controls did, after controlling for prior ratings
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Shogbesan YO 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q3 i3` The experimental group scored significantly higher than the control group on post-test instructional planning, with a group effect of partial eta squared 0.393. [→ Shogbesan YO 2026](#shogbesan-yo-2026)
+`q3 i3` The experimental group scored significantly higher than the control group on post-test instructional planning, with a group effect of partial eta squared 0.393 (self-reported). [→ Shogbesan YO 2026](#shogbesan-yo-2026)
 
 ## Evidence
 
@@ -43,11 +44,12 @@ highly signiﬁcant, F
 planning skills."
 
 ## Discussion
+The article prints the same control-group mean and standard deviation before and after the course in Table 3, so the control comparison is doubtful.
 
 
 ## Related Claims
-- [The digital-age teaching module significantly improved pre-service teachers' ability to facilitate collaborative learning](digital-age-module-improves-collaborative-learning.md) — related
-- [The digital-age teaching module significantly improved pre-service teachers' digital literacy after controlling for prior digital literacy](digital-age-module-improves-digital-literacy.md) — related
-- [Across all four assessed competency domains, the experimental group showed substantial pre-to-post gains relative to the control condition](digital-age-module-gains-across-four-domains.md) — a broader claim this one bears on
+- [Pre-service teachers given a digital-age teaching module rated their ability to facilitate collaborative learning higher than controls did](digital-age-module-improves-collaborative-learning.md) — related
+- [Pre-service teachers given a digital-age teaching module rated their digital literacy higher than controls did, after controlling for prior ratings](digital-age-module-improves-digital-literacy.md) — related
+- [Pre-service teachers given a digital-age teaching module rated their competence higher than controls in all four assessed domains](digital-age-module-gains-across-four-domains.md) — a broader claim this one bears on
 - [Flipped classroom instruction produced higher achievement posttest scores than traditional instruction in an instructional technologies course for pre-service mathematics teachers](flipped-classroom-higher-achievement-preservice-math.md) — related
 - [After a four-week intervention, pre-service teachers in the experimental group demonstrated significantly higher mathematics teaching competence than the control group](ict-pedagogy-posttest-higher-teaching-competence.md) — related

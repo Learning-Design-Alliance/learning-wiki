@@ -45,7 +45,7 @@ Descriptive statistics (Table 4) from the pre-experimental pre-test/post-test st
 
 
 ## Related Claims
-- [Motivation, autonomy and self-regulation showed no very strong inter-correlations, with a moderate link between autonomy and motivation and a slight link between self-regulation and motivation](motivation-autonomy-selfregulation-correlations.md) — related
+- Motivation, autonomy and self-regulation showed no very strong inter-correlations, with a moderate link between autonomy and motivation and a slight link between self-regulation and motivation — related
 - [The ad hoc 16-item Likert-5 questionnaire measuring motivation, autonomy and self-regulation showed acceptable validity and reliability (KMO = 0.807; α = 0.81)](adhoc-questionnaire-mot-aut-ser-validity.md) — related
 - [School type predicted autonomy and self-regulation but not motivation in regression models, with modest explained variance](school-type-predicts-autonomy-selfregulation-not-motivation.md) — related
 - [PBL and flipped classrooms frequently show better post-test performance and knowledge retention than traditional methods](pbl-flipped-better-post-test-performance.md) — a broader claim this one bears on

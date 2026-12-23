@@ -51,8 +51,8 @@ The chapter asserts, citing the Connolly et al. (2012) systematic literature rev
 - [The review reports that role-playing exercises significantly enhanced students' 21st-century skills including communication, collaboration, and critical thinking](role-play-enhances-21st-century-skills.md) — related
 - [Participating in game jams develops 4C skills (critical thinking, creativity, communication, collaboration) in adolescent students, though skill gains are difficult to verify](game-jams-develop-4c-skills.md) — related
 - [Educators prioritize a creative mindset including creative problem-solving, diversity of perspectives, and playful inquiry](makerspace-creative-mindset-competency.md) — related
-- [Nussbaum and colleagues argue critical thinking and creativity, intersected with grit, are central 21st-century components in online learning design](critical-thinking-creativity-grit-online-design.md) — related
+- Nussbaum and colleagues argue critical thinking and creativity, intersected with grit, are central 21st-century components in online learning design — related
 - [Authentic assessment designs most commonly target knowledge construction and 21st-century skills, with digital literacy rarely addressed](aa-cognitive-challenges-knowledge-and-21st-century-skills.md) — related
 - [Interdisciplinary studio collaboration deepened students' disciplinary skills while exposing them to cross-disciplinary skills](interdisciplinary-collab-deepens-disciplinary-and-cross-disciplinary-skills.md) — related
-- [Outreach participants report frequent use of and preparation in 21st-century career skills including communication, creativity, and networking](outreach-career-skills-use-preparation.md) — related
+- Outreach participants report frequent use of and preparation in 21st-century career skills including communication, creativity, and networking — related
 - [Knowledge construction was the major learning goal of serious games used in science education (43 of 53 studies)](knowledge-construction-major-sg-learning-goal.md) — related

@@ -65,7 +65,7 @@ Additional between-group tests of nomophobia scores across student habits in the
 
 ## Related Claims
 - [Moderate nomophobia is the most prevalent level among KNUST undergraduates, with 58.5% reporting moderate and 23.0% severe nomophobia](knust-moderate-nomophobia-most-prevalent.md) — related
-- [Personal profiles, family environment, smartphone use patterns, and SA differ significantly across low, average, and high PAP groups](group-differences-across-pap-levels.md) — related
+- Personal profiles, family environment, smartphone use patterns, and SA differ significantly across low, average, and high PAP groups — related
 - [Academic year, marital status, working status, and financial status show no significant association with knowledge level](no-association-demographics-knowledge-syria.md) — related
 - [Nomophobia level is statistically significantly associated with academic achievement among KNUST students, with absence of nomophobia associated with first-class attainment](nomophobia-level-associated-with-academic-achievement.md) — related
-- [No significant baseline differences in engagement, positive emotions, or academic emotions by most demographic variables](no-demographic-differences-baseline-nursing-engagement-emotions.md) — related
+- No significant baseline differences in engagement, positive emotions, or academic emotions by most demographic variables — related

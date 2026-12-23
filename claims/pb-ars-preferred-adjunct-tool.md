@@ -48,5 +48,5 @@ PB-ARS group questionnaire responses (n = 30 respondents) showed favourable atti
 ## Related Claims
 - [PB-ARS as a lecture adjunct shows no statistically significant effect on short-term retention of orthodontic knowledge in male undergraduate dental students](pb-ars-no-significant-short-term-retention.md) — related
 - [Overall feedback on the storytelling activity was very positive, with 86.8% of students willing to participate again](positive-overall-feedback-willingness-participate-again.md) — related
-- [A majority of participants in both groups said they would play the game again and would be open to using such a game in their own future classrooms](majority-willing-reuse-game-future-classrooms.md) — related
+- A majority of participants in both groups said they would play the game again and would be open to using such a game in their own future classrooms — related
 - [Most students said they would prefer to use the flipped classroom method as future teachers](flipped-classroom-future-teacher-preference.md) — related

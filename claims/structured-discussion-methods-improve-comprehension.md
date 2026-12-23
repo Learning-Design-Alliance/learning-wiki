@@ -176,7 +176,7 @@ A year-long study of 35 fourth-graders across two classrooms implementing Qualit
 - [Discussion participation shifted from teacher-driven exchanges with few contributors to broader student participation and student-to-student argumentation](discussion-participation-shift-over-module.md) — a narrower finding that bears on this claim
 - [Effects of discovery-related approaches are differential, not uniform across students or learning goals](discovery-effects-differential-across-students-and-goals.md) — related
 - [Students in the intervention group asked more authentic questions and used more student-directed turn allocation and reasoning in literary discussions](qt-students-higher-quality-contributions.md) — related
-- [Conceptualizations of critical thinking lack precision, reduce CT to cognitive skills, and are constrained by narrow criteriological and normative perspectives](ct-conceptualizations-narrow-criteriological.md) — related
+- Conceptualizations of critical thinking lack precision, reduce CT to cognitive skills, and are constrained by narrow criteriological and normative perspectives — related
 - [The intervention increased students' elaborated explanations and cumulative and exploratory talk](qt-increases-explanations-cumulative-exploratory-talk.md) — related
 - [Task-level and process-level prompts in support software mediate and alter students' group argumentation discourse practice and potentially their individual argumentation style](task-process-prompts-alter-argumentation-style.md) — related
 - [The AI-IVE-PBL model's learning-outcome advantages are attributed to fostering sustained idea-developing discourse (SIDD)](sidd-mechanism-for-ai-ive-pbl-outcomes.md) — related
@@ -190,7 +190,7 @@ A year-long study of 35 fourth-graders across two classrooms implementing Qualit
 - [DLGs create egalitarian spaces for dialogue and exchange in which pupils contribute most of the talk](dlg-spaces-dialogue-exchange-pupil-talk.md) — related
 - [Across a review of 50 classroom experiments, lessons with question prompts consistently increased student learning compared to lessons without them](retrieval-practice-classroom-review-consistent-benefits.md) — related
 - [High-structured articulation studies report elaborated arguments while dialectic deliberation studies report integrated arguments](pattern2-elaborated-pattern4-dialectic-gains.md) — a narrower finding that bears on this claim
-- [Critical culturalized comprehension is reasoning engaged to resist or recast textual values into counternarratives](critical-culturalized-comprehension-counternarratives.md) — related
+- Critical culturalized comprehension is reasoning engaged to resist or recast textual values into counternarratives — related
 - [No included study measured critical thinking as an explicit outcome or compared simulation modalities directly](sbe-delirium-no-explicit-ct-measure.md) — related
 - The experimental class outperformed the control class on five of six critical thinking indicators, but the control class scored higher on asking and answering questions that require a reason — a narrower finding that bears on this claim
 - [Argumentation-based teaching produces more frequent clear conceptual comprehension and fewer misconceptions about Functions than traditional teaching](argumentation-improves-conceptual-comprehension-functions.md) — related

@@ -85,7 +85,7 @@ Single cross-sectional simulation study (Silva et al. 2011) comparing a six-stat
 
 
 ## Related Claims
-- [Canada (excluding Quebec) is the only country of 17 requiring a clinical competency examination for licensure of domestic physical therapy graduates](canada-only-country-clinical-competency-exam-pt-licensure.md) — related
+- Canada (excluding Quebec) is the only country of 17 requiring a clinical competency examination for licensure of domestic physical therapy graduates — related
 - [Written knowledge tests, OSCEs and situational judgement tests all show predictive validity for later clinical performance](assessments-predictive-validity-later-clinical-performance.md) — a broader claim this one bears on
 - [Oral exam scores correlate only modestly with written exams and OSCEs (r = 0.10–0.74), suggesting oral exams assess distinct skills](oral-exam-distinct-validity-correlations.md) — related
 - [Improvement in Orthopaedic In-Training Examination scores showed no significant correlation with OSCE scores](oite-improvement-no-osce-correlation.md) — related

@@ -52,7 +52,7 @@ Prospective longitudinal mixed-effects modeling of the ECLS-K:2011 (N = 18,174, 
 - [Math achievement growth from preschool through second grade is best characterized by a latent basis curve rather than linear, exponential, or quadratic functions](latent-basis-best-fit-math-growth.md) — related
 - Average and superior children develop at different levels and grow increasingly dissimilar with age, with superior children showing adolescent mental acceleration about one year earlier — related
 - Mental growth curves of superior children diverge from those of average children and resemble physical growth curves — related
-- [Growth models show substantial variability in the shape and rate of learning, but no statistically significant EAPGS associations with that variation](growth-models-pgs-null-shape-rate.md) — related
+- Growth models show substantial variability in the shape and rate of learning, but no statistically significant EAPGS associations with that variation — related
 - [Students' ELA growth over the four years followed a logarithmic pattern, selected over a quadratic model by AIC](ela-growth-logarithmic-pattern-utah-cohorts.md) — related
 - [Skill growth decelerates over time for all children regardless of disability status, with negative quadratic growth in all seven outcomes](skill-growth-decelerates-over-time.md) — related
 - [Number-right scores distorted apparent gap growth in the ECLS-K](number-right-scores-distorted-ecls-k-gap-growth.md) — related

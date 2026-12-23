@@ -48,4 +48,4 @@ Null interaction test reported in the objective-1 results of the Generation R co
 - [Attention problems from age 1½ to 10 years are negatively associated with academic attainment at the end of primary school, independent of comorbid emotional problems or aggressive behavior](attention-problems-negative-academic-attainment.md) — related
 - [ACE-outcome associations did not differ between girls and boys](no-gender-differences-ace-associations.md) — related
 - [The negative association between childhood aggressive behavior and academic attainment attenuates to non-significance once comorbid attention problems are accounted for](aggressive-behavior-association-explained-by-attention-problems.md) — related
-- [Trajectories of problems from 1½ to 10 years show decreasing aggressive behavior but stable emotional and attention problems](problem-trajectories-aggression-decreases.md) — related
+- Trajectories of problems from 1½ to 10 years show decreasing aggressive behavior but stable emotional and attention problems — related

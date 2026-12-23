@@ -54,7 +54,7 @@ This is the article's opening synthesis of research on how people learn, not a n
 - [Failure rates in experiment 3 dropped from 48% to 25% relative to lecture-based control terms](exp3-dfw-rates-drop-48-to-25.md) — a narrower finding that bears on this claim
 - [Students in traditional lecture STEM courses are 1.5 times more likely to fail than students in active-learning courses](lecturing-increases-stem-failure-rates.md) — a narrower finding that bears on this claim
 - [Probability of failing is higher under traditional methodology](traditional-methodology-higher-failure-probability.md) — related
-- [Under an objective grading scheme, 29% of introductory astronomy students fail to meet minimal college standards, 41% perform satisfactorily, and 30% reach good or superior work](objective-astronomy-grading-29-percent-fail-minimal-standards.md) — related
+- Under an objective grading scheme, 29% of introductory astronomy students fail to meet minimal college standards, 41% perform satisfactorily, and 30% reach good or superior work — related
 - [Female students benefited more from active learning than male students in failure-rate reduction](active-learning-gender-benefit-failure-rate.md) — a narrower finding that bears on this claim
 - [Active learning reduced failure rate in introductory physics by 9.1 percentage points compared with traditional lectures](active-learning-reduces-failure-rate-intro-physics-chile.md) — a narrower finding that bears on this claim
 - [Active learning lectures are linked to lower failure rates and higher exam grades than traditional lectures in undergraduate science, as reported secondhand from Freeman's study](active-learning-lower-failure-rates-freeman.md) — a narrower finding that bears on this claim

@@ -49,4 +49,4 @@ Provision-of-feedback theme from the post-NAC survey. Respondents commented on "
 - [Candidates perceived the National Assessment Centre selection process as fair and informative, but wanted more preparation information](nac-candidates-fair-but-want-more-prep-info.md) — related
 - [Students particularly value the IRAT and AES within the closing session for gauging their own knowledge and applying it to clinically pertinent scenarios.](students-value-irat-and-aes-in-closing-session.md) — related
 - [Participating in the NAC selection process itself gave candidates insight into general practice requirements, functioning as situated learning](nac-participation-as-situated-learning.md) — related
-- [Candidates valued the MMI's face-to-face opportunity to demonstrate skills, with 43% citing the ability to explain and discuss answers](mmi-valued-face-to-face-display-of-skills.md) — related
+- Candidates valued the MMI's face-to-face opportunity to demonstrate skills, with 43% citing the ability to explain and discuss answers — related

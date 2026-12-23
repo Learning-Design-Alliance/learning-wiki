@@ -45,7 +45,7 @@ Agreement analysis of pass-or-fail judgments by two senior surgeons, each with o
 
 
 ## Related Claims
-- [No significant differences in rating-scale or TABLT task-performance scores were observed among the five STALS batches](stals-no-batch-differences-task-scores.md) — related
+- No significant differences in rating-scale or TABLT task-performance scores were observed among the five STALS batches — related
 - [Stage-one pass rates of the STALS course ranged from 85% to 100% across five trainee batches with no significant between-batch difference](stals-stage-one-pass-rates-85-100-no-batch-difference.md) — related
 - [Inter-rater reliability of overall video quality ratings increases with rater seniority, reaching perfect agreement among senior surgeons](video-quality-rater-reliability-seniority.md) — related
 - [Cohen's kappa exhibits a paradox in which high observed agreement yields low kappa, making it unsuitable for pass/fail decision consistency](cohens-kappa-paradox-decision-consistency.md) — related

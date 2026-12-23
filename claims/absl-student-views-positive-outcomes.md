@@ -93,8 +93,8 @@ Interview question on effects on success in social studies; permanent learning w
 - [The reviewed studies conclude that the quantum learning model increases academic achievement, ensures meaningful learning, and increases permanence in learning.](qlm-positive-effect-academic-achievement.md) — related
 - Scenario-based learning through assignments was viewed as making learning more permanent — related
 - [Most students wanted argumentation-based activities continued, mainly in science lessons](students-want-argumentation-activities-continued-science.md) — related
-- [Students found learning with the computer models fun, interesting and extending beyond the syllabus, and expressed appreciation](ejs-simulations-fun-beyond-syllabus-appreciation.md) — related
+- Students found learning with the computer models fun, interesting and extending beyond the syllabus, and expressed appreciation — related
 - [Students reported the Korbit dialogue chat was at least as fun as learning alone and often helped them learn](korbit-chat-fun-and-learning-help-questionnaire.md) — related
-- [Focus-group students valued the ball activities as their favorite part of class and related them to the theory](cps-ball-focus-group-favorite-activities.md) — related
+- Focus-group students valued the ball activities as their favorite part of class and related them to the theory — related
 - [Most students agreed the strategy encouraged creative ideas and better lesson understanding, and 71.3% held a satisfactory attitude toward six hats](six-hats-student-opinions-satisfactory.md) — related
 - [Students reported that the chatbot contributed to learning performance through reteaching, pre-lesson preparation, out-of-school use, and permanent learning support](student-experiences-chatbot-learning-benefits.md) — related

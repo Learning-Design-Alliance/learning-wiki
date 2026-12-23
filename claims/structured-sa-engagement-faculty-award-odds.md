@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i1`–`i2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Okuyemi KS 2026: groups were assigned but students were analysed as independent · Okuyemi KS 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i1` Faculty in the structured SA engagement arms had higher odds of being awarded at least 1 national grant than faculty in the unstructured arms (adjusted OR = 1.87). [→ Okuyemi KS 2026](#okuyemi-ks-2026)
@@ -64,7 +65,7 @@ Secondary-outcome logistic regression for faculty in the same trial, for NIH men
 
 
 ## Related Claims
-- [Faculty success rates in the coaching program exceeded national NIH benchmarks for R01-equivalent and K awards](faculty-success-exceeds-nih-benchmarks.md) — related
+- Faculty success rates in the coaching program exceeded national NIH benchmarks for R01-equivalent and K awards — related
 - [Neither intervention factor significantly affected award or success outcomes for postdoctoral fellows](postdocs-no-intervention-effects.md) — related
 - [Structured scientific advisor engagement, but not extended coaching dose, doubled faculty success odds among submitters of national proposals](structured-sa-engagement-faculty-success-rates.md) — related
 - [Extended coaching duration did not significantly improve faculty award outcomes after covariate adjustment, despite positive unadjusted associations](extended-coaching-duration-null-after-adjustment.md) — related

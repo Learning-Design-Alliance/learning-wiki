@@ -46,6 +46,6 @@ Within-group Wilcoxon test on the 15-student experimental group's achievement ra
 
 ## Related Claims
 - [The experimental group showed statistically significant pre-to-post achievement gains in the EFL teaching methods course after Blackboard-based instruction](blackboard-instruction-significant-prepost-gains-efl-methods.md) — related
-- [Both experimental and control students showed significant pre-to-post gains on the Newton's Laws achievement test](both-groups-significant-pre-post-gains.md) — related
+- Both experimental and control students showed significant pre-to-post gains on the Newton's Laws achievement test — related
 - Both ABSL and traditionally taught groups showed statistically significant pre-test to post-test achievement gains in probability — related
 - Both the mind map group and the control group improved significantly on maths and science skills over the 10 weeks — related

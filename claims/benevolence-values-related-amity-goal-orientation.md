@@ -45,4 +45,4 @@ Mini meta-analysis using Hunter and Schmidt's psychometric technique over the th
 
 
 ## Related Claims
-- [Value-based motivations explain why some achievement goal orientations co-occur: pairs based on non-conflicting values correlate positively](value-conflict-explains-goal-orientation-co-occurrence.md) — a broader claim this one bears on
+- Value-based motivations explain why some achievement goal orientations co-occur: pairs based on non-conflicting values correlate positively — a broader claim this one bears on

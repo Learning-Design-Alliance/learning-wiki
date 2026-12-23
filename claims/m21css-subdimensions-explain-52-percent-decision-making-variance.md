@@ -86,6 +86,6 @@ Same regression model. Social responsibility and leadership skills "did not show
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Generation Z nursing students self-reported 21st-century skills at a good level and a quasi-rational clinical decision-making profile](genz-nursing-good-21cs-skills-quasi-rational-profile.md) — related
+- Generation Z nursing students self-reported 21st-century skills at a good level and a quasi-rational clinical decision-making profile — related
 - [Critical thinking showed a negative bivariate correlation with clinical decision-making but a strong positive independent predictive effect in the regression model](ctpps-negative-bivariate-positive-regression-predictor.md) — related
 - [Overall 21st-century skills correlated negatively with clinical decision-making while career awareness, entrepreneurship/innovation, and social responsibility/leadership correlated positively](m21css-total-negative-career-awareness-positive-correlations-ndmi.md) — related

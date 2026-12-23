@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Anke Braunstein 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Learners in the lower-embedding variant 2 and the highest-embedding variant 4 achieved similar problem-solving scores, with variant 3 scoring highest. [→ Anke Braunstein 2026](#anke-braunstein-2026)

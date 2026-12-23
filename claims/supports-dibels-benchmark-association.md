@@ -45,7 +45,7 @@ Multiple linear regressions of change in DIBELS percentage meeting benchmark on 
 
 
 ## Related Claims
-- [Most schools improved attendance and academic benchmarks from 2021-2022 to 2022-2023](district-wide-outcome-improvements-2021-2023.md) — related
+- Most schools improved attendance and academic benchmarks from 2021-2022 to 2022-2023 — related
 - [Increases in individual mental health supports, MHC referrals, and attendance counseling are associated with improvements in school-wide average attendance rate](mhwb-support-increases-attendance-association.md) — related
 - [The association between support increases and outcomes is moderated by school poverty and racial composition](support-outcome-moderators-poverty-race.md) — related
 - [Increases in MHC referrals are associated with improvements in the percentage of high school students on-track with A-G requirements](mhc-referrals-ag-ontrack-association.md) — related

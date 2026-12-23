@@ -48,4 +48,4 @@ Group comparison (T tests) within the 142-student survey between high-load and l
 - [Nearly half of veterinary students report significantly increased psychosomatic complaints during curative work placements](veterinary-placement-psychosomatic-complaints.md) — related
 - [More than half of veterinary students report significantly increased work placement-related stress during curative work placements](veterinary-curative-placement-increased-stress.md) — related
 - [Competence acquisition is predicted by perceived knowledge base, identification with placement content and balance of support and challenge; stress by performance pressure and work density](placement-competence-stress-predictors.md) — related
-- [Resource values of veterinary students during curative work placements remain within the normal range](veterinary-placement-resources-normal-range.md) — related
+- Resource values of veterinary students during curative work placements remain within the normal range — related

@@ -46,5 +46,5 @@ Gender comparison in the simulator study: female 263.58 s ± 192.34 vs male 136.
 
 ## Related Claims
 - [Female trainees report fewer operative cases and less operative experience than male trainees in several surgical specialties](gender-surgical-case-volume-gaps.md) — related
-- [Female surgeons trained longer on simulators while male surgeons had performed more cataract surgeries](gender-differences-simulator-time-versus-surgical-volume.md) — related
+- Female surgeons trained longer on simulators while male surgeons had performed more cataract surgeries — related
 - [Gains in drawing the sub-microscopic level of changing states of matter after a courseware unit did not differ significantly between male and female students](courseware-reduces-visual-spatial-gender-gap.md) — related

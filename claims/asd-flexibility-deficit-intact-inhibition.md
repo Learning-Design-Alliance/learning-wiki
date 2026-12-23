@@ -52,7 +52,6 @@ Narrative review of clinical literature. Cognitive inflexibility in ASD "is asso
 - The four published neuroimaging studies of cognitive flexibility in ASD report inconsistent activation differences, with altered profiles possibly compensatory — related
 - [Cognitive flexibility develops protractedly: sharp increase between 7 and 9 years, largely mature by age 10, peaking between 21 and 30](protracted-cognitive-flexibility-development.md)
 - [Cognitive flexibility uniquely predicts literacy achievement in Grades 4 and 6, above and beyond fluid intelligence, attention, inhibitory control, working memory, and planning](cognitive-flexibility-unique-predictor-literacy-grades-4-6.md)
-- [Meta-analyses identify a distributed frontoparietal network for flexible switching including vlPFC, dlPFC, ACC, right AI, parietal and subcortical regions](frontoparietal-network-flexible-switching.md)
 - [Neural variability and flexibility may underlie cognitive flexibility, with an optimal level required across the lifespan](neural-flexibility-supports-cognitive-flexibility.md)
 - [The ASD + ADHD group shares flexibility and planning deficits with ASD and response inhibition deficits with ADHD](asd-adhd-additive-comorbidity-ef.md) — a narrower finding that bears on this claim
 - [Executive dysfunction in ASD is not fractionated: effect sizes are similar across the six EF subdomains](asd-ef-impairment-not-fractionated.md) — reports the opposite

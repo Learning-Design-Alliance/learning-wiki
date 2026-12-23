@@ -67,4 +67,4 @@ One-way ANCOVA on GRs Vocabulary posttest scores controlling for pretest: "post-
 - [On the specific NVLT vocabulary test, LBRWL outperformed RWL and did not differ significantly from the control group after pretest adjustment](lbrwl-outperformed-rwl-nvlt-specific-vocabulary.md) — related
 - [On the specific graded-readers listening test, LBRWL outperformed RWL and did not differ significantly from the high-proficiency control group after pretest adjustment](lbrwl-outperformed-rwl-specific-listening-test.md) — related
 - [Both RWL and LBRWL practice produced statistically significant within-group gains in listening and vocabulary over a 16-week term](rwl-lbrwl-within-group-gains-listening-vocabulary.md) — related
-- [The four groups were homogeneous in general English proficiency before treatment (placement-test ANOVA sig .881)](groups-homogeneous-placement-test.md) — related
+- The four groups were homogeneous in general English proficiency before treatment (placement-test ANOVA sig .881) — related

@@ -70,7 +70,7 @@ Same FC questionnaire, offline-course items: 90.5% liked teacher-student interac
 - [Over 96% of flipped classroom residents express satisfaction, but 32.1% report increased time demands and 28.6% report greater self-presentation pressure](fc-satisfaction-and-implementation-challenges.md) — related
 - [Over 90% of students reported satisfaction with online learning resources and completion of online assignments in the blended PET course](high-online-self-learning-satisfaction-blended-pet.md) — related
 - [After the flipped classroom transition, students submitted significantly more course evaluation comments, and nearly all agreed the course was enjoyable and the format effective](more-scef-comments-and-high-agreement-after-fc.md) — related
-- [Most experimental-group students reported agreement with, interest in, and engagement from the flipped classroom plus web-based learning system](student-perceptions-flipped-anatomy-web-system.md) — related
+- Most experimental-group students reported agreement with, interest in, and engagement from the flipped classroom plus web-based learning system — related
 - [Students responded positively to the flipped classroom's problem-solving, short-lecture, and medical-image-reading components](flipped-classroom-component-perceptions.md) — related
 - [Student satisfaction with the online deliberate practice modules was high, with 97% rating them effective, 97% efficient, and 92% enjoyable](high-student-satisfaction-online-ecg-practice-modules.md) — related
 - [Most responding postgraduates most liked interacting online with peers and faculty over individual passive homework](online-social-interaction-valued-over-passive-homework.md) — related
@@ -82,13 +82,13 @@ Same FC questionnaire, offline-course items: 90.5% liked teacher-student interac
 - [Students report high confidence, preference for video review, and positive perceptions of the iPod touch videos](student-perceptions-favor-just-in-time-videos.md) — related
 - [All interviewed students found the pre-class videos beneficial, mainly because they could repeat them, but some found scheduling time for them difficult](pre-class-videos-beneficial-interview-flipped-efl.md) — related
 - [Blended-learning trainees report higher interest, interaction, satisfaction, and goal achievement than pure e-learning trainees](blended-higher-satisfaction-interest-interaction.md) — related
-- [Students responded positively to MS-PDCA learning, with 93% reporting the learning phases helped them understand the topic](ms-pdca-positive-student-responses.md) — related
+- Students responded positively to MS-PDCA learning, with 93% reporting the learning phases helped them understand the topic — related
 - [Most flipped-classroom electronics students reported positive views, and peer discussion helped both lower-graded and higher-graded students](flipped-electronics-student-perceptions.md) — related
 - [Teachers perceive flipped classroom implementation as beneficial for engagement, interaction and student-centered learning](fc-teacher-perceived-benefits.md) — related
 - [Most experimental-group students accepted and preferred the flipped classroom teaching mode in the theoretical part of the practical course](flipped-classroom-acceptance-clinical-biochemistry.md) — related
 - [No teachers judged online-only delivery effective for oral medicine; most preferred offline or mixed online–offline modes](no-teachers-chose-online-only-oral-medicine.md) — related
 - [Flipped class effectiveness depended on delivery mode, instructional strategies, and learners' self-discipline and time management](self-discipline-and-delivery-moderate-flipped-efficacy.md) — related
-- [In a low-response voluntary survey, most responding students reported that the flipped classroom increased learning gains and interest and decreased effort](fc-student-survey-perceptions.md) — related
+- In a low-response voluntary survey, most responding students reported that the flipped classroom increased learning gains and interest and decreased effort — related
 - [Teacher acceptance, role change from lecturer to coach, and teacher motivation mediate flipped classroom effectiveness](teacher-role-change-acceptance-mediate-effectiveness.md) — related
 - [Medical students in undergraduate medical education generally express strong satisfaction with flipped classroom applications, especially pre-class online resources and interactive small-group activities](medical-students-strong-satisfaction-flipped-classroom.md) — related
 - [Most students perceive CCM-FC as helpful for understanding, organizing, and reviewing course content, though some report practical and collaborative challenges](ccm-fc-student-perceptions-qualitative.md) — related

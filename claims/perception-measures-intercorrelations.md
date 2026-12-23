@@ -50,5 +50,5 @@ Correlational analysis of the study's dependent measures (Ns = 232 to 295 per Ta
 - [Label type, victim age, and their interaction showed no significant effects on treatment amenability subscales (capacity to change, treatment ineffectiveness, incapacitation)](treatment-amenability-subscales-null-manova.md) — related
 - [Victim age (adult vs. child) did not significantly affect public perceptions in this vignette experiment, contrary to prior findings](victim-age-no-effect-perceptions-vignette.md) — related
 - [Modes of interdependence are weakly or negligibly intercorrelated across brokerage offices](interdependence-modes-weakly-negatively-correlated.md) — related
-- [Prior evidence on whether labels change public perceptions of people with sexual offences is mixed, with some studies finding label effects and others finding none](mixed-prior-evidence-label-effects-forensic.md) — related
+- Prior evidence on whether labels change public perceptions of people with sexual offences is mixed, with some studies finding label effects and others finding none — related
 - [Zoo U subscales are intercorrelated in patterns the authors attribute to real-world overlap among social skills competencies](zoo-u-subscale-intercorrelations-expected-overlap.md) — related

@@ -65,7 +65,7 @@ Full University A dataset comparison of MC and FT responses to Q15 shown in Fig.
 
 
 ## Related Claims
-- [Pre-test success on FCI Q15 and Q16 at University A was higher than in the early published FCI data](university-a-fci-q15-q16-higher-than-early-fci-data.md) — related
+- Pre-test success on FCI Q15 and Q16 at University A was higher than in the early published FCI data — related
 - [Correct answers to FCI Q15 are usually attributed to Newton's Third Law while incorrect answers are attributed to Newton's Second Law](q15-correct-attributed-n3-incorrect-n2.md) — related
 - [Preliminary analysis indicates a gender gap on Q15, with male-declaring students achieving better results than female-declaring students, smaller for Q16](gender-gap-q15-preliminary.md) — related
 - [Students correct on both car-truck questions with N3 alone in Q15LS often failed to select N3 alone in Q16LS, and Q16LS responses correlate with Q15 correctness](q16ls-q15ls-mismatch-longitudinal.md) — related

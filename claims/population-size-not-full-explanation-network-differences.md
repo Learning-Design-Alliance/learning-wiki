@@ -47,4 +47,4 @@ Bootstrapped tests examining the dependence of the NDC, EEJ, and purity comparis
 ## Related Claims
 - [Each demographic-based ASES network contains a unique set of edges relative to the full network](demographic-networks-unique-edge-sets.md) — related
 - [Women and men respondents produce significantly different ASES network partitions, with the men network most similar and the women network least similar to the full network](women-men-ases-partition-differences.md) — related
-- [Bridge and nonbridge program networks share only about one-third of their edges](bridge-nonbridge-networks-edge-sharing.md) — related
+- Bridge and nonbridge program networks share only about one-third of their edges — related

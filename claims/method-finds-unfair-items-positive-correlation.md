@@ -49,4 +49,4 @@ Analysis of lecturer B's group of 55 examinees on a 40-item multiple-choice test
 - [DIF cannot detect items that are unfair for all groups or biased in opposite directions, whereas the proposed method identifies them with a single group](dif-limits-versus-proposed-method.md) — related
 - [Item-total correlation is insufficient for unfair-item identification because unfair items can have positive correlations and fair items negative ones](item-total-correlation-insufficient.md) — possibly the same claim (merge candidate)
 - [Deleting identified unfair items brings fair-item points closer to the ideal line, halving the sum of positive distances](unfair-item-deletion-halves-positive-distances.md) — related
-- [Teaching influences which items are identified as unfair: three lecturer groups agree on items 5, 25, and 28 but differ on others](teaching-influences-unfair-item-identification.md) — related
+- Teaching influences which items are identified as unfair: three lecturer groups agree on items 5, 25, and 28 but differ on others — related

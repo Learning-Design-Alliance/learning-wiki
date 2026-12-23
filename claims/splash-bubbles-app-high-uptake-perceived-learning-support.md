@@ -70,14 +70,14 @@ Survey ratings on a 1 (not very helpful) to 5 (very helpful) scale of app suppor
 - [Families used multiple sections of the Splash and Bubbles for Parents app, with Dive In the most used and Let's Talk About It conversation starters rated most helpful within it](splash-bubbles-app-section-use-dive-in-conversation-starters.md) — a narrower finding that bears on this claim
 - [Families showed widespread variability in which Ocean Guide and Activities components they found most helpful, often citing child age and interest](splash-bubbles-app-section-variability-by-child-age-interest.md) — related
 - [Sync feature uptake declined between survey and interview, with non-users citing unawareness, technical difficulties, or single-device viewing](splash-bubbles-sync-feature-uptake-and-barriers.md) — related
-- [The Splash and Bubbles show was positively received, with most families reporting children enjoyed it and learned ocean science concepts](splash-bubbles-show-positive-reception-science-learning.md) — related
+- The Splash and Bubbles show was positively received, with most families reporting children enjoyed it and learned ocean science concepts — related
 - [Attrition in the station study was higher than expected, and partial-data families rated app components slightly lower than complete-data families](splash-bubbles-station-study-attrition-partial-data-lower-ratings.md) — related
 - [Most families in the station study co-viewed the Splash and Bubbles show with an adult rather than watching alone](splash-bubbles-station-study-coviewing-majority.md) — related
 - [Children in the intervention group initiated a higher proportion of science-related conversations before and after episode viewing than comparison children](app-child-initiated-science-conversations-higher.md) — related
 - [Families who used the app's features more extensively reported stronger changes in joint media engagement and science](deeper-app-use-linked-stronger-jem-changes.md) — related
 - [In an out-of-the-box evaluation, 60% of parents accessed video clips and 52% accessed activities without prompting or instruction](out-of-box-parents-accessed-clips-activities.md) — related
 - [Over 70% of participants in the field and station studies rated the app a 4 or 5 for supporting children's science learning](over-70-percent-rated-app-helpful.md) — related
-- [89.28% of parents reported the app was very or somewhat different from other apps they have used](station-study-app-novelty-perception.md) — related
+- 89.28% of parents reported the app was very or somewhat different from other apps they have used — related
 - [Formative focus groups found 5th graders most liked choosing story locations, and nearly all felt they learned from the app](cityhacks-formative-focus-groups.md) — related
 - [Intervention caregivers reported increased confidence supporting children's math learning and stronger belief that media are tools for math learning](peg-cat-parent-confidence-and-attitude-gains.md) — related
 - [Only 26% of participating families accessed the MORE@Home app, revealing low take-up of app-based summer activities](low-app-takeup-26-percent.md) — related

@@ -68,4 +68,4 @@ Reliability substudy in which 20 records were scored independently by a postgrad
 - [DPI scores correlate only weakly and positively with ECS, EA and E-CAT complexity levels](dpi-weak-correlation-other-grading-systems.md) — related
 - [Most root canal treatment cases referred to postgraduate trainees at CUDH were classified as level 3 (high) complexity by ECS, EA and E-CAT](majority-level3-complexity-cudh-endodontic-referrals.md) — related
 - [An overall DPI cut-off score of 3 corresponded with level 3 complexity in the other grading systems in this secondary-care sample](dpi-cutoff-3-equates-level3-complexity.md) — related
-- [Canal negotiability (ECS) and endodontic treatment need (DPI) were the most frequent factors increasing complexity scores](most-frequent-complexity-factors-negotiability-treatment-need.md) — related
+- Canal negotiability (ECS) and endodontic treatment need (DPI) were the most frequent factors increasing complexity scores — related

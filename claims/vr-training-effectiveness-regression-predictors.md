@@ -48,4 +48,4 @@ Regression analysis reported in the study of 300 VR- and scenario-trained partic
 - [In one single-group pre-test–post-test study with no comparison group, resilience in handover had the strongest observed association with self-rated perceived competency (β = 0.376) and the strongest correlation with it (r = 0.920)](resilience-strongest-predictor-of-handover-competency.md) — related
 - [Demographic and professional factors explain only 1.8% of variance in perceived competency, whereas internal psychological factors raise explained variance to 76.5%](psychological-factors-outperform-demographics-predicting-competency.md) — related
 - [Resilience is positively correlated with clinical skill performance among undergraduate nursing students (r = 0.429)](resilience-positively-correlated-clinical-skill-nursing.md) — related
-- [Resilience is the strongest predictor of life satisfaction among the variables studied](resilience-strongest-predictor-life-satisfaction.md) — related
+- Resilience is the strongest predictor of life satisfaction among the variables studied — related

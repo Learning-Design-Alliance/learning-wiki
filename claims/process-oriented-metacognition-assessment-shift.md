@@ -75,7 +75,7 @@ The editor's observational assessment of methodological trends over the last dec
 - [Metacognitive awareness was positively and significantly associated with performance in object-oriented programming (γ1 = 0.21, p < 0.05) in second introductory programming students](metacognitive-awareness-positive-effect-oop-performance.md) — related
 - [The on-line measure of metacognition (metacognitive behavior) showed a stronger effect on programming performance than the off-line measure (metacognitive awareness)](on-line-metacognition-stronger-effect-than-off-line.md) — a narrower finding that bears on this claim
 - [VISAR use was associated with short-term metacognitive engagement in noticing and evaluating alignment with writing goals](visar-short-term-metacognitive-engagement.md) — related
-- [Metacognition is the sole regulatory-learning theme, framed as self-assessment and self-regulation practices that equitize learning opportunities](metacognition-regulatory-theme-ei-classrooms.md) — related
+- Metacognition is the sole regulatory-learning theme, framed as self-assessment and self-regulation practices that equitize learning opportunities — related
 - [Log-data analytics (LA/EDM) offer unobtrusive SRL measurement that can co-occur with interventions, unlike obtrusive self-reports](la-edm-unobtrusive-srl-measurement.md) — related
 - [Temporal alignment of multimodal data is the key step in data fusion](mmla-temporal-alignment-key-fusion-step.md) — related
 - [Combining task-oriented eye tracking with a subsequent questionnaire yields tangible indications of test users' search patterns and their appraisal of usability and web design](eye-tracking-survey-yields-search-pattern-indications.md) — related

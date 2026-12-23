@@ -49,4 +49,4 @@ Authors' reflective account in the Challenges section of running the course acro
 - [The evidence base does not yet provide a menu of program options for helping students at risk of dropping out, and program developers need a way to identify approaches while stronger scientific evidence is developed](no-menu-of-dropout-prevention-program-options-yet.md) — related
 - [A substantial share of dropouts show no clear signs of disengagement or major problems in the years before dropping out](forty-percent-dropouts-no-clear-disengagement.md) — related
 - [No factor showed a significant effect on early drop-out rate, and embedded questions showed only non-significant trends on other outcomes](null-early-dropout-and-nonsignificant-embedded-question-effects.md) — related
-- [The programme experienced high dropout, with 144 of the 2010 cohort's trainees dropping out between 2010 and 2013](high-dropout-online-teacher-education-cohort.md) — related
+- The programme experienced high dropout, with 144 of the 2010 cohort's trainees dropping out between 2010 and 2013 — related

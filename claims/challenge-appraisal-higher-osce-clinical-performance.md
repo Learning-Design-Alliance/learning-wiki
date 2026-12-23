@@ -46,7 +46,7 @@ Results section of a study of 26 final-year paramedicine students completing two
 
 ## Related Claims
 - [Both threat and challenge appraisal groups improved their clinical scores significantly from Scenario 1 to Scenario 2](clinical-scores-improve-scenario1-to-2.md) — related
-- [Heart rate was significantly elevated in the threat appraisal group at the early time point of both scenarios and the mid juncture of Scenario 1](threat-group-elevated-hr-early-mid-junctures.md) — related
+- Heart rate was significantly elevated in the threat appraisal group at the early time point of both scenarios and the mid juncture of Scenario 1 — related
 - [Threat-appraising students showed a significant cortisol increase after Scenario 1, while the challenge group's rise was not significant](threat-appraisal-cortisol-increase-scenario1.md) — related
 - [Across both scenarios, participants showed significant increases in systolic blood pressure and heart rate, with a notably higher relative increment in the threat group](cardiovascular-increases-both-groups-threat-higher.md) — related
-- [ANCOVA on cerebral oxygenation showed a significant appraisal-group effect and a significant scenario × appraisal interaction on O2Hb concentration](ancova-o2hb-appraisal-interaction.md) — related
+- ANCOVA on cerebral oxygenation showed a significant appraisal-group effect and a significant scenario × appraisal interaction on O2Hb concentration — related

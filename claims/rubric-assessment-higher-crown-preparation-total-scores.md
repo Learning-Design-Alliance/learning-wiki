@@ -47,5 +47,5 @@ Randomized controlled trial of 90 fourth-year dental students randomized 1:1 to 
 ## Related Claims
 - [Rubric group scored significantly higher on every individual crown preparation parameter post-training](rubric-group-higher-all-individual-crown-parameters.md) — a narrower finding that bears on this claim
 - [Both groups improved from baseline, with substantially greater gains in the rubric group](rubric-group-greater-pre-post-gains-crown-preparation.md) — related
-- [Students gave highly positive feedback on rubric-based assessment, affirming improved objectivity, self-reflection, and clarity](positive-student-feedback-rubric-assessment-dental.md) — related
+- Students gave highly positive feedback on rubric-based assessment, affirming improved objectivity, self-reflection, and clarity — related
 - [PUC-FC students scored highest on all three practical skill examinations (full crown preparation, pit and fissure sealing, intraoral suture)](puc-fc-skill-exam-advantage.md) — related

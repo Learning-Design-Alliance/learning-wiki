@@ -65,7 +65,7 @@ Essay-response analysis of Zeke's answer, which clearly described the O-P bond a
 
 ## Related Claims
 - [Students in the thread produce interdisciplinary reconciliation of ATP hydrolysis energy, leveraging physics concepts to explain a biochemical scenario.](atp-essay-interdisciplinary-reconciliation-outcomes.md) — reports the opposite
-- [On the capstone essay question, nearly half of the 19 students discussed both the forming and the breaking of bonds in ATP hydrolysis](essay-nearly-half-discussed-bond-forming-and-breaking.md) — related
+- On the capstone essay question, nearly half of the 19 students discussed both the forming and the breaking of bonds in ATP hydrolysis — related
 - [An interviewed student justified answering that the ATP bond breaking releases energy by appealing to the larger biological context of the hydrolysis reaction, not the raw misconception that bond breaking releases energy](gregor-justifies-atp-answer-via-larger-biological-context.md) — related
 - [An interviewed student held the pictures that bond breaking in ATP releases energy and that bond forming releases energy simultaneously, and had not fully reconciled them](wylie-holds-conflicting-bond-energy-pictures-simultaneously.md) — related
 - [Given appropriate supports, a substantial portion of the class reconciled the differing disciplinary perspectives on ATP bond energy, even if they might not have done so spontaneously](reconciliation-with-appropriate-supports-capstone.md) — related

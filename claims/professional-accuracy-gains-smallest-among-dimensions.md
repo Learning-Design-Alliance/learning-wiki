@@ -65,7 +65,7 @@ The authors' interpretation from the Discussion section, attributing lower profe
 
 ## Related Claims
 - [An AI-supported four-stage training framework was associated with significant improvement in overall teaching competence among prosthodontics graduate students.](ai-training-framework-improves-teaching-competence-prosthodontics.md) — a broader claim this one bears on
-- [The largest improvements in teaching competence dimensions were in teaching content and logical structure.](ai-training-largest-gains-content-and-structure.md) — related
+- The largest improvements in teaching competence dimensions were in teaching content and logical structure. — related
 - [Providing LLM pre-labels can decrease human annotation accuracy when the model is incorrect, due to automation bias](llm-prelabels-decrease-human-accuracy.md) — a broader claim this one bears on
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](ai-math-risks-overreliance-errors-uncritical-trust.md) — a broader claim this one bears on
 - [AI-peer integrated feedback yields significant gains on all four writing dimensions, with the group × dimension interaction showing differential improvement favoring task achievement and lexical resource over coherence and cohesion](ai-peer-feedback-writing-gains-differential.md) — related

@@ -47,15 +47,15 @@ Homogenization check on 49 female learners aged 11-13 using the Cambridge Young 
 ## Related Claims
 - [Integrating CALL technology significantly improves young Iranian elementary EFL learners' immediate grammar gain compared with book-based teaching](call-improves-immediate-grammar-gain-young-efl.md) — related
 - [A one-way ANOVA found no significant difference in writing proficiency among the five pre-test groups](pretest-anova-five-groups-no-difference.md) — related
-- [The four groups were homogeneous in general English proficiency before treatment (placement-test ANOVA sig .881)](groups-homogeneous-placement-test.md) — related
+- The four groups were homogeneous in general English proficiency before treatment (placement-test ANOVA sig .881) — related
 - The two intact classes did not differ significantly in overall English proficiency before the study — related
-- [Before treatment, the experimental and control groups showed no significant difference in overall language proficiency](portfolio-idiom-study-pretest-proficiency-homogeneity.md) — related
+- Before treatment, the experimental and control groups showed no significant difference in overall language proficiency — related
 - [The three groups did not differ significantly on the pretest, supporting attribution of later differences to treatment](pretest-no-group-difference-anova.md) — related
-- [The experimental and control groups were homogeneous in English proficiency before the intervention](celt-homogeneity-portfolio-writing-study.md) — related
-- [Male and female experimental and control students were homogeneous in reading comprehension before the treatment](pretest-homogeneity-blog-reading-study.md) — related
-- [Experimental and control groups were equivalent before treatment on both annual examination and pretest scores](groups-equivalent-at-baseline.md) — related
-- [The three groups were homogeneous in general proficiency and collocation knowledge before treatment](groups-homogeneous-at-pretest.md) — related
-- [The three correction groups did not differ in general proficiency before treatment](correction-groups-homogeneous-proficiency-pet.md) — related
+- The experimental and control groups were homogeneous in English proficiency before the intervention — related
+- Male and female experimental and control students were homogeneous in reading comprehension before the treatment — related
+- Experimental and control groups were equivalent before treatment on both annual examination and pretest scores — related
+- The three groups were homogeneous in general proficiency and collocation knowledge before treatment — related
+- The three correction groups did not differ in general proficiency before treatment — related
 - [Before treatment, the flipped and non-flipped groups showed no significant difference in grammatical competence or paragraph writing pretest scores.](pretest-group-equivalence-grammar-writing.md) — related
 - [Before teaching, the experimental and control groups showed no significant difference in pre-test scores of subway ventilation system control knowledge](pretest-scores-no-significant-difference-ventilation-groups.md) — a narrower finding that bears on this claim
-- [Blog and control groups showed no significant difference in general English proficiency on the DIALANG test before the intervention](dialang-homogeneity-blog-control-chinese-efl.md) — possibly the same claim (merge candidate)
+- Blog and control groups showed no significant difference in general English proficiency on the DIALANG test before the intervention — possibly the same claim (merge candidate)

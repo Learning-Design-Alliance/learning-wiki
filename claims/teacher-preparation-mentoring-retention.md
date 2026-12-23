@@ -68,7 +68,7 @@ The report describes teacher residency programs in high-need districts, in which
 - [Comprehensive induction supports keep new teachers in teaching at more than twice the rate of unsupported novices](comprehensive-induction-doubles-novice-retention.md) — related
 - [New teachers who receive little mentoring are twice as likely to leave the classroom as well-mentored beginners](mentoring-halves-new-teacher-attrition.md) — possibly the same claim (merge candidate)
 - Comprehensive preparation and quality mentoring reduce early-career teacher attrition — related
-- [Residency graduates show high retention rates of roughly 80-90% after three years and 70-80% after five years](residency-graduates-high-retention-rates.md) — related
+- Residency graduates show high retention rates of roughly 80-90% after three years and 70-80% after five years — related
 - [Residency-prepared teachers remain in teaching and in their districts at higher rates than other novice teachers, typically 80–95% after 3 years](residency-graduates-higher-retention.md) — related
 - A 2011 study found residency-trained teachers outperformed same-experience peers by nearly two months' worth of learning by their fifth year and were more likely to stay in teaching — related
 - [Novice TRP teachers' district retention rates are roughly the same as those of teachers entering through other preparation programs](trp-retention-similar-to-other-routes.md) — related
@@ -86,6 +86,6 @@ The report describes teacher residency programs in high-need districts, in which
 - [Students of residency graduates show achievement outcomes comparable to or better than other novices, with gains emerging over time](residency-graduates-student-achievement.md) — related
 - [Teachers described an ideal technology coach as prepared, patient, observant, and using current research-based methods](pr-ideal-coach-characteristics-teacher-voice.md) — related
 - [Effective, supportive principals retain teachers, with the largest effects in high-need schools](supportive-principals-retain-teachers.md) — related
-- [UCLA-CS reports high teacher retention and above-district student and parent satisfaction alongside its academic outcomes](ucla-cs-teacher-retention-and-satisfaction.md) — related
+- UCLA-CS reports high teacher retention and above-district student and parent satisfaction alongside its academic outcomes — related
 - [Fully prepared novice teachers are less than half as likely to leave teaching after their first year than those lacking key training elements](full-preparation-retention-first-year.md) — possibly the same claim (merge candidate)
 - [First-time GTAs who completed the preparation course receive higher student evaluation ratings than unprepared GTAs, significant in nine of twelve categories](prep-course-higher-student-evaluations.md) — related

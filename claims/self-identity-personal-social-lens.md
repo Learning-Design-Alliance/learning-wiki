@@ -46,6 +46,6 @@ Qualitative analysis of coded open-ended explanations of the single-item physics
 
 
 ## Related Claims
-- [Most surveyed women report mid-to-high physics identity, and identity level is not significantly related to year in school](physics-identity-distribution-not-year-related.md) — related
+- Most surveyed women report mid-to-high physics identity, and identity level is not significantly related to year in school — related
 - [Students describe interest unconditionally when defining a physics person but attach negative qualifiers to their own interest, and describe academic aptitude twice as often for a physics person as for themselves](self-versus-physics-person-contrast.md) — related
 - [Qualitative research shows marginalized students' sense of belonging depends on maintaining connections to their valued identities at school (self-concept fit)](self-concept-fit-qualitative-belonging.md) — related

@@ -49,6 +49,6 @@ Quasi-experimental t-test comparison of post-test scores between the experimenta
 - [Animation-supported 5E instruction produced significantly higher retention scores than the current programme five weeks after implementation](animation-5e-higher-retention-scores.md) — related
 - [The animation-assisted 5E application produced a significant pre-to-post attitude change in the experimental group while the control group's attitudes did not change](animation-5e-attitude-change-experimental-only.md) — related
 - [Students overwhelmingly reported that animation use positively affected their grammar success, citing permanence, repetition, understanding, interest and participation](students-report-animation-aided-success.md) — related
-- [Pre-test comparison showed no significant difference between experimental and control groups before implementation](pretest-no-difference-groups.md) — related
+- Pre-test comparison showed no significant difference between experimental and control groups before implementation — related
 - [Jigsaw I produced no significant difference in grammar success scores compared with conventional teacher-centered teaching in grade-8 Turkish grammar](jigsaw-i-no-success-difference-turkish-grammar.md) — related
 - [Students' views on the animated 5E activities clustered around active learning, motivation and enjoyment, with time demands as the main disadvantage](student-views-animated-5e-advantages.md) — related

@@ -47,6 +47,6 @@ Theoretical argument advanced by logical deduction in this perspective study, us
 ## Related Claims
 - [GenAI-enabled relief from content delivery is argued to set off a chain reaction addressing resistance to change, insufficient resources, overreliance on standardized testing, and practitioner-expertise gaps](genai-chain-reaction-secondary-challenges.md) — related
 - [The educational value of GAI is contingent on pedagogical integration, not on the technology itself](gai-value-contingent-on-pedagogical-integration.md) — a broader claim this one bears on
-- [GenAI is reframed from a threat to academic integrity into a catalyst for more equitable assessment](genai-reframed-integrity-threat-to-equity-catalyst.md) — related
+- GenAI is reframed from a threat to academic integrity into a catalyst for more equitable assessment — related
 - [Reviewed literature identifies personalisation, adaptive support, rapid feedback, and teacher-facing automation as recurring pedagogical opportunities of AI in mathematics education](ai-math-pedagogical-opportunities-personalisation-feedback.md) — related
 - [LLMs act as catalysts for collaboration by aiding idea generation, organization and peer feedback, and by democratizing access to knowledge in large-class settings](llms-catalyze-collaboration-idea-generation-peer-feedback.md) — related

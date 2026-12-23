@@ -46,8 +46,8 @@ Four-week smartphone log comparison of app use time between elite (n = 37) and g
 
 
 ## Related Claims
-- [Serious app use time correlates with novelty seeking, reward dependence, and self-transcendence, with the pattern stronger in the elite group](serious-app-time-tci-correlations.md) — related
-- [TCI traits and serious app use time predict elite student group membership in hierarchical logistic regression](tci-serious-apps-predict-elite-group.md) — related
+- Serious app use time correlates with novelty seeking, reward dependence, and self-transcendence, with the pattern stronger in the elite group — related
+- TCI traits and serious app use time predict elite student group membership in hierarchical logistic regression — related
 - [Elite sports students score higher than general students on novelty seeking, reward dependence, persistence, self-directedness, and self-transcendence](elite-sports-students-higher-tci-scores.md) — related
 - [Path analysis links TCI traits to serious app use and serious app use to both theoretical and sports performance](path-analysis-tci-serious-app-performance.md) — related
 - [Serious apps are the third most frequently used category more often among elite than general students](serious-apps-third-choice-elite.md) — related

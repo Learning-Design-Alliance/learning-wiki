@@ -47,5 +47,5 @@ Perception-section regional comparison in the 258-resident survey, tested with t
 
 ## Related Claims
 - [About half of surveyed Italian ObGyn residents demonstrate insufficient knowledge of women's nutrition across life stages](italian-obgyn-residents-insufficient-nutrition-knowledge.md) — related
-- [Smoking status and practicing in Southern Italy are associated with insufficient nutrition knowledge among surveyed residents](smoking-southern-italy-linked-insufficient-nutrition-knowledge.md) — related
+- Smoking status and practicing in Southern Italy are associated with insufficient nutrition knowledge among surveyed residents — related
 - [Most surveyed ObGyn residents report insufficient curriculum time for women's nutrition and would value training on the topic](residents-report-insufficient-nutrition-curriculum-time.md) — related

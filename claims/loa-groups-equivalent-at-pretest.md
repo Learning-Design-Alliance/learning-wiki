@@ -64,7 +64,7 @@ Independent-samples t-test on speaking pretest scores; the article prints a "neg
 
 
 ## Related Claims
-- [Experimental and control groups did not differ significantly on the ESP reading pretest](esp-pictorial-pretest-no-difference.md) — related
+- Experimental and control groups did not differ significantly on the ESP reading pretest — related
 - [Pre-treatment reading comprehension of the two groups was statistically equivalent (Levene sig. 0.247; F = 3.959, sig. 0.051)](circ-pretest-groups-equivalent-homogeneity.md) — related
 - [Learning-oriented assessment significantly improves Iranian EFL learners' speaking performance compared with traditional assessment (d = 1.49)](loa-improves-efl-speaking-performance-iran.md) — a broader claim this one bears on
 - [Baseline pretest scores did not differ significantly between the experimental and control groups](proteus-study-baseline-pretest-equivalence.md) — related

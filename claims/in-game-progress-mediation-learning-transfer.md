@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Deepti Bora 2025: no comparison group; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Path analysis within the Phonics+GL group showed in-game progress carried indirect effects of both attendance at phonics lessons and pre-test skills onto post-test literacy outcomes. [→ Deepti Bora 2025](#deepti-bora-2025)

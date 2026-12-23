@@ -57,7 +57,7 @@ Findings from the developmental evaluation's triangulated survey, interview, foc
 - [Strong relational trust and cooperative adult effort distinguish improving schools from schools with flat or declining test scores](relational-trust-linked-school-improvement.md) — related
 - [Families appreciated school engagement efforts, but some family and community members expressed dissatisfaction with their inclusion in school governance](family-engagement-appreciation-governance-dissatisfaction.md) — related
 - [Families particularly valued meeting education staff early, familiarizing themselves with school layout and routines, and building social connections with other families](transition-program-valued-early-staff-contact-routines-social-connections.md) — related
-- [Learning in virtual communities ranges across many settings, requiring connective ethnography and analysis at multiple units of analysis](virtual-community-learning-multiple-units-of-analysis.md) — related
+- Learning in virtual communities ranges across many settings, requiring connective ethnography and analysis at multiple units of analysis — related
 - [Trainees valued grief training activities involving reflection, debriefing with peers and the direct involvement of bereaved caregivers](trainees-value-reflective-and-bereaved-caregiver-involvement.md) — related
 - [Adult family members of included children reported improved expectations, family activities, and social outcomes, with 71% reporting regular best-friend play and visitation](family-quality-of-life-inclusive-placement.md) — related
 - Action research created opportunities for teachers to become more complete members of their communities of practice — related

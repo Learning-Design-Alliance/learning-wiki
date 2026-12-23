@@ -46,6 +46,6 @@ Within-group paired comparison in the same quasi-experimental study; both teachi
 
 ## Related Claims
 - [Concept map teaching produced higher student satisfaction than lecture in puerperal sepsis education of midwifery students](concept-map-higher-satisfaction-puerperal-sepsis.md) — related
-- [Before teaching, lecture and concept map groups did not differ significantly in puerperal sepsis learning scores](no-pretest-difference-lecture-concept-map.md) — related
+- Before teaching, lecture and concept map groups did not differ significantly in puerperal sepsis learning scores — related
 - [Both role playing and lecture significantly increased nursing students' knowledge and attitude within their own groups](both-methods-increase-triage-knowledge-attitude-within-group.md) — related
 - [Within the task-based group, technical vocabulary scores rose significantly from pre-test to post-test](tblt-group-prepost-vocabulary-gain.md) — related

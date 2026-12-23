@@ -45,5 +45,5 @@ Theoretical argument in the Fairness of Opportunity section: because talents are
 
 
 ## Related Claims
-- [Fairness of treatment merely propagates the fairness or unfairness of pre-existing rules and is inapplicable to exam design as a whole](fairness-of-treatment-propagates-rules.md) — related
+- Fairness of treatment merely propagates the fairness or unfairness of pre-existing rules and is inapplicable to exam design as a whole — related
 - [Bounded data (scale limits) naturally lead to overestimation by lower performers and underestimation by higher performers, a statistical constraint on interpreting the Dunning-Kruger effect](bounded-data-scale-limits-over-underestimation.md) — related

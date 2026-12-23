@@ -84,7 +84,7 @@ The survey's treatment and prevention items found "most participants did not kno
 
 
 ## Related Claims
-- [All surveyed primary care physicians had heard of Mpox, with medical school lectures and social media each reported by 23.8% as information sources](mpox-universal-awareness-information-sources-nw-nigeria.md) — related
+- All surveyed primary care physicians had heard of Mpox, with medical school lectures and social media each reported by 23.8% as information sources — related
 - [Only 5.8% of surveyed primary care physicians in north-western Nigeria had good knowledge of Mpox, with 94.2% classified as having inadequate knowledge](mpox-good-knowledge-5-8-percent-nw-nigeria-physicians.md) — a narrower finding that bears on this claim
 - [Prior Mpox training and participants' age were not significantly associated with Mpox knowledge scores in this survey](mpox-training-and-age-not-significant-knowledge-association.md) — related
 - [Higher mean Mpox knowledge scores were significantly associated with ≥10 years of practice, employment cadre, and prior involvement in Mpox diagnosis or management](mpox-knowledge-experience-cadre-involvement-associations.md) — related

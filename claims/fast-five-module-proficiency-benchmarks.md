@@ -48,5 +48,5 @@ Observational benchmarking study of 40 sports medicine fellowship–trained facu
 
 ## Related Claims
 - [Dominant-nondominant hand performance differed significantly on Ring Transfer, Maze, and Suture Passing but not on Probing or Meniscectomy among expert faculty](expert-hand-asymmetry-varies-by-fast-module.md) — related
-- [The benchmarking cohort comprised 40 male, mostly right-handed sports medicine fellowship–trained faculty averaging 10.5 years in practice and 277 arthroscopic cases per year](fast-benchmark-cohort-40-faculty.md) — related
+- The benchmarking cohort comprised 40 male, mostly right-handed sports medicine fellowship–trained faculty averaging 10.5 years in practice and 277 arthroscopic cases per year — related
 - [The FAST benchmarks are module-specific reference values from different expert cohorts and are not curriculum-level proficiency standards](fast-benchmarks-module-specific-not-curriculum-level.md) — related

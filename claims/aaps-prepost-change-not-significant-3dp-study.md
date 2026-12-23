@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Monroy-Peláez ÁR 2025: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i?` A paired t-test found no statistically significant difference between pre-survey and post-survey AAPS scores. [→ Monroy-Peláez ÁR 2025](#monroy-pelaez-ar-2025)

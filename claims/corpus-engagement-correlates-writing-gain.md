@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Li H and Zhu J 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` Corpus query frequency correlated with writing score gain at r = 0.57 (p < 0.01), with regression beta 0.61 and partial r 0.52. [→ Li H and Zhu J 2026](#li-h-and-zhu-j-2026)

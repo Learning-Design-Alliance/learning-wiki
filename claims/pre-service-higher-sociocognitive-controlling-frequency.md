@@ -48,5 +48,5 @@ Descriptive frequency analysis of 25.7 h of video from 22 groups (11 pre-service
 ## Related Claims
 - [In-service teachers used motivational regulation significantly more frequently than pre-service teachers during collaborative problem-solving](in-service-higher-motivational-regulation-frequency.md) — related
 - [In-service teachers more often followed socioemotional challenges with monitoring, and the groups differed in recurrent self-loops of controlling versus monitoring](in-service-socioemotional-monitoring-and-self-loops.md) — related
-- [Most coding categories showed no statistically significant frequency differences between pre-service and in-service teachers](no-frequency-differences-remaining-categories.md) — reports the opposite
+- Most coding categories showed no statistically significant frequency differences between pre-service and in-service teachers — reports the opposite
 - [Pre-service teachers showed stronger sequential transitions linking controlling with monitoring and planning, while in-service teachers more often followed sociocognitive challenges with monitoring](pre-service-controlling-monitoring-planning-sequences.md) — related

@@ -45,4 +45,4 @@ Retrospective publication audit by the program organizers of articles listing pr
 
 
 ## Related Claims
-- [IAYC alumni in full-time astronomy careers show higher first-author paper and citation rates than comparison groups of astronomers, in a small non-equivalent sample](iayc-alumni-bibliometric-comparison.md) — related
+- IAYC alumni in full-time astronomy careers show higher first-author paper and citation rates than comparison groups of astronomers, in a small non-equivalent sample — related

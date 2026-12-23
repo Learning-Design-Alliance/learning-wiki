@@ -67,7 +67,7 @@ Authors' interpretation in the Discussion of the low amount of negative and cons
 ## Related Claims
 - [Preclerkship narrative comments on clinical skills were overwhelmingly positive, with 90.6% of analysis units positive](preclerkship-narrative-comments-overwhelmingly-positive.md) — possibly the same claim (merge candidate)
 - [Experienced supervisors can discriminate between trainees based on narrative MSF reports, with reports of concerning trainees containing significantly more negative and constructive comments](narrative-msf-discriminating-capacity.md) — related
-- [GPT4-coded sentiment of students' open-ended general feedback about the intervention was overwhelmingly positive](positive-sentiment-open-ended-feedback.md) — related
+- GPT4-coded sentiment of students' open-ended general feedback about the intervention was overwhelmingly positive — related
 - [Quality of written MSF feedback comments varies widely, with a substantial portion lacking actionable information and global judgements predominating](msf-written-comments-quality-varies-actionability-limited.md) — related
 - [Negative narrative comments were nearly absent in knowledge, cognitive processes, and general comments, with similar percentages for attitude and clinical reasoning](negative-narrative-comments-nearly-absent-knowledge-general.md) — related
 - [No specific number of respondents needed for reliable narrative MSF could be defined; feedback detail matters more than assessor count](narrative-msf-respondents-needed-undefined.md) — related

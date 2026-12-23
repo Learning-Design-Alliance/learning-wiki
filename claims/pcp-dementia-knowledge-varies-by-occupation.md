@@ -48,4 +48,4 @@ Descriptive comparison across the four occupational groups in the cross-sectiona
 - [Prior experience providing dementia care is associated with higher PPV, and GPs with experience score higher on dementia-care skills](dementia-care-experience-ppv-skills.md) — related
 - [Dementia knowledge differs significantly by professional group, with medical staff scoring highest and support staff lowest](professional-group-differences-dementia-knowledge.md) — related
 - [Medical professionals show significantly higher Alzheimer's disease knowledge than pharmacy, nursing, and allied health professionals](medicine-higher-adks-than-other-professions-jeddah.md) — related
-- [Higher dementia-care skills scores are associated with a higher positive rate of dementia screening](skills-associated-higher-positive-screening-rate.md) — related
+- Higher dementia-care skills scores are associated with a higher positive rate of dementia screening — related

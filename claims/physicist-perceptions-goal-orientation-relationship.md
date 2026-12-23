@@ -45,10 +45,10 @@ Interview-based phenomenographic study of 21 upper-level physics students; the a
 
 
 ## Related Claims
-- [Most reinterviewed students shifted their perception category over three to six semesters](five-of-seven-students-transitioned-perception-categories.md) — related
+- Most reinterviewed students shifted their perception category over three to six semesters — related
 - [Upper-level physics students hold four qualitatively different perceptions of what it means to be a physicist](four-categories-perceptions-of-physicists.md) — related
 - [Students who gained undergraduate research experience shifted toward research-centered perceptions of being a physicist](undergraduate-research-shifts-perceptions-toward-research.md) — related
-- [Students' perceptions of physicists differ in the importance they place on doing research as defining a physicist](research-importance-varies-perceptions-physicist.md) — related
-- [Students' perceptions of being a physicist cluster around research, mindset differences, and exclusivity of accomplishments](three-themes-research-mindset-exclusivity.md) — related
-- [Most students emphasized research as important to being a physicist, which the authors attribute to the studied university's messaging](majority-research-emphasis-university-context.md) — related
+- Students' perceptions of physicists differ in the importance they place on doing research as defining a physicist — related
+- Students' perceptions of being a physicist cluster around research, mindset differences, and exclusivity of accomplishments — related
+- Most students emphasized research as important to being a physicist, which the authors attribute to the studied university's messaging — related
 - [Prioritizing performance goals and grades over mastery orients students toward test performance at the expense of authentic understanding](grade-focus-trivializes-learning-hpe.md) — related

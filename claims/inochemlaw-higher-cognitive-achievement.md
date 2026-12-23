@@ -47,7 +47,7 @@ Quasi-experiment with two purposively selected grade-12 classes (n=30 each) at a
 ## Related Claims
 - [Existing conventional chemistry laboratory workbooks fell short of BSNP feasibility standards and lacked project-based learning, laboratory skills content and daily-life applications](conchemlaw-needs-analysis-shortcomings.md) — related
 - [Students using InoChemLaW showed higher character-chemistry psychomotor skills than students using ConChemLaW, with a significant difference](inochemlaw-higher-psychomotor-skills.md) — related
-- [Before instruction, the experimental and control classes did not differ significantly in prior academic ability on the pre-test](inochemlaw-pretest-equivalence.md) — related
+- Before instruction, the experimental and control classes did not differ significantly in prior academic ability on the pre-test — related
 - [Using ChatGPT during technology learning produces significantly higher post-test learning outcomes than conventional learning in a quasi-experiment of two classes of 31 students](chatgpt-technology-learning-higher-outcomes.md) — a broader claim this one bears on
 - [Multimedia application is more effective than conventional media for sixth-semester students' listening comprehension, per a t-test comparison](multimedia-more-effective-than-conventional-media-listening.md) — a broader claim this one bears on
 - [The literary sociology learning model with CSQ approach yields higher post-test achievement than the conventional learning model](csq-model-more-effective-than-conventional.md) — a broader claim this one bears on

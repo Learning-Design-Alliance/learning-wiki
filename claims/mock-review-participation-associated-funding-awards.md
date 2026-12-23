@@ -51,4 +51,4 @@ Observational percentage comparison within the first NRMN-SETH cohort, in which 
 - [Eligibility for NIH loan repayment is associated with higher recruitment success of biomedical researchers](loan-repayment-eligibility-higher-recruitment-success.md) — related
 - [Students under the flexible compulsory course participated in more research projects and received more research awards than elective-course students](cdbrc-more-research-achievements.md) — related
 - [Participation in NIH loan repayment programs is associated with longer stays at the NIH and in research careers](loan-repayment-participation-longer-research-stays.md) — related
-- [Faculty success rates in the coaching program exceeded national NIH benchmarks for R01-equivalent and K awards](faculty-success-exceeds-nih-benchmarks.md) — related
+- Faculty success rates in the coaching program exceeded national NIH benchmarks for R01-equivalent and K awards — related

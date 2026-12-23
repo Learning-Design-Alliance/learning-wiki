@@ -47,7 +47,7 @@ Independent t-test comparing post-test scores of 9 control and 12 intervention G
 ## Related Claims
 - [A dermatology E-learning programme produced a significant pre-to-post knowledge gain in GP residents (Cohen's d = 0.51)](elearning-significant-prepost-knowledge-gain-gp-residents.md) — related
 - Before instruction, the jigsaw and traditional groups were equivalent on prior knowledge, unit pre-test, and prior grades — related
-- [The intervention and control groups did not differ significantly in knowledge before the intervention](no-baseline-knowledge-difference-groups.md) — related
+- The intervention and control groups did not differ significantly in knowledge before the intervention — related
 - [Experimental and control groups did not differ significantly in pre-test science achievement before the intervention](7e-study-pretest-equivalence.md) — related
 - [Experimental and control groups were statistically equivalent in ICT knowledge before the intervention](groups-equivalent-pretest-tpack.md) — related
 - [The four groups were equivalent in prior science knowledge before the intervention](gpa-study-pretest-equivalence.md) — related

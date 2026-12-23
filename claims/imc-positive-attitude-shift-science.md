@@ -46,7 +46,7 @@ Survey 1 of former IMC participants asked via free-text question Q1.7 whether th
 
 ## Related Claims
 - [Among fans, influence of IMC on career decision shows a hint of anti-correlation with pre-existing ambition, with ambivalent respondents nudged towards particle physics](imc-anticorrelation-ambition-influence-fans.md) — related
-- [Slightly more than half of former Masterclass participants work outside science and R&D, while STEM-related careers prevail overall](imc-fans-majority-outside-science-rd.md) — related
+- Slightly more than half of former Masterclass participants work outside science and R&D, while STEM-related careers prevail overall — related
 - [The shift in interest in CERN and particle physics among former participants is less pronounced than the attitude shift](imc-interest-cern-less-pronounced.md) — related
 - [Positive attitude shift and interest in CERN are more pronounced among respondents working in science or R&D](imc-attitude-stronger-science-rd-respondents.md) — related
 - [The authors conclude Masterclasses have a nudging effect on participants open to a scientific career and function as cultural transfer beyond particle physics](imc-nudging-effect-and-cultural-transfer.md) — a broader claim this one bears on

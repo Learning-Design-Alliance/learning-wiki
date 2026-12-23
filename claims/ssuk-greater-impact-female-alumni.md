@@ -85,7 +85,7 @@ Self-reported skill gains by gender from the alumni survey. The article reports 
 ## Related Claims
 - [SSUK added value to higher education choices regardless of school background, with non-selectively schooled alumni reporting slightly higher benefit](ssuk-adds-value-regardless-school-background.md) — related
 - [Alumni most commonly reported gains in knowledge and understanding of space (87%), social confidence (83%) and teamwork (71%), with networking the most-cited career benefit](ssuk-skills-knowledge-social-confidence-teamwork.md) — related
-- [SSUK strongly encouraged alumni to pursue physics-related degrees, with 61% of respondents studying physics-related subjects versus 4.1% of UK students nationally](ssuk-strongly-encouraged-physics-degrees.md) — related
-- [SSUK alumni are well represented in STEM and space careers, and 75% of alumni in STEM said SSUK encouraged them to do outreach](ssuk-alumni-stem-space-careers-outreach.md) — related
+- SSUK strongly encouraged alumni to pursue physics-related degrees, with 61% of respondents studying physics-related subjects versus 4.1% of UK students nationally — related
+- SSUK alumni are well represented in STEM and space careers, and 75% of alumni in STEM said SSUK encouraged them to do outreach — related
 - [SSUK alumni rate the programme 4.96 out of 5 when asked whether they would recommend it to young people interested in space](ssuk-alumni-recommend-4-96-out-of-5.md) — related
 - [When conditioned on interest in physics outside school, male and female students' answers about wanting to be a scientist become very similar](masterclass-career-gap-conditional-on-physics-interest.md) — related

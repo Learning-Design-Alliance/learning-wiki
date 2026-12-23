@@ -46,7 +46,7 @@ Analysis of the annual Kansas MTSS School Survey (Table 1 and Figure 1) shows sc
 
 
 ## Related Claims
-- [Nearly half of Kansas public schools and two-thirds of districts have participated in formal MTSS training](kansas-mtss-half-schools-trained.md) — related
+- Nearly half of Kansas public schools and two-thirds of districts have participated in formal MTSS training — related
 - [Kansas schools moved from exploration to initial implementation of MTSS between 2012 and 2014, while full implementation stayed near 8%](kansas-mtss-schools-advance-implementation-stages.md) — a narrower finding that bears on this claim
 - [Schools with formal fidelity-monitoring processes achieved stronger MTSS implementation, and full implementers share leadership, professional development, and integration characteristics](kansas-mtss-fidelity-monitoring-stronger-implementation.md) — related
 - [Schools implementing MTSS demonstrate the framework's hallmarks, including stronger collaboration, data use, and aligned improvement initiatives](kansas-mtss-strong-implementation-hallmarks.md) — related

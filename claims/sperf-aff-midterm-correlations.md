@@ -46,5 +46,5 @@ Scatter plot and Pearson correlation analysis of SPerf, Aff and MidTerm (Figure 
 
 ## Related Claims
 - [Midterm exam score significantly predicts science literacy course performance in both two-level and three-level multilevel models](midterm-exam-predicts-science-literacy-performance.md) — related
-- [Models adding midterm exam and affective attribute give the lowest AIC fit at both two-level (model 5) and three-level (model 6) specifications](best-fit-models-midterm-affective-aic.md) — related
+- Models adding midterm exam and affective attribute give the lowest AIC fit at both two-level (model 5) and three-level (model 6) specifications — related
 - [Affective attribute (SLA-MB) significantly predicts science literacy performance even though it shows no significant department or faculty mean differences](affective-attribute-predicts-science-literacy.md) — related

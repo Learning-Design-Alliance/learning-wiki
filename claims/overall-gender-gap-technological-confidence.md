@@ -96,14 +96,14 @@ Independent samples t-test with Welch's correction on the survey's gender-based 
 - [No statistically significant post-test gender differences emerged on any psychological variable, with only small tendencies favoring females on some measures](no-posttest-gender-differences-psychological-variables.md) — reports the opposite
 - [Males scored significantly lower than females on skills scores one year after implementation, independent of other factors](males-lower-one-year-skill-scores.md) — related
 - [In AI-mediated active learning, female EFL students show higher engagement and greater improvement than male students](ai-active-learning-gender-engagement-females.md) — related
-- [Female final-year nursing students scored higher than male students on both competence and (reversed) error tendency (Partial η² = 0.143)](gender-differences-competence-error-tendency.md) — related
+- Female final-year nursing students scored higher than male students on both competence and (reversed) error tendency (Partial η² = 0.143) — related
 - [Gender differences appear in academic self-efficacy and buoyancy but not in mathematics performance, and age shows no differences](gender-differences-ase-ab-not-math.md) — related
 - [Only course repetition, among demographic variables, is significantly associated with lower ATSHWS scores](course-repetition-lower-atshws-scores.md) — related
 - [Gender differences in statistics engagement favor female students in clinical application and method familiarity, with all comparisons significant at p < 0.05](gender-differences-statistics-engagement-medical-students.md) — reports the opposite
 - [Male students reported higher perceived skill improvements and more favorable domain scores than female students across all journal club domains](journal-club-gender-differences-self-reported.md) — related
 - [Gender disparity in emergency self-efficacy favors males, but the behavioral capability difference is not statistically significant](gender-gap-emergency-self-efficacy-not-capability.md) — related
 - [A pretest gender gap in self-efficacy (males higher) was no longer significant after hybrid simulation-based training](hybrid-sbt-closes-pretest-gender-gap-in-self-efficacy.md) — related
-- [No statistically significant gender differences in academic performance, perceived stress, or chronotype in this sample](no-gender-differences-chronotype-stress-performance.md) — reports the opposite
+- No statistically significant gender differences in academic performance, perceived stress, or chronotype in this sample — reports the opposite
 - [Male students report higher innovativeness, academic resilience, and academic performance than female students, with only a small gender gap in DL self-efficacy](gender-differences-innovation-resilience-performance.md) — related
 - [Students' individual background of gender and academic level significantly positively affects both knowledge and experiential dHealth competences](individual-background-dhealth-competences.md) — related
 - [Second-year residents reported the highest work stress and lowest resilience, competency increased with training progress, and males reported more work stress but higher resilience and competency than females](residency-year-and-gender-differences-radiology-residents.md) — related

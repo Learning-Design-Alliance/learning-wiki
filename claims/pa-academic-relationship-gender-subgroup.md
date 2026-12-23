@@ -46,9 +46,9 @@ Multigroup SEM analysis of Model 2 by gender (boys n = 300, girls n = 301) in th
 
 ## Related Claims
 - [Cognition partially mediates the physical activity–academic performance association, which weakens but remains significant when cognition is included](cognition-partially-mediates-pa-academic-performance.md) — related
-- [Greater in-school sedentary time is linked to higher GPA among girls but not boys, and this gender difference was statistically significant](st-gpa-girls-positive.md) — related
+- Greater in-school sedentary time is linked to higher GPA among girls but not boys, and this gender difference was statistically significant — related
 - [Gender-specific PA characteristics predict academic competence: PA frequency for girls and sports club participation for boys](gender-specific-pa-predictors-academic-competence.md) — related
 - [Higher in-school MVPA is associated with higher GPA among boys, with no significant association among girls](mvpa-gpa-boys-positive.md) — related
-- [Girls outperform boys in academic achievement and executive functioning across all three physical activity groups in this sample](girls-outperform-boys-all-pa-groups.md) — related
+- Girls outperform boys in academic achievement and executive functioning across all three physical activity groups in this sample — related
 - [Meeting the PA guideline is associated with above-average achievement in both genders, but with no academic burden only in girls](mvpa-achievement-burden-gender-moderation.md) — related
 - [Physical activity is directly and positively associated with academic performance in primary school children (standardised coefficient = 0.225)](pa-directly-associated-academic-performance-children.md) — related

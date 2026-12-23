@@ -56,10 +56,10 @@ Scoping review synthesis of 13 peer-reviewed empirical studies on Pepper in form
 - Empirical studies predominate in the corpus but mostly employ small or moderate samples (median 43.0 participants) — related
 - Experimental, quasi-experimental, machine-learning, mixed-methods and survey designs dominate research assessing AI's impact on engagement and satisfaction — related
 - Special issue findings are soft: small-scale case studies limit generalizability — related
-- [Research on AI support for EL literacy remains limited, narrow in scope, and lacking for diverse EL subgroups](ai-el-literacy-research-gaps.md) — a broader claim this one bears on
+- Research on AI support for EL literacy remains limited, narrow in scope, and lacking for diverse EL subgroups — a broader claim this one bears on
 - [Robot-assisted language learning is a rapidly developing field with increasing implementation of robots as language tutors](rall-field-rapid-development.md) — related
 - The evidence base is dominated by US studies and quantitative designs, with sample sizes ranging from one teacher to 53 schools and 1,323 teachers — related
 - ITS authoring tool research is concentrated in academic settings, and 45.45% of included papers conducted empirical studies while illustrative scenarios were the most common method — related
 - [Contrary to similar research, an asocial robot produced higher learning gains than a more social robot in a tutoring study](asocial-robot-higher-learning-gains.md) — related
 - Most empirical studies adopted a quantitative research approach — related
-- [Pedagogical-agent research is dominated by higher-education learners, with few studies of children or adults](pa-research-dominated-by-higher-education.md) — related
+- Pedagogical-agent research is dominated by higher-education learners, with few studies of children or adults — related

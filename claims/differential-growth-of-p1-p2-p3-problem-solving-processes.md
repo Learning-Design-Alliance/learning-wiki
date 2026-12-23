@@ -84,5 +84,5 @@ Group-level ratings showed that "While P3 showed a stable trend between Task 2 a
 
 ## Related Claims
 - [Problem Solving Improves Across Five Interdisciplinary Tasks](problem-solving-improves-across-five-interdisciplinary-tasks.md)
-- [Problem-solving level changes differed across student groups, with Group 1's understanding-and-representation scores showing a significant decline from Task 3 to Task 4 while Groups 2 and 3 changed less significantly](group-level-p1-fluctuation-across-tasks.md) — related
+- Problem-solving level changes differed across student groups, with Group 1's understanding-and-representation scores showing a significant decline from Task 3 to Task 4 while Groups 2 and 3 changed less significantly — related
 - [Growth trajectories differed by condition: week-journal gains rose slowly, SRSD-based groups accelerated steadily, and the comparison group showed no upward trend](condition-specific-writing-growth-trajectories.md) — related

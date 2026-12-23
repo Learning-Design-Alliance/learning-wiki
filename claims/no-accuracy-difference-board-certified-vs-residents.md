@@ -49,7 +49,7 @@ Quasi-experimental comparison of 15 board certified internists and 10 residents 
 - [Leading-diagnosis accuracy and treatment-plan accuracy were not significantly correlated in either physician group](diagnostic-therapeutic-accuracy-uncorrelated.md) — related
 - [Quality of supporting data correlated with diagnosis and treatment scores in board certified internists but not in residents](supporting-data-correlates-diagnosis-treatment-board-certified-only.md) — related
 - [Diagnostic accuracy varied by case, lowest for the HIV case with English as a second language and highest for the diabetes case with both contextual factors](case-contextual-factor-accuracy-variation.md) — related
-- [Residents reported significantly higher self-rated sleepiness and burnout than board certified internists](residents-higher-sleepiness-burnout-contextual-factors.md) — related
+- Residents reported significantly higher self-rated sleepiness and burnout than board certified internists — related
 - [In both groups the proportion achieving a correct treatment plan exceeded the proportion achieving a correct leading diagnosis in most cases](treatment-plan-accuracy-exceeds-diagnosis-accuracy.md) — related
 - [The authors propose residents may be less susceptible to contextual factors, counterbalancing their less-developed illness scripts](residents-possibly-less-susceptible-contextual-factors.md) — related
 - [Post-patient encounter form completion correlates with assessment scores, so PPEF scores were not compared between groups](ppef-completion-correlates-with-proficiency.md) — related

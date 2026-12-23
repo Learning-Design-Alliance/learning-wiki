@@ -49,7 +49,7 @@ A researcher-developed UEQ administered to the intervention group post-intervent
 - [Students valued VSP convenience but rated realism and feedback value below human standardized patients](vsp-student-feedback-convenience-high-realism-low.md) — related
 - [Participants rate SOPHIE's actionable feedback highest among system features, above avatar realism](sophie-actionable-feedback-highest-rated-feature.md) — related
 - [User experience favored attractiveness, stimulation, and novelty, but IPQ involvement was unsatisfactory and realism only satisfactory](ncpr-vr-ueq-ipq-profile.md) — related
-- [Users rated the GenAI simulator positively for future utility, feedback quality and recommendation, while ratings for resemblance to human interaction were moderate](genai-simulator-user-experience-ratings.md) — related
+- Users rated the GenAI simulator positively for future utility, feedback quality and recommendation, while ratings for resemblance to human interaction were moderate — related
 - [The simulator receives particularly high ratings for visual realism (mean 4.14) and educational interest (mean 4.48)](high-visual-realism-and-educational-interest-ratings.md) — related
 - [Informal programming learners rated the storytelling-centric system's overall user experience slightly positively on the UEQ-S](storytelling-system-ueq-s-slightly-positive.md) — related
 - [Students perceived the AI simulation positively, particularly valuing feedback and guided reasoning while noting realism limitations](positive-perception-feedback-reasoning-realism-limits.md) — related

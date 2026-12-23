@@ -45,5 +45,5 @@ The authors' school-based pilot research on the four customized models. The arti
 
 
 ## Related Claims
-- [Students reported that the computer models enabled self-directed inquiry learning at a suitable pace](ejs-simulations-enable-self-directed-inquiry.md) — related
-- [Students found learning with the computer models fun, interesting and extending beyond the syllabus, and expressed appreciation](ejs-simulations-fun-beyond-syllabus-appreciation.md) — related
+- Students reported that the computer models enabled self-directed inquiry learning at a suitable pace — related
+- Students found learning with the computer models fun, interesting and extending beyond the syllabus, and expressed appreciation — related

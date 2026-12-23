@@ -45,7 +45,7 @@ Paired-sample t-tests compared pre- and post-treatment free reading for each gro
 
 
 ## Related Claims
-- [Groups did not differ in pre-treatment reading amount or RSE](pre-treatment-groups-equivalent.md) — related
+- Groups did not differ in pre-treatment reading amount or RSE — related
 - [Weekly word-targets increased reading amount during treatment more than SSR or verbal encouragement in Japanese EFL learners](word-targets-increase-treatment-reading-amount.md) — related
 - [Word-targets produced the only significant increase in reading self-efficacy](word-targets-increase-reading-self-efficacy.md) — related
 - [Short in-class SSR may not increase out-of-class reading for learners lacking intrinsic motivation](short-ssr-limited-out-of-class-reading.md) — related

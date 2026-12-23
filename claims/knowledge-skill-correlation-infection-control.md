@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Rumeysa Yildiz · Nigar Ünlüsoy Dinçer 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i1` Post-intervention knowledge scores showed weak-to-moderate positive correlations with the four skill scores; after Bonferroni adjustment, only the correlation with PPE use (ρ = 0.31, p = 0.006) remained significant. [→ Rumeysa Yildiz · Nigar Ünlüsoy Dinçer 2026](#rumeysa-yildiz-nigar-unlusoy-dincer-2026)

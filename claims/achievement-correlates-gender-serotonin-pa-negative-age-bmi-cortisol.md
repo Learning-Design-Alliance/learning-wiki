@@ -46,7 +46,7 @@ Stepwise linear regression with multicollinearity screening (VIF ≤ 5) on the 1
 
 ## Related Claims
 - [Physical activity, demographic parameters and stress-related hormones explain around 61.9–77.9% of academic performance and executive functioning variation, especially in females](regression-model-explains-619-779-percent-variance.md) — related
-- [Physically active girls show higher serotonin and lower cortisol than boys of the same PA group](active-girls-higher-serotonin-lower-cortisol.md) — related
+- Physically active girls show higher serotonin and lower cortisol than boys of the same PA group — related
 - [Moderate and active physical activity are associated with lower salivary cortisol and higher serum serotonin in adolescents](pa-associated-lower-cortisol-higher-serotonin.md) — related
 - [Physical activity and sleep quality independently predict GPA after adjusting for age and BMI, whereas BMI does not](pa-sleep-independent-gpa-predictors-regression.md) — reports the opposite
 - [The Overall achievement model was significant, with EF deficits negative and physical activity and female gender positive (F(3169) = 19.65, p ≤ 0.001)](overall-aa-model-significant-three-variables.md) — related

@@ -48,7 +48,7 @@ Chi-squared comparison across professional groups in the Results section; post h
 ## Related Claims
 
 - [Training sources differed by profession: nurses reported more school and orientation training; attending physicians more conferences and course programs](ot-training-sources-differ-by-profession.md) — related
-- [Most participants believed oxygen therapy training is necessary, with no significant difference between nurses and physicians](ot-training-perceived-necessary-majority.md) — related
+- Most participants believed oxygen therapy training is necessary, with no significant difference between nurses and physicians — related
 - [Healthcare professionals at a Somali tertiary hospital show predominantly poor knowledge of oxygen therapy technical parameters for non-intubated patients](poor-ot-knowledge-somalia-tertiary-hospital.md) — related
 - [All participants scored at the poor level on flow values for 100% FiO2 via face masks and nasal cannulas and key patient monitoring parameters](floor-effect-flow-fio2-monitoring-parameters.md)
 - [Nurses' excellent oxygen-therapy knowledge rose from 5.7% pre-intervention to 34.4% post-intervention after a standardized-protocol training program, in one uncontrolled pre-post study](oxygen-protocol-training-improves-nurse-knowledge.md) — related

@@ -46,11 +46,11 @@ Chi-square analysis of the interaction between problem difficulty (easy, medium,
 
 ## Related Claims
 
-- [Four visual patterns of moment-by-moment learning curves occur in grade-five arithmetic practice with an ALT, with immediate peaks most frequent and single spikes absent.](four-mbmlc-patterns-alt-arithmetic.md) — related
+- Four visual patterns of moment-by-moment learning curves occur in grade-five arithmetic practice with an ALT, with immediate peaks most frequent and single spikes absent. — related
 - [Transfer score was significantly predicted by the count of moment-by-moment learning curve forms, with separated multiple spikes negatively impacting transfer.](mbmlc-counts-predict-transfer.md) — related
-- [Accuracy differs significantly across moment-by-moment learning curve forms, with immediate drop highest and a downward trend in attempt accuracy as curve complexity increases.](mbmlc-forms-accuracy-differences.md) — related
+- Accuracy differs significantly across moment-by-moment learning curve forms, with immediate drop highest and a downward trend in attempt accuracy as curve complexity increases. — related
 - [Students learned significantly over the four lessons, and learning outcomes differed by curve form: immediate drop reflected high prior knowledge with low gain, while immediate peak showed the highest gain.](mbmlc-forms-learning-differences.md) — related
-- [Effort (unique problems and problem-solving attempts) does not differ between moment-by-moment learning curve forms.](mbmlc-forms-no-effort-differences.md) — related
+- Effort (unique problems and problem-solving attempts) does not differ between moment-by-moment learning curve forms. — related
 - [Close multiple spikes suggest students unable to regulate accuracy on their own learned better once the ALT took over part of the regulation.](close-spikes-system-support-regulation.md)
 - Arithmetic problem difficulty may increase as the square of the number of steps rather than directly with step count — related
 - [Single spike and separated multi-spike visual forms are not significantly associated with any of the four learning measures](spike-forms-null-learning-associations.md) — related

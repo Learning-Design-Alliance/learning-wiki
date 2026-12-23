@@ -68,7 +68,7 @@ Independent-samples t-tests treating absence continuously in the same sample: mu
 
 ## Related Claims
 - [Maltreated primary-school children show elevated rates of poor performance, special education, and absenteeism](maltreated-children-school-functioning-prevalence.md) — related
-- [Maltreatment rarely occurs in isolation: most sampled children experienced multiple types, with psychological abuse plus witnessing violence most common](maltreatment-co-occurrence-combinations.md) — related
+- Maltreatment rarely occurs in isolation: most sampled children experienced multiple types, with psychological abuse plus witnessing violence most common — related
 - [Multivictimization is associated with over threefold increased odds of very poor school performance in maltreated primary-school children](multivictimization-poor-school-performance.md) — related
 - [Multivictimization shows no statistically significant association with special education enrollment, though the result approaches significance](multivictimization-special-education-null.md) — related
 - [Early childhood homelessness and maltreatment are associated with lower achievement, poorer social skills, and higher absenteeism in early primary grades](early-homelessness-maltreatment-associated-school-outcomes.md) — related

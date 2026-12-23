@@ -49,4 +49,4 @@ Correlational analysis of post-questionnaire and post-knowledge scores in the sa
 - [Topic-related interest, but not importance, utility, or self-efficacy, predicted task-related enjoyment while secondary students learned with an ITS](interest-predicts-task-enjoyment-its.md) — related
 - [Enjoyment correlates positively (r = .31), and boredom, mathematics anxiety and test anxiety negatively (r = −.23 to −.28), with mathematics achievement](achievement-emotions-and-anxiety-correlate-with-math-achievement.md) — a broader claim this one bears on
 - [Science process skills and cognitive achievement post-test scores were strongly positively correlated within the experimental group](process-skills-achievement-correlation-experimental-group.md) — related
-- [Within the experimental group, satisfaction with the unit was positively correlated with interest, attitudes, and science self-efficacy](kortam-2026-satisfaction-motivation-correlations.md) — related
+- Within the experimental group, satisfaction with the unit was positively correlated with interest, attitudes, and science self-efficacy — related

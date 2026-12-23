@@ -47,7 +47,7 @@ Attitudes section (six Likert-scale items) of the survey of 256 residents. The a
 
 ## Related Claims
 - [Only 67.2% of dental residents report familiarity with TDI management protocols, varying significantly by specialty](dental-residents-tdi-familiarity-specialty-gap.md) — related
-- [Only 36.3% of residents feel confident treating traumatized immature teeth while 96.9% want more training](low-confidence-high-training-demand-tdi.md) — related
+- Only 36.3% of residents feel confident treating traumatized immature teeth while 96.9% want more training — related
 - [Students recognize direct pulp capping, partial pulpotomy and indirect pulp capping as VPT procedures more often than total pulpotomy](students-recognize-vpt-procedures-total-pulpotomy-less.md) — related
 - [Independent TDI management varies sharply by specialty: General Dentistry residents treat cases independently far more often than Oral Surgery residents](specialty-disparity-independent-tdi-management.md) — related
 - [Dental students show strongly positive attitudes toward TDI management and want more training](positive-attitudes-toward-tdi-management.md) — related

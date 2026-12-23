@@ -42,7 +42,7 @@ The article recommends integrating VR, implemented as an open educational resour
 ## Claims
 
 - [No significant difference existed between VR and control groups at diagnostic baseline](../claims/vr-baseline-diagnostic-equivalence-not-established.md) [+W]
-- [VR use was followed by significant pre-to-post gains in six of seven generic competency dimensions (r = 0.35–0.45)](../claims/vr-gains-six-of-seven-generic-competencies.md) [+W]
+- [Students' self-ratings rose significantly on six of seven generic competency dimensions after a term using VR, with no comparison group (r = 0.35–0.45)](../claims/vr-gains-six-of-seven-generic-competencies.md) [+W]
 - [The VR group improved 25.93% from diagnostic to 15-day retention while the control group declined 9.87%](../claims/vr-group-25-93-gain-versus-control-9-87-decline.md) [+W]
 - [The digital skills (ICT) competency dimension rose from pre-test to post-test after VR use in one group with no comparison group; the change was marginal and non-significant (p = 0.0885)](../claims/vr-ict-competency-marginal-non-significant.md) [~W]
 - [VR-supported physiology students significantly outperformed dissection-lab controls in post-practice assessment and 15-day retention (p < 0.001)](../claims/vr-physiology-outperformed-dissection-post-and-retention.md) [+W]

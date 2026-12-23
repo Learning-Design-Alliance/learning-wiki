@@ -64,7 +64,7 @@ Questionnaire evaluation within the field test, using six Likert-scale usability
 - [Flexibility in using fragmented time and platform ease of use received the highest student ratings (both 8.3), while perceived video quality received the lowest (7.1)](usability-items-highest-rated-video-quality-lowest.md) — related
 - [Students in the SML+AI group viewed the environment as usable and adopted ChatGPT as a study companion, but criticized its medical terminology, inconsistent answers, and the manipulatives' content depth](student-perceptions-ai-virtual-manipulative-anatomy.md) — related
 - [Gamification-group students reported positive game-user satisfaction, with Enjoyment and Visual Aesthetics the highest-rated GUESS domains](guess-satisfaction-enjoyment-visual-aesthetics-highest.md) — related
-- [Mean Likert ratings across engagement, collaboration, conceptual understanding, and satisfaction criteria were approximately 4.00 on the 5-point scale](mhw-tbl-mean-likert-4.md) — related
+- Mean Likert ratings across engagement, collaboration, conceptual understanding, and satisfaction criteria were approximately 4.00 on the 5-point scale — related
 - [Video-based peer feedback and expert coaching were valued features of the digital training prototypes, with privacy safeguards and expert involvement recommended](video-peer-feedback-and-expert-coaching-valued.md) — related
 - [Students rated the educational card game very satisfactory overall (mean 4.29), with usefulness rated highest](card-game-very-satisfactory-ratings.md) — related
 - [Participants rate the VR learning experience as enjoyable, with more than 75% agreeing or strongly agreeing](vr-enjoyment-high-ratings.md) — related
@@ -75,4 +75,4 @@ Questionnaire evaluation within the field test, using six Likert-scale usability
 - [Students in the experimental group valued the chatbot positively across three dimensions: support, feedback, and ubiquitous ease of use](students-value-chatbot-support-feedback-mobility.md) — related
 - [First-year students evaluated the DETerminator learning experience positively, with interest in learning mathematics averaging 3.64 and enjoyment of mathematics 3.26 on a 5-point scale](determinant-gbl-student-attitudes-questionnaire.md) — related
 - [Users rated the e-learning environment's usability at a good level on the Website Usability Scale (dimension means 3.98–4.34)](website-usability-scale-good-ratings.md) — related
-- [Students rated RhythmPath highly across six usability dimensions, with Ease of Use highest (4.56 ± 0.48) and Visual Design lowest (4.17 ± 0.80), and an overall satisfaction score of 4.45 ± 0.67](rhythmpath-high-satisfaction-ease-of-use-highest-visual-design-lowest.md) — related
+- Students rated RhythmPath highly across six usability dimensions, with Ease of Use highest (4.56 ± 0.48) and Visual Design lowest (4.17 ± 0.80), and an overall satisfaction score of 4.45 ± 0.67 — related

@@ -65,7 +65,7 @@ Student interview describing a communication-course professor whose conflict han
 
 ## Related Claims
 - [Former students reported positive changes in self-perception and self-confidence after participating in prison higher education](prison-college-improved-self-perception-women.md) — related
-- [All surveyed former students strongly agreed that prison college participation positively affected their lives, behavior in prison, and post-release lives](prison-college-students-strongly-agree-positive-effects.md) — related
+- All surveyed former students strongly agreed that prison college participation positively affected their lives, behavior in prison, and post-release lives — related
 - [Prison college participation was reported to increase institutional cohesion, including among non-participating incarcerated women](prison-college-institutional-cohesion.md) — related
 - [Students perceive that interacting with others in experiential learning fosters empathy and a sense of community by enhancing perspective-taking (beauty)](students-interaction-empathy-perspective-taking.md) — related
 - [Formerly incarcerated women students reported improved disciplinary behavior while participating in a prison college program](prison-college-reduced-disciplinary-behavior-women.md) — related

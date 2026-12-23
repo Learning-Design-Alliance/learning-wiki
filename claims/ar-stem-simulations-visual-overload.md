@@ -45,4 +45,4 @@ Narrative attribution within the present review to Ibáñez and Delgado-Kloos's 
 
 
 ## Related Claims
-- [Cognitive experiences of online teaching were mixed: 53% of statements reported workload and stimulus overload while 47% expressed a sense of self-efficacy.](online-teaching-cognitive-load-with-efficacy-gains.md) — related
+- Cognitive experiences of online teaching were mixed: 53% of statements reported workload and stimulus overload while 47% expressed a sense of self-efficacy. — related

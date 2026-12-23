@@ -47,5 +47,5 @@ Correlational analysis within the LBCS pilot (N = 197), reported in the Rasch an
 ## Related Claims
 - [Knowledge, attitude, and practice scores for ANE management are positively intercorrelated, with attitude most strongly linked to practice](kap-domain-correlations-ane.md) — possibly the same claim (merge candidate)
 - [Knowledge, attitude and practice scores for enteral nutrition are positively correlated](positive-kap-correlations-enteral-nutrition.md) — related
-- [Perceived knowledge, skills and attitudes toward mental health care are strongly positively correlated (r = 0.606–0.790)](knowledge-skills-attitudes-strongly-correlated-icu-mental-health.md) — possibly the same claim (merge candidate)
+- Perceived knowledge, skills and attitudes toward mental health care are strongly positively correlated (r = 0.606–0.790) — possibly the same claim (merge candidate)
 - [Knowledge, Skills, and Attitude scores are largely independent across frontier LLMs, with Knowledge–Skills correlation r=−0.51 and Knowledge–Attitude r=−0.63](ksa-dimensions-weakly-negative-correlated-llms.md) — reports the opposite

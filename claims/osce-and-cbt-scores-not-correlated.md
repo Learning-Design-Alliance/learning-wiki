@@ -48,4 +48,4 @@ Null-result Pearson correlation analysis between OSCE and CBT scores in the same
 ## Related Claims
 - [Total OSCE and CBT scores significantly predict subsequent clinical clerkship performance in Japanese medical students](osce-cbt-total-scores-correlate-clerkship-performance.md) — related
 - [Of seven OSCE components, only medical interview and chest examination significantly correlate with clerkship performance](osce-medical-interview-chest-exam-correlate-clerkship.md) — related
-- [Students generally scored between 80% and 90% across OSCE, CBT, and clerkship measures](osce-cbt-cc-scores-eighty-to-ninety-percent.md) — related
+- Students generally scored between 80% and 90% across OSCE, CBT, and clerkship measures — related

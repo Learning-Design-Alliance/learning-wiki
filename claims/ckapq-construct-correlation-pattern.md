@@ -48,4 +48,4 @@ Correlation matrix (Table 4) computed from the validated CKAPQ responses of 960 
 - [Attitude, facilitating conditions, and social influence correlate most strongly with behavioral intention, while perceived ease of use correlates weakest](at-fc-si-strongest-bi-correlates-peou-weakest.md) — related
 - [ARCS motivation showed the strongest correlations in the matrix with both behavioral intention and use behavior](arcs-strongest-correlations-intention-use.md) — related
 - [Effort expectancy and facilitating conditions negatively predict behavioral intention, contradicting conventional UTAUT assumptions in studio-based creative education](ee-fc-negative-predict-bi-t2i.md) — related
-- [Perceived visualisation, understanding and self-assessment ratings of 3D IMs were strongly positively inter-correlated, while preference for physical models correlated weakly negatively](spearman-correlations-3d-im-likert-items.md) — related
+- Perceived visualisation, understanding and self-assessment ratings of 3D IMs were strongly positively inter-correlated, while preference for physical models correlated weakly negatively — related

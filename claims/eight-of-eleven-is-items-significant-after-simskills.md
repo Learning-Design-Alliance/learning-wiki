@@ -44,5 +44,5 @@ Matched pairs t-test analysis with bootstrapping of individual survey items from
 ## Related Claims
 - [Healthcare educators' attitudes toward interprofessional socialisation increased significantly after an interprofessional simulation facilitator training programme](simulation-facilitator-training-increases-attitudes-toward-interprofessional-socialisation.md) — possibly the same claim (merge candidate)
 - [No significant relationships were found between demographic co-variates and interprofessional socialisation scores](no-significant-covariate-relationships-with-is-scores.md) — related
-- [Qualitative interviews revealed benefits gained through interprofessional socialisation among healthcare educators](benefits-gained-through-interprofessional-socialisation.md) — related
+- Qualitative interviews revealed benefits gained through interprofessional socialisation among healthcare educators — related
 - [Facilitators to interprofessional socialisation among healthcare educators include educator role, individual personalities, institutional encouragement, pre-existing relationships and interprofessional work settings](facilitators-to-interprofessional-socialisation.md) — related

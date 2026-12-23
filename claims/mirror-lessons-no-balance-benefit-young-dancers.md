@@ -47,4 +47,4 @@ Randomized prospective study of 64 young female dancers (32 mirror, 32 non-mirro
 ## Related Claims
 - [Balance scores after six months were predicted by baseline (T0) balance values across most BESS items](baseline-bess-predicts-follow-up-balance.md) — related
 - [Static balance (BESS total score) improved over six months in young ballet students regardless of mirror condition](bess-improvement-over-six-months-young-dancers.md) — possibly the same claim (merge candidate)
-- [The study tested only static balance, leaving dynamic balance in dancers unmeasured](static-balance-only-limitation-dance-study.md) — related
+- The study tested only static balance, leaving dynamic balance in dancers unmeasured — related

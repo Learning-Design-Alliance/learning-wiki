@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Patricia Marín-Membrive 2026 (2): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Technological usability of the integrated LMS–Wooclap environment received the maximum 5.00/5.00 rating in both courses. [→ Patricia Marín-Membrive 2026](#patricia-marin-membrive-2026)
@@ -65,5 +66,5 @@ Final-phase questionnaire means in Machine Elements (N=30); descriptive Likert m
 
 ## Related Claims
 - [Perceived social interaction gains differed by course, with Agricultural Structures II reporting 4.80 and Machine Elements 2.80](course-difference-perceived-interaction.md) — related
-- [Mean Likert ratings across engagement, collaboration, conceptual understanding, and satisfaction criteria were approximately 4.00 on the 5-point scale](mhw-tbl-mean-likert-4.md) — related
+- Mean Likert ratings across engagement, collaboration, conceptual understanding, and satisfaction criteria were approximately 4.00 on the 5-point scale — related
 - [Wooclap-supported gamified active learning was associated with statistically significant short-term performance gains in three of four comparisons, with medium-to-large effect sizes](gamified-srs-short-term-performance-gains.md) — related

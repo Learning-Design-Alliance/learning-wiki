@@ -47,7 +47,7 @@ Quasi-experiment of 34 vs 32 undergraduates using a 100-point clinical critical 
 ## Related Claims
 - [AI-empowered scenario-based simulation teaching produced higher Mini-CEX clinical skills scores than traditional teaching](ai-scenario-simulation-higher-mini-cex-clinical-skills.md) — related
 - [AI-empowered scenario-based simulation teaching produced higher theoretical exam scores than traditional teaching in cardiovascular disease education](ai-scenario-simulation-higher-theoretical-exam-scores-cardiology.md) — related
-- [Student and teacher interviews identified three themes: a new learning experience, enhanced clinical critical thinking, and suggestions for improvement](ai-scenario-simulation-interview-three-themes.md) — related
+- Student and teacher interviews identified three themes: a new learning experience, enhanced clinical critical thinking, and suggestions for improvement — related
 - [Post-training clinical comprehensive abilities (critical, systemic, and evidence-based thinking) are higher in interns trained with peer-assisted scenario simulation than in traditionally trained interns](pal-scenario-clinical-thinking-domains-higher.md) — related
 - [In the same RCT, the experimental group scored higher than the control group on all seven dimensions of critical thinking ability (all P < 0.05)](pbl-virtual-simulation-critical-thinking-all-dimensions-trauma-orthopedics.md) — related
 - [In the same RCT, PBL combined with virtual simulation produced significantly higher total critical thinking scores than lecture-based teaching (314.12 ± 10.68 vs. 270.28 ± 19.76, p < 0.05)](pbl-virtual-simulation-higher-critical-thinking-trauma-orthopedics.md) — related

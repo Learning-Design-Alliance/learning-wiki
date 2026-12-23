@@ -67,4 +67,4 @@ The results section's summary of the repeated measures ANOVA findings on word-le
 - [All treatment groups improved classical Chinese reading comprehension similarly; neither SRL instruction nor added eLearning produced larger reading gains than teacher-centered instruction](reading-comprehension-gains-similar-across-groups.md) — related
 - [SRL instruction raised students' self-efficacy and intrinsic motivation in classical Chinese reading while teacher-centered instruction did not](srl-instruction-raises-reading-motivation.md) — related
 - [The two-year program feasibly implemented all TSAE SRL instructional principles in regular Chinese lessons, with the largest perceived change in student autonomy](tsae-principles-feasible-regular-lessons.md) — related
-- [Teachers and students reported that the flipped classroom's out-of-class eLearning component eased implementation and supported strategy learning](elearning-component-eased-implementation.md) — related
+- Teachers and students reported that the flipped classroom's out-of-class eLearning component eased implementation and supported strategy learning — related

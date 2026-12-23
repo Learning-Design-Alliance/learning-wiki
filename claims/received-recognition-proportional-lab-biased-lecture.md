@@ -51,5 +51,5 @@ Nomination-proportion analysis comparing observed proportions of total nominatio
 - [Men significantly under-nominate women as strong in lecture material in first-year physics courses, while women proportionately nominate both genders](men-under-nominate-women-first-year-physics-lecture.md) — related
 - [The gender bias in peer recognition persists after controlling for lab group composition and other interaction patterns](gender-bias-persists-after-interaction-controls.md) — related
 - [Both women and men nominated female classmates at proportions below women's actual success rates, with men underestimating women most consistently](peers-undervalue-outperforming-women-stem.md) — related
-- [Women disproportionately under-nominate men as strong in the spring offering of the lecture course, contrary to prior predictions](women-under-nominate-men-spring-lecture.md) — related
+- Women disproportionately under-nominate men as strong in the spring offering of the lecture course, contrary to prior predictions — related
 - [For students receiving the same amount of peer recognition, women report significantly lower perceived recognition than men in both lab and lecture contexts](women-lower-perceived-recognition-same-received.md) — related

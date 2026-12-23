@@ -49,5 +49,5 @@ From the same multiple regression model predicting GGPA (Table III, reference ca
 
 ## Related Claims
 - [Male and female students earn statistically indistinguishable graduate GPAs despite a statistically significant 30-point percentile gap in GRE-P scores between genders](gender-grep-gap-no-ggpa-gap.md) — reports the opposite
-- [Female medical laboratory sciences students earn significantly higher average final grades than male students in the same courses](female-medical-lab-sciences-students-higher-grades.md) — related
+- Female medical laboratory sciences students earn significantly higher average final grades than male students in the same courses — related
 - [Female gender, higher autonomous motivation, lower prior knowledge, and higher final course grades each predict more frequent voluntary StatBot use among graduate statistics students](zinb-predictors-statbot-engagement-frequency.md) — related

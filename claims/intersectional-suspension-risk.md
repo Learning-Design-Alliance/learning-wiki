@@ -53,7 +53,7 @@ CRDC analysis of intersecting identities and suspension risk. The report contras
 ## Related Claims
 - [Black students are suspended at the highest rate of any racial group, at 12% in 2017–18, with persistent disparities across all years analyzed](black-students-highest-suspension-rate-persistent.md) — related
 - [Students with disabilities are suspended at more than twice the rate of students without disabilities, and Black students with disabilities face the highest risk at 19%](disability-suspension-disparity.md) — a broader claim this one bears on
-- [Students with low prior test scores and students with disabilities were suspended at substantially higher rates than their peers in CPS](low-achievement-disability-suspension-rates-cps.md) — related
+- Students with low prior test scores and students with disabilities were suspended at substantially higher rates than their peers in CPS — related
 - [African American boys received out-of-school suspensions at five times the rate of white/Asian boys in CPS high schools in 2013-14](african-american-boys-oss-disparity-cps.md) — related
 - [Black and poor students are suspended from US schools at higher rates than White and nonpoor students](black-poor-students-suspended-higher-rates.md) — a broader claim this one bears on
 - [Secondary school students are suspended at more than three times the rate of elementary school students, and recent declines were concentrated in secondary schools](secondary-suspension-three-times-elementary.md) — related
@@ -61,5 +61,5 @@ CRDC analysis of intersecting identities and suspension risk. The report contras
 - [Race-by-gender disparities are more pronounced: Black boys lost 132 days per 100 enrolled and Black girls lost 77, seven times the rate of White girls](gender-disaggregated-lost-instruction-disparities.md) — related
 - [Secondary students lose instruction due to out-of-school suspensions at more than five times the rate of elementary students (37 vs. 7 days per 100 enrolled)](secondary-suspension-lost-instruction-five-times-elementary.md) — related
 - [EU mainstream enrolment averages 98.49% while SEN identification rates average 4.75%, with boys (3.18%) identified at roughly twice the rate of girls (1.55%)](eu-sen-identification-rates-averages.md) — related
-- [Most autistic adults over age 30 remain undiagnosed, and most autistic girls remain undiagnosed by age 18](autism-underdiagnosis-adults-and-girls.md) — related
+- Most autistic adults over age 30 remain undiagnosed, and most autistic girls remain undiagnosed by age 18 — related
 - [The effect of the RP intervention on out-of-school suspensions did not vary by student gender, race/ethnicity, or disability status](rp-oss-effect-no-demographic-moderation.md) — related

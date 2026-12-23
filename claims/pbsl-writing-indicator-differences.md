@@ -49,6 +49,6 @@ Results text describing figure 1: "2 indicators" showed higher ability to write 
 - [Experimental group students reported positive impressions of the PBSL implementation based on gugur gunung at Lake Buret](pbsl-student-positive-responses.md) — related
 - [BFP students improved scientific writing from 62% to 83% between pre- and posttests, with significant gains in all six Scientific Writing Rubric categories](bfp-writing-gains-62-to-83.md) — related
 - [A sixteen-week process-based writing intervention produced significantly higher writing performance than product-based instruction in Vietnamese grade-10 EFL classes](process-approach-improves-efl-writing-vietnamese-secondary.md) — related
-- [Both the treatment and control groups achieved significant pre-to-post gains on all six writing subscales](both-groups-significant-gains-all-six-subscales.md) — reports the opposite
+- Both the treatment and control groups achieved significant pre-to-post gains on all six writing subscales — reports the opposite
 - [EFL students trained to use a rubric as an instructional tool outperformed control students on compare-and-contrast essay writing](rubric-instruction-improves-efl-writing-performance.md) — related
 - [The experimental and control groups did not differ significantly in writing scores at pre-test, supporting attribution of post-test differences to the instructional methods](groups-equivalent-at-pretest-writing.md) — related

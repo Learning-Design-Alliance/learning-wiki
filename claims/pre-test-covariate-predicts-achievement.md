@@ -32,6 +32,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Bankole HB and Umesh R 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 
@@ -70,7 +71,7 @@ ANCOVA summary (Table 3) of the quasi-experiment: the pre-test covariate was sig
 - [Prior knowledge of probability calculation significantly predicts retention and transfer performance in the learning task.](prior-knowledge-predicts-probability-performance.md) — a broader claim this one bears on
 - [Procedural prior knowledge predicted conceptual post-test skill, but conceptual prior knowledge did not predict procedural post-test skill](procedural-prior-predicts-conceptual-post.md) — related
 - [Pretest achievement significantly predicted posttest Basic Science achievement](pretest-predicts-posttest-basic-science.md) — related
-- [Pretest (initial achievement) covariate significantly predicted posttest physics achievement](pretest-covariate-physics-achievement.md) — possibly the same claim (merge candidate)
+- Pretest (initial achievement) covariate significantly predicted posttest physics achievement — possibly the same claim (merge candidate)
 - [Students' initial knowledge level (midterm scores) did not significantly influence improvement in lab scores, indicating it did not confound the feedback-source difference](midterm-knowledge-did-not-confound-feedback-use.md) — reports the opposite
 - [Pre-experiment CTA and CT scores did not significantly predict post-experiment outcomes, while initial SA significantly predicted post-experiment SA](pretest-covariates-null-cta-ct-significant-sa.md) — related
 - [Lower pre-test exploratory levels predicted greater gain scores, with the covariate significantly predicting difference scores](inquiry-preschool-science-pretest-covariate-gain.md) — related

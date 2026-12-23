@@ -69,4 +69,4 @@ Tukey's post hoc test on knowledge scores in the same three-group quasi-experime
 - [Microlearning produces more durable self-efficacy gains than webinars in EMTs at one-month follow-up](microlearning-more-durable-self-efficacy-than-webinar.md) — related
 - [A tele-education program (online lecture plus one month of WhatsApp microlearning) improved internal medicine residents' knowledge of inpatient hyperglycemia compared with no intervention](teleeducation-improved-resident-hospital-hyperglycemia-knowledge.md) — related
 - [Microlearning-based training produced higher post-test cognitive achievement in electronic visual note-taking than traditional instruction (moderate effect d = 0.75)](microlearning-higher-cognitive-achievement-note-taking.md) — related
-- [Repeated-measures ANOVA confirmed knowledge differed across the three time points of the microlearning intervention](rm-anova-knowledge-time-effect.md) — related
+- Repeated-measures ANOVA confirmed knowledge differed across the three time points of the microlearning intervention — related

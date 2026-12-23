@@ -50,4 +50,4 @@ Qualitative interview data from 2021 with project partners, analyzed using Yosso
 - Appalachia's problem-solving heritage may be getting lost or forgotten as the coal industry collapses — related
 - [Connecting CT education to real community opportunities is powerful for teachers and students](connect-ct-to-community-opportunities.md) — related
 - Introducing CT as a problem-solving approach that often involves digital technology helped teachers — related
-- [Eastern Kentucky educators and organizations have focused attention on CS and CT education for K-16 students as part of regional revitalization](eastern-ky-educators-invest-in-k16-cs-ct.md) — related
+- Eastern Kentucky educators and organizations have focused attention on CS and CT education for K-16 students as part of regional revitalization — related

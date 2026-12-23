@@ -47,5 +47,5 @@ A 20-phrase questionnaire measured student attitudes toward the Facebook learnin
 ## Related Claims
 - [Students' attitudes toward using Facebook in learning shifted significantly after the course](attitude-shift-toward-facebook-after-course.md) — related
 - [An FBML-designed e-learning model significantly improved students' skill performance compared to a control group](fbml-elearning-improves-skill-performance.md) — related
-- [Treatment-group pre-service teachers held positive attitudes toward peer instruction, with questionnaire item means ranging from 3.4000 to 4.5500](positive-attitudes-toward-peer-instruction-treatment-group.md) — related
-- [Nursing students held positive attitudes toward mind mapping as a teaching method (average survey score 4.13 ± 0.73)](positive-attitudes-mind-mapping-teaching-nursing.md) — related
+- Treatment-group pre-service teachers held positive attitudes toward peer instruction, with questionnaire item means ranging from 3.4000 to 4.5500 — related
+- Nursing students held positive attitudes toward mind mapping as a teaching method (average survey score 4.13 ± 0.73) — related

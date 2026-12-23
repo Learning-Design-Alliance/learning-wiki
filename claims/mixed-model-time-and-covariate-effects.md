@@ -61,6 +61,6 @@ The intrapersonal-dimension mixed model's significant covariates as printed (bet
 
 ## Related Claims
 - [Intrapersonal self-perception improves significantly in four faculties including Health Sciences, Experimental Sciences, Law/Business/Government and Medicine](faculty-intrapersonal-significant-gains.md) — a narrower finding that bears on this claim
-- [Pre-test OSCE scores differed by age and gender, but post-test scores did not](pre-test-osce-scores-differed-by-age-gender.md) — related
+- Pre-test OSCE scores differed by age and gender, but post-test scores did not — related
 - [Male and younger TMGs scored significantly higher on the knowledge test, and men scored higher on the physical exam, at follow-up](demographic-factors-knowledge-physical-exam-scores.md) — related
 - [Older ICU nurses score higher on PED knowledge, attitude, and total KAP](age-positively-associated-ped-kap.md) — related

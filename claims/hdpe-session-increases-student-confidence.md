@@ -46,7 +46,7 @@ Retrospective pre/post survey of 140 (73%) of 192 rising third-year students aft
 
 
 ## Related Claims
-- [Facilitators rated the HDPE session positively, valuing the explicit emphasis on clinical reasoning in maneuver selection](hdpe-facilitator-evaluation-positive.md) — related
+- Facilitators rated the HDPE session positively, valuing the explicit emphasis on clinical reasoning in maneuver selection — related
 - [Students report the HDPE session helped them achieve learning objectives and improved critical thinking about patient presentations](hdpe-session-objective-achievement-ratings.md) — related
 - [Student confidence in focused PE skills declined at 4-month follow-up to below both pre- and postsession levels](hdpe-confidence-decline-four-months.md) — reports the opposite
 - [Intervention improves information gathering, hypothesis generation, and differential diagnosis but not treatment planning](genai-cbl-reasoning-dimensions.md) — related

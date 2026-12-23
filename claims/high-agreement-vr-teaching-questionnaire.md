@@ -45,6 +45,6 @@ An 11-question, 5-point Likert questionnaire completed by the experimental group
 
 
 ## Related Claims
-- [Learners report high satisfaction with the VR system, highest for cognitive ease of use and user satisfaction](vr-relativity-system-high-satisfaction.md) — related
+- Learners report high satisfaction with the VR system, highest for cognitive ease of use and user satisfaction — related
 - [Students rated VR pediatric emergency training as highly useful (median 91.7/100) but ease-of-use was lower (median 77.8/100)](vr-pem-high-usefulness-lower-ease-of-use.md) — related
 - [Perceived ease of use, perceived usefulness, joy, and control shape EFL learners' acceptance of VR-based language learning in the HMSAM](hmsam-paths-vr-efl-acceptance.md) — related

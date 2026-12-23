@@ -49,4 +49,4 @@ Four chronological groups of 15 cases compared on perioperative bleeding outcome
 - [Operative time in vaginal myomectomy was significantly shorter after the first 30 cases, decreasing by 11.4 minutes (Cohen's d = 1.16)](vm-operative-time-decreased-after-30-cases.md) — related
 - [CUSUM analysis of operative time identified an inflection point at approximately the 34th vaginal myomectomy case, marking transition to a stable proficiency phase](vm-cusum-inflection-34th-case.md) — related
 - [Hospitalization duration after vaginal myomectomy was significantly shorter after the first 15 cases, decreasing by 12.0 hours (Cohen's d = 0.84)](vm-hospitalization-shortened-after-15-cases.md) — related
-- [Estimated blood loss decreased modestly as institutional case numbers progressed, while higher IWATE difficulty increased blood loss](blood-loss-decreases-with-case-number-iwate-increases.md) — related
+- Estimated blood loss decreased modestly as institutional case numbers progressed, while higher IWATE difficulty increased blood loss — related

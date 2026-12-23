@@ -56,4 +56,4 @@ Longitudinal metric invariance analysis combining all four age-point models (ove
 - [Language proficiency predicts residual variance in executive performance not explained by processing speed at all preschool age points](language-predicts-executive-residual-variance.md) — related
 - [Organization and planning and self-control show the strongest loadings on the latent EF construct](ef-strongest-loadings-organization-self-control.md) — related
 - [No preschool sample identified shifting as a separate executive function factor, while all three factors were represented in every age group above 6 years](ef-preschool-no-shifting-factor.md) — related
-- [Effortful control maps closely onto cognitive control at the trait level, excluding complex cognition](effortful-control-maps-cognitive-control-trait-level.md) — related
+- Effortful control maps closely onto cognitive control at the trait level, excluding complex cognition — related

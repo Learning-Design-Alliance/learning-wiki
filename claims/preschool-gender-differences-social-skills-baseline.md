@@ -47,7 +47,7 @@ Mann-Whitney U analysis of initial PKBS-2 teacher ratings for 14 girls and 26 bo
 
 ## Related Claims
 - [No significant post-test differences between intervention and control groups on total social skills or most problem-behavior measures](no-posttest-group-difference-social-skills.md) — related
-- [Gender significantly predicts academic performance: boys score higher on cognitive aptitudes, girls higher on emotional aptitudes and GPA at all three timepoints, and gender explains 8.85% of T3 GPA variance](gender-differences-aptitudes-and-gpa.md) — related
+- Gender significantly predicts academic performance: boys score higher on cognitive aptitudes, girls higher on emotional aptitudes and GPA at all three timepoints, and gender explains 8.85% of T3 GPA variance — related
 - [Among boys, elevated high-frequency thresholds and speech-in-noise thresholds are associated with higher parent-reported total, social, attention, internalizing, and externalizing problem scores](boys-hpta-srt-higher-cbcl-problem-scores.md) — related
 - [Bullied preadolescent children show greater behavioral problems across CBCL domains than non-bullied peers](bullying-associated-with-greater-behavioral-problems.md) — related
 - [Among girls, elevated low-frequency thresholds are associated with higher self-reported attention problem scores on the YSR](girls-lpta-higher-ysr-attention-problems.md) — related

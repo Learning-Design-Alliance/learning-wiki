@@ -49,7 +49,7 @@ Multiple publication-bias methods were applied to the main model: contour-enhanc
 - [The true effect size is uncertain within roughly 0.30–0.49, likely a medium effect](chess-advantage-true-effect-size-medium.md) — related
 - [Publication bias analyses suggest the pooled effect may be underestimated: trim-and-fill raises the mean effect from g = 0.24 to g = 0.29, with no evidence of funnel plot asymmetry](publication-bias-trim-fill-raises-effect.md) — related
 - [Publication-bias checks indicate the pooled effect is unlikely to result from publication bias](srl-meta-analysis-publication-bias-absent.md) — related
-- [A funnel-plot analysis found no study selection bias inflating the online-in-person exam correlation](funnel-plot-no-selection-bias-online-exams.md) — related
+- A funnel-plot analysis found no study selection bias inflating the online-in-person exam correlation — related
 - [Funnel-plot and trim-and-fill checks indicated the pooled empathy training effect was not overestimated by publication bias](empathy-training-publication-bias-check.md) — related
 - [Publication bias is unlikely to explain the consistency of SRL intervention effect sizes](srl-meta-analysis-no-publication-bias.md) — related
 - [Chess players outperform non-chess players on intelligence-related cognitive skills (d = 0.49)](chess-players-outperform-non-players-cognitive-ability.md) — related

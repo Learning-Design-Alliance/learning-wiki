@@ -48,6 +48,6 @@ Autoregressive paths from the latent variable cross-lagged panel model (SPLASHY 
 
 ## Related Claims
 - [Motor competence shows a significant but weak cross-sectional correlation with total physical activity (r = 0.24) and moderate-to-vigorous physical activity (r = 0.23) in preschool children](mc-pa-weak-cross-sectional-correlation-preschoolers.md) — related
-- [On average, preschool children performed better on motor competence tests and were more physically active at one-year follow-up than at baseline](preschool-mc-pa-improve-over-one-year.md) — related
+- On average, preschool children performed better on motor competence tests and were more physically active at one-year follow-up than at baseline — related
 - [Neither sex nor age group moderates the motor competence–physical activity relationships in preschoolers, and adjustment for SES and BMI does not change the effects](no-sex-age-moderation-mc-pa-preschool.md) — related
 - [Physical activity is not a longitudinal determinant of motor competence in preschoolers, nor motor competence of physical activity (negligible cross-lagged effects)](null-cross-lagged-mc-pa-preschoolers.md) — related

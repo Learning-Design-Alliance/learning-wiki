@@ -47,5 +47,5 @@ Outcome comparison within the prospective 2049-case series, with complications s
 ## Related Claims
 - [Thirty percent of emergency laparoscopic cholecystectomies and bile duct explorations in a single-surgeon emergency biliary service involved trainees in part or whole](thirty-percent-trainee-involvement-emergency-biliary.md) — related
 - [The trainee's learning curve for major complications was completed after 55 consecutive cases under risk adjustment](mie-trainee-major-complications-lc-55-cases.md) — related
-- [Postoperative hospital stay was shorter in trainee cases than consultant cases, reflecting case mix rather than trainee performance](shorter-stay-trainee-cases.md) — related
+- Postoperative hospital stay was shorter in trainee cases than consultant cases, reflecting case mix rather than trainee performance — related
 - [Trainee-performed total laparoscopic distal gastrectomy shows postoperative complication rates similar to trainer-performed surgery](trainee-tldg-complications-similar-to-trainers.md) — related

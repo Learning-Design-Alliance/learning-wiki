@@ -67,7 +67,7 @@ Word cloud of up-to-three-word answers to the question on what was positive abou
 - [Students enjoyed learning by playing user-generated microgames despite disadvantages such as missing learning instructions and inadequate interfaces](students-enjoyed-microgames-despite-disadvantages.md) — related
 - [GPs rated the Hygie game favorably, with 87% judging it of interest for updating medical knowledge and qualitative themes highlighting playful, interactive, and stimulating aspects](hygie-satisfaction-87-percent-favorable.md) — related
 - [Students rated the game positively, most often citing fun/interactive features, visuals, and new information learned](losing-the-lake-positive-student-feedback.md) — related
-- [Students most frequently describe PRiSE experiences as interesting, challenging, exciting, inspiring and fun](prise-experience-adjectives.md) — related
+- Students most frequently describe PRiSE experiences as interesting, challenging, exciting, inspiring and fun — related
 - [VSG students reported predominantly positive views of the game, with technical glitches the most common criticism](vsg-student-opinions-positive-with-technical-glitches.md) — related
 - [Most students in the game-based groups reported the digital game approach was fun, effective, interesting, and confidence-building, with EG2 students citing peer interaction and competition](student-perceptions-dgbl-interviews.md) — related
 - [Game-based play is the most common modality of play-based learning, used in about 30% of reviewed studies](game-based-most-common-pbl-modality.md) — related

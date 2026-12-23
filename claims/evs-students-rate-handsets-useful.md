@@ -45,7 +45,7 @@ Main 13-item questionnaire completed by 145 second-year Engineering students (58
 
 
 ## Related Claims
-- [88% of engineering students consider EVS appropriate for teaching Mathematics despite the difficulty of writing suitable questions](evs-appropriate-for-mathematics-teaching.md) — related
+- 88% of engineering students consider EVS appropriate for teaching Mathematics despite the difficulty of writing suitable questions — related
 - [Perceived handset drawbacks (unreliability, setup time) did not substantially alter students' positive perceptions of handset usefulness](evs-drawbacks-do-not-undermine-usefulness.md) — a narrower finding that bears on this claim
 - [Even students who do not view handsets as useful report being more likely to participate in classes where handsets are used](evs-participation-among-sceptical-students.md) — related
 - [Students report a far higher likelihood of answering questions in class when handsets are used than when responding by raising hands or verbally](evs-raises-participation-likelihood-vs-hands-verbal.md) — related

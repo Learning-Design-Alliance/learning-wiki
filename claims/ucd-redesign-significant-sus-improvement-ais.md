@@ -52,5 +52,5 @@ Pre/post evaluation of a university Academic Information System: the running AIS
 - [Applying User Centered Design to the MTsN 33 Jakarta e-learning website raised the average SUS score from 48.71 (Not Acceptable, Poor) to 82.00 (Acceptable, Excellent)](ucd-redesign-sus-improvement-mtsn33-elearning.md) — a narrower finding that bears on this claim
 - [Questionnaire evidence from prior research established that the AIS display needed development before the redesign began](prior-questionnaire-ais-display-needs-development.md) — related
 - [Redesigning Platform 1 based on established design principles produced statistically significant improvements in all measured usability areas](redesign-improves-platform-usability-significantly.md) — a narrower finding that bears on this claim
-- [Design approaches must adapt to the diverse needs of users and systems](adapt-design-diverse-user-system-needs.md) — a broader claim this one bears on
+- Design approaches must adapt to the diverse needs of users and systems — a broader claim this one bears on
 - [Design quality relates to user perception of products](design-quality-relates-user-perception.md) — related

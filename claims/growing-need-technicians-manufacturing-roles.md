@@ -46,7 +46,7 @@ Interview quote from a manager at company G describing typical technician tasks 
 
 
 ## Related Claims
-- [Managers anticipate expansion of the quantum talent pipeline beyond scientists and engineers into soft-skill-based and integration roles](quantum-pipeline-expansion-soft-skill-integration-roles.md) — related
+- Managers anticipate expansion of the quantum talent pipeline beyond scientists and engineers into soft-skill-based and integration roles — related
 - [Quantum industry managers project a continued need for a workforce spanning a range of educational levels to support industry scaling](quantum-managers-project-range-educational-levels.md) — related
-- [Higher education feeds the quantum industry mainly through physics degrees, with most companies reporting at least one physics Ph.D. employee who often moves into engineering roles](physics-phd-dominant-quantum-workforce-pipeline.md) — related
+- Higher education feeds the quantum industry mainly through physics degrees, with most companies reporting at least one physics Ph.D. employee who often moves into engineering roles — related
 - [An earlier interview study of 21 quantum companies found engineering and experimental physicist roles most common and classical programming, statistics, and lab experience most valued](fox-2020-quantum-workforce-interview-findings.md) — related

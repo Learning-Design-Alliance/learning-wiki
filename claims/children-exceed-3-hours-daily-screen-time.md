@@ -49,6 +49,6 @@ Descriptive statistics from the cross-sectional survey of 537 parents; total scr
 - [Each additional hour per day of total screen time in young children is associated with 9% to 10% lower odds of achieving a higher level in grade 3 reading, grade 3 math, and grade 6 math on standardized tests](total-screen-time-lower-reading-math-achievement.md) — related
 - [Shorter sleep duration is associated with more screen time in children aged 0–4 years (5 of 5 studies)](shorter-sleep-more-screen-time-early-years.md) — related
 - [Students used their assigned ed-tech tools far below recommended levels, and usage declined over the summer](low-declining-summer-edtech-usage.md) — related
-- [School children's weekly screen time is positively correlated with their BMI (r = 0.522)](screen-time-positively-correlated-bmi-indian-children.md) — related
+- School children's weekly screen time is positively correlated with their BMI (r = 0.522) — related
 - [Screen time shows no relationship with children's age or outdoor play time in this sample](screen-time-no-relationship-age-play-time.md) — related
 - [Average daily screen time of left-behind children increases with age, with >2 h/d detection rates ranging from 22.43% to 33.73%](screen-time-increases-with-age-left-behind-children.md) — related

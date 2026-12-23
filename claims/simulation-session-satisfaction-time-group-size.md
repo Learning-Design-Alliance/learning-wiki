@@ -48,11 +48,11 @@ Satisfaction survey using a 4-point Likert scale (neutral midpoint intentionally
 - [Residents' theoretical knowledge scores for shoulder dystocia management rose from pre-test to post-test after simulation training, in a single-group pre-post study](simulation-improved-theoretical-knowledge-shoulder-dystocia.md) — related
 - Nursing students express positive perception of preclinical maternity simulation sessions, with objectives and information rated highest and fidelity/realism rated lowest — related
 - Students report satisfaction with simulation-based maternity sessions, agreeing simulation assisted understanding of clinical practice and should precede real practice — related
-- [Students and teachers expressed predominantly positive opinions about the guides and activities, with time pressure the main teacher criticism](positive-student-teacher-opinions-design.md) — related
+- Students and teachers expressed predominantly positive opinions about the guides and activities, with time pressure the main teacher criticism — related
 - [Participants raised three concerns about the PCR class: low confidence to use learned expressions in real communication, insufficient grammar development, and doubts about roleplay tests](pcr-participant-concerns-three-aspects.md) — related
 - [Students expressed interest in broader use of simulation across physiology practicals](student-demand-for-broader-simulation-use.md) — related
 - [VSG students reported predominantly positive views of the game, with technical glitches the most common criticism](vsg-student-opinions-positive-with-technical-glitches.md) — related
 - [Most students express positive attitudes and willingness toward virtual simulation training, but a substantial minority doubt it can match real clinical practice](student-attitudes-virtual-simulation-survey.md) — related
 - [Organisational factors, including insufficient allocated time and incomplete teams, hindered effective EVT simulation training](organisational-barriers-evt-simulation.md) — related
 - [Students in the SBME group allocate more practice time to communicating with others](sbme-students-allocate-more-communication-time.md) — related
-- [Post-session feedback on C-IVAL was predominantly positive, with 48 of 65 students expressing satisfaction and constructive feedback focused on technical issues](c-ival-positive-feedback-themes.md) — related
+- Post-session feedback on C-IVAL was predominantly positive, with 48 of 65 students expressing satisfaction and constructive feedback focused on technical issues — related

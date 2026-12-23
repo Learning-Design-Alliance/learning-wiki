@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Liu D 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` Physical self-esteem and self-efficacy were positively associated at pretest, posttest, and change-score levels, with the strongest association for change scores. [→ Liu D 2026](#liu-d-2026)

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Experienced professionals showed significantly lower spiritual-dimension learning gains than less experienced colleagues (d = −0.23), with the weakest experience gradient for the social dimension
-description: Experienced professionals showed significantly lower spiritual-dimension learning gains than less experienced colleagues (d = −0.23), with the weakest experience gradient for the social dimension
+title: "Experienced professionals reported significantly smaller spiritual-dimension gains than less experienced colleagues (d = −0.23), with the weakest experience gradient for the social dimension"
+description: "Experienced professionals reported significantly smaller spiritual-dimension gains than less experienced colleagues (d = −0.23), with the weakest experience gradient for the social dimension"
 id: spiritual-gains-experience-gradient
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Experienced professionals showed significantly lower spiritual-dimension learning gains than less experienced colleagues (d = −0.23), with the weakest experience gradient for the social dimension
+# Experienced professionals reported significantly smaller spiritual-dimension gains than less experienced colleagues (d = −0.23), with the weakest experience gradient for the social dimension
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Professionals with more than 20 years of experience demonstrated significantly lower spiritual gains compared with less experienced colleagues, despite showing significant improvement from baseline. [→ Liao F 2026](#liao-f-2026)
-`q2 i?` The social dimension showed the weakest experience gradient, which was not statistically significant. [→ Liao F 2026 (2)](#liao-f-2026-2)
+`q2 i?` The social dimension showed the weakest experience gradient, which was not statistically significant (self-reported). [→ Liao F 2026 (2)](#liao-f-2026-2)
 
 ## Evidence
 
@@ -64,7 +64,7 @@ Correlational analysis of experience gradients across holistic care dimensions. 
 
 
 ## Related Claims
-- [Phase One online dialogic seminars significantly improved holistic care competence and therapeutic relationship skills from T1 to T2 (N=337)](dialogic-seminars-improved-hcci-and-blri-t1-t2.md) — related
+- [Self-reported holistic care competence and therapeutic relationship skills rose from T1 to T2 after online dialogic seminars, in one group with no comparison group (N=337)](dialogic-seminars-improved-hcci-and-blri-t1-t2.md) — related
 - [Baseline holistic care competence and therapeutic relationship skills differed significantly by years of experience (the >20-year group scored highest), with no significant differences by profession type](experience-graded-baseline-competence-no-profession-differences.md) — related
 - [Intervention effectiveness is moderated by demographics: younger, less experienced, female, and Bachelor's-degree nurses improved more](demographics-moderate-nontechnical-skill-intervention-effect.md) — a broader claim this one bears on
 - [Twelve factors are significantly associated with nurses' spiritual care competency (p < 0.01)](twelve-factors-influence-nurse-spiritual-care-competency.md) — related

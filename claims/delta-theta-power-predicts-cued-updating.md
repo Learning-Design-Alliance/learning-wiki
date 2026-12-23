@@ -46,5 +46,5 @@ Item-level BLMM on overnight evaluation change: the delta-theta by feedback inte
 
 ## Related Claims
 - [Social learning-induced evaluation updating enlarged after overnight sleep for both cued and uncued snacks, without a significant TMR cueing effect](sleep-enlarges-social-evaluation-updating.md) — related
-- [Overnight N2 sleep spindle density predicted overnight evaluation updating for cued snacks — positively for higher and negatively for lower feedback — but not for uncued snacks](n2-spindle-density-cued-updating.md) — related
+- Overnight N2 sleep spindle density predicted overnight evaluation updating for cued snacks — positively for higher and negatively for lower feedback — but not for uncued snacks — related
 - [Observing peers' evaluations significantly updates participants' own snack evaluations in the direction of the peers' ratings](social-learning-feedback-updates-evaluations.md) — related

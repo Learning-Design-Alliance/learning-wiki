@@ -47,5 +47,5 @@ Transition Network Analysis of adjacent prompt-type transitions within task epis
 
 ## Related Claims
 - [Student prompt types shifted from implementation-driven (2023, 42.67% Code Implementation) to verification-driven (2024, 52.25% Code Verification) to a balanced debug–verify–implement pattern (2025, 36.18% Error Message Interpretation)](prompt-types-implementation-to-verification-to-debug.md) — possibly the same claim (merge candidate)
-- [Markov transition analysis shows the three clusters differ in workflow dynamics: iterative optimization loops, rapid prototyping flows, and browsing-anchored exploration](markov-workflow-dynamics-three-clusters.md) — related
+- Markov transition analysis shows the three clusters differ in workflow dynamics: iterative optimization loops, rapid prototyping flows, and browsing-anchored exploration — related
 - [Platform logs show behavioral shifts toward goal-oriented optimization between workshop Days 4 and 5](behavioral-shift-goal-oriented-optimization.md) — related

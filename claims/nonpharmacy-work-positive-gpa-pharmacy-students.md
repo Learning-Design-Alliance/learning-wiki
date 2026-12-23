@@ -46,5 +46,5 @@ Stratified multiple linear regression analysis of survey and academic-record dat
 
 ## Related Claims
 - [GPA by weekly work hours follows an inverted-U pattern for P1 and P3 students, with 1–15 h/week highest and 16–40 h/week associated with lower GPA](inverted-u-workload-gpa-1-15-hours.md) — related
-- [Pharmacy-related work is not significantly related to pharmacy students' GPA in either semester](pharmacy-related-work-not-significant-gpa.md) — related
+- Pharmacy-related work is not significantly related to pharmacy students' GPA in either semester — related
 - [Workload hours are negatively associated with GPA significantly in the fall semester but only marginally in the spring semester](workload-hours-negative-gpa-fall-not-spring.md) — related

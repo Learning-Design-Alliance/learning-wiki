@@ -46,7 +46,7 @@ Mann–Whitney U-test on achievement post-test scores in the semi-experimental p
 
 ## Related Claims
 - [Experimental-group students taught with concept cartoons showed significant gains on all four flow map parameters, including correctness (misconception reduction)](concept-cartoons-improve-all-flowmap-parameters.md) — related
-- [Experimental and control 7th-grade students did not differ significantly on achievement pre-test scores before the particulate nature of matter unit](concept-cartoon-study-pretest-equivalence.md) — related
+- Experimental and control 7th-grade students did not differ significantly on achievement pre-test scores before the particulate nature of matter unit — related
 - [Concept-cartoon-based teaching significantly increased seventh graders' critical thinking scores within the experimental group](concept-cartoons-increase-cct-x-experimental-group.md) — related
 - Preservice chemistry teachers' scientifically appropriate classifications of particulate drawings rose significantly from pretest to posttest after multiple-representations instruction, in one uncontrolled pre-post study — related
 - [Seventh-grade students taught through the generative learning model obtained higher posttest total science achievement than students receiving regular instruction under this study's conditions](generative-learning-higher-posttest-achievement-total.md) — related

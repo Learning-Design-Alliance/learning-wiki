@@ -46,7 +46,7 @@ Analysis of identical pre- and after-class quizzes for all 178 participants in a
 
 ## Related Claims
 - [Peer education and traditional teaching both improved attitudes toward physical education, with no significant difference between the two groups.](peer-education-no-group-difference-pe-attitudes.md) — related
-- [Both experimental and control groups improved significantly from pretest to posttest over the four-month period](both-groups-significant-pretest-posttest-gains.md) — related
+- Both experimental and control groups improved significantly from pretest to posttest over the four-month period — related
 - [Self-efficacy and performance goal motivation did not change significantly in any of the three groups](no-change-self-efficacy-performance-goal.md) — related
 - [Both periodontal endoscopy-assisted groups rated the teaching method significantly higher than the traditional group in stimulating interest and confidence in future learning and practice](endoscopy-assisted-teaching-raises-interest-confidence.md) — related
 - [Post-course knowledge quiz scores rose from pre-course to post-course in nuclear medicine residents after a flipped classroom combined with case-based learning, in one uncontrolled pre-post study](flipped-classroom-cbl-improves-nuclear-medicine-resident-quiz-scores.md) — related

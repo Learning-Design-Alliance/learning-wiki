@@ -76,4 +76,4 @@ The report's review of research on spillover effects, reporting that one study f
 - [SEL programs cannot produce meaningful long-term growth in authoritarian, punitive, or exclusionary environments; restorative practices are needed](sel-requires-educative-inclusive-environments.md) — related
 - [Evidence suggests RJ improves school climate, including student connectedness and staff-perceived climate gains](rj-improves-school-climate-evidence-limited.md) — related
 - [Student exposure to restorative practices improves standardized test performance and reduces suspension probability and duration](restorative-practice-exposure-improves-achievement-reduces-suspension.md) — related
-- [Elementary schools with high poverty and high suspension rates have higher grade retention odds among similar-achieving students](elementary-school-poverty-suspension-retention-odds.md) — related
+- Elementary schools with high poverty and high suspension rates have higher grade retention odds among similar-achieving students — related

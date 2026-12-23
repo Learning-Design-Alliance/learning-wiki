@@ -55,5 +55,5 @@ Qualitative case study of Marco, a first-generation college-goer whose college c
 - [Early educators face financial, academic, and structural barriers to college enrollment and degree completion, disproportionately affecting students of color](ece-educator-college-completion-barriers.md) — related
 - The summer between high school graduation and college start is a vulnerable period in which students intending to enroll fail to matriculate (summer melt) — related
 - Financial and informational barriers dominate students' summers and can force them to reopen college decisions — a broader claim this one bears on
-- [Estevan made concrete plans to pursue a science career, including honor roll, IB enrollment, scholarships, and college](estevan-science-career-plans.md) — related
+- Estevan made concrete plans to pursue a science career, including honor roll, IB enrollment, scholarships, and college — related
 - [First-generation Native Hawaiian students face financial barriers that can interrupt college persistence, including dropping out over unpaid funding](financial-barriers-native-hawaiian-astronomy-students.md) — related

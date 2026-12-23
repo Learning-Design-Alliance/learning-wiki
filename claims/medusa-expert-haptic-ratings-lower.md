@@ -64,7 +64,7 @@ In the same validation study, the learnability of haptic interaction with the an
 
 
 ## Related Claims
-- [Participants perceived the haptic interaction between instrument and artificial anatomy as realistic, with mean scores between 3.13 and 3.93, and rated the surgical trajectory as important (3.95)](medusa-haptic-realism-and-trajectory-ratings.md) — reports the opposite
+- Participants perceived the haptic interaction between instrument and artificial anatomy as realistic, with mean scores between 3.13 and 3.93, and rated the surgical trajectory as important (3.95) — reports the opposite
 - [IVR application shows face validity for realism of anatomy and equipment, but tissue-interaction realism is rated low due to suboptimal haptic feedback](ivr-face-validity-haptic-limitation.md) — related
 - [VR neurosurgical simulators show favourable visual realism but low haptic fidelity, with only 12% of participants in one study agreeing haptics were realistic](vr-neurosurgical-simulators-low-haptic-fidelity.md) — possibly the same claim (merge candidate)
 - [Content validity of the Endonix simulator is merely sufficient, with realism ratings lowest among experienced endoscopists](endonix-limited-content-validity-realism.md) — related

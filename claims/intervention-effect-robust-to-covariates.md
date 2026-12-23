@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kefei Tan 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` The Group × Time interaction remained significant for total self-leadership after controlling for all covariates (η2 = 0.14), and none of the covariates significantly moderated the effect. [→ Kefei Tan 2026](#kefei-tan-2026)

@@ -48,6 +48,6 @@ Pre-test in a mock scanner (98 presentations of each of 9 tokens) used to indivi
 - [Age and Developmental Stage](../learner-variables/age-and-developmental-stage.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Cortical activation changes were not linked to reading fluency or phoneme perception, and pre-CG showed no significant covariate interactions](no-links-reading-phonology-precg.md) — related
+- Cortical activation changes were not linked to reading fluency or phoneme perception, and pre-CG showed no significant covariate interactions — related
 - [No significant behavioural text-based recalibration effect was observed in the MRI scanner environment across the three sessions](no-mri-behavioural-recalibration.md) — possibly the same claim (merge candidate)
 - [Left STG developmental activation change interacts with baseline age: younger children peak at session 2, older children show more activation at session 3](stg-activation-age-interaction.md) — related

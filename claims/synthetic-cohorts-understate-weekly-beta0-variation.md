@@ -70,5 +70,5 @@ Robustness check at the pre-specified reference grid of 0.40, 0.60, 0.80 and 1.0
 - [Synthetic cohorts place week-to-week change in the term's examination weeks, which real cohorts do not](synthetic-cohorts-misplace-examination-week-structure.md) — related
 - [Partition descriptors and the component-membership–study-volume association are reproduced by the synthetic cohorts](synthetic-cohorts-reproduce-partition-descriptors-and-study-volume-association.md) — related
 - [In a control experiment on data of known construction, the check is calibrated, can be passed, and separability from marginals is not fidelity](structural-check-calibrated-passable-separability-not-fidelity.md) — related
-- [The variation gap traces to what the generator was disclosed: no released statistic constrains which band and which week are zero together](disclosed-statistics-do-not-constrain-band-week-co-occurrence.md) — related
+- The variation gap traces to what the generator was disclosed: no released statistic constrains which band and which week are zero together — related
 - [The routine rule for selecting the graph threshold makes naive comparisons of β0 between two datasets invalid](rule-selected-thresholds-make-cross-dataset-beta0-comparison-invalid.md) — related

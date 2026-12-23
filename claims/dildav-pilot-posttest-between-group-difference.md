@@ -47,8 +47,8 @@ Baseline comparison in the pilot quasi-experiment of 120 teachers: "no statistic
 - [Experimental and control groups did not differ significantly in listening comprehension achievement before the intervention](iwb-study-pretest-equivalence.md) — related
 - [Experimental and control groups did not differ significantly on pre-test NOS or SK scores](pretest-equivalence-noss-sks-groups.md) — related
 - [Experimental and control groups were homogeneous in idiom knowledge before treatment](idiom-drawing-groups-homogeneous-pretest.md) — related
-- [Before implementation, treatment students performed significantly below control students on the standardized reading test](core5-treatment-pretest-disadvantage.md) — reports the opposite
-- [The intervention and control groups did not differ significantly in knowledge before the intervention](no-baseline-knowledge-difference-groups.md) — related
+- Before implementation, treatment students performed significantly below control students on the standardized reading test — reports the opposite
+- The intervention and control groups did not differ significantly in knowledge before the intervention — related
 - [Before the intervention, the control and experimental groups were statistically equivalent in geometric thinking](vhpi-groups-equivalent-at-pretest.md) — related
 - [High and low CT groups showed comparable prior coding knowledge before the AICA intervention](comparable-prior-knowledge-high-low-ct.md) — related
 - [The time × group interaction was statistically significant: knowledge gains over time were substantially greater for teachers in the DilDav experimental group than for control group teachers](dildav-pilot-time-group-interaction-knowledge-gain.md) — related

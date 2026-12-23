@@ -42,7 +42,7 @@ This is the article's set of concrete adaptations aligning a board game with the
 - [The board game group showed a greater post-intervention improvement in HIV preventive behaviors than the lecture group (MD = 3.43, Cohen's d = 0.72)](../claims/board-game-hiv-education-behavior-gains.md) [+W]
 - [Condom use self-efficacy after the intervention was significantly higher in the board game group than the lecture group (median difference = 4.00, r = 0.31)](../claims/board-game-hiv-education-condom-self-efficacy.md) [+W]
 - [Board game-based HIV education produced a significantly greater post-intervention gain in HIV knowledge awareness (93.7%) than lecture-based education (73.4%) among rural older adults](../claims/board-game-hiv-education-knowledge-awareness-rural-older-adults.md) [+W]
-- [The board game group showed a greater post-intervention improvement in HIV prevention skills than the lecture group (MD = 2.84, Cohen's d = 0.84)](../claims/board-game-hiv-education-skill-gains.md) [+W]
+- [The board game group rated their HIV prevention skills higher after the intervention than the lecture group did (MD = 2.84, Cohen's d = 0.84)](../claims/board-game-hiv-education-skill-gains.md) [+W]
 
 ## Related Strategies
 

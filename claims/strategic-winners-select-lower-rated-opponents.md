@@ -46,6 +46,6 @@ Analysis of Game Show process data for 44 Game Show-condition students. Authors 
 
 ## Related Claims
 - [Repetitive opponents are exploited more successfully than alternating opponents](repetitive-opponents-higher-win-rate-than-alternating.md) — related
-- [Win-calmness appears only against exploitable opponents; exploiting opponents instead reproduce the reversed pattern](win-calmness-exploitable-opponents-only.md) — related
-- [Only against exploitable opponents does individual win rate correlate with win-calmness (positively) and loss-restlessness (negatively)](win-rate-correlations-exploitable-only.md) — related
+- Win-calmness appears only against exploitable opponents; exploiting opponents instead reproduce the reversed pattern — related
+- Only against exploitable opponents does individual win rate correlate with win-calmness (positively) and loss-restlessness (negatively) — related
 - [The promise of win maximisation, not the threat of win minimisation, drives longer-form reinforcement-learning expression](win-maximisation-not-minimisation-drives-expression.md) — related

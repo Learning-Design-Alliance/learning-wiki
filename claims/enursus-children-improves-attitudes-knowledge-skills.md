@@ -46,6 +46,6 @@ Quasi-experimental time-series pre-post study of 267 nursing students (110 Spain
 
 ## Related Claims
 - [Knowledge improves most from the e-NurSus Children intervention, followed by skills and then attitudes](enursus-knowledge-gains-largest.md) — a narrower finding that bears on this claim
-- [Skills improved more in Spain while knowledge improved most in the United Kingdom](enursus-skill-gains-spain-knowledge-uk.md) — a narrower finding that bears on this claim
+- Skills improved more in Spain while knowledge improved most in the United Kingdom — a narrower finding that bears on this claim
 - [Pre-post gains differ by country: British students led on attitudes and skills before the intervention, Spanish students after](enursus-country-differences-gains.md) — related
 - [Most knowledge items rose from pre-test to post-test after the intervention, but several fell, most notably the effects of nitrogen oxide from fossil fuels, in one uncontrolled pre-post study](enursus-knowledge-items-mixed.md) — a narrower finding that bears on this claim

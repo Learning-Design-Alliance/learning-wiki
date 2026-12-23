@@ -48,7 +48,7 @@ Logistic regression results in Table V show betweenness estimates (6.35 full net
 - [Higher indegree, outdegree, and closeness at the end of a first-semester Modeling Instruction course predict enrolling in the second MI course](centrality-predicts-mi-persistence.md) — related
 - [Persistence in Modeling Instruction correlates significantly with whole-network centrality measures (betweenness and closeness) but not with ego-network measures such as degree](betweenness-closeness-persistence-mi.md) — reports the opposite
 - [Higher degree, indegree and closeness centrality at the end of a first-semester mechanics Modeling Instruction course correlate with persistence in any second-semester physics](centrality-degree-closeness-persistence-physics.md) — related
-- [Mutual information optimization yields predictability thresholds for each centrality measure, verified significant by chi-square test](centrality-thresholds-mutual-information.md) — related
+- Mutual information optimization yields predictability thresholds for each centrality measure, verified significant by chi-square test — related
 - [Prior SNA studies of centrality-achievement links in CSCL show inconsistent, mostly small-sample results, with betweenness and closeness the most inconsistent measures](traditional-centralities-inconsistent-literature.md) — related
 - [Closeness at the start of the second semester is predicted by prior participation in MI and by closeness at the end of the first semester](closeness-persists-across-semesters.md) — related
 - [Final grade adds predictive power beyond centrality for outdegree and closeness, but indegree no longer predicts persistence once grade is accounted for](grade-moderates-indegree-persistence-link.md) — related

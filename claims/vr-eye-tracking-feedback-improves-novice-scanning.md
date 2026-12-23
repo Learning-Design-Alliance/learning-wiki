@@ -60,7 +60,7 @@ Summary of across-participant single-case results; the article treats "A PND of 
 
 ## Related Claims
 - [Eye tracking in a VR environment quantitatively distinguishes expert from novice visual scanning: novices concentrate on the patient's upper body while four experts show broad, stable scanning patterns](expert-novice-vr-scanning-distinction.md) — related
-- [Skills acquired through VR eye-tracking feedback were sustained one month after intervention, without further feedback](one-month-retention-vr-scanning-skills.md) — related
+- [The broader visual scanning four novices acquired through VR eye-tracking feedback was sustained one month later on the trained video, without further feedback](one-month-retention-vr-scanning-skills.md) — related
 - [Immediate feedback and self-reflection-driven engagement shifted novice nurses from passive to active participation in learning](mini-cex-dops-self-reflection-active-engagement.md) — related
 - [Novices fixate the middle capacitor circuit while experts also attend the upper coil circuit; upper-circuit focus correlates weakly, non-significantly with electricity knowledge (r=0.41)](novice-expert-gaze-differences-electric-circuit.md) — related
 - [Conducting maintenance and generalization phases was significantly associated with higher PND scores than treatment-only cases](maintenance-generalization-phases-associated-with-pnd.md) — related

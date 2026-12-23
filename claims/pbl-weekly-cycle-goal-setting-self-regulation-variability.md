@@ -73,8 +73,8 @@ Participant quote from focus groups capturing the tension some students felt bet
 - [Interviewed students reported that the SRL intervention elicited self-regulated learning behaviors across goal setting, strategic planning, self-observation, and self-reflection](srl-intervention-elicited-srl-behaviors.md) — related
 - [Undergraduate dental students perceive that PBL enhances motivation by making learning purposeful through authentic clinical cases](pbl-authentic-cases-enhance-motivation-perceptions.md) — related
 - [Students perceived the problematization methodology as enabling student-centered problem-solving and transforming their perceptions of their problem-solving abilities.](problematization-methodology-student-centered-problem-solving-perceptions.md) — related
-- [Students felt overwhelmed by the course workload and found contact time with lecturers inadequate](students-overwhelmed-workload-inadequate-contact-time.md) — related
+- Students felt overwhelmed by the course workload and found contact time with lecturers inadequate — related
 - [Students reported losing focus during PBL and found technology use challenging, making tutor guidance essential](pbl-focus-loss-and-technology-difficulties.md) — related
-- [Anticipated contact with other international students, senior students' recommendations and heavy workload were the main reported motives for joining the course](peer-exam-prep-participation-motives.md) — related
-- [Participants rate course achievability as acceptable (between 4 and 5) and tutor support very positively, though for many the workload is perceived as very heavy](athena-workload-tutor-support-perceptions.md) — related
+- Anticipated contact with other international students, senior students' recommendations and heavy workload were the main reported motives for joining the course — related
+- Participants rate course achievability as acceptable (between 4 and 5) and tutor support very positively, though for many the workload is perceived as very heavy — related
 - [Academic goal setting increased for SEE Learning students but not for wait-list controls](see-learning-academic-goal-setting-gain.md) — related

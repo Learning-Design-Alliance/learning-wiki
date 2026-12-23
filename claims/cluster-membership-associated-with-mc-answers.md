@@ -45,6 +45,6 @@ Chi-square analysis of the cross-tabulation of hybrid cluster membership against
 
 
 ## Related Claims
-- [Students in Cluster 1 selected the correct multiple-choice answer far more often than expected, supporting its interpretation as a correct-strategy cluster](cluster1-correct-answer-residual.md) — a narrower finding that bears on this claim
+- Students in Cluster 1 selected the correct multiple-choice answer far more often than expected, supporting its interpretation as a correct-strategy cluster — a narrower finding that bears on this claim
 - [Cluster 3 heavily favored Wrong Answer 1 (final velocity equal to initial velocity) and under-selected the correct answer](cluster3-wrong-answer1-residual.md) — a narrower finding that bears on this claim
 - [Cluster membership is significantly associated with grade level but not gender](cluster-membership-grade-association.md) — related

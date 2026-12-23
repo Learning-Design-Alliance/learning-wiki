@@ -65,9 +65,9 @@ Multiple linear regression for the perceived knowledge‐and‐beliefs domain; a
 
 ## Related Claims
 - [More positive attitudes toward mental health care are associated with educational qualification, years as a qualified nurse and ICU experience](attitudes-predicted-by-education-nursing-and-icu-experience.md) — related
-- [Only 32% of Jordanian ICU nurses had received formal mental health training, and 79% felt they could be better prepared with additional education](icu-nurses-mental-health-training-gap.md) — related
-- [Jordanian ICU nurses report moderate self‐perceived knowledge, skills and attitudes toward mental health care (means 3.19–3.28 on a 5‐point scale)](jordanian-icu-nurses-moderate-self-reported-mental-health-competence.md) — related
-- [Perceived knowledge, skills and attitudes toward mental health care are strongly positively correlated (r = 0.606–0.790)](knowledge-skills-attitudes-strongly-correlated-icu-mental-health.md) — related
+- Only 32% of Jordanian ICU nurses had received formal mental health training, and 79% felt they could be better prepared with additional education — related
+- Jordanian ICU nurses report moderate self‐perceived knowledge, skills and attitudes toward mental health care (means 3.19–3.28 on a 5‐point scale) — related
+- Perceived knowledge, skills and attitudes toward mental health care are strongly positively correlated (r = 0.606–0.790) — related
 - [Higher education, specialised experience, recent training, and seniority are associated with better knowledge, attitudes, and practices.](education-training-seniority-better-kap.md) — a broader claim this one bears on
 - [Nurses begin with low baseline knowledge of diabetic foot care, and educational qualifications may moderate post-training knowledge gains](low-baseline-nurse-knowledge-moderated-by-qualification.md) — related
 - [Facilitators of nurses' diabetes knowledge acquisition include experience, refresher nutrition courses and NCD training](facilitators-nurse-diabetes-knowledge-ssa.md) — related

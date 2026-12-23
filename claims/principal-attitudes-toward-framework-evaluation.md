@@ -49,7 +49,7 @@ Coding of 39 principal interviews in the year-one qualitative study showed "Fift
 - [Principal-teacher conferences were perceived as more reflective and objective than past evaluations, but many principals lacked the instructional coaching skills for deep discussions of practice](conferences-reflective-but-coaching-skills-lacking.md) — related
 - [Principals' attitudes toward and framing of the REACH evaluation system shaped teachers' engagement with the evaluation process](principal-attitudes-shape-teacher-evaluation-engagement.md) — related
 - [Most CPS teachers and administrators reported the REACH evaluation process improved classroom instruction and student learning](reach-evaluation-perceived-instruction-improvement.md) — related
-- [Over half of principals were highly engaged in the new evaluation system, while disengaged principals cited its labor intensity amid simultaneous district initiatives](principal-engagement-labor-intensity.md) — related
+- Over half of principals were highly engaged in the new evaluation system, while disengaged principals cited its labor intensity amid simultaneous district initiatives — related
 - [In one case-study school, a principal's lack of Framework knowledge and inability to rate practice led teachers to perceive the new evaluation as subjective, undermining buy-in](principal-framework-knowledge-subjectivity-perception.md) — related
 - The buy-in typology was derived from 39 interviewed principals, whose evaluation attitudes in the table are described as mostly positive — related
 - The report classifies interviewed principals into a buy-in typology whose table records framework conferences, evaluation attitudes, description of teacher buy-in, changes in practice, and severity for 39 principals — related

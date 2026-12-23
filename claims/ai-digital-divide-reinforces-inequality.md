@@ -61,7 +61,7 @@ This is a conceptual policy paper drawing on the literature and international po
 - [Reliable Internet access was a larger barrier to remote and hybrid learning than device access, especially in urban areas](internet-access-larger-barrier-than-devices.md) — related
 - [Digital infrastructure readiness determines the scalability and effectiveness of AI systems in higher education, with disparities between high-income and low-income regions](infrastructure-readiness-determines-ai-scalability.md) — related
 - [Nursing students and faculty report concerns that AI use may weaken critical thinking, enable plagiarism and misinformation, and create unequal access](ai-concerns-critical-thinking-plagiarism-nursing.md) — related
-- [AI's democratizing capacity is structurally contradictory: it amplifies existing capabilities rather than closing gaps between users](ai-democratization-contradiction-multiplier.md) — possibly the same claim (merge candidate)
+- AI's democratizing capacity is structurally contradictory: it amplifies existing capabilities rather than closing gaps between users — possibly the same claim (merge candidate)
 - Linguistic inequality in access to scientific knowledge limits science learning opportunities, particularly for students and teachers of low-resource languages such as Basque — related
 - [Teachers identify attendance, unreliable devices, prior academic gaps, and COVID-related disruption as compounding contextual barriers to persistence](contextual-barriers-persistence-theme.md) — related
 - [GenAI-mediated digital inequality in higher education extends beyond access to tool capability, skills, and pedagogical support](genai-digital-inequality-beyond-access.md) — related
@@ -73,7 +73,7 @@ This is a conceptual policy paper drawing on the literature and international po
 - [Individual internet penetration in rural Bangladesh (36.5%) is about half the urban rate (71.4%), which one case-study preprint argues puts cloud-dependent AI tools out of reach for rural learners](rural-urban-connectivity-exclusion-bangladesh.md) — a narrower finding that bears on this claim
 - [Digital access among adults on the margins is not a one-time event but an ongoing, contingent accomplishment requiring an assemblage of resources](digital-access-ongoing-accomplishment.md) — related
 - [Do-it-yourself digital learning alone can exacerbate digital inequalities because learners hit a wall requiring direct guided instruction](diy-digital-learning-hits-wall.md) — related
-- [Canadian federal and provincial digital policies reflect a laissez-faire approach with near absence of consideration of affordability and digital skills for low-income adults](laissez-faire-digital-policy-gaps.md) — related
+- Canadian federal and provincial digital policies reflect a laissez-faire approach with near absence of consideration of affordability and digital skills for low-income adults — related
 - [Low-income households make significant sacrifices to maintain Internet access, which can account for almost 8% of monthly household expenses](low-income-households-sacrifice-internet.md) — related
 - [Without attention, educational innovations tend to exacerbate rather than reduce learning gaps between well-off and lower-resourced individuals](educational-innovations-exacerbate-learning-gaps-without-attention.md) — related
 - [Existing health equity frameworks often lack implementation guidance and treat equity as distributive rather than addressing how inequity is produced](equity-frameworks-lack-implementation-guidance.md) — related
@@ -121,9 +121,9 @@ This is a conceptual policy paper drawing on the literature and international po
 - [Scalability and accessibility gaps persist: software systems struggle to reach under-resourced regions while robot systems face high hardware costs](tutoring-systems-scalability-gaps.md) — related
 - [Existing Minecraft-in-education research assumes infrastructure and teacher support unavailable in low-resource, multilingual, exam-oriented settings](minecraft-research-assumes-well-resourced-settings.md) — related
 - [Successful writing preparation in P&A often depends on K-12 foundations, mentor/institution choice, or self-direction, creating inequality](reliance-on-background-creates-writing-education-inequality.md) — related
-- [Digital education carries stated potential advantages and disadvantages for health professions education](dhec-potential-advantages-disadvantages-digital-education.md) — related
+- Digital education carries stated potential advantages and disadvantages for health professions education — related
 - [Digital inequality and student data privacy concerns pose significant barriers to technology adoption in physical education](digital-divide-data-privacy-barriers-pe-technology.md) — related
 - [Master's students with elementary baseline digital skills showed the largest competence gains](elementary-baseline-students-largest-dc-gains.md) — related
 - [Uneven access to electricity, internet connectivity, and affordable devices constrains generative AI adoption in LMIC education, as illustrated by reported Honduran school infrastructure deficits](lmic-infrastructure-deficits-constrain-ai-adoption.md) — a narrower finding that bears on this claim
 - [Digital inequity during online-only teaching risks widening gaps of inequality for less affluent students](digital-divide-widens-inequality-online-crisis.md) — related
-- [Immersive technologies are positioned as a means of addressing STEM disparities caused by lack of laboratories and exposure in low-density schools](immersive-tech-addresses-lab-gap-low-density-schools.md) — related
+- Immersive technologies are positioned as a means of addressing STEM disparities caused by lack of laboratories and exposure in low-density schools — related

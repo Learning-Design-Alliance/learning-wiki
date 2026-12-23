@@ -49,4 +49,4 @@ Posttest game-evaluation ratings from 610 gamers on 5-point Likert items; the me
 - [Gamers and nongamers differed at baseline: gamers scored higher on recognizing automatic thoughts and on cognitive distortions, and nongamers played games less often](silver-gamers-nongamers-baseline-differences.md) — related
 - [Game acceptance was high among intervention children, who reported feeling good, strong, and relaxed during play](kop-game-acceptance-children.md) — reports the opposite
 - [Adolescents who played Silver reported significantly fewer cognitive distortions after the 1-week play phase, with a small effect size](silver-decreased-cognitive-distortions.md) — related
-- [Nearly half of surveyed students believe video games might help develop useful skills or provide valuable experience](students-believe-games-develop-useful-skills.md) — related
+- Nearly half of surveyed students believe video games might help develop useful skills or provide valuable experience — related

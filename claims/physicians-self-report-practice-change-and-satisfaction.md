@@ -89,7 +89,7 @@ Survey respondents "rated their satisfaction with the gamified weekly leaderboar
 - [Midwives rated the compact training highly, with 81% rating it excellent and all stating they would recommend it](high-satisfaction-compact-training.md) — related
 - [Overall feedback on the storytelling activity was very positive, with 86.8% of students willing to participate again](positive-overall-feedback-willingness-participate-again.md) — related
 - [Trainees reported high satisfaction with the module, with all respondents agreeing the training was excellent and 91% finding the content relevant to practice](wbl-module-satisfaction-neonatal-cus.md) — related
-- [Participants approved the simulation-based laparoscopic training program at very high rates, with module ratings of excellent or very good for all respondents](high-satisfaction-simulation-laparoscopic-program.md) — related
-- [Learner satisfaction with the telestroke simulation training is excellent, with more than 95% rating it 5/5](high-satisfaction-telestroke-simulation-training.md) — related
+- Participants approved the simulation-based laparoscopic training program at very high rates, with module ratings of excellent or very good for all respondents — related
+- Learner satisfaction with the telestroke simulation training is excellent, with more than 95% rating it 5/5 — related
 - [ECHO case-based sessions led most responding physicians to report new learning and many case presenters to change patient care plans](echo-case-learning-care-plan-changes.md) — related
 - [Faculty rated the CCD format highly, with all faculty willing to participate again and most reporting knowledge gains above expectations](ccd-oncology-faculty-evaluation-positive.md) — related

@@ -47,5 +47,5 @@ Secondary outcome of the matched-cohort study, assessed via online registers of 
 ## Related Claims
 - [NZMSJ student authors are significantly more likely to complete higher academic degrees, including PhDs, than matched controls](nzmsj-publication-associated-higher-degrees.md) — related
 - [NZMSJ publication independently predicts post-graduation publication after adjusting for higher degree and faculty position (OR 2.64)](nzmsj-publication-independent-predictor-postgrad-publication.md) — related
-- [The Australian findings replicate the New Zealand MSJ association for publications and higher degrees, but not for PhDs or faculty positions](amsj-replicates-nzmsj-academic-success-partially.md) — related
-- [No significant association was found between AMSJ publication and future faculty position attainment](amsj-publication-no-association-faculty-position.md) — related
+- The Australian findings replicate the New Zealand MSJ association for publications and higher degrees, but not for PhDs or faculty positions — related
+- No significant association was found between AMSJ publication and future faculty position attainment — related

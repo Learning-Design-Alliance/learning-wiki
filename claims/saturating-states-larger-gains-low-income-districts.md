@@ -48,7 +48,7 @@ Illustrative calculation from the fitted saturating model for California ELA 3 (
 - [Socioeconomic Status](../learner-variables/socioeconomic-status.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [In about half of U.S. states, district proficiency rises linearly with median household income, while a saturating exponential function fits best in the other half](income-performance-linear-vs-saturating-half-states.md) — related
-- [Less affluent U.S. states show steeper income-performance increases: states with above-average rates of change have lower median household incomes](less-affluent-states-steeper-income-performance-slope.md) — related
-- [District proficiency rates increase with median household income in every state examined, averaging about a 3.6% score increase per $10,000 of income](positive-income-performance-correlation-all-states.md) — related
+- In about half of U.S. states, district proficiency rises linearly with median household income, while a saturating exponential function fits best in the other half — related
+- Less affluent U.S. states show steeper income-performance increases: states with above-average rates of change have lower median household incomes — related
+- District proficiency rates increase with median household income in every state examined, averaging about a 3.6% score increase per $10,000 of income — related
 - [The saturating-model rate parameter a differs by subject-grade combination, with Math 8 showing lower values than the other three combinations](rate-parameter-a-lower-math-8.md) — related

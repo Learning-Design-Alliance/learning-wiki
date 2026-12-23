@@ -46,4 +46,4 @@ Descriptive survey analysis of viewing frequency and motives (frequency question
 
 
 ## Related Claims
-- [TiHoVideos reached 1,103,732 views between April 2012 and December 2017, mostly from Germany (45.3%) and mostly via computers (49.2%), with about 35,000 views per month by June 2018](tihovideos-global-analytics-1-1m-views.md) — related
+- TiHoVideos reached 1,103,732 views between April 2012 and December 2017, mostly from Germany (45.3%) and mostly via computers (49.2%), with about 35,000 views per month by June 2018 — related

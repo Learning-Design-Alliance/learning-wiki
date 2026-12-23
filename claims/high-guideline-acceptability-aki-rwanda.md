@@ -48,5 +48,5 @@ Survey of 166 providers using six Likert-scale statements on guideline acceptabi
 ## Related Claims
 - [Most students (492 of 516) expressed willingness to engage in online courses during their spare time, and 511 were satisfied with course content selection](high-acceptance-hybrid-sim-lab-course.md) — related
 - [Learner acceptance of AI simulations is generally high, with System Usability Scale scores of 61.6 to 78.56 and 72%-93% willingness to recommend](ai-simulation-high-learner-acceptance.md) — related
-- [Students express willingness to integrate GenAI in learning and future careers, and willingness correlates with knowledge and frequency of use](students-willing-to-use-genai-correlates.md) — related
+- Students express willingness to integrate GenAI in learning and future careers, and willingness correlates with knowledge and frequency of use — related
 - [Healthcare providers in Rwandan district hospitals have uniformly low knowledge of pediatric AKI, with a mean score of 2.1/5.0 (42%) and only 3.6% achieving adequate performance.](rwandan-provider-pediatric-aki-knowledge-low.md) — related

@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zhao H 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Across consecutive cohorts, the high-category share rose from 5.7% to 49.0% (2024 peak) and the low-category share fell from 62.3% to 22.1%. [→ Zhao H 2026](#zhao-h-2026)
@@ -44,4 +45,4 @@ Descriptive distribution of three-level ordinal competency-performance categorie
 
 ## Related Claims
 - [At the mean prior GPA, BIM-based digital scaffolding was associated with higher odds of attaining a higher sustainability competency-performance category (OR = 5.20) in a five-cohort quasi-experiment](bim-scaffolding-higher-competency-odds-or-5-20.md) — related
-- [Relative inequality in competency outcomes declined (Gini from 0.665 to a 2024 minimum of 0.333) while absolute dispersion rose modestly (SD from 0.60 to 0.80–0.82)](gini-decline-absolute-dispersion-increase.md) — related
+- Relative inequality in competency outcomes declined (Gini from 0.665 to a 2024 minimum of 0.333) while absolute dispersion rose modestly (SD from 0.60 to 0.80–0.82) — related

@@ -50,4 +50,4 @@ Survey evidence reported within the review: registered psychiatric mental health
 - [Misconceptions and overestimation of clozapine side effects contribute to underprescribing and prescribing variation](clozapine-side-effect-misconceptions-underprescribing.md) — related
 - [Professionals self-report competence with clozapine guidelines but express less confidence in adhering to them](hcp-self-reported-competence-exceeds-confidence-clozapine.md) — related
 - [Training improves competence in clozapine management, especially when integrated with clinical experience](clozapine-training-improves-competence.md) — related
-- [Publication of UK guidelines reduced variation in clozapine prescribing from 34-fold to 5-fold](guidelines-reduced-clozapine-prescribing-variation.md) — related
+- Publication of UK guidelines reduced variation in clozapine prescribing from 34-fold to 5-fold — related

@@ -72,7 +72,7 @@ The authors' discussion of the teamwork ratings reports that "the satisfaction r
 - [Case-based learning combined with multidisciplinary team teaching yields significantly higher satisfaction rates across learning interest, clinical thinking, team collaboration, and communication skills dimensions.](cbl-mdt-higher-satisfaction-rates-competency-domains.md) — related
 - [Higher engagement with case-based learning is significantly associated with greater satisfaction, better understanding, and enhanced perceived skills](cbl-engagement-associated-with-satisfaction-and-perceived-benefits.md) — related
 - [SPOC+PBL students reported higher satisfaction with teaching than LBL students across interest, participation, collaboration, interaction and clinical thinking dimensions](spoc-pbl-higher-teaching-satisfaction.md) — related
-- [User satisfaction and motivation metrics consistently exceeded 4.75/5 across all measured dimensions](satisfaction-motivation-above-4-75.md) — related
+- User satisfaction and motivation metrics consistently exceeded 4.75/5 across all measured dimensions — related
 - [Residents in the modified Peyton group report higher teaching satisfaction across all surveyed dimensions](modified-peyton-higher-satisfaction.md) — related
 - [Metaverse-enhanced learning produced 110% more peer interactions and higher quality group projects](metaverse-110-percent-more-peer-interactions.md) — related
 - [Metaverse-enhanced learning produced 19.5% higher knowledge retention one month after course completion](metaverse-19-5-percent-knowledge-retention.md) — related

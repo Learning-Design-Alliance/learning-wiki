@@ -45,4 +45,4 @@ Post-intervention semi-structured interviews with 17 of 18 purposively sampled l
 
 
 ## Related Claims
-- [Lesson observations confirmed that control school teaching was didactic and teacher-centred, with minimal learner interaction](control-school-lessons-didactic-teacher-centred.md) — related
+- Lesson observations confirmed that control school teaching was didactic and teacher-centred, with minimal learner interaction — related

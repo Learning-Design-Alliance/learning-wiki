@@ -45,6 +45,6 @@ Same latent-variable SEM on the 247 remote workers (Conceptual Model (a)) in Mpl
 
 
 ## Related Claims
-- [Manager–team agreement on SIMI predicts role clarity in a dome-shaped way, while agreement on AAIA linearly predicts job control; no effects emerge for demands](manager-team-agreement-simi-aaia-outcomes.md) — related
-- [Manager–team disagreement on DMCs shows no significant effects on superior support, role, demands, or control](disagreement-effects-non-significant.md) — related
+- Manager–team agreement on SIMI predicts role clarity in a dome-shaped way, while agreement on AAIA linearly predicts job control; no effects emerge for demands — related
+- Manager–team disagreement on DMCs shows no significant effects on superior support, role, demands, or control — related
 - [Work-related factors (organizational learning culture, job control, job demands) are significantly positively related to SRL strategies in continuing education](srl-strategies-ce-work-related-factors.md) — related

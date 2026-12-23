@@ -72,7 +72,7 @@ Correlational study (Kohen-Raz & Masalha, 1988) showing suppression of synkineti
 - [Gesturing during learning improves retention and reduces cognitive load](gesturing-during-learning-retention-load.md) — related
 - [Embodied collaborative construction can build shared geometric reasoning](embodied-collaborative-construction-can-build-shared-geometric-reasoning.md) — related
 - [Gesturing while explaining problem solving reduces cognitive load](gesturing-reduces-cognitive-load.md) — related
-- [Sidis's laboratory experiments found the condition of sleep similar to the condition produced by suggestion, both normal and abnormal](sidis-sleep-similar-to-suggestion-condition.md) — related
+- Sidis's laboratory experiments found the condition of sleep similar to the condition produced by suggestion, both normal and abnormal — related
 - [Arnold's studies found obstructed breathing decreased pupils' efficiency on memory, copying, arithmetic and cross-marking tasks, while defective vision played no part in retardation](arnold-causes-of-retardation.md) — related
 - Qualitative teacher data showed enthusiasm and covert finger use among younger and lower-functioning students, but resistance among grade 5 students who calculated as quickly in their heads — related
 - [Micro:bit calculator tasks help students recognize when computing by machine or by hand is more efficient](microbit-calculator-efficiency-recognition.md) — related

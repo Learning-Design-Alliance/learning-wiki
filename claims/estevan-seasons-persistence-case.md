@@ -50,7 +50,7 @@ Descriptive analysis of the focal classroom episode using field notes, classroom
 - [Motivation](../learner-variables/motivation.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Estevan's engagement in science changed markedly during Ms. K's class, and the change was specific to that class](engagement-change-specific-to-msk-class.md) — related
+- Estevan's engagement in science changed markedly during Ms. K's class, and the change was specific to that class — related
 - [Estevan's persistence in science sense-making was stabilized by alignment between his identity as a challenge-lover and his epistemological stance that science involves figuring things out for yourself](identity-epistemology-alignment-persistence.md) — a broader claim this one bears on
-- [Estevan's epistemological stance of figuring things out for yourself has roots in childhood interactions with his father](epistemic-roots-father-interactions.md) — a broader claim this one bears on
-- [Estevan made concrete plans to pursue a science career, including honor roll, IB enrollment, scholarships, and college](estevan-science-career-plans.md) — related
+- Estevan's epistemological stance of figuring things out for yourself has roots in childhood interactions with his father — a broader claim this one bears on
+- Estevan made concrete plans to pursue a science career, including honor roll, IB enrollment, scholarships, and college — related

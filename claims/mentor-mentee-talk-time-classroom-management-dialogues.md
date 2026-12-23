@@ -69,8 +69,8 @@ Subset analysis of classroom-management talk in the five video sessions (Table 1
 - [A structured feedback-and-reflection cycle (pre-lesson plan review, immediate verbal comments, written feedback, take-up time, and open-ended questioning) supported the mentee's reflective development](structured-feedback-reflection-cycle-mentoring.md) — related
 - Mentor interactions (60.2%) outnumbered teacher interactions (39.8%) in the workshop, with mentor Explanation most frequent and teacher Respond to Questions and Proposing Ideas most frequent — related
 - [Findings suggest VR-mediated mentoring with 360VR supports newly qualified teachers' noticing, classroom management competencies and self-efficacy](abc-vr-mentoring-supports-teacher-noticing-self-efficacy.md) — a broader claim this one bears on
-- [School membership and time of recording showed negligible association with dialogue measures](school-and-timing-effects-on-dialogue-negligible.md) — related
+- School membership and time of recording showed negligible association with dialogue measures — related
 - [Despite longer AI-led sessions, the proportion of student-generated dialogue was markedly and significantly lower with the AI than with the teacher in both grades](ai-conversational-dominance-lower-student-contribution.md) — related
 - [Discussion forum questions posted by online learners rose steadily across the five days and were all answered by mentors](discussion-forum-questions-rose-all-answered.md) — related
 - [During the debrief, most students reported noticing wrong turns but very few spoke up, illustrating authoritative bias, bandwagon effect and halo effect first-hand](deliberate-getting-lost-evoked-biases-first-hand.md) — related
-- [A debriefing video published as a good example showed the debriefer talking for more than 80% of the debriefing](debriefing-video-debriefer-talking-over-80-percent.md) — related
+- A debriefing video published as a good example showed the debriefer talking for more than 80% of the debriefing — related

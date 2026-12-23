@@ -46,9 +46,9 @@ Exploratory regression analyses reported in the observed-changes section; for in
 
 ## Related Claims
 - [Interns show no significant change in knowledge or teaching-evaluation scores during the same integrated hematology rotation package](interns-no-significant-change-hematology-package.md) — related
-- [Sex exploratorily predicts change in the organization/clarity SEEQ domain among standardized residency trainees, with greater gains among males](sex-predicts-organization-clarity-change-srt.md) — reports the opposite
+- Sex exploratorily predicts change in the organization/clarity SEEQ domain among standardized residency trainees, with greater gains among males — reports the opposite
 - [Age negatively predicts expression of alternative conceptions and older students show less fragmented knowledge, but sex has almost no influence](age-fosters-knowledge-integration-sex-no-influence.md) — related
-- [Age, gender, and academic year predict academic achievement in pharmacology alongside perceptions](demographics-predict-pharmacology-achievement.md) — related
+- Age, gender, and academic year predict academic achievement in pharmacology alongside perceptions — related
 - [The primary-outcome difference remained similar when sex was added to the model, but the analysis could not fully separate assessment condition from sex](educaplay-sex-sensitivity-analysis.md) — related
 - [Standardized residency trainees' knowledge scores rose from 74.47 +/- 7.99 to 92.80 +/- 5.19 over a 2-week integrated hematology rotation, in one single-group pre-post study](srt-knowledge-gain-integrated-hematology-package.md) — related
 - [Standardized residency trainees' total SEEQ teaching-evaluation scores and scores in seven SEEQ domains rose from pre-test to post-test in a single-group pre-post study](srt-seeq-domain-gains-hematology-rotation.md) — related

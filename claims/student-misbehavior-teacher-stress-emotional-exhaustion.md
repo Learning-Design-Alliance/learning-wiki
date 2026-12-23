@@ -53,4 +53,4 @@ The review reports that "teacher perceptions of student misbehavior are directly
 - [Teachers' perceived classroom misbehavior exacerbates the negative association between externalizing student behavior and self-efficacy for behavior management](classroom-misbehavior-moderates-externalizing-tse.md) — related
 - [Positive teacher–student relationships foster teacher occupational wellbeing, while student misbehaviour and difficulty regulating emotions are associated with stress](teacher-student-relationships-wellbeing.md) — possibly the same claim (merge candidate)
 - [Teacher burnout is associated with higher morning salivary cortisol in students, consistent with a stress contagion pathway](teacher-burnout-student-cortisol-contagion.md) — related
-- [Changes in teacher burnout parameters correlate with negative affect and perceived stress](burnout-change-correlates-negative-affect-perceived-stress.md) — related
+- Changes in teacher burnout parameters correlate with negative affect and perceived stress — related

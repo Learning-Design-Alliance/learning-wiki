@@ -66,7 +66,7 @@ Continuation of the same Results passage: among students in the top 2% of the ed
 ## Related Claims
 - [School socioeconomic advantage buffers low-polygenic-score students from dropping out of math: the PGS-by-school-SES interaction on persistence is significant and negative](advantaged-schools-buffer-low-pgs-math-dropout.md) — related
 - [Higher education polygenic scores predict persistence in mathematics coursetaking across four years of secondary school, robust to SES covariates, prior tracking, and school fixed effects](education-pgs-predicts-math-persistence.md) — related
-- [The strength of the association between polygenic score and educational achievement does not differ across SES groups](pgs-ea-association-not-moderated-by-ses.md) — related
+- The strength of the association between polygenic score and educational achievement does not differ across SES groups — related
 - [A positive G×E interaction between the education PGS and SES indicates a favorable SES environment enhances the effect of offspring genome](gene-environment-interaction-ses-pgs.md) — related
 - [Higher education polygenic scores predict placement into more advanced 9th-grade math courses, robust to family SES, school SES, and school fixed effects](education-pgs-predicts-9th-grade-math-tracking.md) — related
 - [Education polygenic scores predict year-to-year math enrollment above and beyond prior-year math GPA, family SES, and school SES](education-pgs-predicts-enrollment-beyond-gpa.md) — related

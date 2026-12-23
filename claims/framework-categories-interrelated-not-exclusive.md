@@ -66,5 +66,5 @@ Framework section (type d). The authors note the goals span from 'a general unde
 ## Related Claims
 - [External face validity check led to refinements of framework goal labels and descriptions](face-validity-check-refined-framework-labels.md) — related
 - [Faculty consensus produced four categories of learning goals for the advanced lab: modeling, design, communication, and technical lab skills](four-learning-goal-categories-modeling-design-communication-technical.md) — related
-- [Uncertainty types across the three reasoning domains were found to interrelate in students' citizen science activity](uncertainty-types-interrelate-citizen-science.md) — related
+- Uncertainty types across the three reasoning domains were found to interrelate in students' citizen science activity — related
 - [Dot voting produced no single dominant category; teachers collectively prioritized motivation and buy-in, removing roadblocks, and building resilience](dot-voting-three-priorities-persistence.md) — related

@@ -49,7 +49,7 @@ Paired-samples t-test in the experimental group (n = 24) comparing posttest conf
 - [Argument structure training did not generally improve component identification, but specifically improved identification of warrants at posttest](training-improved-warrant-identification-only.md) — related
 - [Children's confidence in experimental conclusions increased after training and was higher for unconfounded than confounded experiments, with no training-condition differences](confidence-increases-unconfounded-experiments.md) — related
 - [Dynamic Learning Project research found teachers who worked with edtech coaches used technology more frequently and felt more confident than peers who did not](dlp-coaching-technology-use-confidence.md) — related
-- [Participants unanimously reported increased confidence in acting performance over the course of the intervention](srl-intervention-increased-acting-confidence.md) — related
+- Participants unanimously reported increased confidence in acting performance over the course of the intervention — related
 - [Students’ prompt self-efficacy increased significantly after the scaffolded GenAI course (t = 3.729, p < .001)](prompt-self-efficacy-significant-increase.md) — related
 - [Writing self-efficacy typically improves over a single academic term but fluctuates and drops when students enter new writing contexts](writing-self-efficacy-change-over-time.md) — related
 - [An editorial describes a study of peer-to-peer prompts on collaborative argumentation, consensus and perceived efficacy as having promising results, without reporting its effects](peer-prompts-argumentation-consensus-efficacy.md) — related

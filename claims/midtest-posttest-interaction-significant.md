@@ -45,6 +45,6 @@ Second of two moderation regression analyses conducted because the Simulation-Ga
 
 
 ## Related Claims
-- [The pre-test to mid-test relationship did not differ across conditions: the pre-test by condition interaction was not statistically significant (p=.241)](pretest-midtest-interaction-not-significant.md) — related
+- The pre-test to mid-test relationship did not differ across conditions: the pre-test by condition interaction was not statistically significant (p=.241) — related
 - [Class participation significantly moderates the knowledge-score change from mid-test to post-test in flipped classroom learning](class-participation-moderates-flipped-gain.md) — related
 - [Latent profiles moderated the effect of reading comprehension intervention: the Treatment by Profile interaction was statistically significant](latent-profile-moderates-intervention-effect.md) — related

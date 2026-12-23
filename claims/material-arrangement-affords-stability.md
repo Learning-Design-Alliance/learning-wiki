@@ -56,7 +56,7 @@ Qualitative analysis of the group's material setting. The author reports student
 - [A network of three mutually overlapping intuitive ideas (less distance implies less time, bunched up means faster, faster implies less time) stabilizes students' initial thinking](network-of-intuitive-ideas-stabilizes-thinking.md) — related
 - [Reflexive noticing shifts teacher discourse from stabilization to possibility, while surprises alone often re-stabilize it](reflexive-noticing-shifts-stabilization-to-possibility-discourse.md) — related
 - [In Oceanside, teachers' successes in supporting student academic discourse diminished when teachers followed newly adopted instructional materials too closely](close-following-of-new-materials-diminished-discourse-gains.md) — related
-- [Structural stability in the model is decided by a convex hull constraint on the resultant center of mass](convex-hull-com-stability-constraint.md) — related
+- Structural stability in the model is decided by a convex hull constraint on the resultant center of mass — related
 - [Student dyads given planning software enacted changed practices not intended by designers or facilitators](planning-software-enactment-practices-changed-unintended.md) — related
 - [Students' collective understanding during a physics tutorial alternates repeatedly between two distinct interpretations of tickertape distance rather than changing once](student-understanding-alternates-between-local-coherences-tickertape.md) — related
 - [What is possible for students to perceive or discern in a laboratory depends on the measurement technology used, even when the object of learning is the same](technology-determines-discernible-critical-features-labs.md) — related

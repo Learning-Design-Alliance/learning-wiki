@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zhongshan Wang 2026: the intervention came bundled with another change · Zhongshan Wang 2026 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` The experimental group scored 92.5 ± 2.6 vs. 84.1 ± 3.3 on the practical examination (t = 7.832, P < 0.001, d = 2.48). [→ Zhongshan Wang 2026](#zhongshan-wang-2026)

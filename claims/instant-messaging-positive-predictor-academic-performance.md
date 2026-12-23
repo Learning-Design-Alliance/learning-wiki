@@ -47,6 +47,6 @@ Cross-sectional survey regression on the full sample (N = 1445). The article rep
 ## Related Claims
 
 - [General media use behaviours predict 8% of variance in academic performance among Southern African university students, with media multitasking the strongest negative predictor](general-media-use-predicts-academic-performance-southern-africa.md) — related
-- [Adding online vigilance to the media use model increases explained variance in academic performance only from 8% to 9% for the full sample](online-vigilance-negligible-full-sample.md) — related
+- Adding online vigilance to the media use model increases explained variance in academic performance only from 8% to 9% for the full sample — related
 - [Media use and online vigilance predict substantially more variance in academic performance among Namibian (27%) than South African (4%) students](namibia-south-africa-variance-difference.md)
 - [Online vigilance correlates negatively with academic performance in the full sample and strongly in Namibia, but not in the South African or Botswana samples](online-vigilance-correlates-country-pattern.md)

@@ -49,7 +49,7 @@ Operative-time comparison by surgeon level in the retrospective multicenter coho
 - [Case assignment differed by surgeon level: residents most often performed ROLL and least often carbon localization procedures](resident-case-assignment-varies-by-localization-technique.md) — related
 - [Resident-led femoral IMN takes longer but shows no difference in revision rates or hospital stay](resident-imn-longer-operative-time-similar-revision-stay.md) — related
 - [Resident mean operative time for SILS appendectomy (73 min) was longer than attending operative times (35 to 55 min)](resident-operative-time-longer-than-attending-sils.md) — related
-- [Across the full cohort, the experienced robotic surgeon showed shorter T1 and T2 operative times than the surgeon in training, while T3 and T4 durations were similar](experienced-surgeon-shorter-t1-t2-rtapp.md) — related
+- Across the full cohort, the experienced robotic surgeon showed shorter T1 and T2 operative times than the surgeon in training, while T3 and T4 durations were similar — related
 - [Trainee-performed laparoscopic pyloromyotomy takes modestly longer than specialist-performed cases (median +5 minutes)](trainee-lp-longer-operative-time.md) — related
 - [Trainee first-operator AVR and MVR cases had longer cardiopulmonary bypass and cross-clamp times than consultant cases, without increased early mortality or morbidity](trainee-cases-longer-operative-times-no-harm.md) — related
 - [Postoperative complication rates were low and did not differ significantly between resident- and attending-performed procedures, though resident-performed CL showed a numerically higher rate](complication-rates-resident-attending-comparable.md) — related

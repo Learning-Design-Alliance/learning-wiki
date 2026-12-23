@@ -47,7 +47,7 @@ Component-level Pearson correlation analysis in the same retrospective study of 
 
 ## Related Claims
 - [OSCE scores show no significant correlation with CBT scores, suggesting the two measure different competencies](osce-and-cbt-scores-not-correlated.md) — related
-- [Students generally scored between 80% and 90% across OSCE, CBT, and clerkship measures](osce-cbt-cc-scores-eighty-to-ninety-percent.md) — related
+- Students generally scored between 80% and 90% across OSCE, CBT, and clerkship measures — related
 - [Total OSCE and CBT scores significantly predict subsequent clinical clerkship performance in Japanese medical students](osce-cbt-total-scores-correlate-clerkship-performance.md) — related
 - [Informed consent chart documentation OSCE scores correlate significantly with clerkship performance](informed-consent-documentation-correlates-with-clerkship.md) — related
 - [Resuscitation chart documentation OSCE scores correlate significantly with clerkship performance](resuscitation-documentation-correlates-with-clerkship.md) — related

@@ -45,7 +45,7 @@ Mixed-effects logistic regression on containment expert-detection items (fluid m
 
 
 ## Related Claims
-- [Children's abstract causal abstractions may arise either automatically from viewing or ad hoc from still-present concrete knowledge — untested alternatives](abstraction-versus-concrete-knowledge-alternative.md) — related
+- Children's abstract causal abstractions may arise either automatically from viewing or ad hoc from still-present concrete knowledge — untested alternatives — related
 - [Adults rate a video about how a car engine works as requiring the highest understanding age of 22 surveyed video topics, above 12 years](adults-underestimate-children-mechanism-understanding.md) — related
 - [Children abstracted synchronicity from the video, and older children retained that abstraction a week later](children-abstract-synchronicity-from-video.md) — related
 - [Older, but not younger, children abstracted decentralized control from the video, and that abstraction did not persist a week later](older-children-abstract-decentralized-control.md) — related

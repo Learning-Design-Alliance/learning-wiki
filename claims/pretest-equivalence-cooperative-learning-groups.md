@@ -49,9 +49,9 @@ Baseline ANOVA on the 40-item psychology achievement test administered to both i
 - [Experimental and control groups were equivalent in vocabulary before the glossing treatment](gloss-study-groups-equivalent-at-pretest.md) — related
 - [No significant pre-test difference existed between the two groups' entry listening knowledge](no-pretest-listening-difference-groups.md) — related
 - The two groups did not differ significantly on the pretest before instruction — related
-- [Before treatment, the experimental and control groups showed no significant difference in overall language proficiency](portfolio-idiom-study-pretest-proficiency-homogeneity.md) — related
+- Before treatment, the experimental and control groups showed no significant difference in overall language proficiency — related
 - Before treatment, the Logo and control groups showed no statistically significant difference in achievement on two-dimensional shapes — related
-- [The four groups were homogeneous in general English proficiency before treatment (placement-test ANOVA sig .881)](groups-homogeneous-placement-test.md) — related
+- The four groups were homogeneous in general English proficiency before treatment (placement-test ANOVA sig .881) — related
 - [The four groups were equivalent in prior science knowledge before the intervention](gpa-study-pretest-equivalence.md) — related
 - The two intact classes did not differ significantly in overall English proficiency before the study — related
 - The control and experimental groups showed no significant difference in English skills at pretest — related

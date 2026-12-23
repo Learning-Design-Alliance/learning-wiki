@@ -64,5 +64,5 @@ Mechanism analysis panels (b) and (c) using coauthored publications with advisor
 
 
 ## Related Claims
-- [Within scholarly lineages, later intellectual birth order predicts worse career outcomes across advisorship and publication measures](intellectual-birth-order-gradient-career-outcomes.md) — related
-- [Descriptively, later-born students within the same lineage perform worse than earlier-born siblings, contrasting the between-lineage pattern](within-sibship-descriptive-decline.md) — related
+- Within scholarly lineages, later intellectual birth order predicts worse career outcomes across advisorship and publication measures — related
+- Descriptively, later-born students within the same lineage perform worse than earlier-born siblings, contrasting the between-lineage pattern — related

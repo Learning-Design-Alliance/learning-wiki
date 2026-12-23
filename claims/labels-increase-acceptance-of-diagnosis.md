@@ -50,4 +50,4 @@ Binomial logistic regression on 413 teachers randomly assigned to label groups; 
 - [Remembering the LD label lowers teachers' long-term performance expectations (graduation level and university likelihood)](ld-label-lowers-long-term-expectations.md) — related
 - [SLN and LD labels do not change teachers' explicit stereotypes of warmth and competence for a labeled student](labels-no-stereotype-change.md) — related
 - [Remembering the LD label roughly doubles teachers' recommendations of the student to a special school](ld-label-special-school-track-recommendation.md) — related
-- [General and special education teachers differ in paternalistic emotions and some performance expectations regardless of label](profession-differences-emotions-expectations.md) — related
+- General and special education teachers differ in paternalistic emotions and some performance expectations regardless of label — related

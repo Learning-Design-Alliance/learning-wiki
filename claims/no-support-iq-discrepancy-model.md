@@ -53,7 +53,7 @@ Pearson correlations between the KBIT-2 Matrices measure and Year 1 measures in 
 - [Kindergarten profile membership predicts differentiated 1st-grade reading patterns: the double-deficit group performed worse than all other profiles on nearly all measures](dd-profile-worst-grade1-outcomes.md) — related
 - [Non-verbal intelligence measures (Raven, WISC Block Design) are non-significant math predictors when well-specified spatial and memory measures are in the model](nonverbal-iq-nonsignificant-math-predictor.md) — related
 - [Age predicts decoding efficiency in children with dyslexia while working memory and perceptual organization covariate effects are non-significant](age-covariate-effects-decoding-dyslexia.md) — related
-- [Cascade models in which IQ mediates the WM-to-achievement path fit comparably to, but not significantly better than, the original correlated models](cascade-model-iq-mediation-comparable-fit.md) — related
+- Cascade models in which IQ mediates the WM-to-achievement path fit comparably to, but not significantly better than, the original correlated models — related
 - [PA and RAN deficit profiles are over-represented in low-SES schools, while the double-deficit profile distribution is proportional to school SES group size](pa-ran-deficits-overrepresented-low-ses.md) — related
 - [Latent profile analysis of kindergarten pre-reading measures yields six distinct performance profiles, including PA risk, RAN risk, and double-deficit risk groups](six-latent-prereading-profiles-kindergarten.md) — related
 - [IQ and working memory are reliable predictors of academic achievement at the beginning of school when domain knowledge is not controlled](iq-and-wm-predict-early-academic-achievement.md) — related

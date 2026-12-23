@@ -45,6 +45,6 @@ Qualitative coding of 52 anonymous end-of-course comments plus Likert ratings fr
 
 
 ## Related Claims
-- [Residents rated the simulation session highly (4.29 presentation, 4.41 content) and gave positive qualitative feedback](residents-rate-defibrillator-simulation-highly.md) — related
-- [Thematic analysis of student comments identified 'experience' as the primary theme in student feedback on SBE](sbe-feedback-experience-primary-theme.md) — related
+- Residents rated the simulation session highly (4.29 presentation, 4.41 content) and gave positive qualitative feedback — related
+- Thematic analysis of student comments identified 'experience' as the primary theme in student feedback on SBE — related
 - [Treatment students perceived OAV as useful and effective, with algorithmic thinking the most frequent contribution theme (28%)](oav-perceived-contributions-seven-themes.md) — related

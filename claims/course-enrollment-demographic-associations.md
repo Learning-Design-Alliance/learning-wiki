@@ -46,5 +46,5 @@ Chi-square tests related demographic variables to enrollment in the three course
 
 ## Related Claims
 - [Anastomosis success was not significantly associated with participants' experience level, healthcare facility reference level, or specialization](anastomosis-success-independent-of-experience-and-specialty.md) — related
-- [Enrolment in a medical specialty significantly predicts higher GPA among Saudi university students](medical-specialty-higher-gpa.md) — related
+- Enrolment in a medical specialty significantly predicts higher GPA among Saudi university students — related
 - [Student ethnicity, enrollment type, and undergraduate year relate to chronotype cluster membership](lms-chronotype-demographics-associations.md) — related

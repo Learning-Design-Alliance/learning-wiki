@@ -45,6 +45,6 @@ Uncontrolled course survey across two offerings of an elective first-year semina
 
 
 ## Related Claims
-- [Student satisfaction with the seminar dropped from Fall 2010 to Fall 2011 for reasons the authors report as unclear](satisfaction-dropped-fall-2011.md) — related
+- Student satisfaction with the seminar dropped from Fall 2010 to Fall 2011 for reasons the authors report as unclear — related
 - [Students rated the seminar highly and many reported transferring argument visualization to other coursework](seminar-student-ratings-transfer-reports.md) — related
-- [Mean Likert ratings across engagement, collaboration, conceptual understanding, and satisfaction criteria were approximately 4.00 on the 5-point scale](mhw-tbl-mean-likert-4.md) — related
+- Mean Likert ratings across engagement, collaboration, conceptual understanding, and satisfaction criteria were approximately 4.00 on the 5-point scale — related

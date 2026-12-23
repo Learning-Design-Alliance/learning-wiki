@@ -47,7 +47,7 @@ The review's Debriefing section synthesizes the 30 included articles. It reports
 
 ## Related Claims
 - [Only a minority of palliative/EOL communication SBLEs included other interprofessional team members, and half of those involved only actors in those roles](limited-interprofessional-participation-sble.md) — related
-- [Simulation-based learning experiences are being used to teach palliative and end-of-life communication skills to nursing students and clinicians](sble-teach-palliative-eol-communication-nursing.md) — a broader claim this one bears on
+- Simulation-based learning experiences are being used to teach palliative and end-of-life communication skills to nursing students and clinicians — a broader claim this one bears on
 - [Pre-post evaluations in reviewed SBLE studies report significant gains in EOL knowledge and attitudes, but not uniformly across studies](pre-post-sble-gains-mixed.md) — related
 - [A simulation-based group showed stronger emotional and clinical preparedness and knowledge-to-practice conversion than a seminar-based comparison group](sble-group-stronger-than-seminar-eol-preparedness.md) — related
 - [Educators used social networks to guide reflection on engagement, roles, and shared mindset during debriefing](educators-used-social-networks-for-engagement-roles-reflection.md) — related

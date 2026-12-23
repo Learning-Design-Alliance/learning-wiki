@@ -52,4 +52,4 @@ Moderator analysis of eleven urban-area and six rural-area studies. The printed 
 - RME effects are larger in studies with small samples (30 or fewer) than large samples (31 or more) — related
 - [RME is more effective in Indonesia, Malaysia, Turkey, and Thailand than in Greece and the United States](rme-effect-varies-by-country.md) — related
 - [RME learning has a large positive overall effect on Indonesian students' mathematical literacy (g = 1.031)](rme-large-positive-effect-mathematical-literacy-indonesia.md) — related
-- [Geographic location is consistently associated with differences in digital reading behaviors](geographic-location-digital-reading-differences.md) — reports the opposite
+- Geographic location is consistently associated with differences in digital reading behaviors — reports the opposite

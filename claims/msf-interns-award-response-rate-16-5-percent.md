@@ -45,4 +45,4 @@ Observational report in the Results section of an MSF-based award selection at R
 
 
 ## Related Claims
-- [In the MSF-based interns' award, the highest-scoring graduate achieved a mean rating of 4.77 out of 5 and the lowest-scoring participant 3.54 out of 5](msf-interns-award-top-mean-rating-4-77.md) — related
+- In the MSF-based interns' award, the highest-scoring graduate achieved a mean rating of 4.77 out of 5 and the lowest-scoring participant 3.54 out of 5 — related

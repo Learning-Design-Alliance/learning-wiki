@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Blended online-offline teaching is associated with higher self-directed learning ability in nursing interns (Cohen's d = 0.46)"
-description: "Blended online-offline teaching is associated with higher self-directed learning ability in nursing interns (Cohen's d = 0.46)"
+title: "Blended online-offline teaching is associated with higher self-reported self-directed learning ability in nursing interns (Cohen's d = 0.46)"
+description: "Blended online-offline teaching is associated with higher self-reported self-directed learning ability in nursing interns (Cohen's d = 0.46)"
 id: blended-learning-self-directed-learning-nursing-interns
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Blended online-offline teaching is associated with higher self-directed learning ability in nursing interns (Cohen's d = 0.46)
+# Blended online-offline teaching is associated with higher self-reported self-directed learning ability in nursing interns (Cohen's d = 0.46)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium

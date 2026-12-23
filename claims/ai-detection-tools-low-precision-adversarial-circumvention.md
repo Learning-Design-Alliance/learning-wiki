@@ -48,4 +48,4 @@ The article reports, citing Perkins, Roe, et al. (2024), that detection precisio
 ## Related Claims
 - [In a single-institution study, the joint system of Turnitin detection plus faculty judgement formally reported only 54.5 per cent of AI-generated submissions](turnitin-joint-system-54-5-percent-reporting.md) — related
 - [Academic publishers permit declared GenAI use and AI-text detection tools show significant limitations, undermining prohibition-and-detection approaches](genai-publishers-permit-declared-use.md) — related
-- [Humanizer sites frame AI humanization as a rational, ethically defensible response to flawed surveillance and false positives](humanizers-frame-evasion-as-rational-self-defense.md) — related
+- Humanizer sites frame AI humanization as a rational, ethically defensible response to flawed surveillance and false positives — related

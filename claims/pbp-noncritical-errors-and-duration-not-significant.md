@@ -71,5 +71,5 @@ Null secondary outcome in the same randomized study: procedure duration showed "
 - [E+PBP training produced more completed steps and fewer combined errors and critical errors than E or E+S training](pbp-more-steps-fewer-errors-secondary-outcomes.md) — related
 - [PBP training did not significantly change the number of procedure steps completed compared with standard training](pbp-procedure-steps-not-significant.md) — related
 - [PBP simulation training reduced objectively assessed critical errors by 33% compared with standard training in a randomized trial of utility workers](pbp-simulation-reduces-critical-errors-33-percent.md) — related
-- [Critical errors are negligible in both groups, with no statistically significant difference between neonatologists and students](critical-errors-negligible-both-groups-endoscopy.md) — related
+- Critical errors are negligible in both groups, with no statistically significant difference between neonatologists and students — related
 - [Procedure duration does not differ significantly between neonatologists and medical students in simulated preterm airway endoscopy](no-duration-difference-experts-students-endoscopy.md) — related

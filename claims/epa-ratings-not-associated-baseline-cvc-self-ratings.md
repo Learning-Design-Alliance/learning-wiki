@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Design limits** · Guinez-Molinos Sergio 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` None of the 8 conceptually aligned supervisor-rated EPA and baseline CVC self-evaluation pairs showed a significant correlation (Spearman ρ=−0.198 to 0.152). [→ Guinez-Molinos Sergio 2026](#guinez-molinos-sergio-2026)

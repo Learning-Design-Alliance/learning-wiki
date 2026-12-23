@@ -42,8 +42,8 @@ The review reports, citing Van Staden et al. (2016) on prePIRLS 2011, that teach
 
 
 ## Related Claims
-- [African children are primarily schooled in English from Grade 4 onwards, and the language-in-education policy has failed to promote indigenous African languages](liep-failure-english-from-grade-4.md) — related
-- [South African Grade 4 reading performance declined between 2016 and 2021, with 81% of Grade 4 learners unable to read for meaning in any language in 2021](pirls-2021-81-percent-grade4-cannot-read-for-meaning.md) — related
+- African children are primarily schooled in English from Grade 4 onwards, and the language-in-education policy has failed to promote indigenous African languages — related
+- South African Grade 4 reading performance declined between 2016 and 2021, with 81% of Grade 4 learners unable to read for meaning in any language in 2021 — related
 - [Mead argued that treating the mother tongue as inferior impedes movement between home and school language structures](mead-mother-tongue-status-affects-bilingual-learning.md) — related
 - [Bilingual language policy facilitates multilingual and multicultural pedagogical interaction in Indonesian university classrooms](bilingual-policy-fosters-multicultural-pedagogical-interaction.md) — related
 - [A learner's mother language affects second language acquisition, particularly in production of absent sounds](mother-tongue-affects-sla-production.md) — related

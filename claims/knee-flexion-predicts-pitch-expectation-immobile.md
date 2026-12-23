@@ -46,6 +46,6 @@ Granger causality tests in the immobile condition, with outliers removed; the ar
 
 ## Related Claims
 
-- [Knee flexion causally predicts pitch expectation in expressive playing (Granger causality)](knee-flexion-granger-predicts-pitch-expectation.md) — related
+- Knee flexion causally predicts pitch expectation in expressive playing (Granger causality) — related
 - [Micro-flexions (>1 Hz) occur more frequently in the immobile condition than the expressive condition](microflexion-more-frequent-immobile-condition.md) — related
 - [Rhythmical density correlates negatively with knee movement amplitude and positively with flexion frequency](rhythmical-density-knee-movement-correlation.md)

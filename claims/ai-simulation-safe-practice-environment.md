@@ -48,7 +48,7 @@ Qualitative content analysis of open-ended survey responses from 110 students, c
 - [Safety](../learner-variables/safety.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Students most frequently report practising active listening (49%) and motivational techniques (48%) in the AI-simulated patient exercise](ai-simulation-perceived-learning-aspects.md) — related
+- Students most frequently report practising active listening (49%) and motivational techniques (48%) in the AI-simulated patient exercise — related
 - [Medical students most frequently describe actor simulations as creating a safe learning environment for practising doctor-patient communication](actor-simulations-safe-learning-environment.md) — related
 - [Clinical simulation is perceived as a safe environment that allows learning from mistakes without risk to patients](simulation-safe-environment-learning-from-errors.md) — a broader claim this one bears on
 - [Stakeholders perceive the SP programme as a safe, standardised educational strategy that addresses ethical, cultural and exposure barriers of practising on real patients](stakeholders-perceive-sp-programme-safe-standardised.md) — related

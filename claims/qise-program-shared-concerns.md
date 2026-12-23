@@ -66,7 +66,7 @@ The article reports, as printed, that "many programs reported uncertainty about 
 ## Related Claims
 - [Eighteen surveyed post-secondary QISE programs span the US and Europe and could collectively educate about 500 students per year once operating](eighteen-qise-programs-snapshot.md) — related
 - [Industry leaders identified foundational skills — linear algebra, programming and software engineering, lab skills, statistics, and introductory quantum information — plus teamwork and communication as workforce essentials](industrial-skill-needs-for-qise-workforce.md) — related
-- [Higher education feeds the quantum industry mainly through physics degrees, with most companies reporting at least one physics Ph.D. employee who often moves into engineering roles](physics-phd-dominant-quantum-workforce-pipeline.md) — related
+- Higher education feeds the quantum industry mainly through physics degrees, with most companies reporting at least one physics Ph.D. employee who often moves into engineering roles — related
 - [Uncertain quantum workforce demand and academic-industry goal mismatches threaten standalone QISE program sustainability](qise-degree-demand-uncertainty-threats.md) — possibly the same claim (merge candidate)
 - [Availability of QISE faculty expertise varies sharply across institutions, shaping what curricula programs can offer](qise-faculty-expertise-inequity.md) — related
 - [No single structural model for graduate QISE training has proven universally superior; the field is best served by deliberate coexistence of multiple program architectures](no-single-structural-model-graduate-qise.md) — related

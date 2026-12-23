@@ -83,6 +83,6 @@ Item-level analysis of the instructor-designed quiz showed significantly better 
 
 ## Related Claims
 - [Visar Short Term Metacognitive Engagement](visar-short-term-metacognitive-engagement.md)
-- [Students reported positive perceptions of VISAR, particularly for visual reasoning and argument-structure features](visar-positive-perceived-utility.md) — related
+- Students reported positive perceptions of VISAR, particularly for visual reasoning and argument-structure features — related
 - [The open-access online RUSH course significantly improved formative quiz knowledge scores from a median of 60.0 to 86.7 (p < 0.001, effect size −0.949)](rush-mooc-knowledge-gain.md) — a broader claim this one bears on
 - [Adding corrective feedback to weekend quizzes improved student performance on identical summative examination items between the first and second course iterations](quiz-feedback-improved-exam-item-performance.md) — a broader claim this one bears on

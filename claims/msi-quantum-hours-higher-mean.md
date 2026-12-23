@@ -47,6 +47,6 @@ Separate analysis of 9 Minority Serving Institutions' quantum curricula from syl
 
 ## Related Claims
 - [At minority-serving institutions, quantum was always taught (100%), atomic was taught less often (73%), and relativity slightly more often (73%) than in the larger dataset](modern-physics-topics-at-minority-serving-institutions.md) — related
-- [Required quantum course counts show the same trend at Minority Serving Institutions as in the larger dataset](msi-course-requirements-same-trend.md) — related
+- Required quantum course counts show the same trend at Minority Serving Institutions as in the larger dataset — related
 - [Minority-serving status does not significantly predict QIS course availability once other factors are controlled, but correlates strongly with Pell grant share](msi-status-not-significant-predictor-qis-courses.md) — related
-- [Mean scheduled classroom hours on quantum concepts across 56 institutions is 63.5 hours with wide range from 12 to 121.7 hours](quantum-instructional-hours-mean-63-5.md) — related
+- Mean scheduled classroom hours on quantum concepts across 56 institutions is 63.5 hours with wide range from 12 to 121.7 hours — related

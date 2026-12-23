@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kurz 2026: the comparison group also received the intervention (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` At T2 the Mann–Whitney U test showed no statistically significant difference between groups after Bonferroni correction (p = 0.013; adjusted α = 0.0125), with a medium effect size r = 0.32 favoring the control group's mean. [→ Kurz 2026](#kurz-2026)

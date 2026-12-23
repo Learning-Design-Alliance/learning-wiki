@@ -64,11 +64,11 @@ Theme 3 sub-theme 'building success'. Managers suggested leveraging strengths th
 
 
 ## Related Claims
-- [Recruiting managers' perspectives on IQN specialty skill transfer resolve into three themes: right person right opportunity, barriers to skill alignment, and advancing opportunities](iqn-skill-transfer-three-manager-themes.md) — a broader claim this one bears on
+- Recruiting managers' perspectives on IQN specialty skill transfer resolve into three themes: right person right opportunity, barriers to skill alignment, and advancing opportunities — a broader claim this one bears on
 - [Structured support systems, positive workplace culture, informal mentorship and contextualised training are key facilitators of IQN specialty skill transfer](support-systems-facilitate-iqn-skill-transfer.md) — a broader claim this one bears on
 - [Uncertainty about overseas training quality and bias or mistrust of international qualifications are key barriers to IQN specialty skill transfer](uncertainty-and-bias-barriers-iqn-skill-transfer.md) — related
-- [Most recruiting managers (34/37; 91.9%) believe IQNs' specialty skills can be effectively transferred to the Australian healthcare context with appropriate support and time](managers-believe-iqn-specialty-skills-transferable-with-support.md) — related
+- Most recruiting managers (34/37; 91.9%) believe IQNs' specialty skills can be effectively transferred to the Australian healthcare context with appropriate support and time — related
 - [IQN attrition is attributed to personal and circumstantial factors and to lack of recognition and skill underutilisation, with structured support seen as mitigating it](iqn-attrition-linked-to-underutilisation-and-circumstances.md) — related
-- [Managers view aligning IQN specialty skills to suitable positions as crucial, and mismatching prompts internal transfer or exit from the organisation](iqn-skill-role-matching-crucial-mismatch-drives-exit.md) — related
+- Managers view aligning IQN specialty skills to suitable positions as crucial, and mismatching prompts internal transfer or exit from the organisation — related
 - [Hospitals lack formal specialty skill transfer models for IQNs, relying instead on informal, ad hoc support](no-formal-iqn-transfer-model-informal-support.md) — related
 - [Barriers to IQN skill alignment: staffing needs outrank skill match, communication differences complicate skill demonstration, and manager workload limits support](barriers-to-iqn-skill-alignment.md) — related

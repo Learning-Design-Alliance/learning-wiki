@@ -45,6 +45,6 @@ The authors' literature-position statement in the introduction to their proposed
 
 
 ## Related Claims
-- [Students strongly endorsed the AI e-learning tool, with 72.2% strongly agreeing it should be available for endodontic education and 76.4% strongly agreeing to recommend it to other students](ai-tool-strong-student-endorsement.md) — related
-- [No framework, guidelines, policies or regulations have been devised to address the specific ethical issues raised by the use of AI in education](no-aied-ethics-framework-or-policy.md) — related
+- Students strongly endorsed the AI e-learning tool, with 72.2% strongly agreeing it should be available for endodontic education and 76.4% strongly agreeing to recommend it to other students — related
+- No framework, guidelines, policies or regulations have been devised to address the specific ethical issues raised by the use of AI in education — related
 - [A postgraduate endodontic resident showed improvement in VR simulator performance metrics (target progress and accuracy) over 10 evaluated sessions of case-specific endodontic microsurgery rehearsal](vr-haptic-learning-curve-ems-resident.md) — related

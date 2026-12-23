@@ -51,4 +51,4 @@ In the same moderated mediation model, the X*W2→M2 interaction was significant
 - [Externalizing problems predict lower Math and Science grades but not English grades](externalizing-math-science-not-english.md) — related
 - [Mathematics shows the most heterogeneous reciprocal pattern, with early reciprocal links to emotional problems and prosocial behavior and negative externalizing-to-math paths](mathematics-reciprocal-behavior-effects.md) — related
 - [Distinct behavioral problems uniquely mediate the link between ACEs and high school dropout](distinct-behavioral-problems-uniquely-mediate-aces-dropout.md) — related
-- [Negative life events had no direct effect on adolescent dropout tendency in a cross-sectional SEM analysis](no-direct-effect-negative-life-events-dropout.md) — related
+- Negative life events had no direct effect on adolescent dropout tendency in a cross-sectional SEM analysis — related

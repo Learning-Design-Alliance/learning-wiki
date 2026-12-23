@@ -47,5 +47,5 @@ Longitudinal transition analysis of the same 414-teacher sample; the article rep
 
 ## Related Claims
 - [Teachers with initial Burnout or Wornout profiles were overrepresented among those who subsequently quit teaching](burnout-wornout-profiles-overrepresented-among-quitters.md) — related
-- [Latent transition profile analysis shows 28% of teachers changed striving and wellbeing profiles from early to mid-career](ltpa-28-percent-teachers-profile-movers.md) — related
+- Latent transition profile analysis shows 28% of teachers changed striving and wellbeing profiles from early to mid-career — related
 - [Striving and wellbeing profiles relate to professional engagement, with Wornout lowest and Ambitious and Good health highest by mid-career](profiles-relate-to-professional-engagement-wornout-lowest.md) — related

@@ -45,7 +45,7 @@ The authors' argument in the section 'An Opportunity for Citizenship': confronti
 
 
 ## Related Claims
-- [The Europe-wide distribution of megalithic sites supports education for global citizenship through cross-border collaboration](megalithic-distribution-global-citizenship.md) — related
+- The Europe-wide distribution of megalithic sites supports education for global citizenship through cross-border collaboration — related
 - [Personas developed without care and empathy can create stereotypes](personas-risk-stereotypes-without-empathy.md) — related
 - [Students across all genders perceive scientific citizenship positively](scientific-citizenship-positive-across-genders.md) — related
 - [Student-chosen final presentations indicated that all predefined outcomes of the archaeo-astronomy summer school were achieved across ecology, archaeology and astronomy](summer-school-presentations-covered-all-targeted-areas.md) — related

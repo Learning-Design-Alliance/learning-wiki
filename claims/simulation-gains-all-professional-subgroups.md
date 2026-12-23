@@ -45,6 +45,6 @@ Subgroup analyses of the same pre/post 52-item test among 225 learners (73 physi
 
 
 ## Related Claims
-- [Learner satisfaction with the telestroke simulation training is excellent, with more than 95% rating it 5/5](high-satisfaction-telestroke-simulation-training.md) — related
+- Learner satisfaction with the telestroke simulation training is excellent, with more than 95% rating it 5/5 — related
 - [Score improvement after simulation training is significantly higher in the paramedical subgroup than in physicians, except for telestroke and rt-PA treatment knowledge](paramedical-improvement-exceeds-physicians.md) — related
 - [A standardized simulation training module significantly increases telestroke knowledge of emergency teams, from 59±13% to 82±10% correct answers](simulation-training-raises-telestroke-knowledge-overall.md) — a broader claim this one bears on

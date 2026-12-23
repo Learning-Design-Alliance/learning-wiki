@@ -66,6 +66,6 @@ In the same regression model, cognitive eating-disorder symptoms were not a sign
 ## Related Claims
 - [The combined regression model of physical activity, eating-disorder symptoms, depression, age, and specialty is significant but explains only 6.1% of GPA variance](regression-model-modest-gpa-variance.md) — related
 - [Physical activity, anxiety, and depression scores are not independent predictors of GPA category after demographic adjustment](pars3-gad7-phq9-not-independent-gpa-predictors.md) — related
-- [Enrolment in a medical specialty significantly predicts higher GPA among Saudi university students](medical-specialty-higher-gpa.md) — related
+- Enrolment in a medical specialty significantly predicts higher GPA among Saudi university students — related
 - [Substance use disorders show the largest GPA deficit while eating disorders are associated with slightly higher achievement](substance-use-largest-deficit-eating-disorders-higher-gpa.md) — related
 - [Observational associations between parental symptoms and children's maths and reading scores are small and negative](small-observational-parental-symptom-achievement-associations.md) — related

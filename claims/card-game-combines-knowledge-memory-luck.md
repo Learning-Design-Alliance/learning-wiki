@@ -46,4 +46,4 @@ The author's design statement for the card game handout, explaining the intended
 
 ## Related Claims
 - [Marginal luck probabilities diagnose question calibration, flagging questions 7–9 as prone to over-performance and question 12 as particularly challenging](luck-marginals-question-calibration-diagnostic.md) — related
-- [Card-placement rules can be mapped onto the conditions of the four fundamental particle interactions](game-rules-map-fundamental-interactions.md) — related
+- Card-placement rules can be mapped onto the conditions of the four fundamental particle interactions — related

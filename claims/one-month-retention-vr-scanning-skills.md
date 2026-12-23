@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Skills acquired through VR eye-tracking feedback were sustained one month after intervention, without further feedback
-description: Skills acquired through VR eye-tracking feedback were sustained one month after intervention, without further feedback
+title: "The broader visual scanning four novices acquired through VR eye-tracking feedback was sustained one month later on the trained video, without further feedback"
+description: "The broader visual scanning four novices acquired through VR eye-tracking feedback was sustained one month later on the trained video, without further feedback"
 id: one-month-retention-vr-scanning-skills
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: 1
 ---
 
-# Skills acquired through VR eye-tracking feedback were sustained one month after intervention, without further feedback
+# The broader visual scanning four novices acquired through VR eye-tracking feedback was sustained one month later on the trained video, without further feedback
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` In the follow-up phase, five one-month-post-intervention observation trials without intervention showed the acquired broad visual scanning patterns were well sustained for all four novices. [→ Saito K 2026](#saito-k-2026)
+`q3 i?` In the follow-up phase, five one-month-post-intervention observation trials without intervention showed the acquired broad visual scanning patterns were well sustained for all four novices (self-reported). [→ Saito K 2026](#saito-k-2026)
 
 ## Evidence
 

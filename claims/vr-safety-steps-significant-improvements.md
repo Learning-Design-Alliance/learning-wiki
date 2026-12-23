@@ -45,7 +45,7 @@ Item-level results of the single-group pretest–posttest study (Table 2), compa
 
 
 ## Related Claims
-- [Subgroup analyses by examination site and procedural step showed no statistically significant between-group differences in OSCE improvement, with small and unsystematic effects](osce-subgroup-sites-steps-null.md) — reports the opposite
+- Subgroup analyses by examination site and procedural step showed no statistically significant between-group differences in OSCE improvement, with small and unsystematic effects — reports the opposite
 - [Hybrid simulation with role-playing improves patient identification accuracy and allergy verification among nursing students](hybrid-simulation-improves-patient-id-and-allergy-verification.md) — related
 - [Hybrid simulation with role-playing improves hand hygiene compliance and PPE use in medication administration among nursing students](hybrid-simulation-improves-hand-hygiene-and-ppe-nursing.md) — related
 - [Role-playing simulation with SBAR-based observation improves nurse-patient communication behaviors among nursing students](role-play-sbar-improves-nurse-patient-communication.md) — related

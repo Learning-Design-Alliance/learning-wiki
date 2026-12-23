@@ -46,7 +46,7 @@ Qualitative finding from the results section: "The shortage of preceptors emerge
 
 
 ## Related Claims
-- [Pharmacy students report clinical rotations limited to one day per week with minimal patient interaction](limited-clinical-exposure-pharmacy-uganda.md) — related
+- Pharmacy students report clinical rotations limited to one day per week with minimal patient interaction — related
 - [Experimental-group trainees reported more frequent observations and more systematic, adequate feedback than control-group trainees](csm-more-observations-feedback.md) — related
 - [Trainees exposed to the Clinical Supervision Model developed more critical, better-justified evaluations of supervision quality than control-group trainees](csm-critical-evaluation-capacity.md) — related
 - [Clinical preceptor support shows the strongest association with clinical practice competency (AOR = 4.44)](preceptor-support-associated-competency-ethiopia.md) — a broader claim this one bears on

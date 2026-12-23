@@ -49,4 +49,4 @@ Content adherence analysis of minimal-dose session content in the fidelity sampl
 - [No significant group differences in self-assessed competence for basic techniques (strength/endurance training and breathing exercises)](null-group-differences-basic-technique-competence.md) — related
 - [Shared agenda setting was the one core component delivered with poor fidelity, with both facilitator and patient contributing in only 30% of cases](shared-agenda-setting-low-fidelity-exception.md) — related
 - [Trained respiratory healthcare professionals delivered the TANDEM cognitive behavioural intervention with acceptable therapeutic competency in 78% of assessed cases](tandem-facilitators-acceptable-therapeutic-competency.md) — related
-- [Respondents rate core assessment and treatment techniques as highly important, with near-universal agreement on spirometry, breathing exercises, and strength/endurance training](high-importance-ratings-core-techniques.md) — related
+- Respondents rate core assessment and treatment techniques as highly important, with near-universal agreement on spirometry, breathing exercises, and strength/endurance training — related

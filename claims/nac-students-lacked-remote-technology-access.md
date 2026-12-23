@@ -45,10 +45,10 @@ Survey item from the NAC Alumni Survey on technological barriers. The article re
 
 
 ## Related Claims
-- [Few New York charter teachers reported technology challenges during the remote transition (66% of schools said under a quarter of teachers did), with attention and engagement the more common difficulties](teacher-remote-challenges-attention-not-technology.md) — related
+- Few New York charter teachers reported technology challenges during the remote transition (66% of schools said under a quarter of teachers did), with attention and engagement the more common difficulties — related
 - [Immediately after closure, New York charter students lacked adequate devices (44.4% on average) more often than adequate internet access (27.0%), while teachers were almost universally equipped](device-access-gap-internet.md) — related
 - [During spring 2020 remote instruction, internet connectivity and hardware/software problems interfered with course participation for large shares of undergraduates](remote-covid-technology-access-problems-widespread.md) — related
-- [The COVID-19 pandemic changed summer research participation for about a third of surveyed NAC alumni, with internships either cancelled or moved online](pandemic-changed-nac-summer-research-participation.md) — related
+- The COVID-19 pandemic changed summer research participation for about a third of surveyed NAC alumni, with internships either cancelled or moved online — related
 - [Remote collaboration tools enabled a successful hybrid camp edition and new teaching and mentoring opportunities](remote-tools-hybrid-camp-success.md) — related
 - [Graduates use computers for data analysis often or all the time, Python almost universally, and want more advanced technical skills](graduates-routine-computation-python-default-advanced-skill-gaps.md) — related
 - [A third-year undergraduate with minimal background could install and run deMon2k and complete guided basis-set lessons using only her personal computer](undergraduate-beta-test-lessons-0-1.md) — related

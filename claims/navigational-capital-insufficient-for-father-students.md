@@ -47,5 +47,5 @@ The review's synthesis reports that 'the same Navigational Capital provided to A
 
 ## Related Claims
 - [Aspirational and Navigational Capital serve as protective factors helping AAFS maintain the dual role of parent and student and prevent program incompletion](capital-protective-factors-dual-role-completion.md) — related
-- [There is a dearth of research on factors contributing to African American Father Students' postsecondary completion, with most literature focused on community college settings](dearth-of-research-on-aafs-completion.md) — related
+- There is a dearth of research on factors contributing to African American Father Students' postsecondary completion, with most literature focused on community college settings — related
 - [Family, community, and faculty are the major support systems providing Aspirational and Navigational Capital to AAFS](kinship-faculty-support-systems-provide-capital.md) — related

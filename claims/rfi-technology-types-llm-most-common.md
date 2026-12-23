@@ -49,8 +49,8 @@ Descriptive statistics on technology selections across projects (Figure 5, N=666
 - [Educators identify real-time translation, dialect handling, and speech recognition as potentially transformative for multilingual learners and students with disabilities, but current speech tools fail on accents and dialects](ai-multilingual-disability-speech-tool-gaps.md) — related
 - [Engineering students most often use LLMs for academic writing (27%), conceptual clarification (20%), programming help (17%) and brainstorming (13%)](students-use-llms-writing-clarification-coding-brainstorming.md) — related
 - Most AIED 2025 conference papers use LLMs, most commonly as components in interactive learning systems — related
-- [Most surveyed faculty report some AI use, primarily chatbots, with research use exceeding teaching use](descriptive-ai-use-patterns-cottrell-faculty.md) — related
-- [CA prototype technologies shifted from rule-based and deterministic systems toward open-source tools, pre-trained LLMs, and retrieval-augmented generation pipelines](ca-technology-shift-toward-llm-rag.md) — related
+- Most surveyed faculty report some AI use, primarily chatbots, with research use exceeding teaching use — related
+- CA prototype technologies shifted from rule-based and deterministic systems toward open-source tools, pre-trained LLMs, and retrieval-augmented generation pipelines — related
 - Large language models with chatbots and ChatGPT are the most commonly reported AI technology in online higher education research — related
 - [Teachers evaluated the LLM-robot system positively, citing ease of use for differentiated, multilingual lessons and no extra preparation time](teachers-positive-llm-robot-system-feedback.md) — related
 - [Most educational chatbots act as teaching agents, with peer agents the second most common role](educational-chatbots-mostly-teaching-agents.md) — related

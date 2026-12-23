@@ -45,7 +45,7 @@ Discussion-section argument (type e) drawing on cited literature and this study'
 
 
 ## Related Claims
-- [Stakeholders rate forty of one hundred brainstormed statements as highly relevant for inclusive and effective NbSP course design for allied health professionals](forty-of-100-statements-highly-relevant-nbsp-teaching.md) — related
+- Stakeholders rate forty of one hundred brainstormed statements as highly relevant for inclusive and effective NbSP course design for allied health professionals — related
 - [Developing and delivering an integrated CBL/CEL/COIL planetary health course yielded three key lessons on flexibility, structural reform, and equitable partnerships](planetary-health-course-three-key-lessons.md) — related
 - [Stakeholders prefer students experience social prescriptions in real nature with community organizations, viewing VR as an addition rather than a replacement](prefer-direct-nature-experience-over-virtual.md) — related
 - [Stakeholders rate VR-based activities and environmental careers as the least important and least feasible NbSP teaching content, while rating direct nature experience highest](vr-and-environmental-careers-least-prioritized-nbsp.md) — related

@@ -46,7 +46,7 @@ Post-procedure Likert questionnaire (1 = very bad to 5 = excellent) completed by
 
 
 ## Related Claims
-- [Participants rated the simulation's effectiveness and performance very good or excellent, supporting content validity](vats-simulator-content-validity-rating.md) — related
+- Participants rated the simulation's effectiveness and performance very good or excellent, supporting content validity — related
 - [LapSim VATS lobectomy metrics (time, blood loss, total instrument path length) discriminate experienced surgeons from novices](lapsim-metrics-discriminate-novice-expert-vats.md) — related
 - [More experienced surgeons sutured faster on the simulator, supporting construct validity](vats-simulator-construct-validity-experience.md) — related
 - [Human cadaver models allow trainees to complete all steps of three-portal VATS lobectomy with high rated simulation quality](cadaver-model-vats-lobectomy-training-feasible.md) — related

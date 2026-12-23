@@ -45,7 +45,7 @@ Descriptive analysis of DPRP administrative enrollment data for all participants
 
 
 ## Related Claims
-- [Delivery mode is associated with organization type: online and distance-learning enrollment was overwhelmingly through for-profit businesses or insurers, while combination enrollment was almost exclusively through medical providers](national-dpp-delivery-mode-by-organization-type.md) — related
+- Delivery mode is associated with organization type: online and distance-learning enrollment was overwhelmingly through for-profit businesses or insurers, while combination enrollment was almost exclusively through medical providers — related
 - [Virtual delivery modes recognized in 2015 immediately increased National DPP enrollment, with online enrollment peaking in 2018](national-dpp-virtual-2015-increased-enrollment.md) — related
 - [Participant characteristics differ by National DPP delivery mode: in-person enrolled the oldest and highest share of Black participants, online the youngest, most male, and most White participants](national-dpp-participant-characteristics-differ-by-delivery-mode.md) — related
 - [CDC-recognized organizations grew from 39 in 2012 to more than 1,000 in-person organizations by 2018–2019, and geographic coverage reached all 50 states with substantial county-level gaps](national-dpp-organization-growth-and-geographic-gaps.md) — related

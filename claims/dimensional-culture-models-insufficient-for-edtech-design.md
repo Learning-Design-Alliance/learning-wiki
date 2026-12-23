@@ -47,5 +47,5 @@ An evaluative statement by the editors citing Hall et al.'s judgment that Hofste
 
 ## Related Claims
 - [Integrating culture in ICT design serves a broader scope than current methods recognise, from culture-neutral to culture-specific](culture-integration-broader-scope-than-current-methods.md) — related
-- [Hofstede's five-dimension cultural model is frequently mapped as a guide to user interface design in HCI](hofstede-five-dimensions-guide-ui-design.md) — reports the opposite
+- Hofstede's five-dimension cultural model is frequently mapped as a guide to user interface design in HCI — reports the opposite
 - [Help-seeking skill models built from ITS practice data were not transferable across Costa Rican, Philippine, and US contexts (reported by Ogan et al., 2014)](help-seeking-models-not-transferable-across-cultures.md) — related

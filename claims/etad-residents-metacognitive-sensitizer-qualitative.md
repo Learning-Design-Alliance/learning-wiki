@@ -49,4 +49,4 @@ Thematic analysis of one-on-one 15-minute resident interviews after the OSCE, co
 - [Self-assessment–faculty assessment alignment improved more in the control arm than the eye-tracking arm, opposite to the hypothesis](etad-self-assessment-alignment-not-improved.md) — related
 - [Resident cognitive load during debriefing was similar between eye-tracking augmented and traditional debriefing arms](etad-resident-cognitive-load-similar.md) — related
 - [Debriefer cognitive load was significantly lower when debriefing was augmented by resident eye-tracking video](etad-debriefer-cognitive-load-lower.md) — related
-- [Eye-tracking offers opportunities for geometry education, including insights into the sensory/cognitive dichotomy and real-time supportive feedback based on eye movement data](et-opportunities-geometry-education.md) — related
+- Eye-tracking offers opportunities for geometry education, including insights into the sensory/cognitive dichotomy and real-time supportive feedback based on eye movement data — related

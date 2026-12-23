@@ -45,5 +45,5 @@ Catalog analysis of 188 US research-intensive institutions offering a four-year 
 
 
 ## Related Claims
-- [Required quantum course counts show the same trend at Minority Serving Institutions as in the larger dataset](msi-course-requirements-same-trend.md) — related
+- Required quantum course counts show the same trend at Minority Serving Institutions as in the larger dataset — related
 - [A core set of QISE topics — including qubits, entanglement, superposition, quantum gates, key algorithms, measurement, circuit diagrams, teleportation, the Bloch sphere, and foundational math — is covered in at least 80% of surveyed introductory QISE courses](core-qise-topics-covered-in-80-percent-of-intro-courses.md) — related

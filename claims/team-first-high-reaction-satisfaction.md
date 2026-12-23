@@ -45,7 +45,7 @@ Post-activity reaction surveys (12 items: 9 Likert satisfaction items plus open-
 
 
 ## Related Claims
-- [Learners self-reported high satisfaction (4.4/5) and perceived educational value (4.9/5) for the curriculum](pem-sbl-high-satisfaction-educational-value.md) — related
+- Learners self-reported high satisfaction (4.4/5) and perceived educational value (4.9/5) for the curriculum — related
 - [Learner DASH-SV ratings of instructor debriefing were high, with mean scores above 5.8/7 across all six elements and element three lowest](dash-sv-instructor-ratings-above-5-8.md) — related
 - [At Kirkpatrick Level 1, satisfaction, perceptions, anxiety, and learning flow did not differ significantly between roles, but emotional arousal favored active participants](level-1-reactions-emotional-arousal-advantage.md) — related
 - [Each of the five Team FIRST modules significantly improves medical students' self-efficacy for teamwork competencies from pre- to post-activity survey](team-first-modules-improve-teamwork-self-efficacy.md) — related

@@ -45,9 +45,9 @@ Group comparisons in a preliminary secondary analysis of LSAC longitudinal data 
 
 
 ## Related Claims
-- [LBOTE children were disadvantaged demographically: lower family income, lower birthweight, and younger at Grade 3 NAPLAN testing](lbote-demographic-disadvantages.md) — related
+- LBOTE children were disadvantaged demographically: lower family income, lower birthweight, and younger at Grade 3 NAPLAN testing — related
 - [NAPLAN non-completers came from families with lower maternal education and income, with a greater education difference among LBOTE children at Grade 5](naplan-noncompleters-lower-education-income.md) — related
 - [Low birthweight, crowded housing, very remote residence, ESL status and younger assessment age show domain-specific associations with NAPLAN results](covariates-domain-specific-naplan-associations.md) — related
 - [Homework and tutoring variables showed no differences between LBOTE and ELB children except homework help at Wave 6](no-homework-tutoring-differences-lbote.md) — related
-- [LBOTE children were breastfed for longer than ELB children](lbote-longer-breastfeeding-duration.md) — related
-- [The authors propose that longer breastfeeding and lower maternal tobacco and alcohol use may partially contribute to LBOTE children's NAPLAN performance](maternal-factors-may-partially-explain-lbote-performance.md) — related
+- LBOTE children were breastfed for longer than ELB children — related
+- The authors propose that longer breastfeeding and lower maternal tobacco and alcohol use may partially contribute to LBOTE children's NAPLAN performance — related

@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Dangore MM 2026 (2): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Internal consistency of the adapted 24-item speaking self-efficacy and motivation questionnaires was satisfactory in the pilot (α = 0.840 SEBQ; α = 0.798 SMQ) and re-examined in the main study (α = 0.824 SEBQ; α = 0.781 SMQ). [→ Dangore MM 2026](#dangore-mm-2026)

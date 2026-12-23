@@ -51,28 +51,28 @@ Satisfaction survey responses from 437 workshop attendances; the 2023–2024 sur
 - [Subjects reported high satisfaction with the computer-based mapping training](high-satisfaction-concept-map-training.md) — related
 - [In an exploratory pilot (n=8), students rated LEA's usability, Chat Mode, Quiz Mode, learning outcomes, and trust mostly positively, with Chat Mode the strongest performer](lea-pilot-positive-usability-chat-quiz-trust.md) — related
 - [Workshop participation was sustained across 2 academic years, with an overall occupancy rate of 61.1%](sustained-participation-occupancy-rate.md) — related
-- [Mean Likert ratings across engagement, collaboration, conceptual understanding, and satisfaction criteria were approximately 4.00 on the 5-point scale](mhw-tbl-mean-likert-4.md) — related
+- Mean Likert ratings across engagement, collaboration, conceptual understanding, and satisfaction criteria were approximately 4.00 on the 5-point scale — related
 - [Participants rated the POCUS course near the maximum on all evaluation measures, exceeding the pre-set satisfaction threshold](pocus-course-high-satisfaction-ratings.md) — related
 - [Participants report very high satisfaction with the cadaveric workshop's content, quality, and materials](cadaveric-workshop-high-satisfaction.md) — related
 - [All learner groups rate simulator-based training highly for improving practical skills and transferring theory into practice, with practical-year students rating practical-skill gains highest](sbt-rated-improving-practical-skills.md) — related
-- [Residents report satisfaction above 4 points across all eight evaluated aspects of peer-assisted learning under the LSPPDM mode](high-satisfaction-pal-lsppdm-residents.md) — possibly the same claim (merge candidate)
+- Residents report satisfaction above 4 points across all eight evaluated aspects of peer-assisted learning under the LSPPDM mode — possibly the same claim (merge candidate)
 - [Students rate peers' impact on their learning nearly equal to that of formal medical educators, with no agent scoring above 7.4/10](peer-impact-comparable-to-medical-educators.md) — related
 - [Experimental-group students reported very high satisfaction with the scenario-based simulation course, averaging above 4.4 of 5 across 11 items](simulation-course-high-satisfaction.md) — related
 - [Students rated the quality of peer feedback given and received highly, with 85–90% assigning scores of 4 or 5 in the first workshop](peer-feedback-quality-rated-high-galenic-pharmacy.md) — related
 - [Residents reported very high satisfaction with the team-based simulation course (96.3 ± 3.7 of 100)](high-resident-satisfaction-simulation.md) — related
-- [Participants rated the simulation session highly on meeting learner expectations and practical organization (mean 9 of 10, SD 1)](dam-simulation-high-satisfaction-scores.md) — related
+- Participants rated the simulation session highly on meeting learner expectations and practical organization (mean 9 of 10, SD 1) — related
 - [Participants rated the NoTSUS course and full immersion simulation highly, with a mean Likert score of 4.5 out of 5 across survey parameters](notsus-course-positive-educational-value.md) — related
 - [Residents rated PERCS-ICU as very useful and high-quality, rated the case scenario as very realistic, and all would recommend the course](percs-icu-high-satisfaction-ratings.md) — related
 - [Students rated the simulation, ward work, examination and overall course very positively](high-student-ratings-pain-course.md) — related
-- [Students were highly satisfied with the FC-EBM course, rating every surveyed aspect above 4 on a 5-point scale](fc-ebm-student-satisfaction-above-four.md) — related
+- Students were highly satisfied with the FC-EBM course, rating every surveyed aspect above 4 on a 5-point scale — related
 - [Intervention students reported very high satisfaction with the gamified program](high-satisfaction-gamified-program.md) — related
 - [Team-based learning and simulation receive the highest mean preference ratings among preclinical instructional methods](tbl-simulation-highest-rated-preclinical-methods.md) — related
 - [Participants rated the one-day workshop highly, with overall satisfaction averaging 4.78 out of 5](pa-workshop-satisfaction-478-of-5.md) — related
 - [Pilot participants rated the CAI highly usable and effective for nutritional assessment learning](cai-pilot-high-usability-effectiveness-ratings.md) — related
-- [Students rated the simulations highly useful for their learning (average 4.0 of 5), and 80% of volunteered survey comments about the simulations were positive](student-perceptions-simulation-usefulness.md) — related
+- Students rated the simulations highly useful for their learning (average 4.0 of 5), and 80% of volunteered survey comments about the simulations were positive — related
 - [Post-event evaluations show high satisfaction, with all survey ratings well over 4 out of 5 across the four rotating workshops](wac-evaluations-over-4-of-5.md) — a narrower finding that bears on this claim
 - [Students reported reduced assessment anxiety and high satisfaction, with SETU assessment-item ratings averaging above 4 of 5 (combined mean 4.27)](psa-student-feedback-reduced-anxiety-high-setu.md) — related
 - [Students rated the gamified board game very positively, with all survey items averaging above 4.21 out of 5](board-game-survey-items-above-4-21.md) — related
-- [Participants rated the Difficult Conversations Workshop very positively, between 5.8 and 6.0 on a 6.0 scale](np-workshop-evaluations-highly-positive.md) — related
-- [Participants reported high satisfaction with the micro-feedback workshop, rating all 22 workshop feedback items at 4 or higher on a 5-point scale](workshop-high-satisfaction-kirkpatrick-level-1.md) — related
-- [Students rated the usability of the VRBSG instruction as high, with a mean of 126.78 ± 10.34 out of 150](vrbsg-usability-high-rating.md) — related
+- Participants rated the Difficult Conversations Workshop very positively, between 5.8 and 6.0 on a 6.0 scale — related
+- Participants reported high satisfaction with the micro-feedback workshop, rating all 22 workshop feedback items at 4 or higher on a 5-point scale — related
+- Students rated the usability of the VRBSG instruction as high, with a mean of 126.78 ± 10.34 out of 150 — related

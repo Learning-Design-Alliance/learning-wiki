@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yang Liu 2026: the intervention came bundled with another change · Yang Liu 2026 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i2` The VR group exhibited significantly higher relative beta-band power than the PC group (t = 2.574, p = 0.013, Cohen's d = 0.707). [→ Yang Liu 2026](#yang-liu-2026)

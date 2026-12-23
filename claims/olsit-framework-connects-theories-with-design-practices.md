@@ -47,4 +47,4 @@ The commentary, in its abstract, characterizes Lee and Hannafin's (2016) framewo
 ## Related Claims
 - [Applying the OLSit framework faces challenges of customization issues, time, and resource constraints](olsit-framework-application-challenges.md) — related
 - [Motivation theories in education have converged on a learner-centered focus over recent decades](motivation-theories-converged-learner-centered.md) — related
-- [Special-issue papers present theoretical frameworks for guiding online teaching practices, including framing of instruction, cognitive load in CSCL, and engagement](special-issue-frameworks-online-teaching.md) — a broader claim this one bears on
+- Special-issue papers present theoretical frameworks for guiding online teaching practices, including framing of instruction, cognitive load in CSCL, and engagement — a broader claim this one bears on

@@ -44,4 +44,4 @@ Student satisfaction ratings on the post-intervention questionnaire among 368 re
 
 ## Related Claims
 - [Students playing the serious game (VR or desktop) report significantly higher satisfaction and learning beliefs than students receiving a webcam-based conventional lecture, with VR highest](vr-serious-game-higher-satisfaction-than-lecture.md) — related
-- [Mean Likert ratings across engagement, collaboration, conceptual understanding, and satisfaction criteria were approximately 4.00 on the 5-point scale](mhw-tbl-mean-likert-4.md) — related
+- Mean Likert ratings across engagement, collaboration, conceptual understanding, and satisfaction criteria were approximately 4.00 on the 5-point scale — related

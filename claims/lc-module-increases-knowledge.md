@@ -65,6 +65,6 @@ Pre-test applied at the beginning of the lecture in the same pilot evaluation; s
 
 ## Related Claims
 - [Knowledge gains from the liquid crystals module faded between the immediate post-test and an exam four weeks later](lc-knowledge-gains-fade-by-delayed-test.md) — possibly the same claim (merge candidate)
-- [Light propagation in birefringent materials showed the biggest knowledge jump in the module but the largest drop at delayed testing](birefringence-largest-knowledge-jump-and-drop.md) — a narrower finding that bears on this claim
+- Light propagation in birefringent materials showed the biggest knowledge jump in the module but the largest drop at delayed testing — a narrower finding that bears on this claim
 - [LCQ achievements differ statistically between students of natural sciences or technology and students of social sciences or humanities](lcq-field-of-study-difference.md) — related
 - [First-year university students' informally obtained prior knowledge about liquid crystals is practically negligible](negligible-student-prior-knowledge-liquid-crystals.md) — related

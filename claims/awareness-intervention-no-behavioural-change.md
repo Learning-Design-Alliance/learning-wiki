@@ -45,4 +45,4 @@ Wilcoxon signed-rank test on the behavioural subscale in the pre–post quasi-ex
 ## Related Claims
 - [A 10-hour disability awareness intervention significantly improved primary pupils' cognitive dimension of attitudes (r = .31)](awareness-intervention-improved-cognitive-dimension.md) — related
 - [Girls scored significantly higher than boys on all attitude dimensions after the intervention](girls-higher-awareness-all-dimensions.md) — related
-- [Only children scored higher than pupils with siblings in the behavioural dimension after the intervention, interpreted cautiously](only-children-higher-behavioural-awareness.md) — related
+- Only children scored higher than pupils with siblings in the behavioural dimension after the intervention, interpreted cautiously — related

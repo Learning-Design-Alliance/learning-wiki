@@ -46,7 +46,7 @@ Post-course feedback from 97 students; self-reported confidence change is descri
 
 ## Related Claims
 - [97.9% of students reported the near-peer revision program positively influenced their OSCE preparation](near-peer-revision-positive-influence-osce-preparation.md) — related
-- [Pre-course, most final-year students lacked confidence and felt unprepared for the final OSCE](pre-course-osce-confidence-low.md) — related
+- Pre-course, most final-year students lacked confidence and felt unprepared for the final OSCE — related
 - [After completing AaLplus, preclinical medical students report high confidence in history taking, physical examination and practical skills](aalplus-high-self-assessed-confidence.md) — related
 - [Simulator-trained students felt significantly more comfortable and confident about their subsequent lumbar punctures](simulator-training-confidence-next-lp.md) — related
 - [Game-group students unanimously reported increased confidence, preference for the game, and improved peer communication](diabe-teach-favorable-student-perceptions.md) — related

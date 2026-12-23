@@ -70,7 +70,7 @@ Authors' qualitative class observations during the treatment (students' activiti
 - [Reflection logs indicate students in the integrative curriculum engaged in self-directed inquiry, richer peer and instructor interaction, and enthusiasm for simulation scenarios](reflection-logs-show-engagement-and-collaborative-inquiry.md) — related
 - [Attitudinal pre- and post-studies in the author's courses suggest greater student enthusiasm for the case-study approach than for traditional lecture](case-study-greater-enthusiasm-than-lecture.md) — related
 - [In 4000- and 7000-level QM courses, the authors observed higher enthusiasm toward in-class and home assignments built on qualitative-methods examples than toward standard QM items](qualitative-qm-examples-higher-enthusiasm.md) — related
-- [The authors report that students appeared motivated and engaged during the skateboarding tutorial, based on informal classroom observation](skateboarding-tutorial-informal-engagement-observation.md) — related
+- The authors report that students appeared motivated and engaged during the skateboarding tutorial, based on informal classroom observation — related
 - [Workshop observations documented strong collaboration, enthusiasm, and increasing comfort with technical vocabulary](roboblimp-qualitative-engagement-teamwork.md) — related
 - [Students participated enthusiastically in physical science discussions when topics were familiar from TV shows or movies](familiar-media-topics-drive-enthusiastic-discussion.md) — related
 - [Mean effect sizes are positive for every reported outcome variable, favoring the treatment group](ilst-positive-effects-all-outcome-variables.md) — related

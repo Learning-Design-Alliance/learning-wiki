@@ -48,4 +48,4 @@ Inductive qualitative analysis of open-ended post-task responses (N= 26 particip
 - [No significant preference differences emerged among the four constructive AI roles (Tutor, TA, Peer, Excellent Student)](constructive-roles-equally-preferred.md) — a broader claim this one bears on
 - [The Struggling Student role was rated significantly less favorably than each of the four constructive roles, with large effect sizes](struggling-role-least-preferred-large-effects.md) — related
 - [Qualitative analysis identifies realism, usability, technical performance, social presence, and engagement as key experience themes with the VP system](qualitative-vp-experience-themes.md) — related
-- [Qualitative themes of performance, learning and interaction characterise student experience of AISP learning](aisp-qualitative-themes.md) — related
+- Qualitative themes of performance, learning and interaction characterise student experience of AISP learning — related

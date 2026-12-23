@@ -46,7 +46,7 @@ SEM analysis of survey data from 1460 Chinese secondary EFL learners (grades 7-8
 
 ## Related Claims
 - [Academic boredom mediates the relationship between EFL PsyCap and EFL achievement](boredom-mediates-psycap-achievement.md) — related
-- [Gender, age and SES correlate with EFL PsyCap, boredom, engagement and achievement](gender-age-ses-efl-outcomes.md) — related
+- Gender, age and SES correlate with EFL PsyCap, boredom, engagement and achievement — related
 - [EFL PsyCap is negatively associated with academic boredom and positively with behavioural engagement, and boredom negatively predicts engagement and achievement](psycap-boredom-engagement-paths.md) — related
 - [Behavioural engagement mediates the relationship between EFL PsyCap and EFL achievement](engagement-mediatepsycap-achievement.md) — a narrower finding that bears on this claim
 - [Social support directly and positively predicts English academic achievement among Chinese secondary school students](social-support-predicts-english-achievement.md) — related

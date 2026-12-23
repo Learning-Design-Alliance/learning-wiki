@@ -48,4 +48,4 @@ In biology, self-reported interactions (B = -0.27) and peer-rated interactions (
 - [Relationship conflict predicts lower achievement while task and process conflict predict higher achievement in team-based science courses](conflict-type-differential-achievement.md) — related
 - [Greater student contribution to the group predicts higher course achievement in both courses](student-contribution-predicts-higher-achievement.md) — related
 - [Students who reported frequent use of both social and material resources earned significantly lower grades than students in other resource-use profiles.](high-frequency-resource-use-lower-grades.md) — related
-- [Items measuring listening, respect, and answering questions showed no interaction effects in any setting](snapps-no-effect-respect-items.md) — related
+- Items measuring listening, respect, and answering questions showed no interaction effects in any setting — related

@@ -47,4 +47,4 @@ Secondary correlational analysis in the same pre–post pilot (n = 13), reported
 ## Related Claims
 - [In one class of 13-year-old boys, memory scores were kept to a steady rank order by repeated practice (successive tests correlating +.87 to +.90) before fatigue testing began](steady-practice-before-fatigue-tests.md) — related
 - [Two weeks of using the RhythmPath gamified mobile app is associated with a statistically significant improvement in nursing students' cardiac rhythm interpretation knowledge (single-group pilot, no control group)](rhythmpath-gamified-app-improved-ecg-interpretation-knowledge-pilot.md) — related
-- [Students rated RhythmPath highly across six usability dimensions, with Ease of Use highest (4.56 ± 0.48) and Visual Design lowest (4.17 ± 0.80), and an overall satisfaction score of 4.45 ± 0.67](rhythmpath-high-satisfaction-ease-of-use-highest-visual-design-lowest.md) — related
+- Students rated RhythmPath highly across six usability dimensions, with Ease of Use highest (4.56 ± 0.48) and Visual Design lowest (4.17 ± 0.80), and an overall satisfaction score of 4.45 ± 0.67 — related

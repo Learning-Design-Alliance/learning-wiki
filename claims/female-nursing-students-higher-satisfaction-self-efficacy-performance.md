@@ -48,16 +48,16 @@ Independent samples t-test comparing male (n=73) and female (n=90) nursing stude
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [Undergraduate nursing students report greater e-learning satisfaction and higher perceived academic performance than graduate students](undergrad-vs-grad-elearning-satisfaction-performance.md) — related
+- Undergraduate nursing students report greater e-learning satisfaction and higher perceived academic performance than graduate students — related
 - [Postgraduate qualification was positively and health education specialisation negatively associated with teaching efficacy; female teachers scored higher on pedagogical knowledge](demographic-covariates-knowledge-efficacy.md) — related
 - [Female participants reported significantly higher maths anxiety and general anxiety, while males reported higher maths self-efficacy and maths interest](sex-differences-maths-anxiety-motivation-means.md) — related
 - [Female students reported significantly lower initial self-efficacy for quantitative biology problems than male students, with small effect sizes](female-students-lower-initial-quantitative-self-efficacy.md) — reports the opposite
 - [Male students report significantly higher overall technological self-efficacy than female students (p = 0.001)](overall-gender-gap-technological-confidence.md) — reports the opposite
-- [Gender differences in anxiety and satisfaction: female students scored higher on satisfaction (significant only in the intervention group) and male students higher on state anxiety](gender-differences-anxiety-satisfaction-simulation.md) — related
+- Gender differences in anxiety and satisfaction: female students scored higher on satisfaction (significant only in the intervention group) and male students higher on state anxiety — related
 - [Second-year students and male students report higher gerontological nursing competence than first-year and female students respectively](grade-and-gender-competence-differences.md) — related
 - [Male students' self-assessment of communication is statistically higher than female students' self-assessment](male-students-higher-self-assessment.md) — reports the opposite
 - [Female students rated their perceived competence higher than male students while external ratings did not differ](female-fyms-higher-perceived-competence.md) — related
-- [No statistically significant gender differences in academic performance, perceived stress, or chronotype in this sample](no-gender-differences-chronotype-stress-performance.md) — reports the opposite
+- No statistically significant gender differences in academic performance, perceived stress, or chronotype in this sample — reports the opposite
 - [Male students report higher innovativeness, academic resilience, and academic performance than female students, with only a small gender gap in DL self-efficacy](gender-differences-innovation-resilience-performance.md) — reports the opposite
 - [Second-year residents reported the highest work stress and lowest resilience, competency increased with training progress, and males reported more work stress but higher resilience and competency than females](residency-year-and-gender-differences-radiology-residents.md) — reports the opposite
 - [Female students in the flipped group showed a significantly greater self-efficacy increase than female students in the control group, while the female-versus-male interaction was not significant](female-flipped-group-self-efficacy-gain-gender-interaction.md) — related

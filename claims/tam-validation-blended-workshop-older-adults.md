@@ -47,7 +47,7 @@ TAM-based validation test (five-point Likert scale) applied to the blended works
 - [The blended workshop group increased digital competence more than the face-to-face group after the workshops](blended-group-greater-digital-competence-gain.md) — related
 - [Years of education correlate positively with pre-workshop digital literacy scores in older adults](education-correlates-pre-digital-literacy.md) — related
 - [Digital literacy workshops ameliorate older adults' digital competence in both face-to-face and blended modalities](workshops-ameliorate-older-adult-digital-competence.md) — related
-- [Participants held generally positive attitudes toward VISIGARP but rated diagram layout clarity low while finding layout easy to adjust](visigarp-attitudes-layout.md) — related
+- Participants held generally positive attitudes toward VISIGARP but rated diagram layout clarity low while finding layout easy to adjust — related
 - [Adult ESL learners report above-neutral perceptions of ASR as a writing tool on usefulness, ease of use, and intention to use](esl-learners-positive-perceptions-asr-writing.md) — related
 - [Students perceived HPL as positively as Scratch across TAM dimensions](hpl-student-perception-equal-scratch.md) — related
 - [Teachers perceived OUA as useful and easy to use, with positive cognitive evaluations suggesting low academic resistance](teachers-perceive-oua-useful-easy.md) — related
@@ -56,4 +56,4 @@ TAM-based validation test (five-point Likert scale) applied to the blended works
 - Students rated the application positively on a semantic differential scale, but finding time to use it and doing exercises were scored easy with a bias toward hard — related
 - [Students positively perceived YouTube's usefulness, ease of use, and their attitude toward it for vocabulary learning](student-positive-perceptions-youtube-vocabulary.md) — related
 - [Students with general anxiety reported lower perceived usefulness, ease of use, attitude, and continuance intention toward e-learning than non-anxious students](anxiety-group-lower-tam-perceptions.md) — related
-- [Perceived benefits and positive attitudes toward digital learning were positively associated with intention to use e-learning again among blended-cohort survey respondents](blended-emt-survey-intention-elearning.md) — related
+- Perceived benefits and positive attitudes toward digital learning were positively associated with intention to use e-learning again among blended-cohort survey respondents — related

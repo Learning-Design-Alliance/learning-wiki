@@ -46,10 +46,10 @@ Policy-collection census across the 130-institution corpus. The eight schools na
 
 
 ## Related Claims
-- [University-wide AI policies in US R1/R2 institutions are moderately positive in sentiment toward AI adoption](university-ai-policies-moderately-positive-sentiment.md) — related
+- University-wide AI policies in US R1/R2 institutions are moderately positive in sentiment toward AI adoption — related
 - [Business-school AI policies differ from their universities' policies in focus, with school-level emphasis on pedagogy and tools versus university-level emphasis on risk management and data security](school-policies-pedagogy-university-risk-management.md) — related
-- [University AI policies overwhelmingly use weaker, suggestive language rather than strong directive language](university-ai-policies-weak-directive-language.md) — related
-- [Most university AI policies are written as neutral suggested guidelines rather than strongly subjective or objective mandates](university-ai-policies-neutral-subjectivity-guidelines.md) — related
+- University AI policies overwhelmingly use weaker, suggestive language rather than strong directive language — related
+- Most university AI policies are written as neutral suggested guidelines rather than strongly subjective or objective mandates — related
 - [AI adoption levels and policy implementation vary unevenly across academic units, shaped by discipline and external industry alignment](uneven-unit-ai-adoption-shaped-by-industry-alignment.md) — related
-- [Universities remaining at early AI-adoption stages risk reactive policies, fragmented practice, and misalignment between assessment and real-world practice](early-stage-ai-adoption-risks.md) — related
-- [Public universities sampled showed more complete AI-use policies than allied health/nursing schools](institutional-policy-scan-ai-coverage-gap.md) — related
+- Universities remaining at early AI-adoption stages risk reactive policies, fragmented practice, and misalignment between assessment and real-world practice — related
+- Public universities sampled showed more complete AI-use policies than allied health/nursing schools — related

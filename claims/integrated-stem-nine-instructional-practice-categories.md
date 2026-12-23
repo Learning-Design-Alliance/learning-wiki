@@ -65,4 +65,4 @@ Framework-construction step of the review: the five most commonly present catego
 
 ## Related Claims
 - [Two systematic reviews of iSTEM education converge on five key principles: integration, real-world problems, design, inquiry, and teamwork](five-principles-consensus-istem-reviews.md) — related
-- [Twitter users' concerns about ChatGPT in education converge on five frequently discussed categories: academic integrity, impact on learning outcomes and skill development, limitation of capabilities, policy and social concerns, and workforce challenges](chatgpt-education-five-concern-categories.md) — related
+- Twitter users' concerns about ChatGPT in education converge on five frequently discussed categories: academic integrity, impact on learning outcomes and skill development, limitation of capabilities, policy and social concerns, and workforce challenges — related

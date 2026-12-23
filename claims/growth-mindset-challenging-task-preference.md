@@ -46,5 +46,5 @@ Mixed-effects logistic regression predicting task preference (Table 5) in the tw
 
 ## Related Claims
 - [Mindset, task preference and most physiological responses showed small to moderate stability across the two grade years](mindset-preference-physiology-two-year-stability.md) — related
-- [Maths ability mindset was not related to average feedback-related skin conductance responses during the arithmetic task at either grade level](mindset-unrelated-average-feedback-scr.md) — related
-- [Students preferring the challenging task showed a marginally smaller initial feedback-related physiological response that habituated faster, in both grades](task-preference-initial-feedback-scr-habituation.md) — related
+- Maths ability mindset was not related to average feedback-related skin conductance responses during the arithmetic task at either grade level — related
+- Students preferring the challenging task showed a marginally smaller initial feedback-related physiological response that habituated faster, in both grades — related

@@ -58,5 +58,5 @@ The discussion characterizes the correlation patterns printed in Table 5 (N = 14
 - [Facet-level analyses show only openness to ideas among Openness facets, and four of six Neuroticism facets, have significant validity for grades](facet-level-validity-openness-neuroticism.md) — related
 - [Personality traits correlate with GPA: openness, agreeableness and conscientiousness positively, neuroticism negatively, per the review's report](personality-traits-correlate-with-gpa.md) — related
 - [Higher extraversion, agreeableness and conscientiousness, and lower neuroticism, are associated with high life skills among trainees](big-five-traits-associated-life-skills-lstcp.md) — related
-- [High-neuroticism, high-conscientiousness, low-extraversion 'brooders' show higher perceived stress than low-neuroticism, low-conscientiousness, high-extraversion 'hedonists'.](brooders-hedonists-stress-typologies.md) — related
+- High-neuroticism, high-conscientiousness, low-extraversion 'brooders' show higher perceived stress than low-neuroticism, low-conscientiousness, high-extraversion 'hedonists'. — related
 - [Conscientiousness predicts preclinical academic performance but is linked with worse performance in the clinical years in the Nottingham study.](conscientiousness-preclinical-not-clinical-years.md) — related

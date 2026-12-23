@@ -49,11 +49,11 @@ Numerical search over linear combinations (1-f)·SAT + f·GPAHS of z-scored pred
 - [SAT scores predict upper division in-major GPA with correlations of roughly 0.35 to 0.5 across majors at a broad-range state university](sat-predicts-upper-division-gpa-035-05.md) — a narrower finding that bears on this claim
 - [No Physics or Mathematics graduate below SAT-M ~600 attained an upper-division GPA above 3.5, a threshold not seen in other majors](sat-m-600-threshold-physics-math-upper-gpa.md) — related
 - [Mathematics and physics show modest evidence of a cognitive threshold: no student with SAT-M below roughly 600 attained GPA above 3.5](cognitive-threshold-math-physics-satm-600.md) — related
-- [Clark Honors College students average upper GPA 3.7 versus 3.2 overall, suggesting elite-university grades of B+/A- are not unreasonable grade inflation](honors-college-grade-inflation-estimate.md) — related
+- Clark Honors College students average upper GPA 3.7 versus 3.2 overall, suggesting elite-university grades of B+/A- are not unreasonable grade inflation — related
 - [Overachievers (low SAT, high upper GPA) are disproportionately female (64%) and underachievers disproportionately male (79%)](overachievers-female-underachievers-male.md) — related
 - [The HAM-Nat-BPC scale provides predictive information for academic success independent of, and roughly equal in size to, high school GPA](hamnat-incremental-validity-over-gpa.md) — related
 - [Average grades in the calculus-based physics course 25X show an almost identical threshold at SAT-M just below 600](phys-25x-threshold-sat-m-600.md) — related
 - [Grades in the calculus-based physics course correlate 0.75 with upper-division Physics GPA, with slightly higher grades in 25X](phys-25x-upper-division-correlation-075.md) — related
-- [SAT and GRE scores correlate at roughly 0.75, consistent with both measuring a stable trait](sat-gre-correlation-075.md) — related
+- SAT and GRE scores correlate at roughly 0.75, consistent with both measuring a stable trait — related
 - [Students' CT performance correlates with their overall GPA, suggesting CT as a predictor of academic success](ct-performance-correlates-with-gpa.md) — a narrower finding that bears on this claim
 - [UW GPA and SAT verbal were the most reliable predictors of failure risk in the initial biology course, with URM and EOP students disproportionately at high risk](uw-gpa-sat-verbal-predict-biology-failure.md) — a narrower finding that bears on this claim

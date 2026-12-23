@@ -48,4 +48,4 @@ Narrative review reporting developmental patterns, citing Shulman et al. (2016) 
 ## Related Claims
 - [Hot executive function (CGT risk adjustment) shows a bell-shaped developmental curve, peaking at age 14 and declining thereafter](hot-ef-bell-shaped-development.md) — a narrower finding that bears on this claim
 - [CGT delay aversion shows a bell-shaped age pattern but no statistically significant age difference in adolescence](cgt-delay-aversion-no-age-effect.md) — related
-- [Impulsivity, risk-taking, and response disinhibition are distinct although overlapping breakdowns of self-regulation](impulsivity-risk-taking-disinhibition-distinct.md) — related
+- Impulsivity, risk-taking, and response disinhibition are distinct although overlapping breakdowns of self-regulation — related

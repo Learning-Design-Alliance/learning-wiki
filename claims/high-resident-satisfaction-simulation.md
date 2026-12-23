@@ -49,8 +49,8 @@ Post-simulation reaction survey (Kirkpatrick level 1) completed anonymously by 2
 - [Students rated the 2-day mCLEIMS course very highly, with global satisfaction of 4.93 on a 5-point scale and item scores from 4.79 to 4.96](mcleims-high-satisfaction-ratings.md) — related
 - [Experimental-group students reported very high satisfaction with the scenario-based simulation course, averaging above 4.4 of 5 across 11 items](simulation-course-high-satisfaction.md) — related
 - [Students rated the peer-assisted simulation workshops highly, with mean satisfaction scores above 4 of 5](high-satisfaction-peer-simulation-workshops.md) — related
-- [Trainees reported high satisfaction with the simulation course, rating training-effectiveness items highest, while disagreeing most that simulation can replace training on pregnant women](obstetric-sim-satisfaction-survey.md) — related
-- [Participants rated the simulation session highly on meeting learner expectations and practical organization (mean 9 of 10, SD 1)](dam-simulation-high-satisfaction-scores.md) — related
+- Trainees reported high satisfaction with the simulation course, rating training-effectiveness items highest, while disagreeing most that simulation can replace training on pregnant women — related
+- Participants rated the simulation session highly on meeting learner expectations and practical organization (mean 9 of 10, SD 1) — related
 - Students showed high satisfaction with the ICM-based module, rating it very good (13.66±1.04 of 15) and supporting permanent curricular integration — related
 - [Participants rated the NoTSUS course and full immersion simulation highly, with a mean Likert score of 4.5 out of 5 across survey parameters](notsus-course-positive-educational-value.md) — related
 - [Residents rated PERCS-ICU as very useful and high-quality, rated the case scenario as very realistic, and all would recommend the course](percs-icu-high-satisfaction-ratings.md) — related
@@ -60,7 +60,7 @@ Post-simulation reaction survey (Kirkpatrick level 1) completed anonymously by 2
 - [Facilitators and participants rate the simulation training highly in satisfaction surveys](simulation-training-high-satisfaction-ratings.md) — related
 - [Participants rated the course modules very highly, with mean overall satisfaction 9.6–9.8 on a 0–10 scale](high-satisfaction-obstetric-simulation-modules.md) — related
 - [Residents rated the paracentesis curriculum highly, ranking it fourth of 14 core curricular activities with an average quality rating of 3.88 of 5](paracentesis-curriculum-positive-feedback-ratings.md) — related
-- [Residents rated the simulation session highly (4.29 presentation, 4.41 content) and gave positive qualitative feedback](residents-rate-defibrillator-simulation-highly.md) — related
+- Residents rated the simulation session highly (4.29 presentation, 4.41 content) and gave positive qualitative feedback — related
 - [Medical students reported positive satisfaction with the competitive learning experience and most would recommend it](positive-satisfaction-competitive-learning-medical-students.md) — related
 - [Participants rated the one-day workshop highly, with overall satisfaction averaging 4.78 out of 5](pa-workshop-satisfaction-478-of-5.md) — related
 - [Students rated the educational card game very satisfactory overall (mean 4.29), with usefulness rated highest](card-game-very-satisfactory-ratings.md) — related
@@ -71,11 +71,11 @@ Post-simulation reaction survey (Kirkpatrick level 1) completed anonymously by 2
 - [Students rated the gamified board game very positively, with all survey items averaging above 4.21 out of 5](board-game-survey-items-above-4-21.md) — related
 - [Teams self-rate their collaboration quality highly (8.6 ± 0.9 on a 10-point scale) after simulated laparoscopic tasks](post-test-self-rated-team-collaboration-quality.md) — related
 - [Trainees rated the utility of integrating simulation into routine residency training very highly despite no measured knowledge gain](ventsim-high-rated-utility-of-simulation.md) — related
-- [Participants rated the Difficult Conversations Workshop very positively, between 5.8 and 6.0 on a 6.0 scale](np-workshop-evaluations-highly-positive.md) — related
-- [Participants reported high satisfaction with the micro-feedback workshop, rating all 22 workshop feedback items at 4 or higher on a 5-point scale](workshop-high-satisfaction-kirkpatrick-level-1.md) — related
+- Participants rated the Difficult Conversations Workshop very positively, between 5.8 and 6.0 on a 6.0 scale — related
+- Participants reported high satisfaction with the micro-feedback workshop, rating all 22 workshop feedback items at 4 or higher on a 5-point scale — related
 - [Trainees rated feedback highest and repetitive practice and controlled environment lowest among the ten instructional design features, and gave the training day an overall score of 92.8 out of 100](idsim-feature-ratings-feedback-highest-controlled-environment-lowest.md) — related
 - [In the highly open online format, students viewed other teams' work, learned adaptively, chose high-interest customized content, and collaborated in teams](open-online-format-adaptive-collaborative-learning.md) — related
-- [Trainees reported 100% overall satisfaction with the redesigned competency-based CPD programme](military-nurse-cpd-100-percent-satisfaction.md) — related
-- [Process and outcome qualities of the PD modules, coaching, and school consultancy were rated positively by participants](intervention-process-outcome-qualities-rated-positive.md) — related
-- [Simulated virtual consultation training received high learner satisfaction ratings, with items such as practical utility rated 100%](high-learner-satisfaction-simulated-virtual-consultation-training.md) — related
+- Trainees reported 100% overall satisfaction with the redesigned competency-based CPD programme — related
+- Process and outcome qualities of the PD modules, coaching, and school consultancy were rated positively by participants — related
+- Simulated virtual consultation training received high learner satisfaction ratings, with items such as practical utility rated 100% — related
 - [MTB-based oncology seminars received high student satisfaction, with average survey scores of 75 to 92 out of 100 and no validated learning-outcome measure](high-student-satisfaction-mtb-oncology-seminars.md) — related

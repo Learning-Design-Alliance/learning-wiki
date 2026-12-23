@@ -47,5 +47,5 @@ Observational analysis of competence-test scores from 59 trained pathologists sc
 ## Related Claims
 - [For Dako 22C3-stained samples, post-training mean OPA was 81% at the ≥50% cut-off and 91% at the ≥1% cut-off, with best agreement at the ≥1% cut-off](22c3-post-training-opa-81-91-percent.md) — related
 - [Post-training OPA values (85–95%) were comparable to light-microscope OPA values reported in other publications, suggesting digital and glass-slide scoring yield similar results](digital-opa-comparable-to-microscope-studies.md) — a broader claim this one bears on
-- [The authors report, from their experience, that variability in raw PD-L1 scores is more likely at higher categoric scoring thresholds](higher-threshold-greater-score-variability.md) — related
+- The authors report, from their experience, that variability in raw PD-L1 scores is more likely at higher categoric scoring thresholds — related
 - [Post-training inter-reader reliability of PD-L1 high versus low/negative classification was moderately reliable at all three cut-offs (Fleiss' Kappa 0.581, 0.556, 0.535)](fleiss-kappa-moderate-all-cut-offs.md) — related

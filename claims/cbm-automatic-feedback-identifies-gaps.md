@@ -46,4 +46,4 @@ Qualitative text-box feedback in the post-exam questionnaire: "Some (15 students
 
 ## Related Claims
 - [Students reported that assigning certainty ratings to MCQ answers made them aware of what they know and do not know and assisted in identifying knowledge gaps](crmcq-student-survey-awareness-gaps.md) — related
-- [Most medical students perceive CBM as fair and useful, mainly for revision exams](students-appreciate-cbm-revision.md) — related
+- Most medical students perceive CBM as fair and useful, mainly for revision exams — related

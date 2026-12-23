@@ -87,7 +87,7 @@ SSRS prosocial raw subscale scores at 4 years post for the matched pairs showed 
 
 ## Related Claims
 - [Data collectors reported that segregated settings differed from inclusive settings in curriculum challenge, paraeducator support style, and academic feedback/expectations](segregated-settings-lower-curriculum-support-expectations.md) — related
-- [Classroom placement was absolutely stable across kindergarten through third grade, with no children moving into or out of inclusive settings](placement-stability-k-3-no-movement.md) — related
+- Classroom placement was absolutely stable across kindergarten through third grade, with no children moving into or out of inclusive settings — related
 - [Initial kindergarten placement was driven by district-level policy rather than children's developmental level, with no correspondence between preschool outcome quartile and placement](placement-driven-by-district-policy-not-child-progress.md) — related
 - [Four years after the LEAP trial, LEAP graduates scored higher than comparison children on all measures, but only cognitive (Leiter) and teacher-rated prosocial skills differences were statistically significant](leap-four-year-outcomes-mixed-significance.md) — related
 - [Adult family members of included children from the 25 matched pairs reported changed expectations, more family activities, and 71% reported their child had best friends they played and visited with regularly](family-quality-of-life-inclusive-placement.md) — related

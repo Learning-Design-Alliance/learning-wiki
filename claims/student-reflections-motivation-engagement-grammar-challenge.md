@@ -47,4 +47,4 @@ Thematic analysis (NVivo) of 25 five-minute open-ended reflections written immed
 ## Related Claims
 - [Qualitative analysis identifies realism, usability, technical performance, social presence, and engagement as key experience themes with the VP system](qualitative-vp-experience-themes.md) — related
 - [Open-ended learner feedback revealed four themes: trust in AI scaffolding, feedback clarity, engagement, and task authenticity](cyberagents-qualitative-four-themes.md) — related
-- [Student thematic analysis yielded three themes: educational applications, opportunities of AI use, and challenges and suggestions](student-themes-ai-scenario-feedback.md) — related
+- Student thematic analysis yielded three themes: educational applications, opportunities of AI use, and challenges and suggestions — related

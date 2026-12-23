@@ -52,6 +52,6 @@ Multilevel (two-level) models with covariates at both levels were fitted using H
 - [Schema-based instruction improves immediate proportional problem-solving performance of seventh graders with mathematics problem-solving difficulties](sbi-improves-pps-posttest-mdps.md) — related
 - [SBI gains in proportional problem-solving are maintained 9 weeks after the intervention for students with MD-PS](sbi-pps-gains-maintained-9-weeks.md) — related
 - [SBI produces significantly more growth in proportional problem solving over time than business-as-usual instruction](sbi-greater-growth-proportional-problem-solving.md) — related
-- [Pre-existing differences between cohorts favored Cohort 1 students on PPS and GMADE pretests, which were statistically adjusted as covariates](sbi-pretest-cohort-differences-adjusted.md) — related
+- Pre-existing differences between cohorts favored Cohort 1 students on PPS and GMADE pretests, which were statistically adjusted as covariates — related
 - [Students in experienced-teacher (Cohort 1) classrooms reported significantly higher satisfaction with SBI than students in novice-teacher (Cohort 2) classrooms](sbi-student-satisfaction-cohort-difference.md) — related
 - [Teacher experience with SBI did not significantly affect fidelity of implementation, as both experienced and novice implementers achieved similar fidelity scores](sbi-teacher-experience-no-fidelity-effect.md) — related

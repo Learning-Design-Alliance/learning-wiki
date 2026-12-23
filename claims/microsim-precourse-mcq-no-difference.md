@@ -46,6 +46,6 @@ Knowledge was assessed with 30-stem pre- and post-course MCQ papers (120 items t
 
 ## Related Claims
 - [Microsim allocation did not change overall pass rates or instructor-potential nominations on the ALS course](microsim-pass-rate-instructor-potential-null.md) — related
-- [Participants evaluated the Microsim pre-course programme favourably, with 79% willing to recommend it to colleagues](microsim-favourable-user-evaluation.md) — related
+- Participants evaluated the Microsim pre-course programme favourably, with 79% willing to recommend it to colleagues — related
 - [Distributing the Microsim e-learning programme before an ALS course did not improve performance during cardiac arrest simulation testing](microsim-precourse-no-castest-improvement.md) — related
 - [MCQ scores improved from pre-test to post-test for the total cohort and for both intervention arms](mcq-prepost-gain-both-arms.md) — related

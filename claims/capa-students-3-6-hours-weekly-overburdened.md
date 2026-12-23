@@ -47,5 +47,5 @@ Instructor-conducted survey in the Physics 1 CAPA cohort of 86 students. The aut
 ## Related Claims
 - [The author proposes that CAPA's achievement gains may be indirect, arising from the system forcing students to devote a minimal amount of self-study time](capa-gains-may-act-via-forced-study-time.md) — related
 - [Despite mid-semester complaints, about 80% of students chose to continue with CAPA when offered the option in Physics 2](eighty-percent-chose-capa-physics2.md) — related
-- [PHYS 170 students view the course as challenging but not requiring excessive effort, with 85% spending 12 hours or less per week on physics outside class](phys170-challenging-not-excessive-effort.md) — related
+- PHYS 170 students view the course as challenging but not requiring excessive effort, with 85% spending 12 hours or less per week on physics outside class — related
 - [Self-reported weekly workload in the course stayed within the expected effort for a 9 ECTS class](rust-robotics-course-workload-within-9-ects.md) — related

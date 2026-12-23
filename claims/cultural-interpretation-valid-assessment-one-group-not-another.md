@@ -50,4 +50,4 @@ Argument in the commentary's introduction, attributed to prior work, that becaus
 - [Detection-oriented emotion AI faces contextual under-interpretation: emotional signals lack stable meanings independent of person, task, culture, and situation](contextual-under-interpretation-emotion-ai.md) — a broader claim this one bears on
 - [Practitioners hold that general instructional design principles are universal but must be separated from culturally specific applications](universal-principles-separated-from-applications.md) — related
 - [Algorithmic empathy is culturally fragile: emotional inference errors in socio-emotional AI can invalidate teachers' experiences, so systems require local validation and participatory design](cultural-fragility-algorithmic-empathy.md) — related
-- [Culturally and religiously grounded educational contexts function as sensitivity amplifiers revealing conditional dynamics of AI integration](value-based-contexts-sensitivity-amplifiers.md) — related
+- Culturally and religiously grounded educational contexts function as sensitivity amplifiers revealing conditional dynamics of AI integration — related

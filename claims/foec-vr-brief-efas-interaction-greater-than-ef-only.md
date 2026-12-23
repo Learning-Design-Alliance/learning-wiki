@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zheng L 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Significant Assessment Occasion × Training Condition interactions on the BRIEF and EFAS indicated greater improvements in the FOEC group than in the EF-only group. [→ Zheng L 2026](#zheng-l-2026)

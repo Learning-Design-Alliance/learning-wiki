@@ -83,7 +83,7 @@ Moderation hypothesis test (H12) in the SEM analysis of the 308-respondent surve
 
 ## Related Claims
 - [Adoption of e-learning tools mediates both the motivation–well-being and motivation–sustainable-learning paths](ael-mediation-of-acm-paths.md) — related
-- [Sustainable learning did not significantly mediate the motivation–well-being path (β = 0.027, p = 0.070)](susl-mediation-null-acm-mw.md) — related
+- Sustainable learning did not significantly mediate the motivation–well-being path (β = 0.027, p = 0.070) — related
 - [Sustainable learning significantly and positively predicts mental well-being (β = 0.132)](susl-positive-predicts-mental-wellbeing.md) — related
 - [Academic motivation significantly and positively predicts sustainable learning (β = 0.205)](acm-positive-predicts-sustainable-learning.md) — related
 - [Academic motivation significantly and positively predicts students' mental well-being (β = 0.317)](acm-positive-predicts-mental-wellbeing.md) — related

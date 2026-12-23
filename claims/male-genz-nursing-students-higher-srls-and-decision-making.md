@@ -83,7 +83,7 @@ Same survey's t-tests across M21CSS total and four sub-dimensions found "No stat
 
 
 ## Related Claims
-- [Generation Z nursing students self-reported 21st-century skills at a good level and a quasi-rational clinical decision-making profile](genz-nursing-good-21cs-skills-quasi-rational-profile.md) — related
-- [Perceived income and academic year showed selective, small associations with 21st-century skill sub-dimensions but not with total skill scores](income-and-academic-year-selective-skill-associations.md) — related
+- Generation Z nursing students self-reported 21st-century skills at a good level and a quasi-rational clinical decision-making profile — related
+- Perceived income and academic year showed selective, small associations with 21st-century skill sub-dimensions but not with total skill scores — related
 - [At baseline, female nursing students scored higher than male students on attitudes towards communication and the informative communication dimension](baseline-gender-differences-communication-attitudes.md) — related
 - [Male and female handball referees show no significant differences in gaze behavior or overall decision accuracy](no-gender-differences-referee-gaze-accuracy.md) — related

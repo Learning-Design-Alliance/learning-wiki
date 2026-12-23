@@ -48,7 +48,7 @@ The study compared comparable groups of Naval Air Reservists taught a series of 
 - [Direct TV narration appeared to be the most effective method of presentation.](direct-tv-narration-most-effective-presentation-method.md) — related
 - deKieffer taught one of the first distance learning classes via television from the University of Colorado — related
 - [Live television and television recordings were about equal in their instructional effectiveness.](live-tv-and-tv-recordings-about-equal-effectiveness.md) — related
-- [Naval trainees generally liked television instruction, with over half the comments being favorable.](naval-trainees-favorable-comments-tv-instruction.md) — related
+- Naval trainees generally liked television instruction, with over half the comments being favorable. — related
 - [The measured advantage of computer-based instruction over conventional teaching shrinks when the same teacher teaches both versions](cbi-advantage-shrinks-same-teacher-comparisons.md) — related
 - [Kinescope recordings of television instruction were equally effective as regular instruction](kinescope-recordings-equally-effective.md) — reports the opposite
 - [Television instruction was at least as effective as regular instruction in Army basic training](tv-instruction-as-effective-as-regular-army-basic.md) — related

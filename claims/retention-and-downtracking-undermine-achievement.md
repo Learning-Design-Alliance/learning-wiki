@@ -53,7 +53,7 @@ In the Priority 3 section on assessment, the report cites research showing that 
 - [In one NVCC summer bridge cohort, 100 percent of students continued to the next semester, described as much higher than normal retention rates](nvcc-bridge-program-full-retention.md) — related
 - [Short-term remediation covering missed grade 3 material in grade 4 halves the long-term loss, but leaves the cohort 0.55 years behind the no-shock counterfactual](short-term-remediation-halves-long-term-loss.md) — related
 - [Remediation combined with long-term reorientation of instruction to children's learning levels fully mitigates the shock and surpasses the no-shock counterfactual by more than a year of learning](remediation-plus-reorientation-surpasses-counterfactual.md) — related
-- [Large majorities of incoming California community college students place into remedial-level mathematics and English](ca-cc-remedial-placement-rates.md) — related
+- Large majorities of incoming California community college students place into remedial-level mathematics and English — related
 - [Requiring all students to take college-prep ninth-grade courses did not increase dropout or reduce graduation, including for low-ability students](college-prep-all-no-dropout-increase.md) — related
 - [Differentiated instruction and tracking are studied as both remedy and catalyst for unequal achievement depending on discipline](differentiation-remedy-or-catalyst-by-discipline.md) — related
 - [Bridge programs targeting academically underprepared students reported success remediating students into higher course placement](bridge-remediation-programs-report-success.md) — reports the opposite

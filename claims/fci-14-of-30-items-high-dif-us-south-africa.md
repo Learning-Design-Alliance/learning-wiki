@@ -47,7 +47,7 @@ G-DINA DIF analysis of FCI pre-test responses from the US LASSO cohort (N = 4,75
 
 ## Related Claims
 - [Cohen's d over-estimates item-level DIF effect sizes compared with Cohen's h for proportional success rates](cohens-d-overestimates-fci-dif-effect-sizes.md) — related
-- [FCI Item 17 on elevator contact forces shows a strong performance advantage for the South African UJ cohort (h = 0.92)](fci-item-17-elevator-forces-favor-uj-cohort.md) — related
+- FCI Item 17 on elevator contact forces shows a strong performance advantage for the South African UJ cohort (h = 0.92) — related
 - [Of 217 questions exhibiting DIF at the .01 alpha level, the effects were almost always negligible](217-dif-questions-almost-always-negligible.md) — related
 - [Most Spanish test items show negligible differential item functioning across gender and Hispanic–White comparisons](spanish-dif-negligible-most-items.md) — related
 - [DIF analysis finds mostly negligible or slight-to-moderate differential item functioning, with only one item showing moderate-to-large DIF favoring Asian over White participants](dif-one-item-moderate-large-rest-negligible.md) — related

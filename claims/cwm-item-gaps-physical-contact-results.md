@@ -45,7 +45,7 @@ Chi-squared tests of each of the eight CWM items against group, comparing the le
 
 
 ## Related Claims
-- [Correspondence analysis of CWM conversations identified distinct characteristic words per group: identification and politeness phrases for trained students and the word “dull” for physiotherapists](cwm-conversation-characteristic-words.md) — related
+- Correspondence analysis of CWM conversations identified distinct characteristic words per group: identification and politeness phrases for trained students and the word “dull” for physiotherapists — related
 - [Trained physiotherapy students scored significantly lower than practicing physiotherapists on total CWM skills](students-lower-cwm-than-pts.md) — related
 - [No significant group differences appeared on five other CWM items: explaining movement methods, checking understanding, explaining with the body, pain assessment, and paraphrasing technical terms](cwm-items-no-association.md) — related
 - [OSCE-based medical communication training produced no significant difference in total communication-with-movement (CWM) skill scores between trained and untrained physiotherapy students](osce-mc-training-no-cwm-gain.md) — related

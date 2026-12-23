@@ -83,4 +83,4 @@ Cohort comparison of examination 2 scores: written portion P=.13 (rrb = .09), la
 
 
 ## Related Claims
-- [Majorities of surveyed students believed the modules helped their examination performance and preparedness](perceived-exam-benefit-survey.md) — related
+- Majorities of surveyed students believed the modules helped their examination performance and preparedness — related

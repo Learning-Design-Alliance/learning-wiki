@@ -49,5 +49,5 @@ Analysis of the correlation matrices (Table 1) from Study 1 (N = 155) and Study 
 - [Working memory capacity is significantly smaller in lower-SES than higher-SES adolescents](lower-ses-smaller-working-memory-capacity.md) — related
 - [The two-factor STM/WM structure holds for both younger (8-10) and older (11-13) children](stm-wm-distinction-holds-across-childhood.md) — related
 - [Assessment methods unintentionally impose differing working-memory demands that confound measurement of the target construct (test impurity), biasing results along a gradient of students' WM capacity](assessment-test-impurity-working-memory-confound.md) — related
-- [Working memory (holding and manipulating information) is distinct from short-term memory (just holding information)](working-memory-distinct-from-short-term-memory.md) — a broader claim this one bears on
+- Working memory (holding and manipulating information) is distinct from short-term memory (just holding information) — a broader claim this one bears on
 - [Performance tasks assessing executive function are only weakly correlated with questionnaire measures of self-control, partly due to task impurity](task-impurity-weak-task-questionnaire-correlation.md) — related

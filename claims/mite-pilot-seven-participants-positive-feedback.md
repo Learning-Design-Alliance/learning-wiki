@@ -45,5 +45,5 @@ Proof-of-concept pilot of the MITE-designed busbar assembly station environment;
 
 
 ## Related Claims
-- [Mean Likert ratings across engagement, collaboration, conceptual understanding, and satisfaction criteria were approximately 4.00 on the 5-point scale](mhw-tbl-mean-likert-4.md) — related
-- [Graduate students reported positive user experience and usability of VR for OSH learning, with most adapting quickly](positive-ux-usability-vr-graduate-students.md) — related
+- Mean Likert ratings across engagement, collaboration, conceptual understanding, and satisfaction criteria were approximately 4.00 on the 5-point scale — related
+- Graduate students reported positive user experience and usability of VR for OSH learning, with most adapting quickly — related

@@ -49,6 +49,6 @@ Step 3 of a logistic regression predicting poor vs high self-assessed academic p
 - [Student satisfaction with distance education is protective against poor academic performance](de-satisfaction-protective-against-poor-performance.md) — related
 - [COVID-19 contagion anxiety for oneself or others increases the likelihood of poor academic performance by more than 3 times](contagion-anxiety-predictor-poor-performance.md) — related
 - [Female gender and depressive symptomatology are statistically significant, lower-power predictors of poor academic performance during distance education](gender-depression-predictors-poor-performance.md) — related
-- [More than half of students reported significant impairment in concentration and learning abilities during distance education](majority-concentration-impairment-during-de.md) — related
+- More than half of students reported significant impairment in concentration and learning abilities during distance education — related
 - [Need for psychological support, non-Italian nationality, and science/technology faculty enrollment predict decline in academic performance, while senior year and good finances protect against it](multivariable-predictors-academic-decline-covid.md) — related
 - [Depressive symptomatology is significantly inversely correlated with students' overall evaluation of the distance education experience](depression-negatively-correlated-de-evaluation.md) — related

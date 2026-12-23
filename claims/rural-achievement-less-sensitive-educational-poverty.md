@@ -49,5 +49,5 @@ From the abstract's statement of the urban–rural interaction findings, consist
 
 ## Related Claims
 - [The negative association between economic poverty and achievement in urban schools is significant at lower- and middle-secondary levels but not at upper-secondary](economic-poverty-urban-slope-level-dependent-bangladesh.md) — related
-- [Urban schools achieve significantly higher than rural schools, but their achievement declines more steeply as local educational poverty rises](urban-schools-steeper-educational-poverty-slope-bangladesh.md) — possibly the same claim (merge candidate)
+- Urban schools achieve significantly higher than rural schools, but their achievement declines more steeply as local educational poverty rises — possibly the same claim (merge candidate)
 - [The negative association between local poverty and achievement is steeper for the science stream than for arts/general and business streams](science-stream-poverty-association-steeper-bangladesh.md) — related

@@ -66,7 +66,7 @@ Figure 4 county-level analysis of cumulative organizations per million residents
 
 ## Related Claims
 - [Between 2012 and 2019 the National DPP enrolled 455,954 participants, with online delivery enrolling more participants than in-person delivery](national-dpp-enrollment-2012-2019-by-delivery-mode.md) — related
-- [TRGP residents were prepared in 31 of 1,019 districts across 21 of 58 counties, concentrated in central and southern California while many rural high-need counties did not participate](trgp-geographic-concentration-rural-gaps.md) — related
-- [County differences in TK uptake and population size translate into varying hiring needs, with the five largest counties accounting for over half of increased demand](county-variation-tk-hiring-demand.md) — related
+- TRGP residents were prepared in 31 of 1,019 districts across 21 of 58 counties, concentrated in central and southern California while many rural high-need counties did not participate — related
+- County differences in TK uptake and population size translate into varying hiring needs, with the five largest counties accounting for over half of increased demand — related
 - Eritrean optometry technicians are unevenly distributed, with four of six Zobas below the WHO-recommended ratio of one refractionist per 50,000 population — related
 - [Virtual delivery modes recognized in 2015 immediately increased National DPP enrollment, with online enrollment peaking in 2018](national-dpp-virtual-2015-increased-enrollment.md) — related

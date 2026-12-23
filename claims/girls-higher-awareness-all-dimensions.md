@@ -47,4 +47,4 @@ Mann–Whitney U comparison of post-intervention overall awareness between 157 g
 - [The intervention did not significantly change the behavioural dimension of attitudes, with scores slightly decreasing](awareness-intervention-no-behavioural-change.md) — related
 - [Girls report higher academic intentions towards the target and more positive general attitudes towards people with Asperger syndrome than boys](gender-differences-academic-intentions-as-attitudes.md) — related
 - [Attitudinal scores rose modestly from pre-test to post-test after the intervention, in one uncontrolled pre-post study, despite ceiling effects; girls' conceptual scores rose more than boys'](attitude-gender-improvement-einsteinian-intervention.md) — related
-- [Post-intervention awareness did not differ by school type, and by school year only the cognitive dimension differed significantly with a very small effect size](no-school-type-or-year-differences.md) — related
+- Post-intervention awareness did not differ by school type, and by school year only the cognitive dimension differed significantly with a very small effect size — related

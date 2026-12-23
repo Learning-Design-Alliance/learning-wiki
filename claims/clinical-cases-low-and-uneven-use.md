@@ -65,5 +65,5 @@ Secondary descriptive analysis of per-case hit variation (Table 3) in the same d
 
 ## Related Claims
 - [Online videos accounted for 90% of all website hits at e-MedEdu, followed by clinical cases at 5.8%, and 28% of video hits came from mobile devices](emedu-videos-dominate-hits-mobile-share.md) — possibly the same claim (merge candidate)
-- [e-MedEdu contents grew from 811 in 2009 to 1,636 in 2018 and faculty contributors grew from 80 to 220, with development fastest on videos and cases](emedu-content-and-faculty-growth.md) — related
-- [Annual website hits at the e-MedEdu medical e-learning portal rose consistently over the decade from 84,361 in 2009 to 508,857 in 2018](emedu-annual-hits-increase-2009-2018.md) — related
+- e-MedEdu contents grew from 811 in 2009 to 1,636 in 2018 and faculty contributors grew from 80 to 220, with development fastest on videos and cases — related
+- Annual website hits at the e-MedEdu medical e-learning portal rose consistently over the decade from 84,361 in 2009 to 508,857 in 2018 — related

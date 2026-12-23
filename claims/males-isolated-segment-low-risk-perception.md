@@ -49,5 +49,5 @@ CHAID analysis of the isolated-when-offline segment. Males record a higher perce
 - [Gender, TikTok, videogames, pornography and distraction from study time significantly predict sense of online risk](gender-tiktok-videogames-pornography-distraction-predict-risk-perception.md) — a broader claim this one bears on
 - [Feeling isolated when not online is the strongest predictor of a sense of online risk in the CHAID tree](isolation-strongest-chaid-predictor-of-risk-perception.md) — related
 - [Young people who feel isolated when not online are the ones that do not experience a sense of online risk](isolation-when-offline-predicts-no-perceived-online-risk.md) — a broader claim this one bears on
-- [61% of the sampled young people experience a sense of risk linked to internet use](majority-perceive-online-risk.md) — related
+- 61% of the sampled young people experience a sense of risk linked to internet use — related
 - [Non-users or limited users of pornography who are distracted from studies show the highest sense of online risk](non-pornography-distracted-highest-risk-perception.md) — related

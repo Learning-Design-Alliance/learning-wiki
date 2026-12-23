@@ -45,8 +45,8 @@ Self-reported educator outcome attributed by this article to Rebull et al. (2018
 
 
 ## Related Claims
-- [At least 12% of NITARP educators report substantially changing career paths in part due to the program, and 14% call the experience life changing](nitarp-career-change-life-changing.md) — related
-- [About 40% of NITARP educators report that the experience changed their approach to learning, reflecting growing comfort with complex new concepts](nitarp-comfort-with-unknown.md) — related
+- At least 12% of NITARP educators report substantially changing career paths in part due to the program, and 14% call the experience life changing — related
+- About 40% of NITARP educators report that the experience changed their approach to learning, reflecting growing comfort with complex new concepts — related
 - [Explicitly discussing that feeling stupid is a legitimate part of science reduced educator disengagement in NITARP](nitarp-feeling-stupid-discussion-reduces-disengagement.md) — related
 - [Anxiety in foreign language classroom learning experiences is linked with oral performance among Japanese EFL learners](flca-linked-with-oral-performance-japanese-efl.md) — related
 - [Three-quarters of NITARP educator participants self-report some or major change in their understanding of the nature of science after the year-long research experience](nitarp-nature-of-science-self-reported-change.md) — related

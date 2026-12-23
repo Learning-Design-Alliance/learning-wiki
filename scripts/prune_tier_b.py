@@ -16,6 +16,9 @@ drive*, sim*, gap*, reg-, regd-), and claims an observations/ record names.
     python3 scripts/prune_tier_b.py --report                 # what the judged ones came to
     python3 scripts/prune_tier_b.py --apply --limit 3000     # remove the agreed ones (remove_pages.py)
 
+Agents may cast one of the two votes, recorded as claude/unspecified, with the other model reading only what
+they would remove (2026-12-23); a lone "keep" is enough to keep.
+
 Decisions go to eval/prune/tier-b.ndjson (committed), one line per claim, so nothing is paid for twice.
 """
 import argparse

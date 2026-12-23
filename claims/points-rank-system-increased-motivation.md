@@ -66,5 +66,5 @@ Interview coding analysis: the point-system design code co-occurred with increas
 ## Related Claims
 - [Most students in the game-inspired computational physics courses reacted positively to the course design overall](game-inspired-cp-positive-overall-reactions.md) — related
 - [Students credited infinite retries under a mastery standard with increased content learning](infinite-retries-increased-content-learning.md) — related
-- [Students expressed satisfaction, engagement and motivation with all three systems, with final average assessments of 4.28, 4.61 and 4.47 out of 5.](students-satisfied-gamified-crs-anatomy.md) — related
+- Students expressed satisfaction, engagement and motivation with all three systems, with final average assessments of 4.28, 4.61 and 4.47 out of 5. — related
 - [The self-paced design prompted students to reflect on their self-discipline](self-paced-design-self-discipline-reflection.md) — related

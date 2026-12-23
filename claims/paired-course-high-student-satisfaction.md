@@ -47,4 +47,4 @@ An anonymous end-of-course reading satisfaction survey (n = 15, Table 4) printed
 ## Related Claims
 - [District leaders reported high satisfaction with the key features of the Learning Salon model across all three surveyed salons](district-leaders-satisfied-learning-salon-features.md) — related
 - [Over 90% of students reported satisfaction with online learning resources and completion of online assignments in the blended PET course](high-online-self-learning-satisfaction-blended-pet.md) — related
-- [Both video and text/image groups reported satisfaction with the materials and activities in class](both-groups-satisfied-with-materials-and-activities.md) — related
+- Both video and text/image groups reported satisfaction with the materials and activities in class — related

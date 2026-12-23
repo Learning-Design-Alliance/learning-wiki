@@ -46,7 +46,7 @@ A worked demonstration (not piloted with students) applying a post hoc couplet s
 
 ## Related Claims
 - [Applying couplet scoring post development can reveal items that cannot measure a targeted objective: all FCI item 18 options earn a point for principle L4](post-hoc-couplet-scoring-reveals-unmeasurable-objective.md) — related
-- [The ranking of incorrect FCI answer choices comes from item response curves relating answer choice selection to total score as a proxy for understanding](irc-ranking-of-incorrect-answers.md) — related
+- The ranking of incorrect FCI answer choices comes from item response curves relating answer choice selection to total score as a proxy for understanding — related
 - [Item Response Curves expose per-item response patterns beyond dichotomous scoring, including persistent distractor choice and mixed responding](item-response-curves-reveal-patterns.md) — related
 - [Couplet scoring reduced, and for SPRUCE largely eliminated, the need for partial credit scoring](couplet-scoring-reduces-partial-credit-need.md) — related
 - [Couplet scoring lets one item independently target multiple assessment objectives in ways two separate traditionally scored items could not (SPRUCE item 3.3)](couplet-scoring-spruce-item33-multi-ao.md) — related

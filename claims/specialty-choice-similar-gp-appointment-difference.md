@@ -64,5 +64,5 @@ Application-rate comparison across specialties in the same cohort (Table 12): "n
 
 
 ## Related Claims
-- [Graduate entrants to 4-year courses differ in profile from 5-year entrants: older, less likely to be from Asian communities, lower HESA tariff, higher UKCAT and GAMSAT scores](four-year-entrant-profile-differs-from-five-year.md) — related
+- Graduate entrants to 4-year courses differ in profile from 5-year entrants: older, less likely to be from Asian communities, lower HESA tariff, higher UKCAT and GAMSAT scores — related
 - [Successful completion rates of graduate entrants are about 95% and do not differ significantly between 4-year and 5-year medicine programme types](graduate-entrant-completion-95-percent-no-programme-type-difference.md) — related

@@ -50,7 +50,7 @@ Within-group repeated measures mixed-model ANOVA in the randomized cohort of 49 
 - [All three instructional groups showed significant pre- to post-class quiz improvements with no statistically significant between-group difference in knowledge gains](equal-quiz-gains-across-srp-teaching-groups.md) — related
 - [EMME-guided and unguided video groups did not differ significantly on post-test knowledge scores](emme-no-posttest-knowledge-difference.md) — related
 - [Students in all three conditions learned significantly from the CSCL environment, with significant pretest-to-posttest gains in each condition](all-conditions-learned-from-cscl-environment.md) — related
-- [Both experimental and control groups improved significantly from pretest to posttest over the four-month period](both-groups-significant-pretest-posttest-gains.md) — related
+- Both experimental and control groups improved significantly from pretest to posttest over the four-month period — related
 - [At 6 months, the full video and short answer questions groups retained knowledge significantly while the logic puzzles group did not, with no significant between-group difference in retention](six-month-retention-full-video-and-short-answer-but-not-logic-puzzles.md) — related
 - [Students show significant short-term knowledge gains in integrated laboratory classes covering liver function tests and adrenal function](ilc-significant-pre-posttest-gains.md) — a narrower finding that bears on this claim
 - [Both groups improved significantly from pretest to posttest, with no significant baseline difference between groups](grs-pretest-no-difference-both-improved.md) — related

@@ -45,5 +45,5 @@ Same prospective observational comparison; secondary proportion outcomes reporte
 
 
 ## Related Claims
-- [Median door-to-groin puncture times exceeded the AHA 90-minute goal in both the pre- and post-intervention periods](door-to-groin-puncture-exceeded-aha-goal.md) — related
+- Median door-to-groin puncture times exceeded the AHA 90-minute goal in both the pre- and post-intervention periods — related
 - [NIHSS certification for emergency medicine residents did not prolong door-to-CT, door-to-needle, or door-to-groin puncture times in a pre-/post-intervention comparison](em-resident-nihss-training-no-stroke-metric-delay.md) — related

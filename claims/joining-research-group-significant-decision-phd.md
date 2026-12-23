@@ -47,9 +47,9 @@ Semi-structured interview study of 20 first- and second-year physics PhD student
 
 ## Related Claims
 - [Having a mentor other than one's advisor during graduate school did not affect whether one was working in astronomy or physics after earning a PhD and completing any postdocs](extra-mentor-no-effect-on-retention.md) — related
-- [Two physics PhD students had drastically different experiences joining a research group in graduate school](drastically-different-phd-group-search-experiences.md) — a narrower finding that bears on this claim
+- Two physics PhD students had drastically different experiences joining a research group in graduate school — a narrower finding that bears on this claim
 - [A first-generation student's search was delayed by missing norms knowledge, conflicting departmental guidance, and funding-based rejections](conflicting-guidance-and-funding-rejections-delayed-group-search.md) — related
 - [Finding a research group holds differential importance for women and non-binary physics students, who screen groups for inclusivity and at times deprioritize preferred research topics](group-search-differential-importance-women-nonbinary.md) — related
 - [First-year coursework is perceived as being in conflict with searching for a research group, limiting time to explore research options](coursework-research-in-tension.md) — related
-- [REU participation and prior family familiarity gave Alex access to prospective advisors before matriculation, enabling pre-graduate-school matching](reu-access-enabled-early-advisor-matching.md) — related
+- REU participation and prior family familiarity gave Alex access to prospective advisors before matriculation, enabling pre-graduate-school matching — related
 - [Two characteristic types of physics PhD students are at higher risk of leaving their programs: broad-interest students who struggle to find a group, and students who join early on interest alone and encounter negative mentoring](two-high-risk-student-types-group-search.md) — related

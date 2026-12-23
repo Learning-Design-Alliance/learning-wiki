@@ -62,4 +62,4 @@ Same quantitative analysis; the article states "The variable age did not display
 ## Related Claims
 - [Level of English correlated positively with perceived oral competence in the Papua study sample](english-level-correlates-oral-competence.md) — related
 - [SDL readiness among nurses shows no significant correlation with age, gender, academic status, or marital status](sdl-readiness-no-demographic-correlations.md) — related
-- [Age showed a weak but significant positive correlation with all evaluation domains, while gender showed no significant effect](age-correlation-domain-scores.md) — related
+- Age showed a weak but significant positive correlation with all evaluation domains, while gender showed no significant effect — related

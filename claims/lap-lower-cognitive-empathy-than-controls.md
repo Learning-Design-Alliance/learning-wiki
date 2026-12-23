@@ -51,6 +51,6 @@ Between-group psychosocial comparison in the full sample of 40 students (20 LAP,
 ## Related Claims
 - [Facial emotion recognition performance is positively associated with cognitive empathy in adolescents, but not with global or affective empathy.](fer-cognitive-empathy-association.md) — related
 - [Facial emotion recognition accuracy does not differ significantly between low-achieving and control adolescents, though accuracy varies strongly across emotion categories.](no-fer-accuracy-group-difference.md) — related
-- [Exploratory source-level EEG analyses identify exploratory between-group differences in oscillatory activity during facial-expression processing, which should not be interpreted as specific neural markers of empathy.](exploratory-eeg-oscillatory-differences-lap.md) — related
+- Exploratory source-level EEG analyses identify exploratory between-group differences in oscillatory activity during facial-expression processing, which should not be interpreted as specific neural markers of empathy. — related
 - [Low-achieving adolescents show significantly lower social values, justice and equality, personal values, and honesty than controls, and these values differences are stable across sensitivity analyses.](lap-lower-values-justice-honesty.md) — related
-- [No associations between oscillatory activity and facial emotion recognition or empathy-related measures remained statistically significant after FDR correction.](no-eeg-behaviour-associations-after-fdr.md) — related
+- No associations between oscillatory activity and facial emotion recognition or empathy-related measures remained statistically significant after FDR correction. — related

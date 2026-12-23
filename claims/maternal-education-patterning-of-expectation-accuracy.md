@@ -50,8 +50,8 @@ Linear regression of teacher expectation accuracy on maternal education in the A
 - [Parental social class patterns teacher expectation accuracy at age 11 but not at age 14](parental-social-class-expectation-accuracy-age-11-only.md) — related
 - [Parental SES context significantly and simultaneously predicts youth verbal ability in Add Health, with mother's education the largest SES coefficient](ses-context-predicts-verbal-ability-add-health.md) — related
 - [Pupils born later in the school year slightly underperform their teachers' expectations at ages 11 and 14](month-of-birth-expectation-accuracy.md) — related
-- [Pupils with higher polygenic scores for educational attainment outperform their teachers' expectations relative to pupils with lower scores](pgs-educational-attainment-expectation-accuracy.md) — related
+- Pupils with higher polygenic scores for educational attainment outperform their teachers' expectations relative to pupils with lower scores — related
 - [Teacher gender, teaching experience and class size show little evidence of association with teacher expectation accuracy](teacher-characteristics-null-expectation-accuracy.md) — related
 - [Teacher expectations of achievement are strongly associated with pupils' realised national exam scores at ages 11 and 14](teacher-expectations-strongly-track-achievement-ks2-ks3.md) — related
-- [Parental educational level was strongly associated with children's school test scores in the adjusted models](parental-education-associated-with-test-scores.md) — related
-- [Maternal ADHD polygenic risk scores are associated with lower maternal educational achievement and lower maternal IQ](maternal-adhd-pgs-lower-education-iq.md) — related
+- Parental educational level was strongly associated with children's school test scores in the adjusted models — related
+- Maternal ADHD polygenic risk scores are associated with lower maternal educational achievement and lower maternal IQ — related

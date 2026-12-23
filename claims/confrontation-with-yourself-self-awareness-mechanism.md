@@ -48,5 +48,5 @@ Qualitative analysis of semistructured interviews with 8 intervention patients a
 - [Watching one's own videotaped consultations made doctors aware of generic communication behaviour but did not prompt deeper reflection on intercultural communication](videotape-reflection-generic-awareness-only.md) — related
 - [Self-report ceiling effects and social desirability bias explain the discrepancy between high aggregate scores and qualitatively identified gaps](self-report-ceiling-effects-argue-multi-method-assessment.md) — related
 - [Traditional self-report methods face significant limitations in capturing the dynamic nature of SRL](self-report-srl-limitations-dynamic-nature.md) — related
-- [Women in introductory physics show positive masculinity discrepancies, perceiving themselves as more masculine than they believe others perceive them](positive-masculinity-discrepancy-women-physics.md) — related
+- Women in introductory physics show positive masculinity discrepancies, perceiving themselves as more masculine than they believe others perceive them — related
 - [Blended mindfulness-based serious gaming during rehabilitation produced very small average improvements in depression, pain, and fatigue that were mediated by small mindfulness gains](serious-gaming-small-outcome-gains-mediated-by-mindfulness.md) — related

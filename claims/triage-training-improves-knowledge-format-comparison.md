@@ -45,10 +45,10 @@ The review's triage synthesis (10 articles since 2001) reports that triage train
 
 
 ## Related Claims
-- [Paramedics were the most frequent research participants in prehospital simulation studies, featured in 46% of participant reports](paramedics-most-frequent-simulation-research-participants.md) — related
+- Paramedics were the most frequent research participants in prehospital simulation studies, featured in 46% of participant reports — related
 - [Immersive virtual reality disaster training improved emergency nurses' preparedness and self-efficacy with short-term retention](immersive-vr-training-improved-preparedness-self-efficacy.md) — related
 - [Nursing students' preparedness and triaging skills scores rose from pre-test to post-test after an active shooter simulation with mass casualty triage, in a one-group pre–post study](active-shooter-simulation-improved-preparedness-triage.md) — related
-- [Computer-recorded VR triage performance: correct triages of the first 10 victims ranged 4–10 (median 8) and triage took 3.10–15.57 minutes (median 7)](vr-triage-performance-descriptives.md) — related
+- Computer-recorded VR triage performance: correct triages of the first 10 victims ranged 4–10 (median 8) and triage took 3.10–15.57 minutes (median 7) — related
 - [VR simulation performance shows no significant association with prior VR experience, age, gender, or professional background](vr-performance-no-individual-factor-associations.md) — related
 - [Healthcare professionals with prior triage experience triage VR MCI victims faster than those without, with no difference in triage correctness](prior-triage-experience-faster-vr-triage.md) — related
 - [VR-based disaster simulation education increases learning immersion more than written case simulation](vr-simulation-learning-immersion-gain.md) — related

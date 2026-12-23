@@ -46,6 +46,6 @@ Posttest comparison in the quasi-experiment: the GIL experimental group 'obtaine
 
 ## Related Claims
 - [Explanatory writing scores rose with statistically significant pretest-to-posttest differences within both the GIL and PBL groups in a pre-post study](gil-pbl-prepost-significant-improvement-explanatory-writing.md) — related
-- [GIL and PBL groups did not differ significantly in pretest explanatory writing scores](gil-pbl-pretest-equivalence-explanatory-writing.md) — related
+- GIL and PBL groups did not differ significantly in pretest explanatory writing scores — related
 - [The GIL and PBL models produced a statistically significant difference in fifth-graders' explanatory writing skill improvement (one-way ANOVA)](gil-pbl-significant-difference-explanatory-writing-improvement.md) — related
 - [The experimental group's average achievement enhancement (28.14 points) exceeded the control group's (19.27 points) despite a lower pre-test mean](cta-module-greater-score-enhancement.md) — related

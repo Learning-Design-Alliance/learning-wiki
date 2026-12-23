@@ -46,7 +46,7 @@ Model comparison in the Data Analysis section: two SEMs were compared, with seri
 
 ## Related Claims
 - [The hypothesized sequential mediation model fits better than parallel, single-mediator, and reverse-causality alternatives](sequential-model-better-fit-alternatives.md) — a broader claim this one bears on
-- [A partial mediation model fits the TEM–sentiment–motivation data better than a full mediation model](partial-mediation-model-fits-better.md) — related
+- A partial mediation model fits the TEM–sentiment–motivation data better than a full mediation model — related
 - [In a cross-sectional model, math anxiety has both a direct negative path and a WM-mediated indirect path to children's verbal Math Reasoning, but only an indirect path to Numerical Operations](math-anxiety-direct-effect-verbal-math-reasoning.md) — related
 - [Serial mediation supports a sequence from Reading-PGS through rapid bimodal temporal processing and phonological awareness to decoding and comprehension](serial-mediation-rbtp-pa-decoding-comprehension.md) — related
 - [Academic self-efficacy and academic emotions sequentially chain-mediate the effect of teacher support on academic achievement](chain-mediation-efficacy-emotions-teacher-support-achievement.md) — related

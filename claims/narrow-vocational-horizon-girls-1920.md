@@ -46,6 +46,6 @@ Descriptive analysis of vocational preferences charted in Diagram 3 across the f
 
 
 ## Related Claims
-- [In twenty-five of thirty-four cases where girls mentioned parents regarding occupation, the parents' wishes differed decidedly from the girls' own](parental-opposition-vocational-choice-girls-1920.md) — related
+- In twenty-five of thirty-four cases where girls mentioned parents regarding occupation, the parents' wishes differed decidedly from the girls' own — related
 - [Only fifty-eight of the 800 girls expressed a wish to pursue a vocation along the lines of their favorite pastimes, concentrated in music, art, athletics, and sewing](rare-recreation-vocation-correlation-girls-1920.md) — related
 - [Among 800 girls aged six to twenty interviewed in 1917-18, active games and sports constituted at least half of recreational preferences across the entire age range](active-games-dominate-girls-recreation-1920.md) — related

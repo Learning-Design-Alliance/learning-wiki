@@ -46,7 +46,7 @@ The authors' qualitative report of several pilot outreach programs using AHaH at
 
 ## Related Claims
 - [The rubber-sheet exhibit attracted sustained engagement and questions about complex gravity topics at a public outreach event](rsa-outreach-event-engagement.md) — related
-- [In 2015, 70% of respondents said the event is useful to promote the researcher's role and 40% said it could encourage young people toward scientific careers](ern-2015-career-encouragement-perception.md) — related
+- In 2015, 70% of respondents said the event is useful to promote the researcher's role and 40% said it could encourage young people toward scientific careers — related
 - [Swift informal outreach reached mass audiences: the Black Holes planetarium show played in over 30 venues, the PBS Nova episode was initially viewed by over 10 million people, and the Supernova! toolkit reached over 138,000 attendees through 1,284 events](swift-informal-outreach-mass-reach.md) — related
 - [Pairing accurate scientific explanations with astonishing astronomical images is validated as an effective outreach and educational tool](astrophotography-explanations-with-images-effective.md) — related
 - [The outreach programme reached over 620 students aged 10-15 through more than 25 events in two years, with initial results indicating ignited motivation for physics especially among girls](borgelt-2024-outreach-reached-620-students.md) — related

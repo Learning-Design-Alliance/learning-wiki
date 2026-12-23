@@ -48,7 +48,7 @@ Randomized allocation of 89 freshmen into experimental (n=45) and control (n=44)
 ## Related Claims
 - [All three components of the anatomy post-quiz (school work, specimen examination, final exam) favored the flipped classroom plus web-system group](anatomy-exam-components-all-favor-flipped-group.md) — related
 - [Flipped classroom combined with active-learning activities yields higher pooled exam scores than flipped classroom with minimal discussion in introductory A&P](flipped-active-learning-higher-pooled-exam-scores-ap.md) — related
-- [Most experimental-group students reported agreement with, interest in, and engagement from the flipped classroom plus web-based learning system](student-perceptions-flipped-anatomy-web-system.md) — related
+- Most experimental-group students reported agreement with, interest in, and engagement from the flipped classroom plus web-based learning system — related
 - [Flipped classroom and lecture-based teaching showed no significant difference in learning scores](fc-vs-lbt-no-learning-difference.md) — reports the opposite
 - [Examination scores did not differ significantly between 2013 NextGenU/flipped classroom students and 2011 lecture-based students](flipped-exam-scores-no-significant-difference.md) — related
 - [Freshmen's physics test scores showed statistically significant gains from pre-test to post-test after an integrated teaching methodology combining peer learning, technology and lectures in large size classes, in a within-group pre-post analysis](itm-effective-physics-large-size-classes.md) — related

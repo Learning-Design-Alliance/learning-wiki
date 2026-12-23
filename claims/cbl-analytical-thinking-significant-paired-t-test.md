@@ -45,7 +45,7 @@ Paired t-tests run in SPSS on pretest-posttest scores for each of the four class
 
 
 ## Related Claims
-- [Both experimental and control groups improved significantly from pretest to posttest over the four-month period](both-groups-significant-pretest-posttest-gains.md) — a broader claim this one bears on
+- Both experimental and control groups improved significantly from pretest to posttest over the four-month period — a broader claim this one bears on
 - [The CL class improved significantly from pretest to posttest while the traditional-taught class did not](cl-gain-significant-control-null.md) — a broader claim this one bears on
 - [A four-phase teaching process for congruent triangles significantly improves grade 8 students' test scores](four-phase-process-improves-congruent-triangle-scores.md) — a broader claim this one bears on
 - [Sport science students' analytical thinking scores rose from pre-test to post-test after a Context Based Learning physics model, with a high-category N-gain of 0.78, in a single-group pre-post study](cbl-sport-context-improves-analytical-thinking-n-gain-078.md) — related

@@ -45,6 +45,6 @@ A controlled experiment in which "The problem-based learning method was used in 
 
 
 ## Related Claims
-- [Prospective science teachers hold favorable views of problem-based learning's role in academic success, science process skills, and the chemistry course](prospective-teachers-opinions-pbl-role-chemistry.md) — related
+- Prospective science teachers hold favorable views of problem-based learning's role in academic success, science process skills, and the chemistry course — related
 - [Problem-based learning produced a significant difference in prospective teachers' development of science process skills in favor of the PBL group](pbl-significant-difference-science-process-skills.md) — related
 - [Prospective teachers' attitudes towards chemistry differed significantly between groups in favor of problem-based learning](pbl-significant-difference-attitudes-toward-chemistry.md) — related

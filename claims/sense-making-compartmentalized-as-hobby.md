@@ -45,7 +45,7 @@ In the March 17, 2010 interview Michael reports getting "straight A's last semes
 
 
 ## Related Claims
-- [Michael's classroom talk shows a commitment to external coherence between intuitive physical explanation and mathematical/graphical representations](external-coherence-classroom-talk.md) — related
+- Michael's classroom talk shows a commitment to external coherence between intuitive physical explanation and mathematical/graphical representations — related
 - [A high-performing engineering student who prioritizes sense-making experiences himself as a marginalized \"fringe\" member of his program because of his epistemological stance](sense-maker-fringe-identity-case.md) — related
 - [Michael's epistemological stance leads him to seek physically and mathematically convincing explanations while many classmates seek the \"right answer\"](sense-maker-different-warrants-peers.md) — related
 - [Typical engineering assessment practices reward regurgitation and speed and designate conceptual reasoning as peripheral \"extra credit,\" in Michael's experience](engineering-assessment-rewards-regurgitation.md) — related

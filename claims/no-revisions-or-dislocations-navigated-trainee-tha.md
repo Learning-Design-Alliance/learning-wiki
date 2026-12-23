@@ -49,5 +49,5 @@ Safety outcomes from the retrospective cohort of 112 navigated trainee cases: "t
 - [ROC analysis identifies 20 cases as the cutoff point at which a trainee surgeon achieves proficiency in CT-navigated cup placement](twenty-case-cutoff-ct-navigation-cup-proficiency.md) — related
 - [After 20 cases, the trainee's cup placement accuracy is comparable to that of an expert surgeon](trainee-accuracy-comparable-to-expert-after-20-cases.md) — related
 - [Cup inclination accuracy improves significantly after 20 cases, while anteversion and 3D position differences do not change significantly](inclination-improves-after-20-cases-anteversion-does-not.md) — related
-- [The early excess revision risk in trainee-performed TKR is marginally associated with aseptic loosening/lysis, infection, and progression of OA, but not with instability or unexplained pain](trainee-tkr-revision-indication-pattern.md) — related
+- The early excess revision risk in trainee-performed TKR is marginally associated with aseptic loosening/lysis, infection, and progression of OA, but not with instability or unexplained pain — related
 - [Trainee-performed total knee replacements achieve unadjusted all-cause revision outcomes comparable to consultant-performed TKRs, with implant survivorship within the ODEP A* benchmark](trainee-tkr-comparable-unadjusted-revision-outcomes.md) — related

@@ -49,10 +49,10 @@ Observational correlation in one grade-3 class of 28 students wearing single-cha
 - [Attention](../learner-variables/attention.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Alpha-band student-top coupling during Chinese classes is positively correlated with Chinese final exam scores](alpha-student-top-coupling-chinese-scores.md) — related
+- Alpha-band student-top coupling during Chinese classes is positively correlated with Chinese final exam scores — related
 - [Single-brain attention level (individual average attention) does not significantly correlate with academic performance in this sample](single-brain-attention-level-no-correlation-performance.md) — related
-- [Peer-based inter-brain coupling predicts math improvement only via class-average coupling and shows subject-specific static patterns](peer-coupling-subject-specific-prediction.md) — a broader claim this one bears on
+- Peer-based inter-brain coupling predicts math improvement only via class-average coupling and shows subject-specific static patterns — a broader claim this one bears on
 - [Relaxation-index and EEG-power-based coupling analyses show no significant correlations with academic performance](relaxation-and-eeg-power-null-correlations.md) — related
-- [Theta-band student-class coupling during Math classes is positively correlated with Math final exam scores](theta-student-class-coupling-math-scores.md) — related
+- Theta-band student-class coupling during Math classes is positively correlated with Math final exam scores — related
 - [Single-brain EEG features (relative frequency-band power) do not correlate significantly with disciplinary final exam scores](single-brain-power-null-correlation.md) — related
 - [Theta-band student-class coupling during Chinese sessions correlates with Math final exam scores, suggesting a discipline-general role for student-class coupling](theta-class-coupling-cross-discipline-math.md) — related

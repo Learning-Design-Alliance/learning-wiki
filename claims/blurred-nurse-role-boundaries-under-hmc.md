@@ -49,4 +49,4 @@ Interview theme 2.3 in the Chinese context: with HMC in its infancy, nurses repo
 - [Emergency nurses need intelligent device operation, emergency handling, and data security and ethical risk awareness under HMC](device-operation-and-data-ethics-competency-demands.md) — related
 - [Distributed epistemic agency emerges as learners attribute authority to AI outputs and shift responsibility for knowledge validation, though some engage dialogically](distributed-epistemic-agency-machine-authority.md) — related
 - [ECNs with lived experience of mental health challenges risk blurred boundaries through over-disclosure and conflation of peer support with nursing](lived-experience-over-disclosure-blurred-boundaries.md) — related
-- [Emergency nurses report that human-machine collaboration reduces their work pressure and improves clinical work efficiency](hmc-reduces-nurse-workload-improves-efficiency.md) — related
+- Emergency nurses report that human-machine collaboration reduces their work pressure and improves clinical work efficiency — related

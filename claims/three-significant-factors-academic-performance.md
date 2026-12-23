@@ -48,6 +48,6 @@ Multiple linear regression analysis across six models for medical and dental stu
 - [Physical Well-Being](../learner-variables/physical-wellbeing.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Breakfast eating frequency is significantly associated with academic performance among Chinese medical and dental students](breakfast-frequency-academic-performance-medical-dental.md) — related
+- Breakfast eating frequency is significantly associated with academic performance among Chinese medical and dental students — related
 - [Library visiting frequency and book borrowing are associated with academic performance among medical and dental students](library-usage-academic-performance-medical-dental.md) — related
 - [Physical fitness is positively associated with academic performance among Chinese medical and dental students](physical-fitness-academic-performance-chinese-medical-dental.md) — related

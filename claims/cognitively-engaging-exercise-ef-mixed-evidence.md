@@ -56,4 +56,4 @@ The review's synthesis of acute studies testing the cognitive stimulation hypoth
 - [Aerobic exercise or resistance training without a cognitive component produces little or no EF benefit](mindless-aerobic-exercise-little-ef-benefit.md) — related
 - [Integrated physical learning tasks yield higher performance than bodily exercise unrelated to learning content](task-integration-improves-embodied-learning-outcomes.md) — related
 - [Research on Delacato's neurological organization exercises and perceptual-motor interventions was equivocal, with most studies finding them ineffective for remediating reading problems](delacato-exercises-equivocal-mostly-ineffective.md) — related
-- [The individualised programme combined adaptive cognitive-motor tasks, aerobic exercise and mindfulness-based self-regulation in three supervised 60-minute sessions per week](adaptive-psychophysical-esports-program-components.md) — related
+- The individualised programme combined adaptive cognitive-motor tasks, aerobic exercise and mindfulness-based self-regulation in three supervised 60-minute sessions per week — related

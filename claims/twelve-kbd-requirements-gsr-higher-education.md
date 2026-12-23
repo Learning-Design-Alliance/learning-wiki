@@ -49,6 +49,6 @@ Preregistered qualitative interview study (AsPredicted #251,937) with six studen
 - [Effective tutoring behavior emerges from the dynamic interaction of self-, user-, and context-knowledge rather than from isolated knowledge](gsr-knowledge-type-interdependencies.md) — related
 - [Participants required GSR self-knowledge of an assertive, conscientious, friendly personality with a customizable role](gsr-self-knowledge-personality-role-requirements.md) — a narrower finding that bears on this claim
 - [Participants required GSR user-knowledge of learning goals, progress, learning type, emotions, and background, with privacy safeguards and informed consent](gsr-user-knowledge-personalization-requirements.md) — a narrower finding that bears on this claim
-- [EdTech organizations recognize privacy as important but consistently defer it across the product lifecycle](edtech-privacy-deferred-across-product-lifecycle.md) — related
+- EdTech organizations recognize privacy as important but consistently defer it across the product lifecycle — related
 - [Qualitative transcript analysis showed the KBD robot used Socratic questioning, slide-grounded sourced claims, and explained feedback far more often, while the control robot produced false statements and never cited sources](kbd-manipulation-check-behavioral-differences-transcripts.md) — related
 - [Interviews reveal ESL learners valued ASR for bypassing orthography and grammar concerns, pronunciation practice, self-efficacy, and user-friendly voice commands](interviews-asr-ease-and-speaking-benefits.md) — related

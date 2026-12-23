@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mingya Wang 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Practical skill evaluation scores were significantly higher in the intervention group (85.9 ± 4.1 vs 80.4 ± 2.5, P < 0.001), with ratings averaged across two instructors blinded to allocation. [→ Mingya Wang 2026](#mingya-wang-2026)

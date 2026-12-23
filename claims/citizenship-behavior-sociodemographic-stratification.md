@@ -73,11 +73,11 @@ The review reports, citing Bukowski et al. (2017, 2020), that low-SES children "
 - [Teacher-reported warmth follows two trajectory classes per gender: a normative high-declining class and a low-increasing class starting from lower warmth](warmth-trajectory-classes-elementary.md) — related
 - [Bullying predicts depressive symptoms two years later for boys but not for girls](bullying-depressive-symptoms-boys-not-girls.md) — related
 - [Low warmth trajectories predict lower achievement gains for boys but not for girls](warmth-trajectories-boys-not-girls.md) — related
-- [Children differ substantially in peer-nominated prosocial behavior in elementary classrooms](individual-differences-prosocial-nominations.md) — related
+- Children differ substantially in peer-nominated prosocial behavior in elementary classrooms — related
 - [In the early intervention sample, boys increased more in aggression than girls, but intervention effects did not differ by gender](gender-aggression-increase-no-treatment-difference.md) — related
 - [Binet's norms were worked out for Paris working-class children and may need revision for other social classes and regions](binet-norms-paris-working-class-need-revision.md) — related
 - [Boys are less often nominated as helpers than girls, and adolescents prefer same-gender helpers](boys-less-often-nominated-helpers.md) — related
 - [Depressed adolescents gave help less often and were avoided as helpers by low-depressed peers](depressed-adolescents-less-help-given.md) — related
 - [The intervention had no effect on prosocial behaviors for girls or boys](minipally-no-effect-prosocial.md) — related
-- [Boys showed lower prosocial behaviors than girls at post-test after accounting for pre-test scores](roundies-prosocial-gender-difference.md) — a narrower finding that bears on this claim
+- Boys showed lower prosocial behaviors than girls at post-test after accounting for pre-test scores — a narrower finding that bears on this claim
 - [Need-thwarting parenting and punitive environments predict aggression, dishonesty, depressive symptoms, and eating problems](need-thwarting-parenting-predicts-maladjustment.md) — related

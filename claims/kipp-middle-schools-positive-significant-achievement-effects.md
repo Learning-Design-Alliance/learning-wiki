@@ -79,10 +79,10 @@ The brief's title states that KIPP middle schools produce significant achievemen
 - [KIPP charter schools have potentially positive effects on social studies achievement, with mixed study findings](kipp-mixed-social-studies.md) — related
 - [KIPP middle schools have positive, statistically significant, and educationally meaningful impacts on student achievement in math, reading, science, and social studies](kipp-middle-school-achievement-impacts-four-subjects.md) — possibly the same claim (merge candidate)
 - [KIPP outcomes were measured with state tests, a nationally normed assessment including higher-order thinking measures, and student- and parent-reported behaviors](kipp-outcome-measures-normed-assessment-behaviors.md) — related
-- [Urban charter schools have more positive impacts on student achievement than other charter schools](urban-charter-schools-more-positive-achievement-impacts.md) — related
+- Urban charter schools have more positive impacts on student achievement than other charter schools — related
 - [Impacts of charter middle schools on achievement varied considerably across schools and students](charter-middle-school-impacts-varied-considerably.md) — related
-- [The second phase of the national KIPP evaluation nearly doubled the sample to 43 KIPP middle schools and estimated achievement impacts in four subjects](kipp-evaluation-43-middle-schools-four-subjects.md) — related
-- [The national KIPP evaluation uses experimental and quasi-experimental methods to estimate effects of KIPP middle schools across the country](kipp-evaluation-experimental-quasi-experimental-design.md) — a broader claim this one bears on
+- The second phase of the national KIPP evaluation nearly doubled the sample to 43 KIPP middle schools and estimated achievement impacts in four subjects — related
+- The national KIPP evaluation uses experimental and quasi-experimental methods to estimate effects of KIPP middle schools across the country — a broader claim this one bears on
 - [Charter schools, on average, show test-score impacts that are not substantially better or worse than conventional public schools](charter-schools-test-score-impacts-comparable-to-traditional-public-schools.md) — related
 - [Charter school students perform consistently better on standardized mathematics achievement measures than traditional public school peers, with modest differences](charter-math-achievement-consistently-better-modest.md) — a broader claim this one bears on
 - [KIPP Atlanta middle schools substantially improve student proficiency on Georgia statewide assessments](kipp-atlanta-middle-schools-improve-proficiency.md) — a narrower finding that bears on this claim

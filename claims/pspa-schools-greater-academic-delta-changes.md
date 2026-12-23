@@ -48,5 +48,5 @@ Cross-sectional school-level comparison of 4,990 Chilean schools using national 
 - [Among low-SES schools, those promoting physical activity showed larger reading and maths gains than non-promoting low-SES schools](low-ses-pspa-larger-delta-gains.md) — related
 - [PSPA was positively associated with improved maths achievement in low-SES schools and improved reading achievement in low- and middle-SES schools](pspa-associated-improvement-low-middle-ses.md) — related
 - [Schools that promoted physical activity reported better school climate than schools that did not](pspa-schools-better-school-climate.md) — related
-- [PSPA partially mediated the relationship between schools' SES and school climate, with a larger mediated proportion than for academic achievement](pspa-partial-mediation-school-climate.md) — related
+- PSPA partially mediated the relationship between schools' SES and school climate, with a larger mediated proportion than for academic achievement — related
 - [Including behavior change techniques in acute physical activity interventions is the only moderator associated with larger academic effects (g = 0.54 vs 0.23)](behavior-change-techniques-moderate-acute-pa-academic-effects.md) — related

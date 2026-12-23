@@ -46,5 +46,5 @@ Discourse analysis of 54 published articles; the survey-filler discourse positio
 
 ## Related Claims
 - [A common challenge to integrating patients into trainee assessment is determining what patients can assess, when, and how](challenge-what-when-how-patients-assess.md) — related
-- [In the programmatic-assessment discourse, patients are positioned as complementary stakeholders contributing a holistic perspective across assessment design and use](programmatic-assessment-discourse-holistic-patients.md) — related
+- In the programmatic-assessment discourse, patients are positioned as complementary stakeholders contributing a holistic perspective across assessment design and use — related
 - [In the feedback-provider discourse, patient assessment data is used to give trainees feedback rather than to make progression decisions](feedback-provider-discourse-formative-use.md) — related

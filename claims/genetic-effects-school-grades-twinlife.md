@@ -52,7 +52,7 @@ Twin-sibling SEM on the first wave of the German TwinLife study, using actual sc
 - [The best-fitting NTFD model estimates heritability of educational attainment at 51% and total shared environmental influence at 26%, disaggregated into twin-specific (16%) and sibling-shared (10%) components](ntfd-best-fit-aste-51-26.md) — related
 - [GPAΔ is strikingly highly heritable (85%), exceeding the heritability of achievement itself (67%)](gpad-heritability-85-percent-exceeds-achievement.md) — related
 - [Twin-specific shared environments account for a substantial portion of CTD shared-environment estimates for educational attainment and cannot be interpreted as between-family environmental differences](twin-specific-environments-not-between-family.md) — related
-- [Genetic and environmental variance components of educational achievement decrease with increasing parental SES](genetic-environmental-variance-decrease-with-ses.md) — related
+- Genetic and environmental variance components of educational achievement decrease with increasing parental SES — related
 - [GCSE core-subject achievement is more heritable (62%) than any of nine predictor domains (35–58%), with shared environment accounting for 26% of GCSE variance](gcse-heritability-62-percent-univariate.md) — related
 - [Genetic factors account for about 40% of variance in mathematics anxiety, shared with general anxiety and mathematical problem solving](genetics-40-percent-variance-math-anxiety.md) — related
 - [In sibling comparisons, the 5-year-old with poorer self-control shows worse age-12 outcomes despite shared family background](sibling-comparison-self-control-erisk.md) — related

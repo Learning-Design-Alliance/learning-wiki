@@ -47,4 +47,4 @@ Descriptive survey results from Table 3 of the quasi-experimental study (108 res
 ## Related Claims
 - [Facing History and Ourselves shows no discernible effects on student behavior, with self-reported fighting differences neither statistically significant nor substantively important](fhao-no-discernible-effects-behavior.md) — related
 - [The RP intervention reduced the likelihood of out-of-school suspension for students with a prior suspension history](rp-reduced-oss-prior-suspension-students.md) — related
-- [Stricter family parenting is negatively correlated with adolescent brawl behavior (r = -0.616, p = .00000) in Indonesian senior high school students](strict-parenting-negatively-correlated-adolescent-brawls.md) — related
+- Stricter family parenting is negatively correlated with adolescent brawl behavior (r = -0.616, p = .00000) in Indonesian senior high school students — related

@@ -45,7 +45,7 @@ Prospective observational analysis of 845 adolescents; self-reported weighted da
 
 
 ## Related Claims
-- [Screen and non-screen sedentary behaviours have independent associations with GCSE performance when mutually adjusted](independent-screen-nonscreen-associations.md) — related
+- Screen and non-screen sedentary behaviours have independent associations with GCSE performance when mutually adjusted — related
 - [TV viewing and internet use are each negatively associated with GCSE points, while homework and reading are each positively associated](individual-screen-behaviours-gcse-associations.md) — a narrower finding that bears on this claim
 - [MVPA at 14.5y is not significantly associated with GCSE academic performance at 16y in British adolescents](mvpa-not-associated-gcse-performance.md) — related
 - [Each additional hour of non-screen sedentary time (reading/homework) at 14.5y is associated with 23.1 more GCSE points at 16y](non-screen-sedentary-positive-gcse.md) — related
@@ -55,7 +55,7 @@ Prospective observational analysis of 845 adolescents; self-reported weighted da
 - [Screen viewing time, particularly television viewing, is negatively associated with academic achievement but not with executive function](screen-viewing-tv-negative-academic-achievement.md) — related
 - [TV viewing at age 11 is negatively associated with mathematics ability at age 17 among male adolescents](tv-viewing-age-11-lower-math-age-17-males.md) — related
 - [A greater number of breaks in sedentary time is associated with higher academic performance in adolescents](more-sedentary-breaks-associated-higher-academic-performance.md) — related
-- [Spending more than 2 hours per day on screen media was significantly associated with poor academic performance among Hargeisa adolescents](screen-time-over-2h-associated-poor-academic-performance.md) — related
+- Spending more than 2 hours per day on screen media was significantly associated with poor academic performance among Hargeisa adolescents — related
 - [Screen time and television viewing are associated with poorer cognition and academic achievement in children, whereas sedentary behaviors such as reading and drawing may improve them](screen-time-versus-reading-sedentary-cognition.md) — a broader claim this one bears on
 - [Sedentary behaviour for more than 2 hours per day is associated with unfavourable body composition, fitness, self-esteem, pro-social behaviour and academic achievement in youth aged 5-17](sedentary-over-2-hours-unfavourable-health-youth.md) — a broader claim this one bears on
 - [Sustained TV exposure of at least 2 hours per day is a significant risk factor for behavioural problems in children](tv-over-2-hours-behavioural-problems.md) — related

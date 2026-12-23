@@ -69,6 +69,6 @@ This is the authors' interpretation (type e) of their multivariate genetic corre
 - [Shared Environment University Enrolment](shared-environment-university-enrolment.md)
 - [A Classical Twin Design model of educational attainment in the TwinLife sample estimates shared environmental influence at 43% and additive genetic influence at 34%](ctd-ea-ace-twinlife-43-c.md) — related
 - [Genetic factors account for a substantial share of variation in educational outcomes and related behavioral traits](genetic-factors-substantial-share-educational-outcome-variation.md) — a broader claim this one bears on
-- [Educational achievement is highly heritable, and the common environmental variance is attributable to SES effects](ea-heritable-common-env-variance-attributable-to-ses.md) — related
+- Educational achievement is highly heritable, and the common environmental variance is attributable to SES effects — related
 - [Additive genetic influences account for 46-57% of the variance in university entrance exam achievement, university enrolment, university quality and university achievement](twin-heritability-university-success-variables.md) — related
 - [University quality remains substantially heritable (47%) even after prior entrance exam achievement is accounted for](university-quality-heritable-beyond-prior-achievement.md) — related

@@ -63,5 +63,5 @@ The same regression models showed Optimal-ending engagement predicted higher con
 
 ## Related Claims
 - [Immediate replay is consistently positively associated with learning outcomes, whereas delayed replay is weakly or negatively associated relative to non-replay](immediate-versus-delayed-replay-timing-effects.md) — related
-- [Spending more time in the Mixed latent state is not significantly related to any outcome measure](mixed-state-null-association-outcomes.md) — related
+- Spending more time in the Mixed latent state is not significantly related to any outcome measure — related
 - [HMM modeling of problem sequences yields four latent states with strong self-transition persistence in three of them](hmm-four-latent-problem-solving-states.md) — related

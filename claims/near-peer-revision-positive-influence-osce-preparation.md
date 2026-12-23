@@ -46,5 +46,5 @@ Post-course questionnaire responses from the 97 students completing post-course 
 
 ## Related Claims
 - [Post-course, students reported improved confidence and clearer expectations for the OSCE](post-course-confidence-expectations-improved.md) — related
-- [Students reported high satisfaction with SATMAS and would recommend it to peers](satmas-satisfaction-recommendation.md) — related
+- Students reported high satisfaction with SATMAS and would recommend it to peers — related
 - [Final-year medical students rate near-peer OSCE revision teaching as comparable to consultant-led teaching (73.2%)](near-peer-teaching-comparable-to-consultant-led-osce-revision.md) — related

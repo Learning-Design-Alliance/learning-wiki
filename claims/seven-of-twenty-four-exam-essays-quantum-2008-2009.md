@@ -46,5 +46,5 @@ Case-study report of the following-year VA class, described as having an evident
 
 
 ## Related Claims
-- [In the 2008-2009 class, seven of twenty-four exam essays were on QM-related topics and were judged works of cultural depth and interdisciplinary value](class-2008-2009-seven-of-twenty-four-qm-essays.md) — possibly the same claim (merge candidate)
+- In the 2008-2009 class, seven of twenty-four exam essays were on QM-related topics and were judged works of cultural depth and interdisciplinary value — possibly the same claim (merge candidate)
 - [In a 2007-2008 pilot class taught with strategies targeting the probabilistic interpretation, mathematical formalism, and the Copenhageners' low notoriety, four of twenty leaving-certificate exam papers were centred on Quantum Mechanics.](four-of-twenty-exam-papers-quantum-mechanics-2007-2008.md) — related

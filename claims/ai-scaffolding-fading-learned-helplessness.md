@@ -63,7 +63,7 @@ Theoretical argument in the article's scaffolding section, drawing on the learne
 - [Most learners disregarded the system's learning and repetition recommendations, with self-regulated decision-making taking precedence over the suggested path](learners-disregard-g4l-recommendations.md) — related
 - [Automating constructive alignment with GenAI risks shifting it towards an instrument of compliance](genai-automation-shifts-constructive-alignment-toward-compliance.md) — related
 - [A systematic review reports that over-reliance on AI dialogue systems fosters complacency and dependency and may weaken students' decision-making](ai-overreliance-impairs-decision-making.md) — related
-- [The current GenAI discourse promises efficiencies while automation of pedagogical design risks devaluing the educational process and undermining educator expertise](genai-efficiency-discourse-risks-devaluing-pedagogical-design.md) — related
+- The current GenAI discourse promises efficiencies while automation of pedagogical design risks devaluing the educational process and undermining educator expertise — related
 - [The article argues current AI tools focus on the products of learning rather than the human process of learning](ai-focus-products-not-processes.md) — related
 - [In Experiment 1, high-achieving students under compulsory AI recommendation showed significant decline in self-regulated learning (d = -0.477) without achievement gains](high-achievers-srl-declined-compulsory-recommendation.md) — a narrower finding that bears on this claim
 - [Lower-performing students independently adopted homework feedback materials as remedial scaffolds, showing a strong negative correlation with CA1 scores](remedial-scaffold-homework-materials-ca1.md) — related

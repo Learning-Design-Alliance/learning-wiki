@@ -64,8 +64,8 @@ The comparative survey reports that whereas struggling US students would simply 
 
 
 ## Related Claims
-- [Guaranteed modest annual university funding gives Japanese professors more freedom in research-topic choice than US professors dependent on competitive grants](japan-basic-funding-research-freedom.md) — related
+- Guaranteed modest annual university funding gives Japanese professors more freedom in research-topic choice than US professors dependent on competitive grants — related
 - [Japanese students spend roughly one-fifth the problem-solving homework time of US students, a difference the article attributes to the absence of TA support](ta-support-homework-time-us-japan-gap.md) — related
-- [US research-university departments command roughly ten times the financial resources of comparable Japanese departments, with most of the difference directed to student support](us-japan-departmental-funding-tenfold-gap.md) — related
-- [US PhD enrollment capacity is determined almost entirely by professors' available funding, while lack of financial support is one reason Japan has significantly fewer PhD students](funding-determines-phd-enrollment-us-japan.md) — related
-- [A significant number of Japanese PhD students are full-time company employees enrolled part-time, which limits the attention they can give to research](japan-part-time-employed-phd-students.md) — related
+- US research-university departments command roughly ten times the financial resources of comparable Japanese departments, with most of the difference directed to student support — related
+- US PhD enrollment capacity is determined almost entirely by professors' available funding, while lack of financial support is one reason Japan has significantly fewer PhD students — related
+- A significant number of Japanese PhD students are full-time company employees enrolled part-time, which limits the attention they can give to research — related

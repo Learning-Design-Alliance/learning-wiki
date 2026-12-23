@@ -46,6 +46,6 @@ Retrospective comparison of 72 inexperienced versus 31 experienced students usin
 
 ## Related Claims
 - [Online ligation training with flipped e-learning enabled all 134 medical students to achieve passing scores, with a combined average score of 12.2 out of 15](online-flipped-elearning-ligation-passing-scores.md) — related
-- [Most online ligation students were first-time learners, and 73% reported high satisfaction with the online practice](first-time-learners-high-satisfaction-online-ligation.md) — related
+- Most online ligation students were first-time learners, and 73% reported high satisfaction with the online practice — related
 - [Introducing a mid-term check on day 8 of online ligation practice did not significantly increase examination scores](midterm-check-no-significant-score-increase.md) — related
 - [No significant differences in diagnostic performance between physicians with POCUS certification or trainer experience and those without formal training](pocus-certification-no-performance-difference.md) — related

@@ -48,5 +48,5 @@ Randomized controlled trial in a 1002-student biology course comparing four feed
 - [Treatment and comparison groups showed no prior differences in physics and chemistry achievement before the intervention](absi-groups-equivalent-prior-achievement.md) — related
 - [No significant differences in exam performance or overall instruction and technology ratings across videoconference/webcast and co-located/dispersed conditions](no-exam-rating-differences-four-distance-conditions.md) — related
 - [Overall performance differed significantly among the four LLMs, with a post-hoc ordering of Claude 3.5 Sonnet > ChatGPT 4o > Llama-3 ≈ Gemini 1.5, while passed-exam counts did not differ significantly](significant-llm-performance-differences-oncology-exams-anova.md) — related
-- [Academic performance was highly consistent across the four repeatedly taught groups, with no significant ANOVA difference and a negligible effect size](pre-session-planning-consistent-academic-performance.md) — related
+- Academic performance was highly consistent across the four repeatedly taught groups, with no significant ANOVA difference and a negligible effect size — related
 - [Student performance on control questions did not differ significantly across the four exam versions](exam-version-performance-equivalence.md) — related

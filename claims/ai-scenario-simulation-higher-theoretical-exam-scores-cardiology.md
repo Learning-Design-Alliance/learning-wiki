@@ -47,7 +47,7 @@ Quasi-experiment comparing 34 experimental-group and 32 control-group medical un
 ## Related Claims
 - [AI-empowered scenario-based simulation teaching produced higher clinical critical thinking scores than traditional teaching](ai-scenario-simulation-higher-clinical-critical-thinking.md) — related
 - [AI-empowered scenario-based simulation teaching produced higher Mini-CEX clinical skills scores than traditional teaching](ai-scenario-simulation-higher-mini-cex-clinical-skills.md) — related
-- [Student and teacher interviews identified three themes: a new learning experience, enhanced clinical critical thinking, and suggestions for improvement](ai-scenario-simulation-interview-three-themes.md) — related
+- Student and teacher interviews identified three themes: a new learning experience, enhanced clinical critical thinking, and suggestions for improvement — related
 - [CCS training produces higher theoretical examination scores than traditional didactic training across all four classes of non-dentistry medical undergraduates](ccs-higher-theoretical-exam-scores-stomatology.md) — related
 - [Integrated simulation-and-clinical-practice teaching produced no statistically significant difference in clinical basic skills or theory exam scores compared with traditional teaching](integrated-simulation-clinical-practice-no-score-difference.md) — related
 - [Adding a virtual simulation teaching platform to traditional teaching improves medical undergraduates' anatomical knowledge of gastrointestinal diseases](virtual-simulation-platform-improves-anatomical-knowledge.md) — related

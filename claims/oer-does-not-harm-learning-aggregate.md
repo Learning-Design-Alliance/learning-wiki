@@ -46,13 +46,13 @@ The synthesis's aggregate finding across all 25 efficacy studies published throu
 
 
 ## Related Claims
-- [The commentary offers a practice-based perspective on Hilton's (2016) OER efficacy review in the context of the COVID-19 pivot to remote instruction](hodges-2021-practice-perspective-hilton-oer.md) — related
+- The commentary offers a practice-based perspective on Hilton's (2016) OER efficacy review in the context of the COVID-19 pivot to remote instruction — related
 - The number of published OER efficacy and perceptions studies rose rapidly between 2015 and 2018, with more studies published in those 3 years than in the previous 15. — related
 - OER efficacy research methodology improved between 2015 and 2018, with more studies controlling for student and teacher variables. — related
 - Common weaknesses in OER efficacy studies include reliance on non-standard learning measures and challenges with randomization. — related
 - [Students achieve the same or better learning outcomes when using OER compared to commercial textbooks, while saving significant amounts of money.](oer-same-or-better-learning-outcomes-2015-2018.md) — a narrower finding that bears on this claim
 - Future OER research should examine disaggregated data for specific student populations, conduct quantitative meta-analyses, and compare specific OER materials and subject areas. — related
-- [The majority of faculty and students who have used OER had a positive experience and would do so again.](oer-positive-perceptions-majority.md) — related
+- The majority of faculty and students who have used OER had a positive experience and would do so again. — related
 - [In studies comparing ratings from separate groups of OER users and CT users, results were mixed: two studies favored CT, two favored OER, and one showed similar ratings.](oer-separate-group-ratings-mixed.md) — related
 - [Open textbooks appear to offer financial benefits to students without decreasing learning outcomes in higher education](open-textbooks-financial-benefits-without-learning-decrease.md) — a narrower finding that bears on this claim
 - [Synthesized studies of OER in college courses found academic outcomes comparable to traditional textbooks and positive perceptions among students and instructors](oer-outcomes-comparable-perceptions-positive.md) — related
@@ -61,5 +61,5 @@ The synthesis's aggregate finding across all 25 efficacy studies published throu
 - [Students using OER save significant amounts of money compared to purchasing commercial textbooks.](oer-significant-cost-savings-students.md) — a narrower finding that bears on this claim
 - [Students and faculty are generally positive regarding OER across a variety of settings.](students-faculty-generally-positive-oer.md) — related
 - [OER adoption is expected to save students money and close the achievement gap in the short term, but this benefit will likely disappear over the longer term](oer-cost-savings-short-term-only.md) — related
-- [Most U.S. higher education faculty believe OER are a good idea but few actually use them](faculty-believe-oer-but-few-use-them.md) — related
+- Most U.S. higher education faculty believe OER are a good idea but few actually use them — related
 - [Relative advantage of OER alone will not lead to rapid adoption, especially if framed as cost savings](relative-advantage-alone-insufficient-for-oer-adoption.md) — related

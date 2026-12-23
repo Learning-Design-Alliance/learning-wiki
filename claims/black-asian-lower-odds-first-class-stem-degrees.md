@@ -47,13 +47,13 @@ Hierarchical logistic regression of 8,965 STEM graduates (2013/14–2021/22) wit
 
 
 ## Related Claims
-- [Univariate analysis shows significant first-class degree gaps by ethnicity, gender, disability, SES, parental education, school type and duration](univariate-awarding-gaps-first-class.md) — related
+- Univariate analysis shows significant first-class degree gaps by ethnicity, gender, disability, SES, parental education, school type and duration — related
 - [Candidates from minority ethnic backgrounds, especially Black or Black British candidates, are significantly less likely to pass postgraduate medical examinations at first attempt](minority-ethnic-lower-first-attempt-pass-odds.md) — related
 - [Students on 4-year STEM programmes have much higher odds of a first-class degree than those on 3-year programmes, even controlling for Tariff score](four-year-programmes-higher-first-class-odds.md) — related
 - [The gender gap reverses by model choice: males lead univariately but females have higher odds of a first-class degree in the multivariate hierarchical model](gender-gap-reverses-hierarchical-model.md) — related
 - [Asian and Black candidates are significantly less likely than White candidates to pass MRCS Part B at the first attempt after adjustment (OR 0.49 and OR 0.41)](asian-black-candidates-less-likely-pass-mrcs-part-b.md) — related
 - [UK graduates from more socioeconomically deprived backgrounds are less likely to pass written, but not clinical, postgraduate examinations at first attempt](ukg-deprivation-lower-written-pass-odds.md) — related
-- [Odds of a first-class STEM degree rose from 2015/16 and peaked in 2020/21 during COVID-19, while mean Tariff scores declined, suggesting possible grade inflation](first-class-odds-rose-peak-2020-21-grade-inflation.md) — related
+- Odds of a first-class STEM degree rose from 2015/16 and peaked in 2020/21 during COVID-19, while mean Tariff scores declined, suggesting possible grade inflation — related
 - [International medical graduates are far less likely than UK graduates to pass UK postgraduate medical written and clinical examinations at first attempt after adjustment](img-less-likely-pass-postgraduate-exams-first-attempt.md) — related
 - [UCAS Tariff score is a strong predictor of first-class STEM degree outcomes, with each SD raising odds by 1.48](tariff-score-predicts-first-class-degrees.md) — related
 - [Ethnic minority medical students scored lower than white students on the adjusted post-intervention written assessment (main effect of ethnicity)](ethnic-gap-written-assessment-main-effect.md) — a narrower finding that bears on this claim

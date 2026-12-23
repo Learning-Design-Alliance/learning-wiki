@@ -45,5 +45,5 @@ Regression analysis across the 12 participants related procedures needed for pro
 
 
 ## Related Claims
-- [Needle insertion time was not significantly associated with years of experience in invasive prenatal procedures](insertion-time-not-associated-with-experience.md) — related
+- Needle insertion time was not significantly associated with years of experience in invasive prenatal procedures — related
 - [Needle insertion time plateaued at 27.54 s, with 90% of the plateau reached after 21 procedures and early procedure groups significantly slower than the reference group](needle-insertion-time-plateau-27-5s-21-procedures.md) — related

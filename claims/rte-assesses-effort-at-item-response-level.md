@@ -47,7 +47,7 @@ The article's abstract reports, citing prior work, that Response Time Effort (RT
 
 ## Related Claims
 
-- [Computer-based testing's routine capture of item-level response times has driven increased interest in applications of response time to measuring ability and achievement](computer-based-testing-drives-response-time-interest.md) — related
+- Computer-based testing's routine capture of item-level response times has driven increased interest in applications of response time to measuring ability and achievement — related
 - [A general process for measuring item-level effort extends effort measurement to omitted and constructed responses](general-item-level-effort-process-expanded-item-types.md) — related
 - [RTE is limited to selected-response items that must be answered before advancing](rte-limited-to-answered-selected-response-items.md) — related
 - [Test-taking engagement plays an essential role in the pursuit of valid scores](test-taking-engagement-essential-for-valid-scores.md) — a broader claim this one bears on

@@ -48,7 +48,7 @@ One-way comparison of learning disability scores across ADHD subtypes (28 combin
 - [Attention](../learner-variables/attention.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Epileptiform EEG activity is more prevalent in the inattentive ADHD subtype](epileptiform-eeg-inattentive-adhd.md) — related
+- Epileptiform EEG activity is more prevalent in the inattentive ADHD subtype — related
 - [The inattentive ADHD subtype shows the most delayed ABR latencies in waves III and V and intervals I-III and I-V](inattentive-adhd-most-delayed-abr.md) — related
 - [Psychosis, ASD, and ADHD-Inattentive Type independently elevate risk for slow processing speed relative to referred youth without diagnoses](psychosis-asd-adhd-i-elevate-slow-ps-risk.md) — related
 - [Impairment on WM, STM, and/or motivation is associated with more inattention symptoms, medication use, and lower IQ scores](impairment-associated-inattention-medication-lower-iq.md) — related
@@ -56,6 +56,6 @@ One-way comparison of learning disability scores across ADHD subtypes (28 combin
 - Inattentive symptoms are positively associated with sad affect recognition errors while hyperactive-impulsive symptoms are negatively associated — related
 - Adults with ADHD-Inattentive type make significantly more fearful affect recognition errors than non-ADHD controls on the DANVA — related
 - Inattentive symptoms are significantly positively correlated with fearful and vocal channel affect recognition errors — related
-- [Learning disability scores correlate negatively with ABR wave III/IV/V latencies, I-III and I-V intervals, and epileptiform EEG activity](learning-disability-correlates-abr-eeg.md) — related
+- Learning disability scores correlate negatively with ABR wave III/IV/V latencies, I-III and I-V intervals, and epileptiform EEG activity — related
 - [Stepwise formation teaching reduced spelling-checking errors in inattentive children from a mean of 6.4 to 0.2 errors per task](galperin-attention-spelling-teaching-experiment.md) — related
 - [Students who withdrew before graduating had higher inattention symptoms than graduates, but not higher hyperactivity or impulsivity symptoms](inattention-symptoms-higher-among-students-who-withdrew.md) — related

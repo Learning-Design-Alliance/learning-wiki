@@ -46,7 +46,7 @@ Theme 4, combining exemplar survey student comments (e.g. friendliness, kindness
 
 ## Related Claims
 - [Exemplar staff report deliberately cultivating students' values for professional practice, implicitly by modelling and explicitly by addressing behavioural issues](cultivating-student-values-clinical-practice.md) — related
-- [Students report vastly different learning experiences across clinical departments, with two exemplar areas emerging clearly in a survey vote](exemplar-survey-two-ecas-emerge.md) — related
+- Students report vastly different learning experiences across clinical departments, with two exemplar areas emerging clearly in a survey vote — related
 - [Daily and ongoing welcome practices are foundational to student learning in exemplar clinical environments](ongoing-welcome-foundational-clinical-learning.md) — related
 - [Exemplar staff deliberately develop functional staff-student relationships, including mentor assignment, to support learning needs](staff-student-relationship-practices.md) — related
 - [In exemplar clinical areas, responsibility for teaching is collective across multidisciplinary and administrative staff](collective-responsibility-teaching-ecas.md) — related

@@ -70,4 +70,4 @@ The review synthesizes longitudinal ERP findings of N1 print sensitivity emergin
 ## Related Claims
 - [Prediction of dyslexia can be improved by adding neuroimaging measures to behavioral precursors, with infant auditory ERPs and pre-reading left vOT print sensitivity among the most consistent markers](neuroimaging-markers-improve-dyslexia-prediction.md) — related
 - [Adults show significantly greater whole-brain fMRI activation than children for reversed versus typical letters, including left ventral visual stream and bilateral parietal cortices](adults-greater-fmri-activation-reversed-letters-than-children.md) — related
-- [The authors hypothesize that brain-reading cortical thickness correlations are positive in early reading acquisition and negative at later, consolidated stages](developmental-sign-flip-ct-reading-correlation-hypothesis.md) — related
+- The authors hypothesize that brain-reading cortical thickness correlations are positive in early reading acquisition and negative at later, consolidated stages — related

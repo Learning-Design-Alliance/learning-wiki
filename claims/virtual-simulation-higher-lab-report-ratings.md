@@ -48,5 +48,5 @@ Results-section comparison of teacher ratings of animal experiment reports, with
 - [Third-year medical students taught debridement with a virtual simulation platform scored significantly higher on the post-course theory test than students taught with a MOOC](virtual-simulation-higher-post-theory-test-than-mooc-debridement.md) — related
 - [Debridement operation time was significantly shorter for students taught with the virtual simulation platform than with a MOOC](virtual-simulation-shorter-debridement-operation-time.md) — related
 - [Students taught with the virtual simulation platform reported higher satisfaction with learning outcomes across all surveyed items than MOOC students](virtual-simulation-higher-satisfaction-than-mooc.md) — related
-- [No statistically significant difference in pre-course theoretical test scores between the virtual simulation and MOOC groups](no-pretest-difference-virtual-simulation-mooc-groups.md) — related
-- [Over 90% of virtual simulation students expressed satisfaction with the platform, rating realism, knowledge coverage, system smoothness and evaluation criteria above 4.5](students-view-virtual-simulation-as-future-teaching-trend.md) — related
+- No statistically significant difference in pre-course theoretical test scores between the virtual simulation and MOOC groups — related
+- Over 90% of virtual simulation students expressed satisfaction with the platform, rating realism, knowledge coverage, system smoothness and evaluation criteria above 4.5 — related

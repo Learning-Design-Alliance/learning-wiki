@@ -45,9 +45,9 @@ Exploratory discipline-specificity analysis recomputing correlations across disc
 
 
 ## Related Claims
-- [Outcome-related inter-brain coupling is frequency-specific: theta for Math and alpha for Chinese, with no significant correlations in the beta bands](frequency-specificity-interbrain-coupling.md) — related
+- Outcome-related inter-brain coupling is frequency-specific: theta for Math and alpha for Chinese, with no significant correlations in the beta bands — related
 - [Single-brain EEG features (relative frequency-band power) do not correlate significantly with disciplinary final exam scores](single-brain-power-null-correlation.md) — related
-- [Theta-band student-class coupling during Math classes is positively correlated with Math final exam scores](theta-student-class-coupling-math-scores.md) — related
-- [Peer-based inter-brain coupling predicts math improvement only via class-average coupling and shows subject-specific static patterns](peer-coupling-subject-specific-prediction.md) — related
+- Theta-band student-class coupling during Math classes is positively correlated with Math final exam scores — related
+- Peer-based inter-brain coupling predicts math improvement only via class-average coupling and shows subject-specific static patterns — related
 - [Student-top couplings relate only to discipline-specific learning outcomes: cross-discipline top-student coupling showed no significant correlations](top-student-coupling-discipline-specific.md) — related
 - [Inter-brain attention coupling to class-average attention dynamics during lectures is positively correlated with primary school students' academic performance](inter-brain-attention-coupling-correlates-academic-performance.md) — related

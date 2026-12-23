@@ -66,5 +66,5 @@ Paired item analysis of the non-palpable pulses question: "no improvement with o
 ## Related Claims
 - [A 3-h mixed interactive and didactic diabetic foot workshop significantly increased rural and remote health professionals' knowledge scores](diabetic-foot-workshop-knowledge-score-increase.md) — related
 - [In one uncontrolled pre-post study, participants' self-rated confidence in foot assessment rose from before to after the workshop, while the self-reported belief that only a podiatrist can stratify foot risk fell](workshop-confidence-and-podiatrist-belief-shift.md) — related
-- [Baseline use of the NHMRC foot risk guidelines was low and assessment resources were scarce in rural and remote health services](rural-diabetic-foot-resource-availability-low.md) — related
+- Baseline use of the NHMRC foot risk guidelines was low and assessment resources were scarce in rural and remote health services — related
 - [Only 19.9% of surveyed Primary Care nurses considered themselves sufficiently and up-to-date trained in diabetic foot management](under-one-fifth-nurses-feel-trained-diabetic-foot.md) — related

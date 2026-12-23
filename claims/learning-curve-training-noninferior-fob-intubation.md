@@ -47,4 +47,4 @@ Multicenter randomized noninferiority trial; 16 participants per group each perf
 ## Related Claims
 - [Learning curve-based training required shorter training duration and significantly fewer simulator procedures than fixed 1-hour training](individualized-training-shorter-duration-fewer-procedures.md) — related
 - [Performance scores on simulators and in patients were similar between the individualized and fixed-duration training groups](similar-performance-scores-individualized-training.md) — related
-- [Baseline characteristics including age, sex, previous experience, and resident versus intern status did not significantly influence clinical intubation time](baseline-characteristics-not-influence-intubation-time.md) — related
+- Baseline characteristics including age, sex, previous experience, and resident versus intern status did not significantly influence clinical intubation time — related

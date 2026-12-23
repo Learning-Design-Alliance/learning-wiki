@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Shahzad Ahmed 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` The instructional mode × assessment time interaction was not statistically significant (p = 0.056, partial η² = 0.024); the authors treat it as inconclusive rather than evidence of identical trajectories. [→ Shahzad Ahmed 2026](#shahzad-ahmed-2026)

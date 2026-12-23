@@ -45,5 +45,5 @@ A two-round Delphi study with five stakeholder groups (N = 82 round 1, N = 54 ro
 
 
 ## Related Claims
-- [No significant differences between stakeholder groups except for communication, where curriculum coordinators scored higher than experts and nurses](group-differences-only-communication-competency.md) — related
+- No significant differences between stakeholder groups except for communication, where curriculum coordinators scored higher than experts and nurses — related
 - [Panel consensus on the required level was reached for 32 of 46 competencies, all categorized as practical rather than theoretical](consensus-level-32-of-46-competencies-practical.md) — related

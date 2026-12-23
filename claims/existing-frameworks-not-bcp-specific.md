@@ -45,6 +45,6 @@ The Introduction section identifies gaps in existing frameworks and reviews for 
 
 
 ## Related Claims
-- [The expert workshop yielded key insights including the value of an educational-psychological perspective and the need to differentiate Modalities](bcp-expert-workshop-insights.md) — related
+- The expert workshop yielded key insights including the value of an educational-psychological perspective and the need to differentiate Modalities — related
 - [Reviews agree that clear definition and delineation of TPACK's individual knowledge domains is rare and nearly impossible](tpack-knowledge-domains-poorly-delineated.md) — related
 - [TPACK, while more comprehensive than SAMR, keeps focus on subject learning-related outcomes and is limited for broader teacher digital competence](tpack-subject-learning-focus-limit.md) — related

@@ -47,7 +47,7 @@ Interview coding of initial method exposure (Table IV, Fig. 5a). The article rep
 ## Related Claims
 - [Method-specific training differs across named active learning methods: no SCALE-UP users had formal professional development, while all ISLE users trained through direct engagement with multiple training forms](method-specific-training-varies-scale-up-isle.md) — a narrower finding that bears on this claim
 - [Professional skills are primarily conveyed through ad-hoc self-training or peer mentorship, with under 20% of skill experience gained via university courses](professional-skills-self-taught-not-formal.md) — related
-- [Introductory physics instructors who implement named active learning methods are all engaged with the DBER community, and about half are DBER researchers themselves](named-method-implementers-all-dber-engaged.md) — related
+- Introductory physics instructors who implement named active learning methods are all engaged with the DBER community, and about half are DBER researchers themselves — related
 - [All interviewed implementers received at least one form of implementation support, with community support and instructor agency the most commonly reported across methods](implementation-supports-community-and-agency-most-common.md) — related
-- [All interviewed named-method implementers received training on both evidence-based instructional practices generally and their named method specifically](implementers-all-received-ebip-and-method-training.md) — related
+- All interviewed named-method implementers received training on both evidence-based instructional practices generally and their named method specifically — related
 - [Instructor values play a crucial role in the decision to implement a named method across all four methods, but SCALE-UP is the only method where institutional factors were the most salient reason](instructor-values-drive-method-adoption-except-scale-up.md) — related

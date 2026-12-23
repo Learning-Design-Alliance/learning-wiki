@@ -45,6 +45,6 @@ Qualitative word-repetition analysis of open-ended survey responses (Table 1, e.
 
 
 ## Related Claims
-- [Students most frequently rated biochemistry, biostatistics-epidemiology, aging, embryology, cell biology, genetics and pharmacology as insufficiently covered disciplines](step1-perceived-insufficient-disciplines-ranked.md) — related
-- [Students most frequently rated pregnancy-childbirth-puerperium, behavioral health, cardiovascular and immune systems as insufficiently covered organ systems](step1-perceived-insufficient-organ-systems-ranked.md) — related
+- Students most frequently rated biochemistry, biostatistics-epidemiology, aging, embryology, cell biology, genetics and pharmacology as insufficiently covered disciplines — related
+- Students most frequently rated pregnancy-childbirth-puerperium, behavioral health, cardiovascular and immune systems as insufficiently covered organ systems — related
 - [Students' perceptions of curricular insufficiency coincide with their school's lowest-performing disciplines and organ systems on USMLE Step 1](student-perceptions-coincide-with-step1-low-performance.md) — related

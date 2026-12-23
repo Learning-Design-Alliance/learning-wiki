@@ -53,7 +53,7 @@ Cross-sectional survey evidence reported by the review (attributed to Lien, 2007
 - [Regular lunch consumption is associated with increased odds of high academic achievement in both girls and boys, and regular dinner and an all-meals pattern in boys](regular-lunch-dinner-meal-pattern-associated-achievement-boys.md) — related
 - [Universal Free School Meals (including CEP) show the most consistent positive associations with attendance, test scores, graduation, and discipline outcomes](ufsm-consistent-academic-benefit.md) — related
 - [Breakfast skipping is associated with poor academic performance among Ethiopian students (pooled effect size 3.47)](breakfast-skipping-poor-academic-performance-ethiopia.md) — a narrower finding that bears on this claim
-- [Breakfast eating frequency is significantly associated with academic performance among Chinese medical and dental students](breakfast-frequency-academic-performance-medical-dental.md) — a narrower finding that bears on this claim
+- Breakfast eating frequency is significantly associated with academic performance among Chinese medical and dental students — a narrower finding that bears on this claim
 - [Breakfast skipping is associated with higher odds of poor Mathematics performance](breakfast-skipping-poor-mathematics-performance.md) — a narrower finding that bears on this claim
 - [Regular breakfast consumption is consistently associated with good academic performance across clusters](breakfast-consumption-academic-performance-association.md) — a narrower finding that bears on this claim
 - [Skipping breakfast is negatively associated with academic performance, while skipping other meals is not](breakfast-skipping-negative-academic-performance.md) — a narrower finding that bears on this claim

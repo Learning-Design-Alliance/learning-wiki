@@ -64,4 +64,4 @@ Same documentary overview in section 6: in the first editions the focus is on co
 
 
 ## Related Claims
-- [Structural stability in the model is decided by a convex hull constraint on the resultant center of mass](convex-hull-com-stability-constraint.md) — related
+- Structural stability in the model is decided by a convex hull constraint on the resultant center of mass — related

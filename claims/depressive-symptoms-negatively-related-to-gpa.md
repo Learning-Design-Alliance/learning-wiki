@@ -45,8 +45,8 @@ Cross-sectional moderated-moderation regression in a sample of 520 undergraduate
 
 
 ## Related Claims
-- [Class year and age predict GPA, but adding them as covariates does not change the grit, depression, and social desirability findings](class-year-age-covariates-gpa-findings-unchanged.md) — related
-- [Social desirability is negatively related to GPA among college students](social-desirability-negatively-related-to-gpa.md) — related
+- Class year and age predict GPA, but adding them as covariates does not change the grit, depression, and social desirability findings — related
+- Social desirability is negatively related to GPA among college students — related
 - [Psychological symptom burden is independently and negatively associated with self-perceived academic performance](psychological-symptom-burden-negative-aps.md) — related
 - [Psychological distress, particularly depression, consistently predicted poorer academic outcomes among university students across the reviewed literature](distress-predicts-poorer-academic-outcomes-university-students.md) — a broader claim this one bears on
 - [Grit's positive relationship with GPA is non-significant when depressive symptoms and social desirability are included in the model](grit-gpa-non-significant-with-covariates.md) — related

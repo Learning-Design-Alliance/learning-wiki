@@ -47,4 +47,4 @@ Theoretical argument (section 4) about policy consequences. The article reasons 
 ## Related Claims
 - [Mini-meta-analysis: unproctored exams reduce both cheating rate and cheating extent across four studies, with no significant interactions with gender, course type, or reminders](meta-unproctored-reduces-rate-and-extent.md) — related
 - [Unproctored exams produce significantly lower cheating rates than teacher-proctored exams in actual course exams without integrity reminders](unproctored-exams-lower-cheating-rate.md) — related
-- [Unfair advantages arise without cheating, weakening the unfair-advantage argument against cheaters specifically](unfair-advantage-without-cheating-tutoring-example.md) — related
+- Unfair advantages arise without cheating, weakening the unfair-advantage argument against cheaters specifically — related

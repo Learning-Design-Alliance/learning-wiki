@@ -66,4 +66,4 @@ Table 5 linear model results for TSQM effectiveness show respondents with no tra
 ## Related Claims
 - [Varying training and infusion characteristics from least to most favorable substantially increases predicted probability of achieving best PRO tertiles beyond SCIG experience alone](favorable-training-infusion-characteristics-increase-predicted-best-pro-tertile-probability.md) — related
 - [Greater ease of training is associated with shorter total SCIG training time and shorter preparation duration](ease-of-training-associated-with-shorter-training-and-preparation-times.md) — related
-- [More than 2 years of SCIG treatment experience is associated with higher odds of being in the best tertile for TSQM total and global scores](scig-experience-over-2-years-associated-with-tsqm-total-global.md) — related
+- More than 2 years of SCIG treatment experience is associated with higher odds of being in the best tertile for TSQM total and global scores — related

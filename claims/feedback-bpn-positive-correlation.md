@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Cai L and Wu H 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` Across the quantitative phase, perceived teacher feedback and basic psychological need satisfaction showed a significant positive correlation (r = 0.618, p < 0.001). [→ Cai L and Wu H 2026](#cai-l-and-wu-h-2026)

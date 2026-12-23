@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Rafael Marcos-Sánchez and José Carlos Pascual Rosado 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` In Grade 2, ANCOVA showed a significant, very large effect of group on posttest Spanish Language scores (d = 1.16), with the control group declining over the term. [→ Rafael Marcos-Sánchez and José Carlos Pascual Rosado 2026](#rafael-marcos-sanchez-and-jose-carlos-pascual-rosado-2026)

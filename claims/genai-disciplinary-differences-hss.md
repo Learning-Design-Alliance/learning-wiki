@@ -48,6 +48,6 @@ Cross-disciplinary comparison restricted to four fields due to sample size (Figu
 - [Male Chinese HSS students reported higher perceived GenAI gains in independent thinking, creativity and motivation, with minimal gender difference in performance](genai-gender-differences-perceived-gains.md) — related
 - [Perceived gains in creativity, independent thinking and motivation rise sharply among students with more than three years of GenAI experience, though the comparison is cross-sectional](genai-duration-related-cognitive-gains.md) — related
 - [Perceived effects of GenAI on independent thinking and creativity are polarized among Chinese HSS students, with substantial minorities reporting declines](genai-mixed-independent-thinking-creativity.md) — related
-- [Chinese HSS students report near-consensus perceived learning-efficiency gains from GenAI, largely independent of use duration and discipline](genai-efficiency-gains-chinese-hss-students.md) — related
+- Chinese HSS students report near-consensus perceived learning-efficiency gains from GenAI, largely independent of use duration and discipline — related
 - [Student voices on GenAI and academic integrity are diverse, shaped by gender, academic level, discipline, psychological factors, and cultural context, though gender findings are inconsistent](diversity-student-voices-genai-integrity.md) — related
 - [Learning patterns relate to contextual factors including teaching strategies, perceptions of the learning environment, and discipline](learning-patterns-contextual-factors.md) — related

@@ -45,11 +45,11 @@ Univariate linear regressions on the retrospective cohort of allied health gradu
 
 
 ## Related Claims
-- [Admission criteria plus demographic and institutional variables explained 41.8% of GPA variance in the full model](admission-criteria-41-8-percent-gpa-variance.md) — related
-- [High school grade average is the strongest multivariate predictor of cumulative GPA at graduation among allied health students at King Saud University](hsga-strongest-admission-predictor-allied-health-gpa.md) — related
-- [Female gender, CAMS college, program type and earlier graduation year each predicted cumulative GPA alongside admission scores](gender-college-program-year-predict-gpa.md) — related
+- Admission criteria plus demographic and institutional variables explained 41.8% of GPA variance in the full model — related
+- High school grade average is the strongest multivariate predictor of cumulative GPA at graduation among allied health students at King Saud University — related
+- Female gender, CAMS college, program type and earlier graduation year each predicted cumulative GPA alongside admission scores — related
 - [High school GPA is the strongest predictor of college admission, persistence, and graduation, more than ACT or SAT scores](hs-gpa-strongest-college-predictor.md) — related
 - [Students' grades are a more important predictor of college enrollment than ACT scores, which mainly constrain the selectivity of colleges attended](grades-predict-enrollment-more-than-act-chicago.md) — related
 - [Adding ACT scores to models with HSGPA contributes little to the prediction of college graduation and does not reduce between-school variability](act-adds-little-beyond-hsgpa.md) — related
-- [Mean cumulative GPA and admission scores varied across the 13 allied health programs, highest GPA in occupational therapy and lowest in biomedical instrumentation](program-level-variation-gpa-allied-health.md) — related
-- [Course achievement statistically predicts students' cumulative GPA, leading the authors to predict GPA gains if blended flipped learning continued to graduation](achievement-predicts-cumulative-gpa-blended-flipped.md) — related
+- Mean cumulative GPA and admission scores varied across the 13 allied health programs, highest GPA in occupational therapy and lowest in biomedical instrumentation — related
+- Course achievement statistically predicts students' cumulative GPA, leading the authors to predict GPA gains if blended flipped learning continued to graduation — related

@@ -46,5 +46,5 @@ Item-level normalized-score analysis by school type from the 528-student Turkish
 
 
 ## Related Claims
-- [US university students in algebra-based introductory physics responded more expert-like on average than Turkish university students, differing significantly on 18 of 33 items](turkish-us-university-students-aaps-comparison.md) — related
+- US university students in algebra-based introductory physics responded more expert-like on average than Turkish university students, differing significantly on 18 of 33 items — related
 - [Students' difficulty rankings of equation types partly mismatch their measured performance, though metacognitive accuracy improves with age](equation-difficulty-self-ranks-mismatch-performance.md) — related

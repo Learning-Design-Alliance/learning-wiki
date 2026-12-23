@@ -48,5 +48,5 @@ Between-group comparison of post-teaching tennis skill tests (serve, forehand dr
 - [Within the traditionally taught control group, only forehand and backhand drives improved significantly; serve and footwork did not change significantly](cg-skills-prepost-selective-improvement.md) — related
 - [Within the game-based group, all tested tennis skills improved significantly from pre- to post-test, with forehand and backhand drives very significant](eg-skills-prepost-improvement.md) — related
 - [After game-based tennis teaching, the experimental group showed significantly better motivation evaluation variables than the control group, with active input (introjected regulation) most significant](sports-gamification-eg-motivation-better-than-cg.md) — related
-- [Before the intervention, the experimental and control groups were homogeneous, with no significant differences in motivation or skill measures](baseline-homogeneity-eg-cg.md) — related
+- Before the intervention, the experimental and control groups were homogeneous, with no significant differences in motivation or skill measures — related
 - [After 20 lessons, high school students taught table tennis through the Sport Education Model performed significantly better than traditionally taught peers on all four skill indicators](sem-table-tennis-posttest-skill-advantage.md) — related

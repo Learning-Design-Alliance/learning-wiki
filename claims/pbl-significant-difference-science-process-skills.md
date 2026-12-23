@@ -47,4 +47,4 @@ The study used "Science Process Skill Test" as a data collection tool and analyz
 ## Related Claims
 - [Problem-based learning is more effective than the traditional approach for prospective teachers' understanding of concepts related to solids](pbl-more-effective-solids-concepts-prospective-teachers.md) — related
 - [Prospective teachers' attitudes towards chemistry differed significantly between groups in favor of problem-based learning](pbl-significant-difference-attitudes-toward-chemistry.md) — related
-- [Prospective science teachers hold favorable views of problem-based learning's role in academic success, science process skills, and the chemistry course](prospective-teachers-opinions-pbl-role-chemistry.md) — related
+- Prospective science teachers hold favorable views of problem-based learning's role in academic success, science process skills, and the chemistry course — related

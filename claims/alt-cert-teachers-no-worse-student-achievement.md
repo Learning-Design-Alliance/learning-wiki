@@ -62,8 +62,8 @@ Mathematica's random assignment study of alternative routes to teacher certifica
 - [An evaluation study compares teachers trained through different routes to certification](evaluation-teachers-different-certification-routes.md) — a broader claim this one bears on
 - [Students of ABCTE teachers scored lower than students of non-ABCTE teachers on the Florida state math test](abcte-florida-lower-math-scores.md) — related
 - [Students of ABCTE-certified teachers and non-ABCTE teachers show no difference in reading achievement gains in Florida](abcte-florida-no-reading-gain-difference.md) — a narrower finding that bears on this claim
-- [Alternative certification programs grew to account for about one-third of all new teachers certified annually in the United States](alternative-certification-one-third-new-teachers.md) — related
+- Alternative certification programs grew to account for about one-third of all new teachers certified annually in the United States — related
 - Students of TFA teachers did not perform significantly differently from students of other under-certified teachers — related
 - Students of under-certified teachers made about 20% less academic growth per year than students of regularly certified teachers — reports the opposite
-- [Little is known about teachers certified through alternative certification programs and their experiences after certification](limited-knowledge-alt-cert-teachers-experiences.md) — related
+- Little is known about teachers certified through alternative certification programs and their experiences after certification — related
 - [No type of teacher certification shows an appreciable advantage for preschool to 12th grade student achievement](teacher-certification-type-negligible-effects.md) — a broader claim this one bears on

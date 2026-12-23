@@ -49,5 +49,5 @@ Pre/post comparison of 105 nurses in a quasi-experimental study using a research
 - [Healthcare professionals at a Somali tertiary hospital show predominantly poor knowledge of oxygen therapy technical parameters for non-intubated patients](poor-ot-knowledge-somalia-tertiary-hospital.md) — related
 - [Nurses more often received oxygen therapy training before starting duty than resident physicians](nurses-more-pre-duty-ot-training-than-residents.md) — related
 - [All participants scored at the poor level on flow values for 100% FiO2 via face masks and nasal cannulas and key patient monitoring parameters](floor-effect-flow-fio2-monitoring-parameters.md) — related
-- [Most participants believed oxygen therapy training is necessary, with no significant difference between nurses and physicians](ot-training-perceived-necessary-majority.md) — related
+- Most participants believed oxygen therapy training is necessary, with no significant difference between nurses and physicians — related
 - [Nurses' observed oxygen-therapy performance scores rose from 49.6 ± 21.3 to 62.7 ± 10.1 after the training program, in a single-group pre-post study](oxygen-protocol-training-improves-nurse-performance.md) — related

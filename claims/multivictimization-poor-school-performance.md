@@ -49,7 +49,7 @@ Logistic regression in a parent-reported sample of 192 Norwegian children aged 6
 
 ## Related Claims
 - [Maltreated primary-school children show elevated rates of poor performance, special education, and absenteeism](maltreated-children-school-functioning-prevalence.md) — related
-- [Maltreatment rarely occurs in isolation: most sampled children experienced multiple types, with psychological abuse plus witnessing violence most common](maltreatment-co-occurrence-combinations.md) — related
+- Maltreatment rarely occurs in isolation: most sampled children experienced multiple types, with psychological abuse plus witnessing violence most common — related
 - [Multivictimization is associated with higher school absenteeism among maltreated primary-school children](multivictimization-school-absenteeism.md) — related
 - [Very poor school performance is strongly associated with having a special education decision among maltreated children](poor-performance-special-education-link.md) — related
 - [Multivictimization shows no statistically significant association with special education enrollment, though the result approaches significance](multivictimization-special-education-null.md) — related

@@ -46,6 +46,6 @@ Cross-sectional descriptive-analytical study using Spearman's non-parametric cor
 
 ## Related Claims
 - [Students' age is inversely and significantly correlated with their perception of clinical education quality (r = −0.259, p = 0.001).](student-age-inverse-clinical-quality-correlation.md) — related
-- [No significant correlation exists between educators' quality of life and their work experience (r = 0.179, p = 0.098) or age (r = 0.128, p = 0.238).](educator-qol-no-work-experience-age-correlation.md) — related
+- No significant correlation exists between educators' quality of life and their work experience (r = 0.179, p = 0.098) or age (r = 0.128, p = 0.238). — related
 - [Physical functioning is the strongest predictor of clinical education quality among the eight SF-36 dimensions (β = 0.807, p < 0.01).](physical-functioning-strongest-sf36-predictor.md) — a narrower finding that bears on this claim
 - [Learning in a conducive clinical setting is associated with higher clinical practice competency among Ethiopian midwifery and nursing students (AOR = 2.92)](conducive-clinical-setting-associated-competency-ethiopia.md) — related

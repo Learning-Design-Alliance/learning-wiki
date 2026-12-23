@@ -46,7 +46,7 @@ Subgroup analysis categorizing students into four baseline performance groups an
 
 ## Related Claims
 - [Dynamic coupling-improvement effects are grade-dependent, significant in junior but not senior students](coupling-dynamic-effects-junior-subsample.md) — related
-- [Peer-based inter-brain coupling predicts math improvement only via class-average coupling and shows subject-specific static patterns](peer-coupling-subject-specific-prediction.md) — related
+- Peer-based inter-brain coupling predicts math improvement only via class-average coupling and shows subject-specific static patterns — related
 - [Coupling effects are limited to contiguous waves and do not generalize across subjects](coupling-effects-contiguous-subject-specific.md) — related
 - [The temporal asymmetry holds across gender and initial ability levels, with a cautious gender difference in the French lagged effect](temporal-asymmetry-gender-ability-invariance.md) — related
 - [Within-student increases in high-beta student-teacher inter-brain coupling predict subsequent improvement in both Chinese and math scores](high-beta-coupling-increase-predicts-score-improvement.md) — related

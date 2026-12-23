@@ -45,5 +45,5 @@ The review's structural-functionalist interpretation of the ARAL program's gover
 
 
 ## Related Claims
-- [Converging moral leadership and functional efficiency makes educational reforms more sustainable, inclusive, and aligned with national learning goals, the review reports](moral-leadership-functional-efficiency-convergence-sustainable-reforms.md) — related
+- Converging moral leadership and functional efficiency makes educational reforms more sustainable, inclusive, and aligned with national learning goals, the review reports — related
 - [Key officials describe a shift from a punitive top-down accountability approach to a collaborative, improvement-focused model that fostered trust and communication](ri-charter-shift-punitive-to-collaborative-culture.md) — related

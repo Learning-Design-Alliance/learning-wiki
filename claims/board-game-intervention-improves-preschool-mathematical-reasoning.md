@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Koç H 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` Controlling for pretest scores, the experimental group achieved significantly higher posttest total mathematical reasoning scores than the control group, a large effect (η2 p = 0.586, mean difference 27.23 points). [→ Koç H 2026](#koc-h-2026)

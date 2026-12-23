@@ -45,4 +45,4 @@ Systematic review of chatbot-in-education articles published in Online-Journals.
 
 
 ## Related Claims
-- [Among 25 medical wikis dedicated to clinical practice, 11 aimed at building an encyclopedia, five a textbook, three lessons, two oncology protocols, one a single article, and three at reporting clinical cases](25-medical-wikis-purposes-distribution.md) — related
+- Among 25 medical wikis dedicated to clinical practice, 11 aimed at building an encyclopedia, five a textbook, three lessons, two oncology protocols, one a single article, and three at reporting clinical cases — related

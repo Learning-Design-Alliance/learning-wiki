@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Afsharimehr A 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` In a simultaneous multiple regression (N = 179), previous-semester participation frequency (β = 0.339, p < 0.001), behavior-related student identity linkage (β = 0.235, p = 0.001), perceived behavioral control (β = 0.210, p = 0.008), and attitude (β = 0.189, p = 0.027) were significant positive predictors of anticipated participation frequency (R2 = 0.488). [→ Afsharimehr A 2026](#afsharimehr-a-2026)

@@ -48,4 +48,4 @@ Secondary criteria analysis from the matched before-and-after cohort (N=78), rep
 ## Related Claims
 - [E-learning module on endocrine disruptors significantly improved residents' knowledge of household EDCs (mean 55.56-point increase, P<.001)](edc-elearning-knowledge-gains.md) — a broader claim this one bears on
 - [Participants reported high satisfaction with the EDC e-learning module (mean 4.0/5 overall)](edc-elearning-satisfaction.md) — related
-- [Most participants declined to pursue thesis work on EDCs or environmental health despite increased training interest](edc-elearning-thesis-interest.md) — related
+- Most participants declined to pursue thesis work on EDCs or environmental health despite increased training interest — related

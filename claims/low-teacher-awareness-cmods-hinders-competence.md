@@ -50,5 +50,5 @@ The article's problem statement, supported by reference to annual analytical rep
 - [Computer modeling accounts for 60% of the mathematical and natural-scientific training cycle and 72% of the professional and practical training cycle in electromechanics bachelor programs](computer-modeling-share-training-cycles-electromechanics.md) — related
 - [Students entering the experiment showed low informational-technological and subject-pedagogical competency formation alongside sufficient mathematical competencies](cocalc-ascertaining-low-initial-competencies.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
-- [Time constraints, lack of financial resources and health system organisation were identified as major barriers to guideline implementation](claim-implementation-barriers-time-resources.md) — related
+- Time constraints, lack of financial resources and health system organisation were identified as major barriers to guideline implementation — related
 - [Misalignment between students' perceptions of computation and expert practice can hinder progress along inbound trajectories and transfer](cop-misalignment-hinders-trajectory.md) — related

@@ -46,5 +46,5 @@ Prospective comparison of 24 online (Zoom) and 25 offline students taught identi
 
 ## Related Claims
 - [Online and offline interactive teaching produce no significant difference in summative assessment scores among dental undergraduates in Periodontics](online-offline-interactive-summative-equivalence-periodontics.md) — related
-- [The online and offline groups showed no significant difference in prior third-year examination marks](baseline-third-year-marks-no-group-difference.md) — related
+- The online and offline groups showed no significant difference in prior third-year examination marks — related
 - [Online and offline FMA-LE training produce no significant difference in scoring accuracy among novice physical therapy students](online-offline-fma-le-scoring-no-difference.md) — related

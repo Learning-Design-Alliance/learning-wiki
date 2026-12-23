@@ -45,7 +45,7 @@ Quasi-experimental single-group pre/post study with 36 university students; pair
 
 
 ## Related Claims
-- [Qualitative feedback indicated high cultural appreciation, with 77% of participants reporting better understanding of Lanna Dance's cultural context](metaverse-lanna-cultural-appreciation.md) — related
+- Qualitative feedback indicated high cultural appreciation, with 77% of participants reporting better understanding of Lanna Dance's cultural context — related
 - [In one single-group pre-post study, self-reported intrinsic motivation scores rose from pre-test to post-test across perceived competence, interest, and effort after Metaverse-based Lanna Dance learning](metaverse-lanna-intrinsic-motivation.md) — related
 - [Zone-level usage data showed the Interactive Game Zone drew the most engagement time and the Knowledge Exhibition Zone the least](metaverse-lanna-zone-engagement.md) — related
 - [Participants rated the Metaverse Lanna Dance platform as acceptable and good in usability, with an average SUS score of 77](metaverse-lanna-sus-usability.md) — related

@@ -66,4 +66,4 @@ The authors also report that "our study found no association between participant
 ## Related Claims
 - [Higher mean Mpox knowledge scores were significantly associated with ≥10 years of practice, employment cadre, and prior involvement in Mpox diagnosis or management](mpox-knowledge-experience-cadre-involvement-associations.md) — related
 - [North-western Nigerian primary care physicians showed large knowledge gaps in Mpox transmission, case fatality, rash progression, antiviral use, and vaccine availability](mpox-knowledge-gaps-transmission-rash-antivirals-vaccine.md) — related
-- [All surveyed primary care physicians had heard of Mpox, with medical school lectures and social media each reported by 23.8% as information sources](mpox-universal-awareness-information-sources-nw-nigeria.md) — related
+- All surveyed primary care physicians had heard of Mpox, with medical school lectures and social media each reported by 23.8% as information sources — related

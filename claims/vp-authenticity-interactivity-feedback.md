@@ -45,7 +45,7 @@ Qualitative content analysis of VP descriptions. The Interactivity & feedback su
 
 
 ## Related Claims
-- [Opinions in the literature vary on how widely virtual patients have been adopted in healthcare education](vp-adoption-mixed-opinions.md) — related
+- Opinions in the literature vary on how widely virtual patients have been adopted in healthcare education — related
 - [Evidence comparing virtual patient design variants is too sparse to give clear recommendations, with only isolated significant design effects](vp-design-variants-insufficient-evidence.md) — related
 - [Virtual patient design-variant comparisons rarely show significant differences, with feedback and scaffolding exceptions](vp-design-variants-mostly-null.md) — related
 - [Allowing procedural constructs (branches, rules, loops, recursion) in an authoring tool dramatically raises authoring complexity and demands debugging support](procedural-authoring-constructs-raise-complexity.md) — related

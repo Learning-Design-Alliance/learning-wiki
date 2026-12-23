@@ -50,4 +50,4 @@ Self-reported injury data from the Results section of the study of 87 dental stu
 - [Sharp object injuries among dental students peaked in the 7th semester with a moderate-to-large semester effect (η2 = 0.327), while no significant correlation was found with year of study entry](injuries-peak-seventh-semester-eta-0-327.md) — related
 - [The educational intervention changed dental students' attitudes toward the prevalence and reporting of sharp object injuries, but not toward ignorance or preventability](intervention-changes-reporting-prevalence-attitudes.md) — related
 - [Over a third of students experienced needle-stick injuries but only 20.2% followed correct post-injury protocols](needlestick-injuries-low-protocol-adherence.md) — related
-- [No significant difference was found in the occurrence of sharp object injuries between male and female dental students](no-sex-difference-sharp-object-injuries.md) — related
+- No significant difference was found in the occurrence of sharp object injuries between male and female dental students — related

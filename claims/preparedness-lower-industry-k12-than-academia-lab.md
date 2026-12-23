@@ -64,9 +64,9 @@ By current position, "preparation for academia was rated signiﬁcantly higher f
 
 
 ## Related Claims
-- [Post-undergrad respondents are generally satisfied with their graduate education, with satisfaction differing by current position](particle-physics-grad-satisfaction-position-differences.md) — a broader claim this one bears on
+- Post-undergrad respondents are generally satisfied with their graduate education, with satisfaction differing by current position — a broader claim this one bears on
 - [Survey respondents shifted career intentions away from academia toward industry and laboratory careers during graduate school](career-intention-shift-away-from-academia.md) — related
-- [Cooperating teachers and employers rated preparation somewhat less positively than completers, with 82% and 68% high ratings respectively](cooperating-teachers-employers-ratings-lower.md) — related
+- Cooperating teachers and employers rated preparation somewhat less positively than completers, with 82% and 68% high ratings respectively — related
 - [Supervisors and mentors in HEPA report support for preparing students for industry careers and for HEPA-industry partnerships, provided funding comes from a source separate from core research support](supervisors-support-industry-preparation-separate-funding.md) — reports the opposite
 - [Postdocs adhering to the academic discourses believe their research skills are not transferable and see no plan B beyond academia.](postdocs-believe-research-skills-not-transferable.md) — related
 - [A Preparing Future Faculty course was sustainable and valuable for students planning to work in academia, with many graduates securing faculty positions](pff-course-prepared-pharmacy-graduates-for-academia.md) — related

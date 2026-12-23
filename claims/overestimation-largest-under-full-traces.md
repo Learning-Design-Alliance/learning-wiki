@@ -74,7 +74,7 @@ Omnibus ANOVA on overestimation (perceived minus achieved) was significant with 
 - [Summary traces preserved task performance at the answer-only baseline while elevating subjective appraisal](summary-traces-preserve-performance-baseline.md) — related
 - [Estimation errors for partner AI use are directionally biased for specific task types at t2 but not at t3](task-type-directional-bias-partner-ai-estimates.md) — related
 - [Students expect AI to help their test scores, but control students overestimate the effect relative to the experimental estimate](genai-student-beliefs-overestimate-control.md) — related
-- [The spotlight effect: people overestimate how much others notice them, across flattering and embarrassing contexts](spotlight-effect-overestimate-noticing.md) — related
+- The spotlight effect: people overestimate how much others notice them, across flattering and embarrassing contexts — related
 - [Non-interactive teaching produces stronger under-confidence (metacognitive bias) than restudy immediately after learning](non-interactive-teaching-under-confidence-bias.md) — related
 - [Students consistently overestimated how much they learned with answer-revealing images](overestimating-learning-with-answer-revealing-images.md) — related
 - [Students in all conditions significantly overestimated their current understanding after the learning activity](all-conditions-overestimated-comprehension.md) — related

@@ -104,7 +104,7 @@ Among male students, no diﬀerence between experimental conditions on learning 
 
 ## Related Claims
 - [Discussion group size has a significant effect on individual learning gain in a tablet-based biology exercise, with the largest gains in four-member groups](four-member-group-size-effect-learning-gain.md) — related
-- [Posttest scores differed significantly across the four gender-by-instruction subgroups in a one-way ANOVA](anova-four-subgroups-thanking-significant.md) — related
+- Posttest scores differed significantly across the four gender-by-instruction subgroups in a one-way ANOVA — related
 - [Gender moderates the retention benefit of text production: significant for female learners at 24 hours only, not for male learners](gender-moderates-text-production-retention-benefit.md) — related
 - [Only the gender × activity interaction is significant among the interaction effects on vocabulary achievement (F(3,168)=4.28, p=.006)](gender-activity-interaction-vocabulary-achievement.md) — related
 - [No significant gender difference in Arabic oral skills gains when both groups are taught with VTM or traditional methods](vtm-arabic-oral-skills-no-gender-effect.md) — related

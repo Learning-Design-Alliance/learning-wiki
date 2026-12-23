@@ -47,9 +47,9 @@ Regression analysis of the imputed ALSPAC sample (n = 7465) linking teacher expe
 ## Related Claims
 - [Pupils born later in the school year slightly underperform their teachers' expectations at ages 11 and 14](month-of-birth-expectation-accuracy.md) — related
 - [Pupils whose mothers have lower educational qualifications underperform their teachers' expectations relative to pupils of degree-educated mothers at ages 11 and 14](maternal-education-patterning-of-expectation-accuracy.md) — related
-- [Pupils with higher polygenic scores for educational attainment outperform their teachers' expectations relative to pupils with lower scores](pgs-educational-attainment-expectation-accuracy.md) — related
+- Pupils with higher polygenic scores for educational attainment outperform their teachers' expectations relative to pupils with lower scores — related
 - [Children from lower-income households underperform their teachers' expectations at age 14](household-income-expectation-accuracy-ks3.md) — related
-- [SNP heritability of teacher expectation accuracy is imprecisely estimated, with only weak evidence at ages 11 and 14](weak-snp-heritability-expectation-accuracy.md) — related
+- SNP heritability of teacher expectation accuracy is imprecisely estimated, with only weak evidence at ages 11 and 14 — related
 - [Parental social class patterns teacher expectation accuracy at age 11 but not at age 14](parental-social-class-expectation-accuracy-age-11-only.md) — related
 - [Little evidence that pupil sex or special educational needs status relates to teacher expectation accuracy](sex-sen-status-null-expectation-accuracy.md) — related
 - [Teacher gender, teaching experience and class size show little evidence of association with teacher expectation accuracy](teacher-characteristics-null-expectation-accuracy.md) — related

@@ -47,6 +47,6 @@ Program director survey (1578 responses) on hypothetical P/F adoption: majoritie
 ## Related Claims
 - [Program directors report no preferential selection between residency applicants from tiered and pass/fail core clerkship grading systems](no-pd-selection-preference-tiered-vs-pf-applicants.md) — related
 - [Residency program directors disagree with pass/fail core clerkship grading, chiefly because it would make it more difficult to objectively compare residency applicants](pds-disagree-pf-core-clerkships-comparison-difficulty.md) — related
-- [After USMLE Step 1 became pass/fail and Step 2 CS was discontinued, most program directors will implement a Step 2 CK cutoff score](pds-step2ck-cutoff-after-usmle-changes.md) — related
-- [Program directors agree pass/fail clerkships would improve grade inflation and grading-distribution variation but not gender, racial/ethnic disparities or burnout](pds-pf-improves-grade-inflation-not-disparities.md) — related
+- After USMLE Step 1 became pass/fail and Step 2 CS was discontinued, most program directors will implement a Step 2 CK cutoff score — related
+- Program directors agree pass/fail clerkships would improve grade inflation and grading-distribution variation but not gender, racial/ethnic disparities or burnout — related
 - [Higher USMLE Step 2 CK scores were independently associated with lower odds of not meeting program director overall performance expectations](higher-step2-ck-lower-odds-not-meeting-expectations.md) — related

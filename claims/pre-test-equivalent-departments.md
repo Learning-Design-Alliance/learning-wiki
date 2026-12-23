@@ -49,5 +49,5 @@ Written pre-test on Conic Sections before teaching, analysed with the same GPA a
 - [The constructive teaching method produced better quality performance than the explicit method in a university mathematics classroom experiment](constructive-method-better-quality-performance-university-math.md) — related
 - [Both groups were equal on the pre-test before the teaching intervention](equal-pretest-combined-vs-control.md) — related
 - The experimental and control groups did not differ significantly on the pre test — related
-- [The lecture and academic controversy groups showed no significant difference in TUCE pretest scores, indicating equivalent prior economic knowledge](tuce-pretest-equivalence-controversy-lecture.md) — related
+- The lecture and academic controversy groups showed no significant difference in TUCE pretest scores, indicating equivalent prior economic knowledge — related
 - The experimental and control groups differed significantly on the pre-test before the intervention — reports the opposite

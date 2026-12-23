@@ -45,5 +45,5 @@ Stakeholder survey (n = 120) asked respondents about supports within their own p
 ## Related Claims
 - [CSD instructors show uneven awareness of disciplinary SoTL supports, with the least awareness of financial supports](csd-instructors-uneven-awareness-disciplinary-sotl-supports.md) — related
 - [Most surveyed CSD instructors engage with SoTL, with two-thirds using it to inform teaching and about one-third conducting studies](csd-instructors-widespread-sotl-engagement.md) — related
-- [Types of agency interact at micro, meso and macro levels, and their combination expresses agency at increasing scales](agency-interaction-micro-meso-macro.md) — a broader claim this one bears on
+- Types of agency interact at micro, meso and macro levels, and their combination expresses agency at increasing scales — a broader claim this one bears on
 - [Digital transformation permeates all levels of the education system as an interdependent structure](digital-transformation-interdependent-multi-level-structure.md) — a broader claim this one bears on

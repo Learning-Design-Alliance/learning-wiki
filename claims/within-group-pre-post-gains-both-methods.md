@@ -46,7 +46,7 @@ Paired t-tests within each of the two 50-student groups in the quasi-experiment.
 
 ## Related Claims
 - [Both groups improved significantly from pre- to post-test, with a larger within-group gain in the flipped classroom group (d = 1.87 vs. d = 0.86)](within-group-gains-larger-flipped-group.md) — possibly the same claim (merge candidate)
-- [Both the flipped-learning group and the lecture-based control group showed statistically significant within-group gains from pre-test to post-test](within-group-significant-gains-both-groups.md) — possibly the same claim (merge candidate)
+- Both the flipped-learning group and the lecture-based control group showed statistically significant within-group gains from pre-test to post-test — possibly the same claim (merge candidate)
 - [Within-group knowledge gains from pre-test to post-test are statistically significant in both the intervention and control groups](within-group-knowledge-gains-both-groups-immunohematology.md) — possibly the same claim (merge candidate)
 - [Both flipped and traditional patient safety training significantly improved self-reported competency within groups](both-groups-prepost-competency-improvement.md) — related
 - [Both SWH treatment and comparison groups showed significant pre-to-post growth in ITBS science scores, with larger mean gains in the treatment group](swh-within-group-prepost-gains-swd.md) — related

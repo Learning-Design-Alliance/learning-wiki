@@ -54,4 +54,4 @@ Qualitative arm: 4 focus groups conducted January–August 2022, including 2 tra
 - [Students attribute increased confidence to making mistakes and receiving immediate feedback in the simulation lab](mistakes-feedback-build-confidence-sle.md) — related
 - [Decision-making hierarchies limit trainees' implementation of procedures their attending physicians are unfamiliar with](decision-hierarchies-procedure-implementation.md) — related
 - [Simulation-based training improved ECMO emergency team performance, including shorter oxygenator change and deployment times, though studies were small](ecmo-simulation-team-performance-times.md) — related
-- [VR training increased reflective thinking and decision-making more than traditional training in ECE trainees](vr-training-reflective-thinking-gain.md) — related
+- VR training increased reflective thinking and decision-making more than traditional training in ECE trainees — related

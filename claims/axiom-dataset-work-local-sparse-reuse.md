@@ -46,6 +46,6 @@ Descriptive audit of the JSON snapshot, recomputed with standard-library Python 
 
 ## Related Claims
 - [Audit finds the stored context fields do not operationally distinguish contextual-scope Types C and D](context-type-c-d-not-operationally-distinguished.md) — related
-- [Contrasting stored skeletons: Hamlet emphasizes epistemic hesitation and contamination, To Live emphasizes endurance and historical contingency](contrasting-skeletons-hamlet-to-live.md) — related
+- Contrasting stored skeletons: Hamlet emphasizes epistemic hesitation and contamination, To Live emphasizes endurance and historical contingency — related
 - [Educational ontologies are rarely used in practical e-learning platforms, mainly due to cost, complexity, integration, performance, and scalability problems, which ontology reuse can partially overcome](ontology-adoption-barriers-practical-elearning.md) — related
-- [Corpus reuse in the deployed support system is concentrated on a single process step: three certificate/offer-letter entries account for 56.8% of 871 resolutions, with a Gini of 0.586 across entries](corpus-reuse-concentrated-single-process-step-gini-0-586.md) — related
+- Corpus reuse in the deployed support system is concentrated on a single process step: three certificate/offer-letter entries account for 56.8% of 871 resolutions, with a Gini of 0.586 across entries — related

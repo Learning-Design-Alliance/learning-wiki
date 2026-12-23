@@ -47,6 +47,6 @@ Theme 2, emphasised universally by all staff from both ECA departments across th
 ## Related Claims
 - [Administrators were identified as the most influential group in decision-making about SBE activities (mean 3.63), followed by educators (mean 2.95)](administrators-most-influential-sbe-decision-making.md) — related
 - [Participants reported logistical and administrative burdens associated with orchestrating teaching events.](pedagogical-internship-track-administrative-burden.md) — related
-- [Students report vastly different learning experiences across clinical departments, with two exemplar areas emerging clearly in a survey vote](exemplar-survey-two-ecas-emerge.md) — related
+- Students report vastly different learning experiences across clinical departments, with two exemplar areas emerging clearly in a survey vote — related
 - [Daily and ongoing welcome practices are foundational to student learning in exemplar clinical environments](ongoing-welcome-foundational-clinical-learning.md) — related
 - [Approximately half of students' supportive comments concerned teachers' values, and staff consciously enacted values such as caring to aid learning](teacher-values-support-student-learning.md) — related

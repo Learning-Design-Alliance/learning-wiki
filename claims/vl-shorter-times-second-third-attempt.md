@@ -45,7 +45,7 @@ T-test on average intubation times in the mannequin study of 130 students. The M
 
 
 ## Related Claims
-- [Success rate and intubation time are strongly negatively correlated for both methods (DL r = -0.86, VL r = -0.83)](negative-correlation-success-time-dl-vl.md) — related
+- Success rate and intubation time are strongly negatively correlated for both methods (DL r = -0.86, VL r = -0.83) — related
 - [Intubation success rates increase and intubation times decrease across successive attempts for both DL and VL methods](success-rises-times-fall-across-attempts.md) — related
 - [Video laryngoscopy yields higher intubation success rates than direct laryngoscopy among novice medical students on the first and second attempts, but not on the third](vl-higher-success-first-second-attempt.md) — related
 - [Regression analysis shows DL's success rate increases more steeply with attempts (slope 0.215) than VL's (slope 0.131), while VL starts higher (intercept 0.531)](dl-steeper-success-slope-regression.md) — related

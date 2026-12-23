@@ -48,5 +48,4 @@ Separate MANOVA testing H2 with device-feature practices as dependent variables 
 
 - [General security training produced no statistically significant difference in students' propensity to use add-on protection features such as anti-virus and encryption software](no-training-effect-addon-features.md) — related
 - [Undergraduates who completed general online security training reported a higher propensity for harmful mobile security behaviors than untrained peers, opposite to the hypothesized direction](security-training-increased-harmful-mobile-behaviors.md) — related
-- [The treated and untreated student groups were statistically homogeneous on most demographic dimensions, differing only in academic major distribution](treatment-groups-homogeneous-except-major.md)
 - [College students overwhelmingly prefer short, mobile-friendly gamified security training over long desktop training or videos](students-prefer-mobile-gamified-security-training.md)

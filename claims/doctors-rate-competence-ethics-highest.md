@@ -48,7 +48,6 @@ Synthesis of the doctor-targeted questionnaires and studies among the 20 include
 ## Related Claims
 
 - [Medical students prioritize medical competence over teaching competence](students-prioritize-medical-competence.md)
-- [Experts rated the initial curriculum highest on AI/robotics integration and teamwork (both M=4.60) and lowest on communication (M=3.40) and assessment (M=3.60)](expert-ratings-initial-curriculum-integration-teamwork-highest.md)
 - [General interpersonal qualities and communication are the most frequently mentioned good-doctor attributes across 20 studies](interpersonal-communication-most-mentioned-good-doctor.md) — related
 - [Stakeholder groups differ in their conceptions of a good doctor, with patients emphasizing communication and doctors medical skills](stakeholder-differences-good-doctor-concept.md) — possibly the same claim (merge candidate)
 - [Patient-satisfaction questionnaires focus strongly on communication skills](patients-emphasize-communication-skills.md) — related

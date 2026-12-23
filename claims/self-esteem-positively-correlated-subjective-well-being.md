@@ -46,5 +46,5 @@ Pearson correlation analysis (Table 1, n=318) of scale scores from final-year ed
 
 ## Related Claims
 - [Locus of control is negatively correlated with and predicts subjective well-being, ranking second after self-esteem](locus-of-control-negatively-predicts-subjective-well-being.md) — related
-- [Perfectionism determined by others and perfectionism for others correlate negatively with subjective well-being, while self-perfectionism does not correlate significantly](perfectionism-dimensions-negative-null-subjective-well-being.md) — related
-- [Self-esteem, locus of control and multidimensional perfectionism together significantly predict subjective well-being, jointly accounting for 34.8% of variance, with self-esteem the largest contributor at 28%](three-variables-jointly-predict-subjective-well-being-34-8-percent.md) — related
+- Perfectionism determined by others and perfectionism for others correlate negatively with subjective well-being, while self-perfectionism does not correlate significantly — related
+- Self-esteem, locus of control and multidimensional perfectionism together significantly predict subjective well-being, jointly accounting for 34.8% of variance, with self-esteem the largest contributor at 28% — related

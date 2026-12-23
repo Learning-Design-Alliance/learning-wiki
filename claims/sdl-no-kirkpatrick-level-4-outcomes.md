@@ -51,7 +51,7 @@ Systematic characterization of outcome levels across all 125 included studies us
 - [Evidence on transfer to clinical behavior and patient outcomes is scarce: only 2 studies reached Kirkpatrick level 3 and 1 reached level 4](transfer-and-patient-outcomes-scarce.md) — related
 - [Competency-based simulation effects are large for skills measured in the simulation lab but small and non-significant for clinical behaviors and patient outcomes](competency-simulation-large-skill-small-clinical-effects.md) — related
 - [Simulation-based education studies in pediatric and neonatal critical care more consistently report system-level process improvements (Level 4a) than significant direct patient-level outcome improvements (Level 4b)](sbe-system-process-outcomes-outweigh-patient-outcomes-pediatric-critical-care.md) — related
-- [No included comparative study assessed patient-based clinical outcomes, patient acceptability of care, or staff resource time](no-patient-outcomes-assessed.md) — related
+- No included comparative study assessed patient-based clinical outcomes, patient acceptability of care, or staff resource time — related
 - [Reviewed peer-tutoring simulation studies mostly reached only Kirkpatrick Level 2, with no assessment of behavior change or clinical-practice results](kirkpatrick-level2-ceiling-peer-tutoring-sbe.md) — related
 - [Where cost was studied, AI-generated virtual patients showed savings from obviating faculty time and human standardized patients, but cost evaluation remains sparse and none reached Kirkpatrick level 4](ai-virtual-patient-cost-savings-sparse-evidence.md) — related
 - [SDL effects are stronger for knowledge/test outcomes than for clinical performance or behavioral outcomes](sdl-stronger-knowledge-than-clinical-performance.md) — related
@@ -70,7 +70,7 @@ Systematic characterization of outcome levels across all 125 included studies us
 - [No included WBA feedback study demonstrated improved learning and performance as a direct result of WBA (Kirkpatrick Level 4); the highest level reached was Level 3](wba-feedback-no-kirkpatrick-level-4-evidence.md) — a narrower finding that bears on this claim
 - [Mastery learning studies show the most consistent positive results across all Kirkpatrick/Phillips levels, attributed to high mastery standards with continuous formative feedback](mastery-learning-most-consistent-positive-results.md) — reports the opposite
 - [A 2016 systematic search identified 84 articles on audio podcasts in medical education, stratified by Kirkpatrick's hierarchy as 24 reaction, 11 learning, 1 behavior, and 0 patient-outcome studies](84-articles-podcasts-kirkpatrick-stratification.md) — related
-- [E-learning for POCUS research lacks Kirkpatrick level 3 and level 4 outcomes](pocus-e-learning-kirkpatrick-level-3-4-gap.md) — related
+- E-learning for POCUS research lacks Kirkpatrick level 3 and level 4 outcomes — related
 - [Evidence for VS effectiveness in undergraduate medical education concentrates at Kirkpatrick Level 2b (knowledge/skills), with no studies reaching practice-change or patient-outcome levels](vs-review-kirkpatrick-level-2b-dominance.md) — related
 - [No included study reached translational outcomes beyond the clinical-context level: no evidence of effects on patient or systemic outcomes](no-patient-outcome-evidence-video-surgical-education.md) — related
 - [NIV training evaluations rarely assess behavior change or patient outcomes (Kirkpatrick Levels 3 and 4)](kirkpatrick-levels-3-4-gap-niv-training.md) — a broader claim this one bears on

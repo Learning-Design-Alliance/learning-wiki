@@ -47,6 +47,6 @@ End-of-intervention self-report ratings in the intervention, in which students r
 ## Related Claims
 - [In a PCP literacy intervention, students in the Mastery Learning group performed better than Control students on the more difficult Analyze module](ml-outperforms-control-analyze-module.md) — related
 - [In the pilot study, nurses' subjective confidence in recognizing delirium increased from a median of 5 to 7 on a 10-point scale (r = 0.92)](elearning-delirium-recognition-confidence-gain.md) — related
-- [On the Evaluate module's summative assessment, ML students answered Questions 2 and 6 with higher accuracy than Control students, while few students in either group answered Question 9 correctly](ml-evaluate-module-question-accuracy.md) — related
+- On the Evaluate module's summative assessment, ML students answered Questions 2 and 6 with higher accuracy than Control students, while few students in either group answered Question 9 correctly — related
 - [On Understand module Question 9, 48% of ML students answered correctly versus 25% of Control students](ml-understand-q9-higher-accuracy.md) — related
-- [Students articulated the strengths and weaknesses of PCPs compared with scatterplot matrices, which the authors take as evidence of PCP understanding](students-articulate-pcp-strengths-weaknesses.md) — related
+- Students articulated the strengths and weaknesses of PCPs compared with scatterplot matrices, which the authors take as evidence of PCP understanding — related

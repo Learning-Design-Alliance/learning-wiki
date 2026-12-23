@@ -65,7 +65,7 @@ Cross-years retention analysis comparing backgrounds of schools returning for mu
 
 
 ## Related Claims
-- [Schools that complete at least one PRiSE year are far more likely to participate again in subsequent years, independent of background](completion-predicts-multiyear-return.md) — related
-- [Schools drop off at a fairly uniform rate across PRiSE intervention stages within a year, with no significant differences by project or year](prise-uniform-drop-off-across-interventions.md) — related
+- Schools that complete at least one PRiSE year are far more likely to participate again in subsequent years, independent of background — related
+- Schools drop off at a fairly uniform rate across PRiSE intervention stages within a year, with no significant differences by project or year — related
 - [PRiSE has served schools with significantly more disadvantaged students than comparable UK research-in-schools programmes IRIS and HiSPARC in free school meals and deprivation measures](prise-more-disadvantaged-schools-than-iris-hisparc.md) — related
 - [Teachers value the diversity and equity of PRiSE and attribute it to the high level of support the programme provides](teachers-value-prise-diversity-via-support.md) — related

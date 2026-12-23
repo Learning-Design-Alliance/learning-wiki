@@ -46,5 +46,5 @@ Random-effects meta-analysis of two randomized controlled trials comparing forma
 
 ## Related Claims
 - [Mini-CEX shows a small positive effect on trainee performance (Kirkpatrick level 2b), pooled SMD = 0.26](mini-cex-positive-effect-trainee-performance-smd-026.md) — related
-- [No studies report Mini-CEX or DOPS effects on Kirkpatrick levels 2a, 3, 4a, or 4b](no-studies-higher-kirkpatrick-levels-minicex-dops.md) — related
+- No studies report Mini-CEX or DOPS effects on Kirkpatrick levels 2a, 3, 4a, or 4b — related
 - [Effects of Mini-CEX and DOPS on learners' reactions (Kirkpatrick level 1) are heterogeneous](minicex-dops-learner-reactions-heterogeneous.md) — related

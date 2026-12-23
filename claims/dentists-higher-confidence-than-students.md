@@ -46,4 +46,4 @@ Group comparison of confidence and accuracy by professional status shown in Fig.
 
 ## Related Claims
 - [GDP confidence in TDI management is lowest among recently qualified practitioners and declines as injury complexity increases](gdp-confidence-experience-complexity.md) — related
-- [Confidence ratings across the seven oral disease cases are positively inter-correlated among dentists and dental students](inter-case-confidence-correlations-positive.md) — related
+- Confidence ratings across the seven oral disease cases are positively inter-correlated among dentists and dental students — related

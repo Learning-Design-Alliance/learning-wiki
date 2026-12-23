@@ -54,7 +54,7 @@ The review's Research Question 6 synthesis of nine ITS studies, which the review
 - [The review identifies three pathways of AI-empowered STEM education: technological leap to generative AI, integration into instructional systems, and value shift toward competency cultivation](three-pathways-ai-empowered-stem-education.md) — related
 - [Reviewed literature identifies personalisation, adaptive support, rapid feedback, and teacher-facing automation as recurring pedagogical opportunities of AI in mathematics education](ai-math-pedagogical-opportunities-personalisation-feedback.md) — related
 - Research on AI in STEM education evolved through three stages, from proof-of-concept learning systems to generative-AI-centered adaptive instruction (2015–2025) — related
-- [CA prototype technologies shifted from rule-based and deterministic systems toward open-source tools, pre-trained LLMs, and retrieval-augmented generation pipelines](ca-technology-shift-toward-llm-rag.md) — related
+- CA prototype technologies shifted from rule-based and deterministic systems toward open-source tools, pre-trained LLMs, and retrieval-augmented generation pipelines — related
 - [ChatGPT-generated synthesis claims benefits for personalized tutoring, automated essay grading, language translation, interactive learning, and adaptive learning, citing supporting studies](chatgpt-education-benefits-taxonomy.md) — related
 - [The AMOEBA system's automated collaboration-pairing recommendations led to improved learning and more sophisticated programming by students](amoeba-live-analytics-improved-learning-pairing.md)
 - [Intelligent tutoring systems can improve learning outcomes, particularly with immediate actionable feedback](its-improve-learning-outcomes-with-actionable-feedback.md) — related
@@ -67,7 +67,7 @@ The review's Research Question 6 synthesis of nine ITS studies, which the review
 - [A minimalist approach to intelligence and adaptivity can still achieve practical success at scale in real classrooms](a-little-intelligence-can-go-a-long-way.md) — related
 - [Simulated students were used to evaluate whether the prototype engines select rational tutorial actions emulating human tutors](simulated-students-evaluate-action-selection.md) — a narrower finding that bears on this claim
 - [Intelligent tutoring systems used at scale are generally not representative of the richness that research systems demonstrate](its-at-scale-simpler-than-research-vision.md) — reports the opposite
-- [Earlier research on writing-support technology centred on Automated Writing Evaluation, Automated Essay Scoring and rarer Intelligent Tutoring Systems, mainly for US secondary school essay writing](strobl-2019-prior-research-awe-aes-its.md) — related
+- Earlier research on writing-support technology centred on Automated Writing Evaluation, Automated Essay Scoring and rarer Intelligent Tutoring Systems, mainly for US secondary school essay writing — related
 - [Personalized feedback is the most frequently reported pedagogical benefit of AI agents, reported in 44.83% of reviewed studies](personalized-feedback-top-benefit.md) — related
 - [The prototype offers more comprehensive support to diverse learners than existing AI tutors such as Quizlet's Q-Chat](prototype-more-comprehensive-than-qchat.md) — related
 - [Explainable AI contributes to improved learning outcomes by helping educators identify student strengths and weaknesses and tailor interventions](explainable-ai-supports-tailored-learning-interventions.md) — a narrower finding that bears on this claim

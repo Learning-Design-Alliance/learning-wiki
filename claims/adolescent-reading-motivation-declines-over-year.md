@@ -46,8 +46,8 @@ Quasi-experimental pre/post comparison of mean subscale scores on the nine-scale
 
 
 ## Related Claims
-- [Eleven of 17 ELA class groups showed positive change in one or more MRQ dimensions, with five showing growth in four dimensions.](eleven-class-groups-positive-mrq-change.md) — reports the opposite
+- Eleven of 17 ELA class groups showed positive change in one or more MRQ dimensions, with five showing growth in four dimensions. — reports the opposite
 - [Seven ELA classroom strategies were most associated with positive changes in MRQ dimensions: group work, encouragement, clear instructions, positive feedback, getting along with students, fun activities, and challenging activities.](seven-strategies-associated-mrq-growth.md) — related
-- [Class mean difference scores on MRQ dimensions indicated no significant difference based on years of teaching experience.](no-experience-difference-mrq.md) — related
+- Class mean difference scores on MRQ dimensions indicated no significant difference based on years of teaching experience. — related
 - [Nine class groups showed positive growth in intrinsic motivational dimensions of Curiosity, Involvement, and Importance; teachers of these groups expressed the importance of reading in everyday life.](intrinsic-dimensions-growth-importance-reading.md) — related
 - [The most preferred out-of-school reading activities were social in nature — text messages (N = 281), mysteries (N = 280), and adventure (N = 278).](social-reading-out-of-school-preferred.md) — related

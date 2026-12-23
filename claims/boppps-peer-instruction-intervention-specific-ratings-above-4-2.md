@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zhifang Zhao 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` On the 20-item intervention-specific questionnaire, mean domain scores all exceeded 4.2 on a five-point scale, and peer interaction and classroom participation received the highest ratings. [→ Zhifang Zhao 2026](#zhifang-zhao-2026)

@@ -47,4 +47,4 @@ Discourse analysis of transcribed small-group sessions in the ELLS remediation c
 ## Related Claims
 - [Experienced remediation teachers spend about ten minutes having groups rephrase and explore MCQ stems before answering, versus about one minute for other teachers](experienced-teachers-extend-question-rephrasing.md) — related
 - [State-level disparities in access to certified and experienced teachers vary greatly, with some states showing two to three times as many uncertified or inexperienced teachers in high-enrollment schools](state-variation-teacher-access-inequity.md) — related
-- [Students in the highest-poverty schools are almost twice as likely to be taught by inexperienced teachers](highest-poverty-schools-inexperienced-teachers.md) — related
+- Students in the highest-poverty schools are almost twice as likely to be taught by inexperienced teachers — related

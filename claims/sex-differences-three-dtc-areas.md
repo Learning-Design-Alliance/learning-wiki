@@ -66,4 +66,4 @@ Same Mann-Whitney U analysis by sex; Table 3 prints d = 0.05, 0.03, and 0.09 for
 
 ## Related Claims
 - [Female participants tended to outperform male participants in online SRL, while no substantial age differences were found](gender-difference-online-srl-females.md) — related
-- [No significant gender differences in teaching experience or teacher-centric scores among Pakistani medical educators](no-gender-differences-experience-teacher-centric-scores.md) — related
+- No significant gender differences in teaching experience or teacher-centric scores among Pakistani medical educators — related

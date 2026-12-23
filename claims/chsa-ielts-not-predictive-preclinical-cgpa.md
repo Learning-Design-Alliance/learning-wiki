@@ -46,7 +46,7 @@ Within the preclinical multiple linear regression of five pre-admission variable
 
 ## Related Claims
 - [National Achievement Test and TOEFL scores are significant positive predictors of preclinical-year cGPA, with the NAT the stronger predictor](nat-toefl-predict-preclinical-cgpa.md) — related
-- [High school grade average is the strongest multivariate predictor of cumulative GPA at graduation among allied health students at King Saud University](hsga-strongest-admission-predictor-allied-health-gpa.md) — related
+- High school grade average is the strongest multivariate predictor of cumulative GPA at graduation among allied health students at King Saud University — related
 - [Age and sex do not significantly predict academic self-efficacy or CGPA in the conditional process models](age-sex-nonsignificant-ase-cgpa.md) — related
 - [General Aptitude Test scores significantly negatively predict preclinical-year cGPA](gat-negatively-predicts-preclinical-cgpa.md) — related
 - [None of the five pre-admission variables significantly predicts cGPA in clinical years](no-preadmission-variable-predicts-clinical-cgpa.md) — related

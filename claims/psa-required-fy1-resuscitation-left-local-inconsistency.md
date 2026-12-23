@@ -64,7 +64,7 @@ Author argument in this opinion article comparing resuscitation and prescribing.
 
 
 ## Related Claims
-- [Since 2021, advanced life support is no longer a mandatory requirement of the UK Foundation Programme, and preparedness now depends on local opportunity rather than a national threshold.](als-removed-mandatory-foundation-programme-2021.md) — related
+- Since 2021, advanced life support is no longer a mandatory requirement of the UK Foundation Programme, and preparedness now depends on local opportunity rather than a national threshold. — related
 - [Prescribing competence concerns prompted the Prescribing Safety Assessment, with feedback mechanisms often absent alongside educational interventions](psa-prescribing-competence-feedback-gap.md) — related
 - [Survival to discharge after treated in-hospital cardiac arrest in the UK is reported at 25.8%, compared with 23.6% in earlier UK summaries, but these are system indicators, not training indicators.](uk-in-hospital-arrest-survival-system-indicator.md) — related
 - [International differences in guidelines, regulations and prescribing attitudes may reduce applicability of shared resources, which the authors argue can be overcome by adaptable materials aimed at common prescribing elements](adaptable-materials-overcome-international-differences.md) — related

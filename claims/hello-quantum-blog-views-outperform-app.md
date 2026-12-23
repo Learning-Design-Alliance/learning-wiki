@@ -46,4 +46,4 @@ Observational analysis of Qiskit textbook views for March–November 2020 report
 
 ## Related Claims
 - [Views of the textbook's linear introductory sections (1.3–2.5) decay across sections, suggesting readers follow them linearly](qiskit-textbook-linear-view-decay.md) — related
-- [Referral patterns differ by chapter: search engines drive about a quarter of Chapter 3 referrals, while most Chapter 1 referrals come from within the textbook](qiskit-textbook-referral-patterns-chapter1-vs-chapter3.md) — related
+- Referral patterns differ by chapter: search engines drive about a quarter of Chapter 3 referrals, while most Chapter 1 referrals come from within the textbook — related

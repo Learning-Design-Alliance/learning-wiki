@@ -51,7 +51,7 @@ Preregistered qualitative study: 14 participants (3 female, 11 male) in semi-str
 - [Participants with higher subject expertise completed tasks and used the tools more easily than less experienced participants](nev-expertise-eases-task-completion.md) — related
 - [Traditional teaching was rated easier, more efficient, and clearer, while iVR was rated more inventive and leading-edge](traditional-rated-easier-ivr-more-inventive.md) — related
 - [Perceived usefulness and realism are the most common UX dimensions assessed, with less experienced users rating usefulness more positively](ux-usefulness-realism-dominant-dimensions.md) — related
-- [Users rated the pediatric endocrinology e-learning tool positively across all six UEQ categories, with attractiveness and stimulation highest and dependability lowest](ueq-positive-evaluation-pediatric-elearning.md) — related
+- Users rated the pediatric endocrinology e-learning tool positively across all six UEQ categories, with attractiveness and stimulation highest and dependability lowest — related
 - [Children's UX descriptions with tablet and math application split into pragmatic aspects (functionality, technical, ease of use) and hedonic experiences (enjoyable, exciting, confusing, upsetting)](children-ux-pragmatic-hedonic-categorisation.md) — related
 - [An experimental user study was carried out to measure user experience (UX) in immersive virtual learning environments in higher education](ux-user-study-immersive-vle.md) — related
 - [Design quality relates to user perception of products](design-quality-relates-user-perception.md) — a broader claim this one bears on

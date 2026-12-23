@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Rafael Marcos-Sánchez and José Carlos Pascual Rosado 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` In Grade 1, ANCOVA showed a significant effect of group (systemic vs. control classroom) on posttest Spanish Language scores, with a moderate adjusted difference (d = 0.40). [→ Rafael Marcos-Sánchez and José Carlos Pascual Rosado 2026](#rafael-marcos-sanchez-and-jose-carlos-pascual-rosado-2026)

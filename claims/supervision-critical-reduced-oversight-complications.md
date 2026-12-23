@@ -46,6 +46,6 @@ Review synthesis in the training domain: sustained benefits of training are supp
 
 ## Related Claims
 - [Simulation dominates the literature on obstetric emergency knowledge-building, but evidence for sustained behaviour change and clinical impact remains limited](simulation-dominates-oe-training-limited-clinical-impact.md) — related
-- [Barriers to obstetric emergency knowledge-building are both structural and cultural, and inequalities permeate all domains driving inequities in outcomes](structural-cultural-barriers-inequities-oe-learning.md) — related
+- Barriers to obstetric emergency knowledge-building are both structural and cultural, and inequalities permeate all domains driving inequities in outcomes — related
 - [Workplace-based learning from real-patient encounters is sparse in the obstetric emergency literature and remains a significant gap](wpbl-real-patient-encounters-sparse-gap.md) — related
 - [Participants identified staff turnover as a critical factor threatening sustainability of pilot solutions](turnover-threatens-sustainability-inclusive-innovation.md) — related

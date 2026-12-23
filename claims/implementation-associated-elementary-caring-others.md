@@ -45,8 +45,8 @@ Mixed-effects multilevel regression of spring 2022 SCCS elementary student data 
 
 
 ## Related Claims
-- [Most Alaska schools surveyed demonstrated an emerging (middle) level of implementation of trauma-engaged practices](alaska-schools-mostly-emerging-trauma-engaged-implementation.md) — related
-- [A school's likelihood of high implementation of trauma-engaged practices increased with its percentage of students in foster care](foster-care-percentage-predicts-higher-implementation.md) — related
+- Most Alaska schools surveyed demonstrated an emerging (middle) level of implementation of trauma-engaged practices — related
+- A school's likelihood of high implementation of trauma-engaged practices increased with its percentage of students in foster care — related
 - [Emerging and high implementation were associated with higher secondary students' cultural connectedness](implementation-associated-secondary-cultural-connectedness.md) — related
 - [Implementation level was not significantly associated with most student and staff climate outcomes or any administrative outcomes](implementation-not-associated-most-outcomes.md) — related
 - Educators rated their well-being and school climate perceptions as average, with grade-level-band differences in both — related

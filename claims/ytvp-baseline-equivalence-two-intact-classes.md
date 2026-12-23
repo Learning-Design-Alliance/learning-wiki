@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Dangore MM 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Pre-intervention analyses found no statistically significant differences between the two classes in speaking SEBs or motivation, confirming baseline equivalence prior to the intervention; equivalence beyond non-significance was not tested. [→ Dangore MM 2026](#dangore-mm-2026)
@@ -44,4 +45,4 @@ Pre-intervention comparative analysis of questionnaire scores from the two intac
 
 ## Related Claims
 - [The experimental and control groups did not differ in motivation or grammar at pretest](groups-equivalent-at-pretest.md) — related
-- [Experimental and control groups were equivalent in geometry self-efficacy before the intervention, with no significant pre-test differences on any sub-dimension](pretest-equivalence-of-experimental-and-control-groups.md) — related
+- Experimental and control groups were equivalent in geometry self-efficacy before the intervention, with no significant pre-test differences on any sub-dimension — related

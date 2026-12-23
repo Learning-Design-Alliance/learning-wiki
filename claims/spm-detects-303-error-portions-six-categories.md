@@ -47,5 +47,5 @@ Detection analysis over 19 residents' procedures compared with the standard expe
 
 
 ## Related Claims
-- [The average error time per case is 227.2 s, corresponding to an average error rate of 16.1%](average-error-rate-16-percent.md) — related
+- The average error time per case is 227.2 s, corresponding to an average error rate of 16.1% — related
 - [Surgeries performed by experts show significantly lower cost (difference) from the standard process model than surgeries performed by residents](expert-spm-cost-lower-than-residents.md) — related

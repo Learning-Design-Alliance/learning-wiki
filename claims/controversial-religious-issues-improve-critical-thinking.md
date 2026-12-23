@@ -75,4 +75,4 @@ Descriptive one-way ANOVA results comparing posttest critical thinking scores of
 - [Group main effect: concept cartoon teaching explained 18% of variance in critical thinking scores between groups](group-main-effect-18-percent-variance.md) — related
 - [PBL and traditional teaching do not differ significantly in their effect on pre-service teachers’ critical thinking dispositions](pbl-no-difference-critical-thinking-disposition.md) — related
 - [Instructional sequence led to statistically significant posttest differences at the .01 level, accounting for an estimated .39 of posttest variance](instructional-sequence-significant-posttest-effect.md) — related
-- [The experimental group significantly outperformed the control group on the final critical thinking test (η² = 0.80)](experimental-outperformed-control-final-test.md) — related
+- [The experimental class rated its critical thinking significantly higher than the control class on the final Critical Thinking Skills Scale (η² = 0.80)](experimental-outperformed-control-final-test.md) — related

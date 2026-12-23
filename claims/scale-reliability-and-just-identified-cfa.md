@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Al-Dabbous R 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Cronbach's α ranged 0.84–0.87 for boredom subscales (0.91 total) and the psychological inertia total was 0.910; the three-indicator single-factor CFAs were just-identified (df = 0), so the reported χ2 of 0.0 cannot be read as model fit. [→ Al-Dabbous R 2026](#al-dabbous-r-2026)

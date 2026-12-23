@@ -45,5 +45,5 @@ Analysis of the U.S. Census Bureau's Business Trends and Outlook Survey AI Suppl
 
 ## Related Claims
 - [The gap between technical AI exposure and actual employer adoption is a limited opportunity window for CTE programs to shape adoption](exposure-adoption-gap-opportunity-window.md) — related
-- [Manufacturing-sector AI use sits well below the national business adoption rate](manufacturing-ai-use-below-national.md) — related
-- [Only Illinois among the 19 Heartland states exceeds the national benchmark for AI-related job postings](lightcast-only-illinois-exceeds-ai-postings.md) — related
+- Manufacturing-sector AI use sits well below the national business adoption rate — related
+- Only Illinois among the 19 Heartland states exceeds the national benchmark for AI-related job postings — related

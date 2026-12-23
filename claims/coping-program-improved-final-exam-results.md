@@ -66,5 +66,5 @@ Independent t-test between control and intervention groups on final examination 
 ## Related Claims
 - [An anxiety coping program before an OSCE substantially reduced pre- to post-exam anxiety scores among first-year nursing students](anxiety-coping-program-reduced-osce-anxiety.md) — related
 - [Control-group nursing students' anxiety scores increased significantly after the OSCE](osce-increased-control-group-anxiety.md) — related
-- [Logistic regression identified access score, final exam knowledge score, final skill score and OSCE score as associated with cohort, but not anxiety measures](regression-factors-pandemic-cohort.md) — related
+- Logistic regression identified access score, final exam knowledge score, final skill score and OSCE score as associated with cohort, but not anxiety measures — related
 - [Significant Time × Group interaction shows experimental group maintained scores while control group declined at final examination](mooc-hfs-time-group-interaction-retention.md) — related

@@ -49,6 +49,6 @@ From the same multiple regression on N = 139 nursing students controlling for ag
 - [Position and palliative care-related education or training, along with work experience, autonomous learning capacity and job satisfaction, show significant bivariate differences in core competency](bivariate-differences-position-training-learning-satisfaction.md) — related
 - [Demographic characteristics (age, gender, education, institution type, tenure) show no statistically significant difference in new nurse managers' competence scores](demographics-no-competence-difference-nurse-managers.md) — related
 - [NM competence shows no statistically significant differences by gender, age, department, years of work, education or title](no-nm-competence-differences-demographics.md) — related
-- [No significant baseline differences in engagement, positive emotions, or academic emotions by most demographic variables](no-demographic-differences-baseline-nursing-engagement-emotions.md) — related
+- No significant baseline differences in engagement, positive emotions, or academic emotions by most demographic variables — related
 - [No consistent significant differences in competency or caring scores across socio-demographic characteristics in univariate analyses](no-consistent-univariate-demographic-differences.md) — related
 - [The three study groups showed no significant baseline differences in clinical competence or socio-demographic and job characteristics](baseline-equivalence-three-groups.md) — related

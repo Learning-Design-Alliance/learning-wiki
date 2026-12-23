@@ -46,4 +46,4 @@ Follow-up Monte Carlo simulations (Figure 4) comparing the 68% of measurements, 
 
 ## Related Claims
 - [In the Monte Carlo simulation, statistical quality of the uncertainty measures increases along with mathematical complexity](uncertainty-quality-increases-with-complexity.md) — reports the opposite
-- [The middle 50% measure shows sharp kinks at subsample sizes that are multiples of four and converges towards the MAD for higher N](middle50-kinks-converges-mad.md) — related
+- The middle 50% measure shows sharp kinks at subsample sizes that are multiples of four and converges towards the MAD for higher N — related

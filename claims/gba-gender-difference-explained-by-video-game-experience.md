@@ -64,7 +64,7 @@ Follow-up analysis of the intern data controlling for self-reported video game e
 
 
 ## Related Claims
-- [Both interns and expert surgeons rated the gamified test as relevant and acceptable, though the Dotto game was perceived as very to extremely difficult](gba-acceptability-feasibility-ratings.md) — related
+- Both interns and expert surgeons rated the gamified test as relevant and acceptable, though the Dotto game was perceived as very to extremely difficult — related
 - Learning achievement in game-based learning shows no significant difference between males and females — reports the opposite
 - Both male and female students gained from games-based instruction, though the gain was higher for males — related
 - [Posttest achievement under jigsaw instruction did not differ significantly by gender](no-gender-difference-posttest-jigsaw.md) — reports the opposite

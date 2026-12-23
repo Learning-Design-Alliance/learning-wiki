@@ -48,4 +48,4 @@ The authors' report on their own Physics Practical I course in academic year 202
 - [Students scored above 96% on simple vernier caliper reading questions and above 81% on zero-error questions](simple-readings-outperformed-zero-error-questions.md) — related
 - [Students reported that pairing hands-on real tools with virtual tools helped them verify and understand both instruments](students-report-real-and-virtual-tools-mutually-supporting.md) — related
 - [Singaporean secondary students using the real-and-virtual measurement lesson scored an average of 88% correct on seven formative measurement questions](students-88-percent-average-correct-measurement-questions.md) — related
-- [Students reported that interactive engagement with the simulations was fun, engaging, and helped them remember how to read the scales](students-report-interactive-engagement-fun-and-memorable.md) — related
+- Students reported that interactive engagement with the simulations was fun, engaging, and helped them remember how to read the scales — related

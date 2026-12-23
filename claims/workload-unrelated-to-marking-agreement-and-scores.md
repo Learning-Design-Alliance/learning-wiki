@@ -64,6 +64,6 @@ Agreement analysis of examiner pairs using kappa per SOE paper, covering 380 pai
 
 
 ## Related Claims
-- [Examiner characteristics relate to workload: male gender and longer preparation time increase it, while multiple specialties and another diploma are associated with lower task load](examiner-characteristics-predict-taskload.md) — related
+- Examiner characteristics relate to workload: male gender and longer preparation time increase it, while multiple specialties and another diploma are associated with lower task load — related
 - [EDAIC Part 2 examiners experience high perceived workload (mean NASA TLX 59.61 ± 14.13), with the online format scoring higher than hybrid but comparable to face-to-face](edaic-soe-high-examiner-workload-format-comparison.md) — related
 - [Student and examiner satisfaction is high for structured and virtual oral formats (72–96% agreement), with preference for SOEs over traditional viva](high-satisfaction-structured-oral.md) — related

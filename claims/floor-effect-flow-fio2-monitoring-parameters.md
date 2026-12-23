@@ -48,10 +48,8 @@ Survey domain results in the Results section: "100% of the participants across a
 ## Related Claims
 
 - [Healthcare professionals at a Somali tertiary hospital show predominantly poor knowledge of oxygen therapy technical parameters for non-intubated patients](poor-ot-knowledge-somalia-tertiary-hospital.md) — a broader claim this one bears on
-- [Guideline and protocol use for oxygen therapy was limited and similar across professional groups](limited-guideline-use-similar-across-groups.md)
 - [No significant difference among professional groups in awareness of oxygen-related morbidity and mortality](no-group-difference-mortality-morbidity-awareness.md)
 - [Nurses more often received oxygen therapy training before starting duty than resident physicians](nurses-more-pre-duty-ot-training-than-residents.md)
-- [Most participants believed oxygen therapy training is necessary, with no significant difference between nurses and physicians](ot-training-perceived-necessary-majority.md)
 - [Training sources differed by profession: nurses reported more school and orientation training; attending physicians more conferences and course programs](ot-training-sources-differ-by-profession.md)
 - [Knowledge of oxygen toxicity was higher among physicians than nurses](oxygen-toxicity-awareness-higher-physicians-than-nurses.md)
 - [Nurses' excellent oxygen-therapy knowledge rose from 5.7% pre-intervention to 34.4% post-intervention after a standardized-protocol training program, in one uncontrolled pre-post study](oxygen-protocol-training-improves-nurse-knowledge.md) — related

@@ -47,4 +47,4 @@ Narrative review attribution: the article reports, citing Fernández et al. (202
 
 ## Related Claims
 - [Average literacy and math achievement are significantly higher in private than public schools, and urban schools outperform rural schools in math](school-type-location-achievement-differences.md) — related
-- [Urban, private, and larger schools tend to have higher SES and higher achievement in the Chinese sample](school-characteristics-ses-achievement-correlates-china.md) — related
+- Urban, private, and larger schools tend to have higher SES and higher achievement in the Chinese sample — related

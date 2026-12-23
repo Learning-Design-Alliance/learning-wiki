@@ -47,5 +47,5 @@ Retrospective single-surgeon series of 50 consecutive robot-assisted sacrocolpop
 
 ## Related Claims
 - [Operative time for robot-assisted sacrocolpopexy decreased significantly across the three learning-curve phases, with the largest drop between the Learning and Proficiency phases](rscp-op-time-decreased-across-phases.md) — possibly the same claim (merge candidate)
-- [Prior studies of the robot-assisted sacrocolpopexy learning curve report considerably higher proficiency case numbers than this study, with heterogeneous analysis methods](rscp-prior-literature-higher-proficiency-numbers.md) — related
-- [No intraoperative or short-term postoperative complications and no conversions to open laparotomy occurred, so CUSUM analysis of complication and conversion rates was not feasible](rscp-no-complications-cusum-not-available.md) — related
+- Prior studies of the robot-assisted sacrocolpopexy learning curve report considerably higher proficiency case numbers than this study, with heterogeneous analysis methods — related
+- No intraoperative or short-term postoperative complications and no conversions to open laparotomy occurred, so CUSUM analysis of complication and conversion rates was not feasible — related

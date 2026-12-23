@@ -47,5 +47,5 @@ Correlation table (Table 4) for the longitudinal study of 747 students; Pearson 
 ## Related Claims
 - [CLIL participation shows no significant effect on primary students' Galician-language subject marks](clil-no-significant-effect-galician-marks.md) — related
 - [CLIL participation shows no significant effect on primary students' Spanish-language subject marks](clil-no-significant-effect-spanish-marks.md) — related
-- [School marks differ significantly across academic years and, for Spanish, across educational levels](time-and-level-effects-on-marks.md) — related
+- School marks differ significantly across academic years and, for Spanish, across educational levels — related
 - [CLIL groups started with higher marks before CLIL introduction, making the later convergence likely coincidental](clil-group-higher-baseline-marks.md) — related

@@ -51,5 +51,5 @@ A cross-sectional survey of 106 students in five online university subjects anal
 - [Online collaborative tools positively and significantly influence student interaction in work groups.](collaborative-tools-boost-group-interaction.md) — related
 - [Student interaction in work groups has a positive and significant influence on intra-group emotional support.](student-interaction-builds-emotional-support.md) — related
 - [Student interaction in work groups has a positive and significant influence on collaborative learning.](student-interaction-drives-collaborative-learning.md) — related
-- [CASTLE's interaction hypothesis states that social processes influence and are influenced by motivational, emotional, and metacognitive processes](social-processes-interact-with-motivational-emotional-metacognitive.md) — a broader claim this one bears on
+- CASTLE's interaction hypothesis states that social processes influence and are influenced by motivational, emotional, and metacognitive processes — a broader claim this one bears on
 - [Social presence influences how social interaction unfolds in online group learning, which in turn affects learning outcomes](social-presence-shapes-online-group-interaction-and-outcomes.md) — a broader claim this one bears on

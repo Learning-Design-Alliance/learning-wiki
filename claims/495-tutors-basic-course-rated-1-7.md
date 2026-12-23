@@ -45,7 +45,7 @@ Quantitative standardized questionnaire evaluation of Module I, the basic course
 
 
 ## Related Claims
-- [The TUM hygiene courses received good to very good student evaluations across four semesters](tum-hygiene-course-evaluations-good.md) — related
-- [Tutors received high ratings across all ten facilitation behaviors (all items above 4.2), with the highest scores for professional preparation and open-ended questioning, and the lowest for fostering an inclusive climate.](pbl-bridge-tutor-facilitation-high-ratings.md) — related
+- The TUM hygiene courses received good to very good student evaluations across four semesters — related
+- Tutors received high ratings across all ten facilitation behaviors (all items above 4.2), with the highest scores for professional preparation and open-ended questioning, and the lowest for fostering an inclusive climate. — related
 - [Participants rated the EBP course highly on materials, methods, relevance, clarity and applicability, with course duration rated lowest](ebp-course-high-satisfaction-ratings.md) — related
 - [An inter-professional near-peer teaching module in which OR technician trainees teach infection prevention to medical students in a simulated OR is feasible with high satisfaction ratings from both student groups](ortt-peer-teaching-ipc-module-feasible.md) — related

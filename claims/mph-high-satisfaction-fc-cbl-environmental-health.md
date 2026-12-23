@@ -52,4 +52,4 @@ Post-course anonymous questionnaire of the 22 experimental-group students (22 of
 - [AI-assisted CBL+FC residents report greater improvements in learning motivation, clinical reasoning, self-directed learning, and perceived course effectiveness](ai-assisted-cbl-fc-higher-satisfaction-motivation.md) — related
 - [After the flipped classroom transition, students submitted significantly more course evaluation comments, and nearly all agreed the course was enjoyable and the format effective](more-scef-comments-and-high-agreement-after-fc.md) — related
 - [Experimental-group students rated classroom satisfaction, content acceptance, examination satisfaction, and method effectiveness higher than control-group students](experimental-group-higher-course-evaluation-ratings.md) — related
-- [Class of 2018 students reported high satisfaction (94.51%) with the OBE-based hybrid teaching model, and 80.22% said it contributed to effective learning](high-satisfaction-hybrid-teaching-2018.md) — related
+- Class of 2018 students reported high satisfaction (94.51%) with the OBE-based hybrid teaching model, and 80.22% said it contributed to effective learning — related

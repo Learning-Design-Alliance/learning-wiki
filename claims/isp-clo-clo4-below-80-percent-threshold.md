@@ -48,6 +48,6 @@ Section 3.3.3 computes ISP-CLO from weighted student grades across exam and non-
 ## Related Claims
 - [ITU-CLO analysis of delivered teaching units identifies CLO4 as underemphasized relative to its intended weight](itu-clo-clo4-underemphasis.md) — related
 - [Under normally distributed marks, CLO attainment is a linear function of questions' average marks and composite student achievement stays constant up to the 70% passing threshold](attainment-linear-achievement-constant-below-threshold.md) — related
-- [CLO attainment metrics computed for a sample course range from about 74% to 88% across six CLOs](sample-course-clo-attainment-values.md) — related
+- CLO attainment metrics computed for a sample course range from about 74% to 88% across six CLOs — related
 - [ITU-PLO indicators show adequate alignment between intended and delivered emphasis across all six PLOs](itu-plo-adequate-alignment-all-plos.md) — related
 - [Applying the weighted CLO–PLO mapping to a worked course example reveals unmapped program outcomes and uncovered course outcomes](weighted-mapping-reveals-unmapped-plos-worked-example.md) — related

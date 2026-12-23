@@ -67,4 +67,4 @@ Descriptive acceptability rating from the same survey, on the 11-item acceptabil
 - [Physicians' psychosocial competencies and personal commitment correlated positively with their frequency of integrating psychosocial care](competencies-commitment-correlate-integration.md) — related
 - [Physicians rated perceived barriers as low overall, with patient-originated barriers most relevant, including patients refusing psycho‐oncological counselling](physicians-patient-originated-referral-barriers.md) — related
 - [Perceived barriers correlated strongly and negatively with acceptance of a standardized distress screening measure](perceived-barriers-negatively-correlate-screening-acceptance.md) — related
-- [Physicians at a comprehensive cancer center report high value, commitment, and efficacy beliefs regarding psycho‐oncology](physicians-high-attitudes-psycho-oncology.md) — related
+- Physicians at a comprehensive cancer center report high value, commitment, and efficacy beliefs regarding psycho‐oncology — related

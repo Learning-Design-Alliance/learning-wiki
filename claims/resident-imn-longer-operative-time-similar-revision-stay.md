@@ -90,12 +90,12 @@ The matched cohort reports "Median postoperative stay was similar between groups
 - [Residents required significantly longer operation and anesthesia times than staff for frame-based biopsies, but not for navigated frameless biopsies](resident-frame-based-biopsy-longer-times.md) — related
 - [Hospitalization time was significantly longer in the staff (non-teaching) group than in the resident (teaching) group](staff-group-longer-hospitalization.md) — related
 - [In an emergency-surgery subgroup, autonomous resident-led cases achieved outcomes comparable to matched consultant-led emergency cases](resident-led-emergency-surgery-comparable-outcomes.md) — related
-- [In exploratory analyses, the only factor significantly associated with prolonged length of stay was the study center](study-center-only-significant-predictor-prolonged-los.md) — related
+- In exploratory analyses, the only factor significantly associated with prolonged length of stay was the study center — related
 - [Trainee-performed laparoscopic pyloromyotomy takes modestly longer than specialist-performed cases (median +5 minutes)](trainee-lp-longer-operative-time.md) — a narrower finding that bears on this claim
 - [Median operative duration of TT cases was 65 minutes, comparable to published attending-supervised and consultant times](tt-operative-duration-65-minutes.md) — related
-- [Operative time was associated with baseline uterus disease, hospital stay over 2 days, endometriosis, and intraoperative complications](operative-time-associated-case-factors.md) — related
+- Operative time was associated with baseline uterus disease, hospital stay over 2 days, endometriosis, and intraoperative complications — related
 - [Trainee operations show longer hospital stay and higher perioperative blood loss than experienced surgeons, while experienced-surgeon patients report more days of painkillers at home](tvt-resource-outcome-differences.md) — related
-- [Extubation in the operating room was significantly higher in the late-experience group, while ICU and hospital stay did not differ](tavr-ar-extubation-in-or-higher-later-group.md) — related
+- Extubation in the operating room was significantly higher in the late-experience group, while ICU and hospital stay did not differ — related
 - [Trainee involvement increased mean operating time by approximately 10 minutes, with the difference confined to easier grade I-II cases](trainee-operating-time-10-minute-increase.md) — related
 - [Resident-performed SILS cholecystectomy achieves operative times similar to resident-performed traditional LC (70.0 vs 66.0 minutes).](resident-sils-operative-time-similar-traditional-lc.md) — related
 - [Residents required equal or longer operative times than attending surgeons, significantly so for BCS with SLNB in the MSL and WGL techniques](resident-longer-operative-times-bcs.md) — related

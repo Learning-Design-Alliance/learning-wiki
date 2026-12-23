@@ -45,4 +45,4 @@ Analysis of initial lesson-sharing reflections and professional development meet
 
 
 ## Related Claims
-- [References to inquiry features outside the NSES framework shifted between survey administrations, with Real-world and Model decreasing markedly and Own increasing moderately](non-nses-inquiry-references-shift.md) — related
+- References to inquiry features outside the NSES framework shifted between survey administrations, with Real-world and Model decreasing markedly and Own increasing moderately — related

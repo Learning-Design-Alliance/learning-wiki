@@ -70,4 +70,4 @@ The authors report in the Discussion that the mediator effect of executive funct
 - [Executive functions partially mediate the relationship between cardiorespiratory fitness and grammar, spelling, and vocabulary grades](ef-mediate-crf-gsv-grades.md) — a narrower finding that bears on this claim
 - [Working memory did not mediate the association between CRF and academic achievement](working-memory-does-not-mediate-crf-achievement.md) — related
 - [Academic achievement was positively correlated with all three executive function domains in both boys and girls](executive-function-categories-higher-academic-grades.md) — related
-- [Cardiorespiratory fitness is positively associated with mathematics grades in children aged 8–12](crf-associated-math-grades-children.md) — related
+- Cardiorespiratory fitness is positively associated with mathematics grades in children aged 8–12 — related

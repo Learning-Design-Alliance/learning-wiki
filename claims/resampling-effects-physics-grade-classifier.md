@@ -68,8 +68,8 @@ Bootstrap random forest analysis replicating minority-class students to balance 
 - [Adjusting the random forest decision threshold raises correct classification of D or F physics outcomes to 46%](decision-threshold-tuning-raises-df-sensitivity.md) — related
 - [Model sensitivity for predicting CDF physics outcomes is about 10% higher for men than for women](gender-sensitivity-gap-cdf-prediction.md) — related
 - [Model performance metrics stabilize once the minority outcome training sample reaches roughly 100 students](minority-sample-size-100-threshold-physics-prediction.md) — related
-- [An optimized random forest classifier for physics grades used a 50% test-train split, no downsampling, and tuned decision thresholds](optimized-rf-classifier-physics-grades.md) — related
-- [An expert dataset of 4803 annotated chest compressions from 10 experts was collected and downsampled to 3434 samples to train the mistake-detection models](cpr-tutor-expert-dataset-4803-ccs.md) — related
+- An optimized random forest classifier for physics grades used a 50% test-train split, no downsampling, and tuned decision thresholds — related
+- An expert dataset of 4803 annotated chest compressions from 10 experts was collected and downsampled to 3434 samples to train the mistake-detection models — related
 - [Hungarian transformer models achieve slightly lower overall score (about 68%) but better minority-class sensitivity than shallow models](transformers-better-minority-class-sensitivity.md) — related
 - [Classification accuracy of the optimized physics-grade model varies across demographic subgroups](subgroup-variation-physics-grade-classification.md) — related
 - [Default random forest settings classify only 16% of DFW students correctly in Sample 1, and tuning the decision threshold raises DFW accuracy to 43%](default-rf-poor-dfw-tuning-raises-43-percent.md) — related

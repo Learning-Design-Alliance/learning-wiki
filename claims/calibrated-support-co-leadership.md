@@ -133,11 +133,11 @@ Contrast finding from the same reflection analysis: when staff assumed too much 
 - [Collaboration and knowledge sharing within and beyond the school foster sustainability of educational innovations](collaboration-knowledge-sharing-sustain-innovations.md) — related
 - [Leaders providing individualized support and facilitation (time, money, resources) enhances sustainability of educational innovations](leader-individualized-support-facilitation-sustainability.md) — related
 - [In the highly open online format, students viewed other teams' work, learned adaptively, chose high-interest customized content, and collaborated in teams](open-online-format-adaptive-collaborative-learning.md) — related
-- [Emerged and distributed leadership appeared alongside assigned leadership, taking the forms of substitution and distribution](emerged-distributed-leadership-substitution-distribution.md) — related
+- Emerged and distributed leadership appeared alongside assigned leadership, taking the forms of substitution and distribution — related
 - [Collaboration between colleges and hospital staff promoted effective training and learning](school-hospital-collaboration-emonc-training.md) — related
 - [JUTLP scholarship shifted from studying students as passive objects of research toward students as active, agentic participants, partners and leaders](jutlp-shift-passive-objects-to-agentic-partners.md) — related
 - [Simulation temporarily reconfigures social and professional roles, enabling junior learners to practice explicit communication, leadership, and collaboration](simulation-social-reconfiguration-collaborative-learning.md) — related
 - [Collaboration among team members and faculty support were the primary enabling factors reported by students](collaboration-faculty-support-enabling-factors.md) — related
-- [Effective educational leadership arises from cultivating ethical dispositions that prioritize the common good, the review reports](ethical-dispositions-leadership-common-good.md) — related
+- Effective educational leadership arises from cultivating ethical dispositions that prioritize the common good, the review reports — related
 - [Collaboration develops through a four-phase process: relationship initiation, partnership consolidation, collaborative implementation, and outcome optimization](four-phase-collaboration-process.md) — related
-- [Professional role complementarity in these partnerships manifests through expertise integration, responsibility distribution, and intervention coordination](role-complementarity-three-dimensions.md) — related
+- Professional role complementarity in these partnerships manifests through expertise integration, responsibility distribution, and intervention coordination — related

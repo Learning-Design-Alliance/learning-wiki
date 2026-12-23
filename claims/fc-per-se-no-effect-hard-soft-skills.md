@@ -46,10 +46,10 @@ Quasi-experiment with 63 third-year Dual Degree IR and BA students split alphabe
 
 ## Related Claims
 - [The only significant canonical correlation between hard and soft skills occurred in the semi-traditional group after the experiment](significant-cca-control-after.md) — related
-- [Baseline academic achievement was homogeneous between the flipped and semi-traditional groups before the experiment](baseline-gpa-homogeneous-groups.md) — related
-- [Self-efficacy correlated with grades in the semi-traditional group before and after the experiment, though canonical correlations were not significant](self-efficacy-grades-control-group.md) — related
-- [Teamwork correlated with grades in the flipped group before the experiment but not after, and never converged in canonical analysis](teamwork-grades-correlation-flipped-group.md) — related
-- [In the flipped group after the experiment, critical thinking correlated with final class grades](critical-thinking-grades-flipped-after.md) — related
-- [In the flipped group after the experiment, perception of learning correlated with final survey scores and final grades](perception-learning-grades-flipped-after.md) — related
+- Baseline academic achievement was homogeneous between the flipped and semi-traditional groups before the experiment — related
+- Self-efficacy correlated with grades in the semi-traditional group before and after the experiment, though canonical correlations were not significant — related
+- Teamwork correlated with grades in the flipped group before the experiment but not after, and never converged in canonical analysis — related
+- In the flipped group after the experiment, critical thinking correlated with final class grades — related
+- In the flipped group after the experiment, perception of learning correlated with final survey scores and final grades — related
 - [Flipped learning reduces but does not eradicate writer's block in ESP business students relative to traditional teaching](flipped-learning-reduces-writers-block-not-eradicated.md) — related
 - [Flipped classroom implementation improves grade 9 students' critical thinking skills relative to traditional instruction](fc-improves-grade9-critical-thinking.md) — reports the opposite

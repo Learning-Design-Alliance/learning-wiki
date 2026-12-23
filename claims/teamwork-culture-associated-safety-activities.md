@@ -46,7 +46,7 @@ Multiple regression (Table 3) of 291 nurses' data: teamwork B = 0.13, β = 0.15,
 
 ## Related Claims
 - [Patient safety activities correlate positively with most culture subdomains and all competency subdomains among clinical nurses](activities-correlations-culture-competency-subdomains.md) — a broader claim this one bears on
-- [Age correlates with patient safety activities but is not a significant regression predictor](age-correlates-not-significant-predictor-activities.md) — related
+- Age correlates with patient safety activities but is not a significant regression predictor — related
 - [Among South Korean clinical nurses, patient safety skills competency shows the strongest positive association with patient safety activities in multiple regression](nurse-safety-skills-strongest-association-activities.md) — related
 - [Patient safety silence is negatively associated with nurses' patient safety activities](patient-safety-silence-negatively-associated-activities.md) — related
 - [Nurses identify staffing levels, leadership support, teamwork, and the adverse event management system as factors influencing patient safety competency](influencing-factors-psychiatric-safety-competency.md) — related

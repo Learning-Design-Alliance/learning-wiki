@@ -47,5 +47,5 @@ Observational regressions in the total MoBa sample showed positive associations 
 ## Related Claims
 - [Sibling similarity in symptoms is modest, with intraclass correlations of 0.07–0.15](modest-sibling-similarity-in-symptoms.md) — related
 - [Within-family (children-of-siblings) analysis shows no significant association between parental symptoms and children's test scores](no-significant-within-family-parental-symptom-effect.md) — a broader claim this one bears on
-- [Associations between parental symptoms measured close to the test are less attenuated than those measured during pregnancy](timing-moderates-attenuation-of-parental-symptom-associations.md) — possibly the same claim (merge candidate)
+- Associations between parental symptoms measured close to the test are less attenuated than those measured during pregnancy — possibly the same claim (merge candidate)
 - [Observational associations between parental symptoms and children's maths and reading scores are small and negative](small-observational-parental-symptom-achievement-associations.md) — related

@@ -68,4 +68,4 @@ Descriptive GPA analysis separated by FTIC and transfer student populations. KS2
 - [FES students have the highest graduation rate, with MES students showing graduation rates close to FES for transfer students](fes-highest-graduation-rate-mes-close-for-transfer.md) — related
 - [Switching from MES to FES is associated with increased GPA for both FTIC and transfer students](switching-mes-to-fes-increases-gpa.md) — related
 - [Switching from FES to PES is associated with increased dropout probability and decreased GPA](switching-fes-to-pes-increases-dropout-decreases-gpa.md) — related
-- [PES students come from families with lower income levels compared to FES and MES students](pes-students-lower-family-income.md) — related
+- PES students come from families with lower income levels compared to FES and MES students — related

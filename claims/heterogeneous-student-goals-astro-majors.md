@@ -46,8 +46,8 @@ Survey finding reported by the committee from departmental responses on student 
 
 
 ## Related Claims
-- [Astrophysics-titled majors require slightly more courses on average than Astronomy-titled majors, but the difference is not significant](astro-vs-astrophysics-course-counts.md) — related
-- [All six Quantum Scholars participants intended to continue into graduate study, while QRX participants' post-program dispositions toward graduate study were more varied and employment-focused](divergent-postprogram-trajectories-graduate-study.md) — related
+- Astrophysics-titled majors require slightly more courses on average than Astronomy-titled majors, but the difference is not significant — related
+- All six Quantum Scholars participants intended to continue into graduate study, while QRX participants' post-program dispositions toward graduate study were more varied and employment-focused — related
 - [Interest formation differs between astrophysics and biomedical physics: astrophysics interest arises from popular culture and coursework, biomedical physics interest from research and practical experiences](astrophysics-versus-biomedical-interest-formation-differences.md) — related
 - [Only differential calculus, integral calculus, introductory mechanics, and introductory E&M are required by all Astronomy/Astrophysics degree programs](shared-requirements-astro-majors-calculus-intro-physics.md) — related
 - [Interns reported enhanced skills toward a STEM career and a majority wanted to pursue particle physics research after their undergraduate degree](internship-enhanced-stem-skills-particle-physics-intent.md) — related

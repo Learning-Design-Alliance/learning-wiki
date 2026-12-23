@@ -46,5 +46,5 @@ Focus-group findings section: 22 of the 25 teachers judged VR effective at remov
 
 ## Related Claims
 - [Thematic analysis identified immersion as the dominant theme, with teachers reporting VR could remove physical barriers and provide authentic practice settings for ML2](vr-themes-immersion-barriers-tours.md) — possibly the same claim (merge candidate)
-- [76% of surveyed ML2 teachers believed VR tools are effective for learning, though only 56% believed so for language learning specifically](ml2-teachers-believe-vr-effective-learning.md) — related
+- 76% of surveyed ML2 teachers believed VR tools are effective for learning, though only 56% believed so for language learning specifically — related
 - [VR/AR implementation challenges fall on three fronts: learner distraction and discomfort, teacher classroom-management and design burdens, and school cost and infrastructure limits](vr-ar-challenges-learners-teachers-schools.md) — reports the opposite

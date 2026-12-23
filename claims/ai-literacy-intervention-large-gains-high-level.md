@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Haytboyeva M 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Haytboyeva M 2026 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` High-level students in the experimental group increased from 8.0% to 34.9% (+26.9 percentage points) while low-level students decreased from 53.8% to 22.1% (−31.7 percentage points). [→ Haytboyeva M 2026](#haytboyeva-m-2026)

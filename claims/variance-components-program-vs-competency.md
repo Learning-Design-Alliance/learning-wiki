@@ -50,5 +50,5 @@ Variance-component analysis using random-effects-only models for physician, prog
 - [Residency program and practice-state prescribing levels are additively associated with early-career antibiotic prescribing](program-and-state-prescribing-additive.md) — related
 - [Graduates of residency programs in the highest unadjusted prescribing quintile prescribe substantially more antibiotics than graduates of lowest-quintile programs](residency-program-quintile-prescribing-differences.md) — related
 - [The competency-rating–prescribing association is consistent across sensitivity analyses using raw ratings, individual domains, imputed counts, and inverse-probability weighting](sensitivity-analyses-competency-prescribing-robust.md) — related
-- [Male sex, non–US medical school graduation, and DO degree are associated with higher adjusted antibiotic prescribing rates](physician-factors-higher-antibiotic-prescribing.md) — related
+- Male sex, non–US medical school graduation, and DO degree are associated with higher adjusted antibiotic prescribing rates — related
 - [Antibiotic prescribing increases with each year since residency graduation despite overall secular declines](prescribing-increases-years-since-graduation.md) — related

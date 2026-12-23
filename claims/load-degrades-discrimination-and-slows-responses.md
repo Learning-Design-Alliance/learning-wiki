@@ -47,7 +47,7 @@ Mixed-effects behavioral analysis with load as fixed factor, subject random, gen
 
 ## Related Claims
 - [N-back response time increases and accuracy decreases with cognitive load, and Posner cue conditions differ in speed and accuracy trade-offs](cognitive-load-dose-response-nback-posner.md) — possibly the same claim (merge candidate)
-- [With increasing n-back task difficulty, reaction times increase and accuracy decreases](nback-difficulty-increases-rt-decreases-accuracy.md) — possibly the same claim (merge candidate)
+- With increasing n-back task difficulty, reaction times increase and accuracy decreases — possibly the same claim (merge candidate)
 - [Ventral striatum activation to correct responses is correlated with discrimination performance in youth](vs-activation-correlated-with-discrimination-performance.md) — related
 - [In youth performing an n-back task without feedback, bilateral ventral striatum activates more strongly to correct than incorrect responses](vs-correct-greater-than-incorrect-nback-youth.md) — related
 - [Ventral striatum response to correct responses scales with working memory load in youth](vs-response-scales-with-working-memory-load.md) — related

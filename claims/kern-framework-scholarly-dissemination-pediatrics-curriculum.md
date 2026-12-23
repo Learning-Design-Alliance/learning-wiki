@@ -47,5 +47,5 @@ Author account of the pediatrics curriculum redesign (Example 3), developed with
 ## Related Claims
 - [Involvement of stakeholders nationally enhanced programme acceptance, clinician buy-in and funding sustainability](stakeholder-involvement-buy-in-sustainability.md) — related
 - [A six-step stakeholder prioritisation process narrowed 370 UKFP competencies to 12 competency areas for a national simulation curriculum](six-step-prioritisation-370-to-12-competencies.md) — related
-- [No themes in the thematic analysis related to the Evaluation and Feedback step of Kern's curriculum design process.](no-themes-evaluation-feedback-step.md) — related
+- No themes in the thematic analysis related to the Evaluation and Feedback step of Kern's curriculum design process. — related
 - [Course-based emphasis on reframing and stakeholder inquiry shifts pre-service teachers toward informed-designer stances](course-emphasis-on-reframing-shifts-teachers-toward-designerly-stances.md) — related

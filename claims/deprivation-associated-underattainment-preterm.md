@@ -60,9 +60,9 @@ Fully adjusted GEE regression models from the same national cohort. The quote re
 - [Numeracy was the consistently weakest domain for children with high-grade IVH throughout school age](high-grade-ivh-numeracy-weakness.md) — related
 - [Sociodemographic factors are more strongly associated with educational attainment than preterm birth status](sociodemographic-factors-outweigh-preterm-status.md) — related
 - [Children with CKD in the lowest global SES quartile are less likely to show average-or-above parent-rated numeracy and literacy performance than those in the highest quartile](lowest-ses-quartile-poorer-numeracy-literacy-ckd.md) — related
-- [Several neonatal and sociodemographic variables show no association with school-age outcomes in this cohort](preterm-null-associations-apgar-income-schooling-ventilation.md) — related
+- Several neonatal and sociodemographic variables show no association with school-age outcomes in this cohort — related
 - [Sociodemographic disadvantage indicators relate to lower Math and Science grades](disadvantage-lower-math-science-grades.md) — related
 - [Being small for gestational age or preterm nearly doubled the risk of not qualifying for upper secondary school among children with CHD without major noncardiac anomalies.](sga-preterm-double-nonqualification-risk-chd.md) — related
-- [The authors attribute the adverse associations of preterm birth with educational and cognitive outcomes partly to incomplete brain maturation at birth, while noting social circumstances and nurturing also play an important role](preterm-outcomes-brain-maturation-interpretation.md) — related
+- The authors attribute the adverse associations of preterm birth with educational and cognitive outcomes partly to incomplete brain maturation at birth, while noting social circumstances and nurturing also play an important role — related
 - [The association between parental separation and lower school performance is independent of socioeconomic background in preterm children](separation-effect-independent-of-socioeconomic-background.md) — related
 - [Free school meal status strongly affects performance but not improvement or response to intervention](ses-affects-performance-not-improvement.md) — related

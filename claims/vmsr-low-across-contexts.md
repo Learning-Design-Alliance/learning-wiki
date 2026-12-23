@@ -48,7 +48,7 @@ Table 5 reports low VMSR percentages across contexts (0–5.9%), described as "v
 
 ## Related Claims
 - [MOR comprised the majority of social MR turns in both less and more successful outcome groups in Finnish senior high school science](mor-majority-finnish-high-school.md) — related
-- [SSMR comprised the majority of social MR turns in both less and more successful outcome groups in Australian university veterinary science and American university engineering contexts](ssmr-majority-university-veterinary-engineering.md) — related
+- SSMR comprised the majority of social MR turns in both less and more successful outcome groups in Australian university veterinary science and American university engineering contexts — related
 - [IMR occurred mainly in less successful outcome groups and was absent or rare in more successful outcome groups](imr-mainly-less-successful-groups.md) — related
 - [In the engineering context, SSMR focus showed an opposite pattern to veterinary science: the less successful group had proportionally more SSMR-High than the more successful group](opposite-ssmr-foci-engineering.md) — related
 - [MR of less successful outcome groups focused more on low-level cognitive activity in Finnish high school and Australian veterinary contexts](low-focus-mr-less-successful-two-contexts.md) — related

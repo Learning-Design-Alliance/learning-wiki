@@ -49,7 +49,7 @@ LASSO predictive analysis of grade prediction across all 116 large courses, supp
 
 ## Related Claims
 - [Gateway first-year STEM lecture courses show grade penalties averaging -0.41 and gendered performance differences averaging -0.18, roughly 10% of course point totals](gateway-stem-gpd-ten-percent.md) — related
-- [Gender significantly predicts academic performance: boys score higher on cognitive aptitudes, girls higher on emotional aptitudes and GPA at all three timepoints, and gender explains 8.85% of T3 GPA variance](gender-differences-aptitudes-and-gpa.md) — related
+- Gender significantly predicts academic performance: boys score higher on cognitive aptitudes, girls higher on emotional aptitudes and GPA at all three timepoints, and gender explains 8.85% of T3 GPA variance — related
 - [Large introductory STEM lecture courses impose significant grade penalties on all students, averaging -0.22 letter grades](stem-lectures-impose-grade-penalties.md) — related
 - [Systematic racial, ethnic and gender differences in grades persist among students with the same test scores, attendance, courses and teachers](race-gender-grade-differences-persist.md) — related
 - [Significant gendered performance differences favoring male students are ubiquitous in large introductory STEM lecture courses](gpd-ubiquitous-stem-lectures.md) — related

@@ -45,7 +45,7 @@ Survey comparison item from the N=247 perception questionnaire. The table prints
 
 
 ## Related Claims
-- [Students held very positive perceptions of the remote database escape room, with 97.6% recommending it and 95.6% wanting similar activities in other courses](remote-escape-room-positive-perceptions.md) — related
+- Students held very positive perceptions of the remote database escape room, with 97.6% recommending it and 95.6% wanting similar activities in other courses — related
 - [Students rated the interdisciplinary escape room positively, with the highest ratings for recommendation to peers, fun, relevance, and learning atmosphere](escape-room-student-satisfaction.md) — related
 - [Students most frequently named collaborative teamwork as the best aspect of escape room teaching, and suggested more briefing, smaller groups and more playing time](escape-room-teamwork-best-aspect.md) — related
 - [Remote educational escape rooms appear effective for learning databases, but a recent meta-analysis found remote escape rooms less effective than face-to-face ones, and comparison to other remote activities remains untested](remote-escape-rooms-effectiveness-open-questions.md) — related

@@ -45,7 +45,7 @@ Baseline comparability check using previous formative assessment scores in the q
 
 
 ## Related Claims
-- [Baseline academic achievement was homogeneous between the flipped and semi-traditional groups before the experiment](baseline-gpa-homogeneous-groups.md) — related
+- Baseline academic achievement was homogeneous between the flipped and semi-traditional groups before the experiment — related
 - [Before the intervention, the experimental and control groups were statistically equivalent in entering cumulative GPA](equivalent-entering-gpa-blended-flipped-quasi-experiment.md) — related
 - [Student-generated flip flashcards were valued as a self-paced revision aid despite lower post-test scores, and learners saw the two methods as complementary](flashcards-valued-revision-aid-complementary.md) — related
 - [Jigsaw learning produced significantly higher immediate total post-test scores than student-generated flip flashcard learning among Phase I MBBS students](jigsaw-beats-student-flashcards-immediate-posttest-mbbs.md) — related

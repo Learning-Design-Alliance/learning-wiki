@@ -46,7 +46,7 @@ Theoretical argument in the introduction, not a tested result. The authors state
 
 
 ## Related Claims
-- [The authors expect VER groups to develop richer mental models, produce higher quality feedback and show increased complex skill performance, to be tested in four Dutch classrooms](ver-expected-gains-to-be-tested-in-classrooms.md) — related
+- The authors expect VER groups to develop richer mental models, produce higher quality feedback and show increased complex skill performance, to be tested in four Dutch classrooms — related
 - [Pairing Contextual Encounters With Explicit Instruction Produces Stronger Vocabulary Outcomes Than Either Alone](pairing-contextual-encounters-with-explicit-instruction-produces-stronger-vocabulary-outcomes-than-either-alone.md) — a broader claim this one bears on
 - [Students perceived peer group feedback as contextually rich but sometimes subjective, and ChatGPT-4o feedback as more objective and well structured but occasionally lacking contextual sensitivity](student-perceptions-human-contextual-ai-objective-structured.md) — related
 - [Allowing procedural constructs (branches, rules, loops, recursion) in an authoring tool dramatically raises authoring complexity and demands debugging support](procedural-authoring-constructs-raise-complexity.md) — related

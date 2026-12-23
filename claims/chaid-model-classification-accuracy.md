@@ -46,7 +46,7 @@ Performance evaluation of the CHAID classification tree on the survey data, with
 
 
 ## Related Claims
-- [61% of the sampled young people experience a sense of risk linked to internet use](majority-perceive-online-risk.md) — related
+- 61% of the sampled young people experience a sense of risk linked to internet use — related
 - [Feeling isolated when not online is the strongest predictor of a sense of online risk in the CHAID tree](isolation-strongest-chaid-predictor-of-risk-perception.md) — related
 - [Gender, TikTok, videogames, pornography and distraction from study time significantly predict sense of online risk](gender-tiktok-videogames-pornography-distraction-predict-risk-perception.md) — related
 - [Young people who feel isolated when not online are the ones that do not experience a sense of online risk](isolation-when-offline-predicts-no-perceived-online-risk.md) — related

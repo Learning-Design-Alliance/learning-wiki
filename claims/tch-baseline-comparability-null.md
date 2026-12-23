@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Long Y 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Mann–Whitney U tests found no significant pre-test differences between groups at the overall level or any of the seven cognitive levels (all p > 0.05); equivalence beyond non-significance was not tested. [→ Long Y 2026](#long-y-2026)

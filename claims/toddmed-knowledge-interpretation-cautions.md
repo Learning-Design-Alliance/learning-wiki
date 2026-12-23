@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Merve Oral 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q1 i?` The KR-20 coefficients (0.41 pretest, 0.31 posttest) indicated low internal consistency, and the single-group design and high baseline limit causal interpretation. [→ Merve Oral 2026](#merve-oral-2026)

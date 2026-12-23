@@ -45,10 +45,10 @@ Qualitative content analysis of the main 1 questionnaire, in which 56 participan
 
 
 ## Related Claims
-- [Experts most strongly agree that QT relevance for industry will increase significantly and that special educational programs for the quantum workforce are necessary](experts-agree-qt-industry-relevance-and-education-programs.md) — related
+- Experts most strongly agree that QT relevance for industry will increase significantly and that special educational programs for the quantum workforce are necessary — related
 - [A majority of experts prefer a nearly equal distribution of quantum education across the four QT application areas, with any stronger focus on quantum computing](preferred-curriculum-distribution-qt-education.md) — related
 - [Competence responses show a strong focus on quantum computing, with more than twice as many application answers as the other three QT areas combined](quantum-computing-focus-in-competence-responses.md) — a narrower finding that bears on this claim
 - [The article's analysis of a survey of 57 quantum companies finds employer-required skills cluster into three correlated subsets, with the largest (subset A) helping identify a potential quantum engineering curriculum.](quantum-industry-survey-three-skill-subsets.md) — related
-- [Quantum companies report difficulty hiring quantum information theorists with application understanding (33%), engineers with analog electronics experience (29%), and experienced senior-level employees (19%)](quantum-workforce-hiring-gaps.md) — related
+- Quantum companies report difficulty hiring quantum information theorists with application understanding (33%), engineers with analog electronics experience (29%), and experienced senior-level employees (19%) — related
 - [A mismatch exists between higher education's response to quantum workforce demand and what industry requests: only 14% of companies mentioned master's degrees while many institutions are considering them, and 52% requested short on-demand courses](masters-degree-vs-industry-short-course-demand.md) — related
-- [In PED, APT output divides equally between theoretical (TAPT) and practical (PAPT) work](apt-equal-split-tapt-papt-ped.md) — related
+- In PED, APT output divides equally between theoretical (TAPT) and practical (PAPT) work — related

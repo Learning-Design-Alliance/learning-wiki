@@ -46,11 +46,11 @@ Authors' stated limitations section of the quasi-experimental study. The article
 
 ## Related Claims
 - [Nursing students taught MSE via SPSP embedded with lecture achieved significantly higher overall post-test cognition than controls](spsp-lecture-higher-overall-mse-cognition.md) — related
-- [The curriculum's generalizability is limited by a single-institution convenience sample and reliance on self-efficacy measures](otolaryngology-simulation-self-efficacy-study-limitations.md) — related
-- [Findings are limited to a single-site business school sample, and generalizability across educational systems remains untested](single-site-limitation-mindset-trajectory-findings.md) — related
+- The curriculum's generalizability is limited by a single-institution convenience sample and reliance on self-efficacy measures — related
+- Findings are limited to a single-site business school sample, and generalizability across educational systems remains untested — related
 - [The study cannot attribute the observed gains to any single component of the combined intervention, and its evidence is limited by small sample, short duration and possible assessor bias](combined-intervention-confounding-limitations-ultrasound-study.md) — related
 - [None of the WWC-standards-meeting studies of Tier 2 literacy interventions were conducted in CNMI or other Pacific islands, limiting generalizability](no-tier2-literacy-studies-conducted-in-cnmi.md) — related
 - [The MSE implementation domain showed the largest post-test advantage for the SPSP group](spsp-implementation-domain-posttest-advantage.md) — related
 - [The MSE content domain was significantly higher at post-test in the intervention group, while the concepts domain was not](spsp-content-domain-significant-concepts-not.md) — related
-- [Generalizability of the blended teaching effects is limited to a single-university nursing context](blended-teaching-single-university-generalizability-limit.md) — related
-- [The picture book intervention's long-term stability and generality are unestablished: regional convenience sample, no active control, and uncontrolled confounders](picture-book-intervention-evidence-limits.md) — related
+- Generalizability of the blended teaching effects is limited to a single-university nursing context — related
+- The picture book intervention's long-term stability and generality are unestablished: regional convenience sample, no active control, and uncontrolled confounders — related

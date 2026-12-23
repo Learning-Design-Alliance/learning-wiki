@@ -65,6 +65,6 @@ Cohort comparison of anatomy sub-scores from USMLE Step 1, calculated as standar
 
 ## Related Claims
 - [Overall cumulative final exam scores showed no significant difference before versus after implementing the story](final-exam-overall-no-significant-difference.md) — related
-- [In hierarchical regression for PBPM students, PBPM program GPA explained an additional 7% of variance in USMLE Step 1 performance beyond BCPM GPA and MCAT, for 27% total](pbpm-gpa-predicts-usmle-step1-performance.md) — related
+- In hierarchical regression for PBPM students, PBPM program GPA explained an additional 7% of variance in USMLE Step 1 performance beyond BCPM GPA and MCAT, for 27% total — related
 - [Student course evaluations decreased in the first iteration of the compressed course and then increased substantially in the second iteration, slightly surpassing pre-reform ratings](evaluations-dipped-then-rebounded-second-iteration.md) — related
 - [Scores on two functional-knowledge final exam questions were significantly higher after the story, but a multipart ATP question showed no significant change](functional-knowledge-exam-questions-mixed.md) — related

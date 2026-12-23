@@ -48,4 +48,4 @@ The Discussion section, citing Martinchuk (2019b), describes the pull-out model 
 ## Related Claims
 - [Peers hold the most negative automatic judgments about children displaying hyperactive/impulsive behaviors, and the ADHD label itself evokes social devaluation](peer-stigma-hyperactive-behaviors-and-adhd-label.md) — related
 - [The four Power4Kids interventions delivered about 100 hours of pull-out instruction in small groups of three students over one school year](power4kids-100-hours-small-group-pullout-instruction.md) — related
-- [Teachers and students in elementary resource rooms remained on task during reading instruction, with overall student engagement averaging 2.76 on a 3-point scale](resource-room-reading-instruction-on-task-engagement.md) — related
+- Teachers and students in elementary resource rooms remained on task during reading instruction, with overall student engagement averaging 2.76 on a 3-point scale — related

@@ -46,4 +46,4 @@ Correlational finding from the ambulatory assessment study of Grade 3 and 4 stud
 
 ## Related Claims
 - [More variable WM performance at all timescales is related to lower school achievement](wm-variability-lower-school-achievement.md) — related
-- [Synchronous observed-variable correlations between WMC and intelligence are modest (r = 0.17 to 0.40), lower than latent-variable correlations](wmc-iq-observed-correlations-modest.md) — related
+- Synchronous observed-variable correlations between WMC and intelligence are modest (r = 0.17 to 0.40), lower than latent-variable correlations — related

@@ -45,5 +45,5 @@ The author's account of extending the show beyond classical physics in 2004, whe
 
 
 ## Related Claims
-- [Local high schools independently adopted the student-performed physics show format for fellow students and parents](high-school-physics-show-adoption.md) — related
+- Local high schools independently adopted the student-performed physics show format for fellow students and parents — related
 - [By 2019 International Masterclasses involved over 10,000 high school students in 332 masterclasses at 239 institutions measuring authentic data from six experiments](imc-2019-scale-10000-students-332-masterclasses.md) — related

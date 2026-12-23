@@ -47,5 +47,5 @@ Results of the questionnaire survey of UK medical school curriculum directors sh
 ## Related Claims
 - [Only 15 of responding UK medical schools teach the current Chief Medical Officer guidance for physical activity](only-15-uk-medical-schools-teach-cmo-pa-guidance.md) — related
 - [UK medical schools devote on average only 4.2 hours to physical activity teaching across the entire curriculum, negligible compared with 109 hours for pharmacology](pa-teaching-4-2-hours-vs-109-pharmacology.md) — related
-- [The modules containing physical activity teaching vary greatly between UK medical schools](pa-teaching-modules-vary-greatly-between-schools.md) — related
+- The modules containing physical activity teaching vary greatly between UK medical schools — related
 - [Integrated curricula make physical activity teaching difficult to quantify, though some integrated schools can provide detailed breakdowns](integrated-curricula-pa-teaching-hard-to-quantify.md) — related

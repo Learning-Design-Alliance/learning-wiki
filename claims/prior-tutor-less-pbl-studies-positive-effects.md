@@ -48,4 +48,4 @@ Narrative background attribution: the article reports, citing Kaliyadan et al. (
 - [Tutorial group size moderates SDL gains in PBL: small and medium groups gained SDL, large groups declined](tutorial-group-size-moderates-sdl.md) — related
 - [Students were initially hesitant about student-led interactive sessions, with tutorial attendance 5% lower than traditional lecture delivery before engagement rose](initial-student-hesitancy-pbl-sessions.md) — related
 - Students perceived PBL as providing significant benefits to presentation skills, teamwork, leadership and ability to use IT — related
-- [Prior PBL meta-analyses attempting to go beyond medical education found only one study in economics and could not explain large portions of variance](prior-pbl-meta-analyses-limited-beyond-medical-education.md) — related
+- Prior PBL meta-analyses attempting to go beyond medical education found only one study in economics and could not explain large portions of variance — related

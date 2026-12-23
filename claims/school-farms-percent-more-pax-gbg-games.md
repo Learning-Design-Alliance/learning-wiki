@@ -45,4 +45,4 @@ Regression models predicting weekly PAX GBG games played included school-level c
 ## Related Claims
 - [Teachers' occupational health shows no main-effect association with implementation dosage or quality](no-main-effects-occupational-health-implementation.md) — related
 - [Disruptive behavior and FSM eligibility predict intervention compliance in the Good Behavior Game trial](disruptive-behavior-fsm-predict-gbg-compliance.md) — related
-- [Approximately 57% of California students experiencing homelessness are enrolled in schools where more than 80% of students are eligible for free or reduced-price meals, compared with 34% of all students](homeless-students-concentrated-high-poverty-schools.md) — related
+- Approximately 57% of California students experiencing homelessness are enrolled in schools where more than 80% of students are eligible for free or reduced-price meals, compared with 34% of all students — related

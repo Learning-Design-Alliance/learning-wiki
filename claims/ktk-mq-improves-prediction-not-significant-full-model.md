@@ -45,7 +45,7 @@ Hierarchical regression block comparison in the Results section; the change stat
 
 
 ## Related Claims
-- [Body mass index was negatively associated with GPA scores in children](bmi-negatively-associated-gpa.md) — related
+- Body mass index was negatively associated with GPA scores in children — related
 - [Adding physical fitness measures did not significantly enhance GPA prediction beyond motor competence, age, and BMI](fitness-block-did-not-enhance-gpa-prediction.md) — related
 - [GPA correlates positively and significantly with almost all motor competence and physical fitness measures but negatively with BMI in young school-aged children](gpa-correlates-positively-motor-competence-fitness-negatively-bmi.md) — related
 - [Students with good school achievement showed higher balance, lower limb coordination, and global physical fitness than insufficient achievers](good-achievement-higher-motor-fitness-scores.md) — related

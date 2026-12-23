@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Meng Sheng 2026: groups were assigned but students were analysed as independent · Meng Sheng 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` Post-intervention clinical reasoning rubric scores differed significantly across groups on overall clinical reasoning, logical construction, knowledge structure, and application transfer, with omnibus effect sizes up to ω²=0.117 and η²=0.098. [→ Meng Sheng 2026](#meng-sheng-2026)

@@ -51,7 +51,7 @@ Focus group interview one week after the survey with seven volunteers (three fem
 - [Four EFL learners interviewed about synchronous online forum discussion described seven themes: positive feelings, motivation, interaction, writing-skill gains and autonomy, alongside practical challenges and a cultural issue](ofd-learner-perceptions-seven-themes.md) — related
 - [High school students report they learn best through interactive, hands-on projects, real-world applications, and discussions rather than lectures, note-taking, and worksheets](students-report-hands-on-learning-most-effective.md) — related
 - [Preclinical medical students responded positively to case-based flipped learning with illness script worksheets, rating it effective for clinical reasoning development](preclinical-students-positive-response-flipped-clinical-reasoning.md) — related
-- [Professors rated the flipped clinical reasoning course positively, with a mean of 3.43 out of 4](professors-positive-response-flipped-clinical-reasoning.md) — related
+- Professors rated the flipped clinical reasoning course positively, with a mean of 3.43 out of 4 — related
 - [Focus group discussion of ForPEC yielded comments categorized as completeness, practicality and usefulness](forpec-focus-group-completeness-practicality-usefulness.md) — related
 - [Students cite research skill development, collaboration skills, active learning, and increased motivation as the most beneficial aspects of the PBL-based CRE](cre-open-ended-benefits.md) — related
 - [Time constraints and intra-group conflicts were the major hindering factors reported in the collaborative writing activity](time-conflicts-hindered-collaborative-protocol-writing.md) — related

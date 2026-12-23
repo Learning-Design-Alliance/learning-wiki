@@ -46,6 +46,6 @@ Chi-squared test relating stage allocation to representational-level allocation 
 
 ## Related Claims
 - [Some children show multiple co-existing representational levels and within-domain inconsistency in applying the -ed rule](multiple-representations-within-domain-inconsistency.md) — related
-- [Children's spelling justifications can be coded into RR-model representational levels, with E1 splitting into phonological (E1A) and morphological (E1B) sub-levels](rr-levels-e1a-e1b-spelling-justifications.md) — related
+- Children's spelling justifications can be coded into RR-model representational levels, with E1 splitting into phonological (E1A) and morphological (E1B) sub-levels — related
 - [Spelling accuracy increases across Nunes et al. stages, with main steps from stage 1 to 2 and stage 3 to 5](spelling-accuracy-increases-across-stages.md) — related
 - [Spelling production and recognition accuracy both increase as representational explicitness increases from E1A to E3](accuracy-increases-with-representational-explicitness.md) — related

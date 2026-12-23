@@ -86,7 +86,7 @@ Affect scoring of reflection prompt 5 (how thinking changed about undergraduate 
 - [Most students in CURE laboratory sections met course learning objectives for experimental design and statistical reasoning on lab reports and exams](cure-lab-report-exam-proficiency.md) — related
 - [Only CURE students showed progress in views of science as creative and process based](cure-only-gains-creative-process-views-nature-of-science.md) — related
 - [Some CURE students experience the discovery nature of CUREs as a struggle that undermines their sense of scientific capability](some-cure-students-struggle-with-discovery-uncertainty.md) — related
-- [Open-ended exit-survey responses show students experienced the one-semester course as an authentic research experience, dominated by thinking and working like a scientist](phage-discovery-authentic-experience-qualitative.md) — related
+- Open-ended exit-survey responses show students experienced the one-semester course as an authentic research experience, dominated by thinking and working like a scientist — related
 - [The LCAS discovery and relevance scale differentiates CURE students from traditional lab students with a medium-large effect](lcas-discovery-relevance-differentiates-cures.md) — related
 - [CURE students report stronger project ownership than students in traditional lab courses or research internships](cure-project-ownership-stronger-than-lab-internship.md) — related
 - [The LCAS iteration scale differentiates CURE students from traditional lab students with a medium effect](lcas-iteration-differentiates-cures.md) — related

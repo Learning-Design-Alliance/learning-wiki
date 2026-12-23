@@ -45,6 +45,6 @@ Research-gap synthesis (Table 6) of the 37 primary studies. The review identifie
 
 
 ## Related Claims
-- [Teacher-AI co-design research is concentrated in teacher education and higher education, while secondary and primary education settings remain relatively underdeveloped](k12-underrepresented-teacher-ai-codesign-research.md) — related
-- [AI-motivation research is geographically and educationally concentrated: over half of reviewed studies were conducted in China and most in higher education](ai-motivation-research-china-higher-ed-concentration.md) — related
+- Teacher-AI co-design research is concentrated in teacher education and higher education, while secondary and primary education settings remain relatively underdeveloped — related
+- AI-motivation research is geographically and educationally concentrated: over half of reviewed studies were conducted in China and most in higher education — related
 - [The HTC Vive head-mounted devices were mostly used to conduct the experiments](htc-vive-most-used-device.md) — related

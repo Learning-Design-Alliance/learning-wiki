@@ -64,7 +64,7 @@ The same year-wise analysis for the second software year shows female students s
 
 
 ## Related Claims
-- [Within each software-intervention year, the number of students achieving good grades was significantly higher than the number achieving average grades](good-grades-outnumber-average-within-software-years.md) — related
+- Within each software-intervention year, the number of students achieving good grades was significantly higher than the number achieving average grades — related
 - Female students score significantly higher than male counterparts in the experiment group, but show no differential experiment-class gains in regression — related
 - [Gender differences in learning success differ by method: favoring females in Laban Section III and males throughout the traditional group](gender-differences-by-method.md) — related
 - Female groups performed better than male groups when using the AR platform, reversing the gender pattern seen in the print-manual treatment — related

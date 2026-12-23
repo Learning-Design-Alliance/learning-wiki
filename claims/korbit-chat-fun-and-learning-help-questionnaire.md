@@ -48,6 +48,6 @@ Post-use questionnaire in the A/B study: '85.31% of students reported that they 
 - [Full Korbit ITS yielded higher returning-student and referral percentages than the xMOOC-like reduced ITS](korbit-full-its-returning-and-referral-rates-vs-xmooc-its.md) — related
 - Students in the experimental group reported that Kahoot quizzes helped, were fun, and left them feeling positive about exam preparation — related
 - [Students reported that ABSL activities helped them understand subjects better, learn permanently, become more active, and increased their interest and attitudes towards social studies](absl-student-views-positive-outcomes.md) — related
-- [Most experimental-group students liked the blended design and found it fun, but minorities reported virtual simulation training and the PAL app were not helpful](positive-student-attitudes-smart-classroom-design.md) — related
+- Most experimental-group students liked the blended design and found it fun, but minorities reported virtual simulation training and the PAL app were not helpful — related
 - [Students most often attributed OrCheTaboo's contribution to retention in learning, followed by fun learning, association between concepts, and increased motivation](orchetaboo-perceived-contribution-categories.md) — related
 - [Full Korbit ITS increased time spent learning relative to an xMOOC-like reduced ITS in a randomized A/B test](korbit-full-its-time-on-task-vs-xmooc-its.md) — related

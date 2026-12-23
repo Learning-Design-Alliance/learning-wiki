@@ -49,4 +49,4 @@ Pre/post questionnaire ratings from the exploratory study of 39 prospective phys
 - [Prospective physics teachers recognized ChatGPT’s failure to use measurable operational verbs in learning goals, but 38 of 39 missed its lack of context orientation](students-detect-operational-verbs-not-missing-context.md) — related
 - [Using the given criteria, students identified deficiencies in ChatGPT’s answers on clarity, correctness, appropriateness, and precision for a grade-7 energy-and-power task](criteria-reveal-chatgpt-didactic-deficiencies.md) — related
 - [Students with positive prior ChatGPT experience showed confirmation bias, maintaining or improving quality ratings despite recognizing deficiencies](confirmation-bias-in-chatgpt-evaluation.md) — related
-- [Three perspectives on further ChatGPT use emerged: extreme negative, extreme positive, and balanced](three-perspectives-future-chatgpt-use.md) — related
+- Three perspectives on further ChatGPT use emerged: extreme negative, extreme positive, and balanced — related

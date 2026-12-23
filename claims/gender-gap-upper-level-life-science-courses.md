@@ -47,9 +47,9 @@ HLM analysis of 12 courses found Gender significant in 8 of 12 courses; the conc
 ## Related Claims
 - [Ethnicity and enrollment in Honors College or the science residential college show no significant predictive ability for upper-level course grades](ethnicity-honors-no-predictive-ability.md) — related
 - [For the second course in a series, the first course's grade is often the best predictor, and prior-series grades appear to absorb the gender gap](first-course-grade-predicts-second-course.md) — reports the opposite
-- [Student personal and educational characteristics (gender, age, grade, GPA, courses taken, SAE type) were descriptively profiled for the 102 participants in the two groups](participant-characteristics-oklahoma-animal-science-students.md) — related
+- Student personal and educational characteristics (gender, age, grade, GPA, courses taken, SAE type) were descriptively profiled for the 102 participants in the two groups — related
 - [Class schedule, gender, and prior achievement moderated outcomes: TTH sections and higher high school GPA predicted better results, with gender effects differing by measure](schedule-gpa-gender-moderators-college-algebra.md) — related
-- [Preliminary course data showed a higher proportion of female students earning A+ grades than male students](preliminary-a-plus-proportion-sex-gap.md) — related
+- Preliminary course data showed a higher proportion of female students earning A+ grades than male students — related
 - [Change in anxiety across the semester is negatively correlated with course grade and GPA for male students but not female students](anxiety-change-performance-correlation-males.md) — related
 - [Female physiotherapy students achieve higher GPAs than male students](female-students-higher-gpa-physiotherapy.md) — related
 - [Systematic racial, ethnic and gender differences in grades persist among students with the same test scores, attendance, courses and teachers](race-gender-grade-differences-persist.md) — reports the opposite

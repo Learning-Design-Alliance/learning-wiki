@@ -77,9 +77,9 @@ Comparison of means across clusters of NFPA responses; the third group "evaluate
 
 
 ## Related Claims
-- [The third cluster differentiates a digital-resources sub-group from an other-teaching-resources sub-group](third-cluster-digital-vs-traditional-subgroups.md) — a narrower finding that bears on this claim
+- The third cluster differentiates a digital-resources sub-group from an other-teaching-resources sub-group — a narrower finding that bears on this claim
 - [Hierarchical clustering of CDM attainment probabilities identifies five learner groups with distinct patterns of professional standards attainment](five-learner-profiles-standards-attainment.md) — related
 - [Latent profile analysis of pre-service teachers' CT skills identifies three profiles (Novice, Developing, Proficient), revealing heterogeneous, non-linear skill acquisition](three-ct-profiles-preservice-teachers-lpa.md) — related
 - [Cluster analysis of student-AI dialogue identifies three distinct collaboration profiles: Delegated Reasoning, Concerted Interpretation, and Delegated Elaboration](three-human-ai-cps-profiles-dr-ci-de.md) — related
 - [Three distinct learner profiles emerge from function art activities: Repetitivists, Simplists, and Multifunctionists](function-art-three-learner-profiles.md) — related
-- [Assisted clustering grouped the professors into three clusters strongly influenced by the pedagogical factor](utm-three-teacher-clusters-dtc.md) — related
+- Assisted clustering grouped the professors into three clusters strongly influenced by the pedagogical factor — related

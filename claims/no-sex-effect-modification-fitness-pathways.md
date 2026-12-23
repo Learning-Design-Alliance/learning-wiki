@@ -51,6 +51,6 @@ Interaction test within the overall mediation analysis of the 1084-pupil cohort;
 - [A direct effect of physical fitness on post-compulsory education commencement not involving academic achievement could not be established](no-established-direct-effect-fitness-commencement.md) — related
 - [Stratified analyses show a significant total effect for girls (OR 2.30) but not boys (OR 1.64), with indirect effects for both sexes](sex-stratified-mediation-fitness-commencement.md) — reports the opposite
 - [Girls had lower physical fitness but higher academic achievement than boys in the cohort](sex-differences-fitness-achievement-bivariate.md) — related
-- [Boys show greater fitness and physical activity than girls, but academic achievement does not differ by sex in this sample](sex-differences-fitness-activity-not-achievement.md) — related
+- Boys show greater fitness and physical activity than girls, but academic achievement does not differ by sex in this sample — related
 - [Higher physical fitness is associated with increased odds of commencing post-compulsory education (total-effect OR 1.87 per 10 VO2max units)](physical-fitness-total-effect-post-compulsory-commencement.md) — related
 - [Gender-by-mobile-use interaction on physical fitness: gender differences vanish in the high-use group](gender-fitness-differences-vanish-high-mobile-use.md) — reports the opposite

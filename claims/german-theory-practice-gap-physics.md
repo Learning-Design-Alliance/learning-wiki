@@ -45,6 +45,6 @@ The chapter cites correlational findings (e.g., Cauet et al., 2015) as evidence 
 
 
 ## Related Claims
-- [85% of German physics teachers participated in at least one professional development program within two years, but non-participants report organizational barriers and disappointing experiences](german-pd-participation-and-barriers.md) — related
-- [Nearly half of new German physics teachers entered via alternative pathways between 2002 and 2008, and roughly 6.5% of teachers teach physics out of field](german-alternative-entry-and-out-of-field-teaching.md) — related
+- 85% of German physics teachers participated in at least one professional development program within two years, but non-participants report organizational barriers and disappointing experiences — related
+- Nearly half of new German physics teachers entered via alternative pathways between 2002 and 2008, and roughly 6.5% of teachers teach physics out of field — related
 - [Reported teacher self-efficacy for teaching autistic children differs across countries, with relatively high levels in Ireland and the opposite conclusion for German teachers](country-differences-teacher-self-efficacy-autistic-children.md) — related

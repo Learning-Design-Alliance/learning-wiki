@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ahsen Demirhan Kayacık 2026: the intervention came bundled with another change · Ahsen Demirhan Kayacık 2026 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` In the PROCESS Model 4 parallel mediation analysis, the indirect effect through self-efficacy was significant (0.269, bootstrap CI [0.025, 0.676]) while the indirect effect through self-regulated learning was not (-0.031, CI [-0.238, 0.194]). [→ Ahsen Demirhan Kayacık 2026](#ahsen-demirhan-kayack-2026)

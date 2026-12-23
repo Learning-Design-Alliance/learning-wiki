@@ -45,6 +45,6 @@ Theoretical argument in the commentary: pace presupposes a beginning and end poi
 
 
 ## Related Claims
-- [Critical ed-tech researchers argue personalised learning justifies a neoliberal agenda shifting education resources to IT corporations](critical-tradition-neoliberal-personalisation.md) — related
+- Critical ed-tech researchers argue personalised learning justifies a neoliberal agenda shifting education resources to IT corporations — related
 - [The ISEE Assessment finds that meritocracy as the great equalizer perpetuates educational, social and economic exclusion and proposes shifting from static merit-based assessment to potentiality](meritocracy-creates-hereditary-meritocracy-exclusion.md) — related
 - [The commentary argues personalised learning circumvents rather than saves teacher work, relocating responsibility to individual learners](personalisation-circumvents-teacher-role.md) — possibly the same claim (merge candidate)

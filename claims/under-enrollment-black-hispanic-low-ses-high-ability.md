@@ -66,5 +66,5 @@ Descriptive enrollment analysis among medium-ability students (prior ELA achieve
 
 ## Related Claims
 - [Enrollment in intensified ELA rises sharply with prior achievement, and higher-SES students are more likely to enroll at nearly every achievement level](enrollment-rises-sharply-prior-achievement-ses-gap.md) — a broader claim this one bears on
-- [Senior-year advanced coursework is unevenly distributed by race/ethnicity among CPS graduates](cps-senior-year-coursework-racial-gaps.md) — related
+- Senior-year advanced coursework is unevenly distributed by race/ethnicity among CPS graduates — related
 - [Enrolling in opt-in intensified middle-school ELA coursework is associated with a modest positive effect on end-of-year ELA achievement of approximately 0.06-0.09 standard deviations](intensified-ela-enrollment-006-009-sd-ela-gain.md) — related

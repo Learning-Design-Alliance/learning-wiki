@@ -49,5 +49,5 @@ Within-group improvement after four forty-minute courses (two per week) on a lap
 - [Multidirectional stitching training improves accuracy of needle entry and exit compared with traditional instruction](multidirectional-stitching-needle-accuracy.md) — related
 - [Multidirectional stitching training causes less suture-tissue damage compared with traditional instruction](multidirectional-stitching-tissue-integrity.md) — related
 - [Multidirectional stitching training shortens laparoscopic suturing time compared with traditional instruction in junior residents](multidirectional-stitching-faster-suturing.md) — related
-- [Both experimental and control groups improved significantly from pretest to posttest over the four-month period](both-groups-significant-pretest-posttest-gains.md) — possibly the same claim (merge candidate)
+- Both experimental and control groups improved significantly from pretest to posttest over the four-month period — possibly the same claim (merge candidate)
 - [Both blended and traditionally trained teacher groups improved significantly on all four TPACK-based ICT knowledge dimensions from pretest to posttest](both-groups-pre-post-tpack-gains.md) — related

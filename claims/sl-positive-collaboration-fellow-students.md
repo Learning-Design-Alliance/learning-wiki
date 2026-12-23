@@ -49,5 +49,5 @@ Qualitative thematic analysis of the Register of Student Reflections of master's
 - [Service learning had a limited influence on PETE students' subjective happiness, with significant improvement only on the item comparing happiness with peers](sl-limited-effect-subjective-happiness-pete.md) — related
 - [Service-learning significantly improved the SECS features ability to take risks and ability to learn and evolve](sl-improves-risk-taking-learn-evolve-features.md) — related
 - [Preservice teachers improved general digital competence (INCOTIC) after a service-learning music education project](incotic-posttest-gains-sl-music.md) — related
-- [Perceived professional learning from service learning correlated more strongly with prosocial behavior than with subjective happiness](pl-correlates-more-with-pb-than-sh.md) — related
+- Perceived professional learning from service learning correlated more strongly with prosocial behavior than with subjective happiness — related
 - [Perceived professional learning scores rose significantly from pre-test to post-test in four of six IMAPS-AFD-FI dimensions in the experimental group after service learning](sl-improves-professional-learning-pete.md) — related

@@ -49,4 +49,4 @@ Systematic review (April 2015 search across six databases) reporting its include
 - [Simulation-based training significantly improves technical performance and accelerates skill acquisition in robotic surgery](simulation-training-improves-technical-performance.md) — related
 - [Virtual reality simulation is a valid training tool for the early phase of robotic surgery training, with validity established for six major commercial simulators](vr-simulation-validity-robotic-training.md) — related
 - [Virtual robotic-surgery simulators rate well for realism and usefulness as training tools, but varied training methodologies limit construct-validity assessment](simulator-face-content-validity-good-construct-limited.md) — related
-- [The scoping review included five studies: one experimental study and four RCTs](scoping-review-included-5-studies.md) — related
+- The scoping review included five studies: one experimental study and four RCTs — related

@@ -45,4 +45,4 @@ Treatment fidelity analysis within the experimental group (n = 84) of Study II's
 ## Related Claims
 - [Intervention adherence in the experimental group is high, with a 96.7% mean micro-video completion rate, 100% online quiz participation, and 93.3% mean seminar attendance](spoc-blended-package-high-adherence.md) — related
 - [Only 51% of treated underperforming students completed at least four of the seven self-reflection assignments, with dropout increasing gradually over the intervention period](self-reflection-assignment-dropout-51-percent-compliance.md) — related
-- [Implementation fidelity of the goal-setting intervention was moderate, with 69.9% of completers reporting serious participation](moderate-implementation-fidelity-reflective-goal-setting.md) — related
+- Implementation fidelity of the goal-setting intervention was moderate, with 69.9% of completers reporting serious participation — related

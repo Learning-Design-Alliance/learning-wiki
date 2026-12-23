@@ -45,7 +45,7 @@ Within the same capstone diffusion task data, the non-IPLS 1 group was subdivide
 
 
 ## Related Claims
-- [The performance differences between IPLS and non-IPLS students on the diffusion task cannot be attributed to overall academic performance as measured by science course GPA.](ipls-gains-not-gpa-artifact.md) — related
+- The performance differences between IPLS and non-IPLS students on the diffusion task cannot be attributed to overall academic performance as measured by science course GPA. — related
 - [Students who completed one or more IPLS courses scored significantly higher than non-IPLS students on general quantitative skill code elements, but the advantage was significant only for students who had taken both semesters.](ipls-general-quantitative-skills-gain.md) — related
 - [Students who took IPLS 1 score significantly higher than non-IPLS 1 students on code elements assessing diffusion content and skills emphasized in IPLS 1, on a task set in a biology capstone course.](ipls1-mechanistic-diffusion-advantage.md) — related
 - [Taking IPLS 1 specifically, rather than either IPLS semester generally, accounts for the advantage on IPLS 1-specific code elements: IPLS 1 students outperformed IPLS 2 students there, with no difference on general quantitative skills.](ipls1-versus-ipls2-specificity.md) — related

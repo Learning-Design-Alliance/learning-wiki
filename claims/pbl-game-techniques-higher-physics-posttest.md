@@ -47,7 +47,7 @@ Quasi-experimental comparison of 21 experimental and 13 control students after a
 ## Related Claims
 - [Learning physics with the interactive Motion and Vector Analysis software produced higher conceptual understanding than traditional instruction in a quasi-experiment with XI-grade students](interactive-motion-vector-software-improves-conceptual-understanding.md) — related
 - [Experimental-group students scored significantly higher than control students on the open-ended physics questionnaire](pbl-game-open-questionnaire-advantage.md) — related
-- [Both experimental and control students showed significant pre-to-post gains on the Newton's Laws achievement test](both-groups-significant-pre-post-gains.md) — a narrower finding that bears on this claim
+- Both experimental and control students showed significant pre-to-post gains on the Newton's Laws achievement test — a narrower finding that bears on this claim
 - [Experimental-group students reported enjoying learning Newton's Laws through game-based projects and wanted the method used in other lessons](pbl-game-student-enjoyment-interviews.md) — related
 - [Introductory physics students taught with Just-in-Time Teaching showed larger overall Force Concept Inventory gains (37.6%±2.0%) than students in traditional lecture courses (17.9%±2.5%)](jitt-larger-fci-gains-than-lecture.md) — related
 - Junior secondary students taught algebraic expressions with card games and algebra tic-tacmatics achieved significantly higher adjusted post-test scores than students taught by conventional lecture method — a broader claim this one bears on

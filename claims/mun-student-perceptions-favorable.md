@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Myrzaly N 2026: no comparison group · Myrzaly N 2026 (2): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Post-intervention perception ratings of the 29 experimental-group students ranged from 4.28 to 4.79 across the three dimensions, with the affective dimension rated highest (M = 4.79, SD = 0.22). [→ Myrzaly N 2026](#myrzaly-n-2026)

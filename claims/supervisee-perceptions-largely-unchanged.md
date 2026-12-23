@@ -47,4 +47,4 @@ Repeated-measures analysis of supervisees' 32-item Likert questionnaires rating 
 ## Related Claims
 - [A micro-feedback skills workshop produced significant OSTE learning gains in doctoral supervisors' observed feedback skills, with a checklist effect size of r = .51 and a global rating scale effect size of r = .60](micro-feedback-workshop-oste-skill-gains.md) — related
 - [The workshop aligned supervisors' and supervisees' perceptions of feedback practices: the supervisor–supervisee perception difference dropped from r = 0.29 before the workshop to r < .001 after](workshop-aligned-supervisor-supervisee-perceptions.md) — related
-- [Supervisors' self-rated feedback perceptions shifted significantly after the workshop, with 5 of 33 questionnaire items reaching the Bonferroni-corrected threshold and more than half of supervisors showing significant overall change](supervisor-self-perception-significant-shifts.md) — related
+- Supervisors' self-rated feedback perceptions shifted significantly after the workshop, with 5 of 33 questionnaire items reaching the Bonferroni-corrected threshold and more than half of supervisors showing significant overall change — related

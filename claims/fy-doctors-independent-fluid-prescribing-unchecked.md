@@ -67,6 +67,6 @@ Survey items on supervision practices on the ward: most respondents reported FY1
 ## Related Claims
 - [Foundation Year doctors' average score on a 20-question fluid and electrolyte prescribing knowledge test is 52%, which the authors characterise as suboptimal](fy-doctors-fluid-knowledge-mean-score-52-percent.md) — related
 - [No significant difference in fluid and electrolyte prescribing knowledge between first- and second-year Foundation doctors (52% vs 51%, p = 0.46)](no-knowledge-difference-fy1-vs-fy2.md) — related
-- [Undergraduate teaching time on fluid and electrolytes is low, and most Foundation doctors report only partial confidence, with 38% reporting more than four hours of teaching and 19% feeling very confident](low-teaching-time-and-confidence-fluid-prescribing.md) — related
+- Undergraduate teaching time on fluid and electrolytes is low, and most Foundation doctors report only partial confidence, with 38% reporting more than four hours of teaching and 19% feeling very confident — related
 - [Specific knowledge gaps among Foundation Year doctors: components of Hartmann's solution (42% correct), ideal-body-weight maintenance fluid prescribing (14% correct), and risk of hyperchloraemic metabolic acidosis (38% aware)](specific-fluid-knowledge-gaps-hartmanns-obese-hyperchloraemia.md) — related
-- [During 28-day follow-up, GPs initiated follow-up in 40.4% of patients and hospitalisations and complications occurred only in patients prescribed antibiotics at index consultation](28-day-clinical-course-after-flus-general-practice.md) — related
+- During 28-day follow-up, GPs initiated follow-up in 40.4% of patients and hospitalisations and complications occurred only in patients prescribed antibiotics at index consultation — related

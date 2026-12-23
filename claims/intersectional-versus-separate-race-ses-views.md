@@ -45,7 +45,7 @@ Thematic analysis mapped participants' narratives onto Poon's framework; the art
 
 
 ## Related Claims
-- [Asian American physicians occupy a liminal position in diversity frameworks, sometimes seen as people of colour and sometimes as overrepresented in medicine](asian-american-physicians-liminal-position-diversity-frameworks.md) — related
-- [Most Asian American physicians in this study supported race-conscious admissions, challenging representations of Asian Americans as uniformly opposed](asian-american-physicians-majority-support-race-conscious-admissions.md) — related
+- Asian American physicians occupy a liminal position in diversity frameworks, sometimes seen as people of colour and sometimes as overrepresented in medicine — related
+- Most Asian American physicians in this study supported race-conscious admissions, challenging representations of Asian Americans as uniformly opposed — related
 - [Some physicians' perspectives evolved from individualistic merit-based frameworks toward systemic understanding through patient care, educational and professional experiences](perspective-evolution-toward-systemic-understanding.md) — related
 - [Widespread misunderstanding of race-conscious admissions practices exists, particularly among unsupportive physicians, including those with admissions experience](widespread-misunderstanding-race-conscious-admissions-unsupportive.md) — related

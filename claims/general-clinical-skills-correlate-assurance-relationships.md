@@ -46,7 +46,7 @@ Same 167-dyad cross-sectional correlation analysis. The entry reports the printe
 
 ## Related Claims
 - [Students' Ethics and Professional Responsibility competence shows moderate correlations with patients' Assurance and Interpersonal Relationships](ethics-competence-moderate-correlations-patient-trust.md) — related
-- [Total competence score correlates strongly with total care perception (r = 0.812), with Assurance and Interpersonal Relationships showing the strongest subscale correlations](total-competence-total-care-perception-correlation.md) — a broader claim this one bears on
+- Total competence score correlates strongly with total care perception (r = 0.812), with Assurance and Interpersonal Relationships showing the strongest subscale correlations — a broader claim this one bears on
 - [Students' Patient Care competence shows the strongest associations with patients' Assurance and Interpersonal Relationships perceptions](patient-care-competence-correlates-assurance-relationships.md) — related
 - [A moderate positive correlation exists between professional competency and caring perception scores](moderate-positive-correlation-competency-caring.md) — a broader claim this one bears on
 - [Technical and cognitive competencies (Clinical Biomedical Knowledge, Critical Thinking and Reasoning, Lifelong Learning) show weaker links with patients' care perceptions](technical-competencies-weaker-links-patient-perceptions.md) — related

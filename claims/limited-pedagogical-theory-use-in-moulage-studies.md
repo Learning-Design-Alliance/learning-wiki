@@ -65,7 +65,7 @@ Review observation on theory use: "When a theory was utilised to evaluate the si
 
 ## Related Claims
 - [CBIs that mention a broad theory are more likely to measure theoretical constructs than those that mention only a construct or technique](theory-mention-predicts-construct-measurement.md) — related
-- [Included studies rarely articulated learning theories explicitly, yet their CAI activities aligned with contemporary theories of learning](learning-theories-rarely-explicit-cai.md) — related
+- Included studies rarely articulated learning theories explicitly, yet their CAI activities aligned with contemporary theories of learning — related
 - [Few IcPAB interventions are theory-based or include process evaluation and fidelity monitoring](icpab-few-theory-process-evaluation.md) — related
 - [Moulage shows minimal improvement in knowledge, with varied results across pre-post-test studies](moulage-minimal-knowledge-improvement.md) — related
 - [Performance and clinical competency findings with moulage are mixed, including mixed time-to-action results](moulage-performance-mixed-results.md) — related

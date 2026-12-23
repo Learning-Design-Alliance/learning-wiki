@@ -46,5 +46,5 @@ Covariate estimates from the pooled and first-trial regressions: gender was "sta
 
 ## Related Claims
 - [The same student cohorts show no statistically significant gender gap in end-of-course examination performance](no-exam-gender-gap-same-cohorts.md) — related
-- [U-GPA and gender odds ratios are statistically significant at every P-GRE cut-off, with male applicants' odds about 5.9 times those of female applicants](ugpa-gender-odds-ratios-pgre-cutoff.md) — related
+- U-GPA and gender odds ratios are statistically significant at every P-GRE cut-off, with male applicants' odds about 5.9 times those of female applicants — related
 - [Text-message information nudging did not statistically significantly increase higher education applications in the pooled two-trial RCT](text-nudge-null-effect-he-applications-pooled.md) — related

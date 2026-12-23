@@ -49,7 +49,7 @@ Descriptive analysis (Table 7) of post-treatment drawing scores by gender within
 - [Teaching drawing with visual objects (2D or 3D) produces higher post-test drawing-skill scores than conventional teaching without visual objects](visual-objects-improve-drawing-skills-jss1.md) — related
 - [Three-dimensional visual objects produced higher post-test drawing performance than two-dimensional visual objects, and both experimental groups outperformed the control group](three-dimensional-objects-outperform-two-dimensional-drawing.md) — related
 - [Students taught with two- or three-dimensional visual objects identified visual objects significantly better than conventionally taught students](visual-objects-improve-object-identification.md) — related
-- [The three groups did not differ in drawing skills before treatment, supporting the pretest-posttest comparison](pretest-equivalence-drawing-groups.md) — related
+- The three groups did not differ in drawing skills before treatment, supporting the pretest-posttest comparison — related
 - Among students taught with portfolio assessment, post-test geography performance did not differ significantly by gender — related
 - No significant difference in achievement between male and female students taught Technical Drawing with PowerPoint presentation — related
 - No significant difference in organic chemistry post-test achievement between male and female students irrespective of instructional method — related

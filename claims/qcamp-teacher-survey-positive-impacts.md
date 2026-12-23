@@ -45,7 +45,7 @@ End-of-camp online survey administered via REDCap to teacher camp participants; 
 
 
 ## Related Claims
-- [Student camp participants reported a positive experience, particularly greater understanding of quantum computing, recognition that mistakes are part of the scientific process, and increased likelihood of taking related classes](qcamp-student-survey-positive-experience.md) — related
+- Student camp participants reported a positive experience, particularly greater understanding of quantum computing, recognition that mistakes are part of the scientific process, and increased likelihood of taking related classes — related
 - [The 2022 QCaMP cohorts included substantial racial, ethnic, and gender diversity, with a majority of student respondents entering grades 11-12 and several first-generation college students](qcamp-participant-diversity-outcomes.md) — related
 - [During the IBM Q final project, spreadsheet-based data analysis and the concept of correlation were the most challenging aspects for students, while quantum circuit implementation and device characterization were among the least challenging](qcamp-correlation-spreadsheet-most-challenging.md) — related
 - [After the PSC Summer Camp, 85% of participants reported increased understanding and competency, with 80% feeling part of a team](psc-summer-camp-understanding-gains.md) — related

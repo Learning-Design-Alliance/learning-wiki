@@ -45,6 +45,6 @@ Baseline comparison in the same quasi-experiment using the Mann–Whitney U test
 
 
 ## Related Claims
-- [No significant differences in TADI language scores existed between groups at pre-test, supporting baseline equivalence](no-pretest-tadi-differences-groups.md) — related
+- No significant differences in TADI language scores existed between groups at pre-test, supporting baseline equivalence — related
 - [Experimental and control groups were equivalent in prior knowledge before the VR intervention](vr-groups-equivalent-prior-knowledge.md) — related
 - [The VR group improved 25.93% from diagnostic to 15-day retention while the control group declined 9.87%](vr-group-25-93-gain-versus-control-9-87-decline.md) — related

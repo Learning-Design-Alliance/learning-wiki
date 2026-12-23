@@ -49,4 +49,4 @@ Attendance was collected in every class for both treatment and control groups th
 - [Before gamification, engagement with pre-lecture quizzes in the flipped statistics course was extremely low and declined across the semester](low-baseline-pre-lecture-quiz-engagement.md) — related
 - [Viewing of the personalized AI videos declined sharply across the quarter, with views of the first week-9 video set suggesting fewer than 10% of the course population was watching voluntarily by the end of the course](video-views-declined-across-quarter.md) — related
 - [Flipped ESL/EFL students completed about 77.75% of out-of-class assignments on average, with completion dipping mid-semester and higher in Macau than the US](flipped-assignment-completion-buy-in.md) — related
-- [Assignment completion declined over the semester, but post-test completers largely completed all assignments, so low participation does not explain the null result](assignment-completion-declined-but-completers-did-all.md) — related
+- Assignment completion declined over the semester, but post-test completers largely completed all assignments, so low participation does not explain the null result — related

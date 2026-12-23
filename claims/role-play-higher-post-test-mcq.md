@@ -65,5 +65,5 @@ Independent-sample t-test of post-test MCQ scores between the mannequin and role
 
 ## Related Claims
 - [Both simulation modules significantly improved final-year medical students' MCQ scores from pre-test to post-test](both-modules-improved-mcq-pre-to-post-neck-stabilization.md) — related
-- [The two training groups did not differ significantly in pre-test MCQ scores](no-pre-test-mcq-group-difference.md) — related
+- The two training groups did not differ significantly in pre-test MCQ scores — related
 - [The role-play group scored higher than the mannequin group on the OSCE at post-test and at one-month follow-up](role-play-higher-osce-post-and-one-month.md) — related

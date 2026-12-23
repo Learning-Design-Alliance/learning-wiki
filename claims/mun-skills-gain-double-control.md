@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Myrzaly N 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` The experimental group's skills component rose from 55.0% to 77.5% (+22.5 points), about twice the control group's gain from 57.0% to 68.1% (+11.1 points). [→ Myrzaly N 2026](#myrzaly-n-2026)

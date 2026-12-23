@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ma X 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` The intervention class scored higher on the theoretical examination (mean difference 3.53, Hedges' g = 0.58) and overall course score (mean difference 3.05, Hedges' g = 0.66) than the control class. [→ Ma X 2026](#ma-x-2026)
@@ -44,7 +45,7 @@ Post-course Welch's t tests in the two-class quasi-experiment on a standardized 
 
 ## Related Claims
 - [CDIO-guided progressive case-based gamified teaching is associated with higher baseline-adjusted learning-engagement scores than conventional teaching](cdio-gamified-higher-learning-engagement-nursing.md) — related
-- [CDIO-guided progressive case-based gamified teaching is associated with higher post-course self-directed learning scores than conventional teaching](cdio-gamified-higher-self-directed-learning-nursing.md) — related
+- [CDIO-guided progressive case-based gamified teaching is associated with higher self-reported self-directed learning after the course than conventional teaching](cdio-gamified-higher-self-directed-learning-nursing.md) — related
 - [Medical students taught under the reformed biochemistry model (stomatology cohorts) earned significantly higher final-exam grades than traditionally taught peers (clinical medicine cohorts) across 2020–2022, with mean differences of 2.76–3.92 points](biochem-reform-higher-exam-scores-three-cohorts.md) — related
 - [Nursing undergraduates in the smart-classroom blended group scored significantly higher on theoretical assessment, experimental assessment, and subjective questions than the lecture-based control group](smart-classroom-blended-higher-theory-and-practical-scores.md) — related
 - [The intervention class rated teaching more favorably than the control class, with seven of ten individual items significant after adjustment](cdio-gamified-higher-teaching-evaluation.md) — related

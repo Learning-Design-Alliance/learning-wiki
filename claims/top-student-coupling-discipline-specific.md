@@ -45,6 +45,6 @@ Cross-discipline exploratory analysis of classroom EEG data testing whether top 
 
 
 ## Related Claims
-- [Alpha-band student-top coupling during Chinese classes is positively correlated with Chinese final exam scores](alpha-student-top-coupling-chinese-scores.md) — related
+- Alpha-band student-top coupling during Chinese classes is positively correlated with Chinese final exam scores — related
 - [Theta-band student-class coupling during Chinese sessions correlates with Math final exam scores, suggesting a discipline-general role for student-class coupling](theta-class-coupling-cross-discipline-math.md) — related
-- [Peer-based inter-brain coupling predicts math improvement only via class-average coupling and shows subject-specific static patterns](peer-coupling-subject-specific-prediction.md) — related
+- Peer-based inter-brain coupling predicts math improvement only via class-average coupling and shows subject-specific static patterns — related

@@ -63,18 +63,18 @@ Cross-sectional survey of 2,432 Norwegian adolescents (1258 girls, 1187 boys) ag
 - [The integrated program was associated with improved breakfast habits, school engagement, and academic grades](breakfast-morning-sport-improves-breakfast-habits-engagement-grades.md) — a narrower finding that bears on this claim
 - Eating breakfast is associated with about four times better academic performance among Ethiopian first-cycle primary school students — related
 - [Later Ramadan breakfast timing is associated with higher odds of high academic performance](later-breakfast-timing-performance-ramadan.md) — related
-- [Skipping breakfast is associated with low academic performance in univariate analysis but not after adjustment for other lifestyle factors](breakfast-skipping-null-after-adjustment-academic-performance.md) — reports the opposite
+- Skipping breakfast is associated with low academic performance in univariate analysis but not after adjustment for other lifestyle factors — reports the opposite
 - [Breakfast skipping is associated with higher odds of poor Mathematics performance](breakfast-skipping-poor-mathematics-performance.md) — related
 - [Regular breakfast consumption is consistently associated with good academic performance across clusters](breakfast-consumption-academic-performance-association.md) — related
 - [Regular breakfast consumption is not significantly associated with GPA in the fully adjusted model](breakfast-gpa-null-association-palestinian-students.md) — reports the opposite
 - [Breakfast skipping shows the strongest bridging effect among all lifestyle factors linking conditions and academic performance](breakfast-skipping-strongest-bridge-node.md) — related
 - [Maternal complete higher education connects to regular breakfast and positive health behaviors in the MCA biplot](maternal-education-breakfast-health-behaviors.md) — related
-- [Unhealthy behaviors cluster: students with lower physical activity, irregular breakfast, and abnormal SDQ scores were more prone to frequent sweet eating](unhealthy-behavior-clustering-palestinian-students.md) — related
+- Unhealthy behaviors cluster: students with lower physical activity, irregular breakfast, and abnormal SDQ scores were more prone to frequent sweet eating — related
 - [Daily sweet consumption is associated with lower GPA among Palestinian university medical students, remaining significant after full covariate adjustment](daily-sweet-consumption-lower-gpa-palestinian-students.md) — related
 - [Boys show slightly better cognitive performance than girls, with girls less likely to achieve high cognitive performance after adjustment](gender-gap-cognitive-performance-taabo-children.md) — related
 - [Skipping breakfast is negatively associated with academic performance, while skipping other meals is not](breakfast-skipping-negative-academic-performance.md) — related
 - [Frequent habitual breakfast consumption was significantly associated with good academic performance among Hargeisa adolescents](habitual-breakfast-associated-academic-performance.md) — related
-- [Breakfast, scheduled eating, snacks, fruit, mate, energy drinks, and vitamin C show no significant association with grades](null-associations-breakfast-scheduled-eating-fruit-snacks.md) — reports the opposite
+- Breakfast, scheduled eating, snacks, fruit, mate, energy drinks, and vitamin C show no significant association with grades — reports the opposite
 - [Students who sometimes skip breakfast also have increased risk of low achievement on all five NAPLAN tests, though lower than always skippers](sometimes-skippers-increased-risk-all-five-tests.md) — related
 - [Not consuming breakfast daily is associated with lower GPA among university students](breakfast-skipping-lower-gpa-university-students.md) — related
 - [Healthier dietary habits are associated with better academic performance in middle school students, while chips, sweets and soft drink consumption are associated with worse performance](dietary-habits-associated-academic-performance-adolescents.md) — related

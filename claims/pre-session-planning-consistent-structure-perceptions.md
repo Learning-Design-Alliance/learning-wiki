@@ -45,6 +45,6 @@ Cross-sectional survey of 147 second-year medical students in four groups taught
 
 
 ## Related Claims
-- [Academic performance was highly consistent across the four repeatedly taught groups, with no significant ANOVA difference and a negligible effect size](pre-session-planning-consistent-academic-performance.md) — related
+- Academic performance was highly consistent across the four repeatedly taught groups, with no significant ANOVA difference and a negligible effect size — related
 - [Students across repeatedly taught groups reported no significant differences in clarity of explanations and tutor preparedness](pre-session-planning-consistent-clarity-preparedness.md) — related
-- [Perceptions of structure, clarity, and tutor preparedness were strongly positively correlated within each teaching group](structure-clarity-engagement-strong-correlations.md) — related
+- Perceptions of structure, clarity, and tutor preparedness were strongly positively correlated within each teaching group — related

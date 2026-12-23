@@ -46,6 +46,6 @@ Questionnaire study at the end of the curriculum assessing content and face vali
 
 ## Related Claims
 - [Most surveyed residents reported laparoscopic skill improvement and endorsed continuing the at-home curriculum](residents-report-skill-improvement-at-home-laparoscopic-curriculum.md) — possibly the same claim (merge candidate)
-- [Interns evaluate the 5-day intensive curriculum very positively, with most endorsing continuation and expansion](bootcamp-positive-evaluation-feedback.md) — related
-- [Residents overwhelmingly endorse simulation training sessions as part of the residency curriculum after the course](residents-endorse-simulation-curriculum.md) — related
+- Interns evaluate the 5-day intensive curriculum very positively, with most endorsing continuation and expansion — related
+- Residents overwhelmingly endorse simulation training sessions as part of the residency curriculum after the course — related
 - [All eleven pilot participants recommended curricular integration of VR, and matched self-reported reflections on perceived usefulness shifted from hesitant or uninformed pre-course views to strongly positive post-course views in a single-group pre-post study](vr-pilot-unanimous-curricular-endorsement.md) — related

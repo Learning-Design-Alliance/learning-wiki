@@ -49,7 +49,7 @@ Multi-year qualitative case study of nine external partners across 18 Chicago sc
 - [Home Learning Environment](../learner-variables/home-learning-environment.md) — outcome: instruction changes it
 
 ## Related Claims
-- [External partners' influence is necessarily limited by their minor role in schools' attention and activity](partner-influence-limited-by-minor-role-in-schools.md) — reports the opposite
+- External partners' influence is necessarily limited by their minor role in schools' attention and activity — reports the opposite
 - [Principals in implementation networks reported moderate school improvement from working with external partners and other network schools, attributed largely to teacher collaboration](network-participation-moderate-school-improvement.md) — related
 - [External partners played the central role in forming and running implementation networks, with most principal interaction directed at partners rather than other schools](external-partners-central-to-network-function.md) — related
 - [Partner success varies substantially between schools based on teacher and administrator willingness to collaborate](partner-success-varies-by-school-willingness.md) — related

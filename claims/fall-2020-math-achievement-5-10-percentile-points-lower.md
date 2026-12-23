@@ -54,5 +54,5 @@ Analysis of MAP Growth assessment data from nearly 4.4 million students in grade
 - [Students in The Netherlands lost on average 3.16 percentile points (0.08 SD) in achievement during the 8-week COVID-19 lockdown](dutch-lockdown-learning-loss-3-percentile-points.md) — related
 - [Students in grades 3-8 made reading and math gains in 2020-21 but ended the year with lower achievement than in a typical year, with larger declines in math than in reading](covid-2020-21-lower-achievement-larger-math-declines.md) — related
 - [Student achievement at the start of the 2021-22 school year lagged pre-pandemic norms, especially in math](fall-2021-achievement-lagged-pre-pandemic-norms-especially-math.md) — related
-- [The visualizations compare observed fall 2020 student achievement to NWEA’s projections](fall-2020-achievement-versus-nwea-projections.md) — related
+- The visualizations compare observed fall 2020 student achievement to NWEA’s projections — related
 - [The 2020 MAP Growth norms show student achievement declined relative to the 2015 norms across subject areas, grades, and terms, with grade 4 and 8 drops consistent with NAEP declines](2020-map-norms-achievement-declines-naep-consistent.md) — related

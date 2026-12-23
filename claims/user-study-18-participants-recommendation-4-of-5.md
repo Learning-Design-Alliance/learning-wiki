@@ -71,8 +71,8 @@ The same 18-participant Likert-scale usability study reports "The overall recomm
 - [Students rated the tutor 3.4 out of 5 overall and particularly liked the worked-out solution feedback](ask-elle-student-satisfaction-3-4-of-5.md) — related
 - [Field-tested IDSA prototype received moderate usability ratings: usage enjoyment highest, design and realization lowest](idsa-usability-ratings-enjoyment-high-design-low.md) — related
 - [Trainees reported high satisfaction with the AI-enabled personalized teaching model](high-satisfaction-ai-personalized-teaching.md) — related
-- [Mean Likert ratings across engagement, collaboration, conceptual understanding, and satisfaction criteria were approximately 4.00 on the 5-point scale](mhw-tbl-mean-likert-4.md) — related
-- [Students reported overall high satisfaction with the application (2.84, S.D. 0.13), with enjoyment rated highest](place-value-app-student-satisfaction-high.md) — related
+- Mean Likert ratings across engagement, collaboration, conceptual understanding, and satisfaction criteria were approximately 4.00 on the 5-point scale — related
+- Students reported overall high satisfaction with the application (2.84, S.D. 0.13), with enjoyment rated highest — related
 - [Users rated SAM positively on satisfaction, response quality, and trust in accuracy](sam-positive-usability-ratings.md) — related
 - [CARES achieved an overall answer relevance score of 1.00, consistently addressing the user's immediately preceding message](cares-answer-relevance-100.md) — related
 - [Chatbot responses were mostly rated incomplete (76.2%) on completeness yet mostly correct (83.3%) on accuracy](responses-incomplete-but-accurate.md) — related

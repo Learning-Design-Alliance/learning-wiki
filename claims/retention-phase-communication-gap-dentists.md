@@ -46,5 +46,5 @@ Survey section on responsibility and communication (Table 4) among 212 GDPs. Wis
 
 
 ## Related Claims
-- [Most Dutch dentists are aware of unintentionally active bonded retainers and would refer affected patients to an orthodontic practitioner](dutch-gdp-awareness-unintentionally-active-retainers.md) — related
+- Most Dutch dentists are aware of unintentionally active bonded retainers and would refer affected patients to an orthodontic practitioner — related
 - [A majority of Dutch dentists express a need for additional theoretical education on bonded-retainer management](gdp-demand-additional-retainer-education.md) — related

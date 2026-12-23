@@ -49,6 +49,6 @@ Cross-sectional online survey of university students in Lebanon conducted Fall 2
 - [Perceived stress level was significantly associated with sleep quality among Lebanese university students](stress-sleep-quality-association-lebanese-university-students.md) — related
 - [88.1% of surveyed healthcare students exhibited poor sleep quality, with a mean PSQI total score of 9.1](kku-students-88-percent-poor-sleep-quality.md) — related
 - [80.9% of health-related faculty students had poor sleep quality (PSQI > 5) when surveyed during the exam period](poor-sleep-quality-prevalence-health-students-giresun.md) — related
-- [Poor sleep quality (PSQI > 5) was present in 85.7% of the sampled medical and dental students](poor-sleep-prevalence-85-7-percent-medical-dental-students.md) — related
+- Poor sleep quality (PSQI > 5) was present in 85.7% of the sampled medical and dental students — related
 - [Study time is negatively correlated with sleep duration, strengthening toward the exam day (r = −0.444), and higher study time is associated with poorer PSQI sleep quality](study-time-trades-off-against-sleep.md) — related
-- [Mean PSQI total scores did not differ significantly across disciplines](psqi-total-no-discipline-difference.md) — related
+- Mean PSQI total scores did not differ significantly across disciplines — related

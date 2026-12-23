@@ -48,27 +48,27 @@ Pre-test comparison in the quasi-experiment before intervention: experimental me
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [Experimental and control groups did not differ significantly on pre-test NOS or SK scores](pretest-equivalence-noss-sks-groups.md) — possibly the same claim (merge candidate)
 - The three groups were equivalent on EPT pre-test scores before the intervention — related
-- [Experimental and control groups were statistically equivalent on religious-concepts pretest before the intervention](kwl-study-pretest-equivalence.md) — related
+- Experimental and control groups were statistically equivalent on religious-concepts pretest before the intervention — related
 - The 5E and traditional groups were statistically equivalent in achievement and interest before treatment — related
-- [Groups were equivalent in mathematics achievement before the application](digital-storytelling-math-pretest-equivalence.md) — related
+- Groups were equivalent in mathematics achievement before the application — related
 - [U-learning and E-learning groups were statistically equivalent at pretest before the intervention](pretest-equivalence-u-e-groups.md) — related
 - The experimental and control classes were statistically equivalent before the intervention on prior economics achievement — related
 - The experimental and control groups did not differ significantly on the pre test — related
-- [Pre-test scores showed no significant difference between the simulation-based experimental group and the paper-and-pencil control group](simulation-probability-pretest-equivalence.md) — related
+- Pre-test scores showed no significant difference between the simulation-based experimental group and the paper-and-pencil control group — related
 - Control and experimental groups were equivalent at pre-test but differed significantly at post-test in mathematics achievement — related
 - [The experimental and control groups were statistically equal in achievement on the structure and properties of matter at pretest](pbl-groups-equal-pretest-spmat.md) — related
 - The flipped and control groups did not differ significantly on pre-test achievement scores — related
 - [Both groups were equal on the pre-test before the teaching intervention](equal-pretest-combined-vs-control.md) — related
 - [Before instruction, the PBL and control groups did not differ significantly in mixtures achievement](pretest-equivalence-mixtures-groups.md) — related
-- [The experimental and control groups were statistically equivalent on the academic achievement pre-test before the intervention](groups-equivalent-pretest-achievement.md) — related
-- [Experimental and control groups were equivalent in oral fluency before the intervention](efl-fluency-pretest-group-equivalence.md) — related
+- The experimental and control groups were statistically equivalent on the academic achievement pre-test before the intervention — related
+- Experimental and control groups were equivalent in oral fluency before the intervention — related
 - [The contextual and structural groups were statistically equivalent on the pretest before instruction](pretest-equivalence-contextual-structural-groups.md) — related
 - Game-based and traditional-instruction students show no significant difference in learning achievement at pre-test — related
 - Pretest scores showed the two groups were statistically equivalent before the intervention — related
 - [No statistically significant difference in mathematics achievement between objectivist-based and constructivist-based teaching strategies](no-significant-difference-objectivist-constructivist-online-math.md) — related
 - [Post-knowledge test scores did not differ significantly between the E-learning group and the traditional teaching group](no-significant-posttest-difference-elearning-vs-traditional.md) — related
 - [At pre-test the groups did not differ significantly on History achievement components but did differ significantly on interest](concept-map-history-pre-test-balance.md) — related
-- [Before the intervention, the experimental and control groups were not equivalent in science achievement, differing significantly on the whole test and on the application level.](montessori-study-pretest-nonequivalence.md) — reports the opposite
+- Before the intervention, the experimental and control groups were not equivalent in science achievement, differing significantly on the whole test and on the application level. — reports the opposite
 - [Pretest scores did not differ significantly across the three groups before the intervention](pretest-homogeneity-three-groups-surgical-game.md) — related
 - [VR contextual media significantly improved grade X history learning outcomes from pretest to post-test in the experimental class](vr-media-improved-history-learning-outcomes-quasi-experiment.md) — related
 - [Experimental and control groups did not differ significantly on pre-test science process skills or cognitive achievement scores](pretest-equivalence-environmental-approach-study.md) — related

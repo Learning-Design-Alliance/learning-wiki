@@ -46,6 +46,6 @@ Cross-class comparison of response patterns to the six polarising questions in t
 
 
 ## Related Claims
-- [Polarising effect fairly consistent for FCI questions 18, 29 and 30 but answers far more scattered for questions 5, 11 and 13](fci-polarising-consistency-varies-across-questions.md) — related
+- Polarising effect fairly consistent for FCI questions 18, 29 and 30 but answers far more scattered for questions 5, 11 and 13 — related
 - [On FCI questions 13 and 30 more polarised students favour the misleading answer than the correct one](fci-q13-q30-polarising-overtakes-correct.md) — related
 - [FCI questions 5, 11, 13, 18, 29 and 30 showed polarisation between the correct answer and one dominant incorrect answer at UJ, consistent with prior studies](fci-polarising-questions-dominant-incorrect-answers-uj.md) — related

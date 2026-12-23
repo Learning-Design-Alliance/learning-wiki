@@ -70,8 +70,8 @@ Descriptive 20-year trend for Black/African American bachelor's degrees in the p
 ## Related Claims
 - [The percentage of physics bachelor's degrees earned by African Americans has been steadily falling over the last 10-15 years, while Hispanic American growth appears proportional to population growth](urm-physics-bachelors-degree-trends.md) — possibly the same claim (merge candidate)
 - [URM students earn a small share of physics degrees, with physics near the lowest fraction of the physical sciences for bachelor's degrees earned by Black/African-American and Hispanic Americans](urm-degree-representation-physics-lowest-physical-sciences.md) — related
-- [The plotted ratio of physics degrees shows fluctuation with a recent decrease described as clearly obvious](physics-degree-ratio-recent-decrease.md) — related
-- [Self-reported URM fractions in recent USPAS sessions ranged from 14% to 16%, with Black/African American counts chronically low](uspas-urm-fractions-recent-sessions.md) — related
+- The plotted ratio of physics degrees shows fluctuation with a recent decrease described as clearly obvious — related
+- Self-reported URM fractions in recent USPAS sessions ranged from 14% to 16%, with Black/African American counts chronically low — related
 - [The workshop proposed center outcomes targeting diversity because QISE fields currently have among the lowest percentages of women and of people who are African-American, Black, and/or Latine](qise-diversity-gap-motivates-center.md) — related
-- [Online physics BS enrollment at ASU has grown rapidly, reaching 478 students in Spring 2025 versus 178 in-person](asu-online-physics-bs-enrollment-478-vs-178.md) — related
+- Online physics BS enrollment at ASU has grown rapidly, reaching 478 students in Spring 2025 versus 178 in-person — related
 - [Physics degrees are unequally awarded relative to population composition, and out-of-school informal STEM experiences were the most frequent influence on Black physics degree recipients](ipe-recruitment-retention-representation-gap.md) — related

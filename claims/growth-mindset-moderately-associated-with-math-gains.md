@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Meylani R and Kaya I 2026: no comparison group · Meylani R and Kaya I 2026 (2): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Growth mindset, measured only among treated students, was moderately associated with mathematics gains, suggesting motivational beliefs may relate to responsiveness. [→ Meylani R and Kaya I 2026](#meylani-r-and-kaya-i-2026)

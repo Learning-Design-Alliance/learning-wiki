@@ -47,4 +47,4 @@ Dialogic-thematic analysis of Task#1 discourse. The article reports the dyad jud
 ## Related Claims
 - [The dyad's initial centripetal positioning held that technology should be used only for learning purposes under teacher control](dyad-initial-teacher-controlled-technology-position.md) — related
 - [Agnes shifted to an exotopic position, viewing the problem from outside, which expanded collaboration](exotopic-position-shift-expands-collaboration.md) — related
-- [In Task#2 the dyad decided the President of Brazil should implement teachers' and students' proposals for the future school](task2-president-implements-future-school-proposals.md) — related
+- In Task#2 the dyad decided the President of Brazil should implement teachers' and students' proposals for the future school — related

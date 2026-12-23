@@ -64,14 +64,14 @@ A 2020 survey of more than 200 principals who hired graduates of NCTR network pr
 
 
 ## Related Claims
-- [Graduates rate the Alder residency highly, with 97% rating it effective or very effective on the 2022–23 CTC completer survey](alder-completer-survey-satisfaction.md) — related
+- Graduates rate the Alder residency highly, with 97% rating it effective or very effective on the 2022–23 CTC completer survey — related
 - [Most Alder graduates are hired as full-time teachers and are rated more effective than other first-year teachers by their school leaders](alder-graduates-hiring-effectiveness-ratings.md) — related
 - [Residency completers report more intensive clinical experiences with higher support and are more likely to pass teaching performance assessments on their first attempt](residency-completers-intensive-clinical-first-attempt-pass.md) — related
 - [California residency program completers are more likely to identify as candidates of color than completers of other preparation pathways](residency-completers-more-likely-candidates-of-color.md) — related
 - [The few studies of student outcomes suggest residency graduates perform as well as or better than other novice teachers on student outcome measures](residency-graduates-student-outcomes.md) — related
 - [Clinical support (communication, observation, feedback) is strongly related to perceived preparation effectiveness, yet 43% of preservice completers reported less than the required 600 hours of student teaching](clinical-support-related-to-preparedness-600-hours.md) — related
-- [Cooperating teachers and employers rated preparation somewhat less positively than completers, with 82% and 68% high ratings respectively](cooperating-teachers-employers-ratings-lower.md) — related
-- [Claremont residency completers rate the program highly and show strong hiring and retention outcomes](claremont-residency-high-ratings-hiring-retention.md) — a narrower finding that bears on this claim
-- [CSUB teacher residency completers rate their programs highly, averaging 4.3 out of 5.0 on the 2021 CTC completer survey](csub-residents-rate-programs-4-3-of-5.md) — a narrower finding that bears on this claim
+- Cooperating teachers and employers rated preparation somewhat less positively than completers, with 82% and 68% high ratings respectively — related
+- Claremont residency completers rate the program highly and show strong hiring and retention outcomes — a narrower finding that bears on this claim
+- CSUB teacher residency completers rate their programs highly, averaging 4.3 out of 5.0 on the 2021 CTC completer survey — a narrower finding that bears on this claim
 - [Residents reported more intensive clinical experiences than other pathways, with 66% completing at least 600 hours of student teaching versus 51% of traditional student teachers](residents-more-clinical-hours-than-student-teachers.md) — related
 - [California administrator induction is rated effective by over 90% of completers, with at least 85% reporting strong preparation on every CPSEL leadership skill](induction-rated-effective-cpsel-preparation.md) — related

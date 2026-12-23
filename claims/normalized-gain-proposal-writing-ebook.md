@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Rina Ari Rohmah 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Rina Ari Rohmah 2026 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` In combined data, mean N-gain was 0.415 in the experimental group against 0.093 in the control group (d = 3.02). [→ Rina Ari Rohmah 2026](#rina-ari-rohmah-2026)

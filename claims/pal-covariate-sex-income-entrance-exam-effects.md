@@ -84,7 +84,7 @@ Control-variable estimates in the DID models; "The positive impact of college en
 
 ## Related Claims
 - [Prior academic achievement (e.g., HSGPA, entrance exams) is more strongly related to academic performance than SES](prior-achievement-stronger-than-ses.md) — related
-- [Male sex predicted 0.60 more years of education and each 1 SD higher household economic status predicted 0.82 more years, with no sex-by-HES interaction in phenotypic regression](hes-and-sex-predict-ea-multilevel-regression.md) — related
+- Male sex predicted 0.60 more years of education and each 1 SD higher household economic status predicted 0.82 more years, with no sex-by-HES interaction in phenotypic regression — related
 - [All three social class indicators (parental education, family cultural capital, family economic capital) positively predict standardized test performance among 15-year-olds](social-class-indicators-positive-predictors-pisa-performance.md) — related
 - [Higher achievement points at each NCEA level in food-secure households reached statistical significance only in females, not males](ncea-points-food-security-females-only.md) — related
 - [Demographic variables showed negligible relationships with content knowledge posttests and teaching method](demographics-negligible-relationship-achievement-treatment.md) — reports the opposite

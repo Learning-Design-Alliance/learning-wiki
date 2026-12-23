@@ -65,5 +65,5 @@ Secondary analysis of the perception-confirmation question in the same randomize
 
 ## Related Claims
 - [Baseline knowledge and self-rated perception did not differ between groups before the interventions](als-baseline-groups-equivalent.md) — related
-- [Very high majorities of students rated high-fidelity simulation as enhancing learning, clinical reasoning, decision-making, and value](coffey-hfs-student-ratings.md) — related
+- Very high majorities of students rated high-fidelity simulation as enhancing learning, clinical reasoning, decision-making, and value — related
 - [In situ simulated emergency training added to routine training raises self-rated clinical reasoning in junior nurses](in-situ-set-improves-clinical-reasoning-junior-nurses.md) — related

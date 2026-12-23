@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Shahzad Ahmed 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` VR-based instruction was associated with a statistically significant higher adjusted immediate post-test score (adjusted mean difference 1.39 points on a 10-point scale, partial η² = 0.154). [→ Shahzad Ahmed 2026](#shahzad-ahmed-2026)

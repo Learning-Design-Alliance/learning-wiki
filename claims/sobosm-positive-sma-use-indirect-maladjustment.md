@@ -46,7 +46,7 @@ Mediator-path estimate from the parallel mediation model (Fig. 2, panel B) on 69
 
 ## Related Claims
 - [SOBAS is indirectly linked to better grades and lower maladjustment through reduced social media addiction, not overall social media use](sobas-indirect-via-reduced-sma.md) — related
-- [SOBAS is negatively associated with social media addiction but not with overall frequency of social media use](sobas-sma-negative-not-overall-use.md) — related
+- SOBAS is negatively associated with social media addiction but not with overall frequency of social media use — related
 - [Sense of belonging at school is strongly negatively correlated with adolescent psychosocial maladjustment](sobas-strong-negative-correlation-maladjustment.md) — related
 - [SOBOSM is negatively associated with educational achievement, directly and via heightened social media use and addiction](sobosm-negative-association-grades.md) — related
-- [SOBAS retains a direct negative association with psychosocial maladjustment after mediators are included](sobas-direct-negative-maladjustment-mediation.md) — related
+- SOBAS retains a direct negative association with psychosocial maladjustment after mediators are included — related

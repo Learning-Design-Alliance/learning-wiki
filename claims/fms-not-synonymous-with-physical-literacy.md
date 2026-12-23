@@ -46,4 +46,4 @@ The review's synthesis found several sport associations use physical literacy an
 
 ## Related Claims
 - [Educators perceived outdoor loose parts play contributed to development across all four physical literacy domains](olpp-educator-perceived-pl-domains.md) — related
-- [The LTAD approach to physical literacy focuses on physical elements and can be accommodated within the Whiteheadian model](ltad-accommodated-within-whiteheadian-model.md) — related
+- The LTAD approach to physical literacy focuses on physical elements and can be accommodated within the Whiteheadian model — related

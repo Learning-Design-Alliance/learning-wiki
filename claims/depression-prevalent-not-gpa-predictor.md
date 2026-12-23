@@ -69,6 +69,6 @@ Multiple linear regression predicting continuous GPA found depression scores wer
 - [Physical activity, anxiety, and depression scores are not independent predictors of GPA category after demographic adjustment](pars3-gad7-phq9-not-independent-gpa-predictors.md) — possibly the same claim (merge candidate)
 - [Anxiety severity (GAD-7) is not statistically significantly associated with GPA category among Saudi physical therapy students](gad7-not-associated-gpa-saudi-pt-students.md) — related
 - [Over a third of Emirati university students screen positive for possible major depressive disorder and about a fifth for possible generalized anxiety disorder](emirati-students-prevalence-possible-mdd-gad.md) — related
-- [Enrolment in a medical specialty significantly predicts higher GPA among Saudi university students](medical-specialty-higher-gpa.md) — related
+- Enrolment in a medical specialty significantly predicts higher GPA among Saudi university students — related
 - [The combined regression model of physical activity, eating-disorder symptoms, depression, age, and specialty is significant but explains only 6.1% of GPA variance](regression-model-modest-gpa-variance.md) — related
 - [Baseline depressive symptoms, but not anxiety symptoms, predict lower GPA at six-month follow-up, though not after controlling for baseline GPA](depression-not-anxiety-predicts-followup-gpa.md) — related

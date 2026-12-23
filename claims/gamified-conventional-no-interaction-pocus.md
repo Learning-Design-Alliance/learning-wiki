@@ -50,4 +50,4 @@ Two-way mixed ANOVA in the randomized trial (n = 31 junior doctors) tested educa
 - [Theoretical knowledge and practical skills scores improved significantly across pre-test, post-test and 2 months post-training (main effect of time) in both arms](pocus-scores-improved-main-effect-time.md) — related
 - [No statistically significant difference between post-test and 2 months post-training scores for theoretical knowledge or practical skills](no-difference-post-test-2-month-pocus-scores.md) — related
 - [Improvement in overall scores did not differ significantly between digital and conventional training groups](no-group-session-interaction-overall-scores.md) — related
-- [The post-training between-group difference approached but did not reach conventional statistical significance (P = 0.06)](between-group-post-difference-not-significant.md) — related
+- The post-training between-group difference approached but did not reach conventional statistical significance (P = 0.06) — related

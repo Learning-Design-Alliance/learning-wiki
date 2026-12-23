@@ -45,6 +45,6 @@ Qualitative content analysis of open-ended evaluation-form answers from 28 fourt
 
 
 ## Related Claims
-- [Students preferred the book-free, activity-based teaching and recommended the method for other courses](students-prefer-book-free-scenario-teaching.md) — related
+- Students preferred the book-free, activity-based teaching and recommended the method for other courses — related
 - [Students reported transferring informed consumer behaviors learned in class to non-school settings](consumer-behavior-transfer-nonschool-settings.md) — related
 - [Students reported that news about people in difficulty — especially a poor Turkish child sending 1 lira to Pakistan after the earthquake — attracted the most attention in the unit](student-attention-elements-global-education-unit.md) — related

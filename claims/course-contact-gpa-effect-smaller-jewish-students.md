@@ -62,4 +62,4 @@ Two-way ANCOVA with ethnic group (Arab, Jewish) and course participation as pred
 ## Related Claims
 
 - [Participation in an experiential group dynamics course involving intimate Arab-Jewish intergroup contact is associated with higher bachelor's degree GPA among Arab minority students, controlling for pre-university achievements](group-dynamics-course-contact-higher-gpa-arab-students.md) — related
-- [Arab students who participated in the group dynamics course did not differ from non-participants in pre-university academic achievements](no-preexisting-achievement-difference-arab-course-participants.md) — related
+- Arab students who participated in the group dynamics course did not differ from non-participants in pre-university academic achievements — related

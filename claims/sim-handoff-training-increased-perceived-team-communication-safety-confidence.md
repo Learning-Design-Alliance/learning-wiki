@@ -65,7 +65,7 @@ Same SET-M post-simulation survey item on confidence in communicating with the h
 
 
 ## Related Claims
-- [The handoff simulation project mapped to multiple AACN 2021 DNP Essentials Sub-Competencies.](handoff-simulation-maps-aacn-dnp-essentials-subcompetencies.md) — related
+- The handoff simulation project mapped to multiple AACN 2021 DNP Essentials Sub-Competencies. — related
 - [Simulation-based handoff training with a structured communication tool enhanced nurse anesthesia students' perceived confidence in clinical decision-making and empowerment.](sim-handoff-training-increased-perceived-decision-making-confidence.md) — related
 - [Structured communication tools such as SBAR incorporated into simulation are associated with improved team coordination and information transfer](sbar-structured-communication-in-simulation.md) — a broader claim this one bears on
 - [Effects of SBAR-based simulation on communication ability, critical thinking, confidence, learning self-efficacy, and attitude toward patient safety are divergent across studies](sbar-simulation-divergent-other-outcomes.md) — related
@@ -79,6 +79,6 @@ Same SET-M post-simulation survey item on confidence in communicating with the h
 - [Structured debriefing is reported to enhance clinical skills and affect patient care outcomes](structured-debriefing-enhances-clinical-skills.md) — related
 - [Students evaluate structured debriefing positively across knowledge, emotional attitude, and nursing skills](debriefing-positive-student-evaluations.md) — related
 - [Participants overwhelmingly perceived the interprofessional in situ simulation program as a medical education tool that could improve patient safety culture](simulation-perceived-improving-safety-culture.md) — related
-- [In satisfaction surveys (n = 650), 94.3% of students reported increased confidence and 89.6% reported improved timing and team communication after simulation training](simulation-satisfaction-confidence-survey.md) — related
+- In satisfaction surveys (n = 650), 94.3% of students reported increased confidence and 89.6% reported improved timing and team communication after simulation training — related
 - [Managers perceive that nurses need confidence in their practical role before they can lead, distribute and prioritise work](confidence-before-leadership-nurses.md) — related
 - [Clinical simulation training increases student nurses' self-confidence to work in teams](simulation-confidence-teamwork.md) — a broader claim this one bears on

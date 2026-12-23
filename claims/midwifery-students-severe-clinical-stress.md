@@ -52,4 +52,4 @@ Cross-sectional survey of 70 undergraduate midwifery students at one Iranian uni
 - [Only students high on both perceived stress and hair cortisol were at significantly increased risk of lower Year-1 pass rates, particularly male students](high-stress-high-cortisol-poor-performance.md) — related
 - [While working on the assignment, positive learning-related emotions (enjoyment, hope, pride) were negatively correlated with perceived stress, and anger, anxiety, shame and hopelessness were positively correlated (P < 0.05), with no relationship for boredom](stress-emotion-correlations-assignment.md) — related
 - [Unpleasant emotions and humiliating experiences are the highest-ranked stressor dimensions in midwifery clinical learning](unpleasant-emotions-humiliating-experiences-top-stressor-domains.md) — related
-- [Most Lebanese university students surveyed reported moderate stress (65.8%) and 22.9% reported high stress](stress-prevalence-lebanese-university-students.md) — related
+- Most Lebanese university students surveyed reported moderate stress (65.8%) and 22.9% reported high stress — related

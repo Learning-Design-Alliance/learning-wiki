@@ -46,4 +46,4 @@ Multiple regression analysis of secondary survey data from 291 nurses in general
 - [Teamwork within patient safety culture is positively associated with nurses' patient safety activities](teamwork-culture-associated-safety-activities.md) — related
 - [Patient safety silence is negatively associated with nurses' patient safety activities](patient-safety-silence-negatively-associated-activities.md) — related
 - [Nurses who received patient safety education only once in the past year showed lower patient safety activities than those receiving it four or more times](single-annual-safety-education-lower-activities.md) — related
-- [Age correlates with patient safety activities but is not a significant regression predictor](age-correlates-not-significant-predictor-activities.md) — related
+- Age correlates with patient safety activities but is not a significant regression predictor — related

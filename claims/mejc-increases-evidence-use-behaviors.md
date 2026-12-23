@@ -45,6 +45,6 @@ Retrospective post-then-pre behavior ratings (n = 22) on a 1-5 frequency scale; 
 
 
 ## Related Claims
-- [Participants rated the MEJC sessions positively, from good to excellent, across eight assessed aspects](mejc-high-satisfaction-ratings.md) — related
+- Participants rated the MEJC sessions positively, from good to excellent, across eight assessed aspects — related
 - [Critical appraisal knowledge of the medical education literature rose significantly from before to after a medical education journal club in a single-group pre-post study](mejc-increases-critical-appraisal-knowledge.md) — related
 - [A medical education journal club can be sustained long-term, with 94 monthly sessions over eight years and a stable core attendance](mejc-long-term-sustainability.md) — related

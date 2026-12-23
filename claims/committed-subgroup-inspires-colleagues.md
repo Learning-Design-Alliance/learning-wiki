@@ -50,4 +50,4 @@ Micro-to-micro mechanism finding from the La Virgen case study. The committed gr
 - [First simulation experiences with standardized patients strengthen practical self-confidence and contribute to professional identity development in novice nursing students](simulation-builds-self-confidence-and-professional-identity.md) — related
 - [Self-directed learning in postgraduate PBL develops along a trajectory from initially triggered motivation to sustained reinforcement through reflection](pbl-self-directed-learning-trajectory.md) — related
 - [Individual motivation strongly conditioned whether regional IPV interventions triggered learning mechanisms among providers](motivation-conditions-policy-mechanisms.md) — related
-- [La Virgen's model extended to regional policy through committed experts participating in inclusive design processes](team-influences-regional-policy.md) — related
+- La Virgen's model extended to regional policy through committed experts participating in inclusive design processes — related

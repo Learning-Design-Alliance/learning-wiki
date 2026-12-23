@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1`–`r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sun L and Liu L 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` The learning mode × TP interaction on FLE was significant; the between-mode difference in flow was larger among high-TP students. [→ Sun L and Liu L 2026](#sun-l-and-liu-l-2026)

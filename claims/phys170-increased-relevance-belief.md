@@ -45,7 +45,7 @@ Anonymous end-of-semester survey question on relevance perceptions, added to the
 
 
 ## Related Claims
-- [PHYS 170 students view the course as challenging but not requiring excessive effort, with 85% spending 12 hours or less per week on physics outside class](phys170-challenging-not-excessive-effort.md) — related
-- [Most PHYS 170 students judge the course's mathematics and calculus level appropriate for their ability](phys170-math-level-judged-appropriate.md) — related
-- [Student evaluations of Yale's first-semester introductory physics courses form statistically distinct clusters by course, even across instructors and teaching styles](set-clusters-statistically-significant-across-courses.md) — related
+- PHYS 170 students view the course as challenging but not requiring excessive effort, with 85% spending 12 hours or less per week on physics outside class — related
+- Most PHYS 170 students judge the course's mathematics and calculus level appropriate for their ability — related
+- Student evaluations of Yale's first-semester introductory physics courses form statistically distinct clusters by course, even across instructors and teaching styles — related
 - [Biological science majors and premedical students give PHYS 170 a comparable overall evaluation to a lower-workload traditional-syllabus course and a higher one than a comparable-workload traditional course](phys170-comparable-or-higher-set-than-traditional.md) — related

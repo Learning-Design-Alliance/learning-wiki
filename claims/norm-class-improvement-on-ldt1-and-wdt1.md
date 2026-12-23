@@ -46,6 +46,6 @@ Secondary analysis comparing pre- and posttest scores of the training groups to 
 
 ## Related Claims
 - [Within the study group, social adaptation and skills scores improved significantly from pretest to posttest with no negative-rank changes](peaceful-life-skills-within-group-gains.md) — related
-- [The control group showed no meaningful pretest-to-posttest change in creativity scores](ayturk-control-group-no-change.md) — related
+- The control group showed no meaningful pretest-to-posttest change in creativity scores — related
 - [Science process skills scores rose significantly from pre-test to post-test among students taught with GIBLEI, in one uncontrolled pre-post study](giblei-within-group-sps-gain-wilcoxon.md) — related
 - [Reading speed of poor readers improved from pretest to posttest after the flashcard training](reading-speed-improved-pre-to-posttest-flashcard-training.md) — related

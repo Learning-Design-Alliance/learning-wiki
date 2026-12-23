@@ -47,4 +47,4 @@ Thematic analysis of anonymous written reflection forms from 26 third-year midwi
 ## Related Claims
 - [Students perceived that producing visual material outputs helped them understand and explain abstract anatomical course content](sglm-perceived-visual-learning.md) — related
 - [Students reported that preparing and presenting their own materials increased their self-confidence and let them experience an educator role](sglm-self-confidence-educator-role.md) — related
-- [All participating students perceived their generated materials as usable for teaching, and some envisioned clinical or field use](sglm-perceived-applicability-clinical-use.md) — related
+- All participating students perceived their generated materials as usable for teaching, and some envisioned clinical or field use — related

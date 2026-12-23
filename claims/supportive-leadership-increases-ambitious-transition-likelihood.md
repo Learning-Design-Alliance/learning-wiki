@@ -46,5 +46,5 @@ Covariate analysis of profile transitions in the longitudinal sample; the articl
 
 ## Related Claims
 - [Perceived excessive work demands decreased the likelihood of transitioning to Good health or Ambitious profiles](excessive-work-demands-decrease-adaptive-transition-likelihood.md) — related
-- [Latent transition profile analysis shows 28% of teachers changed striving and wellbeing profiles from early to mid-career](ltpa-28-percent-teachers-profile-movers.md) — related
+- Latent transition profile analysis shows 28% of teachers changed striving and wellbeing profiles from early to mid-career — related
 - [Striving and wellbeing profiles relate to professional engagement, with Wornout lowest and Ambitious and Good health highest by mid-career](profiles-relate-to-professional-engagement-wornout-lowest.md) — related

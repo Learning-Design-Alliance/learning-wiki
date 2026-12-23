@@ -66,7 +66,7 @@ In the third study (N=46), correlational analysis of Twitter activity measures (
 
 ## Related Claims
 - [In all three case studies, students who participated in the Twitter activities received higher laboratory and final grades than students who did not participate](twitter-participants-higher-lab-grades.md) — reports the opposite
-- [Conscientiousness and openness to experience related to Twitter activity only in the third study; no relationships appeared in the first two studies](personality-openness-twitter-activity-third-study.md) — related
+- Conscientiousness and openness to experience related to Twitter activity only in the third study; no relationships appeared in the first two studies — related
 - [Students' Twitter activity concentrated in comments on peers' tweets, indicating preference for peer interaction over tutor-directed questions](peer-commenting-dominates-twitter-activity.md) — related
 - [Change in internet self-efficacy correlates negatively with laboratory performance in the Twitter-supported course](self-efficacy-change-negative-lab-correlation.md) — related
 - [Students' Twitter commenting activity correlates positively with final exam grades in a structured four-week course intervention](twitter-activity-correlates-final-exam-grade.md) — related

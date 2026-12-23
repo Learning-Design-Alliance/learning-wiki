@@ -51,6 +51,6 @@ Interaction test within the same univariate GLM of the ACHA-NCHA secondary analy
 - [Native American college students with good sleep duration (≥7 h) report higher psychological well-being than those with poor sleep](good-sleep-higher-pwb-native-american-students.md) — a narrower finding that bears on this claim
 - [Native American college students who meet PA guidelines report higher psychological well-being than those who do not](meeting-pa-guidelines-higher-pwb-native-american-students.md) — related
 - [Higher psychological well-being is associated with increased odds of higher academic performance, but PWB does not moderate the sleep or PA associations](pwb-predicts-academic-performance-no-moderation.md) — related
-- [Biological sex is associated with meeting PA guidelines (more males than females), but not with sleep duration, PWB, or academic performance](sex-differences-pa-not-sleep-pwb-gpa.md) — related
+- Biological sex is associated with meeting PA guidelines (more males than females), but not with sleep duration, PWB, or academic performance — related
 - [Physical activity appears to partially offset the adverse association between poor sleep and GPA](pa-offsets-sleep-gpa-association.md) — related
 - [Poor sleep duration predicts lower odds of higher academic performance among Native American college students, while PA does not](poor-sleep-lower-academic-performance-pa-null.md) — related

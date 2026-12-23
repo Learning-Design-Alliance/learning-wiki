@@ -49,5 +49,5 @@ Effect-size analysis accompanying the paired-samples t-test for 120 learners. Th
 
 ## Related Claims
 - [Participants' engagement rate with vodcasting tasks correlated positively and significantly with their listening test performance](vodcasting-engagement-correlates-test-performance.md) — related
-- [TOEIC listening scores improved significantly from pre-test to post-test regardless of group (test-type effect, partial eta-squared = .231)](toeic-listening-pre-post-improvement-significant.md) — related
+- TOEIC listening scores improved significantly from pre-test to post-test regardless of group (test-type effect, partial eta-squared = .231) — related
 - [Computer assisted vocabulary instruction produces a statistically significant vocabulary gain in preschool EFL children](cavi-significant-vocabulary-gain-preschool.md) — related

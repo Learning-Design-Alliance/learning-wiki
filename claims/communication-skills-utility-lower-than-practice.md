@@ -45,5 +45,5 @@ Authors' interpretation of their own usability data (communication-skills item m
 
 
 ## Related Claims
-- [All participants agreed the VR simulation would benefit their future clinical practice, and several valued the safe learning environment for attempting risky communication.](vr-safe-environment-perceived-benefits.md) — related
+- All participants agreed the VR simulation would benefit their future clinical practice, and several valued the safe learning environment for attempting risky communication. — related
 - [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related

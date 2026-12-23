@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Rafael Marcos-Sánchez and José Carlos Pascual Rosado 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` In Grade 1, Bonferroni-corrected significant subscale effects were limited to oral expression (Language) and daily work and mental calculation (Mathematics); in Grade 2, four of five subscales per subject were significant, including listening comprehension and curricular content mastery. [→ Rafael Marcos-Sánchez and José Carlos Pascual Rosado 2026](#rafael-marcos-sanchez-and-jose-carlos-pascual-rosado-2026)

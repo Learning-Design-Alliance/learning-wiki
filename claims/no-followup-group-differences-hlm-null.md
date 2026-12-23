@@ -46,7 +46,7 @@ Follow-up MANCOVA on reading achievement for 118 of the 198 participants, using 
 
 ## Related Claims
 - [The achievement advantage of mobile learning persisted at a six-month follow-up test](mobile-learning-achievement-persistence-follow-up.md) — reports the opposite
-- [The omnibus multivariate tests detected significant differences among the three groups at both post-test and postponed test](omnibus-manconva-group-differences.md) — reports the opposite
+- The omnibus multivariate tests detected significant differences among the three groups at both post-test and postponed test — reports the opposite
 - [Infant 1 and 2 students showed no statistically significant main or cross-level CREST treatment effects, which the authors attribute to low measurement reliability in ages 4-5](crest-null-effects-infant-1-2.md) — related
 - [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — related
 - [The six-month advantage of PBL with high-fidelity simulation on guideline-conform CPR is not statistically significant](cpr-primary-endpoint-no-six-month-difference.md) — related

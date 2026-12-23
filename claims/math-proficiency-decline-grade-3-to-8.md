@@ -65,5 +65,5 @@ Same district-level analysis for ELA (Results, Fig 8(a),(c)). The article descri
 
 
 ## Related Claims
-- [ELA and math performance scores are strongly correlated across states, with the correlation weakening from 3rd to 8th grade](ela-math-score-correlation-strong-grade-3-weaker-grade-8.md) — related
+- ELA and math performance scores are strongly correlated across states, with the correlation weakening from 3rd to 8th grade — related
 - [The absolute drop in math performance from 3rd to 8th grade correlates positively with district income, but the relative drop correlates negatively](math-drop-absolute-relative-income-opposite-signs.md) — related

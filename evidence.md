@@ -6,13 +6,13 @@ What the wiki's evidence adds up to. Every number counts **distinct studies**, k
 
 ## In short
 
-The wiki holds **24,414 distinct studies** behind 107,283 claims. What they add up to (the sections below have the detail):
+The wiki holds **24,246 distinct studies** behind 102,245 claims. What they add up to (the sections below have the detail):
 
 - **Few studies can show a cause.** 33% are experiments or systematic reviews (`q3` or `q4`); only 1% are pre-registered trials or well-powered meta-analyses (`q4`). 58% are quasi-experiments, observational studies or narrative reviews, and 9% are case studies, opinion or theory.
-- **Few print an effect size.** 6,525 of 24,414 studies (27%) report one for the finding the wiki cites; the rest report a significance test, a description, or nothing that says how large an effect was.
-- **Strong work is not only trials.** 2,674 studies are rated `r3`, done well for their kind; 1,764 of them are qualitative, design, theoretical or review work, which the design tier alone would rank low.
-- **Most findings stand alone.** 99% of claims rest on one study; a finding reported once, in one setting, has not been shown to hold elsewhere.
-- **Not all research reaches design.** 77% of studies, and 51% of claims, are cited by a principle, pattern, element, strategy or design; the rest are recorded but not connected to a design decision, either because none has been written or because the finding does not bear on one.
+- **Few print an effect size.** 6,430 of 24,246 studies (27%) report one for the finding the wiki cites; the rest report a significance test, a description, or nothing that says how large an effect was.
+- **Strong work is not only trials.** 2,655 studies are rated `r3`, done well for their kind; 1,754 of them are qualitative, design, theoretical or review work, which the design tier alone would rank low.
+- **Most findings stand alone.** 98% of claims rest on one study; a finding reported once, in one setting, has not been shown to hold elsewhere.
+- **Not all research reaches design.** 78% of studies, and 53% of claims, are cited by a principle, pattern, element, strategy or design; the rest are recorded but not connected to a design decision, either because none has been written or because the finding does not bear on one.
 - **Principles and patterns.** Of 306 pages written in the conditional format, 188 have research testing their central relationship, at least in part, and 118 carry a labelled default design because nothing in the wiki tests it. Their citations of claims are 2% strong, 35% moderate and 62% weak, and 55% supporting, 39% conditional and 5% against.
 
 These figures describe two things at once: what education research has produced, and what this wiki has collected so far. As inclusion is held to a higher standard the second will move; the first is why it has to.
@@ -21,33 +21,32 @@ These figures describe two things at once: what education research has produced,
 
 | | |
 |---|---|
-| Claims | 107,283 |
-| Evidence entries | 129,596 |
-| Distinct studies | 24,414 |
-| Claims resting on one study | 105,683 (99%) |
+| Claims | 102,245 |
+| Evidence entries | 123,880 |
+| Distinct studies | 24,246 |
+| Claims resting on one study | 100,645 (98%) |
 | Claims with no coded evidence | 0 |
-| Studies reporting an effect size | 6,525 of 24,414 (27%) |
+| Studies reporting an effect size | 6,430 of 24,246 (27%) |
 
 **Studies by kind and rigour** (rigour is judged against the standard of the study's own kind, so an `r3` interview study and an `r3` trial are each strong for what they are; `r?` means the text available could not show it):
 
 | kind | r3 | r2 | r1 | r? | all |
 |---|---|---|---|---|---|
-| causal | 239 | 5,061 | 3,461 | 517 | 9,278 |
-| quant-synthesis | 343 | 623 | 109 | 158 | 1,233 |
-| review | 505 | 1,452 | 206 | 177 | 2,340 |
-| associational | 328 | 2,917 | 1,591 | 330 | 5,166 |
-| qualitative | 618 | 733 | 123 | 128 | 1,602 |
-| design | 289 | 2,539 | 597 | 89 | 3,514 |
-| theoretical | 352 | 720 | 111 | 97 | 1,280 |
-| not yet coded | | | | | 1 |
+| causal | 238 | 5,060 | 3,459 | 514 | 9,271 |
+| quant-synthesis | 344 | 619 | 109 | 157 | 1,229 |
+| review | 503 | 1,439 | 202 | 175 | 2,319 |
+| associational | 319 | 2,901 | 1,585 | 315 | 5,120 |
+| qualitative | 618 | 729 | 117 | 128 | 1,592 |
+| design | 288 | 2,523 | 574 | 84 | 3,469 |
+| theoretical | 345 | 706 | 100 | 95 | 1,246 |
 
 **Studies by design tier `q`** (the causal-design ladder; where one study is coded differently on two claims, the tier most of its entries give):
 
 | q1 case / opinion / theory | q2 quasi-experiment, observational, narrative review | q3 experiment or systematic review | q4 pre-registered RCT or well-powered meta-analysis |
 |---|---|---|---|
-| 2,228 (9%) | 14,156 (58%) | 7,729 (32%) | 301 (1%) |
+| 2,185 (9%) | 13,980 (58%) | 7,778 (32%) | 303 (1%) |
 
-**Studies per claim:** 0: 0, 1: 105,683, 2: 1,407, 3: 163, 4 or more: 30.
+**Studies per claim:** 0: 0, 1: 100,645, 2: 1,407, 3: 163, 4 or more: 30.
 
 Most claims rest on one study because of how the wiki grows: an extraction turns one article into claims, so every new claim starts with exactly one source, and gains a second only when a later article is merged into it. The single-study share measures how much merging remains, as much as it measures the literature.
 
@@ -58,25 +57,25 @@ The studies the most claims rest on. A study that many claims *rest on alone* is
 | Study | q | Claims citing it | Resting on it alone |
 |---|---|---|---|
 | [Karpicke, J. D. (2017). Retrieval-Based Learning: A Decade of Progress. Learning and Memory: A Comprehensive …](claims/adding-explanation-prompts-to-free-recall-retrieval-has-mixed-effects.md) | q2 | 34 | 31 |
-| [Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou …](claims/allied-health-course-knowledge-gains.md) | q3 | 30 | 30 |
 | [Delbene Lara, Mezini Sara, Cacciabue Camilla, Watson Roger, Aleo Giuseppe, Di Nitto Marco, Zanini Milko, …](claims/active-shooter-simulation-improved-preparedness-triage.md) | q2 | 30 | 29 |
+| [Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou …](claims/allied-health-course-knowledge-gains.md) | q3 | 29 | 29 |
 | [ClassWide Peer Tutoring: WWC Intervention Report. (2007). What Works Clearinghouse, U.S. Department of …](claims/cwpt-ctbs-effect-significance-discrepancy.md) | q3 | 25 | 25 |
-| [Wang X 2026](claims/auditory-deprivation-lowers-stroke-score-predictable.md) | q3 | 24 | 24 |
-| [John Q. Easton, Stephen Ponisciak, Stuart Luppescu. (2008). From High School to the Future: The Pathway to …](claims/academic-culture-raises-act-scores.md) | q2 | 20 | 20 |
+| [Wang X 2026](claims/auditory-deprivation-lowers-stroke-score-predictable.md) | q3 | 23 | 23 |
+| [John Q. Easton, Stephen Ponisciak, Stuart Luppescu. (2008). From High School to the Future: The Pathway to …](claims/academic-culture-raises-act-scores.md) | q2 | 19 | 19 |
 | [Financial Incentives for Teen Parents to Stay in School. (2006). What Works Clearinghouse Intervention …](claims/cal-learn-evidence-standards-reservations-attrition.md) | q3 | 18 | 17 |
-| [Bobos Pavlos, Pouliopoulou Dimitra V., Harriss Alexandra, Sadi Jackie, Rushton Alison, MacDermid Joy C. …](claims/canada-only-country-clinical-competency-exam-pt-licensure.md) | q3 | 18 | 18 |
-| [Frith Chris D. (2012). The role of metacognition in human social interactions. Philosophical Transactions of …](claims/agency-responsibility-altruistic-punishment.md) | q2 | 17 | 17 |
-| [Kohs, S. C. (1917). An annotated bibliography of recent literature on the Binet-Simon scale (1913-1917). Part …](claims/binet-alone-insufficient-rough-diagnosis.md) | q2 | 16 | 16 |
+| [Dromey Brian P. MBChB, MRCOG; Peebles Donald M. MBBS, MD, MRCOG; Stoyanov Danail V. PhD. (2021). A Systematic …](claims/mandated-participation-90-percent-simulator-engagement.md) | q3 | 17 | 17 |
 | [Chandralekha Singh and Guangtian Zhu. (2016). Improving Students’ Understanding of Quantum Mechanics by Using …](claims/bound-scattering-state-misconceptions.md) | q2 | 16 | 14 |
-| [Chaput JP, Gray CE, Poitras VJ, Carson V, Gruber R, Birken CS, MacLean JE, Aubert S, Sampson M, Tremblay MS. …](claims/longer-sleep-linear-growth-infants.md) | q2 | 15 | 15 |
-| [Price, H., Burns, D., Loewe, S., Shields, P., Kaplan, J., & Lee, H. (2024). Long-term English learners in …](claims/boys-disproportionately-represented-ltel7-california.md) | q2 | 15 | 15 |
+| [Kohs, S. C. (1917). An annotated bibliography of recent literature on the Binet-Simon scale (1913-1917). Part …](claims/binet-alone-insufficient-rough-diagnosis.md) | q2 | 15 | 15 |
 | [Breit, M., Schneider, M., & Preckel, F. (2025). Mathematics achievement and learner characteristics: A …](claims/achievement-emotions-and-anxiety-correlate-with-math-achievement.md) | q3 | 15 | 15 |
 | [Yao Zhong, Duan Liantan, Xu Shuo, Chi Lingyi, Sheng Dongfang. (2025). Performance of Large Language Models in …](claims/english-models-ethics-policy-subgroup-advantage.md) | q2 | 15 | 15 |
 | [Drovandi Aaron, Sheader Elizabeth, Kingston Margaret. (2026). Integrated Team-Based Learning in a UK …](claims/female-students-more-negative-overall-tbl-experience.md) | q3 | 15 | 15 |
 | [Arthur I. Gates. (1921). An Experimental and Statistical Study of Reading and Reading tests (Concluded). The …](claims/brown-free-reproduction-invalid-comprehension-measure.md) | q2 | 14 | 14 |
 | [Arthur I. Gates. (1923). The correlations of achievement in school subjects with intelligence tests and other …](claims/arithmetic-correlation-peaks-somewhat-verbal.md) | q2 | 14 | 14 |
 | [WWC Intervention Report: ALAS. (2006). What Works Clearinghouse, U.S. Department of Education. …](claims/alas-progressing-completing-null-follow-up.md) | q3 | 14 | 14 |
-| [Kok Maryse C, Dieleman Marjolein, Taegtmeyer Miriam, Broerse Jacqueline EW, Kane Sumit S, Ormel Hermen, Tijm …](claims/chw-characteristics-performance-associations.md) | q2 | 14 | 14 |
+| [Frith Chris D. (2012). The role of metacognition in human social interactions. Philosophical Transactions of …](claims/agency-responsibility-altruistic-punishment.md) | q2 | 14 | 14 |
+| [Singh, C. (2016). Student Difficulties with Quantum Mechanics Formalism. …](claims/confounding-physical-space-hilbert-space-qm.md) | q2 | 14 | 13 |
+| [Dowker A 2016](claims/affective-dimension-more-negative-achievement-correlation.md) | q2 | 14 | 5 |
+| [Kok Maryse C, Dieleman Marjolein, Taegtmeyer Miriam, Broerse Jacqueline EW, Kane Sumit S, Ormel Hermen, Tijm …](claims/chw-characteristics-performance-associations.md) | q2 | 13 | 13 |
 
 ## Citation load against evidence base
 
@@ -155,7 +154,7 @@ Each page that cites claims carries its own profile under its title. Summarised 
 | [methods](methods/index.md) | 37 | 22 | 1.5 | 0 |
 | [theories](theories/index.md) | 1,368 | 932 | 1 | 0 |
 | [learner-variables](learner-variables/index.md) | 75 | 75 | 127 | 0 |
-| [designs](designs/index.md) | 7,275 | 4,665 | 1 | 0 |
+| [designs](designs/index.md) | 7,274 | 4,664 | 1 | 0 |
 | [products](products/index.md) | 7,056 | 4,635 | 1 | 0 |
 | [research-methods](research-methods/index.md) | 1,889 | 1,368 | 1 | 0 |
 

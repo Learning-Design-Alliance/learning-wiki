@@ -71,7 +71,7 @@ Spring 2021 Partnership Team survey (68% response rate): "financial barriers wer
 - [A majority of teacher residency candidates report financial hardship during their residency year, including food and housing insecurity](residents-report-financial-hardship-during-residency-year.md) — related
 - [Black jobseekers report biased applicant tracking systems, lengthy hiring processes, and entry-level postings requiring years of experience](tech-hiring-process-barriers-ats-experience-mismatch.md) — related
 - School climate negatively shapes students of color's perceptions of teaching as a career, a factor beyond the original literature scan — related
-- [Residencies recruit a more diverse teacher workforce than typical entry pathways](residencies-diversify-teacher-workforce.md) — related
+- Residencies recruit a more diverse teacher workforce than typical entry pathways — related
 - [Early educators face financial, academic, and structural barriers to college enrollment and degree completion, disproportionately affecting students of color](ece-educator-college-completion-barriers.md) — related
 - Apprentices saw RTAPs as a better return on investment than other pathways, yet low salaries still posed financial hardship — related
 - Apprentices desired clearer, more consistent program communication, especially about financial obligations — related

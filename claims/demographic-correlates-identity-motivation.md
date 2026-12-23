@@ -56,7 +56,7 @@ Initial descriptive correlational analyses (Table 1) of the 600-adolescent sampl
 - [At-risk identification is demographically patterned, with Black, Hispanic, and male students more likely to be identified](at-risk-identification-demographic-patterns.md) — related
 - [Demographic moderators (child gender, parent gender, ethnicity, sample type, socio-economic status) show limited moderating effects on the self-efficacy–partnership association](limited-demographic-moderators.md) — related
 - Demographic characteristics (gender, age, SES, school type, race/ethnicity) were only small correlates of high school students' school feelings, explaining less than 9% of variance in positive and less than 6% in negative feelings — related
-- [Missing questionnaire data are positively related to being male and negatively related to prior grades in math and language arts](missingness-linked-gender-prior-grades.md) — related
+- Missing questionnaire data are positively related to being male and negatively related to prior grades in math and language arts — related
 - [Demographic covariates showed modest baseline differences by age, ethnicity, and gender but no difference in rate of change](demographic-covariates-baseline-no-change-rate-difference.md) — related
 - Motivation and knowledge changes did not differ by gender or ethnicity in either sample — reports the opposite
 - [Self-regulation is positively associated with academic self-efficacy in adolescents](self-regulation-positively-associated-academic-self-efficacy.md) — related

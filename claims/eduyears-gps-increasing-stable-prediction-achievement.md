@@ -69,8 +69,8 @@ Age-specificity regression analyses of EduYears GPS prediction across the four a
 - [Educational achievement is highly stable from age 7 to 16, with age-to-age phenotypic correlations ranging from 0.66 to 0.85](achievement-stability-age-7-16-correlations-066-085.md) — related
 - [EduYears GPS predicts more variance in GCSE scores (about 10%) than in its GWA target trait, adult years of education (about 4%)](gps-predicts-more-gcse-than-educational-attainment.md) — related
 - [Polygenic score predictive power for educational attainment increases with discovery sample size and is projected to approach the SNP heritability bound](pgs-predictive-power-increases-with-discovery-sample-size.md) — related
-- [Children in higher SES families have higher average polygenic scores for educational attainment](higher-pgs-mean-in-higher-ses-groups.md) — related
+- Children in higher SES families have higher average polygenic scores for educational attainment — related
 - [Correlations between polygenic scores and academic achievement increase across development, with EA polygenic score correlations rising from r = 0.23 at age 7 to r = 0.35 at age 16](pgs-achievement-correlations-increase-development.md) — related
-- [Pupils with higher polygenic scores for educational attainment outperform their teachers' expectations relative to pupils with lower scores](pgs-educational-attainment-expectation-accuracy.md) — related
+- Pupils with higher polygenic scores for educational attainment outperform their teachers' expectations relative to pupils with lower scores — related
 - [GPS and SES jointly account for 27% of variance in educational achievement across ages 7 to 16](gps-ses-27-percent-variance-educational-achievement.md) — related
 - [An EduYears genome-wide polygenic score significantly predicts university success variables, explaining up to 5% of the variance in each measure](eduyears-gps-predicts-university-success.md) — related

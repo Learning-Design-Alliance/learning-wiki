@@ -65,5 +65,5 @@ Limitation (4) in the article's Limitations section: the importance scores shoul
 
 
 ## Related Claims
-- [The curriculum's generalizability is limited by a single-institution convenience sample and reliance on self-efficacy measures](otolaryngology-simulation-self-efficacy-study-limitations.md) — a broader claim this one bears on
+- The curriculum's generalizability is limited by a single-institution convenience sample and reliance on self-efficacy measures — a broader claim this one bears on
 - [Perioperative SBME implementation is unevenly distributed across China, with Eastern China contributing the largest share of respondents and the authors noting regional disparities](sbme-regional-imbalance-china.md) — related

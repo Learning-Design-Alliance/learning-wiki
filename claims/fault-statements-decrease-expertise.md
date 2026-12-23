@@ -50,4 +50,4 @@ Experiment 2 narrative descriptions coded for fault idea units; the article note
 ## Related Claims
 - [In Experiment 1, model concepts increase monotonically with expertise while detailed biomedical concepts show an inverted U, confirming knowledge encapsulation](model-concepts-increase-detailed-inverted-u.md) — related
 - [In Experiment 1, the total number of concepts used in pathophysiological case explanations shows an inverted U-shaped relation with level of medical expertise](inverted-u-expertise-total-concepts.md) — related
-- [Encapsulation and tuning are the cognitive mechanisms responsible for the transition from elaborated knowledge to simplified causal models](encapsulation-tuning-mechanisms-expertise.md) — a broader claim this one bears on
+- Encapsulation and tuning are the cognitive mechanisms responsible for the transition from elaborated knowledge to simplified causal models — a broader claim this one bears on

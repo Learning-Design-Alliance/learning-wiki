@@ -65,14 +65,14 @@ Spearman correlation analysis of continuous factors in the survey. Training dura
 
 ## Related Claims
 
-- [Perceived AAC benefit score is positively correlated with the seven-item AAC implementation experience score](perceived-benefit-correlates-with-aac-experience.md) — related
+- Perceived AAC benefit score is positively correlated with the seven-item AAC implementation experience score — related
 - [Parental awareness of alternative AAC systems is limited, and only about one-third agree AAC systems are suitable for all children](limited-parental-awareness-of-alternative-aac-systems.md) — related
 - [Parents of children with autism using AAC commonly report perceived benefits, most frequently increased communication opportunities](parents-report-high-perceived-aac-benefits-nablus.md) — related
 - [Barriers to integrating AAC into daily routines and accessing AAC programs are frequently reported despite high perceived benefits](aac-access-and-integration-barriers-frequent.md)
 - [Intervention engagement (narratives consumed) showed no clear association with outcome changes](story-mine-engagement-outcome-null-association.md) — related
 - Family demographics were largely unrelated to goal setting, with child gender the only associated variable — related
 - [The impact of FAST did not differ significantly by student subgroups or school characteristics in the RCT](fast-no-subgroup-differential-impact.md) — related
-- [Student demographics affect parents' perceptions of school quality](demographics-affect-perceived-school-quality.md) — related
+- Student demographics affect parents' perceptions of school quality — related
 - Subgroup analyses in education impact evaluations can also be based on participants' experiences, mediators, and outcomes measured after program implementation — related
 - Subgroup (moderator) analyses in education impact evaluations can be based on participant characteristics measured before the intervention is implemented — related
 - [There was no clear pattern to the relationship between student, teacher, and school characteristics and the effectiveness of the interventions.](no-clear-pattern-characteristics-and-effectiveness.md) — related
@@ -80,26 +80,25 @@ Spearman correlation analysis of continuous factors in the survey. Training dura
 - [Platform treatment effects did not vary across demographic subgroups, suggesting equal benefit regardless of racial background](mastery-platform-effects-uniform-across-demographics.md) — related
 - [Children's self-efficacy for planning did not significantly moderate plan quality improvements after feedback](self-efficacy-does-not-moderate-feedback-gains.md) — related
 - [Individual differences and program characteristics impact receptivity and effectiveness of school-based mindfulness training](individual-differences-program-characteristics-shape-mindfulness-effectiveness.md) — related
-- [Child-parent communication frequency is not associated with CMS scores](cms-communication-null.md) — related
+- Child-parent communication frequency is not associated with CMS scores — related
 - [Ethnic identity associations with functioning are robust across child gender and ethnic group, and ethnic identity scores are uncorrelated with IQ](ethnic-identity-effects-robust-across-gender-ethnicity-uncorrelated-iq.md) — related
-- [Perceptions of engagement strategies were analyzed for differences by age, gender, and online learning experience](demographic-differences-engagement-strategy-perceptions.md)
 - [Parents' postimplant experiences of children's outcomes largely matched their preimplant expectations, with about four fifths reporting expectations met](ci-parent-expectations-matched-experiences.md) — related
 - [Exploratory moderation analyses found no significant moderators (age, gender, SES, baseline self-control, baseline life events) of the life events–self-control relation](no-moderators-life-events-self-control.md) — related
 - [Demographic moderators (child gender, parent gender, ethnicity, sample type, socio-economic status) show limited moderating effects on the self-efficacy–partnership association](limited-demographic-moderators.md) — related
 - [Background variables (need for cognition, test anxiety, mindset, puzzle experience) showed no consistent moderating patterns across the three experiments](background-moderators-no-consistent-patterns.md) — related
 - [Training location (home, school, or both) did not affect GL learning gains](training-place-no-effect-gains.md) — related
-- [Background variables: gender, school socio-economic status, and prior acquaintance with students showed no significant differences in experiences, while number of children and seniority correlated positively with positive and negatively with negative experiences.](teacher-background-null-and-correlational-predictors-online-experiences.md) — related
+- Background variables: gender, school socio-economic status, and prior acquaintance with students showed no significant differences in experiences, while number of children and seniority correlated positively with positive and negatively with negative experiences. — related
 - The OCR program shows a positive differential impact for Hispanic students — related
 - [Treatment shows a moderate correlation with argumentation skill while demographic variables show negligible correlations](treatment-moderate-correlation-argumentation-demographics-negligible.md) — related
 - Demographics, child IQ, language, ASD diagnostic symptoms, and school SES did not moderate schoolMAX treatment outcomes on any of the three measures — related
 - [Demographic variables showed negligible relationships with content knowledge posttests and teaching method](demographics-negligible-relationship-achievement-treatment.md) — related
 - [Posttest attitude differences did not vary by parents' educational level](mesnevi-values-education-no-parent-education-difference.md) — related
 - [Student background variables significantly affect learning motivation and demographic variables significantly affect learning achievement](background-demographic-variables-affect-motivation-achievement.md) — related
-- [Parents' educational level was not significantly related to post-training FLRA scores in the experiment group](parents-education-not-related-to-flra.md) — related
-- [No significant correlation exists between educators' quality of life and their work experience (r = 0.179, p = 0.098) or age (r = 0.128, p = 0.238).](educator-qol-no-work-experience-age-correlation.md) — related
+- Parents' educational level was not significantly related to post-training FLRA scores in the experiment group — related
+- No significant correlation exists between educators' quality of life and their work experience (r = 0.179, p = 0.098) or age (r = 0.128, p = 0.238). — related
 - [Teacher support, basic psychological needs, learning motivation, and psychological well-being differ significantly across demographic subgroups](demographic-differences-embodied-tai-chi.md) — related
-- [No significant baseline differences in engagement, positive emotions, or academic emotions by most demographic variables](no-demographic-differences-baseline-nursing-engagement-emotions.md) — related
-- [Absolute score changes did not differ significantly by most participant characteristics or e-learning use parameters, though two subgroup differences were significant.](mali-elearning-subgroup-changes-mixed.md) — related
+- No significant baseline differences in engagement, positive emotions, or academic emotions by most demographic variables — related
+- Absolute score changes did not differ significantly by most participant characteristics or e-learning use parameters, though two subgroup differences were significant. — related
 - [ANOVA by demographic subgroups (sex, residence, year of study, monthly allowance, ethnicity, location) indicated significant group differences at post-test and follow-up](ree-stress-effects-across-demographic-subgroups.md) — related
 - [Participants' prior ICT skills did not significantly correlate with e-learning experience or with blended learning score increment](prior-ict-skills-not-correlated-with-bl-outcomes.md) — related
 - [Problem Project scores show moderate positive correlations with final exam scores across all demographic subgroups](problem-project-correlates-with-final-exam.md) — related

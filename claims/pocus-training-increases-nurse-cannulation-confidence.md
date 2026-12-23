@@ -45,8 +45,8 @@ Prospective pre-test post-test evaluation with 15 nurses at three regional haemo
 
 
 ## Related Claims
-- [Documented cannulation difficulties rose from under 2% to 5% of treatments after POCUS implementation, attributed mainly to increased reporting](cannulation-difficulty-reporting-rose-post-pocus.md) — related
-- [Patients reported that POCUS-assisted cannulation supported nurse competency and increased their confidence in needle placement (n = 17)](patients-report-pocus-improves-cannulation-experience.md) — related
+- Documented cannulation difficulties rose from under 2% to 5% of treatments after POCUS implementation, attributed mainly to increased reporting — related
+- Patients reported that POCUS-assisted cannulation supported nurse competency and increased their confidence in needle placement (n = 17) — related
 - [Confidence in physically assessing vascular access did not change significantly after POCUS training, attributed to pre-existing 'look, listen and feel' skills](physical-assessment-confidence-unchanged-after-pocus-training.md) — related
 - [Lack of training is the most significant perceived barrier to POCUS practice, and dedicated practice with an ultrasound machine is the most preferred proficiency intervention](lack-of-training-top-pocus-barrier.md) — related
 - [After training, all participating nurses used POCUS to identify new cannulation sites, shifting practice from area cannulation toward rope-ladder technique](pocus-training-shifts-practice-to-rope-ladder-cannulation.md) — related

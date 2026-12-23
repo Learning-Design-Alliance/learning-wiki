@@ -127,4 +127,4 @@ Across the regression models, Elaboration was not a significant predictor after 
 - [Classroom interaction logs reveal three distinct student engagement archetypes with VISAR](visar-three-engagement-archetypes.md) — related
 - [Classroom interaction with VISAR was concentrated in the visual workspace, with visual interactions constituting the predominant mode of engagement](visar-visual-interactions-predominant-engagement.md) — related
 - [Structural paths did not differ significantly across AI usage-frequency groups, though exploratory coefficients varied numerically](no-significant-path-differences-across-usage-frequency-groups.md) — related
-- [Students reported positive perceptions of VISAR, particularly for visual reasoning and argument-structure features](visar-positive-perceived-utility.md) — related
+- Students reported positive perceptions of VISAR, particularly for visual reasoning and argument-structure features — related

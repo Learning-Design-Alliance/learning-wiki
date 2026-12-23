@@ -66,7 +66,7 @@ Statewide analysis finding: although Multilingual Learner enrollment has decline
 
 ## Related Claims
 - [K-12 public school enrollment is declining and projected to fall 3.7 percent by 2031, reducing funding in the 35 states and DC that use student-based funding formulas](enrollment-decline-projected-3-7-percent-2031.md) — related
-- [Student outcome improvements from LCFF funding were more pronounced for cohorts exposed to funding increases for more of their school-age years](lcff-dosage-cohort-exposure-effect.md) — related
+- Student outcome improvements from LCFF funding were more pronounced for cohorts exposed to funding increases for more of their school-age years — related
 - [LCFF-induced per-pupil spending increases caused improvements in math and reading achievement in districts receiving concentration grants](lcff-spending-improved-math-reading-achievement.md) — related
 - [Resource limitations from the redesigned policy are felt at the program, district, and principal candidate levels](illinois-principal-preparation-resource-limitations.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related

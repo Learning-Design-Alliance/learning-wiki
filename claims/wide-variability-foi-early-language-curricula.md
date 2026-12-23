@@ -99,7 +99,7 @@ Summary of adherence, dosage, and satisfaction data across the three Developing 
 - Intervention fidelity was high, with 100% adherence to allocated topic time and 78% of students attending all five lectures — a narrower finding that bears on this claim
 - [CLI was implemented with high fidelity for teacher-facing components but low fidelity for principal coaching and professional development](cli-implementation-fidelity-varied-by-component.md) — related
 - [Treatment teachers implemented proportional problem solving instruction with substantially higher fidelity to SBI practices than control teachers](sbi-fidelity-implementation-differences.md) — related
-- [Treatment parents averaged eight weeks of intervention engagement, ranging from four to fifteen weeks](intervention-fidelity-eight-weeks-average.md) — related
+- Treatment parents averaged eight weeks of intervention engagement, ranging from four to fifteen weeks — related
 - In the TESLA project, fidelity of implementation scores varied from a low of 29 to a high of 50 out of a possible 73 across nine videotaped teachers — a narrower finding that bears on this claim
 - [Intervention adherence in the experimental group is high, with a 96.7% mean micro-video completion rate, 100% online quiz participation, and 93.3% mean seminar attendance](spoc-blended-package-high-adherence.md) — a narrower finding that bears on this claim
 - [Research training appears in 76.2% of curricula but with substantial variation, ranging from introductory methods courses (11.9%) to full‐time research projects (16.7%)](research-training-76-2-percent-variable-implementation.md) — related
@@ -107,7 +107,7 @@ Summary of adherence, dosage, and satisfaction data across the three Developing 
 - [SMILE(UK) courses delivered with good adherence and high competence](smile-uk-good-adherence-high-competence.md) — related
 - [Four adherence items fully delivered across all courses; omitted items mostly workbook-related](workbook-items-most-often-omitted.md) — a narrower finding that bears on this claim
 - [Course adherence was low: only 20% of parents who began the course attended all eight sessions, and 42% attended fewer than four](koppouders-low-course-adherence.md) — a narrower finding that bears on this claim
-- [Adherence to pre-selected documentation criteria varies widely across Canadian medical schools, from 22.2% to 70.4% of criteria included](canadian-mspr-criteria-inclusion-heterogeneity.md) — related
+- Adherence to pre-selected documentation criteria varies widely across Canadian medical schools, from 22.2% to 70.4% of criteria included — related
 - [The scripted tutoring protocols prove transportable across sites, with high implementation fidelity at the distal site](tutoring-protocols-transportable-across-sites.md) — related
 - [Teachers implemented the treatment curriculum's basic structures with relatively high fidelity but its prescribed learner-centered instructional practices at relatively low levels](implementation-fidelity-structures-high-practices-low.md) — a narrower finding that bears on this claim
 - [Programme fidelity varied widely across sites (60–87%) and a high-fidelity per-protocol analysis still showed no significant differences](flnp-fidelity-varied-high-fidelity-analysis-null.md) — a narrower finding that bears on this claim

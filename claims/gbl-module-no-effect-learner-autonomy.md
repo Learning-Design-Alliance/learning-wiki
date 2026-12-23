@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jing Zhang & Siti Zuraidah Md Osman 2026: the intervention came bundled with another change (The GBL module used both the Conbrie app and Doubao AI as learning tools); groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` There was no statistically significant difference between the experimental and control groups in post-test learner autonomy; equivalence was not tested. [→ Jing Zhang & Siti Zuraidah Md Osman 2026](#jing-zhang-siti-zuraidah-md-osman-2026)

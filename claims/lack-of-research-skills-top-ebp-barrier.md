@@ -46,8 +46,8 @@ Self-reported ranking of barriers from the cross-sectional survey of Colombian p
 
 
 ## Related Claims
-- [Most Colombian physical therapists express interest in learning or improving EBP skills, with 57.9% strongly agreeing](colombian-pts-interest-improving-ebp-skills.md) — related
+- Most Colombian physical therapists express interest in learning or improving EBP skills, with 57.9% strongly agreeing — related
 - [Colombian physical therapists understand basic research terms but poorly understand evidence-quality concepts such as publication bias, meta-analysis, and odds ratio](colombian-pts-low-understanding-evidence-quality-terms.md) — related
-- [Colombian physical therapists report positive attitudes and beliefs toward evidence-based practice, with 71.6% agreeing EBP is necessary](colombian-pts-positive-ebp-attitudes.md) — related
+- Colombian physical therapists report positive attitudes and beliefs toward evidence-based practice, with 71.6% agreeing EBP is necessary — related
 - [English reading competence is the most critical barrier to applying EBP among Vietnamese physical therapists](english-competence-top-barrier-ebp-vietnam.md) — related
-- [Self-reported EBP tool use is moderate: 53.1% read 2-5 articles monthly and 39.7% searched PubMed/MedLine 2-5 times per month](colombian-pts-moderate-ebp-tool-use.md) — related
+- Self-reported EBP tool use is moderate: 53.1% read 2-5 articles monthly and 39.7% searched PubMed/MedLine 2-5 times per month — related

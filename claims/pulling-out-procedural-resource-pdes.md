@@ -48,4 +48,4 @@ Video case study of two students in a senior-level quantum mechanics course. Ale
 - [The pulling out resource is reusable: students reactivate it two months later on a more general three-dimensional problem with non-zero potential](pulling-out-resource-reusable-two-months.md) — related
 - [Unpacking separation of variables yields a resource graph of three conceptual and three procedural resources](sov-unpacked-resource-graph.md) — a broader claim this one bears on
 - [Separated partial derivative terms in the TDSE cue students to group each side by variable, but not all students know separability is required](tdse-cues-grouping-separability-awareness.md) — related
-- [Gestural and metaphorical elements accompany the pulling out resource, evidencing its procedural status](pulling-out-gestural-basis.md) — related
+- Gestural and metaphorical elements accompany the pulling out resource, evidencing its procedural status — related

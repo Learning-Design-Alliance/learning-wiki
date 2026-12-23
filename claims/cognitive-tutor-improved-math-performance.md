@@ -48,4 +48,4 @@ The review reports, citing press coverage, that students at schools using Carneg
 - [Agent-based tutoring systems such as Andes increase student learning in physics, though they cost instructors and students time to learn](andes-tutor-increases-physics-learning.md) — related
 - [Intelligent tutoring systems have been shown to improve upon typical classroom instruction](its-improve-upon-typical-classroom-instruction.md) — a broader claim this one bears on
 - [Conscientiousness exploratorily moderated the effect of ITS condition on subjective difficulty and enjoyment](conscientiousness-moderates-difficulty-enjoyment-adaptive-its.md) — related
-- [Research-validated improvements to Cognitive Tutors have been slow to be incorporated into fielded products](slow-research-uptake-into-tutor-products.md) — related
+- Research-validated improvements to Cognitive Tutors have been slow to be incorporated into fielded products — related

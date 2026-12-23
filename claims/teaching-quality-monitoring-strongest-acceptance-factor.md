@@ -45,8 +45,8 @@ Authors' summary interpretation of the MSEM results from the nationwide survey (
 
 
 ## Related Claims
-- [Organizational-level factors account for about 3.4% of variance in faculty's behavioral intention toward online teaching](icc-3-4-percent-behavioral-intention.md) — related
-- [Leadership was not significantly related to faculty's perceived usefulness of online teaching](leadership-not-related-perceived-usefulness.md) — related
+- Organizational-level factors account for about 3.4% of variance in faculty's behavioral intention toward online teaching — related
+- Leadership was not significantly related to faculty's perceived usefulness of online teaching — related
 - [Leadership and teaching quality monitoring are positively related to faculty's behavioral intention for online teaching, while strategic planning is not](leadership-tqm-behavioral-intention.md) — related
 - [Perceived usefulness strongly predicts faculty's behavioral intention and mediates the influence of teaching quality monitoring, with marginal mediation for strategic planning and leadership](perceived-usefulness-mediation-behavioral-intention.md) — related
 - [Strategic planning and teaching quality monitoring are positively related to faculty's perceived usefulness of online teaching](strategic-planning-tqm-perceived-usefulness.md) — related

@@ -73,7 +73,7 @@ The synthesis's own strength-of-knowledge judgment in the section on the source 
 - [EAI modalities were associated with higher student motivation and changes in attitudes toward STEM knowledge areas](eai-motivation-attitude-stem-effects.md) — related
 - [Teacher resistance as an exercise of teacher agency is a fundamental challenge to current PLC formulations](teacher-resistance-agency-challenges-plc.md) — related
 - [Existing STEM PLC research is methodologically weak by Standards of Evidence review, with no studies rated adequate, but collectively builds a supportive case for valued PLC effects](stem-plc-research-methodological-rigor-weak.md) — related
-- [Evidence on teacher attitude change as an outcome of team-based professional development in higher education is insufficient; only one study mentioned attitudes](team-pd-attitude-outcome-insufficient-evidence.md) — related
+- Evidence on teacher attitude change as an outcome of team-based professional development in higher education is insufficient; only one study mentioned attitudes — related
 - [Sociocultural contexts—school, professional community, policy, and society—shape teachers' motivational beliefs about TSRs](sociocultural-contexts-shape-tsr-beliefs.md) — related
-- [Curriculum and subject content knowledge gained prominence from Week 3, while student diversity remained consistent throughout](pck-element-prominence-shifts-week-3.md) — related
+- Curriculum and subject content knowledge gained prominence from Week 3, while student diversity remained consistent throughout — related
 - [Participants reported learning outcomes of awareness of performance, improved attitudes towards the guideline, and increased self-efficacy beliefs](pa-learning-outcomes-awareness-attitudes-self-efficacy.md) — related

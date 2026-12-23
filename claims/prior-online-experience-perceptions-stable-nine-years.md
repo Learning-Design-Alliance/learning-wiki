@@ -47,5 +47,5 @@ Regression analysis of annual ratings of agreement with the statement that prior
 
 ## Related Claims
 - [Favorable perceptions of prior online learning experiences showed a modest positive association with subsequent knowledge scores](prior-experience-perception-knowledge-association.md) — related
-- [Medicine residents' comfort with computers showed no significant change across nine years of online learning studies (2003–2011)](resident-comfort-computers-stable-nine-years.md) — related
-- [Comfort with computers, perception of prior online experiences, and number of prior experiences were all negligibly and non-significantly correlated](comfort-experience-count-correlations-null.md) — related
+- Medicine residents' comfort with computers showed no significant change across nine years of online learning studies (2003–2011) — related
+- Comfort with computers, perception of prior online experiences, and number of prior experiences were all negligibly and non-significantly correlated — related

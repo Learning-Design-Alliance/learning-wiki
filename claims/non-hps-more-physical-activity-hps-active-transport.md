@@ -68,4 +68,4 @@ Means of transport to school item within the same physical activity subscale: "m
 - [High leisure time physical activity and active commuting to school are each associated with increased odds of high academic achievement in both girls and boys](physical-activity-active-commuting-associated-achievement-adolescents.md) — related
 - [Parents of non-HPS students had a higher level of education than parents of HPS students](non-hps-parents-higher-education-level.md) — related
 - [Non-HPS students demonstrated higher self-efficacy than HPS students](non-hps-students-higher-self-efficacy.md) — related
-- [More non-HPS students spent two hours or less in front of a screen on weekdays](non-hps-students-less-weekday-screen-time.md) — related
+- More non-HPS students spent two hours or less in front of a screen on weekdays — related

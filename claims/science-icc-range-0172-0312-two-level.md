@@ -46,7 +46,7 @@ Empirical analysis of state science assessment data from Texas, Wisconsin, and M
 
 
 ## Related Claims
-- [In three-level models, school-level variance in science achievement exceeds district-level variance in Texas and Wisconsin but not consistently in Michigan](three-level-icc-school-exceeds-district.md) — related
+- In three-level models, school-level variance in science achievement exceeds district-level variance in Texas and Wisconsin but not consistently in Michigan — related
 - [Classroom-level ICCs for elementary test score gains range from 0.02 to 0.15 and school-level ICCs from 0.05 to 0.20, so classroom effects explain about 15 percent of gain-score variance](icc-classroom-effects-gain-scores-15-percent.md) — related
 - [Demographic covariates explain less than 15% of within-school variance in science test scores but much more at the school level](demographics-explain-under-15-percent-within-school.md) — related
 - [A 1-year lag student-level science pretest explains the most variance where available, but a 1-year lag reading or mathematics pretest often outperforms a 3-year lag science pretest](lag-length-beats-subject-match-student-pretests.md) — related

@@ -66,5 +66,5 @@ School-specific regression models (Table 6) for KL1, KL3, MP1, MP2 and MP3, each
 ## Related Claims
 - [Family income shows no association with academic performance in this sample once governmental class and other covariates are controlled](family-income-null-academic-performance-india.md) — related
 - [Among Indian adolescents in the same schools, higher governmental class predicts better academic performance after controlling for income, gender, age, self-esteem and life satisfaction](govt-class-predicts-academic-performance-indian-adolescents.md) — related
-- [Average academic performance differs substantially across schools, with an intra-school correlation of 0.32](school-differences-academic-performance-icc-032.md) — related
-- [Self-esteem is positively associated with academic performance in Indian adolescents, while life satisfaction is not](self-esteem-predicts-academic-performance-indian-adolescents.md) — related
+- Average academic performance differs substantially across schools, with an intra-school correlation of 0.32 — related
+- Self-esteem is positively associated with academic performance in Indian adolescents, while life satisfaction is not — related

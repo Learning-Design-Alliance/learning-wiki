@@ -99,7 +99,7 @@ Meta-analysis of 24 studies comparing theoretical exam scores between FC and LBL
 - [Flipped classroom shows mixed effects on undergraduate nursing students' assessment performance, with several studies reporting improvement and others no influence](flipped-classroom-mixed-assessment-performance-nursing.md) — related
 - [Flipped classroom implementation improves grade 9 students' critical thinking skills relative to traditional instruction](fc-improves-grade9-critical-thinking.md) — related
 - [Flipped classroom significantly improves Chinese nursing students' theoretical knowledge scores compared to lecture-based learning](fc-improves-theoretical-knowledge-scores-china.md) — related
-- [Subgroup analyses of theoretical scores show higher FC scores in some segments, limited by heterogeneity the subgroups were unable to reduce](fc-theoretical-subgroups-heterogeneity-limited.md) — related
+- Subgroup analyses of theoretical scores show higher FC scores in some segments, limited by heterogeneity the subgroups were unable to reduce — related
 - [Flipped classrooms show significantly better pre–post examination gains and course grades than lecture-based learning, but no significant OSCE advantage](fc-prepost-grades-significant-osce-null.md) — related
 - [Flipped classroom improves student learning outcomes compared with conventional teaching in health professions education](flipped-classroom-improves-outcomes-health-professions.md) — a broader claim this one bears on
 - [Blended learning is associated with higher course-specific theoretical knowledge test performance than traditional face-to-face teaching (SMD = 1.30, very low certainty)](blended-learning-test-performance-smd-1-30.md) — related

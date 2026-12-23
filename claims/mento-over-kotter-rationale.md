@@ -45,5 +45,5 @@ The authors' comparative analysis of change models, arguing from the models' arc
 
 
 ## Related Claims
-- [Kotter's model draws on Situational and Contingency Leadership Theories, misaligned with academic institutions that favor Transactional and Transformational leadership](kotter-leadership-mismatch-academia.md) — related
+- Kotter's model draws on Situational and Contingency Leadership Theories, misaligned with academic institutions that favor Transactional and Transformational leadership — related
 - [Resistance from specific stakeholders who believed traditional teaching superior to flipped teaching emerged despite preparation](stakeholder-resistance-flipped-teaching.md) — related

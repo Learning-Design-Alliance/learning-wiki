@@ -46,6 +46,6 @@ Likert-scale questionnaire given to all participants after the examination, with
 
 
 ## Related Claims
-- [Most experimental-group students liked the blended design and found it fun, but minorities reported virtual simulation training and the PAL app were not helpful](positive-student-attitudes-smart-classroom-design.md) — related
+- Most experimental-group students liked the blended design and found it fun, but minorities reported virtual simulation training and the PAL app were not helpful — related
 - [Most students express positive attitudes and willingness toward virtual simulation training, but a substantial minority doubt it can match real clinical practice](student-attitudes-virtual-simulation-survey.md) — related
-- [Attitude and satisfaction outcomes were mostly measured by item-by-item survey comparisons and showed generally positive but mixed results](vp-attitudes-satisfaction-mixed.md) — a broader claim this one bears on
+- Attitude and satisfaction outcomes were mostly measured by item-by-item survey comparisons and showed generally positive but mixed results — a broader claim this one bears on

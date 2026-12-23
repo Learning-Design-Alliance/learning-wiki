@@ -45,5 +45,5 @@ Structural equation modeling with latent variables on the 247-worker Phase 2 sam
 
 
 ## Related Claims
-- [Manager–team disagreement on DMCs shows no significant effects on superior support, role, demands, or control](disagreement-effects-non-significant.md) — related
-- [Manager–team agreement on SIMI predicts role clarity in a dome-shaped way, while agreement on AAIA linearly predicts job control; no effects emerge for demands](manager-team-agreement-simi-aaia-outcomes.md) — related
+- Manager–team disagreement on DMCs shows no significant effects on superior support, role, demands, or control — related
+- Manager–team agreement on SIMI predicts role clarity in a dome-shaped way, while agreement on AAIA linearly predicts job control; no effects emerge for demands — related

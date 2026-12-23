@@ -56,7 +56,7 @@ Narrative review synthesis in the brief: asthma attacks are more likely triggere
 - [California school facilities are chronically underfunded, with stark facility-condition and spending disparities](california-facilities-underfunded-disparities.md) — related
 - [Persistently high chronic absenteeism rates are associated with slower academic recovery in math and reading after COVID-era disruptions](chronic-absenteeism-associated-slower-covid-recovery.md) — related
 - [Students who fail Algebra I show far more signs of ninth-grade disengagement, including higher absenteeism and suspension rates](algebra-failure-linked-to-ninth-grade-disengagement.md) — related
-- [Schools with higher concentrations of LTEL7 students have higher chronic absenteeism, lower graduation rates, and fewer fully certified teachers](ltel7-school-context-disadvantages.md) — related
+- Schools with higher concentrations of LTEL7 students have higher chronic absenteeism, lower graduation rates, and fewer fully certified teachers — related
 - [RJ implementation is associated with improved attendance, including lower chronic absenteeism relative to non-RJ schools](rj-implementation-associated-with-improved-attendance.md) — related
 - [An evaluation of the New York City community schools initiative found increased graduation rates, increased elementary and middle school mathematics achievement, and reductions in chronic absenteeism.](nyc-community-schools-evaluation-promising-results.md) — related
 - [The intervention is associated with lower chronic absenteeism but not with a statistically significant retention difference](synergistic-intervention-absenteeism-retention-vocational.md) — related

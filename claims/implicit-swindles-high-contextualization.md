@@ -46,4 +46,4 @@ Qualitative rating of implicit aspects in the 25 curricular proposals, weighted 
 
 ## Related Claims
 - [In-situ analysis of challenge episodes reveals a wide range of cognitive, motivational, emotional, and socially oriented micro-level challenges in collaborative learning](challenge-episodes-reveal-micro-level-challenges.md) — related
-- [Types of agency interact at micro, meso and macro levels, and their combination expresses agency at increasing scales](agency-interaction-micro-meso-macro.md) — related
+- Types of agency interact at micro, meso and macro levels, and their combination expresses agency at increasing scales — related

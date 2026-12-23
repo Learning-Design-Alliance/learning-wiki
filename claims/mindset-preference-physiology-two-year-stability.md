@@ -46,6 +46,6 @@ Bivariate Spearman correlations between grade 3 and grade 4 variables (Table 2).
 
 ## Related Claims
 - [Students with a stronger growth maths mindset preferred the challenging over the easy maths task in both grade 3 and grade 4](growth-mindset-challenging-task-preference.md) — related
-- [Pre- and postsurvey attitude and mindset scores are moderately correlated over one semester (ρ = 0.5–0.6)](astronomy-attitude-presurvey-postsurvey-stability.md) — related
-- [Maths ability mindset was not related to average feedback-related skin conductance responses during the arithmetic task at either grade level](mindset-unrelated-average-feedback-scr.md) — related
-- [Students preferring the challenging task showed a marginally smaller initial feedback-related physiological response that habituated faster, in both grades](task-preference-initial-feedback-scr-habituation.md) — related
+- Pre- and postsurvey attitude and mindset scores are moderately correlated over one semester (ρ = 0.5–0.6) — related
+- Maths ability mindset was not related to average feedback-related skin conductance responses during the arithmetic task at either grade level — related
+- Students preferring the challenging task showed a marginally smaller initial feedback-related physiological response that habituated faster, in both grades — related

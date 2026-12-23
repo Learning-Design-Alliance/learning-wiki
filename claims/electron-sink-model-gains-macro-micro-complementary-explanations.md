@@ -48,4 +48,4 @@ Pre/post written explanations in the Electron Sink group were coded for agent-ag
 - [After using the Electron Sink model, significantly more students correctly explained that current is the same everywhere in a closed circuit](electron-sink-model-increases-closed-circuit-explanations.md) — related
 - [After interacting with the NIELS Electron Sink model, the percentage of 5th and 7th graders giving the incorrect 'current decays' (Type A) explanation dropped significantly](electron-sink-model-reduces-current-decay-explanations.md) — related
 - [Fifth and 7th graders using the Electron Sink model developed mental models relating electron speed to accumulation time, including number-speed compensation](students-develop-number-speed-compensation-mental-models.md) — related
-- [Before instruction, Pilot and Electron Sink groups showed no statistically significant difference in mean performance in either grade](no-pretest-difference-pilot-electron-sink-groups.md) — related
+- Before instruction, Pilot and Electron Sink groups showed no statistically significant difference in mean performance in either grade — related

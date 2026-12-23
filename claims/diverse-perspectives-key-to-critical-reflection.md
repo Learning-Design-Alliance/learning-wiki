@@ -45,6 +45,6 @@ Finding from thematic analysis of interviews with eighteen university philosophy
 
 
 ## Related Claims
-- [Conceptualizations of critical thinking lack precision, reduce CT to cognitive skills, and are constrained by narrow criteriological and normative perspectives](ct-conceptualizations-narrow-criteriological.md) — related
+- Conceptualizations of critical thinking lack precision, reduce CT to cognitive skills, and are constrained by narrow criteriological and normative perspectives — related
 - [Drama and theatre-based work forms are used in teacher education to elicit critical reflection among teachers as preparation for the diverse classroom](drama-work-forms-elicit-critical-reflection-teachers.md) — related
 - [Participants reported that diverse perspectives raised new questions and affirmed educator contributions](participant-feedback-diverse-perspectives.md) — related

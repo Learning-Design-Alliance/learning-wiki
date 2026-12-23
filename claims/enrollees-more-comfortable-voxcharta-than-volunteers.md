@@ -47,4 +47,4 @@ Likert-scale survey of the NTHU AC class comparing enrollees (required to vote i
 ## Related Claims
 - [Enrollees find reading papers outside their research field harder than volunteers do](enrollees-find-outside-field-papers-harder.md) — related
 - [Midterm self-efficacy (comfort and confidence) did not differ between conditions after three assignments, though both varied significantly across algorithmic topics](genai-condition-no-self-efficacy-difference.md) — related
-- [All learner types reported that AC objectives were met with high overall satisfaction](high-satisfaction-objectives-met-ac.md) — related
+- All learner types reported that AC objectives were met with high overall satisfaction — related

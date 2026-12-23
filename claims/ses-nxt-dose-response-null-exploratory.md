@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Johnsen 2026 (2): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` No significant overall dose-response association between total modules accessed and attendance outcomes at T3 (treated as inconclusive, not evidence of no effect). [→ Johnsen 2026](#johnsen-2026)

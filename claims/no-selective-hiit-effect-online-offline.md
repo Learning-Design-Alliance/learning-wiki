@@ -48,4 +48,4 @@ Independent-samples t-tests comparing HIIT and active control groups on online a
 - [HIIT participants achieved greater total SVIPT learning than active controls over the session (d = 0.58)](hiit-greater-total-svipt-learning.md) — related
 - [A preceding bout of HIIT exercise produced no detectable difference in micro-consolidation of an implicit motor sequence learned in close temporal proximity to exercise](hiit-does-not-modify-micro-consolidation.md) — related
 - [A preceding HIIT bout enhances skill acquisition on a novel visuomotor task relative to an active control, with group differences emerging from Block 4 of practice](hiit-priming-enhances-motor-skill-acquisition.md) — related
-- [The HIIT and active control exercise conditions were physiologically distinct, confirming the intended exercise manipulation](exercise-conditions-physiologically-confirmed.md) — related
+- The HIIT and active control exercise conditions were physiologically distinct, confirming the intended exercise manipulation — related

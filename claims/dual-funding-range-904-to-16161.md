@@ -49,7 +49,7 @@ An analysis of state funding statutes identified "11 states that provide dual fu
 
 ## Related Claims
 - [Thirty-seven states provide dual funding for students who are both English learners and from low-income families, with 36 adding the unique weights for each group and New Jersey adjusting the combined weight](37-states-dual-funding-el-low-income.md) — related
-- [Per-pupil spending on English Learners in California was only about $1,000 more than for non–English Learner peers in recent years](california-el-spending-gap-about-1000-per-pupil.md) — related
+- Per-pupil spending on English Learners in California was only about $1,000 more than for non–English Learner peers in recent years — related
 - Estimated economic costs for English Learner program personnel range from $1,670 to $5,000 per English Learner student annually across interviewed LEAs — related
 - [Five school finance costing studies (2016–2023) recommended additional funding weights of 0.15–0.40 for EL students and 0.30–0.81 for low-income/at-risk students, equivalent to $1,548–$4,976 and $3,389–$8,357 in 2024 dollars](costing-studies-recommended-el-at-risk-weights.md) — related
 - [In 2023–24, 49 states provided separate additional funding for English learners, most commonly through weights in their funding formulas, with a national median EL weight of 0.25](49-states-provide-separate-el-funding-2023-24.md) — related
@@ -57,4 +57,4 @@ An analysis of state funding statutes identified "11 states that provide dual fu
 - [In 2023–24, 44 states provided unique funding for at-risk students, with all 44 classifying low-income students as at-risk and 22 providing concentration-based funding](44-states-provide-at-risk-funding-2023-24.md) — related
 - [California's 20% supplemental grant weight falls below other states' adequacy-study recommendations for English learners and at-risk students](lcff-supplemental-weight-below-adequacy-recommendations.md) — related
 - [Shifting staffing decisions from a per-pupil formula to needs-based allocation addresses staffing resource inequities](needs-based-staffing-addresses-inequity.md) — related
-- [US teachers reported higher proportions of students performing below standards and lower proportions above standards than Canadian teachers across all domains](country-differences-below-standard-proportions.md) — related
+- US teachers reported higher proportions of students performing below standards and lower proportions above standards than Canadian teachers across all domains — related

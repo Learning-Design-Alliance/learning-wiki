@@ -46,5 +46,5 @@ Delphi results for methodological perspectives (RQ1.c); consensus thresholds met
 
 ## Related Claims
 - [Experts reached consensus that LXD design perspectives center the learner and the human experience of interacting with learning environments](lxd-design-perspectives-consensus-learner-centered.md) — related
-- [Experts did not agree that LXD prescribes specific methods or constitutes a discrete field of study](lxd-no-consensus-specific-methods-discrete-field.md) — related
-- [Design approaches must adapt to the diverse needs of users and systems](adapt-design-diverse-user-system-needs.md) — related
+- Experts did not agree that LXD prescribes specific methods or constitutes a discrete field of study — related
+- Design approaches must adapt to the diverse needs of users and systems — related

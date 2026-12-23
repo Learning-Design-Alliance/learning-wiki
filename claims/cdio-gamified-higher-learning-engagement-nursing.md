@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ma X 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` The intervention class had a higher baseline-adjusted post-course learning-engagement score than the control class (adjusted mean difference 7.06, partial η2 = 0.049). [→ Ma X 2026](#ma-x-2026)
@@ -44,7 +45,7 @@ Exploratory ANCOVA in the same two-class quasi-experiment using the pre-course e
 
 ## Related Claims
 - [CDIO-guided progressive case-based gamified teaching is associated with a large baseline-adjusted difference in critical-thinking scores, which the authors interpret with caution](cdio-gamified-higher-critical-thinking-nursing.md) — related
-- [CDIO-guided progressive case-based gamified teaching is associated with higher post-course self-directed learning scores than conventional teaching](cdio-gamified-higher-self-directed-learning-nursing.md) — related
+- [CDIO-guided progressive case-based gamified teaching is associated with higher self-reported self-directed learning after the course than conventional teaching](cdio-gamified-higher-self-directed-learning-nursing.md) — related
 - [The intervention class rated teaching more favorably than the control class, with seven of ten individual items significant after adjustment](cdio-gamified-higher-teaching-evaluation.md) — related
 - [The intervention class achieved higher theoretical examination and overall course scores than the control class](cdio-gamified-higher-theoretical-and-course-scores.md) — related
 - [The intervention class achieved higher CPR performance scores than the control class, but the absolute difference was about 2 points on a 100-point scale](cdio-gamified-higher-cpr-performance-nursing.md) — related

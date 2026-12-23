@@ -44,7 +44,7 @@ Multivariable logistic regression on the training set of the Shenzhen cross-sect
 
 ## Related Claims
 - [Seven variables were prioritized based on their significance for gross motor developmental delay, led by age (importance = 233.66), and the model showed 70.96% test-set accuracy](seven-factors-prioritized-gmd-delay-age-top.md) — related
-- [Approximately 1.43% of children under 3 years of age have delayed gross motor development in the Shenzhen cross-sectional sample](gmd-delay-prevalence-1-43-percent-shenzhen-under-three.md) — related
-- [Gross motor movement scores of left-behind children increase significantly with age from 3 to 6 years](gross-motor-scores-increase-with-age-left-behind-children.md) — related
+- Approximately 1.43% of children under 3 years of age have delayed gross motor development in the Shenzhen cross-sectional sample — related
+- Gross motor movement scores of left-behind children increase significantly with age from 3 to 6 years — related
 - [More than 60 min of daily time spent interacting with children was associated with lower odds of gross motor developmental delay, marginal after adjustment (OR = 0.496, p = 0.0513)](child-interaction-time-gmd-delay-marginal-or-0-496.md) — related
-- [Instrumental delivery was associated with increased prevalence of gross motor developmental delay compared to natural delivery (OR = 3.65)](instrumental-delivery-gmd-delay-or-3-65.md) — related
+- Instrumental delivery was associated with increased prevalence of gross motor developmental delay compared to natural delivery (OR = 3.65) — related

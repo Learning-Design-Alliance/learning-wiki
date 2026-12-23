@@ -46,6 +46,6 @@ The same 2006-2007 cohort analysis, broken down in Table 1 by printed reason for
 
 
 ## Related Claims
-- [In 2006-2007, 42.3% of the level 1 physics class at the University of Glasgow enrolled in the level 2 physics class the subsequent year.](2006-07-level1-physics-progression-42-3-percent.md) — related
+- In 2006-2007, 42.3% of the level 1 physics class at the University of Glasgow enrolled in the level 2 physics class the subsequent year. — related
 - [Among 2006-2007 level 1 physics students who did not gain grades for entry to level 2 physics, half also did not gain grades for entry to any level 2 subject.](half-of-no-grade-students-failed-all-level2-entry.md) — related
-- [Administration and academic changes were a contributory factor in a roughly 10% pass-rate increase and roughly 13% progression-rate increase between 2006-07 and 2008-09](early-contact-linked-ten-percent-pass-rate-thirteen-percent-progression-gain.md) — related
+- Administration and academic changes were a contributory factor in a roughly 10% pass-rate increase and roughly 13% progression-rate increase between 2006-07 and 2008-09 — related

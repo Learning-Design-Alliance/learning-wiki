@@ -64,5 +64,5 @@ Authors' interpretation in the Discussion, framed via moral hazard theory rather
 
 
 ## Related Claims
-- [In this Chinese medical-student sample, gender did not produce negative bias against female teachers, in contrast to findings reported from Western higher education](no-gender-bias-chinese-medical-set.md) — related
+- In this Chinese medical-student sample, gender did not produce negative bias against female teachers, in contrast to findings reported from Western higher education — related
 - [Student-related factors—course attributes, course interest, peer influence, and defaulting to high scores—bias medical students' SET responses](student-factors-course-interest-peer-default-bias.md) — related

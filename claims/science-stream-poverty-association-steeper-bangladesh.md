@@ -51,5 +51,5 @@ Interaction analysis of academic streams (arts/general, business, science) with 
 - [Local educational poverty explains more between-subdistrict variance in achievement than economic poverty](educational-poverty-explains-more-subdistrict-variance.md) — related
 - [Subdistrict educational poverty has a stronger and statistically significant negative association with secondary achievement than economic poverty in Bangladesh](educational-poverty-stronger-than-economic-poverty-achievement-bangladesh.md) — related
 - [The association between educational poverty and achievement is non-linear, steepening at high poverty levels, while the economic-poverty relationship is linear](nonlinear-educational-poverty-achievement-association.md) — related
-- [Urban schools achieve significantly higher than rural schools, but their achievement declines more steeply as local educational poverty rises](urban-schools-steeper-educational-poverty-slope-bangladesh.md) — related
+- Urban schools achieve significantly higher than rural schools, but their achievement declines more steeply as local educational poverty rises — related
 - [Rural achievement is less sensitive to local educational poverty than urban achievement, which the author attributes to a scarcity effect of role models](rural-achievement-less-sensitive-educational-poverty.md) — related

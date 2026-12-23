@@ -54,7 +54,7 @@ RDSEM within-person trend models (Model 3) on 212 session surveys; standardised 
 ## Related Claims
 - [Students whose anxiety, surprise or enjoyment decreased over the course achieved more positive learning-outcome change than students with stable trajectories in those emotions.](decreasing-emotions-linked-better-learning-gains.md) — related
 - [Attending a game session rather than a lecture increased all epistemic emotions except boredom among university students in a Diplomacy-based international relations course.](game-sessions-increase-epistemic-emotions-except-boredom.md) — related
-- [Epistemic emotions showed no significant carry-over (autoregressive) stability from one course session to the next, except boredom after session type was included.](no-carry-over-effect-epistemic-emotions-sessions.md) — related
+- Epistemic emotions showed no significant carry-over (autoregressive) stability from one course session to the next, except boredom after session type was included. — related
 - [The session-type-by-time interaction showed anxiety increasing in game sessions while decreasing in lectures, and confusion declining more steeply in game sessions.](session-type-time-interaction-anxiety-confusion.md) — related
 - [Over six months, English vocabulary, relative monitoring accuracy and metacognitive control improved, and boredom increased, while enjoyment and anxiety showed no significant change](developmental-changes-l2-metacognition-emotions-t0-t1.md) — related
 - [Boredom is the only achievement emotion predicting English vocabulary growth in primary school L2 learners; enjoyment and anxiety show no significant effect](boredom-predicts-l2-vocabulary-growth.md) — related
@@ -78,7 +78,7 @@ RDSEM within-person trend models (Model 3) on 212 session surveys; standardised 
 - [After learning, the experimental group's happiness decreased and frustration and boredom increased significantly, while the control group's emotions did not change significantly.](post-learning-emotion-declines-after-funny-video-induction.md) — related
 - [Students receiving feedback report greater concentration and anxiety, while control students report more enjoyment](feedback-concentration-anxiety-tradeoff.md) — related
 - [Group work with manipulatives transforms mathematical problem solving into a social activity, decreasing student anxiety and increasing engagement](manipulative-group-work-reduces-anxiety-increases-engagement.md) — related
-- [Learner disengagement is widespread in developed countries' school systems](learner-disengagement-developed-countries-survey-data.md) — related
+- Learner disengagement is widespread in developed countries' school systems — related
 - [Students' affective responses to project struggles and successes are complex, making POS emotive scale responses difficult to interpret](complex-affect-complicates-emotive-scales.md) — related
 - [In an in-person classroom, a session with real-time SensEmo feedback showed more curiosity, less boredom, and higher quiz scores than a session without feedback, despite non-randomization](sensemoo-classroom-feedback-session-higher-quiz.md) — related
 - [Engaged concentration and frustration are both associated with positive learning outcomes](engaged-concentration-frustration-positive-outcomes.md) — related

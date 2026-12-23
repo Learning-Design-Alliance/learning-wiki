@@ -46,7 +46,7 @@ Wilcoxon analysis of seven social-skills questionnaire items in the DVZ group; "
 
 
 ## Related Claims
-- [Most student participants reported that debating via Zoom gave them courage to answer questions (74%) and let them express themselves freely (68.8%)](dvz-student-attitudes-courage-expression.md) — possibly the same claim (merge candidate)
+- Most student participants reported that debating via Zoom gave them courage to answer questions (74%) and let them express themselves freely (68.8%) — possibly the same claim (merge candidate)
 - [Students' self-rated fluency, pronunciation, and language practice rose significantly from pre-test to post-test after debating via Zoom in one group with no comparison group, while topic definition and vocabulary usage showed no significant change](dvz-improves-speaking-skills.md) — related
 - [Students' perceptions of debating via Zoom did not differ significantly by specialization or grade](dvz-attitudes-null-moderators.md) — related
 - [Debating via Zoom showed mixed effects on nonverbal communication skills, with the overall rating (weighted mean 57.4%) not reaching significance](dvz-nonverbal-communication-mixed.md) — related

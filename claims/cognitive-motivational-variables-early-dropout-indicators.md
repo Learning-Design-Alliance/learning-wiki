@@ -47,4 +47,4 @@ The conclusion synthesizes both studies, stating that autonomous motivation, aca
 - [Students who dropped out by the third semester had shown lower autonomous motivation, academic satisfaction and academic engagement in the first semester than students who remained](study2-dropouts-lower-engagement-motivation-satisfaction.md) — related
 - [Motivational changes in the first half of the semester predicted end-of-term study program satisfaction, exam performance, and course dropout](motivational-changes-predict-academic-outcomes.md) — related
 - [Dedication shows the largest Study 1 difference between students with and without dropout intention, d = 1.22](dedication-largest-dropout-intention-effect.md) — related
-- [Controlled motivation did not differ significantly between students who dropped out and those who remained (p = 0.09)](controlled-motivation-no-significant-dropout-difference.md) — related
+- Controlled motivation did not differ significantly between students who dropped out and those who remained (p = 0.09) — related

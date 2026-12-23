@@ -51,11 +51,11 @@ Observational analysis of thirteen ENEM Natural Sciences questions from 2009–2
 - [ENEM items 2012_Q47 and 2013_Q61 show completers confuse force with pressure, with the most attractive distractor on the hydraulic elevator chosen by 33%](enem-force-pressure-confusion.md) — a narrower finding that bears on this claim
 - [On ENEM 2009_Q27, most completers chose a distractor reflecting the misconception that gravity requires an atmosphere, and the item showed slightly negative discrimination](enem-gravity-atmosphere-misconception-2009-q27.md) — related
 - [Everyday heat and temperature conceptions remain highly relevant at the end of secondary school on ENEM items 2010_Q50 and 2013_Q48](enem-heat-temperature-conceptions.md) — a narrower finding that bears on this claim
-- [Brazilian high-school graduating students answer on average only about one third of Enem Natural Sciences items correctly, with the mean slowly decreasing from 2009 to 2014](enem-natural-sciences-one-third-correct-answers.md) — related
+- Brazilian high-school graduating students answer on average only about one third of Enem Natural Sciences items correctly, with the mean slowly decreasing from 2009 to 2014 — related
 - [The conception that friction always opposes movement persists among secondary completers and even among beginning university physics students](friction-always-opposes-motion-persistence.md) — a narrower finding that bears on this claim
-- [Percent correct on ENEM 2009 Natural Sciences items is almost always low and nearly identical for concluintes and all participants](enem-2009-low-correct-concluintes-similar.md) — a broader claim this one bears on
+- Percent correct on ENEM 2009 Natural Sciences items is almost always low and nearly identical for concluintes and all participants — a broader claim this one bears on
 - [Newton's laws, conservation of energy, and geometrical optics are the three physics concepts that are simultaneously pivotal, present in all four examined state standards, and particularly difficult to learn](three-pivotal-physics-concepts-standards.md) — related
-- [ENEM 2009-2011 Physics content distribution privileges electromagnetism, waves and thermal physics over mechanics](enem-physics-content-distribution-skewed.md) — related
+- ENEM 2009-2011 Physics content distribution privileges electromagnetism, waves and thermal physics over mechanics — related
 - [Students who attended a physics education course and built an EMI didactical path show nearly no difficulties with motional electromotive force](emi-physics-education-course-motional-emf.md) — related
 - [98% of trainee teachers associate an environmental problem with the physics concepts needed to address it](98-percent-associate-problem-physics-concepts.md) — related
 - [67% of Boyacá secondary students cannot identify the four fundamental interactions of nature](boyaca-students-fundamental-forces-67-percent-unclear.md) — related

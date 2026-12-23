@@ -67,13 +67,13 @@ Chinese path model: AASA ~ PEX B = 0.15, AASA ~ PAG B = 0.11, AASD ~ PCO B = 0.2
 - [Personality Traits](../learner-variables/personality-traits.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Czech students' variables formed a complex interacting network whereas Chinese students' effects on academic achievement were separated into distinct clusters](network-versus-clustered-country-patterns.md) — related
+- Czech students' variables formed a complex interacting network whereas Chinese students' effects on academic achievement were separated into distinct clusters — related
 - [Perceived stress negatively affects coping with study demands in both Czech and Chinese university students](perceived-stress-negative-coping-study-demands.md) — related
-- [Resilience is positively related to non-performance components of academic achievement, but only for Czech students](resilience-positive-nonperformance-czech-only.md) — related
+- Resilience is positively related to non-performance components of academic achievement, but only for Czech students — related
 - [Neuroticism, Conscientiousness, Agreeableness, and Extraversion did not significantly moderate the stress–achievement relationship](other-big-five-traits-no-moderation-stress-achievement.md) — related
 - [Of the Big Five personality traits, only conscientiousness (r = .22) and openness (r = .13) correlate appreciably with mathematics achievement](big-five-traits-correlate-weakly-with-math-achievement.md) — related
 - [All five Big Five personality traits significantly predict academic achievement among medical master's students](big-five-traits-predict-achievement-medical-postgraduates.md) — related
 - [Agreeableness predicts clinical performance while extraversion and openness relate only to academic achievement and neuroticism to neither](other-big-five-domains-dental-performance-patterns.md) — related
-- [High-neuroticism, high-conscientiousness, low-extraversion 'brooders' show higher perceived stress than low-neuroticism, low-conscientiousness, high-extraversion 'hedonists'.](brooders-hedonists-stress-typologies.md) — related
+- High-neuroticism, high-conscientiousness, low-extraversion 'brooders' show higher perceived stress than low-neuroticism, low-conscientiousness, high-extraversion 'hedonists'. — related
 - [Cross-country comparisons of self-reported conscientiousness on PISA show paradoxical patterns attributed to reference bias](pisa-conscientiousness-reference-bias-paradox.md) — related
 - [Conscientiousness shows neither a main effect nor moderation of camera-condition effects on stress or performance](conscientiousness-no-effect-no-moderation.md) — related

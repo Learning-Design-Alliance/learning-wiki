@@ -45,8 +45,8 @@ Retrospective longitudinal cohort of 808 students admitted in 2012–2013; 626 (
 
 
 ## Related Claims
-- [More female students were admitted through the competitive national unified pathway than through the international, parallel and other pathways, a difference persisting after adjustment](gender-disparities-in-competitive-admission-pathways.md) — related
-- [Students admitted with Jordanian and IB high school degrees were more likely to graduate than the rest of the cohort](jordanian-ib-degrees-more-likely-to-graduate.md) — related
+- More female students were admitted through the competitive national unified pathway than through the international, parallel and other pathways, a difference persisting after adjustment — related
+- Students admitted with Jordanian and IB high school degrees were more likely to graduate than the rest of the cohort — related
 - [Graduating GPA differed by admission pathway, with national unified admission and Makrumah students earning significantly higher graduating GPA than all other admission pathways](graduating-gpa-differs-by-admission-pathway.md) — related
 - [Students admitted with Iraqi, Kuwaiti, Libyan, Malaysian and Saudi high school degrees were less likely to graduate than the rest of students](iraqi-kuwaiti-libyan-malaysian-saudi-degrees-less-likely-to-graduate.md) — related
 - [IB, IGCSE, SAT and Jordanian high school entrants graduated with the highest GPAs, with IB students earning the highest graduating GPA](ib-igcse-sat-jordanian-entrants-highest-graduating-gpa.md) — related

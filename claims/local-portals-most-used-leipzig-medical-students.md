@@ -46,5 +46,5 @@ Figure 4 (modified after [1]) reports awareness levels of Internet portals compa
 
 
 ## Related Claims
-- [Leipzig medical students use the Internet for study purposes on average 8.3 hours per week](leipzig-students-8-3-hours-internet-study.md) — related
-- [Leipzig medical students are aware of online information validity problems and only a small proportion trust online information unquestioningly](students-distrust-online-information-unquestioningly.md) — related
+- Leipzig medical students use the Internet for study purposes on average 8.3 hours per week — related
+- Leipzig medical students are aware of online information validity problems and only a small proportion trust online information unquestioningly — related

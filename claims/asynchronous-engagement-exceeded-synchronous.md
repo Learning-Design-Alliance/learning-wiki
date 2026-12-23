@@ -53,4 +53,4 @@ Attendance and platform-usage records from the tutoring programme; the article r
 - [84% of students preferred scheduling their collaborative exam asynchronously at their own convenience over fixed instructor-scheduled evening times](students-prefer-async-scheduling.md) — related
 - [About one third of enrolled students regularly engaged with the course's supportive Moodle activities](moodle-engagement-one-third.md) — related
 - [Synchronous tools are more effective than asynchronous tools for developing collaborative learning skills in online group activities](synchronous-tools-collaborative-skills-online-groups.md) — related
-- [Web analytics of Platform 1 over one year revealed a 72.64% bounce rate and average engagement under 39 seconds, exceeding usability concerns](web-analytics-high-bounce-rate-design-platform.md) — related
+- Web analytics of Platform 1 over one year revealed a 72.64% bounce rate and average engagement under 39 seconds, exceeding usability concerns — related

@@ -45,7 +45,7 @@ p-curve analysis of non-US a′ effect sizes (k = 25 from 6 studies, N = 14,095 
 
 
 ## Related Claims
-- [The SES–heritability interaction on intelligence differs cross-nationally: positive in US studies but absent in more egalitarian Western European and Australian studies](ses-heritability-interaction-cross-national.md) — related
+- The SES–heritability interaction on intelligence differs cross-nationally: positive in US studies but absent in more egalitarian Western European and Australian studies — related
 - [Heritability of educational achievement varies as a function of SES in the United States but not in countries with more uniform access to high-quality education](heritability-ses-interaction-country-policy.md) — related
 - [The difference in G × SES effect magnitude between US and non-US studies is statistically significant](cross-national-difference-gene-ses-significant.md) — a broader claim this one bears on
 - [P-curve analysis shows no evidential value among published studies of far transfer using treated controls, indicating publication bias](p-curve-no-evidential-value-treated-controls.md) — related

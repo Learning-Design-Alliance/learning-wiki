@@ -48,4 +48,4 @@ A CLASP analysis reported by Blake (2023), cited in the review's background sect
 ## Related Claims
 - [The 2021 PAI ranges widely by race/ethnicity and gender, from 11.6% for Black young men to 67.3% for Asian/Pacific Islander young women, and no group reaches the 75% aspiration level](cps-pai-race-gender-disparities.md) — related
 - [Aspirational and Navigational Capital serve as protective factors helping AAFS maintain the dual role of parent and student and prevent program incompletion](capital-protective-factors-dual-role-completion.md) — related
-- [There is a dearth of research on factors contributing to African American Father Students' postsecondary completion, with most literature focused on community college settings](dearth-of-research-on-aafs-completion.md) — related
+- There is a dearth of research on factors contributing to African American Father Students' postsecondary completion, with most literature focused on community college settings — related

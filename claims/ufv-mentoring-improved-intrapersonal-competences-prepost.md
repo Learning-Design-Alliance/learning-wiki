@@ -83,7 +83,7 @@ The discussion ranks the pre/post changes, noting "self-awareness (mean differen
 
 
 ## Related Claims
-- [Post-test competence differences between faculties were significant only for some competences and small in size, while every faculty improved](ufv-mentoring-faculty-differences-small.md) — related
+- Post-test competence differences between faculties were significant only for some competences and small in size, while every faculty improved — related
 - [POL is followed by significant increases in self-perceived intrapersonal entrepreneurial competences (self-awareness, self-reliance, achievement orientation, proactivity)](pol-increases-intrapersonal-entrepreneurial-competences.md) — related
 - [No significant gender differences in post-test intrapersonal competences after the mentoring program](ufv-mentoring-no-gender-differences.md) — related
 - [First-year students' self-perceived development of transversal competences associated with entrepreneurship rose from pre-test to post-test after working with the POL methodology, in one single-group pre-post study with no comparison group](pol-increases-transversal-entrepreneurial-competences.md) — related

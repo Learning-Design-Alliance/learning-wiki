@@ -46,4 +46,4 @@ Official university survey conducted towards the end of two course offerings (fa
 
 ## Related Claims
 - [Students without prior Rust experience achieved implementation of state-of-the-art nonlinear robotics components within a 9 ECTS course without provided math libraries](no-prior-rust-students-complete-nonlinear-pipeline.md) — related
-- [The TUM hygiene courses received good to very good student evaluations across four semesters](tum-hygiene-course-evaluations-good.md) — related
+- The TUM hygiene courses received good to very good student evaluations across four semesters — related

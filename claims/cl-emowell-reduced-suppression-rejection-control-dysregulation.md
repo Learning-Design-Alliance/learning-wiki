@@ -46,5 +46,5 @@ ANCOVA on post-intervention scores covarying baseline, in the quasi-experimental
 - [Baseline depression and anxiety moderated emoWELL's effects, with higher symptom levels linked to worse outcomes in the experimental group](cl-emowell-baseline-symptoms-moderate-effects.md) — related
 - [Participants rated emoWELL positively, most often selecting 4 of 5, and most frequently praised its psychoeducational content](cl-emowell-positive-user-feedback.md) — related
 - [Experimental condition predicted pre-to-post reductions in suppression, lack of emotional attention, rejection, lack of control, and global dysregulation](cl-emowell-regression-condition-predicts-change.md) — related
-- [Reliable Change Index identified emotional rejection as the only scale with significant reliable change, driven by increases in the control group](cl-emowell-rci-emotional-rejection.md) — related
+- Reliable Change Index identified emotional rejection as the only scale with significant reliable change, driven by increases in the control group — related
 - [emoWELL produced a statistically significant multivariate improvement in emotion regulation and well-being outcomes relative to control](cl-emowell-mancova-significant-multivariate-effect.md) — a broader claim this one bears on

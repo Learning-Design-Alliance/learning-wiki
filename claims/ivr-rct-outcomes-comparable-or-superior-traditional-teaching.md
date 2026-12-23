@@ -45,7 +45,7 @@ Synthesis statement of the scoping review regarding its included randomised cont
 
 
 ## Related Claims
-- [Undergraduate health sciences students report high satisfaction, motivation and confidence with IVR learning](ivr-high-student-satisfaction-motivation-confidence.md) — related
+- Undergraduate health sciences students report high satisfaction, motivation and confidence with IVR learning — related
 - [Three of four procedural-skill studies showed I-VR superior to less immersive methods for task performance](ivr-procedural-skill-advantage.md) — related
 - [Prior evidence suggests IVR training can outperform video demonstration for surgical skill acquisition, though in a different procedural domain](ivr-outperforms-video-for-skill-acquisition-background.md) — related
 - [Undergraduate physiotherapy students who used iVR alongside traditional teaching scored higher on overall manual therapy performance one week later](ivr-complement-improves-manual-therapy-performance-score.md) — related

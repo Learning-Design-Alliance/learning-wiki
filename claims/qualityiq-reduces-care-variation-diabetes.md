@@ -66,5 +66,5 @@ Case-pair comparisons found "a 12.5% relative decrease in variation (P=.14)" in 
 ## Related Claims
 - [Care scores improved from the first to the second case of each pair for diabetes, OA, and asthma but not for pain](case-simulation-serial-feedback-improves-evidence-based-scores.md) — related
 - [MIPS-related scoring items with baseline performance below 80% demonstrated strong, statistically significant improvements through serial measurement and feedback](mips-measures-low-baseline-improve-serial-feedback.md) — related
-- [Relative dispersion of scores fell sharply (coefficient of variation from 21.7% to 10.2%) and pre-post score correlation was practically null](dispersion-reduction-null-prepost-correlation.md) — related
+- Relative dispersion of scores fell sharply (coefficient of variation from 21.7% to 10.2%) and pre-post score correlation was practically null — related
 - [Score dispersion decreased from pre-test to post-test among children in one uncontrolled pre-post study, with more homogeneous oral-language performance observed at post-test](oral-language-dispersion-reduction-homogeneity.md) — related

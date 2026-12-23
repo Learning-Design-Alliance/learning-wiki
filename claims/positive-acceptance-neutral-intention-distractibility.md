@@ -68,7 +68,7 @@ LMS-usage survey item: 46.1% (95% CI, 27–65.3) disagreed they had enough time 
 
 ## Related Claims
 - [Use of deep learning techniques was moderately and significantly correlated with acceptance of the hybrid model](deep-techniques-correlated-with-acceptance.md) — related
-- [Students express strong behavioral intention to continue using GenAI in programming](genai-behavioral-intention-strong.md) — related
-- [Students express high acceptance of AI integration (79.7% positive views; 86% intended continued use) alongside critical awareness](tam-acceptance-ethical-ai-efl.md) — related
-- [Over three-quarters of international medical students used AI tools at least weekly and reported strong intentions to continue, valuing teacher-AI collaboration](students-regular-ai-use-and-adoption-intent.md) — related
+- Students express strong behavioral intention to continue using GenAI in programming — related
+- Students express high acceptance of AI integration (79.7% positive views; 86% intended continued use) alongside critical awareness — related
+- Over three-quarters of international medical students used AI tools at least weekly and reported strong intentions to continue, valuing teacher-AI collaboration — related
 - [Adult ESL learners report above-neutral perceptions of ASR as a writing tool on usefulness, ease of use, and intention to use](esl-learners-positive-perceptions-asr-writing.md) — related

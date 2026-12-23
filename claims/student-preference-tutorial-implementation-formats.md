@@ -46,4 +46,4 @@ Survey of FA12 students' expressed preferences among three implementation-style 
 
 ## Related Claims
 - [Student ratings of tutorial utility were comparable to other course elements in SP12 but rated significantly lower than pure lecturing in FA12](tutorial-utility-ratings-semester-variation.md) — related
-- [Tutorial utility and enjoyment ratings were strongly correlated (r = 0.90 in SP12, r = 0.78 in FA12)](tutorial-utility-enjoyment-correlation.md) — related
+- Tutorial utility and enjoyment ratings were strongly correlated (r = 0.90 in SP12, r = 0.78 in FA12) — related

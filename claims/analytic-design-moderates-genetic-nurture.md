@@ -45,7 +45,7 @@ Same meta-regression of analytic design applied to direct genetic effect estimat
 
 
 ## Related Claims
-- [For childhood outcomes (academic achievement, ADHD symptoms), genetic-nurturing designs found only direct genetic effects and no genetic nurturing](no-genetic-nurturing-childhood-outcomes.md) — related
+- For childhood outcomes (academic achievement, ADHD symptoms), genetic-nurturing designs found only direct genetic effects and no genetic nurturing — related
 - [No robust evidence of genetic nurture: direct effects of parents' education polygenic scores on children's educational performance and language were not significant in trio models](no-genetic-nurture-parent-pgsedu-education.md) — related
 - [Parental genetic nurture has a small but precisely estimated pooled effect on offspring educational outcomes (β = 0.08)](genetic-nurture-pooled-effect-education.md) — related
 - [The transmitted EA polygenic score is significantly associated with childhood academic achievement (β = 0.24), but the non-transmitted EA PGS is not, showing no genetic nurturing for achievement around the end of primary school](transmitted-ea-pgs-childhood-academic-achievement.md) — related

@@ -58,4 +58,4 @@ The report's key findings state that "Attending a full-day pre-k classroom was a
 - [Four-year-olds who miss more preschool score lower on kindergarten readiness measures of math, letter recognition, and social-emotional development, even after controlling for incoming skills](preschool-absence-lower-kindergarten-readiness-scores.md) — related
 - CPC intervention preschool sites show higher mastery across all domains at kindergarten entry compared to comparison preschool settings — related
 - [Full-day preschool participation in the Midwest CPC expansion is associated with higher school readiness, higher attendance, and lower chronic absence than part-day participation](cpc-full-day-preschool-higher-readiness-attendance.md) — related
-- [In the first year of the Chicago Pay for Success initiative, 59 percent of 4-year-olds met the school readiness benchmark, and 67 percent among full-day preschool participants](pfs-first-year-school-readiness-benchmark.md) — related
+- In the first year of the Chicago Pay for Success initiative, 59 percent of 4-year-olds met the school readiness benchmark, and 67 percent among full-day preschool participants — related

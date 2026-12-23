@@ -90,7 +90,7 @@ Attitudinal results for a Year 6 class (n=26 per figure captions) following a si
 - [Students show improved conceptual understanding of Einsteinian concepts after the Einstein-First program](einstein-first-improved-conceptual-understanding.md) — related
 - [Female students show greater increases in interest and performance than male students, closing initial gender gaps](einstein-first-gender-equity-gains.md) — related
 - [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
-- [Students found learning with the computer models fun, interesting and extending beyond the syllabus, and expressed appreciation](ejs-simulations-fun-beyond-syllabus-appreciation.md) — related
+- Students found learning with the computer models fun, interesting and extending beyond the syllabus, and expressed appreciation — related
 - [Students retained Einsteinian physics concepts one and three years after the programme, with 76% explaining the space-gravity relation after one year and 67% after three years](einstein-first-delayed-retention.md) — related
 - [In single-group pre-post studies of Einsteinian physics interventions, female students had lower self-reported science attitude scores than male students before the programmes and comparable scores afterward](gender-equalising-attitude-effect.md) — related
 - [88% of students said hands-on activities helped them understand Einsteinian concepts, and 70% wanted to learn more Einsteinian physics](hands-on-activities-helped-clarity-einsteinian-concepts.md) — related
@@ -98,4 +98,4 @@ Attitudinal results for a Year 6 class (n=26 per figure captions) following a si
 - [Student perception of being too young to understand Einsteinian physics varied by age, with 56% of 5-9 year olds agreeing and 56% of 10-14 year olds disagreeing](age-dependence-too-young-perception.md) — related
 - [Teachers exposed to a professional development workshop overwhelmingly supported early teaching of Einsteinian physics (94%), with most (88%) requesting extra training](pdw-teachers-support-with-training-need.md) — related
 - [Adults attending a public outreach workshop showed near-universal support for teaching Einsteinian physics in school, with 100% agreement that everyone should have the chance to know about gravity and light](pow-adults-support-einsteinian-curriculum.md) — related
-- [77.1% of participants want to learn more about gravity and general relativity and 82.5% say Einsteinian physics should be in the curriculum](students-favour-gr-in-curriculum.md) — related
+- 77.1% of participants want to learn more about gravity and general relativity and 82.5% say Einsteinian physics should be in the curriculum — related

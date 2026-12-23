@@ -50,4 +50,4 @@ Analysis of post-test latent class assignments in the multilevel LTA–MixIRTM: 
 
 ## Related Claims
 - [The intervention significantly affected transition proportions, with all 46 students in transition Pattern 212 from the EAI sample](intervention-effect-transition-proportions-pattern-212.md) — related
-- [Teacher-level intraclass correlations indicated 11.7% of pre-test and 40.6% of post-test ability variance lay at the teacher level](teacher-level-icc-pre-post-fractions.md) — related
+- Teacher-level intraclass correlations indicated 11.7% of pre-test and 40.6% of post-test ability variance lay at the teacher level — related

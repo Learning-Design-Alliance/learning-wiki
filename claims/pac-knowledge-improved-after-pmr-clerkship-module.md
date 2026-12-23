@@ -46,7 +46,7 @@ Pre-post interventional survey of 53 fourth-year medical students in a mandatory
 
 ## Related Claims
 - [Knowledge of PAC eligibility criteria improved significantly overall, with significant gains for SNF and IRF criteria but not for the LTACH criterion](pac-criteria-knowledge-improved-mixed-gains.md) — a narrower finding that bears on this claim
-- [PAC didactic lecture combining CMS eligibility criteria with patient case scenarios within a PM&R clerkship](pac-didactic-lecture-cms-criteria-case-scenarios.md) — related
-- [Most students rated the PAC education as helpful for discharge planning, with lectures and case examples rated most helpful](students-rated-pac-education-helpful.md) — related
+- PAC didactic lecture combining CMS eligibility criteria with patient case scenarios within a PM&R clerkship — related
+- Most students rated the PAC education as helpful for discharge planning, with lectures and case examples rated most helpful — related
 - [Self-reported confidence in determining appropriate PAC discharge destinations rose significantly from preintervention to postintervention in one single-group pre-post study with no comparison group](confidence-pac-discharge-planning-increased.md) — related
 - [Accuracy in identifying the most appropriate PAC placement across six clinical vignettes rose from 57.2% to 83.9% from pre-test to post-test in one group with no comparison group](vignette-accuracy-improved-pac-placement.md) — related

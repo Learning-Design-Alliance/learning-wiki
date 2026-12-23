@@ -49,4 +49,4 @@ Thematic analysis (Braun and Clarke) of field notes from 20 interviews. The arti
 - [Interviews with MedED participants yield three themes: academic value, career prospects, and sense of community and wellbeing](meded-three-interview-themes.md) — related
 - [Participating international medical students reported benefiting from technical and didactic as well as social learning experiences in the peer-guided course](peerguided-course-qualitative-benefits-international-students.md) — related
 - [Teacher narratives after happiness training yield eight recurring themes, including emotional exhaustion and recovery, reconnection with purpose, and improved classroom engagement](happiness-training-eight-qualitative-themes.md) — related
-- [Student interviews yielded three themes: emotions, feelings of being a doctor, and interactions with simulated participants](student-interview-themes-communication-curriculum.md) — related
+- Student interviews yielded three themes: emotions, feelings of being a doctor, and interactions with simulated participants — related

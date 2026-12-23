@@ -47,5 +47,5 @@ Results of the end-of-conference evaluation questionnaire question on the Monday
 ## Related Claims
 - [A pre-conference buddy system pairing African-affiliated and non-African-affiliated early-career researchers helped participants feel prepared and confident to integrate and participate in discussions](buddy-system-preconference-confidence.md) — related
 - 94% of all participants and 100% of African-affiliated/origin participants said they would be interested in attending a similar conference in future — related
-- [91.4% of surveyed students rated the three-day AI bootcamp's overall quality as high or very high](bootcamp-survey-91-4-percent-overall-satisfaction.md) — related
+- 91.4% of surveyed students rated the three-day AI bootcamp's overall quality as high or very high — related
 - [Participants rated the scientific contributions very positively, and African-affiliated/origin participants rated them higher than the overall participant group](science-contributions-ratings-african-higher.md) — related

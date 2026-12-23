@@ -49,6 +49,6 @@ The position statement highlights two primary benefits of simulation training dr
 - [Self-reported simulation or web-based tool use in the week before surgery was not significantly associated with achieving proficiency](simulation-web-tool-use-not-associated-with-proficiency.md) — related
 - [Six weeks of ex vivo laparoscopic basic-skills simulation training significantly improves residents' GOALS-scored operating-room performance between their first and second laparoscopic cholecystectomy](laparoscopic-simulation-training-improves-goals-performance.md) — related
 - [Adjunctive VR classroom training produces higher validated robotic skills scores than self-directed simulator learning alone in novice trainees](vr-classroom-training-higher-rosats-novices.md) — related
-- [Surgical educators and trainees hold an overwhelmingly positive attitude toward simulation as an adjunct to acquiring surgical skills](positive-stakeholder-attitudes-surgical-simulation.md) — related
+- Surgical educators and trainees hold an overwhelmingly positive attitude toward simulation as an adjunct to acquiring surgical skills — related
 - [Simulation-based learning cannot replace operating-room skills acquisition but can catalyse students' transition from the learning phase to the competency phase](sbl-catalyses-learning-to-competency-transition.md) — a broader claim this one bears on
 - [Operating room students entered internship with high stress, anxiety and depression and low self-confidence](or-students-high-stress-low-confidence-at-internship-start.md) — related

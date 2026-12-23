@@ -46,7 +46,7 @@ Quasi-experiment with 24 experimental and 24 control seventh-grade students; ANC
 
 
 ## Related Claims
-- [The IVR and control groups showed equivalent social studies prior knowledge before the intervention, with no significant pre-test difference](ivr-pretest-equivalent-prior-knowledge.md) — related
+- The IVR and control groups showed equivalent social studies prior knowledge before the intervention, with no significant pre-test difference — related
 - [Seventh-grade students taught social studies with the ABSL approach scored significantly higher on post-test academic achievement than students in two traditionally taught control groups, with a large effect size](absl-social-studies-posttest-achievement-higher.md) — related
 - [Students in IVR-based social studies lessons reported high multimodal presence across physical, social, and self-presence dimensions](ivr-high-multimodal-presence-social-studies.md) — related
 - [Sixth-graders taught the Solar System through immersive VR attained significantly higher adjusted post-test achievement than students taught the same content traditionally, controlling for pre-test scores](vr-solar-system-higher-adjusted-achievement.md) — related

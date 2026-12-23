@@ -50,7 +50,7 @@ The review narrates meta-analytic findings on EF–achievement associations, cit
 - [Executive functions show significant associations with reading outcomes in elementary school children (meta-analysis of 60 studies, 275 effect sizes)](ef-significantly-associated-with-reading-meta-analysis.md) — a narrower finding that bears on this claim
 - [Math achievement correlates more strongly with EF components than EF components correlate with each other in early childhood](math-correlates-more-with-ef-than-ef-internally.md) — a narrower finding that bears on this claim
 - [EF explains substantial achievement variance (about 20–60% in school children) while SRL shows positive but low-effect-size relations to achievement](ef-achievement-variance-srl-low-effect.md) — related
-- [All types of working memory functions show substantial relationships with IQ, with average correlations greater than .50](working-memory-functions-correlate-with-iq.md) — related
+- All types of working memory functions show substantial relationships with IQ, with average correlations greater than .50 — related
 - [A recent meta-analysis of 8,760 children from 25 studies found small to medium effect sizes for the association between SES and EF](meta-analysis-ses-ef-effect-sizes.md) — related
 - [Age effects on executive function–achievement relations are unclear or absent](executive-function-age-effect-unclear.md) — a narrower finding that bears on this claim
 - [Accounting for general EF weakens EF–academic relations relative to bivariate relations, but all relations remain significant throughout elementary school](general-ef-control-weakens-but-does-not-eliminate-ef-academic-relations.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Langen Zhuang 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` The intervention group improved CTDI-CV total scores (interaction F = 7.86, P = 0.006) with gains in analyticity, inquisitiveness, and self-confidence, but differences in open-mindedness, systematicity, truth-seeking, and cognitive maturity did not reach significance. [→ Langen Zhuang 2026](#langen-zhuang-2026)

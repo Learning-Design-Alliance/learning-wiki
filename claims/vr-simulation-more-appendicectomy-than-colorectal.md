@@ -45,5 +45,5 @@ Systematic review of assessment studies across the three procedures. The review 
 
 
 ## Related Claims
-- [No training studies exist for open appendicectomy and no assessment studies for open appendicectomy and open rectal surgery](gaps-open-appendicectomy-training-assessment.md) — related
+- No training studies exist for open appendicectomy and no assessment studies for open appendicectomy and open rectal surgery — related
 - [Laparoscopic assessment tools dominate while open and robotic assessment tools are scarce](assessment-tool-abundance-laparoscopic-vs-open-robotic.md) — related

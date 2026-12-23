@@ -69,4 +69,4 @@ The discussion reports that in low-performance students "a substantial percentag
 - [High-risk students (high stress plus elevated cortisol) show increased risk of lower GPA in both semesters (RR 3.10 and 2.54)](high-risk-profile-lower-gpa-two-semesters.md) — related
 - [Depression and anxiety are prevalent among medical students and generally negatively associated with academic performance, though findings are mixed](depression-anxiety-negative-academic-performance-medical-students.md) — a broader claim this one bears on
 - [Perceived stress correlates negatively with GPA only in clinical medical students, suggesting a cumulative effect of preclinical stress](stress-gpa-negative-correlation-only-clinical-students.md) — related
-- [No significant gender differences in self-efficacy, optimism, resilience, perceived stress or GPA among medical undergraduates](no-gender-differences-psychosocial-variables-gpa.md) — related
+- No significant gender differences in self-efficacy, optimism, resilience, perceived stress or GPA among medical undergraduates — related

@@ -50,5 +50,5 @@ Case-study analysis of one student interviewed three times across her academic c
 ## Related Claims
 - [Case studies of upper-division physics students show that progression or regression in commitment to a physics identity depends on willingness to explore and availability to explore](identity-status-progression-explore-availability.md) — a broader claim this one bears on
 - [Sustained positive affect and increasing acceptance in a research group accompany a student's growing commitment to a physics identity](sally-positive-affect-research-group.md) — related
-- [In AdLab observations, a centrally-positioned student's positive affect toward physics became spontaneous and unsolicited](spontaneous-positive-affect-central-membership.md) — related
+- In AdLab observations, a centrally-positioned student's positive affect toward physics became spontaneous and unsolicited — related
 - [CoP participation shifted from peripheral, support-seeking engagement to central, contributing membership recognized by peers](cop-participation-peripheral-to-central-shift.md) — related

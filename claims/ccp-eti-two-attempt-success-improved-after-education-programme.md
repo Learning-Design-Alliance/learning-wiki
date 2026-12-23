@@ -45,7 +45,7 @@ Retrospective single-service evaluation of 390 cardiac-arrest patients intubated
 
 
 ## Related Claims
-- [First-pass ETI success by CCPs in cardiac arrest improved by 18.4% points from 2019 to 2024 (χ2 = 7.125, p = 0.0076), reaching 86.2%](ccp-eti-first-pass-success-improved-18-points.md) — related
-- [Across the whole six-year period, CCP ETI in cardiac arrest succeeded within two attempts in 94.6% (n = 369) of patients and on first pass in 82.6% (n = 322)](ccp-eti-whole-period-success-rates-94-6-and-82-6.md) — related
-- [When patients who received an alternate airway strategy after one attempt are excluded, the theoretical ETI success within two attempts was 97.9% (n = 369/377)](theoretical-eti-success-excluding-alternate-strategy-97-9.md) — related
-- [After a failed first ETI attempt, 19.1% of patients (13 of 68) did not receive a second attempt, and second-pass success among those who did was 85.5% (n = 47)](failed-first-eti-attempt-19-percent-no-second-attempt.md) — related
+- First-pass ETI success by CCPs in cardiac arrest improved by 18.4% points from 2019 to 2024 (χ2 = 7.125, p = 0.0076), reaching 86.2% — related
+- Across the whole six-year period, CCP ETI in cardiac arrest succeeded within two attempts in 94.6% (n = 369) of patients and on first pass in 82.6% (n = 322) — related
+- When patients who received an alternate airway strategy after one attempt are excluded, the theoretical ETI success within two attempts was 97.9% (n = 369/377) — related
+- After a failed first ETI attempt, 19.1% of patients (13 of 68) did not receive a second attempt, and second-pass success among those who did was 85.5% (n = 47) — related

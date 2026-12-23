@@ -67,5 +67,5 @@ Technique distribution in the overall cohort from Table 1. The authors interpret
 - [Meta-analysis secondary outcomes: residents had shorter hospital stay and fewer surgical reinterventions, with no significant differences in operative duration, SSI, anastomotic leak, or postoperative ileus](meta-analysis-secondary-outcomes-los-reintervention.md) — related
 - [Trainee operations show longer hospital stay and higher perioperative blood loss than experienced surgeons, while experienced-surgeon patients report more days of painkillers at home](tvt-resource-outcome-differences.md) — reports the opposite
 - [Residents required equal or longer operative times than attending surgeons, significantly so for BCS with SLNB in the MSL and WGL techniques](resident-longer-operative-times-bcs.md) — related
-- [Postoperative hospital stay was shorter in trainee cases than consultant cases, reflecting case mix rather than trainee performance](shorter-stay-trainee-cases.md) — related
+- Postoperative hospital stay was shorter in trainee cases than consultant cases, reflecting case mix rather than trainee performance — related
 - [Resident-led femoral IMN takes longer but shows no difference in revision rates or hospital stay](resident-imn-longer-operative-time-similar-revision-stay.md) — related

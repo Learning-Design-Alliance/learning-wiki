@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ma X 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` The intervention class had a higher baseline-adjusted post-course critical-thinking score than the control class (adjusted mean difference 15.27, partial η2 = 0.323). [→ Ma X 2026](#ma-x-2026)
@@ -44,4 +45,4 @@ Exploratory ANCOVA in the two-class quasi-experiment with the pre-course critica
 
 ## Related Claims
 - [CDIO-guided progressive case-based gamified teaching is associated with higher baseline-adjusted learning-engagement scores than conventional teaching](cdio-gamified-higher-learning-engagement-nursing.md) — related
-- [CDIO-guided progressive case-based gamified teaching is associated with higher post-course self-directed learning scores than conventional teaching](cdio-gamified-higher-self-directed-learning-nursing.md) — related
+- [CDIO-guided progressive case-based gamified teaching is associated with higher self-reported self-directed learning after the course than conventional teaching](cdio-gamified-higher-self-directed-learning-nursing.md) — related

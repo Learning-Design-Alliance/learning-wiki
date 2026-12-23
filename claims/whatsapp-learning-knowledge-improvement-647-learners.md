@@ -47,4 +47,3 @@ Scoping review synthesis of 23 studies of WhatsApp in medical education. The rev
 ## Related Claims
 
 - [Blended WhatsApp-plus-lecture conditions produced significantly higher knowledge outcomes than lectures alone, with no difference between two blended configurations](blended-whatsapp-lectures-higher-than-lectures-alone.md)
-- [All five pre-defined-curriculum WhatsApp studies assessed Kirkpatrick level 2 knowledge outcomes, while a majority of remaining studies reported only level 1 attitudes](curriculum-whatsapp-studies-kirkpatrick-level-2.md)

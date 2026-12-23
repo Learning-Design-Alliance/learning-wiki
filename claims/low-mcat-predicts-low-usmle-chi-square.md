@@ -64,4 +64,4 @@ Discussion-level interpretation of the same chi-square results: the article stat
 
 ## Related Claims
 - [MCAT Verbal Reasoning top scorers were not significantly associated with USMLE Step 1 top scorers](vr-top-group-step1-not-significant.md) — related
-- [Among the small subset scoring 40+ on the MCAT (N=9), 100% scored in the top half of Step 1 and Step 2 CK](mcat-40-plus-top-half-usmle.md) — related
+- Among the small subset scoring 40+ on the MCAT (N=9), 100% scored in the top half of Step 1 and Step 2 CK — related

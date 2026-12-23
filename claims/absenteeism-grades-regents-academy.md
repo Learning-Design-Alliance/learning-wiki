@@ -69,6 +69,6 @@ In the sequential regression of Table 2, adding attendance showed it "accounts f
 ## Related Claims
 - [Regents Academy students outperformed a randomized comparison group in cumulative grade point average, with no interaction between program and grade level, sex, or ethnicity](regents-academy-gpa-advantage-rct.md) — related
 - [Absence rate was significantly correlated with final grades for male students but not for female students](absenteeism-grade-correlation-males-only.md) — related
-- [Correlation coefficients between absence rate and final grade were negative for both sexes, with a stronger relationship among male students](negative-absence-grade-correlation-by-sex.md) — related
+- Correlation coefficients between absence rate and final grade were negative for both sexes, with a stronger relationship among male students — related
 - [Participation in a student-initiated fun club was associated with a widening grade advantage within the Regents Academy](fun-club-participation-grade-gap.md) — related
 - [Regents Academy students matched the average Binghamton High School student on state exam pass rates while outperforming the comparison group, but scored lower in numerical grades on two exams](regents-academy-regents-exam-performance.md) — related

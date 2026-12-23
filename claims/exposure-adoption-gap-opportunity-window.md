@@ -45,11 +45,11 @@ This is the brief's central interpretive argument, not a tested result: low expo
 
 ## Related Claims
 - [AI adoption across the 19 Heartland states averages 15.3%, below the national rate and uneven across states](heartland-btos-adoption-below-national.md) — related
-- [Only Illinois among the 19 Heartland states exceeds the national benchmark for AI-related job postings](lightcast-only-illinois-exceeds-ai-postings.md) — related
+- Only Illinois among the 19 Heartland states exceeds the national benchmark for AI-related job postings — related
 - Demand for AI skills spans non-technical sectors, with 75% of companies planning AI adoption by 2027 — related
 - [Most of the 756 occupations tracked by the Anthropic Economic Index show zero observed AI usage, concentrated in hands-on physical occupations](aei-majority-occupations-zero-ai-usage.md) — related
 - [Individuals involved in technology exposure and exploration programs are more likely to pursue or enroll in technology-related education and training](exposure-programs-increase-tech-pursuit.md) — related
 - [AI adoption at work shows generational and occupational patterns, with younger workers and tech, professional services, and finance fields more likely to use AI](generational-occupational-ai-adoption-patterns.md) — related
-- [Workforce readiness for AI is widely acknowledged as a priority but implemented in concentrated pockets rather than coordinated across disciplines](ai-workforce-readiness-concentrated-not-coordinated.md) — related
+- Workforce readiness for AI is widely acknowledged as a priority but implemented in concentrated pockets rather than coordinated across disciplines — related
 - [The blueprint asserts that K-12 systems are well positioned to advance students into entry-level career credentials and employment](k12-systems-positioned-for-entry-level-career-credentials.md) — related
 - [Participation in career and technical education or working while in high school may relate to better employment outcomes for students with disabilities](cte-and-inschool-employment-employment-hypothesis.md) — related

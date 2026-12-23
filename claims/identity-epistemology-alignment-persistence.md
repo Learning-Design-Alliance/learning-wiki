@@ -45,8 +45,8 @@ Interview analysis of Estevan conducted a few days after the focal episode; the 
 
 
 ## Related Claims
-- [Estevan's engagement in science changed markedly during Ms. K's class, and the change was specific to that class](engagement-change-specific-to-msk-class.md) — related
-- [Estevan's epistemological stance of figuring things out for yourself has roots in childhood interactions with his father](epistemic-roots-father-interactions.md) — related
+- Estevan's engagement in science changed markedly during Ms. K's class, and the change was specific to that class — related
+- Estevan's epistemological stance of figuring things out for yourself has roots in childhood interactions with his father — related
 - [Estevan persisted in sense-making about seasons for most of a 90-minute class despite frustration, reaching a mostly accurate model](estevan-seasons-persistence-case.md) — a narrower finding that bears on this claim
 - [A student's persistent problem-solving impasse can be stabilized by an epistemological stance rather than by a conceptual or skill deficit](impasse-stabilized-by-epistemological-stance.md) — a broader claim this one bears on
 - [An engineering student's failure at mathematical sense-making during problem solving stemmed in part from his epistemological views rather than from knowledge or skill deficits](epistemology-not-deficit-explains-stuck-problem-solving.md) — a broader claim this one bears on

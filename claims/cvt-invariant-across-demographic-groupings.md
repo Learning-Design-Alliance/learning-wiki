@@ -47,10 +47,10 @@ Multigroup SEM of control-value relations in a 14,534-student sample, comparing 
 ## Related Claims
 - [CVT's control–anxiety relation breaks down across latent emotional profiles, with unstandardized coefficients ranging from −0.292 to +0.024 including non-significant positive effects](control-anxiety-relation-fails-across-profiles.md) — related
 - [Explained variance of CVT emotion models falls below 15% within latent profiles versus a median above 30% in grouping analyses, beyond what variance restriction explains](explained-variance-declines-within-profiles.md) — related
-- [Nonlinear CVT extensions show cubic control terms with negative coefficients for negative emotions in the full sample, but the coefficient's sign differs across latent profiles](nonlinear-cvt-diverges-across-profiles.md) — related
+- Nonlinear CVT extensions show cubic control terms with negative coefficients for negative emotions in the full sample, but the coefficient's sign differs across latent profiles — related
 - [In the HghLBO profile, boredom and enjoyment lose nearly all predictive power for persistence, though they predict persistence in full-sample and multigroup analyses](boredom-enjoyment-prediction-lost-in-hghlbo.md) — related
 - [Structural paths did not differ significantly across AI usage-frequency groups, though exploratory coefficients varied numerically](no-significant-path-differences-across-usage-frequency-groups.md) — related
-- [Main structural paths remain substantively unchanged after controlling for gender, major, and AI tool use frequency](paths-robust-to-demographic-controls.md) — related
+- Main structural paths remain substantively unchanged after controlling for gender, major, and AI tool use frequency — related
 - [The homework management–homework behavior link is stronger for girls than for boys](homework-management-behavior-link-stronger-girls.md) — related
 - [The path from psychological quality to professional recognition is stronger in applied disciplines (Social Sciences, Engineering) than in theoretical disciplines (Humanities, Natural Sciences)](discipline-moderates-quality-to-recognition-path.md) — related
 - [DCT and BFLPE path patterns generalize across 15 OECD countries, with high profile similarity and invariant cross-paths](dct-bflpe-cross-cultural-generalizability-primary.md) — related

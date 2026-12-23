@@ -66,4 +66,4 @@ Simple slope analysis shown in Fig. 5: the slope was "b = 0.511" at high moderat
 ## Related Claims
 - [High academic achievement with external attribution tendency positively moderates the effect of negative life events on internalizing problem behaviors](high-achievement-external-attribution-moderates-internalizing.md) — possibly the same claim (merge candidate)
 - [Low academic achievement with external attribution tendency positively moderates the effect of negative life events on externalizing problem behaviors](low-achievement-external-attribution-moderates-externalizing.md) — related
-- [Negative life events had no direct effect on adolescent dropout tendency in a cross-sectional SEM analysis](no-direct-effect-negative-life-events-dropout.md) — related
+- Negative life events had no direct effect on adolescent dropout tendency in a cross-sectional SEM analysis — related

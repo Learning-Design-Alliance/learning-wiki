@@ -45,7 +45,7 @@ Random-effects meta-analysis in R (metafor package) pooling 13 studies examining
 
 
 ## Related Claims
-- [Failure rates on oral surgical board examinations have risen substantially in the decade after RDH restrictions](rdh-board-oral-exam-failure-rises.md) — related
+- Failure rates on oral surgical board examinations have risen substantially in the decade after RDH restrictions — related
 - [RDH restrictions have worsened or left unchanged resident educational outcomes, with no consistent improvement](rdh-education-worsened-or-unchanged.md) — related
 - [RDH restrictions show no overall improvement in patient safety, with increased complication rates reported in high-acuity surgical patients](rdh-no-patient-safety-improvement-increased-morbidity.md) — related
 - [Work hour restrictions show no significant difference in surgical patient morbidity and mortality](no-significant-morbidity-mortality-change.md) — possibly the same claim (merge candidate)

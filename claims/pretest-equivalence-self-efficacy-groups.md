@@ -50,9 +50,8 @@ Independent samples t-test of pretest scores for the 65 prospective teachers: ex
 - [The self-efficacy advantage of TPACK-based applications persists three months after the course ends](tpack-self-efficacy-gain-persists-three-months.md) — related
 - [On the initial test's application section the experimental and control groups did not differ significantly](project-method-application-initial-null.md) — related
 - [Before instruction, the experimental and control groups did not differ significantly in request speech act use](pretest-equivalence-request-groups.md) — related
-- [The embedded design and applied experience groups did not differ significantly on the pretest of pedagogical content knowledge](no-pretest-difference-between-conditions.md)
 - [Baseline anxiety and self-efficacy did not differ between the intervention and control groups before the intervention](sps-cbl-baseline-equivalence-observed.md) — related
 - [The two training groups did not differ significantly in any flight task at baseline](baseline-equivalence-flight-tasks.md) — related
 - [The training intervention significantly raises physiotherapy students' patient education self-efficacy after the experiment (d = 1.033)](training-raises-student-self-efficacy-patient-education.md) — related
 - [Metacognitive strategies embedded in a science methods course increased prospective teachers’ teacher self efficacy belief](metacognitive-strategies-increased-teacher-self-efficacy-belief.md) — related
-- [Experimental and control groups were equivalent in geometry self-efficacy before the intervention, with no significant pre-test differences on any sub-dimension](pretest-equivalence-of-experimental-and-control-groups.md) — related
+- Experimental and control groups were equivalent in geometry self-efficacy before the intervention, with no significant pre-test differences on any sub-dimension — related

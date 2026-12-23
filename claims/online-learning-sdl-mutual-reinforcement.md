@@ -46,9 +46,9 @@ Interview data from healthcare professionals and clinical educators. Online lear
 
 ## Related Claims
 - [No distinct correlation was found between years of healthcare experience and performance in SDL skills training.](no-correlation-experience-sdl-performance.md) — related
-- [SDL is implemented through two main categories: theoretical (knowledge-focused) and practical (hands-on procedural) approaches](sdl-two-categories-theoretical-practical.md) — a broader claim this one bears on
+- SDL is implemented through two main categories: theoretical (knowledge-focused) and practical (hands-on procedural) approaches — a broader claim this one bears on
 - [Organizational support, clear protocols, and ongoing reinforcement are associated with the most impactful CPD interventions](cpd-organizational-support-protocols-reinforcement.md) — related
 - [Sustained interventions with regular reinforcement show more substantial improvements than short-term CPD programs](sustained-cpd-reinforcement-superior-outcomes.md) — related
 - [Online delivery of the theoretical lecture and demonstration combined with in-person hands-on practice yielded skill outcomes comparable to fully in-person teaching on four of five criteria](blended-online-lecture-comparable-skill-outcomes.md) — related
 - [Artistic and social-emotional competencies are mutually reinforcing](artistic-sel-competencies-mutually-reinforcing.md) — related
-- [Responsible AI use and student agency are mutually reinforcing capacities](responsible-ai-use-and-agency-mutually-reinforcing.md) — related
+- Responsible AI use and student agency are mutually reinforcing capacities — related

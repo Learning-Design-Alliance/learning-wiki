@@ -45,7 +45,7 @@ Quasi-experimental comparison of two English 101 sections (Control n=30, Experim
 
 
 ## Related Claims
-- [The traditionally taught Control group outperformed the Facebook group on the pretest, entering the semester with higher English aptitude](control-group-higher-baseline-aptitude.md) — related
+- The traditionally taught Control group outperformed the Facebook group on the pretest, entering the semester with higher English aptitude — related
 - [Facebook-supplemented instruction benefited medium-skilled (50-80%) students most, while the highest-ability students improved less than traditionally taught peers](facebook-gains-concentrated-medium-skilled.md) — related
 - [Saudi EFL preparatory students taught through a blended e-learning approach for 8 weeks outperformed a traditionally taught control group on an achievement test](blended-elearning-outperforms-traditional-efl-preparatory.md) — related
 - [The experimental and control groups did not differ significantly in writing scores at pre-test, supporting attribution of post-test differences to the instructional methods](groups-equivalent-at-pretest-writing.md) — related

@@ -47,4 +47,4 @@ The review's synthesis of prevalence by measurement tool across included studies
 ## Related Claims
 - [Food insecurity is negatively associated with academic performance among higher education students in 43 of 47 studies across nine countries](food-insecurity-negative-association-academic-performance.md) — related
 - [Food insecurity prevalence among higher education students averages 44.03% and consistently exceeds national estimates](food-insecurity-prevalence-44-percent-students.md) — related
-- [Four studies found no significant association between food insecurity and academic performance, plausibly explained by non-standard measurement tools and restricted sampling](null-findings-food-insecurity-measurement-explanation.md) — related
+- Four studies found no significant association between food insecurity and academic performance, plausibly explained by non-standard measurement tools and restricted sampling — related

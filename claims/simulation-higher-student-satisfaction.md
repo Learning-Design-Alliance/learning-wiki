@@ -49,7 +49,7 @@ Satisfaction survey (8 statements, 3 domains, 5-point Likert scale) completed by
 - [More than 80% of SBME students were satisfied with the SBME course and its projects](sbme-student-satisfaction-over-80-percent.md) — related
 - [All participants reported satisfaction and perceived gains in knowledge and skills, and 78% judged the simulator effective at replicating anatomical structures](oasis-simulator-satisfaction-and-anatomical-fidelity.md) — related
 - [All participants were satisfied with VR training, and most preferred combined instructor-led plus VR instruction and did not believe VR could replace instructor-led explanation](post-training-perceptions-combined-instruction-preferred.md) — related
-- [Students in the experimental group reported high satisfaction with the BOPPPS-based “One Case to the End” reform](one-case-boppps-high-student-satisfaction.md) — related
+- Students in the experimental group reported high satisfaction with the BOPPPS-based “One Case to the End” reform — related
 - [Team-based learning and simulation receive the highest mean preference ratings among preclinical instructional methods](tbl-simulation-highest-rated-preclinical-methods.md) — related
 - Nursing students express positive perception of preclinical maternity simulation sessions, with objectives and information rated highest and fidelity/realism rated lowest — related
-- [Healthcare students rate high-fidelity simulation highly for achieving learning objectives and instructional effectiveness](hfs-learner-satisfaction-ratings.md) — related
+- Healthcare students rate high-fidelity simulation highly for achieving learning objectives and instructional effectiveness — related

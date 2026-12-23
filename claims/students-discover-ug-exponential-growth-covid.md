@@ -45,4 +45,4 @@ Numerical fitting exercise in a preformatted spreadsheet: "Fig 2 shows the resul
 
 
 ## Related Claims
-- [Model population size has no visible effect on the SIR fit up to Thanksgiving 2020, but predictions for the fall exponential dragon diverge immediately depending on population size](fall-dragon-predictions-diverge-with-population-size.md) — related
+- Model population size has no visible effect on the SIR fit up to Thanksgiving 2020, but predictions for the fall exponential dragon diverge immediately depending on population size — related

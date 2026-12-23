@@ -50,5 +50,5 @@ Pre/post classroom study in an interdisciplinary undergraduate course (N = 28): 
 - [Common pre-test difficulties with Bloch sphere conventions — the factor of θ/2, angle starting points, and state locations — were largely corrected on the post-test.](bloch-tutorial-conventions-difficulties-corrected.md) — related
 - [Identifying equivalent quantum states (overall vs. relative phase) improved least after the tutorial and was the one concept the authors flag as needing refinement.](bloch-tutorial-equivalent-states-least-improvement.md) — related
 - [After the tutorial, the vast majority of students correctly expressed measurement probabilities as a function of the polar angle between the state and the measurement basis state.](bloch-tutorial-polar-angle-probability.md) — related
-- [First-year undergraduates consistently provided very positive feedback on the quantum formalism approach in post-instruction surveys.](positive-post-instruction-feedback-first-year-quantum-course.md) — related
+- First-year undergraduates consistently provided very positive feedback on the quantum formalism approach in post-instruction surveys. — related
 - [F23 students demonstrated a better understanding of the Bloch sphere representation than F21 students, suggesting the multi-representation mini-tutorial may have been helpful](bloch-sphere-f23-better-than-f21.md) — related

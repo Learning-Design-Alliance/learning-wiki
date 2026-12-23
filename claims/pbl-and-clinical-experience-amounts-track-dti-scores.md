@@ -45,7 +45,7 @@ Authors' interpretation in the Discussion of the inter-faculty DTI comparison, a
 
 
 ## Related Claims
-- [Most-advanced-semester students differ across schools: W/HU scores highest, RUB intermediate, UoC lowest](dti-interfaculty-comparison-advanced-semesters.md) — a narrower finding that bears on this claim
+- Most-advanced-semester students differ across schools: W/HU scores highest, RUB intermediate, UoC lowest — a narrower finding that bears on this claim
 - [The DTI measures self-assessment of clinical reasoning, not actual diagnostic ability, limiting cross-faculty calibration](dti-measures-self-assessment-not-actual-ability.md) — related
 - [No self-assessed clinical reasoning difference between model and traditional course students in the same 7th semester at Ruhr University Bochum](no-dti-difference-rub-model-traditional.md) — related
 - [The German-language DTI shows good total-score reliability but meagre subscale reliability in this sample](german-dti-reliability-total-good-subscale-meagre.md) — related

@@ -46,7 +46,7 @@ Random-effects meta-analysis of three sequential cohort studies comparing mandat
 
 ## Related Claims
 - [DOPS shows a large positive effect on trainee performance (Kirkpatrick level 2b), pooled SMD = 3.33](dops-large-positive-effect-trainee-performance-smd-333.md) — related
-- [No studies report Mini-CEX or DOPS effects on Kirkpatrick levels 2a, 3, 4a, or 4b](no-studies-higher-kirkpatrick-levels-minicex-dops.md) — related
+- No studies report Mini-CEX or DOPS effects on Kirkpatrick levels 2a, 3, 4a, or 4b — related
 - [Effects of Mini-CEX and DOPS on learners' reactions (Kirkpatrick level 1) are heterogeneous](minicex-dops-learner-reactions-heterogeneous.md) — related
 - [Across all 53 trainees, mean Mini-CEX ratings were highest in communication skills (7.26 ± 1.20) and lowest in organization and efficiency (6.79 ± 1.16)](mini-cex-mean-ratings-communication-highest.md) — related
 - [Mini-CEX ratings were uniformly high and the seven clinical performance domains showed moderate to strong positive intercorrelations](minicex-high-ratings-domain-intercorrelations.md) — related

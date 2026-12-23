@@ -45,7 +45,7 @@ Theoretical claim in this commentary: the time-saving promise, attributed to Wat
 
 
 ## Related Claims
-- [Critical ed-tech researchers argue personalised learning justifies a neoliberal agenda shifting education resources to IT corporations](critical-tradition-neoliberal-personalisation.md) — a broader claim this one bears on
+- Critical ed-tech researchers argue personalised learning justifies a neoliberal agenda shifting education resources to IT corporations — a broader claim this one bears on
 - [The commentary argues personalised learning circumvents rather than saves teacher work, relocating responsibility to individual learners](personalisation-circumvents-teacher-role.md) — related
 - [Educators benefit from AI chatbots through time-saving administrative assistance and improved pedagogy](chatbot-educator-time-saving-pedagogy.md) — reports the opposite
 - Active learning algorithms reduce abstract-screening workload in education systematic reviews, saving on average 58% of irrelevant-record screening and 1.66 days at 95% sensitivity — related

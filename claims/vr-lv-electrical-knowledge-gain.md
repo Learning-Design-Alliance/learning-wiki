@@ -50,4 +50,4 @@ Within-group experiment with 18 participants completing LV VR training; dependen
 - [VR-based OSH training produced significantly larger knowledge gains than lecture intervention among electrical workers](vr-training-larger-knowledge-gains-than-lecture-electrical-workers.md) — related
 - [Students' ratings for medical safety awareness and radiation protection rose significantly from pre-test to post-test after VR-based training in one single-group pre-post study with no comparison group (r=0.856)](vr-training-higher-safety-awareness-ratings.md) — related
 - [In Phase 3 of the FireGuard program, contextual VR training achieved larger post-test learning gains than non-contextual VR training on the same hardware and facts](contextual-vr-larger-gains-noncontextual-fireguard.md) — a narrower finding that bears on this claim
-- [Participants' confidence increased after VR training with a large paired effect size (Cohen's d = −1.220)](vr-training-confidence-large-effect.md) — related
+- Participants' confidence increased after VR training with a large paired effect size (Cohen's d = −1.220) — related

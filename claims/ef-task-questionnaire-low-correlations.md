@@ -50,4 +50,4 @@ The review reports, citing Toplak 2013 and Isquith and colleagues, "consistently
 - [Low questionnaire–think-aloud correlations may have two alternative explanations besides poor self-report ability: the methods may measure different strategies or be aimed at different tasks](alternative-explanations-low-correlations-strategies-tasks.md) — related
 - [Schellings' questionnaire-thinking-aloud convergent correlation of .51 rests on a small sample and is questionable against other studies](schellings-convergent-validity-n16-correlation-51.md) — related
 - [A task-specific questionnaire built item-by-item from a think-aloud coding taxonomy correlated r=.51 with think-aloud protocols, higher than the -.07 to .42 regularly reported](task-specific-questionnaire-think-aloud-correlation-51.md) — related
-- [Hot and cool executive functioning are ends of a continuum, though the distinction faces psychometric validation difficulties](hot-cool-ef-continuum.md) — related
+- Hot and cool executive functioning are ends of a continuum, though the distinction faces psychometric validation difficulties — related

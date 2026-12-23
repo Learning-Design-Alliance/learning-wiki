@@ -44,10 +44,10 @@ Post hoc Bonferroni-corrected comparisons of reaction times across the three sti
 
 ## Related Claims
 - [N-back response time increases and accuracy decreases with cognitive load, and Posner cue conditions differ in speed and accuracy trade-offs](cognitive-load-dose-response-nback-posner.md) — related
-- [A significant main effect of stimuli category exists on reaction time in the Posner cue task](main-effect-stimuli-category-rt.md) — a broader claim this one bears on
+- A significant main effect of stimuli category exists on reaction time in the Posner cue task — a broader claim this one bears on
 - [Higher cardiorespiratory fitness is associated with faster reaction times for stimuli following valid cues in healthy male high-school students](vo2max-associated-faster-rt-valid-cue.md) — related
 - [Higher cardiorespiratory fitness is associated with faster reaction times for stimuli following invalid cues in healthy male high-school students](vo2max-associated-faster-rt-invalid-cue.md) — related
-- [Cardiorespiratory fitness is not associated with reaction times for uncued stimuli in healthy male high-school students](vo2max-not-associated-rt-no-cue.md) — related
-- [Neither muscle mass nor weekly training frequency is associated with reaction time across cue conditions in healthy male high-school students](muscle-mass-weekly-training-not-associated-rt.md) — related
+- Cardiorespiratory fitness is not associated with reaction times for uncued stimuli in healthy male high-school students — related
+- Neither muscle mass nor weekly training frequency is associated with reaction time across cue conditions in healthy male high-school students — related
 - [The spatial cueing task produced a small cueing validity effect on reaction times across stimulus categories](cueing-validity-effect-reaction-times.md) — related
 - [In an immersive VR dual-task search-and-learning environment, both a pedagogical agent cue and a light cue produced faster search times than no cueing](vr-agent-light-cues-reduce-search-time.md) — related

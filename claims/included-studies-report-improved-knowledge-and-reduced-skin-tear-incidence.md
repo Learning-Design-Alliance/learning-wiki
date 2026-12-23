@@ -51,4 +51,4 @@ The scoping review reports that the four included studies, primarily prospective
 - [More longitudinal studies are needed to see if the effects are maintained over time.](more-longitudinal-studies-needed-to-see-if-effects-maintained.md) — related
 - [The support of champions is evidenced as favourable in the application of the educational intervention.](champions-support-favourable-in-educational-intervention.md) — related
 - [The leadership and commitment of administrators and heads of units were fundamental for attendance at the educational programme.](leadership-and-commitment-fundamental-for-programme-attendance.md) — related
-- [Two educational modalities were identified: face-to-face classes using PowerPoint presentations and online training accessible 24/7 via institutional websites.](two-educational-modalities-face-to-face-and-online.md) — related
+- Two educational modalities were identified: face-to-face classes using PowerPoint presentations and online training accessible 24/7 via institutional websites. — related

@@ -48,4 +48,4 @@ Linear mixed modeling of masked-coded MEYA-FS Change in Adherence data from seve
 - [Practitioners' scores on a 20-item content quiz about MEYA procedures rose significantly from baseline to session 3 and post-training in one group with no comparison group](meya-content-quiz-knowledge-increase.md) — related
 - [MEYA training produced a smaller, still-significant increase in practitioners' competence than in adherence](meya-training-increased-practitioner-competence.md) — related
 - [Preliminary youth outcomes on personalized top problems improved for most children during MEYA](meya-youth-top-problem-gains.md) — related
-- [Practitioners rated MEYA as acceptable, understandable, and feasible on the URP-I](meya-implementation-outcomes-urp-i.md) — related
+- Practitioners rated MEYA as acceptable, understandable, and feasible on the URP-I — related

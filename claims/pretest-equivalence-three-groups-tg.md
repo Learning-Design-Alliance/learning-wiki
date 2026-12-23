@@ -49,7 +49,7 @@ Pre-test ANOVA across the Computer (n=43), Manipulatives (n=36), and Traditional
 - [DGS instruction was most effective for recognizing transformations and stating their features, where it beat both manipulatives and traditional instruction](dgs-best-recognition-features-sections.md) — related
 - [DGS (Cabri II Plus) instruction produced the highest overall transformational geometry achievement, followed by manipulatives, with traditional instruction last](dgs-outperforms-manipulatives-traditional-total-test.md) — related
 - The three groups were equivalent on EPT pre-test scores before the intervention — related
-- [Experimental and control groups were statistically equivalent on religious-concepts pretest before the intervention](kwl-study-pretest-equivalence.md) — related
+- Experimental and control groups were statistically equivalent on religious-concepts pretest before the intervention — related
 - [In the construction section, DGS and manipulatives instruction were equally effective and both significantly outperformed traditional instruction](construction-dgs-equals-manipulatives-beat-traditional.md) — related
 - [U-learning and E-learning groups were statistically equivalent at pretest before the intervention](pretest-equivalence-u-e-groups.md) — related
 - Experimental and control groups were statistically equivalent on solid geometry achievement before treatment — related

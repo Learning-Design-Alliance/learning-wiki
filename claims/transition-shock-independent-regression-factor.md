@@ -65,6 +65,6 @@ The regression table row for transition shock prints "-0.274 0.100 -0.176 -2.725
 
 ## Related Claims
 - [Transition Shock Negative Correlation Communication Competence](transition-shock-negative-correlation-communication-competence.md)
-- [New nurses report upper-middle-range transition shock, highest for physical and knowledge-and-skill items](new-nurse-transition-shock-upper-middle-range.md) — related
-- [Only-child status and personality type are independent influencing factors of clinical communication competence in regression](only-child-personality-regression-factors-communication.md) — related
+- New nurses report upper-middle-range transition shock, highest for physical and knowledge-and-skill items — related
+- Only-child status and personality type are independent influencing factors of clinical communication competence in regression — related
 - [Department, nursing years, and caring ability are independent predictors of nurses' clinic communication competency, explaining 30.2% of variance](regression-predictors-ncccs-department-years-cai.md) — related

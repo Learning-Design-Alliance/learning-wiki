@@ -47,5 +47,5 @@ Post-hoc pairwise comparisons following the two-way MANOVA of MES domain ratings
 
 ## Related Claims
 - [All four embalming solutions received MES suitability ratings above 3.6/5, indicating each is adequate for surgical skills training](all-solutions-adequate-suitability.md) — related
-- [Tissue fluid content differed sharply by solution: ICL-embalmed tissue lost the most fluid and SRF-embalmed tissue the least in dehydration testing](dehydration-fluid-content-solution-differences.md) — related
+- Tissue fluid content differed sharply by solution: ICL-embalmed tissue lost the most fluid and SRF-embalmed tissue the least in dehydration testing — related
 - [Embalming solution and surgical skill each show a significant main effect on McMaster Embalming Scale domain ratings, with no significant interaction](mes-solution-skill-main-effects.md) — a broader claim this one bears on

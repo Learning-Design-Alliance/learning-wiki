@@ -45,7 +45,7 @@ Two-step SEM (AMOS 26) on the anxiety group (N = 368); model fit indices printed
 
 
 ## Related Claims
-- [72% of surveyed Chinese college students reported a certain level of general anxiety during first-wave COVID-19 e-learning](72-percent-gad2-anxiety-covid-elearning.md) — related
+- 72% of surveyed Chinese college students reported a certain level of general anxiety during first-wave COVID-19 e-learning — related
 - [General anxiety reinforces PU-related effects and attenuates PEOU-related effects on e-learning intention](anxiety-reinforces-pu-attenuates-peou.md) — related
 - [Students with general anxiety reported lower perceived usefulness, ease of use, attitude, and continuance intention toward e-learning than non-anxious students](anxiety-group-lower-tam-perceptions.md) — related
 - [Teachers' technology acceptance follows the TAM: perceived usefulness, perceived ease of use, and attitude toward technology predict technology integration, moderated by organizational, technological, and individual factors](tam-predicts-teacher-technology-integration.md) — a broader claim this one bears on

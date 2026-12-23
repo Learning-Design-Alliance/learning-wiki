@@ -69,5 +69,5 @@ Retention analysis by gender relative to Active participants (Figure 4). The art
 - [Educational level was significantly associated with total BLS knowledge score, with bachelor's and master's degree holders scoring higher.](education-level-associated-bls-knowledge-score.md) — related
 - [Personnel with a bachelor's degree scored significantly higher than associate-degree holders in managing complicated child delivery](bachelor-degree-higher-ccd-score.md) — related
 - [Nurses with a master's degree were significantly more likely to have good knowledge of ACS than Bachelor degree holders (AOR=3.801)](masters-degree-associated-good-acs-knowledge.md) — related
-- [Nurses with a master's degree had almost four times higher odds of good practice regarding ACS care than nurses with a bachelor degree (AOR=4.258)](masters-degree-associated-good-acs-practice.md) — related
+- Nurses with a master's degree had almost four times higher odds of good practice regarding ACS care than nurses with a bachelor degree (AOR=4.258) — related
 - [Retention in 8.02x shows massive attrition from enrollment to final exam, with most MOOCs certifying less than 10% of initial enrollees](802x-retention-massive-attrition.md) — related

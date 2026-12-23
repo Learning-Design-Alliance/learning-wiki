@@ -59,7 +59,7 @@ Bivariate correlation analysis in the Results section (tertiary GPA, N = 143). T
 - Work-avoidant orientation correlates negatively with GPA in the project-based course — related
 - Stimulus change can selectively reinforce behaviors that produce change and elicit exploratory behavior — related
 - [No significant impact of frustration or boredom (or anxiousness, discouragement, distractedness) on practice performance was found](frustration-boredom-no-significant-impact.md) — related
-- [Multiple student survey measures negatively predicted GPA; significant negative associations were otherwise rare](student-survey-measures-negative-gpa-prediction.md) — related
+- Multiple student survey measures negatively predicted GPA; significant negative associations were otherwise rare — related
 - [Standardized test batteries are poor predictors of counselor trainee success](standardized-tests-poor-predictors-trainee-success.md) — related
 - [Curiosity is a special case of interest, with the two constructs overlapping in a part-whole rather than mutually exclusive relationship](curiosity-special-case-of-interest.md) — related
 - [Years of prior education significantly predict GPA in older learners](prior-education-predicts-gpa-older-learners.md) — related

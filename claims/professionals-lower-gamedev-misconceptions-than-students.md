@@ -47,4 +47,4 @@ Cross-sectional comparison of the composite misconception score between students
 
 ## Related Claims
 - [Misconception levels did not differ by gender or field of study, but management-role professionals scored significantly lower than other specializations](gamedev-misconceptions-gender-field-null-management-lower.md) — related
-- [After a lecture on game development, students' own ratings of how much their knowledge of the process and the industry had grown were significantly above zero, on one post-lecture survey with no comparison group](lecture-increased-self-reported-gamedev-knowledge.md) — related
+- After a lecture on game development, students' own ratings of how much their knowledge of the process and the industry had grown were significantly above zero, on one post-lecture survey with no comparison group — related

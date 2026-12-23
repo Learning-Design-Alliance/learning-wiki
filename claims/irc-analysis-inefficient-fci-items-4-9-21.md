@@ -67,6 +67,6 @@ IRC analysis of item 1: the correct response C showed a sigmoid curve, distracto
 ## Related Claims
 - [Ugandan Senior Four students scored an average of 5.76 of 30 on the FCI, indicating the test was very challenging in this context](fci-uganda-mean-5-76-very-challenging.md) — related
 - [73.3% of FCI items showed poor discrimination and eight items had negative discrimination indices in the Ugandan sample](fci-uganda-poor-discrimination-73-percent.md) — related
-- [The ranking of incorrect FCI answer choices comes from item response curves relating answer choice selection to total score as a proxy for understanding](irc-ranking-of-incorrect-answers.md) — a broader claim this one bears on
+- The ranking of incorrect FCI answer choices comes from item response curves relating answer choice selection to total score as a proxy for understanding — a broader claim this one bears on
 - [Quantitative IRC dot product comparison reveals differences (e.g., item 21, item 38) that qualitative visual comparison missed, revising which items IDW highlighted](dot-product-reveals-non-salient-irc-differences.md) — related
 - [Item Response Curves expose per-item response patterns beyond dichotomous scoring, including persistent distractor choice and mixed responding](item-response-curves-reveal-patterns.md) — related

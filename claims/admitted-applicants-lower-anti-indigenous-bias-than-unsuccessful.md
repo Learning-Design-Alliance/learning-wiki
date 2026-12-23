@@ -49,4 +49,4 @@ Cross-sectional comparison of bias measures stratified by application status (Ta
 - [Medical school applicants report warm feelings toward Indigenous people, no explicit preference for white or Indigenous people, and a mild implicit preference for European faces](medical-applicants-low-explicit-anti-indigenous-bias-mild-implicit-preference.md) — related
 - [No difference in explicit or implicit anti-Indigenous bias between applicants who were and were not offered an interview](no-bias-difference-interviewed-versus-not-interviewed-applicants.md) — related
 - [Cisgender men and white applicants showed greater explicit and implicit anti-Indigenous bias than cisgender women and BIPOC applicants](demographic-differences-anti-indigenous-bias-applicants.md) — related
-- [Undergraduate math students showed greater explicit and implicit anti-Indigenous bias than medical school applicants](math-students-greater-anti-indigenous-bias-than-applicants.md) — related
+- Undergraduate math students showed greater explicit and implicit anti-Indigenous bias than medical school applicants — related

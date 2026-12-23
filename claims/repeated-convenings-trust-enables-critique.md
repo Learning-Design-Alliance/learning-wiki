@@ -62,18 +62,18 @@ Interview participants in the three content-specific communities, each convened 
 - [Mutual understanding on the euro prevailed among participants in the Danish Deliberative Poll](deliberative-poll-mutual-understanding.md) — related
 - [Collaborative technologies support learning by enabling learners to share and exchange both ideas and their own digital products](collaborative-technologies-enable-sharing-ideas-and-digital-products.md) — related
 - [K-12 educators value product-improvement research more, and individual-adaptation research less, than higher education educators](k12-product-functionality-goal-difference.md) — related
-- [Most working-group district leaders reported planning or already implementing concrete SEL changes within two months of the Melbourne convening](sel-working-group-districts-implement-changes.md) — related
+- Most working-group district leaders reported planning or already implementing concrete SEL changes within two months of the Melbourne convening — related
 - [Time constraints, limited capacity, funder expectations, and communication gaps were the most consistent barriers to participation, offset by recurring structures, relational trust, actionable data, and networked channels](barriers-and-supports-shaping-participation.md) — a broader claim this one bears on
 - [PK-12 performance assessments are enhanced when performance assessments are also part of teacher preparation, and vice versa](pk20-performance-assessment-mutual-enhancement.md) — related
 - [Cross-sector education partnerships that overcome common challenges are characterized by shared goals, mutually reinforcing activities, and effective communication](cross-sector-partnership-success-characteristics.md) — related
 - [Four relational components—positive feedback, rapport, mutual respect, and reciprocal trust—form the relational framework of coaching](four-relational-components-coaching-partnership.md) — related
 - [Participants reported that the trust-building collaborative environment enabled open and vulnerable sharing](trust-climate-enabled-open-sharing.md) — related
 - [Wave 1's greatest challenge was achieving mutual knowledge and coherence among six independently selected projects while respecting their differences](seernet-wave1-coherence-challenge.md) — related
-- [Learning in virtual communities ranges across many settings, requiring connective ethnography and analysis at multiple units of analysis](virtual-community-learning-multiple-units-of-analysis.md) — related
+- Learning in virtual communities ranges across many settings, requiring connective ethnography and analysis at multiple units of analysis — related
 - [The social network perspective rests on three assumptions: interdependence, relationships as resource exchanges, and structure enabling or constraining access to resources](social-network-perspective-three-assumptions.md) — a broader claim this one bears on
 - [Implementation projects most commonly fail due to simplistic planning, lack of adaptation, and poor teamwork](implementation-failure-modes-planning-adaptation-teamwork.md) — related
 - [Trust is a key enabler of knowledge sharing in online learning communities](trust-enables-knowledge-sharing-online.md) — a broader claim this one bears on
-- [Altınay and colleagues emphasize critical thinking, critical friendship, teamwork, and network-based collaboration for international standards](critical-friendship-teamwork-international-standards.md) — related
+- Altınay and colleagues emphasize critical thinking, critical friendship, teamwork, and network-based collaboration for international standards — related
 - [Participants reported markedly improved feedback skills as the most tangible improvement from the program.](pedagogical-internship-track-feedback-skills.md) — related
 - [Moderator collaboration was evident through mutual reinforcement of prompts, cross-referencing prior discussions, peer questioning, and comment-building](moderator-cross-moderation-collaboration.md) — related
 - [Participants applied the learning: more than 60% used session resources, 47% shared them, and 19 respondents reported planning, advocacy and guidance-drafting actions](participants-used-and-shared-session-resources.md) — related
@@ -87,7 +87,7 @@ Interview participants in the three content-specific communities, each convened 
 - [Teacher learning takes place in a Networked Faculty Learning Community even when professional development is not the community's intention](learning-occurs-without-pd-intention.md) — related
 - [In informal desk critiques, architecture students struggle to evaluate peers' work impartially because social dynamics such as friendships and group hierarchies introduce bias](peer-critique-social-bias-challenge.md) — related
 - [Students described learning to think like a physicist as a gradual, ongoing process built through repeated practice, curiosity and the social environment, without a fixed threshold](ltp-gradual-practice-curiosity-social.md) — a narrower finding that bears on this claim
-- [Communication skills and empathy are regarded as interpersonal skills that enable PSC implementation](leader-interpersonal-skills-enable-psc.md) — related
+- Communication skills and empathy are regarded as interpersonal skills that enable PSC implementation — related
 - [Expert teachers create positive, supportive learning environments and build close relationships marked by mutual respect and trust](expert-teachers-positive-relationships-trust.md) — related
 - [Three interconnection patterns among primary elements: goal–communication reciprocity, role clarity as foundation, and mutual respect mediating structural elements](collaboration-element-interconnections.md) — related
 - [Collaboration develops through a four-phase process: relationship initiation, partnership consolidation, collaborative implementation, and outcome optimization](four-phase-collaboration-process.md) — related

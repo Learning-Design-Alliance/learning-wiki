@@ -47,4 +47,4 @@ Same quasi-experimental action research (143 completers); objective-section pre/
 ## Related Claims
 - [Both 'group quiz' and 'challenge the challenger' interventions significantly improved students' subjective-section understanding of variable measurements](both-interventions-improved-subjective-understanding.md) — related
 - ['Challenge the challenger' was more effective than 'group quiz' for the subjective section, but not for the objective section](ctc-more-effective-subjective-only.md) — related
-- [The two intervention groups were not homogeneous on the subjective-section pre-test, with 'challenge the challenger' scoring lower](subjective-pretest-non-equivalence.md) — related
+- The two intervention groups were not homogeneous on the subjective-section pre-test, with 'challenge the challenger' scoring lower — related

@@ -49,4 +49,4 @@ Pre–post ICCAS self-report (21 items, 7-point scale) completed by 205 students
 - [Interprofessional and uniprofessional acute-care simulation produced no difference in overall self-assessed interprofessional competency gains (ICCAS) for medical or nursing students](no-iccas-difference-interprofessional-vs-uniprofessional-simulation.md) — related
 - [Undergraduate health students' perceived interprofessional competency scores rose across all six domains from pre-test to post-test after simulation-based learning, in a single-group pre-post study](sbl-improves-interprofessional-competencies-retrospective-pre-post.md) — related
 - [Interprofessional training in a psychiatric ward improved all three subscales of the Assessment of Interprofessional Team Collaboration Scale](ipe-psychiatric-ward-improved-aitcs-subscale.md) — related
-- [All participants agreed the simulation achieved each of the ICCAS interprofessional competencies](iccas-competencies-achieved.md) — related
+- All participants agreed the simulation achieved each of the ICCAS interprofessional competencies — related

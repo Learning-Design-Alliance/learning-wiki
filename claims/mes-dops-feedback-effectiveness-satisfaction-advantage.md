@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zhongshan Wang 2026: the intervention came bundled with another change · Zhongshan Wang 2026 (2): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` Feedback effectiveness was rated 9.1 ± 0.7 vs. 5.8 ± 1.8 (difference 3.3, d = 2.49), the largest of the shared satisfaction dimensions. [→ Zhongshan Wang 2026](#zhongshan-wang-2026)

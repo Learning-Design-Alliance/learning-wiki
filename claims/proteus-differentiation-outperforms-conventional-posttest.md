@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Arief UM 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` The experimental group's posttest mean (M = 97.10, SD = 4.04) was significantly higher than the control group's (M = 72.26, SD = 10.56), U = 67.50; Z = −5.82; p < 0.001, with a large effect size (r = 0.74). [→ Arief UM 2026](#arief-um-2026)

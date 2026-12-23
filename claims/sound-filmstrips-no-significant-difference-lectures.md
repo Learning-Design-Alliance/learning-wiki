@@ -45,8 +45,8 @@ Matched-groups experiment in which four sound filmstrips on atomic bonding were 
 
 
 ## Related Claims
-- [Sound was recorded on an inexpensive tape recorder for the filmstrip materials](inexpensive-tape-recorder-filmstrip-production.md) — related
+- Sound was recorded on an inexpensive tape recorder for the filmstrip materials — related
 - [Most graduate engineering students were willing to accept sound filmstrips for instruction, but many wanted opportunities to ask questions](students-accept-filmstrips-want-questions.md) — related
-- [The filmstrip scripts were written and recorded by the same teacher who gave the classroom lecture](same-teacher-wrote-recorded-filmstrip-scripts.md) — related
+- The filmstrip scripts were written and recorded by the same teacher who gave the classroom lecture — related
 - [The rate of delivery of material in the sound filmstrips was felt to be too fast](filmstrip-delivery-rate-too-fast.md) — related
 - [Elaborate production methods, including color, are not necessarily needed for effective learning](elaborate-production-not-needed-learning.md) — a broader claim this one bears on

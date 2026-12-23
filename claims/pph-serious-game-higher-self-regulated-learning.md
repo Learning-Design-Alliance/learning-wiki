@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Adding the serious game also raises self-regulated learning scores for clinical nursing practice relative to theoretical instruction alone
-description: Adding the serious game also raises self-regulated learning scores for clinical nursing practice relative to theoretical instruction alone
+title: "Nursing students who also played the serious game reported higher self-regulated learning in clinical practice than those given theoretical instruction alone"
+description: "Nursing students who also played the serious game reported higher self-regulated learning in clinical practice than those given theoretical instruction alone"
 id: pph-serious-game-higher-self-regulated-learning
 status: review
 generated:
@@ -20,11 +20,12 @@ sources:
     rigour: 2
 ---
 
-# Adding the serious game also raises self-regulated learning scores for clinical nursing practice relative to theoretical instruction alone
+# Nursing students who also played the serious game reported higher self-regulated learning in clinical practice than those given theoretical instruction alone
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ahsen Demirhan Kayacık 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i2` The intervention group reported significantly higher adjusted posttest SRLS-CNP scores (66.23 vs 62.70), a secondary outcome without multiplicity adjustment. [→ Ahsen Demirhan Kayacık 2026](#ahsen-demirhan-kayack-2026)

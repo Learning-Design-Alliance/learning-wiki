@@ -46,7 +46,7 @@ Parallel-group study of 60 third-year gerontology and long-term-care students in
 
 
 ## Related Claims
-- [The VR and 2D video groups did not differ significantly in baseline knowledge before the intervention](vr-and-video-groups-equivalent-baseline-knowledge.md) — related
+- The VR and 2D video groups did not differ significantly in baseline knowledge before the intervention — related
 - [Oral placement therapists viewing unmodified 2D lecture video scored higher on a knowledge test than those viewing modified stereoscopic 3D VR video (92.00% vs 77.80% average)](vr-video-lower-knowledge-test-than-2d-lecture.md) — reports the opposite
 - [Students who experienced the virtual field trip via a 3D HMD scored higher on a delayed posttest roughly three weeks later than 2D-video students](hmd-virtual-field-trip-better-delayed-retention.md) — related
 - [Metaverse-based interactive VR instruction is associated with higher overall anatomy test performance than a conventional 2D online lecture](metaverse-vr-higher-overall-anatomy-test-performance.md) — related

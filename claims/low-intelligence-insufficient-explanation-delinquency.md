@@ -46,6 +46,6 @@ Quoted passage from the annotation of Haines (1916, Jour. of Delinq. 1: 154-155)
 
 ## Related Claims
 - [The year scale and the point scale yield disparate results and differ in diagnostic accuracy for delinquent populations, per Haines's studies](haines-point-versus-year-scale-disparity.md) — related
-- [Because many delinquent girls learned quickly and accurately, the article concludes moral defects must be partially explained on grounds other than inferior mentality](delinquency-not-fully-explained-by-mentality.md) — possibly the same claim (merge candidate)
+- Because many delinquent girls learned quickly and accurately, the article concludes moral defects must be partially explained on grounds other than inferior mentality — possibly the same claim (merge candidate)
 - [Large majorities of delinquent and reformatory girls tested with the Binet scale were classified feeble-minded](reformatory-girls-binet-feeble-minded-majorities.md) — related
 - [Scattering on the Binet scales does not support the claim that unequal development is the specific characteristic of the feeble-minded; normal pupils scatter most and imbeciles least](scattering-not-pathognomonic-of-feeble-mindedness.md) — related

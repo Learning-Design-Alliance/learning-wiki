@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ma X 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` The intervention class had a higher total teaching-evaluation score than the control class (mean difference 4.51, Hedges' g = 0.58); items 1, 2, and 9 were not significant after Holm adjustment. [→ Ma X 2026](#ma-x-2026)
@@ -44,7 +45,7 @@ Post-course Welch's t tests on a self-developed 10-item teaching-evaluation ques
 
 ## Related Claims
 - [CDIO-guided progressive case-based gamified teaching is associated with higher baseline-adjusted learning-engagement scores than conventional teaching](cdio-gamified-higher-learning-engagement-nursing.md) — related
-- [CDIO-guided progressive case-based gamified teaching is associated with higher post-course self-directed learning scores than conventional teaching](cdio-gamified-higher-self-directed-learning-nursing.md) — related
+- [CDIO-guided progressive case-based gamified teaching is associated with higher self-reported self-directed learning after the course than conventional teaching](cdio-gamified-higher-self-directed-learning-nursing.md) — related
 - [Five-Step Model instruction is associated with higher digital health literacy (Hedges' g = 1.02), with all DHLI components significant after Holm adjustment](five-step-model-higher-digital-health-literacy.md) — related
 - [Five-Step Model instruction is associated with higher academic performance in postgraduate nursing students (Hedges' g = 0.63)](five-step-model-higher-academic-performance.md) — related
 - [Five-Step Model instruction is associated with higher overall professional competency (Hedges' g = 1.20), with adjusted differences only in nursing care and medical/technical care domains](five-step-model-higher-professional-competency.md) — related

@@ -65,5 +65,5 @@ One RCT comparing online-based VP simulation with an online video module reporte
 
 ## Related Claims
 - [More Vs Less Interactive De Skills Null Smd 012](more-vs-less-interactive-de-skills-null-smd-012.md)
-- [Attitude and satisfaction outcomes were mostly measured by item-by-item survey comparisons and showed generally positive but mixed results](vp-attitudes-satisfaction-mixed.md) — related
+- Attitude and satisfaction outcomes were mostly measured by item-by-item survey comparisons and showed generally positive but mixed results — related
 - [In the blended digital education comparison, attitudes toward skills acquisition were mixed and student satisfaction showed no difference](blended-attitude-mixed-satisfaction-null.md) — related

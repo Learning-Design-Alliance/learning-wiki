@@ -65,5 +65,5 @@ Same stakeholder analysis. The review states most tools treat stakeholders as pa
 
 ## Related Claims
 - [Learning and teaching support units are the most involved and leading stakeholders in LA adoption, with students minimally involved](la-stakeholder-involvement-imbalance.md) — related
-- [Students rank lower as LA users among institutions that already implemented LA than among preparing or interested institutions](students-drop-as-la-users-after-implementation.md) — related
+- Students rank lower as LA users among institutions that already implemented LA than among preparing or interested institutions — related
 - [None of the most experienced institutions have offered training for students in LA](no-student-training-in-la.md) — related

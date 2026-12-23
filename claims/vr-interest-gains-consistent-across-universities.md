@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yangyi Zhu & Bin He 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` North American universities A and B showed the highest post-test averages (M=4.2), and University D (Europe) rose from M=2.8 to M=3.9. [→ Yangyi Zhu & Bin He 2026](#yangyi-zhu-bin-he-2026)

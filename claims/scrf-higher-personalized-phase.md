@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Xue X 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` SCRF averaged 5.381 vs 2.753 responses/min in the experimental versus control class over matched clock-time intervals, a very large effect. [→ Xue X 2026](#xue-x-2026)
@@ -43,9 +44,9 @@ Independent-samples t-test comparing phasic activation frequency over the two pe
 
 
 ## Related Claims
-- [Physiological arousal declined significantly across the lesson in both the personalized-learning and conventional-instruction classes](lesson-wide-eda-decline-classroom.md) — related
+- Physiological arousal declined significantly across the lesson in both the personalized-learning and conventional-instruction classes — related
 - [Skin conductance is higher during low-interest lecture segments than high-interest segments](low-interest-elevated-skin-conductance.md) — related
 - [Heart rate did not differ between VR and 2D video groups, but skin conductance responses were significantly more frequent in the 2D video group](scr-higher-in-2d-video-group-hr-no-difference.md) — related
-- [Maths ability mindset was not related to average feedback-related skin conductance responses during the arithmetic task at either grade level](mindset-unrelated-average-feedback-scr.md) — related
-- [Learners show differential skin conductance responses to dangerous versus safe zones while non-learners do not discriminate](learners-scr-discrimination-non-learners-overgeneralize.md) — related
+- Maths ability mindset was not related to average feedback-related skin conductance responses during the arithmetic task at either grade level — related
+- Learners show differential skin conductance responses to dangerous versus safe zones while non-learners do not discriminate — related
 - [During relaxation training, DeLight biofeedback lowered heart rate and skin conductance responses to baseline levels while graphic biofeedback did not](delight-lower-hr-and-arousal-than-graphic.md) — related

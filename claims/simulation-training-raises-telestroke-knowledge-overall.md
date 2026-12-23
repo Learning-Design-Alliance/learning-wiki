@@ -45,7 +45,7 @@ Pre/post knowledge assessment of 225 learners from 6 telestroke spoke emergency 
 
 
 ## Related Claims
-- [Learner satisfaction with the telestroke simulation training is excellent, with more than 95% rating it 5/5](high-satisfaction-telestroke-simulation-training.md) — related
+- Learner satisfaction with the telestroke simulation training is excellent, with more than 95% rating it 5/5 — related
 - [Simulation training significantly increases telestroke knowledge in every professional subgroup, including auxiliary nurses (37±15% to 76±17%)](simulation-gains-all-professional-subgroups.md) — a narrower finding that bears on this claim
 - [Score improvement after simulation training is significantly higher in the paramedical subgroup than in physicians, except for telestroke and rt-PA treatment knowledge](paramedical-improvement-exceeds-physicians.md) — related
 - [Knowledge test performance rose significantly from pre- to post-VR training (46.7% to 86.7%) in one uncontrolled pre-post study](vr-chest-tube-knowledge-gains-significant.md) — related

@@ -48,5 +48,5 @@ Descriptive Likert analysis within the TDF-classified survey factors section. Th
 ## Related Claims
 - [Most nurses agreed they were clinically competent, but about 20% disagreed or were neutral about using evidence in nursing practice](competency-high-but-evidence-use-hesitation.md) — related
 - [Perceived barriers and facilitators differ between sepsis recognition and sepsis management](recognition-vs-management-barriers.md) — related
-- [Most ICU nurses believe early sepsis detection saves lives and that their care can improve sepsis outcomes](icu-nurses-believe-early-sepsis-detection-saves-lives.md) — related
+- Most ICU nurses believe early sepsis detection saves lives and that their care can improve sepsis outcomes — related
 - [TDF analysis identified Intentions and Social/Professional Role and Identity as enablers, and Environmental Context and Resources plus Memory, Attention and Decision Processes as the biggest barriers to MECC HCS implementation](mecc-hcs-tdf-barriers-enablers.md) — related

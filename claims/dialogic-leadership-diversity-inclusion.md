@@ -45,7 +45,7 @@ Inductive thematic analysis across the review's 27 articles; the review reports,
 
 
 ## Related Claims
-- [More than a dozen states have introduced legislation supporting ethnic studies or similar inclusive coursework in K-12 education](dozen-states-ethnic-studies-legislation.md) — related
+- More than a dozen states have introduced legislation supporting ethnic studies or similar inclusive coursework in K-12 education — related
 - [Dialogic leadership is characterized by egalitarianism, signifying the absence of hierarchical levels of leaders and followers](dialogic-leadership-egalitarian-absence-of-hierarchy.md) — related
 - [Dialogic leadership is democratic: every participating individual has agency and power in decision-making](dialogic-leadership-democratic-decision-making.md) — related
 - [Multicultural approach to education may increase cultural sensitivity and reduce race-related stressors (review attribution)](multicultural-approach-sensitivity-stressors.md) — related

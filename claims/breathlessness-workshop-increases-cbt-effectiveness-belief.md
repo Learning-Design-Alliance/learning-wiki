@@ -49,4 +49,4 @@ McNemar test of change on binary pre-post responses (matched pairs): chi-square 
 - [The workshop produced its largest attitude shift toward agreement that a person's experience of breathlessness should guide treatment decisions](breathlessness-workshop-shifts-experience-guides-treatment-attitude.md) — related
 - [In one uncontrolled pre-post study, health professionals' familiarity with all eight workshop objectives was significantly greater after a 3-day chronic breathlessness training workshop](breathlessness-workshop-increases-familiarity-all-objectives.md) — related
 - [A 3-day chronic breathlessness training workshop significantly increased health professionals' confidence across all course objectives](breathlessness-workshop-increases-confidence-all-objectives.md) — related
-- [Most workshop participants planned to apply the training in clinical practice and to share it with other health professionals and students](breathlessness-workshop-participants-plan-practice-change.md) — related
+- Most workshop participants planned to apply the training in clinical practice and to share it with other health professionals and students — related

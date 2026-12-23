@@ -66,4 +66,4 @@ Logistic regression for the binary attainment outcome (five A*-C including Maths
 ## Related Claims
 - [Menstrual pain shows a weaker and less consistent association with educational attainment than heavy or prolonged bleeding](menstrual-pain-gcse-attainment-weaker.md) — related
 - [Heavy or prolonged menstrual bleeding in adolescence is associated with more school absence, including persistent absence of 10% or more](heavy-menstrual-bleeding-school-absence-alspac.md) — related
-- [Complete-case sensitivity analyses attenuated some associations, with no evidence for pain and achieving five A*-C grades](complete-case-attenuation-menstrual-attainment.md) — related
+- Complete-case sensitivity analyses attenuated some associations, with no evidence for pain and achieving five A*-C grades — related

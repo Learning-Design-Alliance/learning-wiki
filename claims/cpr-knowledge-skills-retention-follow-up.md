@@ -59,7 +59,7 @@ Discussion of follow-up evidence across included studies. The shortest follow-up
 - [Small post-test to follow-up declines in knowledge, skills, and overall competence are not statistically significant in either group](post-to-retention-declines-not-significant.md) — related
 - [No statistically significant reduction in CPR knowledge or skills was detected between six and nine months after the first training](cpr-no-significant-decline-six-to-nine-months.md) — related
 - [Most participants reported no substantial increase in domain-specific knowledge and technical skills from the masterclass](masterclass-limited-domain-knowledge-gains.md) — related
-- [Participants recommended extending the simulation training to all team members and running it more frequently](participants-recommend-more-frequent-wider-simulation.md) — related
+- Participants recommended extending the simulation training to all team members and running it more frequently — related
 - [Overall knowledge scores rose from baseline to 3 and 12 months after refresher training sessions, in a single-group pre-post study, reaching minimum competency at 3 and 12 months](highflow-refresher-training-incremental-gains.md) — related
 - [Participants judged pharmacology teaching insufficient, recommending it be taught for more than one semester](nqn-pharmacology-insufficient-content.md) — related
 - [Knowledge scores declined over six months but stayed above the 14.0 passing standard at every hospital](hbb-qi-knowledge-decay-above-standard.md) — related

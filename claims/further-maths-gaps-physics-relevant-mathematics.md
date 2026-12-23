@@ -64,6 +64,5 @@ Five-year UCAS uptake data for Further Mathematics (Figure 3) show uptake substa
 
 
 ## Related Claims
-- [Edexcel Dominant A Level Maths](edexcel-dominant-a-level-maths.md)
 - [Topics around the 25-75% unseen mark constitute cohort knowledge gaps where whole-cohort reteaching may be perceived negatively](cohort-knowledge-gap-25-75-band.md) — related
 - [AQA's optional second-year module leaves a large share of A-Level Physics candidates without space science](aqa-optional-module-space-science-gap.md) — related

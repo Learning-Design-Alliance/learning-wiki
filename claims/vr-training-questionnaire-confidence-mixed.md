@@ -71,4 +71,4 @@ Null questionnaire results from the same RCT: structure/timing ratings did not d
 - [Learning gain from pre- to post-test is significantly greater for VR-trained trainees than for lecture-trained trainees in mass casualty management](vr-training-greater-learning-gain-mci.md) — related
 - [Immersive virtual reality disaster training improved emergency nurses' preparedness and self-efficacy with short-term retention](immersive-vr-training-improved-preparedness-self-efficacy.md) — related
 - [VR training for mass casualty incidents shows high overall acceptability and applicability for most users, with exceptions for users experiencing obstacles](vr-mci-training-high-acceptability.md) — related
-- [VR training increased reflective thinking and decision-making more than traditional training in ECE trainees](vr-training-reflective-thinking-gain.md) — related
+- VR training increased reflective thinking and decision-making more than traditional training in ECE trainees — related

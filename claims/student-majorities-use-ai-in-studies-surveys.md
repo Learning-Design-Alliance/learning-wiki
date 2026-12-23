@@ -68,6 +68,6 @@ Higher Education Policy Institute poll of UK undergraduates published 1 February
 - [A 2024 global survey found 86% of students use AI tools while 80% report institutional policies are unclear or inadequate](survey-86-percent-students-use-ai-80-percent-policies-unclear.md) — possibly the same claim (merge candidate)
 - [A large majority of surveyed instructors (86.7%) modified elements of their courses in response to student access to generative AI tools](most-instructors-modified-courses-post-llm.md) — related
 - [Over 80% of surveyed students reported GenAI use driven primarily by perceived usefulness rather than policy](genai-use-driven-by-usefulness-not-policy.md) — related
-- [Most surveyed college leaders report written GenAI responsible-use policies, but decision-making is largely left to educators](majority-college-leaders-written-genai-policies.md) — related
+- Most surveyed college leaders report written GenAI responsible-use policies, but decision-making is largely left to educators — related
 - [Institutional AI policy formation lags behind practical AI presence in coursework, leaving many faculty in policy vacuums](institutional-ai-policy-maturity-lags-adoption.md) — related
 - [Student surveys show widespread weekly AI use, requests for instructor guidance, and a substantial minority using AI to produce entire solutions](physics-student-ai-use-survey-findings.md) — related

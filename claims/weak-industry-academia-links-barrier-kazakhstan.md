@@ -66,4 +66,4 @@ The review's synthesis of barrier studies, citing Bespalyy et al. (2024) and Muk
 ## Related Claims
 - [Political commitment at the national level is the major driver of HES development in Kazakhstan](political-commitment-driver-hes-kazakhstan.md) — related
 - [Supervisors and mentors in HEPA report support for preparing students for industry careers and for HEPA-industry partnerships, provided funding comes from a source separate from core research support](supervisors-support-industry-preparation-separate-funding.md) — related
-- [Informatization of higher education institution management faces high costs, missing specialists, and missing links between facilities](informatization-management-problems.md) — related
+- Informatization of higher education institution management faces high costs, missing specialists, and missing links between facilities — related

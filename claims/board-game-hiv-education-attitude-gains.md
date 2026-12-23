@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Guo J 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` Post-intervention attitude scores were higher in the board game group (28.00 ± 3.59) than the lecture group (20.18 ± 3.41), with a printed between-group mean difference of 7.82 and Cohen's d = 2.23. [→ Guo J 2026](#guo-j-2026)
@@ -43,7 +44,7 @@ Between-group comparison of the attitude dimension (7 items, 5-point Likert) aft
 
 
 ## Related Claims
-- [The board game group showed a greater post-intervention improvement in HIV prevention skills than the lecture group (MD = 2.84, Cohen's d = 0.84)](board-game-hiv-education-skill-gains.md) — related
+- [The board game group rated their HIV prevention skills higher after the intervention than the lecture group did (MD = 2.84, Cohen's d = 0.84)](board-game-hiv-education-skill-gains.md) — related
 - [The board game group showed a greater post-intervention improvement in HIV preventive behaviors than the lecture group (MD = 3.43, Cohen's d = 0.72)](board-game-hiv-education-behavior-gains.md) — related
 - [Condom use self-efficacy after the intervention was significantly higher in the board game group than the lecture group (median difference = 4.00, r = 0.31)](board-game-hiv-education-condom-self-efficacy.md) — related
 - [Board game-based HIV education produced a significantly greater post-intervention gain in HIV knowledge awareness (93.7%) than lecture-based education (73.4%) among rural older adults](board-game-hiv-education-knowledge-awareness-rural-older-adults.md) — related

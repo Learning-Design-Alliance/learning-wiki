@@ -68,5 +68,5 @@ Within-group pre-post comparison in the same randomized trial: the intervention 
 - [Knowledge gains from the tele-education program were consistent across all four participating hospitals](teleeducation-knowledge-gains-consistent-across-centers.md) — a narrower finding that bears on this claim
 - [Blended WhatsApp-plus-lecture conditions produced significantly higher knowledge outcomes than lectures alone, with no difference between two blended configurations](blended-whatsapp-lectures-higher-than-lectures-alone.md) — related
 - [In the one controlled pre/post comparison, WhatsApp learning and didactic lectures both improved knowledge but did not differ between groups](whatsapp-versus-lectures-no-between-group-difference.md) — related
-- [Median hospital length of stay was longer in the intervention group than the control group (19 vs. 13 days)](longer-los-intervention-group.md) — related
+- Median hospital length of stay was longer in the intervention group than the control group (19 vs. 13 days) — related
 - [Microlearning produces more durable knowledge gains than webinars and routine training in EMTs at one-month follow-up](microlearning-more-durable-knowledge-than-webinar-emts.md) — related

@@ -47,4 +47,4 @@ Correlation analysis reported in the Results section linking implementation of p
 ## Related Claims
 - [Program participants differ significantly in entrepreneurial mindset and business competences, but not in entrepreneurship's relationship with the labor market](cesq-anova-mindset-skills-significant-labor-market-not.md) — related
 - [Knowledge of social entrepreneurship is the strongest regression predictor of children's entrepreneurial competences, ahead of entrepreneurial knowledge and the teaching–learning process](social-entrepreneurship-knowledge-strongest-ec-predictor.md) — related
-- [Most San Quintín children in the sample lack close entrepreneurial role models or family business experience](san-quintin-children-lack-entrepreneurial-role-models.md) — related
+- Most San Quintín children in the sample lack close entrepreneurial role models or family business experience — related

@@ -45,7 +45,7 @@ Phenomenographic content analysis of post-course semi-structured interviews with
 
 
 ## Related Claims
-- [Students perceived the future as more unpredictable after the course, often finding the openness liberating rather than distressing](course-future-perceived-more-unpredictable.md) — related
+- Students perceived the future as more unpredictable after the course, often finding the openness liberating rather than distressing — related
 - [Students' perceptions of futures broadened and pluralised, and deterministic thought patterns were questioned](course-pluralised-futures-questioned-determinism.md) — related
 - [Students saw technology and STEM careers as creating concrete possibilities for their own agency](stem-careers-possibilities-agency.md) — related
 - [Students adopted nondeterministic (SCOT-like) views in which humans influence technological change, supporting agency](students-scot-views-human-steering-technology.md) — related
@@ -56,6 +56,6 @@ Phenomenographic content analysis of post-course semi-structured interviews with
 - All six interviewed experimental-group preservice teachers said visual materials changed their outlook on global warming and made them follow related news more attentively — related
 - [In a six-student pilot, third-year students rated the QSim quantum simulation as useful and reported improved confidence with quantum concepts](qsim-pilot-evaluation.md) — related
 - [Teachers reported strong positive impacts after the QCaMP teacher camp, including increased confidence delivering quantum, computing, math, and physics instruction](qcamp-teacher-survey-positive-impacts.md) — related
-- [Raising school students' interest in quantum technologies was rated a high need by 40 of 52 survey participants](raising-student-quantum-interest-high-need-40-of-52.md) — related
-- [Educators anticipate a near-term quantum 'winter' or contraction in investment while remaining optimistic about long-term QIST impact](quantum-winter-expected-long-term-optimism.md) — related
+- Raising school students' interest in quantum technologies was rated a high need by 40 of 52 survey participants — related
+- Educators anticipate a near-term quantum 'winter' or contraction in investment while remaining optimistic about long-term QIST impact — related
 - [A prior study using PBL after CHD significantly improved hope for the future and illness knowledge compared to controls after one year](tingstrom-pbl-improved-hope-knowledge.md) — related

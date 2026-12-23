@@ -45,7 +45,7 @@ Year-by-year weighted-frequency analysis of the same NVivo exam-question corpus,
 
 
 ## Related Claims
-- [The seven most common action verbs in pharmacology summative written assessments are discuss, describe, outline, include, explain, give, and write, with weighted frequencies differing across programmes](pharmacology-assessment-seven-common-action-verbs.md) — related
+- The seven most common action verbs in pharmacology summative written assessments are discuss, describe, outline, include, explain, give, and write, with weighted frequencies differing across programmes — related
 - [Pharmacology assessment action verbs are weighted towards the Understand tier of Bloom's revised taxonomy, a pattern unchanged across programmes and years of study](pharmacology-assessment-verbs-weighted-understand-tier.md) — related
 - [Pharmacology educators attribute diverse meanings to common assessment action verbs (all except discuss) and to collocated words, including core pharmacology terms](pharmacology-educators-diverse-verb-meanings.md) — related
 - [A facilitated face-to-face focus group of nine pharmacology educators reached consensus on the meanings of common assessment action verbs and collocated words](pharmacology-focus-group-consensus-verb-meanings.md) — related

@@ -45,7 +45,7 @@ Multivariate logistic regression from the cross-sectional survey of 103 health p
 
 
 ## Related Claims
-- [About 64% of observed sick children were correctly managed for major iCCM illnesses in the surveyed health posts](correct-management-prevalence-oromia-2012.md) — related
+- About 64% of observed sick children were correctly managed for major iCCM illnesses in the surveyed health posts — related
 - [Health Extension Workers who received follow-up training within eight weeks of iCCM training were significantly more likely to manage children correctly](follow-up-training-associated-correct-management.md) — related
 - [Children managed by a Health Extension Worker who attended a performance review and clinical mentoring meeting had about eight times the odds of being correctly managed for iCCM illnesses](prcmm-attendance-associated-correct-management.md) — related
 - [In bivariate analyses, PRCMM and follow-up training were significantly associated with correct management while supervision was not](bivariate-associations-quality-improvement-interventions.md) — related

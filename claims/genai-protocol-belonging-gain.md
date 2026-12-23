@@ -66,5 +66,5 @@ Sensitivity analysis adjusting T2 class means for T0 class means by OLS on six o
 ## Related Claims
 - [Emotional engagement increased more under the structured protocol (0.282 points)](genai-protocol-engagement-gain.md) — related
 - [The structured protocol reduced reactance to teacher guidance more than self-directed preparation (−0.497)](genai-protocol-reactance-reduction.md) — related
-- [Baseline self-efficacy showed a descriptive pattern consistent with amplifying the belonging contrast, but did not establish effect modification](genai-self-efficacy-moderation-exploratory.md) — related
+- Baseline self-efficacy showed a descriptive pattern consistent with amplifying the belonging contrast, but did not establish effect modification — related
 - [The structured protocol produced a much smaller confidence–performance discrepancy (−15.24 points) driven by reduced reported confidence, not better examination performance](genai-protocol-cpdi-confidence-shift.md) — related

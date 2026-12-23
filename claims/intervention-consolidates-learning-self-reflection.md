@@ -47,4 +47,4 @@ Postintervention questionnaire (n=15) on a 5-point Likert scale: the information
 ## Related Claims
 - [The e-learning intervention was acceptable and its completion feasible for nurse and pharmacist prescribers](elearning-animation-acceptable-useful-prescribers.md) — related
 - [Post-graduate dental students perceived increased confidence and self-efficacy in handling communication situations similar to those experienced in SBE sessions](sbe-perceived-confidence-dental-postgraduates.md) — related
-- [Trainees perceived the flipped classroom combined with BOPPPS model as scientific and worthy of promotion](flipped-boppps-trainee-perceptions-positive.md) — related
+- Trainees perceived the flipped classroom combined with BOPPPS model as scientific and worthy of promotion — related

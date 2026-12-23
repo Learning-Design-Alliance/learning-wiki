@@ -49,4 +49,4 @@ The review's synthesis in the Limited Resources section, drawing on cited review
 - [Creativity, crystallized intelligence, fluid intelligence and executive functions are all correlated in children aged 8 to 13](cognitive-variables-creativity-correlations-children.md) — related
 - [Executive functions substantially account for the latent intelligence–creativity correlation, leaving a reduced but still positive residual of r = .34.](executive-functions-reduce-gf-creativity-correlation.md) — related
 - [Young students' age-related cognitive capacities and self-regulatory strategies are proposed as potential boundary conditions limiting their benefit from Productive Failure](age-related-boundary-conditions-productive-failure.md) — related
-- [Executive functioning should not be equated with self-regulation because EF is available for purposes other than SR](ef-not-equated-with-self-regulation.md) — related
+- Executive functioning should not be equated with self-regulation because EF is available for purposes other than SR — related

@@ -46,5 +46,5 @@ Secondary correlational analysis in the behavioural Results of the repeated-meas
 
 ## Related Claims
 - [Children's spelling test performance declines as the cognitive load of the assessment method increases, with accuracy greatest in multiple-choice, then cloze dictation, then proofreading](assessment-method-cognitive-load-performance-decline.md) — related
-- [During the overt spelling phase, all three assessment methods activated a common brain pattern](spelling-phase-common-brain-pattern.md) — related
+- During the overt spelling phase, all three assessment methods activated a common brain pattern — related
 - [Correlations between performance on different intellectual tasks fail to reach 1.00, indicating specialization of intelligence](intellectual-task-correlations-below-unity-specialization.md) — a broader claim this one bears on

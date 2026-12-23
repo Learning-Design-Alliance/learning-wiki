@@ -66,6 +66,6 @@ Descriptive comparative mean scores (experimental minus control) from Table 4 of
 
 ## Related Claims
 - [The intervention's effects on meaning of life, positive beliefs, and well-being persisted at the 4-week delayed post-test](delayed-effects-persist-four-weeks.md) — possibly the same claim (merge candidate)
-- [At pre-test the experimental and control groups differed significantly on meaning of life and well-being but not on positive beliefs](pre-test-group-differences-meaning-of-life-well-being.md) — related
+- At pre-test the experimental and control groups differed significantly on meaning of life and well-being but not on positive beliefs — related
 - [Simulated directed-learning with a life-education intervention significantly improves nursing students' positive beliefs immediately and 4 weeks later compared with control](simulated-directed-learning-improves-positive-beliefs.md) — related
 - [Simulated directed-learning with a life-education intervention significantly improves nursing students' well-being immediately and 4 weeks later compared with control](simulated-directed-learning-improves-well-being.md) — related

@@ -45,7 +45,7 @@ Exploratory survey, reported in the article's abstract: 31 physicists at one uni
 
 
 ## Related Claims
-- [Teachers at all five schools perceived the developed technology as common and indispensable, with no differences between school types](technology-perceived-common-indispensable-all-schools.md) — related
+- Teachers at all five schools perceived the developed technology as common and indispensable, with no differences between school types — related
 - [Roughly 20% of surveyed physicists wish students arrived with prior training in Unix shell scripting, remote-platform access, and compiling, skills outside many courses' technical reach](prior-training-wished-for-shell-remote-compiling.md) — related
 - [Lack of time is the most cited barrier to EPO engagement, and allocated work-week time and explicit job-description recognition are the most requested enablers](epo-barrier-lack-of-time.md) — related
 - [Heads of Departments in Zimbabwean universities regarded online teaching as indispensable for embracing the Fourth Industrial Revolution](zimbabwe-hods-online-teaching-indispensable-4ir.md) — related

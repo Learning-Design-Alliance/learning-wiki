@@ -67,9 +67,9 @@ Mixed-design repeated-measures ANOVA in the same 40 students: the emotion-catego
 - [Emotional Intelligence](../learner-variables/emotional-intelligence.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Exploratory source-level EEG analyses identify exploratory between-group differences in oscillatory activity during facial-expression processing, which should not be interpreted as specific neural markers of empathy.](exploratory-eeg-oscillatory-differences-lap.md) — related
+- Exploratory source-level EEG analyses identify exploratory between-group differences in oscillatory activity during facial-expression processing, which should not be interpreted as specific neural markers of empathy. — related
 - [Low-achieving adolescents in school reinforcement programmes show significantly lower cognitive empathy than adequately performing controls, with the difference limited to the cognitive component of the Basic Empathy Scale.](lap-lower-cognitive-empathy-than-controls.md) — related
-- [No associations between oscillatory activity and facial emotion recognition or empathy-related measures remained statistically significant after FDR correction.](no-eeg-behaviour-associations-after-fdr.md) — related
+- No associations between oscillatory activity and facial emotion recognition or empathy-related measures remained statistically significant after FDR correction. — related
 - [Facial emotion recognition performance is positively associated with cognitive empathy in adolescents, but not with global or affective empathy.](fer-cognitive-empathy-association.md) — related
 - [In a one-group pre-post study, students' emotional control and regulation (d = 0.38) and emotional empathy (d = 0.60) rose after a cooperative-learning unit in physical education, but emotional recognition did not; with no control group the rises cannot be attributed to the intervention](cooperative-learning-increases-emotional-control-empathy.md) — related
 - [The group-by-emotion interaction in facial-expression time was statistically significant, indicating prompt effects varied by emotion type](group-emotion-interaction-facial-expression-vr.md) — related

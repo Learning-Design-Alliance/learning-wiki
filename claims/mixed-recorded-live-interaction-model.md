@@ -64,5 +64,5 @@ Perception finding reported from the included study by Chinelatto et al. (ref 7)
 
 
 ## Related Claims
-- [Zoom and Google platforms were the most used online learning platforms in pandemic-related online medical education](zoom-google-most-used-pandemic-platforms.md) — a broader claim this one bears on
+- Zoom and Google platforms were the most used online learning platforms in pandemic-related online medical education — a broader claim this one bears on
 - [Most remote courses used both synchronous and asynchronous delivery mechanisms](remote-courses-mixed-synchronous-asynchronous-delivery.md) — related

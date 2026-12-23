@@ -47,7 +47,7 @@ Two-round explorative Delphi survey of physician experts assessing the 288 Conse
 ## Related Claims
 - [Elective learning goals were disproportionately judged irrelevant: 56.4% of elective goals were assessed as irrelevant, and more than half of all irrelevant goals were elective](elective-goals-disproportionately-irrelevant.md) — a narrower finding that bears on this claim
 - [Only 8% of skills required at advanced-training level were judged irrelevant, yet 42% of skills were assessed at the lowest mastery level (seen demonstrated)](advanced-training-skills-relevant-but-low-mastery.md) — a narrower finding that bears on this claim
-- [Learning goals for the sensory organ system were most frequently judged irrelevant for the future (65.0%), with skin, urogenital and GI tract goals also questioned (≥30.0% each)](sensory-organ-goals-most-often-irrelevant.md) — a narrower finding that bears on this claim
+- Learning goals for the sensory organ system were most frequently judged irrelevant for the future (65.0%), with skin, urogenital and GI tract goals also questioned (≥30.0% each) — a narrower finding that bears on this claim
 - [The explorative Delphi method provides an adequate opportunity for experts to assess an outcome framework's future relevance and to anticipate future trends](explorative-delphi-adequate-for-of-review.md) — related
 - [Across three Delphi rounds, 100 screened assessments were narrowed to 40 considered relevant for the core assessment set](delphi-rounds-narrow-100-to-40-assessments.md) — related
 - [A two-round modified Delphi process achieved consensus on 273 of 343 preliminary psychomotor competency statements (79.6%) for Brazilian medical graduates](delphi-consensus-273-of-343-preliminary-competencies.md) — related

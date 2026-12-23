@@ -45,7 +45,7 @@ Posttest t-tests for independent samples on Rasch mean SATS-36 scores of the con
 
 
 ## Related Claims
-- [Control and experiment groups did not differ significantly in attitudes towards statistics before instruction](pretest-no-attitude-differences-control-experiment.md) — related
+- Control and experiment groups did not differ significantly in attitudes towards statistics before instruction — related
 - [The Turkish SATS-36 showed a six-factor structure with adequate fit, Rasch item parameters and acceptable-to-good reliability in this sample](sats36-turkish-six-factor-validation-sample.md) — related
 - [The common effect of instruction type and group was significantly positive in all six dimensions of attitudes towards statistics](mixed-model-common-effect-attitudes-positive.md) — possibly the same claim (merge candidate)
 - Intervention and control groups did not differ significantly in attitudes towards statistics at pre-test — related

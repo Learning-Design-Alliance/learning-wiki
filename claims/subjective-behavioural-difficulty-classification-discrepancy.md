@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q3` · `i3` large
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2019**: tool and model accuracy changes quickly
+> **Design limits** · Magdalena Andrzejewska and Anna Stolińska 2016: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q3 i?` Classifying task difficulty by student ratings and by percentage of correct answers produced different orderings, with ALG2 rated most difficult yet second-highest in correct answers and MATH1 lowest in correct answers yet rated among the easiest. [→ Magdalena Andrzejewska and Anna Stolińska 2016](#magdalena-andrzejewska-and-anna-stolinska-2016)

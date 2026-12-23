@@ -65,7 +65,7 @@ Discussion of the regression findings across the three SP cases reports the clos
 
 ## Related Claims
 - [A total of 827 students were evaluated across three standardized patient cases between 2016 and 2022](827-students-three-sp-cases-evaluation.md) — related
-- [Patient 3 evaluations showed high consistency in the introduction domain (F = 11.36; p < 0.0008) and significant positive variability in closing session (F = 9.13; p < 0.003)](patient3-introduction-consistency-closing-improvement.md) — a narrower finding that bears on this claim
-- [Patient 2 evaluations showed significant trends in all domains, with the highest variability in sustaining relationship (F = 96.37) and closing session (F = 108.29)](patient2-domain-trends-highest-variability.md) — a narrower finding that bears on this claim
-- [Patient 1 evaluations showed significant positive variability in the closing session domain (F = 40.36; p = 5.18949E-10)](patient1-closing-session-significant-model.md) — a narrower finding that bears on this claim
+- Patient 3 evaluations showed high consistency in the introduction domain (F = 11.36; p < 0.0008) and significant positive variability in closing session (F = 9.13; p < 0.003) — a narrower finding that bears on this claim
+- Patient 2 evaluations showed significant trends in all domains, with the highest variability in sustaining relationship (F = 96.37) and closing session (F = 108.29) — a narrower finding that bears on this claim
+- Patient 1 evaluations showed significant positive variability in the closing session domain (F = 40.36; p = 5.18949E-10) — a narrower finding that bears on this claim
 - [Providing structure and closing the session differed significantly across learning environments while other CCOG tasks did not](structure-and-closing-differ-across-settings.md) — related

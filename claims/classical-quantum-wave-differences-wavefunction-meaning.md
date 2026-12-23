@@ -45,5 +45,5 @@ Second conceptual contrast drawn in Section 4: derivative-order asymmetry means 
 
 
 ## Related Claims
-- [Instructors' approaches to helping students make sense of the wavefunction varied widely](qm-wavefunction-teaching-approaches-varied.md) — related
+- Instructors' approaches to helping students make sense of the wavefunction varied widely — related
 - [Students fail to transfer the superposition principle from classical contexts to particle waves and treat stationary states as the only allowed wave functions](superposition-lateral-transfer-difficulty.md) — related

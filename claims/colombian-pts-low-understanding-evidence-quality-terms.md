@@ -46,7 +46,7 @@ Self-reported knowledge results from the cross-sectional survey of Colombian phy
 
 
 ## Related Claims
-- [Colombian physical therapists report positive attitudes and beliefs toward evidence-based practice, with 71.6% agreeing EBP is necessary](colombian-pts-positive-ebp-attitudes.md) — related
+- Colombian physical therapists report positive attitudes and beliefs toward evidence-based practice, with 71.6% agreeing EBP is necessary — related
 - [Lack of research skills is the most important self-reported barrier to using evidence-based practice among Colombian physical therapists (41%)](lack-of-research-skills-top-ebp-barrier.md) — related
 - [Palestinian medical students understand basic EBM terms better than advanced appraisal-related terms, and prior EBM training is associated with higher knowledge of most terms](ebm-terminology-gradient-basic-advanced-palestinian-students.md) — related
-- [Most Colombian physical therapists express interest in learning or improving EBP skills, with 57.9% strongly agreeing](colombian-pts-interest-improving-ebp-skills.md) — related
+- Most Colombian physical therapists express interest in learning or improving EBP skills, with 57.9% strongly agreeing — related

@@ -53,7 +53,7 @@ Paired-samples t-test on the CAVI experimental group (n=16) in a quasi-experimen
 - Iranian intermediate EFL learners taught reading with CALL software scored significantly higher on reading comprehension than learners taught the same texts from printed pages — related
 - [World of Words produced a statistically significant medium-to-large effect on a researcher-developed vocabulary inductive reasoning test (effect size 0.66)](world-of-words-inductive-reasoning-significant.md) — related
 - [World of Words produced a large, statistically significant effect on taught-word sorting performance (effect size 0.94) in a two-site Head Start study](world-of-words-sorting-task-large-effect.md) — related
-- [CAVI and TVI groups were equivalent in target vocabulary knowledge before the experiment](cavi-tvi-pretest-equivalence.md) — related
+- CAVI and TVI groups were equivalent in target vocabulary knowledge before the experiment — related
 - [No significant difference in preschool vocabulary gain between computer assisted and traditional vocabulary instruction](no-difference-cavi-tvi-preschool-vocabulary.md) — related
 - CAVI using Vocaboly produced significantly higher post-test vocabulary scores than teacher-led instruction for intermediate Iranian EFL learners — related
 - CAVI using Vocaboly produced significantly higher post-test vocabulary scores than teacher-led instruction for pre-intermediate Iranian EFL learners — related

@@ -46,4 +46,4 @@ Design-rule description from the learning-evaluation section: "the questions sho
 
 ## Related Claims
 - [The proposed system determines the learner's learning style through a test and continuously updates the learner model during question answering](continuous-learner-model-updating-jackson-its.md) — related
-- [The proposed system adjusts tutoring method to a learner level graded as weak, slow learner, smart or genius and updates it from feedback during training](learner-level-feedback-adaptive-method-proposal.md) — related
+- The proposed system adjusts tutoring method to a learner level graded as weak, slow learner, smart or genius and updates it from feedback during training — related

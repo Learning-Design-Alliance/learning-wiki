@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zhao Y 2026: no comparison group; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` Larger increments in movement-based load were moderately to strongly associated with improved FG%, AST/TO, self-efficacy, and cohesion (ρ = 0.36–0.66). [→ Zhao Y 2026](#zhao-y-2026)

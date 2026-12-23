@@ -48,10 +48,9 @@ Spearman correlation (Table 4) between the academic performance coefficient and 
 - [Academic Anxiety](../learner-variables/academic-anxiety.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Academic Performance Negatively Correlated Substance Use Intensity Trait Anxiety](academic-performance-negatively-correlated-substance-use-intensity-trait-anxiety.md)
 - [The authors conclude that state anxiety was correlated with worse academic performance, although the tabled correlation did not reach significance](state-anxiety-worse-academic-performance-conclusion.md) — reports the opposite
 - [Trait anxiety of medical students is positively correlated with use of tobacco, amphetamines/ecstasy and hypnotics/sedatives, and is related to needing intervention for amphetamine and sedative use](trait-anxiety-associated-substance-use-medical-students.md) — related
 - [Test anxiety is negatively correlated with academic performance measures such as USMLE scores and academic grades](test-anxiety-negative-correlation-performance-medical-students.md) — related
 - [Anxiety and loneliness show moderate negative correlations with GPA among physiotherapy students](anxiety-loneliness-moderate-negative-gpa-correlations-physiotherapy.md) — related
 - [Trait anxiety is only weakly associated with final national ranking in a high-stakes medical examination.](trait-anxiety-weakly-associated-with-ranking.md) — reports the opposite
-- [Lower academic performance in medical students is associated with previous use of tobacco, marijuana, amphetamines or ecstasy, and hypnotics or sedatives](worse-performance-tobacco-cannabis-sedative-use-medical-students.md) — related
+- Lower academic performance in medical students is associated with previous use of tobacco, marijuana, amphetamines or ecstasy, and hypnotics or sedatives — related

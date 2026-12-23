@@ -50,6 +50,6 @@ The same preclinical multiple linear regression of five pre-admission variables 
 ## Related Claims
 - [National Achievement Test and TOEFL scores are significant positive predictors of preclinical-year cGPA, with the NAT the stronger predictor](nat-toefl-predict-preclinical-cgpa.md) — related
 - [Cumulative high school average and IELTS scores do not significantly predict preclinical cGPA](chsa-ielts-not-predictive-preclinical-cgpa.md) — related
-- [Effects of pre-admission predictors on GPA are moderated by interactions, including age moderated by high school grade and aptitude score and conditional effects of gender, marital status, suspension, and English proficiency](interaction-effects-moderate-gpa-predictors.md) — related
+- Effects of pre-admission predictors on GPA are moderated by interactions, including age moderated by high school grade and aptitude score and conditional effects of gender, marital status, suspension, and English proficiency — related
 - [None of the five pre-admission variables significantly predicts cGPA in clinical years](no-preadmission-variable-predicts-clinical-cgpa.md) — related
-- [Age, suspension history, and later academic year correlate negatively with dental students' GPA](age-suspension-year-negative-correlation-dental-gpa.md) — related
+- Age, suspension history, and later academic year correlate negatively with dental students' GPA — related

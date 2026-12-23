@@ -65,5 +65,5 @@ Supplementary analysis in which surgeon experience (ordinal procedure number, li
 
 ## Related Claims
 - [Focused PFA training is associated with a lower 6-year revision rate after patellofemoral arthroplasty (8% for trained trial surgeons vs 26% for nontrial surgeons)](focused-pfa-training-lower-six-year-revision-rate.md) — related
-- [Six-year mortality was comparable between PFA patients operated on by trial surgeons and nontrial surgeons](pfa-training-mortality-comparable.md) — related
+- Six-year mortality was comparable between PFA patients operated on by trial surgeons and nontrial surgeons — related
 - [No statistically significant difference in 6-year reoperation rate between PFA-trained and nontrained surgeons after confounder adjustment](pfa-training-reoperation-rate-no-significant-difference.md) — related

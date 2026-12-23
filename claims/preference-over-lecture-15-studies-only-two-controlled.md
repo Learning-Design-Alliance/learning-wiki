@@ -54,7 +54,7 @@ Review synthesis of preference data across the 22 included studies; the preferen
 - [TBL in medical ethics education improves knowledge retention compared to lectures](tbl-improves-ethics-knowledge-retention.md) — related
 - [Team-based learning showed significantly higher performance than traditional learning in one included study](tbl-significantly-higher-performance-hossain.md) — related
 - [PBL is associated with improved trainee satisfaction in PGME (8 of 12 reaction studies reported high satisfaction)](pbl-improves-resident-satisfaction.md) — related
-- [Reported rheumatology teaching methods include lectures, PBL, inpatient service, shadowing, electives and patient educators](rheumatology-teaching-methods-included-studies.md) — related
+- Reported rheumatology teaching methods include lectures, PBL, inpatient service, shadowing, electives and patient educators — related
 - [AI-powered PBL/CBL outperforms traditional lectures for knowledge acquisition, but shows no significant advantage over AI-free PBL/CBL](ai-pbl-cbl-knowledge-subgroups.md) — related
 - Most health-education interventions did not examine the effectiveness of their teaching methods — related
 - [Insufficient evidence exists to compare TBL with other active learning methods](tbl-vs-active-methods-insufficient-evidence.md) — related
@@ -68,7 +68,7 @@ Review synthesis of preference data across the 22 included studies; the preferen
 - [Students reported high-to-highest satisfaction with the clinical PBL model, with the facilitator role of the teacher rated highest](high-satisfaction-clinical-pbl-pharmacy-facilitator-role.md) — related
 - [Students preferred face-to-face delivery over virtual delivery for both CBL and GBL](face-to-face-preferred-over-virtual.md) — related
 - [Over 80% of orthodontic postgraduates rated the SCL model superior to traditional teaching methods](scl-rated-superior-to-traditional-teaching-orthodontic-postgraduates.md) — related
-- [Most students endorse the service learning model and would recommend it for future students](service-learning-student-endorsement-recommendation.md) — a narrower finding that bears on this claim
+- Most students endorse the service learning model and would recommend it for future students — a narrower finding that bears on this claim
 - [A TBL cohort rated engagement and peer/instructor interaction significantly higher than an earlier lecture-based cohort](tbl-higher-engagement-peer-interaction-than-lecture.md) — related
 - [TBL students attribute self-efficacy to peer discussion while lecture students attribute it to practice cases and systematic approach](tbl-peer-discussion-vs-lecture-practice-cases-self-efficacy.md) — related
 - [All surveyed students perceive the near-peer tutorial as superior to lectures, textbooks, or videos for learning musculoskeletal examination](near-peer-tutorial-superior-to-traditional-resources.md) — a narrower finding that bears on this claim

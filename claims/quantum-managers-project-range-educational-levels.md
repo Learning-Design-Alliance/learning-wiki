@@ -48,6 +48,6 @@ Thematic analysis of interviews with 20 quantum industry managers at 17 companie
 ## Related Claims
 - [Managers foresee a growing need for technicians and manufacturing-side roles as quantum technologies move from laboratory proof-of-concepts to deployed manufactured units](growing-need-technicians-manufacturing-roles.md) — related
 - [Managers report foundational disciplines — physics, engineering, and computer science — remain indispensable to quantum technology development](foundational-disciplines-still-indispensable-quantum.md) — related
-- [Managers anticipate expansion of the quantum talent pipeline beyond scientists and engineers into soft-skill-based and integration roles](quantum-pipeline-expansion-soft-skill-integration-roles.md) — a narrower finding that bears on this claim
-- [Higher education feeds the quantum industry mainly through physics degrees, with most companies reporting at least one physics Ph.D. employee who often moves into engineering roles](physics-phd-dominant-quantum-workforce-pipeline.md) — related
+- Managers anticipate expansion of the quantum talent pipeline beyond scientists and engineers into soft-skill-based and integration roles — a narrower finding that bears on this claim
+- Higher education feeds the quantum industry mainly through physics degrees, with most companies reporting at least one physics Ph.D. employee who often moves into engineering roles — related
 - [The linear PhD-only path will not be the only route to quantum careers; multiple entry points are needed](multiple-entry-points-quantum-careers.md) — related

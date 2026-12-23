@@ -73,4 +73,4 @@ In the paired t-test comparisons between "immedi- ately after education and one 
 - [Knowledge-check trajectories differ: ENC 1 knowledge scores decline by 6 months while remaining above pretraining, and ENC 2 knowledge scores stay stable](venc-knowledge-check-trajectories.md) — related
 - [EEG total score gains declined by the 3-month retention test but remained above pretest levels](poceeg-skill-retention-declines-but-persists-3-months.md) — related
 - [Nursing students reported moderate to high satisfaction with the psychiatric emergencies microlearning course](moderate-high-satisfaction-microlearning-nursing.md) — related
-- [Repeated-measures ANOVA confirmed knowledge differed across the three time points of the microlearning intervention](rm-anova-knowledge-time-effect.md) — related
+- Repeated-measures ANOVA confirmed knowledge differed across the three time points of the microlearning intervention — related

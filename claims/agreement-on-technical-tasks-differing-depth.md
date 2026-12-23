@@ -45,6 +45,6 @@ Qualitative interview study of 56 journal editors; thematic analysis. The articl
 
 
 ## Related Claims
-- [Journal editors' understanding of peer reviewers' roles and tasks is profoundly shaped by each journal's unique context, resources and reputation](editor-context-shapes-reviewer-expectations.md) — possibly the same claim (merge candidate)
+- Journal editors' understanding of peer reviewers' roles and tasks is profoundly shaped by each journal's unique context, resources and reputation — possibly the same claim (merge candidate)
 - [In inter-organisational knowledge transfer of eLearning object development, providers and receivers experienced mismatched expectations on the scope and depth of technical skills to be transferred](mismatched-expectations-technical-skill-knowledge-transfer.md) — related
 - [Teacher expectation effects are conditional: some teachers exhibit markedly different behavior and opportunities based on perceived student ability while others do not](teacher-expectation-effects-conditional-brophy-good.md) — related

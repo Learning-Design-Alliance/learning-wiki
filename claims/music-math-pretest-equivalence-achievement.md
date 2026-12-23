@@ -46,7 +46,7 @@ Independent t-test of pretest achievement in the random-assignment pretest-postt
 
 ## Related Claims
 - [Third-grade students receiving music-mathematics integrated lessons scored significantly higher on posttest mathematics achievement than non-music control students](music-math-lessons-posttest-achievement-advantage.md) — related
-- [Groups were equivalent in mathematics achievement before the application](digital-storytelling-math-pretest-equivalence.md) — related
+- Groups were equivalent in mathematics achievement before the application — related
 - The 5E and traditional groups were statistically equivalent in achievement and interest before treatment — related
 - The web-based and text-based STAD groups did not differ significantly on the pretest — related
 - The experimental and control groups did not differ significantly in programming knowledge at pretest — related
@@ -55,6 +55,6 @@ Independent t-test of pretest achievement in the random-assignment pretest-postt
 - [Before treatment, the experimental and control groups did not differ significantly on idiom pretest scores](idiom-drawing-groups-homogeneous-pretest.md) — related
 - [U-learning and E-learning groups were statistically equivalent at pretest before the intervention](pretest-equivalence-u-e-groups.md) — related
 - [On the initial test's application section the experimental and control groups did not differ significantly](project-method-application-initial-null.md) — related
-- [The three groups did not differ in drawing skills before treatment, supporting the pretest-posttest comparison](pretest-equivalence-drawing-groups.md) — related
+- The three groups did not differ in drawing skills before treatment, supporting the pretest-posttest comparison — related
 - [Before treatment, the experimental and control groups were equivalent on both achievement and attitude](pretest-equivalence-achievement-attitude.md) — a broader claim this one bears on
-- [The experiment and control groups were equivalent in mathematics achievement and attitudes towards mathematics before the application](pretest-equivalence-achievement-attitude-manipulatives-study.md) — related
+- The experiment and control groups were equivalent in mathematics achievement and attitudes towards mathematics before the application — related

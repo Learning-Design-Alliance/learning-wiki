@@ -45,7 +45,7 @@ Observational usage statistics reported in Section IV from the author's website.
 
 
 ## Related Claims
-- [The project blogsite was visited more than 2500 times from 32 countries in its first seven months](blog-2500-visits-32-countries-seven-months.md) — related
+- The project blogsite was visited more than 2500 times from 32 countries in its first seven months — related
 - [PERbites has reached a broad online audience, with over 30,000 page views since launch and nearly 66% of views from the United States](perbites-site-reach-30000-views.md) — related
 - [RehAmpTT recorded approximately 3000 page views by 31 December 2024, but usage cannot be analysed by country](rehamptt-3000-page-views-2024.md) — related
 - [A mobile inflatable planetarium outreach program attracted nearly 1,800 participants across 21 schools in three weeks in two Brazilian cities](mobile-planetarium-outreach-reaches-1796-participants.md) — related

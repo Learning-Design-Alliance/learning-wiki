@@ -45,7 +45,7 @@ Paired t-test with BCa bootstrap estimates comparing hidden versus visible condi
 
 
 ## Related Claims
-- [Affinity-propagation clustering showed ventilation performance patterns were determined by ventilation behaviour rather than professional role](clustering-performance-by-behaviour-not-role.md) — related
+- Affinity-propagation clustering showed ventilation performance patterns were determined by ventilation behaviour rather than professional role — related
 - [More than 90% of participants perceived the RFM as helpful, confidence-boosting and valuable for future training](participants-perceive-rfm-helpful-for-training.md) — related
 - [Most ventilation adjustments occurred when RFM feedback was visible, suggesting real-time feedback prompted corrective action](ventilation-adjustments-occur-under-visible-rfm-feedback.md) — related
 - [In hidden-first participants ventilating a preterm manikin, visible RFM feedback significantly reduced breath-to-breath variability in tidal volume and mask leak](visible-rfm-feedback-reduces-ventilation-variability-preterm.md) — related

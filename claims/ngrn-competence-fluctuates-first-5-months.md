@@ -50,11 +50,11 @@ Longitudinal self-assessment of 151 newly graduated registered nurses using the 
 - [Therapeutic interventions is the lowest self-assessed competence domain and was rated insufficient in the first months of work](therapeutic-interventions-lowest-competence-domain.md) — related
 - [Simulation was not suggested as supporting the helping role and teaching–coaching competence domains](simulation-not-suggested-helping-teaching-coaching.md) — related
 - [Preceptors identified nine potentialities through which simulation may support newly graduated nurses during their transition to independent practice](nine-simulation-potentialities-ngrn-transition.md) — related
-- [Individual growth curves demonstrated continuous improvement for most students over the training period.](individual-growth-curves-continuous-improvement.md) — related
+- Individual growth curves demonstrated continuous improvement for most students over the training period. — related
 - [New nurses' emergency response competence is at a moderate level, lower than previously reported for nurses overall](moderate-emergency-response-competence-new-nurses.md) — related
 - [Focus group interviews at 1 and 5 months suggest perceived transfer of desaturation management learning to clinical practice, with rising self-rated ability](fgi-perceived-learning-transfer.md) — related
 - [Graduate nursing students' simulated performance rose from pre-test to post-test after a modified teaching model with double simulation and skill reinforcement and did not significantly fall across a 15-day interval, in one group measured before and after with no comparison group](hfs-performance-gain-and-15-day-retention.md) — related
 - [Graduate nursing students' self-confidence dropped slightly but significantly during the 15-day interval between simulation modules while performance did not](self-confidence-slight-drop-15-day-interval.md) — related
 - [Shadowing and induction are considered efficacious for easing transition, but assistantship evidence is sparse](shadowing-induction-ease-transition-assistantship-sparse.md) — related
 - [MI skill varied greatly between counsellors and fluctuated within counsellors over time](great-variation-mi-skill-across-counsellors-over-time.md) — related
-- [In Operating Systems, a high PSA1 average (72.4) was followed by a slight PSA2 dip, attributed to reduced perceived urgency](operating-systems-psa2-dip-after-high-psa1.md) — related
+- In Operating Systems, a high PSA1 average (72.4) was followed by a slight PSA2 dip, attributed to reduced perceived urgency — related

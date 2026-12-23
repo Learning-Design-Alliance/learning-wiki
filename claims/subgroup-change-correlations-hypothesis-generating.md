@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Manar Boujabli 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q1 i3` In the CVSMPM subgroup technical improvement correlated with shot-put distance (r = 0.505); in the PM subgroup technical score correlated with feeling scale (r = 0.570); the whole cohort showed no significant correlation. [→ Manar Boujabli 2026](#manar-boujabli-2026)

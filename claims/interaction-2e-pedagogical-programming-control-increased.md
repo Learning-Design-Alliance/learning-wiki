@@ -43,5 +43,5 @@ Two-way mixed ANOVA on the 10-item pedagogical programming scale (n = 53 teacher
 
 
 ## Related Claims
-- [Teachers in both conditions reported accurate and positive beliefs about 2e and CLED students from the onset of the study](teachers-baseline-accurate-positive-beliefs-2e-cled.md) — related
-- [Teachers' beliefs about the universality of abilities improved over time regardless of condition (main effect of time, no interaction)](universality-abilities-time-effect-no-interaction.md) — related
+- Teachers in both conditions reported accurate and positive beliefs about 2e and CLED students from the onset of the study — related
+- Teachers' beliefs about the universality of abilities improved over time regardless of condition (main effect of time, no interaction) — related

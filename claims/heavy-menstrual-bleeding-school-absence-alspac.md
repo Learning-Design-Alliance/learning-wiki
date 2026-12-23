@@ -66,8 +66,8 @@ Logistic regression for persistent absence (10% or more) in the same cohort, rep
 ## Related Claims
 - [Heavy or prolonged menstrual bleeding is associated with lower GCSE scores and lower odds of achieving five standard passes](heavy-menstrual-bleeding-gcse-attainment.md) — related
 - [Menstrual pain shows a weaker and less consistent association with educational attainment than heavy or prolonged bleeding](menstrual-pain-gcse-attainment-weaker.md) — related
-- [Complete-case sensitivity analyses attenuated some associations, with no evidence for pain and achieving five A*-C grades](complete-case-attenuation-menstrual-attainment.md) — related
+- Complete-case sensitivity analyses attenuated some associations, with no evidence for pain and achieving five A*-C grades — related
 - [Severe menstrual pain in adolescence is associated with more school absence, including persistent absence](menstrual-pain-school-absence-alspac.md) — related
-- [The association between menstrual pain and school absence differed by oral contraceptive use, though without statistical evidence of interaction](contraception-moderates-pain-absence.md) — related
+- The association between menstrual pain and school absence differed by oral contraceptive use, though without statistical evidence of interaction — related
 - [In multivariate-adjusted phenotypic models, all measured child/adolescent health conditions except migraine and asthma are associated with poorer GCSE attainment at 16 (ALSPAC cohort)](phenotypic-health-gcse-associations-alspac.md) — related
 - [Little quantitative evidence exists that menstrual pain or pain management is associated with educational examination performance among Ugandan secondary school girls.](little-evidence-pain-educational-performance.md) — related

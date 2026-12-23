@@ -46,6 +46,6 @@ Grade VIII reading study: the second criterion combined all tests weighted by fi
 
 
 ## Related Claims
-- [The low corrected correlation between the arithmetic exercise and the English criterion affords objective evidence that arithmetic and English ability are separate capacities](arithmetic-and-english-separate-capacities.md) — related
+- The low corrected correlation between the arithmetic exercise and the English criterion affords objective evidence that arithmetic and English ability are separate capacities — related
 - [Teachers' judgments of pupils' reading ability correlate more highly with a general mental ability test than with any of the so-called reading tests](teachers-reading-estimates-correlate-more-with-mental-ability-test.md) — related
 - [Of the so-called reading tests used, Thorndike's Visual Vocabulary is the best measure of reading ability](visual-vocabulary-best-of-reading-tests.md) — related

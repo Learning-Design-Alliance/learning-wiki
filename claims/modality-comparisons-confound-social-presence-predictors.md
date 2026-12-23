@@ -46,4 +46,4 @@ The review's interpretive caution in its Findings section on immersive qualities
 - [Observed group differences likely reflect the combined influence of modality, self-directed structure, feedback format, and instructor involvement, not VR technology alone](vr-acupuncture-confounded-comparison.md) — possibly the same claim (merge candidate)
 - [Media comparison studies produce uninterpretable "no significant difference" findings.](media-comparison-studies-produce-uninterpretable-results.md) — a broader claim this one bears on
 - [Overall satisfaction with the virtual tour did not differ significantly by participation medium (HMD, Desktop mode, or YouTube)](no-satisfaction-difference-by-medium.md) — related
-- [A systematic review identified 233 findings from 152 studies on predictors of social presence, grouped into immersive qualities, contextual properties, and individual traits](social-presence-predictors-233-findings-review.md) — related
+- A systematic review identified 233 findings from 152 studies on predictors of social presence, grouped into immersive qualities, contextual properties, and individual traits — related

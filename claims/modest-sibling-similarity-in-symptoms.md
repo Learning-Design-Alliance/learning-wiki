@@ -48,7 +48,7 @@ Descriptive analysis in the children-of-siblings samples. Intraclass correlation
 ## Related Claims
 - [Within-family (children-of-siblings) analysis shows no significant association between parental symptoms and children's test scores](no-significant-within-family-parental-symptom-effect.md) — related
 - [Positive observational associations between parental symptoms and English scores disappear in within-family analysis](positive-english-associations-disappear-within-family.md) — related
-- [Associations between parental symptoms measured close to the test are less attenuated than those measured during pregnancy](timing-moderates-attenuation-of-parental-symptom-associations.md) — related
+- Associations between parental symptoms measured close to the test are less attenuated than those measured during pregnancy — related
 - [Genetic factors account for a substantial share of variation in educational outcomes and related behavioral traits](genetic-factors-substantial-share-educational-outcome-variation.md) — related
 - [The best-fitting NTFD model estimates heritability of educational attainment at 51% and total shared environmental influence at 26%, disaggregated into twin-specific (16%) and sibling-shared (10%) components](ntfd-best-fit-aste-51-26.md) — related
 - [Being in a household with siblings is not systematically related to absences or achievement in the district data, supporting the sibling-sample design](sibling-status-uncorrelated-with-absences-and-achievement.md) — related

@@ -46,7 +46,7 @@ The authors' interpretive conclusion from their synthesis of voucher and charter
 
 
 ## Related Claims
-- [Neither the hopes of voucher and charter supporters nor the fears of skeptics have been realized, per the authors' synthesis](voucher-charter-neither-hopes-nor-fears-realized.md) — a broader claim this one bears on
+- Neither the hopes of voucher and charter supporters nor the fears of skeptics have been realized, per the authors' synthesis — a broader claim this one bears on
 - The authors infer the DC voucher program is likely reducing racial segregation in schooling, since 94% of voucher users are African American — related
 - After one year, DC's voucher program had no statistically significant effect, positive or negative, on public school test-score gains — related
 - Voucher-participating private schools in DC have racial compositions closer to the surrounding metro area than public schools — related
@@ -54,8 +54,8 @@ The authors' interpretive conclusion from their synthesis of voucher and charter
 - Far fewer voucher-participating private schools than DC public schools are racially homogeneous (90% or 95%+ one race) — related
 - 85.1% of DC public school students attend schools at least 91% non-White, versus 42.8% of voucher private school students — related
 - [Comprehensive behavioral policies with rewards and sanctions are associated with positive charter-school impacts](behavioral-policies-rewards-sanctions-charter-impacts.md) — related
-- [Differences among individual charter authorizers are likely greater than differences across authorizer types](individual-authorizer-differences-exceed-type-differences.md) — a narrower finding that bears on this claim
+- Differences among individual charter authorizers are likely greater than differences across authorizer types — a narrower finding that bears on this claim
 - [Interdistrict desegregation choice plans decrease segregation, help close racial achievement gaps, and improve racial attitudes and long-term outcomes](interdistrict-desegregation-choice-benefits.md) — a narrower finding that bears on this claim
 - [Recent studies of large statewide voucher programs found substantial negative effects on achievement for voucher students compared to similar public school students](voucher-negative-achievement-effects.md) — a narrower finding that bears on this claim
 - [Interdistrict desegregation choice programs show achievement and graduation benefits for disadvantaged students, with stronger outcomes the longer students remain](interdistrict-desegregation-benefits.md) — related
-- [Recent evidence confirms teacher quality is a critical component of student achievement](teacher-quality-critical-to-student-achievement.md) — related
+- Recent evidence confirms teacher quality is a critical component of student achievement — related

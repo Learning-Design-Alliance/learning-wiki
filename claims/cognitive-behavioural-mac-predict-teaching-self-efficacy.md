@@ -47,6 +47,6 @@ Stepwise linear regression predicting teaching self-efficacy from teaching metho
 ## Related Claims
 - [Cognitivist and constructivist methodologies positively predict use of the Comprehensive Aquatic Method, while behaviourist and laissez-faire methodologies predict it negatively](cognitivist-constructivist-predict-mac-behaviourist-laissez-faire-negative.md) — related
 - [MAC dimensions correlate positively with active methodologies and self-efficacy dimensions, but the MAC game dimension correlates negatively with the behaviourist methodology](mac-dimension-correlations-aquatic-educators.md) — related
-- [Cognitive methodologies were the most valued by aquatic educators, followed by behavioural, constructivist and laissez-faire](cognitive-methodologies-most-valued-aquatic-educators.md) — related
+- Cognitive methodologies were the most valued by aquatic educators, followed by behavioural, constructivist and laissez-faire — related
 - [Self-efficacy and attitudes towards technology integration predicted positive experiences in online distance teaching, jointly explaining 52% of variance.](efficacy-attitudes-predict-positive-online-teaching-experiences.md) — a broader claim this one bears on
 - [General self-efficacy and satisfaction with e-learning jointly predict perceived academic performance among nursing students in synchronous virtual learning](self-efficacy-elearning-satisfaction-predict-perceived-academic-performance-nursing.md) — a broader claim this one bears on

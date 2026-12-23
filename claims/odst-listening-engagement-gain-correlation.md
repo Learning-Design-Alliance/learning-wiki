@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Weiwei Wang 2026: no comparison group (read from the study by two models, 2026-12-12)
 
 ## Subclaims
 `q2 i3` Exploratory correlational analysis within the ODST group found listening gains positively associated with engagement gains, r = .47, p = .009, 95% CI [0.13, 0.71]. [→ Weiwei Wang 2026](#weiwei-wang-2026)

@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Pinzón-Salazar S 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` The Condition × Time interaction for recognition of gifts was significant, and at posttest the experimental condition outperformed training (d = 0.95), infographic (d = 0.78), and no-treatment (d = 0.54) conditions. [→ Pinzón-Salazar S 2026](#pinzon-salazar-s-2026)

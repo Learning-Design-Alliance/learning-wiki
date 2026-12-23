@@ -46,5 +46,5 @@ Subgroup comparison in the pilot found "master's-level students, who showed a me
 
 
 ## Related Claims
-- [Syntea usage is slightly higher among Bachelor's (58.17%) than Master's students (54.25%), possibly reflecting program structure rather than acceptance](syntea-usage-bachelor-master-difference.md) — related
+- Syntea usage is slightly higher among Bachelor's (58.17%) than Master's students (54.25%), possibly reflecting program structure rather than acceptance — related
 - [AI tool usage patterns differed by academic level](ai-usage-patterns-differ-by-level.md) — related

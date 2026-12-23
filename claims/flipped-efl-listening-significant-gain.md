@@ -88,7 +88,7 @@ The article's summary of the B2 First listening results: only the flipped group 
 - [Flipped classroom significantly improved pre-service teachers' perception and comprehension of English pronunciation on the Oxford listening test](flipped-efl-pronunciation-perception-gain.md) — related
 - [Egyptian EFL students' listening comprehension scores rose from pre-test to post-test in a one-group pre-posttest study of the flipped classroom model](flipped-classroom-improves-efl-listening-comprehension.md) — related
 - [Prior EFL flipped-classroom studies report positive but partly non-significant performance effects](prior-flipped-efl-studies-mixed-performance-evidence.md) — related
-- [ANCOVA with pre-test covariates showed no statistically significant baseline differences between the flipped and control groups in listening or grammar](flipped-efl-baseline-equivalence-ancova.md) — related
+- ANCOVA with pre-test covariates showed no statistically significant baseline differences between the flipped and control groups in listening or grammar — related
 - [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [Flipped instruction produces significantly higher grammatical competence posttest scores than non-flipped instruction among basic EFL users (very large effect).](flipped-vs-nonflipped-grammar-posttest.md) — related
 - [Flipped classroom instruction produced higher achievement posttest scores than traditional instruction in an instructional technologies course for pre-service mathematics teachers](flipped-classroom-higher-achievement-preservice-math.md) — related

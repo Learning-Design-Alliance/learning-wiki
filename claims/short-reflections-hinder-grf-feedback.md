@@ -45,7 +45,7 @@ Self-reported instructor perspectives from hour-long post-semester semi-structur
 
 
 ## Related Claims
-- [The two instructors showed different feedback profiles: Emily's responses had higher rates of encouraging, normalizing, and empathizing statements, while Taylor's had higher rates of strategy suggestions](grf-instructor-feedback-profiles-differ.md) — related
+- The two instructors showed different feedback profiles: Emily's responses had higher rates of encouraging, normalizing, and empathizing statements, while Taylor's had higher rates of strategy suggestions — related
 - [Both instructors using the GRF used all six coded response types in their written feedback to students](grf-instructors-used-all-six-response-types.md) — related
 - [LLM-generated feedback is more comprehensive in volume than human feedback but is sometimes too generic, abstract, or misaligned with the assigned grade](llm-feedback-volume-vs-quality.md) — related
 - [In a case analysis, probing instructor feedback with required revise-and-resubmit moved one teacher candidate toward citing student evidence, though his progress was not linear and another candidate improved on some criteria but not others](probing-feedback-revise-resubmit-evidence.md) — related

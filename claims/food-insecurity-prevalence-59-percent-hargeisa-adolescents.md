@@ -47,4 +47,4 @@ Descriptive result from the cross-sectional study of 630 adolescents, measured w
 
 ## Related Claims
 - [Adolescents from food-insecure households in Hargeisa had significantly higher rates of poor academic performance than adolescents from food-secure households](food-insecurity-associated-poor-academic-performance-hargeisa.md) — related
-- [Four studies found no significant association between food insecurity and academic performance, plausibly explained by non-standard measurement tools and restricted sampling](null-findings-food-insecurity-measurement-explanation.md) — related
+- Four studies found no significant association between food insecurity and academic performance, plausibly explained by non-standard measurement tools and restricted sampling — related

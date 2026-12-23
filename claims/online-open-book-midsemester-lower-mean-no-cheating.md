@@ -46,7 +46,7 @@ T-test comparison of mid-semester mean scores between the 2020 online open book 
 
 ## Related Claims
 - [End-of-semester mean scores were similar between the 2020 take-home online open book assessment (90.9%) and the 2019 invigilated assessment (88.2%), with a non-zero full-mark rate in 2020](end-semester-means-similar-take-home-vs-invigilated.md) — related
-- [In both 2019 and 2020, end-of-semester assessment scores were significantly higher than mid-semester scores (p < 0.0001)](end-semester-scores-higher-than-midsemester-both-years.md) — related
+- In both 2019 and 2020, end-of-semester assessment scores were significantly higher than mid-semester scores (p < 0.0001) — related
 - [No evidence of cheating was found in either online open book assessment by Turnitin collusion review, marking for irrelevant answers, or score-pattern analysis](no-cheating-evidence-online-open-book-radiologic-pathology.md) — related
 - [Proctoring effects on exam performance are mixed, and technical difficulties and cheating were reported in open-book online exams](proctoring-technical-cheating-mixed-findings.md) — related
 - [Students prefer open-book exams, citing reduced stress and less intrusive oversight, and OBEs offer institutions logistical advantages](student-preference-and-logistical-advantages-of-obe.md) — related

@@ -55,4 +55,4 @@ The review's synthesis characterizes chatbot evidence as "promising" rather than
 - [Purpose-built chatbot effects on educational performance are mixed, with some studies showing no benefits or worse outcomes than comparison conditions](educational-performance-mixed-ai-chatbots.md) — related
 - [AI in VET is predominantly implemented through behaviorist or cognitively oriented instructional designs emphasizing drill-and-practice and adaptive feedback, while approaches fostering learner agency and critical reflection remain underrepresented](ai-vet-behaviorist-designs-learner-agency-underrepresented.md) — related
 - [Generative AI support can foster self-regulated learning more effectively than traditional AI-based implementations](generative-ai-supports-self-regulated-learning.md) — related
-- [Review finds a paradox between AI-focused and non-AI chatbot studies](ai-versus-non-ai-chatbot-studies-paradox.md) — related
+- Review finds a paradox between AI-focused and non-AI chatbot studies — related

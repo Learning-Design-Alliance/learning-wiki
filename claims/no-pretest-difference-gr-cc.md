@@ -47,5 +47,5 @@ Pre-test comparison using four CSEM items on equipotential lines and electric fi
 
 ## Related Claims
 - [General Rule analogical instruction outperforms Case-by-Case instruction on the magnitude mid-test question, with no difference on the direction question](general-rule-beats-case-by-case-magnitude-midtest.md) — related
-- [Prior knowledge of AMOLED displays was low and did not differ between the video and text/image groups before instruction](prior-knowledge-amoled-no-group-differences.md) — related
+- Prior knowledge of AMOLED displays was low and did not differ between the video and text/image groups before instruction — related
 - [Prior knowledge of the law-related learning topic was low and did not differ between the four experimental groups](prior-knowledge-low-and-equivalent-across-groups.md) — related

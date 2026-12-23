@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The experimental group significantly outperformed the control group on the final critical thinking test (η² = 0.80)
-description: The experimental group significantly outperformed the control group on the final critical thinking test (η² = 0.80)
+title: "The experimental class rated its critical thinking significantly higher than the control class on the final Critical Thinking Skills Scale (η² = 0.80)"
+description: "The experimental class rated its critical thinking significantly higher than the control class on the final Critical Thinking Skills Scale (η² = 0.80)"
 id: experimental-outperformed-control-final-test
 status: review
 generated:
@@ -18,11 +18,12 @@ sources:
     rigour: 1
 ---
 
-# The experimental group significantly outperformed the control group on the final critical thinking test (η² = 0.80)
+# The experimental class rated its critical thinking significantly higher than the control class on the final Critical Thinking Skills Scale (η² = 0.80)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Şimşek A 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` An Independent Groups T-Test on final test scores found the experimental group's mean significantly higher than the control group's, with effect size η2 = 0.80. [→ Şimşek A 2026](#simsek-a-2026)

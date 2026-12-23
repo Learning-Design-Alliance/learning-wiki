@@ -106,5 +106,5 @@ Mann–Whitney test comparing grammar improvement between the flipped and contro
 - [Flipped classroom produced a statistically significant improvement in EFL listening comprehension where the non-flipped active-learning strategy did not](flipped-efl-listening-significant-gain.md) — related
 - [Flipped ESL/EFL grammar instruction produced significant achievement gains on a grammar test while nonflipped in-class mini-lectures did not](flipped-classroom-grammar-achievement-gains-esl-efl.md) — reports the opposite
 - [Flipped classroom grammar students scored higher on the post-test than traditional-class students, but the difference was not statistically significant](flipped-classroom-grammar-posttest-not-significant-saudi-secondary.md) — related
-- [ANCOVA with pre-test covariates showed no statistically significant baseline differences between the flipped and control groups in listening or grammar](flipped-efl-baseline-equivalence-ancova.md) — related
+- ANCOVA with pre-test covariates showed no statistically significant baseline differences between the flipped and control groups in listening or grammar — related
 - [Experimental and control groups were statistically equivalent on the pre-test before the flipped classroom treatment](pretest-equivalence-flipped-groups.md) — related

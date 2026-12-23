@@ -46,4 +46,4 @@ Google Analytics dwell-time analysis of Expert Recommendations pages in 2018, fo
 
 ## Related Claims
 - [The Assessments section receives the most page views on PhysPort, with the Force Concept Inventory the most popular assessment](physport-assessments-section-most-viewed.md) — related
-- [PhysPort has substantial international reach, with 31% of Verified Educators and 40% of 2018 visitors from outside the U.S., and 27 of 82 assessments available in additional languages](physport-international-reach-translations.md) — related
+- PhysPort has substantial international reach, with 31% of Verified Educators and 40% of 2018 visitors from outside the U.S., and 27 of 82 assessments available in additional languages — related

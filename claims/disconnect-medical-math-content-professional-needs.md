@@ -45,6 +45,6 @@ One-sample t-test on questionnaire item W4 across 11 teacher respondents (one pe
 
 
 ## Related Claims
-- [Serious deficiency in laboratory or practical classes within medical advanced mathematics courses, nearly absent in Batch-2 universities](deficiency-practical-classes-medical-math.md) — related
+- Serious deficiency in laboratory or practical classes within medical advanced mathematics courses, nearly absent in Batch-2 universities — related
 - [Teachers perceive teaching reform of medical advanced mathematics as ineffective in meeting medical talent cultivation and teaching-research integration](teaching-reform-perceived-ineffective-medical-math.md) — related
 - [No significant difference in teachers' perception of whether the medical advanced mathematics curriculum system is valid or adequate](no-difference-curriculum-system-validity-perception.md) — related

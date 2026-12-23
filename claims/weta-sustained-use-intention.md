@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Suo C 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Twelve student-interview nodes captured behavioral intention to continue WETA use, and high- and medium-performing students uniformly reported intent to continue. [→ Suo C 2026](#suo-c-2026)
@@ -44,4 +45,4 @@ Behavioral-intention selective coding of the six stratified student interviews; 
 
 ## Related Claims
 - [Interview-based thematic analysis supports high user acceptance of WETA across all four core UTAUT constructs, led by performance expectancy](weta-utaut-user-acceptance-performance-expectancy-dominant.md) — related
-- [WETA's motivational-affective benefits are implied but hypothesis-generating, without direct psychometric measurement](weta-implied-motivational-affective-benefits.md) — related
+- WETA's motivational-affective benefits are implied but hypothesis-generating, without direct psychometric measurement — related

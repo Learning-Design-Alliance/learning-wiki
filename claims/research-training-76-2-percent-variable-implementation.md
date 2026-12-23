@@ -48,7 +48,7 @@ Descriptive analysis of research components across the 42 national curricula. Th
 
 ## Related Claims
 - [A scoping review of geriatric dentistry curricula identified 42 eligible studies from 1403 records and organized them into four major curricular categories](scoping-review-42-studies-four-curricular-categories.md) — related
-- [Geriatric dentistry has been increasingly recognized as a distinct educational domain separate from special care dentistry since the mid-2010s, but curricular implementation remains heterogeneous](geriatric-dentistry-distinct-domain-heterogeneous-implementation.md) — a broader claim this one bears on
-- [Postgraduate geriatric dentistry training availability varies substantially across regions: about 30% of European schools, 6.9% of Latin American schools, and 69% of US dental schools](postgraduate-training-availability-regional-variation.md) — related
+- Geriatric dentistry has been increasingly recognized as a distinct educational domain separate from special care dentistry since the mid-2010s, but curricular implementation remains heterogeneous — a broader claim this one bears on
+- Postgraduate geriatric dentistry training availability varies substantially across regions: about 30% of European schools, 6.9% of Latin American schools, and 69% of US dental schools — related
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](wide-variability-foi-early-language-curricula.md) — related
 - [Delivery of the coaching programme varied considerably across the four schools in format, frequency, duration, and coach training and supervision](perry-beeches-coaching-delivery-variation-across-schools.md) — related

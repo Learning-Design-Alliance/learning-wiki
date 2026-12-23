@@ -67,8 +67,8 @@ Indirect-effect results from the same structural model in the Results section. E
 - [Emotional Intelligence](../learner-variables/emotional-intelligence.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Life satisfaction directly influences perceived academic performance](life-satisfaction-direct-influence-pap.md) — related
-- [Life satisfaction fully mediates the influence of resilience on perceived academic performance](life-satisfaction-full-mediation-resilience-pap.md) — related
-- [Resilience is the strongest predictor of life satisfaction among the variables studied](resilience-strongest-predictor-life-satisfaction.md) — related
+- Life satisfaction directly influences perceived academic performance — related
+- Life satisfaction fully mediates the influence of resilience on perceived academic performance — related
+- Resilience is the strongest predictor of life satisfaction among the variables studied — related
 - [Intrinsic motivation, resilience, emotional intelligence, and perceived social support show mostly positive associations with academic performance in medical students](protective-psychosocial-factors-positive-association-medical-students.md) — related
 - [School climate directly and indirectly influences perceived academic performance in secondary students](school-climate-direct-indirect-influence-pap.md) — related

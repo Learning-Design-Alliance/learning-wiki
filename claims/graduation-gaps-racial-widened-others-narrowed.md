@@ -60,8 +60,8 @@ Subgroup trend analysis by race/ethnicity, gender, neighborhood poverty, and dis
 - The proportion of U.S. students in deep poverty has grown from 14.3 percent to 21.1 percent, totaling over 10 million students — related
 - [Six-year graduation rates for students with behavioral and learning disabilities increased substantially between 2009 and 2019, while rates for cognitive disabilities slightly declined](cps-disability-six-year-graduation-trends-2009-2019.md) — related
 - [In 2019, high school graduation rates were similar across Chicago community areas (mostly 70–90%) while rates for the same students varied much more by high school (49–99%)](graduation-rates-similar-by-community-area-varied-by-high-school.md) — related
-- [Senior-year advanced coursework is unevenly distributed by race/ethnicity among CPS graduates](cps-senior-year-coursework-racial-gaps.md) — related
-- [North Carolina achievement has declined since 2013 and the Black-White NAEP gap widened between 2015 and 2017 in both eighth grade mathematics and reading](nc-naep-declines-since-2013-black-white-gap-widened.md) — related
+- Senior-year advanced coursework is unevenly distributed by race/ethnicity among CPS graduates — related
+- North Carolina achievement has declined since 2013 and the Black-White NAEP gap widened between 2015 and 2017 in both eighth grade mathematics and reading — related
 - [Comprehensive community school interventions show positive impacts on student outcomes including attendance, achievement, graduation, and reduced achievement gaps](community-schools-comprehensive-positive-impact.md) — related
 - [Gateway students graduate at high rates, including 100% of African American, Latina/o, and students with disabilities](gateway-98-percent-four-year-graduation-rate.md) — a narrower finding that bears on this claim
 - At four-year public institutions that improved overall graduation rates, black students' rates rose 4.4 percentage points over a decade versus 5.6 points for white students, widening the gap — a narrower finding that bears on this claim
@@ -71,7 +71,7 @@ Subgroup trend analysis by race/ethnicity, gender, neighborhood poverty, and dis
 - A small set of public institutions achieved twin goals — 26 raised URM graduation rates by 12 or more points and narrowed gaps, while 17 saw URM rates decline and gaps widen by at least 7 points — related
 - Only the White–Black gap at grade 4 narrowed; gains for minority students did not consistently close racial/ethnic or gender achievement gaps — related
 - [About 27 percent of 2018 graduates statewide met all CCR graduation requirements, with gaps by socioeconomic status, English learner status, race/ethnicity, and prior achievement](ccr-met-27-percent-with-equity-gaps.md) — related
-- [Most reviewed studies used samples composed of at least 40 percent economically disadvantaged students](majority-studies-40-percent-economically-disadvantaged.md) — related
+- Most reviewed studies used samples composed of at least 40 percent economically disadvantaged students — related
 - [Georgia State's GPS Advising paired prediction with advising capacity and retention grants, and its strongest reported outcome was narrowed equity gaps rather than prediction accuracy](gps-advising-equity-gap-narrowing.md) — related
 - [Early educational interventions shift the mean of achievement distributions but do not narrow the distribution of individual differences](early-interventions-shift-mean-not-narrow-distribution.md) — related
 - [Structured transfer pathways show suggestive evidence of increasing equity gaps by favoring highest-achieving student groups](structured-transfer-pathways-equity-concerns.md) — related

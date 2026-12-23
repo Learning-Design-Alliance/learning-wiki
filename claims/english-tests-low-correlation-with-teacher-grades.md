@@ -47,4 +47,4 @@ High School English study with 94 seniors: teachers' grades in English for the p
 
 ## Related Claims
 - [Teacher judgment ratings diverged from standardized test results for individual pupils](teacher-judgment-diverges-from-tests.md) — related
-- [The low corrected correlation between the arithmetic exercise and the English criterion affords objective evidence that arithmetic and English ability are separate capacities](arithmetic-and-english-separate-capacities.md) — related
+- The low corrected correlation between the arithmetic exercise and the English criterion affords objective evidence that arithmetic and English ability are separate capacities — related

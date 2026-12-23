@@ -80,4 +80,4 @@ The article reports significant between-group differences on medical interviewin
 - [Two further trials' skill outcomes, which could not be pooled, both favoured AI assistance](unpooled-skill-outcomes-favour-ai.md) — related
 - [FC combined with SNAPPS produced significantly higher Mini-CEX scores in history taking, physical examination, condition assessment, and clinical judgment](fc-snapps-higher-minicex-core-competencies.md) — related
 - [Integrated flipped classroom and Mini-CEX model raises total OSCE scores and most individual OSCE station scores in undergraduate endocrinology](flipped-mini-cex-osce-station-outcomes.md) — related
-- [VR use was followed by significant pre-to-post gains in six of seven generic competency dimensions (r = 0.35–0.45)](vr-gains-six-of-seven-generic-competencies.md) — related
+- [Students' self-ratings rose significantly on six of seven generic competency dimensions after a term using VR, with no comparison group (r = 0.35–0.45)](vr-gains-six-of-seven-generic-competencies.md) — related

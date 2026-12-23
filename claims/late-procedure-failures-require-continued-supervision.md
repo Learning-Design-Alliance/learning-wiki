@@ -66,7 +66,7 @@ Authors' interpretation from the cohort comparison: since 'the number of simulat
 ## Related Claims
 - Hipsim Dhs Vr Mastery Program
 - [Simulator-generated feedback measures did not differ statistically significantly between residents who passed versus failed HipSim or between later career groups](hipsim-feedback-no-career-group-difference.md) — related
-- [The curriculum provided each fellow numerous critical procedure opportunities, with a mean of 27 critical care procedures performed (67.5% of opportunities)](sbl-curriculum-critical-procedure-opportunities.md) — related
+- The curriculum provided each fellow numerous critical procedure opportunities, with a mean of 27 critical care procedures performed (67.5% of opportunities) — related
 - [For large nodules (>25 ml), the learning curve analysis did not detect operator proficiency, and suboptimal 6-month VRR must be expected even for an experienced operator](large-nodule-no-proficiency-detected.md) — related
 - [Changes in procedural competency requirements stem from patient safety concerns and work hour limitations, and residents have become less comfortable performing common bedside procedures](procedural-requirement-change-drivers-and-comfort-decline.md) — related
 - [For intermediate nodules (10–25 ml), CUSUM-detected proficiency is achieved only from around the 59th procedure within the group (116th counting all procedures consecutively)](intermediate-nodule-proficiency-59th-procedure.md) — related

@@ -46,5 +46,5 @@ In the observational panel regressions, Master's-degree coefficients are 0.16***
 
 ## Related Claims
 - [Experienced teachers and teachers with a master's degree are highly effective overall but much less effective for Black than non-Black students](experienced-masters-teachers-less-effective-black-students.md) — related
-- [Educational background relates only to the personal-experiences dimension of AI perception, with master's degree holders scoring higher than bachelor's degree holders](educational-background-limited-ai-perception-effect.md) — related
-- [Teacher background relates to early experience and retention: male gender, prior work experience, and CPS graduation associate with good elementary experiences, while a master's degree and CPS graduation associate with lower high school retention](teacher-background-experience-retention-associations.md) — related
+- Educational background relates only to the personal-experiences dimension of AI perception, with master's degree holders scoring higher than bachelor's degree holders — related
+- Teacher background relates to early experience and retention: male gender, prior work experience, and CPS graduation associate with good elementary experiences, while a master's degree and CPS graduation associate with lower high school retention — related

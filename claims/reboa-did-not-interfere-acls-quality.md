@@ -46,7 +46,7 @@ Feedback gathered in semistructured debriefing sessions after each high-fidelity
 
 ## Related Claims
 - [A four-step team-based REBOA training programme produced competency scores above the agreed cut score in simulated out-of-hospital cardiac arrest](four-step-reboa-training-adequate-competency-simulation.md) — related
-- [In simulated prehospital cardiac arrest, teams established REBOA in a median of 8.5 minutes and inflated the balloon a median of 12.0 minutes after scene arrival](reboa-procedure-time-simulation-8-5-min.md) — related
+- In simulated prehospital cardiac arrest, teams established REBOA in a median of 8.5 minutes and inflated the balloon a median of 12.0 minutes after scene arrival — related
 - [Remote AR simulation is noninferior to traditional in-person simulation for team leader checklist performance in a VF cardiac arrest scenario](remote-ar-noninferior-checklist-team-leader-performance.md) — related
 - [Feedback from trained humans was in some settings as effective as mechanical feedback devices for CPR quality](human-feedback-equivalent-to-mechanical-devices.md) — related
 - [Review-reported evidence holds that simulation-based team training improves communication, coordination and response times in acute care, and simulation-based mastery learning reduces catheter-related bloodstream infections](review-reported-simulation-team-and-mastery-learning-effects.md) — a broader claim this one bears on

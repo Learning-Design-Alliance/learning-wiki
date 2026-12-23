@@ -47,4 +47,4 @@ Questionnaire items on training capability answered by the 25 surgeons. Registra
 ## Related Claims
 - [A VR hip arthroscopy simulator achieves acceptable realism ratings in all assessed domains except soft-tissue tactile feedback](vr-hip-arthroscopy-simulator-face-validity-realism.md) — related
 - [Over 96% of novice trainees agree simulator training should precede actual surgery for arthroscopy beginners, and over 94% would recommend arthroscopy simulator training to colleagues, with no disagreements in either group](novices-endorse-arthroscopy-simulator-training-before-surgery.md) — related
-- [Most participating surgeons found the VR hip arthroscopy simulator a non-threatening and enjoyable learning environment](vr-simulator-non-threatening-enjoyable-training-environment.md) — related
+- Most participating surgeons found the VR hip arthroscopy simulator a non-threatening and enjoyable learning environment — related

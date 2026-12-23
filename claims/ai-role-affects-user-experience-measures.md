@@ -66,6 +66,6 @@ Friedman tests on perceived helpfulness and ease of interaction across five role
 ## Related Claims
 - [AI TA condition shows no statistically significant differences in perceived task-comprehension support, correctness, or interaction stress](ai-ta-condition-no-effect-other-perceptions.md) — related
 - [Human feedback was rated most clear and most trusted, while AI feedback received the lowest trust rating (50.00%)](slideitright-human-feedback-highest-clarity-trust.md) — related
-- [Students perceived high learning impact from the personalised GPT agents, with improved conceptual understanding rated highest (mean 4.6, SD 0.5)](student-perceptions-gpt-learning-impact.md) — related
+- Students perceived high learning impact from the personalised GPT agents, with improved conceptual understanding rated highest (mean 4.6, SD 0.5) — related
 - [Students show distinct preferences among five AI role personas, with the Tutor most preferred and the Struggling Student least preferred](ai-role-preference-ranking-friedman.md) — related
 - [The Struggling Student role was rated significantly less favorably than each of the four constructive roles, with large effect sizes](struggling-role-least-preferred-large-effects.md) — possibly the same claim (merge candidate)

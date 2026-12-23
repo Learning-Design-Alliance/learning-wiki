@@ -46,7 +46,7 @@ Anonymous self-report questionnaire of Australasian College of Dermatologists su
 
 ## Related Claims
 - [Assessors reporting higher discomfort in clinical performance assessment are significantly more likely to self-report failure to fail](assessor-discomfort-associated-with-failure-to-fail.md) — related
-- [No significant associations between assessor demographics and self-reported discomfort or MUM behaviours](no-demographic-associations-with-discomfort-or-mum.md) — related
+- No significant associations between assessor demographics and self-reported discomfort or MUM behaviours — related
 - [Educators with primary clinical responsibilities have significantly higher odds of both passing failing students and awarding extra marks than non-clinical educators](clinical-setting-predicts-ftf-and-gl-iraq.md) — related
 - [Formal assessment training and clarity of institutional guidelines did not statistically predict failure to fail or grading leniency](assessment-training-guidelines-not-predictive-iraq.md) — related
 - [About 38% of Iraqi medical and health sciences educators report passing students who, in their professional judgment, should have failed](iraq-ftf-38-percent-prevalence.md) — related

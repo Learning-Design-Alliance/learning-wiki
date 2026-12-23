@@ -67,7 +67,7 @@ Same observational cohort analysis of NCEA Level 3 subject credits. For example,
 ## Related Claims
 - [Composite completion showed the largest disparities: 20% of nMnP students achieved optimal completion versus under 10% of Māori and under 3% of Pacific students](composite-completion-disparities-privilege.md) — related
 - [The authors argue that achieving equitable outcomes for Māori and Pacific health students requires urgent institutional change, not student change](institutional-change-for-equitable-outcomes.md) — related
-- [Māori and Pacific students reached health professional programmes via different pathways: more bridging programmes, fewer direct school-leaver admissions](maori-pacific-bridging-pathway-differences.md) — related
+- Māori and Pacific students reached health professional programmes via different pathways: more bridging programmes, fewer direct school-leaver admissions — related
 - [Māori and Pacific health professional students were far more likely than nMnP students to have attended low decile secondary schools](maori-pacific-low-decile-schools-overrepresented.md) — related
 - [Māori and Pacific students achieved significantly lower first-year academic outcomes than nMnP students](maori-pacific-lower-first-year-outcomes.md) — related
 - [Māori and Pacific students achieved significantly lower programme-level outcomes, including graduation and year 2–4 GPA](maori-pacific-lower-programme-outcomes.md) — related

@@ -46,7 +46,7 @@ Re-analysis of the LPCA pretest data from 283 Rwandan secondary school students,
 
 
 ## Related Claims
-- [The 2-PL model is the best-fitting IRT model for the LPCA dataset](2pl-best-fit-lpcb-irt-model.md) — related
+- The 2-PL model is the best-fitting IRT model for the LPCA dataset — related
 - [CTT and IRT item difficulty and discrimination indices do not differ significantly for the LPCA](ctt-irt-item-parameters-no-significant-difference.md) — related
 - [CTT-based quiz difficulty rankings are validated by IRT analysis with near-perfect rank correlation](irt-validates-ctt-quiz-difficulty-ranking.md) — related
 - [CTT and MFRM yield a positive, perfect correlation between item difficulty indices for open-ended items under a crossed design](ctt-mfrm-difficulty-indices-perfect-correlation-open-ended.md) — related

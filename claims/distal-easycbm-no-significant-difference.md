@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jihyun Lee 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` There was no statistically significant adjusted posttest difference between treatment and comparison conditions on the distal easyCBM Numbers and Operations assessment (F(1, 46) = 0.86, p = 0.360), with both groups showing small declines. [→ Jihyun Lee 2026](#jihyun-lee-2026)

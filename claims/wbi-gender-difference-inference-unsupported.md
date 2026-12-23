@@ -53,7 +53,7 @@ Post-test gender comparison in the same quasi-experiment: males (N=26) M=19.35, 
 - No significant difference in achievement between male and female students taught Technical Drawing with PowerPoint presentation — related
 - The effect of games-based instruction on algebraic expressions achievement interacted significantly with gender, favoring male students — reports the opposite
 - [Post-training communication skills did not differ significantly between male and female participants](cort-breadth-no-sex-difference-communication.md) — related
-- [No statistical gender difference appeared in pre-test or comparison scores in either control group](no-gender-difference-vocabulary-test-controls.md) — related
+- No statistical gender difference appeared in pre-test or comparison scores in either control group — related
 - Gender has no significant main effect on gifted students' post-test achievement in the study — related
 - [Male students showed no performance differences by condition in either study](male-students-no-condition-differences.md) — related
 - [No significant gender differences in overall chemistry achievement or retention](no-gender-difference-achievement-retention.md) — related

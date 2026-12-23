@@ -45,7 +45,7 @@ Cross-sectional survey of 397 nurses in Turkiye; five separate binary logistic r
 
 
 ## Related Claims
-- [All NEBPPR subscales correlate positively with PCC competency subscales and total scores, strongest for NEBPPR Total and PCC Total](spearman-positive-correlations-nebppr-pcc.md) — related
+- All NEBPPR subscales correlate positively with PCC competency subscales and total scores, strongest for NEBPPR Total and PCC Total — related
 - [Patient values and choices and benefit-not-harming show the strongest associations with PCC competency; providing fair care the weakest](strongest-ethical-dimensions-pcc-values-benefit.md) — related
 - [Demographic and professional characteristics showed no statistically significant associations with PCC competency scores](no-demographic-associations-pcc-competency.md) — related
 - [Nurses who received patient rights education demonstrated significantly higher PCC competency scores](patient-rights-education-higher-pcc-competency.md) — related

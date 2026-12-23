@@ -49,7 +49,7 @@ This was a quality-improvement project using Lean Six Sigma with PDSA cycles in 
 - [In an RCT of ICU nurses summarised by a scoping review, the simulation-based education group improved within-group in knowledge, confidence and competence but did not differ from the video-only control at 6 weeks](sbe-icu-within-group-gains-no-between-group.md) — related
 - [Simulation-based education increases post-registration nurses' odds of satisfactory observed delirium-care practice at 6 weeks in a cluster RCT](sbe-delirium-odds-satisfactory-practice-rct.md) — related
 - [Delirium knowledge gains from simulation-based education were sustained over time in repeated-survey and delayed-assessment studies](sbe-delirium-knowledge-sustained-gains.md) — related
-- [No included comparative study assessed patient-based clinical outcomes, patient acceptability of care, or staff resource time](no-patient-outcomes-assessed.md) — related
+- No included comparative study assessed patient-based clinical outcomes, patient acceptability of care, or staff resource time — related
 - [Positive patient outcomes were reported in 14 of 17 included CPD studies](cpd-positive-outcomes-14-of-17-studies.md) — related
 - [System-level supports such as electronic alerts, EHR templates, and documentation access increase goals-of-care conversation occurrence and documentation](gopc-system-supports-increase-conversations.md) — a narrower finding that bears on this claim
 - [Nursing students' documentation and recording of surgical wound assessment and care rose from pre-test to post-test after clinical simulation, in one uncontrolled pre-post study](simulation-improves-wound-care-documentation.md) — related

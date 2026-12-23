@@ -87,6 +87,6 @@ The report explains the mechanism: direct questioning "contradicts a norm of all
 - [Review reports that reticent non-local students who resisted local classroom norms were academically superior on other performance kinds (Duff, 2002)](reticent-students-academically-superior-duff.md) — related
 - [Sociocultural SLA literature portrays learners who resist mainstream social interaction negatively, as 'nonparticipating' or having 'negative attitude'](sociocultural-sla-demonizes-socially-resistant-learners.md) — related
 - [Sociocultural learning theory holds that knowledge develops through engagement in social interaction with others, so English learners benefit from meaningful interaction with peers](el-collaborative-discussion-sociocultural-benefit.md) — related
-- [Museum programming featuring Indigenous knowledge was extremely well-received by non-Indigenous visitors, with requests for more](museum-indigenous-programming-well-received.md) — related
+- Museum programming featuring Indigenous knowledge was extremely well-received by non-Indigenous visitors, with requests for more — related
 - [Racial and ethnic minority students report more positive academic and social experiences in BASE classrooms](base-classrooms-minority-student-outcomes.md) — related
-- [School psychologists who delivered the Emotional Literacy program reported that children responded well to the activities and willingly participated](el-program-positive-psychologist-feedback.md) — related
+- School psychologists who delivered the Emotional Literacy program reported that children responded well to the activities and willingly participated — related

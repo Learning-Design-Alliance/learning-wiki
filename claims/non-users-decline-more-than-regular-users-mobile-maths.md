@@ -46,7 +46,7 @@ Independent t-test on school-assessment shifts for the quasi-experimental groups
 
 ## Related Claims
 - [21% of targeted Grade 10 Mathematics learners voluntarily used the mobile mathematics service regularly, with little teacher involvement](21-percent-voluntary-regular-use-mobile-maths.md) — related
-- [All but one of nine exceptional users (10,000+ questions) showed attainment shifts better than the group average of -15 percentage points](exceptional-users-better-than-average-shift.md) — related
+- All but one of nine exceptional users (10,000+ questions) showed attainment shifts better than the group average of -15 percentage points — related
 - [Occasional users (0-150 questions) declined significantly more than regular/extensive users (151+ questions), d = 0.34](occasional-versus-regular-users-attainment-shift.md) — related
 - [Non-users declined significantly more than super users (600+ questions), d = 0.56](non-users-versus-super-users-attainment-shift.md) — related
 - [Learners who had narrowly failed (code 2) or attained distinctions (code 7) in Grade 9 derived the greatest benefit from regular use](prior-attainment-codes-2-and-7-greatest-benefit.md) — related

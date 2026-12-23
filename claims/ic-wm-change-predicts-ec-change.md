@@ -68,5 +68,5 @@ Correlational analysis of change scores (N = 32, per Table 3) found change in co
 - [IQ and working memory are reliable predictors of academic achievement at the beginning of school when domain knowledge is not controlled](iq-and-wm-predict-early-academic-achievement.md) — related
 - [EF and emotional competence are strongly positively correlated in preschoolers at pretest](pretest-ef-ec-positive-correlation-preschoolers.md) — related
 - [No significant effects of play condition on children's gains in cognitive flexibility or working memory were registered](no-condition-effect-cognitive-flexibility-working-memory.md) — related
-- [Hot and cool executive functioning are ends of a continuum, though the distinction faces psychometric validation difficulties](hot-cool-ef-continuum.md) — related
+- Hot and cool executive functioning are ends of a continuum, though the distinction faces psychometric validation difficulties — related
 - [Emotional regulation indicators correlate positively with cognitive function indicators in preschool children (association, not causation)](emotion-regulation-cognition-correlation-preschoolers.md) — related

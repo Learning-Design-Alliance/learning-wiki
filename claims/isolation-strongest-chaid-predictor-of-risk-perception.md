@@ -50,4 +50,4 @@ CHAID classification tree analysis of the survey data. The first node split is f
 - [Non-users or limited users of pornography who are distracted from studies show the highest sense of online risk](non-pornography-distracted-highest-risk-perception.md) — related
 - [Young people who feel isolated when not online are the ones that do not experience a sense of online risk](isolation-when-offline-predicts-no-perceived-online-risk.md) — related
 - [Males in the isolated-when-offline segment mostly fail to perceive online risks](males-isolated-segment-low-risk-perception.md) — related
-- [61% of the sampled young people experience a sense of risk linked to internet use](majority-perceive-online-risk.md) — related
+- 61% of the sampled young people experience a sense of risk linked to internet use — related

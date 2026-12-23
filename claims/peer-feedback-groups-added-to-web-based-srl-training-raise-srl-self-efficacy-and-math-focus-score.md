@@ -79,4 +79,4 @@ Same planned contrasts on the mathematics focus score (ten self-chosen chapters)
 - [Combining a structured learning diary with instruction on self-regulated learning increased students' strategy use and self-efficacy](diary-plus-srl-instruction-raises-strategy-use-self-efficacy.md) — related
 - [Self-regulated learning abilities improved significantly in the GPT-feedback VR group, supporting self-reflection, goal setting, and strategy adjustment](gpt-feedback-vr-improves-srl.md) — related
 - [Time management interventions show conflicting evidence for raising self-efficacy](time-management-interventions-self-efficacy-mixed.md) — related
-- [Adding the serious game also raises self-regulated learning scores for clinical nursing practice relative to theoretical instruction alone](pph-serious-game-higher-self-regulated-learning.md) — related
+- [Nursing students who also played the serious game reported higher self-regulated learning in clinical practice than those given theoretical instruction alone](pph-serious-game-higher-self-regulated-learning.md) — related

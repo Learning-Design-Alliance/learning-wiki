@@ -48,6 +48,6 @@ Supplemental moderation analysis reported in the Discussion of the same cross-se
 - [Personality Traits](../learner-variables/personality-traits.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Class year and age predict GPA, but adding them as covariates does not change the grit, depression, and social desirability findings](class-year-age-covariates-gpa-findings-unchanged.md) — related
+- Class year and age predict GPA, but adding them as covariates does not change the grit, depression, and social desirability findings — related
 - [Grit does not moderate the relationship between depressive symptoms and GPA](grit-does-not-moderate-depression-gpa.md) — related
 - [Grit's positive relationship with GPA is non-significant when depressive symptoms and social desirability are included in the model](grit-gpa-non-significant-with-covariates.md) — related

@@ -45,7 +45,7 @@ A non-equivalent control group pretest-posttest study of 6 classes of 147 ninth-
 
 
 ## Related Claims
-- [Student achievement in the WRD experimental group does not differ significantly by school size](wrd-student-achievement-no-school-size-difference.md) — related
+- Student achievement in the WRD experimental group does not differ significantly by school size — related
 - [In a static group comparison, classes taught with the media achieved higher geometry scores than control classes](media-experiment-beat-control-geometry-achievement.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [PBL-taught Iranian EFL learners achieved significantly higher vocabulary recall (total post-test) than conventionally taught learners](pbl-improves-efl-vocabulary-recall.md) — related

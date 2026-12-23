@@ -48,9 +48,9 @@ In the interview study of 21 quantum companies, employers reported that deep QIS
 
 ## Related Claims
 - [Coding skills and statistical data-analysis experience are the most widely valued skills across the quantum industry, with laboratory experience, electronics, troubleshooting, materials knowledge, and quantum algorithms also frequently cited](quantum-industry-coding-data-analysis-skills-valued.md) — related
-- [Quantum companies report difficulty hiring quantum information theorists with application understanding (33%), engineers with analog electronics experience (29%), and experienced senior-level employees (19%)](quantum-workforce-hiring-gaps.md) — related
+- Quantum companies report difficulty hiring quantum information theorists with application understanding (33%), engineers with analog electronics experience (29%), and experienced senior-level employees (19%) — related
 - [A mismatch exists between higher education's response to quantum workforce demand and what industry requests: only 14% of companies mentioned master's degrees while many institutions are considering them, and 52% requested short on-demand courses](masters-degree-vs-industry-short-course-demand.md) — related
-- [Higher education feeds the quantum industry mainly through physics degrees, with most companies reporting at least one physics Ph.D. employee who often moves into engineering roles](physics-phd-dominant-quantum-workforce-pipeline.md) — related
+- Higher education feeds the quantum industry mainly through physics degrees, with most companies reporting at least one physics Ph.D. employee who often moves into engineering roles — related
 - [Industry leaders identified foundational skills — linear algebra, programming and software engineering, lab skills, statistics, and introductory quantum information — plus teamwork and communication as workforce essentials](industrial-skill-needs-for-qise-workforce.md) — a narrower finding that bears on this claim
 - [Software training strengthens career preparation, since about two-thirds of the HEP workforce eventually works outside HEP](hep-workforce-two-thirds-works-outside-hep.md) — a narrower finding that bears on this claim
 - [Quantum industry employers value coding, statistics, laboratory experience, electronics, problem-solving, materials properties, and quantum algorithms](industry-quantum-employer-skill-set.md) — related
@@ -65,4 +65,4 @@ In the interview study of 21 quantum companies, employers reported that deep QIS
 - [Across 42 QISE industry roles, quantum requirements span the full expertise spectrum, including seven roles requiring no quantum expertise](qise-roles-distributed-across-expertise-levels.md) — related
 - [Quantum KSAs required for QISE industry tasks fall into three categories: experimental; theory and knowledge of experiment; and theory only](qise-task-knowledge-three-categories.md) — related
 - [Semi-structured interviews with 22 non-PhD quantum industry positions identify experimental skills organized into four categories: instrumentation; computation and data analysis; experimental and project design; and communication and collaboration](non-phd-quantum-positions-four-experimental-skill-categories.md) — related
-- [The interviewed experts unanimously encourage students to pursue QIST-related courses, degrees, and careers](experts-encourage-qist-pursuit.md) — related
+- The interviewed experts unanimously encourage students to pursue QIST-related courses, degrees, and careers — related

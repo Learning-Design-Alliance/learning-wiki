@@ -45,5 +45,5 @@ Offline reinforcement learning policy selection using weighted importance sampli
 
 
 ## Related Claims
-- [Among RL-in-education papers testing statistical significance, 18 of 35 report at least one RL policy significantly outperforming all baselines, while over half of all reviewed papers report no statistical analysis](rl-education-significance-18-of-35-outperform.md) — related
+- Among RL-in-education papers testing statistical significance, 18 of 35 report at least one RL policy significantly outperforming all baselines, while over half of all reviewed papers report no statistical analysis — related
 - [Reinforcement-learning sequencing policies beat baseline sequencing in about half of controlled studies, mostly in constrained tasks and against weak baselines](rl-sequencing-policies-beat-baselines-in-constrained-tasks.md) — related

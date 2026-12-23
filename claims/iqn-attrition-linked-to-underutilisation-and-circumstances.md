@@ -66,9 +66,9 @@ Managers described proactive support networks, mentorship and institutional plan
 ## Related Claims
 - [Hospitals lack formal specialty skill transfer models for IQNs, relying instead on informal, ad hoc support](no-formal-iqn-transfer-model-informal-support.md) — related
 - [Structured support systems, positive workplace culture, informal mentorship and contextualised training are key facilitators of IQN specialty skill transfer](support-systems-facilitate-iqn-skill-transfer.md) — related
-- [Most recruiting managers (34/37; 91.9%) believe IQNs' specialty skills can be effectively transferred to the Australian healthcare context with appropriate support and time](managers-believe-iqn-specialty-skills-transferable-with-support.md) — related
+- Most recruiting managers (34/37; 91.9%) believe IQNs' specialty skills can be effectively transferred to the Australian healthcare context with appropriate support and time — related
 - [Uncertainty about overseas training quality and bias or mistrust of international qualifications are key barriers to IQN specialty skill transfer](uncertainty-and-bias-barriers-iqn-skill-transfer.md) — related
 - [Family recognition and support sometimes mitigated the negative impact of lack of recognition in formal schooling contexts](family-recognition-mitigates-formal-misrecognition.md) — related
-- [Managers view aligning IQN specialty skills to suitable positions as crucial, and mismatching prompts internal transfer or exit from the organisation](iqn-skill-role-matching-crucial-mismatch-drives-exit.md) — related
-- [Recruiting managers' perspectives on IQN specialty skill transfer resolve into three themes: right person right opportunity, barriers to skill alignment, and advancing opportunities](iqn-skill-transfer-three-manager-themes.md) — related
+- Managers view aligning IQN specialty skills to suitable positions as crucial, and mismatching prompts internal transfer or exit from the organisation — related
+- Recruiting managers' perspectives on IQN specialty skill transfer resolve into three themes: right person right opportunity, barriers to skill alignment, and advancing opportunities — related
 - [Managers call for centralised support systems to assess and recognise IQN specialty skills, and for early support programmes to build success](managers-call-centralised-assessment-and-early-support.md) — related

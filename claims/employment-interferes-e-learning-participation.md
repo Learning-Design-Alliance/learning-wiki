@@ -48,5 +48,5 @@ Employment sub-analysis of the survey, restricted to the 1119 students who indic
 ## Related Claims
 - [Croatian health sciences students rated their satisfaction with exclusive COVID-19 e-learning at 3.7 out of 5 on average, with 39.6% finding it better and 24.9% worse than classic learning](croatian-health-students-satisfaction-e-learning-3-7.md) — related
 - [Most Croatian health sciences students reported motivation and attendance for exclusive e-learning equal to classroom lessons](e-learning-motivation-attendance-equal-classroom.md) — related
-- [Majorities of Croatian health sciences students perceived their institutions as having adapted quickly to and organized e-learning adequately](institutions-perceived-quick-adaptation-e-learning.md) — related
-- [Among students who had defined a final/diploma thesis topic, a majority feared pandemic disruptions would prevent completing the thesis within the planned time](thesis-completion-delay-fear-pandemic.md) — related
+- Majorities of Croatian health sciences students perceived their institutions as having adapted quickly to and organized e-learning adequately — related
+- Among students who had defined a final/diploma thesis topic, a majority feared pandemic disruptions would prevent completing the thesis within the planned time — related

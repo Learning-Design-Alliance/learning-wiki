@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mohammad Yousefi and Razieh Khanmohammadi 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` After controlling for pre-test performance and body weight, group (PETTLEP imagery, mindfulness, control) had a significant main effect on post-intervention goal-kicking performance, with partial η² = 0.53. [→ Mohammad Yousefi and Razieh Khanmohammadi 2026](#mohammad-yousefi-and-razieh-khanmohammadi-2026)

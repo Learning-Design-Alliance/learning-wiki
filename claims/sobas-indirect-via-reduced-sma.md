@@ -45,8 +45,8 @@ Indirect-effect tests (Table 2) from the parallel mediation model with 10,000 bo
 
 
 ## Related Claims
-- [SOBAS retains a direct negative association with psychosocial maladjustment after mediators are included](sobas-direct-negative-maladjustment-mediation.md) — related
-- [SOBAS is negatively associated with social media addiction but not with overall frequency of social media use](sobas-sma-negative-not-overall-use.md) — a narrower finding that bears on this claim
+- SOBAS retains a direct negative association with psychosocial maladjustment after mediators are included — related
+- SOBAS is negatively associated with social media addiction but not with overall frequency of social media use — a narrower finding that bears on this claim
 - [SOBOSM is positively associated with social media addiction and social media use, mediating indirect negative effects on maladjustment](sobosm-positive-sma-use-indirect-maladjustment.md) — related
 - [SOBOSM is negatively associated with educational achievement, directly and via heightened social media use and addiction](sobosm-negative-association-grades.md) — related
 - [Sense of belonging at school is strongly negatively correlated with adolescent psychosocial maladjustment](sobas-strong-negative-correlation-maladjustment.md) — related

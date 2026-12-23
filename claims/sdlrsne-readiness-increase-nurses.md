@@ -64,7 +64,7 @@ Reliability analysis of the SDLRSNE in this sample reported Cronbach's alpha of 
 
 
 ## Related Claims
-- [Nurses showed a good baseline readiness for self-directed learning, with pre-course SDLRSNE scores ranging from 136 to 183 out of 200.](high-baseline-self-directed-learning-readiness.md) — related
+- Nurses showed a good baseline readiness for self-directed learning, with pre-course SDLRSNE scores ranging from 136 to 183 out of 200. — related
 - [Nursing students' total self-directed learning ability scores rose from pre-test to post-test after blended internal medicine nursing teaching based on the O-AMAS model, in one uncontrolled pre-post study (P < 0.05)](oamas-blended-teaching-improves-sdl-total-score.md) — related
 - [Total SDL ability scores increased after a pediatric nursing course taught with Tronclass combined with team-based learning](tronclass-tbl-increased-sdl-ability-pre-post.md) — related
 - [Nurses' ECG arrhythmia interpretation knowledge rose significantly from pre-test to post-test after a self-directed e-learning package in cardiology units, in one uncontrolled pre-test/post-test study](sdl-package-improves-nurse-ecg-arrhythmia-interpretation.md) — related

@@ -47,4 +47,4 @@ Single-institution observational report of 29 GME success coaching referrals ove
 ## Related Claims
 - [Nearly all coaching referrals were program director-initiated (93%) rather than learner-initiated](coaching-referrals-pd-initiated-93-percent.md) — related
 - [Coach-identified deficits differed from or added to those identified by the program director or learner in 79% of referrals](coaches-identified-additional-deficits-79-percent.md) — related
-- [Coaching referrals increased from 10 to 19 over a 30-month period](coaching-referrals-increased-10-to-19.md) — related
+- Coaching referrals increased from 10 to 19 over a 30-month period — related

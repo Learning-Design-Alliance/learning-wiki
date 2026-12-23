@@ -45,7 +45,7 @@ Cross-sectional comparison of four expert occupational therapists (clinical expe
 
 ## Related Claims
 - [Personalized VR heatmap-plus-verbal feedback produces an immediate, strong improvement in novice visual scanning, with PND exceeding 70% in many participants and phases](vr-eye-tracking-feedback-improves-novice-scanning.md) — related
-- [Skills acquired through VR eye-tracking feedback were sustained one month after intervention, without further feedback](one-month-retention-vr-scanning-skills.md) — related
+- [The broader visual scanning four novices acquired through VR eye-tracking feedback was sustained one month later on the trained video, without further feedback](one-month-retention-vr-scanning-skills.md) — related
 - [Expert regional anaesthesia practitioners show more efficient gaze behaviour, with fewer and longer fixations on key areas of interest, than novices in simulated procedures](experts-fewer-longer-fixations-regional-anaesthesia.md) — a broader claim this one bears on
 - [Expert teachers' classroom perception appears knowledge-driven while novices' appears image-driven, guided by salient visual features](knowledge-driven-vs-image-driven-classroom-perception.md) — related
 - [Novices fixate the middle capacitor circuit while experts also attend the upper coil circuit; upper-circuit focus correlates weakly, non-significantly with electricity knowledge (r=0.41)](novice-expert-gaze-differences-electric-circuit.md) — related

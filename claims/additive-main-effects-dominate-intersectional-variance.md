@@ -65,9 +65,9 @@ Model 2 variance partitioning for both London cohorts shows the interaction-effe
 
 ## Related Claims
 - [Black FSM students show more positive stratum interaction effects than Black non-FSM students, and the ethnicity-by-FSM interaction becomes more important by age 16](ethnicity-fsm-interaction-achievement-london.md) — related
-- [Despite low overall interaction variance, many strata show significant interaction effects larger than 0.1 SD in the adjusted model](significant-interaction-effects-persist-adjusted-model.md) — related
+- Despite low overall interaction variance, many strata show significant interaction effects larger than 0.1 SD in the adjusted model — related
 - [Intersectional strata explain around 30% (age 11) and 25% (age 16) of the overall variance in London students' achievement](intersectional-strata-vpc-achievement-london.md) — related
 - [Predicted stratum effects are stable across the age 11 and age 16 cohorts, with correlations around 0.90 unadjusted and around 0.70 adjusted](stratum-effects-stable-across-cohorts.md) — related
-- [Stratum relative standing shifts between the age 11 and age 16 cohorts: the largest negative shift (-0.48 SD) is for summer-born FSM-eligible boys of Unclassified ethnicity without SEN, and the largest positive shift (0.53 SD) for autumn-born Asian girls with SEN not eligible for FSM](stratum-shifts-between-cohorts-london.md) — related
-- [Additive main effects account for 79.6% of between-strata variance, leaving 20.4% attributable to intersectional effects](pcv-strata-variance-main-effects.md) — related
+- Stratum relative standing shifts between the age 11 and age 16 cohorts: the largest negative shift (-0.48 SD) is for summer-born FSM-eligible boys of Unclassified ethnicity without SEN, and the largest positive shift (0.53 SD) for autumn-born Asian girls with SEN not eligible for FSM — related
+- Additive main effects account for 79.6% of between-strata variance, leaving 20.4% attributable to intersectional effects — related
 - [Variance in student adjusted achievement is higher for SEN and FSM students and lower for summer born, girls, Black, and Asian students](sen-fsm-students-higher-adjusted-achievement-variance.md) — related

@@ -45,6 +45,6 @@ Review synthesis of seven studies on teaching practice; the review reports that 
 
 
 ## Related Claims
-- [Learning spaces are positively perceived and well accepted by the educational community, with benefits outweighing barriers](alc-positive-community-perceptions.md) — related
+- Learning spaces are positively perceived and well accepted by the educational community, with benefits outweighing barriers — related
 - [Learning Space Redesign Alone Insufficient](learning-space-redesign-alone-insufficient.md) — related
 - [The authors of one physics-course study attribute its technology-supported gains to the student-centred, active-engagement pedagogy the technology was used within](lab-technology-gains-depend-on-active-engagement-pedagogy.md) — related

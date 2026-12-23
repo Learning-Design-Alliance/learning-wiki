@@ -46,4 +46,4 @@ Classroom observation of eight EFL teachers' English lessons, combining silent a
 
 ## Related Claims
 - [Students taught by phonics-trained EFL teachers scored significantly higher in overall English achievement than students taught by untrained teachers](phonics-trained-teachers-students-higher-overall-achievement.md) — related
-- [EFL university students report varied preferences for music, drawing, photography, acting, internet use, mobile-phone use, cooking and travelling while studying English](efl-students-report-varied-style-related-preferences.md) — related
+- EFL university students report varied preferences for music, drawing, photography, acting, internet use, mobile-phone use, cooking and travelling while studying English — related

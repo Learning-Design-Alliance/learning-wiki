@@ -46,9 +46,9 @@ Immediately post-session 27-item self-efficacy questionnaire (overall α = 0.926
 
 
 ## Related Claims
-- [Students in the blended model reported uniformly high satisfaction across course content, teaching effectiveness, and course application dimensions](high-satisfaction-blended-surgical-model.md) — related
-- [Trainees reported high satisfaction with the simulation course, rating training-effectiveness items highest, while disagreeing most that simulation can replace training on pregnant women](obstetric-sim-satisfaction-survey.md) — related
-- [Trainee feedback on the programme was highly positive, with a median score of 5 (IQR 0.75) across questionnaire sections](positive-rcs-feedback-median-5-pilot-robotic-training.md) — related
-- [Students reported high perceived usefulness of AI for teaching preparation and classroom performance.](students-rate-ai-usefulness-highly.md) — related
+- Students in the blended model reported uniformly high satisfaction across course content, teaching effectiveness, and course application dimensions — related
+- Trainees reported high satisfaction with the simulation course, rating training-effectiveness items highest, while disagreeing most that simulation can replace training on pregnant women — related
+- Trainee feedback on the programme was highly positive, with a median score of 5 (IQR 0.75) across questionnaire sections — related
+- Students reported high perceived usefulness of AI for teaching preparation and classroom performance. — related
 - [Students rated the human standardized patient customer discovery simulation highly, with 85% agreeing it met learning objectives](human-sp-customer-discovery-simulation-high-acceptability.md) — related
 - [A single 2-hour MassCas tabletop session yields substantially higher MCI knowledge scores in undergraduate medical students at 6-month follow-up than baseline (d = 1.19)](masscas-tabletop-6month-knowledge-gain.md) — related

@@ -46,5 +46,5 @@ Baseline preparation comparison using mean composite MCAT scores for each enteri
 
 
 ## Related Claims
-- [Baseline academic comparability of the two MD cohorts was established on MCAT scores, uGPA, and sGPA](md-cohorts-baseline-comparability.md) — related
+- Baseline academic comparability of the two MD cohorts was established on MCAT scores, uGPA, and sGPA — related
 - [PBPM participants differed demographically and academically from non-PBPM classmates: more URiM students, older at admission, lower GPA and MCAT percentile, and more social science majors](pbpm-demographic-academic-differences.md) — related

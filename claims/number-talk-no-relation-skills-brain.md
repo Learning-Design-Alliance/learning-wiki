@@ -45,7 +45,7 @@ Correlational analysis in the fMRI subsample (n = 37), consistent with the full 
 
 
 ## Related Claims
-- [Number-specific brain activity is not significantly related to five-year-olds' numeracy skills anywhere in the brain.](no-brain-activity-skill-correlation.md) — related
+- Number-specific brain activity is not significantly related to five-year-olds' numeracy skills anywhere in the brain. — related
 - [Richer home numeracy experiences are associated with lower, not higher, digit-specific brain activity in five-year-olds.](home-numeracy-negative-activity-association.md) — related
 - [Advanced formal home numeracy practices are positively associated with five-year-olds' transcoding and calculation skills.](advanced-formal-practices-transcoding-calculation.md) — related
-- [Richer home numeracy experiences are associated with stronger number-specific functional connectivity between the left IPS and other regions.](home-numeracy-positive-ips-connectivity.md) — related
+- Richer home numeracy experiences are associated with stronger number-specific functional connectivity between the left IPS and other regions. — related

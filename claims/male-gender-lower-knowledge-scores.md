@@ -51,7 +51,7 @@ Linear regression on the survey's overall total score (maximum 18) among 103 phy
 - [Formative clinical examination score and male gender predicted BSRE performance in multivariable regression](formative-exam-and-gender-predict-bsre.md) — related
 - [Female residents scored significantly higher than male residents on total LGBT-DOCSS-JP scores](female-residents-higher-lgbt-docss-jp-total.md) — reports the opposite
 - [Male gender is associated with a significant reduction in both literacy and mathematics achievement-test scores](male-gender-lower-achievement-scores.md) — related
-- [Discipline-level predictors differed: gender predicted anatomy scores, graduate type predicted physiology, social sciences and biochemistry scores](discipline-level-predictors-bsre.md) — related
+- Discipline-level predictors differed: gender predicted anatomy scores, graduate type predicted physiology, social sciences and biochemistry scores — related
 - [Dermatologists tend to score higher on persistent chemotherapy-induced alopecia knowledge, but the difference is not statistically significant](dermatologists-pcia-knowledge-trend.md) — related
 - [SOC is the strongest independent predictor of GPA in simultaneous regression, with female gender and nursing major also significant](soc-strongest-regression-predictor-gpa.md) — related
 - [Oncologists score significantly higher than dermatologists on knowledge of acute chemotherapy-induced alopecia in a cross-sectional survey](oncologists-higher-acute-cia-knowledge.md) — related

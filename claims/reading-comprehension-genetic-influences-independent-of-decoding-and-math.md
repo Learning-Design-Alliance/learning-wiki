@@ -46,7 +46,7 @@ Cholesky decomposition in the age-12 twin sample. A third genetic factor account
 
 ## Related Claims
 - [A common genetic factor influences mathematics, word decoding, and reading comprehension, with substantial genetic overlap across all three domains](common-genetic-factor-across-math-and-reading-domains.md) — related
-- [Etiological links between reading skills and mathematics did not differ across the specific mathematics tests used](no-differential-etiological-links-by-mathematics-test.md) — related
+- Etiological links between reading skills and mathematics did not differ across the specific mathematics tests used — related
 - [The genetic correlation between mathematics and reading comprehension (.76) is significantly higher than between mathematics and word decoding (.50)](genetic-correlation-math-reading-comprehension-exceeds-decoding.md) — related
 - [Reading comprehension variance is fully shared with listening comprehension and word reading](reading-comprehension-variance-fully-shared.md) — related
 - [Word decoding is significantly more heritable (.84) than mathematics (.60) and reading comprehension (.64) at age 12](word-decoding-more-heritable-than-math-and-comprehension.md) — related

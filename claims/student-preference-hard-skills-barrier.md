@@ -48,7 +48,7 @@ Faculty self-report from the qualitative interview study describing limited stud
 - [Learning-Style Preferences](../learner-variables/learning-style-preferences.md) — predictor: learners reporting different styles differed here; not a test of matching instruction to style
 
 ## Related Claims
-- [Nursing faculty widely recognize soft skills as essential to undergraduate nursing education, with some considering them more determinant than technical skills](nursing-faculty-recognize-soft-skills-essential.md) — related
+- Nursing faculty widely recognize soft skills as essential to undergraduate nursing education, with some considering them more determinant than technical skills — related
 - [Faculty report using active methodologies, case studies, clinical simulation, and portfolios to develop soft skills, but teaching occurs predominantly implicitly and without systematization](implicit-unsystematized-soft-skills-teaching.md) — related
 - [Barriers to soft skills integration: time constraints, systemic obstacles, learner emotional strain, and adapting to new modalities](soft-skills-curricular-barriers-medical-education.md) — related
-- [Nursing undergraduate students perceive socio-emotional skills as secondary to academic content in their education](ses-viewed-secondary-nursing-curricula.md) — possibly the same claim (merge candidate)
+- Nursing undergraduate students perceive socio-emotional skills as secondary to academic content in their education — possibly the same claim (merge candidate)

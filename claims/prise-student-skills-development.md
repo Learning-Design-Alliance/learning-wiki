@@ -46,5 +46,5 @@ Keyword clustering of open-ended questionnaire responses from 140 students and 4
 
 
 ## Related Claims
-- [Three years after participating, PRiSE students report lasting beneficial experiences they draw upon in subsequent education](prise-lasting-legacy-three-years.md) — related
+- Three years after participating, PRiSE students report lasting beneficial experiences they draw upon in subsequent education — related
 - [After 6-month PRiSE projects, students' confidence in relevant scientific topics and methods substantially and statistically significantly increases](prise-student-confidence-increases.md) — related

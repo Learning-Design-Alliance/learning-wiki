@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Saket I 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` The Time × Group interaction for YBT-LQ composite score was significant with greater gains in the experimental group (p < 0.001, η2p = 0.37). [→ Saket I 2026](#saket-i-2026)

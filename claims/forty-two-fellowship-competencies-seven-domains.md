@@ -46,6 +46,6 @@ The review reports this Delphi-based competency set from Hogue (2016), a study o
 
 ## Related Claims
 - [Independent-practice dental hygienists identify educational gaps in public health knowledge, business management, and communication skills](dh-independent-practice-gaps-business-public-health.md) — related
-- [Postgraduate geriatric dentistry training availability varies substantially across regions: about 30% of European schools, 6.9% of Latin American schools, and 69% of US dental schools](postgraduate-training-availability-regional-variation.md) — related
+- Postgraduate geriatric dentistry training availability varies substantially across regions: about 30% of European schools, 6.9% of Latin American schools, and 69% of US dental schools — related
 - [A scoping review of geriatric dentistry curricula identified 42 eligible studies from 1403 records and organized them into four major curricular categories](scoping-review-42-studies-four-curricular-categories.md) — related
-- [Geriatric dentistry has been increasingly recognized as a distinct educational domain separate from special care dentistry since the mid-2010s, but curricular implementation remains heterogeneous](geriatric-dentistry-distinct-domain-heterogeneous-implementation.md) — related
+- Geriatric dentistry has been increasingly recognized as a distinct educational domain separate from special care dentistry since the mid-2010s, but curricular implementation remains heterogeneous — related

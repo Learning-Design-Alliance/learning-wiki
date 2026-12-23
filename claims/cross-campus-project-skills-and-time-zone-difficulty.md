@@ -66,4 +66,4 @@ Student feedback on the cross-campus project, largely positive about working in 
 ## Related Claims
 - [After the international histology project, significantly more histology image-based examination questions were rated 'average' and significantly fewer were rated 'difficult'.](fewer-difficult-more-average-histology-image-questions.md) — related
 - [Cumulative mean examination marks in the histology-based A11HDT module at UNMC increased significantly after introduction of the international histology project, improving relative to other first-year modules.](histology-module-marks-improved-after-ih-project.md) — related
-- [Most integrated-course participants reported the format maximized learning time, inspired interest, enhanced understanding of key concepts, and allotted theory-practice time appropriately](integrated-histology-student-feedback.md) — related
+- Most integrated-course participants reported the format maximized learning time, inspired interest, enhanced understanding of key concepts, and allotted theory-practice time appropriately — related

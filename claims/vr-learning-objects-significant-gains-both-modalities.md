@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Cabero Almenara 2026: the comparison group also received the intervention (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` En un diseño experimental con pretest y postest, ambas modalidades de RV mostraron mejoras significativas en el aprendizaje medido con pruebas objetivas. [→ Cabero Almenara 2026](#cabero-almenara-2026)

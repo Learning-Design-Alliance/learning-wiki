@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Cabero-Almenara 2026: the comparison group also received the intervention (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` A randomized pretest–posttest study with 136 university students found a statistically significant overall learning gain from interacting with the VR learning object, partial η² = 0.191. [→ Cabero-Almenara 2026](#cabero-almenara-2026)

@@ -66,4 +66,4 @@ The review surveys established literatures on mental imagery, working memory, ep
 ## Related Claims
 - [Sensorimotor action supports learning when it makes concept-relevant relations easier to process](action-helps-when-concept-relevant-relations-easier.md) — a narrower finding that bears on this claim
 - [Releasing unnecessary muscle tension while performing everyday actions can foster a more relaxed, open mind that supports learning](releasing-muscle-tension-relaxed-mind-learning.md) — related
-- [Wilson evaluates the six embodied cognition claims: four partially true, one deeply problematic, one best documented](wilson-verdicts-six-embodied-cognition-claims.md) — related
+- Wilson evaluates the six embodied cognition claims: four partially true, one deeply problematic, one best documented — related

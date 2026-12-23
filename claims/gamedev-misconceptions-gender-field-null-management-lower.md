@@ -65,4 +65,4 @@ Comparison of misconception levels across students' fields of study; levels were
 
 ## Related Claims
 - [Industry professionals hold significantly lower video game development misconception levels than students before an expert-led lecture](professionals-lower-gamedev-misconceptions-than-students.md) — related
-- [Work experience, but not gender, education, or job category, significantly predicts organizational maturity](work-experience-significant-demographic-predictor-maturity.md) — related
+- Work experience, but not gender, education, or job category, significantly predicts organizational maturity — related

@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Cai J 2026: groups were assigned but students were analysed as independent · Cai J 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Median objective test scores were significantly higher in the experimental group than the control group (p < 0.01). [→ Cai J 2026](#cai-j-2026)
@@ -60,6 +61,6 @@ Kruskal-Wallis H test across the four classes on objective scores, "χ2 = 28.713
 
 
 ## Related Claims
-- [Within the hybrid cohorts, the Class of 2020 achieved the highest total scores, which the authors link to iterative curriculum improvement under OBE](class-2020-highest-total-scores.md) — related
+- Within the hybrid cohorts, the Class of 2020 achieved the highest total scores, which the authors link to iterative curriculum improvement under OBE — related
 - [Students taught with the fully developed HBOPPPS hybrid model earned significantly higher final examination total scores than students taught with offline BOPPPS or the immature hybrid model](hboppps-higher-final-exam-total-scores.md) — related
 - [HBOPPPS raised subjective-question scores significantly, but objective-question scores did not improve over offline BOPPPS](hboppps-subjective-not-objective-score-gains.md) — reports the opposite

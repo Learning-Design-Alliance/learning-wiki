@@ -45,6 +45,6 @@ Comparison of pre- and postsimulator clinical reasoning files in the same single
 
 
 ## Related Claims
-- [Students showed a high level of motivation and high acceptance when using the ALICE simulator](alice-high-student-acceptance-motivation.md) — related
+- Students showed a high level of motivation and high acceptance when using the ALICE simulator — related
 - [In one uncontrolled pre-post study, the proportion of third-year medical students selecting the correct therapeutic concept for esophageal cancer cases rose from pre-test to post-test after using the ALICE immersive patient simulator](alice-improved-correct-therapy-selection.md) — related
 - [PBL interns show higher diagnostic accuracy and higher guideline-concordant therapeutic decision-making than lecture-taught interns in esophageal cancer teaching](pbl-diagnostic-accuracy-guideline-concordance-esophageal.md) — related

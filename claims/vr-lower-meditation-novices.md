@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yang Liu 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i2` Meditation metrics in the VR group were significantly lower than in the PC group (t = −2.017, p = 0.049, Cohen's d = 0.554). [→ Yang Liu 2026](#yang-liu-2026)

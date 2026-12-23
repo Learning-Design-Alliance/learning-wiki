@@ -47,4 +47,4 @@ Nine-item satisfaction survey (traditional N=10, simulation N=17) showed higher 
 ## Related Claims
 - [Students taught with the virtual simulation platform reported higher satisfaction with learning outcomes across all surveyed items than MOOC students](virtual-simulation-higher-satisfaction-than-mooc.md) — reports the opposite
 - [Two further confidence items favored the simulator group only at the P<.10 level, while 19 survey questions showed no significant differences](hss-marginal-items-and-null-items.md) — related
-- [Attitude and satisfaction outcomes were mostly measured by item-by-item survey comparisons and showed generally positive but mixed results](vp-attitudes-satisfaction-mixed.md) — a broader claim this one bears on
+- Attitude and satisfaction outcomes were mostly measured by item-by-item survey comparisons and showed generally positive but mixed results — a broader claim this one bears on

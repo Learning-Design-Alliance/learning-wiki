@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Aydan Niziplioğlu 2026: the intervention came bundled with another change · Aydan Niziplioğlu 2026 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Most neurocognitive domains, including NCI, composite memory, psychomotor speed, and cognitive flexibility, showed no significant group, time, or group × time effects. [→ Aydan Niziplioğlu 2026](#aydan-niziplioglu-2026)

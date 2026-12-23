@@ -48,4 +48,4 @@ Two-year cumulative pre/post ECCE results for Physics II at UCF, reported in the
 - [Taking both ILD and RTP components did not improve the percentage of students successfully completing introductory physics with a C or better](ild-rtp-no-completion-rate-advantage.md) — related
 - [Tertiary EFL students whose instruction was supplemented with Facebook tasks showed almost double the average test improvement of a traditionally taught comparison group over one semester](facebook-supplemented-efl-larger-average-improvement.md) — related
 - [Students in RTP labs report a stronger perceived connection between lab experiment concepts and lecture theory than students in traditional labs](rtp-students-report-lab-lecture-connection.md) — related
-- [Interviewed students gave majority-positive feedback on the RTP lab format, reporting modified preconceptions and improved understanding](student-interviews-positive-rtp-feedback.md) — related
+- Interviewed students gave majority-positive feedback on the RTP lab format, reporting modified preconceptions and improved understanding — related

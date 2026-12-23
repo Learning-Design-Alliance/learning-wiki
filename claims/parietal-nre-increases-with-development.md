@@ -46,9 +46,9 @@ Whole-brain linear regression of the voxelwise neural ratio effect on the natura
 
 
 ## Related Claims
-- [A reliable positive relationship between parietal NRE and math achievement appears only in children, not adolescents or adults](nre-math-achievement-link-only-in-children.md) — related
-- [In adults only, poorer math achievement is associated with greater hippocampal NRE sensitivity](adult-hippocampus-negative-nre-math-association.md) — related
+- A reliable positive relationship between parietal NRE and math achievement appears only in children, not adolescents or adults — related
+- In adults only, poorer math achievement is associated with greater hippocampal NRE sensitivity — related
 - [In children, the BOLD numerical ratio effect correlates with individual differences in the behavioral ratio effect in right OTC, left superior parietal cortex, and bilateral IFG; no such correlation reaches significance in adults](brain-behavior-ratio-correlations-children.md) — related
 - [Behavioral ratio sensitivity for reaction time increases with age, with adults showing greater RT ratio sensitivity than children](rt-ratio-sensitivity-increases-with-age.md) — related
 - [Left IPS connectivity with right IPS, superior parietal lobule, and fusiform gyrus increases over childhood](ips-posterior-connectivity-increases-longitudinally.md) — related
-- [The degree of parietal brain activation during numerical magnitude processing relates to individual differences in children's mathematics achievement](parietal-activation-relates-math-achievement.md) — related
+- The degree of parietal brain activation during numerical magnitude processing relates to individual differences in children's mathematics achievement — related

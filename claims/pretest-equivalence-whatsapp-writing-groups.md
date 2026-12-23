@@ -46,5 +46,5 @@ Independent-samples t-test comparing pre-test scores of the control (mean 8.34, 
 
 ## Related Claims
 - [The experimental and control groups did not differ significantly in paragraph writing before the intervention](no-pretest-difference-between-groups.md) — possibly the same claim (merge candidate)
-- [The two groups did not differ significantly in writing quality before the treatment](pretest-equivalence-peer-comment-groups.md) — possibly the same claim (merge candidate)
+- The two groups did not differ significantly in writing quality before the treatment — possibly the same claim (merge candidate)
 - [No statistically significant baseline differences were detected between groups on psychological inertia or academic boredom, which does not establish equivalence](no-baseline-differences-inertia-boredom.md) — related

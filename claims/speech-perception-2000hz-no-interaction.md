@@ -51,4 +51,4 @@ For Speech Perception at 2,000 Hz the article reports "a signiﬁcant main eﬀe
 - [ASTM produces a large improvement in non-word recall in preschool children with SLI, with ASTM outperforming both control groups at post-test](astm-improves-nonword-recall-sli.md) — related
 - [ASTM improves recall of sentences in preschool children with SLI with a larger effect than the pedagogical activity program, which also improved](astm-improves-recall-of-sentences-sli.md) — related
 - [ASTM improves speech perception at high frequencies (4,000 and 3,000 Hz) in preschool children with SLI beyond both control groups](astm-improves-speech-perception-high-frequencies.md) — related
-- [Non-word recall correlates moderately with speech perception outcomes at T2, and adjusting for it leaves the 3,000 Hz interaction significant but not 4,000 or 2,000 Hz](nonword-recall-speech-perception-correlation-ancova.md) — related
+- Non-word recall correlates moderately with speech perception outcomes at T2, and adjusting for it leaves the 3,000 Hz interaction significant but not 4,000 or 2,000 Hz — related

@@ -45,7 +45,7 @@ Pearson Product Moment correlations among posttest scores, demographics, and tre
 
 
 ## Related Claims
-- [Background variables: gender, school socio-economic status, and prior acquaintance with students showed no significant differences in experiences, while number of children and seniority correlated positively with positive and negatively with negative experiences.](teacher-background-null-and-correlational-predictors-online-experiences.md) — related
+- Background variables: gender, school socio-economic status, and prior acquaintance with students showed no significant differences in experiences, while number of children and seniority correlated positively with positive and negatively with negative experiences. — related
 - [Demographic moderators (child gender, parent gender, ethnicity, sample type, socio-economic status) show limited moderating effects on the self-efficacy–partnership association](limited-demographic-moderators.md) — related
 - [Treatment shows a moderate correlation with argumentation skill while demographic variables show negligible correlations](treatment-moderate-correlation-argumentation-demographics-negligible.md) — related
 - [Age, gender, developmental status, SES, and sample region do not significantly moderate the inhibitory control–mathematical ability correlation](no-demographic-moderation-inhibitory-control-math.md) — related
@@ -54,7 +54,7 @@ Pearson Product Moment correlations among posttest scores, demographics, and tre
 - [Inquiry-based students' scores increased at a faster pace than subject matter students' scores over the twelve-week study](ibi-scores-increased-faster-pace-twelve-weeks.md) — related
 - The final-score advantage of the equity-oriented pedagogy held across gender, disability, and immigration-status subgroups — related
 - [Blended learning treatment showed no significant reading achievement advantage over face-to-face instruction for sixth-grade ELA students](blended-learning-no-reading-achievement-advantage-middle-school.md) — related
-- [Demographic variables showed low to negligible relationships with content knowledge and argumentation skill](demographics-low-negligible-relationships-cde-outcomes.md) — related
+- Demographic variables showed low to negligible relationships with content knowledge and argumentation skill — related
 - [Fewer demographic variables predict student achievement, learning, and retention when virtual manipulatives are used compared to classroom instruction with physical manipulatives and text-based materials](fewer-demographic-predictors-virtual-manipulatives.md) — reports the opposite
 - [Students’ learning outcomes did not differ significantly in their pre-test-to-post-test changes by gender, age, admission type, or residency status across the two teaching methods in one study without a comparison group](background-characteristics-not-moderating-e-learning-outcomes.md) — related
 - [SJT scores showed no significant differences by socio-economic status indicators (high school origin and parental educational background) in either pilot year](sjt-no-ses-score-differences-indonesia-pilot.md) — related

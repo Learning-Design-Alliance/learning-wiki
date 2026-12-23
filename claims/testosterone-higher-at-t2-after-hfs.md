@@ -45,8 +45,8 @@ Univariate comparison across the three time points in the same 55-student observ
 
 
 ## Related Claims
-- [Simple regressions between salivary stress biomarkers and clinical or demographic data show no clinically relevant associations](regressions-biomarkers-clinical-data-no-relevant-statistics.md) — related
+- Simple regressions between salivary stress biomarkers and clinical or demographic data show no clinically relevant associations — related
 - [Team leaders show lower cortisol and alpha-amylase than other team members during high-fidelity simulation](team-leaders-lower-cortisol-alpha-amylase.md) — related
 - [Cortisol, alpha-amylase, and sIgA differences across simulation time points are not statistically significant](cortisol-amylase-siga-differences-not-significant.md) — related
-- [Male students show significantly higher SBP and lower SpO2 than female students at each time point, with negligible clinical significance](males-higher-sbp-lower-spo2-across-time-points.md) — related
+- Male students show significantly higher SBP and lower SpO2 than female students at each time point, with negligible clinical significance — related
 - [Participation in neonatal simulation raises salivary cortisol, but the rise is not dependent on whether the manikin dies](cortisol-rise-simulation-not-scenario-dependent.md) — related

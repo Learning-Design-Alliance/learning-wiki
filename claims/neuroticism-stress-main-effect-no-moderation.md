@@ -70,7 +70,7 @@ Exploratory moderation analysis; the camera × neuroticism interaction was non-s
 - [Camera-on teaching elicits higher perceived stress than camera-off teaching in online microteaching (d = 1.67)](camera-on-higher-perceived-stress-microteaching.md) — related
 - [Conscientiousness shows neither a main effect nor moderation of camera-condition effects on stress or performance](conscientiousness-no-effect-no-moderation.md) — related
 - [Camera condition predicts stress and performance after covariate adjustment, explaining 38.1% and 29.7% additional variance](camera-condition-covariate-adjusted-regression.md) — related
-- [High-neuroticism, high-conscientiousness, low-extraversion 'brooders' show higher perceived stress than low-neuroticism, low-conscientiousness, high-extraversion 'hedonists'.](brooders-hedonists-stress-typologies.md) — related
+- High-neuroticism, high-conscientiousness, low-extraversion 'brooders' show higher perceived stress than low-neuroticism, low-conscientiousness, high-extraversion 'hedonists'. — related
 - [Neuroticism, Conscientiousness, Agreeableness, and Extraversion did not significantly moderate the stress–achievement relationship](other-big-five-traits-no-moderation-stress-achievement.md) — related
 - [Camera-on teaching receives higher expert-rated performance than camera-off teaching (d = 1.32), but raters could not be blinded to condition](camera-on-higher-expert-rated-performance.md) — related
 - [Family size was not significantly associated with post-intervention perceived stress after adjustment in the regression model](family-size-null-predictor-post-stress.md) — related

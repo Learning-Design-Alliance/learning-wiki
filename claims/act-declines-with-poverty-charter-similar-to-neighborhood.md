@@ -67,7 +67,7 @@ Comparison of Chicago charter and neighborhood schools' average Math ACT scores 
 - [Socioeconomic Status](../learner-variables/socioeconomic-status.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [Chicago public schools perform better than the rest of Illinois at the same poverty concentration, at nearly every grade and poverty level](chicago-schools-outperform-rest-of-state-at-equal-poverty.md) — related
-- [Chicago charter high schools' math passing rates overtook those of traditional neighborhood high schools after a 2009 shift, though neighborhood schools have improved faster since then](chicago-charter-overtakes-neighborhood-after-2009.md) — related
-- [Outside Chicago, the percentage of Illinois students passing standardized math exams declines linearly with school poverty concentration at every grade level](illinois-non-chicago-passing-declines-linearly-with-poverty.md) — related
-- [Chicago charter high schools' higher PSAE scores are not fully explained by their higher expulsion rates](charter-expulsion-rates-do-not-fully-explain-scores.md) — related
+- Chicago public schools perform better than the rest of Illinois at the same poverty concentration, at nearly every grade and poverty level — related
+- Chicago charter high schools' math passing rates overtook those of traditional neighborhood high schools after a 2009 shift, though neighborhood schools have improved faster since then — related
+- Outside Chicago, the percentage of Illinois students passing standardized math exams declines linearly with school poverty concentration at every grade level — related
+- Chicago charter high schools' higher PSAE scores are not fully explained by their higher expulsion rates — related

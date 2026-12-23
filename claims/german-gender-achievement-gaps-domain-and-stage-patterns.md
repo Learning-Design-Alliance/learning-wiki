@@ -69,4 +69,4 @@ Same meta-analysis found gender differences "increased considerably in upper sec
 ## Related Claims
 - [In German lower secondary education, female students outperformed male students in verbal skills (ESGender = 0.32), spelling in German (0.46), and ICT skills (0.20)](german-gender-gaps-verbal-ict-lower-secondary.md) — possibly the same claim (merge candidate)
 - [Performance gaps between demographic student groups varied in magnitude across German federal states](performance-gaps-vary-across-german-federal-states.md) — a broader claim this one bears on
-- [In North Rhine-Westphalia upper secondary schools, physics attracts far fewer students than mathematics or biology and has a 65% male majority](nrw-secondary-physics-enrollment-gender-imbalance.md) — related
+- In North Rhine-Westphalia upper secondary schools, physics attracts far fewer students than mathematics or biology and has a 65% male majority — related

@@ -45,6 +45,6 @@ Analysis relating emoji use to cognitive engagement (Chi & Wylie framework) usin
 
 
 ## Related Claims
-- [Specific emoji pairs frequently co-occur within paragraphs, e.g. #question with #just-curious (correlation 0.91) and #interesting-topic with #real-world-application (correlation 0.79)](paragraph-level-emoji-correlations.md) — related
+- Specific emoji pairs frequently co-occur within paragraphs, e.g. #question with #just-curious (correlation 0.91) and #interesting-topic with #real-world-application (correlation 0.79) — related
 - [Most student posts in the emoji-annotated biology course contained at least one emoji, with #question and #i-think used most often](emoji-posts-majority-self-report.md) — related
 - [Individual students tended to use a favorite subset of the emoji set rather than the full set](students-favorite-emoji-subset.md) — related

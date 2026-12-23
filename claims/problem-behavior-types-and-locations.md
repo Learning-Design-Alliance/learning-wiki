@@ -65,7 +65,7 @@ Cross-tabulation of team-reported problem behavior type by location for the most
 
 
 ## Related Claims
-- [Most high school suspensions in CPS resulted from student defiance and rule violations rather than physical conflict](defiance-drives-most-high-school-suspensions.md) — related
+- Most high school suspensions in CPS resulted from student defiance and rule violations rather than physical conflict — related
 - Baseline classroom observations show roughly half of students off-task and a minority disruptive or aggressive — related
 - Observed aggressive behavior positively correlates with teacher-reported aggressive/disruptive behavior — related
-- [Peer-nominated aggressive behavior varies widely between children, with physical aggression nominations ranging up to all classmates](individual-differences-aggression-nominations.md) — related
+- Peer-nominated aggressive behavior varies widely between children, with physical aggression nominations ranging up to all classmates — related

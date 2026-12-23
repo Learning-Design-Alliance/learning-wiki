@@ -45,7 +45,7 @@ Delphi survey phase in which 70 international experts rated 15 AI-in-education t
 
 
 ## Related Claims
-- [Experts rated overall importance of AI in education higher than impact and challenge, but the differences were not statistically significant](delphi-importance-impact-challenge-no-significant-difference.md) — a broader claim this one bears on
+- Experts rated overall importance of AI in education higher than impact and challenge, but the differences were not statistically significant — a broader claim this one bears on
 - [Explainability/trustworthiness and accessibility/equal access of AI agents rank prominently in impact and importance but carry high challenge ratings](responsible-equitable-ai-themes-prominent-high-challenge.md) — related
 - [Evolved teacher roles with AI agents rank high in impact but are rated among the most challenging themes, with a negative priority indicator](evolved-teacher-roles-high-impact-high-challenge.md) — related
 - [Automated formative assessment and feedback with AI agents ranks second-highest in impact with moderate perceived challenge](automated-ai-assessment-high-impact-moderate-challenge.md) — related

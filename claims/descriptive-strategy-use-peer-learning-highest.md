@@ -46,4 +46,4 @@ Descriptive statistics on the strategy questionnaire showed "peer learning has h
 
 
 ## Related Claims
-- [Students assigned the highest clinical education scores to instructor performance and monitoring and evaluation, and the lowest to the learning environment.](instructor-monitoring-highest-environment-lowest-scores.md) — related
+- Students assigned the highest clinical education scores to instructor performance and monitoring and evaluation, and the lowest to the learning environment. — related

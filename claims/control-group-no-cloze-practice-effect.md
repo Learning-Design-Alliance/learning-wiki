@@ -46,7 +46,7 @@ Pre-post comparison in the business-as-usual control group (N = 18): accuracy mo
 - [Brief signed video lessons produced learning gains, but the study could not rule out practice effects because it lacked a no-training control group](practice-effects-no-control-group-limitation.md) — related
 - [The teaching effect on trained radicals was larger than the transfer effect on untaught radicals](teaching-effect-exceeds-transfer-effect-cloze.md) — related
 - [Semi-immersion EMI students show a statistically significant gain in grammar over one academic year, while their cloze and listening gains are not significant](semi-immersion-emi-significant-grammar-gain.md) — related
-- [A no-instruction control group showed no knowledge change over the six-week period, ruling out testing and external influences](control-group-no-knowledge-change-six-weeks.md) — related
+- A no-instruction control group showed no knowledge change over the six-week period, ruling out testing and external influences — related
 - [A 90-minute \"old-for-new\" semantic radical teaching session improves CFL learners' inference of unfamiliar characters containing taught radicals](semantic-radical-teaching-trained-inference-gain.md) — related
 - [After one year of Chinese study, CFL learners infer radical-based character meanings above chance without explicit teaching](one-year-cfl-learners-above-chance-radical-inference.md) — related
 - [For Untrained material, accuracy for characters containing untaught radicals rose from pre-test to post-test within the experimental groups receiving semantic radical teaching](semantic-radical-strategy-transfer-untaught-radicals.md) — related

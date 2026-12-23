@@ -52,6 +52,6 @@ Descriptive analysis of Google Trends data, reported in the discussion and Figur
 - [AI overviews in an academic search engine showed mixed effects: summaries may reduce mental demand and frustration for some users, with slightly fewer clicks and query reformulations](ai-overviews-mixed-effects-academic-search.md) — related
 - [ChatGPT biased information access toward solution-oriented artifacts over principle-oriented information](chatgpt-artifact-over-principle-bias.md) — related
 - [ChatGPT users differentiated information less (never by credibility) and rarely verified information compared to Google users](chatgpt-reduced-differentiation-verification.md) — related
-- [Negative sentiment peaks were tied to specific events: AI governance failures in 2019 and 2021 and diffuse academic-integrity anxiety after ChatGPT in 2023](negative-peaks-tied-to-governance-failures-and-integrity-anxiety.md) — related
+- Negative sentiment peaks were tied to specific events: AI governance failures in 2019 and 2021 and diffuse academic-integrity anxiety after ChatGPT in 2023 — related
 - [Constant algorithm changes to Google Trends and Google Correlate prevent replication of results, and search-behaviour correlations carry causation and sampling caveats](google-correlate-replicability-caveats.md) — related
-- [Relative search interest in ChatGPT within the Science category is highest in India, Brazil, and Argentina — the regions with the largest physics search declines — and follows academic cycles](chatgpt-search-interest-regional-pattern.md) — related
+- Relative search interest in ChatGPT within the Science category is highest in India, Brazil, and Argentina — the regions with the largest physics search declines — and follows academic cycles — related

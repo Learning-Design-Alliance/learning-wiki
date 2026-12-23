@@ -49,4 +49,4 @@ Longitudinal monitoring of visit counts via GPS finder, paper reports, and mobil
 - [Control-group CHWs conducted almost no home visits despite home visiting being part of their job description](control-chws-conducted-almost-no-visits.md) — related
 - [The number of CHW home visits was unrelated to maternal-child outcomes, with only two significant associations where three were required](chw-visit-number-unrelated-to-maternal-child-outcomes.md) — related
 - [Supervisor-rated CHW competence showed no significant association with any maternal or child outcome](chw-competence-ratings-unrelated-to-outcomes.md) — related
-- [The intervention was delivered with high coverage and documented dosage across its components](intervention-coverage-dosage-indicators.md) — related
+- The intervention was delivered with high coverage and documented dosage across its components — related

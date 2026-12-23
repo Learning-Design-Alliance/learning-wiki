@@ -46,4 +46,4 @@ Observation from the pilot study of two ninth-grade classes using five tools con
 
 ## Related Claims
 - [Piloted tools showed distinct usability trade-offs: Miro's collaboration offset by technical difficulties, Wizer.me limited by public publishing, Formative strong on analytics but weak on visual emphasis](pilot-tool-specific-usability-tradeoffs.md) — related
-- [A pilot digital module combining Miro, Formative, Wizer.me, PhET, and Google Classroom was implemented with two ninth-grade physics classes](pilot-digital-module-nine-grade-waves-sound.md) — related
+- A pilot digital module combining Miro, Formative, Wizer.me, PhET, and Google Classroom was implemented with two ninth-grade physics classes — related

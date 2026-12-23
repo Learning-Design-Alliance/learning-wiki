@@ -44,5 +44,5 @@ Preliminary within-subjects study with 16 participants (9 female, 7 male) who ea
 
 ## Related Claims
 - [Embodied movement-based data literacy practice yields learning gains comparable to conventional click-based platforms, with a trend favoring Kinetiq](kinetiq-comparable-learning-gains.md) — related
-- [Happiness scores rose from before to after Kinetiq use in one group with no comparison group](kinetiq-happiness-increase-pre-post.md) — related
+- Happiness scores rose from before to after Kinetiq use in one group with no comparison group — related
 - [Participants prefer Kinetiq over Khan Academy and report stronger motivation to return to it than to either comparison platform](kinetiq-preference-and-return-motivation.md) — related

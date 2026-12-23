@@ -50,7 +50,7 @@ Qualitative observation from the case study. During initial testing Josh could n
 - [A struggling fifth-grade reader with ADHD gained one full grade level in reading over six weeks of iPad-mediated tutoring](ipad-tutoring-one-grade-level-growth-six-weeks-adhd-case.md) — related
 - [After five weeks of iPad use, the treatment group's reading rate was significantly slower than the control group's, a gap that widened over the study](ipad-group-slower-reading-rate.md) — related
 - [Both groups showed equal motivation to learn, but iPad-using students reported greater focus and participation during the reading activities](ipads-focus-participation-engagement.md) — related
-- [An overwhelming majority (82 percent) of students who used iPads as e-readers would recommend them, citing e-reader features such as adjustable font, dictionary and pronunciation of unknown text](students-recommend-ipad-ereaders.md) — related
+- An overwhelming majority (82 percent) of students who used iPads as e-readers would recommend them, citing e-reader features such as adjustable font, dictionary and pronunciation of unknown text — related
 - [Case study: weekly TA meetings with a struggling student were associated with improved attendance and more homework completed](brandon-case-conference-intervention.md) — related
 - [Students with ADHD may experience six characteristic difficulties in introductory physics courses, including distraction, detail-focus, and slower processing of content presented via multiple means](six-adhd-difficulties-introductory-physics.md) — related
 - [A majority of students select text while reading for purposes other than note-taking, most often to help them focus](selecting-to-read-common-behavior.md) — related

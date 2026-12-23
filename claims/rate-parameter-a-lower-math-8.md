@@ -45,6 +45,6 @@ Histograms of best-fitting saturating-model rate parameters across states (Resul
 
 
 ## Related Claims
-- [In about half of U.S. states, district proficiency rises linearly with median household income, while a saturating exponential function fits best in the other half](income-performance-linear-vs-saturating-half-states.md) — related
-- [Less affluent U.S. states show steeper income-performance increases: states with above-average rates of change have lower median household incomes](less-affluent-states-steeper-income-performance-slope.md) — related
+- In about half of U.S. states, district proficiency rises linearly with median household income, while a saturating exponential function fits best in the other half — related
+- Less affluent U.S. states show steeper income-performance increases: states with above-average rates of change have lower median household incomes — related
 - [In states where a saturating function fits, the score improvement per $10,000 of income is higher for low-income districts than high-income districts](saturating-states-larger-gains-low-income-districts.md) — related

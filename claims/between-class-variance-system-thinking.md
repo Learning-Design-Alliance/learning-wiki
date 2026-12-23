@@ -45,12 +45,12 @@ Unconditional multilevel models decomposing variance in structural system thinki
 
 
 ## Related Claims
-- [Teacher-level intraclass correlations indicated 11.7% of pre-test and 40.6% of post-test ability variance lay at the teacher level](teacher-level-icc-pre-post-fractions.md) — related
-- [Group membership accounts for a substantial portion of variance in collaboration performance satisfaction](group-membership-variance-collaboration-satisfaction.md) — related
-- [Persistence varies both within and between students, warranting multilevel modeling, and level-1 predictors explained 18% of variance](multilevel-structure-of-gameplay-persistence.md) — related
+- Teacher-level intraclass correlations indicated 11.7% of pre-test and 40.6% of post-test ability variance lay at the teacher level — related
+- Group membership accounts for a substantial portion of variance in collaboration performance satisfaction — related
+- Persistence varies both within and between students, warranting multilevel modeling, and level-1 predictors explained 18% of variance — related
 - [Classroom and institutional differences account for little variance in engagement; nearly all variance is between students](engagement-variance-mostly-student-level.md) — related
 - [Roughly 45% of variance in Chinese adolescents' achievement lies between schools, supporting multilevel modeling](between-school-variance-achievement-icc-pisa-china.md) — related
-- [About 14% of literacy and 19% of math achievement variability lies between schools in the KELS 6th-grade sample](icc-between-school-variability-kels.md) — related
+- About 14% of literacy and 19% of math achievement variability lies between schools in the KELS 6th-grade sample — related
 - [Course-level features explain 29% of variance in student physics performance, student-level features 71%](course-features-explain-29-percent-variance.md) — related
 - [Group membership and pre-test score were the only substantial predictors of post-test achievement in simultaneous regression models](group-and-pretest-only-substantial-predictors.md) — related
 - [Content knowledge gains, but not research skills gains, varied significantly by course section (intraclass correlation 0.21).](pathways-over-time-section-variation-content-gains.md) — related

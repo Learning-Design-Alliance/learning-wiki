@@ -45,6 +45,6 @@ Survey practice section: students mostly relied on online resources (53.1%) rath
 
 
 ## Related Claims
-- [Most pharmacy students at a Saudi public university had not used the Saudi Digital Library in the year preceding the study](sdl-unused-past-year-pharmacy-students.md) — related
+- Most pharmacy students at a Saudi public university had not used the Saudi Digital Library in the year preceding the study — related
 - [Lack of training and instructor motivation were the most commonly reported barriers to using e-learning resources](training-motivation-barriers-e-resources.md) — related
 - [A specialized three-participant test comparing the library website with Google for Special Collections tasks illustrated discovery difficulties including unfamiliar interfaces and library jargon](special-collections-usability-test-revealed-discovery-difficulties.md) — related

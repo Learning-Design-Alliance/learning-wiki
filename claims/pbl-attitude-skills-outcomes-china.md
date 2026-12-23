@@ -57,4 +57,4 @@ Meta-analysis of questionnaire-survey outcomes from 3–6 studies per outcome (4
 - [PBL-CBL outperforms LBL on subjective comprehensive competencies including self-learning, interest, efficiency, clinical thinking, teamwork, and communication](pbl-cbl-subjective-competencies-orthopedics.md) — related
 - [Students credited CST with improving information synthesis, logical thinking and independent problem-solving](cst-thinking-abilities-survey.md) — a narrower finding that bears on this claim
 - [PBL shows no statistically significant effect on nursing students' problem solving compared with traditional lectures (ES=0.39, p=.11).](pbl-no-significant-effect-problem-solving.md) — reports the opposite
-- [Undergraduates in the intervention group self-reported prominent improvements in literature retrieval (88.1%) and problem-solving (85.7%), as single-group descriptive outcomes](undergraduates-self-reported-competency-gains-collaborative.md) — related
+- Undergraduates in the intervention group self-reported prominent improvements in literature retrieval (88.1%) and problem-solving (85.7%), as single-group descriptive outcomes — related

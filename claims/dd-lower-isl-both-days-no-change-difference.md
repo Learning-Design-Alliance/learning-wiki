@@ -46,5 +46,5 @@ Behavioral results reported in the Results section, described in detail in the a
 
 ## Related Claims
 - [General visuomotor skill learning on the SRT task occurs in both DD and TD children with no group difference](gsl-present-both-groups-no-group-difference.md) — related
-- [Group membership moderates the correlation between white matter volume of the left precentral gyrus and implicit sequence learning change, with a negative correlation in TD children but none in DD children](group-moderates-wmv-precentral-isl-correlation.md) — related
-- [No correlations were detected between short-term GMV or WMV change and changes in implicit sequence learning or general visuomotor skill](no-correlation-volume-change-learning-change.md) — related
+- Group membership moderates the correlation between white matter volume of the left precentral gyrus and implicit sequence learning change, with a negative correlation in TD children but none in DD children — related
+- No correlations were detected between short-term GMV or WMV change and changes in implicit sequence learning or general visuomotor skill — related

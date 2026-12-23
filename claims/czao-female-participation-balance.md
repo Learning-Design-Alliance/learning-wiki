@@ -68,5 +68,5 @@ Descriptive statistics on female representation in CzAO national finals, shown i
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [CzAO school-round participation reached a stable base of 8–10k students annually for a decade, dropped to about 18% of the previous year during the Covid-19 pandemic, and is growing back above 7k per year](czao-participation-pandemic-drop-recovery.md) — related
+- CzAO school-round participation reached a stable base of 8–10k students annually for a decade, dropped to about 18% of the previous year during the Covid-19 pandemic, and is growing back above 7k per year — related
 - [Across its first three editions Athena enrolled on average 70–80 pupils per year, with 80–90% obtaining participation certificates and withdrawal around 15–20%](athena-participation-completion-rates.md) — related

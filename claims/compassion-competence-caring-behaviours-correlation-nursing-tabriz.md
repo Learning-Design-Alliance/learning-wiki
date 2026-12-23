@@ -45,10 +45,10 @@ Pearson correlation analysis in a cross-sectional survey of 200 undergraduate nu
 
 
 ## Related Claims
-- [Tabriz nursing students reported a high level of caring behaviours (mean 121.03 of a possible 144)](caring-behaviours-level-tabriz-nursing-students.md) — related
+- Tabriz nursing students reported a high level of caring behaviours (mean 121.03 of a possible 144) — related
 - [Caring behaviours are positively and significantly correlated with professional commitment among nursing students (r = 0.48)](caring-behaviours-professional-commitment-correlation-tabriz.md) — related
 - [Compassion competence, caring behaviours, and professional commitment all differed significantly by academic semester, with third-semester students highest on compassion competence](academic-semester-differences-compassion-caring-commitment.md) — related
-- [Compassion competence differed by work experience and grade point average but not by gender or age, and caring behaviours showed no sociodemographic differences except semester](compassion-competence-sociodemographic-differences-tabriz.md) — related
+- Compassion competence differed by work experience and grade point average but not by gender or age, and caring behaviours showed no sociodemographic differences except semester — related
 - [Tabriz nursing students reported a high level of compassion competence (mean 4.02 of 5), highest in sensitivity and lowest in insight](compassion-competence-level-tabriz-nursing-students.md) — related
 - [Compassion competence is positively and significantly correlated with professional commitment among nursing students (r = 0.41)](compassion-competence-professional-commitment-correlation-tabriz.md) — related
-- [Tabriz nursing students reported a moderate-to-high level of professional commitment (mean 71.12 of a possible 104)](professional-commitment-level-tabriz-nursing-students.md) — related
+- Tabriz nursing students reported a moderate-to-high level of professional commitment (mean 71.12 of a possible 104) — related

@@ -66,6 +66,6 @@ Post-test between-group comparison of Fz TBR in the per-protocol sample (n = 95)
 ## Related Claims
 - [Individual changes in selective attention and in Fz theta/beta ratio were not correlated across participants](attention-and-tbr-changes-uncorrelated.md) — related
 - [Participation in a 12-week sports-based cognitive game development program produced a greater improvement in selective attention (d2 TN-E) than no intervention in active athletes](sports-cognitive-game-program-improves-selective-attention.md) — a narrower finding that bears on this claim
-- [The program was associated with a greater reduction in resting Fz theta/beta ratio than no intervention, as an exploratory neurophysiological outcome](program-reduces-resting-fz-theta-beta-ratio.md) — a narrower finding that bears on this claim
-- [The control group showed no statistically significant change over time on either outcome, though its confidence intervals did not exclude small changes](control-group-change-not-significant-both-outcomes.md) — related
+- The program was associated with a greater reduction in resting Fz theta/beta ratio than no intervention, as an exploratory neurophysiological outcome — a narrower finding that bears on this claim
+- The control group showed no statistically significant change over time on either outcome, though its confidence intervals did not exclude small changes — related
 - [The magnitude of the program's effect on TBR depended on baseline TBR, being larger at higher pre-test values](tbr-group-effect-depends-on-pretest-level.md) — related

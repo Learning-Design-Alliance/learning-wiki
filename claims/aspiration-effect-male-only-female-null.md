@@ -67,5 +67,5 @@ Female stratum of the same sex-stratified ANCOVA in the 98-student cohort: aspir
 - [All medical students significantly improved endoscopic forceps time-trial performance from the first to the second half of two-week dry laboratory training](all-students-improved-forceps-skills-repeated-practice.md) — related
 - [Aspiring surgeons acquired endoscopic forceps skills significantly faster than non-aspiring students during the second half of training despite comparable baseline performance](aspiring-surgeons-faster-skill-acquisition.md) — a broader claim this one bears on
 - [Female trainees report fewer operative cases and less operative experience than male trainees in several surgical specialties](gender-surgical-case-volume-gaps.md) — related
-- [Female surgeons trained longer on simulators while male surgeons had performed more cataract surgeries](gender-differences-simulator-time-versus-surgical-volume.md) — related
+- Female surgeons trained longer on simulators while male surgeons had performed more cataract surgeries — related
 - [Neither sex nor sports activity correlated with improvement in endoscopic forceps skills](no-sex-or-sports-correlation-forceps-improvement.md) — related

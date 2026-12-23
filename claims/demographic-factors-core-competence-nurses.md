@@ -55,7 +55,7 @@ Multivariate linear regression on 392 nurses (F = 71.446, p < 0.001, R2 = 0.711)
 - [Nurses aged 51–60 and those with more than 10 years of experience had significantly better nutritional knowledge than the youngest reference groups in multivariable regression](age-experience-predict-nutrition-knowledge.md) — related
 - [Length of employment, resuscitation experience, and participation in public health emergency drills are significantly associated with emergency response competence](experience-resuscitation-drills-predict-emergency-competence.md) — related
 - [KAP scores vary across demographic and professional characteristics (age, experience, education, employment type, hospital grade, event experience) in unadjusted analyses](kap-demographic-subgroup-variation.md) — related
-- [Core competencies differ by place of birth, reason for choosing nursing, and employment intention, with effect sizes near moderate](competency-differences-birthplace-major-reason-employment-intention.md) — related
+- Core competencies differ by place of birth, reason for choosing nursing, and employment intention, with effect sizes near moderate — related
 - [Hospital administrators report that practice and on-the-job experience, not dedicated study, are the foundations on which their HIT competencies are built](ha-competencies-built-through-practice-experience.md) — related
 - [Position and palliative care-related education or training, along with work experience, autonomous learning capacity and job satisfaction, show significant bivariate differences in core competency](bivariate-differences-position-training-learning-satisfaction.md) — related
 - [Nurses in level III (tertiary) hospitals score higher on NM competence than counterparts in level II hospitals](tertiary-hospital-nurses-higher-nm-competence.md) — related
@@ -70,4 +70,4 @@ Multivariate linear regression on 392 nurses (F = 71.446, p < 0.001, R2 = 0.711)
 - [Healthcare setting, number of units managed and number of direct staff are significantly associated with competence in planning competence development and cooperation](background-variables-associated-planning-competence.md) — related
 - [Nurses' age, hospital level, and perceived EBN knowledge are significant related factors of EBP competency in multiple linear regression](age-hospital-level-ebn-knowledge-regression-factors.md) — related
 - [Self-confidence in learning was significantly higher among nurses with more work experience, while satisfaction did not differ by work experience](self-confidence-higher-more-work-experience-simulation.md) — related
-- [Nurse managers employed in Hospital E reported significantly higher overall leadership competency than those working in Hospital A](hospital-e-higher-competency-than-hospital-a.md) — related
+- Nurse managers employed in Hospital E reported significantly higher overall leadership competency than those working in Hospital A — related

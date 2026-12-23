@@ -46,7 +46,7 @@ The 'Health advocacy' sub-theme of the 60-interview analysis; one director said 
 
 
 ## Related Claims
-- [Program directors' motivation for improving evaluation of CanMEDS roles is accreditation driven](accreditation-driven-evaluation-motivation.md) — related
+- Program directors' motivation for improving evaluation of CanMEDS roles is accreditation driven — related
 - [Program directors need shared tools, point-of-care mobile resources, faculty development and standardization to evaluate intrinsic roles](pd-needs-tools-point-of-care-fd-standardization.md) — related
 - [Program directors report that current evaluation of the intrinsic CanMEDS roles is informal, inconsistent, subjective and lacks structure](pd-informal-inconsistent-intrinsic-role-evaluation.md) — related
 - [Faculty need to learn what the intrinsic roles are and how to teach them before they can be expected to evaluate residents on them](teach-before-evaluate-intrinsic-roles.md) — related

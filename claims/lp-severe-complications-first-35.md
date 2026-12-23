@@ -47,4 +47,4 @@ Retrospective analysis of complication severity across the two halves of the LP 
 ## Related Claims
 - [Complication rates for laparoscopic pyloromyotomy decreased significantly after the first 35 procedures, indicating a learning curve of about 35 operations](lp-pyloromyotomy-learning-curve-35-procedures.md) — a broader claim this one bears on
 - [Complication rates did not differ significantly between pre- and post-training periods](no-significant-complication-change-after-porcine-training.md) — related
-- [Postoperative complication rates did not differ significantly between open (21.5%) and laparoscopic (21.1%) pyloromyotomy](op-lp-complication-rates-no-difference.md) — related
+- Postoperative complication rates did not differ significantly between open (21.5%) and laparoscopic (21.1%) pyloromyotomy — related

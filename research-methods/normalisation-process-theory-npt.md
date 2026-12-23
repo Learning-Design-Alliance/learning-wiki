@@ -33,7 +33,7 @@ The study applies normalisation process theory (NPT) as a theoretical lens for e
 - [The major implementation barriers were located in collective action: high caseloads, competing priorities and financial incentives pushed carer support below measurable service-user targets](../claims/collective-action-barriers-caseloads-priorities.md) [+M]
 - [Staff perception of REACT as research rather than a clinical initiative impeded long-term uptake](../claims/react-perceived-as-research-impeded-uptake.md) [+M]
 - [Lack of feedback from relatives and low forum activity demotivated staff, creating a vicious cycle of declining invitations](../claims/feedback-absence-vicious-cycle-forum.md) [+M]
-- [The ASAP-PD professional development model raised educators' knowledge of ASAP content and reported use of ASAP procedures relative to materials-only classrooms](../claims/asap-pd-improves-educator-knowledge-procedures.md) [+M]
+- [Lead teachers in ASAP-PD professional development classrooms described more knowledge of ASAP content and more use of its procedures in interviews than those in materials-only classrooms](../claims/asap-pd-improves-educator-knowledge-procedures.md) [+M]
 - [ASAP-PD showed no group differences in observed classroom implementation of ASAP focused practice compared with materials-only classrooms](../claims/asap-pd-no-observed-fidelity-difference.md) [~M]
 
 ## Related Research Methods

@@ -47,7 +47,7 @@ Review synthesis; 14 of 22 studies on dropout as predictor examined substance us
 
 
 ## Related Claims
-- [Early cannabis use is a strong predictor of secondary school dropout, with stronger effects when use begins early in life](early-cannabis-use-predicts-secondary-school-dropout.md) — related
+- Early cannabis use is a strong predictor of secondary school dropout, with stronger effects when use begins early in life — related
 - [Disruptive behaviour (externalizing) disorders are strong predictors of high school dropout](externalizing-disorders-predict-high-school-dropout.md) — related
 - [Mood and anxiety disorders are significant but weaker predictors of school dropout than externalizing disorders and substance use](internalizing-disorders-weaker-predictors-of-dropout.md) — related
 - [The association between school achievement and later mental disorder risk is steepest for substance use disorders, with poor achievement linked to over a 4-fold risk](school-achievement-substance-use-steepest-gradient.md) — related

@@ -66,4 +66,4 @@ The complementary side of the same PLS pattern in the mental search phase, descr
 ## Related Claims
 - [Children's spelling test performance declines as the cognitive load of the assessment method increases, with accuracy greatest in multiple-choice, then cloze dictation, then proofreading](assessment-method-cognitive-load-performance-decline.md) — related
 - [Cloze dictation and multiple choice also elicit distinct brain patterns during mental search, with cloze dictation engaging word-monitoring regions and multiple choice engaging recognition and inhibition regions](cloze-versus-multiple-choice-fmri-patterns.md) — related
-- [During the overt spelling phase, all three assessment methods activated a common brain pattern](spelling-phase-common-brain-pattern.md) — related
+- During the overt spelling phase, all three assessment methods activated a common brain pattern — related

@@ -46,8 +46,8 @@ Descriptive survey results for the simulated activity section of the modified sa
 
 ## Related Claims
 - [First-week genetic counseling students report very high overall satisfaction (mean 95.9%) with simulation-based learning with standardized clients](first-week-gc-simulation-high-satisfaction.md) — a broader claim this one bears on
-- [Very high majorities of students rated high-fidelity simulation as enhancing learning, clinical reasoning, decision-making, and value](coffey-hfs-student-ratings.md) — related
+- Very high majorities of students rated high-fidelity simulation as enhancing learning, clinical reasoning, decision-making, and value — related
 - [All responding students agreed that reflecting on and discussing the simulation in the debrief enhanced their learning](debrief-enhanced-learning-unanimous.md) — related
 - [Interns highly accepted the formative OSCE, with 97% agreeing it was valuable and 94% agreeing it should continue](osce-high-acceptance-interns-valuable-continue.md) — related
-- [Most students rate asthma exacerbation simulation-based training as necessary and valuable](students-rate-asthma-sbt-valuable.md) — related
+- Most students rate asthma exacerbation simulation-based training as necessary and valuable — related
 - [Summer Institute participants overwhelmingly value having a trained facilitator for group work](si-participants-value-trained-facilitators.md) — related

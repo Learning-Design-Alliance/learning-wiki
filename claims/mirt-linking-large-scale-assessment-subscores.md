@@ -65,4 +65,4 @@ The preface directs the book's linking and scaling chapters at users of large-sc
 
 
 ## Related Claims
-- [Little of the existing IRT scaling and linking expertise from large-scale educational assessment is applied to scaling psychological and social-emotional survey constructs](scaling-expertise-gap-sel-constructs.md) — related
+- Little of the existing IRT scaling and linking expertise from large-scale educational assessment is applied to scaling psychological and social-emotional survey constructs — related

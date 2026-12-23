@@ -66,5 +66,5 @@ Same simulation, Table 1 discussion. The article attributes the MAD's spread of 
 ## Related Claims
 - [Middle school mathematics curricula in the USA, Germany, and the Netherlands introduce the operations underlying simpler spread measures years before the standard deviation](curricula-sequence-math-operations-before-standard-deviation.md) — related
 - [In the Monte Carlo simulation, statistical quality of the uncertainty measures increases along with mathematical complexity](uncertainty-quality-increases-with-complexity.md) — a broader claim this one bears on
-- [The middle 50% measure shows sharp kinks at subsample sizes that are multiples of four and converges towards the MAD for higher N](middle50-kinks-converges-mad.md) — related
+- The middle 50% measure shows sharp kinks at subsample sizes that are multiples of four and converges towards the MAD for higher N — related
 - [The min-max uncertainty measure is highly susceptible to outliers and its deviation grows quickly for larger subsample sizes](minmax-uncertainty-outlier-susceptible.md) — related

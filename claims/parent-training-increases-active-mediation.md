@@ -65,4 +65,4 @@ Simple effects analyses from the same repeated measures ANOVA, from the Results 
 
 ## Related Claims
 - [Active mediation scores in the trained group continued rising from posttest to follow-up, a pattern the authors call a sleeper effect](parent-training-sleeper-effect.md) — related
-- [Generalization of the training effect is limited by self-selected, mostly-mother, urban samples](parent-training-generalizability-limits.md) — related
+- Generalization of the training effect is limited by self-selected, mostly-mother, urban samples — related

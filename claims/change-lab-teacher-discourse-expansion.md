@@ -68,4 +68,3 @@ Ta sama analiza Change Laboratory: wczesne wypowiedzi nauczycielskie obejmowały
 - [Transformacja obiektu w ekspansywnym uczeniu się przebiega przez punkty zwrotne dyskursywne i rozwija się na dwóch poziomach](karkkainen-object-turning-points-teachers.md) — related
 - [Wprowadzenie nowego narzędzia może pełnić podwójną funkcję w sąsiadujących cyklach ekspansywnych](dual-function-tool-across-cycles.md)
 - [W analizie sądu okręgowego ekspansywne uczenie się przebiegało małymi stopniowymi krokami poprzez zwiastuny reform w strefie najbliższego rozwoju](haavisto-court-zpd-reform-harbingers.md)
-- [Rozbudowane cykle ekspansywne składają się z miniaturowych cykli innowacyjnego uczenia się, które są potencjalnie, ale nie automatycznie, ekspansywne](miniature-cycles-potentially-expansive.md)

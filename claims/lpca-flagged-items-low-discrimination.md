@@ -67,5 +67,5 @@ IRT item characteristic curve inspection of flagged items 18 and 28 (Figure 6). 
 ## Related Claims
 - [The LPCA measures a broad range of student ability but shows low reliability under both CTT and IRT](lpca-broad-ability-range-low-reliability.md) — related
 - [CTT and IRT item difficulty and discrimination indices do not differ significantly for the LPCA](ctt-irt-item-parameters-no-significant-difference.md) — related
-- [The 2-PL model is the best-fitting IRT model for the LPCA dataset](2pl-best-fit-lpcb-irt-model.md) — related
+- The 2-PL model is the best-fitting IRT model for the LPCA dataset — related
 - [Item analysis classified 18 of the initial 23 items (78%) as having acceptable difficulty and good discrimination](hnus-biopsy-mcq-item-difficulty-discrimination-classification.md) — related

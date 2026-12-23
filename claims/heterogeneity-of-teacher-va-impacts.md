@@ -45,4 +45,4 @@ Heterogeneity analysis (Section V) of the linked district-tax sample comparing V
 
 
 ## Related Claims
-- [A 1 SD increase in teacher VA in a single grade raises annual earnings at age 28 by 1.3%](teacher-va-raises-earnings-1-3-percent.md) — related
+- A 1 SD increase in teacher VA in a single grade raises annual earnings at age 28 by 1.3% — related

@@ -46,6 +46,6 @@ In the same repeated measures mixed-model analysis of 180 participants, Question
 
 ## Related Claims
 - [Pre-service teachers' answer scores on cyberbullying identification, typology, confrontation and prevention questions increase significantly across the seven phases of a Collective Learning session](collective-learning-cyberbullying-score-increase.md) — related
-- [Omnibus tests found significant group, phase and group-by-phase effects on questions 1 and 2, and predominantly group effects on questions 3 and 4](omnibus-group-phase-effects-hate-speech-scores.md) — reports the opposite
+- Omnibus tests found significant group, phase and group-by-phase effects on questions 1 and 2, and predominantly group effects on questions 3 and 4 — reports the opposite
 - [Mean answer scores in the large group rose continually across the interaction phases, especially from phase 4 onward, but stagnated on question 3](large-group-mean-scores-rose-phases.md) — related
 - [The small groups did not improve on questions 1 and 4, G2 declined on questions 2 and 3, and G3 improved only on question 2](small-groups-no-improvement-hate-speech-scores.md) — related

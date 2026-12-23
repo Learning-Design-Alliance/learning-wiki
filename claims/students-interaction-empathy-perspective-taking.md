@@ -61,7 +61,7 @@ Study 2 thematic analysis of twelve student interviews produced Global Theme 1 f
 - [Social engagement in gateway math courses builds confidence and deepens understanding, dependent on faculty fostering a supportive learning environment](social-engagement-builds-confidence-gateway-math.md) — related
 - [Students in a GAI-assisted DST class reported higher scores than a traditional-methods class on all five self-reported CPS sub-dimensions](gai-assisted-dst-improves-cps-subdimensions.md) — related
 - [Participants reported improved communication skills and faculty modeling of positive interpersonal interaction](prison-college-communication-skills-modeling.md) — related
-- [Successful aging comprises six features and creative activity contributes to it](successful-aging-six-features-creative-activity.md) — related
+- Successful aging comprises six features and creative activity contributes to it — related
 - [ACTA study of global leaders identified expertise components including reading people closely, bridging cross-cultural communication, and perspective taking](acta-global-leadership-expertise-components.md) — related
 - [Children exhibited creative and communicative ways of thinking and working in collaborative tasks](preschoolers-creative-communicative-collaborative-tasks.md) — related
 - [Evaluations of parent education initiatives using experiential methods found positive results for parents](parent-education-experiential-evaluations-positive.md) — related
@@ -99,7 +99,7 @@ Study 2 thematic analysis of twelve student interviews produced Global Theme 1 f
 - [Physiotherapy students report that group-based work during a simulation-based placement enhanced teamwork skills that transferred to subsequent practice placements](sbl-group-work-teamwork-transfer.md) — related
 - [The authors attribute the training benefit to experiential role-taking that builds empathy and patient-perspective thinking](role-reversal-empathy-mechanism-claim.md) — a narrower finding that bears on this claim
 - [Clinicians across surgery, oncology, and nursing perceive empathising with patients as a core priority of clinical communication teaching](hk-clinicians-empathy-priority.md) — related
-- [Content analysis of post-program interviews yielded six categories of dementia supporters' thoughts and learning, including changed images of people with dementia and possible community support](six-interview-categories-supporter-learning.md) — related
+- Content analysis of post-program interviews yielded six categories of dementia supporters' thoughts and learning, including changed images of people with dementia and possible community support — related
 - [Students reported the empathy project improved their understanding of empathy and empathic communication skills](pbl-empathy-student-reflections.md) — a narrower finding that bears on this claim
 - [Self-directed learners benefited most from the experiential training, and learners managed competing clinical and research priorities](self-directed-learning-and-competing-priorities.md) — related
 - [Home-based online group rehabilitation provides an environment for learning from professionals and peers and forms a supportive social group among participants](online-group-peer-learning-social-copd.md) — related

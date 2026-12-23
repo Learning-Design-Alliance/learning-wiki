@@ -47,7 +47,7 @@ Authors' analyses of grade-level universal screening data collected annually fro
 
 ## Related Claims
 - [Data-based decision making is the least-met full-implementation criterion while universal screening is the most-met](kansas-mtss-data-decision-making-least-met-criterion.md) — related
-- [Nearly half of Kansas public schools and two-thirds of districts have participated in formal MTSS training](kansas-mtss-half-schools-trained.md) — related
+- Nearly half of Kansas public schools and two-thirds of districts have participated in formal MTSS training — related
 - [Kansas schools are progressing from exploration to more advanced MTSS implementation stages over time](kansas-mtss-implementation-stages-advancing.md) — related
 - [Universal screening data from a small sample of full-implementation schools show fall-to-spring benchmark gains in reading and most math grades, largest in kindergarten, but behavior data show losses and the data are inconclusive](kansas-mtss-screening-gains-small-sample-inconclusive.md) — possibly the same claim (merge candidate)
 - [Mean foundational-skills scores rise from fall to spring with the largest gains in kindergarten and grade 1, and growth flattens by grades 2-3](spanish-foundational-skills-fall-to-spring-gain-pattern.md) — related

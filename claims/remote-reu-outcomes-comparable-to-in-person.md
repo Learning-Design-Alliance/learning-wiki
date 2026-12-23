@@ -47,6 +47,6 @@ Discussion-section synthesis (Table II) comparing this study's remote REU findin
 ## Related Claims
 - [Remote REU mentees reported the experience was highly beneficial and the remote format did not open a gap between their objectives and outcomes](remote-reu-mentees-reported-highly-beneficial-outcomes.md) — a narrower finding that bears on this claim
 - [Remote REU mentees reported growth in psychosocial attributes including sense of belonging, self-efficacy, and physics identity](remote-reu-psychosocial-growth.md) — a narrower finding that bears on this claim
-- [Almost every remote REU mentee described achieving their goals and most intended to apply to graduate programs](remote-reu-goal-attainment-graduate-school-intentions.md) — a narrower finding that bears on this claim
+- Almost every remote REU mentee described achieving their goals and most intended to apply to graduate programs — a narrower finding that bears on this claim
 - [A cited longitudinal study found astronomy REU participation had relatively little impact on women's pursuit of astronomy, attributed to prior mentor relationships](reu-limited-long-term-impact-slater-2010.md) — related
 - [REU attendees report exposure to academia beyond their home institution as a benefit, including demystifying graduate school](reu-exposure-to-academia-demystifying.md) — related

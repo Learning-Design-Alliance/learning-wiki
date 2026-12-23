@@ -47,11 +47,11 @@ Pearson Product Moment correlations among argumentation skill, grade, gender, et
 ## Related Claims
 - [Inquiry-based instruction produces higher argumentation skills than the subject matter approach in secondary agriscience students](inquiry-based-instruction-higher-argumentation-skills-agriscience.md) — related
 - [Demographic and experience-related learner factors show no or only weak relationships with SRL strategies in continuing education](srl-strategies-ce-learner-factors-null-weak.md) — related
-- [Background variables: gender, school socio-economic status, and prior acquaintance with students showed no significant differences in experiences, while number of children and seniority correlated positively with positive and negatively with negative experiences.](teacher-background-null-and-correlational-predictors-online-experiences.md) — related
+- Background variables: gender, school socio-economic status, and prior acquaintance with students showed no significant differences in experiences, while number of children and seniority correlated positively with positive and negatively with negative experiences. — related
 - [Exploratory subgroup and correlation analyses show mostly no significant differences in benefit or experience scores by child and family characteristics](aac-perceptions-null-subgroup-associations.md) — related
 - [Gender is associated with small differences in GenAI use, literacy, and monitoring, while educational level shows no significant differences](gender-small-differences-genai-use.md) — related
 - [Demographic variables showed negligible relationships with content knowledge posttests and teaching method](demographics-negligible-relationship-achievement-treatment.md) — related
-- [Demographic variables showed low to negligible relationships with content knowledge and argumentation skill](demographics-low-negligible-relationships-cde-outcomes.md) — related
+- Demographic variables showed low to negligible relationships with content knowledge and argumentation skill — related
 - [No significant correlation between demographic variables and clinical skills scores](no-demographic-correlation-clinical-skills.md) — related
-- [Comfort with computers, perception of prior online experiences, and number of prior experiences were all negligibly and non-significantly correlated](comfort-experience-count-correlations-null.md) — related
+- Comfort with computers, perception of prior online experiences, and number of prior experiences were all negligibly and non-significantly correlated — related
 - [Instructor demographics (teaching experience, gender, age) show mostly weak associations with student descriptor ratings, the strongest being a moderate positive correlation between teaching experience and initial enthusiasm ratings](weak-demographic-rating-associations.md) — related

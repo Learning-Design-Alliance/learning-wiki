@@ -47,6 +47,6 @@ Longitudinal fMRI study of 18 children scanned yearly with a text-based recalibr
 
 ## Related Claims
 - [Left STG developmental activation change interacts with baseline age: younger children peak at session 2, older children show more activation at session 3](stg-activation-age-interaction.md) — related
-- [Cortical activation changes were not linked to reading fluency or phoneme perception, and pre-CG showed no significant covariate interactions](no-links-reading-phonology-precg.md) — related
-- [Lateral inferior pre-CG activation differed significantly between sessions 1 and 2, with other pairwise differences only at uncorrected levels](precg-session1-2-difference.md) — a narrower finding that bears on this claim
+- Cortical activation changes were not linked to reading fluency or phoneme perception, and pre-CG showed no significant covariate interactions — related
+- Lateral inferior pre-CG activation differed significantly between sessions 1 and 2, with other pairwise differences only at uncorrected levels — a narrower finding that bears on this claim
 - [Children showing stronger behavioural recalibration effects show more left STG activation in session 2 than session 3, regardless of age](stg-recalibration-strength-interaction.md) — a narrower finding that bears on this claim

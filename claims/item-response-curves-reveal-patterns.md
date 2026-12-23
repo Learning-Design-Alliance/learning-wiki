@@ -47,7 +47,7 @@ Item Response Curves for three PIQL v2.2 items (Fig. 3) show fraction choosing e
 
 ## Related Claims
 - [A four-level scoring scheme for multiple-choice/multiple-response items reveals response nuance that dichotomous scoring hides](four-level-mcmr-scoring-reveals-nuance.md) — a broader claim this one bears on
-- [The ranking of incorrect FCI answer choices comes from item response curves relating answer choice selection to total score as a proxy for understanding](irc-ranking-of-incorrect-answers.md) — related
+- The ranking of incorrect FCI answer choices comes from item response curves relating answer choice selection to total score as a proxy for understanding — related
 - [Dichotomously scored PIQL results indicate only a very modest improvement in students' quantitative reasoning from introductory physics instruction](piql-dichotomous-scoring-modest-improvement.md) — related
 - [Four-level MCMR scoring reveals that at least 60% of students provide at least one correct response to each MCMR item, often coupled with an incorrect response](mcmr-four-level-scoring-nuance.md) — related
 - [Quantitative IRC dot product comparison reveals differences (e.g., item 21, item 38) that qualitative visual comparison missed, revising which items IDW highlighted](dot-product-reveals-non-salient-irc-differences.md) — related
@@ -55,6 +55,6 @@ Item Response Curves for three PIQL v2.2 items (Fig. 3) show fraction choosing e
 - [After implementation, students still selected the incorrect-popular model and the distractor on questions 2–5 in percentages above 30% and 15% respectively, reflecting weak algebraic and physical prerequisites](residual-incorrect-model-distractor-selection-postest.md) — related
 - [Couplet scoring differentiates among distractor responses on a multiple-choice item, whereas dichotomous scoring gives all distractors the same score](couplet-scoring-differentiates-fci-item18-distractors.md) — related
 - [High co-construction items had a mix of incorrect answers with no dominant distractor and included complex multistep questions](qm-high-co-construction-item-features.md) — related
-- [Item difficulty varied substantially across the questionnaire, from p = 0.02 to p ≈ 0.89](inpress-item-difficulty-variability.md) — related
+- Item difficulty varied substantially across the questionnaire, from p = 0.02 to p ≈ 0.89 — related
 - [IRC analysis classified FCI items 4, 9 and 21 as inefficient for Ugandan students, while item 1 was effective](irc-analysis-inefficient-fci-items-4-9-21.md) — related
 - [Multiple category scoring is substantially more precise than dichotomous scoring for subjects of less than median ability, and about equally precise above the median](multiple-scoring-more-precise-below-median-ability.md) — related

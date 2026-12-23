@@ -52,7 +52,7 @@ Six-month follow-up survey on a 1-to-5 Likert scale completed by participants in
 - [Most students find navigation within the VR anatomy environment easy or very easy](vr-anatomy-navigation-rated-easy.md) — related
 - [Students accepted the virtual learning module, with psychological safety the most strongly endorsed benefit over other teaching methods](utaut2-acceptance-psychological-safety.md) — related
 - [Users of Visual Clot report high acceptance: feeling better prepared, easy to learn, and willingness to use it clinically](visual-clot-high-user-acceptance-ratings.md) — related
-- [Users predominantly accepted the VI positively, with 79% reporting enhanced knowledge and themes of entertaining, engaging, and fun, though some reported technical loading issues](vi-user-acceptance-positive-with-technical-issues.md) — related
+- Users predominantly accepted the VI positively, with 79% reporting enhanced knowledge and themes of entertaining, engaging, and fun, though some reported technical loading issues — related
 - [Administrator-role researchers rate WriteSim TCExam fast, easy to learn, use and navigate](admin-survey-rates-writesim-usable-for-trainers.md) — related
 - [Students perceive the Energy Skate Park simulator as easy to use](energy-skate-park-high-perceived-usability.md) — related
 - [Positive outcome rates with specifically developed apps are similar to those of prior general m-learning surveys](specific-apps-results-similar-to-general-surveys.md) — related
@@ -60,5 +60,5 @@ Six-month follow-up survey on a 1-to-5 Likert scale completed by participants in
 - [First-year medical students accept app-based anonymous peer assessment in PBL, with over two-thirds agreeing to implementation and finding the app easy to use](peera-student-acceptance-pbl.md) — related
 - [Residents most valued repeatable practice convenience (82.9%) and targeted feedback (71.4%), while insufficient emotional realism was the most cited limitation (60.0%)](qualitative-themes-vsp-acceptability.md) — related
 - [PEMT showed high user acceptance in clinical deployments, with 95% of users finding the program easy to use](pemt-high-user-acceptance-clinical-deployments.md) — related
-- [Graduate students reported positive user experience and usability of VR for OSH learning, with most adapting quickly](positive-ux-usability-vr-graduate-students.md) — related
+- Graduate students reported positive user experience and usability of VR for OSH learning, with most adapting quickly — related
 - [First-time low-cost VR users report predominantly positive initial impressions alongside technical challenges and physiological problems](first-time-low-cost-vr-mixed-initial-impressions.md) — related

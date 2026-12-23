@@ -46,6 +46,6 @@ Observation from the Danish Deliberative Poll quasi-experiment: the article repo
 
 
 ## Related Claims
-- [The authors argue deliberative democracy theory needs elaboration to reflect real-life politics](deliberative-democracy-theory-needs-real-life-elaboration.md) — a broader claim this one bears on
+- The authors argue deliberative democracy theory needs elaboration to reflect real-life politics — a broader claim this one bears on
 - [Mutual understanding on the euro prevailed among participants in the Danish Deliberative Poll](deliberative-poll-mutual-understanding.md) — related
 - [Deliberation in the Danish Deliberative Poll produced considerable opinion change, increased knowledge and improved ability to form reasoned opinions among participants](deliberative-poll-opinion-change-knowledge-reasoned-opinions.md) — related

@@ -46,5 +46,5 @@ Coding of the same 16 homework solutions for explicit treatment of ω as real or
 
 
 ## Related Claims
-- [Among 16 graduate students solving a plasma physics homework problem, obtaining the compact form of the dielectric function perfectly correlated with correctly solving for its roots](compact-form-dielectric-perfect-correlation-correct-roots.md) — related
+- Among 16 graduate students solving a plasma physics homework problem, obtaining the compact form of the dielectric function perfectly correlated with correctly solving for its roots — related
 - [Students with only the expanded form of the dielectric function erred by treating its first and second terms as the real and imaginary parts and equating them individually to zero](expanded-form-terms-treated-as-real-imaginary-parts.md) — a broader claim this one bears on

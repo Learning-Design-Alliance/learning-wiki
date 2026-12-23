@@ -45,4 +45,4 @@ Phase 1 survey of occupational therapists with entry-to-practice master's degree
 
 
 ## Related Claims
-- [Nearly 90% of participants reported sharing their program knowledge with others through formal training, workshops, or informal mentoring and case discussions](therapy-intensive-knowledge-dissemination.md) — related
+- Nearly 90% of participants reported sharing their program knowledge with others through formal training, workshops, or informal mentoring and case discussions — related

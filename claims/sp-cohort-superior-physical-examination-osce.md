@@ -64,7 +64,7 @@ Authors' interpretive explanation (Discussion) for the unexpected procedural-ski
 
 
 ## Related Claims
-- [Baseline admission characteristics were equivalent between cohorts except UMAT scores, which were lower in the SP cohort](cohort-baseline-equivalence-except-umat.md) — related
+- Baseline admission characteristics were equivalent between cohorts except UMAT scores, which were lower in the SP cohort — related
 - [The SP-trained cohort outperformed the roleplay cohort in the clinical communication (history-taking) OSCE domain](sp-cohort-superior-clinical-communication-osce.md) — related
 - [The SP-trained cohort outperformed the roleplay cohort in the generic communication skills OSCE domain](sp-cohort-superior-generic-communication-osce.md) — related
 - [Volunteer simulated patient communication skills training produced higher total OSCE scores than student roleplay training among second-year medical students](volunteer-sp-cst-higher-osce-total-than-roleplay.md) — related

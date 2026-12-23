@@ -46,4 +46,4 @@ Analysis of the Physics I study, in which a domain expert classified each term o
 
 ## Related Claims
 - [FTE term entry rate decreases over the task while short times persist throughout](fte-entry-rate-decreases-clusters-persist.md) — related
-- [FTE thinking-time logarithms are approximately normally distributed with a leading spike and slight right skew](fte-thinking-times-lognormal-with-spike.md) — related
+- FTE thinking-time logarithms are approximately normally distributed with a leading spike and slight right skew — related

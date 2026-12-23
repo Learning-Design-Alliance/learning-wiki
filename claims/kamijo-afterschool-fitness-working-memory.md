@@ -57,7 +57,7 @@ Nine-month daily afterschool physical activity program study by Kamijo et al. in
 - [Physical activity is positively correlated with children's working memory, and integrated exercise with gestures yields the best preschool foreign-language vocabulary learning](physical-activity-working-memory-vocabulary.md) — related
 - [The integrated program was associated with greater improvement in cardiorespiratory fitness and a reduction in resting heart rate, with no substantial change in body mass index](breakfast-morning-sport-improves-cardiorespiratory-fitness.md) — related
 - [Sex, body mass index, muscle strength, cardiorespiratory function, inhibition, working memory, and shifting are key factors collaboratively influencing primary school students' academic achievement, with shifting rated most important by most algorithms](ef-fitness-demographics-key-factors-academic-achievement.md) — related
-- [Cardiorespiratory fitness is associated with working memory and cognitive flexibility but not inhibition in children](crf-associated-wm-cf-not-inhibition.md) — related
+- Cardiorespiratory fitness is associated with working memory and cognitive flexibility but not inhibition in children — related
 - [A 15-week gamification-based physical activity program improves college students' cardiorespiratory fitness more than traditional lectures](gamification-program-improves-crf-college-students.md) — related
 - [A 9-month classroom-based physical activity intervention did not affect executive functions, aerobic fitness, or body mass index in 7-year-olds](active-math-no-effect-secondary-outcomes.md) — reports the opposite
 - [The A + PAAC trial will test cognitive function, cardiovascular fitness, daily physical activity, BMI and attention-to-task as potential mediators of any achievement effect](a-paac-mediator-measures.md) — related
@@ -67,4 +67,4 @@ Nine-month daily afterschool physical activity program study by Kamijo et al. in
 - [The physical activity intervention improves overall Sternberg task response accuracy in preadolescent children, with no such change in the waitlist group](pa-intervention-improves-sternberg-accuracy.md) — related
 - [A 9-month afterschool physical activity intervention significantly increases cardiorespiratory fitness (VO2max) in preadolescent children relative to a waitlist control](pa-intervention-increases-vo2max-preadolescents.md) — related
 - [The program group showed greater baseline-adjusted improvements than controls in response inhibition, reaction time, planning/problem-solving, and working-memory outcomes](11-for-health-executive-function-gains.md) — related
-- [Physical fitness correlates positively with working memory, while motor cognition shows a negative association with it](pf-positive-mc-negative-wm-correlations.md) — related
+- Physical fitness correlates positively with working memory, while motor cognition shows a negative association with it — related

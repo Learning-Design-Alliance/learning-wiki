@@ -24,6 +24,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · no dated study recorded · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Dai 2027: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` The group effect on design self-efficacy remained significant after covariate adjustment, with AIFF students 0.58 points above TLC peers on the nine-point scale (d = 0.60). [→ Dai 2027](#dai-2027)

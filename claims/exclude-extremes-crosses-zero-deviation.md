@@ -46,5 +46,5 @@ Monte Carlo simulation results (Figure 3). The article explains that for N = 8 a
 
 ## Related Claims
 - [In the Monte Carlo simulation, statistical quality of the uncertainty measures increases along with mathematical complexity](uncertainty-quality-increases-with-complexity.md) — a broader claim this one bears on
-- [The middle 50% measure shows sharp kinks at subsample sizes that are multiples of four and converges towards the MAD for higher N](middle50-kinks-converges-mad.md) — related
+- The middle 50% measure shows sharp kinks at subsample sizes that are multiples of four and converges towards the MAD for higher N — related
 - [The min-max uncertainty measure is highly susceptible to outliers and its deviation grows quickly for larger subsample sizes](minmax-uncertainty-outlier-susceptible.md) — related

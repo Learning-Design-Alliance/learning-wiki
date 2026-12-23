@@ -47,5 +47,5 @@ Stepwise multiple regression for GPA in 59 women. Table 3 reports non-verbal int
 ## Related Claims
 - [Across all low-performing students, GPA shows low but significant positive correlations with non-verbal intelligence, preparatory GPA, admission exam test, having a romantic partner and number of diseases](gpa-bivariate-correlates-low-performers.md) — related
 - [In university students with low academic performance, GPA is significantly correlated with non-verbal intelligence in women (r = 0.535) but not in men (r = 0.163)](gpa-nonverbal-intelligence-sex-difference-low-performers.md) — related
-- [Non-verbal intelligence is positively associated with somatization and number of diseases in women with low academic performance](nonverbal-intelligence-somatization-women.md) — related
+- Non-verbal intelligence is positively associated with somatization and number of diseases in women with low academic performance — related
 - [In men with low academic performance, GPA is multivariately associated with admission exam test, self-motivation, neuroticism and having a romantic partner positively, and with having children and weekly physical activity hours negatively](men-gpa-multivariate-model-low-performers.md) — related

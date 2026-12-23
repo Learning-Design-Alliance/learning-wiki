@@ -47,7 +47,7 @@ Secondary analysis of combined FMCE response sets from four colleges and PhysPor
 
 
 ## Related Claims
-- [About 1% of the bootstrap analyses produce anomalous ak parameters about 2–5 units larger, but the authors exclude them and use the main 104,597 analyses](anomalous-irt-parameter-distributions.md) — related
+- About 1% of the bootstrap analyses produce anomalous ak parameters about 2–5 units larger, but the authors exclude them and use the main 104,597 analyses — related
 - [On FMCE question 19, the best incorrect answer is a constant positive force graph, and claiming zero force is needed to speed up an object ranks better than choosing a changing-force graph](fmce-q19-incorrect-response-ranking.md) — related
 - [Hedges' g thresholds classify ak parameter comparisons: g < 0.5 means responses are equally correct, g ≥ 1.3 means they represent different levels of understanding, and values between are inconclusive](hedges-g-thresholds-ak-comparisons.md) — related
 - [Students with above-average latent understanding (theta > 0) are more likely to choose both the correct response and the highest-ranked incorrect response on FMCE questions 14, 18, and 19](high-theta-students-choose-better-incorrect-responses.md) — related

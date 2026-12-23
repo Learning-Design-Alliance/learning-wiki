@@ -47,4 +47,4 @@ Discussion-section methodological critique by the review authors. The review sta
 ## Related Claims
 - [Long-term stability of aggregated state emotions does not significantly differ from that of self-reported trait emotions over one- and two-year spans](aggregated-states-traits-similar-long-term-stability.md) — related
 - [No reviewed game study measured behavioural change or patient/health-care outcomes; most measured knowledge and skills](no-behaviour-or-patient-outcomes-game-studies.md) — related
-- [Attitude and satisfaction outcomes were mostly measured by item-by-item survey comparisons and showed generally positive but mixed results](vp-attitudes-satisfaction-mixed.md) — related
+- Attitude and satisfaction outcomes were mostly measured by item-by-item survey comparisons and showed generally positive but mixed results — related

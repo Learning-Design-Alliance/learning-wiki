@@ -67,4 +67,4 @@ Item-level ChEHK-Q results for the Spanish sample showing that not all knowledge
 - [Nursing students' attitudes, knowledge, and skills regarding children's environmental health rose from pre-test to post-test after the e-NurSus Children intervention, in one uncontrolled pre-post study](enursus-children-improves-attitudes-knowledge-skills.md) — a broader claim this one bears on
 - [Non-pharmacological treatments in childhood show lesser efficacy than ADHD drugs on core symptoms; only free fatty acid supplementation and exclusion of artificial food colour reached significance, with relatively small effects](non-pharmacological-adhd-treatment-smaller-childhood-effects.md) — related
 - [Food-model lessons improve knowledge of the recommended maximum added sugar most strongly, with 80% of the intervention group answering correctly versus 10% of controls](food-models-max-added-sugar-knowledge-gain.md) — related
-- [Skills improved more in Spain while knowledge improved most in the United Kingdom](enursus-skill-gains-spain-knowledge-uk.md) — related
+- Skills improved more in Spain while knowledge improved most in the United Kingdom — related

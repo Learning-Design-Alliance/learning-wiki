@@ -46,7 +46,7 @@ Single-arm pre-post study of 17 primary care clinicians (8 physiotherapists, 9 A
 
 ## Related Claims
 - [A 3-day Ebola training workshop significantly increased health professionals' knowledge and confidence in caring for EVD patients](ebola-training-workshop-increased-knowledge-confidence.md) — related
-- [Private practice clinicians report high willingness to pay for PR training when linked to funding rebates](pp-clinicians-willing-to-pay-pr-training-rebate.md) — related
+- Private practice clinicians report high willingness to pay for PR training when linked to funding rebates — related
 - [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — related
 - [Self-rated knowledge, skills, and confidence improved across all domains and were sustained at 3 months](pr-training-self-rated-gains-sustained-3-months.md) — related
 - [Spirometry was the lowest-rated domain at baseline and remained lowest post-training; self-rated knowledge, skills, and confidence rose from baseline to post-training in one single-group pre-post study](spirometry-lowest-rated-domain-pr-training.md) — related

@@ -66,10 +66,10 @@ Grade-level analysis shown in Figure 4 of CALPADS program data. The report descr
 
 ## Related Claims
 - [Boys are disproportionately represented among students designated as LTEL7 in California (56% vs. 51% of other ever-ELs)](boys-disproportionately-represented-ltel7-california.md) — related
-- [The number of students classified as LTEL in California dropped from almost 380,000 (18% of ever-ELs) in 2021–22 to just over 226,500 (about 11%) in 2022–23](ltel-count-declining-post-pandemic.md) — related
+- The number of students classified as LTEL in California dropped from almost 380,000 (18% of ever-ELs) in 2021–22 to just over 226,500 (about 11%) in 2022–23 — related
 - [Students designated as LTEL7 in California overwhelmingly began schooling at the lowest English proficiency levels (64% at Beginning vs. 40% of other ever-ELs)](ltel7-began-lowest-english-proficiency.md) — related
 - [Most LTEL7 students in middle grades began California schooling in kindergarten, but by high school most entered after kindergarten](ltel7-kindergarten-start-declines-by-grade.md) — related
 - [More than half of LTEL7 students were in their 7th, 8th, or 9th year of being classified as EL, and more than 20,000 had been classified for 12 or more years](ltel7-years-classified-distribution.md) — related
-- [Rural and less populous California counties have higher proportions of ever-EL students designated as LTEL7, despite lower absolute numbers](rural-counties-higher-ltel7-proportions.md) — related
-- [Socioeconomic disadvantage is more prevalent among California students designated as LTEL7 (89%) than other ever-ELs (80%)](ses-disadvantage-more-prevalent-ltel7.md) — related
-- [Special education identification is disproportionate for English learner and socioeconomically disadvantaged students in California](disproportionate-identification-english-learners-socioeconomically-disadvantaged.md) — related
+- Rural and less populous California counties have higher proportions of ever-EL students designated as LTEL7, despite lower absolute numbers — related
+- Socioeconomic disadvantage is more prevalent among California students designated as LTEL7 (89%) than other ever-ELs (80%) — related
+- Special education identification is disproportionate for English learner and socioeconomically disadvantaged students in California — related

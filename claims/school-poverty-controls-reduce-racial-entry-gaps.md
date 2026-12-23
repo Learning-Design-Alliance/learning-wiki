@@ -49,8 +49,8 @@ Gap models re-estimated with school-poverty indicators (mid- and high-poverty FR
 - [Race and Ethnicity](../learner-variables/race-and-ethnicity.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [Kindergarten-entry math and reading scores were mostly flat 2010-2014 then slightly declined by 2017, with median math down about 0.24 SD and reading down 0.14 SD](kindergarten-entry-scores-declined-2010-2017.md) — related
-- [Black-White and Hispanic-White achievement gaps at kindergarten entry narrowed significantly between 2010 and 2017 in both math and reading](racial-ethnic-entry-gaps-narrowed-2010-2017.md) — related
+- Kindergarten-entry math and reading scores were mostly flat 2010-2014 then slightly declined by 2017, with median math down about 0.24 SD and reading down 0.14 SD — related
+- Black-White and Hispanic-White achievement gaps at kindergarten entry narrowed significantly between 2010 and 2017 in both math and reading — related
 - [Achievement declines from 2019 to 2022 were smaller for Asian American and White first and second graders than for Hispanic, Black, and AIAN students](early-elementary-covid-losses-racial-ethnic-disparities.md) — related
 - Poor White students consistently outperformed poor Black and poor Hispanic students in achievement, with gaps widening around ages 7-8 — related
 - [Schools play less of a role in widening racial/ethnic achievement gaps than children's prekindergarten environments](schools-less-role-than-prekindergarten-environments.md) — related
@@ -69,6 +69,6 @@ Gap models re-estimated with school-poverty indicators (mid- and high-poverty FR
 - [Ethnic, gender and socio-environmental group differences in higher education assessment are pervasive but small in practical terms](he-assessment-group-differences-pervasive-but-small.md) — related
 - [Achievement gaps (gender, racial, class year, math background) were smaller at the end of the course than before it, based on a pre-test/post-test comparison within the course](course-tended-to-reduce-achievement-gaps.md) — related
 - [Mean racial group differences on cognitive tests, roughly 1.0 SD for African-Americans and 0.70 SD for Hispanics, explain minority underrepresentation in medical education](cognitive-test-group-differences-explain-underrepresentation.md) — related
-- [A deep learning model predicted the White-Black racial achievement gap with moderate fit (R2 0.574), and higher student achievement scores were associated with a larger achievement gap](georgia-racial-achievement-gap-model-findings.md) — related
+- A deep learning model predicted the White-Black racial achievement gap with moderate fit (R2 0.574), and higher student achievement scores were associated with a larger achievement gap — related
 - [Controlling for SES or SAT scores largely eliminated ethnic disparities in physics learning gains](controlling-ses-sat-eliminates-ethnic-learning-gaps.md) — related
 - [Teaching practices validating students' cultural backgrounds moderated the racial gap in Math, eliminating it in high-implementation classrooms but not in other subjects](cultural-background-practices-moderate-math-racial-gap.md) — related

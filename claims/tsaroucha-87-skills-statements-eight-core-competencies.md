@@ -45,4 +45,4 @@ The review reports, in its Table 2 characteristics summary, that Tsaroucha et al
 
 
 ## Related Claims
-- [Qualitative findings across four studies describe improved leadership knowledge, skills, beliefs, attitudes, and stakeholder engagement](qualitative-improvements-leadership-competencies.md) — related
+- Qualitative findings across four studies describe improved leadership knowledge, skills, beliefs, attitudes, and stakeholder engagement — related

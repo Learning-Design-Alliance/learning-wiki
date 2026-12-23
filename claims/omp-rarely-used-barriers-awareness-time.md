@@ -49,4 +49,4 @@ Two questionnaire surveys of teachers (York economists, n = 27, 71.1 percent res
 ## Related Claims
 - [An anonymous, unchanging one-minute paper shows a sizeable decline in completion over the first few consecutive lectures](anonymous-omp-response-rates-decline-with-overuse.md) — related
 - [Grading one-minute papers is associated with worse subsequent test performance, so non-grading is recommended](grading-omp-worsens-performance.md) — related
-- [Students generally perceive the one-minute paper favourably in both small-group and lecture settings](students-perceive-omp-favourably.md) — related
+- Students generally perceive the one-minute paper favourably in both small-group and lecture settings — related

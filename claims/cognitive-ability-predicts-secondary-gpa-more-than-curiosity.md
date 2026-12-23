@@ -73,7 +73,7 @@ Bivariate correlations with self-reported, degree-corrected secondary GPA (N = 4
 - [Epistemic behavior relates to curiosity but not to cognitive ability](epistemic-behavior-relates-curiosity-not-cognitive-ability.md) — related
 - [Exploratory: leisure epistemic behavior mediates the relation of cognitive ability with tertiary academic performance, with a very small effect](leisure-epistemic-behavior-exploratory-mediation-tertiary.md)
 - Work-avoidant orientation correlates negatively with GPA in the project-based course — related
-- [Multiple student survey measures negatively predicted GPA; significant negative associations were otherwise rare](student-survey-measures-negative-gpa-prediction.md) — related
+- Multiple student survey measures negatively predicted GPA; significant negative associations were otherwise rare — related
 - [Domain-general cognitive skills correlate positively with vibe-coding performance, CS achievement, and writing skills](cognitive-skills-correlate-with-vibe-coding-and-predictors.md) — related
 - [Teacher-observed emotion regulation correlates with academic outcomes more strongly than performance-tested ERA does](teacher-observed-er-stronger-academic-correlations.md) — related
 - [Cognitive ability is the strongest pretraining predictor of academic and military GPA](cognitive-ability-best-predictor-academic-military-gpa.md) — related

@@ -45,6 +45,6 @@ Second video episode of the same group two months later, now with a position-dep
 
 
 ## Related Claims
-- [Gestural and metaphorical elements accompany the pulling out resource, evidencing its procedural status](pulling-out-gestural-basis.md) — related
+- Gestural and metaphorical elements accompany the pulling out resource, evidencing its procedural status — related
 - [Students use a \"pulling out\" procedural resource to separate the time and space parts of the wave function when solving the TDSE](pulling-out-procedural-resource-pdes.md) — related
 - [Unpacking separation of variables yields a resource graph of three conceptual and three procedural resources](sov-unpacked-resource-graph.md) — related

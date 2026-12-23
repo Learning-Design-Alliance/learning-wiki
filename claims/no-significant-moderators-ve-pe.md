@@ -50,7 +50,7 @@ Meta-analytic moderation tests of educational level, discipline type, interventi
 - [Meta-regression finds intervention methods, duration, and participant type do not explain the heterogeneity in TBL effects](meta-regression-variables-fail-explain-heterogeneity.md) — related
 - [Publication type, course type, educational level, and experimental duration did not significantly moderate the effect of context-based learning on academic achievement](cbl-achievement-non-significant-moderators.md) — related
 - [Grade level, instrument type, intervention length, and country did not significantly moderate mathematics game-based learning effects](gbl-math-null-moderators-grade-instrument-length-country.md) — related
-- [No coded study characteristics moderated the emotion–political learning associations in Bayesian regularized meta-analysis](no-moderators-emotion-political-learning.md) — related
+- No coded study characteristics moderated the emotion–political learning associations in Bayesian regularized meta-analysis — related
 - [The positive effect of virtual experiments is significant for 4–8-week interventions (Hedges' g = 0.590)](four-to-eight-week-ve-advantage.md) — related
 - [Subject discipline significantly moderates CSCL script effects on collaboration skills, while study duration and measurement level do not significantly moderate effects](further-moderators-discipline-duration-measurement-level.md) — related
 - [The positive effect of virtual experiments is significant in physics disciplines (Hedges' g = 0.603)](physics-discipline-ve-advantage.md) — related

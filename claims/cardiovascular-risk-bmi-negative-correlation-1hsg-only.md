@@ -64,7 +64,7 @@ Correlation analysis (Table 1); the authors note some publications show an inver
 
 
 ## Related Claims
-- [Body mass index was negatively associated with GPA scores in children](bmi-negatively-associated-gpa.md) — related
+- Body mass index was negatively associated with GPA scores in children — related
 - [Sex, body mass index, muscle strength, cardiorespiratory function, inhibition, working memory, and shifting are key factors collaboratively influencing primary school students' academic achievement, with shifting rated most important by most algorithms](ef-fitness-demographics-key-factors-academic-achievement.md) — related
 - [Body mass index shows a direct negative effect on GMKT performance in Chinese medical students](bmi-direct-negative-gmkt.md) — related
 - [Higher percentage of body fat mass is associated with lower selective attention and concentration in pre-adolescents](body-fat-mass-negative-association-attention.md) — related

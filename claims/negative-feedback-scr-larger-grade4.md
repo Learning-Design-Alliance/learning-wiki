@@ -64,6 +64,6 @@ Follow-up analysis of the same SCR∆ model for feedback type: "the negative‐f
 
 
 ## Related Claims
-- [Fewer arithmetic errors were related to a larger negative-feedback SCR∆, while errors were unrelated to positive-feedback SCR∆](arithmetic-errors-negative-feedback-scr.md) — related
-- [Maths ability mindset was not related to average feedback-related skin conductance responses during the arithmetic task at either grade level](mindset-unrelated-average-feedback-scr.md) — related
-- [Students preferring the challenging task showed a marginally smaller initial feedback-related physiological response that habituated faster, in both grades](task-preference-initial-feedback-scr-habituation.md) — related
+- Fewer arithmetic errors were related to a larger negative-feedback SCR∆, while errors were unrelated to positive-feedback SCR∆ — related
+- Maths ability mindset was not related to average feedback-related skin conductance responses during the arithmetic task at either grade level — related
+- Students preferring the challenging task showed a marginally smaller initial feedback-related physiological response that habituated faster, in both grades — related

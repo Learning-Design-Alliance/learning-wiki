@@ -45,7 +45,7 @@ The author's summary of corrected substantive conclusions, built from coefficien
 
 
 ## Related Claims
-- [Collider stratification on graduate admission substantially changes estimated predictive effect sizes of admissions metrics for graduation](collider-stratification-inflates-admissions-effect-estimates.md) — related
+- Collider stratification on graduate admission substantially changes estimated predictive effect sizes of admissions metrics for graduation — related
 - [UGPA and GRE-P are weak but statistically significant predictors of graduate GPA, while GRE-Q and GRE-V are not, in a multiple regression on 1,955 US physics PhD students](ugpa-grep-significant-weak-predictors-ggpa.md) — related
 - [Undergraduate GPA is the only admissions metric statistically significantly associated with physics PhD completion across all models studied](ugpa-only-consistent-predictor-physics-phd-completion.md) — related
 - [UGPA is the only tested admissions metric that significantly predicts PhD completion, and its effect is entirely indirect through graduate GPA (total effect 6.0% for a 25th-to-75th percentile change)](ugpa-only-significant-predictor-completion-indirect.md) — related

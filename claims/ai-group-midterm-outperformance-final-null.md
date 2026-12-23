@@ -67,5 +67,5 @@ Final exam scores from the same randomized course experiment, taken after both g
 ## Related Claims
 - [In a randomized course experiment with merged final-exam groups, the AI-permitted group scored slightly but significantly higher than the offline group on the offline true-or-false paper test, so Hypothesis 1 was not supported.](paper-test-significant-advantage-ai-group.md) — related
 - [The instructor's own final exam showed the same direction of advantage on the intact randomized sample, with no difference on the pre-treatment midterm](instructor-final-confirms-tutor-advantage-direction.md) — reports the opposite
-- [Linear regression of midterm and final exam scores on paper-test scores explained little variance, corroborating the SRD finding, with variance inflation factors close to 1.](regression-low-variance-explained-true-or-false.md) — related
+- Linear regression of midterm and final exam scores on paper-test scores explained little variance, corroborating the SRD finding, with variance inflation factors close to 1. — related
 - [Sum of Ranking Differences analysis supported Hypothesis 2: paper-test rankings aligned with other test scores for the offline group, but for the AI group only the first midterm aligned and the second midterm ranked students nearly in the opposite way.](srd-alignment-offline-group-genuine-learning.md) — related

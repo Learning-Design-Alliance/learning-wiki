@@ -66,7 +66,7 @@ Reading status-change models (Table 2, Panels C and D) in the same hierarchical 
 ## Related Claims
 - [Higher proportions of Black and Hispanic students than White and Asian students are off-track for college readiness throughout middle school](black-hispanic-students-off-track-throughout-middle-school.md) — related
 - [Large-scale longitudinal study measures middle school academic trajectories relative to college readiness benchmarks for more than 360,000 US students](college-readiness-trajectories-360k-students.md) — a broader claim this one bears on
-- [Student-level and school-level demographic characteristics significantly predict middle school academic trajectories toward college readiness](demographics-predict-college-readiness-trajectories.md) — a broader claim this one bears on
+- Student-level and school-level demographic characteristics significantly predict middle school academic trajectories toward college readiness — a broader claim this one bears on
 - [Among students initially on-track, being male, Black, or Hispanic and attending higher-FRPL schools predict higher odds of falling off track in math](demographics-predict-falling-off-track.md) — related
 - [Among students starting 6th grade on track, being male, Black, Hispanic, or attending a higher low-income school is associated with falling off track](falling-off-track-predictors-on-track-6th-graders.md) — related
 - [Background characteristics independently predict 9th-grade off-track indicators: boys are 1.7 times as likely to be suspended and 3.5 times as likely to have a GPA below a C than girls](background-covariates-predict-off-track.md) — related

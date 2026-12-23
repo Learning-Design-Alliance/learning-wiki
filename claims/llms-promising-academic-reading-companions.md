@@ -46,5 +46,5 @@ A theoretical position stated in the methodology section. The article offers thi
 
 ## Related Claims
 - [The article reports observational patterns that AI assistance can improve short-term performance while reducing cognitive engagement and independent capability](ai-assistance-performance-without-internalization.md) — reports the opposite
-- [GenAI in CS education is argued to enhance student engagement, support equitable learning, and relieve instructional burden](genai-engagement-equity-instructional-burden-benefits.md) — related
+- GenAI in CS education is argued to enhance student engagement, support equitable learning, and relieve instructional burden — related
 - [Baseline capability moderates AI productivity benefits non-monotonically across AI's capability frontier](baseline-capability-nonmonotonic-ai-benefit.md) — related

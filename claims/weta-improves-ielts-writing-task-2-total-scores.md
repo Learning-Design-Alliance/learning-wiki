@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Suo C 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` After an 8-week quasi-experiment with pretest as covariate, the WETA intervention group's adjusted posttest total score exceeded the control group's (6.134 vs. 5.647, partial η2 = 0.715). [→ Suo C 2026](#suo-c-2026)
@@ -47,4 +48,4 @@ One-way ANCOVA in a quasi-experiment comparing 30 WETA-supported undergraduates 
 - [WETA was associated with markedly higher engagement activity counts than the control group, including among low-digital-literacy learners](weta-higher-engagement-equal-outcomes-across-digital-literacy.md) — related
 - [Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates](structured-ai-workflow-writing-gains-efl.md) — related
 - [Blog-based writing instruction significantly outperforms traditional instruction on post-test IELTS writing performance of Chinese EFL learners after pre-test adjustment](blog-instruction-boosts-ielts-writing-chinese-efl.md) — related
-- [WETA's motivational-affective benefits are implied but hypothesis-generating, without direct psychometric measurement](weta-implied-motivational-affective-benefits.md) — related
+- WETA's motivational-affective benefits are implied but hypothesis-generating, without direct psychometric measurement — related

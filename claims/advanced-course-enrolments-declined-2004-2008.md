@@ -46,6 +46,6 @@ Enrolment counts printed in Table 1 for the advanced course show totals of 17, 1
 
 
 ## Related Claims
-- [New California credentials stagnated at about 11,500 per year while estimated annual hires exceeded 20,000, so demand far outpaced supply](credential-supply-lags-demand-california.md) — related
-- [Teacher preparation enrollments in California declined more than 75% between 2001–02 and 2013–14](california-preparation-enrollment-decline-75-percent.md) — related
-- [About 75% of surveyed California districts report a shortage of qualified teachers for 2016-17, and over 80% of these say shortages have worsened since 2013-14](california-districts-report-worsening-teacher-shortages-2016.md) — related
+- New California credentials stagnated at about 11,500 per year while estimated annual hires exceeded 20,000, so demand far outpaced supply — related
+- Teacher preparation enrollments in California declined more than 75% between 2001–02 and 2013–14 — related
+- About 75% of surveyed California districts report a shortage of qualified teachers for 2016-17, and over 80% of these say shortages have worsened since 2013-14 — related

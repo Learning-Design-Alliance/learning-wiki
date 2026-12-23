@@ -46,7 +46,7 @@ Observational categorization of 69 students' end-of-semester free-response essay
 
 
 ## Related Claims
-- [Biology majors performed significantly better than health science majors in course grade in the S15 semester but not in S14, with a combined-semesters advantage for biology](biology-outperform-health-grades-semester-dependent.md) — related
+- Biology majors performed significantly better than health science majors in course grade in the S15 semester but not in S14, with a combined-semesters advantage for biology — related
 - [Epistemic orientations vary by major, presenting a challenge to problem-solving framework pedagogies in diverse IPLS courses](epistemic-disparity-by-major-challenges-framework-pedagogy.md) — reports the opposite
 - [Framework-oriented students show positive normalized gains on CLASS problem-solving attitude clusters, while Vague and Performance-oriented students shift more novice-like](framework-orientation-class-gains.md) — reports the opposite
 - [Student reflections on a group problem-solving exercise classify into framework-oriented, performance-oriented, and vaguely-defined categories, with biology majors predominantly framework-oriented and chemistry/computer science majors performance-oriented](reflection-responses-classify-by-orientation-and-major.md) — reports the opposite

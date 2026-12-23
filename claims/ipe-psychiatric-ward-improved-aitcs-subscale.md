@@ -57,7 +57,7 @@ The review reports that Marcussen et al. investigated interprofessional training
 - [Comparative ISBTT studies suggest simulation added to training improves collaborative behaviors, with mixed results for modality and interprofessional versus uniprofessional comparisons](isbtt-comparative-studies-mixed-results.md) — related
 - [Nursing interns in the SFHC programme had higher self-reported inter-professional learning (AITCS) scores after the internship than a non-randomised traditional-teaching group](sfhc-improved-interprofessional-learning.md) — related
 - [Review-reported evidence holds that simulation-based team training improves communication, coordination and response times in acute care, and simulation-based mastery learning reduces catheter-related bloodstream infections](review-reported-simulation-team-and-mastery-learning-effects.md) — related
-- [31% of graduates' interventions were interprofessional, involving teams of different health professionals](31-percent-interprofessional-interventions.md) — related
+- 31% of graduates' interventions were interprofessional, involving teams of different health professionals — related
 - Intervention reasoning requires collaborative and interprofessional activities in addition to cognitive processes — related
 - [Both medical and nursing students improved on all ICCAS subdomains after acute-care simulation training, regardless of group](iccas-gains-all-subdomains-after-simulation.md) — related
 - [Interprofessional and uniprofessional acute-care simulation produced no difference in overall self-assessed interprofessional competency gains (ICCAS) for medical or nursing students](no-iccas-difference-interprofessional-vs-uniprofessional-simulation.md) — related

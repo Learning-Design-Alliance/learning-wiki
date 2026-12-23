@@ -46,7 +46,7 @@ Thematic analysis of employee interviews, summarized in Figure 2 mapping each pa
 
 ## Related Claims
 - [Thematic analysis of 36 quantum industry employee interviews identifies four trajectories of career preparation: research continuity, reframed expertise, incremental engagement, and network-enabled entry](four-trajectories-quantum-industry-entry.md) — a broader claim this one bears on
-- [Twenty-five of 36 interviewees described academic research experience as continuous with their industry work (trajectory T1)](t1-academic-research-continuity-quantum-industry.md) — related
+- Twenty-five of 36 interviewees described academic research experience as continuous with their industry work (trajectory T1) — related
 - [Fifteen of 36 interviewees described incremental engagement with quantum-related activities as part of their preparation, and none described this trajectory in isolation (trajectory T3)](t3-incremental-engagement-quantum-entry.md) — a narrower finding that bears on this claim
 - [Fifteen of 36 interviewees described entry into the quantum industry as facilitated by recognition or introduction from existing members of the field (trajectory T4)](t4-network-enabled-entry-quantum.md) — related
-- [Seventeen of 36 interviewees entered the quantum industry by reframing expertise from prior technical work experience (trajectory T2)](t2-reframed-technical-background-quantum.md) — related
+- Seventeen of 36 interviewees entered the quantum industry by reframing expertise from prior technical work experience (trajectory T2) — related

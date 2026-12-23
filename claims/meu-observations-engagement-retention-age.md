@@ -83,6 +83,6 @@ Concept engagement duration observations across age groups: Year 5-6 engaged mor
 
 
 ## Related Claims
-- [Feedback from teachers, parents and students across MEU trials converged on five common parameters, including high engagement and program effectiveness](meu-stakeholder-feedback-five-parameters.md) — related
-- [More than 90 percent of MEU students agreed that learning with activities is fun, and 73 percent agreed they like doing activities to learn about numbers](meu-positive-attitude-activities-likert.md) — related
+- Feedback from teachers, parents and students across MEU trials converged on five common parameters, including high engagement and program effectiveness — related
+- More than 90 percent of MEU students agreed that learning with activities is fun, and 73 percent agreed they like doing activities to learn about numbers — related
 - [Year 3 students (ages 7-8) demonstrated substantial uptake of Einsteinian physics concepts after a nine-lesson intervention](year-3-students-learn-einsteinian-concepts.md) — related

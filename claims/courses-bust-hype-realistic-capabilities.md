@@ -45,5 +45,5 @@ Professor Kavi argued in the interviews that educators should prepare students w
 
 
 ## Related Claims
-- [Quantum educators view hype in QIST as a double-edged sword that attracts talent, interest and funding while creating unrealistic expectations](qist-hype-double-edged-sword.md) — related
-- [Educators anticipate a near-term quantum 'winter' or contraction in investment while remaining optimistic about long-term QIST impact](quantum-winter-expected-long-term-optimism.md) — related
+- Quantum educators view hype in QIST as a double-edged sword that attracts talent, interest and funding while creating unrealistic expectations — related
+- Educators anticipate a near-term quantum 'winter' or contraction in investment while remaining optimistic about long-term QIST impact — related

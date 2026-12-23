@@ -47,6 +47,6 @@ Descriptive analysis of a post-session Likert evaluative survey completed by 12 
 
 ## Related Claims
 - [Participants reported the book club contributed to peer bonding and engagement with the residency program](book-club-bonding-engagement.md) — related
-- [Two thirds of participants wanted additional book clubs during residency, but fewer than half planned to read another professional development book within 12 months](book-club-future-intentions.md) — related
+- Two thirds of participants wanted additional book clubs during residency, but fewer than half planned to read another professional development book within 12 months — related
 - [A virtual professional development book club was feasible to implement for emergency medicine interns during orientation](virtual-book-club-feasible-em-interns.md) — related
 - [Thematic analysis identified five themes for how the book club contributed to professional and personal development](book-club-five-qualitative-themes.md) — related

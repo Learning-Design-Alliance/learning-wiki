@@ -50,7 +50,7 @@ Assessment-level position statement: the ISEE Assessment, a transdisciplinary re
 - [Civic Mindedness](../learner-variables/civic-mindedness.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Technology's role in education is dual: it can facilitate human flourishing when designed and implemented with attention to context, but can impede learning outcomes and produce harms when implemented without caution](edtech-dual-role-context-dependent.md) — related
+- Technology's role in education is dual: it can facilitate human flourishing when designed and implemented with attention to context, but can impede learning outcomes and produce harms when implemented without caution — related
 - [Current AIED rests on five faulty assumptions that risk learner dependence, isolation, and reduced flourishing](five-faulty-assumptions-aied-dependence.md) — related
 - [The agent/consumer distinction is not primarily technical sophistication but capacity to interrogate the assumptions of AI outputs](agent-consumer-distinction-epistemic-agency.md) — related
 - [Excessive dependence on AI may reduce human interaction and dehumanize adult education](over-reliance-ai-reduces-human-interaction.md) — related

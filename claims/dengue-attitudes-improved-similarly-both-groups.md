@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hertanti NS 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Attitudes improved over time (time main effect F = 26.06, p < 0.001) with no significant group-by-time interaction (F = 2.57, p = 0.08); no effect size printed. [→ Hertanti NS 2026](#hertanti-ns-2026)

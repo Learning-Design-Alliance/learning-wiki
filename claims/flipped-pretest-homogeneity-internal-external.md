@@ -46,9 +46,9 @@ Pretest check before the flipped treatment: an independent-samples t-test on the
 
 ## Related Claims
 - [Experimental and control groups were statistically equivalent on the pre-test before the flipped classroom treatment](pretest-equivalence-flipped-groups.md) — related
-- [Baseline academic achievement was homogeneous between the flipped and semi-traditional groups before the experiment](baseline-gpa-homogeneous-groups.md) — related
+- Baseline academic achievement was homogeneous between the flipped and semi-traditional groups before the experiment — related
 - [Before implementation, the experimental and control groups showed no statistically significant difference in academic achievement pre-test scores](absl-social-studies-pretest-equivalence.md) — related
 - [The two groups did not differ significantly in age or psychology pretest scores before the treatment](pretest-equivalence-cooperative-learning-groups.md) — related
 - [Before treatment, the flipped and non-flipped groups showed no significant difference in grammatical competence or paragraph writing pretest scores.](pretest-group-equivalence-grammar-writing.md) — related
-- [The two groups did not differ significantly in writing quality before the treatment](pretest-equivalence-peer-comment-groups.md) — related
+- The two groups did not differ significantly in writing quality before the treatment — related
 - [Under a flipped learning strategy, university students with internal locus of control achieved significantly higher learning retention than students with external locus of control](flipped-retention-internal-outperforms-external.md) — related

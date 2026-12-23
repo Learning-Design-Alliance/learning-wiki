@@ -76,7 +76,7 @@ Table 4 proportions for three dimensions: 97.14% vs 54.29% for practical operati
 - [Residents taught with BOPPPS combined with flipped classroom achieve significantly higher PTA clinical thinking ability scores than traditionally taught residents across all eight PTA dimensions](boppps-flipped-higher-pta-clinical-thinking.md) — related
 - [Intern satisfaction with teaching is significantly higher in the simulation group than the control group on all five measured aspects](intern-satisfaction-higher-simulation-group.md) — related
 - [Nursing students perceived the in-class flipped classroom as addressing limited self-operational practice time and enhancing learning efficiency and effectiveness](perceived-efficiency-limited-practice-time.md) — related
-- [Nursing students rated knowledge mastery, classroom atmosphere, and communication and collaboration as the top three aspects of learning satisfaction in the in-class flipped classroom](satisfaction-top-three-in-class-flipped.md) — related
+- Nursing students rated knowledge mastery, classroom atmosphere, and communication and collaboration as the top three aspects of learning satisfaction in the in-class flipped classroom — related
 - [NSTIS students reported significantly higher learning outcomes on enhancing learning interest and satisfying the need for relevant case information](nstis-higher-learning-interest-and-case-information.md) — related
 - [Nursing students using the NSTIS-based simulation rated overall classroom teaching effectiveness higher than students using printed materials](nstis-higher-teaching-effect-questionnaire-total.md) — related
 - [Most experimental students reported the design-thinking flipped classroom enhanced knowledge comprehension and comprehensive abilities without increasing learning burden](dt-flipped-perceived-gains-no-burden.md) — related
@@ -94,7 +94,7 @@ Table 4 proportions for three dimensions: 97.14% vs 54.29% for practical operati
 - [Teacher ratings favored control for independent learning but SDTM for doctor–patient communication](sdtm-communication-up-independent-learning-down.md) — related
 - Experimental-group students rated the simulation course as improving enthusiasm, practical operation ability, and teamwork, with weaker gains in doctor-patient communication — related
 - [Clinical thinking improvement and learning pressure showed no significant difference between the SBS & CBL and LBL & CBL groups](clinical-thinking-no-group-difference.md) — related
-- [Most experimental-group students reported agreement with, interest in, and engagement from the flipped classroom plus web-based learning system](student-perceptions-flipped-anatomy-web-system.md) — related
+- Most experimental-group students reported agreement with, interest in, and engagement from the flipped classroom plus web-based learning system — related
 - [Students rated all questionnaire items higher in the combined flipped classroom + PBL group, with significant advantages in motivation, interaction and multiple self-perceived abilities](flipped-pbl-higher-perceptions-and-competence-ratings.md) — related
 - [Student satisfaction slightly favours online eLearning: 4 of 29 studies showed higher satisfaction online, 20 showed no difference](online-elearning-satisfaction-mixed.md) — related
 - [MF + CBL students were more satisfied than LBL students with lecture content, teaching method and student self-efficacy](mf-cbl-satisfaction-three-dimensions.md) — related

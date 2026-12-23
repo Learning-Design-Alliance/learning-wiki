@@ -47,7 +47,7 @@ Bayesian structural equation modelling (Model 1, within-child brain–behaviour 
 ## Related Claims
 - [Children's third-party intervention is not associated with impulsivity or inhibitory control over negative emotion indexed by frontal N2](intervention-not-impulsivity-n2.md) — related
 - [Non-protesters show reduced central LPP to harming versus helping scenes, with a significant Group × Condition interaction](lpp-group-condition-interaction-protesters.md) — related
-- [Parents' perpetrator justice sensitivity is positively associated with their child's central P2 difference, while parental cognitive empathy is not](parental-justice-sensitivity-p2-diff.md) — related
+- Parents' perpetrator justice sensitivity is positively associated with their child's central P2 difference, while parental cognitive empathy is not — related
 - [Protesters and non-protesters differ in central P2 responses to harming versus helping scenes, with non-protesters showing reduced P2 to harm](p2-group-condition-interaction-protesters.md) — related
 - [In a live transgression experiment, 34.8% of preschoolers protested to the adult wrongdoer and 56.6% reported the transgression, with protest and report significantly correlated](protest-report-behaviour-percentages.md) — related
 - [Children's report behaviour correlates moderately with their effortful control and their parent's cognitive empathy](report-effortful-control-cognitive-empathy.md) — related

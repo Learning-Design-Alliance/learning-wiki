@@ -46,5 +46,5 @@ Gender-segregated analysis of FCI answer distributions for 66 students (56% fema
 
 
 ## Related Claims
-- [The pretest gender difference in degree of polarisation closes by the posttest](polarisation-gender-gap-closes-at-posttest.md) — related
+- The pretest gender difference in degree of polarisation closes by the posttest — related
 - [At pretest, males show a significantly higher degree of polarisation than females on the six FCI questions](pretest-polarisation-gender-difference-males-higher.md) — related

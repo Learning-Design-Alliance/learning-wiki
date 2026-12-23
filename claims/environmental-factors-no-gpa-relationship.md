@@ -45,7 +45,7 @@ SEM path analysis (Table 7) among 207 medical students: GPA paths from lighting 
 
 
 ## Related Claims
-- [Environmental factors show no significant relationship with psychological health in this cohort](environmental-factors-no-psychological-health-relationship.md) — related
+- Environmental factors show no significant relationship with psychological health in this cohort — related
 - [Students reported high satisfaction with lighting and temperature, only half could tolerate noise, and 15% encountered technical problems](online-learning-environment-descriptives-usm.md) — related
 - [Psychological health scores are inversely related to GPA among medical students in online learning (β = −0.21, p = 0.004)](psychological-health-inverse-gpa-medical-students.md) — related
-- [The hypothesized structural model of environmental factors, psychological health, and GPA fit the data well](sem-model-fit-environmental-psychological-gpa.md) — related
+- The hypothesized structural model of environmental factors, psychological health, and GPA fit the data well — related

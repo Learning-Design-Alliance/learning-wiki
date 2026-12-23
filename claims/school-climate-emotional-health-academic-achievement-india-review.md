@@ -54,7 +54,7 @@ Systematic review of eleven Indian studies (3,711 participants, grades 8–10) i
 - [School environment is positively associated with educational aspiration among Indian secondary students (r = .346), motivating participation in school activities](school-environment-educational-aspiration-correlation.md) — related
 - [Academic self-concept, school climate, and academic motivation correlate substantially with psychological truancy](correlations-four-study-variables.md) — related
 - [Connectivity and access problems during online study were accompanied by self-reported depression, stress, and anxiety among students in developing countries](online-access-problems-student-psychological-distress.md) — related
-- [Self-esteem is positively associated with academic performance in Indian adolescents, while life satisfaction is not](self-esteem-predicts-academic-performance-indian-adolescents.md) — related
+- Self-esteem is positively associated with academic performance in Indian adolescents, while life satisfaction is not — related
 - [Hands-on science workshops with underprivileged school children were generally successful, with students keen to participate and motivated to learn more afterwards](science-is-fun-workshops-successful-engagement.md) — related
 - [Student well-being and self-worth are linked to academic achievement and engagement](well-being-linked-achievement.md) — possibly the same claim (merge candidate)
 - [The depression–attainment association may be partly mediated by peer victimization, school connectedness, social competence, and social support](social-school-factors-mediate-depression-attainment.md) — related

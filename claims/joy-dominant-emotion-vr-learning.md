@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Gutentag 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Across the seven AFFDEX emotions, joy occupied the largest facial-expression-time percentage during VR learning; Wilcoxon post-hoc tests confirmed joy exceeded each other emotion. [→ Gutentag 2026](#gutentag-2026)

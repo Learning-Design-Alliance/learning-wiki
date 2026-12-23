@@ -48,5 +48,5 @@ The review reports, citing Eyster and Tashiro (1997) and Sowey (2001), that "gro
 - [Academic Anxiety](../learner-variables/academic-anxiety.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Nearly all respondents agreed the simulator class increased theoretical knowledge and problem-solving ability, and 29 of 31 reported decreased anxiety or stress](simulator-class-knowledge-anxiety-likert-results.md) — related
+- Nearly all respondents agreed the simulator class increased theoretical knowledge and problem-solving ability, and 29 of 31 reported decreased anxiety or stress — related
 - [During the course, curiosity, enjoyment, confusion and anxiety decreased over time, boredom increased, and surprise and frustration remained stationary.](time-trends-epistemic-emotions-decline-course.md) — related

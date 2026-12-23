@@ -46,4 +46,4 @@ Reflexive thematic analysis of interviews with 24 purposively sampled experiment
 
 ## Related Claims
 - [After controlling for pre-test scores, undergraduate law students who played the GenAI-assisted SMRPG educational game scored significantly higher on the post-test than students receiving traditional lecture-based instruction](genai-smrpg-game-higher-posttest-law-students.md) — related
-- [Students reported that the game stimulated and maintained learning motivation, extending to a reflective learning orientation about their own limitations](smrpg-motivation-reflective-learning-theme.md) — related
+- Students reported that the game stimulated and maintained learning motivation, extending to a reflective learning orientation about their own limitations — related

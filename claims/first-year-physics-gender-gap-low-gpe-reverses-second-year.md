@@ -49,7 +49,7 @@ Linear models visualized in Figure 4 predicting course grade from GPE as a funct
 - [AP1 grade gaps depended on academic preparation and school type: among low-GPE students males and co-educational students tended to get higher grades, while among high-GPE students single-sex school students tended to get higher grades](single-sex-school-ap1-grades-high-gpe.md) — possibly the same claim (merge candidate)
 - [The flipped format alleviates the gender disparity in exam scores: female students underperform males in the standard class but do not differ significantly on two of three exams in the flipped class](flipped-format-alleviates-gender-disparity-exam-scores.md) — related
 - [A two-million-student MAP Growth sample was used to test whether gender gaps widened among low- and high-achieving students](two-million-student-map-growth-gender-gaps-achievement-levels.md) — related
-- [Female medical laboratory sciences students earn significantly higher average final grades than male students in the same courses](female-medical-lab-sciences-students-higher-grades.md) — related
+- Female medical laboratory sciences students earn significantly higher average final grades than male students in the same courses — related
 - [Gender differences in undergraduate physics course grades were minimal and statistically insignificant after controlling for prior academic performance](gender-gap-physics-grades-minimal-controlling-gpe.md) — related
 - [Female students earn lower grades than equivalently prepared male counterparts in most courses studied (β −0.021 to −0.133; up to 0.303 grade points lower)](gender-gap-upper-level-life-science-courses.md) — related
 - [Sample 1 female students earned somewhat higher course grades than male students despite lower FCI scores](fci-female-course-grades-higher.md) — related
@@ -58,5 +58,5 @@ Linear models visualized in Figure 4 predicting course grade from GPE as a funct
 - [First-year students rate perceived learning achievement lowest, and first-year students rate lab experimental skills lower than second-year students](first-year-students-rate-perceived-achievement-lowest-covid.md) — related
 - [Female students outperformed males at Activity 1 but underperformed in semester 2 activities](gender-grade-pattern-flips-across-semesters.md) — related
 - [Female students achieved slightly but not significantly higher average grades than male students in all three physics courses](female-students-slightly-higher-physics-grades.md) — related
-- [Male participants scored significantly higher than female participants in Mathematics and Physics grades in the QPic cohort](gender-grade-gap-math-physics-qpic-cohort.md) — related
+- Male participants scored significantly higher than female participants in Mathematics and Physics grades in the QPic cohort — related
 - [Within the interactive engagement group, female students scored slightly higher than male students in quantum physics](interactive-engagement-females-slightly-higher.md) — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kexiao Chen 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Post-intervention G4 case analysis scores (28.33 ± 6.76) remained significantly lower than G5 scores (33.87 ± 4.97), P = 0.0007. [→ Kexiao Chen 2026](#kexiao-chen-2026)

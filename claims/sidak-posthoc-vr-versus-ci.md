@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ajibade QA 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Pairwise post hoc comparisons found significant post-test differences between CI and VR-MQ (p = 0.0371) and between CI and VR-PC (p = 0.0015). [→ Ajibade QA 2026](#ajibade-qa-2026)

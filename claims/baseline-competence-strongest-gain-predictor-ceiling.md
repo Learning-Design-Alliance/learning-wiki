@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Baseline holistic care competence, not years of experience, was the strongest predictor of learning gains, attributed to ceiling effects
-description: Baseline holistic care competence, not years of experience, was the strongest predictor of learning gains, attributed to ceiling effects
+title: "Baseline self-reported holistic care competence, not years of experience, was the strongest predictor of self-reported gains, which the authors attribute to ceiling effects"
+description: "Baseline self-reported holistic care competence, not years of experience, was the strongest predictor of self-reported gains, which the authors attribute to ceiling effects"
 id: baseline-competence-strongest-gain-predictor-ceiling
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 1
 ---
 
-# Baseline holistic care competence, not years of experience, was the strongest predictor of learning gains, attributed to ceiling effects
+# Baseline self-reported holistic care competence, not years of experience, was the strongest predictor of self-reported gains, which the authors attribute to ceiling effects
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Baseline competence scores were the strongest predictor of gains (explaining approximately 40–43% of variance), and years of experience and profession type were non-significant after controlling for baseline. [→ Liao F 2026](#liao-f-2026)
-`q2 i?` The apparent experience-related differences in learning gains were attributed by the authors to a ceiling effect among senior professionals. [→ Liao F 2026 (2)](#liao-f-2026-2)
+`q2 i?` Baseline competence scores were the strongest predictor of gains (explaining approximately 40–43% of variance), and years of experience and profession type were non-significant after controlling for baseline (self-reported). [→ Liao F 2026](#liao-f-2026)
+`q2 i?` The apparent experience-related differences in learning gains were attributed by the authors to a ceiling effect among senior professionals (self-reported). [→ Liao F 2026 (2)](#liao-f-2026-2)
 
 ## Evidence
 
@@ -67,4 +67,4 @@ Authors' interpretation (type e) from the Discussion explaining why experienced 
 - [Baseline holistic care competence and therapeutic relationship skills differed significantly by years of experience (the >20-year group scored highest), with no significant differences by profession type](experience-graded-baseline-competence-no-profession-differences.md) — related
 - [Holistic care competence scores rose from pre-test to post-test across all four dimensions in one uncontrolled pre-post study](baseline-relational-skills-predict-learning-gains.md) — related
 - [Intervention-prompted behaviors explain a substantial share of endline score variance, led by quiz performance (43%), then daily readings (10%) and CME courses (3%)](variance-decomposition-intervention-prompted-behaviors.md) — related
-- [Phase One online dialogic seminars significantly improved holistic care competence and therapeutic relationship skills from T1 to T2 (N=337)](dialogic-seminars-improved-hcci-and-blri-t1-t2.md) — related
+- [Self-reported holistic care competence and therapeutic relationship skills rose from T1 to T2 after online dialogic seminars, in one group with no comparison group (N=337)](dialogic-seminars-improved-hcci-and-blri-t1-t2.md) — related

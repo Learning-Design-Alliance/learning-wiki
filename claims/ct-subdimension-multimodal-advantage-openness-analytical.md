@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · He Y 2026: groups were assigned but students were analysed as independent · He Y 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` Openness (η2p = .242) and analytical thinking (η2p = .164) reached significance at the adjusted α = .01 threshold, with the multimodal group highest. [→ He Y 2026](#he-y-2026)

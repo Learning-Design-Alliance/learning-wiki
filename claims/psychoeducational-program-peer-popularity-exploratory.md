@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Aziz Küçükkelepçe and Haktan Demircioğlu 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Aziz Küçükkelepçe and Haktan Demircioğlu 2026 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Perceived peer popularity showed a favorable between-group difference in unadjusted exploratory analysis (+0.683, p = 0.0113). [→ Aziz Küçükkelepçe and Haktan Demircioğlu 2026](#aziz-kucukkelepce-and-haktan-demircioglu-2026)

@@ -49,4 +49,4 @@ Cross-sectional survey of 348 Lebanese university students using the IGD-20 Test
 ## Related Claims
 - [ADHD symptom prevalence is higher in the gaming disorder group (35.7%) than in the non-GD group (23.3%)](adhd-prevalence-higher-in-gd-group.md) — related
 - [ADHD scale score significantly predicts IGD severity (β = .27, R² = .38), with a stronger predictive value in females (β = .49) than males (β = .21)](adhd-predicts-gd-severity-regression.md) — related
-- [GD severity correlates with gaming hours (stronger on non-university days) and negatively with sleep hours, with frequent nocturnal awakenings to game in the GD group](gd-gaming-hours-sleep-correlations.md) — related
+- GD severity correlates with gaming hours (stronger on non-university days) and negatively with sleep hours, with frequent nocturnal awakenings to game in the GD group — related

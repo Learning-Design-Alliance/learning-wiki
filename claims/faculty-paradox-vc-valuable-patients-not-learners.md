@@ -45,5 +45,5 @@ The commentary reports, citing Shepherd and colleagues' qualitative exploration 
 
 
 ## Related Claims
-- [All respondents reported confidence in performing virtual consultations after the experiential learning phase](vc-module-practical-phase-confidence.md) — related
+- All respondents reported confidence in performing virtual consultations after the experiential learning phase — related
 - [VR communication training faces challenges of scenario realism, lack of clinical urgency in virtual characters, and language barriers](vr-communication-training-challenges-realism-urgency-language.md) — related

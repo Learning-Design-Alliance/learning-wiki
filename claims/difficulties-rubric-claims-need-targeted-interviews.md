@@ -47,4 +47,4 @@ Authors' interpretation in the conclusions section: because the difficulties rub
 
 ## Related Claims
 - [Low comment rewriting does not imply a smooth process: students describe the main effort as verifying generated code rather than revising prompts](verification-burden-shifts-work-from-rewriting-to-reviewing.md) — related
-- [The authors state that educational effectiveness of 3DOVR-DR on clinical skills remains untested and requires quantitative assessment](3dovr-dr-effectiveness-untested-needs-quantitative-assessment.md) — related
+- The authors state that educational effectiveness of 3DOVR-DR on clinical skills remains untested and requires quantitative assessment — related

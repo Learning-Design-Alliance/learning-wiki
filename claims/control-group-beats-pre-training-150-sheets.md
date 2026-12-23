@@ -64,6 +64,6 @@ Same GLMM comparison on no-coin stations; the untrained control group more often
 
 
 ## Related Claims
-- [Post-training participants outperformed osteopathic experts at 300 sheets, while experts were more accurate than post-training participants when no coin was hidden](post-training-vs-experts-300-sheets-and-no-coin.md) — related
+- Post-training participants outperformed osteopathic experts at 300 sheets, while experts were more accurate than post-training participants when no coin was hidden — related
 - [Osteopathic training course participants localized the hidden coin significantly more often after than before training at 200 and 300 sheet depths](post-training-improved-coin-localization-200-300-sheets.md) — related
 - [The standardized coin-under-paper palpation tool shows a test-retest reliability of 0.67 as a whole, with good retest reliabilities up to 300 sheets](palpation-tool-test-retest-reliability-0-67.md) — related

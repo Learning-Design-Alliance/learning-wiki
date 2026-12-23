@@ -45,5 +45,5 @@ Course-level Curriculum strength from the interview study. Casey described consi
 
 
 ## Related Claims
-- [Educators see industry-driven curriculum revisions as a major opportunity for QISE course development](industry-driven-qise-curriculum-revisions.md) — related
+- Educators see industry-driven curriculum revisions as a major opportunity for QISE course development — related
 - [Aligning electronics course content with the frequency distribution of real research electronics work can better prepare undergraduates for research careers](align-course-to-real-usage-distribution.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Argumentation scaffold improved social metacognitive knowledge and judgments, independent of role assignment
-description: Argumentation scaffold improved social metacognitive knowledge and judgments, independent of role assignment
+title: "Students given an argumentation scaffold reported higher social metacognitive knowledge and judgments, independent of role assignment"
+description: "Students given an argumentation scaffold reported higher social metacognitive knowledge and judgments, independent of role assignment"
 id: scaffold-social-metacognition-knowledge-judgments
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Argumentation scaffold improved social metacognitive knowledge and judgments, independent of role assignment
+# Students given an argumentation scaffold reported higher social metacognitive knowledge and judgments, independent of role assignment
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` Significant main effects of argumentation scaffold on social metacognitive knowledge (η 2 p = 0.04) and social metacognitive judgments (η 2 p = 0.06), with no significant interaction for any social metacognition dimension. [→ Li 2026](#li-2026)
+`q3 i1` Significant main effects of argumentation scaffold on social metacognitive knowledge (η 2 p = 0.04) and social metacognitive judgments (η 2 p = 0.06), with no significant interaction for any social metacognition dimension (self-reported). [→ Li 2026](#li-2026)
 
 ## Evidence
 

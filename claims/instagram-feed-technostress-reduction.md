@@ -50,4 +50,4 @@ MANOVA between-subjects test in the Results section of the quasi-experiment. The
 - [EFL learners held positive attitudes toward using social media, including Instagram, to support learning](positive-attitudes-social-media-efl-learning.md) — related
 - [Instagram feed-based activities improved English vocabulary posttest performance of intermediate EFL learners relative to webinar-only instruction](instagram-feed-vocabulary-ev-gain.md) — related
 - [Instagram feed-based vocabulary activities raised informal digital learning of English among intermediate EFL learners relative to control](instagram-feed-idle-increase.md) — related
-- [EFL learners held favorable views towards Instagram feed-based tasks for learning vocabulary](efl-favorable-views-instagram-feed-tasks.md) — related
+- EFL learners held favorable views towards Instagram feed-based tasks for learning vocabulary — related

@@ -53,4 +53,4 @@ The same repeated-measures ANOVA with 190 female students in Yazd, Iran, tested 
 - [Post-intervention qualitative evaluation suggested the intervention promoted social competencies and positive identity, plus anger management, family communication and assertiveness](qualitative-evaluation-sel-positive-effects.md) — related
 - [SEL programs significantly improve SE skills, attitudes toward self and others, positive social behavior, conduct problems, and emotional problems (ES = 0.20–0.31) at post-intervention among Japanese children](japanese-sel-five-outcome-category-effects.md) — reports the opposite
 - [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — reports the opposite
-- [Process evaluation found participants satisfied with the SEL training content and sessions and judged the interventions applicable](sel-process-evaluation-high-satisfaction.md) — related
+- Process evaluation found participants satisfied with the SEL training content and sessions and judged the interventions applicable — related

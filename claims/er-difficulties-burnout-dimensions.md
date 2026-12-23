@@ -51,7 +51,7 @@ Pooled random-effects correlations between ER difficulties and the three burnout
 - [Perceived student misbehavior is consistently identified as a key source of teacher stress and is positively associated with emotional exhaustion](student-misbehavior-teacher-stress-emotional-exhaustion.md) — related
 - [Student burnout is positively associated with dropout intentions, with a pooled meta-analytic correlation of r+ = .46](burnout-dropout-intentions-pooled-r46.md) — related
 - [Greater perceived stress is associated with greater emotion dysregulation in teachers](stress-correlates-emotion-dysregulation-teachers.md) — related
-- [Physicians' teaching-related self-efficacy did not correlate significantly with emotional exhaustion](teaching-self-efficacy-emotional-exhaustion-null.md) — related
+- Physicians' teaching-related self-efficacy did not correlate significantly with emotional exhaustion — related
 - [In the high-grade group, e-learning performance correlates negatively with self-efficacy and positively with monitoring studying and emotional exhaustion](high-grade-group-correlations.md) — related
 - [Amotivation correlates positively with burnout exhaustion and cynicism and negatively with intrinsic motivation in primary students](amotivation-correlates-burnout-intrinsic-motivation.md) — related
 - [School burnout correlates with emotional intelligence: exhaustion and cynicism correlate negatively with stress management and mood, while self-efficacy correlates positively with all EI components](burnout-emotional-intelligence-correlations.md) — possibly the same claim (merge candidate)
@@ -63,6 +63,6 @@ Pooled random-effects correlations between ER difficulties and the three burnout
 - [The pooled prevalence of burnout among university students in low- and middle-income countries is 12.1%](lmic-university-student-burnout-pooled-prevalence-12-1.md) — related
 - [Higher self-regulation is associated with higher engagement and lower burnout in university students](self-regulation-engagement-burnout.md) — related
 - [Pooled effect sizes for all outcome variables ranged between .34 and .68, described as relatively strong](pooled-effect-sizes-034-to-068.md) — related
-- [Changes in teacher burnout parameters correlate with negative affect and perceived stress](burnout-change-correlates-negative-affect-perceived-stress.md) — related
+- Changes in teacher burnout parameters correlate with negative affect and perceived stress — related
 - [A 12-week IBSR program reduces teacher emotional exhaustion more than a passive control over the same period](ibsr-reduces-teacher-emotional-exhaustion.md) — related
 - [Emotional burnout and atychiphobia are each negatively correlated with clinical skill performance among nursing students](burnout-atychiphobia-negatively-correlated-clinical-skill.md) — related

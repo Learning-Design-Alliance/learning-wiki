@@ -25,7 +25,7 @@ A Unity-built browser-based branching clinical serious game developed by Demirha
 ### Claims
 - [Adding a web-based branching PPH serious game to standard theoretical instruction yields higher immediate posttest PPH management knowledge than theoretical instruction alone among nursing students](../claims/pph-serious-game-higher-posttest-knowledge.md) [+M]
 - [Adding the serious game also raises task-specific PPH management self-efficacy relative to theoretical instruction alone](../claims/pph-serious-game-higher-self-efficacy.md) [+M]
-- [Adding the serious game also raises self-regulated learning scores for clinical nursing practice relative to theoretical instruction alone](../claims/pph-serious-game-higher-self-regulated-learning.md) [+M]
+- [Nursing students who also played the serious game reported higher self-regulated learning in clinical practice than those given theoretical instruction alone](../claims/pph-serious-game-higher-self-regulated-learning.md) [+M]
 
 ## Related Products and Programmes
 -

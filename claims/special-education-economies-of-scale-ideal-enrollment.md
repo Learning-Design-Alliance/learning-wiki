@@ -51,7 +51,7 @@ The cost function analysis found that as entity size increased "up to an ideal p
 - Estimated economic costs for English Learner program personnel range from $1,670 to $5,000 per English Learner student annually across interviewed LEAs — related
 - [Census funding is viewed as a cost-containment approach for special education finance](census-funding-viewed-as-cost-containment.md) — related
 - [As total enrollment shrinks, the shares of English Learners, students with disabilities, and low-income students are growing, concentrating higher-need populations in districts with less funding](rising-need-share-amid-shrinking-enrollment.md) — related
-- [California serves more than 725,000 K-12 students with disabilities and invests roughly $12 billion annually in special education, with LEA unrestricted funds covering the majority of spending](california-725000-swd-12-billion-special-education-spending.md) — related
-- [Federal IDEA funding has provided only about 15 percent of the national average per-pupil expenditure, versus the 40 percent originally promised](idea-funding-15-percent-versus-40-promise.md) — related
+- California serves more than 725,000 K-12 students with disabilities and invests roughly $12 billion annually in special education, with LEA unrestricted funds covering the majority of spending — related
+- Federal IDEA funding has provided only about 15 percent of the national average per-pupil expenditure, versus the 40 percent originally promised — related
 - [Multidistrict SELPAs without a large district received higher per pupil special education funding and had higher preK and K–12 inclusion rates than those with a large district](multidistrict-selpas-without-large-district-higher-funding-inclusion.md) — related
 - [Minimum enrolment thresholds for master's programmes threaten the operation of small specialised programmes in Romania](minimum-enrolment-thresholds-specialised-programmes.md) — related

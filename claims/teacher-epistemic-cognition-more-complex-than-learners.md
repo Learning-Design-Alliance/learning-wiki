@@ -46,4 +46,4 @@ Theoretical argument in the section on epistemic cognition in teaching: teachers
 
 
 ## Related Claims
-- [Interpreting student work is an inherently epistemic endeavor in which teachers evaluate others' knowledge representations against their own epistemic ideals](interpreting-student-work-epistemic-endeavor.md) — related
+- Interpreting student work is an inherently epistemic endeavor in which teachers evaluate others' knowledge representations against their own epistemic ideals — related

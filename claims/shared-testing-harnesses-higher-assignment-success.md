@@ -46,4 +46,4 @@ Instructor's observational comparison across two course sessions of the same sof
 
 ## Related Claims
 - [Automatic grading of quantum programming assignments reduces instructor workload and gives students immediate feedback](auto-grading-reduces-instructor-workload.md) — related
-- [Authentication regressions exposed a session-expiry defect in the preceding release, and the recorded release establishes a fresh anonymous session after timeout](praxis-session-expiry-defect-resolved.md) — related
+- Authentication regressions exposed a session-expiry defect in the preceding release, and the recorded release establishes a fresh anonymous session after timeout — related

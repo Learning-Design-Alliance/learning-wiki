@@ -65,5 +65,5 @@ Linear regression on the same survey cohort modeled GHP on the original 1–7 sc
 
 ## Related Claims
 - [Varying training and infusion characteristics from least to most favorable substantially increases predicted probability of achieving best PRO tertiles beyond SCIG experience alone](favorable-training-infusion-characteristics-increase-predicted-best-pro-tertile-probability.md) — related
-- [Higher confidence after training is associated with higher odds of being in the best tertile for TSQM side effects and convenience domains](training-confidence-associated-with-tsqm-side-effects-convenience.md) — related
-- [More than 2 years of SCIG treatment experience is associated with higher odds of being in the best tertile for TSQM total and global scores](scig-experience-over-2-years-associated-with-tsqm-total-global.md) — related
+- Higher confidence after training is associated with higher odds of being in the best tertile for TSQM side effects and convenience domains — related
+- More than 2 years of SCIG treatment experience is associated with higher odds of being in the best tertile for TSQM total and global scores — related

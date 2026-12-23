@@ -65,4 +65,4 @@ One-way ANOVA (digital literacy) after the program: the between-groups row print
 ## Related Claims
 - [A 25-week competency-development module enhances educators' critical thinking scores relative to a control group](module-enhances-educator-critical-thinking.md) — related
 - [Students taught with a structured AI-supported writing workflow rated their own digital critical thinking and AI literacy much higher at posttest than traditionally taught students](structured-ai-workflow-dcts-gains-efl.md) — related
-- [Across all four assessed competency domains, the experimental group showed substantial pre-to-post gains relative to the control condition](digital-age-module-gains-across-four-domains.md) — related
+- [Pre-service teachers given a digital-age teaching module rated their competence higher than controls in all four assessed domains](digital-age-module-gains-across-four-domains.md) — related

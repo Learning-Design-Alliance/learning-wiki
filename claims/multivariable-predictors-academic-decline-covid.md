@@ -48,8 +48,8 @@ Multivariable logistic regression on the 1,134-student sample with Hosmer–Leme
 - [Dysfunctional COVID-19 anxiety (CAS) was not a predictor of academic decline after adjustment](cas-anxiety-not-predictor-of-academic-decline.md) — related
 - [Decreased family financial resources are associated with greater odds of academic decline after adjustment](decreased-financial-resources-predict-academic-decline.md) — related
 - [Tunisian nationality independently predicts higher academic performance among Tunisian medical students (OR = 4.99)](tunisian-nationality-higher-academic-performance.md) — related
-- [Children aged 7–10 years had significantly higher odds of good academic performance than children aged 11–14 years in northern Ethiopian urban primary schools](younger-age-better-academic-performance-ethiopia.md) — related
-- [In the adjusted model, height-for-age (HAZ) nutritional status did not statistically predict academic performance among urban primary school children in northern Ethiopia](haz-nutritional-status-not-predicting-academic-performance-ethiopia.md) — related
+- Children aged 7–10 years had significantly higher odds of good academic performance than children aged 11–14 years in northern Ethiopian urban primary schools — related
+- In the adjusted model, height-for-age (HAZ) nutritional status did not statistically predict academic performance among urban primary school children in northern Ethiopia — related
 - [Binary logistic regression shows psychological capital and academic motivation (and specifically self-efficacy and intrinsic motivation to experience stimulation) are protective: higher scores decrease the probability of non-high UAP](psycap-motivation-protective-logistic-regression.md) — related
 - [Satisfaction with the educational environment is a protective factor for academic performance (OR = 0.60)](educational-environment-satisfaction-protects-performance.md) — related
 - [Most surveyed students felt the need for psychological support and one in ten screened positive for dysfunctional COVID-19 anxiety](psychological-support-need-and-covid-anxiety-prevalence.md) — related
@@ -59,4 +59,4 @@ Multivariable logistic regression on the 1,134-student sample with Hosmer–Leme
 - [Learning concentration impairment during distance education is the strongest predictor of poor academic performance, raising the odds more than 8 times](concentration-impairment-strongest-predictor-poor-performance.md) — related
 - [Academic department and GPA predicted correctness: engineering students had the highest odds of correct responses, and self-reported course grades mostly did not predict performance](department-gpa-predict-radian-understanding.md) — related
 - [University students with longer daily screen time have a higher risk of academic performance decline (OR = 1.79)](screen-time-academic-performance-decline.md) — related
-- [Fourth-year students had lower odds of poor sleep quality than second-year students](fourth-year-lower-odds-poor-sleep-quality.md) — related
+- Fourth-year students had lower odds of poor sleep quality than second-year students — related

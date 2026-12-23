@@ -1,7 +1,7 @@
 ---
 type: claim
-title: An 8-week chess training program significantly increased social–emotional learning in children aged 9–12 relative to a passive control group
-description: An 8-week chess training program significantly increased social–emotional learning in children aged 9–12 relative to a passive control group
+title: "Children aged 9–12 reported higher social–emotional learning after an 8-week chess training program than a passive control group did"
+description: "Children aged 9–12 reported higher social–emotional learning after an 8-week chess training program than a passive control group did"
 id: chess-training-increases-social-emotional-learning
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 2
 ---
 
-# An 8-week chess training program significantly increased social–emotional learning in children aged 9–12 relative to a passive control group
+# Children aged 9–12 reported higher social–emotional learning after an 8-week chess training program than a passive control group did
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
@@ -46,5 +46,5 @@ Repeated-measures ANOVA of the randomized controlled experiment (N = 60). Social
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [The chess-training effects on metacognitive awareness and social–emotional learning persisted after adjusting for baseline age differences](chess-effects-persist-age-adjusted.md) — related
+- [The differences in children's self-reported metacognitive awareness and social–emotional learning after chess training persisted after adjusting for baseline age differences](chess-effects-persist-age-adjusted.md) — related
 - [An 8-week chess training program significantly increased metacognitive awareness in children aged 9–12 relative to a passive control group](chess-training-increases-metacognitive-awareness.md) — related

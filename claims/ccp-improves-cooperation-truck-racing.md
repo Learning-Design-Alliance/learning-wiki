@@ -34,7 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2024 · checked against its sources 2026-12-11 (automated, 2 of 2 entries) · not reviewed by a person
-> **Design limits** · Xinya Lin 2024 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
+> **Design limits** · Xinya Lin 2024 (2): groups were assigned but students were analysed as independent · Xinya Lin 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i3` In a 2 (group) × 4 (time) repeated measures ANOVA on truck racing cooperation scores, the time × group interaction was significant, F(3, 174) = 16.33, p < 0.001, ηp2 = 0.22, alongside significant main effects of time and group. [→ Xinya Lin 2024](#xinya-lin-2024)

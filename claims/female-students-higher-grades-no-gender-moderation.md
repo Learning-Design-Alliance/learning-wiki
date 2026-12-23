@@ -52,11 +52,11 @@ LMM with gender, math anxiety, and intervention group as fixed factors: "a main 
 - [Change in anxiety across the semester is negatively correlated with course grade and GPA for male students but not female students](anxiety-change-performance-correlation-males.md) — related
 - [Gender moderation of the math anxiety–STEM outcome relations did not reach traditional significance, though effects were near threshold (d ≈ .28)](gender-moderation-anxiety-stem-nonsignificant.md) — related
 - [No GPA difference between male and female older learners, or across faculties](no-gender-faculty-gpa-difference-older-learners.md) — related
-- [Student personal and educational characteristics (gender, age, grade, GPA, courses taken, SAE type) were descriptively profiled for the 102 participants in the two groups](participant-characteristics-oklahoma-animal-science-students.md) — related
+- Student personal and educational characteristics (gender, age, grade, GPA, courses taken, SAE type) were descriptively profiled for the 102 participants in the two groups — related
 - Female groups performed better than male groups when using the AR platform, reversing the gender pattern seen in the print-manual treatment — related
 - [Performance differences remained significant after controlling for age and GPA, and no gender effects were observed](gjump-effects-robust-to-gpa-age-gender.md) — related
 - [Graduating GPA did not differ significantly between male and female students except within the Makrumah pathway, where male students performed better](no-gender-gpa-difference-except-makrumah.md) — reports the opposite
-- [Pre-test OSCE scores differed by age and gender, but post-test scores did not](pre-test-osce-scores-differed-by-age-gender.md) — related
+- Pre-test OSCE scores differed by age and gender, but post-test scores did not — related
 - [Gender effects on reflective judgment are inconsistent: males scored higher on the RJI overall, but PRJI gender differences varied by age group](inconsistent-gender-effects-reflective-judgment.md) — related
 - [Patient characteristics (gender, IQ, anxiety/depression comorbidity) did not moderate between-group RT variability differences](patient-characteristics-do-not-moderate-rt-variability.md) — related
 - [Gender does not moderate the effect of video quality on state anxiety](gender-does-not-moderate-video-quality-anxiety.md) — related

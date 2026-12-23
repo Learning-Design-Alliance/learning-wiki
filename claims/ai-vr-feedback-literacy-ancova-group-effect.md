@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sadegh 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q4 i3` ANCOVA revealed a statistically significant between-group effect on adjusted post-test SOC-FL scores, F(2, 64) = 240.27, p < .001, partial η² = 0.882. [→ Sadegh 2026](#sadegh-2026)

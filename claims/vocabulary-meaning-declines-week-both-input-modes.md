@@ -60,7 +60,7 @@ Within-group Wilcoxon signed-rank test in the CG comparing immediate and delayed
 
 
 ## Related Claims
-- [Multimodal and monomodal groups showed no significant baseline difference in English proficiency](multimodal-monomodal-equivalent-english-proficiency-baseline.md) — related
+- Multimodal and monomodal groups showed no significant baseline difference in English proficiency — related
 - [Multimodal input showed no significant advantage over monomodal input on the one-week delayed vocabulary post-test](multimodal-no-advantage-delayed-vocabulary-posttest.md) — related
 - [Multimodal input showed no significant advantage over monomodal input on the immediate vocabulary meaning post-test](multimodal-no-advantage-immediate-vocabulary-posttest.md) — related
 - [Vocabulary knowledge gained from eight encounters persisted over two weeks, with no significant immediate-to-delayed test differences](vocabulary-gains-persist-two-weeks.md) — related

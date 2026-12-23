@@ -47,6 +47,6 @@ Cross-sectional correlational analysis (Pearson's correlations, N = 123 first-ye
 ## Related Claims
 - [First-year nursing students' basic nursing skill scores were above average, with the lowest mean for perineal care of women (77.72) and the highest for blood collection (96.03)](basic-nursing-skill-mean-scores-first-year-cohort.md) — related
 - [Female first-year nursing students scored significantly higher than male students on the left-hand, both-hands, and assembly Purdue Pegboard subtests, but not the right-hand subtest](gender-difference-purdue-pegboard-subtests-nursing-students.md) — related
-- [No significant correlation was found between hand function and anxiety levels in first-year nursing students](no-correlation-anxiety-hand-function-nursing-skills.md) — related
+- No significant correlation was found between hand function and anxiety levels in first-year nursing students — related
 - [Trait anxiety total score correlated negatively and weakly with nasotracheal aspiration skill (r = −0,182)](trait-anxiety-negative-correlation-nasotracheal-aspiration.md) — related
 - [At 3 months, mastery of only preparing equipment and wearing sterile gloves was statistically significantly higher than at the initial assessment among the ten checklist steps, in one single-group pre-post study](ascites-checklist-two-items-significant-at-three-months.md) — related

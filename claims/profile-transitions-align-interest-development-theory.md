@@ -46,7 +46,7 @@ Longitudinal evaluation of the six profiles identified at two time points three 
 
 
 ## Related Claims
-- [Empirical work on the structural composition, persistence, stability, and development of interests over time has been limited](limited-empirical-work-interest-development-structure.md) — related
-- [Discrepancies hint at a novel and separate developmental trajectory of interests requiring further investigation](novel-separate-interest-development-trajectory.md) — related
-- [Interest profiles combine homogeneous and heterogeneous patterns across the six dimensions](interest-profiles-homogeneous-and-heterogeneous-patterns.md) — related
+- Empirical work on the structural composition, persistence, stability, and development of interests over time has been limited — related
+- Discrepancies hint at a novel and separate developmental trajectory of interests requiring further investigation — related
+- Interest profiles combine homogeneous and heterogeneous patterns across the six dimensions — related
 - [Full structural similarity of motivational profiles across time was not supported, indicating profile indicator means changed over the curriculum year](structural-similarity-unsupported-ai-motivation-profiles.md) — related

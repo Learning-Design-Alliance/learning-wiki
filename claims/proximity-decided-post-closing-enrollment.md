@@ -46,12 +46,12 @@ The agenda reports, citing its study of school closings (de la Torre et al. 2015
 
 
 ## Related Claims
-- [School location, distance from home, and transportation logistics constrained which high schools students considered and their ultimate choice](location-constrains-high-school-choice-set.md) — related
+- School location, distance from home, and transportation logistics constrained which high schools students considered and their ultimate choice — related
 - [Setting the default sort order to academic performance instead of distance from home induces parents to choose academically higher performing schools](default-sort-academic-performance-shifts-school-choices.md) — related
 - [Parents' school choices were constrained by disability-linked safety fears and transportation barriers](iep-parents-safety-transportation-constraints.md) — related
 - Interviewed families enrolled in designated welcoming schools because the schools matched their priorities, because they believed enrollment there was mandatory, or because barriers limited other options — related
 - For many families, academic quality meant factors different from the district's performance policy rating, such as after-school programs, class sizes, and school environment — related
 - Proximity to home was the primary reason families enrolled their children in lower-rated schools instead of their designated welcoming school — a narrower finding that bears on this claim
 - Proximity and relocation into the closed school building strongly predicted enrollment in designated welcoming schools — a narrower finding that bears on this claim
-- [Many parents of students with IEPs lacked viable options to engage in school choice after forced school closings](iep-parents-lacked-viable-choice-options.md) — related
-- [A school's ability to implement a child's IEP was the first factor in parents' enrollment decisions, crowding out other school characteristics](iep-implementation-first-enrollment-factor.md) — related
+- Many parents of students with IEPs lacked viable options to engage in school choice after forced school closings — related
+- A school's ability to implement a child's IEP was the first factor in parents' enrollment decisions, crowding out other school characteristics — related

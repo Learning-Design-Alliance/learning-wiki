@@ -46,7 +46,7 @@ Within-group pretest-posttest comparisons in the same quasi-experiment (experime
 
 ## Related Claims
 - [Students using personalized automatic quiz generation corrected previous mistakes more frequently than students with traditional computer-aided question generation](personalized-quiz-generation-improves-mistake-correction.md) — related
-- [Both experimental and control groups improved significantly from pretest to posttest over the four-month period](both-groups-significant-pretest-posttest-gains.md) — related
+- Both experimental and control groups improved significantly from pretest to posttest over the four-month period — related
 - [All three instructional groups showed significant pre- to post-class quiz improvements with no statistically significant between-group difference in knowledge gains](equal-quiz-gains-across-srp-teaching-groups.md) — related
 - [After the personalized quiz strategy, the experimental group's correctly answered questions shifted toward higher difficulty levels, most notably levels two and six](personalized-quizzes-shift-correct-answers-to-higher-difficulty.md) — related
 - [MAPLE-CR produced greater pretest-to-posttest score gains than case-matched self-study, while the control group also improved significantly](maple-cr-greater-gain-control-also-improved.md) — related

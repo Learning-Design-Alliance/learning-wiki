@@ -48,6 +48,6 @@ Linear regression in the same supplementary analysis; the printed coefficient is
 - [Personality Traits](../learner-variables/personality-traits.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Latent profile analysis of Chilean university students' grit, self-control, belonging, and college motives supports a four-profile solution differentiated mainly by self-control and motives rather than grit or belonging](four-latent-psychosocial-profiles-chilean-university-students.md) — related
+- Latent profile analysis of Chilean university students' grit, self-control, belonging, and college motives supports a four-profile solution differentiated mainly by self-control and motives rather than grit or belonging — related
 - [Interpersonal self-control was positively associated with academic achievement among Chilean university students](interpersonal-self-control-positive-achievement-association.md) — related
 - [Grit, sense of belonging, and motives for attending college showed no significant direct associations with academic achievement in this sample](grit-belonging-motives-no-achievement-association.md) — related

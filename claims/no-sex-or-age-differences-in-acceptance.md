@@ -50,4 +50,4 @@ Secondary subgroup analysis of the census data: sex comparison via Mann–Whitne
 ## Related Claims
 - [Acceptance of simulated patient death remained above 90% across eight consecutive cohorts, including the COVID-19 pandemic years](acceptance-stable-across-eight-cohorts.md) — related
 - [Over 90% of final-year medical students agree that the simulated patient may die if the clinical scenario evolves in that direction](final-year-students-accept-simulated-death.md) — a broader claim this one bears on
-- [No significant sex differences in ComCare ratings, and no final-year advancement differences except one item rated lower late in the final year](comcare-no-sex-differences-one-advancement-item-lower.md) — related
+- No significant sex differences in ComCare ratings, and no final-year advancement differences except one item rated lower late in the final year — related

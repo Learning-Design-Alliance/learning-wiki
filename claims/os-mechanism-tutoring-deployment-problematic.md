@@ -46,4 +46,4 @@ The author's retrospective assessment based on experience with multiple systems,
 
 ## Related Claims
 - [Monolithic single-prompt LLM architectures hinder responsible educational deployment by collapsing distinct pedagogical functions](monolithic-llm-architectures-hinder-responsible-educational-design.md) — related
-- [Underlying all AI risks in education is that generative AI behavior is difficult to explain, inspect, or predict due to its statistical mechanisms](generative-ai-behavior-hard-to-explain-inspect-predict.md) — related
+- Underlying all AI risks in education is that generative AI behavior is difficult to explain, inspect, or predict due to its statistical mechanisms — related

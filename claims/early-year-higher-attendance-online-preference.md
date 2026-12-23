@@ -48,4 +48,4 @@ Descriptive survey comparison between pre-clinical (years 1–2, n=19) and clini
 - [Students use online video lectures and textbooks significantly more frequently than university lectures, with 92.1% reporting often or always using OVL](ovl-tb-used-more-frequently-than-ul.md) — related
 - [Medical students who attend a student-led peer teaching society report improved knowledge, confidence, motivation and sense of community](meded-attendance-reported-academic-and-community-benefits.md) — related
 - [Students' perceptions of mandatory attendance are significantly below neutral and decline across academic years](attendance-perceptions-below-neutral-decline-by-year.md) — related
-- [Approximately half of students reported attending all lectures, with attendance of dental-discipline lectures more common among international students](dental-lecture-attendance-half-report-full-attendance.md) — related
+- Approximately half of students reported attending all lectures, with attendance of dental-discipline lectures more common among international students — related

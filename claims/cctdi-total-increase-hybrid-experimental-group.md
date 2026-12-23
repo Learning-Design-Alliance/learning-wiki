@@ -45,7 +45,7 @@ Post-experiment control measurement of the experimental group taught with the el
 
 
 ## Related Claims
-- [Control-group critical thinking remained at a medium level after the experiment, with high-level numbers increasing but not significantly](control-group-cctdi-remained-medium.md) — related
+- Control-group critical thinking remained at a medium level after the experiment, with high-level numbers increasing but not significantly — related
 - [CCTDI scale scores improved more in the experimental group than in the control group across the scales reported in Table 2](cctdi-scale-gains-larger-experimental-group.md) — related
 - [HOTS-oriented teaching improves disposition towards critical thinking subscales including truth-seeking, open-mindedness, self-confidence, and maturity](hots-teaching-improves-ct-dispositions.md) — related
 - [In the same RCT, the experimental group scored higher than the control group on all seven dimensions of critical thinking ability (all P < 0.05)](pbl-virtual-simulation-critical-thinking-all-dimensions-trauma-orthopedics.md) — related

@@ -48,8 +48,6 @@ Mediation analysis with gender, age and total GMV controlled used 5,000 bootstra
 - [General Cognitive Ability](../learner-variables/general-cognitive-ability.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Cl Dlpfc Rgmd Intelligence](cl-dlpfc-rgmd-intelligence.md)
 - [Cl Rapm Cncee Correlation](cl-rapm-cncee-correlation.md)
-- [Cl Cncee Left Dlpfc Rgmd](cl-cncee-left-dlpfc-rgmd.md)
-- [CNCEE scores correlate with left but not right DLPFC gray matter density](cl-left-not-right-dlpfc.md) — related
-- [Brain–achievement and brain–intelligence associations persist after adjusting for family socioeconomic status](cl-ses-robustness.md) — related
+- CNCEE scores correlate with left but not right DLPFC gray matter density — related
+- Brain–achievement and brain–intelligence associations persist after adjusting for family socioeconomic status — related

@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Renaldi R 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Lower-SES students in CR-DDL courses showed larger descriptive engagement gains than their counterparts in comparison courses, but the formal group × time × SES interaction could not be verified from the reported summary results. [→ Renaldi R 2026](#renaldi-r-2026)

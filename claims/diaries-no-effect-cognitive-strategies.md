@@ -54,4 +54,4 @@ The pre-/post-questionnaire control group study found no significant differences
 - [Neither diary-keeping nor diary-plus-instruction improved university students' academic performance](no-academic-performance-improvement.md) — related
 - [Students in differentiated classes grow significantly more on elaboration, critical thinking, metacognitive self-regulation and effort regulation](growth-on-learning-strategy-scales.md) — related
 - [During the experimental period, learning diaries showed master's students identifying more efficient strategies, barriers, knowledge gaps, and study timelines](learning-diaries-strategy-identification-masters.md) — related
-- [Fear of failure was the most frequently reported barrier to learning among experimental-group master's students (63.26%)](fear-of-failure-top-learning-barrier-masters.md) — related
+- Fear of failure was the most frequently reported barrier to learning among experimental-group master's students (63.26%) — related

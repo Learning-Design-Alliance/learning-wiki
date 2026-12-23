@@ -64,13 +64,13 @@ Same SEM, Table 2: WQ direct effect on M1 of 0.247 (SE 0.147); the article attri
 
 
 ## Related Claims
-- [Background characteristics influence admission and life-course outcomes predominantly through indirect educational-pathway mediation, but play a limited mediating role for academic performance](background-effects-mediated-through-educational-pathways.md) — related
+- Background characteristics influence admission and life-course outcomes predominantly through indirect educational-pathway mediation, but play a limited mediating role for academic performance — related
 - [Bivariately, poorer M1 grades correlate moderately with lower school performance and higher age at enrolment, and M1 performance differs across admission quotas](bivariate-m1-correlates-and-route-differences.md) — related
 - [Secondary school achievement directly predicts early medical school exam performance among admitted students](secondary-school-achievement-predicts-m1-performance.md) — related
 - [Parental education and family financial support show no direct association with medical school performance; maternal German nativity is an exception](parental-background-no-direct-performance-effect.md) — related
 - [Study outcome after three terms differs markedly by admission path, favouring entrance-test and excellence-quota students over waiting-list and foreign-quota students](admission-path-study-outcome-differences.md) — related
 - [IC-MD admission admits applicants with GPAs up to 3.0 who would not have received places in the grade-based quotas](ic-md-admits-gpa-up-to-3-0.md) — related
 - [The IC-MD shows no correlation with TMS results and GPA, complementing cognitive-ability-based selection quotas](ic-md-divergent-validity-cognitive-criteria.md) — related
-- [Students admitted via the pre-university GPA quota earned better written and oral M1 exam grades than students in all other admission quotas](gpa-quota-best-written-oral-m1-grades.md) — related
+- Students admitted via the pre-university GPA quota earned better written and oral M1 exam grades than students in all other admission quotas — related
 - [Despite inferior pre-university GPAs, selection-quota students did not differ significantly from GPA-quota students on exam attempts, temporal continuity or passing rates](selection-quota-matches-gpa-on-progress.md) — related
 - [After full adjustment, type of secondary education remained tied to performance on the mandatory admission tests, while maternal education and body weight were no longer significant](school-type-tied-to-test-performance-after-adjustment.md) — related

@@ -105,7 +105,7 @@ Negative interaction between content difficulty and high-school math achievement
 - [Academic Self-Concept](../learner-variables/academic-self-concept.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Variance in beginning STEM students' test-specific motivation and performance during a math test is primarily between-student, with smaller content-level and residual situation-specific components](cross-classified-variance-math-test-motivation-person-dominated.md) — related
+- Variance in beginning STEM students' test-specific motivation and performance during a math test is primarily between-student, with smaller content-level and residual situation-specific components — related
 - [Students' situation-specific and average test performance predict their test-specific self-concept, intrinsic and utility values, and perceived costs](test-performance-predicts-situation-specific-motivation.md) — related
 - [Higher high-school math grades and advanced math course-taking predict higher test-specific motivation even after controlling for test performance](prior-math-achievement-predicts-test-specific-motivation-beyond-performance.md) — related
 - [Female students and students with lower prior achievement experienced more negative motivational changes](gender-gpa-moderate-motivational-change.md) — related

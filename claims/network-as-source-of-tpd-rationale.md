@@ -46,7 +46,7 @@ Systematic review synthesis of 51 empirical studies (2000–2024) identified via
 
 
 ## Related Claims
-- [A second rationale treats the network as a catalyst for enactment and sustainability of reforms with TPD (15 studies, mostly US)](network-as-catalyst-for-reform-rationale.md) — related
+- A second rationale treats the network as a catalyst for enactment and sustainability of reforms with TPD (15 studies, mostly US) — related
 - Two further rationales treat the network as purposefully (re)shaped by TPD initiatives or as a latent school capacity (7 studies each) — related
 - The four rationales differ along two dimensions: the network's functional role (independent vs. dependent variable) and its ontological stance (active vs. passive) — related
 - Most reviewed studies used a sociocentric network approach (36 of 51), while 12 used an egocentric approach and 3 combined both — related

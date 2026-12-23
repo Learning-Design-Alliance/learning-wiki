@@ -30,6 +30,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2031: baselines and conditions change
+> **Design limits** · Auyezova A 2026: no comparison group · Auyezova A 2026 (2): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Baseline learning-behavioral engagement showed the highest values for motivation for activity, while attention, persistence, and especially learning strategies were weaker. [→ Auyezova A 2026](#auyezova-a-2026)

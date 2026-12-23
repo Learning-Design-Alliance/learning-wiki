@@ -49,7 +49,7 @@ Results of the Wisconsin interview study of 15 schools: "There were no materials
 ## Related Claims
 - [Vocational and adult education schools in Wisconsin provided almost no administration or supervision of audio-visual functions for evening school programs](almost-no-av-administration-evening-school-programs.md) — related
 - [Audio-visual coordinators in the surveyed schools lacked sufficient time and no organized procedures existed for previewing, evaluating, and selecting materials](av-coordinators-insufficient-time-no-selection-procedures.md) — related
-- [Managing resources under student-based budgeting was the single most challenging roadblock CPS administrators reported since 1992, with 66 percent rating it a significant or complete roadblock in 2017](student-based-budgeting-highest-cps-roadblock.md) — related
+- Managing resources under student-based budgeting was the single most challenging roadblock CPS administrators reported since 1992, with 66 percent rating it a significant or complete roadblock in 2017 — related
 - [Most LSCs are active in School Improvement Plan development, but fewer than a quarter are highly involved in the budget process](lsc-sip-active-budget-less-involved.md) — related
 - [Audio-visual in-service training was casual and unplanned, no administrative plan existed for materials production, and there was virtually no state-level audio-visual leadership](unplanned-av-in-service-and-no-state-leadership.md) — related
 - [College music educators made the most extensive use of audio-visual materials while college music specialists made the least, and every group reported difficulty finding suitable material](music-av-use-group-differences.md) — related

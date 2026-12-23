@@ -68,12 +68,12 @@ The authors' discussion notes the logarithmic model left "approximately 75.5% of
 - [Operative time in laparoscopic radical prostatectomy reaches a proficiency plateau after the 61st case in this series](lrp-operative-time-plateau-case-61.md) — related
 - [Lymphadenectomy was associated with a statistically significant increase in console time (estimated difference 18.0 min, 95% CI 6.3–29.6)](lymphadenectomy-increases-console-time.md) — related
 - [Console time decreased substantially with increasing surgical experience, with an estimated reduction of 33.2 min over the first 14 procedures](console-time-decreases-with-experience-versius.md) — related
-- [Operative time is independently associated with obstructive median lobe, number of implants, implant deployment failure, and early case number](pul-operative-time-predictors-multivariate.md) — related
+- Operative time is independently associated with obstructive median lobe, number of implants, implant deployment failure, and early case number — related
 - [Dissection time decreases across the three models, with significantly shorter time on fresh-frozen bone than the transparent 3D model (p = 0.002)](dissection-time-decreases-across-models.md) — related
 - [Each additional training session reduces the ventilation failure score by 2% and increases the chance of a high global competence score by approximately 3%](each-session-improves-competence-score.md) — related
 - [Variation in difficulty across locations decreases as surgical experience increases, especially for the nondominant left hand](mirror-image-location-difficulty-variability-decreases-with-experience.md) — related
 - [Prior laparoscopic surgery experience predicted better performance in the second and third training blocks, though based on only four experienced subjects](prior-laparoscopic-experience-better-early-blocks.md) — related
-- [Adenoma volume, not accumulating surgical experience, linearly predicts ThuLEP laser emission time](adenoma-volume-linear-predictor-laser-emission-time.md) — related
+- Adenoma volume, not accumulating surgical experience, linearly predicts ThuLEP laser emission time — related
 - [Surgeon proficiency score is significantly correlated with prior case volume but not with years of experience](sps-correlates-with-volume-not-experience.md) — related
 - [Operative time for radical prostatectomy is shorter in advanced learning curves than in initial learning curves](shorter-operative-time-advanced-learning-curve.md) — related
 - [Dose measures and procedure time correlated negatively with the number of patients treated (accumulating operator experience)](pae-dose-negative-correlation-experience.md) — possibly the same claim (merge candidate)

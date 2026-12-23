@@ -64,7 +64,7 @@ Among 17 articles on 16-hour duty maximums, the two using validated measures (eg
 
 
 ## Related Claims
-- [Failure rates on oral surgical board examinations have risen substantially in the decade after RDH restrictions](rdh-board-oral-exam-failure-rises.md) — related
+- Failure rates on oral surgical board examinations have risen substantially in the decade after RDH restrictions — related
 - [RDH restrictions have worsened or left unchanged resident educational outcomes, with no consistent improvement](rdh-education-worsened-or-unchanged.md) — related
 - [Residents and program directors predominantly perceive that 16-hour duty maximums worsen patient safety and education](rdh-perceived-worsened-safety-education.md) — related
 - [16-hour duty maximums are associated with worsened education, decreased operative time and exposure, and no improved educational outcomes](16-hour-maximums-worsened-education-or-exposure.md) — related

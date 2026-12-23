@@ -48,7 +48,7 @@ Pearson correlation of quantitative GRE percentiles with time to degree in the r
 - [Admissions committee scores do not predict PhD time to degree for any demographic group analyzed](admissions-scores-not-correlated-time-to-degree.md) — related
 - [Graduate GPA is not correlated with PhD time to degree](grad-gpa-not-correlated-ttd.md) — related
 - [GRE scores correlate with time to degree in opposite directions for international and URM students](gre-scores-ttd-demographic-specific.md) — related
-- [Undergraduate GPA correlates with time to degree only for domestic students](ug-gpa-predicts-ttd-domestic-only.md) — related
+- Undergraduate GPA correlates with time to degree only for domestic students — related
 - [Verbal GRE percentiles predict PhD candidacy exam outcomes](verbal-gre-percentiles-predict-candidacy.md) — related
 - [GRE Quantitative scores predict physics PhD completion in only two of four models, with small practical significance](gre-quantitative-weak-limited-prediction.md) — related
 - [Male and female students earn statistically indistinguishable graduate GPAs despite a statistically significant 30-point percentile gap in GRE-P scores between genders](gender-grep-gap-no-ggpa-gap.md) — related

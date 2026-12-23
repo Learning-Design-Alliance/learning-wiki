@@ -50,4 +50,4 @@ Quantitative phase with 138 freshman primary school teacher candidates assessed 
 ## Related Claims
 - [Primary school teacher candidates with high and low problem-solving success levels show no significant belief differences on the mathematical skill, place of mathematics, and problem-solving skills dimensions](no-belief-difference-skill-place-problem-solving-dimensions.md) — related
 - [Interviewed teacher candidates with low and high problem-solving success levels expressed similar ideas about problem solving](qualitative-ideas-similar-low-high-success.md) — related
-- [The study examined problem-solving beliefs and success through the variables of mathematical success and gender using a mixed-methods design](mixed-methods-beliefs-success-gender-design.md) — related
+- The study examined problem-solving beliefs and success through the variables of mathematical success and gender using a mixed-methods design — related

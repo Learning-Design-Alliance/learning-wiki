@@ -48,12 +48,12 @@ Pre-test comparison in the RCT: intervention group mean 37.03±3.63, control 37.
 - [Prehospital emergency personnel who received crisis management training with earthquake simulation scored significantly higher on crisis management after the intervention than controls (Cohen's d = 1.2)](earthquake-simulation-crisis-training-raises-crisis-management-scores.md) — related
 - The experimental and control groups differed significantly on the pre-test before the intervention — reports the opposite
 - [Baseline anxiety and self-efficacy did not differ between the intervention and control groups before the intervention](sps-cbl-baseline-equivalence-observed.md) — related
-- [Pretest achievement scores did not differ between the jigsaw and control groups before instruction](no-pretest-difference-jigsaw-control-groups.md) — related
+- Pretest achievement scores did not differ between the jigsaw and control groups before instruction — related
 - Before the cooperative strategy was applied, the experimental and control groups showed no significant difference in laboratory report scores — related
 - Game-based and traditional-instruction students show no significant difference in learning achievement at pre-test — related
-- [The mock-test and conventional-instruction groups did not differ significantly on the pretest before the intervention](mock-test-groups-homogeneous-pretest.md) — related
+- The mock-test and conventional-instruction groups did not differ significantly on the pretest before the intervention — related
 - [The DwGJ and control groups did not differ in admission theoretical or skill examination scores at baseline](dwgj-trial-baseline-equivalence-admission-scores.md) — related
 - [The over-time-by-group interaction on crisis management score was statistically significant (P = 0.002)](earthquake-simulation-training-time-group-interaction.md) — related
 - [Crisis management scores increased significantly over time in the intervention group but not in the control group](earthquake-simulation-training-within-group-over-time-gain.md) — related
 - [Between-group difference in self-handicapping after problem solving training emerged one month after the intervention (p = 0.014) but not immediately after it (p = 0.761)](self-handicapping-group-difference-delayed-one-month.md) — related
-- [The experimental and control groups differed significantly on pre-test scores before instruction](iwb-study-pretest-group-difference.md) — reports the opposite
+- The experimental and control groups differed significantly on pre-test scores before instruction — reports the opposite

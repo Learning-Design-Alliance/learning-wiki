@@ -47,5 +47,5 @@ Over 20 independent trials of particle height and micromotion data versus centra
 ## Related Claims
 - [Introductory quantum students have difficulty attributing mass or charge to an electron without also ascribing a localized position (classical attribute inheritance)](classical-attribute-inheritance-electrons.md) — related
 - [A 90-minute teaching intervention with 3D-printed height models increased correct determination of voltages in simple and series circuits among year-8 students](3d-height-models-improve-voltage-determination-simple-series.md) — related
-- [Students were highly engaged with the 3D-printed height models and largely accepted them as a helpful learning tool](student-acceptance-3d-height-models.md) — related
+- Students were highly engaged with the 3D-printed height models and largely accepted them as a helpful learning tool — related
 - [No significant improvement was observed for voltage problems on parallel or mixed circuits, and students had difficulty differentiating electric potential from voltage](parallel-mixed-circuits-no-improvement.md) — related

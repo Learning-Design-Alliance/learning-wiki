@@ -69,11 +69,11 @@ The same post-internship SRSSDL administration. Table 5 reports the interpersona
 
 ## Related Claims
 - [SDL improvement held in learning motivation, planning and implementation, and self-management, but not in interpersonal communication](sdl-dimensions-mixed-oamas.md) — possibly the same claim (merge candidate)
-- [Before the internship, the experiment and control groups did not differ significantly on SRSSDL self-directed learning dimensions or in gender and educational background composition](srsdl-baseline-equivalence-ed-intern-groups.md) — related
+- Before the internship, the experiment and control groups did not differ significantly on SRSSDL self-directed learning dimensions or in gender and educational background composition — related
 - [PBL-FC teaching raises all five self-directed learning sub-dimensions (learning awareness, strategies, behavior, evaluation, interpersonal relationships) relative to traditional teaching](pbl-fc-raises-all-sdl-subdimensions.md) — related
 - [Flipped classroom training significantly improved self-learning ability across self-management, learning motivation, learning-plan formulation and execution, and active learning relative to lecture-based learning](fc-improves-self-learning-ability-hemodialysis-nurses.md) — related
 - [The blended group's total independent learning ability score and its learning motivation, learn-and-collaborate, and self-management dimensions were significantly higher than the control group's](independent-learning-ability-dimensions-higher-blended-group.md) — related
 - [PBL-FC teaching produces significantly higher total self-directed learning ability scores than traditional lecture-based teaching in ophthalmology undergraduates](pbl-fc-higher-total-self-directed-learning.md) — related
-- [Students self-reported progress in awareness, learning activities, and evaluation despite non-significant SRSSDL changes](bcbl-self-reported-progress-three-srssdl-dimensions.md) — related
+- Students self-reported progress in awareness, learning activities, and evaluation despite non-significant SRSSDL changes — related
 - [Interpersonal-skills scores did not change significantly from pre-test to post-test in one group with no comparison group after BCBL; students' lowest self-reported scores were in sharing information and working with others](bcbl-interpersonal-skills-no-improvement.md) — related
 - [Self-directed learning ability scores were significantly higher across all five SRSSDL dimensions in the integrated 7E group than in the control group](7e-ipe-ent-self-directed-learning-higher.md) — related

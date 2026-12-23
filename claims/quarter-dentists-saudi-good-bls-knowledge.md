@@ -46,7 +46,7 @@ Cross-sectional survey of 400 licensed dentists in Saudi Arabia using a 9-item k
 
 
 ## Related Claims
-- [Clinical emergency readiness in surveyed dental clinics is low: 44.5% report an emergency protocol and only 7.5% report an available AED](low-clinic-emergency-readiness-dentists.md) — related
+- Clinical emergency readiness in surveyed dental clinics is low: 44.5% report an emergency protocol and only 7.5% report an available AED — related
 - [Dentists hold positive attitudes toward BLS/CPR, but positive attitudes alone did not translate into adequate knowledge, confidence, or preparedness](positive-attitudes-not-translate-bls-preparedness.md) — related
 - [Prior real-life emergency encounters strongly predict good BLS/CPR knowledge among dentists (aOR = 12.97)](emergency-encounter-predicts-bls-knowledge.md) — related
 - [Attendance at a BLS/CPR workshop within the last 5 years predicts good knowledge among dentists (aOR = 4.91)](recent-bls-workshop-predicts-knowledge.md) — related

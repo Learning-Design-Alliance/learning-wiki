@@ -67,4 +67,4 @@ The article states a scope limit on the fitted metric analysis: the logged data 
 ## Related Claims
 - [Metacognitive strategies correlate strongly with problem-solving skills, and behavioural metrics correlate with task performance](metacognition-problem-solving-correlation.md) — related
 - [Course-level sample truncation can produce M-bias that helps explain difficult-to-interpret negative associations between LMS behaviour and student success](m-bias-gasevic-2016-lms-behaviour.md) — related
-- [Most passing students started the Stateful Diesel exercise, but only 73 students formed the unified analysis intersection across SDE, exam, MPEX, and TCS](teaching-experiment-data-acquisition-overlap.md) — related
+- Most passing students started the Stateful Diesel exercise, but only 73 students formed the unified analysis intersection across SDE, exam, MPEX, and TCS — related

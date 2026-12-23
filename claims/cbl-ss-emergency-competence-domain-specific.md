@@ -46,6 +46,6 @@ Domain-level Wilcoxon comparisons on the Clinical Nurses' Core Emergency Compete
 
 ## Related Claims
 - [Clinical theory scores did not differ significantly between CBL-SS and conventional teaching groups after FDR correction](cbl-ss-clinical-theory-no-difference.md) — related
-- [Sensitivity analyses were consistent for clinical skills and critical-thinking disposition total score but not fully consistent for clinical theory or emergency competence total score](cbl-ss-sensitivity-analyses-mixed.md) — related
+- Sensitivity analyses were consistent for clinical skills and critical-thinking disposition total score but not fully consistent for clinical theory or emergency competence total score — related
 - [Mean self-efficacy scores significantly increased for comfort managing emergencies, resource knowledge, resource utilization, communication, oversedation management, and LAST management](significant-self-efficacy-gains-six-domains-hysteroscopy-simulation.md) — related
 - [Within-group correlations between critical-thinking disposition and emergency competence total scores were weak and non-significant in both groups](ctd-emergency-competence-weak-total-correlations.md) — related

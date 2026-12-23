@@ -48,7 +48,7 @@ Synthesis of the semi-structured focus group interviews (39 residents, 15 progra
 - [Acceptability of the newly developed D-UPS skills training program is high among both residents (92%) and program directors (87%)](d-ups-program-high-acceptability.md) — related
 - [Dutch urology residents are predominantly trained by patient-related 'learning by doing', and structured practical skills training in local hospitals is reported by fewer residents (12%) than program directors (44%)](urology-residents-learn-by-doing-structured-training-rare.md) — related
 - [Residents prefer to practice certain procedures on simulation models first, especially in endourology and laparoscopy](residents-prefer-simulation-first-endourology.md) — related
-- [Program director motivation is an expected implementation difficulty, with significantly more residents than program directors anticipating this problem](program-director-motivation-implementation-difficulty.md) — related
+- Program director motivation is an expected implementation difficulty, with significantly more residents than program directors anticipating this problem — related
 - [A 3-week high-fidelity mitral valve repair simulation program improved residents' scores on all 11 OSATS assessment points and reduced completion time](joyce-mvr-osats-improvement.md) — related
 - [Most residents strongly agree the simulator is an effective training device that should be included in the ENT residency program](otoskills-resident-acceptance-strong-agreement.md) — related
 - [Resident feedback identifies expanded training scope, more practice time, and better scheduling as the top improvement requests](resident-feedback-curriculum-improvements.md) — related

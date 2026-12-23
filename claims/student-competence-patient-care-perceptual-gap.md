@@ -47,7 +47,7 @@ Cross-sectional survey of 167 student–patient dyads at a Turkish public city h
 
 ## Related Claims
 - [Patient values and choices and benefit-not-harming show the strongest associations with PCC competency; providing fair care the weakest](strongest-ethical-dimensions-pcc-values-benefit.md) — related
-- [All NEBPPR subscales correlate positively with PCC competency subscales and total scores, strongest for NEBPPR Total and PCC Total](spearman-positive-correlations-nebppr-pcc.md) — related
+- All NEBPPR subscales correlate positively with PCC competency subscales and total scores, strongest for NEBPPR Total and PCC Total — related
 - [Nurses who received patient rights education demonstrated significantly higher PCC competency scores](patient-rights-education-higher-pcc-competency.md) — related
 - [Students' General Clinical Skills competence correlates moderately with patients' Assurance and Interpersonal Relationships perceptions](general-clinical-skills-correlate-assurance-relationships.md) — related
 - [A moderate positive correlation exists between professional competency and caring perception scores](moderate-positive-correlation-competency-caring.md) — related

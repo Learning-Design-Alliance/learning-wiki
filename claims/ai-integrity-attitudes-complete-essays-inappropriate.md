@@ -60,5 +60,5 @@ The review reports that Yavich and Davidovitch (2024) "found that academic disho
 
 
 ## Related Claims
-- [Students regard reduced critical thinking and originality as the biggest threat of ChatGPT use in academia](students-see-reduced-critical-thinking-as-biggest-chatgpt-threat.md) — related
+- Students regard reduced critical thinking and originality as the biggest threat of ChatGPT use in academia — related
 - [Cheating tendency significantly predicts AI-assisted academic dishonesty, and the association is stronger at higher levels of AI use](cheating-tendency-predicts-ai-dishonesty-moderated-by-ai-use.md) — related

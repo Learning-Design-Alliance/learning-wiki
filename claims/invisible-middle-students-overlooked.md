@@ -46,4 +46,4 @@ Roberta and Piper's 5th grade study found significant differences in interaction
 
 ## Related Claims
 - [Black women and participants with intersecting identities report being overlooked, facing microaggressions, and experiencing imposter syndrome in tech spaces](intersectional-identity-impact-black-women-tech.md) — related
-- [Intersectional brilliance stereotypes show mixed patterns, supporting both intersectional invisibility and double jeopardy accounts](intersectional-brilliance-stereotypes-mixed.md) — related
+- Intersectional brilliance stereotypes show mixed patterns, supporting both intersectional invisibility and double jeopardy accounts — related

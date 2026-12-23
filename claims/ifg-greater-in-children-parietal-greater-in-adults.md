@@ -54,6 +54,6 @@ Two-sample t test between children's and adults' conjunction maps within a union
 - [A graded left superior parietal retrieval-success effect emerges by age 12 but is absent in 8-year-olds](ppc-retrieval-success-effect-emerges-age-12.md) — related
 - [Among children, differences in Arabic numeral performance are associated with ratio-dependent BOLD differences in left superior parietal cortex and right OTC, but dot array performance differences show no such brain differences](arabic-numeral-performance-parietal-otc-median-split.md) — related
 - [Inferior parietal cortex (BA 39 and 40) shows greater overall activation in adults than children and a more pronounced effect of relational integration in adults](parietal-ipl-greater-activation-adults.md) — related
-- [Children carrying the DRD4 seven-repeat allele show lower left frontal neural activation than children without it despite no behavioral differences](drd4-seven-repeat-lower-frontal-activation.md) — related
-- [Older age is associated with greater left lateral prefrontal activation for the symbolic contrast across the entire N-back task, but not for the 2>0-back contrast](age-lateral-prefrontal-activation-symbolic-nback.md) — related
-- [The degree of parietal brain activation during numerical magnitude processing relates to individual differences in children's mathematics achievement](parietal-activation-relates-math-achievement.md) — related
+- Children carrying the DRD4 seven-repeat allele show lower left frontal neural activation than children without it despite no behavioral differences — related
+- Older age is associated with greater left lateral prefrontal activation for the symbolic contrast across the entire N-back task, but not for the 2>0-back contrast — related
+- The degree of parietal brain activation during numerical magnitude processing relates to individual differences in children's mathematics achievement — related

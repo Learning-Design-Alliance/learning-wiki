@@ -63,4 +63,4 @@ Same scenario experiment (82 low-, 78 high-inconsistency after screening); t-tes
 ## Related Claims
 - [Inconsistency relates to creative process engagement through opposing indirect pathways: negative via hindrance appraisal and positive via challenge appraisal](dual-indirect-pathways-to-creative-engagement.md) — related
 - [Pathways thinking strengthens the inconsistency–challenge appraisal link and the positive conditional indirect effect, but does not significantly weaken the hindrance pathway](pathways-thinking-asymmetric-moderation.md) — related
-- [Perceived GAI advocacy–practice inconsistency is positively associated with both hindrance and challenge appraisal in students' actual experiences](inconsistency-positively-associated-both-appraisals.md) — related
+- Perceived GAI advocacy–practice inconsistency is positively associated with both hindrance and challenge appraisal in students' actual experiences — related

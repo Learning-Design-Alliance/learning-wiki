@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Talabani RM 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` Student-level unadjusted analyses showed higher mean post-test scores in the blended group than the traditional group (4.47 ± 0.68 vs. 3.70 ± 1.57 out of 5), with exploratory Welch mean difference 0.78 points and Hedges' g = 0.64. [→ Talabani RM 2026](#talabani-rm-2026)

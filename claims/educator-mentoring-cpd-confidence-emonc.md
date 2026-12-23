@@ -68,7 +68,7 @@ Mentor focus group account. Mentors reported that some educators initially misre
 - [Mentorship in the responsive PD community was bidirectional: both novice and veteran teachers benefited from interactions, transcending the typical mentor-mentee dyad](bidirectional-mentorship-in-responsive-cop.md) — related
 - [Recognition from faculty and research mentors fostered students' self-efficacy, choice, and persistence in astronomy](faculty-recognition-astronomy-persistence.md) — related
 - [Simulation training initially triggered fear and anxiety in caregivers of children with special health needs, after which they felt relieved and self-confident (study A2)](caregiver-fear-to-confidence-simulation-a2.md) — related
-- [Educators, mentors and students viewed the EmONC-enhanced pre-service curriculum as relevant and valuable for improving midwifery practice](emonc-curriculum-relevance-kenya-preservice.md) — related
+- Educators, mentors and students viewed the EmONC-enhanced pre-service curriculum as relevant and valuable for improving midwifery practice — related
 - [Repeated clinical exposure reduces fear and develops professional self-efficacy in nursing students managing delirium](repeated-exposure-builds-delirium-self-efficacy.md) — related
 - [The vast majority of nursing students report positive emotional experiences in virtual simulation teaching, including excitement, reduced psychological burden, and boosted confidence](vs-positive-emotional-experiences.md) — related
 - [Training on the updated EmONC-enhanced curriculum significantly improved midwifery educators' EmONC knowledge and confidence to teach EmONC](educator-training-improved-emonc-knowledge-confidence.md) — related

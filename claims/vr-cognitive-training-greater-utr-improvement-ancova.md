@@ -65,7 +65,7 @@ Comparison of change scores (posttraining minus pretraining UTR) between the two
 
 
 ## Related Claims
-- [No baseline difference in Universal Tennis Rating between the intervention and training-as-usual groups](no-baseline-utr-difference-groups.md) — related
+- No baseline difference in Universal Tennis Rating between the intervention and training-as-usual groups — related
 - [UTR improved significantly within the cognitive-training group but not within the training-as-usual group](utr-within-group-improvement-intervention-only.md) — related
 - [VR table tennis training improved novices' real-world quantitative table tennis performance more than no training (d = 1.08)](vr-training-improves-real-table-tennis-quantitative.md) — related
 - [VR training improved real-world quality of table tennis skills (technique, consistency, coordination) more than no training (d = 1.10)](vr-training-improves-skill-quality.md) — related

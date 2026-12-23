@@ -47,7 +47,7 @@ The article reports that "Coursera's AI-powered learning path personalization en
 ## Related Claims
 - [MOOC dropout rates are very high, with reported rates of 80-95% at Stanford, MIT and UC Berkeley and only 7% of 50,000 students completing a Coursera-UC Berkeley software engineering course](mooc-dropout-rates-80-95-percent.md) — related
 - [AI-powered predictive analytics improves academic performance by enabling early identification of at-risk students and timely intervention](ai-predictive-analytics-improves-academic-performance.md) — a broader claim this one bears on
-- [Coursera leads global MOOC enrolment with 35%, followed by edX with 18%](coursera-leads-mooc-enrolment-35-percent.md) — related
+- Coursera leads global MOOC enrolment with 35%, followed by edX with 18% — related
 - [Undergraduate engineering students rated AI-generated help as comparable but not superior to human assistance in instructional quality, while finding it more convenient and more comfortable to use](ai-hub-quality-convenience-comfort-ratings.md) — related
 - [ALPN systems generate more diverse learning paths than KT-KDM, with ALPN-EPPO the most diverse (10.5% higher rate)](alpn-eppo-higher-learning-path-diversity.md) — related
 - [KSX participation is associated with substantially higher MOOC completion rates (64.9% vs 6.4%), persisting after propensity score matching](ksx-participation-higher-mooc-completion.md) — related

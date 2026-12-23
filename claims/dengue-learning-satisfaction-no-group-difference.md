@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hertanti NS 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Satisfaction was slightly higher in the intervention group (mean 24.54 vs 24.14) but the difference was not statistically significant (t = -1.31, p = 0.19). [→ Hertanti NS 2026](#hertanti-ns-2026)

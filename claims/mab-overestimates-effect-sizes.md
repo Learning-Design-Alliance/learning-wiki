@@ -60,4 +60,4 @@ Simulation measurement of effect sizes from MAB-collected data for normally dist
 - [An Algorithm-Induced Test controls FPR at 5% but greatly reduces Power to 17%](algorithm-induced-test-controls-fpr-reduces-power.md) — related
 - [In a randomized controlled trial, students assigned exercises by the LinUCB bandit model had substantially higher completion rates and lower skip rates than students under an adaptive heuristic policy in both free-user and customer cohorts](linucb-rct-higher-completion-lower-skip.md) — related
 - [Assistance actions exhibit heterogeneous treatment effects across students, but effect sizes are often too small for contextual bandit policies to significantly outperform well-optimized MAB policies](hte-exists-but-cb-gains-limited.md) — related
-- [A Bayesian mixture model estimates a 67% true positive rate and a 71% relative effect size of true positives](ssrp-mixture-model-true-positive-rate-67.md) — related
+- A Bayesian mixture model estimates a 67% true positive rate and a 71% relative effect size of true positives — related

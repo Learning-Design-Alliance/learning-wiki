@@ -45,4 +45,4 @@ Authors' interpretive remark (type e) drawn from the pilot experience section: t
 
 
 ## Related Claims
-- [A three-year optional deepening laboratory on sound and noise for motivated and talented high-school students engaged students in recording and spectrally analysing their own sounds](pls-sound-noise-pilot-laboratory-engagement.md) — related
+- A three-year optional deepening laboratory on sound and noise for motivated and talented high-school students engaged students in recording and spectrally analysing their own sounds — related

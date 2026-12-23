@@ -46,5 +46,5 @@ Finding from the interview study in the checking-the-boxes stage analysis. The d
 
 ## Related Claims
 - [EPAs hinder self-regulated learning most towards the end of placements, when trainees experience entrustment assessment as bureaucratic and demotivating](epas-hinder-most-final-stage.md) — related
-- [Students hold mixed perceptions of whether EPA observations support clinical development](mixed-student-perceptions-epa-clinical-development.md) — related
-- [Almost 90% of students recommend changes to EPAs, predominantly reducing EPA requirements](students-recommend-epa-changes-reduction-requirements.md) — related
+- Students hold mixed perceptions of whether EPA observations support clinical development — related
+- Almost 90% of students recommend changes to EPAs, predominantly reducing EPA requirements — related

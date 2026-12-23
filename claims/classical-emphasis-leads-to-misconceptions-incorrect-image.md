@@ -46,6 +46,6 @@ Theoretical argument in Section 3, reason 4, citing Gil and Solbes [8]: classica
 
 ## Related Claims
 - [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](misconceptions-interfere-with-new-learning.md) — related
-- [Instructors were divided on the Bohr model, with two-thirds viewing it as misleading for students learning QM](qm-bohr-model-misleading-divided.md) — a narrower finding that bears on this claim
+- Instructors were divided on the Bohr model, with two-thirds viewing it as misleading for students learning QM — a narrower finding that bears on this claim
 - [Interviews revealed quantum misconceptions: that only one path is physically relevant, that the stationary path's amplitude magnitude exceeds other paths', and that probability equals the amplitude magnitude rather than its square](quantum-misconceptions-paths-amplitude-probability.md) — a narrower finding that bears on this claim
 - [Semi-classical model language from modern physics leads students to believe there is non-trivial time-dependence even in stationary states](semiclassical-time-language-misconceptions.md) — a narrower finding that bears on this claim

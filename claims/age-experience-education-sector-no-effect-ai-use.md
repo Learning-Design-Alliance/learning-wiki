@@ -45,7 +45,7 @@ Ordinal logistic regression on AI-use ratings from 117 Cypriot EFL teachers. No 
 
 
 ## Related Claims
-- [Sentiment toward GenAI in university guidelines is highly positive and does not differ significantly between private and public institutions](no-sentiment-difference-private-public-genai-guidelines.md) — related
+- Sentiment toward GenAI in university guidelines is highly positive and does not differ significantly between private and public institutions — related
 - [Teaching experience is a minor negative predictor of digital data use, while age and gender show no significant effect](experience-negative-age-gender-null-data-use.md) — related
 - [Perceptions of e-learning did not differ significantly between public and private medical institute students](no-perception-difference-public-private-institutes.md) — related
 - [Faculty in private institutions report higher agreement that teaching performance influences promotion than those in public institutions (exploratory)](private-institution-teaching-promotion-perception.md) — related

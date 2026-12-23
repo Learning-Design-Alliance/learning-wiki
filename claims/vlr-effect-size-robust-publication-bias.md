@@ -65,7 +65,7 @@ Sensitivity analysis using the one-study-removed feature in CMA software across 
 
 ## Related Claims
 - [The pooled effect of multiple intelligence practices is resistant to publication bias](mi-effect-resistant-publication-bias.md) — related
-- [The meta-analytic effect of learning stations is resistant to publication bias](learning-stations-publication-bias-resistance.md) — related
+- The meta-analytic effect of learning stations is resistant to publication bias — related
 - [Publication-bias checks indicate the pooled effect is unlikely to result from publication bias](srl-meta-analysis-publication-bias-absent.md) — related
 - [Sensitivity analysis and funnel plot indicate the pooled PBL effect is robust with no significant publication bias](pbl-meta-analysis-robust-no-publication-bias.md) — related
 - [The enactment literature shows funnel-plot asymmetry consistent with publication bias, but bias-corrected estimates remain robust and positive](enactment-publication-bias-corrected-estimates-remain.md) — related

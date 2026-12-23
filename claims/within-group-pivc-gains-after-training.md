@@ -49,7 +49,7 @@ Within-group paired comparisons across study periods in the randomized crossover
 - [Confidence gains after the blended program were inconsistent across groups, with no significant confidence increase in the first trained group](inconsistent-confidence-gains-pivc-training.md) — related
 - [The control group, which received no communication training, exhibited significant gains in communication confidence and self-efficacy during the study period](control-group-confidence-selfefficacy-gains.md) — related
 - [Both blended and traditionally trained teacher groups improved significantly on all four TPACK-based ICT knowledge dimensions from pretest to posttest](both-groups-pre-post-tpack-gains.md) — related
-- [Both experimental and control groups improved significantly from pretest to posttest over the four-month period](both-groups-significant-pretest-posttest-gains.md) — related
+- Both experimental and control groups improved significantly from pretest to posttest over the four-month period — related
 - [Blended learning (virtual flipped classroom plus demonstration) achieves higher laboratory OSPE scores than traditional lectures in practical immunohematology training](blended-learning-higher-laboratory-ospe-immunohematology.md) — related
 - [Knowledge gains from the blended program partially decay at two-month follow-up, though scores remain above baseline](pivc-knowledge-decay-follow-up.md) — related
 - [Control-group overall self-efficacy did not change significantly over the study period while the intervention group's did](control-group-self-efficacy-unchanged.md) — related

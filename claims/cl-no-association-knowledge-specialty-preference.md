@@ -45,6 +45,6 @@ Group comparisons of total knowledge score across gender, age and specialty-pref
 
 
 ## Related Claims
-- [Fifth-year dental students achieved higher total knowledge scores of contemporary endodontic materials and techniques than fourth-year students](cl-fifth-year-higher-endodontic-knowledge.md) — related
-- [Male students were significantly more likely than female students to consider endodontics as a future specialty](cl-male-students-more-likely-endodontics-specialty.md) — related
+- Fifth-year dental students achieved higher total knowledge scores of contemporary endodontic materials and techniques than fourth-year students — related
+- Male students were significantly more likely than female students to consider endodontics as a future specialty — related
 - [Total endodontic knowledge scores differed by number of completed endodontic cases, but year of study and case experience were structurally confounded](cl-case-experience-knowledge-association-confounded.md) — related

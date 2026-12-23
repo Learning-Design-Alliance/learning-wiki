@@ -51,4 +51,4 @@ Random-effects meta-analysis of studies of burnout and teachers' intentions to q
 - [Publication year positively moderates the burnout–intentions to quit relationship, indicating strengthening associations over time](publication-year-moderates-burnout-quit-link.md) — related
 - [Reduced accomplishment shows a smaller positive relationship with teachers' intentions to quit](reduced-accomplishment-intentions-quit.md) — related
 - [Job satisfaction shows a medium negative relationship with teachers' intentions to quit](job-satisfaction-negative-turnover-intentions.md) — related
-- [Changes in teacher burnout parameters correlate with negative affect and perceived stress](burnout-change-correlates-negative-affect-perceived-stress.md) — related
+- Changes in teacher burnout parameters correlate with negative affect and perceived stress — related

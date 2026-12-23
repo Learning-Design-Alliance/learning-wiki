@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Gao Yu 2026: groups were assigned but students were analysed as independent · Gao Yu 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` The partnered Latin dance group showed significant between-wave decreases in depression (P = 0.037), anxiety (P = 0.002), and stress (P = 0.026) and increases in ITS (P = 0.001) and T-TPQ (P < 0.001). [→ Gao Yu 2026](#gao-yu-2026)

@@ -47,4 +47,4 @@ Preliminary analysis of the 2012 MMI data testing whether the FIR–MMI correlat
 
 ## Related Claims
 - [First impression correlated with MMI performance slightly more strongly when both were rated by the same rater (r = 0.44) than by different raters (r = 0.37), but the correlation persisted across raters](fir-mmi-correlation-persists-across-raters.md) — related
-- [Total scores for first impression and MMI performance correlated at r = 0.49 in the 2012 selection cohort](fir-mmi-correlation-r049.md) — related
+- Total scores for first impression and MMI performance correlated at r = 0.49 in the 2012 selection cohort — related

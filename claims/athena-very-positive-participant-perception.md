@@ -45,7 +45,7 @@ Questionnaire evaluation of the three Athena editions, adapted from a questionna
 
 
 ## Related Claims
-- [Pupils perceive Athena as having a positive impact on school results in the corresponding subject (+0.8) and almost no impact on other subjects (-0.1)](athena-perceived-impact-school-results.md) — related
-- [Participants rate course achievability as acceptable (between 4 and 5) and tutor support very positively, though for many the workload is perceived as very heavy](athena-workload-tutor-support-perceptions.md) — related
+- Pupils perceive Athena as having a positive impact on school results in the corresponding subject (+0.8) and almost no impact on other subjects (-0.1) — related
+- Participants rate course achievability as acceptable (between 4 and 5) and tutor support very positively, though for many the workload is perceived as very heavy — related
 - [Across its first three editions Athena enrolled on average 70–80 pupils per year, with 80–90% obtaining participation certificates and withdrawal around 15–20%](athena-participation-completion-rates.md) — related
 - [Athena participants' GR is much higher than for physics studies at university level in Geneva (GR = 0.32) but still below the maturité-level ratio (GR = 1.4)](athena-gr-exceeds-physics-study-choice.md) — related

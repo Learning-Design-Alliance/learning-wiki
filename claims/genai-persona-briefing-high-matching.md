@@ -48,4 +48,4 @@ Course-based evaluation in Creative Technology courses (2023): student teams pro
 ## Related Claims
 - [GenAI-detected briefing-item impacts on personas showed low consistency across persona profiles](genai-persona-item-low-consistency.md) — related
 - [Four distinct GenAI chatbot adoption personas emerge: Cautious Achievers, Skeptical Utilitarians, Disengaged Doubters, and Engaged Enthusiasts](four-genai-adoption-personas.md) — related
-- [EFL university students report varied preferences for music, drawing, photography, acting, internet use, mobile-phone use, cooking and travelling while studying English](efl-students-report-varied-style-related-preferences.md) — related
+- EFL university students report varied preferences for music, drawing, photography, acting, internet use, mobile-phone use, cooking and travelling while studying English — related

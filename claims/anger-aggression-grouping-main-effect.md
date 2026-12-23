@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i1` small
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Wu H 2024: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q2 i1` The mixed-model ANOVA found a main effect of grouping on anger aggression (F(2, 236) = 3.801, p = 0.024, Partial η2 = 0.031) among the three PE programme groups. [→ Wu H 2024](#wu-h-2024)

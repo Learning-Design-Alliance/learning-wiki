@@ -48,7 +48,7 @@ Repeated-measures ANOVA on BIAT D-scores in the 64-participant quasi-experiment;
 - [The ALPHA e-learning intervention significantly increased anti-doping knowledge scores among Chinese college athletes and non-athletes](alpha-elearning-increased-anti-doping-knowledge.md) — related
 - [The ALPHA intervention increased oxygenated haemoglobin responses to BIAT interference in temporoparietal junction channels, suggesting enhanced cognitive control](alpha-increased-tpj-oxyhb-cognitive-control.md) — related
 - [The ALPHA intervention significantly reduced explicit attitudes favouring doping (PEAS scores)](alpha-intervention-reduced-explicit-doping-attitudes.md) — related
-- [The BIAT experimental effect was induced: reaction times and error rates were higher in the doping-like (incongruent) block than the doping-dislike block](biat-doping-like-block-slower-more-errors.md) — related
+- The BIAT experimental effect was induced: reaction times and error rates were higher in the doping-like (incongruent) block than the doping-dislike block — related
 - [The ALPHA intervention did not change doping likelihood in benefit or cost situations](alpha-no-effect-doping-likelihood.md) — related
 - [Sleep cueing with name+positive trait pairs improves implicit attitudes (IAT D-scores) toward the cued person](sleep-cueing-improves-implicit-attitudes-iat.md) — related
 - [College athletes reported lower doping likelihood than non-athletes in benefit situations](athletes-lower-doping-likelihood-benefit-situations.md) — related

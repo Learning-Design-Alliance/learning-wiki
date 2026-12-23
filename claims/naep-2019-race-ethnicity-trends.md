@@ -49,11 +49,11 @@ The NAEP 2019 results by race/ethnicity report average 2019 scores by student gr
 - [Race and Ethnicity](../learner-variables/race-and-ethnicity.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [Grade 4 reading scores in 2019 decreased across the performance distribution except at the 90th percentile compared to 2017](naep-2019-grade-4-reading-declines.md) — related
-- [Grade 8 mathematics scores in 2019 decreased at the 10th and 25th percentiles compared to 2017, while the average was 1 point higher than 2017 and 19 points higher than 1990](naep-2019-grade-8-math-lower-percentiles.md) — related
+- Grade 4 reading scores in 2019 decreased across the performance distribution except at the 90th percentile compared to 2017 — related
+- Grade 8 mathematics scores in 2019 decreased at the 10th and 25th percentiles compared to 2017, while the average was 1 point higher than 2017 and 19 points higher than 1990 — related
 - Asian and white CPS students score consistently higher than Latino and African-American students in reading and math, and Asian students score significantly higher in math than white students — related
 - Existing race and ethnicity data standards render some Indigenous students and diverse Asian American and Native Hawaiian/Pacific Islander students invisible, concealing disparities that disaggregated data would reveal — related
-- [Grade 8 reading scores in 2019 decreased across the performance distribution, with greater decreases at the 10th and 25th percentiles](naep-2019-grade-8-reading-declines.md) — related
-- [Percentages of students at or above NAEP Proficient were unchanged in mathematics and lower in reading since 2017 at grades 4 and 8](naep-2019-proficient-unchanged-math-lower-reading.md) — related
-- [Average reading scores in 2019 were lower in more than half of states at grade 8 and in approximately one-third of states at grade 4, while mathematics scores were mainly steady across states](naep-2019-state-reading-declines.md) — related
-- [NAEP-based IQ scores rose for all groups from 1978/80 to 2012, but from 1992 to 2012 Whites showed no rise while all three minority groups did](naep-1978-2012-group-trends.md) — related
+- Grade 8 reading scores in 2019 decreased across the performance distribution, with greater decreases at the 10th and 25th percentiles — related
+- Percentages of students at or above NAEP Proficient were unchanged in mathematics and lower in reading since 2017 at grades 4 and 8 — related
+- Average reading scores in 2019 were lower in more than half of states at grade 8 and in approximately one-third of states at grade 4, while mathematics scores were mainly steady across states — related
+- NAEP-based IQ scores rose for all groups from 1978/80 to 2012, but from 1992 to 2012 Whites showed no rise while all three minority groups did — related

@@ -45,7 +45,7 @@ University-collected overall course ratings compared across years: 2013 flipped 
 
 
 ## Related Claims
-- [Student perceptions of the NextGenU/flipped classroom model were highly favorable, with 82% preferring a flipped course and all students comfortable with self-directed online learning](flipped-model-favorable-student-perceptions.md) — related
+- Student perceptions of the NextGenU/flipped classroom model were highly favorable, with 82% preferring a flipped course and all students comfortable with self-directed online learning — related
 - [Participation in a NextGenU/flipped classroom public health course was followed by a statistically significant increase in students' self-perceived EOH knowledge for every competency](flipped-nextgenu-self-perceived-knowledge-increase.md) — related
 - [Students in flipped college algebra rated the course overall significantly lower than lecture-based students (p = .04)](flipped-course-lower-overall-rating.md) — reports the opposite
 - [Examination scores did not differ significantly between 2013 NextGenU/flipped classroom students and 2011 lecture-based students](flipped-exam-scores-no-significant-difference.md) — related

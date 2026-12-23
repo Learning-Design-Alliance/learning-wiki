@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mingya Wang 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Post-class quiz scores (10-item test, maximum 10 points) were significantly higher in the intervention group (8.3 ± 1.3 vs 7.1 ± 1.4, P = 0.008). [→ Mingya Wang 2026](#mingya-wang-2026)

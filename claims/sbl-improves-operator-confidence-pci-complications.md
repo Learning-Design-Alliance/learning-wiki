@@ -45,10 +45,10 @@ Within-participant pre/post comparison using the same 5-point confidence scale i
 
 
 ## Related Claims
-- [Type 3 and 5 coronary perforations carry markedly higher life-threatening injury and mortality than other PCI complications in operator reports](coronary-perforation-highest-severity-mortality.md) — related
+- Type 3 and 5 coronary perforations carry markedly higher life-threatening injury and mortality than other PCI complications in operator reports — related
 - [Many PCI operators lack confidence in non-technical dimensions of complication management, including relying on their team and obtaining colleague assistance](hf-gaps-team-reliance-cathlab.md) — related
 - [Only a minority of PCI operators have prior SBL experience or human factors training](low-prior-sbl-and-hft-exposure-cardiologists.md) — related
-- [Access to emergency bailout equipment varies among PCI operators, with reduced availability of coronary snares, aortic snares, and coronary coils](pci-bailout-equipment-access-varies-snares-coils.md) — related
+- Access to emergency bailout equipment varies among PCI operators, with reduced availability of coronary snares, aortic snares, and coronary coils — related
 - [The vast majority of nursing students report positive emotional experiences in virtual simulation teaching, including excitement, reduced psychological burden, and boosted confidence](vs-positive-emotional-experiences.md) — related
 - [Students report that progressive simulation practice builds handover confidence by reducing anxiety](progressive-simulation-practice-builds-confidence.md) — related
 - [Scenario-based simulation yields higher post-test knowledge scores than video-based training in anaesthesia undergraduates learning perioperative anaphylaxis management](sbs-higher-post-test-than-vbt-perioperative-anaphylaxis.md) — related

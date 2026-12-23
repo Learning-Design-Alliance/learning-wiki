@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Xue X 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` In raw-SC mixed-effects models, the control-minus-experimental slope difference was significant at the two-minute resolution (p = 0.008) but not at four (p = 0.094) or six minutes (p = 0.251). [→ Xue X 2026](#xue-x-2026)
@@ -43,4 +44,4 @@ Individual-level linear mixed-effects models of raw SC with AR(1) residuals, fit
 
 
 ## Related Claims
-- [Physiological arousal declined significantly across the lesson in both the personalized-learning and conventional-instruction classes](lesson-wide-eda-decline-classroom.md) — related
+- Physiological arousal declined significantly across the lesson in both the personalized-learning and conventional-instruction classes — related

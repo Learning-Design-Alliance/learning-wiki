@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Huang Chih-Shan; Tang Kung-Pei; Wu Ming-Shun 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` Unadjusted posttest knowledge scores were higher in the synchronous remote teaching group than in the in-person group (mean 9.15, SD 1.42 vs mean 8.29, SD 1.95; P=.01; Cohen d=0.50). [→ Huang Chih-Shan; Tang Kung-Pei; Wu Ming-Shun 2026](#huang-chih-shan-tang-kung-pei-wu-ming-shun-2026)

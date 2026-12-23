@@ -55,11 +55,11 @@ Stepwise multiple linear regression on 256 students, with entry threshold p < 0.
 - [None of the assessed non-academic constructs (EI, motivation, self-esteem, attitudes towards science, perceived personal incompetence) predicted final medical school GPA](non-academic-constructs-did-not-predict-gpa.md) — reports the opposite
 - [State Graduation Exam score predicted final-year medical school GPA, explaining 12.3% of variance](sge-predicts-final-medical-school-gpa.md) — related
 - [Higher perceived stress is associated with lower e-learning satisfaction in university students](stress-inversely-associated-e-learning-satisfaction.md) — related
-- [Gender shows no significant correlation with career and satisfaction factors among dental graduates](gender-no-correlation-career-factors-dental.md) — related
+- Gender shows no significant correlation with career and satisfaction factors among dental graduates — related
 - [Increased perceived stress correlated negatively with results in the most challenging exam, physiology](stress-inversely-related-physiology-exam.md) — related
-- [Regression models combining demographics, lifestyle, and fitness explain 23.7% to 58.0% of variance in academic performance](regression-models-variance-academic-performance.md) — related
-- [Higher loneliness scores are associated with higher depression scores and lower social satisfaction among university students](loneliness-depression-social-satisfaction-intercorrelations.md) — related
-- [No significant gender differences in depression, loneliness, social satisfaction, or academic achievement scores among university students](no-gender-differences-emotional-functioning-achievement.md) — reports the opposite
+- Regression models combining demographics, lifestyle, and fitness explain 23.7% to 58.0% of variance in academic performance — related
+- Higher loneliness scores are associated with higher depression scores and lower social satisfaction among university students — related
+- No significant gender differences in depression, loneliness, social satisfaction, or academic achievement scores among university students — reports the opposite
 - [An explanatory stepwise regression including student, tutor and group factors explains 75% of grade variance, with interactivity, cohesion and social capital as significant positive predictors](explanatory-regression-explains-grade-variance.md) — related
 - [The final regression model predicting exam points included non-biology GPA, ethnicity/nationality, and treatment, explaining roughly 44% of adjusted variance](regression-model-exam-points-gpa-ethnicity-treatment.md) — related
 - [Social anxiety is negatively associated with college students' academic performance (GPA)](social-anxiety-negative-academic-performance.md) — related

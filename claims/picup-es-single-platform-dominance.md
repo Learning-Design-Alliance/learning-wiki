@@ -65,7 +65,7 @@ Classification of Exercise Sets as platform-specialized or platform-agnostic (Fi
 
 ## Related Claims
 - [PICUP Exercise Sets concentrate at the First Year and Beyond the First Year levels, with only 2 High School and 6 Advanced Exercise Sets](picup-es-course-level-concentration.md) — related
-- [Line graphs are the most common engagement element in the PICUP Collection, followed by three-dimensional graphics](picup-es-engagement-element-line-graphs.md) — related
+- Line graphs are the most common engagement element in the PICUP Collection, followed by three-dimensional graphics — related
 - [PICUP learning objectives split nearly evenly between physics-only and computational-training goals, with few addressing both](picup-es-objective-balance-physics-computation.md) — related
 - [Most PICUP Exercise Sets can be completed in 2 hours or less, and nearly one-third of First Year and Beyond the First Year Exercise Sets fall below 1,000 words](picup-es-brief-assignment-size.md) — related
-- [Mechanics and Electricity & Magnetism dominate PICUP Course Contexts, with many junior/senior-level subjects unrepresented and 60 unique topics identified](picup-es-course-context-coverage.md) — related
+- Mechanics and Electricity & Magnetism dominate PICUP Course Contexts, with many junior/senior-level subjects unrepresented and 60 unique topics identified — related

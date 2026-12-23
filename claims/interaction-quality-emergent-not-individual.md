@@ -72,5 +72,5 @@ Within-condition comparison in the AI condition: the high-engagement group maint
 - [High-quality peer interactions produced significantly stronger collaborative experiences than both low-quality peer interactions and AI conditions](hq-peer-outperforms-lq-peer-and-ai-perception.md) — related
 - [Human-GAI paradigms are enacted patterns of engagement rather than fixed individual traits](gai-paradigms-enacted-patterns-not-fixed-traits.md) — a broader claim this one bears on
 - [Dispositions such as openness and shared responsibility are shaped by conditions, not fixed individual traits](dispositions-shaped-by-conditions.md) — a broader claim this one bears on
-- [Learning emerges under interacting individual, environmental and task constraints](constraints-interaction-shape-clinical-learning.md) — a broader claim this one bears on
+- Learning emerges under interacting individual, environmental and task constraints — a broader claim this one bears on
 - [Internally divergent momentary engagement profiles occur within a single task, with students attentive yet emotionally and cognitively disengaged](divergent-internal-engagement-dynamics-single-task.md) — related

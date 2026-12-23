@@ -46,5 +46,5 @@ Pre/post within-subject comparison of eight-question case-based MCQ tests admini
 
 ## Related Claims
 - [SATMAS improved students' confidence in assessing and managing trauma patients](satmas-confidence-gains.md) — related
-- [Students reported high satisfaction with SATMAS and would recommend it to peers](satmas-satisfaction-recommendation.md) — related
+- Students reported high satisfaction with SATMAS and would recommend it to peers — related
 - [Students preferred flexible recorded online sessions over face-to-face teaching after completing SATMAS](satmas-online-preference.md) — related

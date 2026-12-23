@@ -50,4 +50,4 @@ Multivariable logistic regressions on the KCAD cross-sectional cohort (N=377), o
 - [SES–academic performance associations in children with CKD persist after adjusting for potential mediators including comorbidities and CKD duration](ses-academic-robust-to-mediator-adjustment-ckd.md) — related
 - [No absenteeism, preschool attendance and higher monthly income each significantly predicted better academic performance in the adjusted model](attendance-preschool-income-predict-academic-performance-ethiopia.md) — related
 - [Adolescents from lower household wealth index tertiles had significantly poorer academic performance than peers from middle and higher wealth households](lower-wealth-index-associated-poor-academic-performance.md) — related
-- [Income change patterns vary by initial income level: increases are most prevalent among lower-income households and stability among higher-income households](income-change-patterns-vary-by-initial-income.md) — related
+- Income change patterns vary by initial income level: increases are most prevalent among lower-income households and stability among higher-income households — related

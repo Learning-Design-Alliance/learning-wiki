@@ -84,10 +84,10 @@ fNIRS repetition of the young-adult study in older individuals, showing bilatera
 - [Children using cycling desks showed improved inhibitory control and selective attention on some tasks](cycling-desks-improve-inhibitory-control-attention.md) — related
 - [Preschoolers' participation in physical activity during the day is associated with better self-regulation and inhibitory control](physical-activity-associated-self-regulation-preschoolers.md) — related
 - [Active-break and control groups differed on the Stroop Test regardless of time, but the Group × Time interaction was not significant, so no effect of the active breaks on inhibitory control was shown](active-breaks-improve-executive-function-stroop.md) — related
-- [Higher physical activity predicts greater task-related oxygenation in the right dlPFC but not other prefrontal regions](physical-activity-predicts-right-dlpfc-activation.md) — related
+- Higher physical activity predicts greater task-related oxygenation in the right dlPFC but not other prefrontal regions — related
 - [Acute physical exercise improves cognitive control of attention in preadolescent children](acute-exercise-improves-attention-children.md) — related
 - [Only one study found acute inhibition benefits from a cognitively engaged 20-min active break, with effects lasting less than 40 minutes](acute-inhibition-benefit-transient-cognitively-engaged.md) — related
 - [All five executive function measures improved significantly from pre-test to post-test across conditions, with small effect sizes except a medium one for inhibitory control](ef-measures-improved-pre-post-all-conditions.md) — related
-- [Children with ADHD show significantly lower right prefrontal activation than TD children in the reverse Stroop task, while Stroop task results across studies are mixed](adhd-reverse-stroop-lower-right-prefrontal-activation.md) — related
+- Children with ADHD show significantly lower right prefrontal activation than TD children in the reverse Stroop task, while Stroop task results across studies are mixed — related
 - [The full 6-week 1PP virtual intervention increases left dorsolateral prefrontal cortex activation during the Stroop task](ldlpfc-activation-increased-after-vhie-intervention.md) — related
 - [Six weeks of 1PP virtual exercise reduces Stroop interference response times in the elderly, with no acute effect after the first session](stroop-interference-reduced-after-6week-1pp-vhie.md) — related

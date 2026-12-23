@@ -49,5 +49,5 @@ Cohort comparison in the retrospective case-control study showed "a more senior-
 - [No complications occurred in either the resident-performed SILS or resident-performed traditional LC groups.](no-complications-resident-performed-sils-or-lc.md) — related
 - [Resident-performed SILS cholecystectomy achieves operative times similar to resident-performed traditional LC (70.0 vs 66.0 minutes).](resident-sils-operative-time-similar-traditional-lc.md) — related
 - [Residents proficient in conventional laparoscopic appendectomy show a significant learning curve when learning SILS appendectomy in pediatric patients](sils-appendectomy-learning-curve-pediatric-residents.md) — related
-- [SILS patients were significantly younger than traditional LC patients (median 31.0 vs 46.5 years).](sils-patients-younger-than-traditional-lc.md) — related
+- SILS patients were significantly younger than traditional LC patients (median 31.0 vs 46.5 years). — related
 - [Senior residents activate the pediatric RRT or code team faster than junior residents regardless of time constraint (p < 0.001)](senior-residents-activate-rrt-faster-than-junior.md) — related

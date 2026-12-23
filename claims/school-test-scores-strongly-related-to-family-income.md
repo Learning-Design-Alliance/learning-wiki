@@ -57,7 +57,7 @@ Observational analysis of 2019 data for Illinois schools plotted in Figure 1, re
 | Mariann Lemke 2023 | q2 · associational · r2 | i? | [Risk identification varies by grade and student group: kindergarten and grade 3 students w](risk-varies-by-grade-and-student-group.md) (supports) |
 | Lemke 2025 | q2 · associational · r2 | i? | [Students from low income, English learner, special education, and several racial/ethnic gr](massachusetts-k3-risk-inequities-student-groups.md) (supports) |
 | Duncan Chaplin 2006 | q2 · causal · r? | i? | [Low-income children's test scores drop relative to higher-income peers during the summer m](low-income-summer-test-score-drop.md) (supports) |
-| [Griffith 2025](https://doi.org/10.54300/471.440) | q2 · review · r2 | i? | [On 2022 NAEP 8th- and 12th-grade reading and math exams, students who were both English le](naep-dual-el-low-income-lowest-2022.md) (supports) |
+| [Griffith 2025](https://doi.org/10.54300/471.440) | q2 · review · r2 | i? | On 2022 NAEP 8th- and 12th-grade reading and math exams, students who were both English le (supports) |
 | Hanson 2020 | q2 · associational · r3 | i? | [About 27 percent of 2018 graduates statewide met all CCR graduation requirements, with gap](ccr-met-27-percent-with-equity-gaps.md) (supports) |
 | [Melissa Roderick 2009](https://doi.org/10.1353/foc.0.0024) | q2 · review · r2 | i? | [High-SES graduates were more than three times as likely as low-SES graduates to take an AP](ap-access-gaps-by-ses-race.md) (supports) |
 | Easton 2017 | q2 · associational · r2 | i? | [Ninth-grade GPAs varied substantially by gender, race/ethnicity, neighborhood SES, incomin](ninth-grade-gpa-demographic-variation.md) (supports) |
@@ -87,19 +87,19 @@ Observational analysis of 2019 data for Illinois schools plotted in Figure 1, re
 - [Early socioeconomic math performance gaps grow over time, producing substantial differences by fourth grade](early-math-gaps-grow-by-fourth-grade.md) — related
 - [Schools with lower percentages of Proficient and Distinguished observation ratings tend to be higher-poverty schools](lower-rated-schools-tend-higher-poverty.md) — related
 - [The Berea College Promise Neighborhood serves an area where 81 percent of students qualified for free or reduced-price school meals in 2010](berea-pn-high-poverty-student-population.md) — a narrower finding that bears on this claim
-- [On 2022 NAEP 8th- and 12th-grade reading and math exams, students who were both English learners and from low-income backgrounds scored lowest among four student groups, with less than one third scoring basic or above in reading and less than one quarter in math](naep-dual-el-low-income-lowest-2022.md) — related
-- [Concentrated poverty in New Mexico is associated with lower grade-level proficiency and inequitable access to experienced teachers](nm-concentrated-poverty-lower-proficiency-teacher-inequity.md) — related
+- On 2022 NAEP 8th- and 12th-grade reading and math exams, students who were both English learners and from low-income backgrounds scored lowest among four student groups, with less than one third scoring basic or above in reading and less than one quarter in math — related
+- Concentrated poverty in New Mexico is associated with lower grade-level proficiency and inequitable access to experienced teachers — related
 - [Achievement gaps between high-poverty and low-poverty schools at kindergarten entry narrowed modestly but significantly between 2010 and 2017](school-poverty-entry-gaps-narrowed-2010-2017.md) — related
 - [Children from low-income families enter kindergarten one full standard deviation (15 standard score points) behind higher-income peers in literacy and mathematics (ECLS-K, attributed to Zill & West, 2001)](ecls-kindergarten-literacy-math-gap-one-sd.md) — related
 - [AP and IB programs in neighborhood high schools serve students with higher-than-average but below selective-enrollment achievement](ap-ib-fill-gap-for-mid-high-achievers.md) — related
 - [All middle and high schools in the Berea College Promise Neighborhood are persistently low-achieving](berea-pn-schools-persistently-low-achieving.md) — a narrower finding that bears on this claim
 - [Contrary to the hidden-talents hypothesis, low-SES students scored 18% lower on mathematics items of real-world importance](real-world-math-items-lower-low-ses-scores.md) — related
 - [Children reporting top grades come from systematically more advantaged socioeconomic circumstances than children reporting weaker grades, a pattern the authors relate to the Matthew effect](higher-grades-socioeconomically-better-off-matthew-effect.md) — related
-- [A negative correlation exists between PARCC growth and teacher discrepancy scores in high-poverty schools](parcc-growth-negative-correlation-discrepancy-scores.md) — related
+- A negative correlation exists between PARCC growth and teacher discrepancy scores in high-poverty schools — related
 - [The share of low-income students in a grade is negatively associated with proficiency across all school levels](low-income-share-negative-proficiency.md) — possibly the same claim (merge candidate)
 - [The absolute drop in math performance from 3rd to 8th grade correlates positively with district income, but the relative drop correlates negatively](math-drop-absolute-relative-income-opposite-signs.md) — related
-- [District proficiency rates increase with median household income in every state examined, averaging about a 3.6% score increase per $10,000 of income](positive-income-performance-correlation-all-states.md) — related
-- [Chicago public schools perform better than the rest of Illinois at the same poverty concentration, at nearly every grade and poverty level](chicago-schools-outperform-rest-of-state-at-equal-poverty.md) — a narrower finding that bears on this claim
+- District proficiency rates increase with median household income in every state examined, averaging about a 3.6% score increase per $10,000 of income — related
+- Chicago public schools perform better than the rest of Illinois at the same poverty concentration, at nearly every grade and poverty level — a narrower finding that bears on this claim
 - [Enrollment in intensified ELA rises sharply with prior achievement, and higher-SES students are more likely to enroll at nearly every achievement level](enrollment-rises-sharply-prior-achievement-ses-gap.md) — related
 - [Low-SES children score lower than mid- or high-SES children on both behavioral engagement and reading achievement at every measured grade](ses-gaps-engagement-and-reading.md) — related
 - [State K-12 science standard grades correlate negatively with state religiosity and positively with educational attainment](state-standards-correlate-religiosity-education.md) — related

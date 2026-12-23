@@ -68,7 +68,7 @@ Discussion-section statement of the defibrillation accuracy contrast drawn from 
 - [KSS-based emergency training significantly raises total emergency knowledge scores of pediatric medical workers from a median of 75.00 to 100.00](kss-training-raises-total-emergency-knowledge-scores.md) — a broader claim this one bears on
 - [Team communication scores rose significantly from pre-test to post-test after KSS training, in one uncontrolled pre-post study, with the median rising from 5.00 to 10.00](kss-training-improves-team-communication-scores.md) — related
 - [Correct-response rates rose on most, but not all, concept and application items after a flipped classroom combined with CBL, in an uncontrolled pre-post comparison](flipped-classroom-cbl-improves-concept-and-application-questions.md) — related
-- [Pediatric medical workers hold positive attitudes toward KSS training, with 98.59% accepting the approach and most willing to attend further training](positive-attitudes-toward-kss-training.md) — related
+- Pediatric medical workers hold positive attitudes toward KSS training, with 98.59% accepting the approach and most willing to attend further training — related
 - [Knowledge of manual external defibrillator handling showed the lowest improvement after simulation training](low-gain-manual-defibrillator-handling.md) — related
 - [Correct answers on AED/defibrillator questions rose from an average of 42.2% to 89.5% after the course, in one uncontrolled pre-post study](aed-question-gains-post-course.md) — related
 - [Brief BLS training increases future schoolteachers' willingness to use an AED from 70% to 98% and their knowledge of the device](aed-willingness-improves-after-brief-training.md) — related

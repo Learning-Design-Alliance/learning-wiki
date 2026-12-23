@@ -47,6 +47,6 @@ Preliminary one-samples t-tests against the age-adjusted population norm found t
 
 ## Related Claims
 - [A high proportion of physical therapy students showed high trait anxiety before an OSCE, with trait anxiety scores significantly elevated above normative values](osce-students-high-trait-anxiety-elevated.md) — related
-- [No statistically significant gender differences in academic performance, perceived stress, or chronotype in this sample](no-gender-differences-chronotype-stress-performance.md) — related
+- No statistically significant gender differences in academic performance, perceived stress, or chronotype in this sample — related
 - [Perceived stress increased significantly across the year for the traditional assessment cohort but not for the progress testing cohort](pt-reduced-stress-traditional-increase.md) — related
 - [In the progress testing cohort, perceived stress correlated positively with surface approach and negatively with deep approach](stress-approach-correlations-pt-cohort.md) — related

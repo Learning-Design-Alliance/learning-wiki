@@ -47,4 +47,4 @@ Comparison of the two estimation methods for 11 curriculum courses, reported in 
 
 ## Related Claims
 - [Estimated course difficulty validated against three generations of student grades with a reported 98% accuracy](difficulty-estimation-98-percent-validation.md) — related
-- [Grade-based difficulty index is computed by converting class average to a 5-point scale and subtracting from 5](grade-average-difficulty-index-formula.md) — related
+- Grade-based difficulty index is computed by converting class average to a 5-point scale and subtracting from 5 — related

@@ -49,10 +49,10 @@ Questionnaire survey of the DVRS group with an 84.72% (61/72) response rate, on 
 - [Participants rate the remote AR simulation system as highly usable, with mixed responses only about needing technical support](remote-ar-simulation-sus-high-usability.md) — related
 - [Nursing students reported high satisfaction and usability for the clinical-skills app, with all respondents satisfied and recommending it](nursing-app-high-satisfaction-usability.md) — related
 - [Participants unanimously endorsed using Aizhixing for students while reporting handpiece discomfort and overly deep standard cavity settings](questionnaire-support-and-caveats-aizhixing.md) — related
-- [Students rate the BLS classroom course very positively, with majorities reporting clear objectives, appropriate difficulty and preparedness to respond to emergencies](bls-course-feedback-positive-ratings.md) — related
+- Students rate the BLS classroom course very positively, with majorities reporting clear objectives, appropriate difficulty and preparedness to respond to emergencies — related
 - [Machine learning applied to virtual reality simulation data can automatically differentiate surgical expertise and provide feedback on operative performance](ml-differentiates-surgical-expertise-vr.md) — related
 - [More than 90% of participating second-year medical students endorsed each objective on the post-simulation Likert survey](pidd-simulation-likert-90-percent-endorsement.md) — related
 - [Polytechnic lecturers found the CIDOS e-learning system not user friendly, too complex and difficult to use](cidos-elearning-not-user-friendly-lecturers.md) — related
 - [Usability testing with seventeen potential users improved ICEMAN's user-friendliness](iceman-seventeen-users-usability-testing.md) — related
 - [Field-trial participants were generally satisfied but most had difficulty recovering from problems or mistakes](field-trial-satisfaction-recovery-difficulty.md) — related
-- [Graduate students reported positive user experience and usability of VR for OSH learning, with most adapting quickly](positive-ux-usability-vr-graduate-students.md) — related
+- Graduate students reported positive user experience and usability of VR for OSH learning, with most adapting quickly — related

@@ -71,6 +71,6 @@ Same synthesis section: each of these design- and delivery-related factors was r
 - [Learners reported higher perceived learning and satisfaction and lower mental effort with the instructor video, despite no performance gains — a perception-performance gap](instructor-presence-perception-performance-gap.md) — related
 - [Resilience correlates positively with satisfaction domains; pandemic-related concerns associate with lower satisfaction](resilience-satisfaction-correlations.md) — related
 - [Lecturers frequently accompanied students in clinical practice, but only about half agreed lecturers dedicated adequate time](lecturer-clinical-involvement-time-concerns.md) — related
-- [Students most often reported that recorded lectures, supportive multimedia, and an easy-to-use platform enhanced their subject understanding in eLearning](recorded-lectures-multimedia-enhance-understanding.md) — related
+- Students most often reported that recorded lectures, supportive multimedia, and an easy-to-use platform enhanced their subject understanding in eLearning — related
 - [During COVID-19 online medical education, students rated instructors highly responsible but found platform support insufficient, with moderate overall satisfaction](perceptions-instructors-platforms-satisfaction-descriptives.md) — related
 - [Comparisons of different online eLearning modes against each other show inconsistent effects of interactivity on knowledge and satisfaction](elearning-mode-comparisons-inconsistent.md) — related

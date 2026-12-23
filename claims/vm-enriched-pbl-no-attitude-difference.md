@@ -45,7 +45,7 @@ In the quasi-experimental comparison, the Mathematics Attitude Questionnaire (38
 
 
 ## Related Claims
-- [Both groups showed statistically significant improvements in attitudes toward mathematics from pre-test to post-test](both-groups-attitude-gains-significant.md) — related
+- Both groups showed statistically significant improvements in attitudes toward mathematics from pre-test to post-test — related
 - [Both the VM-enriched ePBL group and the traditional PBL group showed statistically significant achievement gains from pre-test to post-test](both-pbl-groups-significant-achievement-gains.md) — related
 - [Tenth-grade students in a PBL environment enriched with virtual manipulatives significantly outperformed students in a traditional PBL environment on an achievement test in Polynomials and Quadratic Equations](vm-enriched-pbl-outperformed-traditional-pbl-achievement.md) — related
 - Intervention and control groups did not differ significantly in attitudes towards statistics at pre-test — related

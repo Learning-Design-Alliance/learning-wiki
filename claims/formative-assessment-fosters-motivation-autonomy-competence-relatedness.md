@@ -52,8 +52,8 @@ The primer reports this as a theoretical account attributed to Leenknecht et al.
 - [Strengthening the student-educator relationship can contribute positively to marginalised students' self-efficacy and sense of belonging in higher education](student-educator-relationship-builds-self-efficacy-and-belonging.md) — related
 - Both SDT and IE hold that people's actions are based on their perceptions of their contexts — related
 - [Autonomy-supportive training programs are overall effective, with a weighted effect size of 0.63 across 19 studies](autonomy-support-training-effective-d63.md) — related
-- [Successful aging comprises six features and creative activity contributes to it](successful-aging-six-features-creative-activity.md) — related
-- [Theories of school belonging situate causes at the individual level and neglect the structural and compositional features of schools, which remain under-theorized](structural-compositional-school-features-neglected.md) — related
+- Successful aging comprises six features and creative activity contributes to it — related
+- Theories of school belonging situate causes at the individual level and neglect the structural and compositional features of schools, which remain under-theorized — related
 - Coherent instruction is theorized to promote achievement by supporting connected learning experiences and student motivation — related
 - [A perspective piece argues that well-designed games can promote persistence in practice and high-quality engagement, and speculates that where basic needs are met, outsourcing cognitive effort to LLMs may become less tempting](well-designed-games-foster-practice-and-intrinsic-motivation.md) — a broader claim this one bears on
 - [Positive teacher–student relationships are associated with greater student engagement and, more weakly, with achievement](teacher-student-relationships-improve-engagement.md) — related
@@ -66,6 +66,6 @@ The primer reports this as a theoretical account attributed to Leenknecht et al.
 - [Self-determination theory needs of competence, relatedness, and autonomy drive participants' motivation to engage in DBER](sdt-needs-drive-dber-motivation.md) — related
 - [The findings challenge self-determination theory's assumption that intrinsic motivation leads to higher mathematics achievement in early elementary school](findings-challenge-sdt-motivation-drives-achievement.md) — related
 - [A systematic review of 15 HCI papers applying SDT to behaviour change technologies identified 50 SDT-grounded design suggestions](sdt-bct-review-50-design-suggestions.md) — related
-- [Open distance learning aligned with appropriate pedagogy is theorized to create transformational learning experiences for students living with disabilities](odl-inclusive-pedagogy-disabilities-transformational.md) — related
+- Open distance learning aligned with appropriate pedagogy is theorized to create transformational learning experiences for students living with disabilities — related
 - [Motivation predicted EFL achievement under formative assessment but not under conventional instruction](motivation-predicts-achievement-only-under-fa.md) — a narrower finding that bears on this claim
 - [Four accounts propose the engagement–effectiveness relationship: mechanisms of action, unmeasured third variables, optimal dose, and effective features](engagement-effectiveness-four-accounts.md) — related

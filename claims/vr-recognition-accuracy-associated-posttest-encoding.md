@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Song XiaCheng 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` Among VR participants with complete paired data, recognition accuracy correlated with posttest movement-encoding score (r=0.317, P=.04), whereas pose accuracy did not (r=0.129, P=.41). [→ Song XiaCheng 2026](#song-xiacheng-2026)

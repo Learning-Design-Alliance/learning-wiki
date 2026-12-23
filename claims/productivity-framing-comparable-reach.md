@@ -46,6 +46,6 @@ Descriptive metadata analysis of the 52 videos using normalized measures (views 
 
 ## Related Claims
 - [Titles and thumbnails mirror transcript framing: learning-oriented language and imagery dominate G1/G2 while productivity and urgency language dominate G3](multimodal-titles-thumbnails-mirror-framing.md) — related
-- [Educational YouTube videos about ChatGPT fall into three structurally distinct discourse groups: learning-oriented scaffolding (G1), skill-building retrieval practice (G2), and output/productivity orientation (G3)](three-chatgpt-youtube-discourse-groups.md) — related
+- Educational YouTube videos about ChatGPT fall into three structurally distinct discourse groups: learning-oriented scaffolding (G1), skill-building retrieval practice (G2), and output/productivity orientation (G3) — related
 - [Learning-oriented video groups differ significantly from the productivity-oriented group on the primary ENA axis, with large effect sizes](ena-group-differences-large-effects.md) — related
 - [Viewers of learning-oriented content describe ChatGPT as a tutor or thinking partner, while viewers of output-oriented content raise over-reliance and cognitive-offloading concerns](viewer-comments-diverge-by-framing.md) — related

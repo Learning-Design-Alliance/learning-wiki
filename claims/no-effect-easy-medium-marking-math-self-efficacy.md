@@ -49,4 +49,4 @@ The same Wilcoxon analyses of dependent Set 2–Set 1 responses found “no sign
 - [Difficult-level marking lowered self-efficacy significantly more than easy- and medium-level marking in pairwise comparisons](difficult-marking-pairwise-self-efficacy-comparisons.md) — related
 - [Re-presenting the same unmarked tasks did not significantly change students’ self-efficacy, supporting the design’s reliability](no-change-self-efficacy-unmarked-repeated-tasks.md) — related
 - [The self-efficacy gap between marked and unmarked versions of the same tasks expands with increasing difficulty markings](self-efficacy-gap-expands-with-difficulty-marking.md) — related
-- [Before the experiment, the control and experimental groups differed in previous-year fine art marks but not in previous-year mathematics marks](pre-experiment-group-equivalence-mathematics.md) — related
+- Before the experiment, the control and experimental groups differed in previous-year fine art marks but not in previous-year mathematics marks — related

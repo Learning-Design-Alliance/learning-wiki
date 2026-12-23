@@ -46,4 +46,4 @@ Thematic analysis of designer narratives; the article reports that when designer
 
 ## Related Claims
 - [AI-augmented instructional design creates tensions between generative affordances and student agency, identity, and academic integrity](genai-instructional-design-tensions-agency-authorship.md) — a broader claim this one bears on
-- [Neither ecological theory nor CHAT alone fully captures ethical AI use in education](neither-framework-alone-captures-ethical-ai-use.md) — related
+- Neither ecological theory nor CHAT alone fully captures ethical AI use in education — related

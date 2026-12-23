@@ -47,7 +47,6 @@ In study 2, the competence profiles identified in study 1 were tested as moderat
 
 ## Related Claims
 
-- [Latent profile analysis of primary teachers' SRL competence yields two quantitative profiles (low vs. high competence) rather than three qualitatively distinct situative, cognitive, or mixed profiles](two-srl-teacher-competence-profiles-low-high.md)
 - [Engagement profiles significantly moderated GATs' immediate performance effects: low- and high-engagement profiles benefited while the mid-engagement profile showed a small decrement](engagement-profiles-moderate-gat-effects.md) — related
 - [High-competence-profile teachers outperform low-competence-profile teachers on SRL knowledge, beliefs, and self-efficacy, but not on self-reported situated SRL approaches](profile2-outperforms-profile1-competence-indicators.md) — related
 - [Teachers' SRL competence profiles do not differ by gender, age, or teaching experience](srl-profiles-no-demographic-differences.md) — related

@@ -51,4 +51,4 @@ The review's own thematic synthesis of 38 peer-reviewed studies published betwee
 - [Songo gameplay develops computational thinking, including the culturally informed practice the review names songoputation](songo-computational-thinking-songoputation.md) — a narrower finding that bears on this claim
 - [Bao gameplay is linked to economic decision-making and entrepreneurial skills](bao-gameplay-economic-entrepreneurial-skills.md) — a narrower finding that bears on this claim
 - [SAIL embeds Indigenous and cultural perspectives as integral competencies across all domains and levels rather than as add-ons](indigenous-perspectives-integral-across-sail-levels.md) — related
-- [Selective attention processes are hypothesized to relate to language, literacy, and mathematics, three domains important to early academic skills](selective-attention-links-language-literacy-mathematics.md) — related
+- Selective attention processes are hypothesized to relate to language, literacy, and mathematics, three domains important to early academic skills — related

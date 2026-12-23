@@ -54,10 +54,10 @@ Cross-sectional linear regression in the same multi-country sample (valid sample
 - [In adolescents, physical fitness components except balance are positively associated with academic achievement, with aerobic endurance the strongest (r=0.49)](pf-components-associated-adolescent-academic-achievement.md) — related
 - [Laboratory-based lower-limb muscular strength (1-RM leg press) is associated with mathematics skills and persists after adjustment for BMI and cardiorespiratory fitness](leg-press-mathematics-association-persists-adjustment.md) — related
 - [A 1-year school-based karate intervention improved cardiorespiratory fitness more than traditional PE lessons](karate-intervention-improves-cardiorespiratory-fitness.md) — related
-- [Cardiorespiratory fitness is positively associated with mathematics grades in children aged 8–12](crf-associated-math-grades-children.md) — possibly the same claim (merge candidate)
+- Cardiorespiratory fitness is positively associated with mathematics grades in children aged 8–12 — possibly the same claim (merge candidate)
 - [Cardiorespiratory fitness is positively associated with general intelligence in adolescents on both the D48 and Raven tests, adjusting for sex and age](crf-associated-with-intelligence-adolescents.md) — related
 - [Cardiorespiratory fitness, flexibility and overall fitness are positively associated with academic achievement in all subjects, but muscular strength is not associated with Spanish language or mathematics](fitness-components-associated-with-academic-achievement.md) — related
 - [Schoolchildren in higher CRF categories had significantly higher language and mathematics grades, with exceptions by gender](crf-higher-categories-higher-grades-spanish-schoolchildren.md) — a narrower finding that bears on this claim
-- [The RFR-revealed association between academic achievement and CRF is not linear](crf-achievement-association-nonlinear.md) — related
-- [Random Forest Regression identifies cardiorespiratory fitness (shuttle-run rounds) as the most important predictor of ninth-grade academic achievement, with modest predictive power](rfr-shuttle-count-top-predictor-modest-oob.md) — related
+- The RFR-revealed association between academic achievement and CRF is not linear — related
+- Random Forest Regression identifies cardiorespiratory fitness (shuttle-run rounds) as the most important predictor of ninth-grade academic achievement, with modest predictive power — related
 - [The fitness-academic performance relationship was strongest for aerobic fitness and weakest for muscular strength and flexibility](aerobic-fitness-strongest-relationship.md) — related

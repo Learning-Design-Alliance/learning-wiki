@@ -48,4 +48,4 @@ Observational lesson reported in the authors' Lessons Learnt section about the A
 - [The 'Astronomy from Archival Data' project registered almost 1000 students from 25 countries for its virtual training course](astronomy-from-archival-data-1000-students-25-countries.md) — related
 - Within the frequent-attender group, the highest content and live-session follower earned the course's highest score while its lowest follower failed — related
 - Rare attenders with high content-following but near-zero live attendance still failed the course — related
-- [A six-day online astronomy course for school teachers and interested students drew 475 registrations, with certificates awarded to participants scoring above a threshold quiz mark](six-day-online-astronomy-course-475-registrations.md) — related
+- A six-day online astronomy course for school teachers and interested students drew 475 registrations, with certificates awarded to participants scoring above a threshold quiz mark — related

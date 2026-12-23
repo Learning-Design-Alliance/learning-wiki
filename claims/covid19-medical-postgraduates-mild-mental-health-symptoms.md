@@ -46,7 +46,7 @@ Cross-sectional online survey of 153 medical postgraduates at Zhejiang Universit
 
 
 ## Related Claims
-- [72% of surveyed Chinese college students reported a certain level of general anxiety during first-wave COVID-19 e-learning](72-percent-gad2-anxiety-covid-elearning.md) — related
+- 72% of surveyed Chinese college students reported a certain level of general anxiety during first-wave COVID-19 e-learning — related
 - [The COVID-19 pandemic was accompanied by increased depression and anxiety and diminished mental wellness among students and faculty](pandemic-increased-depression-anxiety-diminished-wellness.md) — a broader claim this one bears on
 - [Female medical postgraduates experienced significantly more anxiety symptoms than males during the COVID-19 pandemic](covid19-female-postgraduates-more-anxiety-than-males.md) — related
 - [Most surveyed medical postgraduates felt the COVID-19 pandemic had varying degrees of impact on their academics, with offline courses shifting online and practice opportunities reduced](covid19-pandemic-impact-on-postgraduate-academics.md) — related
@@ -59,7 +59,7 @@ Cross-sectional online survey of 153 medical postgraduates at Zhejiang Universit
 - [Graduate students report notably higher rates of depression and anxiety symptoms than the general population, and many who seek help feel unsupported](grad-mental-health-unsupported-counseling-need.md) — related
 - [Academic stress among students during COVID-19 significantly generates depression among students](covid-academic-stress-generates-depression.md) — related
 - [In the post-COVID-19 context, prevalence of depression, anxiety, and stress among university students is high, with severe anxiety the most prevalent severe level (42.6%)](post-covid-high-prevalence-negative-affectivity-university-students.md) — related
-- [Moderate-to-severe stress and depression are highly prevalent among the sampled medical students](high-stress-depression-prevalence-ksu-medical-students.md) — related
+- Moderate-to-severe stress and depression are highly prevalent among the sampled medical students — related
 - [Pooled burnout prevalence was slightly lower during the COVID-19 pandemic (11.5%) than before it (12.2%)](burnout-prevalence-covid-19-pandemic-stratification.md) — related
 - [COVID-related stress exposure was associated with more school burnout symptoms during the pandemic, controlling for pre-pandemic burnout](covid-stress-exposure-school-burnout.md) — related
 - [University students experienced elevated depression and anxiety symptoms during the COVID-19 pandemic, with elevated rates persisting at least 12 months beyond the acute phase](pandemic-elevated-depression-anxiety-university-students.md) — reports the opposite

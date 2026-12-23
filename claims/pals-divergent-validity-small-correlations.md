@@ -47,5 +47,5 @@ Divergent validity analysis (Table 2) among the validated scales. The article pr
 ## Related Claims
 - [VA-MeCo scores show near-zero to low correlations with Big Five personality traits, smaller than typically found for SJTs](va-meco-personality-discriminant-validity.md) — related
 - [VA-MeCo scores show only low positive correlations with intelligence, supporting discriminant validity against cognitive ability](va-meco-low-intelligence-correlations.md) — related
-- [Teachers' feelings about online teaching during early COVID-19 showed near-zero, insignificant correlations with age and years of teaching experience](feelings-online-teaching-uncorrelated-age-experience.md) — related
+- Teachers' feelings about online teaching during early COVID-19 showed near-zero, insignificant correlations with age and years of teaching experience — related
 - [All eight applied PALS scales show Cronbach's alpha above .70 in the Mexican exploratory sample](pals-scales-alpha-above-70-mexican-exploratory.md) — related

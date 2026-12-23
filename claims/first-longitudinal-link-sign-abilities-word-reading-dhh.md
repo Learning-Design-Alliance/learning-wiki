@@ -52,4 +52,4 @@ The authors' summary claim for the longitudinal cross-over study of 16 DHH signi
 ## Related Claims
 - [Despite gains, the DHH signing children performed below the mean performance of hearing Grade 1 children on reading comprehension at all five assessment points](dhh-children-below-grade1-norms-reading-comprehension.md) — related
 - [In DHH signing children learning to read, reading skills improved over time and word reading development was predicted by imitation of unfamiliar signs, with only weak evidence that the sign-based intervention supported improvement](dhh-signing-reading-growth-predicted-unfamiliar-sign-imitation.md) — related
-- [Working memory is sensorimotor in nature, with parallel modality effects in sign language and speech-based rehearsal](working-memory-sensorimotor-offloading.md) — related
+- Working memory is sensorimotor in nature, with parallel modality effects in sign language and speech-based rehearsal — related

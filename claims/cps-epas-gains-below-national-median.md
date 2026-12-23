@@ -64,7 +64,7 @@ Comparison of EXPLORE benchmark-meeting rates for the 2005 ACT-taking cohort aga
 
 
 ## Related Claims
-- [CPS students' ACT scores fall below both their college aspirations and their own expectations, and most interviewed students scored lower than they expected](act-scores-below-student-expectations.md) — related
+- CPS students' ACT scores fall below both their college aspirations and their own expectations, and most interviewed students scored lower than they expected — related
 - [CHSRI juniors' ACT scores were no different from similar students' and remained well below college readiness benchmarks](chsri-act-scores-no-different-low.md) — related
 - [The grade students receive in the corresponding subject course is the strongest predictor of improvement from one EPAS test to the next](course-grades-strongest-predictor-epas-improvement.md) — related
 - Fewer than half of CPS juniors meet ACT college-readiness benchmarks in any subject, with science lowest at 9 percent — related

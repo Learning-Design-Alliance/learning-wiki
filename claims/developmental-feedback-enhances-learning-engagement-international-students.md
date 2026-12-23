@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Cai L and Wu H 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` In a 16-week quasi-experiment, the developmental feedback group's covariate-adjusted post-test learning engagement (M = 46.780) was significantly higher than the control group's (M = 33.190), with a very large effect (partial eta squared = 0.872). [→ Cai L and Wu H 2026](#cai-l-and-wu-h-2026)

@@ -50,11 +50,11 @@ Post-course survey of 21 participants from the eight offerings of the RCDP ACLS 
 - [Learners rated RCDP-based simulations highly acceptable and educationally valuable, with most reporting positive impact on task ability, rotation objectives, and comfort managing deteriorating patients](rcdp-high-acceptability-perceived-impact.md) — related
 - [Participants rated RCDP training positively: 95.7% responded, 97% agreed the theme was important for daily practice, and 78% judged repetition more effective than traditional simulation](positive-learner-reaction-to-rcdp-pediatric-cpr-training.md) — related
 - [More than 90% of respondents agreed or strongly agreed that JIT simulation participation would impact their future clinical practice](jit-simulation-perceived-impact-future-practice.md) — related
-- [Most students rate asthma exacerbation simulation-based training as necessary and valuable](students-rate-asthma-sbt-valuable.md) — related
+- Most students rate asthma exacerbation simulation-based training as necessary and valuable — related
 - [Participants perceive Virtual Doc as educationally efficacious for learning pediatric CPR](virtual-doc-perceived-educational-efficacy.md) — related
 - [All surveyed residents would recommend the distance wet lab training to others](resident-satisfaction-distance-wet-lab.md) — related
 - [Participant satisfaction with the simulation model significantly surpassed expectations, with 41% of comments positive](cs-model-rating-surpassed-expectation.md) — related
 - [Clarity of learning objectives and subjectively perceived learning achievements were the aspects rated least positively, with fewer than half of students in both sub-samples agreeing their expectations had been met](learning-outcome-clarity-rated-least-positively.md) — related
 - [Summer Institute participants overwhelmingly value having a trained facilitator for group work](si-participants-value-trained-facilitators.md) — related
 - [Providers rated PRONTO training very positively: 100 % rated it very important for their clinic and 97 % would use the concepts in future work](pronto-provider-acceptance-ratings.md) — related
-- [Learners wanted more simulation lessons in future (91.2% agreeing or strongly agreeing) and 78.1% reported no difficulty manipulating the simulation](learners-prefer-future-simulation-lessons-low-difficulty.md) — related
+- Learners wanted more simulation lessons in future (91.2% agreeing or strongly agreeing) and 78.1% reported no difficulty manipulating the simulation — related

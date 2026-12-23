@@ -45,6 +45,6 @@ MLR analysis of the 37 compositions from high-banding schools. The article repor
 
 
 ## Related Claims
-- [A typical human-AI composition in this sample averaged 443.44 words with AI contributing 281.10 words (63.39%), and most compositions were at least 70% AI words](composition-descriptives-63-percent-ai-words.md) — related
+- A typical human-AI composition in this sample averaged 443.44 words with AI contributing 281.10 words (63.39%), and most compositions were at least 70% AI words — related
 - [For low-banding school students, more AI words did not raise scores, human revision of AI text negatively impacted scores, and compositions dominated by long AI chunks scored higher on content and organization](low-banding-ai-words-no-benefit-human-revision-harm.md) — related
 - [In human-AI co-composed EFL feature articles, composition scores depend mainly on total word count, whether AI-generated or human-written, not on how AI text is chunked or distributed](word-count-predicts-human-ai-composition-scores.md) — related

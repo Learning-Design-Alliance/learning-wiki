@@ -67,5 +67,5 @@ The report's landscape and funding analysis states advertised costs "ranged from
 ## Related Claims
 - [Frequency of coaching field support varies across California induction programs and is positively related to administrators' ratings of program effectiveness](coaching-frequency-related-to-induction-effectiveness.md) — related
 - [Induction works especially well when coordinated with administrators' existing professional supports: district-run programs were most likely to be rated very effective](district-alignment-strengthens-induction.md) — related
-- [States draw on federal, state, and local funding sources to develop and sustain statewide leadership initiatives](funding-sources-statewide-leadership-initiatives.md) — related
+- States draw on federal, state, and local funding sources to develop and sustain statewide leadership initiatives — related
 - [California administrator induction is rated effective by over 90% of completers, with at least 85% reporting strong preparation on every CPSEL leadership skill](induction-rated-effective-cpsel-preparation.md) — related

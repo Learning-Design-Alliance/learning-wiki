@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yongsheng Pan 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` The chest pass Total Score showed a significant group × time interaction (p = 0.02, η² = 0.22), with the experimental group significantly higher at post-test (p = 0.005, MD = 4.66). [→ Yongsheng Pan 2026](#yongsheng-pan-2026)

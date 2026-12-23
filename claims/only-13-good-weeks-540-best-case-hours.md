@@ -66,4 +66,4 @@ Figure 5 charts annual instructional hours: the allocated year is 900 hours, the
 
 ## Related Claims
 - [Chicago elementary students experience roughly 500 hours of annual instruction rather than the intended 900 hours](chicago-students-500-hours-not-900.md) — possibly the same claim (merge candidate)
-- [Special days consume roughly 35 days per school year, about one-fifth of the year, with instructional reductions of 20 to 100 percent](special-days-35-days-one-fifth-year.md) — related
+- Special days consume roughly 35 days per school year, about one-fifth of the year, with instructional reductions of 20 to 100 percent — related

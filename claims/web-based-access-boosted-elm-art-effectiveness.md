@@ -47,4 +47,4 @@ Authors' interpretation (type e) in the impact discussion, not a controlled comp
 ## Related Claims
 - [Students performed better in final programming tasks after learning with ELM-ART than with ELM-PE, especially students with lower levels of previous programming knowledge](elm-art-outperformed-elm-pe-final-tasks.md) — related
 - [Learning the first steps of programming recursive LISP functions was easier and faster with ELM-PE's cognitive diagnosis and feedback than with the same environment without that help](elm-pe-diagnosis-feedback-easier-faster-lisp.md) — related
-- [ELM-ART served more than 20,000 users over more than 15 years, with more than 1000 completing the whole course](elm-art-usage-longevity-figures.md) — related
+- ELM-ART served more than 20,000 users over more than 15 years, with more than 1000 completing the whole course — related

@@ -55,7 +55,7 @@ Factor analysis of roughly 40 variables identified as strongly predictive by ran
 - [Parental aspiration/expectation for children's educational achievement has the strongest relationship with academic achievement among involvement components](parental-aspiration-expectation-strongest-relationship.md) — related
 - [Students from socioeconomically disadvantaged backgrounds fail dual enrollment at higher rates than equally achieving peers, with the gap widening as achievement rises (the readiness illusion)](readiness-illusion-disproportionate-failure-high-achievement.md) — related
 - [A few decision-tree splits identify very high-risk students, such as low-SES students who doubt they will reach college](few-splits-identify-high-risk-students.md) — related
-- [CPS students' ACT scores fall below both their college aspirations and their own expectations, and most interviewed students scored lower than they expected](act-scores-below-student-expectations.md) — related
+- CPS students' ACT scores fall below both their college aspirations and their own expectations, and most interviewed students scored lower than they expected — related
 - [Teacher expectations correlate most strongly with achievement among Year-10 expectation and aspiration measures](teacher-expectations-highest-achievement-correlations.md) — related
 - Teachers' frequency of using data to inform instruction is among the strongest multivariate predictors of student achievement in the sample — a narrower finding that bears on this claim
 - [Low-SES students who expect to complete higher education are more likely to be academically resilient, with the strongest association in grade 9](higher-educational-expectations-predict-academic-resilience.md) — a narrower finding that bears on this claim

@@ -48,4 +48,4 @@ The study used "The Attitude Scale toward Chemistry" as a data collection tool a
 - [Problem-based learning is more effective than the traditional approach for prospective teachers' understanding of concepts related to solids](pbl-more-effective-solids-concepts-prospective-teachers.md) — related
 - [PBL instruction produced no significant difference in students' motivation or attitudes towards chemistry compared with the control group](pbl-no-motivation-attitude-difference.md) — reports the opposite
 - [Problem-based learning produced a significant difference in prospective teachers' development of science process skills in favor of the PBL group](pbl-significant-difference-science-process-skills.md) — related
-- [Prospective science teachers hold favorable views of problem-based learning's role in academic success, science process skills, and the chemistry course](prospective-teachers-opinions-pbl-role-chemistry.md) — related
+- Prospective science teachers hold favorable views of problem-based learning's role in academic success, science process skills, and the chemistry course — related

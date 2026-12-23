@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Suo C 2026: no comparison group · Suo C 2026 (2): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Performance expectancy was the dominant driver of user acceptance, with 46 coding nodes from student interviews, the highest frequency across all constructs. [→ Suo C 2026](#suo-c-2026)

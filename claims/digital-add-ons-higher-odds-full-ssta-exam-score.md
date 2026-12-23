@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Oliver Christ 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Oliver Christ 2026 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Participants in all five digitally enhanced conditions (desktop single-player, iVR single-player, iVR multi-player, iVR multi-player with RPC, iVR classroom) had significantly higher odds of the full checklist/approach-distance exam score than training-as-usual participants, with odds ratios of approximately 5 to 15. [→ Oliver Christ 2026](#oliver-christ-2026)

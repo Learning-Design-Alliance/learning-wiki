@@ -49,4 +49,4 @@ This is the authors' interpretation (type e) offered in the abstract as the conc
 
 ## Related Claims
 - [A lexical priming experiment reveals clear native-nonnative differences in processing German strong-verb stem variants even among highly proficient late bilinguals](lexical-priming-native-nonnative-differences-strong-stems.md) — related
-- [Little is known about word-based morphosyntax and its lexical representation and processing in late bilinguals, as prior work focused on affix-based phenomena](word-based-morphosyntax-late-bilinguals-understudied.md) — related
+- Little is known about word-based morphosyntax and its lexical representation and processing in late bilinguals, as prior work focused on affix-based phenomena — related

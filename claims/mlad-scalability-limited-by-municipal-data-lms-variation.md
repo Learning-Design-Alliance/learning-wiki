@@ -46,5 +46,5 @@ In the implementation phase the authors report that "each municipality had diffe
 
 ## Related Claims
 - [A four-phase DBR process with 25 teachers across three Swedish municipalities produced three tailored EasyVis dashboards over one year](dbr-four-phase-mlad-development-25-teachers.md) — related
-- [Teachers across the reviewed studies used varied digital learning platforms, including learning management systems, adaptive platforms, and intelligent tutoring systems](platforms-teachers-use-lms-its-adaptive.md) — related
+- Teachers across the reviewed studies used varied digital learning platforms, including learning management systems, adaptive platforms, and intelligent tutoring systems — related
 - [Educational ontologies are rarely used in practical e-learning platforms, mainly due to cost, complexity, integration, performance, and scalability problems, which ontology reuse can partially overcome](ontology-adoption-barriers-practical-elearning.md) — related

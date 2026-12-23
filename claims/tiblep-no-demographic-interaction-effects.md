@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Bankole HB and Umesh R 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` All instructional-method × demographic interaction effects (gender, age, location, socio-economic background) were statistically non-significant. [→ Bankole HB and Umesh R 2026](#bankole-hb-and-umesh-r-2026)
@@ -43,5 +44,5 @@ Interaction tests in the same ANCOVA model (Table 2: Treatment×Gender, ×Age, �
 
 
 ## Related Claims
-- [Gender, age, school location, and socioeconomic background showed no significant main effects on post-test achievement](demographics-no-main-effect-tiblep.md) — related
+- Gender, age, school location, and socioeconomic background showed no significant main effects on post-test achievement — related
 - [Adjusted post-test means favoured TIBLEP over traditional instruction across all demographic categories (e.g. overall adjusted mean 79.81 vs 46.22)](tiblep-emm-subgroup-consistency.md) — related

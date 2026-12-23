@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Çoban Sural Ü and Yaşar Sağlık Z 2026: the intervention came bundled with another change (inclusive children’s literature and creative drama); groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Multivariate analyses indicated significant intervention effects on cognitive, emotional, and behavioral empathy subdimensions, with moderate effect on cognitive and large effects on emotional and behavioral empathy. [→ Çoban Sural Ü and Yaşar Sağlık Z 2026](#coban-sural-u-and-yasar-saglk-z-2026)

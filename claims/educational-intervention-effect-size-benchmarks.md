@@ -64,5 +64,5 @@ The review's argument from best-evidence syntheses (Slavin, 1986; Cheung & Slavi
 
 
 ## Related Claims
-- [Recent IES evaluations detected impacts well below Cohen's 0.20 SD 'small' benchmark](ies-evaluations-detect-sub-020-sd-impacts.md) — related
+- Recent IES evaluations detected impacts well below Cohen's 0.20 SD 'small' benchmark — related
 - [In one uncontrolled pre-post study, students' Repeated Reasoning (SMP 8) scores rose from pre-test to post-test after the Mindsets program (d ≈ 1.19; statistically significant, large)](mindsets-smp8-pre-post-improvement.md) — related

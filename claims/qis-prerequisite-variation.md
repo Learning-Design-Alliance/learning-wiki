@@ -49,7 +49,7 @@ Survey item on required prerequisites, coded by discipline and typical undergrad
 - [Student difficulties with mathematics, especially linear algebra, are the most frequently reported student difficulty in introductory QIS courses](qis-student-math-linear-algebra-difficulties.md) — related
 - [Some instructors report that prior quantum mechanics exposure is not a good indicator of student performance in introductory QIS courses](prior-qm-exposure-not-performance-indicator.md) — related
 - [Students in introductory QIS courses vary substantially in disciplinary background within and across courses, with 25% of surveyed courses cross-listed in two or more departments](qis-intro-student-background-heterogeneity.md) — related
-- [Introductory QIS education has expanded to the undergraduate level: 16 of 28 surveyed courses are undergraduate-listed, 7 hybrid, and 5 graduate-only](qis-undergraduate-course-expansion.md) — related
+- Introductory QIS education has expanded to the undergraduate level: 16 of 28 surveyed courses are undergraduate-listed, 7 hybrid, and 5 graduate-only — related
 - [Participants reported being generally more versed in linear algebra and Python whilst being new to quantum computing](participants-more-versed-python-linear-algebra-than-quantum.md) — related
 - [Advanced mathematical prerequisites, especially linear algebra, are the main barrier to entry in introductory quantum information courses](linear-algebra-prerequisite-barrier-quantum-courses.md) — related
 - [Most QISE courses in physics require quantum mechanics or linear algebra prerequisites, but a subset require neither](qise-course-prerequisites-physics.md) — related

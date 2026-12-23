@@ -47,5 +47,5 @@ Mann–Whitney U tests on the 22-item survey compared the 3D-object VR group (n=
 ## Related Claims
 - [In a randomized controlled trial, dental hygiene students using the 3D object-based VR tool (3DOVR-DR) rated overall user experience significantly higher than students using a 360° VR video](3dovr-dr-higher-user-experience-than-360-video-rct.md) — related
 - [High-immersion VR produced significantly higher enjoyment than video instruction, with a medium effect size](vr-higher-enjoyment-than-video.md) — related
-- [The authors state that educational effectiveness of 3DOVR-DR on clinical skills remains untested and requires quantitative assessment](3dovr-dr-effectiveness-untested-needs-quantitative-assessment.md) — related
-- [The largest between-group difference in user experience was observed on the item assessing 3D access](3dovr-dr-largest-difference-3d-access-item.md) — a narrower finding that bears on this claim
+- The authors state that educational effectiveness of 3DOVR-DR on clinical skills remains untested and requires quantitative assessment — related
+- The largest between-group difference in user experience was observed on the item assessing 3D access — a narrower finding that bears on this claim

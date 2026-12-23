@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mona Ahmed Mohamed Gabr 2025: no comparison group (read from the study by two models, 2026-12-22)
 
 ## Subclaims
 `q2 i?` Immediately after the program, a statistically significant positive correlation was found between total knowledge scores and total critical thinking disposition scores. [→ Mona Ahmed Mohamed Gabr 2025](#mona-ahmed-mohamed-gabr-2025)

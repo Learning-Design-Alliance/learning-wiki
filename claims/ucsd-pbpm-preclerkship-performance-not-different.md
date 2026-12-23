@@ -46,7 +46,7 @@ Retrospective analysis of admissions data, preclerkship course performance and U
 
 ## Related Claims
 - [PBPM program participants scored significantly lower on USMLE Step 1 than non-PBPM students, but Step 1 pass rates did not differ between groups](pbpm-step1-scores-lower-pass-rates-similar.md) — related
-- [Preadmission academic variables correlate moderately with preclerkship and USMLE Step 1 performance, and the two outcomes correlate strongly with each other (r = 0.75)](preadmission-variables-correlate-with-outcomes.md) — related
+- Preadmission academic variables correlate moderately with preclerkship and USMLE Step 1 performance, and the two outcomes correlate strongly with each other (r = 0.75) — related
 - [PBPM participants differed demographically and academically from non-PBPM classmates: more URiM students, older at admission, lower GPA and MCAT percentile, and more social science majors](pbpm-demographic-academic-differences.md) — related
-- [In hierarchical regression for PBPM students, PBPM program GPA explained an additional 10% of variance in preclerkship performance beyond BCPM GPA and MCAT, for 37% total](pbpm-gpa-predicts-preclerkship-performance.md) — related
-- [In hierarchical regression for PBPM students, PBPM program GPA explained an additional 7% of variance in USMLE Step 1 performance beyond BCPM GPA and MCAT, for 27% total](pbpm-gpa-predicts-usmle-step1-performance.md) — related
+- In hierarchical regression for PBPM students, PBPM program GPA explained an additional 10% of variance in preclerkship performance beyond BCPM GPA and MCAT, for 37% total — related
+- In hierarchical regression for PBPM students, PBPM program GPA explained an additional 7% of variance in USMLE Step 1 performance beyond BCPM GPA and MCAT, for 27% total — related

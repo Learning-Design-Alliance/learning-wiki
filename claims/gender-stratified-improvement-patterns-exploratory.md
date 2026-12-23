@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Xie D 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q1 i?` Male students improved 7.8% (traditional) vs 11.6% (peer-led) and female students 7.5% vs 13.3% descriptively, without statistical comparison between conditions. [→ Xie D 2026](#xie-d-2026)

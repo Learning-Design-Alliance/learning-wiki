@@ -50,4 +50,4 @@ Authors' interpretive conclusion from the abstract and discussion of this first 
 - [Pre-MRI training does not significantly affect successful MRI scanning completion in children](pre-mri-training-no-successful-scanning-effect.md) — a narrower finding that bears on this claim
 - [Children receiving pre-MRI training showed a lower rate of excellent image quality than controls](pre-mri-training-lower-excellent-image-quality.md) — related
 - [Training shows no effect on successful MRI scanning in subgroups of studies published before and after 2008](pre-mri-training-no-effect-before-after-2008-subgroups.md) — a narrower finding that bears on this claim
-- [Simulation-based healthcare improvement outcomes should be interpreted cautiously because healthcare is a complex adaptive system](simulation-improvement-outcomes-interpret-cautiously.md) — a broader claim this one bears on
+- Simulation-based healthcare improvement outcomes should be interpreted cautiously because healthcare is a complex adaptive system — a broader claim this one bears on

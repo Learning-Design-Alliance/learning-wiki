@@ -57,13 +57,13 @@ Multivariable linear regression with HC3 robust standard errors on 500 participa
 - [Male students demonstrated higher GPA than female students in this sample, and sex was a significant regression predictor](sex-difference-gpa-male-higher-dilla-sample.md) — related
 - [Female gender is independently and positively associated with academic achievement (adjusted OR 2.66)](female-gender-independent-positive-factor-gpa.md) — related
 - [Gender is not a significant predictor of first-term academic performance in any of the analyzed degrees](gender-not-significant-predictor-api.md) — reports the opposite
-- [Logistic regression identified younger age, female sex, normal weight, lower difficulty grade, and ASA score ≤ 2 as independent predictors of a training case](predictors-of-training-case-logistic-regression.md) — related
+- Logistic regression identified younger age, female sex, normal weight, lower difficulty grade, and ASA score ≤ 2 as independent predictors of a training case — related
 - [Male medical students report higher confidence in anatomy knowledge than female students](male-gender-anatomy-confidence.md) — related
 - [The gender gap reverses by model choice: males lead univariately but females have higher odds of a first-class degree in the multivariate hierarchical model](gender-gap-reverses-hierarchical-model.md) — related
 - [Male gender is the only significant predictor of lower overall CIA/pCIA knowledge scores in a multivariate regression](male-gender-lower-knowledge-scores.md) — reports the opposite
 - [Male Syrian medical students report higher adjusted career regret than female students](male-students-higher-career-regret-syria.md) — related
-- [Female sex is associated with higher academic scores in linear regression but not with poor performance in multivariable analysis](female-sex-mixed-academic-performance-association.md) — reports the opposite
+- Female sex is associated with higher academic scores in linear regression but not with poor performance in multivariable analysis — reports the opposite
 - [Endline examination scores were predicted by female gender, younger age, and higher baseline scores, and by daily-question accuracy but not group allocation or years of experience](mcme-endline-score-predictors-regression.md) — related
 - [Deterioration of neonatal resuscitation knowledge and skills was not associated with health workers' background characteristics after adjustment](resuscitation-decay-not-linked-to-worker-characteristics.md) — related
 - [Female participants received higher expert-rated performance scores than male participants in the adjusted model](gender-associated-expert-rated-performance.md) — related
-- [The gender association with distress reverses direction after adjustment: females show higher unadjusted severe distress but lower adjusted odds](gender-distress-direction-reversal-after-adjustment.md) — related
+- The gender association with distress reverses direction after adjustment: females show higher unadjusted severe distress but lower adjusted odds — related

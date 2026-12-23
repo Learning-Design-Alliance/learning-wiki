@@ -49,4 +49,3 @@ Przegląd relacji analizy Foot (2001) rozwoju sieci monitorującej konflikty ety
 - [W analizie sądu okręgowego ekspansywne uczenie się przebiegało małymi stopniowymi krokami poprzez zwiastuny reform w strefie najbliższego rozwoju](haavisto-court-zpd-reform-harbingers.md) — related
 - [W Change Laboratory nauczycieli gimnazjum pozytywne wypowiedzi o uczniach rozszerzyły repertuar nauczycieli bez zastępowania negatywnych](change-lab-teacher-discourse-expansion.md)
 - [Transformacja obiektu w ekspansywnym uczeniu się przebiega przez punkty zwrotne dyskursywne i rozwija się na dwóch poziomach](karkkainen-object-turning-points-teachers.md)
-- [Rozbudowane cykle ekspansywne składają się z miniaturowych cykli innowacyjnego uczenia się, które są potencjalnie, ale nie automatycznie, ekspansywne](miniature-cycles-potentially-expansive.md)

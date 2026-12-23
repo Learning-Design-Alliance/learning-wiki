@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Pinzón-Salazar S 2026: groups were assigned but students were analysed as independent · Pinzón-Salazar S 2026 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i2` Posttest pairwise comparisons showed the experimental condition with significantly higher total gratitude than training (d = 0.90), infographic (d = 0.72), and no-treatment (d = 0.70) conditions. [→ Pinzón-Salazar S 2026](#pinzon-salazar-s-2026)

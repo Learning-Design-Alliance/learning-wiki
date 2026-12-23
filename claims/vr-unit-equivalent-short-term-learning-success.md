@@ -61,4 +61,4 @@ Field experiment with four secondary-school classes (quasi-randomized by class d
 - [Immersive VR training is as good as, or slightly better than, physical training for improving buzz-wire fine motor task performance](vr-buzzwire-training-as-effective-as-physical.md) — related
 - [VR-supported physics instruction produced significantly higher learner motivation than conventional laboratory instruction](vr-instruction-higher-learner-motivation.md) — related
 - [VR-supported physics laboratory instruction produced significantly higher conceptual comprehension than conventional laboratory instruction in secondary physics](vr-sims-higher-conceptual-comprehension-secondary-physics.md) — reports the opposite
-- [VR-based immersive training produced higher post-test practical teaching skill scores than pre-test in higher vocational ECE students](vr-training-higher-post-test-skills-ece.md) — related
+- VR-based immersive training produced higher post-test practical teaching skill scores than pre-test in higher vocational ECE students — related

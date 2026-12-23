@@ -54,4 +54,4 @@ Questionnaire study of 25 orthopaedic surgeons after one diagnostic arthroscopy 
 - [VR neurosurgical simulators show favourable visual realism but low haptic fidelity, with only 12% of participants in one study agreeing haptics were realistic](vr-neurosurgical-simulators-low-haptic-fidelity.md) — a broader claim this one bears on
 - [Students rated HVRS visual realism favourably but found its tactile feedback unrealistic, with 79% reporting deroofing felt different between the two simulation environments](hvrs-tactile-realism-perceptions.md) — related
 - [Neurosurgical simulation models across 18 included studies received favourable face validity ratings for visual realism, but haptic realism was a key limitation](neurosurgical-simulation-face-validity-visual-favourable-haptic-limited.md) — a broader claim this one bears on
-- [Most participating surgeons found the VR hip arthroscopy simulator a non-threatening and enjoyable learning environment](vr-simulator-non-threatening-enjoyable-training-environment.md) — related
+- Most participating surgeons found the VR hip arthroscopy simulator a non-threatening and enjoyable learning environment — related

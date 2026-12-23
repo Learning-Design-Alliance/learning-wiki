@@ -45,7 +45,7 @@ Classifier evaluation on test collections built for 15 review topics from a publ
 
 
 ## Related Claims
-- [Around 75% of surveyed users named screening and labeling studies and collaborating on reviews as Rayyan's two most important features](rayyan-screening-collaboration-most-important-features.md) — related
+- Around 75% of surveyed users named screening and labeling studies and collaborating on reviews as Rayyan's two most important features — related
 - [Applying trained ML algorithms to a follow-up meta-analysis reduced manual screening from 2373 to 711 abstracts and saved approximately two-thirds of screening time](ml-screening-reduces-workload-follow-up.md) — related
 - [The support vector machine classifier achieved the highest recall (84%) on the test set, improving on regularized logistic regression](svm-highest-recall-test-set.md) — related
 - [Surveyed Rayyan users report an average 40% time savings compared to other tools, with 37% reporting more than 50% savings](rayyan-user-survey-40-percent-time-savings.md) — related

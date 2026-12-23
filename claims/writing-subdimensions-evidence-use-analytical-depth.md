@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2` · `i2`–`i3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · He Y 2026: groups were assigned but students were analysed as independent · He Y 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` All four writing subdimensions reached the Bonferroni-adjusted α = .0125 threshold, with the strongest effects for evidence use (η2p = .193) and analytical depth (η2p = .181). [→ He Y 2026](#he-y-2026)

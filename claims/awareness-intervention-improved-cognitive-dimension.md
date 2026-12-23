@@ -46,4 +46,4 @@ Quasi-experimental pre–post study (no control group) of 287 pupils in Years 4�
 - [The intervention produced a statistically significant but small increase in overall disability awareness (r = .19)](awareness-intervention-small-overall-gain.md) — related
 - [The intervention did not significantly change the affective dimension of attitudes toward disability](awareness-intervention-no-affective-change.md) — related
 - [The intervention did not significantly change the behavioural dimension of attitudes, with scores slightly decreasing](awareness-intervention-no-behavioural-change.md) — related
-- [Only children scored higher than pupils with siblings in the behavioural dimension after the intervention, interpreted cautiously](only-children-higher-behavioural-awareness.md) — related
+- Only children scored higher than pupils with siblings in the behavioural dimension after the intervention, interpreted cautiously — related

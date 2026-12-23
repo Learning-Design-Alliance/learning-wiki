@@ -48,5 +48,5 @@ Null ANCOVA finding from the same 223-student, one-day PBL study with GPA as cov
 - [Social congruence, cognitive congruence and subject-matter expertise each have a significant effect on student achievement in PBL](all-tutor-behaviours-significant-effect-essay-achievement.md) — reports the opposite
 - [Students' recalled concepts increased sharply after self-directed learning and only marginally after the reporting phase](concept-recall-increases-across-pbl-phases.md) — related
 - [Tutor social congruence has a significant effect on the number of concepts students recall at the end of each PBL phase](social-congruence-significant-effect-concept-recall-each-pbl-phase.md) — related
-- [A special-issue study applied a microanalytical approach to determine which tutor-related behaviors most affect students' knowledge construction and when during PBL](tutor-behaviors-knowledge-construction-microanalytic-study.md) — related
+- A special-issue study applied a microanalytical approach to determine which tutor-related behaviors most affect students' knowledge construction and when during PBL — related
 - [A special-issue study proposed and tested a model of how collaborative group work and independent self-study interact and build on each other across PBL phases](pbl-cumulative-learning-phase-model-study.md) — related

@@ -47,4 +47,4 @@ Within-group paired comparisons after standardized training in the randomized tr
 ## Related Claims
 - [Mental status scores did not differ statistically between the CPOAL and control groups after standardized training, though the CPOAL group's mean was higher](cpoal-mental-status-no-statistical-variance.md) — related
 - [A three-month CPOAL pre-training program before standardized training yields significantly higher post-training scores in cooperative ability, resilience, and good character than standardized training alone](cpoal-pretraining-raises-cooperation-resilience-character.md) — related
-- [Before standardized training, the CPOAL and control groups showed no significant differences on any of the six adaptability dimensions](no-baseline-differences-between-cpoal-and-control.md) — related
+- Before standardized training, the CPOAL and control groups showed no significant differences on any of the six adaptability dimensions — related

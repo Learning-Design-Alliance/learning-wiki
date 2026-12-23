@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Control-group students following the standard textbook curriculum showed no significant pretest-to-posttest change in critical thinking skills
-description: Control-group students following the standard textbook curriculum showed no significant pretest-to-posttest change in critical thinking skills
+title: "Control-group students following the standard textbook curriculum showed no significant pretest-to-posttest change in self-rated critical thinking"
+description: "Control-group students following the standard textbook curriculum showed no significant pretest-to-posttest change in self-rated critical thinking"
 id: control-group-no-ctss-gain
 status: review
 generated:
@@ -18,11 +18,12 @@ sources:
     rigour: 1
 ---
 
-# Control-group students following the standard textbook curriculum showed no significant pretest-to-posttest change in critical thinking skills
+# Control-group students following the standard textbook curriculum showed no significant pretest-to-posttest change in self-rated critical thinking
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Şimşek A 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` The control group's pretest and posttest Critical Thinking Skills Scale scores did not differ significantly (t(20) = −1.579, p = 0.130); no effect size was printed. [→ Şimşek A 2026](#simsek-a-2026)

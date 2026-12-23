@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kronbi F 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` 76.6% of the OSCE group agreed or strongly agreed the approach should be integrated into the curriculum; perceived benefits were reported for clinical skills (83.3%), communication (80%), and practical knowledge (76.7%). [→ Kronbi F 2026](#kronbi-f-2026)

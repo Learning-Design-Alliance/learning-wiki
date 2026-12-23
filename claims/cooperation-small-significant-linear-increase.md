@@ -45,5 +45,5 @@ Study 1 random-intercept linear mixed-effects model with repeated observations n
 
 
 ## Related Claims
-- [In Study 1, the omnibus test for occasion on cooperation was not significant, and the T2-vs-baseline contrast did not remain significant after Tukey correction.](cooperation-omnibus-not-significant-tukey.md) — reports the opposite
+- In Study 1, the omnibus test for occasion on cooperation was not significant, and the T2-vs-baseline contrast did not remain significant after Tukey correction. — reports the opposite
 - [In Study 1, changes in cooperation were relatively specific: most theoretically related organizational variables remained stable, and peer support slightly decreased.](cooperation-changes-specific-peer-support-decreased.md) — related

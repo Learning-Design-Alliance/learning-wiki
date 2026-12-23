@@ -50,4 +50,4 @@ PLS-SEM analysis of the 177-student survey found "dHealth experiential competenc
 - [Experiential dHealth competences are positively related to medical students' practice of EBM, while knowledge competences show no significant relationship](experiential-dhealth-competences-ebm-practice.md) — related
 - [AI acceptance is positively associated with perceived clinical competence among nursing students](ai-acceptance-associated-with-perceived-clinical-competence.md) — related
 - [Perceived warmth and competence of an AI tutor positively predict learners' willingness to use it in the future](warmth-competence-predict-tutor-willingness.md) — related
-- [The research model explains 25% of the variance in medical students' practice of EBM](model-explains-25-percent-ebm-variance.md) — related
+- The research model explains 25% of the variance in medical students' practice of EBM — related

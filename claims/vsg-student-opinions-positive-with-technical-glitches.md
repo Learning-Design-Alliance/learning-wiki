@@ -45,12 +45,12 @@ Secondary outcome: VSG-group students (n = 38) completed an evaluation form afte
 - [A 7-day virtual simulation game on CAUTI prevention produced higher post-test knowledge scores than standard training presentations in nursing students](vsg-improves-cauti-prevention-knowledge.md) — related
 - [Teacher candidates expressed mostly positive opinions of place-based lessons, citing retention of information most often, with time and cost as main drawbacks](student-opinions-place-based-retention-time-cost.md) — related
 - [Technical issues (login scanning, internet connectivity, projector setup, and glitches) frustrated students and created a significant barrier to playlist implementation](technical-issues-barrier-playlist-implementation.md) — related
-- [GPT4-coded sentiment of students' open-ended general feedback about the intervention was overwhelmingly positive](positive-sentiment-open-ended-feedback.md) — a broader claim this one bears on
+- GPT4-coded sentiment of students' open-ended general feedback about the intervention was overwhelmingly positive — a broader claim this one bears on
 - [Participants held positive attitudes toward Web-based reading strategy instruction](positive-attitudes-toward-web-based-strategy-instruction.md) — a broader claim this one bears on
 - [Participants reported high satisfaction with simulation sessions but criticized time allocation and group size](simulation-session-satisfaction-time-group-size.md) — related
-- [Students and teachers expressed predominantly positive opinions about the guides and activities, with time pressure the main teacher criticism](positive-student-teacher-opinions-design.md) — related
+- Students and teachers expressed predominantly positive opinions about the guides and activities, with time pressure the main teacher criticism — related
 - [Interviewed experimental students overwhelmingly reported liking formative evaluation and improved learning, and no longer feared tests](interviews-students-favor-formative-evaluation.md) — related
 - [All three teachers expressed positive opinions about the CLE and reciprocal peer teaching treatment](cle-peer-teaching-positive-teacher-opinions.md) — related
 - [Trial games with voluntary physics students showed considerably improved understanding of quantum operations and positive feedback](endless-fun-trial-games-improved-understanding.md) — related
 - [Students experienced the serious game as fun, interesting, and educational](students-experienced-health-claims-game-as-educational-and-fun.md) — related
-- [Post-session feedback on C-IVAL was predominantly positive, with 48 of 65 students expressing satisfaction and constructive feedback focused on technical issues](c-ival-positive-feedback-themes.md) — related
+- Post-session feedback on C-IVAL was predominantly positive, with 48 of 65 students expressing satisfaction and constructive feedback focused on technical issues — related

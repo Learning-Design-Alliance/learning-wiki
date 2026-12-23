@@ -47,4 +47,4 @@ The authors' own survey of KAU students in fall 2018, reported in the introducti
 ## Related Claims
 - [After the video project, more students preferred group work and more conducted astronomy-related web searches](post-video-assessment-group-and-search-shifts.md) — related
 - [ChatGPT biased information access toward solution-oriented artifacts over principle-oriented information](chatgpt-artifact-over-principle-bias.md) — related
-- [EFL university students report varied preferences for music, drawing, photography, acting, internet use, mobile-phone use, cooking and travelling while studying English](efl-students-report-varied-style-related-preferences.md) — related
+- EFL university students report varied preferences for music, drawing, photography, acting, internet use, mobile-phone use, cooking and travelling while studying English — related

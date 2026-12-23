@@ -65,4 +65,4 @@ Boundary comparisons for saccade amplitude and pupil diameter at both 5-s and 1-
 
 
 ## Related Claims
-- [No ambient-to-focal shift was found within events: gaze parameters did not differ across event phases or between the first and second five seconds](no-ambient-focal-shift-within-events.md) — reports the opposite
+- No ambient-to-focal shift was found within events: gaze parameters did not differ across event phases or between the first and second five seconds — reports the opposite

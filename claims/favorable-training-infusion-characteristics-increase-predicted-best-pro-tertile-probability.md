@@ -64,9 +64,9 @@ The same predicted-probability analysis for PROMIS Fatigue showed "predicted imp
 
 
 ## Related Claims
-- [More than 2 years of SCIG treatment experience is associated with higher odds of being in the best tertile for TSQM total and global scores](scig-experience-over-2-years-associated-with-tsqm-total-global.md) — related
+- More than 2 years of SCIG treatment experience is associated with higher odds of being in the best tertile for TSQM total and global scores — related
 - [Absence of training barriers is associated with higher odds of being in the best tertile for TSQM effectiveness among SCIG patients](no-training-barriers-associated-with-best-tsqm-effectiveness-tertile.md) — related
 - [Higher confidence after SCIG training is associated with higher odds of being in the best tertile for general health perception (GHP) among patients with primary immunodeficiency](higher-scig-training-confidence-associated-with-best-ghp-tertile.md) — related
-- [Shorter infusion preparation duration (≤20 min) is associated with higher odds of being in the best tertile for TSQM convenience and global domains](shorter-infusion-preparation-associated-with-tsqm-convenience-global.md) — related
-- [Higher confidence after training is associated with higher odds of being in the best tertile for TSQM side effects and convenience domains](training-confidence-associated-with-tsqm-side-effects-convenience.md) — related
-- [Actual infusion time ≤2 h is associated with reduced fatigue (lower PROMIS Fatigue T-scores) among SCIG patients](infusion-time-under-2h-associated-with-reduced-fatigue.md) — related
+- Shorter infusion preparation duration (≤20 min) is associated with higher odds of being in the best tertile for TSQM convenience and global domains — related
+- Higher confidence after training is associated with higher odds of being in the best tertile for TSQM side effects and convenience domains — related
+- Actual infusion time ≤2 h is associated with reduced fatigue (lower PROMIS Fatigue T-scores) among SCIG patients — related

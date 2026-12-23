@@ -49,4 +49,4 @@ Compositional analysis of the unified labor-market corpus (5,186 unique openings
 - [The five programs are differentiated in disciplinary content yet homogeneous in where they fall short of the market](differentiation-content-homogeneity-shortfall.md) — related
 - [The curriculum is pitched roughly a full Bloom level below market demand across the portfolio, a deficit significant in nine of eleven domains](portfolio-cognitive-depth-deficit.md) — related
 - [The shared college core alone covers only about a third of demanded competency breadth, leaving applied domains nearly uncovered](shared-core-partial-demand-coverage.md) — related
-- [Pre/post survey assessment of the MS CIS IT Project Management program was followed by curriculum changes including a new Agile Software Development course](pm-pre-post-survey-curriculum-changes.md) — related
+- Pre/post survey assessment of the MS CIS IT Project Management program was followed by curriculum changes including a new Agile Software Development course — related

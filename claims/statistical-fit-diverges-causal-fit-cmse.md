@@ -67,4 +67,4 @@ RMSEA–CMSE discrepancy pattern highlighted in Figure 3 for each dataset: 'The 
 ## Related Claims
 - [Random-intercept autoregressive (RIAR) models consistently outperform AR(1) and AR(2) models at forecasting later experimental impacts of early math interventions](riar-models-outperform-ar-forecasting-impacts.md) — a broader claim this one bears on
 - [The TEFA-T model syntax meets goodness-of-fit criteria in confirmatory factor analysis, supporting its construct validity](tefa-t-syntax-construct-validity-cfa.md) — related
-- [The extended TAM adoption model fit the survey data well by the reported goodness-of-fit statistics](extended-tam-sem-model-good-fit-statistics.md) — related
+- The extended TAM adoption model fit the survey data well by the reported goodness-of-fit statistics — related

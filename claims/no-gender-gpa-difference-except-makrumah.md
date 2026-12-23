@@ -48,7 +48,7 @@ Mann-Whitney comparison of graduating GPA between female and male students withi
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [More female students were admitted through the competitive national unified pathway than through the international, parallel and other pathways, a difference persisting after adjustment](gender-disparities-in-competitive-admission-pathways.md) — related
+- More female students were admitted through the competitive national unified pathway than through the international, parallel and other pathways, a difference persisting after adjustment — related
 - [Graduating GPA differed by admission pathway, with national unified admission and Makrumah students earning significantly higher graduating GPA than all other admission pathways](graduating-gpa-differs-by-admission-pathway.md) — related
 - [No statistically significant gender differences in perceived learning outcomes across any dimension among higher vocational students](no-gender-differences-perceived-learning-outcomes-vocational.md) — related
 - [Female students had higher math course grades than male students, with no interactions between gender, math anxiety, and intervention group](female-students-higher-grades-no-gender-moderation.md) — reports the opposite

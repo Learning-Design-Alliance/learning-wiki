@@ -44,6 +44,6 @@ Within-group paired t-tests in the quasi-experiment: experimental group mean ros
 
 ## Related Claims
 - [Gen-AI integrated science reading activity significantly improves primary school students’ intrinsic reading motivation more than traditional reading activity (ANCOVA η2 = 0.080)](gen-ai-reading-significant-motivation-ancova.md) — related
-- [Groups did not differ in intrinsic reading motivation at pre-test but differed significantly at post-test](gen-ai-reading-pre-post-group-difference.md) — related
+- Groups did not differ in intrinsic reading motivation at pre-test but differed significantly at post-test — related
 - [Students and teacher reported that Gen-AI integrated reading supported autonomy, competence, and relatedness needs underlying intrinsic motivation](gen-ai-reading-sdt-needs-mechanisms.md) — related
 - [GenAI-assisted education produces significantly higher learning motivation than non-GenAI approaches (g = 0.81)](genai-learning-motivation-g081.md) — a broader claim this one bears on

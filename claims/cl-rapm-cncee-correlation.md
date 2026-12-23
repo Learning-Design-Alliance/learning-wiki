@@ -49,6 +49,6 @@ In the full sample, RAPM scores correlated with CNCEE (r = 0.38, p < 0.001), and
 
 ## Related Claims
 - [Cl Intelligence Mediation Dlpfc Cncee](cl-intelligence-mediation-dlpfc-cncee.md)
-- [Higher CNCEE academic performance scores are associated with greater regional gray matter density in the left dorsolateral prefrontal cortex](cl-cncee-left-dlpfc-rgmd.md) — related
-- [Left DLPFC gray matter density is associated with general intelligence](cl-dlpfc-rgmd-intelligence.md) — related
-- [CNCEE scores correlate with left but not right DLPFC gray matter density](cl-left-not-right-dlpfc.md) — related
+- Higher CNCEE academic performance scores are associated with greater regional gray matter density in the left dorsolateral prefrontal cortex — related
+- Left DLPFC gray matter density is associated with general intelligence — related
+- CNCEE scores correlate with left but not right DLPFC gray matter density — related

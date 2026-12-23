@@ -46,7 +46,7 @@ Independent-samples t-test on pre-test essay scores of both groups (N = 25 each)
 
 ## Related Claims
 - [No significant difference in achievement between ABSI and control groups on pre-test or post-test scores](absi-control-posttest-no-difference.md) — related
-- [The two groups did not differ significantly in writing quality before the treatment](pretest-equivalence-peer-comment-groups.md) — possibly the same claim (merge candidate)
+- The two groups did not differ significantly in writing quality before the treatment — possibly the same claim (merge candidate)
 - [Sixth-grade EFL students taught through multiple intelligences activities showed a statistically significant pre-test to post-test improvement in essay writing scores](mi-activities-significant-within-group-writing-gain.md) — related
 - [The Control and Experimental groups were homogeneous in essay-writing performance at pre-test](process-approach-pretest-homogeneity.md) — possibly the same claim (merge candidate)
 - [Facebook-based peer comment activities significantly improve students' writing quality over a semester](facebook-peer-comments-improve-writing-quality.md) — related
@@ -74,7 +74,7 @@ Independent-samples t-test on pre-test essay scores of both groups (N = 25 each)
 - [Blogging group outperforms pen-and-paper group on the content domain of posttest writing performance](blogging-content-domain-advantage.md) — related
 - [Blogging and pen-and-paper groups show no significant difference in posttest overall essay writing performance](blogging-pen-paper-no-posttest-overall-difference.md) — related
 - [Both blogging and pen-and-paper groups improve significantly from pretest to posttest in overall writing performance and all five domains](both-groups-pre-post-writing-gains.md) — related
-- [Offline Task 2 essays scored higher than online Task 1 essays in descriptive means, with no statistical test reported](hots-task2-offline-mean-higher-than-task1.md) — related
+- Offline Task 2 essays scored higher than online Task 1 essays in descriptive means, with no statistical test reported — related
 - [EFL learners taught writing with explicit CT instruction significantly outperformed writing-only learners on CT skills in argumentative essays](ct-infusion-writing-outperforms-writing-only.md) — related
 - [Experimental and control groups did not differ significantly at pretest, but the experimental group scored 1.08 points (out of 10) higher at posttest](kahoot-posttest-1-point-higher.md) — related
 - [Creativity level (high vs low) showed no significant effect on writing skill among learners taught with process writing combined with video-based mobile learning](creativity-level-no-effect-video-mobile-writing.md) — related

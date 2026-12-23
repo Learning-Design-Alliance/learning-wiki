@@ -66,4 +66,4 @@ Perception data from the same survey reported in the Discussion: "39% of educato
 ## Related Claims
 - [About 38% of Iraqi medical and health sciences educators report passing students who, in their professional judgment, should have failed](iraq-ftf-38-percent-prevalence.md) — related
 - [About two-thirds of Iraqi medical and health sciences educators report awarding extra marks beyond what was warranted](iraq-grading-leniency-67-percent-prevalence.md) — related
-- [Most Chicago freshmen fail at least one course, miss substantial school, or earn below a C average in their first year](freshman-year-room-for-improvement.md) — related
+- Most Chicago freshmen fail at least one course, miss substantial school, or earn below a C average in their first year — related

@@ -45,8 +45,8 @@ Format-preference item in the post-module survey of 127 respondents; descriptive
 
 
 ## Related Claims
-- [Academics favour mixed evaluation of students, overwhelmingly support external evaluation of their teaching, but fewer than half endorse clickers](evaluation-preferences-mixed-exam-teaching-eval-clickers.md) — related
+- Academics favour mixed evaluation of students, overwhelmingly support external evaluation of their teaching, but fewer than half endorse clickers — related
 - [Parent-report data indicated perceived English gains from app use and children's self-initiated English use outside the app.](abcmouse-english-parent-reported-outcomes.md) — related
 - [Interns highly accepted the formative OSCE, with 97% agreeing it was valuable and 94% agreeing it should continue](osce-high-acceptance-interns-valuable-continue.md) — related
-- [Residents overwhelmingly endorse simulation training sessions as part of the residency curriculum after the course](residents-endorse-simulation-curriculum.md) — related
+- Residents overwhelmingly endorse simulation training sessions as part of the residency curriculum after the course — related
 - [Students prefer a facilitator-weighted split of PBL grades, with the largest single group favouring a 50:50 share but more students overall favouring a higher facilitator weightage](peera-weightage-preference-facilitator.md) — related

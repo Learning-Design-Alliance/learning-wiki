@@ -46,7 +46,7 @@ This multisite clustered, observer-blinded RCT randomized 190 post-registration 
 
 
 ## Related Claims
-- [No included comparative study assessed patient-based clinical outcomes, patient acceptability of care, or staff resource time](no-patient-outcomes-assessed.md) — related
+- No included comparative study assessed patient-based clinical outcomes, patient acceptability of care, or staff resource time — related
 - [The review suggests current observational evidence may overestimate simulation's impact, since more rigorous cluster-RCTs showed only time-limited mortality reductions or nonsignificant results](observational-evidence-may-overestimate-simulation-impact.md) — related
 - [Simulation-based education consistently improved nurses' confidence in delirium recognition and assessment across included studies](sbe-delirium-confidence-gains.md) — related
 - [Simulation-based education combined with workflow redesign improved ICU nurses' delirium-assessment documentation rates on day and night shifts](sbe-delirium-documentation-improvement-icu.md) — related
@@ -56,7 +56,7 @@ This multisite clustered, observer-blinded RCT randomized 190 post-registration 
 - [Positive patient outcomes were reported in 14 of 17 included CPD studies](cpd-positive-outcomes-14-of-17-studies.md) — related
 - Single-arm pre-post pilot studies were the most common design (21.1%), followed by RCTs (10.5%) and mixed-methods designs (10.5%) — related
 - [Consequences of clinical readiness include personal and job-related satisfactory outcomes](consequences-personal-job-related-outcomes.md) — related
-- [Only 32% of Jordanian ICU nurses had received formal mental health training, and 79% felt they could be better prepared with additional education](icu-nurses-mental-health-training-gap.md) — related
+- Only 32% of Jordanian ICU nurses had received formal mental health training, and 79% felt they could be better prepared with additional education — related
 - [SVVR training produces greater gains in nurses' delirium care knowledge than noninteractive video education immediately after training and at 1-month follow-up](svvr-greater-delirium-knowledge-gains-than-video.md) — related
 - [OSCE red-card outcomes did not differ significantly between the video cohort (2016) and the no-video cohort (2013), though odds of a red card were 3.36 times higher in 2013](osce-red-cards-no-significant-difference-videos.md) — related
 - [Literature suggests effective delirium-care competence contributes to earlier recognition, better preventive management and improved patient safety](cdcc-consequences-from-literature.md) — related

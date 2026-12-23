@@ -45,6 +45,6 @@ Six-month follow-up questionnaire across procedures; "Perceived surgical indepen
 
 
 ## Related Claims
-- [At six-month follow-up, the highest rates of perceived improvement in independent surgical performance were for ACDF (78.9%) and laminectomies (68.4%)](cadaver-course-acdf-laminectomy-independence-gains.md) — a narrower finding that bears on this claim
-- [Confidence in managing surgical complications increased in 68.4% of respondents at six-month follow-up](cadaver-course-complication-confidence-increase.md) — related
+- At six-month follow-up, the highest rates of perceived improvement in independent surgical performance were for ACDF (78.9%) and laminectomies (68.4%) — a narrower finding that bears on this claim
+- Confidence in managing surgical complications increased in 68.4% of respondents at six-month follow-up — related
 - [An expertise reversal pattern: AR provides substantial benefits to novices with diminishing returns for experienced surgeons](ar-expertise-reversal-effect.md) — related

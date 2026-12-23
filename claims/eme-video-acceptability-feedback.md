@@ -47,4 +47,4 @@ Deductive thematic analysis of free-text feedback from 44 (49.4%) of the 84 inte
 ## Related Claims
 - [Free-text feedback on the US-PIVC course clusters around technical skills, improved confidence, clinical utility and future use, with praise for interactivity and repeated practice](us-pivc-course-feedback-themes.md) — related
 - [Free-text student feedback on the 2021 OSCE clustered into four themes, including that the longer examination was too tiring and feedback was lacking](2021-osce-free-text-four-themes.md) — related
-- [Medical students' views on learning pharmacotherapy cluster into four themes: Curriculum, Clinical placement, Theoretical teaching and Student responsibility](four-themes-students-pharmacotherapy-learning.md) — related
+- Medical students' views on learning pharmacotherapy cluster into four themes: Curriculum, Clinical placement, Theoretical teaching and Student responsibility — related

@@ -46,4 +46,4 @@ The review's synthesis of think-aloud studies (e.g., Bråten & Strømsø 2003; C
 
 ## Related Claims
 - [Think-aloud reports are incomplete and sometimes nonveridical, particularly for metacognitive processes](think-aloud-veridicality-incomplete-reports.md) — related
-- [Learning and teaching processes in networked learning are not static but have different dynamics at various stages of collaborative work](nl-processes-dynamics-vary-by-phase.md) — related
+- Learning and teaching processes in networked learning are not static but have different dynamics at various stages of collaborative work — related

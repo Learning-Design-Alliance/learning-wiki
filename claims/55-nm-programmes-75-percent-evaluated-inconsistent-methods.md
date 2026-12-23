@@ -46,7 +46,6 @@ Systematic review of five databases (PubMed, Embase, PsycINFO, ERIC, MedEdPORTAL
 
 ## Related Claims
 
-- [Participant satisfaction with narrative medicine programmes was high, with 87.9% combined agreement with satisfaction measures](nm-programmes-high-satisfaction-87-9-percent.md)
 - [A quarter of NM programmes (n=14, 25.5%) provided no evaluation details, and no programme used a well-described evaluation to assess gains in writing competence or confidence](nm-programmes-missing-evaluation-writing-competence.md)
 - [Well-described qualitative evaluations of NM programmes reported positive impacts most frequently on relationship-building (15 programmes), empathy (10) and perspective-taking/reflection (10)](nm-qualitative-evaluations-competency-impacts.md)
 - [Among well-described quantitative NM programme evaluations, statistically significant impacts were reported for increased empathy (three programmes) and increased perspective-taking/reflection (one programme)](nm-significant-gains-empathy-perspective-taking.md)

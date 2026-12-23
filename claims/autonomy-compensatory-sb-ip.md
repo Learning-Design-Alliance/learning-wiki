@@ -54,4 +54,4 @@ Subgroup probit regressions after a median split on autonomy, reported in the fi
 - [Gender moderates the belonging–persistence relationship: women report lower intent to persist at low belonging but exceed men when belonging is strong](gender-moderates-sb-ip.md) — related
 - [Relatedness buffers intent to persist against low sense of belonging](relatedness-buffers-low-sb.md) — related
 - [Sense of belonging significantly predicts intent to persist among physics and astronomy graduate students](sb-significantly-predicts-ip-physics-grad.md) — a broader claim this one bears on
-- [Baseline self-efficacy showed a descriptive pattern consistent with amplifying the belonging contrast, but did not establish effect modification](genai-self-efficacy-moderation-exploratory.md) — related
+- Baseline self-efficacy showed a descriptive pattern consistent with amplifying the belonging contrast, but did not establish effect modification — related

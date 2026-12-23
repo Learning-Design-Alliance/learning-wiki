@@ -45,6 +45,6 @@ Descriptive report of the program's implementation record at UNAM's Postgraduate
 
 
 ## Related Claims
-- [Participants rated the MEJC sessions positively, from good to excellent, across eight assessed aspects](mejc-high-satisfaction-ratings.md) — related
+- Participants rated the MEJC sessions positively, from good to excellent, across eight assessed aspects — related
 - [Critical appraisal knowledge of the medical education literature rose significantly from before to after a medical education journal club in a single-group pre-post study](mejc-increases-critical-appraisal-knowledge.md) — related
 - [In one single-group retrospective pre-post study without a comparison group, MEJC attendees' self-reported frequency of behaviors related to using evidence in educational practice was higher after than before participation.](mejc-increases-evidence-use-behaviors.md) — related

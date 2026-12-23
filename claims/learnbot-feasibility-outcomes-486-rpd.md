@@ -47,12 +47,12 @@ Prospective collection in the E-MIPS registry of all consecutive RPDs performed 
 ## Related Claims
 - [Comparing the first 15 RPDs per center with subsequent procedures, operative time decreased while bile leakage grade B/C increased and most other outcomes did not significantly differ](learnbot-first15-versus-later-outcomes.md) — a narrower finding that bears on this claim
 - [Risk-adjusted learning-curve analysis showed a significant downward trend in predicted POPF risk and operative duration with increasing center experience, an upward trend in blood loss, and stable major complications](learnbot-learning-curve-popf-trend.md) — a narrower finding that bears on this claim
-- [Soft or normal pancreatic texture significantly increased the risk of conversion to open surgery, while larger pancreatic duct diameter reduced it](learnbot-conversion-risk-factors.md) — a narrower finding that bears on this claim
+- Soft or normal pancreatic texture significantly increased the risk of conversion to open surgery, while larger pancreatic duct diameter reduced it — a narrower finding that bears on this claim
 - [During LEARNBOT biotissue simulation training, surgeons' OSATS scores improved significantly and reconstruction duration decreased with consecutive attempts](learnbot-osats-improvement-biotissue-training.md) — related
 - [Technical errors during biotissue training decreased significantly per attempt, but clinically relevant errors remained at the final attempt, especially for pancreaticojejunostomy](learnbot-error-decrease-residual-errors.md) — related
 - [Fellowship-trained surgeons showed shorter operative times and fewer complications compared with non-fellowship peers](fellowship-trained-surgeons-shorter-operative-times-fewer-complications.md) — related
 - [Surgeons' previous experience and participation in structured training programmes are associated with shorter robot-assisted learning curves](experience-and-training-programmes-shorten-learning-curves.md) — related
-- [Postoperative pancreatic fistula rates remain stable along the RDP learning curve](rdp-popf-stable-along-learning-curve.md) — related
+- Postoperative pancreatic fistula rates remain stable along the RDP learning curve — related
 - [Conversion rates decline across the RPD learning curve while emergency conversions remain absent, and higher BMI is associated with conversion](conversion-declines-across-rpd-curve-bmi-risk.md) — related
 - [Blood loss, transfusion, and conversion outcomes remained low and did not change significantly across the learning curve](blood-loss-transfusion-stable-across-lrp-learning-curve.md) — related
-- [Major complications occurred only after the learning phase, and phase differences in severe complications and anastomotic leakage were not statistically significant](complications-after-proficiency-phase.md) — related
+- Major complications occurred only after the learning phase, and phase differences in severe complications and anastomotic leakage were not statistically significant — related

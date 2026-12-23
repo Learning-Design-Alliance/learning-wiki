@@ -66,4 +66,4 @@ Behavioral correlation analysis (Table 1) among 50 undergraduates: confidence bi
 ## Related Claims
 - [Undergraduate life sciences students with higher metacognitive calibration show greater right dorsolateral prefrontal activity when evaluating error-containing biology models, controlling for accuracy](metacognitive-calibration-lateral-pfc-activity-biology-error-detection.md) — related
 - [Metacognitive measures show minimal correlations with course grades except meta-d', while task accuracy correlates with grades](course-grade-metacognition-correlations.md) — related
-- [Children carrying the DRD4 seven-repeat allele show lower left frontal neural activation than children without it despite no behavioral differences](drd4-seven-repeat-lower-frontal-activation.md) — related
+- Children carrying the DRD4 seven-repeat allele show lower left frontal neural activation than children without it despite no behavioral differences — related

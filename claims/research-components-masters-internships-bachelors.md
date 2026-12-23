@@ -64,7 +64,7 @@ Census of internship availability across degree types at both levels (Table 15);
 
 
 ## Related Claims
-- [Formal applied learning in U.S. quantum master's programs is unevenly embedded: 33.3% of programs require industry internships, 33.3% emphasize research laboratory experiences, 6.7% offer capstone projects, and 26.7% articulate no formal applied learning component.](applied-learning-uneven-quantum-masters.md) — related
+- Formal applied learning in U.S. quantum master's programs is unevenly embedded: 33.3% of programs require industry internships, 33.3% emphasize research laboratory experiences, 6.7% offer capstone projects, and 26.7% articulate no formal applied learning component. — related
 - [Australian universities offer a comparable number of bachelor's SP-degrees as master's SP-degrees despite the common expectation of more master's specialization](comparable-bachelors-masters-sp-degrees.md) — related
-- [Go8 universities offer more master's MA- and SP-degrees than other universities, but at bachelor's level the pattern is mixed and sensitive to the University of Melbourne outlier](go8-ma-sp-degree-patterns-mixed-bachelors.md) — related
-- [Universities of technology offer more MA-degrees and SP-degrees than comprehensive universities at both degree levels](uots-offer-more-ma-sp-degrees-than-cus.md) — related
+- Go8 universities offer more master's MA- and SP-degrees than other universities, but at bachelor's level the pattern is mixed and sensitive to the University of Melbourne outlier — related
+- Universities of technology offer more MA-degrees and SP-degrees than comprehensive universities at both degree levels — related

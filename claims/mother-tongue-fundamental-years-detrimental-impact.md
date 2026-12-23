@@ -51,7 +51,7 @@ A narrative-review assertion attributed to Dutcher (2004), quoted in the theoret
 - [Semilingualism — less than native-like skill in both languages — is associated with detrimental cognitive and academic consequences](semilingualism-associated-with-negative-cognitive-effects.md) — related
 - [Preservation of the mother tongue predicts second-language achievement among migrant children](mother-tongue-preservation-predicts-l2-achievement.md) — related
 - [In the ToTAL trial, instruction in the mother tongue of Haitian Creole was associated with gains in French on skills that were not explicitly taught.](haitian-creole-instruction-french-gains.md) — related
-- [African children are primarily schooled in English from Grade 4 onwards, and the language-in-education policy has failed to promote indigenous African languages](liep-failure-english-from-grade-4.md) — related
+- African children are primarily schooled in English from Grade 4 onwards, and the language-in-education policy has failed to promote indigenous African languages — related
 - [Teachers in South African multilingual classrooms use code-switching, offering English content but switching to the mother tongue for elaboration and discussion](teachers-code-switch-english-to-mother-tongue.md) — related
 - Implementation challenges of mother tongue-based multilingual education stem mainly from poor or absent policy planning — related
 - Rwanda adopted English as the sole language of instruction from Grade 1 under its New Language Policy, discarding French in 2008 — related

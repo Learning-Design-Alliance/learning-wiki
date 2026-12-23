@@ -45,6 +45,6 @@ Multiple linear regression from the cross-sectional survey; the abstract reports
 
 
 ## Related Claims
-- [Female dentists show higher MID skills and attitudes scores than male dentists](female-dentists-higher-mid-skills-attitudes.md) — related
+- Female dentists show higher MID skills and attitudes scores than male dentists — related
 - [Formal MID training is associated with higher knowledge, skills and attitudes and fewer perceived barriers](mid-training-higher-competency-fewer-barriers.md) — related
 - [Observed help-seeking during the challenge task is unrelated to teacher-rated learning-related behaviors and academic skills](observed-help-seeking-unrelated-to-school-readiness.md) — related

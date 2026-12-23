@@ -46,6 +46,6 @@ Longitudinal prediction of usage behavior from system logs, with intention and p
 
 ## Related Claims
 - [Determinants of intention varied over time, with some determinants going from significant to nonsignificant with increasing experience](determinants-intention-vary-over-time-experience.md) — related
-- [GenAI use is positively associated with attitude, subjective norm, perceived behavioral control, and behavioral intention toward GenAI-assisted learning](genai-use-positively-associated-tpb-constructs.md) — related
+- GenAI use is positively associated with attitude, subjective norm, perceived behavioral control, and behavioral intention toward GenAI-assisted learning — related
 - [User types differ significantly in acceptance of the portal, with perceived behavioral control more important for heavy users and subjective norms and ease of use more important for light and medium users](user-types-differ-in-acceptance-determinants.md) — related
 - [The performance expectancy construct within each individual model was the strongest predictor of intention and remained significant at all points of measurement in both voluntary and mandatory settings](performance-expectancy-strongest-predictor-all-time-points.md) — related

@@ -45,7 +45,7 @@ Quasi-experimental study with two parallel classes of 40 freshmen each, assigned
 
 
 ## Related Claims
-- [Chinese college EFL learners held strongly favorable attitudes toward a multimedia vocabulary application, with more than 80% reacting positively](multimedia-vocabulary-app-favorable-attitudes.md) — related
+- Chinese college EFL learners held strongly favorable attitudes toward a multimedia vocabulary application, with more than 80% reacting positively — related
 - [Multimedia glosses improve EFL students' vocabulary retention two weeks after treatment relative to no glosses](multimedia-glosses-improve-efl-vocabulary-retention.md) — related
 - [Multimedia glosses improve EFL students' immediate vocabulary acquisition relative to reading the same texts without glosses](multimedia-glosses-improve-efl-vocabulary-acquisition.md) — related
 - [80% of students did not agree to integrate multimedia-based vocabulary instruction into their curriculum despite its reported effectiveness](multimedia-curriculum-integration-rejected.md) — related

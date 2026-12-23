@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kefei Tan 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` In a randomized controlled trial, the experimental group improved significantly more than the waitlist control in total self-leadership from pre-test to post-test (Group × Time interaction, η2 = 0.15), with gains sustained at the 1-month follow-up. [→ Kefei Tan 2026](#kefei-tan-2026)

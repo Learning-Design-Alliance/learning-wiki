@@ -48,5 +48,5 @@ Classroom-based study of approximately 100 second language learners in four inta
 ## Related Claims
 - [Between-class differences in structural accuracy were attributed, with some evidence, to differences in teachers' form-focused instruction](form-focused-instruction-explains-class-accuracy-differences.md) — related
 - [Between-class accuracy differences were not correlated with performance on listening comprehension tests](accuracy-differences-uncorrelated-listening-comprehension.md) — related
-- [Intensive ESL learners' oral English development was examined in four intact classes of approximately 100 French-speaking students aged 10–12 after a 5-month course](intensive-esl-quebec-corpus-study-design.md) — related
+- Intensive ESL learners' oral English development was examined in four intact classes of approximately 100 French-speaking students aged 10–12 after a 5-month course — related
 - [Comprehensible input alone is insufficient for acquisition of high levels of grammatical proficiency](comprehensible-input-insufficient-grammar-acquisition.md) — related

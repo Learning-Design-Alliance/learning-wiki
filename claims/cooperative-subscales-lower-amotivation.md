@@ -45,6 +45,6 @@ Independent-sample t-tests across the seven AMS-C subscales and SDI (Table 3); t
 
 
 ## Related Claims
-- [Cooperative program students report more specific professional interests but fewer regular daytime naps than domestic students](cooperative-interests-naps-group-differences.md) — related
+- Cooperative program students report more specific professional interests but fewer regular daytime naps than domestic students — related
 - [Final-year rehabilitation students in a Chinese-foreign cooperative program report higher self-determined academic motivation than peers in a domestic program at the same college](cooperative-program-higher-sdi-rehabilitation-students.md) — possibly the same claim (merge candidate)
-- [Gender, BMI, and sleep habits are not significantly associated with academic motivation in rehabilitation students](gender-bmi-sleep-not-associated-sdi.md) — related
+- Gender, BMI, and sleep habits are not significantly associated with academic motivation in rehabilitation students — related

@@ -45,9 +45,9 @@ Multiple linear regression from the cross-sectional survey; the abstract reports
 
 
 ## Related Claims
-- [Dentists in the Federal District, Brazil demonstrate high overall competency in MID, particularly in preventive and diagnostic domains](brazilian-dentists-high-mid-competency.md) — related
-- [Female dentists show higher MID skills and attitudes scores than male dentists](female-dentists-higher-mid-skills-attitudes.md) — related
+- Dentists in the Federal District, Brazil demonstrate high overall competency in MID, particularly in preventive and diagnostic domains — related
+- Female dentists show higher MID skills and attitudes scores than male dentists — related
 - [Formal MID training is associated with higher knowledge, skills and attitudes and fewer perceived barriers](mid-training-higher-competency-fewer-barriers.md) — related
 - [Graduates from public universities show higher MID skills and attitudes scores and fewer barriers than private-university graduates](public-university-graduates-mid-advantage.md) — related
-- [Adequate remuneration is the only barrier item dentists most commonly identified as an obstacle to practicing MID](remuneration-barrier-mid-practice.md) — related
+- Adequate remuneration is the only barrier item dentists most commonly identified as an obstacle to practicing MID — related
 - [Younger dentists report fewer barriers to practicing MID](younger-dentists-fewer-mid-practice-barriers.md) — related

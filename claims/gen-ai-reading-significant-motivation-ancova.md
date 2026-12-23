@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Wang X 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` The Gen-AI integrated science reading group showed significantly higher post-test intrinsic reading motivation than the traditional reading group after controlling for pre-test scores, with a moderate effect size η2 = 0.080. [→ Wang X 2026](#wang-x-2026)
@@ -44,7 +45,7 @@ Quasi-experimental ANCOVA with post-test intrinsic reading motivation as depende
 
 ## Related Claims
 - [Both Gen-AI and traditional science reading activities significantly increased intrinsic reading motivation within groups](both-activities-increased-reading-motivation.md) — related
-- [Groups did not differ in intrinsic reading motivation at pre-test but differed significantly at post-test](gen-ai-reading-pre-post-group-difference.md) — possibly the same claim (merge candidate)
+- Groups did not differ in intrinsic reading motivation at pre-test but differed significantly at post-test — possibly the same claim (merge candidate)
 - [Students and teacher reported that Gen-AI integrated reading supported autonomy, competence, and relatedness needs underlying intrinsic motivation](gen-ai-reading-sdt-needs-mechanisms.md) — related
 - [Learning with a ChatGPT-based flipped learning guiding approach significantly improves students’ performance, self-efficacy, learning attitudes, intrinsic motivation and creative thinking in a courseware project](chatgpt-flga-improves-performance-and-perceptions.md) — related
 - [Post-test blended-learning students scored significantly higher than face-to-face students on intrinsic motivation, attitudes towards English, and satisfaction with the learning climate](blended-learning-higher-motivation-attitudes-satisfaction.md) — related

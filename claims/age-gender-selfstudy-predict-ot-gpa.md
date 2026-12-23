@@ -49,5 +49,5 @@ Hierarchical linear regression (block 1: demographics and education) in a cross-
 - [Counter-theoretically, lower 'time management' and higher 'lack of purpose' scores were associated with higher GPA among occupational therapy students](time-management-lack-of-purpose-counterintuitive-gpa.md) — related
 - [Female students scored higher on the strategic approach scale than male students](female-students-higher-strategic-approach.md) — related
 - [Higher 'seeking meaning' scores predict higher GPA, supporting the deep approach as productive for occupational therapy students](seeking-meaning-predicts-ot-gpa.md) — related
-- [Female gender, CAMS college, program type and earlier graduation year each predicted cumulative GPA alongside admission scores](gender-college-program-year-predict-gpa.md) — related
+- Female gender, CAMS college, program type and earlier graduation year each predicted cumulative GPA alongside admission scores — related
 - [Gender and age group negatively predict academic achievement, with females and older adolescents at disadvantage in this sample](gender-age-negatively-predict-adolescent-achievement.md) — reports the opposite

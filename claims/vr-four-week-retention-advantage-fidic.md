@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Shahzad Ahmed 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` After adjusting for pre-test performance, the VR group retained a smaller but statistically significant advantage at the four-week retention test (adjusted mean difference 0.52 points); the pre-test covariate effect on retention was partial η² = 0.270. [→ Shahzad Ahmed 2026](#shahzad-ahmed-2026)

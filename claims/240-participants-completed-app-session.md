@@ -82,12 +82,12 @@ Age distribution of the 240 completers spans 11-80 years; the largest group is "
 
 
 ## Related Claims
-- [Online MBP teachers are predominantly cis-gender females with high education and income, and mostly white](online-mbp-teachers-demographics-skewed.md) — related
+- Online MBP teachers are predominantly cis-gender females with high education and income, and mostly white — related
 - [Female gender, higher autonomous motivation, lower prior knowledge, and higher final course grades each predict more frequent voluntary StatBot use among graduate statistics students](zinb-predictors-statbot-engagement-frequency.md) — related
-- [Student personal and educational characteristics (gender, age, grade, GPA, courses taken, SAE type) were descriptively profiled for the 102 participants in the two groups](participant-characteristics-oklahoma-animal-science-students.md) — related
+- Student personal and educational characteristics (gender, age, grade, GPA, courses taken, SAE type) were descriptively profiled for the 102 participants in the two groups — related
 - [Cluster analysis identified two student phenotypes differing in satisfaction, modality, gender and age](two-student-phenotypes-pbl-satisfaction.md) — related
 - [The participant pool spans many health care professions, led by nurses (31.3%) and including nonclinical personnel](professionally-diverse-completer-sample.md) — related
-- [Graduates were predominantly female (84.87%) and mostly nurses (58.16%)](graduate-demographics-female-nurse-predominance.md) — related
+- Graduates were predominantly female (84.87%) and mostly nurses (58.16%) — related
 - [Newly developed digital learning tools increase student motivation, enjoyment and engagement, but participation is usually voluntary and skewed toward senior students](digital-tools-increase-motivation-engagement-voluntary-participation.md) — a broader claim this one bears on
 - [A digital divide in age, sex and education shapes who benefits from health apps, motivating iterative development](digital-divide-iterative-health-app-development.md) — related
 - [Voluntary tutor users skew female and approximately three years older than non-users](adult-tutor-user-demographic-skew.md) — related

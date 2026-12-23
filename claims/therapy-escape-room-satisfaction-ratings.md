@@ -46,4 +46,4 @@ Satisfaction survey results reported for the 2024 and 2025 program cohorts (Fig.
 
 ## Related Claims
 - [Participants in the 2024 and 2025 UAB/SNMMI Nuclear Medicine Therapy Intensive showed marked pre-to-post knowledge gains, reaching near-universal mastery across assessed domains](therapy-intensive-prepost-knowledge-gains.md) — related
-- [Almost 90% of follow-up survey participants reported increased confidence in performing or assisting with therapies, with over half describing the boost as significant](therapy-intensive-confidence-increase.md) — related
+- Almost 90% of follow-up survey participants reported increased confidence in performing or assisting with therapies, with over half describing the boost as significant — related

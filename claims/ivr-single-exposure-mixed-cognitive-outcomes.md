@@ -82,13 +82,13 @@ The article attributes to Christopoulos et al. (2022) a retention advantage for 
 - [Learning in IVR leads to higher extraneous cognitive load than less immersive media, and presence and agency can increase extraneous load](ivr-higher-extraneous-cognitive-load.md) — related
 - [360° VLE and traditional craft lessons produced no statistically significant differences in carving skill learning outcomes](360-vle-traditional-equal-craft-outcomes.md) — related
 - [Media immersiveness does not significantly affect cued recall, though immersive conditions show a trend of more low scores](immersiveness-no-cued-recall-difference.md) — related
-- [Because both groups received the same video content, the study isolates the learning benefits of VR immersion and interactivity](same-video-content-isolates-immersion-interactivity-benefits.md) — related
+- Because both groups received the same video content, the study isolates the learning benefits of VR immersion and interactivity — related
 - [The recall disadvantage of multisensory VR is attributed to undesired cognitive load from manually handling low-cost VR goggles and the olfactory stimulus](vr-goggle-handling-undesired-cognitive-load.md) — related
 - [Review reports VR simulations improved secondary students' conceptual understanding of complex and abstract physics topics](vr-improved-physics-conceptual-understanding.md) — reports the opposite
 - [There is relatively little evidence that VR promotes language gains, with the exception of short-term vocabulary retention](vr-limited-language-gains-short-term-vocabulary.md) — related
 - [Review reports VR simulations produced higher knowledge retention and engagement than traditional methods in a UCL science education study](vr-simulations-higher-retention-engagement-ucl.md) — related
 - [Seventh-grade students learning a STREAM religious-studies lesson through IVR show significantly higher emotional engagement than students using desktop VR](ivr-higher-emotional-engagement-stream.md) — related
-- [The IVR lesson was deliberately stripped to a single medium characteristic — 3D portrayal of space — and designed to Mayer's multimedia principles to equate cognitive load with the PowerPoint condition](ivr-lesson-minimal-design-mayer-principles.md) — related
+- The IVR lesson was deliberately stripped to a single medium characteristic — 3D portrayal of space — and designed to Mayer's multimedia principles to equate cognitive load with the PowerPoint condition — related
 - [In educational contexts, DT VR produces comparable results to HMD VR for memory retention and theoretical knowledge acquisition](dt-vr-comparable-learning-outcomes-to-hmd.md) — related
 - Later reviews find the immersive-VR evidence base thin: short interventions, few retention measures, evaluation focused on usability — related
 - Slideshow outperformed immersive VR on science posttest despite higher headset motivation; segmenting the lesson improved scores — a narrower finding that bears on this claim

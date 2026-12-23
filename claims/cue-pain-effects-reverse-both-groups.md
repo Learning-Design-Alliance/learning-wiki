@@ -66,7 +66,7 @@ Same task-wide multilevel model. Post hoc tests per group showed nearly 100% pro
 ## Related Claims
 - [Expectancy difference scores reverse as contingencies change in both groups, but only the Instructed Group's expectations varied significantly by phase](expectancy-reversals-larger-in-instructed-group.md) — related
 - [Predictive cues raise reported pain to identical medium heat before reversal in both instructed and uninstructed participants, with larger effects in the Instructed Group](predictive-cues-raise-pain-before-reversal-both-groups.md) — related
-- [Heat-evoked skin conductance responses to medium heat track current cue contingencies and reverse without differing by group, but the analysis is limited by a small usable subsample](scr-cue-effects-reverse-no-group-difference.md) — related
+- Heat-evoked skin conductance responses to medium heat track current cue contingencies and reverse without differing by group, but the analysis is limited by a small usable subsample — related
 - [Heat-intensity effects on pain, skin conductance, and pain-related brain signatures are similar whether participants are instructed about cue-outcome contingencies or not](heat-intensity-effects-pain-similar-across-groups.md) — related
 - [Instructions alone and experience-based learning both shape cue-based expectations about pain, with instructed differences present at baseline and experiential differences emerging after conditioning](instructions-and-learning-shape-pain-expectancy.md) — related
 - [A rostroventral medulla brainstem cluster and lateral prefrontal regions maintain responses to originally paired contingencies despite reversals, driven mostly by non-reversal in Uninstructed participants](rvm-maintains-initial-contingencies.md) — related

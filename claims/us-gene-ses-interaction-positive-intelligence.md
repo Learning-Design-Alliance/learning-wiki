@@ -46,4 +46,4 @@ Random-effects meta-regression of 43 effect sizes from 14 studies (k = 18 US, N 
 
 ## Related Claims
 - [In Western Europe and Australia, the G × SES effect on intelligence is zero or slightly negative](non-us-gene-ses-effect-null-europe-australia.md) — related
-- [Moderation findings are sensitive to the assumed genetic relatedness of same-sex twins: no school-quality moderation at rSSG 0.75 or 0.80, and the gene-SES moderation holds at 0.75 but not 0.80](robustness-genetic-relatedness-assumptions.md) — related
+- Moderation findings are sensitive to the assumed genetic relatedness of same-sex twins: no school-quality moderation at rSSG 0.75 or 0.80, and the gene-SES moderation holds at 0.75 but not 0.80 — related

@@ -47,7 +47,7 @@ Pre/post-test evaluation of the escape room across four higher education courses
 ## Related Claims
 - [Statistically significant pre-to-post knowledge score gains were observed in both the escape room and traditional lecture groups](both-interventions-significant-learning-gains.md) — a broader claim this one bears on
 - [Students' averaged number of correct physics answers was statistically significantly higher at posttest than pretest after completing the Eurogame escape room in physics, in one uncontrolled pre-post study](eerp-significant-knowledge-increase.md) — related
-- [Students held very positive perceptions of the remote database escape room, with 97.6% recommending it and 95.6% wanting similar activities in other courses](remote-escape-room-positive-perceptions.md) — related
+- Students held very positive perceptions of the remote database escape room, with 97.6% recommending it and 95.6% wanting similar activities in other courses — related
 - [Remote educational escape rooms appear effective for learning databases, but a recent meta-analysis found remote escape rooms less effective than face-to-face ones, and comparison to other remote activities remains untested](remote-escape-rooms-effectiveness-open-questions.md) — a broader claim this one bears on
 - [Escape room-based teaching produces significant knowledge gain (Cohen's d = 1.29) among undergraduate medical students on a pre-post assessment](escape-room-knowledge-gain-medical.md) — related
 - [Higher pre-test scores were associated with lower knowledge gain from pre-test to post-test after an escape room, in one single-group pre-post study](escape-room-lower-prior-knowledge-greater-gain.md) — related

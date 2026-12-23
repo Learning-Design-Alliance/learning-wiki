@@ -46,7 +46,7 @@ Mediation-equation estimate of the school segregation index from the 2011 SABER 
 
 
 ## Related Claims
-- [For the White-Afrocolombian gap, Approach 3 attributes 83.9% to segregation via differential exposure to the same-group contextual effect and 10.6% to segregation via differential student intake](afrocolombian-gap-approach-3-components.md) — related
+- For the White-Afrocolombian gap, Approach 3 attributes 83.9% to segregation via differential exposure to the same-group contextual effect and 10.6% to segregation via differential student intake — related
 - [Within Colombian schools, Afrocolombian, Indigenous and other minority students score 0.09, 0.11 and 0.03 SD lower than White peers, while a ten percentage-point rise in a group's school share is linked to drops of 0.71, 0.67 and 0.17 SD](colombia-within-school-gaps-and-contextual-effects-by-group.md) — related
 - [In Colombian 2011 SABER 11 maths data, the White-minority achievement gap is 0.46 SD and the within-school component is only 15.7% under Approach 1](colombia-saber11-gap-within-school-15-7-percent.md) — related
 - [Colombian achievement gaps differ substantially across ethnic groups: the White-Afrocolombian gap is 0.59 SD, the White-Indigenous gap 0.52 SD, and the White-Other gap 0.14 SD](colombia-gaps-differ-across-ethnic-groups.md) — related

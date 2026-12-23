@@ -45,5 +45,5 @@ The authors synthesized findings across all five research questions. They conclu
 
 
 ## Related Claims
-- [81% of AL2 studies focus on written language, with only 16% targeting aural-oral skills](eighty-one-percent-written-language-focus.md) — related
-- [Fewer than 3% of CALL publications address advanced-level language learners](fewer-than-3-percent-call-al2-publications.md) — related
+- 81% of AL2 studies focus on written language, with only 16% targeting aural-oral skills — related
+- Fewer than 3% of CALL publications address advanced-level language learners — related

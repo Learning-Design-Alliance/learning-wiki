@@ -45,5 +45,5 @@ Qualitative analysis of the 13 final week-10 written group reports. The authors 
 
 
 ## Related Claims
-- [Student groups in an ED-based physics lab generated a wide variety of solution approaches, with catapult/trebuchet launches most popular, followed by drones and ziplines](ed-lab-students-varied-solution-approaches-catapult-most-popular.md) — related
+- Student groups in an ED-based physics lab generated a wide variety of solution approaches, with catapult/trebuchet launches most popular, followed by drones and ziplines — related
 - [Some student groups felt constrained by the launch-mechanism scaffolds, leading the authors to conclude they may have prematurely favored a sub-optimal approach](scaffolds-felt-constraining-launch-mechanism-premature-favoring.md) — related

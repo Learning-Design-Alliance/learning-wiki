@@ -47,7 +47,7 @@ Mann–Whitney U comparison of Likert responses between the 2021 (N=69) and 2022
 
 ## Related Claims
 - [A substantially larger share of the 2022 cohort than the 2021 cohort reported the 3D IMs highly beneficial for visualisation (90% vs 50%) and supportive of self-assessment (80% vs 55%)](percentages-3d-im-benefit-by-cohort.md) — possibly the same claim (merge candidate)
-- [Perceived visualisation, understanding and self-assessment ratings of 3D IMs were strongly positively inter-correlated, while preference for physical models correlated weakly negatively](spearman-correlations-3d-im-likert-items.md) — related
+- Perceived visualisation, understanding and self-assessment ratings of 3D IMs were strongly positively inter-correlated, while preference for physical models correlated weakly negatively — related
 - [Thematic analysis showed mixed perceptions and access challenges in the 2021 cohort versus more positive views and enhancement suggestions in the 2022 cohort](thematic-analysis-cohort-themes-3d-ims.md) — related
 - [There was no statistically significant difference between cohorts in preference for physical models, with a small-to-medium effect suggesting slightly greater 2022 preference](no-cohort-difference-physical-model-preference.md) — related
 - [3D visualisation training outperformed traditional teaching on exam outcomes and clinical practice assessment (Shao et al.)](shao-3d-imaging-outperformed-traditional.md) — a broader claim this one bears on

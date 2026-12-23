@@ -47,7 +47,7 @@ Spearman correlation analysis comparing confidence and UCAT scores at points whe
 ## Related Claims
 - [Students' self-evaluations of suturing techniques correlate positively with their post-course test scores](self-evaluation-correlates-with-post-test.md) — related
 - [Practice frequency and perceived competence were positively but weakly correlated (Spearman's r = 0.303, p = 0.019)](practice-frequency-perceived-competence-correlation.md) — related
-- [Perceptions of structure, clarity, and tutor preparedness were strongly positively correlated within each teaching group](structure-clarity-engagement-strong-correlations.md) — related
-- [Nursing students' e-learning motivation and attitude were positively correlated after training, strongest in the control group](motivation-attitude-positive-correlation-nursing.md) — related
+- Perceptions of structure, clarity, and tutor preparedness were strongly positively correlated within each teaching group — related
+- Nursing students' e-learning motivation and attitude were positively correlated after training, strongest in the control group — related
 - [UCAT-measured POCUS competency improved significantly from module two to module six](pocus-competency-ucat-improved.md) — related
 - [Hybrid POCUS certification program participants' self-reported confidence improved significantly from pre-program to post-program](pocus-confidence-improved-hybrid-certification.md) — related

@@ -46,4 +46,4 @@ Analytical result (Theorem 4) deriving the relative asymptotic efficiency of the
 
 ## Related Claims
 - [Responses from non-cheaters in an RP-RCT are differentially private with privacy loss determined by the FRR parameters](rp-rct-non-cheater-privacy-guarantee.md) — related
-- [The RP-RCT identifies the ATE among non-cheaters and the proportion of cheaters from privatized outcomes](rp-rct-identifies-ate-among-non-cheaters.md) — related
+- The RP-RCT identifies the ATE among non-cheaters and the proportion of cheaters from privatized outcomes — related

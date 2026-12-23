@@ -47,6 +47,6 @@ Descriptive analysis of adjusted mean GPAs by workload category in the 384-stude
 ## Related Claims
 - [The distribution of GPA by workload varies by professional-year classification: inverted-U for P1 and P3, flat then declining for P2](gpa-workload-varies-by-classification.md) — possibly the same claim (merge candidate)
 - [Nonpharmacy-related work is significantly and positively associated with pharmacy students' GPA in both fall and spring semesters](nonpharmacy-work-positive-gpa-pharmacy-students.md) — related
-- [Pharmacy-related work is not significantly related to pharmacy students' GPA in either semester](pharmacy-related-work-not-significant-gpa.md) — related
+- Pharmacy-related work is not significantly related to pharmacy students' GPA in either semester — related
 - [Workload hours are negatively associated with GPA significantly in the fall semester but only marginally in the spring semester](workload-hours-negative-gpa-fall-not-spring.md) — related
 - [OLS estimates show that Berea College students who work more hours receive higher grade point averages](ols-positive-hours-grades-berea.md) — related

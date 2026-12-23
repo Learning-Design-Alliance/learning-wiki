@@ -45,7 +45,7 @@ Counterfactual cohort comparison using Dutch register data (~27% of each cohort,
 
 
 ## Related Claims
-- [Limited socioeconomic heterogeneity in the embeddedness–pandemic-effect association: multigroup model fits better but point estimates are largely consistent across SES groups](limited-ses-heterogeneity-embeddedness-pandemic-effects.md) — related
+- Limited socioeconomic heterogeneity in the embeddedness–pandemic-effect association: multigroup model fits better but point estimates are largely consistent across SES groups — related
 - [The pandemic had a slight positive average effect (+0.011 levels) on ninth-grade track level, unlike the negative effects on earlier outcomes](pandemic-positive-ninth-grade-track-effect.md) — related
 - [The pandemic's adverse effects on track recommendation and seventh-grade enrollment were largest for socioeconomically disadvantaged students, enlarging existing inequalities](pandemic-tracking-effects-largest-disadvantaged.md) — a narrower finding that bears on this claim
 - [Socio-economic inequality in learning increased during the pandemic for most estimates, across subjects, grades and pandemic stages](covid-learning-inequality-increased-low-ses.md) — related

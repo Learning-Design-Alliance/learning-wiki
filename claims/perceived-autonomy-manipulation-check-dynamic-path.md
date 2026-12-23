@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jiayi Han 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` Total perceived autonomy score (M = 36.235) significantly exceeded the theoretical midpoint of 28 (t = 6.218, p < 0.001, d = 1.502). [→ Jiayi Han 2026](#jiayi-han-2026)
@@ -50,5 +51,5 @@ One-sample t-test on a 7-item perceived autonomy scale (Cronbach's α = 0.943) a
 - [Student satisfaction with the online flipped classroom course was significantly above the neutral point](ofc-student-satisfaction-above-neutral.md) — related
 - [Residents rated all learning-experience and satisfaction dimensions significantly above neutral, and satisfaction with technological implementation was the strongest predictor of overall satisfaction](resident-satisfaction-technology-implementation-predictor.md) — related
 - [Students' model effect evaluation exceeded the scale midpoint, indicating perceived improvement in learning under PLAM](plam-effect-evaluation-above-scale-midpoint.md) — related
-- [All six TAM/UTAUT construct scores were significantly above the neutral midpoint 3.0 with large effect sizes (r = 0.68 to 0.81)](ai-automation-acceptance-above-midpoint-large-effects.md) — related
+- All six TAM/UTAUT construct scores were significantly above the neutral midpoint 3.0 with large effect sizes (r = 0.68 to 0.81) — related
 - [Students in a short-term structured VGC rated all collaboration-process and outcome constructs significantly above neutral, with large effect sizes](vgc-constructs-above-neutral-large-effects.md) — related

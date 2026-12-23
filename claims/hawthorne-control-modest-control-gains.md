@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Haytboyeva M 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` The control group, receiving equal instructional time (16 weeks, 44 h) by traditional methods, improved modestly (high-level: 7.2% to 10.0%, +2.8 percentage points). [→ Haytboyeva M 2026](#haytboyeva-m-2026)

@@ -48,7 +48,7 @@ Survey of the study panel using five-point Likert items on enjoyment of the VRE,
 - [Achievement Emotions](../learner-variables/achievement-emotions.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Most participating surgeons found the VR hip arthroscopy simulator a non-threatening and enjoyable learning environment](vr-simulator-non-threatening-enjoyable-training-environment.md) — possibly the same claim (merge candidate)
+- Most participating surgeons found the VR hip arthroscopy simulator a non-threatening and enjoyable learning environment — possibly the same claim (merge candidate)
 - [Field-tested IDSA prototype received moderate usability ratings: usage enjoyment highest, design and realization lowest](idsa-usability-ratings-enjoyment-high-design-low.md) — related
 - [Students reported positive usability and acceptance of MentorChat](mentorchat-positive-usability-acceptance.md) — related
 - [Participants report strong future engagement intentions and high enjoyment of the e-textile STEAM PD program](e-textile-pd-future-engagement-satisfaction.md) — related

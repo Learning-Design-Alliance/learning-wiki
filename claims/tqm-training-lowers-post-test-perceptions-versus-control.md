@@ -45,8 +45,8 @@ Pretest-posttest control-group experiment with 25 experimental and 25 control pa
 
 
 ## Related Claims
-- [School background experience affects TQM perceptions, with 11-15-year staff less positive in cultural and human-resource dimensions; professional seniority shows no significant difference](background-experience-effect-tqm-perceptions.md) — related
-- [The control group's TQM perceptions did not change significantly between pre-test and post-test](control-group-pre-post-no-significant-change.md) — related
-- [Position affects post-test TQM perceptions: principals rated applicability higher, significantly in management structure and overall but not the cultural dimension](position-effect-tqm-perceptions-principals-higher.md) — related
-- [Experimental and control groups did not differ significantly in TQM perceptions before the training](tqm-pretest-no-group-difference.md) — related
-- [Within the experimental group, TQM perceptions decreased significantly from pre-test to post-test with a large effect size](tqm-training-within-group-perception-decrease-large-effect.md) — a narrower finding that bears on this claim
+- School background experience affects TQM perceptions, with 11-15-year staff less positive in cultural and human-resource dimensions; professional seniority shows no significant difference — related
+- The control group's TQM perceptions did not change significantly between pre-test and post-test — related
+- Position affects post-test TQM perceptions: principals rated applicability higher, significantly in management structure and overall but not the cultural dimension — related
+- Experimental and control groups did not differ significantly in TQM perceptions before the training — related
+- Within the experimental group, TQM perceptions decreased significantly from pre-test to post-test with a large effect size — a narrower finding that bears on this claim

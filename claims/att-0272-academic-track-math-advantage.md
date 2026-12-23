@@ -45,7 +45,7 @@ Propensity score weighting analysis (IPTW with logistic propensity scores, multi
 
 
 ## Related Claims
-- [Before tracking, students who subsequently transferred to academic track schools already performed significantly better on the fourth‐grade math competence test](academic-track-better-grade4-math-before-tracking.md) — related
+- Before tracking, students who subsequently transferred to academic track schools already performed significantly better on the fourth‐grade math competence test — related
 - [The track effect on math competence is more pronounced for low‐SES students (ATT = 0.269), who lag further behind their academic‐track peers](low-ses-track-effect-att-0269.md) — related
 - [The difference between the track effects for high‐SES and low‐SES students is not significant, indicating similarly large detrimental influence of non‐academic tracks for both groups](no-att-difference-between-ses-groups.md) — related
 - [Only a minority of Dutch seventh graders read for leisure, with lower prevalence in the pre-vocational track (19.5%) than the pre-academic track (32.5%)](leisure-reading-minority-dutch-seventh-graders.md) — related

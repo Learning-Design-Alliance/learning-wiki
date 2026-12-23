@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Lin Cheng 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i1` The standard ANCOVA main group effect on concentration was not statistically significant (F(1,157) = 2.08, p = .15, partial η² = 0.01), though descriptive scores favoured the VR group. [→ Lin Cheng 2026](#lin-cheng-2026)

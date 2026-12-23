@@ -49,4 +49,4 @@ Covariate result from regression model 1 on posttest total course average, adjus
 - [Educational games raise posttest averages across all four competency domains of the pharmacy practice experience course](gbl-higher-competency-domain-averages.md) — related
 - [Higher motivation to engage in GBL, measured by the ALMAS, is associated with and prognostic of higher attainment of learning outcomes among game-based learners](almas-motivation-predicts-attainment.md) — related
 - [Class schedule, gender, and prior achievement moderated outcomes: TTH sections and higher high school GPA predicted better results, with gender effects differing by measure](schedule-gpa-gender-moderators-college-algebra.md) — related
-- [Students in the reformed section had a statistically significantly lower average high school GPA (3.58 vs 3.69, p = 0.008), with no significant differences on other entrance measures](reformed-section-lower-high-school-gpa-p-0008.md) — related
+- Students in the reformed section had a statistically significantly lower average high school GPA (3.58 vs 3.69, p = 0.008), with no significant differences on other entrance measures — related

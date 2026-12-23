@@ -55,12 +55,12 @@ Qualitative process evaluation coding interview and survey data in NVivo 12 agai
 - [IMPETUS-D training did not improve staff palliative care knowledge and attitudes (qPAD) at 6 months](impetus-d-no-staff-knowledge-attitude-gain-qpad.md) — related
 - [Online-only course conveyed case-management and organisational competencies but not physical examination or manual skills](online-course-competencies-gained-and-missing-manual-skills.md) — related
 - [The major implementation barriers were located in collective action: high caseloads, competing priorities and financial incentives pushed carer support below measurable service-user targets](collective-action-barriers-caseloads-priorities.md) — related
-- [Time constraints, lack of financial resources and health system organisation were identified as major barriers to guideline implementation](claim-implementation-barriers-time-resources.md) — related
+- Time constraints, lack of financial resources and health system organisation were identified as major barriers to guideline implementation — related
 - [Time constraints and implementation logistics in the emergency department were rated the most challenging factors for initiating palliative care](ed-time-constraints-barrier-palliative-care.md) — related
 - [In three areas where attendees had trained colleagues no carers received START, with set-up time, staffing shortfalls and competing service priorities cited as barriers](start-implementation-barriers-time-and-resources.md) — related
 - [Staff viewed the evaluated training with discomfort, and low participation was observed, with schedule conflicts, lack of financial reward, and inability to close laboratories cited as reasons](training-participation-barriers-in-hospital-laboratories.md) — related
-- [Workshop participants rated barriers across all five CFIR domains as most important for implementing the new nursing role](cfir-barriers-new-nursing-role.md) — related
-- [A cluster RCT protocol will test whether IMPETUS-D reduces hospital transfers and deaths in hospital among residents with advanced dementia by 20% over 6 months](impetus-d-cluster-rct-protocol-20-percent-reduction.md) — related
+- Workshop participants rated barriers across all five CFIR domains as most important for implementing the new nursing role — related
+- A cluster RCT protocol will test whether IMPETUS-D reduces hospital transfers and deaths in hospital among residents with advanced dementia by 20% over 6 months — related
 - Approximately 18% of organizations ever recognized by the CDC had voluntarily discontinued participation in the DPRP, citing changed priorities, staffing turnover, and lack of funding — related
 - Mississippi practitioners preferred trainings and leadership prioritization as top incentives for using EBDM — related
 - [Staff interviews identified preference for face-to-face training and lack of protected time during work hours as barriers to uptake of the online modules](barriers-protected-time-face-to-face-preference.md) — related

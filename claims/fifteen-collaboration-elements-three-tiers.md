@@ -49,4 +49,4 @@ Thematic prevalence analysis across 42 included studies (2010–2024). Table 3 r
 - [Mixed interprofessional group training promoted mutual respect, understanding of roles, and appreciation of teamwork among ED participants](interprofessional-mixed-groups-mutual-respect-consent-training.md) — related
 - [A three-round Delphi panel of 30 Korean experts derived six core shared competencies for physician–nurse collaboration in primary care, all meeting consensus criteria](delphi-six-shared-competencies-primary-care.md) — related
 - [A three-round e-Delphi panel of 19 experts from 6 European countries achieved consensus on 58 core teamwork competencies for community-based interprofessional teams, grouped into five areas](edelphi-consensus-58-cbit-competencies.md) — related
-- [Professional role complementarity in these partnerships manifests through expertise integration, responsibility distribution, and intervention coordination](role-complementarity-three-dimensions.md) — related
+- Professional role complementarity in these partnerships manifests through expertise integration, responsibility distribution, and intervention coordination — related

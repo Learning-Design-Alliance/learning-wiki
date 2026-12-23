@@ -49,6 +49,6 @@ Cross-sectional survey using the Approaches to Teaching Inventory with 93 medica
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [No significant gender differences in teaching experience or teacher-centric scores among Pakistani medical educators](no-gender-differences-experience-teacher-centric-scores.md) — related
+- No significant gender differences in teaching experience or teacher-centric scores among Pakistani medical educators — related
 - [Postgraduate qualification was positively and health education specialisation negatively associated with teaching efficacy; female teachers scored higher on pedagogical knowledge](demographic-covariates-knowledge-efficacy.md) — related
 - [Female learners scored higher than male learners on all six self-regulated learning indicators](female-higher-srl-indicators.md) — related

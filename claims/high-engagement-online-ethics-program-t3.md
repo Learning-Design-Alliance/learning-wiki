@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Marques-Sule E 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` At post-program, positive SEQ ratings were highest for teaching and teacher–student relationships (87/95; 91.58% each), followed by intellectual skills (89.47%) and teamwork (77.89%). [→ Marques-Sule E 2026](#marques-sule-e-2026)

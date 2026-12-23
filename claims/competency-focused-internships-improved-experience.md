@@ -46,7 +46,7 @@ Key finding from the two-year study: under the redesigned policy, internships ce
 
 ## Related Claims
 - [Respondents identified five main areas of benefit from the redesigned principal preparation policy, including more rigorous selection and a more extensive competency-based internship](illinois-principal-preparation-five-benefit-areas.md) — related
-- [Stakeholders worry administrative and managerial skills have been de-emphasized despite instructional leadership being a clear focus](managerial-skills-deemphasized-worry.md) — related
+- Stakeholders worry administrative and managerial skills have been de-emphasized despite instructional leadership being a clear focus — related
 - [The increased number and specificity of policy requirements challenged implementation flexibility, with some viewing the policy as one-size-fits-all](illinois-principal-preparation-requirements-inflexibility.md) — related
 - [Program representatives and statewide stakeholders were largely positive about the goals of Illinois' redesigned principal preparation policy](illinois-principal-preparation-stakeholders-positive-policy-goals.md) — related
 - Early-career principals cite people skills and emotional intelligence, along with organizational and managerial skills, as most important for successful leadership — related

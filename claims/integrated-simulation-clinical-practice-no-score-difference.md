@@ -49,7 +49,7 @@ Quasi-experimental comparison of 42 observation-group and 38 control-group third
 - [Students in the integrated mode reported higher satisfaction and better perceived mastery of clinical basic skills than traditionally taught students](integrated-mode-higher-student-satisfaction.md) — reports the opposite
 - Virtual and traditionally taught nursing groups showed no significant difference in practical skills measured by OSCE — related
 - [Clinical simulation improved pathophysiology learning with a significant grade shift toward higher marks](clinical-simulation-improves-pathophysiology-grades.md) — related
-- [PE and internal punctures scores differed significantly across the diagnostic, internal medicine and internship periods in the integrated cohort](pe-punctures-scores-vary-by-period.md) — related
+- PE and internal punctures scores differed significantly across the diagnostic, internal medicine and internship periods in the integrated cohort — related
 - [Students report higher satisfaction and more positive emotional responses with simulation-based teaching than with traditional practical instruction](simulation-higher-satisfaction-positive-emotions.md) — related
 - [Integrated micro-skills training-CPTM improves OSCE practical skill scores versus traditional teaching](microskills-cptm-higher-osce.md) — reports the opposite
 - [Case-based theory scores improve after integrated simulation with TBL while single-choice scores do not change significantly](case-questions-improve-single-choice-do-not.md) — related
@@ -62,7 +62,7 @@ Quasi-experimental comparison of 42 observation-group and 38 control-group third
 - [Blended teaching's advantage was smaller for practice-demanding skills (CPR, puncture operations) than for content-rich, simpler skills](blended-teaming-advantage-smaller-practice-demanding-skills.md) — related
 - [Third-year medical students' theoretical knowledge scores rose from pre-test to post-test after procedural simulation training of ascites puncture, in one uncontrolled pre-test/post-test study](simulation-ascites-puncture-improves-theoretical-knowledge.md) — related
 - [Scores in the basic-medicine and clinical-medicine integrated PBL courses did not differ significantly within the experimental group when comparing the two course stages](two-integrated-pbl-stages-similar-scores.md) — related
-- [The online and offline groups showed no significant difference in prior third-year examination marks](baseline-third-year-marks-no-group-difference.md) — related
+- The online and offline groups showed no significant difference in prior third-year examination marks — related
 - [SBME significantly improves undergraduate medical students' practical operation performance compared with control practice](sbme-improves-practical-operation-scores.md) — reports the opposite
 - [Blended ALS training with e-learning produced knowledge post-test scores statistically equivalent to traditional face-to-face training](blended-als-knowledge-posttest-equivalent.md) — related
 - [Skills lab training improves medical students' OSCE examination performance compared with classic bedside training alone](skills-lab-training-improves-osce-performance.md) — reports the opposite

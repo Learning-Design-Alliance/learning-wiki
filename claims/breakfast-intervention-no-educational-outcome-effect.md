@@ -46,6 +46,6 @@ Intention-to-treat multilevel analysis comparing intervention and control school
 
 ## Related Claims
 - [Breakfast consumption is significantly and positively associated with educational performance in 9–11-year-old children, adjusted for gender and individual- and school-level FSM entitlement](breakfast-consumption-associated-better-sats.md) — related
-- [Skipping breakfast is associated with low academic performance in univariate analysis but not after adjustment for other lifestyle factors](breakfast-skipping-null-after-adjustment-academic-performance.md) — related
+- Skipping breakfast is associated with low academic performance in univariate analysis but not after adjustment for other lifestyle factors — related
 - [Breakfast skipping is associated with poor academic performance among Ethiopian students (pooled effect size 3.47)](breakfast-skipping-poor-academic-performance-ethiopia.md) — related
 - The Hampshire Hundreds intervention showed no statistically significant impact on the attainment of disadvantaged pupils in reading and maths (effect size 0.03). — related

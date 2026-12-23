@@ -49,5 +49,5 @@ Comparison of post-test communication scores between disposition groups formed b
 
 ## Related Claims
 - [Students with positive mathematical disposition scored higher on the mathematical power test than students with negative disposition (means 75.60 vs 67.68)](positive-disposition-group-higher-math-power.md) — related
-- [In CORE-model classes, mathematical communication, connection and disposition are significantly intercorrelated](core-class-communication-connection-disposition-correlations.md) — related
+- In CORE-model classes, mathematical communication, connection and disposition are significantly intercorrelated — related
 - [Low-disposition students achieved higher mathematical communication scores under differentiated DI than under differentiated PBL](low-disposition-di-advantage.md) — related

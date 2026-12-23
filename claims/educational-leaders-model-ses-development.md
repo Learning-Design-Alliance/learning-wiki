@@ -45,6 +45,6 @@ Focus group findings. Students attributed SES development to "the good examples 
 
 
 ## Related Claims
-- [Students perceive socio-emotional skills as strongly influencing the effectiveness, harmony, and productivity of interprofessional teams](ses-influence-interprofessional-team-effectiveness.md) — related
+- Students perceive socio-emotional skills as strongly influencing the effectiveness, harmony, and productivity of interprofessional teams — related
 - [Students identify effective communication, conflict resolution, stress management, resilience, empathy, and mutual understanding as necessary for collaborative interprofessional work](ses-needed-for-collaborative-work.md) — related
-- [Nursing undergraduate students perceive socio-emotional skills as secondary to academic content in their education](ses-viewed-secondary-nursing-curricula.md) — related
+- Nursing undergraduate students perceive socio-emotional skills as secondary to academic content in their education — related

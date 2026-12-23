@@ -65,4 +65,4 @@ Random-effects meta-analysis of Category 2 studies on perception, k = 10, pooled
 
 ## Related Claims
 - [Integrated AI support shows a near-medium effect on affective experience (g = 0.42) and a small, non-significant effect on perception (g = 0.18)](integrated-ai-support-affect-perception-effects.md) — related
-- [Evidence for emotional-only AI support is limited to two studies, which were summarized narratively rather than pooled](emotional-only-support-evidence-limited.md) — related
+- Evidence for emotional-only AI support is limited to two studies, which were summarized narratively rather than pooled — related

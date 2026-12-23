@@ -66,6 +66,6 @@ In the same ONA comparison, higher-quality groups showed stronger self-loops, e.
 ## Related Claims
 - [Higher-quality chatbot groups showed denser ordered dialogue transitions among explanation, directive, repeat, and off-task acts than lower-quality groups](dialogue-patterns-differ-chatbot-quality-groups.md) — related
 - [Testing self-loops and refinement-oriented development transitions aligned with higher AI knowledge, while follow-up intent configuration showed negative associations](testing-refinement-behaviors-positive-ai-knowledge.md) — related
-- [Markov transition analysis shows the three clusters differ in workflow dynamics: iterative optimization loops, rapid prototyping flows, and browsing-anchored exploration](markov-workflow-dynamics-three-clusters.md) — related
+- Markov transition analysis shows the three clusters differ in workflow dynamics: iterative optimization loops, rapid prototyping flows, and browsing-anchored exploration — related
 - [High CT students used the AICA for code understanding and debugging while low CT students used it for direct answer retrieval](ct-groups-differ-aica-behavioral-patterns.md) — related
 - [AI knowledge outcomes were positively associated with dialogue sequences centered on explanation, repeat, and chatbot response](explanation-repeat-sequences-positive-ai-knowledge.md) — related

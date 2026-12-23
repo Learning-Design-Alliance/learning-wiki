@@ -47,7 +47,7 @@ ANOVA on warmth ratings from 413 teachers in the vignette experiment found no si
 ## Related Claims
 - [Remembering an SLN or LD label in a student description increases teachers' belief that the diagnosis is correct](labels-increase-acceptance-of-diagnosis.md) — related
 - [Remembering the SLN label increases teachers' intention to foster the student's academic performance relative to the LD label](sln-label-increases-fostering-intention.md) — related
-- [General and special education teachers differ in paternalistic emotions and some performance expectations regardless of label](profession-differences-emotions-expectations.md) — related
+- General and special education teachers differ in paternalistic emotions and some performance expectations regardless of label — related
 - [The article's theoretical model holds that labels affect expectations only when teachers perceive, remember, and accept the diagnosis as accurate](label-acceptance-precedes-stereotype-link.md) — related
 - [Remembering the LD label roughly doubles teachers' recommendations of the student to a special school](ld-label-special-school-track-recommendation.md) — related
 - [Remembering the LD label lowers teachers' long-term performance expectations (graduation level and university likelihood)](ld-label-lowers-long-term-expectations.md) — related

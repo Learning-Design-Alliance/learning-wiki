@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Galeano-Rojas D 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` After the intervention, MANCOVA showed higher intrinsic motivation (p = .015; η2p = 0.11) and equal treatment (p < .001; η2p = 0.21) for the TGfU group. [→ Galeano-Rojas D 2026](#galeano-rojas-d-2026)

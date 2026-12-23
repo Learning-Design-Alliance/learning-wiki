@@ -67,6 +67,6 @@ Interpretive comments printed with Fig. 2, which plots the ratio of women to men
 - [Across its first three editions Athena enrolled on average 70–80 pupils per year, with 80–90% obtaining participation certificates and withdrawal around 15–20%](athena-participation-completion-rates.md) — related
 - [Athena participants hold a very positive view of their participation, with average ratings between 5.5 and 5.7 on a 1–6 scale and no gender difference](athena-very-positive-participant-perception.md) — related
 - [Both women and men nominated female classmates at proportions below women's actual success rates, with men underestimating women most consistently](peers-undervalue-outperforming-women-stem.md) — related
-- [Pupils perceive Athena as having a positive impact on school results in the corresponding subject (+0.8) and almost no impact on other subjects (-0.1)](athena-perceived-impact-school-results.md) — related
+- Pupils perceive Athena as having a positive impact on school results in the corresponding subject (+0.8) and almost no impact on other subjects (-0.1) — related
 - [Female researchers are on average under 30% worldwide and below 25% in most African countries](female-researchers-under-30-percent-gender-gap.md) — related
 - [Most participants reported that the workshop changed their perceptions of science and of women's participation in science](workshop-survey-perception-change.md) — related

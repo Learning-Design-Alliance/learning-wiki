@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Kefei Tan 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` The indirect effect of group assignment on self-leadership change through digital literacy change was significant (indirect effect = 0.21, 95% CI [0.12, 0.31]), accounting for about 38.2% of the total effect. [→ Kefei Tan 2026](#kefei-tan-2026)

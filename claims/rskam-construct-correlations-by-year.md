@@ -34,6 +34,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2031: baselines and conditions change
+> **Design limits** · Maleki M 2026: no comparison group · Maleki M 2026 (2): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Among first-year students, perceived knowledge correlated with attitude (rho = 0.25), with motivation (rho = 0.31), and attitude with motivation (rho = 0.35), all significant. [→ Maleki M 2026](#maleki-m-2026)
@@ -66,4 +67,4 @@ Third-year Spearman correlations show "only between perceived knowledge and atti
 
 ## Related Claims
 - [Third-year rehabilitation students reported higher perceived knowledge but lower motivation than first-year students](third-year-higher-knowledge-lower-motivation.md) — related
-- [Nursing students' e-learning motivation and attitude were positively correlated after training, strongest in the control group](motivation-attitude-positive-correlation-nursing.md) — related
+- Nursing students' e-learning motivation and attitude were positively correlated after training, strongest in the control group — related

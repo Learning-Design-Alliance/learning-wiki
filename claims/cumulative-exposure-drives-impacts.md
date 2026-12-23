@@ -47,6 +47,6 @@ Authors' interpretation of the trial's dosage pattern: 61% of grade 1 and 2 trea
 ## Related Claims
 - [School-level assignment to a five-year free book distribution significantly improves reading achievement (ITT d = 0.100) in high-poverty elementary schools](book-distribution-itt-reading-effect.md) — related
 - [Students receiving the full five-year, 34-book treatment gain d = 0.207 in reading achievement (TOT effect)](full-treatment-tot-reading-effect.md) — related
-- [Student outcome improvements from LCFF funding were more pronounced for cohorts exposed to funding increases for more of their school-age years](lcff-dosage-cohort-exposure-effect.md) — a broader claim this one bears on
+- Student outcome improvements from LCFF funding were more pronounced for cohorts exposed to funding increases for more of their school-age years — a broader claim this one bears on
 - [Book desert severity does not significantly moderate the book distribution treatment effect, though marginal effects differ descriptively](book-desert-moderator-null.md) — related
 - [Partial sustainability — continuation of some but not all program elements — was more common than full continuation across fields and units of analysis](partial-sustainability-more-common-than-full.md) — related

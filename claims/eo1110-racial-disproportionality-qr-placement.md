@@ -50,7 +50,7 @@ Observational analysis of placement status for the 59,790-student 2018 cohort (F
 
 ## Related Claims
 - [Black/African American and Hispanic/Latino students earned fewer first-year baccalaureate units than White and Asian students in every QR placement category in both cohorts](eo1110-credit-gaps-by-ethnicity-persist.md) — related
-- [Under EO 1110's first year, the majority of CSU entering first-year students were placed in Category II in both Written Communication (74 percent) and Mathematics/Quantitative Reasoning (63 percent)](eo1110-majority-placed-category-ii.md) — related
+- Under EO 1110's first year, the majority of CSU entering first-year students were placed in Category II in both Written Communication (74 percent) and Mathematics/Quantitative Reasoning (63 percent) — related
 - [Within QR placement categories, White and Asian students earned significantly more first-year units than Black/African American and Hispanic/Latino students, with gaps most pronounced in Category IV](eo1110-units-earned-racial-gaps-within-placement.md) — related
 - [Under EO 1110, students in QR placement categories III and IV attempted and earned more baccalaureate credits in their first year than comparable 'not college ready' students did in 2017](eo1110-supported-placement-more-first-year-credits.md) — related
 - [Retention rates for Black/African American and Hispanic/Latino students dropped more steeply between the second and third semesters than for White and Asian students in both cohorts](eo1110-retention-gaps-widen-by-ethnicity.md) — related
@@ -58,4 +58,4 @@ Observational analysis of placement status for the 59,790-student 2018 cohort (F
 - [Culturally and linguistically diverse students are underrepresented in gifted identification nationwide](gifted-underrepresentation-diverse-students.md) — related
 - [At-risk identification is demographically patterned, with Black, Hispanic, and male students more likely to be identified](at-risk-identification-demographic-patterns.md) — related
 - [URM students earn a small share of physics degrees, with physics near the lowest fraction of the physical sciences for bachelor's degrees earned by Black/African-American and Hispanic Americans](urm-degree-representation-physics-lowest-physical-sciences.md) — related
-- [Enrollment patterns differ by race/ethnicity mainly in that Asian students more often choose biological sciences, economics, and other STEM, while URM and White students choose similar major distributions](enrollment-patterns-by-race-ethnicity.md) — related
+- Enrollment patterns differ by race/ethnicity mainly in that Asian students more often choose biological sciences, economics, and other STEM, while URM and White students choose similar major distributions — related

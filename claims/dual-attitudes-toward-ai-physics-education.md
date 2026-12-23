@@ -48,4 +48,4 @@ Narrative synthesis of the 'Curriculum', 'Perception', 'Students', and 'Needs' k
 ## Related Claims
 - [Nursing academics hold divergent attitudes toward GenAI, from scepticism to pragmatic acceptance, and worry it may replace rather than support student learning](divergent-academic-attitudes-genai-nursing.md) — related
 - [Emergency nurses hold a cautious acceptance attitude toward human-machine collaboration and manually verify AI outputs](nurses-cautious-acceptance-verify-ai-outputs.md) — related
-- [Respondents show thematic ambivalence about whether a chatbot can replace a human](chatbot-human-replacement-ambivalence.md) — related
+- Respondents show thematic ambivalence about whether a chatbot can replace a human — related

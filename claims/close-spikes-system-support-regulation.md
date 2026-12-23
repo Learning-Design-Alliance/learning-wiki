@@ -46,8 +46,8 @@ Authors' interpretive analysis in the discussion: spikes in close multiple spike
 
 ## Related Claims
 
-- [Four visual patterns of moment-by-moment learning curves occur in grade-five arithmetic practice with an ALT, with immediate peaks most frequent and single spikes absent.](four-mbmlc-patterns-alt-arithmetic.md) — related
-- [Accuracy differs significantly across moment-by-moment learning curve forms, with immediate drop highest and a downward trend in attempt accuracy as curve complexity increases.](mbmlc-forms-accuracy-differences.md) — related
+- Four visual patterns of moment-by-moment learning curves occur in grade-five arithmetic practice with an ALT, with immediate peaks most frequent and single spikes absent. — related
+- Accuracy differs significantly across moment-by-moment learning curve forms, with immediate drop highest and a downward trend in attempt accuracy as curve complexity increases. — related
 - [Students learned significantly over the four lessons, and learning outcomes differed by curve form: immediate drop reflected high prior knowledge with low gain, while immediate peak showed the highest gain.](mbmlc-forms-learning-differences.md) — related
 - [Transfer score was significantly predicted by the count of moment-by-moment learning curve forms, with separated multiple spikes negatively impacting transfer.](mbmlc-counts-predict-transfer.md) — related
 - [The form of moment-by-moment learning curves depends on problem difficulty: immediate drops concentrate on easy problems, while spike forms become more frequent as difficulty increases.](mbmlc-forms-problem-difficulty-interaction.md)

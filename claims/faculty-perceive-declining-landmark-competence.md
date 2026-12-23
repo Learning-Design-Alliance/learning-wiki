@@ -45,4 +45,4 @@ Faculty survey responses (n = 228) from the multicenter cross-sectional survey. 
 
 
 ## Related Claims
-- [A majority of trainees reported anxiety about performing vascular access without ultrasound, and most acknowledged the importance of landmark-based skills](trainee-anxiety-and-landmark-importance-perceptions.md) — related
+- A majority of trainees reported anxiety about performing vascular access without ultrasound, and most acknowledged the importance of landmark-based skills — related

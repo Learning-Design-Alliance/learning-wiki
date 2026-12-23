@@ -46,7 +46,7 @@ Nonrandomized controlled trial comparing 50 IAVSE elective students with 52 trad
 
 
 ## Related Claims
-- [Voluntary enrollment in the IAVSE course rose from 20 students in 2017 to 30 students in 2018, attributed by the authors to peer recommendation](iavse-enrollment-growth-cohorts.md) — related
+- Voluntary enrollment in the IAVSE course rose from 20 students in 2017 to 30 students in 2018, attributed by the authors to peer recommendation — related
 - [Students who took the IAVSE course achieved higher fourth-year medical imaging theory, practical testing, and total scores than the control group](iavse-higher-medical-imaging-scores.md) — related
 - [Experimental-group students rated the IAVSE course significantly higher than the control group rated traditional instruction across seven Likert-scale pedagogical dimensions](iavse-higher-likert-feedback.md) — related
 - [VR-based anatomy teaching moderately improves learners' examination scores compared with traditional or 2D digital methods](vr-anatomy-teaching-improves-test-scores.md) — a broader claim this one bears on

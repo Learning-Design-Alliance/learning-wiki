@@ -51,11 +51,11 @@ Anonymous voluntary 11-item 5-point Likert survey run by the RCSI Quality Enhanc
 - [Staff reported universally high satisfaction with the tele-education program](high-staff-satisfaction-tele-education.md) — related
 - [In an anonymous survey of 63 junior-level physics students, 86% agreed InkSurvey responses gave the instructor a better understanding of their knowledge and 76% said creating responses helped their own metacognition](inksurvey-student-survey-metacognition.md) — related
 - [In class surveys, 93% of students agreed the iOLab-based lab was useful to their learning and 90% indicated the iOLab was easy to use.](iolab-lab-student-survey-usefulness-ease.md) — related
-- [Over two-thirds of about 30 EECS students in the course reported that the interactive tutorials deepened their understanding of color science](colorvis-majority-report-deepened-understanding.md) — related
+- Over two-thirds of about 30 EECS students in the course reported that the interactive tutorials deepened their understanding of color science — related
 - [More than 90% of surveyed students prefer the class taught online and more than 95% report the class structure and hours are effectively used](student-survey-preference-online-structure.md) — related
 - [Students reported high satisfaction with the practice tool (M = 4.1/5 ease of use), and 76.3% said they would use it again, validated by a 76% voluntary adoption rate](high-satisfaction-voluntary-adoption-practice-tool.md) — related
 - [Blended-learning trainees report higher interest, interaction, satisfaction, and goal achievement than pure e-learning trainees](blended-higher-satisfaction-interest-interaction.md) — related
 - [Participants rated the educational materials favorably, with about a third reporting the information was confusing](participant-feedback-material-ratings.md) — related
-- [Most students who completed the feedback survey rated the peri-simulation educational intervention as beneficial to their learning](students-rated-video-intervention-beneficial.md) — related
+- Most students who completed the feedback survey rated the peri-simulation educational intervention as beneficial to their learning — related
 - [Video-based interventions improved trainee satisfaction, with 3 of 22 studies scoring LOE 1 and 6 of 7 survey studies favourable](video-surgical-education-trainee-satisfaction.md) — related
 - [Instructors’ checking of automated feedback is suggestively linked to higher student assignment completion and course satisfaction](automated-feedback-student-completion-satisfaction.md) — related

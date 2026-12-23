@@ -67,4 +67,4 @@ Teachers of the three integrated subjects assessed the same planning products; t
 
 ## Related Claims
 - [Final simple house design products are rated very good by both industry and teachers](simple-house-final-product-very-good-ratings.md) — related
-- [The proposed evaluation scheme assigns knowledge-level scores to questions and classifies learners into printed score-band categories of knowledge level](score-band-knowledge-level-categories-proposal.md) — related
+- The proposed evaluation scheme assigns knowledge-level scores to questions and classifies learners into printed score-band categories of knowledge level — related

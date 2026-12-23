@@ -83,4 +83,4 @@ Exploratory Welch tests comparing reported global fit indices by dimensionality 
 - [Quality of self-explanations is a multidimensional construct rather than a unidimensional one](self-explanation-quality-multidimensional.md) — related
 - [Existing belonging instruments lack a gold standard and focus on social belonging and state-like snapshots](belonging-measurement-no-gold-standard.md) — related
 - [Cognitive dispositions of adaptive intervention competence for teaching simulations and mathematical modelling with digital tools are described better by a two-dimensional than a one-dimensional Rasch model.](two-dimensional-rasch-model-adaptive-intervention-competence.md) — related
-- [A one-factor 'fraud' model fitted via SAM and MASEM on WVS correlation matrices fits reasonably well (RMSEA = 0.0230, SRMR = 0.0472)](sam-cfa-fraud-one-factor-fit.md) — related
+- A one-factor 'fraud' model fitted via SAM and MASEM on WVS correlation matrices fits reasonably well (RMSEA = 0.0230, SRMR = 0.0472) — related

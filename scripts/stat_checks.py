@@ -23,6 +23,7 @@ fired on, so a person can read it in seconds; it never removes or edits anything
                statistic and degrees of freedom give fall on opposite sides of .05
                (statcheck's "gross inconsistency"). A typo in one test is common; the
                finding is for a person, and several in one paper are a pattern.
+* retracted-stamp  the article's own pages are stamped RETRACTED.
 * anachronism  a reference naming ChatGPT, GPT-3.5, GPT-4, Bard or LLaMA dated before
                the tool existed.
 
@@ -354,9 +355,20 @@ def anachronisms(refs):
     return out
 
 
+def retracted_stamp(text):
+    """The article itself is stamped RETRACTED: a line of its own at the top, or on several pages. A
+    publisher can stamp the PDF before, or without, a notice Crossref carries (oa-w7225080345,
+    2026-12-23). A reference to someone else's retracted paper is never a line of its own."""
+    at = [i for i, l in enumerate(text.split("\n")) if re.fullmatch(r"\s*RETRACTED(?: ARTICLE| PAPER)?:?\s*", l)]
+    if at and (at[0] < 10 or len(at) >= 3):
+        return [{"check": "retracted-stamp", "what": f"the article is stamped RETRACTED ({len(at)} time(s))",
+                 "text": " ".join(text[:300].split())}]
+    return []
+
+
 def check_text(text):
     body, refs = body_and_refs(text)
-    found = impossible_values(body) + anova_rows(body) + p_decisions(body) + anachronisms(refs)
+    found = retracted_stamp(text) + impossible_values(body) + anova_rows(body) + p_decisions(body) + anachronisms(refs)
     seen, uniq = set(), []
     for f in found:
         k = (f["check"], f["what"], f["text"][:80])
@@ -367,11 +379,11 @@ def check_text(text):
 
 
 def severity(findings):
-    """high: a reference that cannot exist, or a broken ANOVA row; review: an
+    """high: a retraction stamp, a reference that cannot exist, or a broken ANOVA row; review: an
     impossible value (most often a mislabelled statistic: t printed as r) or a
     p-decision inconsistency, high from three of those in one source."""
     kinds = {f["check"] for f in findings}
-    if kinds & {"anova-row", "anachronism"}:
+    if kinds & {"anova-row", "anachronism", "retracted-stamp"}:
         return "high"
     if sum(f["check"] in ("p-decision", "impossible") for f in findings) >= 3:
         return "high"

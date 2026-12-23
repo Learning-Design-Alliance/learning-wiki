@@ -46,9 +46,9 @@ Resilience-to-competency path from Model 3 of the hospital fixed-effects regress
 
 ## Related Claims
 - [Resilience mediates 49.06% of the total effect of work stress on competency among Chinese radiology residents](resilience-mediation-stress-competency-49-percent.md) — related
-- [Work stress is negatively associated with resilience among Chinese radiology residents](work-stress-negative-resilience-radiology-residents.md) — related
+- Work stress is negatively associated with resilience among Chinese radiology residents — related
 - [Work stress is negatively associated with competency among Chinese radiology residents](work-stress-negative-competency-radiology-residents.md) — related
 - [Resilience and work stress are significantly associated with competency, with interpersonal and communication skills showing the strongest associations](stress-resilience-competency-correlations-ics-strongest.md) — related
 - [Second-year residents reported the highest work stress and lowest resilience, competency increased with training progress, and males reported more work stress but higher resilience and competency than females](residency-year-and-gender-differences-radiology-residents.md) — related
-- [Chinese radiology residents' competency averages at ACGME milestone level 2, below the level-4 training-qualification standard](low-competency-level-2-acgme-milestones-radiology-residents.md) — related
+- Chinese radiology residents' competency averages at ACGME milestone level 2, below the level-4 training-qualification standard — related
 - [Self-efficacy, resilience, optimism, and responsibility each positively predict student engagement among Chinese undergraduates](psycap-dimensions-positive-predictors-engagement-chinese-undergraduates.md) — a broader claim this one bears on

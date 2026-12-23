@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Rina Ari Rohmah 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Rina Ari Rohmah 2026 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` With the pretest as covariate, the experimental group exceeded the control group by 13.07 adjusted points (F(1,135) = 433.63, partial η² = 0.76). [→ Rina Ari Rohmah 2026](#rina-ari-rohmah-2026)
@@ -66,6 +67,6 @@ Mixed-model sensitivity analysis accommodating class clustering in the same stud
 ## Related Claims
 - [The posttest advantage of the experimental section remained significant when posttest scores were covaried against pretest scores](ancova-posttest-section-type-significant.md) — related
 - [After controlling for pretest achievement, Treatment students scored significantly higher on posttest mathematics achievement than Control students, with an adjusted mean difference of 5.15 points](cognitively-grounded-blended-math-higher-posttest.md) — related
-- [The size of the e-book condition's advantage did not differ significantly between the two universities (group-by-campus interaction not significant)](cross-campus-consistency-proposal-writing-effect.md) — related
+- The size of the e-book condition's advantage did not differ significantly between the two universities (group-by-campus interaction not significant) — related
 - [Undergraduate students taught research proposal writing with a project-based interactive e-book scored higher on the posttest than students taught conventionally, with a large standardized difference (d = 1.49)](pjbl-interactive-ebook-posttest-proposal-writing.md) — possibly the same claim (merge candidate)
 - [The Project AIM Fraction Module produced a statistically significant adjusted posttest advantage on the Fraction Module Check, with a Hedges' g difference-in-differences effect size of 0.62](project-aim-fraction-module-check-significant-advantage.md) — related

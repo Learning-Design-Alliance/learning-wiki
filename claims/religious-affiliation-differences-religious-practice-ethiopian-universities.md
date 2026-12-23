@@ -64,6 +64,6 @@ MANOVA on the same 440-student survey found no significant multivariate effects 
 
 
 ## Related Claims
-- [Knowledge scores differ by religious faith among Belgian students, with Muslim students scoring lowest](astronomy-score-faith-differences.md) — related
+- Knowledge scores differ by religious faith among Belgian students, with Muslim students scoring lowest — related
 - [Male university students scored higher than female students on physical activity and composite healthy lifestyle behavior](gender-difference-healthy-lifestyle-behavior-ethiopian-universities.md) — related
 - [Religious practice is positively and significantly correlated with healthy lifestyle behavior among university students](religious-practice-correlates-healthy-lifestyle-behavior.md) — related

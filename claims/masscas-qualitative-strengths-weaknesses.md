@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Cuartas-Álvarez T 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Free-word association produced SIRATTE-related organisational terms (seguridad n = 57, triaje n = 49) alongside emotional terms, but descriptive only. [→ Cuartas-Álvarez T 2026](#cuartas-alvarez-t-2026)
@@ -46,7 +47,7 @@ Free-word-association task results from the same cohort: the most frequent terms
 
 ## Related Claims
 - [Thematic analysis identified hands-on practice, contextualization, educator variety, and clinical application as key student-perceived themes](thematic-themes-scenario-feedback.md) — related
-- [Free-text comments in the Japanese SPRAT cluster into seven themes of strengths and weaknesses](japanese-sprat-free-text-seven-themes.md) — related
+- Free-text comments in the Japanese SPRAT cluster into seven themes of strengths and weaknesses — related
 - [Focus group interviews identified four user-experience themes: individualized learning, clinical reasoning engagement, educational applicability, and areas for improvement](vega-focus-group-four-themes.md) — related
 - [Free-text feedback was dominated by praise (71.3% of 384 comments), with improvement suggestions including more interactive cases, more algorithms, and less text-heavy content](espe-cme-free-text-feedback-themes.md) — related
 - [Students identify logical organisation, clinical reasoning integration, demonstration, and hands-on practice as key strengths of the near-peer tutorial](near-peer-tutorial-qualitative-strengths.md) — related

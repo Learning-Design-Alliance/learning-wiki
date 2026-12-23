@@ -46,7 +46,7 @@ Meta-analysis of satisfaction questionnaires from three RCTs answered only by AI
 
 ## Related Claims
 - [Evidence for AI-powered PBL/CBL is limited: small study count, some concerns risk of bias, and no long-term effectiveness data](ai-pbl-cbl-evidence-limitations.md) — related
-- [No included studies applied AI-based modalities specifically to public health education, though external reviews report positive satisfaction with AI-assisted PBL and CBL](no-ai-studies-in-public-health-active-learning-yet.md) — possibly the same claim (merge candidate)
+- No included studies applied AI-based modalities specifically to public health education, though external reviews report positive satisfaction with AI-assisted PBL and CBL — possibly the same claim (merge candidate)
 - [Students were generally satisfied with the PBL approach across the included studies](pbl-medical-psychology-student-satisfaction.md) — related
 - [Within the AI-assisted PBL-CBL group, satisfaction with AI usage (91.67%) was lower than satisfaction with most other aspects of the teaching model](ai-usage-satisfaction-lag-in-intervention-group.md) — related
 - [Student satisfaction with PBL is generally high, though a minority of studies report neutral or negative satisfaction scores](pbl-high-student-satisfaction.md) — related

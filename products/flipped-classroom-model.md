@@ -81,7 +81,7 @@ A student-centered instructional framework that moves initial content exposure o
 - [Flipped classroom produced significantly higher English proficiency than traditional teacher-centered teaching in first-year Chinese pre-service teachers](../claims/flipped-classroom-main-effect-english-proficiency.md) [+M]
 - [Medical students in undergraduate medical education generally express strong satisfaction with flipped classroom applications, especially pre-class online resources and interactive small-group activities](../claims/medical-students-strong-satisfaction-flipped-classroom.md) [+M]
 - [Medical students raise caveats about the flipped classroom: time-intensive pre-class material, misaligned resource difficulty, inadequate student preparation, and insufficient structure and faculty direction in active learning sessions](../claims/fc-student-caveats-preparation-structure.md) [~M]
-- [Camtasia-supported flipped learning produced higher post-test self-achievement than traditional instruction among female Educational Technology students](../claims/camtasia-flipped-learning-beats-traditional-self-achievement.md) [+M]
+- [Female Educational Technology students taught with Camtasia-supported flipped learning reported stronger self-learning habits and motivation at post-test than traditionally taught students](../claims/camtasia-flipped-learning-beats-traditional-self-achievement.md) [+M]
 
 ## Related Products and Programmes
 -

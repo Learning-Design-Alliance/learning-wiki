@@ -47,5 +47,5 @@ Quasi-experiment with non-equivalent control group: control class K (32 students
 
 ## Related Claims
 - [Model-based training with a learning management system significantly increased disaster preparedness perception and disaster response self-efficacy in nursing students](jennings-model-lms-training-increased-preparedness-drses.md) — related
-- [Students in both groups rated the e-module as compatible with the disaster-management lecture program](e-module-compatible-with-lecture-program.md) — related
+- Students in both groups rated the e-module as compatible with the disaster-management lecture program — related
 - [Adding a tabletop exercise to lecturing produced consistently greater improvements in nurses' disaster preparedness than lecturing alone](tabletop-plus-lecture-beats-lecture-alone.md) — related

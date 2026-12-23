@@ -46,7 +46,7 @@ Simulation of admissions based on a linear model (Equation 6) with 2X weight for
 
 ## Related Claims
 - [Getting the relative weights of admissions variables right matters more than getting the precise shape of the admissions curve correct](weights-matter-more-than-curve-shape.md) — related
-- [Admissions selection induces a spurious negative correlation between admissions variables (GRE score and research experience) among admitted students](selection-induces-spurious-negative-correlation.md) — related
+- Admissions selection induces a spurious negative correlation between admissions variables (GRE score and research experience) among admitted students — related
 - [Among PWI-trained IMSD graduates, lower GRE quantitative scores correlated with more first-authored publications, and higher first-semester GPA correlated with more first-authored publications](pwi-graduate-correlations-gre-quantitative-publications.md) — related
 - [The product of two admissions variables (GRE score times research experience) correlates more strongly with performance than either variable alone in the simulations](product-of-variables-strongest-correlation.md) — related
 - [Range restriction via admissions selection weakens observed correlations between admissions variables and subsequent student performance, even under an accurate admissions model](range-restriction-weakens-admissions-correlations.md) — related

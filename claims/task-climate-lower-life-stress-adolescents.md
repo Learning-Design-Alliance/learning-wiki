@@ -65,6 +65,6 @@ Female structural model shows the task climate to life stress association as "ne
 
 ## Related Claims
 - [Ego-involving motivational climate is positively associated with adolescent life stress](ego-climate-higher-life-stress-adolescents.md) — related
-- [Life stress shows a weak positive association with academic performance, which the authors urge be interpreted with caution](life-stress-positive-academic-performance-weak.md) — related
+- Life stress shows a weak positive association with academic performance, which the authors urge be interpreted with caution — related
 - [Task-involving motivational climate is positively associated with adolescent academic performance](task-climate-better-academic-performance-adolescents.md) — related
 - [Greater physical activity engagement is associated with lower life stress and higher academic performance in adolescents](physical-activity-stress-academic-performance.md) — related

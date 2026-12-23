@@ -57,7 +57,7 @@ A moderator analysis of achievement-measure type in the meta-analysis found the 
 - [Social and temporal comparison effects are stronger in studies using grades rather than test scores as achievement indicators](ipd-meta-grades-stronger-social-temporal-effects-than-test-scores.md) — related
 - [Teacher expectations correlate most strongly with achievement among Year-10 expectation and aspiration measures](teacher-expectations-highest-achievement-correlations.md) — related
 - [Training in parental school involvement at home, positive reinforcement, psychoeducation, and use of explicit goals showed positive frequency values across reading, math, and GPA outcomes](parental-involvement-positive-fv-all-outcomes.md) — related
-- [Students' GPA shows a high positive correlation with their SLPAT physics achievement scores](gpa-slpat-positive-correlation.md) — a narrower finding that bears on this claim
+- Students' GPA shows a high positive correlation with their SLPAT physics achievement scores — a narrower finding that bears on this claim
 - [Mental unwellness correlates weakly and negatively with all three Grade 8 subjects; parental involvement variables correlate weakly to moderately and positively](unwellness-involvement-correlations-ceps.md) — related
 - [Parental involvement shows a positive, significant meta-analytic effect on high school achievement](parental-involvement-positive-achievement.md) — related
 - [Parental academic involvement is associated with stronger maths achievement of children in disadvantaged localities](parental-academic-involvement-disadvantaged-maths.md) — related

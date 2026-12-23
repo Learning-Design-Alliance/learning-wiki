@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Lendel Kade Narine and John M. Diaz 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i2` The pre-to-post self-efficacy gain was significantly larger for participants with course access than without. [→ Lendel Kade Narine and John M. Diaz 2026](#lendel-kade-narine-and-john-m-diaz-2026)

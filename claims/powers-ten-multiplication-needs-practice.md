@@ -52,6 +52,6 @@ Pre/post results for Q5 (multiplication of powers of ten) in trials 2 and 3, aft
 - [A 6-hour activity-based powers-of-ten module raised average test scores from 18% to 68% across three trials with students aged 7-13](powers-of-ten-module-pre-post-gains.md) — a broader claim this one bears on
 - [After the module, 90% of students described extreme objects spanning atomic to cosmological scales, with narrow-range answers falling to 10%](scale-of-universe-broad-range-gain.md) — related
 - [Doubling and halving activities with powers of two raised correct ancestor-counting scores to 85-96% in all three trials](powers-of-two-ancestor-counting-gains.md) — related
-- [Pilot post-tests of the Powers of the Universe module show 78% of students preferred powers of ten notation and 98% expanded their understanding of the scale of the Universe](meu-extreme-numbers-module-post-test.md) — related
+- Pilot post-tests of the Powers of the Universe module show 78% of students preferred powers of ten notation and 98% expanded their understanding of the scale of the Universe — related
 - [Neither age (within 7-13) nor prior knowledge played a significant role in achieving high post-test outcomes](age-and-prior-knowledge-not-significant.md) — related
 - [Ten months after the module, all re-tested students could write large numbers in powers of ten, but only 9% correctly identified that 2^10 is approximately 10^3](ten-month-retention-powers-of-ten.md) — related

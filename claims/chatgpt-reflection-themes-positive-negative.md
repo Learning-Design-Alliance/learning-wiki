@@ -47,5 +47,5 @@ Inductive, bottom-up thematic analysis of individual reflections written after C
 
 
 ## Related Claims
-- [Topic modeling of open-ended responses revealed five themes centered on ChatGPT's simplicity, speed, and role as a support tool](lda-five-themes-chatgpt-perceptions.md) — related
+- Topic modeling of open-ended responses revealed five themes centered on ChatGPT's simplicity, speed, and role as a support tool — related
 - [Student reflections identify speed and scaffolding as the dominant theme, with verification burden, overreliance worries, and prompt precision also prevalent](reflection-themes-copilot-comment-workflow.md) — related

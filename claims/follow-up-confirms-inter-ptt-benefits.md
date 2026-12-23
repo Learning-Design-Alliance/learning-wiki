@@ -48,4 +48,4 @@ Follow-up survey of both cohorts 12–36 months after PTT completion, recording 
 ## Related Claims
 - [Interactive PBL tutor training (Inter-PTT) was rated significantly better than traditional PTT across all evaluation categories](inter-ptt-rated-significantly-better-than-trad-ptt.md) — related
 - [Joint interdisciplinary training of clinicians and non-clinicians succeeded during PTT, but the interdisciplinary effect was not detectable in later PBL practice](interdisciplinary-effect-not-detectable-in-follow-up.md) — related
-- [Increasing the proportion of interactive teaching units in PBL tutor training from 25% to 62.5% was a key design change](interactive-teaching-units-increased-to-62-percent.md) — related
+- Increasing the proportion of interactive teaching units in PBL tutor training from 25% to 62.5% was a key design change — related

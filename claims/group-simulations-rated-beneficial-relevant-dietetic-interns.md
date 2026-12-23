@@ -45,5 +45,5 @@ Questionnaire study of the group simulation component with 21 interns and 41 tot
 
 
 ## Related Claims
-- [Interns rate personal simulation scenarios as highly relevant (AVG = 4.65) and the consultation as beneficial (AVG = 4.49)](personal-simulations-rated-relevant-beneficial.md) — related
+- Interns rate personal simulation scenarios as highly relevant (AVG = 4.65) and the consultation as beneficial (AVG = 4.49) — related
 - [In one uncontrolled pre-post study, interns' self-rated self-efficacy changed from pre-test to post-test after personal simulations across professional-knowledge confidence, responding to patients, and coping with patient resistance (all p < 0.01)](personal-simulations-increase-self-efficacy-significant.md) — related

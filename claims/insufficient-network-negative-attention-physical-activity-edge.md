@@ -48,4 +48,4 @@ Edge weights from the GGM network estimated for the insufficient-achievement sub
 - [Physical Well-Being](../learner-variables/physical-wellbeing.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [In the high-achievement network, age was negatively correlated with sustained (−0.58) and alternating attention (−0.47), while physical fitness was positively correlated with motor coordination (0.39) and physical activity (0.32)](high-achievement-network-age-attention-fitness-edges.md) — related
+- In the high-achievement network, age was negatively correlated with sustained (−0.58) and alternating attention (−0.47), while physical fitness was positively correlated with motor coordination (0.39) and physical activity (0.32) — related

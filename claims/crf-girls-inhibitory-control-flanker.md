@@ -53,4 +53,4 @@ Cross-sectional mixed linear regression analyses of Flanker results in girls (n 
 - [Among boys, higher grip strength is associated with better information processing and inhibitory control of attention on the Flanker task](grip-strength-boys-inhibitory-control-flanker.md) — related
 - [Flanker task produces congruency effects in reaction time and accuracy in twelve-year-old children](flanker-congruency-effects-twelve-year-olds.md) — related
 - [Smaller response-time differences between incongruent and congruent trials (better inhibition) correlate with higher mathematics scores](rt-congruency-difference-correlates-with-math.md) — related
-- [Among South African primary school girls, higher cardiorespiratory fitness is consistently associated with higher grades and stunting with poorer grades in language and mathematics](crf-stunting-girls-academic-achievement-south-africa.md) — related
+- Among South African primary school girls, higher cardiorespiratory fitness is consistently associated with higher grades and stunting with poorer grades in language and mathematics — related

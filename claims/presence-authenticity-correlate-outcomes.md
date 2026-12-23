@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yan Y and Bakhir NM 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` Among VR participants, higher immersive presence correlated with greater knowledge gains (r = 0.48) and attitude improvements (r = 0.51); perceived cultural authenticity similarly correlated (r = 0.42 and r = 0.46). [→ Yan Y and Bakhir NM 2026](#yan-y-and-bakhir-nm-2026)

@@ -45,7 +45,7 @@ The scoping review synthesised themes across 19 included studies and reports tha
 
 
 ## Related Claims
-- [SDL is implemented through two main categories: theoretical (knowledge-focused) and practical (hands-on procedural) approaches](sdl-two-categories-theoretical-practical.md) — related
+- SDL is implemented through two main categories: theoretical (knowledge-focused) and practical (hands-on procedural) approaches — related
 - [PBL and active learning activities promote SDL while lectures and tests deter it, though evidence is inconsistent](pbl-promotes-sdl-lectures-deter.md) — related
 - [Students were more engaged in SDL when it was an assessed activity with anticipated outcomes and relevance to their future profession](assessment-relevance-engage-sdl.md) — a narrower finding that bears on this claim
 - [Goal setting and time management skills are important drivers for improving the student learning experience of SDL](goal-setting-time-management-sdl-drivers.md) — related

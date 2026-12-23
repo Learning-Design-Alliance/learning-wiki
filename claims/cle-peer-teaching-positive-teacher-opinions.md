@@ -45,7 +45,7 @@ Open-ended questionnaire responses collected after the experiment from the three
 
 
 ## Related Claims
-- [Students and teachers expressed predominantly positive opinions about the guides and activities, with time pressure the main teacher criticism](positive-student-teacher-opinions-design.md) — related
+- Students and teachers expressed predominantly positive opinions about the guides and activities, with time pressure the main teacher criticism — related
 - [Students expressed positive overall opinions of GBSRI, rating Independent Practicing highest and Post-writing lowest](gbsri-positive-student-opinions-stage-ratings.md) — related
 - Approximately 80% of voluntary TPS-group students expressed positive opinions of the strategy, citing improved understanding, participation, confidence and attitude — related
 - Students with SLD express positive opinions about science concept instruction based on the keyword strategy — related

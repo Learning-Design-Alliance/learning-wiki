@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Sullivan R 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` PFT score showed only a weak correlation with physical exam score (r = 0.2716), and the model with PFT as covariate explained 9.4% of variability in PE scores. [→ Sullivan R 2026](#sullivan-r-2026)

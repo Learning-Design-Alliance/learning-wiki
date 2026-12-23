@@ -45,5 +45,5 @@ Survey of 78 US departments (88 respondents) conducted February–June 2025; the
 
 
 ## Related Claims
-- [Astrophysics-titled majors require slightly more courses on average than Astronomy-titled majors, but the difference is not significant](astro-vs-astrophysics-course-counts.md) — related
+- Astrophysics-titled majors require slightly more courses on average than Astronomy-titled majors, but the difference is not significant — related
 - [Astronomy/Astrophysics programs are highly heterogeneous in student research engagement and graduate-school plans](heterogeneous-student-goals-astro-majors.md) — related

@@ -45,7 +45,7 @@ Pearson correlation analysis in the 537-child cross-sectional survey using the S
 
 
 ## Related Claims
-- [Higher BMI is strongly correlated with anxiety subscale scores, especially panic agoraphobia (r = 0.851)](bmi-strongly-correlated-anxiety-subscales.md) — related
+- Higher BMI is strongly correlated with anxiety subscale scores, especially panic agoraphobia (r = 0.851) — related
 - [School children's screen time is positively correlated with behavioral problems (PSC total r = 0.504)](screen-time-positively-correlated-behavioral-problems.md) — related
-- [School children's weekly screen time is positively correlated with their BMI (r = 0.522)](screen-time-positively-correlated-bmi-indian-children.md) — related
+- School children's weekly screen time is positively correlated with their BMI (r = 0.522) — related
 - [School children's screen time is negatively associated with academic performance](screen-time-negatively-associated-academic-performance.md) — related

@@ -48,6 +48,6 @@ Between-group comparisons on the 20-item, five-subscale Aesthetics of Nursing Ca
 - [The aesthetics-based educational intervention significantly increased psychiatric nurses' overall compassion competence compared with controls](aesthetics-training-increases-compassion-competence.md) — a broader claim this one bears on
 - [An aesthetics-based educational intervention significantly increased psychiatric nurses' overall aesthetic nursing care scores compared with a control group one month after training](aesthetics-training-increases-aesthetic-care-psychiatric-nurses.md) — a broader claim this one bears on
 - [The intervention improved all three compassion competence subscales—communication, sensitivity, and insight—with large effect sizes](compassion-competence-subscales-improved.md) — a narrower finding that bears on this claim
-- [Human-machine collaboration enhances the humanistic care role of emergency nurses](hmc-enhances-nurses-humanistic-care-role.md) — related
+- Human-machine collaboration enhances the humanistic care role of emergency nurses — related
 - [The framework prioritises a compassionate, respectful therapeutic relationship and addresses power imbalances with detained, marginalised patients](relationship-first-attitudes-in-inpatient-framework.md) — related
 - [Respectful and compassionate care competency did not show a statistically significant change from pre-test to post-test among nursing students in one group with no comparison group](rcc-training-no-significant-change-nursing-students.md) — related

@@ -55,7 +55,7 @@ Challenge identified in the I-PREP statewide scan. The combination of multiple r
 - [The guide argues that overfocusing on intervention selection alone risks a 'magic bullet' view because average positive outcomes do not guarantee local success](magic-bullet-risk-selection-without-needs-assessment.md) — related
 - [The new policy strengthened university-district partnerships so principal preparation reflects local school needs](policy-strengthened-university-district-partnerships.md) — related
 - [The value of the proposed interventions depends on the stakeholder's vantage point, desired outcomes, youth subpopulation, and available resources](intervention-value-depends-stakeholder-vantage-point.md) — related
-- [Stakeholders worry administrative and managerial skills have been de-emphasized despite instructional leadership being a clear focus](managerial-skills-deemphasized-worry.md) — related
+- Stakeholders worry administrative and managerial skills have been de-emphasized despite instructional leadership being a clear focus — related
 - [External challenges to Assessment Centers include inflexible copied foreign models, unstable organizational placement, and political influences on appointments](external-organizational-political-ac-challenges.md) — related
 - How to create opportunities for the internship and placement period in online health-professions education remains an open question requiring further research — related
 - [Teachers largely appreciated the RtI model, citing early identification and collaboration, while noting it was resource-intensive and inflexible](teachers-appreciated-rti-model-swedish.md) — related

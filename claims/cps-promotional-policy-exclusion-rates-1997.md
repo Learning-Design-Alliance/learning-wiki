@@ -54,7 +54,7 @@ Analysis of administrative records for first-time third, sixth, and eighth grade
 - CPS sharply reduced the number of non-graded (grade 20) special education students of grades 3-8 age, from 6,180 in 1992 to 773 in 1999 — related
 - [Waivers promoted about one-third of third graders and 40% of sixth and eighth graders who failed the 1997 promotional criteria, keeping retention rates well below failure rates](waivers-promoted-failing-students-1997.md) — related
 - Changes in CPS bilingual education testing policy drove drops in test-score inclusion, especially the fourth-grade inclusion drop in 1999 and the third-grade drop in 1997 — related
-- [The 1998-99 CPS bilingual education policy overhaul shifted thousands of students into the tested-but-excluded category, raising tested-and-included counts by more than 12,000](bilingual-policy-overhaul-shifted-test-inclusion-categories.md) — related
+- The 1998-99 CPS bilingual education policy overhaul shifted thousands of students into the tested-but-excluded category, raising tested-and-included counts by more than 12,000 — related
 - [Summer Bridge's second chance substantially raised promotion rates: by August 1997, 68% of included third graders, 79% of sixth graders, and 83% of eighth graders had met the cutoff](summer-bridge-second-chance-raised-passing-1997.md) — related
 - [Students who failed both reading and math made up the majority of retained students, and fewer than 20% of them passed both subjects in Summer Bridge](failed-both-subjects-majority-of-retained.md) — related
 - [Passing rates under the Chicago promotional policy increased in all three grades from 1997 to 1999, mostly during the school year rather than Summer Bridge](chicago-promotion-passing-rates-rose-1997-1999.md) — related

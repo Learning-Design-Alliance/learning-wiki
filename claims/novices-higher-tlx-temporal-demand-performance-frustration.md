@@ -56,5 +56,5 @@ Welch ANOVA on NASA-TLX subscales in the same experiment; "significant differenc
 - [Workload ratings do not differ significantly by profession, prior AR experience, or prior HoloLens experience](workload-independent-of-background-and-ar-experience.md) — reports the opposite
 - [Fresh frozen cadaver training shows construct validity: experts scored significantly higher than novices on 4 of 5 laparoscopic tasks](ffc-training-construct-validity-four-of-five-tasks.md) — related
 - [Helplessness effects transfer across situations, tasks, and motivational systems](helplessness-transfer-generality.md) — related
-- [Perceived workload did not differ significantly between novice and expert firefighters, though the difference in mental demand approached significance with experts higher](vr-workload-no-group-difference.md) — reports the opposite
+- Perceived workload did not differ significantly between novice and expert firefighters, though the difference in mental demand approached significance with experts higher — reports the opposite
 - [Skin conductance response amplitude correlates moderately with temporal demand during VR training](scramp-temporal-demand-correlation.md) — related

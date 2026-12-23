@@ -46,5 +46,5 @@ The article's description of skill-modelling techniques characterises NIDA as a 
 
 
 ## Related Claims
-- [Knowledge tracing (KT) is a sequential student model technique, whereas NIDA is a non-sequential technique, and the technique used indicates the model's type.](kt-sequential-versus-nida-non-sequential.md) — related
+- Knowledge tracing (KT) is a sequential student model technique, whereas NIDA is a non-sequential technique, and the technique used indicates the model's type. — related
 - [Students' rules of operation for signed-number arithmetic are applied inconsistently by non-masters and stably by masters](arithmetic-rule-use-inconsistent-below-mastery-stable-at-mastery.md) — related

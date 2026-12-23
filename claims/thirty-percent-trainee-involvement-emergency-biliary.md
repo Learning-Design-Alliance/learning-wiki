@@ -45,6 +45,6 @@ Prospective analysis of a single surgeon's practice of 2049 emergency laparoscop
 
 
 ## Related Claims
-- [Postoperative hospital stay was shorter in trainee cases than consultant cases, reflecting case mix rather than trainee performance](shorter-stay-trainee-cases.md) — related
+- Postoperative hospital stay was shorter in trainee cases than consultant cases, reflecting case mix rather than trainee performance — related
 - [Trainee cases showed complication rates comparable to consultant cases in the emergency biliary series](trainee-complication-rates-comparable.md) — related
 - [Trainee involvement increased mean operating time by approximately 10 minutes, with the difference confined to easier grade I-II cases](trainee-operating-time-10-minute-increase.md) — related

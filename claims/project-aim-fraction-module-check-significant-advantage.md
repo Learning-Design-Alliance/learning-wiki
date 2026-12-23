@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jihyun Lee 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i1` After controlling for pretest scores, treatment students had significantly higher adjusted posttest Fraction Module Check scores than comparison students (p = 0.007), with a difference-in-differences Hedges' g of 0.62. [→ Jihyun Lee 2026](#jihyun-lee-2026)

@@ -75,7 +75,7 @@ The review attributes to Arlington et al. the finding of skill decay 4–6 month
 - [Simulation-based CRM training may translate to improved patient outcomes, including decreased mortality, based on a small number of studies](simulation-crm-training-patient-outcomes.md) — related
 - [Prior evidence cited by the article shows simulation training improved shoulder dystocia delivery outcomes and reduced neonatal complications](prior-evidence-simulation-improves-outcomes.md) — related
 - [Bronchoscopy manipulation skills may decay over time, necessitating periodic practice to maintain proficiency](bronchoscopy-skill-decay-periodic-practice.md) — a broader claim this one bears on
-- [A retrospective chart review identified 1,096 perinatal-loss diagnoses at the hospital over roughly three years](1096-perinatal-loss-diagnoses-2021-2024.md) — related
+- A retrospective chart review identified 1,096 perinatal-loss diagnoses at the hospital over roughly three years — related
 - [Having an HBB trained provider at birth is not significantly associated with lower in-facility neonatal mortality](trained-provider-no-significant-mortality-reduction.md) — related
 - [A train-the-trainer, mono-professional simulation-based obstetric training program did not change the combined maternal and perinatal mortality rate in a low-resource referral hospital](mono-professional-obstetric-simulation-no-combined-mortality-change.md) — related
 - [Prior simulation-based obstetric training studies in sub-Saharan Africa reported improved maternal or perinatal outcomes, contrasting with this trial's null result](prior-african-obstetric-simulation-studies-reported-improvements.md) — a broader claim this one bears on
@@ -92,6 +92,6 @@ The review attributes to Arlington et al. the finding of skill decay 4–6 month
 - [Skills decay over time: twelve level-3 studies fail to find lasting effects and reviewed studies show a predominant decrease in skills](procedural-skills-decay-after-cbe.md) — related
 - [Resuscitation skills deteriorate after one-day HBB workshops, and ongoing low-dose high-frequency practice maintains skills and is associated with reduced mortality](skills-decay-after-workshop-low-dose-high-frequency-practice.md) — a broader claim this one bears on
 - [mLearning did not significantly reduce perinatal mortality or stillbirth rates in the one patient-outcome study](mlearning-patient-outcomes-not-significant.md) — related
-- [The review did not summarize evidence on the retention phase, so maintenance of motor skills after observational learning interventions is unclear](retention-phase-evidence-gap-ol-review.md) — related
+- The review did not summarize evidence on the retention phase, so maintenance of motor skills after observational learning interventions is unclear — related
 - [Microsurgical skill retention is influenced by procedural complexity, practice frequency, and initial proficiency, with complex procedures prone to rapid deterioration without rehearsal](microsurgical-skill-retention-influenced-by-complexity-frequency-proficiency.md) — related
 - [Patient mortality after translational simulation initiatives improved in 9 of 17 studies reporting it, with no effect in 7](ts-anaesthesia-mortality-outcomes.md) — related

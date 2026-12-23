@@ -64,6 +64,6 @@ Survey preference results: "a workshop style was the highest‐rated option (19 
 
 
 ## Related Claims
-- [VR-cohort students reported high self-reported understanding, positive format evaluations, and willingness to participate again](vr-students-report-high-understanding-and-willingness.md) — related
+- VR-cohort students reported high self-reported understanding, positive format evaluations, and willingness to participate again — related
 - [First-year medical students score higher on immediate post-session MCQs after a self-directed learning session than after a didactic lecture on the same clinical anatomy topics](sdl-posttest-scores-exceed-didactic-lecture-clinical-anatomy.md) — related
 - [Attendees perceived that Anatomy Club workshops improved their understanding of anatomy and medical pathologies and increased their anatomical knowledge](anatomy-club-perceived-understanding-knowledge-gains.md) — related

@@ -45,6 +45,6 @@ Retrospective review of 18 residents across five graduating classes at one insti
 
 
 ## Related Claims
-- [Prior otolaryngology studies of NRMP rank and residency performance yielded mixed results, consistent with this study's null findings on traditional metrics](prior-studies-mixed-nrmp-rank-predictive-value.md) — related
+- Prior otolaryngology studies of NRMP rank and residency performance yielded mixed results, consistent with this study's null findings on traditional metrics — related
 - [NRMP rank does not significantly correlate with in-service exam scores, research productivity, or total case logs](nrmp-rank-no-correlation-exam-research-caselogs.md) — related
 - [NRMP rank shows no significant association with chief resident selection, teaching awards, or post-residency position](nrmp-rank-no-association-categorical-outcomes.md) — related

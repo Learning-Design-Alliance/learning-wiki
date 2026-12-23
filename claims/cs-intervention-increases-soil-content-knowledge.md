@@ -46,7 +46,7 @@ Treatment row of Table 3 (multiple regression results predicting posttest scient
 
 ## Related Claims
 - [A citizen science soil intervention improves elementary students' experimentation skills (understanding of the control-of-variables strategy)](cs-soil-intervention-improves-experimentation-skills.md) — related
-- [The control group's knowledge changed significantly between initial and final measurements only on the food chain and soil questions](control-group-gains-limited-food-chain-soil.md) — related
+- The control group's knowledge changed significantly between initial and final measurements only on the food chain and soil questions — related
 - [Fewer students held the alternative idea that plants get their food from the soil at post-test than at pre-test after the Go-LAB inquiry intervention, in one uncontrolled pre-post study](golab-intervention-overturned-soil-food-idea.md) — related
 - [On the soil science unit, cognitive sequence of instruction interacted with student preference for grasping information in predicting pretest-to-posttest change scores](soil-unit-grasping-sequence-interaction.md) — related
 - [The citizen science intervention did not significantly change elementary students' epistemic beliefs about the source of scientific knowledge](cs-intervention-no-effect-source-epistemic-beliefs.md) — related

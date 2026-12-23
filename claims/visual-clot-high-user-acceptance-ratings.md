@@ -53,7 +53,7 @@ Qualitative survey on user acceptance: participants who used Visual Clot rated 4
 - [The most common criticism of Visual Clot was its lack of a quantitative component](visual-clot-lacks-quantitative-component-criticism.md) — related
 - [No difference between Visual Clot and ROTEM temograms in correct overall coagulation therapy](visual-clot-no-difference-overall-coagulation-therapy.md) — related
 - [No difference in perceived workload between Visual Clot and ROTEM temograms in high-fidelity simulation](visual-clot-no-workload-difference-simulation.md) — related
-- [Positive and negative statements about Visual Clot did not differ by participants' specialty or level of experience](visual-clot-perceptions-independent-of-specialty-experience.md) — related
+- Positive and negative statements about Visual Clot did not differ by participants' specialty or level of experience — related
 - [Participants found the death simulation valuable and reported feeling better prepared to face patient death after the course](death-simulation-feels-better-prepared.md) — related
 - [Medical emergency cognitive aids show high self-reported acceptance among residents](meca-high-acceptance-residents.md) — related
 - [PEMT showed high user acceptance in clinical deployments, with 95% of users finding the program easy to use](pemt-high-user-acceptance-clinical-deployments.md) — a narrower finding that bears on this claim

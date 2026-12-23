@@ -46,7 +46,7 @@ Descriptive survey results (Table 2) from the 1,209-student study: 663 (54.8%) r
 
 
 ## Related Claims
-- [Physical activity is not significantly associated with high academic performance (cGPA > 3.5) among Jordanian medical-field students](physical-activity-not-associated-cgpa-jordanian-medical-students.md) — related
+- Physical activity is not significantly associated with high academic performance (cGPA > 3.5) among Jordanian medical-field students — related
 - [Students aged 22–24 have lower odds of high academic performance than students aged 18–21 among Jordanian medical-field students](age-22-24-lower-odds-high-cgpa.md) — related
 - [Female students have lower odds of engaging in physical activity than male students](female-students-lower-odds-physical-activity.md) — related
 - [Study load is the leading reported barrier to regular physical activity among physically inactive medical students](study-load-leading-barrier-physical-activity.md) — related

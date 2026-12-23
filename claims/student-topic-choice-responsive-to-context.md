@@ -47,7 +47,7 @@ Authors' interpretation of the top-5 tables: dengue disease "became significantl
 
 ## Related Claims
 - [Science fair project topics varied significantly across Brazil's five macro regions, with a small association between topic proportion and region](febrace-topics-vary-by-region.md) — related
-- [COVID-19 pandemic uncertainty showed minimal and inconsistent statistical effects on student question-posing](covid-uncertainty-minimal-question-posing-effect.md) — related
+- COVID-19 pandemic uncertainty showed minimal and inconsistent statistical effects on student question-posing — related
 - [Spontaneous responsiveness to real-world events in PBL can deepen student-directed inquiry beyond what designed curriculum achieves](spontaneous-authenticity-in-pbl-deepens-student-directed-inquiry.md) — a broader claim this one bears on
 - [Non-Japan Asia group scored lower in the Disease-Specific Topics category (p = 0.003), an exploratory finding](gm-ite-disease-specific-topics-asia-lower.md) — related
 - [Seasonal educational phases with structured, domain-relevant uncertainty are linked to increased collective question-posing across all discussion topics](seasonal-exam-uncertainty-increases-question-posing.md) — related

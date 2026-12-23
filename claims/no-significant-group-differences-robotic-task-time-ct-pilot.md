@@ -46,7 +46,7 @@ Randomized three-group pilot study (25 analyzed: n=8 simulator, n=7 cognitive tr
 
 ## Related Claims
 - [ANOVA on da Vinci task time at test 2 (exercise 3) revealed a significant difference, with the cognitive training group slower than the simulator and control groups](anova-t2-exercise3-group2-slower.md) — reports the opposite
-- [SPI self-reflection and communication ratings after test 2 correlated negatively with da Vinci task times (r = −0.81 and r = −0.60, p = 0.001)](spi-ratings-correlate-davinci-times.md) — related
+- SPI self-reflection and communication ratings after test 2 correlated negatively with da Vinci task times (r = −0.81 and r = −0.60, p = 0.001) — related
 - [Within-group average scores rose by 15.87% for the da Vinci simulator group and 24.6% for the cognitive training group](within-group-training-gains-sim-ct.md) — related
 - [Two randomized trials of dVSS or dV-Trainer training to proficiency found no significant differences between trained and control groups on operative performance](rcts-no-significant-difference-vr-trained-versus-controls.md) — related
 - [At test 2, the semi-structured psychological interview showed a significant group difference in self-reflection, with the control group outperforming the cognitive training group](spi-self-reflection-group-difference-t2.md) — related

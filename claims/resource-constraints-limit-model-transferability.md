@@ -60,7 +60,7 @@ Authors' interpretive synthesis in the discussion, attributing transferability c
 - [Virtual patient effectiveness was demonstrated in both high-income and low- and middle-income countries, supporting global applicability](vp-global-applicability-hic-lmic.md) — reports the opposite
 - [Time constraints, patient expectations, and lack of relevant evidence are widely reported barriers to EBM in general practice](barriers-to-ebm-in-general-practice.md) — related
 - Teachers' teaching approaches were constrained by university entrance exam pressure and laboratory resource shortages — a narrower finding that bears on this claim
-- [Patient-related, technical and organisational challenges hindered clinical LUS integration](lus-integration-challenges-ed.md) — a narrower finding that bears on this claim
+- Patient-related, technical and organisational challenges hindered clinical LUS integration — a narrower finding that bears on this claim
 - [Institutional support and opportunities to teach were identified as key facilitators, while time constraints were the primary barrier to sustained skill application](facilitators-and-barriers-to-sustained-teaching-skills.md) — related
 - [Missed CVC training opportunities were attributed to time constraints, variable patient volume, and inconsistent access to equipment and funding](cvc-training-opportunities-limited-time-volume-equipment.md) — a narrower finding that bears on this claim
 - [Contextual constraints — time pressure, facilitator variability, limited clinical exposure and lack of visual aids — moderate CBL effectiveness in resource-limited settings](cbl-constrained-by-resource-limited-context.md) — a narrower finding that bears on this claim
@@ -68,7 +68,7 @@ Authors' interpretive synthesis in the discussion, attributing transferability c
 - [Knowledge and confidence improvements did not differ significantly by country income level, with LIC-LMIC participants gaining comparably to HIC-UMIC participants](rush-mooc-income-group-equivalence.md) — related
 - [KFQ-based TBL cases push students toward choosing wisely and committing to decisions as a parallel to real-life patient care](kfq-tbl-choosing-wisely-commitment-decisions.md) — related
 - [Implementing and sustaining PBL poses financial, physical, human-resource and organizational challenges, particularly in low-income countries](pbl-implementation-cost-challenges-low-income.md) — related
-- [Time constraints, lack of financial resources and health system organisation were identified as major barriers to guideline implementation](claim-implementation-barriers-time-resources.md) — related
+- Time constraints, lack of financial resources and health system organisation were identified as major barriers to guideline implementation — related
 - [Participants identified infrastructure and resource shortages as a barrier to accommodating growing student numbers](infrastructure-shortage-barrier-growing-nursing-intakes.md) — related
 - [Knowledge learned in the fellowship was not always transferable to daily practice due to the practice environment, patient population and social-structural barriers](knowledge-transfer-limited-by-practice-environment.md) — a narrower finding that bears on this claim
 - [Money, time and space limitations hindered implementation of addiction medicine fellowships](money-time-space-limitations-hindered-implementation.md) — a narrower finding that bears on this claim

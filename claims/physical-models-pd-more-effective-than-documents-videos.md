@@ -47,4 +47,4 @@ Authors' interpretation of the questionnaire and interview data from the three P
 ## Related Claims
 - [Three professional development formats enabled teachers with little prior Einsteinian physics knowledge to gain content knowledge and confidence to teach it from Year 3 to Year 10](three-pd-formats-upskill-teachers-einsteinian-physics.md) — related
 - [The review reports that real-world experiential simulations offer affordances beyond virtual-only formats, including heightened presence through embodiment, place, and face-to-face social immersion](real-world-simulations-embodiment-affordances.md) — related
-- [One-day PD workshops produced uniformly positive reactions and high self-assessed learning and confidence among 22 teachers with little prior Einsteinian physics knowledge](one-day-workshop-high-reaction-learning-confidence.md) — related
+- One-day PD workshops produced uniformly positive reactions and high self-assessed learning and confidence among 22 teachers with little prior Einsteinian physics knowledge — related

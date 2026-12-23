@@ -57,6 +57,6 @@ Correlational analysis of survey and behavioural variables among 128 pre-service
 - [Simulation feedback predicts sadness and neutral facial expressions and metacognitive judgement, but not perceived task difficulty](feedback-predicts-facial-expressions-and-judgement.md) — related
 - [Perceived difficulty was negatively correlated with recognition but not significantly with transfer or drawing test performance](perceived-difficulty-recognition-correlation-only.md) — related
 - [Perceived task difficulty negatively predicts mathematics achievement (β = −.374)](perceived-task-difficulty-negative-predictor-math-achievement.md) — related
-- [Comfort with computers, perception of prior online experiences, and number of prior experiences were all negligibly and non-significantly correlated](comfort-experience-count-correlations-null.md) — related
+- Comfort with computers, perception of prior online experiences, and number of prior experiences were all negligibly and non-significantly correlated — related
 - [Digital literacy skills correlate with learning outcomes (r = .505) and predict 25.5% of their variance](digital-literacy-predicts-learning-outcomes-regression.md) — related
 - [Metacognitive difficulty counts correlate with longer completion time, lower course grade, and negative self-efficacy](metacognitive-difficulties-correlates.md) — related

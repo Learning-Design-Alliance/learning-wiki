@@ -43,7 +43,7 @@ Qualitative finding from the subtheme on limited access to the clinical simulati
 
 ## Related Claims
 - [A compacted academic timetable without SSL slots contributes to student nurses' underutilisation of self-directed simulation learning](compacted-timetable-underutilisation-ssl.md) — related
-- [Student nurses booked and used the clinical simulation laboratory for SSL at far lower rates than other health science students in 2019](nursing-students-low-ssl-booking-rates.md) — a broader claim this one bears on
+- Student nurses booked and used the clinical simulation laboratory for SSL at far lower rates than other health science students in 2019 — a broader claim this one bears on
 - [Male nursing students recommend more functional mannequins, extended lab hours, real-time feedback technology, and additional supervision](student-suggestions-simulation-resources-and-lab-time.md) — related
 - [Students identified mannequin realism limitations, technical and operational issues, and restricted access to simulation labs as barriers to SBL in oral radiology](barriers-sbl-oral-radiology-realism-technical-access.md) — related
 - [Organizational issues, limited simulation capacity, and restricted access are major barriers to simulation-based learning reported by Rwandan medical students](organizational-capacity-access-barriers-simulation.md) — related

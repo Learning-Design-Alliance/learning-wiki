@@ -45,10 +45,10 @@ Moderated regression (Section 3.1) in the adolescent study; the article reports 
 
 
 ## Related Claims
-- [BMI moderates the indirect effect of physical activity on grades through interference-task reaction time variability](bmi-moderates-activity-msit-sd-mediation.md) — related
+- BMI moderates the indirect effect of physical activity on grades through interference-task reaction time variability — related
 - [Higher accelerometer-assessed daily physical activity predicts better interference task performance in adolescents](physical-activity-predicts-msit-accuracy-adolescents.md) — related
 - [For highly physically active female adolescents, the indirect effect of depression on academic performance through peer relationships is non-significant, while it remains significant for highly active male adolescents](high-pa-females-offset-indirect-effect-depression-academic-performance.md) — related
-- [Higher physical activity predicts greater task-related oxygenation in the right dlPFC but not other prefrontal regions](physical-activity-predicts-right-dlpfc-activation.md) — related
+- Higher physical activity predicts greater task-related oxygenation in the right dlPFC but not other prefrontal regions — related
 - [For low-physical-activity adolescents of both genders, depression has a significant negative indirect effect on academic performance through peer relationships](low-pa-indirect-effect-significant-both-genders.md) — related
-- [Physical activity and fast-food consumption show no significant direct or brain-mediated association with adolescent academic achievement](no-brain-mediated-link-activity-fastfood-grades.md) — related
+- Physical activity and fast-food consumption show no significant direct or brain-mediated association with adolescent academic achievement — related
 - [At baseline, lifestyle habits correlate with cognitive control in both genders, including video games use with 2-back accuracy in females (r = −0.40 to −0.44) and sleep onset latency with Flanker MRT interference in males (r = 0.59)](baseline-lifestyle-cognitive-control-correlations.md) — related

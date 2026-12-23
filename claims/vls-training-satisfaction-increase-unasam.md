@@ -48,4 +48,4 @@ Pretest–posttest results from the Scale of Teacher Satisfaction with the Train
 ## Related Claims
 - [A Wilcoxon test supported the hypothesis that the architecture of digital technologies improves teacher training in the SVA-Moodle at UNASAM](digital-technology-architecture-improves-vls-moodle-teacher-training.md) — related
 - [The UNASAM pretest–posttest survey showed excellent alternate-form reliability (r = 0.824789581) and a non-normal score distribution (K-S P = 0.003)](unasam-survey-reliability-nonnormal-distribution.md) — related
-- [Healthcare providers report high satisfaction with an asynchronous virtual care CPD module](virtual-care-cpd-module-high-satisfaction.md) — related
+- Healthcare providers report high satisfaction with an asynchronous virtual care CPD module — related

@@ -46,5 +46,5 @@ Baseline comparison in the cluster RCT (independent t-tests per domain and subsc
 ## Related Claims
 - [The experimental and control groups were not equivalent at pre-test, with more positive results in the experimental group](pre-test-nonequivalence-robotics-groups.md) — possibly the same claim (merge candidate)
 - [A two-year performance feedback intervention improved teachers' classroom practice on one of two observation rubrics (50th to 57th percentile) but had no impact on practice as measured by the other rubric](feedback-intervention-improved-practice-one-rubric-only.md) — related
-- [Experimental and control groups were equivalent in geometry self-efficacy before the intervention, with no significant pre-test differences on any sub-dimension](pretest-equivalence-of-experimental-and-control-groups.md) — reports the opposite
+- Experimental and control groups were equivalent in geometry self-efficacy before the intervention, with no significant pre-test differences on any sub-dimension — reports the opposite
 - [Thrive by Three did not improve the Negative Climate dimension, which the authors attribute to a floor effect](no-negative-climate-effect-floor.md) — related

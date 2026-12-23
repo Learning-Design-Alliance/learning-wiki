@@ -49,4 +49,4 @@ Non-parametric correlation analysis of DPI domain-sum scores against the ordinal
 - [An overall DPI cut-off score of 3 corresponded with level 3 complexity in the other grading systems in this secondary-care sample](dpi-cutoff-3-equates-level3-complexity.md) — related
 - [Agreement between contemporary endodontic complexity grading systems is moderate–substantial between E-CAT and ECS but only fair where EA is involved](grading-system-agreement-kappa-ecs-ea-ecat.md) — related
 - [Most root canal treatment cases referred to postgraduate trainees at CUDH were classified as level 3 (high) complexity by ECS, EA and E-CAT](majority-level3-complexity-cudh-endodontic-referrals.md) — related
-- [Canal negotiability (ECS) and endodontic treatment need (DPI) were the most frequent factors increasing complexity scores](most-frequent-complexity-factors-negotiability-treatment-need.md) — related
+- Canal negotiability (ECS) and endodontic treatment need (DPI) were the most frequent factors increasing complexity scores — related

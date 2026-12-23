@@ -52,9 +52,9 @@ Binary logistic regression on the survey of 236 participants with GSE score pred
 ## Related Claims
 - [Computing students show high objective cybersecurity knowledge, with over 75% answering five or more of seven Pew questions correctly](computing-students-high-objective-cybersecurity-knowledge.md) — related
 - [Security intentions and objective knowledge correlate with preparedness, and self-efficacy correlates with confidence](scales-correlate-with-attitude-factors.md) — related
-- [Two attitude clusters differ significantly on preparedness, confidence, and interest (p<.0001), with Cluster 1 lower on Pew and GSE but not SeBIS, and reporting more word-of-mouth learning](two-attitude-clusters-differ-preparedness-confidence.md) — related
+- Two attitude clusters differ significantly on preparedness, confidence, and interest (p<.0001), with Cluster 1 lower on Pew and GSE but not SeBIS, and reporting more word-of-mouth learning — related
 - [Low- and high-proficiency EFL learners differ significantly in self-efficacy, intrinsic goal orientation, and test anxiety](proficiency-groups-differ-motivational-factors.md) — related
 - [Students' confidence and readiness correlate mostly with self-efficacy and collaboration rather than with formal instruction](student-confidence-readiness-self-efficacy-collaboration.md) — related
 - [Adult learners' motivational profiles differ significantly in self-efficacy, learning strategies and behavioral engagement: the good-quality motivation group scores higher on all three, the high-quantity group on strategies and engagement only](profiles-predict-self-efficacy-strategies-engagement.md) — related
-- [AI pedagogical orientation strongly predicts self-reported AI use across research, teaching, and other professional domains](ai-pedagogical-orientation-predicts-ai-use.md) — related
-- [In the k-modes post-hoc analyses, cluster membership significantly predicts physics identity but non-binary status does not significantly predict cluster membership](kmodes-posthoc-cluster-predicts-physics-identity.md) — related
+- AI pedagogical orientation strongly predicts self-reported AI use across research, teaching, and other professional domains — related
+- In the k-modes post-hoc analyses, cluster membership significantly predicts physics identity but non-binary status does not significantly predict cluster membership — related

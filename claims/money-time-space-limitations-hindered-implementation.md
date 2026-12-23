@@ -47,6 +47,6 @@ Thematic analysis of the 26-participant interview study found "Time constraints 
 ## Related Claims
 - [Human resources, variety of rotations, peer support and mentoring fostered implementation of addiction medicine training](facilitators-hr-rotations-peer-support-mentoring.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
-- [Time constraints, lack of financial resources and health system organisation were identified as major barriers to guideline implementation](claim-implementation-barriers-time-resources.md) — related
+- Time constraints, lack of financial resources and health system organisation were identified as major barriers to guideline implementation — related
 - [Contextual resource constraints in low- and middle-income settings may limit implementation of structured, feedback-intensive clinical teaching models](resource-constraints-limit-model-transferability.md) — a broader claim this one bears on
 - [Institutional support and opportunities to teach were identified as key facilitators, while time constraints were the primary barrier to sustained skill application](facilitators-and-barriers-to-sustained-teaching-skills.md) — related

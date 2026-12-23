@@ -48,5 +48,5 @@ Repeated online questionnaire assessments of educators in both trial arms before
 ## Related Claims
 - [Midwifery educators' mean knowledge scores in Kenya rose from 60.3% before to 88.3% after a four-day EmONC capacity strengthening workshop in one uncontrolled pre-post study](emonc-workshop-improved-educator-knowledge.md) — related
 - [Training and mentoring were valued as continuous professional development that boosted educators’ confidence, despite initial fears that mentorship was supervisory](educator-mentoring-cpd-confidence-emonc.md) — related
-- [Most Kenyan university midwifery educators had no recent hands-on basic EmONC training before the workshop](educators-lacked-recent-emonc-training.md) — related
+- Most Kenyan university midwifery educators had no recent hands-on basic EmONC training before the workshop — related
 - [Final-year midwifery students taught by trained and mentored educators scored significantly higher in EmONC knowledge than students taught by trained-only educators](mentored-educators-students-emonc-knowledge-higher.md) — related

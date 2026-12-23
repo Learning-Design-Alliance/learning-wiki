@@ -48,7 +48,7 @@ Expert-judgment validation using an adapted 12-question questionnaire covering d
 ## Related Claims
 - [Expert judges rated the branching virtual simulation's content as valid, with CVI, CVC and CVR above 0.80 and an average score of 4.3](content-validation-branching-simulation-cvi-cvc-cvr.md) — related
 - [Experts rated the OTIL Model as appropriate and satisfactory (overall mean 4.92)](otil-model-expert-evaluation-appropriate-satisfactory.md) — related
-- [Five content specialists rated the application's quality at the highest level overall (4.73, S.D. 0.47)](place-value-app-specialist-quality-highest-level.md) — related
+- Five content specialists rated the application's quality at the highest level overall (4.73, S.D. 0.47) — related
 - [Experts rate the model's individual elements as appropriate at the highest level overall (Mean = 4.65, S.D. = 0.27), with learning achievement output rated High](cilm-individual-elements-assessment.md) — related
 - [In expert validation with 11 experts, most items of a 20-item virtual simulation scenario for teaching Standard Precautions reached content validity indices above 0.80, while four item ratings were 0.73](virtual-simulation-scenario-standard-precautions-cvi-above-080.md) — related
 - [Expert focus group rated the model appropriate at the highest level](expert-evaluation-model-appropriateness.md) — related

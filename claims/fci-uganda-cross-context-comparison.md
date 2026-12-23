@@ -46,5 +46,5 @@ Comparative discussion section drawing on Mashood and Singh (2019) and Bao et al
 
 
 ## Related Claims
-- [Average Lawson scientific reasoning level of the local student population was significantly lower than reported for USA, China and India](lawson-reasoning-lower-than-cross-cultural-peers.md) — related
+- Average Lawson scientific reasoning level of the local student population was significantly lower than reported for USA, China and India — related
 - [Ugandan Senior Four students scored an average of 5.76 of 30 on the FCI, indicating the test was very challenging in this context](fci-uganda-mean-5-76-very-challenging.md) — related

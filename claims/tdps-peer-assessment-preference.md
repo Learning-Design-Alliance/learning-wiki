@@ -46,4 +46,4 @@ Section 2 of the week-16 online survey (68 respondents) covered the assessment m
 
 ## Related Claims
 - [Most students preferred combined peer and AI feedback over either source alone, and rated peer and ChatGPT feedback as similarly useful](students-prefer-combined-peer-and-ai-feedback.md) — related
-- [Undergraduate engineering students on a hybrid PBL+TBL module largely agreed it was a valuable component of their degree programme](tdps-valuable-component-degree-programme.md) — related
+- Undergraduate engineering students on a hybrid PBL+TBL module largely agreed it was a valuable component of their degree programme — related

@@ -45,4 +45,4 @@ The review's stated purpose, framing immersive VR as a tool for "psychological r
 
 
 ## Related Claims
-- [The review reports that immersive VR studies included trials of VR exergaming, reaction training, e-athlete attention training, and VR in cardiovascular rehabilitation affecting adherence, motivation and engagement](vr-athlete-study-types-included.md) — related
+- The review reports that immersive VR studies included trials of VR exergaming, reaction training, e-athlete attention training, and VR in cardiovascular rehabilitation affecting adherence, motivation and engagement — related

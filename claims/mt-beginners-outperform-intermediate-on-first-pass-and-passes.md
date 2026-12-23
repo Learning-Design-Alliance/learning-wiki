@@ -45,11 +45,11 @@ Between-group comparison of procedural outcomes across 295 procedures (beginners
 
 
 ## Related Claims
-- [Beginners had shorter door-to-groin-puncture times than both intermediate and expert operators, attributed to system-level rather than operator factors](mt-beginners-shorter-door-to-groin-time.md) — possibly the same claim (merge candidate)
+- Beginners had shorter door-to-groin-puncture times than both intermediate and expert operators, attributed to system-level rather than operator factors — possibly the same claim (merge candidate)
 - [Cumulative endotracheal intubation experience is associated with increased first attempt success among emergency medicine trainees after adjustment for device, indication, and airway difficulty](cumulative-eti-experience-increases-first-attempt-success.md) — reports the opposite
 - [Novices take significantly longer to complete simulated WFWB procedures than intermediate and expert providers](novices-longer-completion-times-wfwb-simulation.md) — related
 - [After ten training sessions, junior and intermediate groups still scored significantly lower than the senior group](persistent-performance-gap-after-repeated-training.md) — related
 - [Beginner scopists have significantly longer operative times than expert scopists in laparoscopic liver resection](beginner-scopists-longer-operative-time-llr.md) — related
 - [With conventional dual-lever controllers, beginner scopists show significantly longer operative times and more transfusions than experts](conventional-controller-expert-beginner-gap.md) — related
 - [Beginner interventional neuroradiologists performed anterior-circulation mechanical thrombectomy independently with outcomes comparable to intermediate and expert operators](mt-beginners-safe-independent-practice-anterior-circulation.md) — related
-- [Other procedural metrics (door-to-groin time, passes, first-pass success, mTICI, recanalization) showed no significant association with increasing operator experience](mt-other-procedural-metrics-no-experience-association.md) — reports the opposite
+- Other procedural metrics (door-to-groin time, passes, first-pass success, mTICI, recanalization) showed no significant association with increasing operator experience — reports the opposite

@@ -46,7 +46,7 @@ Male structural model path from physical activity engagement to life stress is "
 
 ## Related Claims
 - [Ego-involving motivational climate is positively associated with adolescent life stress](ego-climate-higher-life-stress-adolescents.md) — related
-- [Life stress shows a weak positive association with academic performance, which the authors urge be interpreted with caution](life-stress-positive-academic-performance-weak.md) — related
+- Life stress shows a weak positive association with academic performance, which the authors urge be interpreted with caution — related
 - [Motivational climate towards sport is positively associated with engagement in physical activity, more strongly for task climate](motivational-climate-physical-activity-engagement.md) — related
 - [Physical activity, demographic parameters and stress-related hormones explain around 61.9–77.9% of academic performance and executive functioning variation, especially in females](regression-model-explains-619-779-percent-variance.md) — related
 - [In the Language model, executive function deficits (β = −0.461) outweighed physical activity (β = 0.160) and female gender (β = 0.244)](language-model-ef-strongest-beta.md) — related

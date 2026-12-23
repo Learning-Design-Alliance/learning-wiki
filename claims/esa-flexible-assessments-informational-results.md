@@ -65,5 +65,5 @@ Statute analysis reports that assessment requirements are designed to inform par
 
 ## Related Claims
 - [Most ESA statutes require data collection and public reporting, and many states publish annual report data beyond statutory requirements](esa-data-reporting-beyond-statute.md) — related
-- [All ESA statutes list allowable uses of funds, but only 3 of 15 detail prohibited uses, and nearly all call for audits](esa-financial-accountability-allowable-uses-audits.md) — related
-- [ESA programs have grown rapidly, serving over 326,400 students across 13 states as of the 2023/24 school year](esa-rapid-growth-326400-students-13-states.md) — related
+- All ESA statutes list allowable uses of funds, but only 3 of 15 detail prohibited uses, and nearly all call for audits — related
+- ESA programs have grown rapidly, serving over 326,400 students across 13 states as of the 2023/24 school year — related

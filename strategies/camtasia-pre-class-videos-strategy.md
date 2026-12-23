@@ -44,7 +44,7 @@ The article recommends employing Camtasia Studio in flipped learning by producin
 ## Claims
 
 - [The reported effect of the Camtasia-supported flipped program on self-achievement was very large (η² = 0.9795, d = 13.62)](../claims/camtasia-flipped-eta-squared-effect-size.md) [+W]
-- [Camtasia-supported flipped learning produced higher post-test self-achievement than traditional instruction among female Educational Technology students](../claims/camtasia-flipped-learning-beats-traditional-self-achievement.md) [+W]
+- [Female Educational Technology students taught with Camtasia-supported flipped learning reported stronger self-learning habits and motivation at post-test than traditionally taught students](../claims/camtasia-flipped-learning-beats-traditional-self-achievement.md) [+W]
 - [Within the experimental group, self-achievement rose significantly from pre- to post-measurement under Camtasia-supported flipped learning](../claims/experimental-group-pre-post-self-achievement-gain.md) [+W]
 - [Self-rated self-achievement scores did not differ significantly between post-test and two-week follow-up in the experimental group](../claims/self-achievement-sustained-two-week-follow-up.md) [+W]
 

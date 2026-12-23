@@ -72,4 +72,4 @@ Survey results (Table 3) show no significant VRS–PHS differences on stress, us
 - [VR-based and physical OSCE stations testing identical emergency content show comparable item difficulty within the ideal reference range](vrs-item-difficulty-comparable.md) — related
 - [Moderate effect sizes favor the virtual examination group on most ABEM competency categories, including clinical competence](moderate-effect-sizes-favoring-virtual-exam-group.md) — related
 - [Presentation and assessment tools were perceived as the most necessary practical tools for future instruction](presentation-assessment-tools-most-necessary.md) — related
-- [Participants report positive perceptions of the AI-integrated VR FCT training experience](vr-fct-training-positive-social-validity.md) — related
+- Participants report positive perceptions of the AI-integrated VR FCT training experience — related

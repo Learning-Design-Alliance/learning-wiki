@@ -48,6 +48,6 @@ The authors' own validity argument for the module, describing expert content rev
 - [A case-based learning module on pediatric bacterial meningitis produced statistically significant pre/post knowledge gains in postgraduate learners](cbl-pediatric-meningitis-knowledge-gains.md) — related
 - [Content alignment between a test and its content domain represents key evidence for validating test score inferences](alignment-key-validation-evidence-score-inferences.md) — a broader claim this one bears on
 - [Across the five validity domains, tools scored highest on content and very poorly on consequences, with 15 of 24 tools scoring 0 in the consequences domain](validity-domains-content-highest-consequences-lowest.md) — related
-- [Validity-evidence patterns in orthopaedic surgery mirror those in general surgery and cardiothoracic reviews, with strong content evidence and weak response-process and consequences evidence](orthopaedic-patterns-mirror-general-cvt-surgery-reviews.md) — related
+- Validity-evidence patterns in orthopaedic surgery mirror those in general surgery and cardiothoracic reviews, with strong content evidence and weak response-process and consequences evidence — related
 - [Most identified assessment tools demonstrate construct or concurrent validity, but predictive validity is absent across tool categories](construct-validity-common-predictive-absent.md) — related
 - [Validity evidence for patient-outcome measures is rarely reported](validity-evidence-rarely-reported-patient-outcomes.md) — related

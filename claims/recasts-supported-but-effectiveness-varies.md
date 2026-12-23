@@ -74,7 +74,7 @@ Lyster and Saito (2010), a meta-analysis of 15 classroom studies, supports recas
 ## Related Claims
 
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) — the general claim this finding bears on, with the studies behind it
-- [No research yet addresses the three-way interaction of learner aptitudes, characteristics of the target forms, and practice modalities](no-research-aptitude-form-practice-interaction.md) — related
+- No research yet addresses the three-way interaction of learner aptitudes, characteristics of the target forms, and practice modalities — related
 - [College EFL instructors in a Mexican case study showed more positive attitudes towards implicit oral corrective feedback strategies (recast, body language) than explicit ones](efl-teachers-prefer-implicit-ocf-strategies.md) — related
 - [EFL instructors were unaware of most OCF strategy types and did not consider students' cognition when deciding on corrective feedback](teachers-unaware-ocf-strategies-cognition-absent.md) — related
 - [Explicit teaching is more effective for EFL copular be learning but its effect is not durable](explicit-teaching-effective-but-not-durable.md) — related

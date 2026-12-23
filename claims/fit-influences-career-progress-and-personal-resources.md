@@ -49,6 +49,6 @@ The review's synthesis reports that "fit has an influence on career progress and
 - [Personality Traits](../learner-variables/personality-traits.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Several personal background characteristics influence fit during the transition from higher education to the labour market](background-characteristics-influence-fit.md) — related
-- [The transition from higher education to the labour market is characterised by extensive changes that act as triggers for learning](transition-changes-trigger-learning.md) — related
+- Several personal background characteristics influence fit during the transition from higher education to the labour market — related
+- The transition from higher education to the labour market is characterised by extensive changes that act as triggers for learning — related
 - [In the higher-education-to-labour-market transition, most emphasis is placed on theoretical knowledge, communication, problem-solving, and learning skills](transition-emphasises-knowledge-communication-problem-solving-learning-skills.md) — related

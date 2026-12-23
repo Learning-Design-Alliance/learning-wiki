@@ -45,4 +45,4 @@ IPA interview study in Hong Kong's trilingual (Cantonese, Mandarin, English) cli
 
 
 ## Related Claims
-- [Interdisciplinary communication between medical departments is perceived as essential, particularly in the ICU where multiple specialties cooperate](interdisciplinary-communication-icu-priority.md) — related
+- Interdisciplinary communication between medical departments is perceived as essential, particularly in the ICU where multiple specialties cooperate — related

@@ -59,17 +59,17 @@ A Digital Promise and Grunwald Associates (2015) survey of teachers, presented a
 - Most parents of first and second graders report general satisfaction with their school's family engagement, but teachers want more time and professional development — related
 - [Most teachers and principals reported satisfaction with professional opportunities, school environment, and the TIF program](tif-most-educators-satisfied.md) — related
 - [Potential early adopters of micro-credentials are driven by intrinsic motivations and heavy informal professional learning, while late adopters are more experienced and driven by extrinsic motivations](early-vs-late-adopter-motivation-profiles.md) — related
-- [Most respondents found grant training useful, applied the information in their school, and shared it with others](grant-training-useful-applied-shared.md) — related
+- Most respondents found grant training useful, applied the information in their school, and shared it with others — related
 - [Professional learning for late-career teachers is operationalised in varied ways, from formal structured programmes to informal workplace-embedded practices](late-career-professional-learning-operationalisation-varied.md) — related
 - [Teachers report that relationships with students are a primary source of enjoyment, motivation, and job satisfaction](student-relationships-primary-source-teacher-enjoyment.md) — related
 - [Teachers perceived the potential of Web 2.0 tools but did not currently consider including them in their courses, citing lack of training](teachers-not-yet-include-web20-tools-lack-training.md) — related
 - [Teachers comply well with MBSR training and report high satisfaction, though they view it as unsuitable as a universal requirement](mbsr-teacher-compliance-satisfaction.md) — related
-- [Nearly 90% of participants reported sharing their program knowledge with others through formal training, workshops, or informal mentoring and case discussions](therapy-intensive-knowledge-dissemination.md) — related
+- Nearly 90% of participants reported sharing their program knowledge with others through formal training, workshops, or informal mentoring and case discussions — related
 - [Without formal training, peer teachers develop their teaching role through informal strategies, which give unequal opportunities across students](informal-strategies-support-teaching-role.md) — related
 - [Most students were satisfied with the gas exchange program and a higher percentage rated it extremely useful compared with didactic lectures](student-ratings-gas-exchange-program-useful.md) — related
 - [Informal dementia learning experiences, but not formal dementia training, are associated with higher ADKS scores](informal-dementia-learning-higher-adks-formal-training-null.md) — related
 - [72% of biology graduate students perceive a lack of support for developing instructional skills in their programs](grad-students-perceive-lack-instructional-support.md) — related
 - [Participating teachers report applying new particle physics content knowledge and trying new teaching practices in their classrooms](teacher-reported-classroom-application-of-pd-content.md) — related
-- [Post-undergrad respondents are generally satisfied with their graduate education, with satisfaction differing by current position](particle-physics-grad-satisfaction-position-differences.md) — related
+- Post-undergrad respondents are generally satisfied with their graduate education, with satisfaction differing by current position — related
 - [Intentional teacher groupings with responsive regrouping during in-person PD supported the formation of informal mentorships](intentional-grouping-supports-informal-mentorship.md) — related
 - [Schools with structured and ongoing professional development programs show a 30% higher adoption rate of digital tools than schools without such programs](structured-pd-30-percent-higher-adoption.md) — related

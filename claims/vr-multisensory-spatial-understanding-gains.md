@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Shaxlo Xudaykulova 2026: the intervention came bundled with another change · Shaxlo Xudaykulova 2026 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` The VR group's Spatial Accuracy Score improved by 29.4% versus 9.8% under conventional instruction, with an effect size of Cohen d = 0.91. [→ Shaxlo Xudaykulova 2026](#shaxlo-xudaykulova-2026)

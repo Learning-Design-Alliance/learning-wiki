@@ -49,4 +49,4 @@ Multilevel logistic regression (schools as clusters) in a longitudinal cohort of
 - [High weekday screen time (≥5 h) at age 13 is associated with reduced odds of receiving A–D grades at age 16 compared to low screen time (≤2 h)](high-weekday-screen-time-reduced-odds-grades.md) — related
 - [Among adolescents with low grades (E or F) at age 13, higher fitness or lower screen time at age 13 increases the predicted probability of improving to A–D grades by age 16](higher-fitness-lower-screen-time-grade-improvement-probability.md) — related
 - [The weekday screen time association with grades at age 16 is significant only among girls in the gender-stratified analysis](weekday-screen-time-significant-only-girls.md) — related
-- [Boys show greater fitness and physical activity than girls, but academic achievement does not differ by sex in this sample](sex-differences-fitness-activity-not-achievement.md) — related
+- Boys show greater fitness and physical activity than girls, but academic achievement does not differ by sex in this sample — related

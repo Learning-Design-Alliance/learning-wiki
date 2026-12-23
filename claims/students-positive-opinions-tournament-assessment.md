@@ -49,4 +49,4 @@ Qualitative collection of anonymous student comments reported in the Discussion.
 ## Related Claims
 - [Students perceive peer interaction—companionship, support as a social buffer, and cooperation toward shared goals—as a key element of fun in learning](peer-interaction-fun-element.md) — a broader claim this one bears on
 - [Students experienced PAL as a comfortable, safe learning environment that lowered stress and made it easier to ask questions and make mistakes](pal-safe-comfortable-learning-environment.md) — related
-- [Students and teachers expressed predominantly positive opinions about the guides and activities, with time pressure the main teacher criticism](positive-student-teacher-opinions-design.md) — related
+- Students and teachers expressed predominantly positive opinions about the guides and activities, with time pressure the main teacher criticism — related

@@ -77,17 +77,17 @@ Braun and Clarke thematic analysis of two post-course focus groups (five and six
 - [Small-group VPS training significantly improved perceived curricular integration on all 7 paired items](vps-training-improves-perceived-curricular-integration.md) — related
 - [Participants reported improved communication skills after ACP-SCT, including patient listening, inferring message meanings, and responding to emotions](acp-sct-self-reported-communication-gains.md) — related
 - [Scores of perceived benefits for communication skills were relatively lower than scores of perceived usefulness for future practice.](communication-skills-utility-lower-than-practice.md) — related
-- [All participants agreed the VR simulation would benefit their future clinical practice, and several valued the safe learning environment for attempting risky communication.](vr-safe-environment-perceived-benefits.md) — related
+- All participants agreed the VR simulation would benefit their future clinical practice, and several valued the safe learning environment for attempting risky communication. — related
 - [Learners reported valuing teamwork, confidence, and a safe learning space, while requesting improved debriefing content and more procedural skills training](simulation-survey-themes-nepal.md) — related
 - [Qualitative responses reveal students' difficulty feeling compassion despite showing empathic behaviour after communication skills training](difficulty-feeling-compassion-despite-empathic-behaviour.md) — related
 - [Trainees valued VP cases for safe practice without consequences, cognitive interactivity, repetitive practice, and learning customized to their actions](vp-case-valued-safe-practice-interactivity-customization.md) — a narrower finding that bears on this claim
 - [All interns evaluated the patient experience simulation positively, citing realism and role modeling as strengths, and unanimously supported repeating it](interns-valued-simulation-realism-role-modeling.md) — related
 - [Virtual Patient participants more frequently acknowledged the clinical relevance of the trauma case than lecture participants in open-ended appraisals](vp-group-more-clinical-relevance-acknowledged.md) — related
-- [Students' written comments about the SP activity clustered around realism, self-reflection, learning opportunities and practice](sp-workshop-student-comment-categories.md) — related
+- Students' written comments about the SP activity clustered around realism, self-reflection, learning opportunities and practice — related
 - [Free-text comments showed pre-programme lack of exposure to genital examinations (especially male) and post-programme positive experience, with comments about tutor quality and the experience](free-text-themes-exposure-and-tutor-quality.md) — related
 - [Facilitated post-scenario debrief was the key agent supporting both clinical and non-clinical skill learning in the simulation programme](debrief-key-behaviour-change-agent.md) — related
 - [Qualitative analysis of open-ended responses identified four themes in nursing students' perceptions of the IPSE experience: communication, role awareness, a better way of learning, and future IPSE](ipse-open-ended-four-themes.md) — related
-- [Free-text comments in the Japanese SPRAT cluster into seven themes of strengths and weaknesses](japanese-sprat-free-text-seven-themes.md) — related
+- Free-text comments in the Japanese SPRAT cluster into seven themes of strengths and weaknesses — related
 - [Thematic analysis of open-ended responses identifies communication, leadership and teamwork as the most valued learning outcomes, especially in IP courses](simulation-debrief-themes-communication-leadership-teamwork.md) — related
 - [An effective simulated team training session ends with a second scenario for active experimentation after debriefing](second-scenario-active-experimentation-sim-team-training.md) — related
 - [Students' perceptions of the simulated learning environment cluster into three positive themes (preparation for professional practice, exposure to different body types, positive challenge) and two negative themes (lack of feedback, stressful situation)](sp-perceptions-five-themes.md) — related
@@ -100,7 +100,7 @@ Braun and Clarke thematic analysis of two post-course focus groups (five and six
 - [Qualitative interviews identified a judgment-free practice environment and specific actionable feedback as key mechanisms of SOPHIE's training value](sophie-qualitative-judgment-free-actionable-feedback.md) — related
 - [VR-based experiments in space-analog isolation provided a meaningful psychological break from repetitive routines](vr-breaks-isolation-routine-space-analogs.md) — related
 - [Qualitative feedback attributed the game's perceived effectiveness to narrative autonomy and active language production over passive reception](rpg-narrative-autonomy-active-production-themes.md) — related
-- [Nurses valued the simulation most for its relevance to practice, instructional strategies, and fostering problem solving](web-simulation-valued-themes.md) — related
+- Nurses valued the simulation most for its relevance to practice, instructional strategies, and fostering problem solving — related
 - [Virtual patient simulations enhance nursing students' critical thinking and clinical reasoning by enabling independent high-stakes clinical judgments in safe scenarios](virtual-simulations-enhance-clinical-reasoning.md) — related
 - [Attendance in clinical simulations is associated with improved self-confidence in communicating with patients and team members](simulation-confidence-communication.md) — related
 - [Meta-thematic analysis identified general features of immersive VR environments: perception of reality, safe learning environment, removal of time-space limitation, interactivity, and learning by doing](immersive-vr-meta-thematic-general-features.md) — related
@@ -132,5 +132,5 @@ Braun and Clarke thematic analysis of two post-course focus groups (five and six
 - [Students qualitatively preferred the VR experience over the traditional lecture as more engaging, tangible, and confidence-building](students-preferred-vr-immersive-career-exploration.md) — related
 - [Students experienced the escape room as knowledge reinforcement, emotional engagement, and realistic clinical role experience, while reporting dose-calculation difficulty and technical problems](toddmed-qualitative-four-themes.md) — related
 - [VR-group students qualitatively perceived greater understanding, motivation, immersion, and reduced anticipatory anxiety for LP OSCE preparation](vr-positive-perceived-educational-value-qualitative.md) — related
-- [Qualitative focus-group themes on immersion, interaction, and conceptual clarity converged with the quantitative gains](vr-qualitative-themes-triangulation-convergence.md) — related
-- [VR-group participants reported enhanced realism, professional confidence, reflective thinking, and decision-making in qualitative findings](vr-training-qualitative-realism-confidence.md) — related
+- Qualitative focus-group themes on immersion, interaction, and conceptual clarity converged with the quantitative gains — related
+- VR-group participants reported enhanced realism, professional confidence, reflective thinking, and decision-making in qualitative findings — related

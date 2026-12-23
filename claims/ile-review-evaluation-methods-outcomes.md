@@ -45,7 +45,7 @@ Review results section (RQ6) summarizing evaluation methods, shown in Figure 12.
 
 
 ## Related Claims
-- [Mean Likert ratings across engagement, collaboration, conceptual understanding, and satisfaction criteria were approximately 4.00 on the 5-point scale](mhw-tbl-mean-likert-4.md) — a narrower finding that bears on this claim
+- Mean Likert ratings across engagement, collaboration, conceptual understanding, and satisfaction criteria were approximately 4.00 on the 5-point scale — a narrower finding that bears on this claim
 - [Students reported positive usability and acceptance of MentorChat](mentorchat-positive-usability-acceptance.md) — a narrower finding that bears on this claim
 - [Experimental-group students report high satisfaction with VSO but note limited emotional interaction and virtual-to-real transfer issues](vso-student-survey-feedback.md) — a narrower finding that bears on this claim
 - [First-year students evaluated the DETerminator learning experience positively, with interest in learning mathematics averaging 3.64 and enjoyment of mathematics 3.26 on a 5-point scale](determinant-gbl-student-attitudes-questionnaire.md) — a narrower finding that bears on this claim

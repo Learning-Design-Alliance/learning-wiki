@@ -49,4 +49,4 @@ Descriptive analysis of assessment practices among responding programs found ski
 - [Informal goals of care conversation teaching occurs in 86% of programs, involving discussion, direct observation and role modeling in the clinical setting](gcc-informal-clinical-teaching-86-percent.md) — related
 - [Workplace-based assessments such as 360-degree evaluations and mini-CEX are less frequently used than written examinations for assessing psychosomatic competency in Chinese GP residency programs.](workplace-based-assessment-less-frequent-than-written.md) — related
 - [Most program directors are interested in incorporating further goals of care conversation teaching and assessment into their programs](program-director-interest-gcc-teaching-resources.md) — related
-- [Program directors believe most clinical faculty are at least somewhat prepared to teach goals of care conversations](program-directors-faculty-preparedness-perceptions-gcc.md) — related
+- Program directors believe most clinical faculty are at least somewhat prepared to teach goals of care conversations — related

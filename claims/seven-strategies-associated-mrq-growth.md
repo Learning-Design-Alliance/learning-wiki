@@ -46,7 +46,7 @@ Class Strategies Checklist responses of the five class groups showing positive c
 
 ## Related Claims
 - [Adolescent reading motivation declines over one academic year on nine MRQ dimensions, regardless of instructional beliefs and practices of their ELA teachers.](adolescent-reading-motivation-declines-over-year.md) — related
-- [Eleven of 17 ELA class groups showed positive change in one or more MRQ dimensions, with five showing growth in four dimensions.](eleven-class-groups-positive-mrq-change.md) — related
+- Eleven of 17 ELA class groups showed positive change in one or more MRQ dimensions, with five showing growth in four dimensions. — related
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — a broader claim this one bears on
 - [The most preferred out-of-school reading activities were social in nature — text messages (N = 281), mysteries (N = 280), and adventure (N = 278).](social-reading-out-of-school-preferred.md) — related
 - [Encouraging teachers to discuss feedback with their class increases the effect of student feedback interventions](discuss-feedback-with-class-increases-effect.md) — related

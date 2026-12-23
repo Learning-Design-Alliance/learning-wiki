@@ -44,5 +44,5 @@ Faculty-level paired comparisons of BGCQ intrapersonal scores (Figures 1). The a
 
 ## Related Claims
 - [Linear mixed models show a significant positive time effect on both dimensions, with women, older students, and Medicine students scoring higher](mixed-model-time-and-covariate-effects.md) — a broader claim this one bears on
-- [Post-test competence differences between faculties were significant only for some competences and small in size, while every faculty improved](ufv-mentoring-faculty-differences-small.md) — related
+- Post-test competence differences between faculties were significant only for some competences and small in size, while every faculty improved — related
 - [First-year students' self-reported intrapersonal competences rose significantly from pre-test to post-test over a year of curricular individual mentoring](ufv-mentoring-improved-intrapersonal-competences-prepost.md) — a broader claim this one bears on

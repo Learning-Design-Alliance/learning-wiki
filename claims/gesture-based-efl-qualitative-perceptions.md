@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Wei Chang and Amhara Aberash 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Thematic analysis of experimental-group open-ended survey responses yielded five themes: perceived effectiveness, increased motivation, engagement and interaction, challenges, and growing confidence. [→ Wei Chang and Amhara Aberash 2026](#wei-chang-and-amhara-aberash-2026)

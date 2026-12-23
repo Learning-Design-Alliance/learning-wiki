@@ -47,4 +47,4 @@ This is the authors' contextual assertion about Chinese postgraduate training pr
 
 ## Related Claims
 - [Non-technical competencies such as communication, teamwork, and decision-making are frequently neglected in RT competency assessment](non-technical-competencies-neglected-rt-assessment.md) — possibly the same claim (merge candidate)
-- [The authors position the model as extending international frameworks (COCATS, CanMEDS, ESC) by adding teamwork, information management, scientific research abilities, and core values dimensions suited to China.](model-extends-cocats-canmeds-with-china-specific-dimensions.md) — related
+- The authors position the model as extending international frameworks (COCATS, CanMEDS, ESC) by adding teamwork, information management, scientific research abilities, and core values dimensions suited to China. — related

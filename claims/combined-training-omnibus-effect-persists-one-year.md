@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Raúl Gutiérrez Fresneda 2026: groups were assigned but students were analysed as independent · Raúl Gutiérrez Fresneda 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` The MANCOVA on posttest-pretest differences, covarying pretest scores, showed a significant omnibus difference favoring the experimental group. [→ Raúl Gutiérrez Fresneda 2026](#raul-gutierrez-fresneda-2026)

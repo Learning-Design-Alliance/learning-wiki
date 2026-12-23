@@ -45,7 +45,7 @@ Survey data on tutor training from 22 of 33 contacts. The article reports "a sig
 
 
 ## Related Claims
-- [Administrative frameworks of German Skills-Lab PAL programs vary in management, funding, tutor tenure and pay (average 9.2 € per hour)](pal-administrative-framework-variation.md) — related
+- Administrative frameworks of German Skills-Lab PAL programs vary in management, funding, tutor tenure and pay (average 9.2 € per hour) — related
 - [Examiner training was the most frequently used quality-assurance measure, but practices varied widely across programmes](dach-examiner-training-quality-assurance.md) — related
 - [RaT curricular timing and duration vary widely, with single early-intern-year interventions of 4–8 hours most common and longitudinal curricula spanning full training](rat-curriculum-timing-duration-variation.md) — related
 - [Where ID training exists in European psychiatry programs, its format and duration vary widely, from hours of lectures to a 3-year subspecialty](id-training-format-duration-variation-europe.md) — related

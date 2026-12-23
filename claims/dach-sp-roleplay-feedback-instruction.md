@@ -45,7 +45,7 @@ Descriptive survey result on teaching methods (multiple entries possible). Simul
 
 
 ## Related Claims
-- [By 2013, all surveyed medical degree programmes in German-speaking Europe taught communicative competencies](dach-all-programmes-teach-communication.md) — related
+- By 2013, all surveyed medical degree programmes in German-speaking Europe taught communicative competencies — related
 - [Communicative competencies were assessed in 88% of programmes, most frequently by OSCE, predominantly summatively](dach-osce-dominant-assessment.md) — related
 - [Fewer than 40% of Chinese GP residency programs employ interactive learning methods such as role-playing, multidisciplinary team participation, or situational teaching for PMSC training.](interactive-pmsc-methods-fewer-than-40-percent.md) — related
 - [Multi-modal training combining role-plays with immediate feedback, field practice and participatory teaching contributed to early competence development](multimodal-training-role-plays-feedback-field-practice.md) — related

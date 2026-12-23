@@ -46,4 +46,4 @@ Theoretical argument in the article's framing section, illustrated through the v
 
 ## Related Claims
 - [Situational motivation is highly context-dependent and fluctuates within and between learners, but most studies rely on self-reports](situational-motivation-context-dependent-fluctuating-self-report-dominated.md) — related
-- [Mainstream motivation theories have extended toward identity and culture but keep explanatory constructs within individuals](mainstream-motivation-theories-individual-constructs.md) — a broader claim this one bears on
+- Mainstream motivation theories have extended toward identity and culture but keep explanatory constructs within individuals — a broader claim this one bears on

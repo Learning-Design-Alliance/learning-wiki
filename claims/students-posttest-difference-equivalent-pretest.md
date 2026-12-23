@@ -48,9 +48,9 @@ Reported in the abstract's results for the stratified RCT; the student stratum s
 - [An e-learning course on breast imaging improves senology knowledge of radiographers and radiology students in a stratified RCT](elearning-breast-imaging-knowledge-gain.md) — a broader claim this one bears on
 - [At 12-month follow-up, professional rescuers' knowledge scores rose from 69% at initial pretest to 77% at follow-up pretest (p = 0.023), while volunteers' scores remained unchanged at 69% (p = 0.106), in one uncontrolled pre-post study.](one-year-retention-professionals-partial-volunteers-none.md) — related
 - [Cooperative learning showed a significant cross-level interaction with pretest computation competence at posttest, with higher-pretest students benefiting more from CL than control peers](cl-pretest-cross-level-interaction-posttest.md) — related
-- [The embedded design and applied experience groups did not differ significantly on the pretest of pedagogical content knowledge](no-pretest-difference-between-conditions.md) — related
+- The embedded design and applied experience groups did not differ significantly on the pretest of pedagogical content knowledge — related
 - [Experimental and control groups were statistically equivalent in ICT knowledge before the intervention](groups-equivalent-pretest-tpack.md) — related
 - [Professional rescuers outperformed volunteers on the field-management lesson (52.2% vs 76.5% passing first attempt, p = 0.003), while about half of both groups failed the post-traumatic hypothermia lesson.](field-management-lesson-professionals-outperform-volunteers.md) — related
 - [Before the course, professional and volunteer mountain rescuers did not differ significantly in baseline hypothermia knowledge (pretest p = 0.062).](no-baseline-knowledge-difference-professional-volunteer-rescuers.md) — related
 - [High and low CT groups showed comparable prior coding knowledge before the AICA intervention](comparable-prior-knowledge-high-low-ct.md) — related
-- [Post-test repetition rates did not differ significantly between professionals (19.6%) and volunteers (12.5%; p = 0.218).](posttest-repetition-rates-do-not-differ-by-group.md) — related
+- Post-test repetition rates did not differ significantly between professionals (19.6%) and volunteers (12.5%; p = 0.218). — related

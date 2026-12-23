@@ -51,8 +51,8 @@ Covariance analysis of the initial test's application section (Table 5: group p 
 - [The music and non-music groups did not differ significantly on the mathematics achievement pretest](music-math-pretest-equivalence-achievement.md) — related
 - [Experimental and control groups did not differ significantly in listening comprehension achievement before the intervention](iwb-study-pretest-equivalence.md) — related
 - [Before the intervention, experimental and control groups showed no significant difference in self-esteem pre-test scores, though descriptively favoring the control group](pre-test-self-esteem-no-significant-difference.md) — related
-- [Before treatment, the experimental and control groups showed no significant difference in overall language proficiency](portfolio-idiom-study-pretest-proficiency-homogeneity.md) — related
-- [Before implementation, treatment students performed significantly below control students on the standardized reading test](core5-treatment-pretest-disadvantage.md) — reports the opposite
+- Before treatment, the experimental and control groups showed no significant difference in overall language proficiency — related
+- Before implementation, treatment students performed significantly below control students on the standardized reading test — reports the opposite
 - [Before the intervention, the experimental and control groups did not differ significantly in self-efficacy toward science education](pretest-equivalence-self-efficacy-groups.md) — related
 - [Project-method learners significantly outperformed control learners on the final test's application-level questions](project-method-application-level-final-test.md) — related
-- [Before the intervention, the experimental and control groups were not equivalent in science achievement, differing significantly on the whole test and on the application level.](montessori-study-pretest-nonequivalence.md) — reports the opposite
+- Before the intervention, the experimental and control groups were not equivalent in science achievement, differing significantly on the whole test and on the application level. — reports the opposite

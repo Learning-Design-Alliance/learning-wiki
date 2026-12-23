@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Haytboyeva M 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Haytboyeva M 2026 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` The experimental group retained 86% of post-test gains at the delayed measurement point (high-level: 30.1% vs. 34.9% at post-test, a 4.8 percentage-point decrease). [→ Haytboyeva M 2026](#haytboyeva-m-2026)

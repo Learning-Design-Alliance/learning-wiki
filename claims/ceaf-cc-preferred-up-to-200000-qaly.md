@@ -45,6 +45,6 @@ Cost-effectiveness acceptability frontier for scenario A (Figure 3) from the e-L
 
 
 ## Related Claims
-- [In a crude sensitivity comparison, orlistat dominated e-learning devices and cost almost £6,000 per additional QALY against conventional care](orlistat-dominated-e-ld-sensitivity.md) — related
+- In a crude sensitivity comparison, orlistat dominated e-learning devices and cost almost £6,000 per additional QALY against conventional care — related
 - [The e-LEEM base case suggests e-learning devices cost approximately £102,000 per additional QALY compared with conventional care in obese adults](e-ld-icer-102000-per-qaly.md) — related
 - [E-learning devices for weight loss appear cost-effective only when their fixed cost is removed or substantially lowered](e-ld-cost-effective-only-lower-fixed-cost.md) — related

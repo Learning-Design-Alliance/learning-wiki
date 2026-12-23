@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ting Guo and Velu Perumal 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` The VR experimental group scored 87.4 of 100 on a 25-question cultural awareness questionnaire, versus 47.6 for the oral-instruction control group (p < 0.001). [→ Ting Guo and Velu Perumal 2026](#ting-guo-and-velu-perumal-2026)

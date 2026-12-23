@@ -64,6 +64,6 @@ Between-group comparison of OSCE scores at initial test and one-month reassessme
 
 
 ## Related Claims
-- [The two training groups did not differ significantly in pre-test MCQ scores](no-pre-test-mcq-group-difference.md) — related
+- The two training groups did not differ significantly in pre-test MCQ scores — related
 - [The role-play group scored higher than the mannequin group on the post-test MCQ](role-play-higher-post-test-mcq.md) — related
 - [Skills and knowledge acquired through either simulation fidelity were retained at 3 months with no significant between-group difference](three-month-retention-similar-both-groups.md) — related

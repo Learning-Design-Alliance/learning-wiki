@@ -46,7 +46,7 @@ Mannequin-based study of 130 medical students with no prior intubation training,
 
 ## Related Claims
 - [Regression analysis shows DL's success rate increases more steeply with attempts (slope 0.215) than VL's (slope 0.131), while VL starts higher (intercept 0.531)](dl-steeper-success-slope-regression.md) — related
-- [Success rate and intubation time are strongly negatively correlated for both methods (DL r = -0.86, VL r = -0.83)](negative-correlation-success-time-dl-vl.md) — related
+- Success rate and intubation time are strongly negatively correlated for both methods (DL r = -0.86, VL r = -0.83) — related
 - [Intubation success rates increase and intubation times decrease across successive attempts for both DL and VL methods](success-rises-times-fall-across-attempts.md) — related
 - [Video laryngoscopy produces shorter intubation times than direct laryngoscopy on the second and third attempts, but not on the first](vl-shorter-times-second-third-attempt.md) — related
 - [Video-laryngoscopy assisted coaching improves first-attempt neonatal intubation success among trainees, though one curriculum study found worse outcomes for early learners taught with VL](vl-assisted-coaching-improves-neonatal-intubation-success.md) — related

@@ -47,7 +47,7 @@ Repeated-measures comparison (Student's t-test for related samples) of Sport Mot
 
 ## Related Claims
 - Motivation does not differ by playing position, though IM to stimulating experiences drops precompetitively in all positions — related
-- [Intrinsic motivation to achievement correlates positively with weight and height, and demotivation correlates positively with fat mass](body-composition-motivation-correlations.md) — related
+- Intrinsic motivation to achievement correlates positively with weight and height, and demotivation correlates positively with fat mass — related
 - [Motivation does not differ by sports success, but both successful and non-successful players show lower precompetitive motivation](sports-success-no-motivation-difference.md) — related
 - [Sport motivation dimensions correlate negatively with academic performance, most strongly external regulation in training and demotivation in competition](negative-motivation-academic-performance-correlations.md) — related
-- [Stepwise regressions: demotivation is explained by fat mass, academic performance and category, and external regulation by academic performance](regression-predictors-demotivation-external-regulation.md) — related
+- Stepwise regressions: demotivation is explained by fat mass, academic performance and category, and external regulation by academic performance — related

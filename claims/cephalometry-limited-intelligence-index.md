@@ -46,4 +46,4 @@ Theoretical argument reviewing the cephalometric tradition (with cited figures s
 
 
 ## Related Claims
-- [Exact parallelism between physical and mental development cannot be demonstrated; correlations vary enormously from individual to individual](no-exact-physical-mental-parallelism.md) — related
+- Exact parallelism between physical and mental development cannot be demonstrated; correlations vary enormously from individual to individual — related

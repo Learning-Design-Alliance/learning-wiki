@@ -46,7 +46,7 @@ Comparison of platoon-length outcomes across the two settings: the circuit LMM s
 
 ## Related Claims
 - [On a real closed circuit, the DI course reduced fuel consumption and speed variability and increased following distance, per linear mixed-effects models](closed-circuit-lmm-fuel-speed-dispersion-distance.md) — related
-- [In one single-group pretest, drivers in both field and simulator conditions drove according to the Driving to Keep Distance (DD) strategy](dd-default-car-following-strategy-pretest.md) — related
+- In one single-group pretest, drivers in both field and simulator conditions drove according to the Driving to Keep Distance (DD) strategy — related
 - [After the DI course, WDC simulator drivers showed lower speed variability, lower distance variability, lower platoon-length fluctuation, and lower fuel consumption, with no change in mean speed](wdc-simulator-posttest-lower-speed-variability-fuel.md) — related
 - [After the DI course, real-circuit safety metrics improved: time gap increased, minimum TTC rose from 3.0 to 3.5 seconds, and PFS approached zero](di-course-improved-safety-metrics-circuit.md) — related
 - [Confirmation framing can support productive disciplinary engagement, including troubleshooting, when students encounter discrepant data](confirmation-framing-supports-productive-engagement.md) — related

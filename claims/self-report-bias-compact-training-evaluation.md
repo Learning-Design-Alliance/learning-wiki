@@ -47,6 +47,6 @@ Authors' stated limitations of the feasibility evaluation: outcomes were self-re
 ## Related Claims
 - [Compact training significantly improved midwives' confidence in raising weight and giving nutrition and activity advice, except confidence in measuring weight and height](compact-training-improves-midwife-confidence.md) — related
 - [A compact half-day training package produced statistically significant improvements in midwives' self-reported knowledge of pregnancy nutrition, physical activity and weight management](compact-training-improves-midwife-knowledge.md) — related
-- [Findings are limited by perception-based self-report measures and a single online context, requiring further research on generalizability](als-employability-study-limitations-perception-single-context.md) — related
+- Findings are limited by perception-based self-report measures and a single online context, requiring further research on generalizability — related
 - [End-of-program self-report surveys systematically flatter leadership programs via honeymoon and horizon effects](end-of-program-self-report-inflates-growth.md) — a broader claim this one bears on
 - [Clinicians reported their largest perceived practice changes in providing hope, setting aside time for questions and acknowledging feelings](perceived-practice-change-hope-and-feelings.md) — related

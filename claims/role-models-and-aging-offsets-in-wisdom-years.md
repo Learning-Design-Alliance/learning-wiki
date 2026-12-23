@@ -46,4 +46,4 @@ The article's abstract states that its conclusions include "(d) offset aging cha
 
 ## Related Claims
 - [Highly productive people in their wisdom years describe shunning retirement and remaining productive, according to qualitative interviews](wisdom-years-stories-shun-retirement-remain-productive.md) — related
-- [The wisdom-years participants span diverse domains including educational psychology, television news, collegiate coaching, philanthropy, playwriting, and adventure hiking](wisdom-years-participants-diverse-domains.md) — related
+- The wisdom-years participants span diverse domains including educational psychology, television news, collegiate coaching, philanthropy, playwriting, and adventure hiking — related

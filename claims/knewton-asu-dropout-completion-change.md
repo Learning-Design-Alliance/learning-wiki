@@ -45,6 +45,6 @@ Secondhand institutional report cited by the article (via Forbes [19]) describin
 
 
 ## Related Claims
-- [The rise in diploma earning came from declining dropout rates, which fell from 35 to 11 percent, not from declines in other outcomes](dropout-decline-drove-diploma-gains.md) — related
+- The rise in diploma earning came from declining dropout rates, which fell from 35 to 11 percent, not from declines in other outcomes — related
 - [High school stability improvements in CPS were largely driven by declining dropout rates, which fell from 7.1 percent to 3.2 percent during the school year between 1995 and 2006](hs-stability-driven-by-dropout-decline.md) — related
 - [Elementary student mobility in CPS decreased between 1995 and 2007, with school-year stability rising from 87.9 to 91.2 percent and school-year in-mobility falling from 11.4 to 7.1 percent](cps-elementary-mobility-decreased-1995-2007.md) — related

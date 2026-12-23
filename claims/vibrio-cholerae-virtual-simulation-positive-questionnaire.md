@@ -45,6 +45,6 @@ End-of-term questionnaire administered to the 100 experimental-group students wi
 
 ## Related Claims
 - [Most experimental-group students judged the combined virtual-and-real teaching method effective for understanding microbiological testing and clinical thinking](combined-method-perceived-effective-clinical-thinking.md) — related
-- [Most experimental-group students liked the blended design and found it fun, but minorities reported virtual simulation training and the PAL app were not helpful](positive-student-attitudes-smart-classroom-design.md) — related
+- Most experimental-group students liked the blended design and found it fun, but minorities reported virtual simulation training and the PAL app were not helpful — related
 - [Most students express positive attitudes and willingness toward virtual simulation training, but a substantial minority doubt it can match real clinical practice](student-attitudes-virtual-simulation-survey.md) — related
 - [All experimental-group students reported the virtual simulation platform was very helpful for learning, and more than 90% liked the teaching method](virtual-simulation-pulpotomy-positive-student-feedback.md) — related

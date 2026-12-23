@@ -45,7 +45,7 @@ Reported result (b) of the interview study of 260 televised-hearing viewers; the
 
 
 ## Related Claims
-- [The election of Kefauver's chief counsel as City Council president is interpreted as alternative leadership converting social impotence into membership benefit](kefauver-alternative-leadership-election.md) — related
-- [Item-level declines in trust under lockdown stringency are driven by local government and parliament, with no significant relationship for trust in political parties](trust-item-level-local-government-parliament.md) — related
+- The election of Kefauver's chief counsel as City Council president is interpreted as alternative leadership converting social impotence into membership benefit — related
+- Item-level declines in trust under lockdown stringency are driven by local government and parliament, with no significant relationship for trust in political parties — related
 - [Commensality–performance associations are stronger for party/league members, former class leaders, and students with party-member parents, and weaker for ethnic minority students](commensality-heterogeneity-political-leadership-ethnicity.md) — related
-- [Among televised-hearing viewers, concern about municipal corruption was universal but actual problem-solving behavior was rare (13 percent)](kefauver-viewers-concern-common-action-rare.md) — related
+- Among televised-hearing viewers, concern about municipal corruption was universal but actual problem-solving behavior was rare (13 percent) — related

@@ -47,6 +47,6 @@ In the qualitative text analysis of the 13 frameworks, the authors found teachin
 ## Related Claims
 - [Clinical application of scientific methods is extensively required by international frameworks but only partly covered in the NKLM Scholar role](clinical-application-less-covered-nklm.md) — related
 - [The NKLM describes lifelong learning more concretely and less abstractly than international frameworks](nklm-lifelong-learning-more-concrete.md) — related
-- [The NKLM structures its Scholar role into four sub-roles totalling 47 learning objectives](nklm-scholar-four-subroles-47-objectives.md) — related
+- The NKLM structures its Scholar role into four sub-roles totalling 47 learning objectives — related
 - [The NKLM Scholar role emphasises research and teaching while clinical application is comparatively less prominent than in international frameworks](nklm-scholar-role-emphasises-research-teaching.md) — possibly the same claim (merge candidate)
 - [Research competencies occupy the largest share of the NKLM's Scholar-related objectives (57% of 93 assignable objectives)](nklm-scholar-research-57-percent-objectives.md) — related

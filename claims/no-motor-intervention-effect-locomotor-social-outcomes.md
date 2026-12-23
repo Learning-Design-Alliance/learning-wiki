@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Capio 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
 `q3 i?` The time × intervention interaction was not significant for locomotor skills, anxiety/withdrawal, anger/aggression, or social competence; equivalence was not tested. [→ Capio 2024](#capio-2024)

@@ -48,4 +48,4 @@ Questionnaire survey of 284 third-year medical students evaluating their PBL tut
 ## Related Claims
 - [Students' lowest ratings fell in the intra-personal behavior category, indicating a need for further PBL faculty development](intra-personal-behavior-lowest-rated-category.md) — related
 - [Female students awarded tutors a significantly higher mean performance ranking than male students](female-students-higher-tutor-performance-ranking.md) — a narrower finding that bears on this claim
-- [Tutors received high ratings across all ten facilitation behaviors (all items above 4.2), with the highest scores for professional preparation and open-ended questioning, and the lowest for fostering an inclusive climate.](pbl-bridge-tutor-facilitation-high-ratings.md) — related
+- Tutors received high ratings across all ten facilitation behaviors (all items above 4.2), with the highest scores for professional preparation and open-ended questioning, and the lowest for fostering an inclusive climate. — related

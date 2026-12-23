@@ -74,14 +74,14 @@ d’ Cohen = 0.58, 95% CI [0.21, 0.95])"
 - [Cardiorespiratory fitness (VO2max) is the physical fitness measure most strongly correlated with cognitive functioning in adolescents](vo2max-best-correlated-cognition.md) — related
 - [Adolescents with high weekly physical exercise hours (more than 4 h/week) show significantly better selective attention, concentration, and processing speed than lower-exercise groups, with no differences between low and moderate groups](high-exercise-hours-better-cognitive-adolescents.md) — related
 - [Benefits of practical life exercises for attention emerge for girls but not boys](practical-life-attention-gender-effect.md) — related
-- [In the high-achievement network, age was negatively correlated with sustained (−0.58) and alternating attention (−0.47), while physical fitness was positively correlated with motor coordination (0.39) and physical activity (0.32)](high-achievement-network-age-attention-fitness-edges.md) — related
+- In the high-achievement network, age was negatively correlated with sustained (−0.58) and alternating attention (−0.47), while physical fitness was positively correlated with motor coordination (0.39) and physical activity (0.32) — related
 - [Selective attention (d2 test accuracy) showed no significant changes in either group over the 16-week intervention](d2-attention-no-significant-change.md) — related
 - [Higher percentage of body fat mass is associated with lower selective attention and concentration in pre-adolescents](body-fat-mass-negative-association-attention.md) — related
 - [Pre-adolescents in the higher-fitness cluster score better on selective attention and concentration than those in the lower-fitness cluster](higher-fitness-cluster-better-selective-attention-concentration.md) — related
-- [Pre-adolescents in the higher-fitness cluster show higher academic performance than those in the lower-fitness cluster](higher-fitness-cluster-higher-academic-performance.md) — related
-- [Boys' and girls' networks differ structurally: centrality profiles show no significant correlation (out-EI r = 0.39, p = 0.212; in-EI r = 0.28, p = 0.384)](sex-networks-centrality-profiles-uncorrelated.md) — related
+- Pre-adolescents in the higher-fitness cluster show higher academic performance than those in the lower-fitness cluster — related
+- Boys' and girls' networks differ structurally: centrality profiles show no significant correlation (out-EI r = 0.39, p = 0.212; in-EI r = 0.28, p = 0.384) — related
 - [Age category shows significant main effects on D2 attention scores, with older groups outperforming younger on TR, TA, TR+ and TR-](age-category-main-effect-d2-scores.md) — related
 - [Students with better aerobic fitness present better-processed elements and smaller omission errors, and girls and older students show better cognitive functioning scores](better-fitness-better-attention-scores.md) — related
-- [Intergroup fitness differences appear in boys but not girls](fitness-mobile-use-differences-boys-only.md) — related
+- Intergroup fitness differences appear in boys but not girls — related
 - [TOT changes following the lessons were unrelated to fitness, BMI or sex categories](tot-change-unrelated-to-fitness-bmi-sex.md) — related
 - [Life Kinetik training significantly improves attention, concentration, psychomotor speed, and error rates on the d2 test relative to regular physical education](life-kinetik-d2-attention-improvements-mid.md) — related

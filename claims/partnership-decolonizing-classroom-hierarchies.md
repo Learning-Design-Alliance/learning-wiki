@@ -45,4 +45,4 @@ This is the authors' concluding interpretation, offered without data in this art
 
 
 ## Related Claims
-- [Studies are underway to examine the learning benefits of pedagogical partnership in information studies curricula](studies-underway-learning-benefits-pedagogical-partnership.md) — related
+- Studies are underway to examine the learning benefits of pedagogical partnership in information studies curricula — related

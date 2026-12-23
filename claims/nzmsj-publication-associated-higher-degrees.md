@@ -49,4 +49,4 @@ Matched-cohort analysis of post-graduation higher-degree attainment among 49 NZM
 - [NZMSJ student authors are significantly more likely to attain academic faculty positions after graduation than matched controls (OR 2.90)](nzmsj-publication-associated-faculty-positions.md) — related
 - [AMSJ publication is associated with higher degree attainment, driven by Masters degrees but not PhDs or graduate certificates/diplomas](amsj-publication-associated-higher-degree-attainment.md) — related
 - [BMedSc(Hons) graduates are more likely than matched controls to complete a higher academic degree after graduation](bmedschons-higher-degree-completion.md) — related
-- [The Australian findings replicate the New Zealand MSJ association for publications and higher degrees, but not for PhDs or faculty positions](amsj-replicates-nzmsj-academic-success-partially.md) — related
+- The Australian findings replicate the New Zealand MSJ association for publications and higher degrees, but not for PhDs or faculty positions — related

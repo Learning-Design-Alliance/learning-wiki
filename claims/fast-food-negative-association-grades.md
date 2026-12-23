@@ -64,5 +64,5 @@ The multiple linear regression confirmed that "weekly consumption of fast food (
 
 
 ## Related Claims
-- [Physical activity and fast-food consumption show no significant direct or brain-mediated association with adolescent academic achievement](no-brain-mediated-link-activity-fastfood-grades.md) — reports the opposite
-- [More frequent fast-food consumption predicts worse interference task performance in adolescents](fast-food-consumption-predicts-worse-msit-accuracy.md) — related
+- Physical activity and fast-food consumption show no significant direct or brain-mediated association with adolescent academic achievement — reports the opposite
+- More frequent fast-food consumption predicts worse interference task performance in adolescents — related

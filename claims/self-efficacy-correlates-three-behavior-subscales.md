@@ -45,6 +45,6 @@ Pearson correlation analysis in the 53-teacher survey; self-efficacy correlated 
 
 
 ## Related Claims
-- [Teachers' creative teaching ability correlates with creative teaching behaviors, most strongly with characteristics and motivations](creative-teaching-ability-correlates-behaviors.md) — related
+- Teachers' creative teaching ability correlates with creative teaching behaviors, most strongly with characteristics and motivations — related
 - [Sufficient resources received the lowest climate rating while autonomous learning was the highest-rated teaching behavior](descriptive-means-climate-and-behavior-subscales.md) — related
 - [Creative teaching self-efficacy fully mediates the effect of school teamwork climate on teachers' characteristics-and-motivations creative teaching behavior](self-efficacy-fully-mediates-teamwork-creative-teaching.md) — related

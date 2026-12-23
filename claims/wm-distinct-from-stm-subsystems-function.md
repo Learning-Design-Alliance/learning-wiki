@@ -53,7 +53,6 @@ Narrative review statement attributed to Baddeley (1996). The article notes some
 - [Working memory, but not short-term memory, predicts word decoding skill in children](wm-predicts-word-decoding-stm-does-not.md) — a narrower finding that bears on this claim
 - [The central executive coordinates WM subsystems and supports higher-level language-learning functions such as attention switching and strategy switching](central-executive-coordinates-language-learning-functions.md) — related
 - [Cowan's three-factor embedded processes model fit young children's working memory data slightly better than Baddeley and Hitch's three-factor model and decisively better than Baddeley's four-factor episodic buffer model](cowan-embedded-processes-model-best-fit-young-children.md) — a narrower finding that bears on this claim
-- [Lesion evidence links written-language processes to language, working memory, and other cognitive skills](written-language-neural-instantiation-relates-cognitive-skills.md)
-- [Distinct neural substrates selectively support orthographic long-term memory and orthographic working memory in spelling](selective-substrates-orthographic-ltm-versus-wm.md) — related
+- Distinct neural substrates selectively support orthographic long-term memory and orthographic working memory in spelling — related
 - [Processing speed is linked to working memory in both studies, but its link to short-term memory is inconsistent across studies](processing-speed-links-wm-consistent-stm-inconsistent.md) — a narrower finding that bears on this claim
-- [Working memory (holding and manipulating information) is distinct from short-term memory (just holding information)](working-memory-distinct-from-short-term-memory.md) — possibly the same claim (merge candidate)
+- Working memory (holding and manipulating information) is distinct from short-term memory (just holding information) — possibly the same claim (merge candidate)

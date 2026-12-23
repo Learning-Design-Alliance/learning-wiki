@@ -46,5 +46,5 @@ User-level performance analysis categorizing 1,170 logged users into four quarti
 
 ## Related Claims
 - [Chat usage per attempt peaks for medium-difficulty problems and is lowest for hard problems](chat-usage-peaks-medium-lowest-hard.md) — related
-- [College-wise log analysis shows large differences in problem-solving efficiency and chat reliance across institutions](college-wise-problem-solving-differences.md) — related
+- College-wise log analysis shows large differences in problem-solving efficiency and chat reliance across institutions — related
 - [Voluntary StatBot use was highly uneven and deadline-driven, with about 27% of students never using the chatbot](uneven-zero-inflated-statbot-usage-patterns.md) — related

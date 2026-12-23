@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Design limits** · Nives Baranović and Ivana Batarelo Kokić 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Spearman correlations were positive across all VH evaluation forms but weaker between milder and stricter criteria, supporting that stricter criteria exclude participants with unstable reasoning. [→ Nives Baranović and Ivana Batarelo Kokić 2026](#nives-baranovic-and-ivana-batarelo-kokic-2026)

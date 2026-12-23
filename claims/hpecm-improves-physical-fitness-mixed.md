@@ -54,4 +54,4 @@ Covariance analysis of physical fitness in the 12-week basketball quasi-experime
 - [Experimental-group children significantly improved balance beam, 10-m turnback run, and standing long jump performance after the innovative course](cl-experimental-group-motor-skill-gains.md) — related
 - [Control-group students gained hand grip strength more than TPSR-based basketball students](cl-control-greater-grip-strength-gain.md) — related
 - [Sports skill instruction produced greater physical fitness gains, with a significant gender difference in physical fitness](sports-skill-pe-greater-physical-fitness-gains.md) — related
-- [Physical fitness indicators — height, vital capacity, standing long jump and 50-m sprint time — are significantly correlated with 25-m breaststroke kick time at baseline in university students](fitness-indicators-correlate-breaststroke-kick-time.md) — related
+- Physical fitness indicators — height, vital capacity, standing long jump and 50-m sprint time — are significantly correlated with 25-m breaststroke kick time at baseline in university students — related

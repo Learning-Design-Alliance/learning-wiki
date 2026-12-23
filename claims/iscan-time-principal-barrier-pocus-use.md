@@ -46,4 +46,4 @@ One-year barrier survey of the 19-participant cohort, developed from pilot inter
 
 
 ## Related Claims
-- [Patient-related, technical and organisational challenges hindered clinical LUS integration](lus-integration-challenges-ed.md) — related
+- Patient-related, technical and organisational challenges hindered clinical LUS integration — related

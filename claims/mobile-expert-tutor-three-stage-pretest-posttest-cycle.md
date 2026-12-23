@@ -45,5 +45,5 @@ Architectural description in the proposed-system section of the mobile expert-sy
 
 
 ## Related Claims
-- [The proposed system adjusts tutoring method to a learner level graded as weak, slow learner, smart or genius and updates it from feedback during training](learner-level-feedback-adaptive-method-proposal.md) — related
+- The proposed system adjusts tutoring method to a learner level graded as weak, slow learner, smart or genius and updates it from feedback during training — related
 - [The proposed system adapts content, presentation method and learner level dynamically during training based on learner feedback](dynamic-adaptation-during-training-feedback.md) — related

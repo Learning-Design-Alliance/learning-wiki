@@ -50,11 +50,11 @@ Secondhand report of a Michigan study (Drake et al., 2019) of evaluation ratings
 ## Related Claims
 
 - [Cultural processes and forms of epistemic injustice should be taken into account in understanding how inequalities in education are produced and maintained](cultural-processes-and-epistemic-injustice-explain-educational-inequality.md) — the general claim this finding bears on, with the studies behind it
-- [African American teacher candidates are less likely to receive job offers than white candidates despite similar or better qualifications.](discriminatory-teacher-hiring.md) — related
+- African American teacher candidates are less likely to receive job offers than white candidates despite similar or better qualifications. — related
 - [Teachers of color leave the teaching profession at higher rates than white teachers (about 19 percent vs. 15 percent turnover).](toc-higher-turnover-than-white-teachers.md) — related
-- [Teachers of color disproportionately teach in schools serving more than 75% students of color and more than 75% students from low-income families](teachers-of-color-concentrated-in-underresourced-schools.md) — related
-- [Teachers of color report more workplace stress and dissatisfaction than White teachers](teachers-of-color-workplace-stress-dissatisfaction.md) — related
+- Teachers of color disproportionately teach in schools serving more than 75% students of color and more than 75% students from low-income families — related
+- Teachers of color report more workplace stress and dissatisfaction than White teachers — related
 - Students of color receive disparaging signals about belonging and ability that their White upper-middle-class peers are far less likely to receive — related
 - [Participants rated the arithmetic-error peer agent more harshly than the conceptual-error peer agent, calibrating trust by error observability rather than severity](arithmetic-errors-rated-harsher-than-conceptual-errors.md) — related
 - [Speakers rate their own speeches more harshly than independent judges do](self-assessments-harsher-than-judges.md) — related
-- [Only about half of beginning teachers of color had taken any teaching classes prior to teaching, compared to 59% of beginning White teachers](beginning-teachers-of-color-less-preservice-coursework.md) — related
+- Only about half of beginning teachers of color had taken any teaching classes prior to teaching, compared to 59% of beginning White teachers — related

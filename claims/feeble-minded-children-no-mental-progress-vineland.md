@@ -47,4 +47,4 @@ The review attributes to Goddard's 1913 Journal of Psycho-Asthenics article thre
 
 ## Related Claims
 - [Kuhlmann argued the difference between mental age and chronological age does not represent the true degree of deficiency](kuhlmann-rate-of-mental-progress-over-age-difference.md) — related
-- [Goddard's Binet results indicated fifteen thousand feeble-minded children in the New York City public schools](nyc-fifteen-thousand-feeble-minded-estimate.md) — related
+- Goddard's Binet results indicated fifteen thousand feeble-minded children in the New York City public schools — related

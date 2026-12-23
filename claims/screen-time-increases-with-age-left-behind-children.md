@@ -65,7 +65,7 @@ The Discussion restates the finding with the printed rate range: "the reported r
 
 
 ## Related Claims
-- [Gross motor movement scores of left-behind children increase significantly with age from 3 to 6 years](gross-motor-scores-increase-with-age-left-behind-children.md) — related
+- Gross motor movement scores of left-behind children increase significantly with age from 3 to 6 years — related
 - [Detection rates of >2 h/d screen time differ significantly by gender among left-behind children aged 3–6](screen-time-gender-difference-detection-rate-left-behind-children.md) — related
 - [Screen time is negatively correlated with gross motor movement in left-behind children aged 3–6 years](screen-time-gross-motor-negative-correlation-left-behind-children.md) — related
 - [Children in this sample averaged more than 3 hours of screen time per day, about three times recommended limits](children-exceed-3-hours-daily-screen-time.md) — related

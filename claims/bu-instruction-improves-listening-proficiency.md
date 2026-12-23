@@ -65,6 +65,6 @@ Descriptive statistics showed the treatment group began with a lower mean (229.2
 
 ## Related Claims
 - [Explicit bottom-up listening instruction improves dictation test performance in lower-intermediate Japanese university EFL learners](bu-instruction-improves-dictation-scores.md) — related
-- [Treatment and contrast groups showed no significant differences in listening ability before instruction](no-pretest-group-differences.md) — related
+- Treatment and contrast groups showed no significant differences in listening ability before instruction — related
 - [Descriptive trends showed the treatment group improving slightly from pre- to post-test and continuing to improve at delayed post-test, while the control group declined then recovered](spaceteam-fluency-trend-treatment-improvement.md) — related
 - [Learners hold positive perceptions of explicit bottom-up listening activities and report increased listening confidence](positive-learner-perceptions-bu-activities.md) — related

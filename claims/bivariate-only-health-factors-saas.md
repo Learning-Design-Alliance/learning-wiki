@@ -61,7 +61,7 @@ Cross-sectional study of 1677 students: bivariate tables show significant associ
 - [Spiritual well-being shows significant direct positive associations with physical activity, healthy diet, and no smoking in medical sciences students](swb-direct-positive-health-behaviors-sem.md) — related
 - [Moderate and low alcohol consumption are associated with lower perceived-competency, while smoking shows no significant association with competency](alcohol-smoking-competency-radiology-residents.md) — related
 - [Avoiding e-cigarette/vape use was the only tobacco behavior associated with GPA among undergraduates, with higher prevalence of non-use among A and B GPA students](gpa-vaping-avoidance-only-tobacco-link.md) — related
-- [Smoking is significantly negatively associated with academic performance](smoking-negative-academic-performance.md) — related
+- Smoking is significantly negatively associated with academic performance — related
 - [Water pipe use during exams shows a negative association with grades in regression, while cigarette smoking shows no significant association](waterpipe-negative-cigarettes-null-grades.md) — reports the opposite
 - [Exceeding single-occasion alcohol consumption risk and current smoking are each associated with lower GPA among university students](alcohol-smoking-lower-gpa-university-students.md) — related
 - [Average physical activity shows no significant association with learning goal achievement during an examination period](average-physical-activity-not-related-to-learning-goal-achievement.md) — related

@@ -53,5 +53,5 @@ Frequency analysis of a first-questionnaire item on perceived usefulness of visu
 - In a pilot study of student-centered guest lecturing, most online graduate students reported positive satisfaction and perceived engagement with the approach — related
 - In interviews, 100% of experimental students said AR gave better understanding and 72% valued working with tablets, while 8% cited technical problems — related
 - Test-group students rated the mobile AR application very positively: 92% found it helpful for learning, 89% interactive, 86% positive about wider course use, and only 4% distracted — related
-- [Most integrated-course participants reported the format maximized learning time, inspired interest, enhanced understanding of key concepts, and allotted theory-practice time appropriately](integrated-histology-student-feedback.md) — related
-- [Open-ended responses showed participants perceived audio-visual input as attractive, pleasurable and helpful for memorizing vocabulary](qualitative-perceptions-audio-visual-input.md) — related
+- Most integrated-course participants reported the format maximized learning time, inspired interest, enhanced understanding of key concepts, and allotted theory-practice time appropriately — related
+- Open-ended responses showed participants perceived audio-visual input as attractive, pleasurable and helpful for memorizing vocabulary — related

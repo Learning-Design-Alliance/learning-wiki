@@ -47,5 +47,5 @@ Bootstrap mediation test (5,000 samples) with engagement profiles as a four-cate
 ## Related Claims
 - [Learning engagement among high school students can be classified into four latent profiles based on vigor, dedication, and absorption](four-latent-profiles-learning-engagement.md) — related
 - [Students in the 'High Vigor-High Dedication-High Absorption' engagement profile exhibit the highest levels of learning anxiety](highest-engagement-profile-highest-anxiety.md) — related
-- [For two engagement profiles the relationship with academic self-efficacy is nonlinear and significant](nonlinear-engagement-self-efficacy-gamm.md) — related
+- For two engagement profiles the relationship with academic self-efficacy is nonlinear and significant — related
 - [Learning engagement dimensions correlate negatively with learning anxiety and positively with academic self-efficacy](engagement-anxiety-negative-correlations.md) — related

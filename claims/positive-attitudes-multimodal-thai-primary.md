@@ -64,4 +64,4 @@ Table 4 summary of the 15-item attitude questionnaire for the experimental group
 
 
 ## Related Claims
-- [EG learners held generally positive attitudes toward multimodal phrase-learning materials](positive-attitudes-multimodal-phrase-materials.md) — related
+- EG learners held generally positive attitudes toward multimodal phrase-learning materials — related

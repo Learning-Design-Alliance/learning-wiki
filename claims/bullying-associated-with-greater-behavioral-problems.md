@@ -60,6 +60,6 @@ Cross-sectional ABCD analysis using caregiver-reported CBCL. The study reports "
 - [Caregiver-reported bullying victimization is associated with higher odds of NSSI/passive suicidality and active suicidality in preadolescent children](bullying-associated-with-nssi-and-suicidality-preadolescents.md) — related
 - [Emotion regulation difficulties are reliably associated with maladaptive trajectories including non-suicidal self-injury, aggression, bullying, and social withdrawal in at-risk adolescents](er-difficulties-maladaptive-trajectories-at-risk-adolescents.md) — related
 - [Bullying at age 9 predicts psychological difficulties at age 13, and difficulties at 13 predict lower mathematics and literacy scores at age 15](bullying-predicts-difficulties-which-predict-achievement.md) — related
-- [Trajectories of problems from 1½ to 10 years show decreasing aggressive behavior but stable emotional and attention problems](problem-trajectories-aggression-decreases.md) — related
+- Trajectories of problems from 1½ to 10 years show decreasing aggressive behavior but stable emotional and attention problems — related
 - [At baseline, teachers rated girls higher on social skills and boys higher on problem behaviors, including internalizing problems](preschool-gender-differences-social-skills-baseline.md) — related
 - [Bullying victimization is associated with suicidal ideation, suicide attempts and non-suicidal self-injury, with dose-response for ideation](bullying-victimization-suicidality-nssi.md) — related

@@ -45,7 +45,7 @@ Paired-sample re-rating of 40 videotaped Dutch GP consultations by the same rate
 
 
 ## Related Claims
-- [All previously identified context factors of GP consultations were observed again in the new sample, spanning doctor-, patient- and consultation-related categories](context-factors-confirmed-in-new-sample.md) — related
+- All previously identified context factors of GP consultations were observed again in the new sample, spanning doctor-, patient- and consultation-related categories — related
 - [Context factors were present in 38 of 40 consultations and reduced the number of applicable MAAS-Global items per consultation from 12.2 to 11.8](context-factors-prevalence-applicable-items.md) — related
 - [Ten of thirteen MAAS-Global item scores rose significantly from standard to context-specific rating in one uncontrolled pre-post study; item 7 (Closure) fell significantly and items 2 and 6 showed no significant change](item-level-score-changes-context-specific-rating.md) — a narrower finding that bears on this claim
 - [Real-life GP consultations contain 19 identifiable context factors that may explain why GPs score low on generic communication assessment yet perform adequately](19-context-factors-explain-gp-communication-deviation.md) — related

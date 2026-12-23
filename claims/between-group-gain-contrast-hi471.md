@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Singh DB 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` At baseline T1, G1 total knowledge scores were already significantly higher than G2 (median 58.3 vs 41.7; r = 0.646), a pre-existing advantage the gain-score contrast only partially adjusts for. [→ Singh DB 2026](#singh-db-2026)

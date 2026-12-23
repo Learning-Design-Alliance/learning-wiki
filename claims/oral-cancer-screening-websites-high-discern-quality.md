@@ -48,4 +48,4 @@ Quality assessment of 22 websites (selected from the first 100 Google and 100 HO
 ## Related Claims
 - [Coverage and correctness of information on visual examination in oral cancer screening websites is rated between fair and good](visual-examination-content-fair-good.md) — related
 - [No significant differences between Google and HON search engines in contents, quality and legibility of retrieved oral cancer screening websites](no-search-engine-differences-website-quality.md) — related
-- [Included oral cancer screening websites are mostly government or nonprofit affiliated, with low specialization: only 5 (22.7%) exclusively about oral cancer screening](website-affiliation-and-specialization-profile.md) — related
+- Included oral cancer screening websites are mostly government or nonprofit affiliated, with low specialization: only 5 (22.7%) exclusively about oral cancer screening — related

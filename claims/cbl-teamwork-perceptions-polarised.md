@@ -48,6 +48,6 @@ Survey perception item on teamwork. The Likert item mean was 2.9 ± 1.41 out of 
 - [Collaboration](../learner-variables/collaboration.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [65.5% of students agree that CBL improved their academic performance, but no controlled assessment tested this](cbl-perceived-academic-performance-gain.md) — related
+- 65.5% of students agree that CBL improved their academic performance, but no controlled assessment tested this — related
 - [Most clerkship students perceive that CBL improved their clinical reasoning ability](cbl-perceived-clinical-reasoning-gain.md) — related
 - [A higher proportion of experimental-group students agreed they improved in 6 competency domains on frequency-based Likert analysis, with no differences in research skills or professionalism](blended-cbl-competency-agreement-frequencies.md) — related

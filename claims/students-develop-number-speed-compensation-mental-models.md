@@ -67,4 +67,4 @@ Semi-clinical interview of a 5th grader during the balancing-time activity, show
 - [Electron Sink group students showed large significant gains in macro-micro complementary explanations of electric current](electron-sink-model-gains-macro-micro-complementary-explanations.md) — related
 - [After interacting with the NIELS Electron Sink model, the percentage of 5th and 7th graders giving the incorrect 'current decays' (Type A) explanation dropped significantly](electron-sink-model-reduces-current-decay-explanations.md) — related
 - [After using the Electron Sink model, significantly more students correctly explained that current is the same everywhere in a closed circuit](electron-sink-model-increases-closed-circuit-explanations.md) — related
-- [Before instruction, Pilot and Electron Sink groups showed no statistically significant difference in mean performance in either grade](no-pretest-difference-pilot-electron-sink-groups.md) — related
+- Before instruction, Pilot and Electron Sink groups showed no statistically significant difference in mean performance in either grade — related

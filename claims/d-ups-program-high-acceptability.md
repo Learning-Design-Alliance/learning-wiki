@@ -46,9 +46,9 @@ Questionnaire results on opinions about D-UPS among Dutch urology residents and 
 
 ## Related Claims
 - [Dutch urology residents are predominantly trained by patient-related 'learning by doing', and structured practical skills training in local hospitals is reported by fewer residents (12%) than program directors (44%)](urology-residents-learn-by-doing-structured-training-rare.md) — related
-- [Program director motivation is an expected implementation difficulty, with significantly more residents than program directors anticipating this problem](program-director-motivation-implementation-difficulty.md) — related
+- Program director motivation is an expected implementation difficulty, with significantly more residents than program directors anticipating this problem — related
 - [Structured scheduling, use of peer teaching and high fidelity models are the design characteristics that increase acceptability of urological practical skills training programs](design-characteristics-increase-skills-training-acceptability.md) — related
 - [Residents prefer to practice certain procedures on simulation models first, especially in endourology and laparoscopy](residents-prefer-simulation-first-endourology.md) — related
 - [Interns highly accepted the formative OSCE, with 97% agreeing it was valuable and 94% agreeing it should continue](osce-high-acceptance-interns-valuable-continue.md) — related
-- [Residents overwhelmingly endorse simulation training sessions as part of the residency curriculum after the course](residents-endorse-simulation-curriculum.md) — related
-- [Large majorities of orthopaedic program directors and residents agree that surgical skills simulation should become a required part of orthopaedic training](surgeons-support-required-simulation-training.md) — related
+- Residents overwhelmingly endorse simulation training sessions as part of the residency curriculum after the course — related
+- Large majorities of orthopaedic program directors and residents agree that surgical skills simulation should become a required part of orthopaedic training — related

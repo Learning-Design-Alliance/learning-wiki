@@ -68,4 +68,4 @@ Results of the linear mixed-effects models (Table 3, model 3) in the 1040-studen
 
 ## Related Claims
 - [Sex moderated the associations between specific sedentary behavior types and mathematics ability, prompting sex-stratified analyses](sex-by-sedentary-behavior-interaction-math.md) — related
-- [Greater in-school sedentary time is linked to higher GPA among girls but not boys, and this gender difference was statistically significant](st-gpa-girls-positive.md) — related
+- Greater in-school sedentary time is linked to higher GPA among girls but not boys, and this gender difference was statistically significant — related

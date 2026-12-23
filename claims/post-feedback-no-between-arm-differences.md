@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Adnan Yaqub 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Post-feedback confidence was similar between arms (U = 53, p = 0.800), and post-feedback anxiety was also similar (U = 46, p = 0.817), though median anxiety was numerically lower in the individual arm (3 vs. 5). [→ Adnan Yaqub 2026](#adnan-yaqub-2026)

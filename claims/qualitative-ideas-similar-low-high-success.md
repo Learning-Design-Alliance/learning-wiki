@@ -49,7 +49,7 @@ Qualitative phase: 36 students selected by criterion sampling were interviewed w
 
 ## Related Claims
 - [Teacher candidates with high problem-solving success levels differ significantly on the understanding-the-problem and importance-of-mathematics belief sub-dimensions](high-success-candidates-differ-understanding-importance-subdimensions.md) — related
-- [The study examined problem-solving beliefs and success through the variables of mathematical success and gender using a mixed-methods design](mixed-methods-beliefs-success-gender-design.md) — related
+- The study examined problem-solving beliefs and success through the variables of mathematical success and gender using a mixed-methods design — related
 - [Primary school teacher candidates with high and low problem-solving success levels show no significant belief differences on the mathematical skill, place of mathematics, and problem-solving skills dimensions](no-belief-difference-skill-place-problem-solving-dimensions.md) — related
 - [Teacher education students in PBL identified valuing others' perspectives, interdependence, and learning about self as attitudes necessary for collaborative learning](pbl-attitudes-valuing-interdependence-self.md) — related
 - [Qualitative observations and interviews indicated learners learned to identify and solve problems and experienced the intervention positively](qualitative-support-for-intervention-experience.md) — related

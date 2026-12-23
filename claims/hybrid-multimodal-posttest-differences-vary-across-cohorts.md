@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Dimitra Polymerou 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` In the first cohort, primary analyses identified significant between-group differences in four of five conceptual domains; in the second cohort, only conductors and insulators. [→ Dimitra Polymerou 2026](#dimitra-polymerou-2026)

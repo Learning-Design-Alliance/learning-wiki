@@ -88,7 +88,7 @@ A forward-looking recommendation from the conclusion: introductory foundations c
 
 ## Related Claims
 - [Eighteen surveyed post-secondary QISE programs span the US and Europe and could collectively educate about 500 students per year once operating](eighteen-qise-programs-snapshot.md) — related
-- [Women earn substantial shares of bachelor's degrees in most math and science fields but remain underrepresented in computer sciences, physics, and engineering](women-underrepresented-physics-engineering-computer-science-degrees.md) — related
+- Women earn substantial shares of bachelor's degrees in most math and science fields but remain underrepresented in computer sciences, physics, and engineering — related
 - [Compass summer program participants are substantially more diverse than physics degree recipients nationally](compass-participants-more-diverse-than-physics-degrees.md) — related
 - [High school girls and boys take largely similar math and science coursework, with girls more likely to complete biology and chemistry and boys more likely to complete physics and calculus](gender-parity-high-school-math-science-course-taking.md) — related
 - [URM students earn a small share of physics degrees, with physics near the lowest fraction of the physical sciences for bachelor's degrees earned by Black/African-American and Hispanic Americans](urm-degree-representation-physics-lowest-physical-sciences.md) — related
@@ -98,4 +98,4 @@ A forward-looking recommendation from the conclusion: introductory foundations c
 - [A two-day quantum hackathon recruited a majority of participants from underrepresented groups, with 80% of participants identifying as woman/nonbinary and 40% as African Nova Scotian, but failed to recruit indigenous and rural students](quantum-hackathon-underrepresented-recruitment-outcomes.md) — a narrower finding that bears on this claim
 - [National Science Foundation survey data show low science literacy among the U.S. population, which the authors cite as evidence that traditional physical science general education courses are failing.](nsf-survey-low-us-science-literacy.md) — related
 - [MLH hackathons had a higher average percentage of female participants than EECS degree programs, which MLH attributed to participation of non-EECS majors.](mlh-female-participation-exceeds-eecs.md) — related
-- [Female students constitute about 35% of Bachelor's but only about 23% of Master's Physics students in Germany, indicating fewer women pursue advanced degrees](german-physics-bachelor-35-percent-master-23-percent-female.md) — a narrower finding that bears on this claim
+- Female students constitute about 35% of Bachelor's but only about 23% of Master's Physics students in Germany, indicating fewer women pursue advanced degrees — a narrower finding that bears on this claim

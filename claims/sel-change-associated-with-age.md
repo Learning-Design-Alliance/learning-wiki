@@ -47,5 +47,5 @@ Supplementary ANCOVA in the Results section of the randomized experiment. The pr
 
 ## Related Claims
 - [Age did not significantly moderate the difference in changes between the experimental and control groups](age-did-not-moderate-group-differences.md) — related
-- [The chess-training effects on metacognitive awareness and social–emotional learning persisted after adjusting for baseline age differences](chess-effects-persist-age-adjusted.md) — related
+- [The differences in children's self-reported metacognitive awareness and social–emotional learning after chess training persisted after adjusting for baseline age differences](chess-effects-persist-age-adjusted.md) — related
 - [An 8-week chess training program significantly increased metacognitive awareness in children aged 9–12 relative to a passive control group](chess-training-increases-metacognitive-awareness.md) — related

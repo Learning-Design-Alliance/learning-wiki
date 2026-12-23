@@ -65,4 +65,4 @@ Multiple linear regression (Enter Method) adjusted for age, sex, residency type,
 
 ## Related Claims
 - [Traditional coffee and tea consumption during exam periods is associated with slightly lower average grades among Palestinian medical students](coffee-tea-exam-consumption-lower-grades-palestinian-medical.md) — related
-- [Traditional coffee is significantly negatively correlated with grades in Spearman analysis but not significant in regression](traditional-coffee-inconsistent-across-analyses.md) — related
+- Traditional coffee is significantly negatively correlated with grades in Spearman analysis but not significant in regression — related

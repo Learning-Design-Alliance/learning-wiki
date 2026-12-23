@@ -50,4 +50,4 @@ Parallel mediation analysis in R package process on data from 136 pre-service ph
 - [Perceived behavioral control did not significantly predict behavioral intention toward AI and did not significantly mediate the AI literacy-intention link](behavioral-control-insignificant-for-ai-intention.md) — related
 - [AI literacy relates to AI integration intention through a serial indirect pathway via AI-TPACK and science teaching self-efficacy](serial-mediation-ai-literacy-tpack-efficacy-intention.md) — related
 - [Post-training AI literacy positively predicted pre-service physics teachers' perceived usefulness of AI](ai-literacy-predicts-perceived-usefulness-ai.md) — related
-- [Perceived usefulness of AI positively and significantly predicted behavioral intention toward AI, with a small effect](perceived-usefulness-predicts-behavioral-intention-ai.md) — related
+- Perceived usefulness of AI positively and significantly predicted behavioral intention toward AI, with a small effect — related

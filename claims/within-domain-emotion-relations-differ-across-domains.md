@@ -45,7 +45,7 @@ Multilevel analysis of emotion homogeneity within each of four domains in both g
 
 
 ## Related Claims
-- [The strength of between-domain relations varies by emotion type, with pride strongest and enjoyment and anxiety weakest](between-domain-relations-vary-by-emotion-type.md) — related
+- The strength of between-domain relations varies by emotion type, with pride strongest and enjoyment and anxiety weakest — related
 - [Academic emotions show weak between-domain relations: the same emotion in different school subjects is only weakly correlated, even for similar domains](academic-emotions-weak-between-domain-relations.md) — related
 - [Within-domain relations of academic emotions are stable across grade levels, with no significant differences between Grade 8 and Grade 11](within-domain-relations-stable-across-grades.md) — related
 - [Strength of within-domain relations among academic emotions differs significantly across subject domains, strongest in mathematics and weakest in German, at both grade levels](within-domain-relations-vary-by-domain.md) — possibly the same claim (merge candidate)

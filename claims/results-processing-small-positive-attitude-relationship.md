@@ -45,7 +45,7 @@ Correlation analysis from the same experiment reports that "the ability to proce
 
 
 ## Related Claims
-- [Positive correlations exist between use of scientific methods, ability to conduct experiments, and attitude to the learning environment in both experimental and control groups](positive-correlation-scientific-methods-experiments-environment-attitude.md) — a broader claim this one bears on
+- Positive correlations exist between use of scientific methods, ability to conduct experiments, and attitude to the learning environment in both experimental and control groups — a broader claim this one bears on
 - [The active learning heuristic problem solving approach has a significant effect on students' attitude towards linear programming word tasks](alhps-significant-effect-attitude-lp.md) — related
 - [Students' attitude towards linear programming word tasks has a direct and significant positive effect on their post-test performance](attitude-performance-direct-relationship-lp-word-tasks.md) — related
 - [Cooperative learning has a small, positive, significant effect on attitudes towards mathematics (d++ = 0.16)](cooperative-learning-small-effect-attitude-math.md) — related

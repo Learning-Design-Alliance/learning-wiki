@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zhao L 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Cognitive competence self-concept showed no significant Time × Group interaction; the experimental group scored only slightly, non-significantly higher than the control group (d = 0.31, p = .186). [→ Zhao L 2026](#zhao-l-2026)
@@ -47,5 +48,5 @@ RM-ANOVA and post-test comparison on the cognitive competence subscale of the se
 ## Related Claims
 - [The aerobic program significantly increases preschoolers' perceived teacher acceptance beyond natural development (large effect)](aerobic-morning-run-increases-teacher-acceptance-preschoolers.md) — related
 - [The aerobic program promotes more positive global self-concept in preschoolers (medium effect)](aerobic-morning-run-raises-total-self-concept-preschoolers.md) — related
-- [Cardiorespiratory endurance correlates most broadly with preschoolers' self-concept, while anthropometric indices correlate with none](cardiorespiratory-fitness-correlates-self-concept-preschool.md) — related
+- Cardiorespiratory endurance correlates most broadly with preschoolers' self-concept, while anthropometric indices correlate with none — related
 - [Cardiorespiratory endurance and bilateral hopping significantly predict preschoolers' total self-concept (exploratory regression)](fitness-predictors-preschool-self-concept-regression.md) — related

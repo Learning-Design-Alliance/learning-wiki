@@ -65,7 +65,7 @@ Factor-level analysis of the same CSUQ administration: "5.80 for quality of info
 
 
 ## Related Claims
-- [Students expressed satisfaction, engagement and motivation with all three systems, with final average assessments of 4.28, 4.61 and 4.47 out of 5.](students-satisfied-gamified-crs-anatomy.md) — related
+- Students expressed satisfaction, engagement and motivation with all three systems, with final average assessments of 4.28, 4.61 and 4.47 out of 5. — related
 - [Students reported high satisfaction and increased motivation to learn from the gamified histology course](kahoot-satisfaction-motivation-histology.md) — related
 - [Student overall satisfaction was high for both gamification activities, with no statistically significant difference between Nanogames (93.7%) and NanoTechStart (76.2%) participants](gamification-activity-satisfaction-nanogames-nanotechstart.md) — related
 - [Residents reported high satisfaction with the COVID-19-adapted simulation activity](high-satisfaction-covid-simulation.md) — related

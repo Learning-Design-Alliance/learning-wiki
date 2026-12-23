@@ -50,4 +50,4 @@ The 3×4 MANOVA on 126 children's EF task scores found significant main effects 
 - [Briefly watching entertainment animation lowered four- to seven-year-olds' inhibitory control compared with educational animation and drawing](entertainment-animation-lowers-children-inhibitory-control.md) — related
 - [Cool executive function measures show ascending age-related growth across adolescence, with a growth spurt around age 14–15](cool-ef-ascending-growth-adolescence.md) — related
 - [Briefly watching entertainment animation lowered four- to seven-year-olds' cognitive flexibility compared with the drawing control group](entertainment-animation-lowers-children-cognitive-flexibility.md) — related
-- [Neither sex nor age was significantly associated with executive function scores in the 6–9-year-old sample](sex-age-not-associated-executive-functions.md) — related
+- Neither sex nor age was significantly associated with executive function scores in the 6–9-year-old sample — related

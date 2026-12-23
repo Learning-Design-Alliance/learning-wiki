@@ -48,4 +48,4 @@ The editorial summarizes the Price and Pontual Falcão analysis of interaction p
 ## Related Claims
 - [Tabletops tend to be small-group environments, contrasting with personal devices and public whiteboards](tabletops-small-group-environments-contrast-desktops-whiteboards.md) — related
 - [Boundary spanning perceptions and actions are critical mechanisms for productive divergent collaboration](bsp-bsa-critical-mechanisms-divergent-collaboration.md) — related
-- [Computer supported collaborative learning is provided in the physical presence of learners manipulating on the same tabletop device](cscl-shared-tabletop-physical-presence.md) — related
+- Computer supported collaborative learning is provided in the physical presence of learners manipulating on the same tabletop device — related

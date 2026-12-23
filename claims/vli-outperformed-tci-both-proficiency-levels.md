@@ -69,4 +69,4 @@ Posttest comparison of low-proficiency subgroups (n = 30 each): low VLI creativi
 ## Related Claims
 - [Virtual learning instruction produced significantly greater creative thinking gains than traditional classroom instruction in Iranian female EFL learners](vli-greater-creative-thinking-gains-than-tci.md) — a broader claim this one bears on
 - [Low-proficiency learners showed the largest creative thinking gains under virtual learning instruction](vli-largest-gains-low-proficiency-learners.md) — related
-- [VLI and TCI groups did not differ significantly in creative thinking before instruction](vli-tci-no-pretest-difference.md) — related
+- VLI and TCI groups did not differ significantly in creative thinking before instruction — related

@@ -51,4 +51,4 @@ Cross-case synthesis (Section 4.5) of the four retrospective case studies. The a
 - [Cohort workforce-readiness index ranged from 5.2 to 6.4 across the four highlighted cases](wri-range-5-2-to-6-4-highlighted-cohorts.md) — related
 - [Advancement to WRL 7 was observed only after industry-embedded exposure, not additional coursework](wrl-6-to-7-gated-by-industry-embedded-exposure.md) — related
 - [P2 pillar means rose from 1.3 to 2.7 between two successive unmatched teams on the same sponsor problem](case3-p2-pillar-mean-rose-between-cohorts.md) — related
-- [Digital Promise research reports significant cross-sector alignment on four mindsets and six skill sets vital to lifelong success](four-mindsets-six-skillsets-alignment.md) — related
+- Digital Promise research reports significant cross-sector alignment on four mindsets and six skill sets vital to lifelong success — related

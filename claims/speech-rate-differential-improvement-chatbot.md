@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Elsayed Issa 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` The experimental group showed a significantly larger pretest-to-posttest increase in speech rate than the control group (b = 0.306, p = 0.043). [→ Elsayed Issa 2026](#elsayed-issa-2026)

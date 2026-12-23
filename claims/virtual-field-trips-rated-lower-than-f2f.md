@@ -46,4 +46,4 @@ Perceptions analysis of the 2020 online SATTAA iteration, coded from participant
 
 ## Related Claims
 - [In-service teachers rated both the f2f (2019) and online (2020) SATTAA iterations as highly useful for their future astronomy teaching and valued collaboration opportunities in both](sattpd-both-modalities-rated-highly-useful.md) — related
-- [The online SATTAA iteration served schools with higher minority and economic-need demographics than city-wide, and the trend strengthened in the online year](online-tpd-reached-high-need-schools.md) — related
+- The online SATTAA iteration served schools with higher minority and economic-need demographics than city-wide, and the trend strengthened in the online year — related

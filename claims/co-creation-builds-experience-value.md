@@ -46,4 +46,4 @@ Explanatory survey of 357 final-year students and alumni at 32 higher education 
 
 ## Related Claims
 - [Co-creation does not directly affect student satisfaction; its effect is indirect through experience value.](co-creation-no-direct-effect-satisfaction.md) — related
-- [Paired pre/post AI readiness scores rose descriptively from 82.5% to 89.9% (mean gain 7.4 percentage points) among seven co-creation clients, treated as descriptive context only](paired-readiness-gain-descriptive-n7.md) — related
+- Paired pre/post AI readiness scores rose descriptively from 82.5% to 89.9% (mean gain 7.4 percentage points) among seven co-creation clients, treated as descriptive context only — related

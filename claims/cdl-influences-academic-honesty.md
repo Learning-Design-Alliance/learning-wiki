@@ -47,4 +47,4 @@ Quasi-experimental study in which experimental groups learned acid-base chemistr
 ## Related Claims
 - [Students taught with CDL showed higher academic honesty scores than students taught without CDL](cdl-higher-honesty-scores-than-control.md) — possibly the same claim (merge candidate)
 - [Doing own tasks and drawing conclusions reached sufficient categories under CDL, but exam-related honesty behaviors remained poor in all classes](exam-honesty-behaviors-remained-poor.md) — reports the opposite
-- [Interviewed students did not regard academic honesty as a main concern, and many reported little parental guidance at home](students-low-priority-academic-honesty-interviews.md) — related
+- Interviewed students did not regard academic honesty as a main concern, and many reported little parental guidance at home — related

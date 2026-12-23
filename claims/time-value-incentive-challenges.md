@@ -46,7 +46,7 @@ Under the 'Challenges' theme, directors cited "Lack of time", worried reduced at
 
 
 ## Related Claims
-- [Program directors' motivation for improving evaluation of CanMEDS roles is accreditation driven](accreditation-driven-evaluation-motivation.md) — related
+- Program directors' motivation for improving evaluation of CanMEDS roles is accreditation driven — related
 - [Health advocate emerges as the intrinsic CanMEDS role most difficult to teach and evaluate](health-advocate-most-difficult-role.md) — related
 - [Program directors need shared tools, point-of-care mobile resources, faculty development and standardization to evaluate intrinsic roles](pd-needs-tools-point-of-care-fd-standardization.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related

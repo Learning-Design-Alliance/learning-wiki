@@ -46,7 +46,7 @@ This is background literature cited in the article's introduction, reported as t
 
 ## Related Claims
 - [The relationship between residential mobility and fifth-grade executive function is moderated by baseline neighborhood poverty: moving out of low-poverty neighborhoods is detrimental while moving out of high-poverty neighborhoods shows a marginally significant benefit](baseline-neighborhood-poverty-moderates-move-executive-function.md) — related
-- [A recent reanalysis of Moving to Opportunity data found positive program impacts on girls' mental health and behavior were related to length of time spent exposed to low-poverty neighborhoods](mto-reanalysis-exposure-duration-matters.md) — related
+- A recent reanalysis of Moving to Opportunity data found positive program impacts on girls' mental health and behavior were related to length of time spent exposed to low-poverty neighborhoods — related
 - [The relationship between residential mobility and fifth-grade teacher-reported dysregulation is moderated by both origin and destination neighborhood poverty, with moves out of low-poverty or into high-poverty neighborhoods detrimental and moves out of high-poverty or into low-poverty neighborhoods beneficial](neighborhood-poverty-moderates-move-teacher-dysregulation.md) — related
 - [Prior research has linked moving during childhood with adverse educational and behavioral adjustment outcomes, with the disruptive nature of moving cited as the underlying factor](prior-mobility-research-adverse-child-outcomes.md) — related
 - The Moving to Opportunity experiment provides conservative estimates of neighborhood effects because it cannot capture the total effect of sustained exposure — related

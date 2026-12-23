@@ -92,9 +92,9 @@ Testimony of Phyllis Rosser, a consultant on sex bias in testing, at the April 2
 - Women were less accurate than men on the opposites tests but were less mature and less advanced in scholarship — related
 - In this group the average girl's grades equal or exceed the average boy's in all six subjects, with the largest advantage in Latin — related
 - [Male students showed a larger descriptive effect size (ES = +0.36) than female students (ES = +0.22), but the difference was not statistically significant](air-reading-gender-difference-not-significant.md) — related
-- [Boys spent more time in MVPA and less time in ST during school hours, whereas girls had higher GPAs](gender-descriptive-differences-pa-st-gpa.md) — related
+- Boys spent more time in MVPA and less time in ST during school hours, whereas girls had higher GPAs — related
 - [Female bachelor's thesis students in pedagogy at one Norwegian university show systematically higher cumulative grade distributions than male students over a decade (N = 924)](female-higher-cumulative-grades-pedagogy-bachelor-thesis.md) — related
-- [Female gender, CAMS college, program type and earlier graduation year each predicted cumulative GPA alongside admission scores](gender-college-program-year-predict-gpa.md) — related
+- Female gender, CAMS college, program type and earlier graduation year each predicted cumulative GPA alongside admission scores — related
 - [Overachievers (low SAT, high upper GPA) are disproportionately female (64%) and underachievers disproportionately male (79%)](overachievers-female-underachievers-male.md) — a narrower finding that bears on this claim
 - [A 50 percent or greater chance of graduate-school-level success in Physics or Mathematics requires SAT-M well above 700](sat-m-above-700-fifty-percent-success-chance.md) — related
 - [A 700 QGRE cutoff would reject nearly three quarters of Hispanic physical-sciences test takers, more for other minority groups, and filter out women at a higher rate than men](qgre-cutoff-700-diversity-filter.md) — a narrower finding that bears on this claim

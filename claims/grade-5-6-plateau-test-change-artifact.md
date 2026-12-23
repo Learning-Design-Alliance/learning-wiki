@@ -47,5 +47,5 @@ Authors' interpretation of the grand-total medians plotted in Fig. 1, where Test
 
 ## Related Claims
 - [Merely having taken the Kansas Silent Reading Test once does not greatly influence a pupil's second score.](test-familiarity-little-effect-second-score.md) — related
-- [Median scores on the Kansas Silent Reading Tests are available for more than 100,000 pupils across 160 cities, organized by grade and region.](kansas-silent-reading-norms-100000-pupils.md) — related
+- Median scores on the Kansas Silent Reading Tests are available for more than 100,000 pupils across 160 cities, organized by grade and region. — related
 - [The Kansas Silent Reading Tests appear to measure quality of silent reading (comprehension) rather than rate.](kansas-tests-measure-comprehension-not-rate.md) — related

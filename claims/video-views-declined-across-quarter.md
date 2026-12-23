@@ -47,12 +47,12 @@ YouTube analytics across two course offerings (534 students). The article report
 
 ## Related Claims
 - [Students scored an average of 4.3 out of 5 on a Markdown quiz after watching the AI-generated videos, suggesting short-term learning](ai-video-viewing-yields-quiz-scores-4-3.md) — related
-- [Student ratings of the AI-generated materials ranged from an average of 8.5 to 9.9 out of 10 across validated modules, based on over 600 voluntary anonymous evaluations.](student-ratings-8-5-to-9-9-generated-materials.md) — related
+- Student ratings of the AI-generated materials ranged from an average of 8.5 to 9.9 out of 10 across validated modules, based on over 600 voluntary anonymous evaluations. — related
 - [MOOC video engagement declines with video length, with median engagement under half the duration for videos longer than nine minutes](mooc-engagement-declines-with-video-length.md) — related
 - [A University of Pennsylvania study found only about half of MOOC registrants viewed a lecture and only about four percent finished a course entirely](mooc-completion-four-percent.md) — related
 - [Low-performing students tended to procrastinate more on graded problem-solving exercises and on video watching with formative MCQs](low-performers-procrastinated-exercises-and-videos.md) — related
 - [The nine AI demonstrations drew high attendance but modest engagement, with student feedback sharply split on course utility](ai-demonstrations-split-on-course-utility.md) — related
-- [Weekly engagement with course materials varied widely (mean 63.9 page views), and student feedback on the AI-supported format was largely positive](variable-engagement-positive-feedback-ai-course.md) — related
+- Weekly engagement with course materials varied widely (mean 63.9 page views), and student feedback on the AI-supported format was largely positive — related
 - [A discussion article on music education asserts that MOOC completion is typically under 10% and that embodied musical learning resists short video lectures and self-graded quizzes](moocs-low-completion-embodied-music-learning.md) — a broader claim this one bears on
 - [Median student engagement with MOOC videos falls sharply as video length increases beyond 6 minutes](video-length-mooc-engagement-declines.md) — related
 - [The analytics agent surfaced a Module 2 dead zone — students stopping around the 42-minute lecture mark where exercises ended — and the instructor revised the exercise set in response](itas-dead-zone-finding.md) — related
@@ -67,11 +67,11 @@ YouTube analytics across two course offerings (534 students). The article report
 - [Video-group participants largely watched the training videos on the assessment day, amounting to just-in-time training](just-in-time-video-viewing-assessment-day.md) — related
 - [Distributing pre-class video links three days versus two weeks in advance produced no significant difference in viewing rates](link-timing-no-significant-viewing-difference.md) — related
 - [The author's teaching experience suggests that providing students hyperlinks to watch online video after class is the easiest but least effective route, with many students not watching the video](post-lecture-hyperlink-video-least-effective.md) — related
-- [EI Videos were widely utilized among cadets attending evening EI, with 94% of surveyed attendees watching at least one video and most watching ten or fewer](ei-videos-widely-utilized-survey.md) — related
+- EI Videos were widely utilized among cadets attending evening EI, with 94% of surveyed attendees watching at least one video and most watching ten or fewer — related
 - [Participation in YWYL attenuates sharply across the first five weeks, with homework participation falling from 15% to 2% and only 2% and 1% completing the first two labs](ywyl-participation-attenuation-labs.md) — related
 - [Weekly video views and scores diverged: a week of low video views preceded a fourfold surge in views with underperforming scores, then higher scores with less video attention](video-views-score-divergence-circuit-course.md) — related
 - [Before gamification, engagement with pre-lecture quizzes in the flipped statistics course was extremely low and declined across the semester](low-baseline-pre-lecture-quiz-engagement.md) — related
-- [Assignment completion declined over the semester, but post-test completers largely completed all assignments, so low participation does not explain the null result](assignment-completion-declined-but-completers-did-all.md) — related
+- Assignment completion declined over the semester, but post-test completers largely completed all assignments, so low participation does not explain the null result — related
 - [Students taught with AI-generated instructional videos perform comparably to students taught with human instructional videos on course quizzes](aiiv-comparable-quiz-performance-hiv.md) — related
 - [Students sustained video watching across the six weeks but sharply reduced online exercise completion after the second week](mbfl-participation-videos-vs-exercises.md) — related
 - [Log records showed intensive interface use: 28 video assignments totalling 315.07 min, with PSTs averaging 1192 min watching time and spending more than four times the original video length per assignment](interface-log-records-intensive-video-engagement.md) — related

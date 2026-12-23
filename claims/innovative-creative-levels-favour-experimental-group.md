@@ -61,5 +61,5 @@ Control-phase percentages at the creative level from the same Results section, s
 
 ## Related Claims
 - [Students in the experimental group responded at heuristic, innovative and creative levels while control-group students repeated lecture content](experimental-group-independent-thinking-beyond-lectures.md) — related
-- [At the ascertaining (reproductive) phase, experimental and control groups showed similar percentages on axiological-paradigm criteria](ascertaining-phase-similar-percentages.md) — related
+- At the ascertaining (reproductive) phase, experimental and control groups showed similar percentages on axiological-paradigm criteria — related
 - [Growth differed by formation criterion: motivational-axiological rose most (+24.3 points) and reflexive-creative least (+20.5 points)](criterion-level-differential-growth.md) — related

@@ -47,4 +47,4 @@ In the latent moderated structural equation model, the X*W1→M1 interaction was
 ## Related Claims
 - [Simple slope analyses show negative life events predict more problem behaviors when the relevant external attribution tendency is higher](simple-slopes-attribution-moderation.md) — possibly the same claim (merge candidate)
 - [Low academic achievement with external attribution tendency positively moderates the effect of negative life events on externalizing problem behaviors](low-achievement-external-attribution-moderates-externalizing.md) — related
-- [Negative life events had no direct effect on adolescent dropout tendency in a cross-sectional SEM analysis](no-direct-effect-negative-life-events-dropout.md) — related
+- Negative life events had no direct effect on adolescent dropout tendency in a cross-sectional SEM analysis — related

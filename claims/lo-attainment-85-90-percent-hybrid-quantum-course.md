@@ -47,5 +47,5 @@ Course evaluation of the first iteration (winter semester 2023/24) at TU Wien: m
 
 
 ## Related Claims
-- [About 35% of enrolled students dropped out of the first course iteration, in line with the TU Wien average for elective classes](35-percent-dropout-hybrid-quantum-course.md) — related
+- About 35% of enrolled students dropped out of the first course iteration, in line with the TU Wien average for elective classes — related
 - [In two iterations of an LBCG physics course, all students remained enrolled and core assignment completion was high, with all missed core assignments in iteration two attributable largely to one student](lbcg-high-core-completion-two-iterations.md) — related

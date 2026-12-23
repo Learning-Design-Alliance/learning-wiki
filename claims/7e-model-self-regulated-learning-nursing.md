@@ -75,4 +75,4 @@ Table 3 post-instruction row for the independent learning ability dimension: mea
 - [The 7E instructional model improved positive attitudes toward communication skills but did not significantly change negative attitudes](7e-model-positive-communication-attitudes.md) — related
 - [The blended group's total independent learning ability score and its learning motivation, learn-and-collaborate, and self-management dimensions were significantly higher than the control group's](independent-learning-ability-dimensions-higher-blended-group.md) — related
 - [Nurse job esteem was higher across all five dimensions in the integrated 7E group than in the traditional teaching group](7e-ipe-ent-job-esteem-higher.md) — related
-- [Adding the serious game also raises self-regulated learning scores for clinical nursing practice relative to theoretical instruction alone](pph-serious-game-higher-self-regulated-learning.md) — related
+- [Nursing students who also played the serious game reported higher self-regulated learning in clinical practice than those given theoretical instruction alone](pph-serious-game-higher-self-regulated-learning.md) — related

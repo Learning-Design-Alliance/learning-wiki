@@ -69,11 +69,11 @@ In the same behavioral sample, the Alouette-R reading fluency test showed no sig
 
 ## Related Claims
 - [Home literacy and vocabulary relations with neural adaptation are specific to printed words and absent for digit adaptation](digit-adaptation-specificity-null.md) — related
-- [Home literacy practices were not associated with parental education or income in the behavioral sample, with negative education tendencies in the fMRI sample](home-literacy-not-associated-with-ses.md) — related
+- Home literacy practices were not associated with parental education or income in the behavioral sample, with negative education tendencies in the fMRI sample — related
 - [The home literacy–vocabulary and home literacy–word adaptation relations persist after controlling for parental reading skill and parental perception of the child's reading skill](literacy-practices-robust-to-parental-skill-controls.md) — related
-- [More frequent home literacy practices are associated with enhanced neural adaptation to printed words in children's left posterior inferior frontal sulcus (r = 0.322)](home-literacy-practices-word-adaptation-pifs.md) — related
+- More frequent home literacy practices are associated with enhanced neural adaptation to printed words in children's left posterior inferior frontal sulcus (r = 0.322) — related
 - [Parent Involvement Improves Early Reading](parent-involvement-improves-early-reading.md) — related
-- [Children's vocabulary skill mediates the relation between home literacy practices and word adaptation in the left pIFs](vocabulary-mediation-home-literacy-word-adaptation.md) — related
+- Children's vocabulary skill mediates the relation between home literacy practices and word adaptation in the left pIFs — related
 - [Joint Book Reading Predicts Literacy Success](joint-book-reading-predicts-literacy-success.md) — a broader claim this one bears on
 - [Children's storybook knowledge (book-cover recognition) mediates the relationship between home literacy environment and literacy outcomes](storybook-knowledge-mediates-hle-literacy-link.md) — related
 - [Frequency of e-book reading on tablets shows no association with children's emergent literacy skills](ebook-reading-frequency-no-association-emergent-literacy.md) — related

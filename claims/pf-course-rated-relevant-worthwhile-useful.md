@@ -51,4 +51,4 @@ End-of-course questionnaire for the 2017-18 Problem Finding course at Nitobe Sch
 - [Post-session survey responses indicated students found the session relevant and worthwhile, valuing database search skills and citation management software](post-session-survey-perceptions-positive.md) — related
 - [Students rate global linear VPs highest for active engagement in gathering patient information and overall worthwhile learning experience, and lower for feedback-driven reasoning support](vp-usefulness-strengths-data-gathering-overall-judgment.md) — related
 - [Students report understanding the notion of problem finding after the course (M = 4.69) and rate the course excellent (M = 4.52)](pf-course-understanding-and-excellence-ratings.md) — related
-- [Mean Likert ratings across engagement, collaboration, conceptual understanding, and satisfaction criteria were approximately 4.00 on the 5-point scale](mhw-tbl-mean-likert-4.md) — related
+- Mean Likert ratings across engagement, collaboration, conceptual understanding, and satisfaction criteria were approximately 4.00 on the 5-point scale — related

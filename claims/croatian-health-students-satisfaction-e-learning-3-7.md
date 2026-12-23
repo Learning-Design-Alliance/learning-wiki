@@ -66,8 +66,8 @@ Same survey; students compared exclusive e-learning with their previous classroo
 ## Related Claims
 - [After experiencing exclusive e-learning, a majority of Croatian health sciences students preferred a future combination of classroom and e-learning over either alone](students-prefer-blended-future.md) — related
 - [Most Croatian health sciences students reported motivation and attendance for exclusive e-learning equal to classroom lessons](e-learning-motivation-attendance-equal-classroom.md) — related
-- [Majorities of Croatian health sciences students perceived their institutions as having adapted quickly to and organized e-learning adequately](institutions-perceived-quick-adaptation-e-learning.md) — related
-- [Nearly half of Croatian health sciences students feared the lack of practical education during e-learning could not be compensated, and a majority feared permanent consequences for job preparedness](fear-uncompensated-practical-education-loss.md) — related
+- Majorities of Croatian health sciences students perceived their institutions as having adapted quickly to and organized e-learning adequately — related
+- Nearly half of Croatian health sciences students feared the lack of practical education during e-learning could not be compensated, and a majority feared permanent consequences for job preparedness — related
 - [About half (51.79%) of medical science students were satisfied with e-learning during the COVID-19 pandemic across 24 cross-sectional studies](medical-students-elearning-satisfaction-51-79-percent-covid.md) — a broader claim this one bears on
 - [Among employed Croatian health sciences students, a majority reported that employment sometimes prevented participation in e-learning](employment-interferes-e-learning-participation.md) — related
 - [Most dental students were satisfied with and showed a positive attitude toward technology-based learning during the COVID-19 lockdown](dental-students-satisfied-positive-attitude-tbl.md) — related

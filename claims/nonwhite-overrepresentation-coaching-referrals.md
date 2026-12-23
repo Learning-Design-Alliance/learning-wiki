@@ -46,5 +46,5 @@ Descriptive analysis of referral demographics in the three-year coaching program
 
 ## Related Claims
 - [Nearly all coaching referrals were program director-initiated (93%) rather than learner-initiated](coaching-referrals-pd-initiated-93-percent.md) — related
-- [White, non-Hispanic participants remain over-represented in PAT clinical trials](white-participants-overrepresented-pat-trials.md) — related
+- White, non-Hispanic participants remain over-represented in PAT clinical trials — related
 - [Double Check coaching significantly reduced coached teachers' office discipline referrals of Black students relative to non-coached teachers, though this effect was sensitive to multiple-comparison adjustment](double-check-coaching-reduces-odrs-black-students.md) — related

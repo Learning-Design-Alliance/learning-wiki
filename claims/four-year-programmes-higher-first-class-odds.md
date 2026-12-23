@@ -48,5 +48,5 @@ Multivariate hierarchical logistic model result. The AME of 0.24 (95% CI: 0.21�
 - [Black and Asian students have significantly lower odds of achieving a first-class STEM degree than White students after multivariate adjustment](black-asian-lower-odds-first-class-stem-degrees.md) — related
 - [The gender gap reverses by model choice: males lead univariately but females have higher odds of a first-class degree in the multivariate hierarchical model](gender-gap-reverses-hierarchical-model.md) — related
 - [UCAS Tariff score is a strong predictor of first-class STEM degree outcomes, with each SD raising odds by 1.48](tariff-score-predicts-first-class-degrees.md) — related
-- [Odds of a first-class STEM degree rose from 2015/16 and peaked in 2020/21 during COVID-19, while mean Tariff scores declined, suggesting possible grade inflation](first-class-odds-rose-peak-2020-21-grade-inflation.md) — related
-- [Univariate analysis shows significant first-class degree gaps by ethnicity, gender, disability, SES, parental education, school type and duration](univariate-awarding-gaps-first-class.md) — related
+- Odds of a first-class STEM degree rose from 2015/16 and peaked in 2020/21 during COVID-19, while mean Tariff scores declined, suggesting possible grade inflation — related
+- Univariate analysis shows significant first-class degree gaps by ethnicity, gender, disability, SES, parental education, school type and duration — related

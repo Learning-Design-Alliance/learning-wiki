@@ -45,7 +45,7 @@ One-way ANOVA over 2007-2014 Engineering Mathematics 1A results across seven edu
 
 
 ## Related Claims
-- [Lower mean ATAR scores do not explain the poorer performance of Queensland students at UNSW Canberra](atar-does-not-explain-qld-gap.md) — related
-- [Apart from Queensland, student performance does not differ significantly across Australian states and territories in either first-year course](no-differences-among-non-qld-states.md) — reports the opposite
-- [Queensland students perform statistically significantly worse than students from New South Wales, Victoria and Tasmania in Engineering Physics 1A](qld-lower-physics-1a.md) — related
-- [Queensland students did not underperform in first-year mathematics at UNSW Canberra during 1986-1996, suggesting the current gap is not timeless](qld-prior-period-no-underperformance.md) — related
+- Lower mean ATAR scores do not explain the poorer performance of Queensland students at UNSW Canberra — related
+- Apart from Queensland, student performance does not differ significantly across Australian states and territories in either first-year course — reports the opposite
+- Queensland students perform statistically significantly worse than students from New South Wales, Victoria and Tasmania in Engineering Physics 1A — related
+- Queensland students did not underperform in first-year mathematics at UNSW Canberra during 1986-1996, suggesting the current gap is not timeless — related

@@ -46,8 +46,8 @@ Descriptive trend analysis of National Student Clearinghouse data shown in Figur
 
 
 ## Related Claims
-- [Four-year college graduation rates remained flat at about 49 percent for direct four-year enrollees, with much lower rates for two-year (8 percent) and delayed enrollees (4 percent)](cps-four-year-graduation-flat-49-percent.md) — related
+- Four-year college graduation rates remained flat at about 49 percent for direct four-year enrollees, with much lower rates for two-year (8 percent) and delayed enrollees (4 percent) — related
 - Nearly half (47 percent) of CPS graduates enrolled directly in a four-year college in 2016, with total direct enrollment up by roughly 5,500 students over a decade — related
 - Small year-to-year increases in CPS milestones have accumulated so that approximately 6,400 more students enroll directly in college today than 12 years ago — related
 - [IB DP students who attended four-year colleges were significantly more likely to persist in college for at least two years](ib-dp-increases-two-year-college-persistence.md) — related
-- [CPS graduates' four-year college graduation rate remained roughly constant over seven years (46 to 48 percent) and well below the national rate](cps-four-year-college-graduation-flat.md) — related
+- CPS graduates' four-year college graduation rate remained roughly constant over seven years (46 to 48 percent) and well below the national rate — related

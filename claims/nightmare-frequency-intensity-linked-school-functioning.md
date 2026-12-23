@@ -50,4 +50,4 @@ Correlational analysis of baseline self- and teacher-report data from 64 treatme
 
 ## Related Claims
 - [Treatment-seeking war-affected youth show chronic, frequent nightmares with severe sleep disturbance and daytime sleepiness at school](chronic-nightmares-sleep-disturbance-school-sleepiness.md) — related
-- [PTSD symptomatology was not significantly related to school functioning in the exploratory girls-only subsample](ptsd-symptoms-not-related-school-functioning-girls-subs.md) — related
+- PTSD symptomatology was not significantly related to school functioning in the exploratory girls-only subsample — related

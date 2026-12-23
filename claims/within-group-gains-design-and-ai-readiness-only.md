@@ -74,9 +74,9 @@ Paired-samples t-tests within the control group (n = 26) in the same quasi-exper
 - [Self-rated critical thinking rose significantly after a within-domain Socratic GenAI dialogue for teachers and undergraduates but not for graduate students (no separate control; order and topic bundled)](socratic-genai-ct-gains-vary-by-group.md) — related
 - Within the experimental group, achievement rose significantly from pre-test to post-test, while the control group's gain was not statistically significant — related
 - [Posttest critical thinking scores averaged 11.64 in the e-book class versus 9.41 in the control class, with pretest means of 4.42 and 4.31](posttest-means-ebook-1164-vs-control-941.md) — related
-- [Both experimental and control groups improved significantly from pretest to posttest over the four-month period](both-groups-significant-pretest-posttest-gains.md) — related
+- Both experimental and control groups improved significantly from pretest to posttest over the four-month period — related
 - [Knowledge scores increased significantly from pretest to immediate posttest in both instruction-order groups](dramatization-pretest-posttest-gain-both-groups.md) — related
 - [Both groups gained in thinking ability pre-to-post, but CoBl and traditional instruction did not differ in thinking ability (p = .501)](cobl-thinking-ability-no-group-difference.md) — related
 - [Control-group students' academic performance means significantly decreased over the same period while the experimental group's increased](control-group-means-decreased-during-intervention-period.md) — related
 - [Knowledge, perceived learning competency, SRL competency, and learning flow increased significantly over time regardless of group, with no significant increase in academic stress](within-time-gains-regardless-of-group.md) — related
-- [Control-group critical thinking remained at a medium level after the experiment, with high-level numbers increasing but not significantly](control-group-cctdi-remained-medium.md) — related
+- Control-group critical thinking remained at a medium level after the experiment, with high-level numbers increasing but not significantly — related

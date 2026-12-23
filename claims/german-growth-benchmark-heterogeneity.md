@@ -48,7 +48,7 @@ Random-effects meta-analysis within the two-stage IPD strategy for German longit
 ## Related Claims
 - [Annual mathematics learning gains from Kindergarten to Grade 1 in Germany are considerably larger (ESGrowth = 1.16) than from Grade 1 to 2 (ESGrowth = 0.68)](german-math-gains-kindergarten-grade1-largest.md) — a narrower finding that bears on this claim
 - [Design parameters for preschool outcomes show substantial heterogeneity across populations, as reflected in wide 95% prediction intervals](preschool-design-parameter-heterogeneity.md) — related
-- [Between-center differences in preschool cognitive and SEL outcomes were mostly small in the United States but more pronounced in Germany and the United Kingdom](preschool-between-center-differences-vary-by-country.md) — related
+- Between-center differences in preschool cognitive and SEL outcomes were mostly small in the United States but more pronounced in Germany and the United Kingdom — related
 - [Students' annual academic growth in Germany decreased in all achievement domains from Kindergarten to Grade 12](annual-growth-decreased-kindergarten-to-grade-12-germany.md) — a narrower finding that bears on this claim
 - [Growth benchmarks varied considerably across domains, grade levels, and school types within Germany](growth-benchmarks-heterogeneous-across-domains-grades-school-types.md) — possibly the same claim (merge candidate)
 - [All meta-analytic models exhibit null or low true heterogeneity, explained by control type, transfer distance, and statistical artifacts](wm-training-null-true-heterogeneity.md) — related

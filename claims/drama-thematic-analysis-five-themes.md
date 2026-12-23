@@ -46,5 +46,5 @@ Qualitative thematic analysis via document review of five of the 24 studies (4 M
 
 ## Related Claims
 - [Thematic analysis of 14 studies of student views found creative drama produced influential outcomes across cognitive, creative/critical-thinking, learning-environment, and social-affective domains, along with negative aspects](creative-drama-thematic-outcomes-domains.md) — related
-- [Thematic synthesis of qualitative studies identifies four descriptive themes: learning-teaching process, learning outcomes, motivation, and implementation suggestions/requirements](tpr-thematic-synthesis-four-themes.md) — related
+- Thematic synthesis of qualitative studies identifies four descriptive themes: learning-teaching process, learning outcomes, motivation, and implementation suggestions/requirements — related
 - The very large effect found here is consistent with prior meta-analyses of creative drama, which report medium-to-huge positive effects on achievement — related

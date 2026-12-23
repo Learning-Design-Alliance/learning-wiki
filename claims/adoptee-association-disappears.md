@@ -47,5 +47,5 @@ Adoptee subsample (N = 5189 foreign-born adoptees from listed non-western origin
 ## Related Claims
 - [In differentially exposed sibling comparisons the association is weakened but remains statistically significant (z = 0.04), significant only for exposure at ages 14–16, not 11–13.](sibling-comparison-attenuated-association.md) — related
 - [Parental internalizing disorders are negatively associated with child GPA in the population sample, attenuating from β = −0.43 unadjusted to β = −0.20 after full adjustment.](parental-internalizing-gpa-population-association.md) — related
-- [The corrected article examines the association between parental internalizing disorders and child school performance](parental-internalizing-disorders-child-school-performance-correction.md) — a broader claim this one bears on
+- The corrected article examines the association between parental internalizing disorders and child school performance — a broader claim this one bears on
 - [Any causal effect of parental internalizing disorders on child school performance is too small to be a main driver of social inequality — about 1/7 of the total association and 15 times smaller than the gender difference.](parental-internalizing-not-main-inequality-driver.md) — related

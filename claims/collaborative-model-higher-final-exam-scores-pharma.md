@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Hu W 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` The experimental collaborative learning group scored significantly higher on total final exam scores than the control group (85.35 ± 7.27 vs. 80.40 ± 10.52, d = 0.54). [→ Hu W 2026](#hu-w-2026)

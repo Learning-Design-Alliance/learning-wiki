@@ -49,10 +49,10 @@ In the randomized study, participants were further randomized to take Test 1 or 
 - [Both computer-based and paper-based instruction produced statistically significant pre-to-post gains in newly acquired prenatal ultrasound knowledge](both-cbl-and-pbm-significant-prepost-gains.md) — related
 - [Experimental and control groups did not differ significantly on pre-test NOS or SK scores](pretest-equivalence-noss-sks-groups.md) — related
 - [Both groups gained in thinking ability pre-to-post, but CoBl and traditional instruction did not differ in thinking ability (p = .501)](cobl-thinking-ability-no-group-difference.md) — related
-- [The embedded design and applied experience groups did not differ significantly on the pretest of pedagogical content knowledge](no-pretest-difference-between-conditions.md) — related
+- The embedded design and applied experience groups did not differ significantly on the pretest of pedagogical content knowledge — related
 - [U-learning and E-learning groups were statistically equivalent at pretest before the intervention](pretest-equivalence-u-e-groups.md) — related
 - [Pre-treatment reading comprehension of the two groups was statistically equivalent (Levene sig. 0.247; F = 3.959, sig. 0.051)](circ-pretest-groups-equivalent-homogeneity.md) — related
-- [Baseline DR knowledge did not differ between the FC-TCLEBL and LBC groups before instruction](fc-tclebl-equivalent-pre-class-dr-quiz.md) — related
+- Baseline DR knowledge did not differ between the FC-TCLEBL and LBC groups before instruction — related
 - [The experimental and control groups were not equivalent at pre-test, with more positive results in the experimental group](pre-test-nonequivalence-robotics-groups.md) — reports the opposite
 - [In one nonequivalent-groups study of pre-school prospective teachers, the group taught with formative assessment embedded in explicit-reflective instruction scored higher on post-test NOS and SK than the group taught with explicit-reflective instruction alone](formative-assessment-embedded-explicit-reflective-higher-posttest-nos-sks.md) — related
 - [Pre-training first aid test scores showed no statistically significant difference between the metaverse and traditional teaching groups (P = 0.134)](pretraining-first-aid-scores-equivalent-groups.md) — related

@@ -48,7 +48,7 @@ The review attributes long-term findings to two studies: retained knowledge and 
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Peer ultrasound teachers are typically fourth-year medical students about one year ahead of their students](peer-teachers-fourth-year-one-year-ahead.md) — related
+- Peer ultrasound teachers are typically fourth-year medical students about one year ahead of their students — related
 - [Peer teaching effectiveness varies by ultrasound application and student prior knowledge, with faculty favored for complex applications and novices](peer-teaching-limits-complex-applications-novices.md) — related
 - [Peer-assisted ultrasound instruction is comparably effective to faculty-led instruction in most comparative studies](peer-teaching-ultrasound-comparable-to-faculty.md) — related
 - [Evidence on long-term retention and transfer of clinical communication skills to clinical practice remained inconsistent or lacking across included reviews](vp-communication-long-term-retention-transfer-inconsistent.md) — related

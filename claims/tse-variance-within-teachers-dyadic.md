@@ -47,4 +47,4 @@ Multilevel modeling with 526 third- to sixth-grade students nested under 69 teac
 
 ## Related Claims
 - [Instructor–student joy mimicry was predominantly dyad-specific: only 16.4% of variance in the mimicry index was attributable to instructors](joy-mimicry-predominantly-dyad-specific.md) — related
-- [Persistence varies both within and between students, warranting multilevel modeling, and level-1 predictors explained 18% of variance](multilevel-structure-of-gameplay-persistence.md) — related
+- Persistence varies both within and between students, warranting multilevel modeling, and level-1 predictors explained 18% of variance — related

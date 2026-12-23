@@ -45,4 +45,4 @@ The review reports, citing Nepi, Facondini, Nucci and Peru (2013), that students
 
 
 ## Related Claims
-- [Parents of students with IEPs share a common vision of an ideal school that is safe, supportive, academically strong, and inclusive with needed supports](iep-parents-shared-ideal-school-vision.md) — related
+- Parents of students with IEPs share a common vision of an ideal school that is safe, supportive, academically strong, and inclusive with needed supports — related

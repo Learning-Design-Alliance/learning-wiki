@@ -49,4 +49,4 @@ Student response questionnaire data from the four groups (group averages 91.00%,
 - [Scientific creativity scores rose significantly from pre-test to post-test in all four groups after CCL-PhET learning, in a one-group pre-post study (paired t-test, p < 5%)](ccl-phet-significant-creativity-increase.md) — related
 - [Average n-gain of scientific creativity was high (0.71-0.74) in all four groups after CCL-PhET learning, in one uncontrolled pre-post study](ccl-phet-high-n-gain-scientific-creativity.md) — related
 - [All six scientific creativity indicators rose from pre-test to post-test in every group, with n-gains above 0.47 (medium category) and unusual use reaching high n-gain (0.72), in one uncontrolled pre-post study](ccl-phet-indicator-level-gains.md) — related
-- [Students rated the simulations highly useful for their learning (average 4.0 of 5), and 80% of volunteered survey comments about the simulations were positive](student-perceptions-simulation-usefulness.md) — related
+- Students rated the simulations highly useful for their learning (average 4.0 of 5), and 80% of volunteered survey comments about the simulations were positive — related

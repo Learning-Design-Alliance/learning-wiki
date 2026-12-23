@@ -64,7 +64,7 @@ Descriptive survey result on assessment modality. Of the 35 programmes testing c
 
 
 ## Related Claims
-- [By 2013, all surveyed medical degree programmes in German-speaking Europe taught communicative competencies](dach-all-programmes-teach-communication.md) — related
+- By 2013, all surveyed medical degree programmes in German-speaking Europe taught communicative competencies — related
 - [Norm-referenced methods predominated for setting cut-off scores, with criterion-referenced methods used only for OSCEs](dach-norm-referenced-cut-off-scores.md) — related
 - [Examiner training was the most frequently used quality-assurance measure, but practices varied widely across programmes](dach-examiner-training-quality-assurance.md) — related
 - [Role-play with simulated patients and feedback were the most frequently used instructional methods for communicative competencies](dach-sp-roleplay-feedback-instruction.md) — related

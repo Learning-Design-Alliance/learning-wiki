@@ -55,5 +55,5 @@ Observational interaction analysis of school autonomy and teacher support in rel
 - [Digital skills are the only consistently positive predictor of ICT career aspiration growth, while teacher support and autonomy show negative standardized associations](digital-skills-only-consistent-positive-predictor-ict-aspirations.md) — related
 - [Learning environment indicators only moderately discriminate between countries with high versus low ICT aspiration growth, with digital skills the strongest discriminant](lda-moderate-discrimination-ict-aspiration-growth.md) — related
 - [Simulated one-standard-deviation increases in autonomy yield only modest predicted changes in ICT career aspirations](counterfactual-autonomy-increase-modest-ict-aspiration-effect.md) — related
-- [Teacher autonomy for AI decision-making varies sharply across national contexts](teacher-autonomy-ai-varies-nationally.md) — related
+- Teacher autonomy for AI decision-making varies sharply across national contexts — related
 - [At large peer-teacher relatedness discrepancies, high teacher relatedness compensates for absent peer relatedness to support engagement, whereas low teacher relatedness accompanies low engagement (Study 1)](teacher-specific-compensation-engagement.md) — related

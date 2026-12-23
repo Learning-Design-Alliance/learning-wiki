@@ -46,7 +46,7 @@ The abstract announces the three overarching themes seen in the interview data; 
 
 
 ## Related Claims
-- [White male physicists attribute causes of inequity to grand societal structures such as the K12 system and socioeconomic factors, absolving themselves of local responsibility.](grand-societal-structures-attribution-inequity.md) — a narrower finding that bears on this claim
+- White male physicists attribute causes of inequity to grand societal structures such as the K12 system and socioeconomic factors, absolving themselves of local responsibility. — a narrower finding that bears on this claim
 - [Progressive white male physicists commonly locate inequity at physical distance from themselves, denying it occurs in their own classrooms, departments, institutions and field.](physical-distancing-inequity-white-male-physicists.md) — related
 - [Themes of ignorance and inaction were common among both faculty and graduate students, with no support for locating the problem in the older generation.](no-generational-difference-equity-complicity.md) — related
 - [In a 2020 survey, the vast majority of white male US STEM faculty classified diversity efforts as beneficial and accepted personal responsibility to address inequity.](white-male-stem-faculty-support-diversity-survey.md) — reports the opposite

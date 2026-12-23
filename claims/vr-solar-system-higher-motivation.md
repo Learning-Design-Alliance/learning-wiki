@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Deefallah Alshorman 2026: groups were assigned but students were analysed as independent · Deefallah Alshorman 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` Adjusted post-test motivation on a five-point scale was 4.36 for the VR group versus 3.57 for the control group, F(1, 43) = 31.75, p < 0.001, partial η² = 0.42. [→ Deefallah Alshorman 2026](#deefallah-alshorman-2026)

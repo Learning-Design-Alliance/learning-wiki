@@ -45,12 +45,12 @@ Observational institution-level regression across 89 US allopathic medical schoo
 
 
 ## Related Claims
-- [Institutional GPA added incremental validity over MCAT alone for predicting institutional USMLE scores (ΔR² 2% for Step 1, 4% for Step 2 CK)](gpa-incremental-validity-over-mcat-usmle.md) — related
+- Institutional GPA added incremental validity over MCAT alone for predicting institutional USMLE scores (ΔR² 2% for Step 1, 4% for Step 2 CK) — related
 - [Five institutions showed above-predicted and three below-predicted institutional USMLE performance relative to a GPA/MCAT regression model](institutions-above-below-predicted-usmle.md) — related
-- [Demographic and institutional factors correlated with institutional USMLE scores in bivariate analysis but were not significant after controlling for GPA and MCAT](institutional-factors-nonsignificant-controlling-gpa-mcat.md) — related
+- Demographic and institutional factors correlated with institutional USMLE scores in bivariate analysis but were not significant after controlling for GPA and MCAT — related
 - [Private institutions scored higher than public institutions on USMLE Step 1 and Step 2 CK, with a 2.7-point MCAT advantage at matriculation](private-public-usmle-score-differences.md) — related
-- [Reporting institutions were slightly but not significantly higher than national averages, suggesting national representativeness of the 89-school sample](reporting-institutions-nationally-representative.md) — related
-- [Seven institutional variables correlate significantly with both Step 1 and Step 2 scores, while total enrollment does not](institutional-variables-correlate-usle-scores.md) — related
+- Reporting institutions were slightly but not significantly higher than national averages, suggesting national representativeness of the 89-school sample — related
+- Seven institutional variables correlate significantly with both Step 1 and Step 2 scores, while total enrollment does not — related
 - [Correlations between individual students' MCAT and Step 1 scores were low (averaging 0.17)](low-mcat-step1-correlation-msm.md) — related
 - [MSM students' Step 1 scores exceeded those predicted from their MCAT scores by 22.6 points on average](msm-step1-exceeds-mcat-prediction.md) — related
 - [Cumulative GPA, USMLE Step 1, USMLE Step 2 CK and MCAT scores were not predictive of self-directed learning readiness](gpa-usmle-mcat-not-predictive-sdlr.md) — related

@@ -65,6 +65,6 @@ Multivariable linear regression (N = 537) with HC3 robust standard errors; the u
 
 ## Related Claims
 - [Faculty who perceive teaching performance as relevant to promotion report higher integration of non-technical competencies](teaching-promotion-perception-competency-integration.md) — related
-- [Instructional staff agree teaching is valued by administrations but rate effective teaching's role in annual review, salary, and promotion/tenure processes near neutral](faculty-survey-teaching-reward-gap.md) — related
+- Instructional staff agree teaching is valued by administrations but rate effective teaching's role in annual review, salary, and promotion/tenure processes near neutral — related
 - [Dual-incentivized faculty report the highest competency integration and research-incentivized faculty the lowest](incentive-profile-integration-differences.md) — related
 - [Perceived evaluation fairness correlates with teaching-promotion relevance and with competency integration](evaluation-fairness-correlates.md) — related

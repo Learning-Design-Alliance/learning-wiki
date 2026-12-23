@@ -51,7 +51,7 @@ Cross-sectional correlation analysis of 36 schoolchild handball players (age 9±
 - [Aerobic fitness (Yo-Yo IR1) is positively correlated with mathematics and science GPA in schoolchild handball players](aerobic-fitness-yoyo-positively-correlated-academic-gpa.md) — related
 - [Body fat percentage is negatively correlated with academic performance in schoolchild handball players](body-fat-percentage-negatively-correlated-academic-performance.md) — related
 - [GPA correlates positively and significantly with almost all motor competence and physical fitness measures but negatively with BMI in young school-aged children](gpa-correlates-positively-motor-competence-fitness-negatively-bmi.md) — a broader claim this one bears on
-- [Body mass index was negatively associated with GPA scores in children](bmi-negatively-associated-gpa.md) — a broader claim this one bears on
+- Body mass index was negatively associated with GPA scores in children — a broader claim this one bears on
 - [Physical activity and sleep quality independently predict GPA after adjusting for age and BMI, whereas BMI does not](pa-sleep-independent-gpa-predictors-regression.md) — reports the opposite
 - [Change-of-direction ability (T-half test) is positively correlated with academic performance in schoolchild handball players](change-of-direction-positively-correlated-academic-performance.md) — related
 - [Lower-limb jump performance is positively correlated with academic performance in schoolchild handball players](lower-limb-jump-positively-correlated-academic-performance.md) — related

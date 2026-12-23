@@ -45,5 +45,5 @@ Student questionnaire rankings of GP stations (Figures 2 and 3, n=195) reported 
 
 
 ## Related Claims
-- [The most frequent student first impression of the GP was professional knowledge enhancement, including corrected misconceptions about ageing](gp-first-impressions-knowledge-enhancement.md) — related
+- The most frequent student first impression of the GP was professional knowledge enhancement, including corrected misconceptions about ageing — related
 - [Corneal suturing on pig eyes was ranked the most valuable learning station and suturing on skills boards the least (z = 6.06, p < 0.01).](anzmsc-pig-eyes-most-valued-skills-boards-least.md) — related

@@ -61,4 +61,4 @@ Three-armed RCT (74 CON, 40 HM, 35 WM) of 5–6-year-olds in an 8-week phonics i
 - [Fine motor-enriched 'b'/'d' training improved first-grade children's letter recognition accuracy more than non-motor training, immediately and at one-day retention](fine-motor-enriched-letter-recognition-better-than-control.md) — related
 - [LSK training showed a significant interaction with time for letter-sound knowledge at p < .05, but the overall model was not significant](lsk-training-lsk-improvement-qualified.md) — related
 - [The study hypothesizes that both movement interventions will outperform the minimal-movement control, and that whole-body movements will induce the largest effects](playmore-hypotheses-whole-body-largest.md) — related
-- [The PLAYMORE interventions are founded in embodied learning theory, coupling a specific movement to every letter sound and executing couplings left to right in the reading direction](playmore-movement-sound-coupling.md) — related
+- The PLAYMORE interventions are founded in embodied learning theory, coupling a specific movement to every letter sound and executing couplings left to right in the reading direction — related

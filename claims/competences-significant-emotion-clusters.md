@@ -49,4 +49,4 @@ Mann-Whitney U-tests on the two K-means emotion clusters (N = 15) showed the hig
 
 ## Related Claims
 - [Traditional and 360° VLE lessons were emotionally equivalent: no significant differences in positive or negative post-lesson emotions](360-vle-traditional-emotionally-equal.md) — related
-- [Students' ICT attitude was not significantly related to emotions experienced after the craft lesson](ict-attitude-unrelated-post-lesson-emotions.md) — related
+- Students' ICT attitude was not significantly related to emotions experienced after the craft lesson — related

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Neslihan Altuntaş Yılmaz and İrem Caner 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i3` The mixed ANOVA showed significant group × time interactions for visual (η2p = 0.118, p < 0.001), tactile (η2p = 0.074, p = 0.004), and auditory (η2p = 0.230, p < 0.001) learning strategy domains. [→ Neslihan Altuntaş Yılmaz and İrem Caner 2026](#neslihan-altuntas-ylmaz-and-irem-caner-2026)

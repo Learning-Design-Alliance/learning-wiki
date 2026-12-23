@@ -45,8 +45,8 @@ Subscale-level comparison of the 45-item self-report Clinical Competence Scale i
 
 
 ## Related Claims
-- [Exploratory item-level competence comparisons: 17 CCS items reached significance, including seven general nursing items higher in the blended group, while no cooperation item differed](blended-practicum-ccs-item-level-pattern.md) — related
+- Exploratory item-level competence comparisons: 17 CCS items reached significance, including seven general nursing items higher in the blended group, while no cooperation item differed — related
 - [Blended practicum students reported significantly higher use of staying optimistic, problem-solving, and transference coping strategies than conventional practicum students](blended-practicum-higher-adaptive-coping.md) — related
 - [Blended practicum students reported significantly lower use of avoidance coping than conventional practicum students](blended-practicum-lower-avoidance-coping.md) — related
 - [No statistically significant difference in overall perceived stress between conventional and blended nursing practicum groups](blended-practicum-no-overall-stress-difference.md) — related
-- [Conventional practicum students reported significantly higher stress on the item about meeting teachers' expectations (PSS_W5), the only significant Perceived Stress Scale item](conventional-practicum-higher-teacher-expectation-stress.md) — related
+- Conventional practicum students reported significantly higher stress on the item about meeting teachers' expectations (PSS_W5), the only significant Perceived Stress Scale item — related

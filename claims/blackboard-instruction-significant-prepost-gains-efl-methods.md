@@ -46,7 +46,7 @@ Quasi-experimental pre-post study: twenty experimental-group students taught via
 
 ## Related Claims
 - [Blackboard-based instruction was more effective than traditional instruction in improving post-test achievement, with the experimental group outperforming the control group](blackboard-outperformed-traditional-instruction-posttest.md) — related
-- [The experimental and control groups were homogeneous in teaching methods achievement at the start of the experiment](groups-homogeneous-pretest-teaching-methods.md) — related
+- The experimental and control groups were homogeneous in teaching methods achievement at the start of the experiment — related
 - [Blackboard-based blended teaching produced significantly higher academic achievement than traditional teaching, with η² = 0.75](blackboard-blended-teaching-achievement-eta-075.md) — related
 - [The experimental group's descriptive pre- and post-test means were higher than the control group's, but the unadjusted difference was not tested](mi-descriptive-pre-post-means.md) — related
 - The CAI group shows no statistically significant pre-test to post-test gain in learning Voice in English Grammar — related

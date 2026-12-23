@@ -50,4 +50,4 @@ Adjusted linear regression in the cross-sectional survey of 1543 Australian univ
 - [Smoking and snuffing are inversely associated with high academic achievement in both adolescent girls and boys](smoking-snuffing-inversely-associated-academic-achievement.md) — related
 - [Not meeting fruit consumption recommendations is associated with lower GPA among Australian university students](not-meeting-fruit-recommendations-lower-gpa-university-students.md) — related
 - [A higher number of health risk behaviours (Risk Factor Score) is associated with lower GPA, with GPA about 0.1 lower per additional risk behaviour](risk-factor-score-lower-gpa-university-students.md) — a broader claim this one bears on
-- [Associations between health risk behaviours and GPA are small relative to the GPA scale, and causality cannot be inferred](small-gpa-associations-cross-sectional-no-causality.md) — a broader claim this one bears on
+- Associations between health risk behaviours and GPA are small relative to the GPA scale, and causality cannot be inferred — a broader claim this one bears on

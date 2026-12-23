@@ -46,6 +46,6 @@ Project self-report on the OruMbya webinar series: 'We had more than 17 speakers
 
 
 ## Related Claims
-- [The QuCS lecture series reached a large global audience, hosting nearly 40 lectures with over 40 speakers from more than eight countries and over 1000 subscribers](qucs-global-reach-40-lectures-1000-subscribers.md) — related
+- The QuCS lecture series reached a large global audience, hosting nearly 40 lectures with over 40 speakers from more than eight countries and over 1000 subscribers — related
 - [A 15-session interactive webinar series reached 3058 individuals in 179 countries, covering 93% of WHO Member States, with the majority from LMICs](covid-webinar-series-reached-3058-in-179-countries.md) — related
-- [Most respondents reported QuCS enhanced their understanding of basic concepts and helped them find collaboration partners](qucs-perceived-impact-understanding-collaboration.md) — related
+- Most respondents reported QuCS enhanced their understanding of basic concepts and helped them find collaboration partners — related

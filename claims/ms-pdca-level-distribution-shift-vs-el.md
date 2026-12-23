@@ -48,4 +48,4 @@ Cross-tabulation of pre- and post-test rubric levels in the EL class found "66 (
 - [MS-PDCA metacognitive learning produces significantly higher improvement in the conceptual validity aspect of scientific explanations than expository learning](ms-pdca-higher-conceptual-validity-gain.md) — related
 - [MS-PDCA metacognitive learning produces significantly higher improvement in the technical aspect of prospective chemistry teachers' scientific explanations than expository learning](ms-pdca-higher-technical-aspect-gain.md) — related
 - [MS-PDCA enhances technical and conceptual validity aspects of scientific explanations proportionally, shown by a normal-constant distribution shift](ms-pdca-proportional-enhancement-both-aspects.md) — related
-- [Students responded positively to MS-PDCA learning, with 93% reporting the learning phases helped them understand the topic](ms-pdca-positive-student-responses.md) — related
+- Students responded positively to MS-PDCA learning, with 93% reporting the learning phases helped them understand the topic — related

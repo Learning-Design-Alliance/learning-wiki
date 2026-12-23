@@ -48,4 +48,4 @@ Questionnaire survey of 904 Shanghai health teachers (Table 2). The article repo
 ## Related Claims
 - [Teachers favored posting nutrition knowledge on bulletin boards and integrating it into health courses as future practices](teacher-informed-practices-nutrition-delivery.md) — related
 - [Teachers rated expert training as the top strategy to promote future nutrition education](expert-training-top-strategy-nutrition-education.md) — related
-- [Most Shanghai health teachers have taught nutrition but few spend ≥1 hour per school year on it](shanghai-health-teachers-nutrition-hours-insufficient.md) — related
+- Most Shanghai health teachers have taught nutrition but few spend ≥1 hour per school year on it — related

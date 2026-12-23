@@ -52,7 +52,7 @@ Nationally representative online survey of 856 U.S. K-12 teachers asked about pa
 - Schools provided staff minimal formal SDM training: only 54.6% of staff participated, 58.8% of classroom teachers were non-participants, and most trainees received 8 hours or less — related
 - In a National Staff Development Council survey, over 90 percent of teachers reported recent PD but only 59 percent found content-related PD useful — related
 - Substantial professional development (an average of 49 hours) is associated with a boost to student achievement of about 21 percentile points, per a report the paper cites — related
-- [Only 36 percent of students had teachers reporting at least 8 hours of behavior-management professional development over three years, versus 81 percent for reading and language arts](pd-behavior-management-lags-reading-instruction.md) — related
+- Only 36 percent of students had teachers reporting at least 8 hours of behavior-management professional development over three years, versus 81 percent for reading and language arts — related
 - [Program dosage was low for many participants: nearly half of Talent Search participants received 10 or fewer hours of services a year](talent-search-low-dosage-half-participants.md) — related
 - Most parents of first and second graders report general satisfaction with their school's family engagement, but teachers want more time and professional development — related
 - Teacher satisfaction is influenced more by school culture than by student demographics — related

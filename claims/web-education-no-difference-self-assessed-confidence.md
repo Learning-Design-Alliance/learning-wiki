@@ -50,7 +50,7 @@ Null secondary outcome from the questionnaire in the cluster randomised controll
 - [Self-reported confidence after film-based CPR training did not differ significantly by native language](no-confidence-difference-native-language-cpr.md) — related
 - [Completing the blended BLS learning path was followed by a significant increase in students' confidence regarding out-of-hospital cardiac arrest management](blended-bls-path-increases-confidence-ohca-management.md) — related
 - [Brief BLS training increases future schoolteachers' willingness to use an AED from 70% to 98% and their knowledge of the device](aed-willingness-improves-after-brief-training.md) — related
-- [Greater self-reported willingness to intervene in emergencies is associated with higher CPR knowledge among Syrian medical students](willingness-to-act-associated-cpr-knowledge.md) — related
+- Greater self-reported willingness to intervene in emergencies is associated with higher CPR knowledge among Syrian medical students — related
 - [In one uncontrolled pre-post study, the share of staff who self-rated their cardiac arrest management skills as adequate rose significantly from 17.9% to 42.3% after BLS-D training](self-assessed-preparation-rise-post-course.md) — related
 - [Community health professionals and laymen learned BLS effectively from student-led courses](community-learns-bls-from-student-teachers.md) — related
 - [Students who received a practical test with feedback report higher confidence and self-rated knowledge after CPR training than students with training only](cpr-test-feedback-higher-confidence-self-rated-knowledge.md) — related

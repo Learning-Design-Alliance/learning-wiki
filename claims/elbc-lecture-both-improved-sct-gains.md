@@ -66,7 +66,7 @@ Within-subject comparison of score change between the two themes in the same 60-
 ## Related Claims
 - [Post-SCT scores were significantly higher after e-LbC instruction of painless vision loss than after interactive lecture instruction of painful vision loss](elbc-post-sct-higher-than-lecture.md) — related
 - [In item-level vignette analysis, e-LbC students outperformed lecture students in 10 of 15 vignettes, significantly in 8](elbc-vignette-level-outperformance.md) — a narrower finding that bears on this claim
-- [Students reported positive perceptions of the e-LbC session, with 90% agreeing it improves future clinical reasoning and 62% satisfied overall](elbc-positive-student-perceptions.md) — related
+- Students reported positive perceptions of the e-LbC session, with 90% agreeing it improves future clinical reasoning and 62% satisfied overall — related
 - [Both groups improved significantly from pre- to post-test, with a larger within-group gain in the flipped classroom group (d = 1.87 vs. d = 0.86)](within-group-gains-larger-flipped-group.md) — related
 - [Overall SCT-measured antibiotic-stewardship reasoning scores rose from pre-test to post-test, without a statistically significant change, among MBBS learners after a single-session rule-based DCBL intervention in one uncontrolled pre-post study](single-session-dcbl-no-significant-overall-sct-change.md) — related
 - [Script concordance test performance rose significantly from pre-test to post-test in fourth-year medical students in one uncontrolled pre-post study of a team-based learning course on clinical symptoms](sct-performance-improves-after-tbl-clinical-reasoning.md) — related

@@ -47,7 +47,7 @@ Correlational analysis of opinion-survey topics (Experience, PPI, PLO) against I
 ## Related Claims
 - [Visual aptitude phenotype affects perceived relevance, satisfaction, and presence in a VR anatomy lab: Rotators report lower Relevance and Satisfaction than Visualizers](vr-anatomy-visual-aptitude-phenotype-relevance-satisfaction.md) — related
 - [Cognitive load and cybersickness correlate negatively with sense of relevance and confidence in VR anatomy learning, though cybersickness was rare in this cohort](vr-cognitive-load-cybersickness-negative-correlations.md) — related
-- [ARPS scores are positively and significantly correlated with all four RIMMS motivation dimensions](arps-rimms-positive-correlations.md) — related
+- ARPS scores are positively and significantly correlated with all four RIMMS motivation dimensions — related
 - [Perceived usefulness of VR correlated with perceived knowledge impact, with the strongest association between immersion and understanding (R = 0.73)](vr-perception-correlations-immersion-understanding.md) — related
 - [Prior VR experience had no statistically significant impact on survey scores except a sense of virtual presence (IPQ, p < 0.05)](prior-vr-experience-null-except-presence.md) — related
 - [Students' use of LPQs to understand learning material positively correlated with their confidence in succeeding and their sense of connection with others](lpq-comprehension-use-correlated-confidence-connection.md) — related

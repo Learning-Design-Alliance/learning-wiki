@@ -76,7 +76,7 @@ Subgroup analysis by subject area (Table 4): mathematics (4 effect quantities, E
 - [Digital games showed positive effects across science, mathematics, and technology/engineering, with science highest (ES = 0.750) but no significant between-discipline difference](science-highest-es-subject-discipline.md) — related
 - [Peer-teacher agreement is significantly lower in medical/clinical subject areas than in social science/arts or science/engineering](medical-clinical-peer-assessment-lower-agreement.md) — related
 - [The effect of immersive virtual reality on academic achievement was largest in occupational safety (d = 2.124) and STEM (d = 0.700) among subject areas](immersive-vr-effect-size-subject-area-moderator.md) — related
-- [The authors state the model's effectiveness evidence is limited to one subject and level, with psychological variables uncontrolled](nbi-effectiveness-limits-future-research.md) — related
+- The authors state the model's effectiveness evidence is limited to one subject and level, with psychological variables uncontrolled — related
 - [STEM subject area significantly moderates game-based learning effects: very large for computer courses (g = 1.077), small for mathematics (g = 0.179) and engineering (g = 0.271)](moderator-subject-area-meta1.md) — related
 - [Science and engineering are the two main pillars for iSTEM problem formulation, with mathematics primarily serving as a tool](science-engineering-lead-problem-formulation-math-tool.md) — related
 - [Educational discipline significantly moderates gamification effects, with science showing the strongest effect and business the weakest](gamification-discipline-moderator.md) — related

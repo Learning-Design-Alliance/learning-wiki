@@ -46,7 +46,7 @@ Descriptive result of the institutional catalog analysis. Among the 61 instituti
 
 
 ## Related Claims
-- [61 U.S. institutions offer 89 distinct QISE programs, concentrated at PhD-granting institutions](61-institutions-89-qise-programs.md) — possibly the same claim (merge candidate)
+- 61 U.S. institutions offer 89 distinct QISE programs, concentrated at PhD-granting institutions — possibly the same claim (merge candidate)
 - [Only 18 identified lab courses contain QISE-relevant experiments, concentrated at PhD-granting institutions](few-qise-lab-courses.md) — related
 - [Active QIS courses at US institutions are disproportionately concentrated at R1 private research universities, and most institutions offer none](qis-courses-concentrated-at-r1-private-institutions.md) — related
 - [QIS degree and certificate programs are disproportionately found at private R1 institutions](qis-degrees-restricted-to-private-r1-institutions.md) — related

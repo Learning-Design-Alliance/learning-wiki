@@ -13,7 +13,7 @@ generated:
 # WOME (WOrking MEmory) adaptive WM training program
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 quant-synthesis), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A computer-based adaptive working-memory training program developed for adults with low working-memory capacity and integrated into RehaCom® by Hasomed GmbH.

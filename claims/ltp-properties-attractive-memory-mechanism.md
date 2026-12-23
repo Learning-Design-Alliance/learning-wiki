@@ -45,8 +45,8 @@ Narrative review summarizing key features of LTP from the cited literature. The 
 
 
 ## Related Claims
-- [Memories can persist and be reinstated in the absence of learning-induced synaptic alterations, supporting cell-intrinsic storage](memory-persists-despite-synaptic-disruption-supporting-cell-intrinsic-storage.md) — reports the opposite
-- [Retrograde intervention experiments—reversing LTP or depotentiating learning-strengthened synapses—cause memory loss, lending strong support to the synaptic plasticity and memory hypothesis](retrograde-intervention-supports-spm-hypothesis.md) — related
+- Memories can persist and be reinstated in the absence of learning-induced synaptic alterations, supporting cell-intrinsic storage — reports the opposite
+- Retrograde intervention experiments—reversing LTP or depotentiating learning-strengthened synapses—cause memory loss, lending strong support to the synaptic plasticity and memory hypothesis — related
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — related
 - [Spaced Retrieval Improves Retention](spaced-retrieval-improves-retention.md) — related
 - [Spacing out retrieval practice produces better long-term retention than massing it](spaced-retrieval-outperforms-restudy.md) — related

@@ -67,5 +67,5 @@ Option probability curves for item AM53-6 (atoms of solids and gases constantly 
 ## Related Claims
 - [For a chemical-reaction item, students between performance levels -2 and -1 were about equally likely to choose any answer, and above -0.5 the probability of the correct rearrangement answer increased rapidly.](chemical-reaction-item-equal-probability-range.md) — related
 - [An unusual two-peaked distractor probability curve on a balloon item exposed a structural flaw: about 55% of college students chose the weight-comparison option, far more than on five similar items testing the same misconception.](option-curve-shape-reveals-item-flaw.md) — related
-- [The ranking of incorrect FCI answer choices comes from item response curves relating answer choice selection to total score as a proxy for understanding](irc-ranking-of-incorrect-answers.md) — a broader claim this one bears on
+- The ranking of incorrect FCI answer choices comes from item response curves relating answer choice selection to total score as a proxy for understanding — a broader claim this one bears on
 - [The misconception that atoms of solids do not move persists across a wide range of understanding, selected by 48% of middle school, 40% of high school, and 29% of college students across items testing it.](solids-atoms-not-moving-misconception-persists.md) — related

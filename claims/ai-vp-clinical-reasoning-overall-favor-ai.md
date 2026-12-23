@@ -50,7 +50,7 @@ Systematic review narrative synthesis of 16 studies (1,136 participants) retriev
 - [Students engaging with an AI-supported virtual patient tool showed better diagnostic accuracy, reasoning, and engagement than conventional instruction](ai-virtual-patients-better-diagnostic-accuracy.md) — related
 - [Knowledge/retention outcomes favored AI-enhanced virtual patients in all studies measuring them (3/3), though based on few studies](ai-vp-knowledge-retention-favor-ai.md) — a narrower finding that bears on this claim
 - [Studies including AI-generated feedback favored AI more often (8/10, 80%) than studies without feedback (2/6, 33%)](ai-vp-feedback-presence-moderator.md) — related
-- [Attitude and satisfaction outcomes were mostly measured by item-by-item survey comparisons and showed generally positive but mixed results](vp-attitudes-satisfaction-mixed.md) — related
+- Attitude and satisfaction outcomes were mostly measured by item-by-item survey comparisons and showed generally positive but mixed results — related
 - [Direction of effects varies by AI role: tutor/mentor systems favored AI in 5 of 6 studies (83%) and feedback generators in 8 of 10 (80%), versus simulation-only in 1 of 5 (20%)](ai-vp-effect-varies-by-ai-role.md) — related
 - [Coherence is the weakest Dialogue Authenticity Scale dimension for LLM-based virtual patients, compromised by limited inferential reasoning and role-constraint violations](coherence-weakest-dimension-limited-inferential-reasoning.md) — related
 - [Evidence for diagnostic accuracy is variable: only 1 of 3 studies (33%) favored AI, and one crossover study found no significant difference between ChatGPT-based simulation and real-patient interaction](ai-vp-diagnostic-accuracy-variable.md) — related

@@ -49,7 +49,7 @@ Randomized one-day classroom experiment: Nap group (n = 26) slept up to 35 min i
 - [Longer NREM periods in a short nap negatively correlate with subsequent encoding performance, possibly due to sleep inertia](nrem-percentage-negative-correlation-encoding.md) — related
 - [Long post-class naps (>30 min) improve retention of curricular content versus waking with non-specific interference (a break)](long-post-class-naps-improve-retention-vs-break.md) — related
 - [Long post-class naps (>30 min) improve retention versus waking with specific interference (another lecture in the same discipline)](long-naps-vs-specific-interference-retention.md) — related
-- [Percentage of stage 1 sleep positively correlates with encoding performance in an exploratory analysis](s1-percentage-positive-correlation-encoding.md) — related
+- Percentage of stage 1 sleep positively correlates with encoding performance in an exploratory analysis — related
 - [Short post-class naps (<30 min) show no significant retention benefit](short-naps-no-retention-benefit.md) — related
 - [Sleep stage duration and architecture show no significant correlation with memory change in this nap paradigm](sleep-stage-architecture-no-memory-correlation.md) — related
 - [SWA, slow-oscillation and delta power density in a short nap do not correlate with subsequent encoding performance](swa-power-no-correlation-encoding.md) — related

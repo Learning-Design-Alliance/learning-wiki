@@ -69,5 +69,5 @@ Signs restored: the PDF's extracted text had lost its minus signs.
 - [Openness and need for relatedness are associated with teachers' AI use indirectly through pedagogical AI competence, with relatedness negatively associated with competence](openness-relatedness-indirect-via-competence.md) — related
 - [Perceived risk of using ChatGPT is negatively associated with both use frequency and intention to use among undergraduates](perceived-risk-negative-chatgpt-use-frequency-intention.md) — related
 - [Effort expectancy is associated with AI use only indirectly through competence, whereas hedonic motivation shows a direct positive association](effort-expectancy-mediated-hedonic-motivation-direct.md) — related
-- [Habit shows the strongest direct and competence-mediated associations with teachers' AI use](habit-strongest-association-teacher-ai-use.md) — related
+- Habit shows the strongest direct and competence-mediated associations with teachers' AI use — related
 - [Pedagogical AI competence is positively associated with teachers' AI use](pedagogical-ai-competence-associated-with-ai-use.md) — related

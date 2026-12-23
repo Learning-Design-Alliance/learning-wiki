@@ -46,8 +46,8 @@ The brief argues that statutes requiring public hearings collect feedback on pro
 
 ## Related Claims
 - California's AB 1505 community interest provision assesses charter applications almost exclusively in terms of district impact and does not appear to include community input on unmet needs — related
-- [Three of 16 states require assessment of demographic impact on segregation or desegregation orders, six require programmatic impact assessment, and four require only a general impact assessment](demographic-programmatic-general-impact-provision-counts.md) — related
-- [Sixteen states have district impact provisions in statute or regulation, and these fall into four primary categories: fiscal, demographic, programmatic, and general](sixteen-states-district-impact-provisions-four-categories.md) — related
+- Three of 16 states require assessment of demographic impact on segregation or desegregation orders, six require programmatic impact assessment, and four require only a general impact assessment — related
+- Sixteen states have district impact provisions in statute or regulation, and these fall into four primary categories: fiscal, demographic, programmatic, and general — related
 - [Educators sustained the student voice and leadership tenet by incorporating student input and co-leadership into their ongoing roles](student-voice-tenet-sustained-educator-practice.md) — related
 - [District officials and CBO leaders believed WSS implementation success should be assessed along multiple dimensions including engagement, student outcomes, district resources, and experiences](wss-multidimensional-success-measures.md) — related
 - [CBO leaders cautioned that assessing WSS outcomes without accounting for district inputs obscures how resource allocation determines policy success](wss-outcomes-need-input-transparency.md) — related

@@ -48,6 +48,6 @@ Adjusted linear regression in the cross-sectional survey (n = 1543) testing the 
 - [Exceeding single-occasion alcohol consumption risk and current smoking are each associated with lower GPA among university students](alcohol-smoking-lower-gpa-university-students.md) — a narrower finding that bears on this claim
 - [Not meeting fruit consumption recommendations is associated with lower GPA among Australian university students](not-meeting-fruit-recommendations-lower-gpa-university-students.md) — a narrower finding that bears on this claim
 - [Not consuming breakfast daily is associated with lower GPA among university students](breakfast-skipping-lower-gpa-university-students.md) — a narrower finding that bears on this claim
-- [Associations between health risk behaviours and GPA are small relative to the GPA scale, and causality cannot be inferred](small-gpa-associations-cross-sectional-no-causality.md) — related
+- Associations between health risk behaviours and GPA are small relative to the GPA scale, and causality cannot be inferred — related
 - [Consuming more than one cup of soft drink per week and takeaway foods at least weekly are each associated with lower GPA](soft-drink-takeaway-lower-gpa-university-students.md) — a narrower finding that bears on this claim
 - [Not meeting age-based sleep recommendations is associated with lower GPA among university students](inadequate-sleep-lower-gpa-university-students.md) — a narrower finding that bears on this claim

@@ -47,10 +47,10 @@ Infomap community detection on the undirected Mathematics network, excluding tra
 
 ## Related Claims
 - [Eight centrality measures yield highly consistent rankings across the Physics, Mathematics, and integrated networks, so degree centrality alone suffices to rank content importance](centrality-measures-consistent-degree-suffices.md) — related
-- [The final-year Physics curriculum concept network is dense, connected, and highly clustered (density 0.29, diameter 2, clustering 0.65)](physics-curriculum-network-dense-connected.md) — related
+- The final-year Physics curriculum concept network is dense, connected, and highly clustered (density 0.29, diameter 2, clustering 0.65) — related
 - [MAMCR fails to replicate for large FCI samples: Infomap with LANS sparsification consistently identified only one large community of incorrect answers](mamcr-fails-large-fci-samples.md) — related
 - [Fuzzy Infomap community detection on a similarity network of 231 problem session networks finds ten overlapping clusters](ten-overlapping-clusters-problem-sessions.md) — related
 - [Relaxing sparsification thresholds did not merge FCI misconceptions into a coherent non-Newtonian framework; they appear to exist relatively independently as small groups of consistent answers](fci-misconceptions-independent-small-groups.md) — related
 - [Integrating Physics and Mathematics into one network raises average degree (22.58) while lowering density relative to either subject alone](integrated-network-higher-degree-lower-density.md) — related
 - [Community detection yields 15 communities (modularity ≈ 0.600), but some conceptually related physics terms are not clustered together](physics-term-communities-modularity-0-600.md) — related
-- [Curriculum-similarity network analysis of 31 Nanjing University departments identifies four disciplinary communities with sequentially decreasing degree centrality](four-disciplinary-communities-curriculum-similarity.md) — related
+- Curriculum-similarity network analysis of 31 Nanjing University departments identifies four disciplinary communities with sequentially decreasing degree centrality — related

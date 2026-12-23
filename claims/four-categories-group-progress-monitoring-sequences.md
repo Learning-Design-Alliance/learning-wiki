@@ -70,7 +70,7 @@ Category 4 groups stayed mostly in the task enactment phase; the study reports "
 - [Optimal clustering of five-channel CPS sequences detected three types of collaborative patterns among graduate student groups](three-collaborative-pattern-types-cps.md) — related
 - [Progress in evidence-based solution development is not always linear; evidence determines phase movement](evidence-determines-nonlinear-phase-movement.md) — related
 - [Trace data can capture the temporal progress of regulation as learners engage in learning tasks over time](trace-data-capture-temporal-regulation.md) — related
-- [Commitments to change clustered into four categories — communication, behavior, knowledge, and attitude — with roughly one third of behavior- and attitude-related commitments interprofessional](c2c-commitments-four-categories.md) — related
+- Commitments to change clustered into four categories — communication, behavior, knowledge, and attitude — with roughly one third of behavior- and attitude-related commitments interprofessional — related
 - [Discrepant output episodes yielded the largest diversity of metacognitive and transactive moves and the highest frequency of clusters across groups](discrepant-output-episodes-richest-smm.md) — related
-- [Cluster mean Complexity scores divide the ten clusters into three over-arching groups (A, B, C) differing in complexity](three-complexity-groups-session-clusters.md) — related
+- Cluster mean Complexity scores divide the ten clusters into three over-arching groups (A, B, C) differing in complexity — related
 - [SRL transitions during gaming are disordered and misaligned with the four-stage SRL sequence, unlike non-gaming clips](disordered-srl-transitions-during-gaming.md) — related

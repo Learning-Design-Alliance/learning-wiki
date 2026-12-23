@@ -47,5 +47,5 @@ Within-group paired-sample t-tests in a two-group pre-test–post-test study (40
 ## Related Claims
 - [MP-AILOF-supported AI literacy training was followed by statistically significant within-group increases in learning motivation](ailof-training-gains-motivation.md) — related
 - [ANCOVA showed higher adjusted post-test scores for the MP-AILOF experimental group than the conventional-instruction control group](ancova-experimental-higher-adjusted-posttest.md) — related
-- [Whether AI literacy training effects differ by baseline self-efficacy remains an open empirical question not tested by this study](baseline-self-efficacy-differential-effects-open-question.md) — related
+- Whether AI literacy training effects differ by baseline self-efficacy remains an open empirical question not tested by this study — related
 - [Maths self-efficacy showed a statistically significant pre-to-post change in the experimental group, with the printed mean declining slightly](maths-self-efficacy-declines-cooperative-writing.md) — related

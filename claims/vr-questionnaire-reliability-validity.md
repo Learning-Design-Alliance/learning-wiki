@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Design limits** · Zan H 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` The 23-item questionnaire achieved an overall Cronbach's α of 0.906, KMO of 0.802, and a significant Bartlett's test, though the attention dimension's α (0.565) was low. [→ Zan H 2026](#zan-h-2026)

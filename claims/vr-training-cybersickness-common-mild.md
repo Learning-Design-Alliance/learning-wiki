@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Nguyen TPL 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` 44.1% of participants self-reported cybersickness after VR training while 79.7% endorsed at least one SSQ symptom, with eye strain, general discomfort, and headache most frequent and most symptoms rated slight. [→ Nguyen TPL 2026](#nguyen-tpl-2026)

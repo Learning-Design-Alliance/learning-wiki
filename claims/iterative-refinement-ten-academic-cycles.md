@@ -50,7 +50,7 @@ Descriptive report of iterative refinement using SQUIRE-EDU guidelines. The arti
 - [Iterative prompt refinement shifted a generative-AI tutor from tutorial-style explanation delivery toward dialogic Socratic support for K-12 beginners](prompt-refinement-shifts-genai-toward-socratic-support.md) — related
 - [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](three-phase-debriefing-reflection-feedback.md) — related
 - [First DBR iteration evaluation showed disjointed transitions between gaming and academic work, prompting a revised three-step teaching model with domain knowledge acquisition first](dbr-iteration-disjointed-gaming-academic-transitions.md) — related
-- [A total of 1,441 students completed the four-year SBEP and 80% of physiotherapy faculty were trained in simulation methodology](sbep-reached-1441-students-80-faculty-trained.md) — related
+- A total of 1,441 students completed the four-year SBEP and 80% of physiotherapy faculty were trained in simulation methodology — related
 - [Simulation-based learning consistently improves knowledge, skills, and self-efficacy in diabetes education, especially with structured debriefing and progressive case complexity](simulation-consistent-gains-diabetes-education.md) — related
-- [The CRI:SIS intervention was iteratively adapted 22 times over 12 months in response to evolving COVID-19 guidelines](crisis-iterative-guideline-adaptations.md) — related
+- The CRI:SIS intervention was iteratively adapted 22 times over 12 months in response to evolving COVID-19 guidelines — related
 - [Iterative testing with 120 participants across about 10 versions drove major redesigns, especially of onboarding](iterative-testing-120-testers-onboarding.md) — related

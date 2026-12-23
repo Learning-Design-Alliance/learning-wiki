@@ -49,11 +49,11 @@ The chapter's response is to [design adaptive, reflexive structures at macro, me
 
 
 ## Related Claims
-- [Existing AI × SEL policy claims concentrate at macro and meso levels, with almost none at the classroom level](policy-claims-macro-meso-dominance.md) — related
+- Existing AI × SEL policy claims concentrate at macro and meso levels, with almost none at the classroom level — related
 - [Digital education innovations are an interplay of technological, pedagogical, organisational and governance-related dimensions](digital-education-innovation-four-dimension-interplay.md) — a broader claim this one bears on
 - [Opportunities to gain the agentive identity of “agents of change” are intertwined with a macro- and meso-level geopolitical matrix of power](agentive-identity-access-tied-to-geopolitical-power.md) — related
 - [SSWs perceive meso-level community and school contexts, including 287g programs and ICE activity, as shaping immigrant families' fear and access](ssws-perceive-meso-community-school-contexts.md) — related
 - [Dispositions such as openness and shared responsibility are shaped by conditions, not fixed individual traits](dispositions-shaped-by-conditions.md) — related
-- [Types of agency interact at micro, meso and macro levels, and their combination expresses agency at increasing scales](agency-interaction-micro-meso-macro.md) — a narrower finding that bears on this claim
+- Types of agency interact at micro, meso and macro levels, and their combination expresses agency at increasing scales — a narrower finding that bears on this claim
 - [Institutional (macro) sources currently provide the highest level of SoTL support in CSD, with programs (meso) providing the fewest](macro-level-highest-sotl-support-csd.md) — a narrower finding that bears on this claim
 - [Digital game based learning should be analyzed at the micro level of learning and game mechanics rather than at the macro level of the game as a whole](micro-level-mechanics-analysis-dgbl.md) — related

@@ -47,7 +47,7 @@ Descriptive comparison (Student t-tests and Chi-squared tests) of the two subsam
 
 ## Related Claims
 - [Sleep duration recommendations were the most affected movement behaviour 1-year into the Covid-19 pandemic among Spanish adolescents, met by only 4.0%](sleep-recommendations-most-affected-spanish-adolescents-pandemic.md) — related
-- [Adherence to the 24-Hour Movement Guidelines among Spanish adolescents was significantly lower 1-year into the Covid-19 pandemic than before it, with only 0.2% meeting all three guidelines and 66.3% meeting none](spanish-adolescents-24h-guidelines-adherence-collapsed-1-year-pandemic.md) — related
-- [The association between physical activity and academic performance in Spanish adolescents reversed from positive before the Covid-19 pandemic to negative 1-year into it](physical-activity-academic-performance-association-reversed-pandemic.md) — related
-- [Recreational screen time was not associated with academic performance among Spanish adolescents either before or 1-year into the Covid-19 pandemic](recreational-screen-time-not-associated-academic-performance-pandemic.md) — related
+- Adherence to the 24-Hour Movement Guidelines among Spanish adolescents was significantly lower 1-year into the Covid-19 pandemic than before it, with only 0.2% meeting all three guidelines and 66.3% meeting none — related
+- The association between physical activity and academic performance in Spanish adolescents reversed from positive before the Covid-19 pandemic to negative 1-year into it — related
+- Recreational screen time was not associated with academic performance among Spanish adolescents either before or 1-year into the Covid-19 pandemic — related
 - [Sleep duration was positively associated with academic performance before the Covid-19 pandemic, and this association did not significantly change 1-year into it](sleep-duration-academic-performance-positive-association-pandemic.md) — related

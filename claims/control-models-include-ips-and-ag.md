@@ -66,5 +66,4 @@ The reconstructed multiplication model "involved the right AG" with r = 0.3304, 
 
 - [Children with dyscalculia show altered parietal activation during number processing, including compensatory greater activation in the left IPS, but the evidence base is too small for reliable conclusions](dyscalculia-altered-ips-activation-evidence-too-small.md) — related
 - [Individual records revealed contrasting specific disabilities within the same pupil across arithmetic operations](individual-records-specific-disabilities.md) — related
-- [Structural patterns of arithmetic ability correlate with transcriptional profiles enriched for transmembrane transport (subtraction) and synaptic signaling (multiplication)](transcriptome-signatures-arithmetic-structure.md)
 - [Developmental changes in arithmetic-related brain activity are operation dependent, with multiplication linked to language areas and subtraction to magnitude-processing areas](operation-dependent-brain-activity-changes.md) — related

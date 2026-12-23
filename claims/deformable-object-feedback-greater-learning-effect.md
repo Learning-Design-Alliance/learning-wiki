@@ -47,4 +47,4 @@ Within-subject VR chemistry class experiment (n = 58) comparing three feedback t
 ## Related Claims
 - [All evaluation results for the deformable visual feedback condition were statistically significant (p < 0.05) across the four learning-effect measures](deformable-feedback-all-measures-significant.md) — related
 - [In one uncontrolled pre-post study, primary pupils mostly explained gravity as interaction or deformation rather than everyday effects after a spacetime-simulator intervention](einsteinian-gravity-shifts-pupil-explanations.md) — related
-- [Participants perceived the haptic interaction between instrument and artificial anatomy as realistic, with mean scores between 3.13 and 3.93, and rated the surgical trajectory as important (3.95)](medusa-haptic-realism-and-trajectory-ratings.md) — related
+- Participants perceived the haptic interaction between instrument and artificial anatomy as realistic, with mean scores between 3.13 and 3.93, and rated the surgical trajectory as important (3.95) — related

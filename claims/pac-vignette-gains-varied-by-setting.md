@@ -85,5 +85,5 @@ Pre-post comparison of the two SNF vignettes in the N = 53 cohort; improvements 
 ## Related Claims
 - [Self-reported confidence in determining appropriate PAC discharge destinations rose significantly from preintervention to postintervention in one single-group pre-post study with no comparison group](confidence-pac-discharge-planning-increased.md) — related
 - [Knowledge of PAC eligibility criteria improved significantly overall, with significant gains for SNF and IRF criteria but not for the LTACH criterion](pac-criteria-knowledge-improved-mixed-gains.md) — related
-- [PAC didactic lecture combining CMS eligibility criteria with patient case scenarios within a PM&R clerkship](pac-didactic-lecture-cms-criteria-case-scenarios.md) — related
+- PAC didactic lecture combining CMS eligibility criteria with patient case scenarios within a PM&R clerkship — related
 - [Accuracy in identifying the most appropriate PAC placement across six clinical vignettes rose from 57.2% to 83.9% from pre-test to post-test in one group with no comparison group](vignette-accuracy-improved-pac-placement.md) — a broader claim this one bears on

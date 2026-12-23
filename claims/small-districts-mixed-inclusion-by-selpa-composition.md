@@ -67,8 +67,8 @@ general education setting 80 (13–100) 68 (0–100) 0.67*"
 
 
 ## Related Claims
-- [No meaningful differences in characteristics, inclusion, or academic outcomes among midsized districts in SELPAs with versus without a large district](midsized-districts-no-selpa-composition-differences.md) — related
+- No meaningful differences in characteristics, inclusion, or academic outcomes among midsized districts in SELPAs with versus without a large district — related
 - [Multidistrict SELPAs without a large district received higher per pupil special education funding and had higher preK and K–12 inclusion rates than those with a large district](multidistrict-selpas-without-large-district-higher-funding-inclusion.md) — related
-- [No meaningful differences in academic outcomes (graduation, dropout, ELA/math/alternative assessment proficiency) exist between single- and multidistrict SELPAs or between SELPA compositions](selpa-configuration-no-academic-outcome-differences.md) — related
+- No meaningful differences in academic outcomes (graduation, dropout, ELA/math/alternative assessment proficiency) exist between single- and multidistrict SELPAs or between SELPA compositions — related
 - [Single-district SELPAs had meaningfully lower inclusion rates, with a higher proportion of students with disabilities in general education less than 40 percent of the school day](single-district-selpas-lower-inclusion-restrictive-settings.md) — related
 - [A state funding report's research review, citing earlier studies, states that inclusive preschool special education benefits students with and without disabilities and that effective early education reduces later special education identification](inclusive-preschool-benefits-reduced-identification.md) — related

@@ -50,4 +50,4 @@ The article's discussion-level summary of the differential patterns across quest
 - [On a pre-course test, residency trainees in a nuclear medicine course scored above 90% on some conceptual items but below 65% on several treatment-application items, with wide variation across items](pre-course-test-reveals-application-deficit-traditional-teaching.md) — related
 - [Sensitivity and publication-bias analyses indicate the pooled CBL effect is stable despite slight publication bias](cbl-meta-analysis-stability-publication-bias.md) — related
 - [The CBL exam-score advantage is robust to subgroup and leave-one-out sensitivity analyses but shows potential publication bias](cbl-exam-effect-robustness-publication-bias.md) — related
-- [Average effect sizes in most thematic subgroups show non-linear dynamics over time, with different patterns per subgroup](effect-size-temporal-dynamics-nonlinear-by-subgroup.md) — related
+- Average effect sizes in most thematic subgroups show non-linear dynamics over time, with different patterns per subgroup — related

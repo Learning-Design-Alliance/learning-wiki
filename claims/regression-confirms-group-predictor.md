@@ -48,5 +48,5 @@ Exploratory multiple linear regression with post-test score as the dependent var
 ## Related Claims
 - [In covariate-controlled mixed-effect regression of early numeracy scale gains, group membership was a significant predictor, while DAS outcomes were not](group-predicts-early-numeracy-gains-controlled-models.md) — related
 - [Seminar group membership remained a significant predictor of improvement after controlling for pretest scores (η²p = 0.075)](seminar-ancova-group-effect.md) — related
-- [Demographic covariates (gender, age, birthplace, student cadre status, voluntary career choice) show no significant association with theoretical, practical, SRSSDL or CTDI-CV outcomes](demographics-not-associated-with-ltc-training-outcomes.md) — related
+- Demographic covariates (gender, age, birthplace, student cadre status, voluntary career choice) show no significant association with theoretical, practical, SRSSDL or CTDI-CV outcomes — related
 - [Regression confirms robust intervention effect after covariate adjustment (B=3.924)](llm-vsp-regression-robust-effect.md) — related

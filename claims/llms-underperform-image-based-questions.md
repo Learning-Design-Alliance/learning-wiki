@@ -46,7 +46,7 @@ In the review's discussion of technical challenges, it states that "their perfor
 
 
 ## Related Claims
-- [LLMs have been applied across seven distinct domains in dental education, with dental examinations the most frequent (n = 24)](llm-seven-application-domains-dental-education.md) — related
+- LLMs have been applied across seven distinct domains in dental education, with dental examinations the most frequent (n = 24) — related
 - [LLM accuracy drops from 96% on text-only to 74% on multimodal physics problems, with significant differences emerging among models](multimodal-physics-accuracy-drops-to-74-percent.md) — related
 - [Studies using both text- and image-based questions show higher pooled LLM accuracy (78%) than text-only studies (71%)](multimodal-questions-higher-llm-accuracy.md) — reports the opposite
 - [Multimodal input consistently improves accuracy but not F1, model size correlates moderately with performance, and reasoning models show mixed results](multimodality-size-reasoning-mixed-effects.md) — reports the opposite

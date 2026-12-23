@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jiyun Park & Gye Jeong Yeom 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` The experimental group showed a greater increase in BEI clinical performance ability (change 1.07 ± 0.90) than the control group (0.59 ± 0.67), a statistically significant between-group difference (t = 2.18, p=.034). [→ Jiyun Park & Gye Jeong Yeom 2026](#jiyun-park-gye-jeong-yeom-2026)

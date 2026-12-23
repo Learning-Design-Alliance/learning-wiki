@@ -47,4 +47,4 @@ Author's report of the 2018 MAES outcome for the asteroid-search project using P
 
 ## Related Claims
 - [A student meteor-research project presented at the 2019 MAES won first place in the state-school student group category](maes-2019-meteor-project-first-place-state-schools.md) — related
-- [The 2018 MAES received 89 registered projects, 65.2% from federal institutes and 34.8% from state schools, with no private-school participation](maes-2018-registration-composition.md) — related
+- The 2018 MAES received 89 registered projects, 65.2% from federal institutes and 34.8% from state schools, with no private-school participation — related

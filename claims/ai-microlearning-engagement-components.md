@@ -43,7 +43,7 @@ ANCOVA in the same quasi-experiment, with the AI-assisted microlearning group co
 
 
 ## Related Claims
-- [Forum and interview analysis identified cognitive, emotional, social, and behavioral engagement themes with six subthemes, with cognitive engagement the most frequent theme (85%).](ai-microlearning-engagement-themes.md) — related
+- Forum and interview analysis identified cognitive, emotional, social, and behavioral engagement themes with six subthemes, with cognitive engagement the most frequent theme (85%). — related
 - [AI-assisted microlearning produced significantly higher overall student engagement than traditional online instruction in a higher-education multimedia course.](ai-microlearning-overall-engagement.md) — related
 - [In one reviewed study, flipped classrooms using AI tools raised cognitive and emotional engagement but behavioral engagement showed no significant difference from traditional methods](ai-flipped-classroom-behavioral-engagement-null.md) — related
 - [AI-equipped writing instruction improves behavioral engagement more than the same instruction without the AI tool at post-intervention](grammarly-ai-improves-behavioral-engagement.md) — related

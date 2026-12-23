@@ -46,7 +46,7 @@ SPI ratings after test 2 in the randomized pilot (n=25). Self-reflection differe
 
 
 ## Related Claims
-- [SPI self-reflection and communication ratings after test 2 correlated negatively with da Vinci task times (r = −0.81 and r = −0.60, p = 0.001)](spi-ratings-correlate-davinci-times.md) — related
+- SPI self-reflection and communication ratings after test 2 correlated negatively with da Vinci task times (r = −0.81 and r = −0.60, p = 0.001) — related
 - [Interviews revealed three themes: e-learning structure and control, the need of technical background information, and mnemonic strategies including PLI color visualization](brainstem-elearning-interview-themes.md) — related
 - A higher percentage of girls than boys in the robotics class scored above NYSED benchmarks, with the largest gaps in Algebra and Geometry — related
 - [In a randomized pilot study, three groups (da Vinci simulator training, computer-based cognitive training, no training) showed no significant differences in da Vinci task performance between test 1 and test 2](no-significant-group-differences-robotic-task-time-ct-pilot.md) — related

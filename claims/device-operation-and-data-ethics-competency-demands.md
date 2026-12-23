@@ -48,6 +48,6 @@ Competency themes 3.2 and 3.3: nurses reported device malfunctions (system laggi
 ## Related Claims
 - [Nurses' role boundaries become blurred under human-machine collaboration due to absent norms and responsibility divisions](blurred-nurse-role-boundaries-under-hmc.md) — related
 - [The article recommends a stratified, classified nurse capacity training system targeting AI information recognition, device operation, emergency handling, data security and ethical norms](stratified-nurse-capacity-training-system-hmc.md) — related
-- [Human-machine collaboration enhances the humanistic care role of emergency nurses](hmc-enhances-nurses-humanistic-care-role.md) — related
+- Human-machine collaboration enhances the humanistic care role of emergency nurses — related
 - [Emergency nurses hold a cautious acceptance attitude toward human-machine collaboration and manually verify AI outputs](nurses-cautious-acceptance-verify-ai-outputs.md) — related
-- [Emergency nurses report that human-machine collaboration reduces their work pressure and improves clinical work efficiency](hmc-reduces-nurse-workload-improves-efficiency.md) — related
+- Emergency nurses report that human-machine collaboration reduces their work pressure and improves clinical work efficiency — related

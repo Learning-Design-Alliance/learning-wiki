@@ -49,5 +49,5 @@ Survey of 232 UK ophthalmologists with a surgical hiatus of at least 8 weeks, di
 
 ## Related Claims
 - [Female trainees report fewer operative cases and less operative experience than male trainees in several surgical specialties](gender-surgical-case-volume-gaps.md) — related
-- [Female surgeons trained longer on simulators while male surgeons had performed more cataract surgeries](gender-differences-simulator-time-versus-surgical-volume.md) — related
+- Female surgeons trained longer on simulators while male surgeons had performed more cataract surgeries — related
 - [Technical skill assessments show mixed gender effects, with initial task differences disappearing after training and no evidence that stereotype threat impairs female performance](technical-skills-gender-mixed-training-erases-gaps.md) — related

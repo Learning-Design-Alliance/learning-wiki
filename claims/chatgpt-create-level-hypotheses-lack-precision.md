@@ -46,4 +46,4 @@ Categorization of 20 ChatGPT responses to a create-level hypothesis-generation p
 
 
 ## Related Claims
-- [Agentivism generates six empirically testable propositions linking delegation structure, verification, reconstruction, and reduced-support transfer to learning outcomes](agentivism-six-testable-propositions.md) — related
+- Agentivism generates six empirically testable propositions linking delegation structure, verification, reconstruction, and reduced-support transfer to learning outcomes — related

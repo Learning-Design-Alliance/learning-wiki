@@ -46,6 +46,6 @@ Survey response analysis found "Bachelor's students (78%) employed ChatGPT prima
 
 
 ## Related Claims
-- [Syntea usage is slightly higher among Bachelor's (58.17%) than Master's students (54.25%), possibly reflecting program structure rather than acceptance](syntea-usage-bachelor-master-difference.md) — related
-- [Educational background relates only to the personal-experiences dimension of AI perception, with master's degree holders scoring higher than bachelor's degree holders](educational-background-limited-ai-perception-effect.md) — related
+- Syntea usage is slightly higher among Bachelor's (58.17%) than Master's students (54.25%), possibly reflecting program structure rather than acceptance — related
+- Educational background relates only to the personal-experiences dimension of AI perception, with master's degree holders scoring higher than bachelor's degree holders — related
 - [Master's students gained more on conciseness than bachelor's students](masters-greater-conciseness-gains.md) — related

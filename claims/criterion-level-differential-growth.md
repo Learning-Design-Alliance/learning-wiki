@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Haytboyeva M 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Haytboyeva M 2026 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` The strongest post-test growth occurred in the motivational-axiological criterion (+24.3 points; 38.2 to 62.5). [→ Haytboyeva M 2026](#haytboyeva-m-2026)
@@ -66,4 +67,4 @@ Reflexive-creative criterion grew from 35.9 to 56.4 in the experimental group ve
 ## Related Claims
 - [At the innovative and creative levels, value-based axiological development indicators differed significantly between control and experimental groups, favouring the experimental group](innovative-creative-levels-favour-experimental-group.md) — related
 - [The experimental group showed large gains in high-level performance on every component, with the largest rises on the operational and motivational components](component-level-gains-experimental-group.md) — related
-- [At the ascertaining (reproductive) phase, experimental and control groups showed similar percentages on axiological-paradigm criteria](ascertaining-phase-similar-percentages.md) — related
+- At the ascertaining (reproductive) phase, experimental and control groups showed similar percentages on axiological-paradigm criteria — related

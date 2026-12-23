@@ -46,7 +46,7 @@ The article argues pets act like the 'canary in the coal mine'; heat vulnerabili
 
 
 ## Related Claims
-- [Veterinary medicine recognized stress-induced cardiomyopathy (capture myopathy) before its human corollary, Takotsubo cardiomyopathy](capture-myopathy-precedes-takotsubo-veterinary-insight.md) — related
-- [More than 50% of US households have pets, with growing evidence of health benefits of human-animal contact](pet-ownership-health-benefits-human-animal-bond.md) — related
-- [Concern for pets can cause patients to delay or refuse care, as in the illustrative chest-pain case](pet-concern-delays-patient-care.md) — related
+- Veterinary medicine recognized stress-induced cardiomyopathy (capture myopathy) before its human corollary, Takotsubo cardiomyopathy — related
+- More than 50% of US households have pets, with growing evidence of health benefits of human-animal contact — related
+- Concern for pets can cause patients to delay or refuse care, as in the illustrative chest-pain case — related
 - [Poverty, stress, and related environmental risk factors are correlated with deficits in children's EF](poverty-stress-correlated-ef-deficits.md) — related

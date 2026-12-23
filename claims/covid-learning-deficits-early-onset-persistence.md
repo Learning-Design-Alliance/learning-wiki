@@ -64,7 +64,7 @@ Supplementary within-country analyses for the United States, the UK and the Neth
 
 
 ## Related Claims
-- [The achievement divide between high and low achievers widened significantly over the last two years of the pandemic](achievement-divide-widened-significantly.md) — reports the opposite
+- The achievement divide between high and low achievers widened significantly over the last two years of the pandemic — reports the opposite
 - [Low achievers experienced larger initial pandemic impacts and less improvement during 2021-22](low-achievers-larger-impacts-less-improvement.md) — reports the opposite
 - [School-aged children experienced a substantial overall learning deficit during the COVID-19 pandemic (pooled d = −0.14), equivalent to about 35% of a school year's learning](covid-pandemic-pooled-learning-deficit.md) — related
 - [Significant achievement gaps between COVID-year students and pre-pandemic peers persisted at the end of 2022-23](persistent-achievement-gaps-2022-23.md) — related
@@ -73,13 +73,13 @@ Supplementary within-country analyses for the United States, the UK and the Neth
 - [COVID-19 school closures in Pennsylvania are likely to have caused substantial learning losses, with harms concentrated in populations also disproportionately harmed by the disease](covid-closures-pennsylvania-learning-loss-equity.md) — related
 - [The study tracked the achievement gap between COVID-year student cohorts and their pre-pandemic peers](covid-cohort-achievement-gap-tracked.md) — related
 - [Learning deficits are appreciably larger in middle-income countries than in high-income countries, with no evidence available from low-income countries](covid-deficits-larger-middle-income-countries.md) — related
-- [Observed COVID-19 achievement declines were more substantial than declines during other recent disruptions such as natural disasters](covid-declines-exceed-natural-disaster-declines.md) — related
+- Observed COVID-19 achievement declines were more substantial than declines during other recent disruptions such as natural disasters — related
 - Estimated Covid-19 learning deficits are more pronounced in studies using experimental/quasi-experimental designs than in descriptive or correlational studies — related
 - [One year or more after the first lockdown, students had not recovered the learning deficits caused by Covid-19 school closures](covid-no-catch-up-one-year-after-lockdown.md) — possibly the same claim (merge candidate)
 - [First graders who missed kindergarten during COVID closures showed the greatest school-readiness loss in basic counting and numeracy skills against pre-pandemic cohorts: d = -0.16 after three months of closures and d = -0.23 for the cohort entering school a year later](kindergarten-closure-numeracy-loss.md) — a narrower finding that bears on this claim
 - [Teaching and learning conditions did not statistically significantly explain cross-national differences in the pandemic-related widening of the socio-economic performance gap](conditions-did-not-explain-socio-economic-gap-change.md) — related
 - [COVID-19 third-grade school closures in Southern Germany showed no significant short-term or long-term effect on reading fluency](covid-closures-no-reading-fluency-effect-third-grade-bavaria.md) — a narrower finding that bears on this claim
-- [About 58% of teachers reported the gap between low- and high-performing students widened during the 2020–2021 school year](teachers-report-achievement-gap-widened.md) — related
-- [Whether longer school closures cause larger learning deficits remains an open question requiring cross-country comparison](longer-lockdowns-larger-learning-deficits-open-question.md) — related
+- About 58% of teachers reported the gap between low- and high-performing students widened during the 2020–2021 school year — related
+- Whether longer school closures cause larger learning deficits remains an open question requiring cross-country comparison — related
 - [Low-income students experienced substantially greater reductions in learning performance than high-income students in the shift to online learning](low-income-students-greater-online-learning-reductions.md) — related
-- [Bachelor enrollments in physics at German universities declined 15% in the three years following the onset of the COVID-19 pandemic](germany-physics-enrollment-decline-15-percent-covid.md) — related
+- Bachelor enrollments in physics at German universities declined 15% in the three years following the onset of the COVID-19 pandemic — related

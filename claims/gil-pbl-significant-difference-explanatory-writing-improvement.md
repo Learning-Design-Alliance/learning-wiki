@@ -49,6 +49,6 @@ One-way ANOVA compared the GIL and PBL groups' posttest explanatory writing scor
 
 ## Related Claims
 - [Explanatory writing scores rose with statistically significant pretest-to-posttest differences within both the GIL and PBL groups in a pre-post study](gil-pbl-prepost-significant-improvement-explanatory-writing.md) — related
-- [GIL and PBL groups did not differ significantly in pretest explanatory writing scores](gil-pbl-pretest-equivalence-explanatory-writing.md) — related
+- GIL and PBL groups did not differ significantly in pretest explanatory writing scores — related
 - [GIL students' posttest explanatory writing mean (71.14) exceeded the PBL group's (64.31)](gil-posttest-mean-exceeds-pbl-explanatory-writing.md) — related
 - [Scaffolded Think-Group-Share learning produced significantly higher learner satisfaction than Group Investigation and Learning Together in Indonesian elementary EFL classes](stgs-higher-satisfaction-than-gi-lt.md) — related

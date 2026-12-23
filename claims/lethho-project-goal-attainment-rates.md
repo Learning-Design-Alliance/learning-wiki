@@ -46,4 +46,4 @@ Descriptive results from the quasi-experiment's project-level analysis, where pr
 
 ## Related Claims
 - [Trained health management teams' priority project indicators improved significantly from baseline to end of training relative to non-trained comparison teams](lethho-baseline-endline-significant-improvement.md) — a broader claim this one bears on
-- [Ninety-three percent of participants attributed achieved project results highly to the challenge model team coaching approach](lethho-coaching-attributed-success.md) — related
+- Ninety-three percent of participants attributed achieved project results highly to the challenge model team coaching approach — related

@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1`–`r2` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Xie D 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i2` University students receiving peer-led instruction improved 25-m breaststroke kick time significantly more than students in traditional teacher-centred instruction over 12 weeks, with a medium between-group effect size. [→ Xie D 2026](#xie-d-2026)

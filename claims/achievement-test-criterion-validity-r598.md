@@ -26,6 +26,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Design limits** · Jiawei Shao 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i3` Pretest scores on the researcher-developed achievement test correlated strongly with students' preceding semester English examination scores (Pearson r = 0.598, p < 0.001, n = 60). [→ Jiawei Shao 2026](#jiawei-shao-2026)

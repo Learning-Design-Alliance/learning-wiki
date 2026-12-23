@@ -45,6 +45,6 @@ Authors' account of the 2020 reorganization of the program around online activit
 
 
 ## Related Claims
-- [State apprenticeship administrators leveraged technology to pivot work online, streamline processes, and expand reach and responsiveness during the pandemic](technology-pivot-expanded-apprenticeship-agency-reach.md) — a broader claim this one bears on
+- State apprenticeship administrators leveraged technology to pivot work online, streamline processes, and expand reach and responsiveness during the pandemic — a broader claim this one bears on
 - [Delivering astronomy kits to teachers enabled an online two-day hands-on workshop for about 100 teachers](astronomy-kits-online-teacher-workshop.md) — related
 - [Transitioning SATTAA to fully online delivery diversified the astrophysics facilitation team nationally and internationally](sattaa-online-shift-diversified-facilitation-team.md) — related

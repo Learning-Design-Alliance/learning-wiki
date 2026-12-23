@@ -64,7 +64,7 @@ Second comparison item from the same survey: students rated OSCEai's post-scenar
 
 
 ## Related Claims
-- [OSCEai received an overall learning-tool rating of 4.62 and a recommendation likelihood of 4.78 out of 5](osceai-overall-reception-ratings.md) — possibly the same claim (merge candidate)
+- OSCEai received an overall learning-tool rating of 4.62 and a recommendation likelihood of 4.78 out of 5 — possibly the same claim (merge candidate)
 - [Flipped classroom shows a significant pooled advantage over lecture-based learning in dental education (SMD = 0.50)](flipped-classroom-significant-vs-lbl-dental.md) — related
 - [Flipped classrooms are associated with higher theoretical knowledge scores than lecture-based teaching in medical education (pooled SMD = 1.26), with very high heterogeneity](flipped-classroom-theoretical-knowledge-medical-education.md) — related
 - [Flipped classrooms are associated with higher learner satisfaction in medical education (pooled SMD = 0.69), with residents showing larger improvement than undergraduates (SMD 1.69 vs 0.37)](flipped-classroom-learner-satisfaction-residents.md) — related
@@ -72,5 +72,5 @@ Second comparison item from the same survey: students rated OSCEai's post-scenar
 - [Flipped classrooms are associated with improved case analysis/problem-solving ability in medical education (pooled SMD = 1.50), though statistical significance was not retained in all leave-one-out analyses](flipped-classroom-case-analysis-problem-solving.md) — related
 - [Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80), with larger effects among residents and in theoretical-course settings](flipped-classroom-procedural-skills-medical-education.md) — related
 - [Flipped classroom significantly improves theoretical exam scores over lecture-based learning in Chinese undergraduate preventive medicine courses (pooled SMD 0.99)](fc-theoretical-exam-smd-099-preventive-medicine.md) — related
-- [All 37 respondents affirmed that OSCEai filled a gap in their medical training](osceai-fills-training-gap.md) — related
-- [Students rated OSCEai's ease of use at 4.73 and medical content quality at 4.70 out of 5](osceai-usability-content-ratings.md) — related
+- All 37 respondents affirmed that OSCEai filled a gap in their medical training — related
+- Students rated OSCEai's ease of use at 4.73 and medical content quality at 4.70 out of 5 — related

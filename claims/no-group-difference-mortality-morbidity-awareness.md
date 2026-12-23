@@ -47,8 +47,8 @@ Chi-squared comparison in the Results section found no significant difference (p
 
 ## Related Claims
 
-- [Guideline and protocol use for oxygen therapy was limited and similar across professional groups](limited-guideline-use-similar-across-groups.md) — related
-- [Most participants believed oxygen therapy training is necessary, with no significant difference between nurses and physicians](ot-training-perceived-necessary-majority.md) — related
+- Guideline and protocol use for oxygen therapy was limited and similar across professional groups — related
+- Most participants believed oxygen therapy training is necessary, with no significant difference between nurses and physicians — related
 - [Healthcare professionals at a Somali tertiary hospital show predominantly poor knowledge of oxygen therapy technical parameters for non-intubated patients](poor-ot-knowledge-somalia-tertiary-hospital.md) — related
 - [Knowledge of oxygen toxicity was higher among physicians than nurses](oxygen-toxicity-awareness-higher-physicians-than-nurses.md) — related
 - [All participants scored at the poor level on flow values for 100% FiO2 via face masks and nasal cannulas and key patient monitoring parameters](floor-effect-flow-fio2-monitoring-parameters.md)

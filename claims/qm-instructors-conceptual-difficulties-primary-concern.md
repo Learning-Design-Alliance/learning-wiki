@@ -66,15 +66,15 @@ In individual discussion, one faculty member felt that "the misconceptions in QM
 
 ## Related Claims
 - [First-year graduate students performed poorly on the QMS despite doing well on quantitative graduate exams](graduate-students-lack-qm-conceptual-understanding.md) — related
-- [Instructors were divided on the Bohr model, with two-thirds viewing it as misleading for students learning QM](qm-bohr-model-misleading-divided.md) — related
-- [Instructors agree that the primary goals of an upper-division QM course are learning the postulates and formalism and applying the formalism to solve diverse problems](qm-course-goals-postulates-formalism-problem-solving.md) — related
+- Instructors were divided on the Bohr model, with two-thirds viewing it as misleading for students learning QM — related
+- Instructors agree that the primary goals of an upper-division QM course are learning the postulates and formalism and applying the formalism to solve diverse problems — related
 - [Some instructors recall struggling to make conceptual sense of QM as undergraduates despite being facile at calculations and getting good grades](qm-instructors-own-learning-struggles.md) — related
 - [Instructors rated students' mathematical preparation for QM as average or below average, with special functions rated weakest](qm-student-math-preparation-rated-below-average.md) — related
 - [Quantum field theory is rarely taught or even mentioned in introductory physics courses from high school through upper-division undergraduate levels](qft-absent-from-introductory-physics-courses.md) — related
 - [Popular undergraduate modern physics textbooks contain misstatements claiming special relativity applies only to inertial frames](textbook-misstatements-sr-inertial-only.md) — related
 - [Student difficulties with mathematics, especially linear algebra, are the most frequently reported student difficulty in introductory QIS courses](qis-student-math-linear-algebra-difficulties.md) — related
 - [First-year students' conceptual grasp of linear-algebra-related quantum concepts appeared on average stronger than that of senior-level students, per anecdotal instructor observation](pictorial-course-conceptual-grasp-stronger-than-senior-course.md) — related
-- [Single-photon experiments are used mainly in beyond-first-year lab courses and upper-level quantum mechanics courses](single-photon-experiments-course-types-survey.md) — related
+- Single-photon experiments are used mainly in beyond-first-year lab courses and upper-level quantum mechanics courses — related
 - [Traditional lecture is the plurality teaching method in upper-level undergraduate QM courses, but many instructors use interactive lecture or other non-traditional methods](qm-upper-level-traditional-lecture-plurality.md) — related
 - [Teachers' concerns about teaching quantum center on understanding quantum fundamentals and devising effective methods for young learners](teacher-concerns-quantum-content-and-pedagogy.md) — related
 - [The transition from high school to undergraduate quantum education is a critical bottleneck where learners often disengage](hs-to-undergrad-quantum-transition-bottleneck.md) — related

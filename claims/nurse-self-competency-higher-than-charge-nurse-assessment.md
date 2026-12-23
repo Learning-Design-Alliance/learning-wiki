@@ -45,7 +45,7 @@ Cross-sectional study at a university hospital comparing 162 service nurses' sel
 
 
 ## Related Claims
-- [Both nurses and charge nurses rated overall nurse competence as excellent](both-rater-groups-rate-competence-excellent.md) — related
+- Both nurses and charge nurses rated overall nurse competence as excellent — related
 - [Managers' lowest competence scores fall on documentation and consultancy items, with only updating written guidelines differing significantly](lowest-manager-scores-documentation-consultancy.md) — related
 - [Individualized care items show the largest self–manager gaps among the highest-scored items](highest-item-gaps-individualized-care.md) — a narrower finding that bears on this claim
 - [Self-assessment exceeds manager assessment only on the helping role, teaching–coaching, and ensuring quality subscales](ncs-subscale-differences-helping-teaching-quality.md) — related

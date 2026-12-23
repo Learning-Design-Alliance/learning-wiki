@@ -67,5 +67,5 @@ Simulation result from the same biophysical modelling work as reported in the re
 - [A biophysical LA model showed both auditory thalamic plasticity and intra-amygdala plasticity contribute to fear memory, with thalamic responsiveness essential during learning but dispensable after training](la-model-thalamic-and-intra-amygdala-plasticity.md) — related
 - [Model ablation of engram neurons showed other neurons emerge to support memory, indicating competitive neuronal interactions underlie learning](engram-ablation-competitive-interactions.md) — related
 - [Experimental work indicates basolateral amygdala cells activated by appetitive CSs mainly encode behavioural output, not CS identity, challenging amygdalo-centric feedforward accounts](bl-cells-encode-behavioural-output.md) — related
-- [The Hebbian CS–US convergence model of lateral amygdala plasticity is inconsistent with the timing and brevity of LA CS responses](hebbian-la-model-timing-inconsistency.md) — related
+- The Hebbian CS–US convergence model of lateral amygdala plasticity is inconsistent with the timing and brevity of LA CS responses — related
 - [The L and S behaviours differ in recruitment: only one quarter of L students came from another code on the preceding test, while half of S students did (mainly from L or U)](s-recruits-across-middle-years.md) — related

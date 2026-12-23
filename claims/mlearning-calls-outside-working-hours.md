@@ -49,4 +49,4 @@ Administrative log analysis of 619 IVR calls during the pilot. The article repor
 - [Students accessed the website extensively outside school hours, with use spanning up to 20 hours per day](website-access-extends-beyond-school-hours.md) — related
 - [Chatbot usage analytics show substantial after-hours demand, with 36.8% of interactions occurring outside standard working hours](chatbot-after-hours-usage-demand.md) — related
 - [Participants found the IVR mLearning course acceptable, with 90% reporting they learned the same or more than in a conventional course](participant-acceptance-ivr-mlearning.md) — related
-- [Participants engaged actively with RhythmPath, logging in an average of 32 times with a mean total usage of 7.2 ± 1.8 hours, with the practice module most accessed](rhythmpath-usage-32-logins-7-2-hours-practice-module-most-accessed.md) — related
+- Participants engaged actively with RhythmPath, logging in an average of 32 times with a mean total usage of 7.2 ± 1.8 hours, with the practice module most accessed — related

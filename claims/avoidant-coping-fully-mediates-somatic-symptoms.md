@@ -68,7 +68,7 @@ Direct-effect path in the same model; the article reports "Avoidant coping moder
 
 ## Related Claims
 - [Support-seeking partially mediates the relationship between resilience resources and university adjustment](support-seeking-partially-mediates-adjustment.md) — related
-- [Life satisfaction fully mediates the influence of resilience on perceived academic performance](life-satisfaction-full-mediation-resilience-pap.md) — related
+- Life satisfaction fully mediates the influence of resilience on perceived academic performance — related
 - [Processing speed fully mediates the relation between inattention symptom severity and working memory performance in children with ADHD](ps-fully-mediatates-inattention-wm.md) — related
 - [Self-efficacy partially mediates the relationship between autonomous motivation and innovative teaching](self-efficacy-partially-mediates-motivation-innovation.md) — related
 - [The resilience resources factor directly predicts greater mental well-being and higher university adjustment after controlling for personality, intelligence, and financial and living factors](resilience-resources-predict-wellbeing-adjustment.md) — related

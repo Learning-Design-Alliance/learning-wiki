@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Haiwen Chu 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Twelve full-class-period observations showed complete agreement with implementation logs in 84% of observed activities (57 out of 68), with four sessions showing mismatches classified as "implemented but modified". [→ Haiwen Chu 2026](#haiwen-chu-2026)

@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Jiyun Park & Gye Jeong Yeom 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Educational satisfaction was 4.69 ± 0.45 in the experimental group versus 4.10 ± 0.61 in the control group, a statistically significant difference (t = 3.98, p<.001). [→ Jiyun Park & Gye Jeong Yeom 2026](#jiyun-park-gye-jeong-yeom-2026)

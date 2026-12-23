@@ -45,7 +45,7 @@ In the promising-practice account of disaggregating data by student identity cha
 
 
 ## Related Claims
-- [Education leaders believe continuous improvement, when done well, can unearth issues of equity and reveal root causes of inequities in education systems](ci-done-well-unearths-equity-issues.md) — related
+- Education leaders believe continuous improvement, when done well, can unearth issues of equity and reveal root causes of inequities in education systems — related
 - [Data dives with disaggregated course success data surfaced equity gaps previously invisible to faculty](disaggregated-data-dives-surface-equity-gaps.md) — a narrower finding that bears on this claim
 - [Launching RPP work with disaggregated student data highlighted equity issues without assigning blame](student-data-first-launch-highlighted-equity-without-blame.md) — a narrower finding that bears on this claim
 - [Barriers to using equity visualizations included lack of classroom diversity and teachers' own equity beliefs](barriers-to-equity-visualization-use.md) — related

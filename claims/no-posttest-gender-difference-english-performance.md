@@ -45,7 +45,7 @@ Independent-samples t-test on post-test English achievement (males n = 37, M = 2
 
 
 ## Related Claims
-- [Male and female students were statistically equivalent on English performance and psychological variables at pre-test](pretest-gender-equivalence-baseline.md) — related
+- Male and female students were statistically equivalent on English performance and psychological variables at pre-test — related
 - [No statistically significant post-test difference between male and female students within the Prezi experimental group](no-gender-difference-prezi-group-posttest.md) — related
 - [Female participants exposed to goal-setting training scored significantly higher in English language post-test than male participants](gender-difference-english-posttest-goal-setting.md) — reports the opposite
 - [No statistically significant post-test gender differences emerged on any psychological variable, with only small tendencies favoring females on some measures](no-posttest-gender-differences-psychological-variables.md) — related

@@ -50,6 +50,6 @@ Observational analysis of the UO upper GPA data in figure 1. The article reports
 - [No Physics or Mathematics graduate below SAT-M ~600 attained an upper-division GPA above 3.5, a threshold not seen in other majors](sat-m-600-threshold-physics-math-upper-gpa.md) — related
 - [SAT scores underpredict the academic performance of high school girls, who average lower scores than boys despite higher grades](sat-underpredicts-girls-performance.md) — related
 - [Average grades in the calculus-based physics course 25X show an almost identical threshold at SAT-M just below 600](phys-25x-threshold-sat-m-600.md) — related
-- [SAT and GRE scores correlate at roughly 0.75, consistent with both measuring a stable trait](sat-gre-correlation-075.md) — related
+- SAT and GRE scores correlate at roughly 0.75, consistent with both measuring a stable trait — related
 - [The SAT-M 600 threshold implies demographic ratios among successful Physics and Mathematics students will be highly skewed](sat-m-threshold-demographic-implications.md) — related
 - [Students with stronger mathematics backgrounds manage calculus-based physics well even without prior physics coursework](math-background-predicts-calculus-physics-success.md) — related

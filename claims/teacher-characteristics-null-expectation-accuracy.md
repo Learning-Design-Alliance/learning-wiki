@@ -47,7 +47,7 @@ Key Stage 2 regressions of teacher expectation accuracy on teacher-reported gend
 ## Related Claims
 - [Little evidence that pupil sex or special educational needs status relates to teacher expectation accuracy](sex-sen-status-null-expectation-accuracy.md) — related
 - [Parental social class patterns teacher expectation accuracy at age 11 but not at age 14](parental-social-class-expectation-accuracy-age-11-only.md) — related
-- [Pupils with higher polygenic scores for educational attainment outperform their teachers' expectations relative to pupils with lower scores](pgs-educational-attainment-expectation-accuracy.md) — related
+- Pupils with higher polygenic scores for educational attainment outperform their teachers' expectations relative to pupils with lower scores — related
 - [Pupils whose mothers have lower educational qualifications underperform their teachers' expectations relative to pupils of degree-educated mothers at ages 11 and 14](maternal-education-patterning-of-expectation-accuracy.md) — related
 - [Teacher expectations of achievement are strongly associated with pupils' realised national exam scores at ages 11 and 14](teacher-expectations-strongly-track-achievement-ks2-ks3.md) — related
 - [Teacher characteristics show no significant association with fourth-grade achievement in the Italian sample](teacher-covariates-not-significant-italian-sample.md) — related

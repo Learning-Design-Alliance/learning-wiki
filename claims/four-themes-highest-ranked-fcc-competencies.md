@@ -47,5 +47,5 @@ Qualitative post hoc thematic analysis of participant commentaries on the five h
 ## Related Claims
 - [An integrative review identified 72 nursing competencies for family-centred care from 43 included publications](72-fcc-nursing-competencies-from-43-articles.md) — related
 - [The lowest-ranked competencies were judged not specific to nursing, requiring a multidisciplinary approach, or requiring patients and families to take their own responsibility](three-themes-lowest-ranked-fcc-competencies.md) — related
-- [Student interviews yielded three themes: emotions, feelings of being a doctor, and interactions with simulated participants](student-interview-themes-communication-curriculum.md) — related
+- Student interviews yielded three themes: emotions, feelings of being a doctor, and interactions with simulated participants — related
 - [The competency rated most important was acknowledging patients and family members as the source of control and full partner in care (overall rank 1, mean score 8.38)](full-partnership-competency-ranked-highest.md) — related

@@ -47,7 +47,7 @@ Expert validation study using a researcher-developed Likert-type questionnaire o
 
 ## Related Claims
 - [Content validity of the HLC-N exceeds recommended thresholds (I-CVI 0.813–1.00; S-CVI/Ave 0.952)](hlc-n-content-validity-cvi.md) — related
-- [Scenario revision changed 'Materials to be selected' to 'Materials and actions to be selected' at the request of two experts](scenario-revision-materials-and-actions-item.md) — related
+- Scenario revision changed 'Materials to be selected' to 'Materials and actions to be selected' at the request of two experts — related
 - [A local-wisdom-based social studies learning model is judged feasible by expert panels, with CVR > 0 on every assessed item](local-wisdom-model-expert-feasibility-cvr.md) — related
 - [A simulated scenario for pediatric EVD management built with RCDP achieved excellent content validity from seven expert reviewers across two assessment rounds](rcdp-evd-scenario-content-validity.md) — related
 - [Content validity evaluation of the preliminary 30-item CRCDCS indicated CVR values from 0.40 to 1.00 with nine items below the 0.62 threshold removed, and I-CVI values from 0.80 to 1.00 for retained items.](crcdc-content-validity-cvr-icvi.md) — related
@@ -56,9 +56,9 @@ Expert validation study using a researcher-developed Likert-type questionnaire o
 - [Document analysis found learning materials adequate and aligned with SRL principles and learning outcomes](document-analysis-materials-adequate-srl.md) — related
 - [Culturally adapted virtual patients achieve acceptable content validity for assessing history-taking and communication skills](vp-acceptable-content-validity.md) — related
 - [Expert content validation revised the scenario-in-action checklist domain from 16 to 14 items and produced a final 28-item checklist](cvi-validation-28-item-simulation-checklist.md) — related
-- [Four items failed to reach consensus in round one and were reformulated or excluded](iafee-ecs-round-one-nonconsensus-items-excluded.md) — related
+- Four items failed to reach consensus in round one and were reformulated or excluded — related
 - [A high-fidelity PACU pain-control simulation scenario reached adequate content validity after two expert review stages (S-CVI/UA 85; S-CVI/Ave 0.98)](pacu-pain-scenario-content-validated.md) — related
-- [A qualitative group assessment judged the scenario feasible, adequately timed, and realistic](pacu-scenario-qualitative-feasibility-realism.md) — related
+- A qualitative group assessment judged the scenario feasible, adequately timed, and realistic — related
 - [Expert consultation rated the CCDNS-DRN with excellent content validity (I-CVI 0.78–1.0, S-CVI/UA 0.85, S-CVI/Ave 0.98)](ccdns-drn-content-validity-expert-consultation.md) — related
 - [An expert nurse panel positively evaluated the computer-based BSI-prevention simulation prototype, judging it of quality, theoretically valid, and able to address its intended problem](expert-panel-positive-evaluation-bsi-virtual-simulation.md) — related
 - [Expert content review using the Davis method removed five draft items with content validity indices below 0.80](scas-content-validity-davis-cvi-item-removal.md) — related
@@ -69,7 +69,7 @@ Expert validation study using a researcher-developed Likert-type questionnaire o
 - [Content validity of the pilot scale was established by a seven-member expert panel](phlcs-content-validity-expert-panel.md) — related
 - [80% of students presented their scientific reports in an appropriate written style, judged on technical and scientific communication](eighty-percent-appropriate-scientific-writing-style.md) — related
 - [An expert panel prioritized nine of 23 improvement actions, grouped into program competitiveness, prebriefing, and debriefing categories](expert-panel-nine-prioritized-actions.md) — related
-- [The validation panel comprised 12 health professionals with at least six years of experience, rating the scenario on six Pasquali criteria](delphi-panel-twelve-experts-pasquali-criteria.md) — related
+- The validation panel comprised 12 health professionals with at least six years of experience, rating the scenario on six Pasquali criteria — related
 - [Expert panel evaluation found the LBCS met requirements for relevance and clarity (S-CVI 0.90)](lbcs-content-validity-s-cvi-090.md) — related
 - [A constructed in-situ simulation scenario for pediatric emergency sedation obtained a Content Validity Index greater than 80% on all items in a 12-expert Delphi validation](pediatric-sedation-insitu-scenario-cvi-above-80.md) — related
 - [All ForPEC and Operational Manual items reach adequate content validity, with a total CVI of 0.98 after expert revision rounds](forpec-content-validity-total-cvi-0-98.md) — related

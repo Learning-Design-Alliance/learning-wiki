@@ -46,4 +46,4 @@ Mapping step of the scoping review's synthesis, conducted by consensus among thr
 
 ## Related Claims
 - [The 40 EPAs for dental educators grouped into seven themes: Teaching, Bedside Teaching, Surgical Teaching Skills, Mentoring and Coaching, Research and Scholarships, Educational Development, and Assessment](seven-themes-40-epas-dental-educators.md) — related
-- [The reviewed EPA literature rarely focused on dental educators: none of the five included studies focused exclusively on dental educators as participants](included-studies-not-exclusively-dental-educators.md) — related
+- The reviewed EPA literature rarely focused on dental educators: none of the five included studies focused exclusively on dental educators as participants — related

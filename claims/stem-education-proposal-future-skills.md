@@ -45,7 +45,7 @@ Textual evidence collected in the review's Table 7 from one of six STEM educatio
 
 
 ## Related Claims
-- [Altınay and colleagues emphasize critical thinking, critical friendship, teamwork, and network-based collaboration for international standards](critical-friendship-teamwork-international-standards.md) — related
+- Altınay and colleagues emphasize critical thinking, critical friendship, teamwork, and network-based collaboration for international standards — related
 - [Students attributed competencies in teamwork, time management, quick thinking, critical thinking, communication, and confidence to team-based gamified quizzing](student-reported-competencies-gamified-quizzing.md) — related
 - [Participating in game jams develops 4C skills (critical thinking, creativity, communication, collaboration) in adolescent students, though skill gains are difficult to verify](game-jams-develop-4c-skills.md) — related
 - [Faculty focus groups identified perceived benefits in teamwork, time management, communication, critical thinking, active learning, and confidence, alongside drawbacks](faculty-focus-group-gamification-themes.md) — related

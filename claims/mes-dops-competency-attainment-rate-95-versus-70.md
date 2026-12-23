@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Zhongshan Wang 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i2` 19/20 (95.0%) experimental residents attained competency vs. 14/20 (70.0%) controls (χ² = 4.329, P = 0.037; Cramér's V = 0.329). [→ Zhongshan Wang 2026](#zhongshan-wang-2026)

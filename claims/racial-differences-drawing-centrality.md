@@ -73,4 +73,4 @@ Same racial subnetwork comparison, examining elements with at least two large ef
 - [Continuing-generation and first-generation students’ IPLS drawings differ in element centrality with large effect sizes](generation-differences-drawing-centrality.md) — related
 - [Students’ drawings of an IPLS studio community of practice are dominated by practice-related elements, with goals fewer and sparsely connected](ipls-drawings-practice-dominated-goals-sparse.md) — related
 - [A racial school-climate gap exists: White and Asian students generally report higher safety, support, and connectedness than African American, American Indian, and Hispanic students](racial-school-climate-gap-students.md) — related
-- [The Whiteboard element is the most central node in students’ drawn networks of the IPLS studio, with the largest frequency and betweenness](whiteboard-most-central-drawing-element.md) — related
+- The Whiteboard element is the most central node in students’ drawn networks of the IPLS studio, with the largest frequency and betweenness — related

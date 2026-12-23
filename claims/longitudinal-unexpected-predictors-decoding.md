@@ -51,4 +51,4 @@ Study 3: longitudinal study of 1,025 children assessed at end of preschool and e
 ## Related Claims
 - [Unexpected phonological awareness better predicts unexpected decoding than phonological awareness does, at the latent-construct level (Study 2)](latent-unexpected-pa-predicts-unexpected-decoding.md) — related
 - [Phonological awareness strongly predicts decoding but not decoding that is unexpected based on vocabulary, and vice versa (Study 1 simulation)](pa-predicts-decoding-not-unexpected-decoding.md) — related
-- [The same matching pattern holds for reading comprehension: simple predictors predict simple reading comprehension, unexpected predictors predict unexpected reading comprehension (Study 1)](matching-pattern-reading-comprehension.md) — related
+- The same matching pattern holds for reading comprehension: simple predictors predict simple reading comprehension, unexpected predictors predict unexpected reading comprehension (Study 1) — related

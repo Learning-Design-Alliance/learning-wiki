@@ -45,6 +45,6 @@ Pre/post questionnaire study of 158 physicians-in-training at six tertiary hospi
 
 
 ## Related Claims
-- [Physicians-in-training rated VLCAM highly on all satisfaction items, with all scores over 3 on a 4-point scale](vlcam-high-user-satisfaction.md) — related
+- Physicians-in-training rated VLCAM highly on all satisfaction items, with all scores over 3 on a 4-point scale — related
 - [VLCAM significantly improved each of the knowledge, attitude, and practice components of asthma guideline awareness](vlcam-improved-knowledge-attitude-practice.md) — a narrower finding that bears on this claim
 - [Problem-based learning with a virtual patient was the section rated most attractive and interesting by participants](virtual-patient-section-most-attractive.md) — related

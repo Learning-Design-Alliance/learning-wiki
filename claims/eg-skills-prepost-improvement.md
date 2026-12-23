@@ -45,7 +45,7 @@ Pre-post comparison of the EG's (n = 75) tennis skill tests across the 13-week g
 
 
 ## Related Claims
-- [Before the intervention, the experimental and control groups were homogeneous, with no significant differences in motivation or skill measures](baseline-homogeneity-eg-cg.md) — related
+- Before the intervention, the experimental and control groups were homogeneous, with no significant differences in motivation or skill measures — related
 - [Within the traditionally taught control group, only forehand and backhand drives improved significantly; serve and footwork did not change significantly](cg-skills-prepost-selective-improvement.md) — related
 - [Within the experimental group, all four motivation evaluation variables improved significantly from pre- to post-test, with vitality interest and active input very significant (p < 0.01)](eg-motivation-prepost-increase.md) — related
 - [After the intervention, the experimental group significantly outperformed the control group on tennis skill tests, with the forehand and backhand drive differences most significant](sports-gamification-better-tennis-skills.md) — related

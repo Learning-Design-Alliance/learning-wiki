@@ -45,6 +45,6 @@ Survey item asking deans whether adding evolution content would arouse controver
 
 
 ## Related Claims
-- [Reported coverage of evolutionary medicine topics in North American medical schools increased between 2003 and 2013, though the size of the increase is uncertain](evolution-coverage-increase-2003-2013.md) — related
+- Reported coverage of evolutionary medicine topics in North American medical schools increased between 2003 and 2013, though the size of the increase is uncertain — related
 - [Medical schools' rated importance of evolutionary medicine topics is strongly correlated with their reported curricular coverage](evolution-topic-importance-coverage-correlation.md) — related
 - [Deans rate model test questions, model curricula for existing courses, and case studies as the most useful resources for teaching evolution](most-useful-evolution-teaching-resources.md) — related

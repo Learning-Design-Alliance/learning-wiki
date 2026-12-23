@@ -48,6 +48,6 @@ Multivariable logistic regression on the 436-child cross-sectional sample identi
 - [Socioeconomic Status](../learner-variables/socioeconomic-status.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [Children aged 7–10 years had significantly higher odds of good academic performance than children aged 11–14 years in northern Ethiopian urban primary schools](younger-age-better-academic-performance-ethiopia.md) — reports the opposite
+- Children aged 7–10 years had significantly higher odds of good academic performance than children aged 11–14 years in northern Ethiopian urban primary schools — reports the opposite
 - [Older age is associated with better academic performance and lower odds of poor performance among adolescents](age-associated-academic-performance-adolescents.md) — reports the opposite
 - [Adolescents from lower household wealth index tertiles had significantly poorer academic performance than peers from middle and higher wealth households](lower-wealth-index-associated-poor-academic-performance.md) — a broader claim this one bears on

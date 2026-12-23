@@ -46,7 +46,7 @@ MITI percentage of Open Questions index, coded for three counsellors across 11 a
 
 
 ## Related Claims
-- [All three counsellors scored below Beginning Proficiency on every MITI variable at baseline](all-counsellors-below-beginning-proficiency-baseline.md) — related
+- All three counsellors scored below Beginning Proficiency on every MITI variable at baseline — related
 - [Mean MI skill of quitline counsellors improved in most MITI variables over two-and-a-half years of training and supervision](mi-skill-improved-most-miti-variables.md) — a broader claim this one bears on
 - [MI Spirit skills took almost two years on average to reach Beginning Proficiency](mi-spirit-skills-took-two-years-to-reach-proficiency.md) — related
 - [Reported use of open-ended questions and summaries showed no statistically significant change from pre-test to 1-month follow-up](mi-skill-items-no-significant-change-follow-up.md) — related

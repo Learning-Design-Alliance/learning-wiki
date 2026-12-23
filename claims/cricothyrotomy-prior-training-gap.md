@@ -46,5 +46,5 @@ Voluntary demographic and clinical-experience survey of the 37 course participan
 
 ## Related Claims
 - [All 37 surgeons reached the minimum passing standard at posttest after SBML, compared with one at pretest, in one group with no comparison group](sbml-cricothyrotomy-mastery-standard-attainment.md) — related
-- [Most survey respondents reported increased confidence and rated the cricothyrotomy SBML programme highly](sbml-cricothyrotomy-confidence-survey.md) — related
+- Most survey respondents reported increased confidence and rated the cricothyrotomy SBML programme highly — related
 - [In one uncontrolled pretest–posttest study, simulated cricothyrotomy checklist scores rose from a 70% median at pretest to 100% at posttest](sbml-cricothyrotomy-checklist-improvement.md) — related

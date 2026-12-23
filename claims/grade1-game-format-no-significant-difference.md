@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i0` negligible
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Arif 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i0` Independent t-tests on post-test scores showed no significant difference between online and offline groups for mathematics or geography, with small effect sizes (d = 0.16 and -0.18). [→ Arif 2026](#arif-2026)

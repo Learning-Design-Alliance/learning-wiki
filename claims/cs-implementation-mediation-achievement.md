@@ -66,6 +66,6 @@ SEM results section: the fitted model (CFI = 0.873, RMSEA = 0.019) showed the tr
 
 ## Related Claims
 - [Classroom prior achievement moderates the treatment-implementation relationship: implementation gaps between high- and low-achieving classrooms appear only in the CS condition](class-prior-achievement-moderates-implementation.md) — related
-- [Implementation fidelity was high and treatment classrooms differed from controls in text complexity, task openness, and instructional time](more-fidelity-and-program-differentiation.md) — related
+- Implementation fidelity was high and treatment classrooms differed from controls in text complexity, task openness, and instructional time — related
 - [CS-condition teachers had lower content knowledge than control teachers, yet content knowledge was positively related to student achievement](cs-pd-content-knowledge-negative-mediation.md) — related
 - [Teacher experience and STEM major predict content knowledge but not implementation of the intervention](teacher-characteristics-predict-knowledge-not-implementation.md) — related

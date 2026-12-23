@@ -47,6 +47,6 @@ A census cross-sectional survey of all 46 final-year dental students at Istanbul
 
 ## Related Claims
 - [Final-year dental students report lower self-perceived confidence in technically demanding procedures such as stainless steel crown placement and pulpotomy.](final-year-dental-students-low-confidence-technically-demanding-procedures.md) — related
-- [Students report increased self-perceived confidence following the pediatric dentistry internship.](students-report-increased-confidence-following-pediatric-dentistry-internship.md) — related
-- [Exploratory gender differences in confidence for three procedures were not statistically significant after Holm adjustment for multiple comparisons.](gender-confidence-differences-nonsignificant-after-holm-adjustment.md) — related
+- Students report increased self-perceived confidence following the pediatric dentistry internship. — related
+- Exploratory gender differences in confidence for three procedures were not statistically significant after Holm adjustment for multiple comparisons. — related
 - [Immersive reality training produced higher knowledge and skill scores than conventional training in dental studies](ir-improves-dental-knowledge-skill-scores.md) — related

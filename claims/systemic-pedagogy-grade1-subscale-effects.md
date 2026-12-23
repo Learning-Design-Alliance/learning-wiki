@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i1`–`i2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Rafael Marcos-Sánchez and José Carlos Pascual Rosado 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent · Rafael Marcos-Sánchez and José Carlos Pascual Rosado 2026 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i1` In Grade 1 Spanish Language, only oral expression remained significant after Bonferroni correction (d = 0.32); daily work approached but did not reach the adjusted threshold. [→ Rafael Marcos-Sánchez and José Carlos Pascual Rosado 2026](#rafael-marcos-sanchez-and-jose-carlos-pascual-rosado-2026)

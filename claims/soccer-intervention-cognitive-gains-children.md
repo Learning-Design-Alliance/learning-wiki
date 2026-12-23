@@ -90,4 +90,4 @@ The review describes a 40-minute soccer practice study using Go/No-Go and 2-back
 - [Soccer training-related cognitive gains were accompanied by neural adaptations in P300 amplitude and white matter integrity](soccer-training-neural-adaptations-cognition.md) — related
 - [Acute complex coordinative exercise and team games improve children's attention and memory encoding beyond moderate-intensity exercise](acute-qualitative-exercise-attention-memory-benefits.md) — related
 - [The program group showed greater baseline-adjusted improvements than controls in response inhibition, reaction time, planning/problem-solving, and working-memory outcomes](11-for-health-executive-function-gains.md) — related
-- [The individualised programme combined adaptive cognitive-motor tasks, aerobic exercise and mindfulness-based self-regulation in three supervised 60-minute sessions per week](adaptive-psychophysical-esports-program-components.md) — related
+- The individualised programme combined adaptive cognitive-motor tasks, aerobic exercise and mindfulness-based self-regulation in three supervised 60-minute sessions per week — related

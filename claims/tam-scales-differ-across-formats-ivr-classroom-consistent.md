@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Oliver Christ 2026: groups were assigned but students were analysed as independent · Oliver Christ 2026 (2): the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Kruskal–Wallis tests showed significant overall condition differences on perceived usefulness (χ2(5) = 17.115, p = 0.004, η2_H = 0.10), perceived ease of use (χ2(5) = 22.137, p < 0.001, η2_H = 0.14), and behavioral intention (χ2(5) = 14.169, p = 0.015, η2_H = 0.08). [→ Oliver Christ 2026](#oliver-christ-2026)
@@ -67,7 +68,7 @@ Dunn–Bonferroni pairwise comparisons among all 15 possible pairs per scale. Ad
 - [In exploratory analyses, three of five practice-oriented items differed significantly across conditions, most consistently favoring iVR classroom, but the items are not validated instruments](practice-oriented-items-three-of-five-significant-ivr-classroom.md) — related
 - [Between-session acceptance profiles were statistically indistinguishable across the three workshops](between-session-acceptance-indistinguishable.md) — related
 - [Interactive simulation scored higher on technology acceptance items covering learning, time, and clinical practice](cl-tam-items-learning-time-clinical-practice.md) — related
-- [All six TAM/UTAUT construct scores were significantly above the neutral midpoint 3.0 with large effect sizes (r = 0.68 to 0.81)](ai-automation-acceptance-above-midpoint-large-effects.md) — related
+- All six TAM/UTAUT construct scores were significantly above the neutral midpoint 3.0 with large effect sizes (r = 0.68 to 0.81) — related
 - [Immersive VR yields higher user experience, technology acceptance, and presence than desktop VR and slideshow controls in the RHOME-VR study](ivr-higher-ux-acceptance-presence-rhome-vr.md) — related
 - [IVR trainees rate the educational module higher than control trainees on enjoyment, ease of use, repetitivity, perceived improvement, and overall satisfaction](ivr-higher-perceived-benefits-ratings.md) — related
 - [In a real railway safety course, participants in all five digital training conditions had significantly higher odds of achieving the full score on the safety-critical exam item than training-as-usual participants](digital-add-ons-higher-odds-full-ssta-exam-score.md) — related

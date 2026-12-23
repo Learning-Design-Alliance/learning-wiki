@@ -48,4 +48,4 @@ Nonparametric omnibus test across 8 agents using 167 dialogues. η2=0.321 indica
 ## Related Claims
 - [Platform-generated scores diverged substantially from rubric-based agent quality rankings](platform-rubric-rankings-diverge-ai-teaching-agents.md) — possibly the same claim (merge candidate)
 - [Prompt-count distributions differ significantly across assignments, with moderate prompting most common and extended prompting (10+) rare except in Algorithms (18.0%)](prompt-count-distributions-differ-across-assignments.md) — related
-- [Sentiment scores in GenAI guidelines do not differ significantly by institution size, though small institutions show the highest mean](no-sentiment-difference-institution-size.md) — related
+- Sentiment scores in GenAI guidelines do not differ significantly by institution size, though small institutions show the highest mean — related

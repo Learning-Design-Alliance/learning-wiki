@@ -49,7 +49,7 @@ The article describes a voluntary questionnaire administered to girls to underst
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [The authors hypothesize that students always answer this type of questionnaire at random but at various probability levels, with performance measured by the tendency of the probability toward 1](hypothesis-random-answering-various-probability-levels.md) — related
+- The authors hypothesize that students always answer this type of questionnaire at random but at various probability levels, with performance measured by the tendency of the probability toward 1 — related
 - [Among five tested factors, only discussing the underrepresentation of women positively correlated with high-school girls' interest in physical science careers](discussing-underrepresentation-boosts-girls-interest.md) — related
 - [Voluntary choice of nursing profession loses significance and reverses direction in multivariable model](voluntary-choice-suppression-effect-multivariable.md) — related
 - [Role-model interactions between girls and women scientists reached almost 1000 girls in Ethiopia](role-model-interactions-almost-1000-girls-ethiopia.md) — related

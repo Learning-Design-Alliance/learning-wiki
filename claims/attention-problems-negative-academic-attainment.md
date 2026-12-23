@@ -67,7 +67,7 @@ In the objective-3 models adjusting aggressive behavior or emotional problems fo
 - [The negative association between childhood aggressive behavior and academic attainment attenuates to non-significance once comorbid attention problems are accounted for](aggressive-behavior-association-explained-by-attention-problems.md) — related
 - [Once attention problems are accounted for, more emotional problems from 1½ to 10 years are associated with better academic attainment](emotional-problems-positive-predictors-adjusting-attention.md) — related
 - [Problems measured closer to the academic evaluation tend to be stronger negative predictors of attainment, reaching significance only for attention problems](proximal-problems-stronger-predictors.md) — related
-- [Trajectories of problems from 1½ to 10 years show decreasing aggressive behavior but stable emotional and attention problems](problem-trajectories-aggression-decreases.md) — related
+- Trajectories of problems from 1½ to 10 years show decreasing aggressive behavior but stable emotional and attention problems — related
 - [Child sex does not moderate the associations of aggressive behavior, emotional, or attention problems with academic attainment](no-sex-interaction-problems-attainment.md) — related
 - [All CBCL symptom scales relate to lower grades when examined separately, but somatic, social, and aggressive problems lose significance once comorbid symptoms are controlled](comorbid-symptoms-confound-single-scale-findings.md) — related
 - [Attention problems independently increase the risk of poor grades across all three academic subjects in school students aged 5–17](attention-problems-risk-school-underachievement.md) — related

@@ -68,4 +68,4 @@ Professional profile data (Table 1, 117 teachers) on service years. The article 
 - [Brazilian post-graduate organization and the value of lato-sensu courses were shaped by the North American model and market-oriented legislation](historical-north-american-model-market-demands.md) — related
 - [US anatomy teachers are predominantly white, slightly more often female, and mostly hold academic doctoral degrees](us-anatomy-teacher-demographics-2025-survey.md) — reports the opposite
 - [Final-survey respondents were highly educated: 40% held a master's degree and 30% a doctorate, 90% in a scientific discipline](mooc-survey-demographics-highly-educated.md) — related
-- [Educational background relates only to the personal-experiences dimension of AI perception, with master's degree holders scoring higher than bachelor's degree holders](educational-background-limited-ai-perception-effect.md) — related
+- Educational background relates only to the personal-experiences dimension of AI perception, with master's degree holders scoring higher than bachelor's degree holders — related

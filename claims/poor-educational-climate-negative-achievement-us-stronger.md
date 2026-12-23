@@ -72,4 +72,4 @@ Same meta-regression (Table 3): the Location: USA coefficient is -.264 (SE .096,
 - [Controlling for parenting strengthens the estimated negative neighbourhood effect for poverty and migrant/ethnic proportion](parenting-controls-strengthen-neighbourhood-effect.md) — related
 - [Controlling for family SES strengthens the neighbourhood poverty effect but weakens the social disorganisation effect, supporting both bias scenarios](family-ses-controls-both-bias-directions.md) — related
 - [Exposure to neighbourhood affluence has a stronger effect on educational attainment than exposure to neighbourhood poverty across all childhood periods in the Netherlands](neighbourhood-affluence-stronger-than-poverty-educational-attainment.md) — related
-- [Exposure to neighbourhood poverty is negatively associated with educational attainment, with the strongest standardised effect during adolescence](poverty-exposure-negative-education-netherlands.md) — related
+- Exposure to neighbourhood poverty is negatively associated with educational attainment, with the strongest standardised effect during adolescence — related

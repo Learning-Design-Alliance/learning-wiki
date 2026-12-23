@@ -46,5 +46,5 @@ Maximum likelihood structural equation modeling using the covariance matrix amon
 
 ## Related Claims
 - [Students' perceptions of a controlling teaching style are negatively associated with their global intrinsic motivation in high school physical education](controlling-teaching-negative-intrinsic-motivation-pe.md) — related
-- [Physical activity intentions are positively associated with habitual physical activity, which in turn predicts life satisfaction](intentions-activity-life-satisfaction-chain.md) — a narrower finding that bears on this claim
+- Physical activity intentions are positively associated with habitual physical activity, which in turn predicts life satisfaction — a narrower finding that bears on this claim
 - [In PE classes, perceived autonomy-supportive teaching style positively predicts students' satisfaction of basic psychological needs, while a controlling style negatively predicts it](as-positive-cs-negative-predict-bpn-satisfaction-pe.md) — related

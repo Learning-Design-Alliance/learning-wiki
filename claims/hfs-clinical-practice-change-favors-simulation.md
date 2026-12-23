@@ -46,5 +46,5 @@ Change-score analysis (Table 4) in the RCT; the control group had scored higher 
 
 ## Related Claims
 - [In a pragmatic RCT, VR communication simulation produced higher communication ability, confidence and satisfaction and lower clinical practice stress than video-based learning](vr-rct-chou-2024-communication-outcomes.md) — related
-- [Treatment and comparison groups differed significantly at pretest on most writing and language measures, favoring comparison](siwi-pretest-differences-limitation.md) — related
+- Treatment and comparison groups differed significantly at pretest on most writing and language measures, favoring comparison — related
 - [Psychological support self-confidence increased significantly only in the simulation group, while the control group showed no significant change](hfs-psychological-support-increase-simulation-only.md) — related

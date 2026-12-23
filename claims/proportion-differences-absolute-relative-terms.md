@@ -46,4 +46,4 @@ Illustrative argument in the original-metric section using suspension rates: aga
 
 ## Related Claims
 - [CCSPP community schools reduced suspension rates by roughly 15% (0.5 percentage point) relative to matched comparison schools](ccspp-suspension-reduction-15-percent.md) — related
-- [Rural and less populous California counties have higher proportions of ever-EL students designated as LTEL7, despite lower absolute numbers](rural-counties-higher-ltel7-proportions.md) — related
+- Rural and less populous California counties have higher proportions of ever-EL students designated as LTEL7, despite lower absolute numbers — related

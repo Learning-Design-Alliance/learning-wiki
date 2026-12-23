@@ -46,4 +46,4 @@ Graphical comparison (Graph I) of the 106 home children's distributions under th
 
 ## Related Claims
 - [In the unselected county children's home population, the C. M. A. standard yielded 20.8% feeble-minded while the Three Per Cent. Hypothesis yielded 5.7%, with most children classified backward](county-home-cma-inflates-feeble-minded-percent.md) — related
-- [Among 82 state charity cases of dependent children, the most conservative estimate put 19.5% feeble-minded and only about 37% testing up to normal](state-charity-dependents-19-percent-feeble-minded.md) — related
+- Among 82 state charity cases of dependent children, the most conservative estimate put 19.5% feeble-minded and only about 37% testing up to normal — related

@@ -66,4 +66,4 @@ Postintervention Table 3 analyses (2013–2017) showing residual group differenc
 ## Related Claims
 - [Under metrics-based review, assessment thresholds (y-intercepts) did not differ by gender or URM status, but the standard was higher for international than domestic applicants](assessment-thresholds-international-domestic-differed-preintervention.md) — related
 - [Implementing multitiered holistic review significantly increased the proportion of URM applicants reviewed by the admissions committee, driven especially by female URM applicants](holistic-review-increased-urm-applicants-reviewed.md) — related
-- [Under metrics-based review, admissions committee scores correlated with Verbal Reasoning GRE scores but not Quantitative Reasoning scores, independent of applicant gender, race/ethnicity, and citizenship status](committee-scores-correlated-verbal-gre-preintervention.md) — related
+- Under metrics-based review, admissions committee scores correlated with Verbal Reasoning GRE scores but not Quantitative Reasoning scores, independent of applicant gender, race/ethnicity, and citizenship status — related

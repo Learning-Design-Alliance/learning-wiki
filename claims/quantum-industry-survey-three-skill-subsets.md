@@ -83,7 +83,7 @@ The article's conclusion about subset A, a list of hardware and engineering skil
 
 
 ## Related Claims
-- [Quantum companies report difficulty hiring quantum information theorists with application understanding (33%), engineers with analog electronics experience (29%), and experienced senior-level employees (19%)](quantum-workforce-hiring-gaps.md) — related
+- Quantum companies report difficulty hiring quantum information theorists with application understanding (33%), engineers with analog electronics experience (29%), and experienced senior-level employees (19%) — related
 - [Deep knowledge of quantum information science theory is not a necessary or sufficient requirement to work in the quantum industry; classical physics and engineering skills are highly valued](classical-skills-valued-over-deep-qis-theory.md) — related
 - [Coding skills and statistical data-analysis experience are the most widely valued skills across the quantum industry, with laboratory experience, electronics, troubleshooting, materials knowledge, and quantum algorithms also frequently cited](quantum-industry-coding-data-analysis-skills-valued.md) — related
 - [Quantum industry employers value coding, statistics, laboratory experience, electronics, problem-solving, materials properties, and quantum algorithms](industry-quantum-employer-skill-set.md) — related
@@ -93,7 +93,7 @@ The article's conclusion about subset A, a list of hardware and engineering skil
 - [Expert-collected competences for the future quantum workforce fall into a three-part structure: theoretical background, practical background, and applications](three-part-structure-qt-workforce-competences.md) — related
 - [A reported study found all three surveyed high school physics teachers struggled to enthuse their students about quantum physics](teachers-struggled-to-enthuse-students-quantum.md) — related
 - [Quantum technology systems engineering is a major industrial readiness gap with almost no university programs offering the skill set](qt-systems-engineering-gap.md) — related
-- [Educators see industry-driven curriculum revisions as a major opportunity for QISE course development](industry-driven-qise-curriculum-revisions.md) — related
+- Educators see industry-driven curriculum revisions as a major opportunity for QISE course development — related
 - [Uncertain quantum workforce demand and academic-industry goal mismatches threaten standalone QISE program sustainability](qise-degree-demand-uncertainty-threats.md) — related
 - [Across 42 QISE industry roles, quantum requirements span the full expertise spectrum, including seven roles requiring no quantum expertise](qise-roles-distributed-across-expertise-levels.md) — related
 - [An informal survey found only a handful of mid-western research universities offered an intermediate general relativity course to undergraduates](few-universities-offer-undergraduate-gr-course.md) — related

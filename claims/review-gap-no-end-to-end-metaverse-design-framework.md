@@ -47,4 +47,4 @@ The review's gap analysis across the 33 reviewed studies, which assessed framewo
 ## Related Claims
 - [CAI-in-education research shows a framework gap: no end-to-end design guidance, weak CAI-specific usability methods, unclear pedagogical guidance, and limited AI literacy support](cai-framework-gaps-design-guidance-usability-ai-literacy.md) — related
 - [Existing ACLS taxonomies describe support dimensions but fall short of an integrated instructional framework grounded in learning theory](acls-taxonomies-lack-integrated-framework.md) — related
-- [A pedagogical gap separates 4E-informed learning science from the disembodied, individualised pedagogical assumptions encoded in current AI systems](pedagogical-gap-4e-vs-ai-design.md) — related
+- A pedagogical gap separates 4E-informed learning science from the disembodied, individualised pedagogical assumptions encoded in current AI systems — related

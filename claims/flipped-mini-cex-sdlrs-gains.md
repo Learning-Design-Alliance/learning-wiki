@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Langen Zhuang 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` The intervention group showed greater improvement over time in self-directed learning readiness (F = 18.42, P < 0.001 interaction), with subscale gains in self-management, desire for learning, and self-control. [→ Langen Zhuang 2026](#langen-zhuang-2026)

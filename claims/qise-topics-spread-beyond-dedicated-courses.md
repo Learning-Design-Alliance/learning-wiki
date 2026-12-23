@@ -47,6 +47,6 @@ Categorization of engineering courses with QISE-topic descriptions found "116 of
 
 ## Related Claims
 - [QISE educators commonly embed QISE topics into existing quantum courses as a pragmatic, scalable entry point](qise-topics-embedded-existing-quantum-courses.md) — related
-- [U.S. institutions offer 8,456 courses mentioning quantum, mostly in physics and chemistry, and 529 dedicated QISE courses](8456-quantum-courses-529-qise.md) — related
+- U.S. institutions offer 8,456 courses mentioning quantum, mostly in physics and chemistry, and 529 dedicated QISE courses — related
 - [Quantum and QISE engineering coursework is concentrated at PhD-granting institutions, with two-year and four-year colleges having little or none](qise-coursework-concentrated-phd-institutions.md) — related
 - [Quantum algorithms and computing are the most commonly covered QISE topics in engineering courses, while density matrices and measurement are rare](qise-topic-frequency-engineering-courses.md) — related

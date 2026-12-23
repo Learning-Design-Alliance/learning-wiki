@@ -68,4 +68,4 @@ Cross-curriculum comparison found identical activities labelled inconsistently; 
 - [EA prevalence varies widely across SCFHS programs: journal club most frequent, simulation least used, and authentic learning methods rare (14%)](ea-prevalence-patterns-scfhs.md) — related
 - [EA profiles differ by certification level, with fellowships showing greater emphasis on scholarly engagement and reflective practice](ea-variation-by-program-level.md) — related
 - [Postgraduate curricula at SCFHS show significant discrepancies in educational-activity terminology and methods across programs](scfhs-curricula-ea-terminology-discrepancies.md) — related
-- [Generating analytical themes from descriptive themes yielded six analytical themes and ten intervention recommendations](analytical-themes-six-themes-ten-recommendations.md) — related
+- Generating analytical themes from descriptive themes yielded six analytical themes and ten intervention recommendations — related

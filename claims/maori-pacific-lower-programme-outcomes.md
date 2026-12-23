@@ -70,7 +70,7 @@ Same observational analysis of year 2–4 programme GPA (0–9 scale), tested by
 - [Māori and Pacific health professional students were far more likely than nMnP students to have attended low decile secondary schools](maori-pacific-low-decile-schools-overrepresented.md) — related
 - [Māori and Pacific students achieved significantly lower first-year academic outcomes than nMnP students](maori-pacific-lower-first-year-outcomes.md) — related
 - [Māori and Pacific students entered health professional programmes with significantly lower secondary school achievement than nMnP students](maori-pacific-lower-secondary-achievement-entry.md) — related
-- [Māori and Pacific students reached health professional programmes via different pathways: more bridging programmes, fewer direct school-leaver admissions](maori-pacific-bridging-pathway-differences.md) — related
+- Māori and Pacific students reached health professional programmes via different pathways: more bridging programmes, fewer direct school-leaver admissions — related
 - [Within every student category, freshman GPA, course failures, and absences are strongly related to five-year graduation rates, with large drops per half grade point, per additional course failure, and per absence band](freshman-indicators-predict-graduation-within-disability-categories.md) — related
 - [Elementary students with 90%+ attendance and GPA 3.0+ in grades 3-8 were more likely to graduate high school with a 3.0+ GPA than peers in other EOT categories](elementary-on-track-categories-predict-graduation.md) — related
 - [Freshman attendance below 85 percent predicts non-graduation even among students with similar grades](freshman-attendance-predicts-graduation-independent-of-gpa.md) — related

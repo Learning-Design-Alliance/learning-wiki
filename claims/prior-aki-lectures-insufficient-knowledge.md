@@ -48,4 +48,4 @@ Descriptive self-report of prior AKI lecture exposure in the 81-doctor survey (T
 ## Related Claims
 - [Only 1.2% of surveyed non-nephrology doctors had good knowledge of AKI, with 69.2% fair and 29.6% poor](aki-knowledge-mostly-fair-or-poor-ondo-doctors.md) — related
 - [AKI knowledge showed no significant association with specialty or years of practice](aki-knowledge-no-specialty-experience-association.md) — related
-- [Most surveyed family medicine residents reported receiving inadequate nutrition training and believed additional training would help their clinical care](residents-inadequate-nutrition-training-perception.md) — related
+- Most surveyed family medicine residents reported receiving inadequate nutrition training and believed additional training would help their clinical care — related

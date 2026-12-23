@@ -46,7 +46,7 @@ Descriptive analysis of Likert-scale stress ratings among the 158 RDQ students i
 
 
 ## Related Claims
-- [Intentions to circumvent or withdraw from contractual rural service obligations are low, and social stigma is low, though some Non-RDQ students perceive the quota as unfair](rdq-low-circumvention-low-stigma-nonrdq-fairness-concerns.md) — related
+- Intentions to circumvent or withdraw from contractual rural service obligations are low, and social stigma is low, though some Non-RDQ students perceive the quota as unfair — related
 - [Without the contractual obligation, only 26.2% of RDQ students would choose General Practice while 51.0% would be undecided](rdq-specialty-choice-without-obligation.md) — related
-- [RDQ students in Bavaria express positive attitudes toward rural general practice, including interest independent of the contractual obligation](rdq-students-positive-attitudes-rural-general-practice.md) — related
+- RDQ students in Bavaria express positive attitudes toward rural general practice, including interest independent of the contractual obligation — related
 - [RDQ students report higher financial strain and more study-work conflicts than Non-RDQ students](rdq-students-financial-strain-work-study-conflicts.md) — related

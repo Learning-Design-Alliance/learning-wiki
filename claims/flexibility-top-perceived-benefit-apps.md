@@ -45,5 +45,5 @@ Perceived-benefit survey items (Table 4) show flexibility was the most endorsed 
 
 
 ## Related Claims
-- [Among fourteen examined applications, Duolingo was the most widely used by Polish and Turkish EFL pre-service teachers, followed by Quizlet and Cambly](duolingo-most-used-app-efl-preservice.md) — related
+- Among fourteen examined applications, Duolingo was the most widely used by Polish and Turkish EFL pre-service teachers, followed by Quizlet and Cambly — related
 - [Adult learners expect AI to enhance autonomy through choices, flexible learning spaces, metacognitive awareness, and structured self-assessment](ai-enhances-adult-learner-autonomy.md) — related

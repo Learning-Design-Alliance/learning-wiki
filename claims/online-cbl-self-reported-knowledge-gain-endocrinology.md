@@ -54,4 +54,4 @@ Kirkpatrick learning-level item on the same post-rotation anonymous survey of 29
 - [Simulation-based learning improves theoretical knowledge scores in endocrinology education compared with non-simulation-based learning](sbl-improves-endocrinology-theoretical-knowledge.md) — a broader claim this one bears on
 - [Integrated clinical pathway and case-based teaching yields higher post-training theoretical examination scores than traditional teaching in endocrinology residency](clinical-pathway-cbt-higher-theoretical-scores.md) — related
 - [Students in the CBL-FC group report high learning interest, positive experience, and overall satisfaction](cbl-fc-high-satisfaction-learning-experience.md) — related
-- [Users rated the pediatric endocrinology e-learning tool positively across all six UEQ categories, with attractiveness and stimulation highest and dependability lowest](ueq-positive-evaluation-pediatric-elearning.md) — related
+- Users rated the pediatric endocrinology e-learning tool positively across all six UEQ categories, with attractiveness and stimulation highest and dependability lowest — related

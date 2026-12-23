@@ -47,8 +47,8 @@ BQR results on the Sapienza cohort show significant Economics degree-class effec
 
 ## Related Claims
 - [Older age at Bachelor graduation positively predicts non-continuation, with relevance growing across quantiles of drop-out propensity](age-at-graduation-positive-dropout-effect.md) — related
-- [The Bachelor-Master drop-out rate at the School of Economics grew by 10 percentage points between the 2009-2010 and 2012-2013 cohorts](dropout-rate-growth-across-cohorts.md) — related
+- The Bachelor-Master drop-out rate at the School of Economics grew by 10 percentage points between the 2009-2010 and 2012-2013 cohorts — related
 - [Bachelor graduates who complete their first cycle later than the legal duration (out-of-course) have a higher probability of not continuing to a Master programme at the same institution](out-of-course-higher-bachelor-master-dropout.md) — related
-- [Undergraduates with a household economic indicator (ISEE) of at least 30000 euro have a significantly higher drop-out probability, while the first three ISEE classes do not differ](high-isee-higher-dropout.md) — related
+- Undergraduates with a household economic indicator (ISEE) of at least 30000 euro have a significantly higher drop-out probability, while the first three ISEE classes do not differ — related
 - [Experiencing the MD 270/04 academic regulations is associated with lower Bachelor-Master non-continuation, an effect significant at lower quantiles that logistic regression does not detect](md27004-regulations-lower-noncontinuation-quantiles.md) — related
 - [The weighted average mark of passed exams predicts Bachelor-Master drop-out positively for regular students but not for out-of-course students](wam-effect-regular-vs-out-of-course-students.md) — related

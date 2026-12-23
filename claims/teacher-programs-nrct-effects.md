@@ -69,7 +69,7 @@ Short-term (1-6 month) follow-up meta-analysis of the nRCTs found no statistical
 ## Related Claims
 - Heterogeneity in teacher program effects was high for stress, psychological distress, and burnout in RCTs, and methodological quality was generally poor across both trial types — related
 - [In RCTs, effects on stress (g=1.79) and professional burnout (g=0.82) increased at short-term follow-up, while effects on anxiety, sleep, and wellbeing were non-significant](teacher-programs-rct-short-term-followup.md) — related
-- [Many students reported stress, anxiety and related wellbeing challenges while studying online, with over 50% of respondents naming stress or anxiety as key challenges](stress-anxiety-over-half-lockdown-students.md) — related
+- Many students reported stress, anxiety and related wellbeing challenges while studying online, with over 50% of respondents naming stress or anxiety as key challenges — related
 - [Approximately 66% of participants had higher academic stress management RSI scores at post-test than at pre-test after the multicomponent program, in one uncontrolled pre-post study](sixty-six-percent-improved-stress-management.md) — a narrower finding that bears on this claim
 - [Curriculum-embedded interventions showed non-significant improvements versus controls in mental wellbeing, loneliness, self-compassion and burnout](curriculum-embedded-wellbeing-interventions-null-wellbeing-outcomes.md) — related
 - [Generalized stress-directed resiliency training programs improve resilience within 3 months of follow-up (pooled SMD 0.37)](resiliency-training-improves-resilience-three-months.md) — related

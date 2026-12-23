@@ -45,10 +45,10 @@ Observational analysis of 10 years of institutional records at one large public 
 
 
 ## Related Claims
-- [Enrollment patterns differ by race/ethnicity mainly in that Asian students more often choose biological sciences, economics, and other STEM, while URM and White students choose similar major distributions](enrollment-patterns-by-race-ethnicity.md) — related
+- Enrollment patterns differ by race/ethnicity mainly in that Asian students more often choose biological sciences, economics, and other STEM, while URM and White students choose similar major distributions — related
 - [Only 47% of URM declared physics majors earn a physics degree compared to 68% of White physics majors](urm-physics-degree-earning-47-percent.md) — related
 - [URM students consistently earn lower GPAs than non-URM peers, roughly 0.3 grade points lower among chemistry, computer science, engineering, mathematics, and physics majors](urm-lower-gpa-across-majors.md) — related
 - [In the second STEM major cluster, URM students who earn a degree earn on average the same grades as Asian and White students who drop the major](urm-degree-earners-grades-match-non-urm-droppers.md) — related
-- [GPA differences between degree-earners and major-droppers vary by major cluster, from roughly 0.6 grade points in the first STEM cluster to roughly 0.2 in the second](gpa-gap-earners-vs-droppers-by-cluster.md) — related
-- [Physics has the highest attrition rate of all majors, with more than one third of declared majors dropping it](physics-highest-attrition-rate.md) — related
+- GPA differences between degree-earners and major-droppers vary by major cluster, from roughly 0.6 grade points in the first STEM cluster to roughly 0.2 in the second — related
+- Physics has the highest attrition rate of all majors, with more than one third of declared majors dropping it — related
 - [Minority students report chronically higher belonging uncertainty than White students despite similar levels of belonging](minority-students-higher-belonging-uncertainty.md) — related

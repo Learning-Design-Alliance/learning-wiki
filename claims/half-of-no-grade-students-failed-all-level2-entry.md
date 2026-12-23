@@ -46,5 +46,5 @@ Follow-up analysis of the did-not-gain-grades category within the 2006-2007 leve
 
 
 ## Related Claims
-- [In 2006-2007, 42.3% of the level 1 physics class at the University of Glasgow enrolled in the level 2 physics class the subsequent year.](2006-07-level1-physics-progression-42-3-percent.md) — related
+- In 2006-2007, 42.3% of the level 1 physics class at the University of Glasgow enrolled in the level 2 physics class the subsequent year. — related
 - [Non-progression from level 1 to level 2 physics in the 2006-2007 cohort split into five printed categories, dominated by students who never intended to continue (20.2%) or could not progress without level 1 maths (13.3%).](level1-physics-nonprogression-category-breakdown.md) — related

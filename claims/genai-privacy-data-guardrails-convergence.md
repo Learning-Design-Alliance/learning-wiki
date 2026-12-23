@@ -46,7 +46,7 @@ Document analysis of IT and security unit guidance across the 50-institution cor
 
 
 ## Related Claims
-- [GenAI support is distributed across four interlocking units: teaching and learning centers, libraries, IT/security units, and academic integrity offices](four-unit-genai-support-ecosystem.md) — a broader claim this one bears on
+- GenAI support is distributed across four interlocking units: teaching and learning centers, libraries, IT/security units, and academic integrity offices — a broader claim this one bears on
 - [Institutions diverge in tooling strategy between protected, institutionally hosted AI environments and consumer tools governed by risk controls](genai-tooling-strategy-divergence.md) — related
 - [Privacy and data protection was a critical governance theme, raised by over half the expert panel](privacy-data-protection-genai-governance-theme.md) — related
 - [Faculty members and students identify both user-related and algorithm-related ethical risks in AI use in education](user-and-algorithm-related-ethical-risks-ai-education.md) — related
@@ -56,8 +56,8 @@ Document analysis of IT and security unit guidance across the 50-institution cor
 - [Institutional approval processes, privacy regulations, technology access, and limited classroom time constrained chatbot adoption beyond instructional value](institutional-privacy-practical-barriers-chatbot-adoption.md) — related
 - AI-related changes to consumer software threaten the anonymity of remotely collected research data — related
 - [Data privacy mitigations centered on data governance and monitoring (68.9%), while technical reliability mitigations centered on human involvement (36.9%)](rfi-privacy-reliability-mitigation-distribution.md) — related
-- [A datafication-to-commodification governance pathway can shift education from a value-based practice toward a commodified service](datafication-to-commodification-governance-pathway.md) — related
-- [The institution maintained privacy primarily through role-based access limiting data by user role and through technological security protocols such as single sign-on and encryption](role-based-access-and-security-privacy-methods.md) — related
+- A datafication-to-commodification governance pathway can shift education from a value-based practice toward a commodified service — related
+- The institution maintained privacy primarily through role-based access limiting data by user role and through technological security protocols such as single sign-on and encryption — related
 - [In informal and situated professional learning, data relevant for learning is about the learner, others (colleagues, customers, clients), and other potentially confidential things](relevant-data-about-others-in-workplace-learning.md) — related
 - [The business model of AI in education is usually based on platformization and datafication, with subscription services and data-driven upselling](aied-platformization-datafication-business-model.md) — related
 - [Teaching staff distrusted third parties in LA on privacy and ethics, centring on data sharing and ownership](third-party-privacy-ethics-distrust.md) — related

@@ -49,5 +49,5 @@ Survey results on facilities and resources among the 274 respondents. The articl
 - [The main barriers to SBMT implementation are lack of experts, lack of school director support, lack of organisation and lack of teaching materials](barriers-sbmt-implementation-italian-residencies.md) — related
 - [Laparoscopic training facilities were available to only 55% of US residency programs in 2006 and 73% of North American programs in 2014](laparoscopic-training-facilities-access-gap.md) — a broader claim this one bears on
 - [Where SBMT is used in Italian paediatric residencies it focuses on procedures and skills, with debriefing least common](sbmt-use-focuses-on-procedures-not-debriefing.md) — related
-- [Italian paediatric residents receive very little simulation-based medical training, with 88% reporting under 5 hours in the 2015–2016 academic year](italian-paediatric-residents-low-sbmt-exposure.md) — related
-- [Italian paediatric residents show very high interest in SBMT and perceive benefits for decision-making, technical skills and non-technical skills](residents-high-interest-perceived-sbmt-benefits.md) — related
+- Italian paediatric residents receive very little simulation-based medical training, with 88% reporting under 5 hours in the 2015–2016 academic year — related
+- Italian paediatric residents show very high interest in SBMT and perceive benefits for decision-making, technical skills and non-technical skills — related

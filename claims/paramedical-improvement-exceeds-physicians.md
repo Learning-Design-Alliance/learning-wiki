@@ -45,7 +45,7 @@ Mann–Whitney U comparison of score improvements between medical and paramedica
 
 
 ## Related Claims
-- [Learner satisfaction with the telestroke simulation training is excellent, with more than 95% rating it 5/5](high-satisfaction-telestroke-simulation-training.md) — related
+- Learner satisfaction with the telestroke simulation training is excellent, with more than 95% rating it 5/5 — related
 - [Simulation training significantly increases telestroke knowledge in every professional subgroup, including auxiliary nurses (37±15% to 76±17%)](simulation-gains-all-professional-subgroups.md) — related
 - [Posttraining scores remain higher for physicians than paramedical staff except for patient-management knowledge, where scores are similar](posttraining-medical-higher-except-patient-management.md) — related
 - [A standardized simulation training module significantly increases telestroke knowledge of emergency teams, from 59±13% to 82±10% correct answers](simulation-training-raises-telestroke-knowledge-overall.md) — related

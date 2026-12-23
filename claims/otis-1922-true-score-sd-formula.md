@@ -47,8 +47,8 @@ A rigorous algebraic derivation (the article's second proof): since X = x + e wi
 
 ## Related Claims
 - The deviation of a correlation coefficient from unity varies inversely as the square of the variability of the group, per a corrected heterogeneity-adjustment formula (worked example 0.75 to 0.84) — related
-- [The regression equation is a special case of the relation line when one variable is measured without error, and the relation formula is not to be used for prediction](otis-1922-regression-as-special-case.md) — related
-- [For two tests of the same trait with unequal reliabilities, the line of true correspondence is y = (σY/σX)√(rYY/rXX)·x, measured from the respective means](otis-1922-relation-line-with-reliabilities.md) — related
+- The regression equation is a special case of the relation line when one variable is measured without error, and the relation formula is not to be used for prediction — related
+- For two tests of the same trait with unequal reliabilities, the line of true correspondence is y = (σY/σX)√(rYY/rXX)·x, measured from the respective means — related
 - [Cronbach's alpha equals the reliability of the scale score under classical test theory, domain sampling, and generalizability theory, and should be interpreted as a reliability coefficient](alpha-is-reliability-coefficient-knowledge-tests.md) — related
 - [Theoretically defined test reliability computable from a single administration via parallel-half vector lengths and angle exceeds split-half reliability but falls below Cronbach alpha](single-administration-theoretical-reliability-vectors.md) — related
 - [Preliminary findings indicate close correspondence between standard errors estimated from the derived formulae with plausible parameter values and standard errors obtained from fitting models to actual data.](csits-formulae-correspondence-actual-data.md) — related

@@ -49,6 +49,6 @@ GLM regression analyses in SPSS on the adolescent sample tested sleep habits aga
 
 ## Related Claims
 - [Boys report later weekend bedtimes than girls in the sample](boys-later-weekend-bedtimes-than-girls.md) — related
-- [Later weekend bedtime correlates with smaller grey matter volume in right precuneus, right middle/superior frontal gyrus, and right frontal superior medial cortex/left ACC in 14-year-old adolescents](later-weekend-bedtime-smaller-gmv-frontal-precuneus.md) — related
-- [Poorer school grade average correlates with smaller grey matter volume in medial brain regions within weekend wake-up and bedtime ROI masks, but not the weekday time-in-bed mask](school-grades-medial-gmv-correlation.md) — related
+- Later weekend bedtime correlates with smaller grey matter volume in right precuneus, right middle/superior frontal gyrus, and right frontal superior medial cortex/left ACC in 14-year-old adolescents — related
+- Poorer school grade average correlates with smaller grey matter volume in medial brain regions within weekend wake-up and bedtime ROI masks, but not the weekday time-in-bed mask — related
 - [Weekend bedtime mediates a significant fraction of the relationship between grey matter volume and school performance](weekend-bedtime-mediation-gmv-school-performance.md) — related

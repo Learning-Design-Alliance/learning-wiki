@@ -46,7 +46,7 @@ Sixty-four educators responded to a free-text question on client care impacts; t
 
 
 ## Related Claims
-- [Most educators report work satisfaction is affected by supervising students with FTP issues](ftp-issues-reduce-educator-work-satisfaction.md) — related
+- Most educators report work satisfaction is affected by supervising students with FTP issues — related
 - [Most surveyed physiotherapy clinical educators report supervising students with fitness to practise issues, most commonly clinical competence concerns](physio-educators-supervise-students-with-ftp-issues.md) — related
 - [Clinical educators report less confidence and comfort supporting student mental health issues than other fitness to practise domains](educators-less-confident-supporting-mental-health-ftp.md) — related
 - [Educators perceive roughly half of student FTP issues as avoidable through early disclosure, education, competency preparation and resourcing](half-of-ftp-issues-perceived-avoidable.md) — related

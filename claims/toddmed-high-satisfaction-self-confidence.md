@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Merve Oral 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Mean post-intervention satisfaction was 21.33 ± 3.08 (5–25 scale) and self-confidence 29.61 ± 4.20 (7–35 scale); these are post-intervention perceptions, not pre–post changes. [→ Merve Oral 2026](#merve-oral-2026)

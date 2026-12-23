@@ -48,7 +48,7 @@ Descriptive analysis of hourly activity counts (one count per unique student-hou
 - [A substantial proportion of distance students (44,035 of 76,485) used the AI-based learning assistant Syntea during one observation month](syntea-substantial-adoption-distance-students.md) — related
 - [Full-time students use Syntea slightly more than part-time students (59.49% vs 55.71%)](syntea-usage-study-mode-difference.md) — related
 - [Syntea adoption is highest among Gen Z students (63.66%) and declines across older generational cohorts](syntea-usage-declines-older-cohorts.md) — related
-- [Syntea usage is slightly higher among Bachelor's (58.17%) than Master's students (54.25%), possibly reflecting program structure rather than acceptance](syntea-usage-bachelor-master-difference.md) — related
+- Syntea usage is slightly higher among Bachelor's (58.17%) than Master's students (54.25%), possibly reflecting program structure rather than acceptance — related
 - [Class rhythm heatmaps revealed evening-peaked, deadline-driven temporal engagement patterns in the cohort](class-rhythm-heatmap-temporal-patterns.md) — reports the opposite
 - [Students' working-time patterns are similar on weekdays and weekends, suggesting diurnal preference rather than external constraints governs when they work](weekday-weekend-diurnal-preference.md) — related
 - [Part-time work incidence and occupational type shift across grades 8, 10 and 12, and individual work patterns show no clear continuity between grades 10 and 12](grade-gradients-parttime-work-incidence-occupation.md) — related

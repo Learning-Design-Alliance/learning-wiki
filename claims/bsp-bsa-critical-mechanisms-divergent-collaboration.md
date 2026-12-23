@@ -47,7 +47,6 @@ The editorial reports the Tissenbaum, Berland and Lyons museum study's finding t
 ## Related Claims
 
 - [New Wikipedia knowledge emerges around pivotal articles: high-centrality articles within domains and high-betweenness boundary-spanning articles between domains](new-knowledge-at-pivotal-central-boundary-articles.md)
-- [Central Wikipedia articles are primarily edited by domain specialists while boundary-spanning articles are authored by generalists](specialists-edit-central-generalists-span-boundaries.md)
 - [Tabletops tend to be small-group environments, contrasting with personal devices and public whiteboards](tabletops-small-group-environments-contrast-desktops-whiteboards.md) — related
 - [The bilingual cultural map functioned as a boundary object supporting divergent interpretations across students, museum educators, and end-users without requiring semantic consensus](cultural-map-boundary-object-distributed-cognition.md) — related
 - [Interference during tabletop use can play a productive role, but small-group collaboration processes primarily influence learning](tabletop-interference-productive-collaboration-processes-primary.md) — related

@@ -46,4 +46,4 @@ The authors describe the category M example: students who switched the vector de
 
 ## Related Claims
 - [GBC gives instructors a quantitative report of common student errors, revealing class-wide misconceptions beyond per-problem averages](gbc-quantitative-error-report.md) — related
-- [Students respond positively to GBC overall, complaining only that they lack immediate access to their numerical score](gbc-positive-student-response.md) — related
+- Students respond positively to GBC overall, complaining only that they lack immediate access to their numerical score — related

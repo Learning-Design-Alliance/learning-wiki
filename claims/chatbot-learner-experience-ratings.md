@@ -69,5 +69,5 @@ Profile section of the same 44-student questionnaire: only 23% (10 of 44) had pr
 - [Users rate chatbots easy to use with clear, relevant, largely accurate responses, but the intrusive pop-up design is the largest annoyance](chatbot-ux-clear-relevant-popup-annoyance.md) — related
 - [Students rate the AISP chatbot highly usable, with robotic conversational style the most common concern](aisp-cortex-usability-cuq-findings.md) — related
 - [LLM-based chatbots receive significantly higher usability ratings than predefined chatbots in a VR cultural heritage game](llm-chatbot-higher-usability-vr-heritage.md) — related
-- [Students rated the chatbot interface highly, with 100% strongly agreeing the on-screen words were easy to read and 85.7% strongly agreeing multimedia improved case presentation](ai-roleplay-interface-usability-ratings.md) — related
+- Students rated the chatbot interface highly, with 100% strongly agreeing the on-screen words were easy to read and 85.7% strongly agreeing multimedia improved case presentation — related
 - [Descriptive gains favoured the chatbot group for cultural content but the control group for language learning, aligning with students' more reserved attitudes toward chatbot-based language learning](descriptive-gain-cultural-vs-language-split.md) — related

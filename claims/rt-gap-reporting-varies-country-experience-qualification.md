@@ -48,6 +48,6 @@ Cross-tabulation analysis of the 181-respondent survey (Table 4) linked deficien
 
 ## Related Claims
 - [Newly employed respiratory therapists show critical competency gaps (over 300%) in ECMO and lung ultrasound relative to mandatory-competency standards](critical-competency-gaps-ecmo-lung-ultrasound-rt.md) — related
-- [Perceptions of RT competency frameworks vary by career stage and qualification, with mid-career practitioners and certification-only holders more skeptical](perceptions-competency-frameworks-career-qualification.md) — related
+- Perceptions of RT competency frameworks vary by career stage and qualification, with mid-career practitioners and certification-only holders more skeptical — related
 - [Teachers' educational level was statistically associated with their responses on three of 37 OER-competency survey items, though the definition-of-elements association is weak and non-linear](three-oer-competencies-depend-on-education-level.md) — related
 - [Survey sample responses were homogeneous across country response groups for 89% of GbCF v1 behaviours](survey-sample-homogeneity-gbcf-behaviours.md) — related

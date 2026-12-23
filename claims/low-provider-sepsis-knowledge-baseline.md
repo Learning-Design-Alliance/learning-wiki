@@ -47,6 +47,6 @@ Descriptive analysis of the baseline survey of 1555 providers in 48 countries. T
 
 ## Related Claims
 - [Specific training in maternal sepsis is associated with increased odds of provider knowledge of maternal sepsis after adjustment for qualifications, age, experience, region and facility characteristics](training-associated-provider-sepsis-knowledge.md) — related
-- [Interviewed coordinators identify limited resources, poor quality of services, insufficient training and lack of protocols as barriers to maternal sepsis identification and management](qualitative-barriers-sepsis-identification.md) — related
+- Interviewed coordinators identify limited resources, poor quality of services, insufficient training and lack of protocols as barriers to maternal sepsis identification and management — related
 - [Registered nurses show moderate sepsis knowledge with major gaps in early clinical sign recognition and septic shock management](nurse-sepsis-knowledge-gaps-eastern-china.md) — related
 - [Fear of making a mistake is the most commonly reported barrier to making correct and timely sepsis decisions among providers](fear-of-mistake-top-barrier.md) — related

@@ -65,6 +65,6 @@ Effect size computed for the same pre-test/post-test study (N = 50). The article
 
 ## Related Claims
 - [Badges were the strongest predictor of learning outcomes among gamification elements (β = 0.54)](badges-strongest-predictor-hijaiyah-outcomes.md) — related
-- [User satisfaction and motivation metrics consistently exceeded 4.75/5 across all measured dimensions](satisfaction-motivation-above-4-75.md) — related
+- User satisfaction and motivation metrics consistently exceeded 4.75/5 across all measured dimensions — related
 - [Pearson correlation between total gamification points earned and post-test score was r = 0.812](points-posttest-correlation-r-0812.md) — related
 - [The application reduced average mastery time by approximately 44% compared to the traditional Iqro' method (18 hours vs. 32 hours)](mastery-time-reduced-44-percent-vs-iqro.md) — related

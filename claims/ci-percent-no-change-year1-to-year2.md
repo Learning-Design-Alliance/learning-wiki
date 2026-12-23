@@ -45,7 +45,7 @@ Observational analysis of CI points collected by administrative staff from 3 con
 
 
 ## Related Claims
-- [CI % score distributions are negatively skewed with peaks around 90% in both years, suggesting medical students are a highly conscientious group](ci-percent-negatively-skewed-high-distributions.md) — related
+- CI % score distributions are negatively skewed with peaks around 90% in both years, suggesting medical students are a highly conscientious group — related
 - [Conscientiousness measured by the CI appears to be a stable characteristic not modified by teaching and clinical exposure in years 1–2](conscientiousness-stable-not-modified-by-teaching.md) — a broader claim this one bears on
 - [The Conscientiousness Index is stable between years 1 and 2 of medical school, and its first decile differs from all other deciles](ci-stable-across-years-first-decile-distinct.md) — related
 - [CI % scores in year 1 correlate significantly with CI % scores in year 2 (R = 0.54 for combined cohorts)](ci-percent-year1-year2-correlation.md) — related

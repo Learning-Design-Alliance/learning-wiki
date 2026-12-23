@@ -48,7 +48,7 @@ Network-level descriptive analysis across the five collections found reported ti
 ## Related Claims
 - [In small interactive-engagement sections, network density and community counts stayed effectively constant over the semester](small-sections-constant-density-communities.md) — reports the opposite
 - [Only one large lecture section showed a statistically significant pre-post increase in network density, with connections nearly doubling](section-a-significant-density-increase.md) — reports the opposite
-- [The fraction of completely new links in early student interaction networks decreases over the first weeks of study](fraction-new-links-decreases-over-time.md) — related
+- The fraction of completely new links in early student interaction networks decreases over the first weeks of study — related
 - [Closeness at the start of the second semester is predicted by prior participation in MI and by closeness at the end of the first semester](closeness-persists-across-semesters.md) — related
 - [The relationship between classroom engagement and future academic performance does not emerge until the second half of the semester](engagement-performance-link-emerges-late.md) — related
 - [Out-of-class networks are basically fully developed by midsemester, with about 95% of eventual members already present by week 8](out-of-class-networks-developed-by-midsemester.md) — related

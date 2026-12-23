@@ -33,6 +33,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`–`q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Yang Liu 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q3 i?` Within the scope of this study, VR environments without prior knowledge negatively affected attention, meditation, and memory performance, providing preliminary evidence that VR is not automatically beneficial for novice learners. [→ Yang Liu 2026](#yang-liu-2026)

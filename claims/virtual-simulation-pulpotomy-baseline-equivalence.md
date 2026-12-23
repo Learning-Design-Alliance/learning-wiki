@@ -50,7 +50,7 @@ Baseline (grade A) comparison of the randomized groups: experimental 7.28 ± 1.4
 - [Flipped classroom residents achieve higher post-training theoretical test scores, with equivalent pre-training baseline scores](fc-higher-post-training-theoretical-scores.md) — related
 - [Within the experimental group, theoretical scores improved significantly from before to one week after virtual simulation training, while the control group showed no significant change](virtual-simulation-within-group-pre-post-improvement.md) — related
 - [Fourth-year dental undergraduates taught with the REPs-VS platform scored significantly higher on the post-intervention theory examination than peers taught traditionally, from a comparable baseline](reps-vs-higher-theory-exam-scores.md) — related
-- [The experimental and control groups differed significantly on pre-test scores before instruction](iwb-study-pretest-group-difference.md) — reports the opposite
-- [The two groups did not differ significantly in writing quality before the treatment](pretest-equivalence-peer-comment-groups.md) — related
+- The experimental and control groups differed significantly on pre-test scores before instruction — reports the opposite
+- The two groups did not differ significantly in writing quality before the treatment — related
 - [The two groups did not differ in SIMODONT scores or operation times before Mirrosistant training](baseline-simodont-groups-equivalent.md) — related
 - [Fourth-year stomatology students trained on the virtual simulation pulpotomy platform scored significantly higher on the one-week-delayed theoretical examination than conventionally taught controls, mainly on operative points of pulpotomy](virtual-simulation-pulpotomy-higher-delayed-theoretical-scores.md) — related

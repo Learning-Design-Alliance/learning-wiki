@@ -48,6 +48,5 @@ Spearman correlation in the cross-sectional survey of 170 undergraduates using t
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Self Efficacy Partially Mediate Sri Performance](self-efficacy-partially-mediate-sri-performance.md)
 - [Higher seasonal respiratory illness scores correlated with lower academic self-efficacy](sri-scores-negatively-correlated-self-efficacy.md) — related
 - [Higher seasonal respiratory illness scores correlated with lower ranked academic performance](sri-scores-negatively-correlated-academic-performance.md) — related

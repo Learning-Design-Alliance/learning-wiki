@@ -45,7 +45,7 @@ Qualitative component: two focus groups (four tutees, six tutors) analyzed with 
 
 
 ## Related Claims
-- [Thirteen subordinate concepts in three categories describe the interactions among tutees, tutors and faculty in CYPT](cypt-three-categories-concepts.md) — a broader claim this one bears on
+- Thirteen subordinate concepts in three categories describe the interactions among tutees, tutors and faculty in CYPT — a broader claim this one bears on
 - [Near-peer teaching is reported to foster a comfortable learning environment and reinforce concepts for student-teachers](near-peer-teaching-comfortable-environment.md) — related
 - [Self-directed learning in postgraduate PBL develops along a trajectory from initially triggered motivation to sustained reinforcement through reflection](pbl-self-directed-learning-trajectory.md) — related
 - [Tutees attribute their learning during peer tutoring to significant materials, direct and adjusted help from tutors, and dialogue between partners](focus-group-tutee-learning-causes.md) — related

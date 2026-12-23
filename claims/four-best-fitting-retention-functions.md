@@ -58,4 +58,4 @@ A quantitative literature synthesis assembling 210 published retention data sets
 - [Averaging exponential forgetting curves with gamma-distributed forgetting rates yields a power forgetting function, corroborated by over 200 published forgetting studies](averaged-forgetting-curves-power-function-lee.md) — related
 - [MCM/summed-exponential function fits the four savings curves better on average than Ebbinghaus' own equations, which fit his own data best](mcm-summed-exponential-best-average-aic-fit.md) — related
 - [The Memory Chain Model fits a normal forgetting curve with 1800 observations per data point, and the power-law fit was rejected by the chi-square test](memory-chain-model-fits-normal-forgetting-curve.md) — related
-- [The construction-integration model of sentence recognition gives a good qualitative account and a good quantitative fit to the recognition data](ci-model-quantitative-fit-sentence-recognition.md) — related
+- The construction-integration model of sentence recognition gives a good qualitative account and a good quantitative fit to the recognition data — related

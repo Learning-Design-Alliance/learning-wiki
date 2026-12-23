@@ -46,15 +46,15 @@ Qualitative arm: semi-structured interviews with 11 participants (mean duration 
 
 ## Related Claims
 - [Interviews with intervention-group interns yield 9 core themes in four clusters about how situational simulation with CBL supported learning](qualitative-nine-themes-four-clusters-simulation-cbl.md) — related
-- [Qualitative interviews identify five themes: learning interest, self-directed learning, communication and humanistic care, clinical thinking, and improvement suggestions](boppps-virtual-simulation-qualitative-themes.md) — related
+- Qualitative interviews identify five themes: learning interest, self-directed learning, communication and humanistic care, clinical thinking, and improvement suggestions — related
 - [Team collaboration scores rose from pre-test to post-test after integrated simulation with TBL in paediatric postgraduates, in one single-group pre-post study using the French TEAM system](simulation-tbl-improves-teamwork-team-scores.md) — related
 - [All interviewed interns reported developing teamwork skills as a benefit of the simulation-with-CBL training, which used role rotation](role-rotation-teamwork-central-benefit-simulation-cbl.md) — related
 - [Inductive analysis of 24 empathy canvases identified 32 learning gains and 18 pain points across self-awareness, teamwork, learning efficiency, and comprehensive ability](empathy-canvas-gains-pain-points-four-dimensions.md) — related
 - [Students' VRS learning experiences formed four themes converging on a core theme of strengthening clinical patient care competencies](vrs-experience-themes-clinical-competencies.md) — related
-- [Student free comments about M-TBL fall into four categories: sense of learning efficacy, achievement of teamwork, issues related to course approach, and satisfaction with course approach](mtbl-comment-four-categories.md) — related
+- Student free comments about M-TBL fall into four categories: sense of learning efficacy, achievement of teamwork, issues related to course approach, and satisfaction with course approach — related
 - [Students in the laparoscopic simulation program identified four themes in their learning experience: personal traits and motivation, training context, clear goals, and feedback enabling understanding of one's own performance](four-themes-laparoscopic-simulation-experience.md) — related
 - [After faculty development training, teachers across all clusters and experience levels demonstrated core feedback skills in the simulated scenario](faculty-development-improved-feedback-skills-all-clusters.md) — related
 - [Attendance in clinical simulations is associated with improved self-confidence in communicating with patients and team members](simulation-confidence-communication.md) — related
 - [Majority of SPOC&TBL students reported the model improved motivation, self-directed learning, teamwork, communication and clinical thinking](spoc-tbl-students-report-eight-ability-gains.md) — related
-- [Qualitative analysis of student interviews revealed 12 subcategories across specialized skill, scientific research ability, and comprehensive qualities](qualitative-student-outcomes-three-domains.md) — related
+- Qualitative analysis of student interviews revealed 12 subcategories across specialized skill, scientific research ability, and comprehensive qualities — related
 - [SPOC+TBL students perceive larger gains in teamwork, communication, creativity, critical thinking and clinical practice skills](spoc-tbl-perceived-skill-improvements.md) — related

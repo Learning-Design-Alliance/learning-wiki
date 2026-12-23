@@ -45,5 +45,5 @@ Comparison of the tasks-and-skills interview part for residents, using the Merce
 
 
 ## Related Claims
-- [Clinical skills are described far more frequently in surgical than psychiatric ward round interviews](clinical-skills-surgery-vs-psychiatry.md) — related
-- [Nonverbal communication is described significantly more often in psychiatric than surgical ward round interviews](nonverbal-communication-psychiatry-higher.md) — related
+- Clinical skills are described far more frequently in surgical than psychiatric ward round interviews — related
+- Nonverbal communication is described significantly more often in psychiatric than surgical ward round interviews — related

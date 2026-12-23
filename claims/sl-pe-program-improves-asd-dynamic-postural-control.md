@@ -47,5 +47,5 @@ Dynamic balance was assessed with the limits of stability test on the Basic Bala
 ## Related Claims
 - [Children with ASD in a 6-month service-learning PE program showed statistically significant improvement in the vestibular pathway of postural control](sl-pe-program-improves-asd-vestibular-pathway.md) — related
 - [After the program, ASD children relied more on the vestibular pathway, followed by visual and somatosensory inputs, and all pathways improved for the experimental group](asd-postural-control-vestibular-reliance.md) — related
-- [The experimental group showed a significant improvement in the antero-posterior condition of the eyes-open foam-surface static balance test](sl-pe-program-eo-fs-ap-improvement.md) — related
+- The experimental group showed a significant improvement in the antero-posterior condition of the eyes-open foam-surface static balance test — related
 - [Static postural control improvements in the foam-surface conditions did not reach statistical significance despite improvement trends](sl-static-foam-conditions-not-significant.md) — related

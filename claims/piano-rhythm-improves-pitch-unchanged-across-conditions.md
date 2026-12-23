@@ -45,6 +45,6 @@ A repeated measures ANOVA on the complex Piano task in the nap study found "a si
 
 
 ## Related Claims
-- [Evoked spindle activity showed modest negative correlations with piano task performance changes, while evoked SO strength showed no clear relationship with performance change.](evoked-spindle-activity-correlates-piano-performance.md) — related
+- Evoked spindle activity showed modest negative correlations with piano task performance changes, while evoked SO strength showed no clear relationship with performance change. — related
 - [Slow oscillation and spindle stimulation did not differentially affect declarative memory change compared to control conditions.](no-condition-effect-declarative-memory-glt.md) — related
 - [Slow oscillation and spindle stimulation did not differentially affect motor sequence learning improvement compared to control conditions.](no-condition-effect-procedural-memory-msl.md) — related

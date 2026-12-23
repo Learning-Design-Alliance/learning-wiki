@@ -45,5 +45,5 @@ Questionnaire item on timing of AR use among the 285 respondents; the article re
 
 
 ## Related Claims
-- [AR-assisted learning mode was accepted by 99.30% of OBGY students in a single-group questionnaire study](ar-obgy-99-percent-acceptance.md) — related
+- AR-assisted learning mode was accepted by 99.30% of OBGY students in a single-group questionnaire study — related
 - [84.0% of students preferred to maintain or increase pre-class test frequency](pre-class-tests-high-acceptance-frequency-preference.md) — related

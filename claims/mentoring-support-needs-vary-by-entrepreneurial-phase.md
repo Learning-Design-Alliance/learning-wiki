@@ -48,4 +48,4 @@ Qualitative interview study of Malaysian IT entrepreneurs interviewed in three c
 - [IT entrepreneurs perceive incubator-provided mentoring as generic, formal and unhelpful](incubator-mentoring-perceived-generic-unhelpful.md) — related
 - [Conception-phase entrepreneurs attend more to surface-level mentor characteristics such as age, gender, race and language than entrepreneurs at later phases](surface-level-characteristics-matter-most-at-conception.md) — related
 - [Entrepreneurs' intentions towards mentoring are influenced by peers and superiors, while family influence is marginal](peer-and-superior-influence-mentoring-intentions.md) — related
-- [An Environment construct of normative and coercive institutional influence emerged from the data and was added to the framework, while mimetic influence was not reported](environment-construct-normative-coercive-influence.md) — related
+- An Environment construct of normative and coercive institutional influence emerged from the data and was added to the framework, while mimetic influence was not reported — related

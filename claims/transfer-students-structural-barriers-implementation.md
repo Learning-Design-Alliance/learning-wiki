@@ -47,4 +47,4 @@ Descriptive implementation analysis comparing nontransfer and transfer students 
 
 ## Related Claims
 - [Check & Connect was implemented with fidelity for treatment students who remained in district schools, except for documentation of the check component](check-connect-fidelity-nondistrict-students.md) — related
-- [Monthly check-data documentation declined across the three years, reaching only about 65% of treatment students in year one and 60% of nontransfer students by year three](check-data-documentation-declined.md) — related
+- Monthly check-data documentation declined across the three years, reaching only about 65% of treatment students in year one and 60% of nontransfer students by year three — related

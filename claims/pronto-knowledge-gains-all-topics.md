@@ -45,4 +45,4 @@ Pre/post questionnaire analysis of intervention-clinic providers analyzed with l
 
 
 ## Related Claims
-- [Knowledge and self-efficacy were positively correlated at training completion overall, but not within doctors and professional nurses except for shoulder dystocia](pronto-knowledge-self-efficacy-correlation.md) — related
+- Knowledge and self-efficacy were positively correlated at training completion overall, but not within doctors and professional nurses except for shoulder dystocia — related

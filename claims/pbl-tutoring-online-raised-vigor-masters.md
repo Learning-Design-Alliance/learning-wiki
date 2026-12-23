@@ -46,7 +46,7 @@ Post-test independent sample t-test comparing the experimental group, which rece
 
 ## Related Claims
 - [Online PBL tutoring with academic supervision raised absorption among master's students relative to standard online courses (EC M = 24.83 vs CC M = 19.95)](pbl-tutoring-online-raised-absorption-masters.md) — related
-- [Among master's students, age correlated significantly with vigor (r = 0.281) and dedication (r = 0.247), but not with absorption](age-correlated-vigor-dedication-masters.md) — related
+- Among master's students, age correlated significantly with vigor (r = 0.281) and dedication (r = 0.247), but not with absorption — related
 - [In the same RCT, PBL combined with virtual simulation produced significantly higher total critical thinking scores than lecture-based teaching (314.12 ± 10.68 vs. 270.28 ± 19.76, p < 0.05)](pbl-virtual-simulation-higher-critical-thinking-trauma-orthopedics.md) — related
 - [Online PBL students reported a stronger sense of connectedness than traditional online students on the Classroom Community Scale](online-pbl-connectedness-higher.md) — related
 - [In the same RCT, PBL combined with virtual simulation received significantly higher student evaluations of teaching effectiveness (17.72 ± 1.24 vs. 12.72 ± 1.02, p < 0.01) and teaching satisfaction (86.96 ± 6.46 vs. 70.24 ± 8.71, p < 0.05)](pbl-virtual-simulation-higher-satisfaction-trauma-orthopedics.md) — related

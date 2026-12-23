@@ -47,7 +47,7 @@ Cross-sectional fMRI study of 44 typically developing participants (14 children,
 ## Related Claims
 - [Behavioral ratio sensitivity for reaction time increases with age, with adults showing greater RT ratio sensitivity than children](rt-ratio-sensitivity-increases-with-age.md) — related
 - [Neither numerosity processing nor figure matching predicts general mathematical achievement](numerosity-figure-matching-not-predict-math-achievement.md) — related
-- [A reliable positive relationship between parietal NRE and math achievement appears only in children, not adolescents or adults](nre-math-achievement-link-only-in-children.md) — related
+- A reliable positive relationship between parietal NRE and math achievement appears only in children, not adolescents or adults — related
 - [Numerosity comparison accuracy is ratio-dependent across grades three to five](numerosity-accuracy-ratio-dependent-grades-3-5.md) — related
 - [Ratio-effect scores correlated with mathematics achievement in Experiment 1 but not in Experiment 2 with easier ratios](ratio-effect-math-correlation-mixed.md) — related
 - [Kindergarten children's non-symbolic addition performance correlates with end-of-year mathematics achievement, independent of literacy (Experiment 1)](nonsymbolic-addition-predicts-kindergarten-math-exp1.md) — related

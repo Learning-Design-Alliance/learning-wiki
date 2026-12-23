@@ -29,6 +29,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Tang L 2026 (2): no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Process records show contraction after the hallucination rate exceeded 15% (a within-stage peak of 24.5%) and selective expansion after discrimination competence crossed the 0.70 mastery threshold. [→ Tang L 2026](#tang-l-2026)

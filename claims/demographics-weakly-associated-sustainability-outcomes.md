@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Mirfat Mohamed Labib Elkashif 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i1` Only sex showed a significant but weak positive correlation with total behavior scores; age, residence, and previous knowledge showed no significant associations with outcomes. [→ Mirfat Mohamed Labib Elkashif 2026](#mirfat-mohamed-labib-elkashif-2026)

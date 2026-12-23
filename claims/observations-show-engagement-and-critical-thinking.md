@@ -23,6 +23,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Şimşek A 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Observations by four trained observers in weeks 2, 4, 6, and 8 indicated attentive viewing, voluntary participation, and reasoning skills such as analysis and evaluation during the activities. [→ Şimşek A 2026](#simsek-a-2026)
@@ -44,4 +45,4 @@ Qualitative thematic analysis of semi-structured classroom observations of the e
 
 ## Related Claims
 - [Seventh-graders' critical thinking skills scores rose significantly from pretest to posttest after advertising film-supported activities, in one uncontrolled pre-post study (η² = 0.84)](advertising-film-activities-raise-ctss-posttest.md) — related
-- [A structured 12-week program using 12 selected advertising films was implemented in weekly 2-hour sessions](advertising-film-activity-program-element.md) — related
+- A structured 12-week program using 12 selected advertising films was implemented in weekly 2-hour sessions — related

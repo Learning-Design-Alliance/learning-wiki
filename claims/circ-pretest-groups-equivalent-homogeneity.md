@@ -46,15 +46,15 @@ Homogeneity-of-mean test on the pre-test data of the two units: F = 3.959 with s
 
 ## Related Claims
 - [The experimental and control groups were statistically comparable in reading comprehension before the treatment began](pretest-equivalence-presentation-strategy-groups.md) — possibly the same claim (merge candidate)
-- [The four groups were homogeneous in general English proficiency before treatment (placement-test ANOVA sig .881)](groups-homogeneous-placement-test.md) — related
-- [The experimental and control groups were homogeneous in English proficiency before the intervention](celt-homogeneity-portfolio-writing-study.md) — related
-- [Male and female experimental and control students were homogeneous in reading comprehension before the treatment](pretest-homogeneity-blog-reading-study.md) — related
+- The four groups were homogeneous in general English proficiency before treatment (placement-test ANOVA sig .881) — related
+- The experimental and control groups were homogeneous in English proficiency before the intervention — related
+- Male and female experimental and control students were homogeneous in reading comprehension before the treatment — related
 - The treatment and control groups had equivalent vocabulary sizes at pre-test — related
-- [Experimental and control groups did not differ significantly on the listening pretest](listening-pretest-groups-equivalent.md) — related
-- [Before treatment, the experimental and control groups showed no significant difference in overall language proficiency](portfolio-idiom-study-pretest-proficiency-homogeneity.md) — related
+- Experimental and control groups did not differ significantly on the listening pretest — related
+- Before treatment, the experimental and control groups showed no significant difference in overall language proficiency — related
 - [Experimental and control groups were equivalent in vocabulary before the glossing treatment](gloss-study-groups-equivalent-at-pretest.md) — related
 - [The two test forms used as pre- and post-tests were statistically equivalent, with mean pre-test scores of 44% ±9.2% and 43% ±12%](equivalent-test-forms-pretest-scores.md) — related
-- [The two groups were statistically homogeneous in low knowledge of the target words before the experiment](pretest-homogeneity-semantic-mapping-rote-groups.md) — related
-- [Treatment and control groups differed significantly in ability at both pre-unit and post-unit tests, despite the non-significant difference-in-differences](baseline-ability-difference-treatment-control.md) — reports the opposite
+- The two groups were statistically homogeneous in low knowledge of the target words before the experiment — related
+- Treatment and control groups differed significantly in ability at both pre-unit and post-unit tests, despite the non-significant difference-in-differences — reports the opposite
 - [Pre-test vocabulary knowledge did not differ significantly between the meaning-first and form-first groups, with a small pooled effect size of 0.26](pretest-equivalence-small-effect-vocabulary-groups.md) — related
 - [LOA and control groups were equivalent in reading comprehension and speaking before the intervention](loa-groups-equivalent-at-pretest.md) — related

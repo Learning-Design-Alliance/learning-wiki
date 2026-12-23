@@ -48,4 +48,4 @@ A distributed workforce survey of ACPSEM radiation oncology medical physicists, 
 ## Related Claims
 - [Most early-career bariatric surgeons want formal endoscopy training but most have never attended a formal upper endoscopy course](endoscopy-course-interest-participation-gap.md) — related
 - [Interns reported enhanced skills toward a STEM career and a majority wanted to pursue particle physics research after their undergraduate degree](internship-enhanced-stem-skills-particle-physics-intent.md) — related
-- [Most surveyed students say they are interested in science although most do not intend to become a scientist](interested-in-science-not-scientist-career.md) — related
+- Most surveyed students say they are interested in science although most do not intend to become a scientist — related

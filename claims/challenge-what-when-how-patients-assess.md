@@ -46,5 +46,5 @@ The discourse analysis identifies this cross-cutting challenge, noting some auth
 
 ## Related Claims
 - [In the survey-filler discourse, patient involvement in trainee assessment is driven mainly by accreditation requirements and psychometric reliability concerns](survey-filler-discourse-accreditation-driven.md) — related
-- [In the programmatic-assessment discourse, patients are positioned as complementary stakeholders contributing a holistic perspective across assessment design and use](programmatic-assessment-discourse-holistic-patients.md) — related
+- In the programmatic-assessment discourse, patients are positioned as complementary stakeholders contributing a holistic perspective across assessment design and use — related
 - [In the feedback-provider discourse, patient assessment data is used to give trainees feedback rather than to make progression decisions](feedback-provider-discourse-formative-use.md) — related

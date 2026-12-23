@@ -46,5 +46,5 @@ Background literature review in the article's Background section, attributing th
 
 
 ## Related Claims
-- [A quasi-experimental design with non-equivalent control groups is used to test whether guideline implementation after theory-based education improves nurses' pain knowledge and attitudes and patients' pain perception](quasi-experimental-pain-education-protocol.md) — related
+- A quasi-experimental design with non-equivalent control groups is used to test whether guideline implementation after theory-based education improves nurses' pain knowledge and attitudes and patients' pain perception — related
 - [Common barriers to pressure injury prevention include staff shortages, high workload, limited resources, and insufficient institutional support.](systemic-barriers-pi-prevention.md) — related

@@ -64,9 +64,9 @@ Null result from the same one-way ANOVA analyses of baseline scores by professio
 
 
 ## Related Claims
-- [Baseline holistic care competence, not years of experience, was the strongest predictor of learning gains, attributed to ceiling effects](baseline-competence-strongest-gain-predictor-ceiling.md) — related
+- [Baseline self-reported holistic care competence, not years of experience, was the strongest predictor of self-reported gains, which the authors attribute to ceiling effects](baseline-competence-strongest-gain-predictor-ceiling.md) — related
 - [Holistic care competence scores rose from pre-test to post-test across all four dimensions in one uncontrolled pre-post study](baseline-relational-skills-predict-learning-gains.md) — related
-- [Phase One online dialogic seminars significantly improved holistic care competence and therapeutic relationship skills from T1 to T2 (N=337)](dialogic-seminars-improved-hcci-and-blri-t1-t2.md) — related
-- [Experienced professionals showed significantly lower spiritual-dimension learning gains than less experienced colleagues (d = −0.23), with the weakest experience gradient for the social dimension](spiritual-gains-experience-gradient.md) — related
+- [Self-reported holistic care competence and therapeutic relationship skills rose from T1 to T2 after online dialogic seminars, in one group with no comparison group (N=337)](dialogic-seminars-improved-hcci-and-blri-t1-t2.md) — related
+- [Experienced professionals reported significantly smaller spiritual-dimension gains than less experienced colleagues (d = −0.23), with the weakest experience gradient for the social dimension](spiritual-gains-experience-gradient.md) — related
 - [Older, more experienced nurses, those in internal/surgical units, those familiar with communication concepts, and those who consider spiritual care necessary score higher on therapeutic communication skills](tcssn-group-differences-descriptive-characteristics.md) — related
 - [Age and working experience each significantly predict higher spiritual care competency scores](age-experience-predict-spiritual-care-competency.md) — related

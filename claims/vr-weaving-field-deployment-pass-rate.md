@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Ting Guo and Velu Perumal 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` Across five provincial-level intangible cultural heritage units and 48 training sessions, 1,103 of 1,200 trainees passed the skills assessment (91.5%), average satisfaction was 4.5 on a five-point Likert scale, and 96.2% would recommend the system. [→ Ting Guo and Velu Perumal 2026](#ting-guo-and-velu-perumal-2026)

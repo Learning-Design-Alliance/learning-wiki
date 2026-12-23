@@ -25,6 +25,7 @@ sources:
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Design limits** · Talabani RM 2026: the comparison group also received the intervention (read from the study by two models, 2026-12-23)
 
 ## Subclaims
 `q2 i?` On paired retrospective 10-point ratings within intervention-group respondents, the new model received a mean of 6.98 ± 1.96 versus 4.65 ± 2.05 for the traditional model, with a median paired difference of 3.0 points favoring the new model. [→ Talabani RM 2026](#talabani-rm-2026)

@@ -49,4 +49,4 @@ Focus group finding on the advanced directive theme. The same interviews also re
 - [Students' narratives frame simulations ambivalently: anxiety and performance insecurity coexist with perceived safe space for learning from mistakes](ambivalent-narratives-simulation-anxiety-safe-space.md) — related
 - [Unexpected simulated patient death evokes varying degrees of emotional distress, with the active renunciation of life-sustaining measures felt as particularly formative](simulated-death-emotional-distress-active-renunciation.md) — related
 - [The unexpected character of the confrontation with death was considered the key to the simulation's success](unexpected-death-confrontation-key-to-success.md) — related
-- [The study's findings characterise attitudinal acceptance of the possibility of simulated death, not the lived reaction to an experienced death](attitudinal-not-experiential-limitation.md) — related
+- The study's findings characterise attitudinal acceptance of the possibility of simulated death, not the lived reaction to an experienced death — related

@@ -46,6 +46,6 @@ Direct-effect GLMM models (Table 4) of the CILS sample; the article reports b = 
 
 ## Related Claims
 - [Academic aspirations in late adolescence mediate the effects of early-adolescent parental hostility, emotional rejection, and harsh family interactions on college graduation](academic-aspirations-mediate-harsh-parenting-graduation-effects.md) — related
-- [Family composition, parental SES, school type, and school location consistently predict immigrant youths' college graduation and academic aspirations](contextual-covariates-predict-immigrant-college-graduation.md) — related
+- Family composition, parental SES, school type, and school location consistently predict immigrant youths' college graduation and academic aspirations — related
 - [Parental hostility, emotional rejection, and harsh family interactions in early adolescence predict lower academic aspirations in late adolescence](harsh-parenting-lowers-late-adolescent-academic-aspirations.md) — related
 - [Harsh family interactions with parents — the aggregate of hostility and rejection — more strongly reduce immigrant youths' college graduation than either single minor form](harsh-family-interactions-strongest-reduction-college-graduation.md) — related
