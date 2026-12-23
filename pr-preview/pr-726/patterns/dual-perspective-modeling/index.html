@@ -1,0 +1,1453 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Teach any phenomenon that looks different from different vantage points by cycling learners between their own embedded, first-person viewpoint and an external viewpoint of the same system, using concrete or simulated models and explicit mapping between the two views.">
+      
+      
+      
+        <link rel="canonical" href="https://wiki.learningdesignalliance.org/patterns/dual-perspective-modeling/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../branding/lda-monogram-dawn.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Dual-Perspective Modeling (cycling between embedded and external viewpoints) - Learning Design Wiki</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../branding/lda-theme.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#dual-perspective-modeling-cycling-between-embedded-and-external-viewpoints" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Learning Design Wiki" class="md-header__button md-logo" aria-label="Learning Design Wiki" data-md-component="logo">
+      
+  <img src="../../branding/lda-monogram-lapis.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Learning Design Wiki
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Dual-Perspective Modeling (cycling between embedded and external viewpoints)
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+    
+      <form class="lt-header-search" action="../../search/" role="search"><input name="q" type="search" placeholder="Search" aria-label="Search the wiki" ></form><div class="md-header__source">
+        <a href="https://github.com/Learning-Design-Alliance/learning-wiki" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Learning-Design-Alliance/learning-wiki
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Learning Design Wiki" class="md-nav__button md-logo" aria-label="Learning Design Wiki" data-md-component="logo">
+      
+  <img src="../../branding/lda-monogram-lapis.svg" alt="logo">
+
+    </a>
+    Learning Design Wiki
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Learning-Design-Alliance/learning-wiki" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Learning-Design-Alliance/learning-wiki
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../situations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design for a Situation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Application
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Application
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../principles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Principles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Patterns
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../elements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Elements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Strategies
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../designs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Designs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../products/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Products & Programmes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Research
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Research
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../claims/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Claims
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../theories/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Theories
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../learner-variables/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Learner Variables
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Methods
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Methods
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../processes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design Processes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../methods/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design Methods
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../research-methods/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Research Methods
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    About
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../evidence/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    State of the Evidence
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../pooled-estimates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Published Pooled Estimates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../checks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How Claims Are Checked
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../CLAUDE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schema & Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#description-and-scope" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Description and scope
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#inputs-establish-the-design-brief" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Inputs: establish the design brief
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sequence-and-conditional-policy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sequence and conditional policy
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#choosing-configurations-from-evidence" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Choosing configurations from evidence
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fitting-the-design-to-a-situation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fitting the design to a situation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#elements-and-limits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Elements and limits
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#phases-and-elements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phases and elements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#further-evidence-not-yet-read-against-this-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Further evidence, not yet read against this model
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-patterns" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Patterns
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-sources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Sources
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+              
+              <article class="md-content__inner md-typeset" data-pagefind-body data-pagefind-filter="kind:Pattern"><span data-pagefind-filter="tier:canonical"></span>
+                
+                  
+
+
+
+<h1 id="dual-perspective-modeling-cycling-between-embedded-and-external-viewpoints">Dual-Perspective Modeling (cycling between embedded and external viewpoints)<a class="headerlink" href="#dual-perspective-modeling-cycling-between-embedded-and-external-viewpoints" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>Pattern</strong> · <a href="../">All patterns</a><br />
+<strong>Evidence</strong> · 28 claims (17 for, 9 mixed, 2 against) · 19 studies (5 design, 4 causal, 4 qualitative, 3 theoretical, 2 review, 1 associational), <code>q1</code>–<code>q3</code> · 3 of 19 report an effect size · 28 claims rest on one study</p>
+</blockquote>
+<h2 id="description-and-scope">Description and scope<a class="headerlink" href="#description-and-scope" title="Permanent link">&para;</a></h2>
+<p>A reusable policy for teaching a phenomenon whose appearance depends on the vantage point: <strong>anchor in the observer's own embedded view → build an external model of the same system → reconcile the two views by explicit mapping → apply from either frame</strong>. Learners cycle between "what I see from here" (shadows, where the Sun rises, how the sky moves) and "what the system looks like from outside" (a solar-arc model, an oriented globe, a celestial sphere, a dome). The pattern is organised around the mapping between the two frames. Concrete models alone do not supply that mapping. Two designs in the wiki use it. One is a seasons module that alternates Earth-based and space-based reference frames with discrepant evidence. The other is an oriented globe with gnomons and a narrated video, used online to discover time zones and seasons.</p>
+<p><strong>No claim in this wiki tests Dual-Perspective Modeling as a whole, the order of its four phases, or repeated cycling between frames as a component.</strong> The claims below bear on parts: why the embedded-to-external jump is hard, what concrete or multi-perspective representations did in particular studies, and where such representations fell short. The dose and fading policy below are an <strong>untested proposal</strong>. Use the pattern to observe whether learners can move between frames, not to certify that a class understands because the external model looked convincing.</p>
+<h2 id="inputs-establish-the-design-brief">Inputs: establish the design brief<a class="headerlink" href="#inputs-establish-the-design-brief" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Record or elicit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Learner and starting observation</td>
+<td>What learners say or sketch about the phenomenon from where they stand, before any model. This includes the everyday ideas they hold and any observational routine they already have. Record whether they can name where the observer is on the external model. Preserve unknowns rather than labelling learners <code>novice</code> or <code>advanced</code>.</td>
+</tr>
+<tr>
+<td>Context and activities</td>
+<td>Setting (<code>classroom</code>, <code>online-instructor-led</code>, <code>online-self-paced</code>), number of sessions, group size, available models (physical, globe, dome, digital), whether learners can observe the real sky or shadows, and what each frame-switch looks like in practice.</td>
+</tr>
+<tr>
+<td>Learner-valued goal</td>
+<td>Ask what learners want from the work (making a sundial, explaining a local observation, passing a course) and why. Record disagreement with the designer's objective.</td>
+</tr>
+<tr>
+<td>Designer objective</td>
+<td>A <code>concept</code> (why the Moon shows phases), a <code>skill</code> (predicting a shadow or sunrise point), or a product (a chart, instrument or presentation). These need different instruments.</td>
+</tr>
+<tr>
+<td>Outcome</td>
+<td>The observation that will show it: an individual prediction for a new place or date, an explanation given from each frame, an observer-position question answered alone, an artifact, and the horizon (<code>immediate</code> or <code>delayed</code>).</td>
+</tr>
+</tbody>
+</table>
+<p>A request to "use models so students understand the seasons" does not specify these inputs. Ask for them before prescribing a model, a number of cycles or an expected gain. Check that the learners can actually make an observation from their own view. An anchor phase built on a phenomenon nobody has seen gives the external model nothing to be reconciled with.</p>
+<h2 id="sequence-and-conditional-policy">Sequence and conditional policy<a class="headerlink" href="#sequence-and-conditional-policy" title="Permanent link">&para;</a></h2>
+<p>Dose, as an untested proposal: a unit of several sessions with two or three passes through the sequence. The first pass is short and teacher-guided. Later passes return to a new observation or a new place or date, and ask learners to choose the frame and justify it.</p>
+<ol>
+<li><strong>Anchor in the observer's view (<a href="../../elements/prediction/">Prediction</a>).</strong> Ask learners to observe or predict from where they stand: the shadow's length and direction over the day, where the Sun rises, how the sky moves. Collect individual written or sketched predictions before any model appears. This is the only record of the embedded view that is not yet shaped by the external one. Everyday ideas about astronomical phenomena are reported to <a href="../../claims/prior-ideas-persist-secondary-teachers/">persist into secondary school and beyond</a> [+M], and the authors' narrative synthesis cites <a href="../../claims/sun-arc-trajectory-low-proportion-students/">a low proportion of students</a> [+W] who know the Sun's daily path is an arc with ends at the horizon. Both are reasons to elicit the prior view rather than assume it.</li>
+<li><strong>Build the external model (<a href="../../elements/concrete-modeling/">Concrete Modeling</a>).</strong> Learners manipulate a physical or digital model of the same system from outside: an oriented globe, a celestial sphere, a dome, or the wiki's <a href="../../elements/solar-arc-maqueta-foam-wire-flashlight/">solar-arc maqueta element</a> for the Sun's daily arcs at three moments of the year. No claim in this wiki tests that maqueta; the concrete-materials claim below concerns spheres and light sources for the Sun, Earth and Moon. Mark the observer on the model (a figure, a gnomon, a pin) so the embedded view has a place in it. Ask for a prediction on the model before moving anything.</li>
+<li><strong>Reconcile the two frames (<a href="../../elements/simulation/">Simulation</a>).</strong> Learners move between the views: "put the observer here; what does she see; how does that match your step 1 prediction?" Where the model fails to reproduce the view from inside, learners revise the model or the prediction, not just the explanation. Early passes use a labelled correspondence (this part of the model is what you saw as that). Later passes drop the labels and ask learners to produce the correspondence.</li>
+<li><strong>Apply from either frame (<a href="../../elements/performance-based-assessment/">Performance-Based Assessment</a>).</strong> Learners predict a new observation (another latitude, date or time) or produce an artifact such as a sundial, chart or presentation. Require them to state which frame they are reasoning in and to translate into the other. Score individual work separately from the product.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Observation</th>
+<th>Discriminating probe</th>
+<th>Proposed action, with its uncertainty</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Step 1 predictions are recalled textbook diagrams, not what the learner has seen</td>
+<td>Ask where they stood, at what time, and what they saw. Compare with a real shadow or sky observation.</td>
+<td>Add a brief observation before predicting. This is an untested proposal. Some learners may simply lack the observation, and the probe cannot tell that from reluctance to give a "naive" answer.</td>
+</tr>
+<tr>
+<td>Learners handle the model correctly but explain the observation as before</td>
+<td>Ask them to point to the observer on the model and say what she sees.</td>
+<td>Put the explanation task between the frames. Concrete materials were <a href="../../claims/concrete-materials-shift-student-responses/">reported to move students</a> [+M] toward spatially relating the three bodies "with some degree of coherence, though not entirely correct". Expect partial change, and check it with a new problem.</td>
+</tr>
+<tr>
+<td>Learners correctly explain the system from outside but fail questions about where the observer is</td>
+<td>Ask an observer-position question for a new location, answered alone.</td>
+<td>Add observer-centred tasks. Two treatments in one study had <a href="../../claims/no-gain-observer-position-questions/">little impact on observer-position questions</a> [-M], so do not assume the external model covers this.</td>
+</tr>
+<tr>
+<td>The model reproduces one motion but not another (e.g. daily but not annual)</td>
+<td>Ask paired questions on both time scales.</td>
+<td>Add the representation for the missing scale. In one study, <a href="../../claims/per-question-gain-differences-daily-vs-annual-star-motion/">planetarium immersion went with gains on daily star motion and school-only 3D-model exercises with annual star trails</a> [~M]. Whether combining them closes the gap is untested here.</td>
+</tr>
+<tr>
+<td>Learners draw a flat diagram mixing observer and outside views</td>
+<td>Ask them to mark where each object sits in three dimensions and where the observer is.</td>
+<td>Replace the flat scheme with a 3D model. A <a href="../../claims/bidimensional-schemes-hinder-phase-learning/">typical textbook lunar-phase scheme was analysed</a> [-M] as mixing the view from Earth with an external viewpoint and failing to explain a spatial phenomenon.</td>
+</tr>
+<tr>
+<td>Learners agree with the mapping when led but cannot produce it</td>
+<td>Ask them to explain it to a peer without the labelled correspondence.</td>
+<td>Lengthen the guided passes before fading, or add the mapping as a written sentence starter. This is an untested proposal.</td>
+</tr>
+<tr>
+<td>Success in the model session, weak on a new place or date</td>
+<td>Give a novel prediction alone, later.</td>
+<td>Treat the session as an observation of the model, not of transfer. Add another pass with a new case.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="choosing-configurations-from-evidence">Choosing configurations from evidence<a class="headerlink" href="#choosing-configurations-from-evidence" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Why the embedded-to-external move is hard.</strong> The authors of a lunar-phase study <a href="../../claims/lunar-phases-most-difficult-topic-spatial-vision/">link the difficulty</a> [+M] to having to adopt a viewpoint in interplanetary space, and name the "mental capacity to see and work in three dimensions" as the main obstacle. A position paper argues that <a href="../../claims/alternative-conceptions-astronomy-traditional-teaching-fragmented-knowledge/">transmission from an external observer</a> [+W] leads to fragmented knowledge. These are reasoned arguments, not tests of this sequence.</li>
+<li><strong>Concrete models for the external view.</strong> In the authors' research on lunar phases, <a href="../../claims/concrete-materials-shift-student-responses/">styrofoam spheres and light sources</a> [+M] moved students away from first responses and toward spatially relating the three bodies, and a full-Moon problem put them in conflict with earlier shadow-based answers. No offered claim reports this for seasons. Another report calls a <a href="../../claims/maquete-bom-recurso-didatico-palpavel/">solar-system maqueta</a> [+W] "a good didactic resource" on the authors' own qualitative evaluation. The article reports no learning data.</li>
+<li><strong>Moving between frames with multiple representations.</strong> In a 21-student study of rotating frames of reference, <a href="../../claims/distractor-analysis-hidden-conceptual-learning/">error counts fell from Predict to Observe</a> [+M] (Cohen's d = 0.64) and from Observe to Explain after instruction with a textbook introduction, two augmented photographs and six videos (d = 1.18). After instruction 62% reported the trajectories correctly. The topic is rotating frames of reference, not astronomy from an observer's viewpoint. In a different domain, a <a href="../../claims/collaborative-agent-based-modeling-perspectival-shifts-case/">case study of two 10-year-old boys</a> [+W] found computational thinking and physics understanding developing together as they negotiated and cohered several perspectives. The dyad's perspective distribution <a href="../../claims/pov-timeline-shift-from-graph-to-coordinated-perspectives/">shifted from mainly graph-based to coordinated graph, agent and object perspectives</a> [+W]. This is one dyad over 23 minutes.</li>
+<li><strong>Enacted frames.</strong> In an activity where <a href="../../claims/alignment-concept-emerged-from-learners-overtaking/">five learners played the inner planets and the Sun</a> [+W] while observers raised hands at overtaking, the concept of alignment emerged from the learners themselves. This is one qualitative classroom observation with 12-year-olds.</li>
+<li><strong>Perspective shifts and transfer in another domain.</strong> In a randomized experiment on nanoscale phenomena, <a href="../../claims/abm-students-more-embodied-reasoning-strategies/">agent-based-model students shifted from first- to third-person perspective more often than video students</a> [~M] (27 students), and <a href="../../claims/abm-outperforms-video-transfer-problems/">outperformed the video group on transfer problems</a> [~M] (partial η² = .269). The content is not astronomy, so these results show only that the idea has been seen elsewhere.</li>
+<li><strong>Limits.</strong> A <a href="../../claims/taste-similar-limited-learning-gains-both-treatments/">school module and a school-plus-planetarium sequence</a> [~M] produced similarly limited overall gains (14% and 13%), and the <a href="../../claims/no-gain-observer-position-questions/">observer-position questions</a> [-M] showed little change. In a college lathe course, the <a href="../../claims/objective-reportorial-beat-subjective-observation-scores/">subjective video point of view</a> [~M] scored lower on hands-on observation than the objective and reportorial views (d = 2.08 and 1.54). That is a film of a procedure, not an embedded view of a system, so it is a caution about relying on a single vantage point and not evidence about this pattern.</li>
+</ul>
+<p>Do not rank these by effect size across studies, treat an embedded-view film as the same thing as a learner's own observation, or predict delayed retention from in-session model performance. A precise abstention names the missing comparison: no claim in this wiki tests starting from the embedded view against starting from the external model, the number of cycles, or the mapping phase on its own.</p>
+<h2 id="fitting-the-design-to-a-situation">Fitting the design to a situation<a class="headerlink" href="#fitting-the-design-to-a-situation" title="Permanent link">&para;</a></h2>
+<p>Ask for three facts when the brief omits them: <strong>which frames the learners already use well</strong> (can they predict from where they stand, and can they place an observer on a model), <strong>what the objective is</strong> (a concept, a prediction skill or an artifact), and <strong>how much time and which models are available</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>If the brief says…</th>
+<th>Then change…</th>
+<th>Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>novice</code> <code>concept</code> <code>classroom</code>: lunar phases, with strong everyday ideas</td>
+<td>Use a 3D light-and-sphere model with an observer marker, and avoid flat diagrams that mix views</td>
+<td><a href="../../claims/concrete-materials-shift-student-responses/">Concrete materials shift responses</a> [+M]; <a href="../../claims/bidimensional-schemes-hinder-phase-learning/">bidimensional schemes hinder</a> [-M]</td>
+</tr>
+<tr>
+<td><code>novice</code> <code>concept</code> <code>classroom</code>: seasons, with strong everyday ideas</td>
+<td>Use the same kind of 3D model with an observer marker, and alternate Earth-based and space-based views. The linked claims above concern lunar phases and the Sun–Earth–Moon system, and no offered claim tests this for seasons.</td>
+<td>untested proposal</td>
+</tr>
+<tr>
+<td><code>advanced</code>: physics of reference frames (rotating or inertial)</td>
+<td>Use predict, observe, explain with views from the stationary and the rotating frame, and ask for the same trajectory in each</td>
+<td><a href="../../claims/distractor-analysis-hidden-conceptual-learning/">Distractor analysis shows learning during observation and augmented-video instruction</a> [+M]; <a href="../../claims/two-body-3d-projection-center-of-mass-confusion/">3D two-body projection in another inertial frame</a> [+W]</td>
+</tr>
+<tr>
+<td>The goal is observer position on a spherical Earth</td>
+<td>Add dedicated observer-located tasks (gnomon, local horizon, latitude change) and check them individually</td>
+<td><a href="../../claims/no-gain-observer-position-questions/">Little change on observer-position questions</a> [-M]</td>
+</tr>
+<tr>
+<td>The unit covers both daily and annual sky motion</td>
+<td>Plan separate representations or tasks for each scale and check both</td>
+<td><a href="../../claims/per-question-gain-differences-daily-vs-annual-star-motion/">Planetarium and 3D-model gains differed by question</a> [~M]</td>
+</tr>
+<tr>
+<td><code>online-self-paced</code>: no instructor to circulate</td>
+<td>Use a narrated oriented-globe video or digital model with written predictions before and after, and written mapping prompts</td>
+<td><a href="../../claims/pre-service-teachers-positive-evaluation-oriented-globe-lesson/">Pre-service teachers rated an online oriented-globe lesson very positively</a> [+W]. This is a satisfaction measure in one setting, and learning from the online format is untested here.</td>
+</tr>
+<tr>
+<td><code>classroom</code>, a larger group, and room to move</td>
+<td>Enact the frames with learners as bodies (Sun, planets, observers) before or alongside the model</td>
+<td><a href="../../claims/alignment-concept-emerged-from-learners-overtaking/">Alignment emerged from learners in an enacted overtaking activity</a> [+W]</td>
+</tr>
+<tr>
+<td>The aim is a <code>procedure</code> or <code>skill</code> demonstrated on equipment, not a spatial system</td>
+<td>Show more than a first-person view of the procedure, and do not treat this pattern as the main design</td>
+<td><a href="../../claims/objective-reportorial-beat-subjective-observation-scores/">Subjective point of view scored lower on hands-on observation</a> [~M]</td>
+</tr>
+<tr>
+<td>Graded or high-stakes product (e.g. a sundial)</td>
+<td>Grade a separate individual prediction in addition to the artifact, so a copied build cannot stand for understanding</td>
+<td>untested proposal</td>
+</tr>
+</tbody>
+</table>
+<h2 id="elements-and-limits">Elements and limits<a class="headerlink" href="#elements-and-limits" title="Permanent link">&para;</a></h2>
+<p>Elements: <a href="../../elements/prediction/">Prediction</a>, <a href="../../elements/concrete-modeling/">Concrete Modeling</a>, <a href="../../elements/simulation/">Simulation</a>, <a href="../../elements/performance-based-assessment/">Performance-Based Assessment</a>, <a href="../../elements/perspective-taking/">Perspective-Taking</a>, <a href="../../elements/mental-models/">Mental Models</a>, <a href="../../elements/model-revision/">Model Revision</a>, <a href="../../elements/modeling/">Modeling</a>, <a href="../../elements/observation-shadowing/">Observation Shadowing</a>, <a href="../../elements/role-reversal/">Role Reversal</a>, <a href="../../elements/discrepant-events/">Discrepant Events</a>, <a href="../../elements/addressing-student-misconceptions/">Addressing Student Misconceptions</a>, <a href="../../elements/evidence-based-reasoning/">Evidence-Based Reasoning</a> and <a href="../../elements/provide-guidance/">Provide guidance</a>. Principles it draws on: <a href="../../principles/modeling/">Modeling</a>, <a href="../../principles/multimodal-instruction/">Multimodal Instruction</a>, <a href="../../principles/dual-coding/">Dual Coding</a> and <a href="../../principles/responsive-teaching/">Responsive Teaching</a>.</p>
+<p>The pattern is scoped to phenomena where the same system is seen from inside and from outside, mostly spatial or astronomical here. No claim in this wiki tests the prediction-first anchoring, the explicit mapping step or the transfer artifact as components of this cycle. The sequence, the dose and the fading of support are design proposals. Claims from other domains (nanoscale models, a lathe film, a two-body program) show only that vantage-point work has been tried elsewhere. The effect of the whole pattern, of the number of cycles and of the mapping step on learning is not established by any claim here, and you should check it with the learners in front of you.</p>
+<h2 id="phases-and-elements">Phases and elements<a class="headerlink" href="#phases-and-elements" title="Permanent link">&para;</a></h2>
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
+<ol>
+<li><strong>Anchor in the observer's view</strong> (elicit): <a href="../../elements/prediction/">Prediction</a>. Students observe or predict the phenomenon from their everyday, embedded viewpoint (shadows, where the Sun rises, how the sky moves).</li>
+<li><strong>Build the external model</strong> (represent): <a href="../../elements/concrete-modeling/">Concrete Modeling</a>. Students manipulate a physical or digital model of the same system seen from an outside vantage point (solar-arc maqueta, oriented globe, celestial sphere, dome representation).</li>
+<li><strong>Reconcile the two frames</strong> (map): <a href="../../elements/simulation/">Simulation</a>. Students move between the two perspectives, explaining how the external model reproduces the view from inside and revising the model where it fails.</li>
+<li><strong>Apply from either frame</strong> (transfer): <a href="../../elements/performance-based-assessment/">Performance-Based Assessment</a>. Students use the reconciled dual perspective to predict new observations or produce an artifact such as a sundial, chart, or presentation.</li>
+</ol>
+<h2 id="further-evidence-not-yet-read-against-this-model">Further evidence, not yet read against this model<a class="headerlink" href="#further-evidence-not-yet-read-against-this-model" title="Permanent link">&para;</a></h2>
+<p>Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
+- <a href="../../claims/students-difficulties-solar-movement-observable-changes/">Los estudiantes de secundaria tienen dificultades persistentes para reconocer los cambios observables en el movimiento aparente del Sol y los momentos singulares del año</a> [+M]
+- <a href="../../claims/ciclo-dia-noche-modelo-cientifico-frecuente/">Para el ciclo día-noche el modelo más frecuente coincide con el científico aceptado, aunque algunas alumnas apelaron a un modelo geocéntrico</a> [~M]
+- <a href="../../claims/estaciones-causalidad-inversa-teoria-alejamiento/">Causalidad inversa y teoría del alejamiento en las explicaciones de las estaciones del año</a> [+M]
+- <a href="../../claims/general-public-astronomy-misconceptions-kahoot-2020/">A non-negligible share of the general public holds misconceptions about the seasons, the poles, and the Sun's zenith position</a> [+M]
+- <a href="../../claims/tactile-models-accepted-sighted-students-teachers/">The tactile sky models were well accepted by sighted students and teachers in outreach activities</a> [+W]
+- <a href="../../claims/model-creation-goal-explanatory-models/">In model creation, experienced AIM-Bio instructors' overall goal was that students create explanatory models of their own ideas, supported by encouraging modeling as a cognitive tool and building a supportive classroom culture.</a> [~M]
+- <a href="../../claims/teachers-report-improved-understanding-video-modeling/">Teachers reported improved mathematical and graphical understanding of motion and judged video modeling suitable for active and deep learning</a> [~M]
+- <a href="../../claims/direct-interactive-visualization-effective-pilot/">Direct and interactive visualization of complex invisible phenomena is reported effective for learning in pilot qualitative experiences</a> [~M]
+- <a href="../../claims/celestial-sphere-intercultural-entry-point/">The concept of the celestial sphere is identified as the content that would facilitate incorporating an intercultural perspective into physics teacher training programs</a> [+M]</p>
+<h2 id="related-patterns">Related Patterns<a class="headerlink" href="#related-patterns" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../experiential-learning-cycle/">Experiential Learning Cycle</a>: a general cycle of experience, reflection and application. Dual-Perspective Modeling is narrower and is defined by two vantage points on one system and the mapping between them.</li>
+<li><a href="../learning-for-use-lfu-model/">Learning-for-Use (LfU) Model</a>: organises learning around using knowledge for a purpose. This pattern organises it around translating between frames, and can sit inside a larger design of that kind.</li>
+<li><a href="../cognitive-apprenticeship/">Cognitive Apprenticeship</a>: fades expert support over a skill. This pattern borrows the idea of fading guidance only in its proposed dose, and its focus is a conceptual translation between views.</li>
+</ul>
+<h2 id="examples">Examples<a class="headerlink" href="#examples" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../../designs/combined-2d-3d-imaging-learning-model/">Combined 2D+3D imaging learning model: \"2D + 3D → 3D → 2D\"</a></li>
+<li><a href="../../designs/egocentric-allocentric-perspectival-coordination/">Perspectival coordination framework: egocentric-to-allocentric coordination as the cognitive process of symbol grounding in embodied mathematics designs</a></li>
+<li><a href="../../designs/five-activity-shadow-to-sundial-sequence/">Secuencia de cinco actividades que va del problema cotidiano a la construcción de un instrumento de medición</a></li>
+<li><a href="../../designs/seasons-module-dual-reference-frames/">Seasons module alternating Earth-based and space-based reference frames with discrepant evidence</a></li>
+<li><a href="../../designs/taste-constructivist-celestial-sphere-design-pattern/">TASTE learning module and planetarium sequence built on constructivist design principles with hands-on celestial-sphere models</a></li>
+<li><a href="../../designs/walking-number-line-bnl-snl-design/">Walking number line design: body-scale number line plus desk-scale number line with figurine, using a four-step orientation-and-movement procedure</a></li>
+</ul>
+<h2 id="key-sources">Key Sources<a class="headerlink" href="#key-sources" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Polly K. Lai. (2026). Enhancing learning of nanoscale phenomena: the role of agent-based models and embodied reasoning. Instructional Science. https://doi.org/10.1007/s11251-025-09776-x</li>
+<li>Alejandro Gangui; Esteban Dicovskiy; Maria C. Iglesias. (2015). A dimensão espacial das fases da Lua: contribuições para uma proposta de ensino. Originally published 2013. <a href="https://doi.org/10.48550/arXiv.1505.03186">doi:10.48550/arXiv.1505.03186</a></li>
+<li>Bekaert, H., Van Dooren, W., Van Winckel, H., Poessei, M., Thiering, I., Nicolini, M., Artioli, E., Avgerinou, D., Balla, E., &amp; De Cock, M. (2025). Teaching the apparent motion of Sun and stars across four European countries. Originally published 2024. <a href="https://doi.org/10.32374/2025.5.1.084ra">doi:10.32374/2025.5.1.084ra</a></li>
+<li>Farris, A. V., &amp; Sengupta, P. (2014). Perspectival Computational Thinking for Learning Physics: A Case Study of Collaborative Agent-based Modeling. Proceedings of the 11th International Conference of the Learning Sciences (ICLS 2014). <a href="https://doi.org/10.48550/arXiv.1403.3790">doi:10.48550/arXiv.1403.3790</a></li>
+<li>Gangui, A. y Adúriz-Bravo, A. (2018). Un enfoque de enseñanza de la Astronomía: Algunas consideraciones epistemológicas y didácticas. Originally published 2016. <a href="https://doi.org/10.48550/arXiv.1810.02666">doi:10.48550/arXiv.1810.02666</a></li>
+<li>Petros J. Katsioloudis, Todd D. Fantz, Millie Jones. (2012). A Comparative Analysis of Point-of-View Modeling for Industrial and Technology Education Courses. https://eric.ed.gov/?id=EJ1020186</li>
+<li>Petros J. Katsioloudis, Todd D. Fantz, Millie Jones. (2012). A Comparative Analysis of Point-of-View Modeling for Industrial and Technology Education Courses. https://eric.ed.gov/?id=EJ1020186 <a href="https://doi.org/10.21061/jte.v25i1.a.5">doi:10.21061/jte.v25i1.a.5</a></li>
+<li>Postiglione A., De Angelis I., Di Blasi M. (2023). AstroGarden of Roma Tre University: from presence to online tour. arXiv preprint. <a href="https://doi.org/10.48550/arXiv.2301.03842">doi:10.48550/arXiv.2301.03842</a></li>
+<li>Rollinde, E. (2019). Enacting Planets to Understand Occultation Phenomena. <a href="https://doi.org/10.48550/arXiv.1910.09403">doi:10.48550/arXiv.1910.09403</a></li>
+<li>S. Küchemann, P. Klein, H. Fouckhardt, S. Gröber, and J. Kuhn. (2020). Improving students' understanding of rotating frames of reference using videos from different perspectives. arXiv preprint. Originally published 2019. <a href="https://doi.org/10.1103/physrevphyseducres.16.010112">doi:10.1103/physrevphyseducres.16.010112</a></li>
+<li>J. I. Bastero, F. A. Karaseur, S. J. Garófalo &amp; A. Gangui. (2023). La inserción de la Astronomía Cultural en la educación formal: fundamentos y propósitos. BAAA 63. <a href="https://doi.org/10.48550/arXiv.2304.01113">doi:10.48550/arXiv.2304.01113</a></li>
+<li>Juan M. Aguirregabiria. (2015). Simulating central forces in the classroom. <a href="https://doi.org/10.48550/arXiv.1511.06527">doi:10.48550/arXiv.1511.06527</a></li>
+<li>Maurício S. Almeida, João N. M. Castro, Wilami T. Cruz, Rodrigo Q. Almeida. (2020). Construção de uma Maquete do Sistema Solar com Controle de Temperatura para Alunos com Deficiência Visual. Revista Brasileira de Ensino de Física. Originally published 2019. <a href="https://doi.org/10.1590/1806-9126-rbef-2019-0098">doi:10.1590/1806-9126-rbef-2019-0098</a></li>
+</ul>
+<details class="info">
+<summary>Page metadata</summary>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>type</code></td>
+<td><code>pattern</code></td>
+</tr>
+<tr>
+<td><code>id</code></td>
+<td><code>dual-perspective-modeling</code></td>
+</tr>
+<tr>
+<td><code>title</code></td>
+<td><code>Dual-Perspective Modeling (cycling between embedded and external viewpoints)</code></td>
+</tr>
+<tr>
+<td><code>description</code></td>
+<td><code>Teach any phenomenon that looks different from different vantage points by cycling learners between their own embedded, first-person viewpoint and an external viewpoint of the same system, using concrete or simulated models and explicit mapping between the two views.</code></td>
+</tr>
+<tr>
+<td><code>status</code></td>
+<td><code>review</code></td>
+</tr>
+<tr>
+<td><code>grain_size</code></td>
+<td><code>unit</code></td>
+</tr>
+<tr>
+<td><code>canonical</code></td>
+<td><code>True</code></td>
+</tr>
+<tr>
+<td><code>generated</code></td>
+<td>by <code>claude/unspecified</code> on <code>2026-12-15</code></td>
+</tr>
+<tr>
+<td><code>trust</code></td>
+<td>unverified — no one has confirmed this page's content</td>
+</tr>
+</tbody>
+</table>
+<p>Frontmatter is the page's machine-readable record — see the <a href="../../CLAUDE/">Schema &amp; Guide</a>.</p>
+</details>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      <span class="lda-footer-links"><a href="https://www.learningdesignalliance.org">Learning Design Alliance</a> · <a href="https://reports.learningdesignalliance.org">Research reports</a> · <a href="https://wiki.learningdesignalliance.org">Wiki</a> · <a href="https://lazuli.design">Lazuli</a></span> &copy; Learning Design Alliance — content licensed CC BY-SA 4.0 where copyright applies; pages are written largely by AI (<a href="https://wiki.learningdesignalliance.org/checks/#who-wrote-this-and-the-license">who wrote this, and the license</a>)
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "navigation.tracking", "navigation.path", "navigation.prune", "toc.follow", "content.code.copy", "content.tooltips"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
