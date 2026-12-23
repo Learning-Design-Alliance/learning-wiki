@@ -96,3 +96,5 @@ Three-way interaction analysis including Treatment, pre-intervention exam score,
 - [Exploratory post hoc analysis suggests larger GPT-associated retention benefits for lower-performing students](custom-gpt-lower-tier-retention-benefit.md) — related
 - Whether AI literacy training effects differ by baseline self-efficacy remains an open empirical question not tested by this study — related
 - [Gains associated with digital scaffolding showed no statistically detectable moderation by prior GPA, interpreted strictly as absence of detectable moderation, not equivalence](no-detectable-gpa-moderation-competency-gains.md) — related
+- [The self-efficacy advantage of a project-based class over a lecture-based class was larger for students with more prior media production experience](prior-media-experience-moderates-pbl-effect.md) — related
+- [In the bar-exam trial, the AI Cosmos advantage over a vanilla LLM was positive in direction in every prior-knowledge and AI-literacy stratum, with no significant difference in perceived workload](ai-cosmos-advantage-not-volume-or-workload.md) — related

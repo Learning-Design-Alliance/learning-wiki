@@ -48,5 +48,5 @@ Focus group study in Southampton (April 2019) with nine participants in four gro
 - [Access](../learner-variables/access.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [A pilot BVI-accessible planetarium show combining narration, sonifications and tactile models, with visuals excluded, was judged an overall success with positive feedback including from qualified teachers of visually impaired children](dark-tour-of-universe-pilot-success.md) — related
+- [A pilot BVI-accessible astronomy show combining narration, sonifications and tactile models, with visuals excluded, was judged an overall success with positive feedback including from qualified teachers of visually impaired children](dark-tour-of-universe-pilot-success.md) — related
 - [Participants became much more confident using SonoUno in the second session, indicating a fast learning curve, but requested training in both the tool and the sonification technique](sonouno-fast-learning-curve-training-needs.md) — related

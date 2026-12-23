@@ -56,3 +56,4 @@ GEE modelling of error counts across baseline and 12-month observations for 103 
 - [One-day RDT training produced sustained practical competence in lower-level health workers six weeks post-training](one-day-rdt-training-competence-six-weeks.md) — related
 - Age correlates with patient safety activities but is not a significant regression predictor — related
 - [Older and female teachers report better sex education practice than younger and male teachers](older-female-teachers-better-secd-practice.md) — related
+- [Teacher age was associated with PBL adoption: teachers under 40 had the highest adoption rate and no teacher over 50 used PBL](teacher-age-pbl-adoption-inverted-u.md) — related

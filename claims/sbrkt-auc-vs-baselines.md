@@ -54,3 +54,4 @@ Benchmark comparison on four public knowledge tracing datasets (ASSISTments2009,
 - [Models integrating both question and KC representations outperform KC-only models on XES3G5M, with IEKT achieving the best AUC and accuracy](iekt-best-auc-xes3g5m-benchmark.md) — related
 - [DKT achieved a 25% AUC gain over the previous best reported result on the Assistments benchmark (AUC 0.86 vs 0.69)](dkt-25-percent-auc-gain-assistments.md) — related
 - [Deep-IRT and DKVMN show no significant performance difference on most of five knowledge tracing datasets](deep-irt-dkvmn-no-significant-performance-difference.md) — related
+- [Initializing Deep Knowledge Tracing with pretrained semantic representations does not consistently improve performance over standard sparse baselines.](dkt-semantic-initialization-no-benefit.md) — related

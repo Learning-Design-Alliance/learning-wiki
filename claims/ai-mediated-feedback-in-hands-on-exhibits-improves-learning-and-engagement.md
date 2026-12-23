@@ -68,3 +68,4 @@ This is one of the stronger-evidence sources in this ingestion round: a randomiz
 - [BKT adaptivity in a mixed-reality Intelligent Science Station improves children's post-test learning of scientific principles compared to random task selection](bkt-adaptivity-mixed-reality-improves-science-learning.md) — related
 - [Participants immediately engage with the chart construction, generating wide-ranging nuclear physics questions, with over 1,000 visitors building the chart at one open day](participants-engage-generate-questions.md) — related
 - [Feedback from the materials improved performance and gains persisted at posttests](tudge-study2-feedback-improves-retention.md) — related
+- [Undergraduate visitors using the AI+AR serious game scored significantly higher on a Blue Calico knowledge post-test than control-group visitors doing a traditional museum visit](dyeverse-posttest-knowledge-gain.md) — a narrower finding that bears on this claim

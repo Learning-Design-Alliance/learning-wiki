@@ -79,3 +79,4 @@ Pretest/post-test control-group quasi-experiment with 35 experimental and 35 con
 - [Achievement with VR teaching media on the human body organ system was higher than conventional learning](vr-achievement-higher-than-conventional.md) — related
 - [Ninth-standard students taught the circulatory and skeletal systems through virtual reality scored significantly higher on the post-test than control-group peers](vr-biology-posttest-beats-control-ninth-standard.md) — related
 - [VR-supported physics laboratory instruction produced significantly higher conceptual comprehension than conventional laboratory instruction in secondary physics](vr-sims-higher-conceptual-comprehension-secondary-physics.md) — related
+- [Pre-service elementary teachers taught magnetism with RADEC-based, virtual laboratory–assisted instruction scored significantly higher on conceptual change than a conventionally taught class](radec-virtual-lab-greater-conceptual-change.md) — related

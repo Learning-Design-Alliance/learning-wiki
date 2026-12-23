@@ -51,3 +51,5 @@ The document's argument section on moving past piecemeal policies asserts this c
 - [Mentoring strongly influences new teachers' decisions to stay in or leave teaching (review attribution)](mentoring-influences-new-teacher-retention.md) — related
 - [California's ECE system is a fragmented patchwork of programs accountable to multiple uncoordinated agencies](california-ece-fragmented-multi-agency-patchwork.md) — related
 - Dissatisfaction is the most-cited reason for leaving, cited by 55% of profession-leavers and 66% of school-movers — a narrower finding that bears on this claim
+- [Decentralized gifted education prioritizes flexibility but tends to generate fragmentation and unequal access, especially for underrepresented students](decentralized-model-fragmentation-unequal-access.md) — a narrower finding that bears on this claim
+- [GCC universities show fragmented talent policies, lacking unified definitions, identification tools, and teacher preparation](gcc-fragmented-talent-policies-challenges.md) — related

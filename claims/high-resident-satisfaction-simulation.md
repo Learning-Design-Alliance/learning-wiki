@@ -79,3 +79,6 @@ Post-simulation reaction survey (Kirkpatrick level 1) completed anonymously by 2
 - Process and outcome qualities of the PD modules, coaching, and school consultancy were rated positively by participants — related
 - Simulated virtual consultation training received high learner satisfaction ratings, with items such as practical utility rated 100% — related
 - [MTB-based oncology seminars received high student satisfaction, with average survey scores of 75 to 92 out of 100 and no validated learning-outcome measure](high-student-satisfaction-mtb-oncology-seminars.md) — related
+- Learner satisfaction with the simulation-based difficult-conversation curriculum is high — related
+- Learners reported high satisfaction with the course activities, ranging from 92.4% to 95.3% — related
+- All evaluated curriculum components received consistently high satisfaction ratings, with e-learning and hands-on stations most valued — related

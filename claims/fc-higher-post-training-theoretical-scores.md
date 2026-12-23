@@ -68,3 +68,4 @@ Pre- and post-training 20-question multiple-choice examinations (100 points) dra
 - [Adherence to the flipped classroom pre-reading was 83% (40/48), and non-readers were not excluded](flipped-classroom-adherence-83-percent.md) — related
 - [Excellence rates (score ≥ 85) did not differ significantly between the flipped classroom and lecture-based groups](mooc-flipped-excellence-rate-null.md) — related
 - [Pre-training OSCE and knowledge-test performance did not differ significantly between the VR and lecture groups](vr-lecture-baseline-comparable-mci.md) — related
+- [Post-intervention knowledge scores did not differ significantly between the e-learning, flipped classroom, and algorithm groups](post-knowledge-no-group-differences.md) — related

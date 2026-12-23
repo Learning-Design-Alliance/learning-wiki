@@ -45,3 +45,4 @@ Two-factor ANOVA interaction for the control subscale in the results section, η
 ## Related Claims
 - [The program increased mental toughness confidence more than regular team training alone](basketball-skills-program-increases-mt-confidence.md) — related
 - [The program increased mental toughness consistency more than regular team training alone](basketball-skills-program-increases-mt-consistency.md) — related
+- [A 10-week imagery and breathing intervention improved self-reported mental toughness in adolescent swimmers compared with standard training alone](imagery-breathing-improved-mental-toughness-swimmers.md) — a broader claim this one bears on

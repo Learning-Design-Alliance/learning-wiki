@@ -49,3 +49,4 @@ Baseline equivalence analysis on the full randomized sample (n = 174; complete t
 - [Treatment and comparison groups showed no prior differences in physics and chemistry achievement before the intervention](absi-groups-equivalent-prior-achievement.md) — related
 - [Before implementation, the experimental and control groups showed no statistically significant difference in academic achievement pre-test scores](absl-social-studies-pretest-equivalence.md) — related
 - [AI-GILP produced significantly lower mathematics anxiety than both GILP and TL among fifth graders, with an omnibus group effect of partial η2 = .208](ai-gilp-reduced-math-anxiety.md) — related
+- AI-supported and control groups were equivalent at baseline on motor learning, intrinsic motivation, and engagement — a narrower finding that bears on this claim

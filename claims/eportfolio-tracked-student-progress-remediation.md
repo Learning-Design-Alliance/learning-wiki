@@ -50,3 +50,4 @@ Individual interviews with six medical leads, analysed thematically, identified 
 - [A structured feedback format enabled peer observers to observe systematically and helped presenters identify areas to improve](structured-peer-feedback-format-improves-presentations.md) — related
 - [Strong early-warning monitoring systems paired with strong norms and routines help students recover emotionally and engage academically](early-warning-systems-norms-routines-support-recovery.md) — related
 - [Faculty reported the SLP enabled automated grading, learning-trajectory tracking, early identification of at-risk students and a shift toward personalized tutoring](slp-faculty-feedback-monitoring-efficiency.md) — related
+- [Nine of 53 Gulf higher-education experts advocated AI and predictive analytics for early identification of gifted university students beyond traditional nomination](experts-ai-predictive-analytics-early-identification.md) — related

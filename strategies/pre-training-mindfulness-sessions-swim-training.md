@@ -52,6 +52,7 @@ The strategy is to deliver a short mindfulness component immediately before regu
 - [Mindfulness Practice](mindfulness-practice.md)
 - [Mindfulness Techniques](mindfulness_techniques.md)
 - [Breathing Exercises](breathing_exercises.md)
+- [Daily 15-minute pre-bedtime imagery plus paced-breathing protocol with digital reminders for youth athletes](daily-imagery-breathing-bedtime-protocol.md)
 
 ## Examples
 -

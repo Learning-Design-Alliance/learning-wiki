@@ -52,3 +52,4 @@ Pre–post analysis of the experimental group by work-profile variable, school l
 - [An emotional education programme for teachers produced significant pre–post improvements in emotional intelligence factors in the experimental group, with no changes in the control group](emotional-education-programme-effective-teachers.md) — a broader claim this one bears on
 - [Women showed significant pre-test-to-post-test differences in all three emotional intelligence factors, whereas men showed none, within the experimental group](gender-difference-programme-gains.md) — related
 - [Teachers with a permanent appointment showed significant pre–post differences in all three emotional intelligence factors](permanent-appointment-three-factor-gains.md) — related
+- [Urban teachers rated their information literacy at significantly higher levels than rural teachers after training](urban-rural-information-literacy-gap.md) — related

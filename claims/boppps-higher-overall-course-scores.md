@@ -67,3 +67,5 @@ Independent-samples t test comparing overall course scores between the BOPPPS bl
 - [Postassessment theoretical knowledge, clinical skill and total scores were significantly higher in the hybrid BOPPPS group than in the traditional-teaching control group](boppps-gyn-postassessment-scores-higher.md) — related
 - [Theoretical knowledge did not differ significantly between blended-learning and conventional ultrasound course groups](blended-ultrasound-knowledge-no-difference.md) — related
 - [BOPPPS-based blended teaching yields higher learning engagement than conventional lecture-based teaching across vigor, dedication, and concentration](boppps-blended-higher-learning-engagement.md) — related
+- [Surgical nursing students taught with “BOPPPS + PAD” blended learning rated their self-directed learning ability higher than the previous year's cohort under traditional blended learning](boppps-pad-self-directed-learning-ability.md) — related
+- [Students taught with the “BOPPPS + PAD” blended learning model report higher course satisfaction than students under traditional blended learning](boppps-pad-course-satisfaction.md) — related

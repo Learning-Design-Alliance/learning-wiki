@@ -73,3 +73,4 @@ Repeated-measures study of N = 360 lower-secondary students in chemistry lessons
 - [Generalization of effort's value across physical and cognitive domains is inconsistent](effort-value-generalization-across-domains-inconsistent.md) — related
 - [Between-week linear motivation and engagement slopes vary significantly from student to student for some measures](between-week-linear-slopes-vary-by-student.md) — related
 - [Subjective difficulty ratings changed across presentations in the pattern cognitive load theory predicts](difficulty-ratings-track-part-whole-transition.md) — related
+- [Self-reported mental effort did not reliably predict performance in the 4F-type design, and equivalence testing was inconclusive](mental-effort-no-performance-effect.md) — related

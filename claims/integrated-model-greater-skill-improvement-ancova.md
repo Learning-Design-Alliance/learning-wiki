@@ -53,3 +53,4 @@ Prospective non-randomized historical cohort comparison of two consecutive cohor
 - [Regression confirms robust intervention effect after covariate adjustment (B=3.924)](llm-vsp-regression-robust-effect.md) — related
 - [The iHEC cohort showed higher post-rotation critical thinking disposition than the conventional cohort (Cohen's d = 0.75)](ihec-higher-critical-thinking.md) — related
 - [TAIA produced higher adjusted post-test scientific achievement than worksheet-supported inquiry, controlling for pre-test and ICT competency](taia-higher-posttest-achievement-rural.md) — related
+- [After adjusting for baseline ICT differences, the blended group showed a significant adjusted post-test ICT advantage (partial η2 = 0.048), interpreted cautiously due to baseline non-equivalence](blended-learning-ict-competence-ancova-advantage.md) — related

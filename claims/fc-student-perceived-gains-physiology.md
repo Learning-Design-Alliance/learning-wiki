@@ -80,3 +80,4 @@ The same anonymous survey asked about ability gains: "most of students perceived
 - [More flipped-classroom students self-reported improved communication skills and clinical thinking, but not knowledge acquisition, presentations, or scientific thinking](flipped-classroom-communication-clinical-thinking-selfreport.md) — related
 - [More flipped-classroom students agreed the course improved learning motivation, understanding of material, and examination preparation](flipped-classroom-motivation-understanding-exam-prep.md) — related
 - [Most inverted classroom students reported increased learning motivation, better content understanding, and improved self-learning and problem-solving abilities](inverted-classroom-improves-motivation-self-learning.md) — related
+- Students in the experimental groups reported generally positive perceptions of the integrated model, with collaboration (83%) and motivation (80%) highest and research skills (70%) most variable. — related

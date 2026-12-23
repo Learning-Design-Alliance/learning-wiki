@@ -78,3 +78,4 @@ Multivariate repeated-measures analysis of behavioral, emotional, cognitive, and
 - [Guided LLM use produced significantly higher academic engagement than no-LLM control, while unguided use did not differ significantly from control](guided-llm-use-engagement-benefit.md) — related
 - [A significant multivariate time × group interaction across all outcome variables confirmed differential change between the three groups](multivariate-time-group-interaction-outcomes.md) — related
 - [Repeated-measures ANOVA shows significant time, group, and time × group interaction effects on emotional regulation and cognitive outcomes](time-group-interaction-picture-book-outcomes.md) — related
+- [A mnemonic class and two conventional first-grade classes differed in letter recognition accuracy and speed taken together, and the differences did not change significantly between Weeks 10 and 18](rm-manova-omnibus-group-effect-letter-recognition.md) — related

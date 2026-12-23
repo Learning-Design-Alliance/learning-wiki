@@ -45,6 +45,7 @@ The article's strategy for keeping an LLM-driven avatar pedagogically on-script:
 - [Use iterative prompt engineering mirroring human coders' labeling processes to refine LLM classification prompts](iterative-prompt-engineering-mirroring-human-coder-refinement.md)
 - [Structured prompt framework for LLM-assisted inductive coding (role assignment, format specification, reasoning-based prompting)](structured-prompt-framework-inductive-coding.md)
 - [Match LLM temperature settings to construct characteristics when coding educational dialogue](match-llm-temperature-to-construct-characteristics.md)
+- [Constrain GenAI storytelling with a structured four-block prompt protocol and staged quality screening to keep adaptive narrative support within an approved cultural knowledge boundary](bounded-genai-storytelling-prompt-protocol-strategy.md)
 
 ## Examples
 -

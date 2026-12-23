@@ -49,3 +49,4 @@ Second-hand report: the review cites this meta-analysis as part of studies focus
 - [Problem-based learning shows a large positive pooled effect on academic achievement (REM ES = 1.560), with heterogeneous study effects](pbl-large-positive-effect-academic-achievement.md) — related
 - [PBL has a large and positive effect (ES = .871) on secondary students’ achievement in science compared with conventional teaching](pbl-large-positive-effect-secondary-science-achievement.md) — related
 - [PBL has a high positive effect on science academic achievement compared to traditional instruction (random-effects g = 1.009)](pbl-high-effect-science-achievement-meta-analysis.md) — related
+- [Meta-analytic evidence indicates project-based learning improves achievement, attitudes, and thinking skills, with effects conditional on design factors](pbl-meta-analytic-gains-conditional.md) — a broader claim this one bears on

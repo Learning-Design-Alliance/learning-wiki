@@ -9,7 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: liu-w-2026
     title: Liu W 2026
@@ -29,7 +29,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1`–`r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Liu W 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
@@ -77,3 +77,4 @@ Interview and journal data from experimental-group focal students showed critica
 - [High-quality revisers corrected one or two lower order aspects at a time, proofread at the end, and went beyond the suggestions provided in the peer feedback](high-quality-revisers-incremental-correction-and-proofreading.md) — related
 - [Less accurate, less complete, or less positively worded AI assistance was more likely to prompt revision, with small-to-medium effect sizes](ai-assistance-characteristics-predict-uptake.md) — related
 - [AI feedback shifted revision behavior: 88% revised after seeing AI alternatives, with most students creating hybrid integrations rather than adopting AI responses verbatim](ai-feedback-hybrid-revision-patterns.md) — related
+- [Experimental-group students revised far more often (4.7 vs 1.8 iterations per assignment) and 67.3% of revisions addressed syntactic features highlighted by the automated feedback](revision-behavior-automated-feedback-engagement.md) — related

@@ -52,3 +52,4 @@ ANCOVA on post-test scores with pre-test as covariate in a randomized pre-test-p
 - MANOVA with repeated measures showed significant main effects of test-time and a significant group-learning-by-test-time interaction on mathematics achievement — related
 - [Grade 10 learners taught financial mathematics with a group approach significantly outperformed learners taught with conventional non-group instruction](group-approach-outperforms-non-group-grade10-financial-maths.md) — related
 - [All three experimental approaches were equally effective for spelling achievement and significantly better than conventional instruction](three-approaches-equal-spelling-achievement.md) — related
+- [After adjusting for pre-test scores, physics post-test scores differed between a class taught with projects, simulations and ChatGPT and a class taught traditionally, by a margin that only just reached significance (p = 0.049)](ancova-group-effect-integrated-pbl-physics.md) — related

@@ -50,3 +50,4 @@ Learning-domain item from the 91-student survey of 22 gamified microbiology TP s
 - [Students most highly rated gamified TP games for practicing application of theoretical knowledge to clinical scenarios, prioritizing review concepts, and connecting complex concepts.](tp-games-foster-application-prioritization-connections.md) — related
 - A majority of students rated the gamified courses enjoyable or very enjoyable, with some reporting reduced school-related stress compared with non-gamified classes — related
 - [91% of treatment-group AI interactions were rated by students as fairly or very helpful](ai-peer-interactions-rated-helpful.md) — related
+- In every active lecture spanning three instructors and three topics, 82–100% of graduate-student respondents reported that interactive segments helped them stay engaged and check their understanding — related

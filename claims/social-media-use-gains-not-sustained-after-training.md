@@ -54,3 +54,4 @@ Self-reported social media use among the 17 intervention participants across bas
 - [Maximum scores declined after primary intervention except in fluidity and speed, which rose significantly](max-scores-decline-except-fluidity-speed.md) — related
 - [MI competence gains after workshop training declined at four-month follow-up, and training enrichments did not add benefit](mi-competence-gains-decline-follow-up.md) — a narrower finding that bears on this claim
 - [No consistent pattern links the timing of case-orientation calibration to subsequent scoring outcomes, though one-month follow-ups showed sustained improvements](calibration-timing-no-consistent-pattern.md) — related
+- [Mathematics interest increased significantly after the first month of AI-supported learning but was not sustained through the end of the semester](ai-math-interest-early-gain-not-sustained.md) — related

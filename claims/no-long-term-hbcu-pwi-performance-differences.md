@@ -48,3 +48,4 @@ Mann-Whitney U test on 18 IMSD graduates (11 PWI-trained, 7 HBCU-trained) compar
 - Among HBCU-trained IMSD graduates, lower GRE verbal scores correlated with higher final graduate GPA, and higher publication counts correlated with first-authored publications and post-doctoral fellowships — related
 - UR trainees trained at PWIs had significantly higher first-semester Ph.D. GPAs and GRE scores than UR trainees from HBCUs, but undergraduate GPA did not differ — related
 - [Undergraduate GPA is a stronger predictor of graduate outcomes than GRE scores](undergrad-gpa-stronger-predictor-than-gre.md) — related
+- [Black students at predominantly white institutions reported significantly higher trait test anxiety than Black students at HBCUs](black-students-pwis-higher-trait-anxiety-than-hbcus.md) — related

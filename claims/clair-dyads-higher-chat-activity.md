@@ -51,3 +51,4 @@ Descriptive comparison of chat logs per condition (Table 5): control 3.959 words
 - [Interacting with Clair had no significant effect on secondary-school students' post-test knowledge acquisition](clair-no-effect-knowledge-acquisition.md) — related
 - Feedback and control groups were comparable at baseline in conversation length and sociodemographics before the feedback intervention — related
 - [Personalized sequencing leads students to use the tutor chatbot more productively](sequencing-increases-productive-chat-quality.md) — related
+- [GPA predicted aggregate-volume interaction metrics but not per-unit quality indicators](gpa-predicts-volume-not-per-unit-interaction.md) — related

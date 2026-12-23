@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: ma-x-2022
     resource: "https://doi.org/10.3389/fmed.2022.975229"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i3` large
-> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Compared with the traditional LBL model, BOPPPS teaching significantly improves comprehensive ability scores (SMD 1.22, 95% CI 0.85–1.59). [→ Ma X 2022](#ma-x-2022)

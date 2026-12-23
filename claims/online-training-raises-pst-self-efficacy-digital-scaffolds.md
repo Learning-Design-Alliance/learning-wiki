@@ -50,3 +50,4 @@ Paired t-tests pooled across ten imputed datasets in a single-group pre-post stu
 - After training, attitude correlated strongly with self-efficacy (r = 0.64) while TPACK showed no significant correlation with behavioral intention (r = 0.14) — related
 - [The online training significantly increased pre-service teachers' TPACK (d = 0.70) and subjective norm (d = 0.55), the latter with the smallest effect of the five constructs](online-training-raises-pst-tpack-and-subjective-norm.md) — related
 - [A self-guided robotics intervention significantly increased preservice teachers' self-efficacy to teach with robotics (Cohen's d = 1.398)](self-guided-robotics-significant-self-efficacy-gain.md) — related
+- [Prospective mathematics teachers reported much higher infographic design self-efficacy after an infographic design course than before it](infographic-design-process-improves-design-self-efficacy.md) — related

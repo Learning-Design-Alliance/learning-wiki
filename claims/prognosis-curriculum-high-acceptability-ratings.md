@@ -54,3 +54,4 @@ Post-only acceptability survey administered immediately after the curriculum to 
 - [Pediatric sedation simulation participants rated the scenarios as clinically relevant, comfort-improving, and the debrief as valuable and safe, with means above 4 on a 5-point Likert scale](sedation-simulation-likert-ratings-favorable.md) — related
 - [Students rated pre-class videos as useful to their learning (mean 4.034 on a 5-point scale)](flipped-preclass-videos-perceived-useful.md) — related
 - Participants reported high satisfaction with and perceived effectiveness of the outcome-based training curriculum — related
+- All evaluated curriculum components received consistently high satisfaction ratings, with e-learning and hands-on stations most valued — related

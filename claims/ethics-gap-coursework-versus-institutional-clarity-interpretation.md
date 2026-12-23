@@ -61,3 +61,4 @@ This is the authors' own interpretation offered as a possible explanation ("migh
 - [Institutional AI policy formation lags behind practical AI presence in coursework, leaving many faculty in policy vacuums](institutional-ai-policy-maturity-lags-adoption.md) — related
 - [Mixing reflection with high-stakes assessment turns reflection into confession, raising ethical concerns about mandatory, graded reflection](reflection-as-confession-ethics-mandatory-graded-reflection.md) — a narrower finding that bears on this claim
 - [Students report increased clarity about appropriate AI use and its learning effects after the scenario-ranking activity](ai-scenario-activity-student-clarity-reflections.md) — related
+- [AI literacy supports judgement but cannot neutralize strategic misconduct](ai-literacy-necessary-not-sufficient-for-integrity.md) — related

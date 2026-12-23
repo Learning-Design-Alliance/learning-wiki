@@ -58,3 +58,4 @@ Quasi-experimental pretest-posttest control group study with 5 experimental (n =
 - [Strategy-trained students significantly outperformed control students on the posttest objective and subjective measures](strategy-training-posttest-group-differences.md) — related
 - [In a two-class quasi-experiment, vocational students taught with the Entrepreneurship Learning Model based on Construction Building Project achieved significantly better than students taught by lecture](construction-project-model-achievement-beats-lecture.md) — related
 - [Experimental-group students achieve significantly higher academic performance than controls, with a large effect size](ei-integration-does-not-harm-academic-performance.md) — related
+- [Intervention students showed significantly larger improvements in academic performance, learning engagement, and persistence than controls at post-intervention](secondary-academic-engagement-persistence-gains.md) — related

@@ -51,3 +51,4 @@ Within-group Wilcoxon signed-rank test for the 17 experimental students; mean sc
 - [The experimental group's achievement scores rose significantly from pre-test to post-test under the technology-supported program](experimental-group-significant-pretest-posttest-gain.md) — related
 - Both experimental and control students showed significant pre-to-post gains on the Newton's Laws achievement test — related
 - [Personalized quiz generation produced significant pretest-to-posttest gains within the experimental group, while the two groups did not differ significantly on the posttest](personalized-quiz-pre-post-gains-not-posttest-group-difference.md) — related
+- [Rubric scores rose significantly from pretest to posttest in all five competency dimensions under both PBL and conventional instruction](within-group-gains-both-instructional-approaches.md) — related

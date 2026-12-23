@@ -53,6 +53,7 @@ The article's Appendix A gives an implementable recipe for task-based technical 
 - [Web-Based Dictionary & Thesaurus](web-based-dictionary-thesaurus.md)
 - [Four-stage procedure for developing a learner's terminological thesaurus and dictionary](four-stage-thesaurus-dictionary-development-procedure.md)
 - [Eleven-step project work sequence for the ESP classroom](eleven-step-esp-project-sequence.md)
+- [Integrate native-culture digital storytelling into an existing foreign-language course as a three-stage pre-class, in-class, post-class cycle](dstnca-three-stage-cycle-strategy.md)
 
 ## Examples
 -

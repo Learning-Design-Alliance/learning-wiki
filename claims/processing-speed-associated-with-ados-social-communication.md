@@ -56,3 +56,4 @@ Bivariate correlational analysis among 74 adults with ASD linking the processing
 - [Multisensory temporal precision in autism is linked to speech integration, language abilities, and clinical symptomatology](autism-temporal-precision-links-language-symptoms.md) — related
 - [Processing speed is the most impaired Wechsler cognitive domain among youth referred for neuropsychiatric evaluation](ps-lowest-wechsler-index-referred-youth.md) — related
 - [The article attributes the discrepancy with inspection-time studies to methodology, arguing standardized measures are sensitive enough to detect processing speed deficits in ASD](standardized-measures-detect-asd-processing-speed-deficit.md) — related
+- [Strict IQ-threshold identification under-identifies gifted students with autism spectrum characteristics or twice-exceptional profiles](iq-threshold-under-identify-twice-exceptional.md) — related

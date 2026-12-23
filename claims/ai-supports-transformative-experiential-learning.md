@@ -86,3 +86,4 @@ Experiential-learning theme from the same interviews: AI simulations let learner
 - [AI-integrated VR can adapt the learning environment in real time to personalize support and challenges](ai-adaptive-vr-personalization.md) — related
 - [Metaverse has significant potential for transforming higher education through immersive, interactive environments and digital twins](metaverse-potential-higher-education-transformation.md) — related
 - [Virtual simulations and excursions in the Metaverse help students learn complex concepts and real-world situations more engagingly](metaverse-simulations-excursions-engagement.md) — related
+- [Active pedagogy supports practical development when students face authentic tasks requiring decision justification, revision, and consequence evaluation](authentic-tasks-practical-transfer-conditions.md) — related

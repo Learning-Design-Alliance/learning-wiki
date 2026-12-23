@@ -76,3 +76,4 @@ The review reports, citing Arnold (2021), that 'SL builds competences that go be
 - [Participation in service-learning significantly improves students' perception of the connection between the studied subject and real life](sl-eg-improved-subject-real-life-connection.md) — related
 - [Positive relationships with professors, community partners, and peer mentors are associated with increased intention to be civically engaged](positive-relationships-increase-civic-engagement-intention.md) — a narrower finding that bears on this claim
 - [Positive SLAM-student relationship qualities correlate with civic action](slam-relationship-quality-correlates-civic-action.md) — related
+- [Service-learning meta-analysis of 62 studies finds significant gains in civic engagement, social skills, academic performance, and attitudes](service-learning-civic-gains-celio.md) — related

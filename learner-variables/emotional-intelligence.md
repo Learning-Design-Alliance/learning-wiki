@@ -13,7 +13,7 @@ generated:
 # Emotional Intelligence
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 227 claims (157 show a difference, 42 mixed, 28 no difference) · 143 studies (70 causal, 29 associational, 18 quant-synthesis, 18 review, 4 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 53 of 143 report an effect size · 218 claims rest on one study
+> **Evidence** · 231 claims (159 show a difference, 43 mixed, 29 no difference) · 144 studies (71 causal, 29 associational, 18 quant-synthesis, 18 review, 4 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 53 of 144 report an effect size · 222 claims rest on one study
 
 ## Description
 Emotional intelligence is the ability to perceive emotions accurately, use them to support thinking, understand them and manage them. It is measured either as an ability (performance tests) or as a self-reported trait. It correlates with academic achievement, more strongly in the humanities than in STEM subjects, and overlaps with [affect regulation](affect-regulation.md) and with social-emotional skills that programmes aim to build.
@@ -271,6 +271,10 @@ Emotional intelligence is the ability to perceive emotions accurately, use them 
 - [A 12-week traditional culture picture book intervention improves preschool children's emotional regulation indicators versus routine teaching](../claims/picture-book-intervention-improves-emotion-regulation.md) [+S] — measured as an outcome of the instruction studied
 - [Children taught by preservice teachers receiving integrated training showed higher social-emotional competence, classroom emotional experience, and teacher–student relationship quality than children taught by control-group teachers after 16 weeks](../claims/integrated-teacher-training-children-positive-classroom-outcomes.md) [+M] — measured as an outcome of the instruction studied
 - [The gamified intervention improved emotion recognition more than the active comparison condition](../claims/gamified-emotion-recognition-dhh.md) [+M] — measured as an outcome of the instruction studied
+- [Changes in physiotherapy students' social competences and emotional intelligence from pre-test to post-tests, measured in one group after interpersonal skills workshops, did not differ significantly by gender](../claims/no-gender-measurement-interaction-competence-change.md) [-M] — an instructional effect differs with it
+- [Follow-up levels of social competences and emotional intelligence are predicted more strongly by baseline (pre-test) levels than by post-workshop gains](../claims/baseline-predicts-followup-better-than-workshop-gain.md) [+M] — learners who differ on it differ in outcomes
+- [Physiotherapy students' self-rated social competences and emotional intelligence largely returned to pre-workshop levels about nine months after interpersonal skills workshops](../claims/workshop-gains-return-to-baseline-nine-months.md) [~M] — measured as an outcome of the instruction studied
+- [Physiotherapy students' self-rated social competences and emotional intelligence were higher immediately after interpersonal skills workshops than before them](../claims/workshops-increase-social-competences-immediately-physiotherapy.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

@@ -49,3 +49,4 @@ Data-type coding of the 42 reviewed studies. The review reports the distribution
 - [Working with statistically messy authentic data in citizen science gave middle school students a window into scientists' world and intense experience with scientific reasoning](messy-radon-data-window-into-scientists-world.md) — related
 - [At the facet level, visualizing data is the most prevalent facet and co-occurs with applying statistics and synthesizing results](visualizing-data-most-prevalent-facet-associations.md) — related
 - Collecting and analyzing data are the most prevalent data practices in K-16 science education research, while cleaning and disseminating data are least reported — related
+- [Scientific practices was the research component most often co-occurring with students’ authenticity talk](scientific-practices-cooccur-authenticity.md) — related

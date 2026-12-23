@@ -51,3 +51,4 @@ Authors' interpretation stated in the Discussion rather than a tested correlatio
 - [Novice surgeons who performed a mental imagery rehearsal before physical practice achieved a significantly higher overall hand-sewn intestinal anastomosis score than controls](mental-imagery-rehearsal-higher-anastomosis-overall-score.md) — related
 - [Athletic achievement correlates significantly with skill, strategy, goal, affect and global imagery in the 500-athlete sample](achievement-imagery-pearson-correlations.md) — related
 - [Slalom time differences improved significantly between the second and third control training sessions during the guided imagery intervention](guided-imagery-improves-slalom-performance.md) — related
+- [Visualization/imagery practice enhances athletes' sport performance, with strongest gains from regular short sessions](visualization-imagery-enhances-athletic-performance.md) — related

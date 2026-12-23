@@ -80,3 +80,4 @@ The synthesis reports, citing the Digital Education Council Global AI Faculty Su
 - [A large majority of faculty perceive their institutions' AI guidelines for teaching as incomprehensive and unclear.](faculty-find-institutional-ai-guidelines-unclear.md) — related
 - [International student surveys report that large majorities of students already use AI tools in their studies, with UK use rising sharply year on year.](student-majorities-use-ai-in-studies-surveys.md) — related
 - [Institutional AI adoption shows full integration (Stanford, Harvard) versus selective implementation in policy and monitoring (Georgia State, Khan Academy)](institutional-ai-adoption-alignment-apim.md) — related
+- [A majority of undergraduate students use GenAI tools with little or no formal institutional guidance on ethical and effective AI use](undergraduates-use-genai-without-institutional-guidance.md) — related

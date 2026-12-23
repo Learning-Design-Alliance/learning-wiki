@@ -57,3 +57,4 @@ Exploratory gender analysis within the low-achieving subgroup (n = 60 boys, 39 g
 - [Low-achieving children showed much stronger learning gains when using the math apps, though this observation is weakly secured](low-achievers-stronger-gains-math-apps-weak-observation.md) — related
 - [Girls using the individual teacher-feedback treatment significantly increase metacognitive skills and motivation more than boys](girls-benefit-more-individual-treatment.md) — related
 - [Gender moderates the effects of an inquiry-based final project, with significant gains for girls in problem-solving self-efficacy and no significant change for boys](gender-moderation-inquiry-robotics-gains.md) — related
+- [Middle school students report higher AI use and slightly higher learning motivation than high school students](middle-school-students-higher-ai-use.md) — related

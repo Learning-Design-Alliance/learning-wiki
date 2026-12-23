@@ -58,3 +58,5 @@ Post-survey open-ended prompt analysis ("When in particular did you feel like a 
 - [Being creative was the daily activity most strongly associated with elementary students feeling like a scientist and with interest in the day's topic](creativity-strongest-daily-science-identity-association.md) — related
 - [Students associated authentic research with meaningful scientific contribution, engagement in authentic scientific practices, and navigating uncertainty and setbacks, though fewer explicitly identified themselves as researchers or scientists](pv-cure-authenticity-perceptions.md) — related
 - Open-ended exit-survey responses show students experienced the one-semester course as an authentic research experience, dominated by thinking and working like a scientist — related
+- [In end-of-course reflections, students described the narrative framework as making them feel like real engineers](narrative-fostered-professional-identity.md) — related
+- [Scientific practices was the research component most often co-occurring with students’ authenticity talk](scientific-practices-cooccur-authenticity.md) — related

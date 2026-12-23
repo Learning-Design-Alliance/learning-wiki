@@ -49,3 +49,4 @@ Mixed ANOVA (group × time) in the randomized controlled trial summarized in Tab
 - In linear mixed-effects models, the GROUP × TIME interaction was not significant for most outcomes, indicating similar temporal patterns of change — related
 - [A 12-week traditional culture picture book intervention improves preschool children's emotional regulation indicators versus routine teaching](picture-book-intervention-improves-emotion-regulation.md) — related
 - [The intervention's effect on psychological resilience significantly interacted with group membership, indicating effectiveness varied between the CBGC and control groups](cbgc-resilience-intervention-group-interaction.md) — related
+- [Children's emotion regulation did not significantly differ between intervention and control groups after RoR.](ror-no-effect-children-emotion-regulation.md) — reports the opposite

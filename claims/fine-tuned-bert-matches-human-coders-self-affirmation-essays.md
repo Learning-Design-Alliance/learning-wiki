@@ -95,3 +95,4 @@ Interrater reliability analysis on an out-of-sample comparison dataset of 134 do
 - [Most peer reviewing quality measures show moderate to substantial or perfect reliability across reviews, except Improvement](peer-reviewing-measures-reliable-across-reviews.md) — related
 - [No statistically significant interaction between encoders and question prompt type, with substantial-to-nearly-perfect physician interrater agreement](no-encoder-prompt-type-interaction-usmle.md) — related
 - [BERT-based models dominate educational LLM research and typically require manual fine-tuning](bert-dominates-education-llm-studies-fine-tuning.md) — related
+- [An LLM classifier can categorize wrong answers into ZPD-informed error categories with educator-level agreement (κ = .633)](llm-classifier-zpd-error-categories-kappa-633.md) — related

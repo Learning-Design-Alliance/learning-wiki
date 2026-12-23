@@ -75,7 +75,7 @@ Student interview excerpt in the theme simulation can support inquiry learning a
 - [Some students found the guided-inquiry worksheet activities insufficiently thought-provoking and the data exchange troublesome](students-criticize-inquiry-worksheets-low-thinking.md) — reports the opposite
 - [Resource constraints can sharpen scientific thinking, and evaluating achievement without accounting for available resources risks undervaluing under-resourced researchers](resource-constraints-sharpen-thinking-evaluation-risk.md) — related
 - [Students report games make the classroom atmosphere fun and increase participation](games-fun-atmosphere-participation.md) — related
-- [Students perceived clickers' greatest course impact as lesson variation and fun, with learning influence a distant second](clickers-fun-variation-over-learning.md) — related
+- [In one instructor's classes, students perceived clickers' greatest course impact as lesson variation and fun, with learning influence a distant second](clickers-fun-variation-over-learning.md) — related
 - [High school students report they learn best through interactive, hands-on projects, real-world applications, and discussions rather than lectures, note-taking, and worksheets](students-report-hands-on-learning-most-effective.md) — related
 - Teachers reported that technology-supported group work increased student engagement and helped them access students' thinking — related
 - [SPICE learners report that the virtual Center reduced their rural isolation and made learning enjoyable](spice-learners-report-reduced-isolation.md) — related
@@ -211,3 +211,4 @@ Student interview excerpt in the theme simulation can support inquiry learning a
 - [Students reported an overall positive learning experience with high presence, enjoyment, idea generation confidence, and appreciation for IVR's flexible, reusable hands-on activities](ivr-elm-positive-learning-experience.md) — related
 - [Students and teachers perceived number talks as distinctive, engaging, instructive, stimulating, and enjoyable](students-view-number-talks-enjoyable.md) — related
 - [Students describe reflection, self-monitoring, and learning artifacts as supporting understanding, responsibility, and perceived agency](interviews-reflective-processes-agency.md) — related
+- [Students in history-integrated lessons report increased interest, enjoyment, engagement and confidence](history-lessons-motivational-dispositions.md) — related

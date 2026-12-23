@@ -14,7 +14,7 @@ grain_size: lesson
 # Story-Based Lesson Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (16 for, 12 mixed, 2 against) · 17 studies (15 causal, 1 quant-synthesis, 1 design), `q1`–`q3` · 5 of 17 report an effect size · 29 claims rest on one study
+> **Evidence** · 31 claims (17 for, 12 mixed, 2 against) · 18 studies (16 causal, 1 quant-synthesis, 1 design), `q1`–`q3` · 6 of 18 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 
@@ -92,6 +92,7 @@ This pattern is scoped to a lesson built around one story. It is not a substitut
 4. **Extend** (apply): [Application](../elements/application.md). Follow-up tasks connect the story to target skills such as phonics, writing, drama, or discussion.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Despite random assignment, the Read-Aloud group displayed significantly lower general receptive vocabulary than the other two groups](../claims/read-aloud-group-lower-general-vocabulary.md) [~M]
 - [Experimental-group students taught through short stories made statistically significant gains in both speaking and writing achievement from pretest to posttest](../claims/short-stories-improve-speaking-writing-within-group.md) [+M]
@@ -100,6 +101,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Interviewed ODST students attributed improved comprehension and persistence to multimodal scaffolds and narrative features, while control students described audio-only tasks as fast, monotonous, and discouraging](../claims/odst-interview-perception-themes.md) [~M]
 - [Reading the story produced greater transportation into the discourse than reading the textbook excerpt](../claims/story-greater-transportation-than-textbook.md) [~M]
 - [Reading experts, English practitioners, and students rated the local-content sensitizing reading textbook in the 'good' category](../claims/local-sensitizing-textbook-good-validation-ratings.md) [+M]
+- [Preschoolers receiving picture-book read-alouds with visual design and story grammar instruction scored significantly higher on the Story Grammar Composite than BAU peers](../claims/visual-narrative-intervention-sgc-gains.md) [+W] — attached 2026-12-23 from FitzPatrick et al. (2026), which proposed "Three-part before/during/after-reading lesson structure with illustration-focused discussion and student illustration creation"; tests this page's relationship.
 
 ## Related Patterns
 - [Gagné's 9 Events of Instruction](../patterns/gagnes-9-events-of-instruction.md) is a general sequence of instructional events for any content; this cycle is narrower, with a story as the shared object of every phase.

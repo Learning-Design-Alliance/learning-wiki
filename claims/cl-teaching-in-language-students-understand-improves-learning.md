@@ -86,3 +86,4 @@ Narrative review of language-of-instruction evidence. The brief states the "evid
 - [Roversa's Spanish language capabilities were perceived to increase engagement in dual language immersion classrooms](roversa-spanish-engagement-immersion.md) — a narrower finding that bears on this claim
 - [Bilingual teaching benefits on course performance may not extend to second-year students who already meet an English proficiency threshold](bilingual-immunology-benefits-vary-by-grade-level.md) — a narrower finding that bears on this claim
 - [Foundational literacy components remain essential in bilingual contexts when coordinated across languages and supported by oral language development and cross-linguistic transfer](foundational-literacy-essential-in-bilingual-contexts.md) — related
+- Students with poor English foundations experienced difficulty in bilingual teaching, producing polarization among students — a narrower finding that bears on this claim

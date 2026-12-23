@@ -49,3 +49,4 @@ Correlational analysis in the same eight-student e-learning experiment; Table 5 
 - [Fixation duration ratio, number of fixation ratio, and pupil diameter ratio are negatively correlated with learner boredom](eye-metrics-negatively-correlated-boredom.md) — related
 - [Fixation duration ratio, number of fixation ratio, and pupil diameter ratio are positively correlated with learner interest in an e-learning experiment](eye-metrics-positively-correlated-interest.md) — related
 - [Individual eye metrics show hypothesized group-level differences between easy and boring content but large per-subject deviation, so threshold-based discrimination fails and machine learning is required](eye-metric-deviation-threshold-fails-machine-learning.md) — related
+- [Hoop fixation duration positively correlates with three-point field goal percentage while fixations on non-critical areas correlate negatively](hoop-fixation-duration-correlates-fg-percentage.md) — related

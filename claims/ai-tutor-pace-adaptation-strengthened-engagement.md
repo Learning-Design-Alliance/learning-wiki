@@ -53,3 +53,4 @@ Thematic analysis of daily stand-ups, weekly surveys, and reflections from the f
 - [Iterative prompt refinement shifted a generative-AI tutor from tutorial-style explanation delivery toward dialogic Socratic support for K-12 beginners](prompt-refinement-shifts-genai-toward-socratic-support.md) — related
 - [Over 80% of pilot students agreed the AI proctor accurately understood their responses and scaffolded them appropriately](socratic-test-pilot-scaffolding-acceptance.md) — related
 - [Adaptive educational hypermedia systems are reported effective at tailoring instruction for heterogeneous groups in higher education and K-12](aeh-effective-tailoring-heterogeneous-groups.md) — a broader claim this one bears on
+- [Socratic tutoring raised situational interest and judgments of learning relative to explanation-only conditions](socratic-tutoring-raises-interest-and-jol.md) — related

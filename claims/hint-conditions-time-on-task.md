@@ -63,3 +63,4 @@ Time-on-task analysis of session times in the randomized experiment, using Krusk
 - [Adaptive fading of worked examples did not increase time on posttests or tutor time](adaptive-fading-no-extra-time-cost.md) — related
 - [Delivered tutoring time differed by condition, with combined > the other three conditions](fuchs-2008-combined-tutoring-more-intervention-time.md) — related
 - [Participants took significantly longer to complete the hand lay-up task in VR than in the physical lab](vr-longer-completion-time-composite-lab.md) — related
+- [Socratic tutoring took nearly twice as long as the other feedback conditions, averaging 13.3 minutes versus 6.8–7.3 minutes](socratic-tutoring-doubles-practice-time.md) — related

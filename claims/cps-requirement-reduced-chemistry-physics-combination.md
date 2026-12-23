@@ -50,3 +50,4 @@ Cohort comparison of graduate transcripts, adjusted and unadjusted; taking both 
 - [Dropout rates at age 17 remained at prepolicy levels for the first two cohorts through the promotion gate, then declined to 25 percent with the fourth cohort](chicago-gate-dropout-rates-flat-then-declined.md) — related
 - Later cohorts fell off schedule for graduation at earlier ages, but the percentage off schedule by age 16 changed very little — related
 - [Graduation rates declined by about four percentage points in the first policy year and one more the next, then recovered to nearly pre-policy levels within five years](cps-graduation-rates-declined-then-recovered.md) — related
+- Under the entry-exit model, a four-year readiness advance changed modeled research spans by -1 to +5 years across 64 gate-and-exit scenarios, with entry floors and earlier exit absorbing gains — related

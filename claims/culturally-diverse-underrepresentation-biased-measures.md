@@ -9,6 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2005
+source_checked: 2026-12-23
 recheck_by: 2008
 sources:
   - id: mcglonn-nelson-2005
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r1` · `q1`
-> **Currency** · newest study 2005 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2008**: tool and model accuracy changes quickly
+> **Currency** · newest study 2005 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2008**: tool and model accuracy changes quickly
 <!-- deprecated title (2026-10-05, overstated its evidence): Culturally and linguistically diverse students are underrepresented in gifted education because identification measures are culturally biased -->
 
 ## Subclaims
@@ -73,3 +74,4 @@ The one entry is a narrative review that reports the underrepresentation and its
 - [Sociocultural classroom diversity can produce inequality when school-home discontinuities make children perform below their abilities](school-home-discontinuities-inequality-superdiverse-classrooms.md) — related
 - [Student outcomes are higher when principals share students' race/ethnicity, though principals with different backgrounds can also improve outcomes through intentional antiracist approaches](principal-student-race-match-outcomes.md) — related
 - [Implicit dominant-culture bias in teacher-generated assessments produced inequities in the reporting of learning skills for cultural minority students](implicit-bias-teacher-generated-learning-skills-reporting.md) — related
+- [Centralized gifted education achieves institutional coherence but standardized testing may narrow the operational definition of giftedness](centralized-model-coherence-testing-constraint.md) — related

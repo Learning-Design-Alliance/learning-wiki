@@ -53,3 +53,4 @@ An ANCOVA with pre-test exploratory scores as covariate found "the effect of the
 - Pretest (initial achievement) covariate significantly predicted posttest physics achievement — related
 - [Pre-test scores significantly predict post-test achievement, underscoring the need to tailor instruction to initial knowledge levels](pre-test-covariate-predicts-achievement.md) — related
 - [Pretest achievement significantly predicted posttest Basic Science achievement](pretest-predicts-posttest-basic-science.md) — related
+- [Parents whose initial beliefs are least aligned with science gain the most from the language intervention](lower-baseline-beliefs-larger-gains.md) — possibly the same claim (merge candidate)

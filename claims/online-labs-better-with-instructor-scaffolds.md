@@ -68,3 +68,4 @@ Student interviews and focus groups in the course case studies. "Online lab exer
 - [A proactive Proberbot (VoiceViz) that intervenes with open-ended questions when teams appear stuck engendered more collaborative interactions, deeper discussions and more hypotheses](proberbot-probing-engenders-deeper-discussion.md) — related
 - [Participants perceived interactive scaffolding as more engaging, more attention-focusing, and more helpful for learning than plain-text scaffolding](interactive-scaffolding-perceived-engagement.md) — related
 - [Eye-tracking feedback improved dental students' clinical skills and radiograph interpretation](eye-tracking-dental-education-skill-gains.md) — related
+- [Students perceived instructors as shifting from repeated procedural demonstration toward questioning, clarification and reflective guidance](medifa-instructor-interaction-shift.md) — related

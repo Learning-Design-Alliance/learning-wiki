@@ -57,3 +57,4 @@ Quasi-experimental pre-post study of eight primary schools in Sonora, Mexico (18
 - [Cardiorespiratory endurance showed no significant pre-post change in either the control or the experimental group](cardiorespiratory-endurance-unchanged-both-groups.md) — related
 - [IFT outperformed conventional PE on all six individual health-related fitness indicators after adjustment for baseline](ift-superior-all-six-indicators.md) — related
 - [Sports skill instruction produced greater physical fitness gains, with a significant gender difference in physical fitness](sports-skill-pe-greater-physical-fitness-gains.md) — related
+- [Campus sports peer model improves health promotion outcomes (BMI compliance, cardiopulmonary and muscular endurance, regular exercise habit rate) versus routine PE](peer-sports-model-improves-health-promotion.md) — related

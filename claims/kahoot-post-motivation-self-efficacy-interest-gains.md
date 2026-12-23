@@ -71,3 +71,4 @@ Same post-motivation questionnaire comparison: 'no statistically significant dis
 - [Expanding DCI and ICI maps significantly raised students' perceived self-efficacy in Life Science over an 18-month intervention](dci-ici-maps-raise-life-science-self-efficacy.md) — related
 - [Students across competitive-preference levels reported enjoying the Kahoot activities consistently throughout the semester, with no detectable wear-out effect](kahoot-enjoyment-stable-across-groups-and-time.md) — related
 - [A 1.5-year everyday life-related scenario intervention raised students' overall perceived self-efficacy towards 21st century skills, with the overall mean rising from 2.87 to 3.30 on a 4-point scale](scenario-intervention-raised-overall-self-efficacy-21st-century-skills.md) — related
+- [Learners who used Kahoot rated it as more engaging than worksheets, and as enjoyable and motivating](kahoot-high-engagement-enjoyment-attitudes.md) — related

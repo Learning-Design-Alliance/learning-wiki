@@ -53,6 +53,7 @@ The article recommends shifting the pedagogical focus "from locating explanation
 - [Integrate AI into university physics with instructional structure, task alignment, and critical evaluation of AI outputs](structured-integration-critical-evaluation-ai-physics.md)
 - [Assess reasoning, design, and judgment through design critiques, audit reports, POP documentation, and stakeholder communication exercises rather than correct final answers](assessment-formats-evaluate-reasoning-not-answers.md)
 - [Shift assessment toward AI-proof tasks that foster critical evaluation and construction from AI-generated content](ai-proof-tasks-assessment-redefinition.md)
+- [Mandate a structured GenAI use protocol that forbids direct AI output as a final deliverable and requires documented critique](structured-genai-critique-protocol-strategy.md)
 
 ## Examples
 -

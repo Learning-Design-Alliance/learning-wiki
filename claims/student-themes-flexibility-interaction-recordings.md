@@ -62,3 +62,4 @@ Inductive thematic analysis of open-ended responses from all 149 students, coded
 - [Learners appreciated pace control and topic repetition in a technology-enhanced language learning program](pace-flexibility-appreciated-language-learning-study.md) — related
 - [Students most often cited time management among the flipped classroom's effects on their self-directed learning readiness](sdlr-qualitative-themes-time-management-f41.md) — related
 - [Students and teachers hold positive views on flipped learning](flipped-learning-positive-views.md) — related
+- [Students perceived the hybrid modality as an active pedagogical component that supported learning continuity while demanding greater self-regulation](students-perceive-hybrid-modality-active-component.md) — related

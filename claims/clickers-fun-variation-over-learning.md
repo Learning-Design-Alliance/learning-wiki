@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students perceived clickers' greatest course impact as lesson variation and fun, with learning influence a distant second"
-description: "Students perceived clickers' greatest course impact as lesson variation and fun, with learning influence a distant second"
+title: "In one instructor's classes, students perceived clickers' greatest course impact as lesson variation and fun, with learning influence a distant second"
+description: "In one instructor's classes, students perceived clickers' greatest course impact as lesson variation and fun, with learning influence a distant second"
 id: clickers-fun-variation-over-learning
 status: review
 generated:
@@ -9,7 +9,7 @@ generated:
   at: 2026-10-02
 evidence_strength: moderate
 newest_evidence: 2013
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: miller-2013
     resource: "https://eric.ed.gov/?id=EJ1043050"
@@ -21,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# Students perceived clickers' greatest course impact as lesson variation and fun, with learning influence a distant second
+# In one instructor's classes, students perceived clickers' greatest course impact as lesson variation and fun, with learning influence a distant second
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2013 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -39,7 +39,7 @@ Miller, T. K. (2013). Pre-service Elementary Teachers' Perceptions of a Modified
 
 `q2 · i?` · `qualitative · r2`
 
-Table 4 reports Instructor A's students' perceived changes: Variation in lessons/fun 34 (54.0%), More thinking/better understanding 16 (25.4%), More notes/reinforcement/review 8 (12.7%), No change 4 (6.3%).
+Table 4 reports the perceived changes of the 63 students in Instructor A's classes only (the study also covered Instructor B's): Variation in lessons/fun 34 (54.0%), More thinking/better understanding 16 (25.4%), More notes/reinforcement/review 8 (12.7%), No change 4 (6.3%).
 
 > "The influence of clicker use upon learning was perceived as a distant second behind providing a fun variation to lessons."
 

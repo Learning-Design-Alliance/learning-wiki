@@ -55,3 +55,4 @@ The report's review of recent literature on equity-oriented principal preparatio
 - [Principals with access to high-quality professional learning opportunities are more likely to stay in the profession](principal-pd-linked-retention.md) — related
 - Societal agency roots in early socialization and disorienting dilemmas, and drives design choices toward access, equity and social justice — related
 - Principal's shift to giving public addresses in Spanish indexed a radical shift in stance toward Latino parents — a narrower finding that bears on this claim
+- [Master's students in teacher education developed mentoring, analytical, and project-based research competencies through observing and supporting the school projects](masters-student-mentoring-competencies.md) — related

@@ -56,6 +56,7 @@ The article recommends an integrated, staged approach leveraging both modalities
 - [Sequence CS+X courses carefully in the curriculum: not too early, not too late](sequence-cs-x-courses-timing-strategy.md)
 - [Blend AI-powered VRS, human-controlled VRS with medical students, and face-to-face simulation in a sequenced interprofessional sepsis training approach](blended-ai-human-vrs-face-to-face-sepsis-sequence.md)
 - [Sequence active learning from guided SCL in early years toward more autonomous SDL in clinical years](scl-to-sdl-progression-across-curriculum.md)
+- [A stepwise preclinical learning flow: begin with high-frequency, higher-evidence formulas, progress to specialty-prevalent cases, then teach Sho-based theoretical foundations](kampo-stepwise-learning-flow-strategy.md)
 
 ## Examples
 -

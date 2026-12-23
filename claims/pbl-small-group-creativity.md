@@ -1,7 +1,7 @@
 ---
 type: claim
-title: PBL in small groups supports creativity through openness to new ideas, handling problems from different angles, and imagining various solutions
-description: PBL in small groups supports creativity through openness to new ideas, handling problems from different angles, and imagining various solutions
+title: "Interviewed about small-group PBL, six pre-service teachers mentioned being open to new ideas, handling problems from different angles and imagining various solutions"
+description: "Interviewed about small-group PBL, six pre-service teachers mentioned being open to new ideas, handling problems from different angles and imagining various solutions"
 id: pbl-small-group-creativity
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: weak
 newest_evidence: 2015
+source_checked: 2026-12-23
 sources:
   - id: efendioglu-2015
     resource: "https://eric.ed.gov/?id=EJ1070779"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# PBL in small groups supports creativity through openness to new ideas, handling problems from different angles, and imagining various solutions
+# Interviewed about small-group PBL, six pre-service teachers mentioned being open to new ideas, handling problems from different angles and imagining various solutions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` PBL group participants reported creativity codes including being open to new ideas, handling problems from different angles, and imagining various solutions, which the article links to small group settings. [→ Efendioglu 2015](#efendioglu-2015)

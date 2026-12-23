@@ -80,3 +80,4 @@ The authors describe Mr. Duarte's planned final project, in which students "will
 - [Hearing coaches' experiences validated students' doubts and enhanced their self-efficacy toward academic careers](coach-stories-validate-enhance-self-efficacy.md) — related
 - [Forty first-year animation design students completed 10 practical design projects in the online design studio, which six enterprise experts rated eight good and two fair](online-studio-projects-expert-rated.md) — related
 - [An inquiry-based final project strengthens first graders' self-efficacy for real-world problem solving and their inquiry-oriented learning mindset](inquiry-final-project-real-world-inquiry-mindset.md) — related
+- [In end-of-course reflections, students said the narrative raised the stakes of their projects, describing work to satisfy their client and represent their company](narrative-raised-stakes-motivation-engagement.md) — related

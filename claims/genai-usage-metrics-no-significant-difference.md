@@ -48,3 +48,5 @@ Analysis of tool usage logs over the six-week intervention comparing the two Gen
 - [Knowledge, skill and ITU changes did not correlate significantly with usage time or number of learning units completed](epa-coach-outcomes-no-usage-correlation.md) — related
 - [RM-CC5 usage metrics correlated positively with achievement, and together accounted for an additional 7.3% of variance in Grade 5 scores beyond prior achievement, though causality and relative contributions could not be inferred](rm-cc5-usage-metrics-achievement-correlation.md) — related
 - [Instructional condition significantly affects posttest CT dispositions in inquiry-based writing, with multimodal GenAI outperforming text-based GenAI and no-GenAI control](multimodal-genai-ct-dispositions-main-effect.md) — related
+- [Concept-map use did not significantly change basic engagement with GenAI: chat count, question count, questioning rate, and total chat time](concept-map-no-basic-engagement-difference.md) — related
+- [GPA predicted aggregate-volume interaction metrics but not per-unit quality indicators](gpa-predicts-volume-not-per-unit-interaction.md) — related

@@ -9,12 +9,13 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-23
 recheck_by: 2031
 sources:
-  - id: ciğercci-fm-and-uygun-n-2026
+  - id: ciğerci-fm-and-uygun-n-2026
     resource: "https://doi.org/10.3389/fpsyg.2026.1741116"
-    title: "Ciğercci FM and Uygun N (2026). Evaluation of primary school teachers' use and perceptions of artificial intelligence in primary school mathematics instruction: a mixed-methods study. Front. Psychol. 17:1741116. https://doi.org/10.3389/fpsyg.2026.1741116"
-    author: Ciğercci FM and Uygun N
+    title: "Ciğerci FM and Uygun N (2026). Evaluation of primary school teachers' use and perceptions of artificial intelligence in primary school mathematics instruction: a mixed-methods study. Front. Psychol. 17:1741116. https://doi.org/10.3389/fpsyg.2026.1741116"
+    author: Ciğerci FM and Uygun N
     q: 2
     i: "?"
     kind: associational
@@ -25,16 +26,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2031: baselines and conditions change
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Male teachers scored significantly higher than female teachers on the overall scale (t = 2.116; p = 0.035) and on attitudes toward AI (t = 2.795; p = 0.006), but not on willingness, professional expectations, or personal experiences. [→ Ciğercci FM and Uygun N 2026](#cigercci-fm-and-uygun-n-2026)
+`q2 i?` Male teachers scored significantly higher than female teachers on the overall scale (t = 2.116; p = 0.035) and on attitudes toward AI (t = 2.795; p = 0.006), but not on willingness, professional expectations, or personal experiences. [→ Ciğerci FM and Uygun N 2026](#cigerci-fm-and-uygun-n-2026)
 
 ## Evidence
 
-### Ciğercci FM and Uygun N 2026
+### Ciğerci FM and Uygun N 2026
 
-Ciğercci FM and Uygun N (2026). Evaluation of primary school teachers' use and perceptions of artificial intelligence in primary school mathematics instruction: a mixed-methods study. Front. Psychol. 17:1741116. https://doi.org/10.3389/fpsyg.2026.1741116
+Ciğerci FM and Uygun N (2026). Evaluation of primary school teachers' use and perceptions of artificial intelligence in primary school mathematics instruction: a mixed-methods study. Front. Psychol. 17:1741116. https://doi.org/10.3389/fpsyg.2026.1741116
 
 `q2 · i?` · `associational · r1`
 
@@ -62,3 +63,4 @@ Independent-samples t-tests in the quantitative phase (N = 302) compared percept
 - [Nursing students score higher on SOC meaningfulness than medical students; male students score higher on meaningfulness than female students](meaningfulness-subscale-group-differences.md) — related
 - [Males reported a significantly higher post-session belief than females that chatbots can improve learning, with a large effect size.](gender-difference-improve-learning-perception.md) — related
 - [At baseline, female nursing students scored higher than male students on attitudes towards communication and the informative communication dimension](baseline-gender-differences-communication-attitudes.md) — related
+- [Perceptions of AI-supported learning were highly similar across genders (overall M = 3.25 for females, M = 3.22 for males)](ai-perceptions-similar-across-genders.md) — related

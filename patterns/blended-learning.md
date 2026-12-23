@@ -310,6 +310,7 @@ This pattern is scoped to dividing a course between online and in-person work. I
 - [Examination-aligned blended course design with pre-class, in-class, and post-class online-offline integration](../designs/exam-aligned-blended-three-phase-design.md)
 - [Flipped classroom as an inversion of knowledge delivery explained via zone of proximal development and cognitive-process staging](../designs/fc-inversion-zpd-account.md)
 - [Three-phase blended learning design: pre-class self-directed materials, in-class TBL, post-class team review](../designs/fc-tbl-three-phase-blended-design.md)
+- [Blend AI-supported activities with predominantly instructor-led, face-to-face instruction at roughly a 30–40% AI share](../strategies/blended-ai-time-allocation-strategy.md)
 
 ## Key Sources
 - Graham, C. R. (2006). Blended learning systems. In C. J. Bonk & C. R. Graham (Eds.), *The handbook of blended learning*. Pfeiffer.

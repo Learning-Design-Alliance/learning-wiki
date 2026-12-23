@@ -54,3 +54,4 @@ Developer-led synthetic domain rehearsal run on 28 September 2026 against the fr
 - [LoopCAT's first 31 August build passed 1,389 unit tests, eight browser-test phases, and 36 accessibility audits](loopcat-verification-record-first-build.md) — related
 - [The later safeguard candidate passed local verification suites covering consent gating, rating receipts, scoped export, review regression, provider score contracts and recording lifecycle](calliope-candidate-local-verification.md) — a narrower finding that bears on this claim
 - Duplicate evaluation requests in the final release reported an already-submitted state without repeat evaluation in the exercised path — a narrower finding that bears on this claim
+- [A pre-flight rehearsal of the quiz chain caught defects, including thirteen stale test windows that would have zeroed the following week's quiz for every student](depthstem-preflight-caught-quiz-defects.md) — related

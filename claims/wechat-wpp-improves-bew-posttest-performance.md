@@ -56,3 +56,4 @@ Independent-samples t-test on post-test BEC writing scores of the WPP experiment
 - [Brainstorming-strategy instruction produced significantly higher post-test writing performance than traditional instruction among English-major university students](brainstorming-improves-efl-writing-performance.md) — related
 - [EFL students taught paragraph writing with Edmodo as a blended follow-up tool outperformed traditionally taught peers on post-test paragraph writing](edmodo-blended-improves-efl-paragraph-writing.md) — related
 - [The experimental group scored significantly higher than the control group on all five targeted writing sub-skills at post-test.](whatsapp-tasks-writing-subskills-gains.md) — related
+- [A WeChat-supported flipped class scored higher on a post-test of oral idiom use than a lecture-based class of Chinese undergraduate EFL learners (d = 1.96), but it also started ahead (d = 0.54)](flipped-classroom-higher-idiom-posttest-china.md) — related

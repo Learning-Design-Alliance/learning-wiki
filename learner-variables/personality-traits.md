@@ -13,7 +13,7 @@ generated:
 # Personality Traits
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 217 claims (140 show a difference, 48 mixed, 29 no difference) · 103 studies (54 associational, 19 review, 14 causal, 10 quant-synthesis, 6 theoretical), `q1`–`q4` · 36 of 103 report an effect size · 217 claims rest on one study
+> **Evidence** · 221 claims (143 show a difference, 48 mixed, 30 no difference) · 104 studies (54 associational, 19 review, 15 causal, 10 quant-synthesis, 6 theoretical), `q1`–`q4` · 37 of 104 report an effect size · 221 claims rest on one study
 
 ## Description
 Personality traits are relatively stable individual differences, most often measured on the Big Five dimensions. For learning, conscientiousness (being organised, persistent and self-controlled) is the trait most consistently associated with achievement, and openness (curiosity, breadth of interests) the second; agreeableness, extraversion and neuroticism show little association. Traits correlate with other variables here, such as [self-regulation](self-regulation.md) and [need for cognition](need-for-cognition.md).
@@ -255,6 +255,10 @@ Personality traits are relatively stable individual differences, most often meas
 - [Conscientiousness shows neither a main effect nor moderation of camera-condition effects on stress or performance](../claims/conscientiousness-no-effect-no-moderation.md) [-M] — an instructional effect differs with it
 - [Neuroticism shows a small positive association with perceived stress but does not moderate camera-condition effects](../claims/neuroticism-stress-main-effect-no-moderation.md) [+M] — learners who differ on it differ in outcomes
 - [The intervention effect on self-leadership remains significant after controlling for baseline self-efficacy, trait anxiety, neuroticism, and conscientiousness, with no covariate moderation](../claims/intervention-effect-robust-to-covariates.md) [-M] — an instructional effect differs with it
+- [Grit level was significantly associated with post-test physical literacy (F(1,60) = 22.021, p < 0.001, ηp2 = 0.268)](../claims/grit-main-effect-physical-literacy.md) [+M] — learners who differ on it differ in outcomes
+- [High-grit students showed comparable physical literacy outcomes across app-integrated and non-app PBL conditions](../claims/high-grit-students-comparable-across-instructional-models.md) [-W] — an instructional effect differs with it
+- [Instructional model × grit interaction significantly predicts post-test physical literacy in vocational PE (F(1,60) = 6.214, p = 0.015, ηp2 = 0.094)](../claims/pbl-fitness-app-grit-interaction-physical-literacy.md) [+M] — an instructional effect differs with it
+- [Low-grit vocational students achieved significantly higher physical literacy in fitness-app-integrated PBL than in PBL without app support](../claims/low-grit-students-benefit-app-integrated-pbl.md) [+W] — an instructional effect differs with it
 
 ## Related Learner Variables
 

@@ -72,3 +72,4 @@ Secondary analysis of implementers versus non-implementers: "Participants delive
 - [Performance declined and confidence decreased over the six-month follow-up period](performance-decline-confidence-decrease-six-months.md) — related
 - [Six months after training, 65% of interviewed participants reported implementing EBM skills, with implementation levels varying by subgroup](ebm-skills-implementation-six-months.md) — related
 - [Therapist and organizational variables predicted adoption of and adherence to contingency management after a one-day workshop](therapist-organizational-predictors-cm-adoption.md) — related
+- [Six months after training, participants reported integrating evidence-based assessment and treatment approaches into clinical practice](six-month-integration-evidence-based-stroke-practice.md) — related

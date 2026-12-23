@@ -51,3 +51,4 @@ Quasi-experimental ANCOVA of 102 pre-service teachers in three intact classes (n
 - [Unscaffolded GenAI access produced no significant advantage in pre-service teachers' AI readiness compared with traditional learning](unscaffolded-genai-no-ai-readiness-advantage.md) — related
 - [Unscaffolded GenAI access did not significantly change pre-service teachers' self-regulated learning relative to traditional learning](unscaffolded-genai-no-srl-change.md) — related
 - [In an unscaffolded GenAI-permitted instructional design course, the control group outperformed the experimental group on posttest instructional design performance](unscaffolded-genai-lower-instructional-design-performance.md) — related
+- [After adjusting for pretest scores, the experimental group significantly outperformed the control group on post-test research competence (ANCOVA partial η² = .25)](ancova-posttest-instructional-condition-effect.md) — related

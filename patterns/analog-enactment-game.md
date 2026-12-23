@@ -124,6 +124,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Monte Carlo area-ratio principle: randomly allocated points distribute in proportion to area](../designs/monte-carlo-area-ratio-principle.md)
 - [Real-time stochastic outbreak simulation among course participants with realistic data reporting followed by dual-tradition analysis](../designs/real-time-stochastic-outbreak-simulation-pattern.md)
 - [Research-process-tracing workshop pattern: set a question, analyze quantitatively, build a hypothesis, verify with a simple model](../designs/research-process-tracing-workshop-pattern.md)
+- [A replicable instructional model sequencing enactive role-play, iconic tree diagrams, and symbolic generalization for tertiary combinatorics](../designs/roleplay-representational-sequence-model-combinatorics.md)
 
 ## Key Sources
 - Amabile, A., Bondani, M., De Simone, I., Nazzaro, M., Viscardi, M., Hamma, A. (2026). QTris: a pedagogical board game to teach Quantum Mechanics. [doi:10.48550/arXiv.2608.09430](https://doi.org/10.48550/arXiv.2608.09430)

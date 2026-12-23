@@ -72,7 +72,7 @@ Inquiry-based learning is the element in which learners investigate questions, e
 - [The 5E and related instructional models significantly improve pre-K–12 science achievement (g = 0.82)](../claims/5e-model-improves-science-achievement.md) [+W]
 - [The 5E learning model has a large positive effect on students' science process skills compared with traditional teaching](../claims/5e-model-large-effect-science-process-skills.md) [+W]
 - [Task-driven learning, role-playing, inquiry-based, and case-based teaching show effects above 0.8 in blended instruction, while Q&A teaching shows no significant effect](../claims/blended-instruction-teaching-methods-effect-differences.md) [+W]
-- [Self- and peer-assessment showed no big differences between groups except a more intensive inquiry process in the scaffolded group](../claims/self-peer-assessment-inquiry-process-scaffolded-advantage.md) [~W]
+- [Self- and peer-assessment showed no big differences between groups except a more intensive inquiry process and better argumentation in the scaffolded group](../claims/self-peer-assessment-inquiry-process-scaffolded-advantage.md) [~W]
 - [There is a significant difference in effectiveness among inquiry learning Levels 2, 3, and 4 in improving Grade X students' science process skills](../claims/significant-difference-among-inquiry-levels-2-3-4-process-skills.md) [~W]
 - [Inquiry learning Level 3 is more effective than Level 4 in improving process skills, with no significant difference between Levels 2 and 3](../claims/ill3-more-effective-than-ill4-process-skills.md) [~W]
 - [WebQuest-based instruction improves 7th-grade science achievement more than classical curriculum-based teaching](../claims/webquest-improves-science-achievement-grade-7.md) [+W] — attached 2026-11-01 from Ahmet Unal (2016), which proposed "WebQuest: an inquiry-oriented, Internet-based lesson format with six essential parts"; tests this page's relationship.
@@ -93,6 +93,7 @@ Inquiry-based learning is the element in which learners investigate questions, e
 - [Use AI-based analysis of student log files to scaffold inquiry competencies and guide teachers in real time](../strategies/ai-log-file-scaffolding-and-teacher-dashboards-for-inquiry.md)
 - [Use an open problem with discrepant data to scaffold student knowledge construction in the laboratory](../strategies/open-problem-discrepancy-knowledge-construction.md)
 - [Use structured discussion, argumentation tasks, and guided reflection to bridge AI perception and computational reasoning](../strategies/structured-discussion-argumentation-ai-literacy.md)
+- [Explicit and reflective inquiry with progressive scaffolding from structured toward open investigative activities](../strategies/explicit-reflective-scaffolded-inquiry-historical-experiment.md)
 
 ## Related Elements
 - [Guided Inquiry](guided-inquiry.md)

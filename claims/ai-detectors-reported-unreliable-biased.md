@@ -59,3 +59,4 @@ Qualitative sample inspection of the AI Detection & False Accusations theme (10.
 - [Unclear university guidelines create a risk that GenAI-using students fear false plagiarism accusations](unclear-guidelines-plagiarism-accusation-risk.md) — related
 - The four discourses position students differently: as intervention partakers, educational agents, performers, and responsible citizens — related
 - [False accusation risk varies widely across detection tools, from zero for half the tools to half of all positive classifications for GPT Zero](ai-detector-false-accusation-risk.md) — related
+- [AI-detection tools produce false positives, particularly for non-native English speakers, and detection-only governance erodes student-teacher trust](ai-detection-tools-false-positives-erode-trust.md) — related

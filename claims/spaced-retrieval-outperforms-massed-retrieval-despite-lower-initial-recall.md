@@ -9,6 +9,7 @@ generated:
   at: 2026-09-24
 evidence_strength: weak
 newest_evidence: 2017
+source_checked: 2026-12-23
 sources:
   - id: karpicke-2017
     resource: "https://doi.org/10.1016/B978-0-12-809324-5.21055-9"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · review `r3` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Karpicke and Roediger (2007a, Experiment 3), that a small spacing cut initial recall by about 25% but enhanced retention on final tests 10 min or 2 days later. [→ Karpicke 2017](#karpicke-2017)

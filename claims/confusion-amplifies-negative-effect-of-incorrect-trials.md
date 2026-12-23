@@ -9,7 +9,7 @@ generated:
   at: 2026-10-02
 evidence_strength: weak
 newest_evidence: 2016
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: maass-2016
     resource: "https://eric.ed.gov/?id=ED592715"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -56,3 +56,4 @@ Exploratory affect modeling within the PFA-based logistic regression: confusion 
 - [Unsuccessful retrieval attempts confer a smaller benefit to future performance than successful retrievals, whose advantage grows with item difficulty](unsuccessful-retrieval-smaller-benefit-than-successful.md) — related
 - [Error correction supports learning when it requires substantive cognitive work such as explanation and reconstruction](error-correction-effort-supports-learning.md) — related
 - [Retrieval Failure Reduces Benefit](retrieval-failure-reduces-benefit.md) — related
+- [Within the Socratic condition, each resolved error was associated with better learning and motivation, though its association with learning was smaller than that of a first-attempt success](resolved-errors-associate-better-outcomes-socratic.md) — related

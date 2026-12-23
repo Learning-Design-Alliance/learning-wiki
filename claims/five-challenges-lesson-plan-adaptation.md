@@ -55,3 +55,4 @@ Qualitative formative study: a system use experiment with a structured lesson pl
 - [Experts perform differentiation activities across four phases: period preparation, lesson preparation, the lesson, and post-lesson evaluation](four-phases-expert-differentiation.md) — related
 - Teachers identified time demands, class size, and curriculum coverage requirements as the main obstacles to differentiating instruction — related
 - [Formative qualitative feedback during development identified difficulty recognizing arrhythmia patterns and lack of confidence interpreting ECG tracings as recurrent learning challenges, prompting content refinement](rhythmpath-formative-feedback-arrhythmia-pattern-difficulty.md) — related
+- A formative playability study with six target-demographic participants using think-aloud and interviews informed the final game redesign — related

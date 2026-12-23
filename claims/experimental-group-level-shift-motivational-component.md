@@ -57,3 +57,5 @@ Results of measurements in the control group (CG) and experimental group (EG) re
 - [Over the experiment, the share of students reaching a high self-regulation level rose on average by 14% in experimental groups versus 4% in control groups](high-self-regulation-share-rose-more-in-experimental-groups.md) — related
 - [The share of experimental-group students at a low critical thinking level decreased by 22.3% by the experiment's end, versus a change of 11.2 in the control group](low-level-cctdi-decrease-experimental-22-3.md) — related
 - [GeoGebra-supported instruction shifted more students from lower to higher performance levels than conventional instruction](geogebra-level-shift-lower-to-higher.md) — related
+- At baseline both groups scored at an average adaptation level, with the behavioral component slightly below average — related
+- [Among IT students in project-based teams, the share describing themselves at low or very low levels on independence from group opinion fell from 47.9% to 4.3%, against 40.4% to 36.2% in the control group](eg-teamwork-level-shifts-qsort.md) — related

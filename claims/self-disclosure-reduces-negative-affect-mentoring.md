@@ -68,3 +68,4 @@ Study 3 mixed linear model (REML) on negative affect from 58 naturalistic same-s
 - [Mutual self-disclosure increases mentees' and mentors' rapport in novel mentoring interactions](self-disclosure-increases-rapport-mentoring.md) — related
 - [Self-disclosure did not affect mentors' negative affect in the online Study 2](self-disclosure-no-effect-mentor-negative-affect.md) — related
 - [Mentoring programmes for students with disabilities face challenges including mentor rapport and boundary difficulties, limited disability-role-model availability, and weak evaluation designs](mentoring-challenges-disability-programmes.md) — related
+- [In an exploratory comparison, mentees of CAM-trained mentors rated their mentors significantly higher on creating opportunities to bring up race/ethnicity than mentees of non-CAM mentors](cam-mentee-ratings-higher-opportunities-race-ethnicity.md) — related

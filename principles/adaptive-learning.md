@@ -36,7 +36,7 @@ sources:
 # Adaptive Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 100 claims (57 for, 39 mixed, 4 against) · 95 studies (35 causal, 21 review, 14 design, 10 quant-synthesis, 7 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 15 of 95 report an effect size · 91 claims rest on one study
+> **Evidence** · 101 claims (57 for, 40 mixed, 4 against) · 97 studies (37 causal, 21 review, 14 design, 10 quant-synthesis, 7 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 16 of 97 report an effect size · 91 claims rest on one study
 
 ## Conditional relationship
 
@@ -151,6 +151,7 @@ Re-read 2026-10-15: the claims below were read against the model above and do no
 - [An online-based formative assessment interface with feedback and adaptive assignments helped increase pre-service teachers' performance in a sustainable and flipped STEM course](../claims/formative-assessment-interface-increased-pst-performance.md) [+W] — attached 2026-12-02 from Jin Su Jeong; David González-Gómez; Félix Yllana Prieto (2020), which proposed "Use immediate feedback plus instructor-recalibrated adaptive assignments matched to each PST's capability in flipped STEM formative assessment"; tests this page's relationship.
 - [In-service personnel using an adaptive microlearning system reported significantly lower cognitive load than those using a conventional microlearning system](../claims/aml-lower-cognitive-load-than-cml.md) [+W] — attached 2026-12-11 from Zhu et al. (2024), which proposed "Incorporate adaptive microlearning systems into corporate training programs as an alternative to conventional microlearning"; tests this page's relationship.
 - [In-service personnel using an adaptive microlearning system showed significantly greater learning adaptability than those using a conventional microlearning system](../claims/aml-greater-learning-adaptability-than-cml.md) [+W] — attached 2026-12-11 from Zhu et al. (2024), which proposed "Incorporate adaptive microlearning systems into corporate training programs as an alternative to conventional microlearning"; tests this page's relationship.
+- [Mathematical reasoning scores of 47 slow learners in inclusive classrooms rose after an AI-embedded robotic learning programme with adaptive scaffolding (single group, no control)](../claims/ai-robotic-learning-improves-math-reasoning-slow-learners.md) [~W] — attached 2026-12-23 from Purwoko RY et al. (2026), which proposed "Design learning environments responsive to students' cognitive characteristics by integrating concrete experiences, adaptive assessment, and multi-level scaffolding".
 
 ## Objective and learner-valued goal
 

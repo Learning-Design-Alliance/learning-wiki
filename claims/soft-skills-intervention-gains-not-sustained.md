@@ -110,3 +110,4 @@ The review attributes longitudinal findings to named recent investigations: Baug
 - [About two-thirds of empathy training studies demonstrate statistically significant empathy improvement](two-thirds-empathy-interventions-significant-improvement.md) — related
 - [The evidence for PBL plus skeletal simulation is preliminary: single-center, short-term, with unvalidated self-designed scales](pbl-skeletal-simulation-evidence-preliminary-limits.md) — related
 - [Long-term evidence of VR intervention effectiveness remains scarce, with novelty effects and insufficient durations as named gaps](vr-long-term-evidence-scarce.md) — a narrower finding that bears on this claim
+- [Family size did not significantly moderate a parenting programme's short-term effects but was associated with different longer-term trajectories, which the authors link to caregiving demands](family-size-trajectory-divergence-sustainability.md) — a narrower finding that bears on this claim

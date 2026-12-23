@@ -94,3 +94,4 @@ Vermunt (2005) compared learning patterns of students of seven disciplines at a 
 - [Bennett et al.'s study engaged a diverse cross-section of university teachers across disciplines and modalities, yet reported common shared design practices](diverse-cohort-common-shared-design-practices.md) — related
 - Internal and external factors influence clinical reasoning facilitation in clinical settings — related
 - [Medical students and residents use diverse SRL strategies in the clinical environment, shaped by individual, contextual and social factors](srl-clinical-strategies-diverse-multifactor.md) — related
+- [Cultural alignment of self-regulation strategies is a boundary condition for engagement's binding mechanisms (as reported by Cho et al., 2017)](cultural-alignment-binding-boundary.md) — related

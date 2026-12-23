@@ -51,3 +51,4 @@ Follow-up ANCOVA analyses per engagement dimension in the same quasi-experiment,
 - [Use of AI-empowered educational applications significantly raises EFL learners' overall classroom engagement after controlling for pretest scores](ai-apps-multivariate-engagement-effect.md) — related
 - [Use of AI-empowered educational applications significantly reduces EFL learners' academic procrastination after controlling for pretest scores](ai-apps-procrastination-multivariate-reduction.md) — related
 - [AI-application use significantly lowers total academic procrastination across all academic domains](ai-apps-total-procrastination-reduction.md) — related
+- [The engagement difference between AI-supported and conventional classes was largest for behavioral engagement, with competence-based indirect associations on all three engagement dimensions](engagement-dimension-exploratory-patterns.md) — reports the opposite

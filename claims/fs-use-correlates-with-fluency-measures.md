@@ -48,3 +48,4 @@ Correlational analysis of posttest data from all 19 participants examined whethe
 - [FS treatment group significantly increased mean length of run while the control group decreased (between-group d = 1.4)](fs-instruction-increases-mean-length-of-run.md) — related
 - [Explicitly taught FS treatment group significantly increased speech rate over 5 weeks while the control group did not (d = 1.3)](fs-instruction-increases-speech-rate.md) — related
 - [Speaking fluency and use of multiword expressions are positively correlated, though the relationship was significant only at pretest](fluency-mwe-use-positive-correlation-pretest.md) — related
+- [A1 EFL adults' mean length of run in speech rose from 1.38 to 2.19 words over a course with spaced retrieval practice (eight learners, no control group)](srp-increased-mlr-a1-efl-adults.md) — related

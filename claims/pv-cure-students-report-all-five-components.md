@@ -67,3 +67,4 @@ Same qualitative coding study of student reports. Within the scientific-practice
 ## Related Claims
 - [Students associated authentic research with meaningful scientific contribution, engagement in authentic scientific practices, and navigating uncertainty and setbacks, though fewer explicitly identified themselves as researchers or scientists](pv-cure-authenticity-perceptions.md) — related
 - [A subset of students connected the CURE to their immediate thinking about future academic and professional pathways](pv-cure-future-pathways-reflections.md) — related
+- [Scientific practices was the research component most often co-occurring with students’ authenticity talk](scientific-practices-cooccur-authenticity.md) — related

@@ -66,6 +66,7 @@ Curation reduces extraneous cognitive load: every navigation decision, broken li
 - [Class-sourcing: students curate and share resources, reviewed by faculty and peers](class-sourcing-student-curated-resources.md)
 - [Provide online parts lists, build instructions, and design documentation so that other groups can replicate the exhibit.](open-hardware-replication-documentation-strategy.md)
 - [Teachers should guide material selection to prevent students being overwhelmed by online information](teacher-guidance-material-selection-blog.md)
+- [Diversify online self-training media and apply online-learning strategies such as chunking to sustain teacher engagement](diversify-online-self-training-media-strategy.md)
 
 ## Examples
 - **LiveBinders** (https://www.livebinders.com) — tabbed, binder-style curation used by teachers to assemble unit resources, exemplars, and tools into a single shareable link.

@@ -48,3 +48,4 @@ Authors' interpretation of the HRV results in the Discussion of the 86-student O
 - [Sympathetic modulation was maintained even during the resting break scenarios, indicating no habituation during the OSCE](osce-no-habituation-stress-maintained-in-breaks.md) — related
 - [The red-flags station (S1) elicited the highest stress response: HRmean was significantly greater in S1 than in most later scenarios](osce-s1-red-flags-most-stressful-hrmean.md) — related
 - [Students' anxiety rose from pre-test to post-test and cortisol output increased after simulation, in a single-group pre-post study; workload ratings differed between simulation types](stress-from-simulation-scenario-not-task-complexity.md) — related
+- [Arousal did not differ between early standardized and late personalized VRAPT-ID sessions, contrary to hypothesis](no-arousal-difference-standardized-vs-personalized-sessions.md) — related

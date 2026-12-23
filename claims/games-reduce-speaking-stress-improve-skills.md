@@ -72,3 +72,4 @@ Content analysis of semi-structured focus-group interviews with 30 undergraduate
 - [Interview participants reported that low-stakes AI speaking practice improved communicative confidence, though automated feedback was sometimes too general for academic content](eap-talk-low-stakes-confidence-theme.md) — related
 - [The authors interpret Duolingo users' confident speaking as reflecting reduced anxiety from becoming accustomed to speaking English with natives](duolingo-anxiety-reduction-confidence.md) — related
 - Interviewed students reported heightened motivation, an active atmosphere, essential teacher guidance, and perceived reading and soft-skill gains, alongside competitive pressure — related
+- [Student self-assessments are in tension: most see gaming as balanced or beneficial, yet 81.4% would reduce gaming to improve academic performance](gaming-attitudes-tension-would-reduce.md) — related

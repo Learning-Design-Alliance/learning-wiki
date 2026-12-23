@@ -59,3 +59,4 @@ Kruskal-Wallis H test of pre-test scores across the three groups (EG1 N = 11, me
 - [The effectiveness of the assisted active learning sequence did not depend on the lecturer](no-instructor-effect-assisted-active-learning.md) — related
 - [No significant pre-test difference in basic knowledge between the spaced and conventional groups](pretest-no-difference-spaced-conventional-anesthesia.md) — related
 - [Post-test scores did not differ significantly across below-average, average, and above-average prior-achievement subgroups taught with the four-stage model](kruskal-wallis-no-prior-knowledge-difference-cycloidal-model.md) — related
+- [Adjusted post-test scores were significantly higher in experimental group EG2 than in the control group, with no significant differences between CG and EG1 or between the two experimental groups.](tukey-eg2-beats-control-physics-posttest.md) — related

@@ -49,3 +49,4 @@ Authors' interpretive assertion in the K-12 outreach section, citing education l
 - [An interdisciplinary physics-mathematics modelling laboratory engaged teachers deeply but retained only 4 of about 10 participants, and few of its paths were tested in class](modelling-laboratory-high-stimulation-low-retention.md) — related
 - The dominant motivation for EPO engagement among DES researchers is a desire to educate the general public, followed by personal enjoyment — related
 - Of 62 physics students surveyed, 29 reported increased confidence in choosing physics as a major after participating in outreach — related
+- [Technical posts did well when explained at the right level, and graphical explanations of detector construction reached tens of thousands of people in a single post](cmsatdesy-technical-topics-reach-widely-when-level-tailored.md) — related

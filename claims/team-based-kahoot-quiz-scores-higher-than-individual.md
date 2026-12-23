@@ -61,3 +61,4 @@ Quasi-experimental study randomly dividing 215 first-year medical and dental stu
 - [Kahoot-integrated sessions produced notably higher student engagement, with no significant differences in perceived impact across ages, genders, and social backgrounds](kahoot-engagement-demographic-invariance-almusharraf.md) — related
 - [Collaborative-phase quiz scores were 70% greater than individual-phase scores in an included medical-student study](collaborative-phase-quiz-scores-greater.md) — related
 - [Poll Everywhere in an online practical histology course yielded significantly higher exam scores than traditional methods](poll-everywhere-histology-higher-exam-scores.md) — related
+- [The class teacher perceived Kahoot! as valuable for real-time formative assessment and reported improved student attention and collaboration](teacher-perceived-kahoot-formative-assessment-benefits.md) — related

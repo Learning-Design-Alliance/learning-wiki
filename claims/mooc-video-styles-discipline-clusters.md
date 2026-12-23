@@ -9,7 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: weak
 newest_evidence: 2018
-source_checked: 2026-12-06
+source_checked: 2026-12-23
 sources:
   - id: chorianopoulos-2018
     resource: "https://doi.org/10.19173/irrodl.v19i1.2920"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -56,3 +56,4 @@ Narrative review attributing to Santos-Espino et al. (2016) a survey of instruct
 - Teaching quality ratings differ by discipline, with Humanities faculty rated highest and Engineering lowest — related
 - [Guo et al. identified six basic video production styles and found engagement differences among them (as reported by the review)](guo-six-video-styles-engagement-findings.md) — related
 - [Success rates of game-based education differ by field, with computer science and engineering above average and life sciences lowest](game-success-varies-by-field.md) — related
+- [Student-perceived integration is weak overall and varies significantly by discipline, with humanities students reporting higher perceived integration than engineering and business peers](disciplinary-variation-student-perceived-integration.md) — related

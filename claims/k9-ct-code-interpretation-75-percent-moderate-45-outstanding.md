@@ -46,3 +46,4 @@ Assessment of three groups of K9 students (two of 21 and one of 24) using a five
 
 ## Related Claims
 - [K9 students applied CT skills—decomposing, translating physics into code, algorithm building, conditional logic, data generation and debugging—to analyze accelerated motion](k9-students-apply-ct-skills-accelerated-motion.md) — related
+- [Students shifted from lower achievement levels at pretest to higher achievement levels at posttest in research competencies.](achievement-level-shift-pre-post.md) — related

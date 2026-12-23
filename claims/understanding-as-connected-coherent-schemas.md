@@ -66,3 +66,4 @@ Theoretical argument reviewing expertise research: adaptive experts' knowledge i
 - [Comparing two cases yields a marked advantage over studying the same two cases separately for schema abstraction and transfer](comparison-beats-separate-case-study.md) — a narrower finding that bears on this claim
 - [Students in constructivist classrooms tend to show deeper understanding through connecting new information to prior knowledge](constructivist-classrooms-deeper-understanding-prior-knowledge.md) — related
 - [Watching worked examples fosters narrow pattern-matching schemas rather than flexible ones](worked-examples-foster-pattern-matching-schemas.md) — a narrower finding that bears on this claim
+- [After an Ausubelian text-based stage and an Arduino-based stage, one class's concept maps had changed in ways consistent with the taught content](interventions-reorganized-concept-maps.md) — a narrower finding that bears on this claim

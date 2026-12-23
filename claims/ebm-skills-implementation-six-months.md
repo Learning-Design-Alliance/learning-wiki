@@ -67,3 +67,4 @@ Subgroup analysis of follow-up interviews by participant type. Professional coun
 - [A one-week EBM training course for patient and consumer representatives is feasible and accepted, with 156 of 161 participants finishing](ebm-course-feasible-patient-representatives.md) — related
 - [About a third of therapists implemented BeST in practice within six months, with no difference by training method](best-implementation-one-third-no-mode-difference.md) — related
 - [Participants report that knowledge and behaviour gains from SBTT decline without frequent training, describing learning as fresh produce](sbtt-frequency-needed-for-sustained-transfer.md) — related
+- [Six months after training, participants reported integrating evidence-based assessment and treatment approaches into clinical practice](six-month-integration-evidence-based-stroke-practice.md) — related

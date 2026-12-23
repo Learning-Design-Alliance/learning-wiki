@@ -71,3 +71,7 @@ Qualitative interview theme from inductive two-cycle coding of five purposively 
 - [PBL is reported to foster self-regulated learning and metacognitive capability, including ownership and monitoring of learning](pbl-fosters-self-regulated-learning-metacognition-pharmacy.md) — related
 - [Students describe reflection, self-monitoring, and learning artifacts as supporting understanding, responsibility, and perceived agency](interviews-reflective-processes-agency.md) — related
 - [Students in the MLP-SRL program reported improved metacognitive monitoring and more realistic time planning](mlp-srl-metacognitive-monitoring-gains.md) — related
+- [EFL learners said that reflective prompts in AI-assisted dynamic assessment helped them see difficulties as temporary and mistakes as part of learning](ai-da-reflective-learning-motivation.md) — related
+- [The intervention produced significantly stronger behavioral SRL markers than control, with largest differences in planning initiation and routine formation](behavioral-srl-marker-gains.md) — related
+- [Qualitative data from interviews and observations indicated learners developed increased agency, goal setting, self-monitoring and independent learning during the TSCL intervention](tscl-qualitative-agency-emergence.md) — related
+- [Participants and observers reported higher engagement in intervention sessions, and qualitative accounts described emotional turning points and agency](catalytic-communication-engagement-agency.md) — related

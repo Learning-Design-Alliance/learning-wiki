@@ -57,6 +57,7 @@ The article prescribes a concrete three-phase implementation recipe for each cas
 - [Run participatory learning as group case discussion with representative answers and teacher commentary](boppps-participatory-group-case-discussion.md)
 - [PBL-CBL session structure: pre-class preparation, in-class group case analysis, post-class independent learning](pbl-cbl-icd-encoding-classroom-process.md)
 - [Flipped case-preparation protocol: distribute case and protocol a week ahead, then discuss in timed phases](flipped-case-preparation-seminar-protocol.md)
+- [Implement a deeply integrated online-offline cycle: online case analysis and pre-assessment before class, then half-class discussion-assimilation-presentation offline, then post-class quizzes and forum reflection](boppps-pad-online-offline-cycle-strategy.md)
 
 ## Examples
 -

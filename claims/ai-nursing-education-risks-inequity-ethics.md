@@ -60,3 +60,4 @@ The review's thematic synthesis of 28 studies concludes that "Common risks inclu
 - [AI integration in online learning raises interconnected challenges of academic integrity, equity and bias, ethics and privacy, and institutional policy gaps](ai-online-learning-challenges-integrity-equity-privacy-policy.md) — related
 - Persistent research gaps in AI-integrated business education concern curriculum coherence, educator readiness, and assessment validity — related
 - No included ITS study considered AI ethics, and the review calls for longer interventions, larger and more diverse samples, and ethical investigation — related
+- [Instructors reported mixed preparedness to assess AI-assisted work and prominent fairness, transparency, and bias concerns](instructor-preparedness-fairness-concerns-ai-assessment.md) — related

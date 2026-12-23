@@ -66,3 +66,4 @@ Same end-of-module questionnaire: the timeliness item was the single lower ratin
 ## Related Claims
 - [Experimental-group students rated the IAVSE course significantly higher than the control group rated traditional instruction across seven Likert-scale pedagogical dimensions](iavse-higher-likert-feedback.md) — related
 - [Interest in AI for feedback in higher education is driven by workload reduction and feedback timeliness amid massification](ai-feedback-interest-workload-timeliness.md) — related
+- [Students receiving video-based feedback report higher self-awareness of performance, perceived helpfulness, demonstration detail, and guidance timeliness](video-feedback-higher-satisfaction-self-awareness.md) — related

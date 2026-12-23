@@ -55,3 +55,4 @@ Pilot cluster-randomised trial with 66 control and 63 intervention CHWs; per-pro
 - [The pre-test to post-test MCQ score gain was significantly larger in the online video-assisted teaching group than in the traditional group](mcq-gain-larger-online-video-fractional-curettage.md) — reports the opposite
 - [VR-based OSH training produced significantly larger knowledge gains than lecture intervention among electrical workers](vr-training-larger-knowledge-gains-than-lecture-electrical-workers.md) — related
 - [No significant difference between formative OSCE and lecture-based training on post-training MCQ scores or pre-to-post MCQ change](osce-training-no-mcq-difference.md) — related
+- [The OSCE-simulation group scored higher than the traditional instruction group on a post-training MCQ knowledge test (Cohen's d = 0.84), after a larger gain from pre-test (pilot, non-randomised)](mcq-gains-greater-simulation-group.md) — related

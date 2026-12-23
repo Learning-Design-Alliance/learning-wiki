@@ -51,3 +51,4 @@ Prospective randomized controlled trial of 118 novice students randomized to fac
 - [Peer tutors using Peyton's four-step method taught basic suturing skills to undergraduates as effectively as faculty, with no significant OSCE score difference between PAL and FAL groups](pal-fal-equivalent-suturing-osce.md) — related
 - [Three comparative studies reported superior outcomes for distance simulation over traditional training, involving augmented reality telementoring, remote robotic teaching, and a virtual classroom](distance-simulation-superior-outcomes-three-studies.md) — related
 - [Distance-learning suturing sessions took somewhat longer than face-to-face sessions, without statistical significance](dl-suturing-session-duration.md) — related
+- [Face-to-face learners scored slightly higher on the checklist formula score than distance learners, while OSATS total scores did not differ significantly](ffl-higher-checklist-formula-osats-equal.md) — reports the opposite

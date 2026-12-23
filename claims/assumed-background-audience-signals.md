@@ -65,3 +65,4 @@ The article reports that participants described excessive explanation as condesc
 - [Most participants described interest-personalized GenAI analogies as more engaging or memorable than generic technical explanations](personalized-analogies-more-engaging-memorable.md) — related
 - [Trust in personalized analogies moved in no single direction, while critical scrutiny tracked domain expertise more consistently than personal interest](trust-mixed-scrutiny-tracks-expertise.md) — related
 - Students see obtaining explanations for their doubts as ChatGPT's most useful role in learning computer science — related
+- [An instructor reports that student groups draw on members' varied backgrounds, such as language or art history, when dating artworks](background-knowledge-cues-art-dating.md) — related

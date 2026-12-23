@@ -52,3 +52,4 @@ Per-protocol between-group analysis of the four-station OSCE in the same randomi
 - [AI-assisted CBL+FC residents show superior overall clinical competence on Mini-CEX compared with lecture controls](ai-assisted-cbl-fc-minicex-overall-competence.md) — related
 - [Integrated model produces greater gains in self-directed learning readiness, with significant group-by-time interaction on SDLRS total scores](flipped-mini-cex-sdlrs-gains.md) — related
 - [The summative OSCE advantage favors interaction-linked stations (history-taking, physical examination, behavioral skills), but not the complementary-investigations station](osce-advantage-station-specific-ra.md) — related
+- [Performance-based sequencing does not significantly improve physical examination, clinical reasoning or overall clinical competency relative to randomized sequencing](performance-based-sequencing-null-for-physical-exam-reasoning-competency.md) — related

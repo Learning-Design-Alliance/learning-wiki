@@ -50,3 +50,4 @@ Authors' interpretation (type e) from the Discussion, not a tested result. The a
 - [Post-COVID community rotation scores for diagnosis and treatment planning declined significantly for both students and faculty evaluations](covid-decline-diagnosis-treatment-planning-dental-rotations.md) — related
 - [Combining student feedback with teacher self-assessment provides more useful clinical teaching feedback than either alone](combined-student-feedback-self-assessment-more-effective.md) — related
 - [Trainee self-assessment scores are significantly lower than patient scores across all competencies](claim-self-scores-significantly-lower-than-patient-scores.md) — related
+- [Learners' self-rated knowledge and empathy did not rise significantly while peer ratings rose from mid- to post-course; the authors suggest learners judged themselves more critically as they saw the work's complexity](self-peer-divergence-humility.md) — related

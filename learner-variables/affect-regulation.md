@@ -13,7 +13,7 @@ generated:
 # Affect Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 435 claims (297 show a difference, 88 mixed, 50 no difference) · 293 studies (107 associational, 92 causal, 36 review, 21 qualitative, 17 quant-synthesis, 10 design, 10 theoretical), `q1`–`q4` · 72 of 293 report an effect size · 422 claims rest on one study
+> **Evidence** · 438 claims (299 show a difference, 88 mixed, 51 no difference) · 296 studies (107 associational, 95 causal, 36 review, 21 qualitative, 17 quant-synthesis, 10 design, 10 theoretical), `q1`–`q4` · 73 of 296 report an effect size · 425 claims rest on one study
 
 ## Description
 What a learner does with frustration, anxiety and failure while the work is still in front of them. It decides whether a hard check needs a recoverable framing and how failure is surfaced. Anxiety is not only unpleasant — it consumes the same working memory the task needs, so it degrades performance through a mechanism entirely separate from motivation [-M]. Naming an emotion measurably reduces its grip, which is why the strategies here look unexpectedly linguistic.
@@ -493,6 +493,9 @@ What a learner does with frustration, anxiety and failure while the work is stil
 - [Training in Wolters' motivational regulation strategies significantly reduces posttest test anxiety among undergraduate students after adjustment for pretest scores](../claims/motivational-regulation-training-reduces-test-anxiety.md) [+M] — measured as an outcome of the instruction studied
 - [VR-based instruction lowered NASA-TLX frustration relative to traditional lecture](../claims/vr-lower-frustration-nasa-tlx.md) [+W] — measured as an outcome of the instruction studied
 - [Within-group changes differed between groups: the Kahoot group reduced test anxiety, state anxiety, trait anxiety, and total CSI scores, while the paper-based group reduced only test anxiety](../claims/kahoot-within-group-changes-versus-paper.md) [~M] — measured as an outcome of the instruction studied
+- [ERTL produced no significant effects on interpersonal emotion regulation strategies](../claims/ertl-no-effect-interpersonal-ers.md) [-M] — measured as an outcome of the instruction studied
+- [Socratic tutoring lowered perceived cost and frustration despite the extra time, contrary to the preregistered prediction](../claims/socratic-tutoring-lowers-cost-frustration.md) [+W] — measured as an outcome of the instruction studied
+- [Trait test anxiety is negatively associated with final course grade and first exam performance in introductory biology and chemistry courses](../claims/trait-test-anxiety-negatively-predicts-stem-course-performance.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

@@ -64,6 +64,7 @@ Meta-analyses consistently find that technology-mediated instruction produces le
 - [Flipped Classroom](../principles/flipped-learning.md) — reassigns exposition to technology to free contact time for application
 - [Adaptive Learning](../principles/adaptive-learning.md) — technology's distinctive capability of individualizing pacing and difficulty
 - [Integrate interactive digital tools into large-enrollment courses to teach conceptually demanding content where lab access is limited](digital-tools-for-large-enrollment-conceptually-dense-content.md)
+- [Integrating dynamic knowledge visualization with structured learning pathways when designing online learning environments](integrate-knowledge-visualization-with-structured-pathways-strategy.md)
 
 ## Examples
 - **[PhET Interactive Simulations](https://phet.colorado.edu)** — research-validated science simulations; studies show guided inquiry use outperforms unstructured exploration.

@@ -80,6 +80,8 @@ The review recommends that future research adopt more rigorous methodologies, in
 - [Conduct a large, well-designed, preferably multicenter RCT of virtual simulation for competent and safe clinical robotic-assisted surgery](multicenter-rct-robotic-simulator-efficacy.md)
 - [Design recommendations for future school-based curriculum evaluations using cluster designs](future-cluster-design-recommendations-strategy.md)
 - [Future PPE training research should use randomized designs, validated instruments and objective educational outcomes](randomized-designs-objective-outcomes-for-ivr-research.md)
+- [Future research should use mixed-method, quasi-experimental, or experimental designs to evaluate the pedagogy's impact on learning outcomes and professional identity](future-research-designs-role-play-gamification.md)
+- [Adopt rigorous designs and validated instruments in future gamification research](future-gamification-research-validated-instruments-strategy.md)
 
 ## Examples
 -

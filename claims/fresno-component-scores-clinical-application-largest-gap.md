@@ -53,3 +53,4 @@ Same quasi-experiment, component analysis in Table 4. Clinical application means
 - [Flipped classroom residents report higher perceived teaching effectiveness in clinical skills, learning interest, self-learning, problem-solving, and team collaboration, but not theoretical knowledge](fc-higher-perceived-effectiveness-domains.md) — related
 - [A multifaceted EBM course for medical students produced a mean pre-post Fresno test difference of 92.8 points (P<0.001)](barghouti-fresno-mean-difference-92-8.md) — related
 - [BOPPPS/FC-CBL group achieves significantly higher theory test scores than LBL group in general practice residency training](boppps-fc-cbl-higher-theory-test-scores-than-lbl.md) — related
+- [The knowledge advantage of the STEM-PBL group was largest in the application domain](application-domain-largest-knowledge-advantage.md) — related

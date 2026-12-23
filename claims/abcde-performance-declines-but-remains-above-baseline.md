@@ -58,3 +58,4 @@ Wilcoxon signed-rank comparison of total primary assessment scores of the same 3
 - [Confidence gains from the simulation course remained significantly above baseline at 6 months for all five procedures](ohns-simulation-confidence-sustained-6-months.md) — related
 - [Video-prepared students showed no statistically significant performance decline one week later](instructional-video-skills-retained-one-week.md) — related
 - [At 6 months, the cluster with facility-based simulation package access outperformed the delayed cluster on the aggregate OSCE](simulation-package-aggregate-osce-advantage-6-months.md) — related
+- [Self-assessed ultrasound competence increased markedly and remained elevated at follow-up, with students rating their sonoanatomy competence higher than physicians](self-assessed-competence-gains-sustained-students.md) — related

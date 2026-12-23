@@ -90,3 +90,4 @@ Thematic analysis of 11 interview transcripts under the ITEM immersion domain. P
 - [Most participants prefer VR for investigative interview training, with 76% rating it the most realistic environment](participants-prefer-vr-most-realistic.md) — related
 - IVR in undergraduate health sciences education has been applied across procedural training, anatomy learning, clinical reasoning, patient care and interprofessional education, mostly in nursing, radiography and medicine — related
 - [IVR implementation in health sciences education faces challenges of cybersickness, limited haptic feedback, high costs and inconsistent outcome measures](ivr-implementation-challenges-cybersickness-cost-outcome-measures.md) — related
+- [Active pedagogy supports practical development when students face authentic tasks requiring decision justification, revision, and consequence evaluation](authentic-tasks-practical-transfer-conditions.md) — related

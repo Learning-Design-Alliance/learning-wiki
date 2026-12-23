@@ -55,3 +55,4 @@ Report's program quality section, based on document analysis and county intervie
 - [U.S. ECE governance is fragmented across multiple federal and state agencies, creating an incoherent patchwork of programs](ece-governance-fragmented-multi-agency.md) — a broader claim this one bears on
 - [California's ECE system is a fragmented patchwork of programs accountable to multiple uncoordinated agencies](california-ece-fragmented-multi-agency-patchwork.md) — related
 - National quality rating systems show divergent operationalisations across countries, and links between ratings and child development are often shielded from scrutiny — related
+- [Decentralized gifted education prioritizes flexibility but tends to generate fragmentation and unequal access, especially for underrepresented students](decentralized-model-fragmentation-unequal-access.md) — a narrower finding that bears on this claim

@@ -52,3 +52,4 @@ Educator interview accounts in Theme 1 reported that placement settings were "of
 - Chronic psychiatric placement shortage in the UAE left most mental health nursing practicum students without traditional placements, motivating AI simulation — a narrower finding that bears on this claim
 - [GPs expressed being short of strategies for identifying and treating mental disorders and wished for training plus sufficient practice](gps-short-of-strategies-wish-training-practice.md) — related
 - [Evidence indicates graduates are unprepared for multidisciplinary team-working](graduates-unprepared-multidisciplinary-teamworking.md) — related
+- Most residents in both groups reported learning preoperative care from clinical experience rather than structured curricula, with ambulatory exposure more common in the intervention group and inpatient training more common in the control group — related

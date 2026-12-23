@@ -59,6 +59,7 @@ The article describes a concrete implementation recipe: three days before class 
 - [Deliver case-based learning inside a BOPPPS framework by sending real cases and questions to students before class, quizzing, discussing cases, testing, and having students build mind maps](cbl-boppps-case-delivery-strategy.md)
 - [PBL-CBL session structure: pre-class preparation, in-class group case analysis, post-class independent learning](pbl-cbl-icd-encoding-classroom-process.md)
 - [Pre-class case distribution plus in-class group reporting within a flipped classroom](pre-class-case-distribution-group-reporting-strategy.md)
+- [Implement a deeply integrated online-offline cycle: online case analysis and pre-assessment before class, then half-class discussion-assimilation-presentation offline, then post-class quizzes and forum reflection](boppps-pad-online-offline-cycle-strategy.md)
 
 ## Examples
 -

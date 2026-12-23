@@ -51,3 +51,4 @@ Omnibus test in the summative results analysis of the case-controlled trial: the
 - [About three quarters of students pass the formative four-station OSCE, with higher station-level pass rates](aalplus-osce-pass-rates.md) — related
 - [Bridge students attended more conferences than Non-bridge students in the predicted direction, but the difference was not statistically significant](bridge-conference-attendance-not-significant.md) — related
 - [Kruskal–Wallis tests revealed significant differences among the three groups (A-B-C) for each analyzed variable (p < 0.001)](kruskal-wallis-three-group-differences.md) — related
+- [A Kruskal-Wallis test suggested score differences across the three rotation cohorts, with the numerical advantage of the intervention group most apparent versus Group C](aidx-omnibus-and-pairwise-comparisons.md) — related

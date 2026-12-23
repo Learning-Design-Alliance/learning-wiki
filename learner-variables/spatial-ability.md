@@ -13,7 +13,7 @@ generated:
 # Spatial Ability
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 173 claims (116 show a difference, 33 mixed, 24 no difference) · 108 studies (52 causal, 29 associational, 13 review, 9 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 29 of 108 report an effect size · 171 claims rest on one study
+> **Evidence** · 177 claims (120 show a difference, 33 mixed, 24 no difference) · 109 studies (53 causal, 29 associational, 13 review, 9 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 30 of 109 report an effect size · 175 claims rest on one study
 
 ## Description
 Spatial ability covers mental rotation, visualising objects from other viewpoints, holding visual-spatial information in memory and reasoning about the relations among shapes. It is measured with timed tasks (mental rotation, paper folding, embedded figures). It correlates moderately with mathematics and science achievement and is strongly associated with entry into and success in STEM fields, and training studies show it can be improved. It overlaps with [general cognitive ability](general-cognitive-ability.md) and with visual-spatial [working memory](working-memory.md).
@@ -219,6 +219,10 @@ Spatial ability covers mental rotation, visualising objects from other viewpoint
 - [Visuospatial memory improved over time in both groups, with no significant time × group interaction for the Corsi Block Test](../claims/life-kinetik-corsi-visuospatial-memory-non-significant.md) [+M] — measured as an outcome of the instruction studied
 - [Gesture-based instruction produced a significant posttest advantage in spatial reasoning for EFL learners over traditional instruction.](../claims/gesture-based-efl-spatial-reasoning-gains.md) [+M] — measured as an outcome of the instruction studied
 - [Spatial ability measured by the paper folding test was not a significant predictor of physical exam performance in either training condition](../claims/pft-not-significant-predictor-pe-performance.md) [-M] — learners who differ on it differ in outcomes
+- [Student teachers' normalized gain in spatial literacy averaged 0.78 over seven weeks with an AI-based digital textbook, highest for reasoning (0.86), with no comparison group](../claims/ai-textbook-high-n-gain-spatial-literacy.md) [+W] — measured as an outcome of the instruction studied
+- [Student teachers' spatial communication scores rose over seven weeks with an AI-based digital textbook (r = 0.86, no comparison group), most on spatial argumentation (r = 0.82)](../claims/ai-textbook-communication-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Student teachers' spatial reasoning scores rose on all four indicators (r = 0.84–0.87) over seven weeks with an AI-based digital textbook, with no comparison group](../claims/ai-textbook-reasoning-dimension-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Student teachers' total spatial literacy scores rose over seven weeks of learning with an AI-based digital textbook (r = 0.86), with no comparison group](../claims/ai-textbook-total-spatial-literacy-gain.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

@@ -56,3 +56,4 @@ Evaluation survey distributed on the last day of the school, using a 5-point Lik
 - [Undergraduate students rated the two-day forest physics exercise highly, averaging 6.1 on a 1–7 enjoyment scale](positive-student-feedback-forest-physics-exercise.md) — related
 - 91.4% of surveyed students rated the three-day AI bootcamp's overall quality as high or very high — related
 - [Students perceived the interactive E-learning module positively, with average Likert ratings between 4 and 5 for resource material and 4.09–4.61 for the E-learning activity](positive-student-perceptions-elearning-pharmacology.md) — related
+- All evaluated curriculum components received consistently high satisfaction ratings, with e-learning and hands-on stations most valued — related

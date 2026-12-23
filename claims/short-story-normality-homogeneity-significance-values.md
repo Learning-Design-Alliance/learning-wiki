@@ -68,3 +68,4 @@ Levene's homogeneity test reported in Findings: the short story experimental gro
 - N-gain score distributions differed in normality between classes: the experimental class's N-gain was not normally distributed while the control class's was — related
 - [Experimental and control groups were equivalent in short story writing before the treatment](story-mapping-groups-equivalent-pretest.md) — related
 - [Final examination scores were approximately normally distributed in both cohorts, with greater score variability under lecture-based teaching](score-distribution-normal-variability.md) — related
+- MCQ score distributions deviated significantly from normality, but nonparametric testing found no difference between testing periods — related

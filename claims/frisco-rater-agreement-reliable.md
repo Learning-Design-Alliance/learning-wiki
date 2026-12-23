@@ -125,3 +125,4 @@ Reliability analysis of essay scoring by three high school physics teachers of 1
 - [The problem-solving level analysis framework's indicators were rated appropriate by experts (means above 2.7) with an inter-rater consistency coefficient of 0.882](framework-indicators-expert-rated-and-interrater-consistent.md) — related
 - [No statistically significant interaction between encoders and question prompt type, with substantial-to-nearly-perfect physician interrater agreement](no-encoder-prompt-type-interaction-usmle.md) — related
 - [LLM prediction and generation performance is reliable for essay scoring, short-answer grading, and content generation](llm-prediction-generation-performance-reliable.md) — related
+- Independent expert appraisal of capstone projects rated all four criteria 4.46–4.83 out of 5, with strong inter-rater agreement (Kendall's W = 0.84) — related

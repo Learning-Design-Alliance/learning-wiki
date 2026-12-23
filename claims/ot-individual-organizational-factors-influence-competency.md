@@ -70,3 +70,4 @@ Participant quote from the focus groups illustrating that individual factors wer
 - [Recurring barriers and facilitators to sepsis recognition and management cluster in the TDF domains Knowledge, Skills, Environmental Context and Resources, and Social Influences](tdf-sepsis-barriers-facilitators.md) — related
 - [Environmental barriers and supports across policy, practice, attitude, and knowledge/skill domains affect communicative competence](environmental-barriers-supports-aac-competence.md) — a narrower finding that bears on this claim
 - Clinician barriers to insomnia recognition in family practice fall mainly on the Knowledge, Skills, and Environmental Context and Resources domains — related
+- [Participants reported medical hierarchical practices as a barrier that could undermine confidence and professional behaviour](proper-hierarchical-norms-barrier.md) — related

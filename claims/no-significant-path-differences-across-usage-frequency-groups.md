@@ -97,3 +97,5 @@ Descriptive group-specific coefficients from Table 9; the authors present these 
 - SEM regression pathways did not differ based on race in multigroup moderation analysis — related
 - [Greater communication skills improvement was associated with decreased confidence in AI use within the AI group (exploratory)](confidence-decline-associated-skill-gain.md) — related
 - [Frame rate moderates the interaction-to-flow path: high frame rate (≥60FPS) yields a significantly higher path coefficient than low frame rate](frame-rate-moderates-interaction-flow-path.md) — related
+- [Main and moderating effects are robust across gender, major, and grade subgroups, though subgroup power for interaction tests is limited](subsample-robustness-dual-dimensional-effects.md) — related
+- [Perceived Human-Mediated Reliability is a significant positive predictor of PAC, Academic Integrity, and Behavioral Intention within both conditions, with stronger predictive power under endorsement](phmr-predicts-trust-outcomes-both-conditions.md) — related

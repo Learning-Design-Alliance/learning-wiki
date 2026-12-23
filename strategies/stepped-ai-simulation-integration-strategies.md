@@ -61,6 +61,7 @@ The review's synthesized design strategies position AI simulations as complement
 - [Use 3D-printed patient-specific models as a complementary tool within CBL sessions on complex orthopaedic conditions](3d-models-as-complement-to-cbl-strategy.md)
 - [Use AI to monitor and support peer collaborations rather than replace them, combining modalities by affordance](ai-monitors-and-supports-peer-collaboration.md)
 - [Deliver AI feedback in tiers starting with critical errors, calibrated to learner profiles](tiered-ai-feedback-delivery.md)
+- [Enhance CBL courses with real-time feedback, AI-powered virtual simulation cases, diversified assessment, and instructor training](cbl-enhancement-recommendations-strategy.md)
 
 ## Examples
 -

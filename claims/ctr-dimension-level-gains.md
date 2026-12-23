@@ -9,6 +9,7 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: tajread-keadan-2026
     resource: "https://doi.org/10.3390/educsci16060984"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Argumentation scores increased significantly from pre-test to post-test (d = 1.40). [→ Tajread Keadan 2026](#tajread-keadan-2026)
@@ -88,3 +89,4 @@ Same 62-student pre–post analysis on the legal reasoning dimension; the articl
 ## Related Claims
 - [The ARDESOS v.2 program significantly improved pre-to-post performance on the PENCRISAL critical thinking test across the whole scale and all factors except decision making](ardesos-v2-significant-pre-post-gains-except-decision-making.md) — related
 - [The module's largest critical-thinking gains occur in the argument-assessment and deduction subtests](largest-gains-argument-deduction-subtests.md) — related
+- [Among three self-rated historical critical thinking dimensions, ratings for synthesizing historical arguments rose most in the FPBL group](fpbl-synthesis-largest-hct-gain.md) — related

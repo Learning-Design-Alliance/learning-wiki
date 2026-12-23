@@ -75,3 +75,4 @@ Because CT scores slightly deviated from normal distribution, the researcher ran
 - [Non-traditional teaching methods significantly improve critical thinking dispositions in nursing students compared to control groups](non-traditional-methods-improve-ct-dispositions.md) — a broader claim this one bears on
 - [ACBL participants increased critical thinking test scores significantly more than controls over five-year follow-up](acbl-critical-thinking-gains.md) — related
 - [In the experimental group, critical thinking scores did not significantly change from posttest to follow-up](ctss-gains-sustained-at-follow-up.md) — related
+- [CT test performance improved significantly after the eight-week Socratic agent intervention](socratic-agent-ct-test-improvement.md) — related

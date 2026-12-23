@@ -50,3 +50,4 @@ Quasi-experimental pre-test/post-test study of 111 fifth- and sixth-grade studen
 - [No significant between-group post-test multivariate difference was found between the TGfU-with-questioning and TGfU-without-questioning groups](tgfu-no-between-group-posttest-difference.md) — related
 - [A TGfU unit without questioning showed no significant multivariate pre-post change, with significant improvement only in intention to be physically active](tgfu-without-questioning-null-multivariate-effect.md) — related
 - [Within the TGfU group, only girls significantly improve intrinsic motivation, identified regulation, support, game performance, and game involvement, while both sexes improve equality perceptions](tgfu-sex-based-gains-girls-larger-than-boys.md) — related
+- [The pre–post increase in intrinsic motivation did not differ significantly between boys and girls (no significant time × gender interaction)](no-time-gender-interaction-intrinsic-motivation.md) — related

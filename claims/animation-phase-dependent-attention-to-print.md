@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The attention-guiding effect of narration-plus-animation is phase-dependent: target-language attention drops significantly after the animation ends"
-description: "The attention-guiding effect of narration-plus-animation is phase-dependent: target-language attention drops significantly after the animation ends"
+title: "The attention-guiding effect of narration-plus-animation is phase-dependent: children look more at the other language's text once the animation ends, though the target text still draws more looking"
+description: "The attention-guiding effect of narration-plus-animation is phase-dependent: children look more at the other language's text once the animation ends, though the target text still draws more looking"
 id: animation-phase-dependent-attention-to-print
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-23
 sources:
   - id: yow-2019
     resource: "https://doi.org/10.1177/2332858419878126"
@@ -20,11 +21,11 @@ sources:
     rigour: 1
 ---
 
-# The attention-guiding effect of narration-plus-animation is phase-dependent: target-language attention drops significantly after the animation ends
+# The attention-guiding effect of narration-plus-animation is phase-dependent: children look more at the other language's text once the animation ends, though the target text still draws more looking
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i1` small
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` In the enhanced English condition, a significant Text Language × Phase interaction, F(1, 30) = 7.18, p = .012, partial η2 = .19, showed English attention remained higher in both phases but Mandarin looking increased post-animation, t(31) = −2.62, p = .014, d = 0.45. [→ Yow 2019](#yow-2019)
@@ -37,7 +38,7 @@ Yow, W. Q., & Priyashri, S. (2019). Computerized Electronic Features Direct Chil
 
 `q3 · i1` · `causal · r1`
 
-Study 1 phase analysis of the enhanced English condition: English text retained significantly higher PLT "in both the animation phase and the post-animation phase," though Mandarin looking rose significantly after animation ended (d = 0.45).
+Study 1 phase analysis of the enhanced English condition: English text retained significantly higher PLT "in both the animation phase and the post-animation phase," though Mandarin looking rose significantly after animation ended (d = 0.45); the mean share of looking at English was 0.86 during the animation and 0.76 after it.
 
 > "This is qualified by a significant interaction effect between Text Language and Phase, F(1, 30) = 7.18, p = .012, partial η 2 = .19. Further analyses revealed that PLT to the target (English) text was significantly higher than PLT to the Mandarin text in both the animation phase and the post-animation phase"
 

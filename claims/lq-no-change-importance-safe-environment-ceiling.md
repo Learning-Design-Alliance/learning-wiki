@@ -54,3 +54,5 @@ Repeated measures GLM on the importance of creating a safe learning environment.
 - [Within the Simulation Group only the Importance subscale reached significance, with Interest and Usefulness non-significant, probably due to a ceiling effect](simulation-importance-subscale-significant-ceiling.md) — related
 - [Items on patient background and sustainable care showed only small pre-post changes, likely due to ceiling effects from high baseline ratings](small-changes-patient-background-sustainable-care-ceiling.md) — related
 - [VR dangerous goods training produced no significant pre- to post-training knowledge gain, likely due to a ceiling effect from participants' already high pre-training knowledge](vr-training-no-knowledge-gain-ceiling.md) — related
+- [Self-perceived knowledge and motivation/attitudes did not change significantly from pre-test to post-test within the SEMc group](semc-null-knowledge-motivation-domains.md) — related
+- [Posttest knowledge scores do not differ significantly between conditions, likely due to ceiling effects](posttest-ceiling-no-significant-difference.md) — related

@@ -54,3 +54,5 @@ Reported in the abstract's results for the stratified RCT; the student stratum s
 - [Before the course, professional and volunteer mountain rescuers did not differ significantly in baseline hypothermia knowledge (pretest p = 0.062).](no-baseline-knowledge-difference-professional-volunteer-rescuers.md) — related
 - [High and low CT groups showed comparable prior coding knowledge before the AICA intervention](comparable-prior-knowledge-high-low-ct.md) — related
 - Post-test repetition rates did not differ significantly between professionals (19.6%) and volunteers (12.5%; p = 0.218). — related
+- [The Card group scored significantly higher than the control group on the delayed posttest, with no baseline difference on the pretest](medimon-lcg-posttest-significant-control-not.md) — related
+- [First-year medical students who played the Medimon Endocrine LCG achieved significantly greater delayed relative learning gains than controls two weeks after the intervention](medimon-lcg-greater-delayed-learning-gains.md) — a narrower finding that bears on this claim

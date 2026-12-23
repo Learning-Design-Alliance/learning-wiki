@@ -68,7 +68,7 @@ def frontmatter(text):
         return {}
     import yaml
     try:
-        return yaml.safe_load(m.group(1)) or {}
+        return yaml.load(m.group(1), Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader)) or {}
     except Exception:
         return {}
 

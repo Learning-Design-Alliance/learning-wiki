@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Prior achievement level affects calculus conceptual understanding, and PTFC outperforms CFC across achievement levels, with no interaction
-description: Prior achievement level affects calculus conceptual understanding, and PTFC outperforms CFC across achievement levels, with no interaction
+title: "Prior achievement level affects calculus conceptual understanding, and PTFC outperforms CFC overall, with no significant interaction between the two"
+description: "Prior achievement level affects calculus conceptual understanding, and PTFC outperforms CFC overall, with no significant interaction between the two"
 id: prior-achievement-affects-conceptual-understanding
 status: review
 generated:
@@ -9,7 +9,7 @@ generated:
   at: 2026-10-02
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-12-06
+source_checked: 2026-12-23
 sources:
   - id: ramadoni-2022
     resource: "https://doi.org/10.47750/pegegog.12.03.17"
@@ -21,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# Prior achievement level affects calculus conceptual understanding, and PTFC outperforms CFC across achievement levels, with no interaction
+# Prior achievement level affects calculus conceptual understanding, and PTFC outperforms CFC overall, with no significant interaction between the two
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Ramadoni 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims

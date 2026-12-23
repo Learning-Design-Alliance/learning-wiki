@@ -58,3 +58,4 @@ Moderator analyses in the HLM models (Table 5) added a Language × Treatment int
 - [The effect of Tools of the Mind did not vary with children's initial language skills](tools-effect-not-moderated-by-initial-language.md) — related
 - [The intervention was more beneficial for students with low reading comprehension than for students with high reading comprehension](srl-intervention-moderated-by-reading-comprehension.md) — reports the opposite
 - [The AEL intervention improved preschoolers' expressive vocabulary (d = 0.24)](ael-expressive-vocabulary-improvement.md) — related
+- [Among students reporting low to average prior use of SRL strategies, those who watched a modeling video reported a larger increase in strategy use than controls; students reporting high prior use did not](prior-srl-use-moderates-intervention-benefit.md) — related

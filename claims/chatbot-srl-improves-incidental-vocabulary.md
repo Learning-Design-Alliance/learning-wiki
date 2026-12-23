@@ -58,3 +58,6 @@ Quasi-experiment with 187 B2-level EFL learners randomly assigned to an experime
 - [Chatbot-based punctuation practice produced significantly higher posttest scores than traditional paper exercises in a quasi-experimental pretest-posttest study](chatbot-practice-improves-punctuation-posttest-scores.md) — related
 - [EFL learners report positive attitudes toward chatbot-assisted vocabulary learning, citing autonomy, motivation, and reduced boredom](efl-learner-attitudes-chatbot-vocabulary.md) — related
 - [Task-based language assessment quizzes produced significantly higher posttest vocabulary scores than traditional assessment quizzes in a quasi-experimental Iranian EFL study](tbla-washback-higher-vocabulary-posttest.md) — related
+- [AI self-study rooms raised primary-school students' self-reported engagement relative to traditional self-study rooms over 10 weeks](ai-self-study-rooms-raise-engagement.md) — related
+- [AI self-study rooms raised primary-school students' self-reported self-regulation relative to traditional self-study rooms over 10 weeks](ai-self-study-rooms-raise-self-regulation.md) — related
+- [Chatbot-based instruction produced higher post-test scientific concept scores than traditional instruction in third-grade intermediate students, with a large effect size](chatbot-instruction-improves-scientific-concepts.md) — related

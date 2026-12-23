@@ -57,3 +57,4 @@ The review suggests that blended learning or flipped classroom models may enable
 - The review reports that a blended learning model contributed more to high school students' biology achievement than traditional teaching methods — related
 - [Ahmad (2016) identified blended learning, student-centered learning, and active learning as theoretical foundations of the flipped classroom](flipped-classroom-theoretical-foundations.md) — related
 - [Meta-analyses of several active-learning methods (flipped classroom, team-based learning, simulation-based medical education with deliberate practice, problem-based learning) suggest improvement over traditional teaching](active-learning-meta-analyses-improvement.md) — related
+- [Seven meta-analyses of K-12 flipped-classroom research all report positive effects compared with traditional teaching, with effect sizes from g = 0.21 to d = 1.89](seven-meta-analyses-positive-fc-effects-k12.md) — related

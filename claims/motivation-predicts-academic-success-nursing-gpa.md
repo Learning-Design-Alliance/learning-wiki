@@ -74,3 +74,4 @@ Direct-path coefficients (Table 4, paths c1–c3) from the path analysis of 261 
 - [Autonomous motivation is positively associated with academic performance, engagement, and deep study strategies](autonomous-motivation-behavioural-outcomes.md) — reports the opposite
 - [In regressions, extrinsic self-oriented motives for going to college are negative predictors of meaningfulness of schoolwork and academic self-regulation](extrinsic-motives-negative-predictors.md) — related
 - [Perceived employability shows no significant direct or indirect benefit for academic outcomes, with a slight negative indirect effect via motivation](pe-no-benefit-for-academic-outcomes.md) — related
+- [AI use correlates similarly with intrinsic motivation (r = 0.38) and with extrinsic motivation and self-efficacy (r = 0.39)](ai-use-both-motivation-dimensions-similarly.md) — related

@@ -40,7 +40,7 @@ The article recommends that ESP teachers use clickers in their classes and that 
 ## Claims
 
 - [Students attributed improved understanding to the discussion process of the implementation model rather than the clicker technology itself](../claims/learning-attributed-to-process-not-technology.md) [~W]
-- [Students perceived clickers' greatest course impact as lesson variation and fun, with learning influence a distant second](../claims/clickers-fun-variation-over-learning.md) [~W]
+- [In one instructor's classes, students perceived clickers' greatest course impact as lesson variation and fun, with learning influence a distant second](../claims/clickers-fun-variation-over-learning.md) [~W]
 
 ## Related Strategies
 

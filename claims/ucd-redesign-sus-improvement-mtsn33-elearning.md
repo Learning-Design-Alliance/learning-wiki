@@ -47,7 +47,7 @@ Evaluation using the System Usability Scale compared the old e-learning system w
 
 ## Related Claims
 - [Redesigning an online learning platform significantly increased overall System Usability Scale scores from 42 to 78](redesign-sus-42-to-78.md) — related
-- [A UCD-driven redesign of a university academic information system's UI/UX produced a statistically significant improvement over the running system as measured by SUS questionnaires](ucd-redesign-significant-sus-improvement-ais.md) — a broader claim this one bears on
+- [Users rated a UCD-driven redesign of a university academic information system's UI/UX significantly better than the running system on usability questionnaires](ucd-redesign-significant-sus-improvement-ais.md) — a broader claim this one bears on
 - [Students perceived KLM-FA as good to excellent in usability, with a mean SUS score of 82.0](klm-fa-perceived-usability-sus.md) — related
 - [DfA/DfD-informed mechanical redesign of the RSC chassis raised developers' perceived usability from Poor (SUS 59.4) to Excellent (SUS 89.4)](dfa-dfd-redesign-raises-sus-developers.md) — related
 - [After the Double Diamond redesign, the Digilib Unsri website prototype reached a webuse satisfaction score of 0.85, at the excellent usage level](digilib-unsri-redesign-satisfaction-085.md) — related

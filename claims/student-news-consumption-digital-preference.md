@@ -49,3 +49,4 @@ Survey of 141 university students reporting media use. The article states "socia
 - Television news specials viewing shows no substantial age increase in frequency but systematic increases in stability and parent-child similarity — related
 - [University students in Communication and Education programs show low familiarity with media literacy, media education, and educommunication terms](students-low-familiarity-media-literacy-terms.md) — related
 - Masterman's seven reasons for media education remain valid and are strengthened in the techno-media society — related
+- Students are not merely consuming digital content but are being consumed by it, an argument the paper grounds in critical theory — related

@@ -65,6 +65,7 @@ The article recommends popularizing the online and offline blended BOPPPS teachi
 - [Use effective curriculum design and MOOC-based blending to increase engagement in blended learning programs](curriculum-design-and-moocs-increase-blended-engagement.md)
 - [Adopt a blended model combining online modules with in-class learning rather than online modules alone](blended-model-over-modules-alone-pharmacy.md)
 - [Implement blended learning in clinical biochemistry practical courses by combining online modules with offline case discussions](blended-learning-clinical-biochemistry-recommendation.md)
+- [Five methods for effective use of a blended platform in computer science teacher education: combining theory and practice, self-study, automated assessment, automated feedback, and individual learning trajectories](blended-edu-five-effective-use-methods-strategy.md)
 
 ## Examples
 -

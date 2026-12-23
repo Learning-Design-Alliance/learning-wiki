@@ -58,3 +58,4 @@ Same Mann–Whitney U analysis of standardised SRL proxy scores across the five 
 - [Goal setting and time management skills are important drivers for improving the student learning experience of SDL](goal-setting-time-management-sdl-drivers.md) — related
 - [Five of six SRL subdomain scores were significantly higher at posttest than pretest in the measured sample, while goal-setting scores did not change significantly](srl-subdomains-improved-except-goal-setting.md) — related
 - [Digital literacy training affects self-leadership sub-strategies differentially: six subscales improve while five show genuine null effects](differential-sub-strategy-responsiveness.md) — related
+- [Adding learner-facing participation feedback to tutor feedback did not further change discourse, though learners marginally rated their sessions better](learner-facing-feedback-no-discourse-change.md) — related

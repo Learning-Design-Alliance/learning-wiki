@@ -48,3 +48,4 @@ Chi-square comparison of categorical pass outcomes in the same randomized experi
 - [Dictionary-integrated PBL produced a far higher excellence rate than traditional PBL (22.9% vs 2.9%)](mcd-pbl-higher-excellence-rate.md) — related
 - [Integrating the Medical Cloud Dictionary with PBL yielded significantly higher overall module scores than traditional PBL](mcd-pbl-higher-overall-scores.md) — related
 - [PBL-taught Iranian EFL learners achieved significantly higher vocabulary recall (total post-test) than conventionally taught learners](pbl-improves-efl-vocabulary-recall.md) — related
+- [Video-based feedback did not significantly change theory exam scores (P = 0.060), but all 12 video-feedback students passed against 5 of 11 controls](video-feedback-theoretical-pass-rate-advantage.md) — related

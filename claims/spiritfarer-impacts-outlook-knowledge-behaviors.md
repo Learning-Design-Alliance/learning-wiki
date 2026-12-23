@@ -54,3 +54,4 @@ Qualitative grounded theory study using open-ended LED surveys from Spiritfarer 
 - [Players of RPGs engage in ethical decision making as part of their game play, and games under the right conditions have the potential to foster critical ethical reasoning](rpg-players-engage-ethical-decision-making.md) — a broader claim this one bears on
 - [Players rate the NICU serious game highly on story empathy, knowledge acquisition, and perceived effectiveness of serious games for learning](nicu-serious-game-high-educational-usefulness-ratings.md) — related
 - The authors define empathy as a cognitive, behavioral trait that lends itself to modification by training — related
+- [Some children became upset during Passport discussions of grief and loss, and how teachers managed that upset shaped children's experience of the content](passport-grief-content-upset-teacher-management.md) — related

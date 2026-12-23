@@ -69,3 +69,4 @@ Negative-control analysis of dkTest questions referring to the TBL topic student
 - [No sex differences in team-composition effects or in the TBL benefit on dkTest scores](no-sex-moderation-team-composition-or-tbl-benefit.md) — related
 - [A topic-matched online TBL session before the test improved topic-specific domain knowledge test scores](online-tbl-improves-topic-specific-dktest.md) — related
 - [The online TBL knowledge benefit was topic-specific, with no difference on untaught-topic test items](tbl-knowledge-benefit-topic-specific-negative-control.md) — related
+- [Team composition does not affect knowledge gain from iRAT to tRAT; the assembly bonus effect appears in both permanent and temporary teams](assembly-bonus-effect-in-unfamiliar-teams.md) — related

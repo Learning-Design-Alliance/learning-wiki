@@ -49,3 +49,4 @@ Narrative review subsection on case studies and effectiveness of differentiated 
 
 ## Related Claims
 - [Within-class heterogeneity in achievement or interest did not directly predict outcomes, but differentiated instruction was particularly advantageous in more heterogeneous German classes](heterogeneity-null-differentiated-instruction-german-interaction.md) — related
+- [Effectiveness of differentiation-based gifted provision is highly contingent on local conditions, producing significant variability in outcomes](differentiation-model-local-contingency.md) — related

@@ -57,3 +57,4 @@ After-task frustration self-report (1–5) from the within-subjects comparison (
 - [Perceived task load and germane load did not differ between the contingent tutor and either baseline](perceived-load-unchanged-under-contingent-tutor.md) — related
 - [Withholding direct answers frustrated some pre-service teachers, while an updated tutor with adaptive scaffolding received an overwhelmingly positive reception from approximately 95 in-service teachers](socratic-tutor-motivation-frustration-reception.md) — related
 - [Some students found being forced to do scaffolding in the Assistment system sometimes frustrating](forced-scaffolding-sometimes-frustrating.md) — related
+- [Socratic tutoring lowered perceived cost and frustration despite the extra time, contrary to the preregistered prediction](socratic-tutoring-lowers-cost-frustration.md) — related

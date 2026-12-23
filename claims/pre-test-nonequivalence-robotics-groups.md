@@ -57,3 +57,4 @@ Pre-test equivalence check comparing intact groups formed by the school; the art
 - [Intervention classrooms scored significantly higher than control classrooms on all CLASS dimensions at baseline](baseline-imbalance-class-scores.md) — possibly the same claim (merge candidate)
 - [At baseline, the experimental and control groups did not differ significantly in mathematics teaching competence](mtcs-pretest-baseline-group-equivalence.md) — reports the opposite
 - [The control and experimental groups did not differ significantly at baseline in AI competence-level distribution](ticii-baseline-comparability.md) — reports the opposite
+- The experimental group entered the study with significantly higher pre-test ICT competence than the control group (d = 0.56) — possibly the same claim (merge candidate)

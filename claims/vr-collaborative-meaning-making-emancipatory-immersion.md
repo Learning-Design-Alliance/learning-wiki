@@ -78,3 +78,4 @@ The editorial summarizes reported student descriptions in the Silseth et al. stu
 - [Collaborative learning in immersive VR produced significantly higher use of cognitive resources than individual learning in a geography study](collaborative-vr-higher-cognitive-resources.md) — related
 - Six response essays propose ways to action practical learning in online spaces, building on the Zacharia et al. (2015) guidance review — a broader claim this one bears on
 - [VR technologies can intensify students' learning experiences toward more immersive and engaging involvement in the learning process in higher education](vr-intensifies-immersive-engaging-learning.md) — a broader claim this one bears on
+- [Multimodal and collaborative re-creation of the story, including a student dramatization, extended engagement and reportedly involved normally reserved students](multimodal-dramatization-transmedia-engagement.md) — related

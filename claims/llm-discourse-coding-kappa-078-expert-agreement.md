@@ -66,3 +66,4 @@ Reliability validation of the LLM coding pipeline: an expert independently coded
 - [Automated analysis found AI-mediated feedback offered significantly greater actionability and stronger support for independent learning than human-only feedback](ai-mediated-feedback-actionability-independent-learning.md) — related
 - [A multimodal LLM achieves 84% exact agreement with human consensus in detecting 20 binary computational-thinking sub-practices in student essays](llm-84-percent-agreement-ct-subpractices.md) — related
 - [The LLM-as-a-judge production scorer achieves substantial agreement with human rater majority vote (Cohen's kappa = 0.746, accuracy 92.3%)](l2-bench-judge-validation-kappa-0746.md) — related
+- [CT test performance improved significantly after the eight-week Socratic agent intervention](socratic-agent-ct-test-improvement.md) — related

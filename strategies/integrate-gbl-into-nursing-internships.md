@@ -53,6 +53,8 @@ The article recommends integrating game-based strategies into nursing curricula 
 - [Incorporate game-based mobile study guides into nursing education for clinical assessment skills](incorporate-game-based-study-guides-nursing-education.md)
 - [Adopt low-cost, non-digital board games as adjuncts for complex biomedical topics](board-games-as-adjunct-for-complex-topics.md)
 - [Use gamified mobile-based learning as a complementary adjunct to, not a replacement for, routine laboratory internship training](gamified-mobile-learning-as-complementary-adjunct-strategy.md)
+- [Use gamified clinical case resolution with immediate feedback videos as a complementary tool for reinforcing previously acquired knowledge](gamified-clinical-case-feedback-video-strategy.md)
+- [Design game-based language homework as structured, curriculum-aligned tasks with language-rich game selection, scaffolded outputs, and instructor feedback](structured-game-homework-language-tasks-strategy.md)
 
 ## Examples
 -

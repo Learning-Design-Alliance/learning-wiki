@@ -52,3 +52,4 @@ ANCOVA of posttest scores for male and female students in the IWB group (n = 39)
 - Male and female students taught Igbo language reading comprehension with the cloze approach do not differ significantly in achievement — related
 - [No statistically significant post-test difference between male and female students within the Prezi experimental group](no-gender-difference-prezi-group-posttest.md) — related
 - No significant difference in listening performance between male and female students taught with suggestopedia — related
+- Among students taught mathematics with ASIM, female students significantly outperform male students in posttest retention — related

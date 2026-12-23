@@ -67,3 +67,4 @@ Self-report online Likert questionnaires (5-point, Cronbach alpha 0.856 and 0.85
 - Residents report generally positive perceptions of improved PBL, especially theoretical understanding and clinical skills — related
 - [Most inverted classroom students reported increased learning motivation, better content understanding, and improved self-learning and problem-solving abilities](inverted-classroom-improves-motivation-self-learning.md) — related
 - [BOPPPS-PBL students reported better course experience on problem-solving, analytic skills, teamwork and motivation](boppps-pbl-course-experience-gains.md) — related
+- Students in the experimental groups reported generally positive perceptions of the integrated model, with collaboration (83%) and motivation (80%) highest and research skills (70%) most variable. — related

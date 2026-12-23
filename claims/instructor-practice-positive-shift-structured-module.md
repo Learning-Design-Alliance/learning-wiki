@@ -44,7 +44,7 @@ Operational evaluation of instructor practice across the six-week implementation
 
 ## Related Claims
 - [Wilcoxon Signed-Rank testing confirms a statistically significant positive median shift in theoretical scores after the WPMV module (p = 0.001)](wpmv-wilcoxon-median-shift-significant.md) — related
-- [Theoretical knowledge scores among CICU nurses rose from 52.89% to 90.53% after the WPMV pedagogical module, in one uncontrolled pre-post study (Cohen's d = 3.28)](wpmv-module-large-within-group-knowledge-gain.md) — related
+- [Theoretical knowledge scores among CICU nurses rose from 52.89% to 90.53% after the WPMV pedagogical module, a within-group change not tested against a comparison group (Cohen's d = 3.28)](wpmv-module-large-within-group-knowledge-gain.md) — related
 - [Structured criteria in peer assessment are not shown to improve its effect on academic performance over freeform review](peer-assessment-structured-criteria-improve-learning.md) — related
 - [Instructor feedback using a structured HAPA form outperformed unstructured feedback on write-up scores](structured-hapa-feedback-form-outperforms-unstructured.md) — related
 - [Instructors and participating nurses strongly agreed the WPMV module (instructor and student versions) was useful and effective for teaching and learning](wpmv-module-perceived-usefulness-interviews.md) — related

@@ -46,4 +46,4 @@ Exploratory classroom observations conducted by the researcher, who also served 
 
 
 ## Related Claims
--
+- [Ethnographic observation documented strong emotional engagement, curiosity, and active participation in all classrooms during the digital science fiction reading](ethnographic-emotional-engagement-scifi-reading.md) — related

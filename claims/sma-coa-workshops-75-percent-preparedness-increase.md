@@ -71,3 +71,4 @@ Pre- and post-workshop survey study of 79 regulated allied health professionals 
 - [Workshop participation yields large gains in self-reported AI knowledge and understanding of AI training, a medium gain in understanding of bias, and a small gain in confidence](workshop-gains-ai-knowledge-confidence.md) — related
 - [Post-training surveys showed a visible increase in participants' self-reported familiarity with core Apptainer commands](post-survey-familiarity-increase.md) — related
 - [Internal medicine physicians' self-assessed periodontal knowledge increased significantly after completing the survey despite objective knowledge gaps](ims-self-assessment-increased-post-survey.md) — related
+- [Physiotherapy students' self-rated social competences and emotional intelligence were higher immediately after interpersonal skills workshops than before them](workshops-increase-social-competences-immediately-physiotherapy.md) — related

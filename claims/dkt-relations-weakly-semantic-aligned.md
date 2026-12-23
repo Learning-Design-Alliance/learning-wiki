@@ -50,3 +50,5 @@ Numerical graph-alignment analysis comparing DKT-derived relation matrices with 
 - [Merging semantically similar LLM-generated KC labels at a cosine similarity threshold of 0.8 significantly improves RMSE over the vanilla simulated textbook approach](cosine-similarity-merging-improves-llm-kc-model.md) — related
 - [In the full-data setting, no validation-selected semantic configuration exceeds baseline DKT test AUC on any evaluated dataset](semantic-initialization-no-fulldata-auc-gain.md) — related
 - [KC merge threshold trades model size against fit: thresholds 0.9, 0.8, and 0.7 yield 511, 428, and 273 KCs with RMSE 0.4264, 0.4259, and 0.4270](kc-merge-threshold-rmse-tradeoff.md) — related
+- [Using text embeddings to redefine the knowledge-component space improves downstream DKT on ASSISTments 2012 and 2017 but not on ASSISTments 2009.](embedding-derived-kc-reorganization-improves-dkt.md) — related
+- [Settings maximizing structural agreement with the manual taxonomy do not coincide with the best downstream DKT settings.](structural-agreement-and-dkt-optimum-mismatch.md) — related

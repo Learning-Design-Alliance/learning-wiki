@@ -54,3 +54,4 @@ Descriptive pre/post statistics (Fig. 3, Table V) from surveys in both semesters
 - [CURE students showed significantly greater Pre-to-Post gains in statistical reasoning on the SRBCI than matched traditional students](cure-srbci-statistical-reasoning-gains.md) — related
 - [Self-efficacy showed the largest psychometric gain (d = 0.89), and its correlation with performance outcomes strengthened from r = 0.38 to r = 0.67](self-efficacy-gains-ai-opera-education.md) — related
 - [The combined Course + GPT condition produced the smallest self-efficacy gain among treatment groups, with post-test means below both single-modality groups](combined-condition-smallest-self-efficacy-gain.md) — related
+- [Self-reported general course engagement rose over the semester in both sections, with no significant difference in gain between aligned and traditional framing](general-course-engagement-increased-over-time.md) — related

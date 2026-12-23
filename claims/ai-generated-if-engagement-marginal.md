@@ -58,3 +58,4 @@ Descriptive subscale results from the same pilot (N = 22). Engagement (Cronbach'
 - [Mean ratings for game length, difficulty, and gameplay cluster near the ideal midpoint, which the authors interpret as a balanced design](nicu-serious-game-balanced-design-ratings.md) — related
 - [Students in an immersive flipped online course reported high engagement, with all 25 survey items rated significantly above the scale midpoint](immersive-flipped-course-high-engagement-survey.md) — related
 - Post-engagement problem-solving self-confidence clustered above the scale midpoint, with no responses below 5 — related
+- Secondary students perceive a technology-mediated Story-Based Learning session positively, with all SBL evaluation items above the scale midpoint — related

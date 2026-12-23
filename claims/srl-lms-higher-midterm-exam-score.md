@@ -52,3 +52,4 @@ Mann–Whitney test on the week-9 midterm exam (five open-ended probability and 
 - [Puzzle intervention groups achieve significantly higher midterm exam accuracy than control groups](puzzle-higher-midterm-accuracy-than-controls.md) — related
 - [Students whose TA used ChatGPT with structured prompts scored 16.50 points higher on average than students in traditional TA-only instruction](ta-chatgpt-hybrid-16-point-score-gain.md) — related
 - [Experimental-group students outperformed control-group students on midterm exam determinant tasks, with a small effect size (means 3.14 vs 2.5 out of 7, r = 0.16)](determinant-gbl-medium-term-midterm-advantage.md) — related
+- [The gamified and control groups showed no significant difference on the first midterm exam in week 6](no-significant-difference-first-midterm-gamified-number-theory.md) — reports the opposite

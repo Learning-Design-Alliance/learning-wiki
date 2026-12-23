@@ -54,3 +54,4 @@ Mixed ANOVA with time (pre/post) as within-subjects and group (VR vs control) as
 - [VR-trained novices achieve a higher overall table tennis test battery score than untrained controls](vr-training-higher-overall-test-battery-score.md) — related
 - [VR motor training improves corresponding physical skill relative to no-training controls, and adaptive VR training improved baseball batting performance beyond extra physical practice](vr-positive-transfer-physical-performance.md) — related
 - [Both VR-trained groups significantly outperformed the no-training control group on physical-task completion time from pre-test to post-test and retention](vr-training-transfers-to-physical-task.md) — related
+- [Concentration performance improves significantly over time in both table tennis and control groups, but not differentially between them](table-tennis-concentration-time-effect-no-interaction.md) — related

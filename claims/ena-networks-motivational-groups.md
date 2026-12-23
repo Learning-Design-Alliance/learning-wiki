@@ -89,3 +89,4 @@ Mann-Whitney U tests on ENA centroid coordinates found no significant group diff
 - [Dashboard use shifts learner-GenAI dialogue toward reflective, evaluative questioning rather than transactional information-seeking](srl-lad-shifts-dialogue-reflective-evaluative.md) — related
 - [Social comparison feedback shifted group-regulated focus toward task-related codes in online asynchronous collaboration](scf-enhances-group-task-regulation-focus.md) — related
 - [Intrinsically motivated students use more efficient and more logical strategies than extrinsically motivated students on complex tasks](intrinsically-motivated-students-more-logical-strategies.md) — related
+- [Concept-map users' discourse showed stronger cross-dimensional integration of motivational factors in ENA networks](concept-map-ena-cross-dimensional-integration.md) — related

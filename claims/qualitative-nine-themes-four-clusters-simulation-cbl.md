@@ -62,3 +62,4 @@ Qualitative arm of the mixed-methods sequential explanatory design: semi-structu
 - [Students identify diverse reasons why representation in STEM matters, spanning nine common themes](notecard-activity-representation-themes.md) — related
 - [Focus group participants described the hybrid training's effectiveness through three themes: educational achievement, dynamic learning experiences, and satisfaction and suggestion](qualitative-three-theme-effectiveness.md) — related
 - Qualitative interviews identified three themes: distributed curriculum leadership awareness, empathetic communication patterns, and teaching competence with professional development — related
+- [Interviewed students said the knowledge graph made guideline differences visible and the case simulations helped them reason like clinicians, and they wanted more complex cases](kg-cap-interview-themes.md) — related

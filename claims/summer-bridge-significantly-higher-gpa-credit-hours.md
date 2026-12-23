@@ -52,3 +52,6 @@ Second-stage analysis comparing intervention and control groups using t tests an
 - Student engagement with the STAR Lite program increased across successive cohorts — related
 - [Credits earned and GPA are strongly correlated (r = .59) in Dutch higher education](credits-earned-gpa-strongly-correlated-dutch-higher-education.md) — related
 - [Most programs measuring GPA reported success, but seven compared bridge students to others without controlling for prior academic ability](bridge-gpa-outcomes-methodological-variation.md) — related
+- [UASP participants earn higher first-year GPAs and pass rates, with medium effects](uasp-higher-gpa-pass-rates.md) — related
+- [UASP participation is associated with higher first-year retention (81.3% vs. 67.4%) at a Chilean commuter university](uasp-higher-first-year-retention.md) — related
+- [UASP participation is associated with higher second-year retention (72.4% vs. 57.5%)](uasp-higher-second-year-retention.md) — related

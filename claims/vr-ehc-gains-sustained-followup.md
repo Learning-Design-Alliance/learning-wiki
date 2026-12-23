@@ -51,3 +51,4 @@ Bonferroni post-hoc within-group comparisons across the three measurement points
 - [Cognitive training gains are maintained or further enhanced at two-month follow-up](act-cognitive-gains-sustained-follow-up.md) — related
 - The review reports that immersive VR studies included trials of VR exergaming, reaction training, e-athlete attention training, and VR in cardiovascular rehabilitation affecting adherence, motivation and engagement — a broader claim this one bears on
 - [The broader visual scanning four novices acquired through VR eye-tracking feedback was sustained one month later on the trained video, without further feedback](one-month-retention-vr-scanning-skills.md) — related
+- [Spatiotemporal coordination follows a non-monotonic acquire–refine pattern across proficiency levels](acquire-refine-spatiotemporal-coordination.md) — related

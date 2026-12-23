@@ -74,3 +74,4 @@ Independent t-test comparing writing pretest scores of the two groups, using the
 - [Internal and external locus of control groups were statistically equivalent on the achievement pretest before the flipped learning treatment](flipped-pretest-homogeneity-internal-external.md) — related
 - ANCOVA with pre-test covariates showed no statistically significant baseline differences between the flipped and control groups in listening or grammar — possibly the same claim (merge candidate)
 - [A pretest was used to measure grammatical knowledge and ensure homogeneity of the two groups before the chatbot treatment](grammar-pretest-homogeneity-check.md) — related
+- Baseline equivalence held across the two intact classes on all pretest measures — related

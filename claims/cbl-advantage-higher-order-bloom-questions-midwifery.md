@@ -65,4 +65,5 @@ Table 2 row for easy questions: bootstrap B = 0.32, p = 0.003, 95% CI 0.051–2.
 
 
 ## Related Claims
--
+- [No significant CBL-control difference on two examination items (easy and hard detection-knowledge questions)](cbl-null-items-q3-q5-no-difference.md) — related
+- [Literature students' lower-order outcomes such as factual recall rose from pre-test to post-test, while higher-order analytical skills showed minimal growth, in the control group receiving traditional lectures](lecture-gains-limited-lower-order-outcomes.md) — related

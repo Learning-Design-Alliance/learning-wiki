@@ -52,3 +52,4 @@ Planned-contrast analysis of regular posttest transfer in the Freiburg lab exper
 - [Adaptive fading of worked examples did not increase time on posttests or tutor time](adaptive-fading-no-extra-time-cost.md) — related
 - [In the classroom study, adaptive fading beat pure problem solving on the delayed posttest, but its advantage over fixed fading was not significant](adaptive-fading-classroom-delayed-transfer-mixed.md) — related
 - [Fixed and adaptive fading conditions received a comparable overall number of worked-out example steps](fading-conditions-similar-worked-step-counts.md) — related
+- Lab 16 departs from the lab grammar as a scaffold-fading Pygame Hallmark assignment aligned to the AAC&U Problem Solving VALUE Rubric — related

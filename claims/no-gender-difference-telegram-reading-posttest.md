@@ -78,3 +78,4 @@ Independent-samples t-test on post-test scores of the male and female Telegram e
 - [In the e-textbook control group, neither gender showed a significant pre-to-post improvement and post-test scores did not differ by gender](etextbook-gender-differences-non-significant.md) — related
 - [No statistically significant gender main effect on EFL reading comprehension post-test scores in the Libyan blended learning study](no-gender-main-effect-reading-posttest-libya.md) — related
 - [No significant gender difference in Algebra performance among students taught with Gagné's instructional strategy after adjusting for pretest scores](gagne-strategy-gender-neutral-algebra-performance.md) — related
+- Among students taught mathematics with ASIM, female students significantly outperform male students in posttest retention — related

@@ -133,3 +133,6 @@ Study-level frequency analysis across the 54 included studies identifies infrast
 - [Difficulties in executive and psycho-emotional functions are a main barrier type in online education](psycho-emotional-difficulties-hinder-online-learning.md) — related
 - [Students' challenges with dynamic visualization (limited ICT skills, device access, technical problems) were largely transitional and diminished with practice](dynamic-visualization-challenges-transitional-with-practice.md) — related
 - Participants identified limited game features and technical constraints as weaknesses of the GBL module. — a narrower finding that bears on this claim
+- [Students reported difficulties with ChatGPT output accuracy, comprehension of dense content, and technology access when using GPT-mediated mind mapping](chatgpt-mind-mapping-perceived-difficulties.md) — a narrower finding that bears on this claim
+- [Technical constraints and connectivity problems disrupted the Kahoot! session for some students and groups](kahoot-connectivity-technical-constraints-limited-implementation.md) — a narrower finding that bears on this claim
+- [TSCL implementation faced connectivity barriers, data access problems and uneven online participation, though most learners wanted continued exposure](tscl-connectivity-barriers.md) — a narrower finding that bears on this claim

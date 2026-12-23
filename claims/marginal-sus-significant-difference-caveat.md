@@ -46,7 +46,7 @@ The article's own evaluation of the two AIS versions using SUS reports that "the
 
 
 ## Related Claims
-- [A UCD-driven redesign of a university academic information system's UI/UX produced a statistically significant improvement over the running system as measured by SUS questionnaires](ucd-redesign-significant-sus-improvement-ais.md) — related
+- [Users rated a UCD-driven redesign of a university academic information system's UI/UX significantly better than the running system on usability questionnaires](ucd-redesign-significant-sus-improvement-ais.md) — related
 - [The DCBL platform achieved marginal-to-average usability (mean SUS 62.4) with moderate cognitive workload](dcbl-platform-usability-sus-workload.md) — related
 - [Platform usability was rated high marginal (SUS 64.04) with no age-group difference, and chatbot usability was poor for older adults](epa-coach-usability-sus-cuq-ratings.md) — related
 - [Redesigning an online learning platform significantly increased overall System Usability Scale scores from 42 to 78](redesign-sus-42-to-78.md) — related

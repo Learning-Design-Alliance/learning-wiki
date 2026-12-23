@@ -50,3 +50,4 @@ Focused-coding content analysis of semi-structured interviews with 26 first- and
 - [Interviewed experimental-group students reported using self-regulated learning strategies across forethought, performance and self-reflection phases in their independent studies](jigsaw-iv-students-report-srl-phases.md) — related
 - [In both interaction-log and think-aloud records from a GenAI-assisted instructional-design task, regulation was the most frequent operational label and monitoring the least frequent](regulation-most-frequent-monitoring-least-genai-logs-and-think-aloud.md) — related
 - [First-year students' weekly reflections focused most on organization, collaboration, and persistence](reflections-focus-organization-collaboration-persistence.md) — related
+- [Flipped classroom environments support self-regulated learning when explicit guidance in planning, monitoring, and evaluation is provided](flipped-classroom-self-regulated-learning-scaffolds.md) — related

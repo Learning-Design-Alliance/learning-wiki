@@ -62,6 +62,7 @@ The article recommends that implementation of m-learning in developing countries
 - [Tailor physician leadership training program content to the specific needs and cultural aspects of each region](tailor-leadership-training-to-regional-culture.md)
 - [Design flexible and adaptive technology interventions tailored to the specific socio-technological context of rural areas](context-tailored-rural-technology-design.md)
 - [Adapt established research-based active-learning materials to the local student context rather than transferring them unchanged](adapt-research-based-active-learning-materials-locally.md)
+- [Localize dementia care competency indicators through culturally based development rather than adopting foreign frameworks directly](culturally-localized-dementia-competency-development.md)
 
 ## Examples
 -

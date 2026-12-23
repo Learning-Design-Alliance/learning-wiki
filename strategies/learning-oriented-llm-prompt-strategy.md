@@ -52,6 +52,7 @@ Drawing on the discourse of the learning- and skill-oriented creator groups, the
 - [Emphasis on Reasoning over Answers](emphasis_on_reasoning_over_answers.md)
 - [Frame LLM use in biomedical education around low‐stakes formative tasks with expert‐guided verification and rationale requests](llm-low-stakes-formative-use-expert-verification-strategy.md)
 - [Guide students through step-by-step error breakdowns instead of presenting correct answers](step-by-step-error-breakdown-strategy.md)
+- [Use Socratic questioning AI designs that withhold direct answers to reshape the trust-reliance relationship](socratic-withhold-answers-reshape-trust-reliance.md)
 
 ## Examples
 -

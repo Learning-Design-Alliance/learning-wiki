@@ -89,3 +89,7 @@ Study 2 reliability and validity analysis. "AVE values ranged from .60 to .66, s
 - [The study's 50-item learning self-efficacy scale showed high reliability (Cronbach's α > 0.8) and acceptable validity](self-efficacy-scale-reliability-validity.md) — related
 - [Pre- and post-test scores correlated strongly (r = 0.791), and the instruments showed adequate internal consistency and content validity](pre-post-instrument-reliability-validity-stem-pbl-study.md) — related
 - [The belonging and self-efficacy scales and the four-domain composite dropout risk index showed acceptable reliability and coherence](dropout-risk-index-reliability-properties.md) — related
+- CIMLQ reliability, convergent and discriminant validity were strong (Cronbach's α 0.835–0.891 by dimension, AVE 0.510–0.624, HTMT all below 0.85) — related
+- The study's environmental knowledge, affect, and behavior instruments showed excellent internal consistency — related
+- SECEL subscales show good reliability, convergent validity, and discriminant validity — related
+- Triangulated evidence from tests, observation and formative products converged for all three competency clusters — related

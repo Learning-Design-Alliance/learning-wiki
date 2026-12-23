@@ -54,3 +54,4 @@ A 2x2 ANCOVA examined gender effects on Torrance posttest scores. The article st
 - [Gender differences in satisfaction were not statistically significant in either curriculum group](satisfaction-gender-differences-nonsignificant-both-groups.md) — related
 - No apparent patterns between gender and control or agreement scores in the preliminary subset — related
 - [STEAM-based curriculum effects on scientific creativity are similar across genders, though control-group females showed no significant pretest-posttest gain](steam-gender-similar-scientific-creativity-gains.md) — related
+- [In a quasi-experimental study of gifted eighth-grade students, the effectiveness of modelling-centred PBL with rotational roles on scientific creativity varied depending on students' baseline creativity levels (significant Group × Pre-test interaction)](modelling-pbl-rotational-roles-baseline-creativity-interaction.md) — related

@@ -45,4 +45,4 @@ The article cites a questionnaire from previous research as baseline evidence th
 
 
 ## Related Claims
-- [A UCD-driven redesign of a university academic information system's UI/UX produced a statistically significant improvement over the running system as measured by SUS questionnaires](ucd-redesign-significant-sus-improvement-ais.md) — related
+- [Users rated a UCD-driven redesign of a university academic information system's UI/UX significantly better than the running system on usability questionnaires](ucd-redesign-significant-sus-improvement-ais.md) — related

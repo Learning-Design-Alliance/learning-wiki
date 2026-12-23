@@ -54,3 +54,4 @@ Narrative review synthesis of implementation case studies and concern papers fro
 - [E-learning is resource-intensive in time, cost and labour](e-learning-resource-intensive-barrier.md) — related
 - [The cost study found that the financial and other resources required by schools to implement the Reading Partners program are low, illustrating the program's potential value from the schools' perspective.](low-cost-to-schools-cost-study.md) — related
 - [Evidence on IVR in health sciences education is limited from low- and middle-income countries, and few studies evaluate long-term retention or transfer to clinical practice](ivr-lmic-and-retention-transfer-evidence-gaps.md) — related
+- [Gamification implementation diverges by context: well-resourced, autonomous systems deploy structured platforms and training, while resource-constrained systems confine it to isolated low-cost teacher-led adaptations](gamification-implementation-contextual-disparity.md) — related

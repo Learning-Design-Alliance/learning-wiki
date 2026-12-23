@@ -92,3 +92,5 @@ Sensitivity analyses in the same study: intention-to-treat with 20 imputations (
 - [A gain-score sensitivity analysis produced findings consistent with the ANCOVA results, showing greater improvement in the LBP group](gain-score-sensitivity-lbp-consistent.md) — related
 - [The group effect on post-test CFS remained significant after ANCOVA adjustment for baseline scores, department, and academic year](pk-ancova-group-effect.md) — related
 - [ANCOVA adjustment for baseline imbalance left significant post-test group differences on every outcome but did not remove design concerns](ppa-ancova-adjusted-robustness.md) — related
+- [ANCOVA adjusting for baseline imbalance shows a large group effect favoring PhET instruction, with partial η² = 0.546](ancova-group-effect-phet-functions.md) — related
+- [The systemic video advantage remained significant after adjusting for theoretical knowledge, practical experience, interest in psychotherapy, empathy subscales, and psychological mindedness](systemic-video-advantage-survives-covariate-adjustment.md) — a narrower finding that bears on this claim

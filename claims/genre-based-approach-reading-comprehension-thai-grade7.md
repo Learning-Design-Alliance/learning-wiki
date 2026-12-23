@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-23
 sources:
   - id: yutthasak-sawangsamutchai-saowalak-rattanavich-2016
     resource: "https://doi.org/10.5539/elt.v9n4p54"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The experimental group's post-test reading comprehension scores were significantly higher than the control group's at the .05 level (between-group t = 7.13, p = .000). [→ Yutthasak Sawangsamutchai & Saowalak Rattanavich 2016](#yutthasak-sawangsamutchai-saowalak-rattanavich-2016)
@@ -38,7 +39,7 @@ Yutthasak Sawangsamutchai & Saowalak Rattanavich. (2016). A Comparison of Sevent
 
 `q2 · i?` · `causal · r2`
 
-Randomized control group pretest-posttest study with two clusters of seventh graders (30 per group) at Wat Rajadhivas School. Experimental post-test mean was 18.57 (S.D. 5.23) versus control 10.90 (S.D. 2.71); between-group "t 7.13* .000" and within-experimental "9.10* .000" as printed in Table 1.
+Randomized control group pretest-posttest study with two groups of seventh graders (30 each), assigned by a cluster random sampling technique, at Wat Rajadhivas School. Experimental post-test mean was 18.57 (S.D. 5.23) versus control 10.90 (S.D. 2.71); between-group "t 7.13* .000" and within-experimental "9.10* .000" as printed in Table 1.
 
 > "The data presented in Table 1 demonstrate that the experimental group registered significantly different reading comprehension scores than did the control group at the .05 confidence level."
 

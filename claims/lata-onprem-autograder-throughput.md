@@ -56,3 +56,4 @@ Operational evidence collected by the instructor during the Winter 2026 term in 
 - [Automated tool reduces correction time by 43% (raw) and 33% (normalised)](automated-tool-reduces-correction-time-43-percent.md) — related
 - In one course section with no comparison group, the instructor's grading time fell from before to after AGLS implementation, and the instructor required twelve assignments instead of five. — related
 - [Embedding case conferences in higher education curricula is feasible and effective at a group size of 200 students](case-conference-curriculum-feasible-200-students.md) — related
+- [Automated evaluation of a 10-question assessment cost $0.00275 per student using GLM 4.7 Flash](edhivo-evaluation-unit-cost.md) — related

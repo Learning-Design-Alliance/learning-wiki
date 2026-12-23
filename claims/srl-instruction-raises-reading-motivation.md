@@ -68,3 +68,4 @@ Repeated measures ANOVA of motivation questionnaire data across the three treatm
 - [Two years of SRL instruction increased classical Chinese reading strategy use more than teacher-centered instruction, with no additional benefit from out-of-class eLearning](srl-instruction-strategy-use-classical-chinese.md) — related
 - [Self-efficacy and performance goal motivation did not change significantly in any of the three groups](no-change-self-efficacy-performance-goal.md) — reports the opposite
 - [The two-year program feasibly implemented all TSAE SRL instructional principles in regular Chinese lessons, with the largest perceived change in student autonomy](tsae-principles-feasible-regular-lessons.md) — related
+- [A 19-week multidimensional motivation intervention significantly increased intrinsic motivation in Chinese engineering students (post-test d = 1.74 vs. control)](multidimensional-motivation-intervention-raises-intrinsic-motivation.md) — related

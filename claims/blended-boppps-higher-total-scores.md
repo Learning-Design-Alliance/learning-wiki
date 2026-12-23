@@ -131,3 +131,4 @@ Meta-analysis of 13 randomized controlled trials with 2030 students pooling tota
 - [Blended learning is associated with higher theoretical examination, daily performance, case report presentation, and total assessment scores in nursing interns](blended-learning-assessment-scores-nursing.md) — a narrower finding that bears on this claim
 - [BOPPPS-PBL advantages concentrated in comprehension, application and engagement measures, not basic factual recall](boppps-pbl-higher-order-score-advantages.md) — a narrower finding that bears on this claim
 - [OBE-based hybrid online-offline teaching produced higher total course scores than traditional face-to-face instruction in environmental health](obe-hybrid-higher-total-scores-environmental-health.md) — related
+- [PBL produced higher student feedback ratings than traditional teaching on 10 of 11 course-evaluation items among Chinese master's students](pbl-higher-student-feedback-graduate-course-china.md) — related

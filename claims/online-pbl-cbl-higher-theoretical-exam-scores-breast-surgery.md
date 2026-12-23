@@ -146,3 +146,4 @@ Same RCT, Results section, reporting the two examination subsections. Basic theo
 - [OBE-based hybrid online-offline teaching produced higher total course scores than traditional face-to-face instruction in environmental health](obe-hybrid-higher-total-scores-environmental-health.md) — related
 - [PBL-CBL-RISE integrated teaching raised post-internship practical assessment scores significantly higher than traditional instruction](pbl-cbl-rise-higher-practical-scores-pharmacy-interns.md) — related
 - [PBL-CBL-RISE integrated teaching raised post-internship theoretical knowledge scores significantly higher than traditional instruction in pharmacy interns](pbl-cbl-rise-higher-theoretical-scores-pharmacy-interns.md) — related
+- [CBL students significantly outperformed traditionally taught students on case analysis items assessing practical application competencies in an undergraduate psychotherapy course](cbl-higher-case-analysis-scores-psychotherapy.md) — related

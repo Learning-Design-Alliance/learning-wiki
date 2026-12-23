@@ -69,3 +69,4 @@ Sensitivity analysis repeating the regression with the pre-to-post change in HPA
 - [Regression confirms robust intervention effect after covariate adjustment (B=3.924)](llm-vsp-regression-robust-effect.md) — related
 - [Humanism-centered training is associated with higher professionalism, physician–patient communication, and empathy scores than conventional training](humanism-curriculum-secondary-outcomes.md) — related
 - [The humanism-centered approach is associated with greater HPAS-HSP improvement across most trainee subgroups, with no significant difference in the very small doctoral subgroup](humanism-subgroup-analyses-hpas.md) — a narrower finding that bears on this claim
+- [The group effect on exam scores remained significant after adjusting for baseline diagnostic performance, which itself did not predict performance](h5p-group-effect-significant-adjusted-for-baseline.md) — a narrower finding that bears on this claim

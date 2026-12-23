@@ -52,3 +52,4 @@ Perception survey of 88 of 98 blended-arm students (89.8% response rate), using 
 - [Most students in the HBOPPPS cohort were satisfied, perceived improved learning ability, and preferred HBOPPPS over offline or online-only teaching](hboppps-student-satisfaction-and-preference.md) — related
 - [Interns in the flipped classroom group report high acceptance of online pre-class videos and offline interactive sessions](fc-questionnaire-high-acceptance-interns.md) — related
 - [Lecturers and students rated the e-book as workable for regular instruction (overall student rating 69.89%, lecturer rating 86.88%), with indicator gaps of 12.3 to 21.1 points](practicality-ratings-ebook-lecturer-student-gap.md) — related
+- [Within every lecture stream, difficulty was rated as better matched on the stream's active day than on its traditional day, though the comparison admits no causal reading](difficulty-better-matched-active-day-every-stream.md) — related

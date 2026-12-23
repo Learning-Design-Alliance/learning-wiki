@@ -75,3 +75,4 @@ Repeated measures ANOVA on the experimental group's (n=34) BSTE scores across th
 - Project based learning has a positive effect on students' attitudes towards classification of organisms — related
 - [The program's effects were permanent: experimental-group scores continued to improve significantly between posttest and the three-week monitoring test](mcep-effects-permanent-monitoring-test.md) — related
 - [A service-learning project in Environmental Education yielded significant pretest–posttest differences on all attitude items and dimensions, with large effect sizes in Environment, Economy, and Education](sl-project-improves-asd-all-dimensions.md) — related
+- [Participants in the Conociéndonos service-learning project showed significant intragroup pre-to-post attitude gains across all scale factors (d = 0.34–0.57)](conociendonos-intragroup-attitude-gains.md) — related

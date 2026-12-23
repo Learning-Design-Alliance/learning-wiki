@@ -56,6 +56,7 @@ The article's teaching recipe combines simulation-based training with gamificati
 - [Use a structured one-day simulation program combining pre-briefing, theoretical training, practical skills practice, scenario-based simulation, and video-based debriefing](structured-one-day-simulation-caregiver-training.md)
 - [Use a one-day multimodal simulation workshop combining lectures, manikins, virtual simulation and a 3D-printed model to train basic bronchoscopy to multidisciplinary teams](one-day-multimodal-bronchoscopy-workshop-strategy.md)
 - [Deliver NTS training through simulation-based courses with structured debriefing focused on Crisis Resource Management principles, supplemented by in-situ refreshers and visual reminders.](simulation-crm-debriefing-delivery-strategy.md)
+- [Three-round elevator-pitch team competition with multi-source formative assessment and immediate feedback](three-round-pitch-competition-formative-assessment-strategy.md)
 
 ## Examples
 -

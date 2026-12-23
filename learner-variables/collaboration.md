@@ -13,7 +13,7 @@ generated:
 # Collaboration
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 243 claims (186 show a difference, 37 mixed, 20 no difference) · 211 studies (84 causal, 34 review, 28 qualitative, 23 associational, 21 design, 13 quant-synthesis, 8 theoretical), `q1`–`q3` · 24 of 211 report an effect size · 241 claims rest on one study
+> **Evidence** · 244 claims (187 show a difference, 37 mixed, 20 no difference) · 212 studies (84 causal, 34 review, 28 qualitative, 23 associational, 22 design, 13 quant-synthesis, 8 theoretical), `q1`–`q3` · 24 of 212 report an effect size · 242 claims rest on one study
 
 ## Description
 Collaboration is the ability to work with a diverse group toward a common goal: putting forward one's own ideas, listening to others' thoughts and needs, being flexible and compromising, and sharing responsibility for the result. It is measured in several ways, including observation, self-report, rating scales, standardised measures and performance tasks.
@@ -299,6 +299,7 @@ It overlaps with [social awareness and relationship skills](social-awareness-and
 - [Instructor-rated learning performance differed among the three groups in course engagement, teamwork collaboration, problem-solving ability, and overall performance](../claims/mdtbl-instructor-rated-engagement-teamwork-problem-solving-differences.md) [+W] — measured as an outcome of the instruction studied
 - [Students in peer-led swimming instruction reported higher satisfaction, learning initiative, collaborative communication and self-rated swimming skill than students in traditional instruction](../claims/peer-led-higher-satisfaction-and-learning-experience.md) [+W] — measured as an outcome of the instruction studied
 - [Students in the AI–VR+peer configuration more frequently described collaborative sense-making, normalization of uncertainty, and reduced emotional threat in qualitative reflections](../claims/peer-config-reflections-collaborative-sensemaking.md) [+W] — measured as an outcome of the instruction studied
+- [In two environmental engineering courses, student reflections indicated enhanced contextual understanding, engagement, professional reasoning, and collaborative problem-solving (exploratory, perception-based)](../claims/role-play-outcomes-contextual-understanding-engagement.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Measuring Student Collaboration** (Evans et al., 2020): a guide to collaboration measures of several types: observation, self-report, rating scales, standardised measures and performance assessments.

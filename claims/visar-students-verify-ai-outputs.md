@@ -53,3 +53,4 @@ Open-coded interviews with four students and two instructors. Several participan
 - [The most frequently cited ethical concerns about GenAI in research were hallucinated facts, fabricated references, and misleading content](hallucinated-facts-fabricated-references-top-concerns.md) — related
 - [AstroTutor exhibited role drift toward unstable authority, including a grade-like mark suggestion and hallucinated or dimensionally problematic physics formulations, creating a verification burden](genai-unstable-authority-role-drift.md) — related
 - [Interviews indicate teacher-guided students developed output-evaluation procedures while self-directed students noticed output problems but lacked revision criteria](guided-evaluative-genai-practices-interviews.md) — related
+- [Unverified AI-generated text contains significant rates of hallucinated or inaccurate references and confidently declared errors](unverified-ai-text-hallucinated-references.md) — related

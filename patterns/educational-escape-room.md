@@ -122,6 +122,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Sequential educational escape room structure for a digital learning unit](../designs/sequential-educational-escape-room-dlu.md)
 - [Sequential-room adventure structure: tutorial room, concept rooms in progression, and a final debriefing room](../designs/sequential-room-rpg-adventure-structure.md)
 - [Use a digital escape room as a supplementary strategy for reinforcing pediatric medication administration content, paired with a structured debriefing](../strategies/digital-escape-room-supplementary-pediatric-strategy.md)
+- [Sequence each weekly escape-game set as six puzzles rising from basic recall through conceptual understanding and situational application to integrative reasoning, with hints that guide rather than answer](../strategies/eeg-six-puzzle-difficulty-hierarchy-strategy.md)
 
 ## Key Sources
 - Aldo Gordillo and Daniel López-Fernández. (2024). Are Educational Escape Rooms More Effective Than Traditional Lectures for Teaching Software Engineering? A Randomized Controlled Trial. IEEE Transactions on Education. https://doi.org/10.1109/TE.2024.3403913

@@ -53,3 +53,4 @@ Qualitative content analysis of semi-structured interviews with seven experiment
 - [Students in the MLP-SRL program reported reduced mathematics anxiety and more positive feelings toward mathematics](mlp-srl-reduced-math-anxiety-reports.md) — related
 - [A brief digital SRL training raised secondary students’ self-reported metacognitive awareness, including planning and monitoring awareness](srl-training-raises-adolescent-metacognitive-awareness.md) — related
 - [Students reported transferring goal setting and error analysis strategies from the MLP-SRL math program to other school subjects and daily life](mlp-srl-strategy-transfer-science.md) — related
+- [The intervention produced significantly stronger behavioral SRL markers than control, with largest differences in planning initiation and routine formation](behavioral-srl-marker-gains.md) — related

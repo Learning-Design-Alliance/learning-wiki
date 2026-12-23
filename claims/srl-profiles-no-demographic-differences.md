@@ -69,3 +69,4 @@ Chi-squared tests on profile membership of the 191-teacher sample showed "the pr
 - [Self-perceived digital pedagogy competence differed significantly with the interaction between sex and academic profile](sex-academic-profile-interaction-digital-pedagogy-utm.md) — related
 - [Age and teaching experience relate to small differences in teachers' digital competence](age-seniority-small-effect-digital-competence.md) — reports the opposite
 - [Years of digital tool use is associated with perceived environmental support profile membership; gender, age, and educational level are not](digital-tool-use-years-associated-support-profile-membership.md) — related
+- [Gender was significantly associated with teachers' self-rated information literacy level after training, with men over-represented at the C2 expert level](gender-association-post-test-information-literacy.md) — related

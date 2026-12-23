@@ -47,3 +47,4 @@ Within-cohort comparison in the experimental group: 98% (148) participated in th
 ## Related Claims
 - [Exam scores rose linearly with the number of active-learning activities a student participated in (none, one, or both)](exam-score-rises-with-number-of-activities.md) — related
 - [Adding Kahoot and TikTok to traditional teaching raised final exam scores by 12.9% in a radiation oncology course for third-year medical students](kahoot-tiktok-raised-radiotherapy-exam-scores.md) — a broader claim this one bears on
+- [The intervention produced a small but significant improvement in final exam scores (80.10 vs. 76.57, d = 0.28)](motivation-intervention-improves-exam-scores-small-effect.md) — related

@@ -83,3 +83,5 @@ Simple slope analysis of PSS in the same GLMM framework; both groups' declines w
 - [Peer mentoring reduced stress levels of operating room students compared with traditional clinical training](peer-mentoring-reduces-stress-or-students.md) — related
 - [Depression scores increased significantly in the control group while remaining stable in the mentoring group over the semester](mentoring-protective-against-depression-worsening.md) — related
 - [IA reduces anxiety symptoms in middle school students (GAD-2) relative to controls](ia-reduces-middle-school-anxiety-gad2.md) — related
+- [A significantly higher proportion of Havruta participants show clinically meaningful reliable improvement than control participants](havruta-reliable-improvement-responders.md) — related
+- [Among postgraduate students, self-reported perceived stress scores decreased from pre-test to post-test over one semester after a curriculum-integrated well-being course (d = 0.59), in one uncontrolled pre-post study](curriculum-integrated-course-reduced-perceived-stress-postgraduates.md) — related

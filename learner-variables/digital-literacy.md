@@ -13,7 +13,7 @@ generated:
 # Digital Literacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 137 claims (101 show a difference, 19 mixed, 17 no difference) · 105 studies (33 causal, 25 associational, 15 qualitative, 13 review, 9 design, 5 quant-synthesis, 5 theoretical), `q1`–`q4` · 19 of 105 report an effect size · 128 claims rest on one study
+> **Evidence** · 141 claims (105 show a difference, 19 mixed, 17 no difference) · 109 studies (36 causal, 25 associational, 16 qualitative, 13 review, 9 design, 5 quant-synthesis, 5 theoretical), `q1`–`q4` · 21 of 109 report an effect size · 132 claims rest on one study
 
 ## Description
 Whether a learner can *operate* the interface — distinct from [access](access.md), which is whether they can load it at all. It covers navigation, file handling, knowing what is clickable, and the confidence to explore without fear of breaking something. Every course here is delivered digitally, so this is never out of scope, and it is the dimension most often assumed away: a designer fluent in the interface cannot see it.
@@ -172,6 +172,10 @@ Whether a learner can *operate* the interface — distinct from [access](access.
 - [Pre-service teachers given a digital-age teaching module rated their digital literacy higher than controls did, after controlling for prior ratings](../claims/digital-age-module-improves-digital-literacy.md) [+M] — measured as an outcome of the instruction studied
 - [Within the intervention group, post-intervention stress was lower among students with higher academic GPAs, better computer skills, and prior knowledge of the pre-licensure examination](../claims/subgroup-post-stress-gpa-computer-skills.md) [+W] — learners who differ on it differ in outcomes
 - [Within the VR group, students showed descriptive upward shifts across all four digital-competence rubric dimensions (device operation, information seeking and evaluation, digital safety, technical problem-solving)](../claims/bio-vr-digital-competence-descriptive-shifts.md) [+W] — measured as an outcome of the instruction studied
+- [After adjusting for baseline ICT differences, the blended group showed a significant adjusted post-test ICT advantage (partial η2 = 0.048), interpreted cautiously due to baseline non-equivalence](../claims/blended-learning-ict-competence-ancova-advantage.md) [+M] — measured as an outcome of the instruction studied
+- [Digital tools literacy improved significantly over the three test stages (η2p = 0.59), with a significant Time × Year interaction](../claims/digital-tools-literacy-gain.md) [+M] — measured as an outcome of the instruction studied
+- [In AI-enhanced entrepreneurship instruction, students with higher digital literacy showed larger learning gains (30% vs 18% and 10%); no interaction test is printed](../claims/digital-literacy-moderates-ai-learning-gains.md) [+M] — learners who differ on it differ in outcomes
+- [Two students with little computer experience and negative attitudes to technology struggled to use an AI-supported mathematics platform](../claims/ai-literacy-barriers-to-benefit.md) [+W] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Do learners who differ in digital literacy differ in learning, engagement and later outcomes?* [Digital skills gaps span demographic groups and shape e-learning, job performance, and earnings](../claims/digital-literacy-gaps-span-demographics.md) [+M]

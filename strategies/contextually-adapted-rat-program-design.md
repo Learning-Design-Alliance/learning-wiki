@@ -57,6 +57,7 @@ This strategy addresses the review's geographic-gap finding: Western-designed Ra
 - [Use online platforms to connect eastern and western universities for cross-regional interprofessional teaching](online-cross-regional-ipe-strategy.md)
 - [Tailor physician leadership training program content to the specific needs and cultural aspects of each region](tailor-leadership-training-to-regional-culture.md)
 - [Address common cross-border CPD gaps through international educational designs adapted to each country's healthcare system](international-cpd-educational-design-strategy.md)
+- [Localize dementia care competency indicators through culturally based development rather than adopting foreign frameworks directly](culturally-localized-dementia-competency-development.md)
 
 ## Examples
 -

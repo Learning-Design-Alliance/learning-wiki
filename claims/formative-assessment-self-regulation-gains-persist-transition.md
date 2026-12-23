@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-23
 sources:
   - id: beekman-k-2021
     title: Beekman K 2021
@@ -28,7 +29,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Sixth graders in the self-assessment and peer-assessment conditions showed significant self-regulation effects at posttest, while participants in the control condition showed no significant effects. [→ Beekman K 2021](#beekman-k-2021)

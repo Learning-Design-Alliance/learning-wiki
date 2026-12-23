@@ -72,3 +72,4 @@ Random effects meta-analysis of 16 studies and 2,707 struggling adult readers, u
 - [Struggling adult readers show poor integration of reading skills, with most correlations at or below .30](poor-skill-integration-adult-struggling-readers.md) — reports the opposite
 - [Training-group dummy variables explained 9.4% of the variation in reading comprehension six years after training](training-dummies-9-percent-variance-grade6.md) — related
 - [Reading comprehension impairment arises from weaknesses in a range of oral language skills including poor vocabulary, weak grammar and poor oral comprehension](reading-comprehension-impairment-oral-language-weakness.md) — related
+- [Morphological awareness and reading comprehension are strongly correlated in Basque](ma-reading-comprehension-correlation-basque.md) — related

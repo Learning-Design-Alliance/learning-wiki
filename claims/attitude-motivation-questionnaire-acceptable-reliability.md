@@ -55,3 +55,4 @@ Reliability analysis of the 30-item questionnaire based on Gardner's Attitude & 
 - [The Salus-Ed questionnaire demonstrates excellent overall internal consistency (α = 0.95)](salus-ed-internal-consistency.md) — related
 - [The 8-item DialogPR shows acceptable-to-good internal consistency (Cronbach's alpha = 0.82) and SEM = 2.0 in a combined sample of 49 mother-child dyads](dialogpr-internal-consistency-alpha-082.md) — related
 - [The adapted SEBQ and SMQ showed acceptable internal consistency in both pilot (α = 0.840, α = 0.798) and main-study (α = 0.824, α = 0.781) samples](ytvp-questionnaire-reliability-alphas.md) — related
+- The 24-item social skills questionnaire showed acceptable-to-good internal consistency (overall Cronbach's alpha 0.767) after expert judgment and pilot testing with 67 students — related

@@ -64,3 +64,4 @@ Theoretical neurobiological argument in the review: rising catecholamines and co
 - [In the 2012 study, SAM calibration showed participants understood the emotion scale, with valence decreasing and arousal increasing across standardized images](sam-calibration-understood-2012-study.md) — related
 - [Avatar choice and immersion level shape embodiment, agency, and physiological arousal in Envisioning Corals](avatar-embodiment-envisioning-corals.md) — related
 - [Highly motivated subjects perform worse than moderately motivated subjects on anagram solving](overmotivation-worse-anagram-performance.md) — a narrower finding that bears on this claim
+- [Self-regulation techniques can impair performance when misapplied, including paralysis by analysis and under-arousal](self-regulation-pitfalls-misapplied-techniques.md) — related

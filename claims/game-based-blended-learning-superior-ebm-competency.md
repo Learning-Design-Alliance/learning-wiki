@@ -50,3 +50,4 @@ Quasi-experimental study of 58 clerkship students cluster-assigned to puzzle-bas
 - [Advantage of game-based blended learning increases with cognitive complexity of EBM tasks, with no significant difference for question formulation](effect-size-gradient-ebm-task-complexity.md) — related
 - [Intervention group achieved significantly higher post-intervention total EBM scores than control group (13.11 vs 10.12)](intervention-group-higher-post-test-total-ebm.md) — related
 - [Blended and didactic learning produce no significant difference in EBM competency on the ACE tool](bl-vs-dl-no-competency-difference-ace.md) — related
+- [After adjusting for baseline ICT differences, the blended group showed a significant adjusted post-test ICT advantage (partial η2 = 0.048), interpreted cautiously due to baseline non-equivalence](blended-learning-ict-competence-ancova-advantage.md) — related

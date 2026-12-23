@@ -169,3 +169,4 @@ This was a single-group, cross-sectional observational pilot (19 residents) with
 - [Game-based learning significantly increased knowledge outcomes for both groups](gamedevdojo-significant-knowledge-gains.md) — related
 - [Playing the KOP serious game increased primary-outcome knowledge more in the intervention group than in the control group (adjusted contrast P<.001, η²=0.235)](kop-knowledge-gain-cluster-rct.md) — related
 - [Within the experimental group, first-year students' determinant calculation scores rose from 4.38 on the pre-test to 5.82 on the post-test after a single game-based learning session, with effect size r of 0.63](determinant-gbl-short-term-score-improvement.md) — related
+- [First-year medical students scored higher on a 10-item test of PRA methods after a day of PRA training than before it (3.47 to 8.80), in one group with no comparison](pratham-pretest-posttest-knowledge-gain.md) — related

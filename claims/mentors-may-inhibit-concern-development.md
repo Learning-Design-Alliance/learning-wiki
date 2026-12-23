@@ -9,7 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: weak
 newest_evidence: 1990
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: olsen-1990
     resource: "https://eric.ed.gov/?id=ED323188"
@@ -25,11 +25,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 1990 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 1990 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Seven of nineteen teachers without mentors (37%) reached the impact level in the third interview versus four of twenty teachers with mentors (20%), leading the authors to question whether mentors inhibited mentee development. [→ Olsen 1990](#olsen-1990)
+`q2 i?` Seven of nineteen teachers without mentors (37%) reached the impact level in the third interview versus four of twenty teachers with mentors (20%), by the authors' discussion (their Table 4 gives eight of nineteen and five of twenty), leading them to question whether mentors inhibited mentee development. [→ Olsen 1990](#olsen-1990)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Olsen, Dwayne G.; Heyse, Kathy L. (1990). Development and Concerns of First-year
 
 `q2 · i?` · `associational · r1`
 
-Discussion-section comparison across the study's four volunteer groups, contrasting mentored and unmentored teachers' final-interview concern levels. The authors quote Fuller and Bown's conclusion that the research question must be what kinds of interventions by what interveners elicit what responses from which subjects.
+Discussion-section comparison across the study's four volunteer groups, contrasting mentored and unmentored teachers' final-interview concern levels. The counts in the discussion do not match the article's own results and Table 4, which give eight of nineteen teachers without mentors (42%: two first-year, six reentry) and five of twenty with mentors (25%: four first-year, one reentry); the direction is the same. The authors quote Fuller and Bown's conclusion that the research question must be what kinds of interventions by what interveners elicit what responses from which subjects.
 
 > "the question of whether the mentors inhibited the development of their mentees must be raised since seven of nineteen teachers without mentors (37%) reached the "impact" level in the third interview while cnly four of twenty first-year and reentry teachers with mentors (20%) identified "impact" concerns"
 

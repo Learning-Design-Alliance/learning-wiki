@@ -89,3 +89,4 @@ The review reports, citing Makransky et al. (2019), a comparison of three learni
 - [Students rated the immersive VR flight-simulation experience higher than the desktop experience on realism, immersion/usability, satisfaction/value, and overall training quality](vr-flight-sim-favorable-experience.md) — related
 - [VR-supported physics instruction produced significantly higher learner motivation than conventional laboratory instruction](vr-instruction-higher-learner-motivation.md) — related
 - [VR-supported physics laboratory instruction produced significantly higher conceptual comprehension than conventional laboratory instruction in secondary physics](vr-sims-higher-conceptual-comprehension-secondary-physics.md) — related
+- The gamified immersive information-contextual intervention positively affected pre-service teachers' motivation, engagement, and confidence in using English in professional contexts — related

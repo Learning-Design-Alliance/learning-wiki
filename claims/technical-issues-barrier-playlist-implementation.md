@@ -155,3 +155,5 @@ Observational and interview study of four after-school sites; educators reported
 - [Students' challenges with dynamic visualization (limited ICT skills, device access, technical problems) were largely transitional and diminished with practice](dynamic-visualization-challenges-transitional-with-practice.md) — related
 - Participants identified limited game features and technical constraints as weaknesses of the GBL module. — related
 - [Qualitative responses attribute unchanged or decreased perceived safety to structural learning barriers (time constraints, material navigation, lack of feedback) and individual factors (prior knowledge, cognitive load)](qualitative-barriers-perceived-safety.md) — related
+- [Technical constraints and connectivity problems disrupted the Kahoot! session for some students and groups](kahoot-connectivity-technical-constraints-limited-implementation.md) — a narrower finding that bears on this claim
+- [TSCL implementation faced connectivity barriers, data access problems and uneven online participation, though most learners wanted continued exposure](tscl-connectivity-barriers.md) — a narrower finding that bears on this claim

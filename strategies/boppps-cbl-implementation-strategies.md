@@ -62,6 +62,7 @@ The authors recommend four implementation strategies for educators adopting BOPP
 - [Future trials should use factorial or multi-arm designs and control for instructor effects before widespread implementation](future-multicentre-factorial-designs-boppps-cbl-strategy.md)
 - [Adopt BOPPPS-based blended teaching in foundational nursing courses with institutional technology and faculty-development support](adopt-boppps-blended-nursing-with-institutional-support.md)
 - [Support faculty development and student scaffolding when implementing the PBL-CBL-RISE model, especially in resource-limited settings](pbl-cbl-rise-implementation-support-strategy.md)
+- [Adopt interactive multi-guideline knowledge graph platforms with case simulations in CAP curricula, adding progressively complex cases](kg-platform-case-simulation-strategy.md)
 
 ## Examples
 -

@@ -9,7 +9,7 @@ generated:
   at: 2026-12-22
 evidence_strength: weak
 newest_evidence: 2019
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 recheck_by: 2022
 sources:
   - id: nahar-2019
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2022**: tool and model accuracy changes quickly
+> **Currency** · newest study 2019 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2022**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` In the second stage of evaluation, five real users assessed the application's teaching ability with a positive result. [→ Nahar 2019](#nahar-2019)
@@ -39,7 +39,7 @@ Nahar, L., Jaafar, A., & Sulaiman, R. (2019). USABILITY EVALUATION OF A MOBILE P
 
 `q2 · i?` · `design · r2`
 
-Second-stage evaluation of the application's teaching ability conducted in Bangladesh with five real users. The article reports the outcome only as "a positive result"; no test statistics or effect sizes are printed.
+Second-stage evaluation of the application's teaching ability conducted in Bangladesh with five real users. The five visually impaired students (aged 7 to 9) used the application before training, after it and at two follow-ups; the share of correct answers was lowest before training and highest at the second follow-up. The article calls this "a positive result" and prints no test statistics or effect sizes.
 
 > "Additionally, teaching ability of the application was evaluated by 5 real users in the second stage of evaluation, with a positive result."
 

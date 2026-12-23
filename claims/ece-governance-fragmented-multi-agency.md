@@ -54,3 +54,4 @@ The Background section's fourth systemic challenge describes federal ECE adminis
 - [California's ECE programs are held to very different quality standards, which can mean unequal learning opportunities for similar children](california-ece-uneven-quality-standards.md) — a narrower finding that bears on this claim
 - [Whole-person initiatives often fail to achieve desired outcomes because they operate in fragmented, uncoordinated siloes](whole-person-initiatives-fragmented-siloes-fail.md) — a broader claim this one bears on
 - California's ECE programs vary widely in teacher qualifications, staff-to-child ratios, and curriculum requirements, creating programs of varying quality — related
+- [Decentralized gifted education prioritizes flexibility but tends to generate fragmentation and unequal access, especially for underrepresented students](decentralized-model-fragmentation-unequal-access.md) — a narrower finding that bears on this claim

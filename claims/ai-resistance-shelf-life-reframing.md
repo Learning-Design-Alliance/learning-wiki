@@ -51,3 +51,4 @@ Open-Ended & Authentic Task Design room, second hour. One participant argued AI-
 - [Both workshops proposed a dual assessment approach combining controlled AI-free testing and open AI-allowed assignments](dual-assessment-ai-free-and-ai-allowed.md) — related
 - [AI solutions can automate routine tasks but cannot yet handle the complex tasks of higher learning](ai-limited-to-automatable-tasks-in-higher-learning.md) — related
 - [Assessment accommodations, once adopted, tend to feel transitional rather than fully equal parts of an assessment](accommodations-feel-transitional-not-fully-equal.md) — related
+- [In a formative workshop, non-experts produced mechanistically interesting logit lens findings on their own prompts but struggled to design generalized experiments](formative-novices-interesting-findings-cannot-generalize.md) — related

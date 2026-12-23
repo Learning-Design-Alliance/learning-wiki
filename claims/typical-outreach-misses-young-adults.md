@@ -51,3 +51,6 @@ Descriptive statement in the introduction reviewing the group's existing outreac
 - [More than 70% of CMSatDESY followers fall within the 18-34 age range, indicating the target audience is reached](cmsatdesy-followers-18-34-majority.md) — related
 - [Neutralina expanded beyond Instagram into in-person events and YouTube to deepen engagement](neutralina-multiformat-expansion.md) — related
 - Credibility of direct science-communication channels (research institute websites, researcher blogs, public conferences by scientists) grew among the Italian public between 2008 and 2012, while newspaper science inserts stayed flat — related
+- A crowd-sourced practitioner-led Instagram account run by a large research group reaches over 140,000 unique accounts with a 7% engagement rate in half a year — related
+- The CMSatDESY follower audience is predominantly young-adult, highly international, and reaches only a small share of secondary-school-age users — related
+- [Personal \"journey to particle physics\" stories reach large audiences beyond the existing follower base and prompt engagement](cmsatdesy-personal-stories-perform-well.md) — related

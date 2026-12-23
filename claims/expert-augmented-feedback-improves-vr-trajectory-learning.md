@@ -50,3 +50,4 @@ Controlled mixed-design experiment with 27 participants in three groups (visual,
 - [Expert corrections decrease over training trials, indicating augmented feedback promotes independent performance](expert-corrections-decrease-over-training.md) — related
 - [Visual-haptic feedback slows task completion: the visual-haptic group performed the task significantly slower than the control and visual groups during training](visual-haptic-feedback-slows-completion.md) — related
 - [Task performance on the seated exercises improved across the three VR prototypes as interactions were simplified and visual feedback added](vr-dementia-task-performance-improved.md) — related
+- [Digital tools literacy improved significantly over the three test stages (η2p = 0.59), with a significant Time × Year interaction](digital-tools-literacy-gain.md) — a narrower finding that bears on this claim

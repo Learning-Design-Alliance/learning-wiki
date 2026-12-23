@@ -81,3 +81,4 @@ Same qualitative thematic analysis. Reciprocal role expectations converted exter
 - [Nudges can produce negative effects by crowding out motivation, pressurising individuals, or resting on poor mechanism understanding](nudge-negative-effects-conditions.md) — related
 - [Students become peer teachers for intrinsic and extrinsic reasons, with time, logistics and lack of confidence as common barriers](peer-teacher-motivators-and-barriers.md) — related
 - [Reverse mentoring promoted perspective transformation through experiential dialogue rather than simple knowledge transfer](reverse-mentoring-perspective-transformation.md) — related
+- [Instructor observation suggests that grouping undergraduate and postgraduate pharmacy students together let postgraduates mentor undergraduates through greenness-assessment games](mixed-cohort-peer-mentoring-mitigated-knowledge-gap.md) — related

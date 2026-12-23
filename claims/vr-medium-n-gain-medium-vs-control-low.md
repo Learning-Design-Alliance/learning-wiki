@@ -58,3 +58,7 @@ N-gain analysis supplementing the SPSS results in the same quasi-experiment, sco
 - [On questionnaire items requiring visualization, the VR group achieved a medium normalized gain (0.27) while the control group achieved a low gain (0.14)](vr-vectors-visualization-items-gain.md) — related
 - [Senior high school students using the AIIL physics chatbot achieved a higher normalized gain (0.87, high category) than control students (0.60, medium category) on global warming learning outcomes](aiil-chatbot-higher-normalized-gain-global-warming.md) — related
 - [VR instruction raises cultural cognition scores about Nanjing brocade to 87.4 points, 1.84 times the control group's 47.6](vr-weaving-cultural-cognition-gain.md) — related
+- [A Bugis culture-based STEAM class with AR and GeoGebra did not score significantly higher on creative thinking than a STEAM-only class (posttest p = .149; normalized gain p = .054)](bugis-steam-posttest-gain-higher-than-control.md) — related
+- [Both experimental groups showed higher normalised learning gains (Hake's g) than the control group, with all groups in the moderate-gain category.](hake-gain-higher-experimental-groups-physics.md) — related
+- [Far more experimental-group students reached high normalized gain (41% vs 8%), and fewer fell in the low category (10% vs 28%).](n-gain-high-category-radec-virtual-lab.md) — related
+- [Normalised gain after the intervention was low (g = 0.23), indicating improvement remained small relative to the maximum possible score](low-normalised-gain-hake-g-023.md) — related

@@ -73,3 +73,4 @@ The humanistic literacy DOPS domain showed "no statistically significant differe
 - [BOPPPS-CBL raises DOPS procedural skill scores in five of seven dimensions but not informed consent or pre-procedure preparation](boppps-cbl-dops-five-dimensions-higher.md) — related
 - [The improvement in theoretical and skill test scores over the internship was significantly greater in the combined CBL and clinical pathway group than in the traditional teaching group](cbl-clinical-pathway-greater-score-improvement.md) — related
 - [The competency attainment rate was higher in the integrated MES and DOPS group (95.0% vs. 70.0%) than in the control group](mes-dops-competency-attainment-rate-95-versus-70.md) — related
+- [Dental students' overall DOPS practical performance did not differ significantly from physicians', with domain-specific differences favouring each group](dops-comparable-students-physicians-domain-differences.md) — related

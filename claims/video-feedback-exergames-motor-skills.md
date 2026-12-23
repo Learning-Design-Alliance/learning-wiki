@@ -71,3 +71,5 @@ The review reports, citing McGann et al., that "the use of exergames resulted in
 - [Eduball-based PE caused no deterioration in gross motor development, and locomotor skills did not differ between groups at post-test](eduball-no-gross-motor-deterioration.md) — related
 - [The HSDS intervention increases preschoolers' locomotor skill scores more than usual practice in childcare centres](hsds-increases-locomotor-skills-preschoolers.md) — related
 - [An 8-week intensive motor skill intervention produces significantly greater locomotor skill gains than no intervention in young children with ASD](motor-intervention-improves-locomotor-asd-preschoolers.md) — related
+- [A secondary PE class given teacher-led video feedback with Kinovea motion analysis (called AI-supported) gained more on the TGMD-3 motor test than a class given ordinary feedback](ai-video-feedback-motor-learning-secondary-pe.md) — related
+- [A secondary PE class given teacher-led video feedback with motion analysis (called AI-supported) reported higher intrinsic motivation afterwards than a class given ordinary feedback](ai-instruction-intrinsic-motivation-tunisian-pe.md) — related

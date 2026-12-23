@@ -50,3 +50,4 @@ Randomized controlled trial of 68 fourth-year medical students randomized to AI�
 - [Both intervention configurations scored significantly higher than control on adjusted post-test supervisor-rated feedback-literacy behaviors](ai-vr-interventions-outperform-control-socfl.md) — a narrower finding that bears on this claim
 - [The control group showed a modest but statistically significant pre-to-post increase in supervisor-rated feedback-literacy scores](control-group-modest-socfl-increase.md) — related
 - [Pre-intervention examination scores did not differ significantly between the randomised groups](pre-intervention-scores-no-significant-group-difference.md) — related
+- [After adjusting for pretest scores, the experimental group significantly outperformed the control group on post-test research competence (ANCOVA partial η² = .25)](ancova-posttest-instructional-condition-effect.md) — related

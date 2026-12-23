@@ -58,3 +58,4 @@ Paired-sample t-test on the cohort's Cognitive Maturity sub-dimension scores pre
 - [CCTDI subscale improvements favour non-traditional methods on six of seven dispositions, with maturity not reaching significance](cctdi-subscales-favour-non-traditional-methods.md) — related
 - No significant differences in critical thinking dispositions were found among PBL, B-PBL, and traditional lecture groups at pretest or posttest — related
 - [The intervention did not shift student dispositions toward collaboration or perceptions of the classroom environment](no-disposition-shift-ccem.md) — related
+- [CT test performance improved significantly after the eight-week Socratic agent intervention](socratic-agent-ct-test-improvement.md) — related

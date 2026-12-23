@@ -73,3 +73,4 @@ Chi-square test of independence on the role distribution across the seven assign
 - [Students issue fewer prompts on team assignments, a medium-large within-student difference](fewer-prompts-on-team-assignments.md) — related
 - [A reflection-structured assignment produced predominantly Strategic Dialogue content, offering preliminary, non-causal evidence that instructional framing may shift path distribution](instructional-framing-shifts-path-distribution.md) — related
 - [ChatGPT was the dominant LLM tool with AstroTutor second, used in complementary roles for coding versus theory](chatgpt-dominant-astrotutor-complementary.md) — related
+- [Post-CS1 students most often conceptualize LLMs as human assistants, with human-persona framings outnumbering machine framings](students-frame-llms-as-human-assistants.md) — related

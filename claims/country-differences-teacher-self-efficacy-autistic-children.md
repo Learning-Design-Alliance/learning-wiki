@@ -53,3 +53,4 @@ Narrative summary from the review's Motivation section: two studies analyzing cu
 - No instruments were found measuring teachers' self-regulation in relation to inclusive teaching of autistic children, a gap the review flags for future research — related
 - [Teachers' self-efficacy is connected to the effectiveness of inclusion implementation, with self-efficacy for inclusive curricula mattering more than self-efficacy for cooperation](teacher-self-efficacy-inclusion-implementation.md) — related
 - [In German physics education, low to no correlations were found between teachers' professional knowledge, instruction quality, and student achievement](german-theory-practice-gap-physics.md) — related
+- [Targeted professional development enhances teachers' theoretical knowledge and self-efficacy for inclusive practices, but effects on attitudes are mixed with small effect sizes for strongly held concerns](teacher-pd-boosts-inclusion-knowledge-self-efficacy.md) — related

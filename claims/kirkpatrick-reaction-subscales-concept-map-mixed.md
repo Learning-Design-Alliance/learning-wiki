@@ -50,3 +50,4 @@ Kirkpatrick reaction-level subscale scores (Table 2) for the concept map (n = 25
 - [Learner motivation and engagement (Kirkpatrick Level 1) were consistently high across technology-enhanced neuroanatomy interventions](tl-neuroanatomy-high-motivation-l1.md) — related
 - [Across Kirkpatrick Levels 1 and 2, most studies found no statistically significant differences between observer and active participant roles in simulation-based education](observer-vs-active-role-mostly-no-difference-kirkpatrick-1-2.md) — related
 - Before teaching, lecture and concept map groups did not differ significantly in puerperal sepsis learning scores — related
+- [Concept-map users discussed a wider range of course-selection factors: the largest effects in the study](concept-map-wider-factor-coverage.md) — related

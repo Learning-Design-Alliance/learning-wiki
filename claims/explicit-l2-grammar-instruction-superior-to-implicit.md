@@ -60,7 +60,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 5 studies · 3 quant-synthesis `r2`, 1 causal `r1`, 1 review `r2` · `q1`–`q3`
-> **Currency** · newest study 2022 · 3 of 5 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2022 · 4 of 5 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 

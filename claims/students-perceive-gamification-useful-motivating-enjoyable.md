@@ -65,3 +65,5 @@ End-of-semester survey of students in the gamified course. "Seventy-two percent 
 - [CRUSH participants reported positive perceptions of gamification and unanimously found the hands-on ultrasound games enjoyable](crush-participants-positive-gamification-perceptions.md) — related
 - [Students reported the game as enjoyable and replayable, with boys rating it more favorably than girls](game-affective-response-gender-gap.md) — related
 - [Students in the games group reported positive attitudes toward gamification's benefit, motivation, and engagement](positive-student-attitudes-gamification-ppe.md) — related
+- [Students in a gamified Moodle-based ESP course reported significantly higher engagement and enjoyment than students in a non-gamified format](gamified-esp-higher-engagement-enjoyment.md) — related
+- All five surveyed teachers held positive perceptions of gamification, viewing it as enhancing motivation, supporting cognitive development, and promoting meaningful learning — related

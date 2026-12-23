@@ -48,3 +48,4 @@ Theme 4 (infrastructure and resources) finding from the qualitative descriptive 
 - [Common barriers to pressure injury prevention include staff shortages, high workload, limited resources, and insufficient institutional support.](systemic-barriers-pi-prevention.md) — related
 - [Contextual resource constraints in low- and middle-income settings may limit implementation of structured, feedback-intensive clinical teaching models](resource-constraints-limit-model-transferability.md) — related
 - The study school faced contextual barriers to game-based learning: teacher shortage, low teacher pedagogic profile, minimal ICT infrastructure, remoteness, and overcrowding — related
+- [During 2021 combined education, teachers repeatedly taught the same lessons three or more times to accommodate rotating subgroups](combined-education-repeated-lessons-workload.md) — related

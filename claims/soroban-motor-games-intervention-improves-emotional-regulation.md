@@ -53,3 +53,4 @@ Primary outcome in the randomized controlled trial, rated by classroom teachers 
 - [MBIs show mixed effects on young children's emotion regulation, with significant pre/post gains but small between-group effects in some studies](mbi-mixed-effects-emotion-regulation-young-children.md) — related
 - [The intervention reduces hyperactivity/inattention (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-hyperactivity-inattention-sdq.md) — related
 - [The intervention reduces peer relationship problems (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-peer-relationship-problems-sdq.md) — related
+- [Children's emotion regulation did not significantly differ between intervention and control groups after RoR.](ror-no-effect-children-emotion-regulation.md) — related

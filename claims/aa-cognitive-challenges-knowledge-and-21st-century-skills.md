@@ -58,3 +58,4 @@ Coding of cognitive challenges across the 37 included studies. The review report
 - Attention to students and their education experiences became increasingly important in the 21st century — related
 - [85% of the 97 outcomes reported in GBL studies targeting 21st century skills were statistically significant, with roughly one-third showing medium to large effect sizes](gbl-21st-century-outcomes-85-percent-significant-one-third-medium-large-effects.md) — related
 - [Knowledge construction was the major learning goal of serious games used in science education (43 of 53 studies)](knowledge-construction-major-sg-learning-goal.md) — related
+- [Cognitive competencies are the most prominent domain developed through NbS learning](nbs-cognitive-competencies-most-prominent.md) — related

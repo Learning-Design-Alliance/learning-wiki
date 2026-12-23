@@ -82,3 +82,5 @@ Mixed quantitative–qualitative expert review with seven experts in teacher edu
 - [Experts and VR students rated the module highly for technology acceptance and satisfaction, and the knowledge test received maximal content validity](high-acceptance-satisfaction-validity-vr-module.md) — related
 - [Key Feature examination items met validity criteria and showed acceptable internal consistency for assessing surgical nursing reasoning](kf-exam-validated-reasoning-measure.md) — related
 - [Content, media, and language experts rated the project-based e-book highly valid, with all percentages above the 81% threshold and minor-revision recommendations](expert-validation-project-based-ebok-high.md) — related
+- All developed learning materials and instruments were rated valid to highly valid by two expert validators, with small inter-validator discrepancies — related
+- Expert validators rated the MEDIFA model as pedagogically feasible, with mean scores from 4.50 to 4.84 on a five-point scale — related

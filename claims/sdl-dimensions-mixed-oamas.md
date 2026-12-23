@@ -55,3 +55,5 @@ Same before-after trial; Table 4 prints per-dimension paired t-tests: learning m
 - [Passive-type students in the blended-teaching group improved significantly in only one SDL factor, information processing](passive-type-eg-improved-information-processing-only.md) — related
 - Students self-reported progress in awareness, learning activities, and evaluation despite non-significant SRSSDL changes — related
 - [Self-directed learning ability scores were significantly higher across all five SRSSDL dimensions in the integrated 7E group than in the control group](7e-ipe-ent-self-directed-learning-higher.md) — related
+- [Grade 8 learners rated their self-directed learning higher in mathematics on all four dimensions after a six-week technology-supported cooperative learning intervention (Cycle 1)](tscl-cycle1-significant-sdl-gains.md) — related
+- [In a second cycle, Grade 8 learners again rated their self-directed learning higher after technology-supported cooperative learning, most for interpersonal communication and learning motivation](tscl-cycle2-replication-sdl-gains.md) — reports the opposite

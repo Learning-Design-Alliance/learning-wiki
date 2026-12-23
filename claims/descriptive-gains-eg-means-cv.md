@@ -45,3 +45,4 @@ Descriptive analysis of rubric scores for the experimental group in the semi-exp
 ## Related Claims
 - [DART pilot raters showed substantial score dispersion, with mean CV% around 28-41% across tallies and ratios](dart-pilot-mean-cv-percentages.md) — related
 - [Within the experimental group, redaction quality improved significantly from pre-test to post-test (Wilcoxon p < 0.001), while the control group showed no significant change](wilcoxon-intra-group-gain-experimental-only.md) — related
+- [Self-rated linguistic creativity rose over a semester of structured ChatGPT tasks (d = 1.61) and rose less in traditionally taught groups (d = 0.84)](eg-within-group-gain-d-1-61.md) — related

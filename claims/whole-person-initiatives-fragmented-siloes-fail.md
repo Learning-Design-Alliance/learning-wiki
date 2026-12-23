@@ -66,3 +66,5 @@ The guide's introduction asserts, without presenting new data, that whole-person
 - Poor educator knowledge, unfavorable attitudes, and lack of careful planning impede PBL — related
 - [Siloed, competitive professional environments that avoid shared decision-making produce poor communication, fragmented care and error-prone systems](siloed-teamwork-fragments-care.md) — a narrower finding that bears on this claim
 - [The review proposes the testable hypothesis that mixed-financing, open-access health system structures inhibit multi-institutional and higher-level outcome research](mixed-financing-system-structure-research-feasibility-hypothesis.md) — related
+- [Centralized gifted education achieves institutional coherence but standardized testing may narrow the operational definition of giftedness](centralized-model-coherence-testing-constraint.md) — related
+- [Silo manifestations vary by institutional type, and newly established interdisciplinary programs show markedly higher integration quality than traditional programs](institutional-variation-silo-null-instances.md) — related

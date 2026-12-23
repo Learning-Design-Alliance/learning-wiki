@@ -50,7 +50,7 @@ Paired pre/post usability testing of the custom platform in the focused 50-parti
 - [Redesigning Platform 1 based on established design principles produced statistically significant improvements in all measured usability areas](redesign-improves-platform-usability-significantly.md) — related
 - [The DCBL platform achieved marginal-to-average usability (mean SUS 62.4) with moderate cognitive workload](dcbl-platform-usability-sus-workload.md) — related
 - [Applying User Centered Design to the MTsN 33 Jakarta e-learning website raised the average SUS score from 48.71 (Not Acceptable, Poor) to 82.00 (Acceptable, Excellent)](ucd-redesign-sus-improvement-mtsn33-elearning.md) — related
-- [A UCD-driven redesign of a university academic information system's UI/UX produced a statistically significant improvement over the running system as measured by SUS questionnaires](ucd-redesign-significant-sus-improvement-ais.md) — related
+- [Users rated a UCD-driven redesign of a university academic information system's UI/UX significantly better than the running system on usability questionnaires](ucd-redesign-significant-sus-improvement-ais.md) — related
 - [Learner acceptance of AI simulations is generally high, with System Usability Scale scores of 61.6 to 78.56 and 72%-93% willingness to recommend](ai-simulation-high-learner-acceptance.md) — related
 - [After the Double Diamond redesign, the Digilib Unsri website prototype reached a webuse satisfaction score of 0.85, at the excellent usage level](digilib-unsri-redesign-satisfaction-085.md) — related
 - [SUS scores that remain marginal can still accompany a statistically significant difference between two system versions](marginal-sus-significant-difference-caveat.md) — related

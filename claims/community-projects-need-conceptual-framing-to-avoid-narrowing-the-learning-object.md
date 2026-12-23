@@ -82,3 +82,4 @@ This is a single interpretive case study (evidence tier q1) with no comparison c
 - [In web-based high-school distance education, e-teachers widened the object of their teaching activity toward more independent and engaged forms of learning](e-teachers-widen-object-toward-independent-learning.md) — a broader claim this one bears on
 - [Storying is socially and politically non-neutral: it privileges some storylines and silences others](storying-privileges-some-storylines-silences-others.md) — related
 - [Some preschool teachers avoid using the term values explicitly in their teaching even though their actions and pedagogical decisions are deeply informed by underlying value systems](educators-avoid-values-term-embody-values.md) — related
+- [A literature synthesis identifies three shortcomings of current media literacy approaches: emotional avoidance, structural silence, and lack of ideological critique](cml-current-approach-three-shortcomings.md) — related

@@ -58,3 +58,4 @@ Quasi-experiment with pretest-posttest control group design; 60 first-semester v
 - [Integrating dynamic speaking assessments with standardized criterion-referenced assessments significantly improves post-test performance](integrated-dynamic-standardized-assessment-improves-post-cra.md) — related
 - [MAR-assisted STEM-based learning differs significantly from conventional learning on scientific literacy and achievement simultaneously (multivariate effect)](mar-stem-multivariate-difference.md) — related
 - [Formative assessment produced a significant multivariate effect on EFL students' motivation at Time 3 but not at Time 2](fa-motivation-multivariate-effect-time3-not-time2.md) — related
+- [One-way MANOVA shows the integrated instructional approach has a simultaneous, statistically significant effect on both critical thinking and literary appreciation](manova-joint-effect-reflective-collaborative.md) — related

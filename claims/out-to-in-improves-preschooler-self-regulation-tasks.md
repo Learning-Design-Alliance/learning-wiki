@@ -46,3 +46,4 @@ Cluster randomized trial in 4 Portuguese preschools: Mann–Whitney tests on 10-
 - [Preschool-teacher-rated empathy, cooperation and sociability improved significantly more in the OUT to IN group than in controls, with small to large effect sizes](out-to-in-teacher-rated-relationship-skills-improve.md) — related
 - [No significant effects of the intervention were detected on children's behavioral self-regulation (HTKS)](transmedia-math-supplement-no-htks-effect.md) — reports the opposite
 - [Only parent-rated empathy showed a significant between-group improvement after OUT to IN, with a small effect size](out-to-in-parent-rated-empathy-small-effect.md) — related
+- [Children whose mothers took the RoR parent programme scored higher on a behavioral regulation task at post-test than a non-randomised control group (large effect)](ror-improved-children-behavioral-regulation.md) — related

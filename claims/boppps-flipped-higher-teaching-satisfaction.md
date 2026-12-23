@@ -123,3 +123,4 @@ Table 4 proportions for three dimensions: 97.14% vs 54.29% for practical operati
 - [PBL-CBL-RISE interns outperformed controls across all five comprehensive competency dimensions, with teamwork improvement the most modest](pbl-cbl-rise-five-competency-dimensions.md) — related
 - [Teaching satisfaction was significantly higher under the PBL-CBL-RISE model across all seven evaluated aspects](pbl-cbl-rise-higher-teaching-satisfaction.md) — possibly the same claim (merge candidate)
 - [SPOC+TBL students perceive larger gains in teamwork, communication, creativity, critical thinking and clinical practice skills](spoc-tbl-perceived-skill-improvements.md) — related
+- [CBL and traditional groups did not differ significantly on clarity of learning objectives, satisfaction with teaching quality, or overall course satisfaction](cbl-no-difference-satisfaction-items.md) — related

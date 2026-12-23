@@ -58,3 +58,4 @@ Post-teaching DOPS comparison in the same RCT (n=58, 29 per group) showed the ex
 - [Eight of nine supervision domains rose significantly from pre-test to post-test, while 'residents were present during critical moments' did not change (p = 0.161), in one single-group pre-post study](supervision-domains-improved-except-presence-critical-moments.md) — related
 - [BOPPPS-CBL raises DOPS procedural skill scores in five of seven dimensions but not informed consent or pre-procedure preparation](boppps-cbl-dops-five-dimensions-higher.md) — related
 - [Both PBL groups show significant within-group DOPS improvement across all assessed dimensions for both procedures](within-group-dops-gains-both-groups.md) — related
+- [Dental students' overall DOPS practical performance did not differ significantly from physicians', with domain-specific differences favouring each group](dops-comparable-students-physicians-domain-differences.md) — related

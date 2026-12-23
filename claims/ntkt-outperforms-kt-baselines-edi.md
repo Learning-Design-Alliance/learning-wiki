@@ -54,3 +54,4 @@ Benchmarking experiment (RQ1) on the Eedi dataset with identical data splits acr
 - [DKT achieved a 25% AUC gain over the previous best reported result on the Assistments benchmark (AUC 0.86 vs 0.69)](dkt-25-percent-auc-gain-assistments.md) — related
 - [PSI-KT generalizes better to unseen learners than baselines, except on Junyi15 with fine-tuning](psi-kt-between-learner-generalization.md) — related
 - [In the full-data setting, no validation-selected semantic configuration exceeds baseline DKT test AUC on any evaluated dataset](semantic-initialization-no-fulldata-auc-gain.md) — related
+- [Initializing Deep Knowledge Tracing with pretrained semantic representations does not consistently improve performance over standard sparse baselines.](dkt-semantic-initialization-no-benefit.md) — related

@@ -103,3 +103,4 @@ Chi-squared tests on survey data from 327 students compared perceptions across f
 - [PBL is associated with increased engagement, motivation, and learning management skills such as organization and accountability](pbl-raises-engagement-motivation-learning-management.md) — related
 - [Instructor-rated learning performance differed among the three groups in course engagement, teamwork collaboration, problem-solving ability, and overall performance](mdtbl-instructor-rated-engagement-teamwork-problem-solving-differences.md) — related
 - Student interviews reported increased interest, participation, confidence, and perceived critical thinking gains across subjects — related
+- [In the CBL group, the percentage of students endorsing CBL for critical thinking rose from 70.7% before to 91.4% after a case-based laboratory course, and endorsement for teamwork rose from 60.3% to 84.5% from pre-test to post-test](cbl-ability-perceptions-critical-thinking-teamwork.md) — related

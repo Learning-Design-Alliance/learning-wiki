@@ -100,3 +100,5 @@ Format-acceptance item in the same gender breakdown of the N=50 survey. Female p
 - [Pre-session interest in puzzle games predicts completion of puzzle 17, while the gender difference in completion is not statistically significant](puzzle-game-interest-predicts-quantum-puzzle-success.md) — related
 - [Female students reported significantly higher satisfaction with the course's online resources than male students](gender-gap-online-resource-satisfaction.md) — related
 - [Gender had no significant effect on learning outcomes under game-based instruction after adjusting for prior knowledge](gender-no-significant-effect-game-based-outcomes.md) — related
+- [Perceptions of AI-supported learning were highly similar across genders (overall M = 3.25 for females, M = 3.22 for males)](ai-perceptions-similar-across-genders.md) — related
+- [Gender differences in CBL attitudes: females reported greater ability gains; male preference rose from 34.6% before to 88.5% afterwards](cbl-gender-differences-attitudes.md) — related

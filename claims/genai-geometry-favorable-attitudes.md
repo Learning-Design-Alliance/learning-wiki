@@ -56,3 +56,4 @@ Descriptive statistics on the attitude subscale among experimental-group student
 - [Students reported overwhelmingly favorable perceptions of the FCP, with 88–94% agreement across ten inventory items and the highest rating (94%) for promoting positive attitudes toward mathematics](fcp-perception-inventory-favorable.md) — related
 - [The Cognitive Tutor Geometry curriculum showed no statistically significant effects on students' confidence in mathematics, perceived utility of mathematics, or attitudes toward technology](cognitive-tutor-geometry-no-attitude-effects.md) — related
 - [Van Hiele model instruction improves students' attitudes towards geometry more than conventional teaching](van-hiele-improves-attitudes-towards-geometry.md) — related
+- [Two students with little computer experience and negative attitudes to technology struggled to use an AI-supported mathematics platform](ai-literacy-barriers-to-benefit.md) — related

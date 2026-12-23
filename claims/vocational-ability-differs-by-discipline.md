@@ -90,3 +90,4 @@ Humanities background farmers scored lowest in practical innovation ability (2.4
 - Young new farmers in Guangdong Province exhibit strong professional identity and positive career expectations. — related
 - [Skill acquisition in the experimental group did not differ significantly by sex, academic year, or university major](no-demographic-differences-skill-acquisition.md) — related
 - [No significant difference in gain scores between participants from different STEM-related educational backgrounds](no-background-difference-quantum-gain-scores.md) — reports the opposite
+- [No disciplinary differences emerged in any trust dimension across administrative/economics, humanities, and scientific majors](no-disciplinary-differences-trust-ai-content.md) — reports the opposite

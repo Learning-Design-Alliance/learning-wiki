@@ -77,6 +77,8 @@ For policymakers incorporating AI tools such as ChatGPT into the English languag
 - [Integrate GAI tools like ChatGPT with technical support, pedagogical balance, and instructor guidance](strategy-gai-classroom-integration-support-balance.md)
 - [Develop strategies to prevent over-reliance on AI ChatBots so students maintain creativity and critical thinking](strategies-avoid-chatbot-over-reliance-creativity.md)
 - [Position AI in teacher training as an auxiliary scaffold with explicit cultivation of critical audit ability](ai-auxiliary-scaffold-critical-audit-strategy.md)
+- [Integrate chatbots as supplementary science instruction with teacher training and safeguards against overreliance](chatbot-supplementary-science-instruction-strategy.md)
+- [Three-part solution set for integrating social content into engineering curricula: instructor pedagogical training, co-teaching with social science educators, and integrated curriculum redesign](three-solutions-integrating-social-content-engineering.md)
 
 ## Examples
 -

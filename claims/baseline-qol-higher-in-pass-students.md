@@ -49,3 +49,4 @@ Between-group comparison of pre-exam WHOQOL-BREF domain scores among 78 students
 - [Lower-performing students report poorer health-related quality of life in five of eight RAND-36 domains](lower-aps-poorer-rand36-domains.md) — a broader claim this one bears on
 - Biochemical markers did not differ between students by examination performance — related
 - [Medical students' quality of life is significantly lower before a major examination than after it](pre-exam-qol-lower-than-post-exam-med-students.md) — related
+- [Overall quality of life increased from pre-test to post-test after the same curriculum-integrated course, in one uncontrolled pre-post study (d = 0.30)](curriculum-integrated-course-increased-overall-quality-of-life.md) — related

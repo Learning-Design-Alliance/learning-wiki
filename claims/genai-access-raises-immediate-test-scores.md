@@ -9,7 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: zara-contractor-and-germán-reyes-2026
     resource: "https://doi.org/10.48550/arxiv.2607.08849"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q4`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i?` Undergraduates randomly allowed to use generative AI while learning an unfamiliar topic score 7.2 pp (0.28 SD) higher on an immediate unaided knowledge test than the AI-forbidden control group. [→ Zara Contractor and Germán Reyes 2026](#zara-contractor-and-german-reyes-2026)
@@ -80,3 +80,6 @@ Intent-to-treat estimate from a proctored, in-person randomized experiment (211 
 - [RL-timed GenAI access yields higher objective post-test scores than unrestricted access in higher education students](rl-timed-genai-access-beats-always-allow-posttest.md) — related
 - [Adaptive LLM-guided problem sequencing improves unassisted final exam performance by 0.156 SD relative to a fixed easy-to-hard sequence](adaptive-problem-sequencing-exam-gain-0-15sd.md) — related
 - [The intervention increases science content knowledge, showing students learned content during a reading-focused intervention](tier2-intervention-increases-science-knowledge.md) — related
+- [In high-school mathematics, standard and guarded GPT access raised assisted practice scores by 13.7 and 36.1 percentage points over control, but neither arm showed an adjusted unaided exam advantage](gpt-practice-gains-not-unaided-exam-advantage.md) — related
+- [In one uncontrolled pre-post study, student-teachers' total knowledge-test scores rose significantly from pre-test to post-test after an AI-assisted task in which ChatGPT was a peer-like group member, with the clearest rise in technology-related knowledge](chatgpt-peer-task1-knowledge-gain.md) — a narrower finding that bears on this claim
+- [Socratic LLM tutoring improved learning on practice-aligned transfer questions by 0.24 SD relative to explanation-only feedback conditions](socratic-tutoring-practice-aligned-transfer-benefit.md) — related

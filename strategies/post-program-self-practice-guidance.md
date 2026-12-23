@@ -52,6 +52,7 @@ Drawn from the athletes' recommendation dimension, future MAIC delivery should i
 ## Related Strategies
 
 - [Improvements to online assessment and MPL drawn from student feedback: equation editors, detailed quiz feedback, pre-posted video lectures and more project guidance](online-assessment-mpl-improvement-suggestions.md)
+- [Coaches incorporate mindfulness training programs into CUBA athletes' daily sports training to enhance psychological skills](coaches-integrate-mindfulness-training-daily-sports-training.md)
 
 ## Examples
 -

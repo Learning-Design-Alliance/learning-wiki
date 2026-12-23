@@ -45,3 +45,4 @@ Wilcoxon signed-rank test of intra-group temporal evolution between pre-test and
 ## Related Claims
 - [A formative intervention in strategic AI tool use significantly improved the quality of students' research-study redaction and edition compared with a traditional-methods control (Mann–Whitney U p < 0.001)](ai-writing-intervention-improved-research-quality-quasi-experiment.md) — a broader claim this one bears on
 - [Mean research-study quality scores rose from 37.15 to 46.92 in the AI-trained group, with dispersion narrowing (CV from 11.79% to 6.97%) and 64.1% of students reaching higher quality rankings](descriptive-gains-eg-means-cv.md) — related
+- [Self-rated linguistic creativity rose over a semester of structured ChatGPT tasks (d = 1.61) and rose less in traditionally taught groups (d = 0.84)](eg-within-group-gain-d-1-61.md) — related

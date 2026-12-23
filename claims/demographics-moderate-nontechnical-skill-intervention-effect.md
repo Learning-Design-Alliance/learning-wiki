@@ -77,3 +77,6 @@ Independent t-test and one-way ANOVA comparisons of difference median scores by 
 - Change patterns were associated with age and years of experience among ASHAs — related
 - [Age had a significant effect on total socio-emotional competence, with 11-year-olds scoring lower than younger participants](age-effect-total-sec-eleven-year-olds-lower.md) — related
 - [Experienced professionals reported significantly smaller spiritual-dimension gains than less experienced colleagues (d = −0.23), with the weakest experience gradient for the social dimension](spiritual-gains-experience-gradient.md) — a narrower finding that bears on this claim
+- [Age showed a weak but significant negative relationship with teachers' self-rated information literacy after training](age-negative-relationship-teacher-information-literacy.md) — related
+- [Years of teaching experience showed a weak but significant inverse association with teachers' self-rated information literacy after training](experience-inverse-association-information-literacy.md) — related
+- [Educational level showed no significant relationship with teachers' self-rated information literacy after training](educational-level-not-related-to-literacy-improvement.md) — related

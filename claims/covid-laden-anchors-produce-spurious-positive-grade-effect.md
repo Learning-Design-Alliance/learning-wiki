@@ -52,3 +52,4 @@ Treatment-measure robustness analysis re-estimating the preferred grade specific
 - [Grade effects of GenAI availability do not differ across terciles of students' prior academic preparation, robust across multiple ability proxies](null-grade-effects-across-prior-performance-terciles.md) — related
 - Placebo tests and specification checks support the mathematics finding: only the 2022 departure from trend is substantial, and results are robust to controls, quadratic trends, and weighting — related
 - [Faculty perceptions of reduced student preparation after COVID may reflect confirmation bias rather than measured learning loss](faculty-perceptions-covid-confirmation-bias.md) — related
+- [Pre-reform parallel trends hold, with significant performance differences emerging only from 2020 onward, suggesting cumulative effects](parallel-trends-cumulative-effects.md) — related

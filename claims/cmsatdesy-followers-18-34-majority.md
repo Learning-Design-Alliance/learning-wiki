@@ -48,3 +48,6 @@ Observational analysis of follower demographics from the account's Instagram sta
 ## Related Claims
 - [Most of Neutralina's audience is in Mexico and Peru, aged 18-35, with about 26% identifying as women](neutralina-audience-demographics-june-2024.md) — related
 - [Typical institute outreach activities (bars, schools, TV, newspapers) do not reach the young adult to mid-30s age group](typical-outreach-misses-young-adults.md) — related
+- A crowd-sourced practitioner-led Instagram account run by a large research group reaches over 140,000 unique accounts with a 7% engagement rate in half a year — related
+- The CMSatDESY follower audience is predominantly young-adult, highly international, and reaches only a small share of secondary-school-age users — possibly the same claim (merge candidate)
+- [Personal \"journey to particle physics\" stories reach large audiences beyond the existing follower base and prompt engagement](cmsatdesy-personal-stories-perform-well.md) — related

@@ -142,6 +142,8 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [\"W + flipped classroom\": course development based on working process systematization fused with flipped classroom activities](../designs/w-flipped-classroom-working-process-systematization.md)
 - [BOPPPS-CBL clinical clerkship sequence: pre-class videos and pre-assessment, in-class case-based participatory learning, post-assessment and summary](../designs/boppps-cbl-clerkship-sequence-pattern.md)
 - [Multi-component BOPPPS-CBL educational programme for occupational therapy clinical placements](../designs/boppps-cbl-ot-clinical-programme-element.md)
+- [The BL-BOPPPS model: blended learning integrated with the six-phase BOPPPS instructional framework](../designs/bl-boppps-model-framework.md)
+- [The “BOPPPS + PAD” blended learning model: BOPPPS stages integrated with a modified Discussion–Assimilation–Presentation PAD sequence around case-based teaching](../designs/boppps-pad-blended-model-framework.md)
 
 ## Key Sources
 - Fan J, Wang M, Lv Q, Li D, Jiang H, Fu G, Zhang W. (2025). Application of the BOPPPS-CBL model in emergency chest pain management teaching for resident physicians: a randomized comparison. BMC Medical Education. https://doi.org/10.1186/s12909-025-06939-9

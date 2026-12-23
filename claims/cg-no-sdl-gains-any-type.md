@@ -52,3 +52,4 @@ Paired pre-post comparisons within the control group receiving traditional didac
 - [Undergraduates in a blended learning environment achieved significantly higher self-directed learning post-test scores than students in two traditionally taught control groups](blended-learning-higher-sdl-posttest-than-traditional.md) — related
 - [K-means clustering of platform-recorded learning behavior data classified students into comprehensive, interactive, and passive types with distinct behavior profiles](kmeans-three-learning-behavior-types.md) — related
 - The experiments manipulated learner control, comparing conditions where learners control the environment with conditions where they passively observe — related
+- [Control-group learners taught by traditional teacher-directed instruction showed no statistically significant change in self-rated self-directed learning in either cycle](control-group-no-sdl-change.md) — possibly the same claim (merge candidate)

@@ -88,3 +88,4 @@ Observation records from 51 Phase 1 groups during gameplay; "All but two of the 
 - Entertainment was the most frequently reported reason young children liked using computers, and it increased post-intervention — related
 - [Students who reported playing the game was fun to a large extent had a significantly lower gain (0.13) than the average student (0.20)](high-fun-students-lower-gain.md) — related
 - [About half of teams (89 of 185) completed the escape room within the time limit, with a mean completion time of 93.4 minutes, and the last puzzle was the hardest](escape-room-team-performance-completion.md) — related
+- [Classroom observations showed experimental-group students' tension and urgency during escape-game puzzle-solving was generally accompanied by continued task engagement and group collaboration rather than withdrawal](eeg-anxiety-with-continued-engagement-observation.md) — related

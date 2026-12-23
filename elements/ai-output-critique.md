@@ -93,7 +93,9 @@ The element sits between getting AI output and committing to a final product. It
 - [ChatGPT as a lesson-adaptation and brainstorming tool](../elements/chatgpt-teacher-lesson-planning-tool-element.md): a source of AI output teachers must evaluate and adapt.
 
 ## Examples
+
 - Patterns that use this element are listed in the reverse index.
+- [Structured ChatGPT use sequence: generate ideas with AI, develop ideas without AI, then compare own writing with ChatGPT output](../strategies/generate-develop-compare-chatgpt-sequence-strategy.md)
 
 ## Key Sources
 - Rummel, N., Nachtigall, V., & Panadero, E. (2026). “With a Thermomix You Lose the Ability to Cook”: A Kitchen Machine Analogy for Applications of Generative AI in Education. https://arxiv.org/abs/2609.09856 [doi:10.48550/arxiv.2609.09856](https://doi.org/10.48550/arxiv.2609.09856)

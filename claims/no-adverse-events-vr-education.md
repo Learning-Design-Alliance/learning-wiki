@@ -49,3 +49,4 @@ Safety monitoring in the randomised trial; participants were advised to remain s
 - [Procedure-related complications do not differ significantly between simulation-based and non-simulation based training groups](sbt-no-complication-difference-airway.md) — a broader claim this one bears on
 - [VR use in anatomy learning can cause adverse effects and disorientation for some learners](vr-anatomy-adverse-effects-cybersickness.md) — reports the opposite
 - [Adverse event rates do not differ significantly between simulator and control training groups](bct-simulator-no-adverse-event-difference.md) — a broader claim this one bears on
+- [No adverse safety events attributable to intern clinical activities were identified in either group](ritbe-safety-monitoring-no-adverse-events.md) — related

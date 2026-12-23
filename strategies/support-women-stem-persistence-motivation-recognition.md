@@ -55,6 +55,7 @@ The article recommends that instructors support persistence of all students, esp
 - [Interventions that strengthen belonging, academic confidence, and social connection—particularly for women in male-dominated STEM fields](belonging-confidence-connection-interventions.md)
 - [Intentional recruitment and retention efforts centering student assets and addressing stereotypes, especially in early introductory courses](intentional-recruitment-retention-physics-majors.md)
 - [Provide targeted support strengthening identity and perceived recognition for women earning lower grades, and foster a climate where students see themselves as physics people regardless of final grade](targeted-recognition-support-women-lower-grades.md)
+- [Embed growth mindset principles across the educational ecosystem—teachers emphasize mastery goals and effort, institutions recognize improvement](embed-growth-mindset-across-educational-ecosystem.md)
 
 ## Examples
 -

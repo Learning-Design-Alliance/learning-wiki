@@ -66,3 +66,4 @@ Reliability analysis of the two-observer scoring in the same quasi-experiment; t
 - [Checklists showed superior interrater reliability to global rating scales in a high-fidelity pediatric simulation assessment](checklists-superior-interrater-reliability-global-ratings.md) — related
 - [Assessment instruments show excellent internal consistency and inter-rater reliability in the feasibility study](simulator-assessment-reliability-excellent.md) — related
 - [Blinded dual-rater scoring of assessments showed excellent inter-rater consistency (ICC = 0.938)](dual-rater-scoring-icc-0938.md) — related
+- Independent expert appraisal of capstone projects rated all four criteria 4.46–4.83 out of 5, with strong inter-rater agreement (Kendall's W = 0.84) — related

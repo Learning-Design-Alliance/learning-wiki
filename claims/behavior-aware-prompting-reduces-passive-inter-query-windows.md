@@ -63,3 +63,4 @@ Null secondary outcome in the same between-deployment comparison: task completio
 ## Related Claims
 - [Sustained deployment surfaced four behavioral archetypes — self-directed, tutor-reliant, late engager, and passive consumer — including patterns invisible to the reactive teaching system](itas-behavioral-archetypes.md) — related
 - [Window 1 profiles complicate the assumption that greater pre-query effort signals better progress: Cold Start learners completed at 97% while Struggling learners completed at 67%](pre-query-effort-completion-descriptive-profiles.md) — related
+- [Only a minority of AI-enhanced students used AI strategically, and engagement profiles differed in project outcomes](ai-engagement-profiles-gradient-outcomes.md) — related

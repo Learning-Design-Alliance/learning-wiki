@@ -64,3 +64,4 @@ Reliability analysis of two independent raters scoring the oral-practical exam i
 - [A 10-item virtual case-based decision-making assessment tool shows good inter-rater agreement between two independent assessors (ICC 0.742)](virtual-case-tool-icc-0742.md) — related
 - [Two blinded independent assessors showed satisfactory agreement when scoring suturing performances](suturing-assessment-interrater-agreement.md) — related
 - [The 17-item pharmacopuncture OSCE checklist shows excellent inter-rater reliability within each rater pair (ICC = 0.972 and 0.986)](pharmacopuncture-osce-checklist-excellent-icc.md) — related
+- Independent expert appraisal of capstone projects rated all four criteria 4.46–4.83 out of 5, with strong inter-rater agreement (Kendall's W = 0.84) — related

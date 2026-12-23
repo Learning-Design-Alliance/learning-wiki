@@ -50,3 +50,4 @@ Cross-sectional retrospective questionnaire of 313 analyzed university responses
 - Adolescents' math and L1 self-concept and interest development across Grades 7–9 is best described by a single homogeneous trajectory profile — related
 - [Metacognitive development exhibits equifinality: multiple viable trajectories challenge linear developmental models](equifinality-metacognitive-trajectories.md) — related
 - [Exploratory K-means clustering identifies four heterogeneous student AI-user profiles differing in experience, competence, usefulness, trust, and control, but the solution's optimality and stability are not established](exploratory-four-cluster-student-ai-profiles.md) — related
+- [Exploratory latent class growth analysis identifies four heterogeneous response trajectories, with improvement-related classes more frequent in the intervention group](four-heterogeneous-trajectory-classes-havruta.md) — related

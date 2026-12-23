@@ -105,3 +105,4 @@ An intact group of 37 four-year-olds at a play-oriented preschool was rated on b
 - [Not all spatial interventions are equivalent: concrete-material training yields larger math gains than computer-based training, and effects increase with age](spatial-training-moderators-concrete-materials-and-age.md) — related
 - [Playing MATHERIAL improved math achievement](matherial-improved-math-achievement.md) — related
 - [A 12-week theme-based block play intervention significantly improved Chinese preschoolers' overall language capacity relative to free block play, controlling for pretest scores](theme-based-block-play-improves-language-ancova.md) — related
+- [More favourable early childhood physical environments are associated with better indicators of activity and play, interaction and coexistence, and involvement and regulation, with moderate-to-low certainty](favourable-ecec-environments-wellbeing-associations.md) — related

@@ -50,3 +50,4 @@ Qualitative interpretivist study using semi-structured interviews with academics
 - [GenAI-era ICT assessment reform requires a whole-of-institution transformation across seven sequential themes](genai-assessment-reform-sequential-seven-themes.md) — related
 - [GenAI's immediate answers reduce engineering students' teacher-student interactions for generalizable tasks, while teachers remain preferred for complex problem-solving](genai-immediacy-reduces-teacher-interactions.md) — related
 - Student interviews yielded three themes: emotions, feelings of being a doctor, and interactions with simulated participants — related
+- [Thematic analysis of interviews identified three themes on ChatGPT's role: intelligent personal assistant, self-confidence, and laissez-faire attitude](interview-themes-chatgpt-role-telecollaboration.md) — related

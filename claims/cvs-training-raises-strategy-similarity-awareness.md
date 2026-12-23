@@ -47,3 +47,4 @@ Strategy-similarity analysis using School B data only (School A children were al
 ## Related Claims
 - [Children trained with explicit instruction and probes became good experimenters at transfer more often than untrained children (44% vs. 22% and 13%).](cvs-training-produces-good-experimenters.md) — related
 - [Explicit CVS training combined with probe questions increased children's use of unconfounded experimental designs across hands-on phases, with transfer gains sustained in both transfer tasks.](cvs-training-probe-improves-cvs-use.md) — related
+- [Primary students who had received inquiry-based physics lessons knew more physics about two years later, and a short CVS training raised control-of-variables skills more than a control training did](three-trainings-manipulation-checks-effective.md) — related

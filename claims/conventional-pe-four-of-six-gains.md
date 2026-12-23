@@ -48,3 +48,4 @@ Paired t-tests within the conventional PE control group (n = 30) after 14 weeks.
 - [Each structured 16-week exercise program produced significant pre-to-post improvements on multiple physical fitness tests in preschool children](structured-exercise-programs-prepost-fitness-improvements.md) — related
 - [A 14-week IFT program produced significantly greater improvement in the NPFS composite health-related fitness score than conventional PE in preschoolers](ift-npfs-composite-score-superior.md) — related
 - [Percentage improvements across all six components were consistently greater in the IFT group than in the control group](ift-percent-gains-versus-control.md) — related
+- Conventional PE instruction produced no significant pre-post changes on any of the four outcomes in the control group — reports the opposite

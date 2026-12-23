@@ -76,3 +76,4 @@ Pre-institute survey of ten participants (Tables 9 and 10) with multiple-respons
 - [Reviewed studies flag deskilling, plagiarism, and erosion of human agency as risks of AI in creative education](ai-creativity-deskilling-plagiarism-risks.md) — a broader claim this one bears on
 - [Ethical concerns about AI did not reduce students' willingness to adopt AI-based learning despite students reporting strong ethical concerns](ethical-dissonance-ai-adoptability.md) — related
 - [Faculty focus groups identified AI's benefits (personalised, multimodal, efficient learning) alongside concerns about credibility, overreliance, and limits in practical medical training](faculty-fgd-themes-ai-learning.md) — related
+- [Covert AI use is widespread: most students use AI for brainstorming but very few disclose it to teachers, leaving skill growth unobserved](covert-ai-use-disclosure-gap-undergraduates.md) — related

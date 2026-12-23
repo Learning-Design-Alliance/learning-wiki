@@ -72,3 +72,4 @@ Discussion of performance results: the authors state the tRAT gain is expected b
 - [Eleven of the reviewed TBL programs provided immediate feedback after the tRAT via class discussion, with scratch-off sheets, audience response systems, and scanners as alternatives](tbl-immediate-feedback-methods-review.md) — related
 - [Team readiness assurance test scores significantly exceed individual readiness assurance test scores within TBL sessions](trat-significantly-higher-than-irat.md) — related
 - [Individual Readiness Assurance Test and Application Exercise scores did not differ significantly between gamified and traditional GRAT formats in either physiology module](no-irat-ae-difference-grat-format.md) — related
+- [Team composition does not affect knowledge gain from iRAT to tRAT; the assembly bonus effect appears in both permanent and temporary teams](assembly-bonus-effect-in-unfamiliar-teams.md) — a narrower finding that bears on this claim

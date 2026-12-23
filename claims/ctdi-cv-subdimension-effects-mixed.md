@@ -101,3 +101,4 @@ Same randomized study; Table 2 shows critical thinking self-confidence d = 0.21,
 - [AI-CAS-PBL students reported higher self-efficacy and higher critical-thinking disposition than conventional PBL students](ai-cas-pbl-higher-self-efficacy-critical-thinking.md) — related
 - [Blended learning is associated with a slight increase in total critical thinking tendency, with open-mindedness the only subscale remaining significant after Holm correction](blended-learning-critical-thinking-tendency-open-mindedness.md) — related
 - [Integrated model improves overall critical thinking disposition but not the higher-order subscales open-mindedness, systematicity, truth-seeking, and cognitive maturity](flipped-mini-cex-ctdi-subscale-limits.md) — related
+- [Nine students rated themselves higher on all seven productive-thinking dimensions after an AI-based program, with no comparison group](wilcoxon-significant-all-seven-dimensions.md) — related

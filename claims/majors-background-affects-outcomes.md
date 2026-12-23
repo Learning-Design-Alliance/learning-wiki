@@ -65,7 +65,7 @@ Two-way ANOVA on self-efficacy: majors' background significant, "F(2,64)=4.63, p
 
 
 ## Related Claims
-- [Prior achievement level affects calculus conceptual understanding, and PTFC outperforms CFC across achievement levels, with no interaction](prior-achievement-affects-conceptual-understanding.md) — related
+- [Prior achievement level affects calculus conceptual understanding, and PTFC outperforms CFC overall, with no significant interaction between the two](prior-achievement-affects-conceptual-understanding.md) — related
 - [In one flipped calculus study, prior achievement level had no significant main effect on self-efficacy, although it interacted with teaching method](prior-achievement-null-self-efficacy.md) — related
 - [In one flipped calculus study, teaching method (peer-teaching versus conventional flipped classroom) and prior achievement level interact on self-efficacy](method-achievement-interaction-self-efficacy.md) — related
 - [Peer-teaching flipped classroom students show higher calculus conceptual understanding than conventional flipped classroom students after controlling for pretest](ptfc-beats-cfc-conceptual-understanding.md) — related

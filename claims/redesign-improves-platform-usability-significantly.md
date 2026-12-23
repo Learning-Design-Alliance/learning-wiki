@@ -47,6 +47,6 @@ Redesign analysis comparing usability of the original Platform 1 with its redesi
 ## Related Claims
 - [Redesigning an online learning platform significantly increased overall System Usability Scale scores from 42 to 78](redesign-sus-42-to-78.md) — related
 - [Iterative usability testing showed a 77.78% decrease in unacceptable task performance and a 150% increase in subjective ease from release 1 to release 2 of Shake Hand](shake-hand-release1-to-2-usability-improvement.md) — related
-- [A UCD-driven redesign of a university academic information system's UI/UX produced a statistically significant improvement over the running system as measured by SUS questionnaires](ucd-redesign-significant-sus-improvement-ais.md) — a broader claim this one bears on
+- [Users rated a UCD-driven redesign of a university academic information system's UI/UX significantly better than the running system on usability questionnaires](ucd-redesign-significant-sus-improvement-ais.md) — a broader claim this one bears on
 - [SUS scores that remain marginal can still accompany a statistically significant difference between two system versions](marginal-sus-significant-difference-caveat.md) — related
 - [Applying User Centered Design to the MTsN 33 Jakarta e-learning website raised the average SUS score from 48.71 (Not Acceptable, Poor) to 82.00 (Acceptable, Excellent)](ucd-redesign-sus-improvement-mtsn33-elearning.md) — related

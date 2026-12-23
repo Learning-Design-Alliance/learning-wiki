@@ -57,3 +57,4 @@ Same mixed-effects proportional odds analysis of finishers' 3-tiered assessments
 - [Provider knowledge declines significantly in the months after SCL-aHIT training](knowledge-loss-after-scl-ahit.md) — related
 - [Knowledge and confidence gains persisted above pre-program levels at the fall 2018 subsequent assessment](mipep-gains-persist-subsequent-assessment.md) — related
 - [Knowledge scores were higher at one-month follow-up than pretest after microlearning, with no significant difference from immediate posttest in one single-group pre-post study](microlearning-knowledge-retained-one-month.md) — related
+- [Dental students' ultrasound theory scores rose sharply from before to after a head and neck ultrasound curriculum and, in the third retested at three months, had declined moderately but stayed above baseline](hnus-curriculum-large-theory-test-gains-retention.md) — a narrower finding that bears on this claim

@@ -24,7 +24,7 @@ Story Friends is an automated Tier 2 preschool supplemental curriculum developed
 
 ### Claims
 - [Embedded vocabulary lessons in prerecorded storybooks produce large vocabulary learning gains relative to hearing the same stories without lessons](../claims/embedded-lessons-vocabulary-gains-story-friends.md) [+M]
-- [Embedded comprehension lessons did not improve story comprehension relative to story exposure alone](../claims/no-comprehension-effect-asc.md) [~M]
+- [Preschoolers hearing stories with embedded vocabulary and comprehension lessons did not score significantly higher on story comprehension than children hearing the stories alone](../claims/no-comprehension-effect-asc.md) [~M]
 - [Story Friends treatment participants had greater vocabulary gains than comparison participants on unit tests, with large effect sizes](../claims/story-friends-large-vocabulary-gains.md) [+M]
 - [Story Friends produced no significant group effect on total story comprehension, but a significant group × time interaction emerged on inferential questions](../claims/story-friends-modest-comprehension-effects.md) [+M]
 - [The automated Story Friends intervention was implemented with high fidelity in preschool classrooms](../claims/story-friends-high-implementation-fidelity.md) [+M]

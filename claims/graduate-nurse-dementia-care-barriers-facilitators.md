@@ -54,3 +54,4 @@ Qualitative interview study by Hartung et al. (2021) with new graduate nurses in
 - [Short, poorly aligned mental health placements are perceived to leave graduates unprepared for acute inpatient care](short-misaligned-placements-unprepared-acute-inpatient.md) — related
 - [Experience with people with dementia is associated with higher baseline self-efficacy but not with self-efficacy change](dementia-experience-baseline-efficacy-not-change.md) — related
 - [Nurses with more than 15 years of emergency-care experience perceive fewer barriers than less-experienced colleagues](experience-reduces-perceived-barriers.md) — related
+- Most residents in both groups reported learning preoperative care from clinical experience rather than structured curricula, with ambulatory exposure more common in the intervention group and inpatient training more common in the control group — related

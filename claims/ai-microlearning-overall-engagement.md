@@ -48,3 +48,5 @@ Quasi-experiment (N = 50, experimental n = 25 vs control n = 25) in a 10-week mu
 - [AI-assisted CBL+FC residents significantly outperform lecture-based controls on post-course theoretical knowledge tests](ai-assisted-cbl-fc-higher-theoretical-scores.md) — related
 - [Microlearning-based training produced higher post-test digital self-efficacy than traditional instruction (moderate-to-large effect d = 0.86)](microlearning-higher-digital-self-efficacy.md) — related
 - [Microlearning-based training produced higher post-test practical performance in electronic visual note-taking than traditional instruction (moderate effect d = 0.63)](microlearning-higher-practical-performance-note-taking.md) — related
+- [Students using GEN Dance in dance classes reported higher engagement than students taught with traditional multimedia instruction](gen-dance-increases-engagement.md) — related
+- [Using GEN Dance enhanced university students' learning motivation more effectively than traditional multimedia instruction](gen-dance-increases-learning-motivation.md) — related

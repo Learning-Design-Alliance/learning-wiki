@@ -76,3 +76,5 @@ This is a solid, single-context qualitative case study (q2) with real methodolog
 - [Working with ready-made computer models aids clarity and motivation but is largely reproductive](ready-made-models-reproductive-limitation.md) — related
 - [Three interrelated factors contribute to interdisciplinary competence at the middle school level: disciplinary grounding, attitudes towards interdisciplinary approaches, and opportunities for interdisciplinary learning](three-factors-interdisciplinary-competence.md) — related
 - [Students reported that the game enabled contextualized activation and integrated application of disciplinary knowledge, including cross-disciplinary connections](smrpg-contextualized-knowledge-activation-theme.md) — related
+- [Cross-disciplinary teams show greater XR technical knowledge gains than same-branch teams in a progressive AR/VR engineering course](cross-disciplinary-teams-greater-xr-learning-gains.md) — related
+- [Students in cross-disciplinary teams rate learning from teammates with different academic backgrounds far higher than students in same-branch teams](cross-disciplinary-teams-collaborative-experience-advantage.md) — related

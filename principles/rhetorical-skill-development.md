@@ -166,6 +166,8 @@ Argument quality on the taught task, adaptation to a new audience, use outside t
 
 ## Examples
 
+- [Use FTAAP rhetorical analysis (Form, Topic, Audience, Author, Purpose) to support critical reading, note-taking, and genre identification](../strategies/ftaap-rhetorical-analysis-reading-writing-strategy.md)
+
 ### Illustrative
 
 **Argument writing with audience revision** — Learners revise a claim or essay after considering what a skeptical reader would question or need clarified.

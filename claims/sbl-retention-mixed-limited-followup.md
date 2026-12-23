@@ -74,3 +74,4 @@ Review discussion of longitudinal limitations. The review states only 8 of 33 st
 - [Systematic review evidence indicates SBE supports skills and knowledge acquisition, with short-term retention holding up but long-term retention unresolved](sbe-supports-knowledge-skills-acquisition.md) — related
 - [Participants report that knowledge and behaviour gains from SBTT decline without frequent training, describing learning as fresh produce](sbtt-frequency-needed-for-sustained-transfer.md) — related
 - [Traditional text-based study, but not the computer game, produced significant long-term knowledge retention gains at six months](traditional-method-long-term-retention-gains.md) — related
+- [Six learners' expert-rated skill levels rose by 1.23 levels from pre-test to post-test after mechanism-guided feedback over three sessions, with partial loss between sessions, in one single-group pre-post study](mechanism-guided-cumulative-gains-retention.md) — related

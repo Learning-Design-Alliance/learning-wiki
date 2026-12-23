@@ -53,6 +53,7 @@ In the discussion, the authors recommend that future studies combine explicit st
 - [Incorporate explicit anti-Indigenous bias questions into medical school admissions files or interviews, but exclude implicit association measures](explicit-bias-screening-in-admissions-not-implicit.md)
 - [Triangulate teacher gaze data with gaze replays, interviews and questionnaires](teacher-gaze-data-triangulation.md)
 - [In future evaluations of peer-interaction programs, pair self-report with blinded observer, teacher, parent and behavioral measures](pair-self-report-with-blinded-observer-measures.md)
+- [Use multiple informants (teacher ratings and peer assessments) alongside self-report to triangulate social skills measurement and reduce self-report bias](multiple-informants-triangulate-social-skills-measurement.md)
 
 ## Examples
 -

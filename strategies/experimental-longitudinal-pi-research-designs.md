@@ -52,6 +52,7 @@ The review recommends moving beyond descriptive KAP surveys toward more robust a
 - [Use large-scale surveys to evaluate ethical components of professional development in assessment](large-scale-surveys-ethical-pdp-evaluation.md)
 - [Prioritise practice-based, active learning over passive exposure to pressure injury material](practice-based-active-learning-pi-education.md)
 - [Improve assembly didactic materials and study the tool in controlled, longitudinal settings](improve-assembly-materials-controlled-longitudinal-followup.md)
+- [Future research should use mixed-method, quasi-experimental, or experimental designs to evaluate the pedagogy's impact on learning outcomes and professional identity](future-research-designs-role-play-gamification.md)
 
 ## Examples
 -

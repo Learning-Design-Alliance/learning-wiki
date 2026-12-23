@@ -64,3 +64,5 @@ Participant-observer finding from the case study; students enjoyed gauging their
 - [Assessment attributes were the most common game attributes used, most often combined with conflict/challenge](assessment-conflict-challenge-most-common-attributes.md) — related
 - [Group competition raised student interest and the authors attribute motivation gains to interest-based instruction](group-competition-raises-interest-motivation.md) — related
 - Students enjoyed both card-based and digital game-based mathematics tasks — related
+- [Student responses to Kahoot!'s competitive element were not uniformly positive: most appreciated it, but a minority reported discomfort](kahoot-competition-mixed-student-responses.md) — reports the opposite
+- [Learners who used Kahoot rated it as more engaging than worksheets, and as enjoyable and motivating](kahoot-high-engagement-enjoyment-attitudes.md) — related

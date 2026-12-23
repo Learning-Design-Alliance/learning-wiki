@@ -58,3 +58,4 @@ Self-report questionnaire (Module 1, six items, 5-point Likert scale) administer
 - Post-course, more than 80% of students reported high levels of both met expectations and interest in the course — related
 - [Participants strongly agreed that the cases enhanced thinking and learning and highly expected the course to change their professional behavior](tbl-cpd-high-acceptance-cases-enhanced-learning.md) — related
 - Large majorities of orthopaedic program directors and residents agree that surgical skills simulation should become a required part of orthopaedic training — related
+- Students rated the gamification activity highly, with scores exceeding 4 out of 5 on interest and usefulness for learning — related

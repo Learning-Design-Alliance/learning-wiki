@@ -62,3 +62,4 @@ Analysis of eSpark log data on 2078 completed quests from September 10 to May 6.
 - [Mastery Learning students' formative assessment scores improved on second attempts in the Understand, Analyze, and Evaluate modules](fa-retakes-improve-pcp-module-scores.md) — related
 - [Mastery learning strategy raised the proportion of students earning A from 20 percent to 80 then 90 percent in a test theory course](mastery-strategy-cognitive-outcomes-test-theory.md) — related
 - [In a 10-day classroom mastery experiment, achievement reached mastery levels but learning-time trends did not decrease as mastery theory predicts](study1-achievement-mastery-without-time-variability-reduction.md) — related
+- [AI Cosmos learners' programs reached criterion-level algorithmic mastery more often than LLM-as-Teacher learners' did; the difference from a vanilla LLM, which had a similar passing rate, was not significant](ai-cosmos-criterion-mastery-vs-passing-score.md) — related

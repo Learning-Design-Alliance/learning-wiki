@@ -58,3 +58,4 @@ Multilevel interaction models on PISA 2012 and 2015 data with family economic ca
 - [Family income is the strongest positive predictor of good academic performance among Haor secondary students](family-income-strongest-predictor-haor-academic-performance.md) — related
 - [Absolute economic disparity between a doctor's country of nationality and country of qualification predicted less satisfactory ARCP outcomes, regardless of direction](gdp-disparity-country-nationality-qualification-predicts-arcp.md) — related
 - Higher national economic inequality is associated with higher individual students' academic perseverance after covariate adjustment, alone explaining .8%–1.9% of variance — related
+- [Gross explanatory power of family social capital for reading literacy varies widely across economies and is mostly lower than that of demographic factors](fsc-gross-explanatory-power-model-02.md) — related

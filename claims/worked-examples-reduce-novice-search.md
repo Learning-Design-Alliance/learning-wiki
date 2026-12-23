@@ -75,3 +75,4 @@ The claim is strongest for novices. Once learners already possess the underlying
 - [Worked examples reduce cognitive load and have been used successfully in mathematics, science, writing, and reading comprehension](rosenshine-worked-examples-reduce-cognitive-load.md) — a broader claim this one bears on
 - [Methods for novice learners need to differ from methods for more advanced learners (guidance-fading effect)](guidance-fading-effect-expertise-reversal.md) — related
 - [Novice students learn more from studying worked examples than from solving equivalent problems (worked-example effect)](worked-example-effect-novices.md) — related
+- [The authors argue that leaving students without a checklist for village walks supported independent exploration but may have increased cognitive load](pratham-unstructured-observation-tradeoff.md) — related

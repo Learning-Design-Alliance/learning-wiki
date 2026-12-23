@@ -74,3 +74,4 @@ Between-group comparison at the delayed measurement point. The article prints on
 - [In one uncontrolled pre-post study, overall chest-compression performance was above baseline but below immediate post-training levels at three months](compression-skills-partial-retention-three-months.md) — related
 - [Gains from a one-week intensive second-language course held at a three-week follow-up with no structured practice afterwards, in a single-group pilot.](l2-fluency-gains-persist-weeks-without-practice.md) — related
 - [Anatomy knowledge acquired in C-IVAL is retained over two months, with no significant drop from immediate to delayed post-test](c-ival-two-month-retention.md) — related
+- [Four-week retention ordering favors AI Cosmos but is underpowered and inconclusive](ai-cosmos-four-week-retention-inconclusive.md) — related

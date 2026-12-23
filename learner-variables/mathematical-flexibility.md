@@ -13,7 +13,7 @@ generated:
 # Mathematical Flexibility
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 36 claims (23 show a difference, 10 mixed, 3 no difference) · 32 studies (17 causal, 8 associational, 4 qualitative, 2 quant-synthesis, 1 review), `q1`–`q4` · 10 of 32 report an effect size · 33 claims rest on one study
+> **Evidence** · 41 claims (28 show a difference, 10 mixed, 3 no difference) · 34 studies (19 causal, 8 associational, 4 qualitative, 2 quant-synthesis, 1 review), `q1`–`q4` · 11 of 34 report an effect size · 38 claims rest on one study
 
 ## Description
 Mathematical flexibility is the ability to keep several representations of a number in mind (a fraction as a shaded region, a decimal, a point on a line) and several ways of solving a problem, and to move among them adaptively, choosing the strategy that suits the problem rather than always using the same one. The Learner Variability Navigator says it helps learners understand concepts more deeply and find solutions more efficiently. It is measured with tasks that test knowledge of multiple strategies for solving equations and judgement of which is most efficient.
@@ -74,6 +74,11 @@ LVN follows it from preschool to grade 10. Its general counterpart is cognitive 
 - [After PINTER instruction, students produced multiple procedurally different solutions to the same algebra word problem](../claims/pinter-students-multiple-solution-procedures.md) [+W] — measured as an outcome of the instruction studied
 - [The PjBL-TPS group outperformed the control group on the fluency, flexibility, and elaboration post-tests](../claims/pjbl-tps-fluency-flexibility-elaboration-gains.md) [+M] — measured as an outcome of the instruction studied
 - [Long time limits yield larger effects on fluency and flexibility when the long condition is timed rather than untimed](../claims/time-limits-timed-vs-untimed-moderator.md) [~M] — measured as an outcome of the instruction studied
+- [In post-test interviews, pupils who had played the game explained their correct answers with flexible mental calculation strategies more often than pupils taught traditionally](../claims/gameplay-visible-flexible-strategies.md) [+W] — measured as an outcome of the instruction studied
+- [Students in history-integrated lessons report expansion of their strategy repertoire for solving cubic equations](../claims/history-lessons-expand-strategy-repertoire.md) [+W] — measured as an outcome of the instruction studied
+- [Students in history-integrated lessons report improved situational strategy selection based on equation structure](../claims/history-lessons-situational-strategy-selection.md) [+W] — measured as an outcome of the instruction studied
+- [Students taught cubic equations through their history gained more from pretest to post-test in strategy flexibility than students taught standard methods](../claims/history-lessons-greater-flexibility-gain-scores.md) [+M] — measured as an outcome of the instruction studied
+- [Students taught cubic equations through their history used innovative first steps more often on a post-test than students taught standard methods](../claims/history-integrated-lessons-higher-cubic-flexibility.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Flexibility in problem solving** (Star & Rittle-Johnson, 2008): Measures students' knowledge of multiple strategies and strategy efficiency in equation solving.

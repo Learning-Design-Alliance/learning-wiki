@@ -59,3 +59,4 @@ Logistic regression at the trial level, where each trial comparing conditions A 
 - [Students' CVS understanding positively predicts their content knowledge profile at pretest: higher CVS scores go with more proficient prior knowledge profiles](cvs-predicts-pretest-knowledge-profiles.md) — related
 - [A traditional regression-based change score model attributes only low explained variance in knowledge change to CVS scores (1–2%)](regression-low-cvs-explained-variance.md) — related
 - [Prior knowledge and self-generation success are the strongest predictors of short- and long-term CVS retention in the generation condition](pretest-and-success-predict-retention.md) — related
+- [Primary students who had received inquiry-based physics lessons knew more physics about two years later, and a short CVS training raised control-of-variables skills more than a control training did](three-trainings-manipulation-checks-effective.md) — related

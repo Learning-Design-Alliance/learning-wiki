@@ -88,3 +88,5 @@ Table 8 comparison of average scores shows the control group began higher (43.91
 - [All 16 students in the STEM PjBL group improved from pre-test to post-test (median gain 27 points), whereas in the control group 14 of 16 improved (median gain 4.5 points)](pjbl-optics-individual-gain-distribution.md) — related
 - [Experimental post-test scores exceed regional normative data with large effect sizes](post-test-exceeds-regional-norms-large-effects.md) — related
 - Classes 11B and 11V were selected as experimental and control groups because their pretest means differed by only 0.4 percentage points — related
+- [N-Gain difference between groups is statistically significant (d = 1.23) despite a very small absolute gain in the experimental group (N-gain mean = 0.02)](algebra-ngain-significant-but-small-absolute-gain.md) — related
+- [Knowledge scores rose more in FAI-D than in FAI-MP from pre-test to post-test, with FAI-MP scoring higher pre-test and FAI-D higher post-test, in one group with no comparison group](fai-d-gains-exceed-fai-mp-in-gamified-clinical-case-game.md) — related

@@ -64,3 +64,4 @@ One-way ANOVA comparing users and non-users on 5-point Likert items (3 neutral) 
 - [The Cognitive Tutor Geometry curriculum showed no statistically significant effects on students' confidence in mathematics, perceived utility of mathematics, or attitudes toward technology](cognitive-tutor-geometry-no-attitude-effects.md) — related
 - [Participants show a high level of readiness to use chatbots for self-learning](high-student-readiness-chatbot-self-learning.md) — related
 - [AI-chatbot users did not perform significantly better than matched non-users on DOM-COR reasoning quality in open-web assessment tasks](llm-users-no-better-dom-cor-quality.md) — related
+- [In the standard AI condition only, infrequent chatbot users reported lower User Adoption and Learning Management ratings than frequent users, while no significant frequency-related comparison was reported for VCC](rare-chatbot-users-lower-ratings-standard-ai.md) — related

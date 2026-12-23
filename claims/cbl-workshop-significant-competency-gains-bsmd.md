@@ -60,3 +60,4 @@ Grouped retrospective pre-post self-assessment survey distributed at the worksho
 - [NPI trainees reported increased understanding of the topics they taught and gains in teaching skills and universal competencies](npi-trainees-reported-understanding-and-competency-gains.md) — related
 - [Internal medicine physicians' self-assessed periodontal knowledge increased significantly after completing the survey despite objective knowledge gaps](ims-self-assessment-increased-post-survey.md) — related
 - [Perceived ability to conduct life skills workshops without assistance increased only modestly after training, reaching 29.8–36.8% across domains](ylsecs-modest-increase-independent-workshop-ability.md) — related
+- [Twenty-three volunteer medical students reported higher teaching self-efficacy after training for and teaching supervised school cancer lessons than before, with no comparison group](medical-student-cancer-education-teaching-self-efficacy-gains.md) — related

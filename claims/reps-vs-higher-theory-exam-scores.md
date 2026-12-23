@@ -94,3 +94,4 @@ Baseline check on the same randomized sample: after both groups attended the sam
 - [Medical undergraduates taught with flipped classroom plus 3D virtual anatomy simulation scored significantly higher on an end-of-rotation theoretical knowledge examination than peers taught by lecture-based teaching](flipped-3d-simulation-higher-neuraxial-theoretical-scores.md) — related
 - [VR group outperformed lecture group on MCQ learning performance (d = 1.00)](vr-outperformed-mcq-learning.md) — related
 - [VR-based instruction produced significantly higher procedural skill scores than lecture-based instruction in powder bed fusion learning among undergraduates](vr-procedural-skills-pbf-quasi-experiment.md) — related
+- [Medical undergraduates taught with a multi-guideline knowledge graph platform scored significantly higher on theoretical CAP assessments than peers receiving traditional lectures (87.6 vs 76.3; p < 0.001)](kg-cap-higher-theoretical-scores.md) — related

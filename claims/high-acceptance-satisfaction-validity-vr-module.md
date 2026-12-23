@@ -52,3 +52,4 @@ Descriptive expert and student ratings in the RCT: 3 experts evaluated media app
 - [Students rated the case-based VR simulation highly acceptable: 95% affirmed it simulated real-patient scenarios, and all 40 reported making real-life doctor decisions and finding it interesting and useful](vr-pelvic-trauma-student-acceptability-ratings.md) — related
 - [A VR module and conventional document-based instruction produced no statistically significant difference in declarative knowledge gain for CECT brain imaging (test × group interaction not significant)](vr-vs-document-no-knowledge-gain-difference-cect.md) — related
 - [Learner satisfaction with VR teaching media on the human body organ system is at a high level](vr-media-high-satisfaction-fifth-grade.md) — related
+- Students rated the automated feedback system highly useful (M = 4.23, SD = 0.68) and 156 of 186 participants accepted it (83.9%) — related

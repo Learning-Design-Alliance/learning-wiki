@@ -70,3 +70,4 @@ Score-distribution boxplot comparison (Fig. 3); the article also reports one pos
 - [The post-test achievement distribution shifted upward in the VR group, with fewer students in weak/average bands and more reaching good or excellent performance levels](bio-vr-posttest-distribution-shift.md) — related
 - [Flipped classroom exam grade distribution shifted rightward, with more students achieving higher grades overall](fc-grade-distribution-rightward-shift.md) — related
 - [After an immersive VR evaluation intervention, pre-service teachers' overall educational software evaluation scores rose from a mean of 10.93 to 16.23](vr-haptic-overall-evaluation-score-gain.md) — possibly the same claim (merge candidate)
+- [Students shifted from lower achievement levels at pretest to higher achievement levels at posttest in research competencies.](achievement-level-shift-pre-post.md) — related

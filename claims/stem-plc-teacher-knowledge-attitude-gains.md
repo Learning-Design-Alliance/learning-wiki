@@ -77,3 +77,4 @@ The synthesis's own strength-of-knowledge judgment in the section on the source 
 - [Sociocultural contexts—school, professional community, policy, and society—shape teachers' motivational beliefs about TSRs](sociocultural-contexts-shape-tsr-beliefs.md) — related
 - Curriculum and subject content knowledge gained prominence from Week 3, while student diversity remained consistent throughout — related
 - [Participants reported learning outcomes of awareness of performance, improved attitudes towards the guideline, and increased self-efficacy beliefs](pa-learning-outcomes-awareness-attitudes-self-efficacy.md) — related
+- University students' participation in school-based STEM lessons — conducting observations, methodological analysis and digital tool practice — strengthened their pedagogical continuity and professional confidence as future teachers — related

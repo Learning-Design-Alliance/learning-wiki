@@ -57,3 +57,4 @@ Qualitative inference from the PAD content analysis of experimental-class report
 - [Multiple-hypothesis strategies improve performance only when simulation complexity is low](multiple-hypothesis-strategy-low-complexity.md) — related
 - KLI complexity-matching hypothesis: instructional principles of a given complexity are effective for knowledge components of equal or greater complexity but not less complex ones — related
 - [In the lab experiment, hypothesis generation correlated with model complexity, and complexity and creativity related differently to learning gains](vera-model-complexity-creativity-learning.md) — related
+- [Following the TLS, students showed more sophisticated understanding of the role of research questions in guiding experimental design and a richer conception of scientific hypotheses.](post-tls-research-questions-hypotheses-understanding.md) — related

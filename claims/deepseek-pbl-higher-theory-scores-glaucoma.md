@@ -60,3 +60,4 @@ Randomized pilot study of 74 fourth-year medical students (37 per group) at a si
 - [Differentiated instruction in a 16-week calculus program produced significantly higher final-exam scores than traditional teaching for Taiwanese college freshmen](differentiated-instruction-improves-calculus-achievement-college.md) — related
 - [DPC group outperformed the traditional group on the post-quiz (P < 0.01)](dpc-postclass-quiz-outperformed-traditional.md) — related
 - [Post-class quiz scores were significantly higher in the DDBOO group than in the LBL group](ddboo-higher-post-quiz-scores.md) — related
+- [DeepSeek-assisted teaching was associated with significantly higher technical scores than traditional teaching in an 8-week college sports dance experiment](deepseek-higher-technical-scores-sports-dance.md) — related

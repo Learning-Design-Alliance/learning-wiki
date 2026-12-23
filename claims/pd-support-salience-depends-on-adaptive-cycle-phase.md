@@ -58,3 +58,5 @@ This is a two-case comparative study with no control condition and no standardiz
 - [Progress in evidence-based solution development is not always linear; evidence determines phase movement](evidence-determines-nonlinear-phase-movement.md) — related
 - Addressing attitudes, knowledge, and practice together offers teachers multiple pathways into change, letting PD build on individual motivations — related
 - [The Exploit phase is expected to require at least three or more offering cycles of the same unit or course before feedback](genai-exploit-phase-three-cycles-timeline.md) — related
+- Teachers' emotions evolved across pandemic phases and transformed into challenges by the 2022 return to in-person education — related
+- [Developers of a kindergarten STEM project programme report that children stayed more engaged once open-ended project phases were reorganized into clear sequential stages](sequential-stages-improved-engagement-pilot.md) — related

@@ -66,3 +66,4 @@ Within-group pre–post comparisons using Wilcoxon Signed Ranks Test found stati
 - [Both the control and experimental groups showed statistically significant pre-to-post gains in clinical learning scores](both-groups-pre-post-learning-gains.md) — possibly the same claim (merge candidate)
 - [Both MyDispense online simulation and traditional classroom learning produce significant within-group knowledge gains](significant-within-group-knowledge-gains-both-groups.md) — possibly the same claim (merge candidate)
 - [Skill scores increased significantly only in the simulation group, while knowledge increased in both groups](within-group-skill-gain-simulation-only.md) — related
+- [Knowledge score improved significantly only in the flipped classroom group (p = 0.034, Cohen's d = 1)](knowledge-gain-only-flipped-classroom.md) — related

@@ -49,3 +49,4 @@ Fixed-effects mini meta-analysis of Studies 1–3 computing partial correlations
 - [Interest predicts choosing more cognitively effortful task options across lab and field studies](interest-predicts-effortful-task-choice.md) — a narrower finding that bears on this claim
 - [Stable Dispositions such as conscientiousness predict academic success partly through effort, with some independence from cognitive ability](stable-dispositions-predict-academic-success-through-effort.md) — related
 - [The reciprocal self-efficacy–performance relationship holds for adults but is unidirectional for children, whose self-efficacy does not predict subsequent performance](age-moderates-self-efficacy-performance-reciprocity.md) — related
+- [Self-reported mental effort did not reliably predict performance in the 4F-type design, and equivalence testing was inconclusive](mental-effort-no-performance-effect.md) — related

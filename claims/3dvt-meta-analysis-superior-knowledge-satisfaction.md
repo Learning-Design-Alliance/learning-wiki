@@ -74,3 +74,4 @@ The article cites this meta-analysis as context. "a 2015 meta-analysis by Yammin
 - [Prior study: VR metric visualization yielded accuracy comparable to 2D dashboards with an edge on intricate tasks (as reported by the article, citing Moreno-Lumbreras et al.)](prior-vr-comparable-accuracy-intricate-task-advantage.md) — related
 - [VR-based medical education with interactive 3D visualization enhances spatial comprehension of anatomy](vr-3d-visualization-enhances-anatomical-spatial-comprehension.md) — a narrower finding that bears on this claim
 - Volume's geometry chapter reports no advantage for the 3D program on spatial visualization while concluding a positive result — related
+- [Student teachers' visualization scores rose overall over seven weeks with an AI-based digital textbook (r = 0.74, no comparison group), but 3D object visualization did not change significantly (r = 0.26, p = 0.077)](ai-textbook-visualization-mixed-gains.md) — related

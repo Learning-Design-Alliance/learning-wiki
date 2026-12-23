@@ -53,3 +53,4 @@ The phenomenographic analysis identified the Broader Context family, discussed b
 - [Half of faculty would make no change to their most recent mentoring experience and want departmental funding, skill-building, and networking support rather than interference in mentoring](faculty-mentoring-autonomy-constraint.md) — related
 - [The redesigned programme was fully validated by IOP accreditation in 2023, with the panel highlighting the redesign as good practice](iop-accreditation-validated-redesign.md) — related
 - Physical Therapy programs show the lowest faculty development prevalence (11.0%) despite accreditation standards explicitly requiring regular participation in professional development — related
+- [International accreditation-driven reforms are associated with higher internship performance in structured placement contexts](accreditation-reforms-higher-internship-performance.md) — related

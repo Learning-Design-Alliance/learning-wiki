@@ -48,3 +48,4 @@ Descriptive comparison of intervention-group questionnaire responses from post-i
 - [Classroom concentration after Bush School showed no significant overall change, with a marginal gender difference in trajectories](bush-school-concentration-no-change-gender-pattern.md) — related
 - [Agreement that children like playing in nature at Bush School rose from post-intervention to follow-up for boys and girls](bush-school-nature-liking-increase.md) — related
 - [Perceived autonomy in choosing activities at Bush School declined at follow-up, particularly for girls](bush-school-perceived-autonomy-decline.md) — related
+- [Bush School students reported more happiness in nature than waitlist students before the programme began and stayed high at follow-up, while the waitlist group rose to 72%; the group × time interaction does not show a gain from Bush School](nature-happiness-significant-effects-bush-school.md) — related

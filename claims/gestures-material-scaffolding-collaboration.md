@@ -9,6 +9,7 @@ generated:
   at: 2026-10-21
 evidence_strength: weak
 newest_evidence: 2021
+source_checked: 2026-12-23
 sources:
   - id: juliene-madureira-ferreira-2021
     resource: "https://doi.org/10.1007/s10648-021-09607-8"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Bodily actions such as gestures act as material scaffolding that affords distribution of cognition across modalities, lightens cognitive load, and allows collaborative extension of mathematical ideas over multiple bodies. [→ Juliene Madureira Ferreira 2021](#juliene-madureira-ferreira-2021)

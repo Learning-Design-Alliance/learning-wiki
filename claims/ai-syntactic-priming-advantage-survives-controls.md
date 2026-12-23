@@ -47,3 +47,4 @@ Mixed-effects regression on 156 participant-level dialogue records (78 AI, 78 hu
 ## Related Claims
 - [Lexical adoption shows no significant condition effect after controlling for input volume, but AI-first participants adopted more words at the second dialogue position](lexical-uptake-no-condition-effect-after-controls.md) — related
 - [Attitudes toward AI improved after direct experience, and satisfaction was predicted by within-turn production fluency rather than linguistic uptake](satisfaction-predicted-by-production-fluency-not-uptake.md) — related
+- [AI Cosmos produces a turn-rich, more iterative interaction pattern at equal total input volume](ai-cosmos-turn-rich-interaction-structure.md) — related

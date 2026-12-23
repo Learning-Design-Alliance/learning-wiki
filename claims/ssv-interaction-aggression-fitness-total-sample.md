@@ -58,3 +58,4 @@ Two-way repeated measures ANOVA (2×2) in a randomized trial of 107 adolescents 
 - [Volleyball SSG improved lower-body explosive power versus controls, and an 8-month after-school volleyball SSG program promoted fitness and reduced aggressive behaviors in high school students](volleyball-ssg-explosive-power-and-school-based-fitness-aggression.md) — related
 - [A significant grouping main effect was found for anger aggression after the ten-week intervention](anger-aggression-grouping-main-effect.md) — related
 - [Collective volleyball cooperative tactical training was safely delivered with no major side effects and no attrition over 12 weeks](cvc-training-safety-and-acceptability.md) — related
+- [Youth volleyball athletes reported higher tension after 3 vs. 3 small-sided games than after 6 vs. 6 formal games, the only format-related difference robust to false discovery rate correction](ssg-volleyball-higher-post-session-tension.md) — related

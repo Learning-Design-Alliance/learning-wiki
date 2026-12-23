@@ -54,3 +54,4 @@ Theoretical/political argument in the Politics section, citing Gulson et al. (20
 - The legitimacy of academic rules rests in the legitimacy of the issuing authority, not in individual students' judgments of rational justification — related
 - [AI in education should enhance rather than replace human decision-making to preserve educator and student autonomy](ai-should-enhance-not-replace-human-decision-making.md) — reports the opposite
 - [Course-by-course and per-instructor GenAI decision-making produces mixed messages for students and fragmented expectations across a program](per-course-genai-decisions-fragmented-expectations.md) — related
+- [Automated integrity indicators require corroboration, competent human review, reasons, and appeal; a detector score alone cannot establish authorship or intent](automated-indicators-require-corroboration-and-review.md) — a narrower finding that bears on this claim

@@ -49,3 +49,4 @@ Mixed-design repeated-measures ANOVAs in the randomized simulation study tested 
 - [Higher baseline SDNN heart rate variability weakly predicts better information recall during simulated pediatric CPR](baseline-sdnn-predicts-recall-cpr-simulation.md) — related
 - [SDNN and RMSSD are significantly associated with the interaction between VR module and training sequence](hrv-module-sequence-interaction-sdnn-rmssd.md) — related
 - [Heart rate variability showed greater descriptive variation across simulation phases in the experimental group, treated as exploratory](hrv-phase-variation-exploratory.md) — related
+- [Slow paced breathing and breath holding relate to improved sport performance only in longer-term interventions](slow-paced-breathing-long-term-improves-sport-performance.md) — related

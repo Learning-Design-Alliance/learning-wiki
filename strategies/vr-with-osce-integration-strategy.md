@@ -58,6 +58,7 @@ The authors recommend that emergency-medicine training programs pair fully immer
 - [Use realistic simulations, virtual technologies, and interprofessional exercises as core delivery methods for disaster preparedness training](simulation-virtual-interprofessional-core-delivery-strategy.md)
 - [Combine immersive VR technology with development of participants' psychological resources when training for high-stress decision-making](combine-vr-with-psychological-resources-strategy.md)
 - [Run brief low-cost gamified tabletop MCI sessions with structured debriefing, limiting group size to 10–15 and considering role rotation](low-cost-tabletop-mci-session-strategy.md)
+- [Embed formative OSCE-based communication modules in professionalism curricula with format-matched control comparators, faculty development, and exploration of virtual/tele-simulation adjuncts](formative-osce-dispute-prevention-curricular-strategy.md)
 
 ## Examples
 -

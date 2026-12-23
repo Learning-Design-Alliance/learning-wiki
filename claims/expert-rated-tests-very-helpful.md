@@ -52,3 +52,4 @@ Whole-test scorecard evaluation (Q9–Q11) by one engineering-specialized transl
 - [Only one of five GPT-4-generated tests contained exclusively single-correct-answer questions, with multiple valid translations a recurring problem](gpt4-multiple-correct-answers.md) — related
 - [Students rate the GPT companion's formative assessment features highly, including question quality, feedback usefulness, and critical thinking support](positive-perceptions-formative-assessment-features-gpt-companion.md) — related
 - [GenAI-generated question-specific and overall test feedback is rated 98-99% positive, helpful, and accurate by both model and expert evaluators](genai-feedback-high-quality-ratings.md) — related
+- [Experts preferred multiple-choice testing with immediate per-question feedback and challenging realistic questions for assessing trauma-management learning](expert-assessment-preferences-mcq-feedback.md) — related

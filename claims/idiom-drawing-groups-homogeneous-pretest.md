@@ -158,3 +158,4 @@ Baseline check in the quasi-experimental study: the teacher-made 40-item idiom p
 - [Post-test knowledge scores of experimental group teachers were significantly higher than control group teachers, after baseline equivalence was established](dildav-pilot-posttest-between-group-difference.md) — related
 - [Experimental and control groups were statistically equivalent on critical thinking skills at pretest](ctss-pretest-equivalence-groups.md) — related
 - [Baseline pretest scores did not differ significantly between the experimental and control groups](proteus-study-baseline-pretest-equivalence.md) — possibly the same claim (merge candidate)
+- Before the intervention, the experimental and control groups did not differ significantly in Blue Calico knowledge (pre-test baseline equivalence) — related

@@ -48,6 +48,7 @@ The article recommends integrating H5P interactive videos into Saudi MOE platfor
 - [Case-study-focused PBL unit design combining weekly in-person tutorials, case-based practicals and H5P interactive activities for large cohorts](case-study-pbl-unit-design-strategy.md)
 - [Use accountability strategies such as mandatory video commenting or quizzes to ensure students do the out-of-class flipped work](accountability-strategies-for-flipped-video-watching.md)
 - [Virtual Flipped Classroom](virtual_flipped_classroom.md)
+- [Pair multimedia narrative lessons with structured follow-up tasks and teacher guidance to extend engagement beyond the classroom](structured-followup-tasks-multimedia-motivation.md)
 
 ## Examples
 -

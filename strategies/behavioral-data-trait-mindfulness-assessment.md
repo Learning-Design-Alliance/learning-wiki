@@ -47,6 +47,7 @@ The article recommends that future studies assessing trait mindfulness should co
 - [Use motivation and study-strategy instruments specific to clinical practice when investigating clerkship learning](clinical-practice-motivation-questionnaire.md)
 - [Future SRL chatbots should elicit evolving internal conditions and incorporate digital trace-data alongside self-reports](chatbot-trace-data-internal-conditions-strategy.md)
 - [Use log data to capture PjBL learning processes and student profiles](log-data-for-pjbl-learning-processes.md)
+- [Use multiple informants (teacher ratings and peer assessments) alongside self-report to triangulate social skills measurement and reduce self-report bias](multiple-informants-triangulate-social-skills-measurement.md)
 
 ## Examples
 -

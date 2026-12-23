@@ -66,3 +66,5 @@ Psychometric evaluation of the 72-item instrument administered via a digital tes
 - [A study-specific 15-item instructor satisfaction questionnaire showed high internal consistency (Cronbach's α = 0.982) and a one-component structure explaining 84.2% of variance](instructor-satisfaction-questionnaire-psychometrics.md) — related
 - [The administered instruments showed high internal consistency within the sample](nln-instrument-internal-consistency-sample.md) — related
 - [The five-dimension VR teaching questionnaire shows good overall reliability and construct validity](vr-questionnaire-reliability-validity.md) — related
+- Student-produced digital artifacts (GeoGebra constructions, Desmos models, PhET reports, Excel analyses) demonstrated consistently high quality, with mean scores from 3.1 to 3.4 on a 4-point scale, evidencing modeling, data analysis and interdisciplinary competencies — related
+- The study's environmental knowledge, affect, and behavior instruments showed excellent internal consistency — related

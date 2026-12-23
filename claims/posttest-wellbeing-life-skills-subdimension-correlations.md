@@ -65,3 +65,4 @@ Same post-test Pearson correlation matrix (Table 4). The strongest intercorrelat
 
 ## Related Claims
 - [In the post-test regression, coping with emotions and stress (β = 0.259) and communication and interpersonal relationship skills (β = 0.334) significantly predicted subjective wellbeing, while the other three life skills dimensions did not](coping-communication-predict-subjective-wellbeing.md) — related
+- [Life skills and critical thinking were significantly positively correlated, and mathematical thinking correlated with critical thinking, while life skills and mathematical thinking were not significantly related](life-skills-ct-correlations-preschool.md) — related

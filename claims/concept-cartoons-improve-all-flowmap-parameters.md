@@ -87,3 +87,4 @@ Wilcoxon signed-rank test on the experimental group's richness parameter (cross-
 - [Seventh-grade students taught the particulate nature of matter unit with concept cartoons achieved significantly higher post-test scores than control students taught with the current program](concept-cartoons-raise-grade7-achievement-posttest.md) — related
 - [Misconceptions about atoms, compounds and mixtures detected at pre-test persisted or re-emerged at post-test in both experimental and control groups](misconceptions-persist-posttest-both-groups.md) — reports the opposite
 - Experimental and control 7th-grade students did not differ significantly on achievement pre-test scores before the particulate nature of matter unit — related
+- [Concept-association tests analyzed with multidimensional scaling reflect the respondent's cognitive structure and its changes after instruction](tanc-mds-reflects-cognitive-structure-changes.md) — related

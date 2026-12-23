@@ -34,7 +34,7 @@ sources:
 # Feedback Loops
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 45 claims (28 for, 15 mixed, 2 against) · 62 studies (21 causal, 12 review, 11 quant-synthesis, 5 associational, 5 qualitative, 5 design, 3 theoretical), `q1`–`q4` · 10 of 62 report an effect size · 36 claims rest on one study
+> **Evidence** · 47 claims (29 for, 16 mixed, 2 against) · 63 studies (22 causal, 12 review, 11 quant-synthesis, 5 associational, 5 qualitative, 5 design, 3 theoretical), `q1`–`q4` · 11 of 63 report an effect size · 38 claims rest on one study
 
 ## Conditional relationship
 
@@ -157,6 +157,8 @@ Claims this page has read and does not use in the model above, with how far each
 - [Students' ability to elicit and make use of feedback varied across groups, with the LL student and HL group less able than the HH group](../claims/feedback-use-expertise-varies-by-student-group.md) [+W] — attached 2026-11-19 from Feedback and Engagement on an Introductory Programming Module, which proposed "Blend human and automated feedback in programming modules and differentiate it by student type".
 - [Coded feedback quality was the only significant predictor of feedback uptake, while perceived source, recognition accuracy and perceptions were unrelated to uptake](../claims/feedback-quality-only-predictor-of-uptake.md) [+W] — attached 2026-11-21 from Jacobsen et al. (2026), which proposed "Design and implement AI-generated feedback guided by feedback quality, since quality drove uptake while perceived source did not".
 - [Feedback-integrated reflection produced significantly higher higher-order MCQ post-test scores than reflection alone in final-year medical students](../claims/feedback-integrated-reflection-higher-posttest-mcq.md) [+W] — attached 2026-12-11 from Zainab Maqsood et al. (2025), which proposed "Integrate individualized feedback into reflective practice rather than using reflection alone in clinical medical education"; tests this page's relationship.
+- [Automated post-session feedback on talk moves increased volunteer tutors' eliciting of learner ideas, uptake of learner contributions, and learner reasoning by 8–15% in small-group SAT tutoring](../claims/tutor-feedback-raises-eliciting-uptake-reasoning.md) [+W] — attached 2026-12-23 from Dorottya Demszky et al. (2026), which proposed "Design discourse feedback around components that name a concrete next step the educator can take, and distinguish measures of what an educator does from measures of what the group does"; tests this page's relationship.
+- [Automated feedback to tutors did not change tutor talk time, which averaged 91.5% in the control group, across any condition](../claims/tutor-feedback-no-talk-time-change.md) [~W] — attached 2026-12-23 from Dorottya Demszky et al. (2026), which proposed "Design discourse feedback around components that name a concrete next step the educator can take, and distinguish measures of what an educator does from measures of what the group does"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 
@@ -212,7 +214,7 @@ Following the information on the corrected item, unaided performance on a new it
 ## Key Sources
 - Hattie, J., & Timperley, H. (2007). The power of feedback. *Review of Educational Research, 77*(1), 81-112. [https://doi.org/10.3102/003465430298487](https://doi.org/10.3102/003465430298487)
 - Clark, I. (2012). Formative assessment: Assessment is for self-regulated learning. *Educational Psychology Review, 24*(2), 205-249. [https://doi.org/10.1007/s10648-011-9191-6](https://doi.org/10.1007/s10648-011-9191-6)
-- Pollard, V., Armatas, C., & Pepe, A. (2025). Feedback is integral: Using a revised ICAP Framework to achieve active learning in an asynchronous online course. Online Learning, 29(3), 236–253. https://doi.org/10.24059/olj.v29i3.4555
+- Pollard, V., Armatas, C., & Pepe, A. (2025). Feedback is integral: Using a revised ICAP Framework to achieve active learning in an asynchronous online course. Online Learning, 29(3), 236–254. https://doi.org/10.24059/olj.v29i3.4555
 - Baker, A., Weisgrau, J., & Bristal Philyaw, K. (2022, May). Feedback loops: Mapping transformative interactions in education innovation. Digital Promise. https://doi.org/10.51388/20.500.12265/155
 - Merueña, J. A. A. (2023). Dynamic Language Learning Framework (DL2F) Instructional Model. EPRA International Journal of Research and Development (IJRD). https://eric.ed.gov/?id=ED637673
 
@@ -313,7 +315,7 @@ The article recommends explicitly designing task-based formative feedback into a
 -
 
 ## Key Sources
-- Pollard, V., Armatas, C., & Pepe, A. (2025). Feedback is integral: Using a revised ICAP Framework to achieve active learning in an asynchronous online course. Online Learning, 29(3), 236–253. https://doi.org/10.24059/olj.v29i3.4555
+- Pollard, V., Armatas, C., & Pepe, A. (2025). Feedback is integral: Using a revised ICAP Framework to achieve active learning in an asynchronous online course. Online Learning, 29(3), 236–254. https://doi.org/10.24059/olj.v29i3.4555
 -->
 
 <!-- merged 2026-10-15 from principles/prefer-feedback-loops-over-feedback-systems ("Prefer feedback loops over one-directional feedback systems when direct benefits for all participants matter"), a fragment of this page: a non-canonical page folded into its canonical parent, chosen by two models agreeing or a third settling (2026-10-15): its body as it stood. Its bullets this page lacked were added above.

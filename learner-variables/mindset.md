@@ -13,7 +13,7 @@ generated:
 # Mindset
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 154 claims (89 show a difference, 51 mixed, 14 no difference) · 71 studies (33 associational, 19 causal, 9 review, 6 quant-synthesis, 4 theoretical), `q1`–`q4` · 24 of 71 report an effect size · 151 claims rest on one study
+> **Evidence** · 157 claims (91 show a difference, 51 mixed, 15 no difference) · 72 studies (33 associational, 20 causal, 9 review, 6 quant-synthesis, 4 theoretical), `q1`–`q4` · 25 of 72 report an effect size · 154 claims rest on one study
 
 ## Description
 Mindset is Dweck's term for implicit theories of intelligence: a fixed mindset holds that ability is set, a growth mindset that it can be developed. It is measured with short self-report scales. Research tests it as a predictor of achievement, as a moderator, and above all as an outcome of brief growth-mindset interventions. Large preregistered trials and meta-analyses find that the average effect of those interventions on achievement is small and concentrated in lower-achieving students in supportive settings, and that the correlation between mindset and achievement is weak.
@@ -188,6 +188,9 @@ Mindset is Dweck's term for implicit theories of intelligence: a fixed mindset h
 - [Entity beliefs about intelligence are associated with higher helplessness attributions, self-handicapping, truancy, disengagement and poorer self-reported grades among high school students.](../claims/entity-beliefs-predict-poorer-academic-motivation-outcomes.md) [+M] — learners who differ on it differ in outcomes
 - [Entity beliefs predicted lower performance-approach and performance-avoidance goal striving, counter to prior research finding a positive association.](../claims/entity-beliefs-negatively-predict-performance-goals-counter-to-prior-work.md) [~M] — learners who differ on it differ in outcomes
 - [Implicit theory of ability and grade level predict sources-of-self-efficacy profile membership; gender does not](../claims/implicit-theory-grade-predict-efficacy-profile-gender-not.md) [+M] — learners who differ on it differ in outcomes
+- [Growth mindset was indirectly associated with lower exam cheating through the mindset meaning system](../claims/mindset-meaning-system-indirect-pathway-cheating.md) [+M] — learners who differ on it differ in outcomes
+- [Growth mindset was not directly associated with self-reported exam cheating in a cross-sectional survey](../claims/no-direct-growth-mindset-cheating-association.md) [-M] — learners who differ on it differ in outcomes
+- [The single-session intervention significantly increased growth mindset levels compared with the active control](../claims/brief-online-intervention-increases-growth-mindset-chinese-students.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Do growth-mindset interventions raise achievement, and for which learners and in which settings?* [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](../claims/growth-mindset-improves-achievement.md) [+S]

@@ -59,3 +59,4 @@ Sex subgroup analyses on the full PSID-CDS age range: cubic fit best for both se
 - No differences in attention span based on sex were found or expected in this age group — related
 - [Sex does not moderate sleep–outcome associations](sex-no-moderation-sleep.md) — related
 - [Gender differences in grade mean and variability are already present in childhood and do not increase during adolescence](grade-gender-gap-present-in-childhood-not-adolescent-growth.md) — related
+- No significant sex-based differences in subjective or objective outcomes within either group — related

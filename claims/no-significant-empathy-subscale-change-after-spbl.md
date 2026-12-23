@@ -54,3 +54,4 @@ Same one-group pretest–posttest quasi-experimental study; t-tests on the Inter
 - [Self-assessed empathy (JSPE and IRI subscales) does not differ significantly between students trained with a simulated, incognito, or real patient](no-self-assessed-empathy-difference-sp-ip-rp.md) — related
 - [Simulation problem-based learning significantly increased health profession undergraduates' attitudes toward the elderly](spbl-increased-attitudes-toward-elderly.md) — related
 - [Simulation problem-based learning significantly increased health profession undergraduates' team efficacy](spbl-increased-team-efficacy.md) — related
+- The two systemic-technique groups differed in self-reported empathic concern and personal distress before adjustment — related

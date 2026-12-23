@@ -87,3 +87,4 @@ Qualitative case studies of 28 STEM courses at nine institutions; interviews and
 - [Focus group students reported the PALS space was conducive to learning and helped them engage with peers](focus-groups-space-conducive-to-learning.md) — related
 - [Students expressed positive motivation for e-learning despite access challenges, while noting it lacked teacher interaction](positive-motivation-elearning-zambia-students.md) — related
 - [Flipped class effectiveness depended on delivery mode, instructional strategies, and learners' self-discipline and time management](self-discipline-and-delivery-moderate-flipped-efficacy.md) — related
+- In every active lecture spanning three instructors and three topics, 82–100% of graduate-student respondents reported that interactive segments helped them stay engaged and check their understanding — a narrower finding that bears on this claim

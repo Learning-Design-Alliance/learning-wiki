@@ -52,3 +52,4 @@ The article's own framing of its contribution: it discusses "the examples of BOT
 - Technological functions of pedagogical agents are organised into embodiment, functional type, and five feature categories — related
 - [Instructors authoring AI tutoring chatbots in a MOOC almost never systematically tested their bots before deploying them to students](teachers-rarely-test-ai-tutor-bots-before-publication.md) — related
 - [A student-facing chatbot was pulled after it reinforced a student's self-deprecating views about math, illustrating substantial risk of direct AI engagement with students](student-facing-chatbot-toxicity-risk.md) — related
+- [In an illustrative application of their framework, the authors judged a VR activity favourable to expected comfort on recoverability, low evaluation pressure and congruency, and unfavourable on participation structures, scaffolding and accessibility](vr-graph-theory-case-expected-comfort-profile.md) — related

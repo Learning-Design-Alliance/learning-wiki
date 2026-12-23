@@ -89,3 +89,4 @@ Supplementary triangulation computed a majority-vote distribution across R1, R2,
 - [Students engaged deeply with LLM feedback, with coded evidence of reflection, rebuttal, and acceptance in the large majority of responses](deep-engagement-llm-feedback-reflection-rebuttal-acceptance.md) — related
 - [Students most often report hybrid interaction modes with generative AI, with passive task delegation and verification-only use as smaller patterns](hybrid-ai-interaction-modes-students.md) — related
 - [Case analysis assistance and Socratic dialogue simulation dominated GenAI usage, and dialogue-based interaction patterns were associated with better outcomes than passive use](genai-usage-patterns-dialogue-effective.md) — related
+- [Only a minority of AI-enhanced students used AI strategically, and engagement profiles differed in project outcomes](ai-engagement-profiles-gradient-outcomes.md) — related

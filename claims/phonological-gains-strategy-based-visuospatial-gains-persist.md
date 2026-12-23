@@ -49,3 +49,4 @@ Repeated-measures ANCOVA-style control analyses in the 177-child longitudinal sa
 - [Working memory capacity increases with age independently of knowledge, encoding speed, and articulation](developmental-capacity-gain-primary.md) — related
 - [Visuo-spatial working memory and inhibition jointly predict mathematics performance in 9–10-year-old children](visuospatial-wm-inhibition-predict-maths.md) — related
 - [First grade visuospatial memory did not predict fifth grade mathematics achievement, but first grade central executive, intelligence, and in-class attentive behavior did](first-grade-central-executive-intelligence-attention-predict-math.md) — related
+- [Phonological and central executive working memory predicted elementary students' control-of-variables performance after pre-test scores were controlled; visuospatial working memory did not significantly predict it](working-memory-components-predict-cvs-performance.md) — related

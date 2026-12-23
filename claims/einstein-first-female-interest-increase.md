@@ -68,3 +68,4 @@ Attitudinal Likert questionnaire (AQ 1 and AQ 4) administered pre and post to 10
 - [Correct associations of Einstein with relativity rise from 48.6% to 90.7% post-intervention, though 62.5% of incorrect pre-responses linked him to the light-bulb or electricity](einstein-familiarity-gains-q5.md) — related
 - [The outreach programme reached over 620 students aged 10-15 through more than 25 events in two years, with initial results indicating ignited motivation for physics especially among girls](borgelt-2024-outreach-reached-620-students.md) — related
 - [Students' attention and engagement grew markedly when classical physics was questioned, and nearly all students were astonished by the experiment's outcome](student-engagement-questioning-classical-physics.md) — related
+- [Gender differences in CBL attitudes: females reported greater ability gains; male preference rose from 34.6% before to 88.5% afterwards](cbl-gender-differences-attitudes.md) — related

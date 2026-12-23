@@ -55,3 +55,4 @@ The article cites Wiles et al.'s (2024) experimental evidence on AI assistance d
 - [Free ChatGPT use boosts originality on the assisted creative task but the advantage disappears when assistance is removed](chatgpt-free-use-originality-gains-vanish-unassisted.md) — a narrower finding that bears on this claim
 - [Access to an LLM assistant during practice did not significantly lower subsequent unaided test performance](llm-access-no-significant-lower-unaided-performance.md) — reports the opposite
 - [Pretesting before accessing ChatGPT significantly improves final test performance compared with immediate AI access in a structured statistics task](pretest-before-chatgpt-improves-final-test.md) — related
+- [Post-Withdrawal Sustained Performance: no decline in knowledge or artifact quality was detected in the task immediately after ChatGPT was removed](pwsp-no-decline-after-ai-withdrawal.md) — a narrower finding that bears on this claim

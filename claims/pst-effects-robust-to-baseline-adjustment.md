@@ -47,3 +47,4 @@ Supplementary baseline-adjusted ANCOVA in the randomized trial, with pre-interve
 - [ANCOVA adjustment for baseline imbalance left significant post-test group differences on every outcome but did not remove design concerns](ppa-ancova-adjusted-robustness.md) — related
 - [An 8-week PST program increased perceived self-defense capacity against dangerous physical attacks (DP) relative to routine training](pst-increases-perceived-dangerous-self-defense-wrestlers.md) — related
 - [Regression confirms robust intervention effect after covariate adjustment (B=3.924)](llm-vsp-regression-robust-effect.md) — related
+- [ANCOVA adjusting for baseline imbalance shows a large group effect favoring PhET instruction, with partial η² = 0.546](ancova-group-effect-phet-functions.md) — related

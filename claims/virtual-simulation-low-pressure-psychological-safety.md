@@ -89,3 +89,4 @@ Focus group participants described accessing high-fidelity simulation from home 
 - [Real or simulated clinical contexts enabled safe experiential learning of pharmacotherapy skills](simulated-clinical-contexts-experiential-pharmacology.md) — related
 - [Learner confidence and comfort improved after remotely facilitated simulation without significant differences between facilitation types](remote-facilitation-confidence-improves.md) — related
 - [In limited-resource clinical settings, psychological safety in simulation functions as a necessary compensatory mechanism for hierarchies and risk that inhibit learner action](psychological-safety-compensatory-mechanism-simulation.md) — related
+- [A few learners described Siri-supported practice as stress-free, autonomous learning available outside class](siri-self-regulated-low-anxiety-outside-class-practice.md) — related

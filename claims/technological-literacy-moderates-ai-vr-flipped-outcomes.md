@@ -48,3 +48,4 @@ Hayes PROCESS Model 1 moderation analyses in the same 60-student quasi-experimen
 ## Related Claims
 - [An AI–VR enhanced flipped classroom improves English achievement in primary EFL learners more than a traditional video-based flipped classroom](ai-vr-flipped-classroom-achievement-gains.md) — related
 - [Effects of the AI–VR enhanced flipped classroom on learning motivation and metacognitive self-regulation are preliminary, not surviving multiple-comparison adjustment](ai-vr-flipped-preliminary-motivation-msr-effects.md) — related
+- The traditional-lecture group showed no significant gains on any of the three outcome measures — related

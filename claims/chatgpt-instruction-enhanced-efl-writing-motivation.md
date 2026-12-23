@@ -67,3 +67,4 @@ Independent-samples t-test comparing the ChatGPT-integrated experimental group w
 - [AI-equipped writing instruction improves behavioral engagement more than the same instruction without the AI tool at post-intervention](grammarly-ai-improves-behavioral-engagement.md) — related
 - [AI-equipped writing instruction improves cognitive engagement relative to non-equipped instruction at post-intervention](grammarly-ai-improves-cognitive-engagement.md) — related
 - [AI-equipped writing instruction improves self-efficacy for writing relative to non-equipped instruction at post-intervention](grammarly-ai-improves-writing-self-efficacy.md) — related
+- [AI-enhanced EFL instruction showed no significant advantage over conventional instruction in undergraduates' self-reported social competence](no-social-competence-gain-ai-efl.md) — related

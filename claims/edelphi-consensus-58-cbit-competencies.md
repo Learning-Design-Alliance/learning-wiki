@@ -76,3 +76,5 @@ Three-round e-Delphi study (March–May 2024) with an international expert panel
 - [A two-round Delphi with 22 experts produced competency-based CPD curricula differentiated by professional title (primary, intermediate, senior)](delphi-competency-cpd-curriculum-military-nurses.md) — related
 - [An international Delphi panel of 18 experts, recruited from 27 contacts across medicine, veterinary medicine, epidemiology, nursing and public health, reached consensus on the tool components](axis-delphi-panel-18-experts.md) — related
 - [Fifteen core collaboration elements emerged from open coding, with three primary elements appearing in over 80% of studies](fifteen-collaboration-elements-three-tiers.md) — related
+- [Expert panel reached consensus on nine dementia care core competencies and 46 indicators after two Delphi rounds](delphi-consensus-nine-dementia-competencies-46-indicators.md) — related
+- [Twelve descriptors of belonging reached consensus, including being accepted, included, connected, valued, respected, safe, cared about, and feeling that one matters](twelve-consensus-descriptors-of-belonging.md) — related

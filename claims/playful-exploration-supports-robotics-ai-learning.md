@@ -50,3 +50,4 @@ Qualitative theme 3. Kim tweaked sample code so the robot turned left when the u
 - [Parents reported large increases in children's robot programming knowledge and access to programming resources during the ARC trial](arc-trial-parent-reported-student-gains.md) — related
 - [Flexible design with a human wizard anticipated kindergarteners' developing communication styles in robot-mediated interaction](flexible-design-anticipating-children-communication-styles.md) — related
 - [While completing the robotics open-ended project, teachers developed learning strategies including case-based reasoning, sketches, trial and error, and evaluating capacity](robotics-open-ended-project-learning-strategies.md) — related
+- [In the robotics project, engineering prototype error rate fell from 85% to 14.5%, alongside growth in programming autonomy and AI literacy](robotics-project-error-rate-reduction.md) — related

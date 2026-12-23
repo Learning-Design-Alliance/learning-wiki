@@ -45,7 +45,7 @@ Quasi-experimental mixed-methods study with 104 students assigned to experimenta
 
 
 ## Related Claims
-- [VR-based learning significantly enhances student empathy compared to conventional instructional methods in history education](vr-enhances-student-empathy.md) — related
+- [History students taught with VR scored significantly higher on empathy questionnaires than students taught with conventional methods](vr-enhances-student-empathy.md) — related
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — related
 - [Technology-enhanced simulation may result in superior retention of clinical knowledge and skills compared to traditional teaching methods alone, with durable retention for months to years](simulation-improves-knowledge-retention.md) — a broader claim this one bears on
 - [Undergraduates learning IoT tasks in VR with ChatGPT-integrated feedback reached significantly higher cognitive levels on memory, understanding, and application tasks than peers receiving traditional VR feedback](gpt-feedback-vr-higher-cognitive-levels.md) — related

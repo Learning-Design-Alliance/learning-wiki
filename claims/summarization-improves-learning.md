@@ -76,7 +76,7 @@ McNamara, D. S., Watanabe, M., Huynh, L., McCarthy, K. S., Allen, L. K., & Magli
 | [McNamara et al. 2024](https://doi.org/10.1016/j.cedpsych.2023.102238) | q3 · causal · r? | i? | this claim |
 | [Donoghue & Hattie 2021](https://doi.org/10.3389/feduc.2021.581216) | q3 · quant-synthesis · r? | i2 · medium effect, overall d = 0.56; 0.85 distributed practice, 0.74 practice testing | [Across ten learning techniques, distributed practice and practice testing have the largest](ten-learning-techniques-ranked-distributed-practice-and-practice-testing-highest.md) (supports) |
 | [Dunlosky 2013](https://doi.org/10.1177/1529100612453266) | q2 · review · r3 | i? | [Summarization, highlighting, the keyword mnemonic, imagery for text, and rereading receive](five-techniques-low-utility.md) (supports) |
-| Eylon 1979 | q2 · causal · r2 | i? | [Strong acquisition tasks explicating the organization produce better internalization than ](strong-acquisition-tasks-improve-internalization.md) (supports) |
+| Eylon 1979 | q2 · causal · r2 | i? | [After the same reading and interspersed tasks, learners who then rebuilt the organization as a chart internalized it better than learners who wrote a structured summary](strong-acquisition-tasks-improve-internalization.md) (supports) |
 | Lallé 2017 | q3 · associational · r1 | i? | [Compliance with MetaTutor's summarize, stay-on-subgoal, move-to-next-subgoal, and open-dia](no-learning-effect-for-four-explicit-srl-prompts.md) (supports); [Higher compliance with MetaTutor's revise-summary prompt is associated with larger proport](revise-summary-compliance-predicts-learning-gains.md) (qualifies) |
 <!-- synthesis:end -->
 
@@ -125,7 +125,7 @@ Open questions include how summarization compares with other generative strategi
 - [Well-organized texts following rhetorical schemata are better remembered than disorganized texts, and high-structure information is more likely to be recalled](organized-text-high-structure-recall-advantage.md) — related
 - [Group A scored higher than the other groups on Knowledge Quality of collaborative summary notes, with effect sizes of at least 0.7](group-a-knowledge-quality-highest.md) — related
 - [Expert revisers' improvements are inconsistent across texts, with only signaling-structure strategies reliably corresponding to improved retention](expert-revisers-strategies-inconsistent-signaling-works.md) — related
-- [Strong acquisition tasks explicating the organization produce better internalization than weak tasks asking only for a structured summary](strong-acquisition-tasks-improve-internalization.md) — related
+- [After the same reading and interspersed tasks, learners who then rebuilt the organization as a chart internalized it better than learners who wrote a structured summary](strong-acquisition-tasks-improve-internalization.md) — related
 - [Higher compliance with MetaTutor's revise-summary prompt is associated with larger proportional learning gains](revise-summary-compliance-predicts-learning-gains.md) — related
 - [Compliance with MetaTutor's summarize, stay-on-subgoal, move-to-next-subgoal, and open-diagram prompts shows no significant effect on learning gains](no-learning-effect-for-four-explicit-srl-prompts.md) — related
 - [Across ten learning techniques, distributed practice and practice testing have the largest effects and underlining and summarization the smallest](ten-learning-techniques-ranked-distributed-practice-and-practice-testing-highest.md) — a broader claim this one bears on

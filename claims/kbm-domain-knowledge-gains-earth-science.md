@@ -73,3 +73,4 @@ Methodological evidence on scoring: a '4-point rubric' anchored from limited to 
 - [University students without qualitative-reasoning experience improved their Cerrado ecology domain knowledge after interacting with VISIGARP](visigarp-domain-knowledge-gains.md) — related
 - [Students showed significant learning gains on domain knowledge (large effect) and concept maps (medium effect) after a 45-minute SRL-rich learning task](srl-task-learning-gains-domain-concept-maps.md) — a broader claim this one bears on
 - [Less-knowledgeable dyad members significantly increase their knowledge of the Earth after interaction with a more knowledgeable peer, while more-knowledgeable members and self-revision controls show no change](less-knowledgeable-children-gain-from-peer-interaction.md) — related
+- [The intervention group showed larger gains in systems thinking than the control group](catalytic-communication-systems-thinking-gains.md) — related

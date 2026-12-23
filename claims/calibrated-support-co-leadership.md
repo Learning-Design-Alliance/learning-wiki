@@ -141,3 +141,4 @@ Contrast finding from the same reflection analysis: when staff assumed too much 
 - Effective educational leadership arises from cultivating ethical dispositions that prioritize the common good, the review reports — related
 - [Collaboration develops through a four-phase process: relationship initiation, partnership consolidation, collaborative implementation, and outcome optimization](four-phase-collaboration-process.md) — related
 - Professional role complementarity in these partnerships manifests through expertise integration, responsibility distribution, and intervention coordination — related
+- [Thematic analysis of observations identified structured scaffolding, explicit role distribution, and a required final product as conditions supporting digital-skill development](pbl-scaffolding-roles-final-product-conditions.md) — related

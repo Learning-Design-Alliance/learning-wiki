@@ -47,3 +47,4 @@ Within-group paired t-test result for the microlearning group in the quasi-exper
 ## Related Claims
 - [The flipped classroom produced significantly higher post-intervention scores than microlearning for attitude, perceived behavioral control, and behavioral intention regarding sexual counseling](flipped-beats-microlearning-tpb-midwifery.md) — a broader claim this one bears on
 - [Within the flipped classroom group, self-rated scores for all four TPB constructs rose significantly from pre-test to post-test; within the microlearning group, self-rated attitude and behavioral intention scores rose significantly](within-group-tpb-gains-flipped-vs-micro.md) — related
+- [Medical students' perceived behavioural control over self-care rose from before to after an online professionalism workshop, with no comparison group at that point](proper-pbc-self-care-improvement.md) — related

@@ -55,3 +55,4 @@ Content-validation procedure conducted before the SBL class. "three professors p
 - [Expert review establishes excellent content validity for TAILS (S-CVI/Ave = 0.98; I-CVI 0.86–1.00)](tails-content-validity-cvi.md) — related
 - [Content validity of the HLC-N exceeds recommended thresholds (I-CVI 0.813–1.00; S-CVI/Ave 0.952)](hlc-n-content-validity-cvi.md) — related
 - [Content, media, and language experts rated the project-based e-book highly valid, with all percentages above the 81% threshold and minor-revision recommendations](expert-validation-project-based-ebok-high.md) — related
+- Expert validators rated the MEDIFA model as pedagogically feasible, with mean scores from 4.50 to 4.84 on a five-point scale — related

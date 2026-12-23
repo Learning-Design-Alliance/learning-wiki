@@ -88,3 +88,6 @@ Mann-Whitney test on questionnaire pretest scores; mean ranks were 42.04 (experi
 - [A pretest was used to measure grammatical knowledge and ensure homogeneity of the two groups before the chatbot treatment](grammar-pretest-homogeneity-check.md) — related
 - [Baseline pretest scores did not differ significantly between the experimental and control groups](proteus-study-baseline-pretest-equivalence.md) — related
 - [Baseline speaking self-efficacy and motivation did not differ significantly between the two intact classes before the intervention](ytvp-baseline-equivalence-two-intact-classes.md) — related
+- AI-supported and control groups were equivalent at baseline on motor learning, intrinsic motivation, and engagement — related
+- Baseline equivalence held across the two intact classes on all pretest measures — related
+- Before the intervention, the experimental and control groups did not differ significantly in Blue Calico knowledge (pre-test baseline equivalence) — related

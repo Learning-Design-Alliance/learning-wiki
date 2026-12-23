@@ -96,3 +96,4 @@ Focus group evidence: a biweekly 20-minute single-tool session was reported to y
 - [Adoption of active methodologies faces workload, large-class, schedule, and assessment-alignment barriers, and effective implementation depends on teacher training and ongoing support](active-methodologies-barriers-and-teacher-training.md) — related
 - [Perceived administrative workload is not significantly associated with competency integration despite being widely reported as a barrier](administrative-workload-no-association.md) — related
 - [Barriers to GbL integration are primarily institutional while enablers are primarily individual](institutional-barriers-individual-enablers-gbl.md) — related
+- [Chinese faculty who do not use PBL most often cite habitual pedagogical dependence and insufficient instructional resources (each 76.19%) as reasons for not adopting it](teacher-non-adoption-barriers-pbl-china.md) — related

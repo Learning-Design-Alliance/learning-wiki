@@ -69,3 +69,4 @@ Confirmatory factor analysis in a non-duplicate hold-out sample of 321 students 
 - [No existing online SRL questionnaire covers the breadth of motivational beliefs and learning strategies the SRL-O covers](no-online-srl-measure-covers-breadth.md) — related
 - [Nine of the ten SRL-O subscales showed internal consistency above 0.70, with study environment lower (omega = 0.665)](srl-o-internal-consistency.md) — related
 - Acceptance of individual and collective cheating form two distinct factors in students' responses — related
+- [Self-efficacy beliefs and utility beliefs predict university students' self-reported SRL strategy use on the LIST questionnaire](self-efficacy-utility-predict-list-strategy-use.md) — related

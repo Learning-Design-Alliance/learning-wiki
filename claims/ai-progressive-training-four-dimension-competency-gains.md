@@ -85,3 +85,4 @@ Table 1 paired comparisons (N = 28) show professional knowledge improved 12.4 po
 - [Between-group differences in diagnostic pathway completeness emerged only after 12 weeks of structured LLM-integrated training](diagnostic-pathway-completeness-diverges-late-training.md) — related
 - [Residents reported that the AI software facilitated learning, enhanced pattern recognition and clinical reasoning, and was an effective tool](resident-satisfaction-ai-ultrasound-platform.md) — a narrower finding that bears on this claim
 - [Differential improvements favoured the experimental group across all four communicative dimensions, most pronounced for communicative effectiveness and fluency](ai-lms-model-all-four-dimensions-improved.md) — related
+- The largest within-cohort gains occurred in educational technologies and interactive methods, described as consistent with a practice-oriented module design — related

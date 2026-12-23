@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A pilot BVI-accessible planetarium show combining narration, sonifications and tactile models, with visuals excluded, was judged an overall success with positive feedback including from qualified teachers of visually impaired children
-description: A pilot BVI-accessible planetarium show combining narration, sonifications and tactile models, with visuals excluded, was judged an overall success with positive feedback including from qualified teachers of visually...
+title: "A pilot BVI-accessible astronomy show combining narration, sonifications and tactile models, with visuals excluded, was judged an overall success with positive feedback including from qualified teachers of visually impaired children"
+description: "A pilot BVI-accessible astronomy show combining narration, sonifications and tactile models, with visuals excluded, was judged an overall success with positive feedback including from qualified teachers of visually impaired children"
 id: dark-tour-of-universe-pilot-success
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-23
 evidence_strength: weak
 newest_evidence: 2022
+source_checked: 2026-12-23
 sources:
   - id: chris-harrison-2022
     resource: "https://doi.org/10.1093/astrogeo/atac027"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# A pilot BVI-accessible planetarium show combining narration, sonifications and tactile models, with visuals excluded, was judged an overall success with positive feedback including from qualified teachers of visually impaired children
+# A pilot BVI-accessible astronomy show combining narration, sonifications and tactile models, with visuals excluded, was judged an overall success with positive feedback including from qualified teachers of visually impaired children
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The pilot 'Dark Tour of the Universe' show, which explained astronomical objects using narration, sonifications and tactile models with visuals intentionally excluded, was considered an overall success with positive feedback including from QTVIs. [→ Chris Harrison 2022](#chris-harrison-2022)

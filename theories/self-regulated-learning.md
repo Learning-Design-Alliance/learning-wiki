@@ -22,7 +22,7 @@ sources:
 # Self-Regulated Learning
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 352 claims (177 for, 160 mixed, 15 against) · 265 studies (85 causal, 77 associational, 34 review, 24 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 66 of 265 report an effect size · 331 claims rest on one study
+> **Evidence** · 354 claims (179 for, 160 mixed, 15 against) · 267 studies (87 causal, 77 associational, 34 review, 24 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 66 of 267 report an effect size · 331 claims rest on one study
 
 ## Description
 Self-Regulated Learning (SRL) explains learning as a cyclical process in which learners set goals, choose strategies, monitor progress, and reflect on outcomes in order to improve later performance. Rather than treating learning as passive reception, SRL emphasizes that effective learners actively manage attention, effort, strategy use, and feedback across time.
@@ -400,6 +400,8 @@ A second, complementary formulation comes from clinical and addiction-behavior r
 - [Chatbot-assisted self-regulated learning improves EFL learners' receptive knowledge of collocations more than traditional instruction](../claims/chatbot-srl-improves-collocation-knowledge.md) [+W] — attached 2026-12-22 from Mahmoud Omar Jalambo et al. (2025), which proposed "Integrated Theoretical Framework for AI Chatbot-Assisted Vocabulary Learning".
 - [An eight-week MLP-SRL intervention significantly increases high school students’ self-regulation scores relative to a control group following the existing curriculum](../claims/mlp-srl-increases-self-regulation.md) [+W] — attached 2026-12-23 from Rukiye Aydoğan (2026), which proposed "Zimmerman's cyclical self-regulated learning model as the organizing framework for mathematics instruction".
 - [Adding process feedback to gamification yields a marginal, specification-sensitive increment over gamification alone](../claims/process-feedback-increment-over-gamification-marginal.md) [+W] — attached 2026-12-23 from Shao et al. (2026), which proposed "SDT–SRL integration framework extended to AI-by-gamification hybrid interventions".
+- [AI-supported e-mentoring with structured self-regulation training raised disadvantaged underachieving students' self-reported self-regulated learning over routine support, at post-intervention and follow-up](../claims/ai-e-mentoring-srl-gains.md) [+W] — attached 2026-12-23 from Zhao Y (2026), which proposed "Three-tiered AI-supported mentoring mapped onto the forethought–performance–reflection SRL cycle as an externalized regulatory scaffold".
+- [SRL gains partially mediated intervention effects on academic and engagement-related outcomes, with a compensatory equity pattern favoring lower-resource students](../claims/srl-mediation-compensatory-moderation.md) [+W] — attached 2026-12-23 from Zhao Y (2026), which proposed "Three-tiered AI-supported mentoring mapped onto the forethought–performance–reflection SRL cycle as an externalized regulatory scaffold".
 
 ## The evidence by question
 

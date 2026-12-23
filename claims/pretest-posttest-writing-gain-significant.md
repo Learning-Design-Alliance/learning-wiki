@@ -53,3 +53,4 @@ Paired-samples t-test comparing each writing-instructed group's pre- and post-te
 - [Experimental-group students improved significantly from pre-test to post-test in short story writing after story-mapping instruction](story-mapping-pretest-posttest-gain.md) — related
 - [Processing instruction significantly improves Iranian EFL learners' writing ability from pre-test to post-test](pi-significant-pre-post-writing-gain-iranian-efl.md) — related
 - EFL students' writing skills rose significantly from pre-test to post-test in one uncontrolled pre-post study of teacher scaffolding within a writing process approach. — a narrower finding that bears on this claim
+- [Argumentative writing quality rose overall from pretest through cycle 2 of a yearlong genre-based curriculum, with the timing of gains differing by grade](argumentative-writing-quality-yearlong-genre-instruction.md) — related

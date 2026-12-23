@@ -48,3 +48,4 @@ Opportunistic between-groups comparison of the collapsed JME intervention dyads 
 - [Instructed JME parents used significantly more words and verbs during joint viewing than spontaneous JME parents](instructed-jme-parents-more-words-verbs.md) — related
 - [The two JME groups did not differ in gaze-away frequency, a proxy for child attention](jme-groups-no-gaze-away-difference.md) — related
 - [Children under 30 months learn significantly less from 2D screens than from real 3D models and struggle to transfer digital information to the real world](toddlers-under-30-months-2d-screens-learning-deficit.md) — a broader claim this one bears on
+- [The literature identifies a video deficit: toddlers struggle to transfer knowledge from screens to real-world applications, particularly between 15 and 30 months](video-deficit-toddlers-screen-transfer.md) — related

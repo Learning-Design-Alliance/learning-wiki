@@ -56,3 +56,4 @@ Interview data from fall 2020 students. One student said lab activities were suc
 - [Students do not effectively use self-paced digital tools without grade incentives and support, whether in flipped courses or optional self-study tutorials](student-engagement-needs-incentives-support.md) — related
 - [For students needing help, individual test scores were better when all other group members actively participated](all-others-active-participation-helps-help-needing-students.md) — related
 - [Whether every group member actively participated was the single best predictor of group mean individual test scores, accounting for 53% of variance](everyone-active-predicts-group-mean-individual-scores.md) — related
+- [Students often fail to engage with flipped-classroom pre-class resources or do so only shortly before class, adversely affecting in-class learning activities](students-fail-engage-pre-class-resources.md) — related

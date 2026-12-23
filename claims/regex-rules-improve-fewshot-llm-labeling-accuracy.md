@@ -61,3 +61,4 @@ Evaluation against the 499-line human-annotated gold set compared two experiment
 - [Weak supervision combined with model-assisted labeling cut expert annotators' labeling time by 70% while maintaining accuracy comparable to traditional labeling](weak-supervision-model-assisted-labeling-reduces-annotation-time.md) — related
 - [Expert evaluators assessed Tutorly's prompt-pipeline controllability by annotating 277 dialogue messages against a hierarchical intent label scheme across three video topics](tutorly-controllability-277-messages.md) — related
 - [An LLM-based pipeline standardizes 126,347 raw Korean STEM course entries into 24,476 standardized courses](llm-course-standardization-24476-courses.md) — related
+- [An LLM classifier can categorize wrong answers into ZPD-informed error categories with educator-level agreement (κ = .633)](llm-classifier-zpd-error-categories-kappa-633.md) — related

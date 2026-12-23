@@ -50,3 +50,4 @@ Pre-registered human trial on Prolific with 144 analyzed participants (40 self-l
 - [Initial performance interacts with explanation condition in affecting electric-circuit task performance](initial-performance-condition-interaction-circuits.md) — related
 - [LLM judges rate pipeline-generated explanations higher than direct prompting and hand-crafted templates across USML domains](llm-judges-rate-pipeline-explanations-higher.md) — related
 - [LLM quality metrics do not predict human learning outcomes from explanations](llm-quality-metrics-do-not-predict-human-learning.md) — related
+- [Adding personalized LLM explanations to generic ones showed no learning benefit, and explaining the correct answer did not reliably outperform showing the correct answer](no-personalization-or-explanation-learning-benefit.md) — related

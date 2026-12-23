@@ -71,3 +71,5 @@ This is methodologically careful naturalistic research (q2-q3: peer-reviewed, sy
 - [Cross-field application of disciplinary knowledge is only explicitly emphasised from second year and foregrounded only in higher degrees](cross-field-application-timing-finding.md) — related
 - [The diverse perspectives of others profoundly enrich the problem-solving process, while collaboration poses its own challenges](diverse-perspectives-enrich-problem-solving.md) — related
 - [Disciplinary egocentrism hinders student-centric approaches in undergraduate education](disciplinary-egocentrism-undergraduate-barrier.md) — related
+- [Cross-disciplinary teams' final XR project quality trends higher but does not reach statistical significance (d = 1.01, p = .084)](cross-disciplinary-project-quality-marginal.md) — related
+- [Students in cross-disciplinary teams rate learning from teammates with different academic backgrounds far higher than students in same-branch teams](cross-disciplinary-teams-collaborative-experience-advantage.md) — related

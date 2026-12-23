@@ -59,3 +59,4 @@ Unsupervised clustering of Study 2 attempts on seven theoretically-selected vari
 - [Unsupervised clustering of individual learning curves identifies seven distinct learner profiles whose proportions shift with target geometry](seven-learner-profiles-soft-dtw-clustering.md) — related
 - [Hierarchical clustering with weighted average linkage yields a six-cluster partition of the sample under an Inconsistency Coefficient threshold of 1.25, and the Variation Ratio Criterion peaks at six clusters](hierarchical-six-cluster-partition.md) — related
 - [SOM clustering of logged Stateful paths identifies three major student behavioural groups A, B, and C covering 76% of the student population](som-clustering-three-stateful-student-groups.md) — related
+- [Unsupervised clustering diagnostics alone do not select the knowledge-component partition that optimizes downstream knowledge tracing.](clustering-diagnostics-insufficient-for-kc-selection.md) — related

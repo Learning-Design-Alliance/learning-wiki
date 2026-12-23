@@ -63,3 +63,4 @@ Generalized estimating equation (time × group interaction) analysis across both
 - [Instructor-designed AI showed no statistically significant effect on student satisfaction measured by course evaluations](no-satisfaction-effect-instructor-ai.md) — related
 - [VR-based emergency nursing training in RCTs is generally non-inferior or equivalent to traditional training, while quasi-experimental studies report larger outcome magnitudes](vr-emergency-nursing-rct-non-inferiority-design-gradient.md) — related
 - [Course satisfaction was high in both groups with no significant between-group differences, and 71.67% of students said blended teaching most helped knowledge integration and clinical transformation](high-satisfaction-knowledge-integration.md) — related
+- [CBL and traditional groups did not differ significantly on clarity of learning objectives, satisfaction with teaching quality, or overall course satisfaction](cbl-no-difference-satisfaction-items.md) — related

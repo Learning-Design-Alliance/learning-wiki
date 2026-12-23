@@ -54,3 +54,4 @@ Case study observation plus post-task interview triangulation. Tim's Joy–Sadne
 - [Social flow and group flow were sustained and even strengthened as task challenge increased in the game's algebraic stages](flow-sustained-as-challenge-increases.md) — related
 - [Interactive learning increased positive emotion and flow and reduced negative emotion relative to traditional learning](interactive-positive-emotion-flow-negative-emotion-reduced.md) — related
 - [Co-regulation of emotion is also important for coping with socio-emotional challenges in collaboration, contrary to research emphasizing only socially-shared regulation](co-regulation-emotion-important-pbcl.md) — related
+- [Cultural alignment of self-regulation strategies is a boundary condition for engagement's binding mechanisms (as reported by Cho et al., 2017)](cultural-alignment-binding-boundary.md) — related

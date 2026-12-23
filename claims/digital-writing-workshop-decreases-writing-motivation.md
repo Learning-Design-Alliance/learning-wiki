@@ -69,3 +69,4 @@ Dependent-groups t-tests: experimental motivation fell from 56.53 to 53.13, t (1
 - [In the private-school experimental group only test anxiety changed significantly from pre-test to post-test, decreasing; pre-post differences on the other motivation dimensions were not statistically significant](grid-model-private-school-test-anxiety-decrease.md) — related
 - [A 14-week digital writing workshop produced significantly greater story-writing gains than regular curriculum lessons in fourth-grade students](digital-writing-workshop-improves-story-writing.md) — related
 - Control schools saw greater science gains and a greater writing decline than treatment schools — related
+- [Self-efficacy and affect ratings fell when source-based argument and compare-and-contrast writing was introduced, most consistently among eighth graders](self-efficacy-affect-declines-source-based-writing.md) — related

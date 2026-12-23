@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A UCD-driven redesign of a university academic information system's UI/UX produced a statistically significant improvement over the running system as measured by SUS questionnaires"
-description: "A UCD-driven redesign of a university academic information system's UI/UX produced a statistically significant improvement over the running system as measured by SUS questionnaires"
+title: "Users rated a UCD-driven redesign of a university academic information system's UI/UX significantly better than the running system on usability questionnaires"
+description: "Users rated a UCD-driven redesign of a university academic information system's UI/UX significantly better than the running system on usability questionnaires"
 id: ucd-redesign-significant-sus-improvement-ais
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# A UCD-driven redesign of a university academic information system's UI/UX produced a statistically significant improvement over the running system as measured by SUS questionnaires
+# Users rated a UCD-driven redesign of a university academic information system's UI/UX significantly better than the running system on usability questionnaires
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
@@ -38,7 +38,7 @@ Muktamar B, A., Lumingkewas, C. S., & Rofi'i, A. (2023). The Implementation of U
 
 `q2 · i?` · `design · r2`
 
-Pre/post evaluation of a university Academic Information System: the running AIS and the UCD-developed redesign were both assessed with SUS questionnaires and compared with statistical tests. The article reports "a significant difference between the current UI/UX AIS and the UI/UX AIS being developed"; no effect size is printed.
+Questionnaire comparison of a university Academic Information System with its UCD-developed prototype: a survey of 330 students covered the running system, and 50 previous users then rated the prototype. Results are summarised as percentage scores per usability criterion, most of them higher for the prototype and some lower, and the abstract calls the SUS results "still marginal". The article reports "a significant difference between the current UI/UX AIS and the UI/UX AIS being developed"; no effect size is printed.
 
 > "The evaluation results show that there is an increase in UI/UX, and based on statistical tests, there is a significant difference between the current UI/UX AIS and the UI/UX AIS being developed."
 

@@ -46,3 +46,4 @@ Frequency analysis of teaching skills across the 36 included articles (Figure 6)
 - [Mathematics teachers critique ChatGPT-generated generative learning lessons for poor fit to students, boredom, preparation time, missing student-facing materials, mathematical flaws, and required materials](teachers-critique-chatgpt-lesson-output.md) — related
 - [Most surveyed teachers make small customizations to OpenSciEd materials often or daily, commonly to shorten lessons, increase engagement, support prior knowledge and increase relevance](teacher-customizations-storyline-curriculum.md) — related
 - Pre-study survey found most art teachers spend 1-3 hours daily planning and struggle to integrate and assess teaching resources across platforms — related
+- [Preservice teachers' lesson plan scores tended to cluster at higher levels than microteaching scores, especially in earlier program stages](planning-enactment-asymmetry-preservice.md) — related

@@ -21,7 +21,7 @@ sources:
 # Fostering Communities of Learning (FCL)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 54 claims (36 for, 17 mixed, 1 against) · 59 studies (23 causal, 13 quant-synthesis, 12 review, 6 qualitative, 3 theoretical, 2 associational), `q1`–`q4` · 15 of 59 report an effect size · 42 claims rest on one study
+> **Evidence** · 55 claims (37 for, 17 mixed, 1 against) · 60 studies (24 causal, 13 quant-synthesis, 12 review, 6 qualitative, 3 theoretical, 2 associational), `q1`–`q4` · 16 of 60 report an effect size · 43 claims rest on one study
 
 ## Description and scope
 
@@ -143,6 +143,7 @@ Read against the model on 2026-10-19. Of the eleven claims listed here then, ten
 - [Only the Jigsaw method improved critical thinking dispositions, overall and across truth-seeking, open-mindedness, systematicity, self-confidence, inquisitiveness and maturity of judgment; Group Investigation improved only inquisitiveness](../claims/jigsaw-improves-ct-dispositions-group-investigation-not.md) [+W] — attached 2026-12-11 from Silva et al. (2023), which proposed "Jigsaw base-group / expert-group cycle for teaching problem-question content".
 - [Jigsaw learning produced significantly higher immediate total post-test scores than student-generated flip flashcard learning among Phase I MBBS students](../claims/jigsaw-beats-student-flashcards-immediate-posttest-mbbs.md) [+M] — attached 2026-12-23 from Sinha S et al. (2026), which proposed "Use structured cooperative jigsaw learning when the goal is immediate conceptual learning of difficult content in competency-based medical education"; tests this page's relationship.
 - [Students rated jigsaw learning more favourably than flip flashcard learning and preferred it for participation, peer teaching and conceptual understanding](../claims/jigsaw-preferred-perceptions-likert.md) [+W] — attached 2026-12-23 from Sinha S et al. (2026), which proposed "Use structured cooperative jigsaw learning when the goal is immediate conceptual learning of difficult content in competency-based medical education".
+- [A Jigsaw-based workshop was associated with notable knowledge gains in all four preoperative assessment domains, with the largest effect sizes in cardiovascular risk (4.04) and special populations (4.26)](../claims/jigsaw-workshop-knowledge-gains-preoperative.md) [+W] — attached 2026-12-23 from Abeles R et al. (2026), which proposed "Jigsaw-based preoperative workshop structure: expert packets, home-group case solving, debrief, and gamified escape activity".
 
 ## Illustrative design instance and observation record
 

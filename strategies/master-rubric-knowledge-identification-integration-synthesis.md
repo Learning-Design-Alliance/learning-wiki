@@ -51,6 +51,7 @@ To generalize rubrics beyond one subject, the authors built a master rubric asse
 - [Rubrics](rubrics.md)
 - [Use instructor-defined labeled rubric with ordinal levels to structure peer assessment and feedback](labeled-rubric-ordinal-peer-assessment.md)
 - [Interdisciplinary Activities](interdisciplinary_activities.md)
+- [Assess integration quality across presences rather than grading components in isolation](integration-quality-assessment-rubrics.md)
 
 ## Examples
 -

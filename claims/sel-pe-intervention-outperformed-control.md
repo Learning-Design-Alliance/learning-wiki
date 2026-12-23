@@ -66,3 +66,4 @@ Table 1 prints rank-biserial correlation coefficients for the final-session Mann
 - [A 16-week TPSR-SEL program significantly raises students' emotional intelligence total scores relative to a control group](tpsr-sel-program-raises-emotional-intelligence.md) — related
 - [At post-measurement the iPad experimental group outperformed the control group in language, cognitive and affective/social domains and the total score, with no significant between-group difference in motor](ipad-group-outperformed-control-post-test.md) — related
 - [A three-session SEL intervention in elementary PE significantly improved teamwork, self-awareness, and creative thinking across sessions](sel-pe-within-group-gains-across-sessions.md) — related
+- After 16 weekly gamified tablet sessions, children aged 4–6 were rated higher on attention and concentration than a comparison group, by researchers who knew which group each child was in — related

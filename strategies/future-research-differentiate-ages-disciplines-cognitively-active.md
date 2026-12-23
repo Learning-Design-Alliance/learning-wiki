@@ -45,6 +45,7 @@ The review's implications section recommends that future work conduct longitudin
 - [Design future non-cognitive factor research as multivariate, dual-setting, and interprofessional with shared instruments](future-non-cognitive-research-multivariate-dual-setting.md)
 - [Support teachers and schools to increase physical activity through training, practical guidance, and intersectoral policy approaches](school-pa-implementation-support-strategy.md)
 - [Future research and intervention design should examine what type of physical activity supports motor skill development in early childhood](examine-pa-type-for-motor-development-strategy.md)
+- [Design recommendations for future research and instruction on sports-based cognitive training](table-tennis-cognitive-research-recommendations.md)
 
 ## Examples
 -

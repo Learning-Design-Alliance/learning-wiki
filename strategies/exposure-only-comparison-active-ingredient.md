@@ -40,7 +40,7 @@ The article argues that when testing embedded lessons, a comparison group hearin
 
 - [Embedded vocabulary lessons in prerecorded storybooks produce large vocabulary learning gains relative to hearing the same stories without lessons](../claims/embedded-lessons-vocabulary-gains-story-friends.md) [+W]
 - [Dosage and preintervention language skills showed little moderation of vocabulary treatment effects](../claims/moderation-dosage-celf-small.md) [+W]
-- [Embedded comprehension lessons did not improve story comprehension relative to story exposure alone](../claims/no-comprehension-effect-asc.md) [+W]
+- [Preschoolers hearing stories with embedded vocabulary and comprehension lessons did not score significantly higher on story comprehension than children hearing the stories alone](../claims/no-comprehension-effect-asc.md) [+W]
 - [Story Friends produced no group differences on distal standardized language measures (PPVT-IV, CELF-P)](../claims/no-distal-language-effects-ppvt-celf.md) [+W]
 - [Preschoolers learn almost no challenging vocabulary from hearing stories without embedded lessons](../claims/storybook-exposure-alone-little-learning.md) [+W]
 

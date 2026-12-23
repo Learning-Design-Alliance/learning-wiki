@@ -61,6 +61,7 @@ The article's discussion recommends that web-assisted activities and simulations
 - [During disrupted clinical education, use digital simulations and online lectures for theory, combined with targeted self-learning and enhanced instructor feedback, to complement rather than replace hands-on clinical training](digital-learning-complement-hands-on-clinical-training.md)
 - [Use VR simulation alongside, not instead of, traditional video in teacher education](use-vr-alongside-video-teacher-education.md)
 - [Integrate virtual laboratories into biology lessons as a supplementary resource with teacher training and technical support](virtual-lab-supplementary-integration-strategy.md)
+- [Integrate chatbots as supplementary science instruction with teacher training and safeguards against overreliance](chatbot-supplementary-science-instruction-strategy.md)
 
 ## Examples
 -

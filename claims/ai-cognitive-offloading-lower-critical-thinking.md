@@ -75,3 +75,4 @@ The review attributes, citing [39], a risk that open-domain chatbots prioritizin
 - [Intensive LLM use in educational contexts may lead to an accumulation of cognitive debt that weakens critical thinking and epistemic ownership](llm-cognitive-debt-weakens-critical-thinking.md) — related
 - [Positive LLM tutor perceptions do not necessarily translate to learning gains, creating an over-reliance risk](llm-scaffolding-over-reliance-paradox.md) — related
 - [GenAI cognitive offloading of lower-order tasks frees cognitive resources but risks reduced human evaluation skills](genai-cognitive-offloading-benefits-and-risks.md) — related
+- [Critical-thinking and emotional-education scores predict ethical judgment less strongly among students who rely more on emotional information (interaction βs −0.13 and −0.16)](eip-negative-moderation-intervention.md) — related

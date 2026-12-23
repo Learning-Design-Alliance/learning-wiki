@@ -47,3 +47,4 @@ Satisfaction survey carried out during the 10th theoretical session, answered by
 - [Teachers of the involved classes reported student enjoyment and stated they would reuse the course materials and Kahoot! with their pupils](teachers-reuse-intent-kahoot-materials.md) — related
 - Students highly valued Kahoot! for ease of use, content comprehension and teacher-student interaction, but not for motivating review or debate — related
 - [Sixth-grade primary students enjoyed building their own PE materials and most preferred playing with self-built rather than purchased materials](self-construction-student-enjoyment.md) — related
+- Fourth-grade students reported near-universal enjoyment of Kahoot! and perceived it as useful for content revision in a Portuguese primary classroom — related

@@ -45,3 +45,4 @@ ANCOVA with baseline scores as covariates, same 32-runner sample. The same secti
 ## Related Claims
 - [A 7-month exercise intervention programme significantly increased adolescent psychosocial adjustment scores from pre-test to post-test in the experimental group](7-month-exercise-intervention-increased-psychosocial-adjustment.md) — related
 - [An 8-week self-compassion-based mental preparation program improved mood states in cadet cross-country runners more than regular training alone](self-compassion-program-improves-mood-cadet-runners.md) — reports the opposite
+- [Depression and fatigue ratings rose and vigor fell from pre- to post-session in both game formats; a rise in confusion did not survive correction for multiple tests](mood-shifts-pre-post-regardless-of-format.md) — related

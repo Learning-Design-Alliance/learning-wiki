@@ -50,6 +50,7 @@ The article recommends planned school implementation in which "routine, supervis
 - [Use AI chatbots to assist human-led coaching with routine support between sessions while humans retain challenge and goal clarification](hybrid-human-ai-coaching-division-of-labor.md)
 - [Design AIED deployments to meet school operational criteria such as support, stability, and availability](aied-deployments-meet-school-criteria.md)
 - [Use AI chatbots as supportive, non-autonomous supplements in dental education and practice, with expert oversight](ai-as-supplementary-non-autonomous-dental-tool.md)
+- [Teacher-supervised AI integration emphasizing feedback and competence-supportive task design in vocational instruction](teacher-supervised-competence-supportive-ai-strategy.md)
 
 ## Examples
 -

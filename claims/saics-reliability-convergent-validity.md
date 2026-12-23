@@ -65,3 +65,4 @@ Internal consistency and variability analysis of the eight SAICS dimensions in t
 - [Internal consistency of the OCTQ five-factor solution exceeded 0.70, though Factors 4 and 5 were moderate](octq-internal-consistency-above-070.md) — related
 - [The custom cognitive-skill questionnaire showed strong reliability and validity](pbl-cognitive-skill-measurement-model-reliability.md) — related
 - [The administered instruments showed high internal consistency within the sample](nln-instrument-internal-consistency-sample.md) — related
+- CIMLQ reliability, convergent and discriminant validity were strong (Cronbach's α 0.835–0.891 by dimension, AVE 0.510–0.624, HTMT all below 0.85) — related

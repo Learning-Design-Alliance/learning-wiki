@@ -50,3 +50,4 @@ Spearman correlation analysis within the middle-grade group (n = 11) in the Resu
 - [Self-efficacy was most strongly associated with monitoring strategy use, while learning anxiety was most strongly inversely associated with planning.](dimension-specific-psychological-correlates-metacognition.md) — related
 - [Pre-actional metacognitive, motivational, and positive-emotional components are positively associated with regulatory behavior in the actional phase, while anger and anxiety are negatively associated](pre-actional-components-predict-actional-regulation.md) — related
 - [Motivation item scores differ significantly across academic performance groups in e-learning medical technology students](mslq-item-differences-across-performance-groups.md) — related
+- [Secondary school students' critical reading self-efficacy correlates strongly and positively with their reading culture (r = 0.630)](reading-culture-correlates-critical-reading-self-efficacy.md) — related

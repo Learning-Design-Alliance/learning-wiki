@@ -50,3 +50,4 @@ Qualitative instructor review of CP4 comparative redesign dossiers in a single M
 - [A two-dimensional profiling method based on initial artifact quality and criterion-aligned revision categorizes student groups into four analytic profiles in an AI-supported RQ/hypothesis revision activity](four-artifact-revision-profiles-ai-supported-inquiry.md) — related
 - Simply converting paper-based document flows to electronic ones makes the administrator a bottleneck, so process redesign should be an early step — related
 - [The redesigned CP1–CP3 sequence was implemented across nine offerings from Spring 2022 through Spring 2026, supporting feasibility rather than effectiveness](cp-sequence-nine-offerings-feasibility.md) — related
+- [Group artifact scores were higher on Task 2 than on Task 1, with no significant difference between the early-AI and late-AI sequences](artifact-quality-task2-increase.md) — related

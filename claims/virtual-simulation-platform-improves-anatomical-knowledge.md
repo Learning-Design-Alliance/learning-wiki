@@ -62,3 +62,4 @@ Two-group comparison of 128 third-year medical undergraduates (66 experimental, 
 - [Virtual laboratory training produced higher theoretical knowledge scores than traditional instruction in the randomized trial](virtual-lab-higher-theory-score-rct.md) — related
 - [No significant difference between VR-assisted and conventional teaching groups on written examination scores](no-written-exam-difference-vr-vs-conventional.md) — reports the opposite
 - [AI-based learning produced higher assessment scores than traditional-resource-based learning among undergraduate medical students](ai-based-learning-higher-scores-than-traditional-resources.md) — related
+- [Medical undergraduates taught with a multi-guideline knowledge graph platform scored significantly higher on theoretical CAP assessments than peers receiving traditional lectures (87.6 vs 76.3; p < 0.001)](kg-cap-higher-theoretical-scores.md) — related

@@ -54,3 +54,4 @@ Matched-pair difference regressions on the 69 propensity-score-matched pairs (n 
 - [AI-generated feedback improved overall critical writing scores more than instructor feedback over a four-week intervention](aigc-feedback-improves-overall-critical-writing-did.md) — related
 - [In a 16-week quasi-experiment, A-Level STEM students receiving high-frequency automated marking scored 16.8 percentage points higher on a blind-graded final mock exam than control students with human marking](automated-marking-16-point-mock-gain-a-level-stem.md) — related
 - [The iHEC cohort showed higher post-rotation critical thinking disposition than the conventional cohort (Cohen's d = 0.75)](ihec-higher-critical-thinking.md) — related
+- [The control group receiving conventional instruction showed no statistically significant gains across three measurements in self-rated historical critical thinking](conventional-instruction-no-significant-hct-gains.md) — related

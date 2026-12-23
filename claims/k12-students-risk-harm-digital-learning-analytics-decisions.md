@@ -49,3 +49,4 @@ Theoretical argument in a K-12-perspective response article; the author offers t
 - Technology's role in education is dual: it can facilitate human flourishing when designed and implemented with attention to context, but can impede learning outcomes and produce harms when implemented without caution — a broader claim this one bears on
 - In an urban district facing shrinking enrollment, student achievement was incorporated as a factor in deciding which schools to close, and the study examined whether student outcomes depended on which schools were closed — related
 - Four scholarly responses apply Willis et al.'s typology to K-12 learning analytics from educational, practice, ethical, and policy perspectives — related
+- [Restorative processes are appropriate only when harm, affected parties, voluntary participation, responsibility, repair, and reintegration are substantively addressed](restorative-processes-conditional-on-six-requirements.md) — related

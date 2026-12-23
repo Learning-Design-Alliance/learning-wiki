@@ -53,3 +53,4 @@ Instructor observation of Moodle attempt timestamps from the online exercise sys
 - [In an introductory calculus-based physics course, the percentage of correctly solved online homework problems is highest in the semester with the lowest number of allowed tries (10) and lowest with essentially unlimited tries (99)](more-allowed-tries-lower-homework-completion.md) — related
 - [Two included studies allowed participants to act on feedback from an earlier simulation attempt, enabling a 'second go'](second-go-feedback-iteration-simulation.md) — related
 - [Automatic grading of quantum programming assignments reduces instructor workload and gives students immediate feedback](auto-grading-reduces-instructor-workload.md) — a narrower finding that bears on this claim
+- Engagement with the formative H5P resource was high: a 96% completion rate and a mean of 7.4 attempts per student — a narrower finding that bears on this claim

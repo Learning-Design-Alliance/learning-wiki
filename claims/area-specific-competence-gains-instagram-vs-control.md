@@ -55,3 +55,4 @@ Concluding summary of the quasi-experimental pretest–post-test study: "communi
 - [Both the experimental and control groups showed significant intragroup score gains from pretest to post-test](intragroup-digital-competence-gains-both-groups.md) — related
 - [Kazakhstani master's students' self-reported digital competence rose across all dimensions (η2 = 0.46) after a 14-week technology-enhanced educational model, most in content creation and problem-solving](quasi-experimental-dc-gains-eta2-046.md) — reports the opposite
 - [Pre-service teachers given a digital-age teaching module rated their competence higher than controls in all four assessed domains](digital-age-module-gains-across-four-domains.md) — related
+- [Domain-specific post-test gains favored the experimental group across all four DigComp domains (d = 0.52–1.34), with content creation largest and safety smallest](pbl-domain-specific-digcomp-gains.md) — reports the opposite

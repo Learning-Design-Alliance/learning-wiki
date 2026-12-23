@@ -49,3 +49,4 @@ One-group posttest-only quasi-experiment with 50 undergraduate students in a Num
 - [TAI cooperative learning produced a greater increase in mathematical problem-solving ability than conventional lecturing at combined, high, medium, and low prior-knowledge levels](tai-improves-mathematical-problem-solving.md) — related
 - [Computer-Based Problem Solving produced significantly higher HOTS post-test scores than expository learning among prospective primary teachers](cbps-significant-hots-gain-prospective-teachers.md) — related
 - [PBL-treated undergraduates produced more accurate problem solutions than non-PBL controls after one semester](pbl-improves-solution-accuracy-malaysian-undergraduates.md) — related
+- [Post-instruction mathematical connection scores of 11th-grade probability students taught with the GPAS 5-Step model exceeded the 70% evaluation criterion](gpas-post-connection-scores-exceed-70-criterion.md) — related

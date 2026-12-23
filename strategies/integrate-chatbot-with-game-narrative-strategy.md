@@ -53,6 +53,7 @@ The article recommends that teachers incorporate AI chatbots into teaching and i
 - [Integrate AI and chatbots as a catalyst for enhancing language skills among vulnerable young learners in school](chatbots-catalyst-vulnerable-learners-language-skills.md)
 - [Design gamified learning experiences tied to learning objectives with adaptive difficulty, narrative, and refreshed mechanics](gamification-design-for-sustainable-engagement.md)
 - [Provide differentiated scaffolding in chatbot-supported game-based learning: challenging open tasks for high achievers, specific cues and engaging videos for low achievers](differentiated-scaffolding-chatbot-game-learning.md)
+- [Integrate AI-mediated immediate feedback into gamified programming instruction aligned with structured game elements](ai-feedback-aligned-gamified-elements-strategy.md)
 
 ## Examples
 -

@@ -48,3 +48,5 @@ Main effect of the between-subjects proficiency factor (NCEE Tibetan scores ≥1
 - [Interword spacing facilitates Tibetan sentence reading, and the facilitative effect increases as spacing size increases](spacing-facilitates-tibetan-reading-increasing-with-size.md) — related
 - [Reading skill and language proficiency differences are reflected in children's eye movements](reading-skill-eye-movement-differences.md) — a broader claim this one bears on
 - [Non-university adults are slower at sentence processing than university adults](non-university-adults-slower-sentence-processing.md) — related
+- [High-capacity tennis players make more fixations and larger saccades than low-capacity players, with similar total fixation duration](high-swm-more-fixations-larger-saccades.md) — related
+- [Higher spatial working memory capacity is associated with longer reaction times in tennis players' offensive tactical decision-making](high-swm-slower-tactical-reaction-time.md) — related

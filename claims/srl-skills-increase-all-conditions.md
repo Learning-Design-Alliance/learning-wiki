@@ -66,3 +66,4 @@ Randomised trial with 84 undergraduates at one Dutch university, in which all fo
 - [A 10-week intracurricular intervention increased SRL in EFL undergraduates during emergency remote teaching](srl-intervention-increased-srl-efl-undergraduates.md) — related
 - [Significant Time x Intervention Condition interaction for all 10 outcome measures in both conditions](time-condition-interaction-all-ten-outcomes.md) — reports the opposite
 - [A brief digital SRL training raised secondary students’ self-reported metacognitive awareness, including planning and monitoring awareness](srl-training-raises-adolescent-metacognitive-awareness.md) — related
+- [University students who watched a self-regulated learning modeling video gained more SRL strategy knowledge than those who watched a control video](modeling-video-increases-strategy-knowledge.md) — reports the opposite

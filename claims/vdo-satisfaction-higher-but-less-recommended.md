@@ -65,3 +65,4 @@ On the recommendation item, VDO-feedback participants "were less likely to recom
 
 ## Related Claims
 - [Audio versus written group feedback showed no statistically significant difference on perceived timeliness of feedback on student progress](audio-group-feedback-timeliness-null.md) — related
+- [Students receiving video-based feedback report higher self-awareness of performance, perceived helpfulness, demonstration detail, and guidance timeliness](video-feedback-higher-satisfaction-self-awareness.md) — related

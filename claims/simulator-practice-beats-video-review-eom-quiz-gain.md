@@ -56,3 +56,4 @@ Randomized comparative study of 84 undergraduate medical students at Peking Unio
 - [Emergency medicine residents' quiz scores on defibrillator function improved from 60% to 84% after a lecture-plus-simulation intervention](simulation-improves-resident-defibrillator-quiz-scores.md) — related
 - [Didactic lectures produced greater knowledge gain than asynchronous computer-based modules for novice learners in an acute care course](didactic-beats-asynchronous-knowledge-gain-novices.md) — related
 - [Game simulation produced higher post-training TCCC knowledge test scores than a video-based online course](sg-outperformed-video-knowledge-tccc.md) — a narrower finding that bears on this claim
+- [Undergraduate psychology students who watched a systemic-techniques demonstration video implemented systemic techniques better in a standardised simulation than students who re-read the instructional text](systemic-video-improves-systemic-technique-implementation.md) — related

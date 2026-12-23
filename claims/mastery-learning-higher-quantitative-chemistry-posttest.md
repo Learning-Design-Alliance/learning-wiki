@@ -51,3 +51,4 @@ Quasi-experimental control group study: four schools randomly assigned, 207 mast
 - Treatment (7E learning cycle, case-based learning, or conventional teaching) has a significant main effect on senior secondary students' chemistry achievement — related
 - [The Chemistry Achievement Test used showed a KR-20 reliability of 0.78](cat-instrument-kr20-0-78.md) — related
 - A week of reflective writing after a general chemistry lab experiment produces a statistically significant posttest increase compared to a control group — related
+- [Grade 10 students scored higher on a chemistry achievement test on solutions after 15 hours of instruction combining the 7E Learning Cycle with KWDL than before it](7e-kwdl-integration-increased-learning-achievement.md) — a narrower finding that bears on this claim

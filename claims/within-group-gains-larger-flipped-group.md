@@ -65,3 +65,6 @@ Paired-samples t-tests within each group showed significant pre- to post-test ga
 - D2 total hits increased significantly from pre-test to post-test in both the control group (d = 0.21) and the experimental group (d = 0.44) — related
 - [Both groups improved from pre-test to post-test, but the experimental group's gain was much larger](blended-learning-larger-prepost-gain.md) — related
 - [Both instructional models produced statistically significant within-group score gains from pre-test to post-test](both-models-significant-within-group-gains.md) — related
+- [Students in a flipped class gained more on an oral idiom test than students in a lecture-based class (gain-score d = 0.63), in two non-randomised classes](flipped-classroom-idiom-gain-scores.md) — related
+- [Knowledge score improved significantly only in the flipped classroom group (p = 0.034, Cohen's d = 1)](knowledge-gain-only-flipped-classroom.md) — related
+- [All three groups improved significantly from pre-test to post-test, with large within-group effects.](within-group-prepost-gains-all-groups.md) — related

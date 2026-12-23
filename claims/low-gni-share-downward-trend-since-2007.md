@@ -50,3 +50,4 @@ Longitudinal analysis of participant nationalities per camp year shown in Figure
 - [Low-GNI-country participation is higher when the camp is hosted in a low-GNI country](low-gni-participation-higher-with-low-gni-host.md) — related
 - Black and minority ethnic participants are lacking at the IAYC: 84.7% of survey respondents were white and not a single respondent was Black — related
 - Unique nationalities represented at the IAYC steadily and significantly increased, adding roughly five nationalities per decade without increasing total participants — related
+- Scientific production on citizenship education in engineering has grown steadily since 2007, concentrated after 2020 — related

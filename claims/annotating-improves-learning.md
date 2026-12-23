@@ -101,7 +101,7 @@ A long review that asks, for each of ten study techniques, whether its benefits 
 - [Relevancy of emphasized text directs attention and influences test performance](relevancy-of-emphasis-directs-attention.md) — related
 - [Highlighting shows low utility for improving learning outcomes](highlighting-low-utility.md) — reports the opposite
 - [In one experiment, students who generated their own underlining did not score significantly higher on tests than students given experimenter-generated underlining](experimenter-underlining-effective-as-student-underlining.md) — related
-- [Strong acquisition tasks explicating the organization produce better internalization than weak tasks asking only for a structured summary](strong-acquisition-tasks-improve-internalization.md) — related
+- [After the same reading and interspersed tasks, learners who then rebuilt the organization as a chart internalized it better than learners who wrote a structured summary](strong-acquisition-tasks-improve-internalization.md) — related
 - Deep thinking and making connections help students build strong memories and learn more deeply — related
 - [Summarization, highlighting, the keyword mnemonic, imagery for text, and rereading receive low utility assessments](five-techniques-low-utility.md) — related
 - [Ten-year-old readers predominantly underline subordinate passage details rather than superordinate conceptual material, even when conceptual postquestions focus attention on topic sentences](children-underline-subordinate-details-not-superordinate-material.md) — a narrower finding that bears on this claim

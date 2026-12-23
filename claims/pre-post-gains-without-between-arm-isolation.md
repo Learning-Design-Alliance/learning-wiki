@@ -47,3 +47,4 @@ Within-cohort paired pre-post analyses of the randomized cohort showed gains on 
 ## Related Claims
 - [Gamification favored a student-focused teaching orientation on the ATI-CCSF subscale in medical educators](gamification-favored-ati-ccsf-orientation.md) — related
 - [Adding gamification to an asynchronous faculty development course did not improve post-course teaching self-efficacy relative to a content-equivalent standard course](gamification-no-self-efficacy-gain-faculty-development.md) — related
+- [Twenty-three volunteer medical students reported higher teaching self-efficacy after training for and teaching supervised school cancer lessons than before, with no comparison group](medical-student-cancer-education-teaching-self-efficacy-gains.md) — related

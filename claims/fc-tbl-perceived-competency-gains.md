@@ -84,3 +84,4 @@ Questionnaire survey of all 109 students (100% response rate, Cronbach's alpha 0
 - [PBL is associated with improved communication, discussion, and teamwork skills in pharmacy students](pbl-strengthens-communication-teamwork-pharmacy.md) — related
 - [BOPPPS-PBL students reported better course experience on problem-solving, analytic skills, teamwork and motivation](boppps-pbl-course-experience-gains.md) — related
 - [SPOC+TBL students perceive larger gains in teamwork, communication, creativity, critical thinking and clinical practice skills](spoc-tbl-perceived-skill-improvements.md) — related
+- [In the CBL group, the percentage of students endorsing CBL for critical thinking rose from 70.7% before to 91.4% after a case-based laboratory course, and endorsement for teamwork rose from 60.3% to 84.5% from pre-test to post-test](cbl-ability-perceptions-critical-thinking-teamwork.md) — related

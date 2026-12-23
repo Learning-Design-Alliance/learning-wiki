@@ -81,3 +81,4 @@ Pre-specified subgroup analysis on the primary outcome using a model with everFS
 - [No evidence of a positive impact on Key Stage 2 scores for FSM pupils, and a similar null result for boys and girls](chess-primary-schools-null-fsm-gender.md) — related
 - [In a re-analysis of 48 EEF-funded RCTs covering 84 outcomes, only 6 outcomes are statistically significant for FSM students](only-6-of-84-eef-outcomes-significant-fsm.md) — a broader claim this one bears on
 - [Free school meal status strongly affects performance but not improvement or response to intervention](ses-affects-performance-not-improvement.md) — related
+- [Eighth graders rated their cancer literacy higher after a school cancer lesson than before it, with no significant difference between physician-led and student-led lessons](pupil-literacy-physician-vs-student-led-equivalent.md) — related

@@ -118,3 +118,5 @@ Same assessor-blinded RCT of 50 clinical medical students. Teaching effectivenes
 - [Intervention-group students rated the blended model significantly higher than the traditional model on paired 10-point retrospective ratings (p < 0.001)](paired-ratings-blended-over-traditional.md) — related
 - [Post-simulation satisfaction and simulation design agreement ratings concentrated toward higher agreement categories](post-simulation-satisfaction-design-ratings-high-agreement.md) — related
 - [VR-based instruction produced significantly higher procedural skill scores than lecture-based instruction in powder bed fusion learning among undergraduates](vr-procedural-skills-pbf-quasi-experiment.md) — related
+- [Operating room nurses trained with the BL-BOPPPS model reported significantly higher training satisfaction than those receiving traditional training](bl-boppps-higher-training-satisfaction.md) — related
+- [Intervention students showed higher diagnostic accuracy (89.2% vs 72.5%), better antibiotic selection (91.6% vs 68.3%), and shorter decision time (8.2 vs 12.7 min) on simulated skills assessment](kg-cap-clinical-skills-performance.md) — related

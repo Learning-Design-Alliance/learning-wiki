@@ -41,6 +41,8 @@ The article recommends bringing two historical electricity problems into instruc
 
 ## Related Strategies
 
+- [Teach algebra problem-solving using the historical context of the concepts, including original methods of early mathematicians](teach-algebra-via-historical-context.md)
+
 ## Examples
 -
 

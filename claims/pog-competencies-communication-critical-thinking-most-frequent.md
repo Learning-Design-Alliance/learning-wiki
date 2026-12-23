@@ -54,3 +54,4 @@ WestEd's calculations from a scan of publicly available district and state POGs,
 - Altınay and colleagues emphasize critical thinking, critical friendship, teamwork, and network-based collaboration for international standards — related
 - [Students completing a SAP-codeveloped authentic assessment reported the greatest growth in scientific literacy (41.6%) and communication/knowledge translation (34.7%), with less reported growth in critical thinking (16.2%) and problem-solving (7.5%)](sap-authentic-assessment-skill-growth-sl-communication.md) — related
 - [Within the general scientific group applied mathematics competencies lead (38.3%), and within the common professional group critical thinking leads (28.2%)](applied-mathematics-and-critical-thinking-lead-groups.md) — related
+- [Cognitive competencies are the most prominent domain developed through NbS learning](nbs-cognitive-competencies-most-prominent.md) — related

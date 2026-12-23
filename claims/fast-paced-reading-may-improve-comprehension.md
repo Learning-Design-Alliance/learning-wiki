@@ -48,3 +48,4 @@ Authors' interpretation in the Discussion, not a directly tested result of this 
 - [Common language teaching methods such as oral drills, memorization, and fast-paced competitive activities disadvantage older learners](rote-drills-disadvantage-older-learners.md) — related
 - [Federally-funded adult ESL programs and citizenship classes largely exclude older beginner immigrants because instruction is designed for workforce-bound younger adults](older-beginners-excluded-from-standard-adl-esl.md) — related
 - [In-context (top-down) vocabulary training improved adult ESL learners' reading fluency on a transfer text containing the trained words](top-down-training-improved-reading-fluency.md) — related
+- [Kahoot's time limits created stress for many learners, an affective cost of the fast-paced format](kahoot-time-pressure-stress.md) — related

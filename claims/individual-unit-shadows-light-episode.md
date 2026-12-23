@@ -52,3 +52,4 @@ Qualitative case analysis of a two-student disagreement about light through an a
 - A student's animated off-worksheet statements can function as bids for a frame change that the group may accept or ignore — related
 - [Incremental conceptual change adds or deletes single resources, and the two incremental changes in the light-and-shadow tutorial can be independent of each other](incremental-change-independent-additions-light-shadow.md) — related
 - [In the light and shadow tutorial Jan sought a formal, \"physics-oriented\" explanation, and her homework revealed she lacked the everyday understanding she claimed in discussion](jan-physics-oriented-formalism-light-shadow.md) — related
+- [On two case-oriented assignments, homework reports written jointly by teams scored higher than reports written individually (Cohen's d = 1.20, from six team reports)](collaborative-homework-case-assignments-performance.md) — related

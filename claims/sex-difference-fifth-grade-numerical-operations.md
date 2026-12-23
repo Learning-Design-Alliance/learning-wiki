@@ -58,3 +58,4 @@ Multilevel model sex contrasts (Table 3) in the 177-child sample. For word readi
 - [No significant gender difference in math word problem performance was observed after the intervention in either grade](no-gender-difference-posttest-math-word-problems.md) — related
 - No significant interaction effect of numerical ability and gender on mathematics achievement — related
 - [Girls outperform boys in literacy achievement while no gender difference appears in mathematics performance](gender-literacy-advantage-no-math-difference.md) — reports the opposite
+- [No significant gender difference in reading competence after the second schoolyear among Icelandic children](no-gender-gap-icelandic-second-grade-literacy.md) — related

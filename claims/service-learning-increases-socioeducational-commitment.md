@@ -76,3 +76,4 @@ Per-protocol analysis (n = 31) excluding five careless responders; both STSEC di
 - [Service-learning students differ from controls in Civic Action, Political Awareness and Social Justice Attitudes, with small effect sizes](sl-control-differences-civic-action-political-awareness.md) — related
 - [Item-level analysis shows Civic Action gains reflect intentions for future civic activity rather than current participation, and Social Justice shifts concern structural inequality](sl-gains-driven-by-future-civic-intentions.md) — related
 - [Positive SLAM-student relationship qualities correlate with civic action](slam-relationship-quality-correlates-civic-action.md) — related
+- [Service-learning meta-analysis of 62 studies finds significant gains in civic engagement, social skills, academic performance, and attitudes](service-learning-civic-gains-celio.md) — related

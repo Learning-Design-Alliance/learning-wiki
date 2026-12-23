@@ -52,3 +52,4 @@ Quasi-experimental pre–post survey of matched dental students (n = 77) in a Ch
 - [Dental students' self-rated perceived costs of community engagement showed a large reduction from pre-test to post-test after service-learning participation, in one uncontrolled pre-post study](service-learning-perceived-costs-reduction.md) — related
 - [Service learning participation is associated with improved dental knowledge scores in fourth-year dental students](service-learning-improves-dental-knowledge-scores.md) — related
 - [Attitude gains were significant in male students but not in female students](csas-gains-males-not-females.md) — related
+- [Participants in the Conociéndonos service-learning project showed significant intragroup pre-to-post attitude gains across all scale factors (d = 0.34–0.57)](conociendonos-intragroup-attitude-gains.md) — related

@@ -48,3 +48,4 @@ Paired pre/post survey analysis of 30 matched responses from three workshop coho
 - [Correct answers on the knowledge question about Peyton's four-step model improved significantly from 0% to 90% after the workshop](peyton-knowledge-question-improved-0-to-90.md) — related
 - [Procedural experience correlated with procedural confidence but not with confidence in applying instructional design, providing feedback, or understanding deliberate practice](procedural-experience-not-correlated-teaching-confidence.md) — related
 - [All but one of five studies reporting resident confidence before and after an educational intervention reported increased resident confidence.](rhinoplasty-education-interventions-increase-resident-confidence.md) — a broader claim this one bears on
+- [The proportion of students answering \"Yes\" to general questions about digital tools increased from pre-test to post-test in both year groups](yes-answers-general-questions-increased.md) — related

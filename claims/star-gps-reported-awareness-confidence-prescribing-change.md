@@ -52,3 +52,4 @@ Thematic content analysis of semi-structured telephone interviews with 31 purpos
 - [More experienced and more highly trained clinicians report greater comfort withholding antibiotics and watching and waiting in likely viral illness](experience-comfort-withholding-antibiotics.md) — related
 - Clinician discomfort with diagnosing primary viral illness leads to increased empiric antibiotic prescribing for febrile children — related
 - [Low-cost cell-free, lyophilized education kits support short classroom activities, with reported gains in student confidence about antibiotic resistance and CRISPR-Cas9 mechanisms](cell-free-lyophilized-kits-classroom.md) — related
+- [The intervention was accompanied by qualitative changes: students progressed from difficulties in formulating problems toward greater participation, autonomy, and confidence in interpreting and improving results.](qualitative-participation-confidence-changes.md) — related

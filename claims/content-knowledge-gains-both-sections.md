@@ -57,3 +57,4 @@ Mixed-design ANOVA in the two-section quasi-experiment (SCALE-UP n = 34; Traditi
 - [Students in the Pathways over Time CURE showed large content-knowledge gains (d = 1.85) over the semester.](pathways-over-time-content-knowledge-gain.md) — related
 - [CURE students showed significantly greater Pre-to-Post gains in statistical reasoning on the SRBCI than matched traditional students](cure-srbci-statistical-reasoning-gains.md) — related
 - [The instructional mode × assessment time interaction in the 2×3 mixed-design ANOVA was not statistically significant](vr-traditional-interaction-not-significant-fidic.md) — related
+- [Self-reported general course engagement rose over the semester in both sections, with no significant difference in gain between aligned and traditional framing](general-course-engagement-increased-over-time.md) — reports the opposite

@@ -51,3 +51,4 @@ Preliminary analysis of the within-subjects study data revealed a significant fl
 - [Task difficulty increases hesitations, with significantly more hesitations on Medium and Hard tasks than Easy tasks](task-difficulty-increases-hesitations-scratch-videos.md) — related
 - [Segmentation reduces errors and hesitations for participants with and without ADHD, with larger point estimates for the ADHD group but no significant segmentation-by-ADHD interaction](segmentation-benefit-larger-for-adhd-group.md) — related
 - [Theoretical quality of both theory-based and non-theory agents remains stable across Easy, Medium, and Hard scenario difficulty levels](theoretical-quality-stable-across-difficulty.md) — related
+- [Group differences in character inclusion and story endings did not reach the corrected significance threshold, and emotion was excluded because of a persistent floor effect](visual-narrative-intervention-null-components.md) — related

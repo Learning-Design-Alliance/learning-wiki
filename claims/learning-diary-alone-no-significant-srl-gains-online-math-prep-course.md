@@ -109,3 +109,4 @@ Planned pre-to-post gain contrasts in the randomized four-group trial: "Groups C
 - [Metacognitive instruction improved performance on a novel self-guided learning activity (preparation for future learning)](metacognitive-instruction-preparation-future-learning.md) — related
 - [Feedback-enhanced reflective journaling produced higher post-test perceived performance beliefs than journaling alone](feedback-enhanced-journaling-perceived-performance-taekwondo.md) — related
 - [Feedback-enhanced reflective journaling produced higher post-test self-regulation than reflective journaling alone among Taekwondo athletes](feedback-enhanced-journaling-self-regulation-taekwondo.md) — related
+- [University students who watched a self-regulated learning modeling video gained more SRL strategy knowledge than those who watched a control video](modeling-video-increases-strategy-knowledge.md) — related

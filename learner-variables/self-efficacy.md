@@ -13,7 +13,7 @@ generated:
 # Self-Efficacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 441 claims (335 show a difference, 63 mixed, 43 no difference) · 347 studies (126 causal, 105 associational, 40 review, 29 qualitative, 23 design, 14 quant-synthesis, 9 theoretical), `q1`–`q4` · 73 of 347 report an effect size · 436 claims rest on one study
+> **Evidence** · 447 claims (339 show a difference, 64 mixed, 44 no difference) · 349 studies (128 causal, 105 associational, 40 review, 29 qualitative, 23 design, 14 quant-synthesis, 9 theoretical), `q1`–`q4` · 75 of 349 report an effect size · 442 claims rest on one study
 
 ## Description
 Self-efficacy is Bandura's term for task-specific confidence: how sure a learner is that they can do what a task requires. It is measured with self-report scales tied to a domain (mathematics self-efficacy, writing self-efficacy, computer self-efficacy). It predicts effort, persistence and achievement, it moderates some instructional effects, and it is itself an outcome that instruction can raise, chiefly through experiences of success, seeing similar others succeed, and specific feedback. It is narrower than [motivation](motivation.md) and distinct from general self-esteem.
@@ -490,6 +490,12 @@ Self-efficacy is Bandura's term for task-specific confidence: how sure a learner
 - [Clinicians' self-efficacy rose and their negative beliefs about exposure fell after VR practice with a distressed virtual patient that followed didactic training, while their exposure knowledge did not change](../claims/setvr-experiential-improves-self-efficacy-beliefs-not-knowledge.md) [+M] — measured as an outcome of the instruction studied
 - [Prior reviews report that Jigsaw learning improves academic achievement, communication skills, motivation, self-confidence and clinical skills in nursing and health-professions education](../claims/review-reports-jigsaw-broad-outcome-gains.md) [+W] — measured as an outcome of the instruction studied
 - [Exposure knowledge, self-efficacy, and beliefs showed no significant change from post-experiential to 1-month follow-up in both delivery conditions](../claims/setvr-gains-maintained-one-month-followup.md) [+W] — measured as an outcome of the instruction studied
+- [Knowledge of nursing research and academic self-confidence were positively correlated (r = .34) among all participants](../claims/knowledge-self-confidence-correlation-nursing-research.md) [+M] — learners who differ on it differ in outcomes
+- [Performance on the ADHD problem-solving task is predicted by strategy use, self-efficacy, knowledge, and (negatively) SRL-inconsistent beliefs](../claims/predictors-of-adhd-task-performance.md) [+M] — learners who differ on it differ in outcomes
+- [Self-efficacy beliefs and utility beliefs predict university students' self-reported SRL strategy use on the LIST questionnaire](../claims/self-efficacy-utility-predict-list-strategy-use.md) [+W] — learners who differ on it differ in outcomes
+- [SRL-inconsistent beliefs negatively predict strategy use in the problem-solving task, with a self-efficacy × utility interaction](../claims/inconsistent-beliefs-negatively-predict-task-strategy-use.md) [~M] — an instructional effect differs with it
+- [The modeling intervention did not significantly change reported strategy use, task performance, self-efficacy, or utility beliefs](../claims/modeling-video-no-effects-strategy-use-performance.md) [-W] — measured as an outcome of the instruction studied
+- [Undergraduate nursing students who received structured peer tutoring reported significantly higher academic self-confidence than students receiving lectures only (Cohen's d = 1.05)](../claims/peer-tutoring-higher-academic-self-confidence-nursing.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

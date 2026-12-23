@@ -49,3 +49,4 @@ Empirical learning-performance analysis (Section 5.2.2, Table 6) with 30 control
 - Experimental-group achievement rose significantly from pre- to post-test while the control group's gain was not significant — related
 - [The experimental group improved significantly on all five motivation subdomains while the control group showed no significant change](fsmpa-within-group-all-domains.md) — related
 - [The experimental group's MCST scores rose from low to high achievement from pretest to posttest within the animation condition (d = 2.05).](animation-group-pretest-posttest-gain-very-large.md) — related
+- [Self-reported motivation and native cultural awareness rose over eight weeks in both the DSTNCA and the conventionally taught classes, with larger pre-post changes in the DSTNCA classes on most scales](dstnca-prepost-significant-gains.md) — related

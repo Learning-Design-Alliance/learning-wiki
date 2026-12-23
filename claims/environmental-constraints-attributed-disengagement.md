@@ -68,3 +68,4 @@ Semi-structured interviews with 28 purposively sampled teachers selected via hie
 - [GEM augments UDL by adding sensory processing, social connection, and environmental factors](gem-augments-udl.md) — related
 - [Interviews with physics and astrophysics instructors identified time as the biggest challenge to implementing CUREs, with barriers overlapping those reported in biology](physics-instructor-cure-barriers.md) — related
 - [Implementation challenges of K-12 flipped classrooms fall into three themes: student-related, faculty, and operational challenges](k12-flipped-challenges-three-themes.md) — related
+- [Four qualitative themes characterize barriers to ADDIE implementation in NTT: infrastructure constraints, limited professional development access, linguistic and cultural complexity, and institutional/administrative barriers](four-barrier-themes-addie-implementation-ntt.md) — related

@@ -59,6 +59,7 @@ The article recommends the integrated, simulation-based approach as "a powerful 
 - [Adopt a hybrid teaching strategy prioritizing face-to-face instruction for practical skills and remote education for theoretical content](hybrid-face-to-face-practical-remote-theory-strategy.md)
 - [Integrate more clinical decision-making experience and medical humanities, add virtual simulation and optimize time use in future preclinical SCT courses](integrate-clinical-experience-and-humanities-in-sct.md)
 - [Combine VSP for daily practice with traditional SP for periodic assessment and empathy cultivation](vsp-daily-practice-sp-periodic-assessment.md)
+- [A stepwise preclinical learning flow: begin with high-frequency, higher-evidence formulas, progress to specialty-prevalent cases, then teach Sho-based theoretical foundations](kampo-stepwise-learning-flow-strategy.md)
 
 ## Examples
 -

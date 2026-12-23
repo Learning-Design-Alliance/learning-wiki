@@ -51,3 +51,4 @@ Pre-survey and interview data from the four-teacher pilot. P2 noted authentic kn
 - [Project leaders reported catalyzed changes in practice but concerns about rushed timelines and sustainability](team-lead-reflections-first-year.md) — related
 - [Core Teams identified communication challenges, school and district leadership turnover, and teacher burnout as barriers that influenced solution success](inclusive-innovation-implementation-barriers.md) — related
 - [Interviewees identified leadership prioritization, staff buy-in, and investments in staffing, training, partnerships, and funding as facilitators of trauma-engaged implementation](leadership-buy-in-investments-facilitate-trauma-engaged-implementation.md) — related
+- [Teachers implementing the program reported challenges including limited time, too many alternatives, uncertainty about effectiveness, and extra responsibilities](teacher-reported-implementation-challenges-growth-mindset-program.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: VR-based learning significantly enhances student empathy compared to conventional instructional methods in history education
-description: VR-based learning significantly enhances student empathy compared to conventional instructional methods in history education
+title: "History students taught with VR scored significantly higher on empathy questionnaires than students taught with conventional methods"
+description: "History students taught with VR scored significantly higher on empathy questionnaires than students taught with conventional methods"
 id: vr-enhances-student-empathy
 status: review
 generated:
@@ -9,25 +9,26 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: lima-2026
     resource: "https://doi.org/10.65224/jopate.v2i1.244"
     title: "Lima, L., Khan, O., & Mokoena, T. (2026). Immersive History: Measuring the Impact of Virtual Reality (VR) on Empathy and Historical Retention. Journal of Paddisengeng Technology, 2(1), 14–24. https://doi.org/10.65224/jopate.v2i1.244"
     author: "Lima, L., Khan, O., & Mokoena, T."
     q: 2
-    i: "?"
+    i: 3
     kind: causal
     rigour: "?"
 ---
 
-# VR-based learning significantly enhances student empathy compared to conventional instructional methods in history education
+# History students taught with VR scored significantly higher on empathy questionnaires than students taught with conventional methods
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 1 study · causal `r?` · `q2` · `i3` large
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students in the VR-based learning group showed significantly enhanced empathy compared to students receiving conventional instruction. [→ Lima 2026](#lima-2026)
+`q2 i3` Students in the VR-based learning group showed significantly enhanced empathy compared to students receiving conventional instruction. [→ Lima 2026](#lima-2026)
 
 ## Evidence
 
@@ -35,9 +36,9 @@ sources:
 
 Lima, L., Khan, O., & Mokoena, T. (2026). Immersive History: Measuring the Impact of Virtual Reality (VR) on Empathy and Historical Retention. Journal of Paddisengeng Technology, 2(1), 14–24. https://doi.org/10.65224/jopate.v2i1.244
 
-`q2 · i?` · `causal · r?`
+`q2 · i3 · large, d = 0.89` · `causal · r?`
 
-In the same quasi-experimental mixed-methods study of 104 students, affective responses were measured with "empathy questionnaires to assess affective responses". The article reports a significant empathy enhancement for VR over conventional instruction; no effect size is printed.
+In the same quasi-experimental mixed-methods study of 104 students, affective responses were measured with "empathy questionnaires to assess affective responses". The article reports a significant empathy enhancement for VR over conventional instruction; the full text prints t = 5.84, p < 0.001, Cohen's d = 0.89.
 
 > "The findings indicate that VR significantly enhances both student empathy and historical retention compared to conventional instructional methods."
 

@@ -70,6 +70,7 @@ Authentic audiences shift learners from performance-for-evaluation toward commun
 - [Let cadets choose their own publication venue after understanding the trade-offs](cadet-chosen-publication-venue-strategy.md)
 - [Encourage FP groups to present and publish beyond the department to extend project impact](disseminate-fp-work-beyond-department.md)
 - [Culminate RAI training by having practitioners create and peer-review their own case studies](practitioners-as-case-study-creators-strategy.md)
+- [Adopt three low-resource moves from ENGR128: explicit team roles, sequenced fictional-to-real clients, and narrative layered onto existing project-based and community-based structures](narrative-pedagogy-practitioner-recommendations.md)
 
 ## Examples
 - **[PBLWorks (Buck Institute)](https://www.pblworks.org)** — Gold-standard project-based learning units culminating in public products presented to authentic audiences (experts, parents, community panels).

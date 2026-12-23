@@ -88,3 +88,4 @@ Distribution analysis of final exam scores in the same randomized comparison sho
 - [Continuously reviewing learning objectives is associated with significantly higher grades in flipped classrooms](reviewing-learning-objectives-higher-grades.md) — related
 - [The post-test achievement distribution shifted upward in the VR group, with fewer students in weak/average bands and more reaching good or excellent performance levels](bio-vr-posttest-distribution-shift.md) — related
 - [The grade-category distribution did not differ significantly between the traditional and three-step teaching cohorts](grade-distribution-no-significant-difference.md) — related
+- [Students shifted from lower achievement levels at pretest to higher achievement levels at posttest in research competencies.](achievement-level-shift-pre-post.md) — related

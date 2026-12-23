@@ -49,3 +49,4 @@ The whitepaper reports the CCI's participation scale, citing the DOE program pag
 - A lab-supported thesis program extended internships into about six-month Laurea research stays, with many participants later hired at the lab or in the field — related
 - [PULSE-A participation is associated with professional and academic outcomes for students, including internships at research institutions and engineering companies and continued academic work in laser communication and related fields](pulse-a-student-career-outcomes.md) — related
 - The Fermilab Italian summer training program has grown from 4 students in 1984 to an average of about 30 trainees per year, exceeding 500 participants in total — related
+- [Studies from 2015–2025 regularly report that internships boost university students' employability, per a systematic review](internships-boost-university-student-employability.md) — related

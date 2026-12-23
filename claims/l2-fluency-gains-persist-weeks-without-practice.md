@@ -118,3 +118,4 @@ Nothing here says where retention falls off.
 - [Training-related improvements were retained at post-training follow-ups, which were reported in 8/13 articles ranging from 4 days to 7 months](cbat-retention-of-learning-follow-ups.md) — related
 - [Both groups maintain proficiency at a retention session 7–14 days after training without refresher instruction](retention-maintained-seven-to-fourteen-days-endoscopy.md) — related
 - [Gains from the AI-literacy intervention were 86% retained at a three-month delayed post-test, with the between-group difference remaining significant (t = 6.82, p < 0.01)](delayed-post-test-86-percent-retention.md) — related
+- [A1 EFL adults' mean length of run in speech rose from 1.38 to 2.19 words over a course with spaced retrieval practice (eight learners, no control group)](srp-increased-mlr-a1-efl-adults.md) — related

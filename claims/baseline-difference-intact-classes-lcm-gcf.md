@@ -53,3 +53,4 @@ Independent-samples t-test on pretest scores of the two intact Grade IV classes 
 - [Both Edu-Board Game-Assisted STAD and ice-cream-stick-assisted PBL produced substantial pretest-to-posttest improvement in Grade IV mathematical problem solving](both-active-conditions-substantial-lcm-gcf-gains.md) — related
 - [Study limitations: small effect, intact classes, no delayed post-test, no individual level transitions tracked](geogebra-study-limitations.md) — related
 - Classes 11B and 11V were selected as experimental and control groups because their pretest means differed by only 0.4 percentage points — reports the opposite
+- Baseline equivalence held across the two intact classes on all pretest measures — reports the opposite

@@ -54,3 +54,4 @@ Concurrent functional linear regression linking semester GPA to daily sleep func
 - [Sleep regularity (SRI) is positively correlated with academic performance (GPA) in undergraduates, independent of sleep duration](sleep-regularity-index-positive-gpa-correlation.md) — related
 - [College students' average sleep duration increases significantly across the four undergraduate years, with pronounced seasonal fluctuations tied to the academic calendar](sleep-duration-increases-across-college-years-seasonal-fluctuations.md) — related
 - Social network characteristics show no statistically significant associations with sleep patterns, though students with larger networks consistently slept slightly less — related
+- [Late-night play is common (42.4%) and sleep is identified as the highest-value addition to follow-up work](late-night-gaming-sleep-pathway-unmeasured.md) — related

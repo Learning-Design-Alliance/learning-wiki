@@ -52,3 +52,4 @@ Paired t-test comparison of pretest and posttest in a counterbalanced study of 6
 - [STEAM-based curriculum significantly improves the fluency and flexibility components of scientific creativity but not the originality component](steam-improves-fluency-flexibility-not-originality.md) — related
 - [STEAM-based courses significantly improved scientific creativity whether taken as the first or the second stage](steam-stage-improves-creativity-either-sequence.md) — related
 - [Both the experimental and control groups improved significantly from pretest to posttest on total course average](course-prepost-gains-both-groups-ppe.md) — related
+- [Children in a project-based STEAM kindergarten gained significantly in flexibility over a year, with non-significant rises in fluency, originality and total creative potential; the theme-based comparison group showed no significant change](steam-pbl-gains-flexibility-fluency-originality-preschool.md) — reports the opposite

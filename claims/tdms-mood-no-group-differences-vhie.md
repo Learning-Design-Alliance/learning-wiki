@@ -51,3 +51,4 @@ An 11 × 2 × 2 ANOVA (session × time × group) on TDMS pleasure and arousal ac
 - [Afternoon sessions show higher oral temperature and more disturbed mood states than morning sessions across all three treatments](cl-afternoon-mood-disturbance-higher-oral-temperature.md) — related
 - [Within-session self-reported mood change did not differ significantly across the three delivery formats](dbt-digital-formats-mood-change-null.md) — related
 - Physiological arousal declined significantly across the lesson in both the personalized-learning and conventional-instruction classes — related
+- [Arousal did not differ between early standardized and late personalized VRAPT-ID sessions, contrary to hypothesis](no-arousal-difference-standardized-vs-personalized-sessions.md) — related

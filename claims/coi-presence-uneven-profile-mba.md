@@ -82,3 +82,5 @@ Descriptive statistics from the CoI Survey cognitive presence subscale (n = 32).
 - [Exhibit Curiosity outcomes were weakest, with self-discovery and understanding technological trends the only items averaging below 4.0](curiosity-items-weakest-fye-challenge.md) — related
 - [Students report high perceptions of the online program's instructional design, with teaching presence highest (mean 4.31) and social presence lowest (mean 3.68) on the community of inquiry survey](coi-presence-perceptions-online-ethics-program.md) — related
 - [Physiotherapy students report high engagement in the online ethics program, with positive ratings highest for teaching and teacher–student relationships (91.58% each)](high-engagement-online-ethics-program-t3.md) — related
+- [Student-rated coaching gains were uneven across skill areas, with the Questioning for Understanding subscale descriptively lower after the program](coach-program-uneven-subscale-gains.md) — related
+- Students reported positive engagement with the multimedia materials, strongest for attitudes and weakest for motivation — related

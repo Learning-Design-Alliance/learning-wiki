@@ -13,7 +13,7 @@ generated:
 # Socioeconomic Status
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 317 claims (191 show a difference, 69 mixed, 57 no difference) · 235 studies (126 associational, 63 causal, 19 review, 16 quant-synthesis, 5 theoretical, 3 qualitative, 3 design), `q1`–`q4` · 32 of 235 report an effect size · 315 claims rest on one study
+> **Evidence** · 318 claims (192 show a difference, 69 mixed, 57 no difference) · 236 studies (126 associational, 64 causal, 19 review, 16 quant-synthesis, 5 theoretical, 3 qualitative, 3 design), `q1`–`q4` · 32 of 236 report an effect size · 316 claims rest on one study
 
 ## How to read this page
 
@@ -446,6 +446,7 @@ A learner's economic and social position: family income or poverty (often measur
 - [Within-family income gains predict increases in cognitive stimulation, indicating cognitive stimulation is malleable rather than a stable between-family difference](../claims/income-gains-predict-cognitive-stimulation-increase.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Within-family increases in household income predict concurrent gains in academic achievement from Grade 1 to Grade 5, beyond baseline performance](../claims/income-gains-predict-academic-growth-french-cohort.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Academic and engagement gains were broadly similar across SES, IEP, and ELL subgroups in game-based Grade 1 instruction](../claims/game-based-gains-similar-across-demographics.md) [-M] — an instructional effect differs by group
+- [First-generation and PEER students scored significantly lower on the first exam, with no performance differences by institution type or gender](../claims/fgc-peer-students-lower-first-exam-performance.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## The evidence by question
 - *Does family income predict achievement and attainment, how large are the gaps, and when do they open?* [School test score averages are strongly related to the income of the families a school serves](../claims/school-test-scores-strongly-related-to-family-income.md) [+M]

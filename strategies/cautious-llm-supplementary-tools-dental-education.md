@@ -69,6 +69,7 @@ The review recommends that, given pooled LLM accuracy of about 64%, dental educa
 - [Use AI chatbots as supplementary, not primary, resources in entrance-exam preparation](chatbots-supplement-not-primary-exam-preparation.md)
 - [Use ChatGPT as a teacher-supervised complementary tool for formative assessment of laboratory reports, not as an automated grader](teacher-supervised-chatgpt-formative-assessment-strategy.md)
 - [Use generative AI explanations as a supplementary source of novel insights for medical learners, especially when they answer incorrectly](ai-generated-explanations-for-medical-learners.md)
+- [Integrate chatbots as supplementary science instruction with teacher training and safeguards against overreliance](chatbot-supplementary-science-instruction-strategy.md)
 
 ## Examples
 -

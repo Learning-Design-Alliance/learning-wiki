@@ -55,6 +55,7 @@ The article's implementable recipe: divide students into teams of 5–7 with tra
 - [Run participatory learning as group case discussion with representative answers and teacher commentary](boppps-participatory-group-case-discussion.md)
 - [Flipped-classroom session structure: platform questions, group case discussion, problem-solving consolidation, and a brief self-administered test](micro-course-fc-classroom-session-structure.md)
 - [Flipped case-preparation protocol: distribute case and protocol a week ahead, then discuss in timed phases](flipped-case-preparation-seminar-protocol.md)
+- [Implement PBL in hybrid modality through five sequential phases articulating face-to-face sessions with autonomous virtual work](five-phase-hybrid-pbl-sequence-strategy.md)
 
 ## Examples
 -

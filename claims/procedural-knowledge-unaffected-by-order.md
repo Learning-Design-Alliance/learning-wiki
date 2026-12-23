@@ -59,3 +59,4 @@ any interactions (Fs < 1). Children across all experimental conditions demonstra
 - [Instruction type did not reliably affect conceptual or procedural knowledge at immediate post-test](instruction-type-no-posttest-effect-math-equivalence.md) — related
 - [Optimized and control conditions showed no significant difference in post-test or two-week-later retention performance](no-performance-difference-optimized-vs-control-tutor.md) — related
 - [Order of instruction (before vs. after the activity) did not significantly affect summative post-activity comprehension scores in this experiential activity](no-summative-difference-instructional-order-experiential.md) — a narrower finding that bears on this claim
+- [Adding personalized LLM explanations to generic ones showed no learning benefit, and explaining the correct answer did not reliably outperform showing the correct answer](no-personalization-or-explanation-learning-benefit.md) — related

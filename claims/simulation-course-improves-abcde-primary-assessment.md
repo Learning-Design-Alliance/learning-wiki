@@ -53,3 +53,4 @@ Observational pre/post/follow-up study of 30 voluntary participants of a 2-day s
 - [Standardised scoring tools (ABCDE, NEWS, ISBAR) created a common language that participants experienced as strengthening clinical communication and confidence across service levels](standardised-language-scoring-tools-communication.md) — related
 - [All participants showed significant knowledge and skill improvements immediately after the 5-day BEmONC-based workshop](bemonc-workshop-significant-knowledge-skill-gains.md) — related
 - [Video-prepared students showed no statistically significant performance decline one week later](instructional-video-skills-retained-one-week.md) — related
+- [Self-assessed ultrasound competence increased markedly and remained elevated at follow-up, with students rating their sonoanatomy competence higher than physicians](self-assessed-competence-gains-sustained-students.md) — related

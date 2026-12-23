@@ -75,3 +75,5 @@ Interactions between gender and each ACE operationalisation were tested in the m
 - [Patient characteristics (gender, IQ, anxiety/depression comorbidity) did not moderate between-group RT variability differences](patient-characteristics-do-not-moderate-rt-variability.md) — related
 - [Included studies did not provide evidence for a consistent moderating role of age and sex in the motor competence–cognitive/social-emotional relationship](age-sex-moderation-not-consistent.md) — related
 - [No program characteristics significantly moderated gender differences in behavior and mental health impacts, including an explicit behavior-improvement goal](no-moderators-of-gender-differences-behavior-outcomes.md) — related
+- No significant sex-based differences in subjective or objective outcomes within either group — related
+- [Main and moderating effects are robust across gender, major, and grade subgroups, though subgroup power for interaction tests is limited](subsample-robustness-dual-dimensional-effects.md) — related

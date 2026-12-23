@@ -76,3 +76,4 @@ Descriptive statistics from the quasi-experiment (Table 3): control group M 51.6
 - [Social justice was a notable exception among the constructs, with significant differences both pretest–post-test in the experimental group and between groups at post-test](social-justice-exception-significant-gains.md) — related
 - [The AI-assisted experimental group improved significantly from pre-test to post-test on critical thinking dispositions (Wilcoxon p < 0.001)](ai-group-significant-pre-post-gain.md) — related
 - [AI-CAS-PBL students reported higher self-efficacy and higher critical-thinking disposition than conventional PBL students](ai-cas-pbl-higher-self-efficacy-critical-thinking.md) — related
+- [The effect of pre-class condition on critical thinking awareness was marginal and not statistically significant](critical-thinking-awareness-marginal-nonsignificant.md) — related

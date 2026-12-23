@@ -60,3 +60,4 @@ Quasi-experimental study of two intact sections (38 experimental, 39 control) of
 - [Kahoot!-based formative assessment in a Romanian pre-university college fostered motivation and class participation during the pandemic](kahoot-formative-assessment-motivation-romania.md) — related
 - [Integrating weekly Kahoot! activities improved elementary students' post-test science knowledge compared with textbook-only instruction](kahoot-post-science-knowledge-gains.md) — related
 - [Children with learning disabilities using an AI-based adaptive grammar tool achieved significantly higher post-test grammar accuracy than a paper-based control group, with a large effect size](ai-grammar-tool-posttest-accuracy-ld.md) — related
+- [Vocational students using an AI-enhanced gamified platform achieved significantly higher programming post-test scores than students using the same gamified platform without AI support](ai-game-higher-programming-achievement-vocational.md) — related

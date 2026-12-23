@@ -52,3 +52,5 @@ Qualitative thematic analysis of the 108 student reports using an authenticity f
 - [Working with statistically messy authentic data in citizen science gave middle school students a window into scientists' world and intense experience with scientific reasoning](messy-radon-data-window-into-scientists-world.md) — related
 - Open-ended exit-survey responses show students experienced the one-semester course as an authentic research experience, dominated by thinking and working like a scientist — related
 - [Students most commonly portrayed scientists using microscopes, glasses, and chemical experiments rather than building robots or designing machines](scientist-drawings-dominant-instruments.md) — related
+- [In end-of-course reflections, students described the narrative framework as making them feel like real engineers](narrative-fostered-professional-identity.md) — related
+- [Scientific practices was the research component most often co-occurring with students’ authenticity talk](scientific-practices-cooccur-authenticity.md) — related

@@ -58,3 +58,4 @@ Narrative synthesis of 28 perception studies (surveys, focus groups, mixed metho
 - [Hallucination, fabrication and reduced explanation accuracy limit ChatGPT's potential as a medical learning tool](hallucination-and-explanation-accuracy-limit-chatgpt-learning-tool.md) — related
 - [Assessment across five prespecified AI-concern domains identifies no major concerns except student-reported preparation time burden](custom-gpt-concern-domains-time-burden.md) — related
 - [Nursing students most often use generative AI for homework assistance, knowledge expansion, and course preparation](ai-learning-tasks-nursing-survey.md) — related
+- [A majority of undergraduate students use GenAI tools with little or no formal institutional guidance on ethical and effective AI use](undergraduates-use-genai-without-institutional-guidance.md) — possibly the same claim (merge candidate)

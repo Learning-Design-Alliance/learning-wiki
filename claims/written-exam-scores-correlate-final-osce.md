@@ -70,3 +70,4 @@ Correlational analysis of the full 286-student sample (Table 2). The end-of-bloc
 - [Oral exam scores correlate only modestly with written exams and OSCEs (r = 0.10–0.74), suggesting oral exams assess distinct skills](oral-exam-distinct-validity-correlations.md) — related
 - [Clinical Diagnosis Assessment scores correlate significantly with end-of-trimester written examination scores across trimesters](cda-significant-correlation-exam-scores.md) — related
 - [Written knowledge tests, OSCEs and situational judgement tests all show predictive validity for later clinical performance](assessments-predictive-validity-later-clinical-performance.md) — a broader claim this one bears on
+- [In a surgical nursing course, course participation correlated positively with post-assessment, final exam, and overall course grades](boppps-pad-participation-grade-correlations.md) — related

@@ -77,6 +77,7 @@ Peer tutoring works because explaining material to another person forces the tut
 - [Use task-oriented peer review worksheets with repeated explanation of the feedback role](task-oriented-peer-review-worksheets-strategy.md)
 - [Implement same-age reciprocal peer tutoring in mathematics with trained pairs and structured sessions to lower anxiety](same-age-reciprocal-peer-tutoring-protocol.md)
 - [Dyad practice protocol with alternating active and observer roles](dyad-practice-alternating-roles-protocol.md)
+- [Structured peer-tutoring program using vetted volunteer tutors, micro-teaching sessions, small tutor-to-tutee ratios, and preparatory training](structured-peer-tutoring-program-nursing-research-strategy.md)
 
 ## Examples
 - **Classwide Peer Tutoring (CWPT)** — developed at the University of Kansas ([junipergardenprogram.org](https://www.specialconnections.ku.edu)); weekly team-based dyads with point systems, role switching, and teacher-designed materials.

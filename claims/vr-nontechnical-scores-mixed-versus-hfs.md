@@ -67,4 +67,4 @@ Table 2 scored-domain results: situational awareness median 6.0 (IQR 5.0-7.0) fo
 - [Technical skill scores are significantly lower in a voice-based VR ACLS team leader refresher than in HFS](vr-acls-technical-scores-lower-than-hfs.md) — related
 - [Improvement from the intervention varies across nontechnical skill domains, with teamwork highest and situational awareness lowest](domain-varying-improvement-teamwork-highest-situational-awareness-lowest.md) — related
 - [Learner satisfaction, enjoyment, and willingness to repeat training are similar between VR and HFS despite lower VR familiarity](vr-hfs-satisfaction-similar.md) — related
-- [VR-based training produces better decision-making outcomes than traditional scenario training in high-stress occupations](vr-training-outperforms-scenario-training-decision-skills.md) — reports the opposite
+- [People trained in VR for high-stress occupations did better on decision-making measures than those given traditional scenario training](vr-training-outperforms-scenario-training-decision-skills.md) — reports the opposite

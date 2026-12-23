@@ -69,3 +69,6 @@ Pre-post psychometric assessment at T0, T1, T2 during the 8-week pilot (N=45) us
 - [IA reduces anxiety symptoms in middle school students (GAD-2) relative to controls](ia-reduces-middle-school-anxiety-gad2.md) — related
 - [The intervention group showed a greater decrease in distress than the comparison group after Holm–Bonferroni correction within the pre-registered primary outcome domain](psychoeducational-program-greater-distress-decrease.md) — related
 - [The intervention group showed a greater increase in eustress than the comparison group after Holm–Bonferroni correction within the pre-registered primary outcome domain](psychoeducational-program-greater-eustress-increase.md) — related
+- [AI self-study rooms raised primary-school students' self-reported motivation relative to traditional self-study rooms over 10 weeks](ai-self-study-rooms-raise-motivation.md) — related
+- [Among postgraduate students, self-reported perceived stress scores decreased from pre-test to post-test over one semester after a curriculum-integrated well-being course (d = 0.59), in one uncontrolled pre-post study](curriculum-integrated-course-reduced-perceived-stress-postgraduates.md) — related
+- [All three groups improved significantly from pre-test to post-test, with large within-group effects.](within-group-prepost-gains-all-groups.md) — related

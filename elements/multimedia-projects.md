@@ -13,7 +13,7 @@ generated:
 # Multimedia Projects
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 9 claims (7 for, 2 mixed) · 6 studies (3 causal, 2 design, 1 associational), `q2`–`q3` · 0 of 6 report an effect size · 9 claims rest on one study
+> **Evidence** · 11 claims (9 for, 2 mixed) · 7 studies (4 causal, 2 design, 1 associational), `q2`–`q3` · 1 of 7 report an effect size · 11 claims rest on one study
 
 ## Description
 Multimedia projects are the element in which learners create artifacts that combine text, visuals, audio, video, or interaction.
@@ -34,6 +34,8 @@ Multimedia projects are the element in which learners create artifacts that comb
 - [EFL higher education students who created and listened to mobile podcasts outperformed a control group on a listening-comprehension and vocabulary proficiency test after a six-week treatment](../claims/podcast-listening-comprehension-gain-saudi-efl.md) [+W] — attached 2026-12-01 from Nada Al Qasim et al. (2013), which proposed "Room 409: a student-produced audio podcast channel distributed via iTunes and an RSS-fed blog"; tests this page's relationship.
 - [Digital-poster production improved EFL college students' reading comprehension more than regular instruction over 12 weeks](../claims/digital-posters-improve-efl-reading-comprehension.md) [+W] — attached 2026-12-02 from Samah Zakareya Ahmad (2019), which proposed "GlogsterEDU digital posters as a multimodal EFL learning tool"; tests this page's relationship.
 - [Digital-poster production improved EFL college students' engagement more than regular instruction over 12 weeks](../claims/digital-posters-improve-efl-engagement.md) [+W] — attached 2026-12-02 from Samah Zakareya Ahmad (2019), which proposed "GlogsterEDU digital posters as a multimodal EFL learning tool"; tests this page's relationship.
+- [Neurodiverse middle school EFL learners in a multimodal storytelling class had higher posttest engagement, social belonging and oral communication ratings than learners in a traditional literacy class](../claims/multimodal-storytelling-posttest-outcomes-neurodiverse.md) [+M] — attached 2026-12-23 from Yanbo Ma et al. (2026), which proposed "Eight-week inclusive multimodal storytelling program with planning, creation, and presentation phases"; tests this page's relationship.
+- [Neurodiverse EFL learners in the multimodal storytelling experimental group showed large, statistically significant pretest-to-posttest gains on all three outcome measures](../claims/multimodal-storytelling-within-group-gains.md) [+M] — attached 2026-12-23 from Yanbo Ma et al. (2026), which proposed "Eight-week inclusive multimodal storytelling program with planning, creation, and presentation phases"; tests this page's relationship.
 
 ## Related Elements
 - [Multimedia Learning](multimedia-learning.md)

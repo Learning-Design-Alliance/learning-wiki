@@ -53,3 +53,4 @@ Quasi-experimental classroom study of 29 intermediate French learners in two int
 - [After one year, PLC schools showed no significant difference from control schools in French achievement at either pre-test or post-test](plc-no-french-achievement-effect-year-one.md) — related
 - [Significant time-by-group interactions indicate the two conditions produced different development in vocabulary knowledge and self-regulatory capacity](time-group-interaction-vocabulary-and-self-regulation.md) — reports the opposite
 - [Treatment students showed significantly larger and markedly less variable mathematics achievement gains than Control students over the academic year](cognitively-grounded-blended-math-greater-gain-scores.md) — related
+- [Digital tools literacy improved significantly over the three test stages (η2p = 0.59), with a significant Time × Year interaction](digital-tools-literacy-gain.md) — related

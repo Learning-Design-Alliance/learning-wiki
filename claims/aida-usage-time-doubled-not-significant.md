@@ -51,3 +51,4 @@ Study 6 usage-log analysis across both conditions (163 enrolled). The article re
 - [Elaborative interrogation increased perceived difficulty and time spent with the lesson](elaborative-interrogation-increases-difficulty-and-time-on-lesson.md) — related
 - [No significant difference in quiz completion time between versions](no-difference-quiz-completion-time.md) — related
 - [Task completion clicks were close to the criterion group while completion times were longer, supporting efficiency](efficiency-clicks-close-duration-longer.md) — related
+- [Socratic tutoring took nearly twice as long as the other feedback conditions, averaging 13.3 minutes versus 6.8–7.3 minutes](socratic-tutoring-doubles-practice-time.md) — related

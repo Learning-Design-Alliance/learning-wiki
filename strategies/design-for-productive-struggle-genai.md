@@ -58,6 +58,7 @@ Among the review's actionable takeaways, it recommends that instructors "Design 
 - [Use predicted hint-taking likelihood and hint effects to adaptively decide whether to withhold or provide hints](adaptive-hint-withholding-from-hint-prediction.md)
 - [Realign: deploy Socratic withholding protocols that delay direct answers for conceptual or diagnostic queries](realign-socratic-withholding-protocol.md)
 - [Configure a course-specific AI learning agent as a Socratic scaffold that withholds direct answers and adjusts support across instructional stages](ai-agent-socratic-scaffold-configuration-strategy.md)
+- [Use Socratic questioning AI designs that withhold direct answers to reshape the trust-reliance relationship](socratic-withhold-answers-reshape-trust-reliance.md)
 
 ## Examples
 -

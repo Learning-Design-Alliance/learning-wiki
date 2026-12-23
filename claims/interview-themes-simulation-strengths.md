@@ -53,3 +53,4 @@ Qualitative in-depth interviews (approximately 50 minutes, 8 guide questions) wi
 - [A single facilitated work-through with instant feedback restored decayed performance to proficiency on a simulated model](brief-facilitated-retraining-restores-proficiency.md) — related
 - [Tutors regarded keeping EBM relevant and applicable to students' clinical practice as key to successful learning](tutors-relevance-to-clinical-practice-key.md) — related
 - [Qualitative analysis identified interactivity, visual format, and practical applicability as main strengths and excessive group size as the dominant weakness](masscas-qualitative-strengths-weaknesses.md) — related
+- [Interviewed students said the knowledge graph made guideline differences visible and the case simulations helped them reason like clinicians, and they wanted more complex cases](kg-cap-interview-themes.md) — related

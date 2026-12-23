@@ -47,3 +47,4 @@ Final interview after MF taught alone in Spring 2006: he planned to 'readopt tho
 ## Related Claims
 - [Co-teaching within a pre-structured reformed course led a new instructor to use research-based instructional practices immediately, with no implementation dip](coteaching-immediate-reformed-practices.md) — related
 - [Co-teaching shifted a new instructor's beliefs about teaching from skepticism toward appreciation of the interactive in-class problem structure](coteaching-beliefs-shift-toward-interactive-structure.md) — related
+- [Lesson-specific engagement trajectories shift in response to instructional framing, reversing during the planned crossover unit](engagement-trajectories-responsive-to-epistemic-framing.md) — related

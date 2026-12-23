@@ -62,3 +62,4 @@ Thematic analysis of 300-word written reflections from 151 participants, coded i
 - [Participant feedback indicated the online Vigyan Vidushi summer school was highly successful, with career-discussion interactions especially appreciated](vigyan-vidushi-participant-feedback-career-mentoring.md) — related
 - [Active strategies with role-play practice and structured feedback, and small-group interactive discussion over lectures, are effective for teaching physicians communication skills](active-strategies-role-play-teach-communication-skills.md) — related
 - [Students identify effective communication, conflict resolution, stress management, resilience, empathy, and mutual understanding as necessary for collaborative interprofessional work](ses-needed-for-collaborative-work.md) — related
+- Most students reported that collaborative work and role-play supported their understanding and wanted similar approaches on other topics — related

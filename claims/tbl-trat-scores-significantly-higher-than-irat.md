@@ -60,3 +60,4 @@ One-way between groups ANOVA with Tukey's HSD compared IRAT and TRAT scores from
 - [Within the TBL group, both terminal test scores were significantly higher than the individual baseline readiness test score](tbl-terminal-tests-exceed-irat-baseline.md) — related
 - [Team readiness assurance test scores significantly exceed individual readiness assurance test scores within TBL sessions](trat-significantly-higher-than-irat.md) — a broader claim this one bears on
 - [Individual Readiness Assurance Test and Application Exercise scores did not differ significantly between gamified and traditional GRAT formats in either physiology module](no-irat-ae-difference-grat-format.md) — related
+- [Team composition does not affect knowledge gain from iRAT to tRAT; the assembly bonus effect appears in both permanent and temporary teams](assembly-bonus-effect-in-unfamiliar-teams.md) — a narrower finding that bears on this claim

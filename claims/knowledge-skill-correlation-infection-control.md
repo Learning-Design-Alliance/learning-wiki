@@ -52,3 +52,4 @@ Exploratory Spearman rank correlation analysis across the whole sample, reported
 - [A significant positive correlation exists between OSCE performance and self-reported knowledge and skill levels](osce-correlates-self-reported-competence.md) — related
 - [Reading efficacy correlated positively but weakly to moderately with reading achievement in blended learning settings](reading-efficacy-weak-moderate-correlation-blended.md) — related
 - [The online FCM group scored higher than the control group on hand hygiene and sterile glove donning/doffing, but neither difference remained significant after Bonferroni correction](online-fcm-hand-hygiene-glove-scores-preliminary.md) — related
+- [Prospective teachers' infographic design proficiency correlates weakly with their error-evaluation ability before an infographic design course, and no significant correlation appears after it](correlations-among-infographic-outcomes-weaken-post-intervention.md) — related

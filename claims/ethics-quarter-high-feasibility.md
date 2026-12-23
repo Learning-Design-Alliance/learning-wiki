@@ -49,3 +49,4 @@ Structured 5-point Likert feasibility questions created for this study (face-val
 - [Fidelity of the Ethics Quarter is average: nurse managers spent 18.57 minutes per dimension versus 30 planned](ethics-quarter-average-fidelity-18-57-min.md) — related
 - [The Ethics Quarter e-learning intervention achieves good usability among nurse managers (mean SUS 85.40)](ethics-quarter-good-usability-sus-85.md) — related
 - [Open feedback on Ethics Quarter content is overwhelmingly positive (99% of 71 responses)](ethics-quarter-open-feedback-99-percent-positive.md) — related
+- Expert validators rated the MEDIFA model as pedagogically feasible, with mean scores from 4.50 to 4.84 on a five-point scale — related

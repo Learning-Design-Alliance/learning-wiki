@@ -52,4 +52,4 @@ This revision of Chi and Wylie's ICAP Framework adds formative feedback, or its 
 -
 
 ## Key Sources
-- Pollard, V., Armatas, C., & Pepe, A. (2025). Feedback is integral: Using a revised ICAP Framework to achieve active learning in an asynchronous online course. Online Learning, 29(3), 236–253. https://doi.org/10.24059/olj.v29i3.4555
+- Pollard, V., Armatas, C., & Pepe, A. (2025). Feedback is integral: Using a revised ICAP Framework to achieve active learning in an asynchronous online course. Online Learning, 29(3), 236–254. https://doi.org/10.24059/olj.v29i3.4555

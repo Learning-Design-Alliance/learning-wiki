@@ -58,9 +58,11 @@ The strategy works primarily through self-regulatory and social-motivational cha
 5. Review pairing health at mid-course; re-pair if one side is disengaging.
 
 ## Related Strategies
+
 - Study groups — add content discussion and peer explanation to the accountability function
 - Peer mentoring — a one-directional variant with an expertise differential
 - Learning contracts — formalize the same commitment mechanism in writing with the instructor
+- [Pair learners as accountability partners with milestone badges to sustain long-term vocabulary learning effort](learning-pal-peer-accountability-strategy.md)
 
 ## Examples
 - **MOOC completion programs** — platforms such as Coursera have organized learners into cohort study groups with weekly check-ins to counter the high dropout typical of self-paced courses.

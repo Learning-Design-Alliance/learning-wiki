@@ -54,3 +54,6 @@ Thematic analysis of semi-structured interviews with ten purposively selected ex
 - [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Teachers reported redesigning instruction toward learner question formulation, comparison, and inquiry when using AI](designing-for-learner-agency-dimension.md) — related
 - [A metacognitively guided food–climate unit improves ninth-grade students' sustainable food literacy knowledge more than traditional instruction](metacognitive-guidance-unit-sfl-knowledge-gains.md) — related
+- [Reviewed studies associated NbS-based learning with behavioral and action-oriented sustainability competencies](nbs-behavioral-action-competencies.md) — related
+- [Qualitative data from interviews and observations indicated learners developed increased agency, goal setting, self-monitoring and independent learning during the TSCL intervention](tscl-qualitative-agency-emergence.md) — related
+- [Participants and observers reported higher engagement in intervention sessions, and qualitative accounts described emotional turning points and agency](catalytic-communication-engagement-agency.md) — related

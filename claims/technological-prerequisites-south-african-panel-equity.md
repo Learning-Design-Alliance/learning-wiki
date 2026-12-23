@@ -92,3 +92,4 @@ Qualitative Delphi data from the South African panel; the article reports this l
 - [No reviewed framework directly addresses the six main barriers to adoption of immersive technologies in education identified by the State of XR Report](frameworks-do-not-address-adoption-barriers.md) — related
 - Digital education carries stated potential advantages and disadvantages for health professions education — related
 - [Digital inequality and student data privacy concerns pose significant barriers to technology adoption in physical education](digital-divide-data-privacy-barriers-pe-technology.md) — related
+- [Teachers adopted WhatsApp as a low-tech communication ally after Microsoft Teams proved unworkable in scenarios 3 and 4](whatsapp-ally-after-teams-unworkable.md) — a narrower finding that bears on this claim

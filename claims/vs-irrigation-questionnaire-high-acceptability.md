@@ -114,3 +114,5 @@ Reliability analysis of the four questionnaire domains (perceived learning effec
 - Students rated RhythmPath highly across six usability dimensions, with Ease of Use highest (4.56 ± 0.48) and Visual Design lowest (4.17 ± 0.80), and an overall satisfaction score of 4.45 ± 0.67 — related
 - [Intervention students rated all four domains of the intervention-specific questionnaire above 4.2 on a five-point scale, with peer interaction rated most favourably](boppps-peer-instruction-intervention-specific-ratings-above-4-2.md) — related
 - [MUN participants rated the programme highly on cognition (M = 4.28), skills (M = 4.34) and affect (M = 4.79) on a five-point scale](mun-student-perceptions-favorable.md) — related
+- All evaluated curriculum components received consistently high satisfaction ratings, with e-learning and hands-on stations most valued — related
+- Secondary students perceive a technology-mediated Story-Based Learning session positively, with all SBL evaluation items above the scale midpoint — related

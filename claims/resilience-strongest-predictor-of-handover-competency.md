@@ -52,3 +52,4 @@ Pearson correlation analysis of 501 nurses' scores; RH correlated most strongly 
 - [Resilience is positively correlated with clinical skill performance among undergraduate nursing students (r = 0.429)](resilience-positively-correlated-clinical-skill-nursing.md) — related
 - [Professional development access is the institutional factor most strongly correlated with competency integration](professional-development-strongest-integration-correlate.md) — related
 - [VR use intensity, psychological resilience, and emotional self-regulation are the strongest predictors of VR training effectiveness](vr-training-effectiveness-regression-predictors.md) — related
+- [Social support is strongly correlated with resilience among internally displaced people in Kenya](social-support-resilience-correlation-idp-kenya.md) — related

@@ -13,7 +13,7 @@ generated:
 # Interest
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 365 claims (261 show a difference, 59 mixed, 45 no difference) · 253 studies (113 causal, 66 associational, 27 review, 21 design, 13 qualitative, 7 quant-synthesis, 6 theoretical), `q1`–`q4` · 64 of 253 report an effect size · 358 claims rest on one study
+> **Evidence** · 367 claims (262 show a difference, 60 mixed, 45 no difference) · 256 studies (115 causal, 67 associational, 27 review, 21 design, 13 qualitative, 7 quant-synthesis, 6 theoretical), `q1`–`q4` · 64 of 256 report an effect size · 359 claims rest on one study
 
 ## Description
 Interest is a learner's attraction to a topic. Research separates individual interest, a lasting disposition a learner brings, from situational interest, which material or activity sparks in the moment and which can grow into individual interest over time. Interest is measured by self-report, choice and persistence. It predicts attention, depth of processing and course choice, it moderates the effect of materials (seductive details catch interest without helping learning), and it is an outcome of designs that show relevance or give learners choice. It is a narrower case of [motivation](motivation.md).
@@ -410,6 +410,8 @@ Interest is a learner's attraction to a topic. Research separates individual int
 - [Emotionally designed animated scaffolding agents increased players' situational interest more than mathematical notation scaffolds](../claims/animated-scaffolding-agents-increase-situational-interest.md) [+M] — measured as an outcome of the instruction studied
 - [No significant media type or segmentation effects on Interest/Enjoyment, which was rated high across all experimental conditions](../claims/no-media-segmentation-effect-interest-enjoyment.md) [-M] — measured as an outcome of the instruction studied
 - [Neither VR nor video significantly changed maintained interest in classroom management](../claims/maintained-interest-unchanged-vr-video.md) [-M] — measured as an outcome of the instruction studied
+- [Elementary students given tasks set in their own interests reported more interest in the learning content than students given magnetism tasks, a difference accounted for by interest in the task context](../claims/context-personalization-increases-interest-learning-content.md) [+M] — measured as an outcome of the instruction studied
+- [Interest increases in AI-supported learning were concentrated among students in the middle and upper portions of the interest distribution; students with initially low interest showed no reliable change](../claims/ai-math-interest-quantile-differences.md) [~W] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does seeing a task as interesting, important or useful raise the effort learners invest in it?* [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](../claims/task-value-increases-motivation-and-engagement.md) [+M]

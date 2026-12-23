@@ -133,3 +133,4 @@ Read from the abstract only. A meta-analysis of feedback interventions on task p
 - [Grounding LAI feedback in constructive alignment and the Hattie–Timperley feedback model structures personalised interventions](ca-and-feedback-model-structure-lai-interventions.md) — a narrower finding that bears on this claim
 - [When self-efficacy is low, repeated negative or diminishing peer-comparison feedback may worsen self-efficacy and lead toward goal abandonment](negative-feedback-may-worsen-low-self-efficacy.md) — related
 - [The formative assessment intervention raised students' self-efficacy regarding a forthcoming test](fa-intervention-raises-self-efficacy.md) — a narrower finding that bears on this claim
+- [Feedback is most effective at the task, process, and self-regulation levels and least effective as general praise](feedback-effective-task-process-self-regulation-levels.md) — possibly the same claim (merge candidate)

@@ -38,7 +38,7 @@ As next steps, the authors plan to "use individual sections of the show, in comb
 
 ## Claims
 
-- [A pilot BVI-accessible planetarium show combining narration, sonifications and tactile models, with visuals excluded, was judged an overall success with positive feedback including from qualified teachers of visually impaired children](../claims/dark-tour-of-universe-pilot-success.md) [+W]
+- [A pilot BVI-accessible astronomy show combining narration, sonifications and tactile models, with visuals excluded, was judged an overall success with positive feedback including from qualified teachers of visually impaired children](../claims/dark-tour-of-universe-pilot-success.md) [+W]
 - [The authors report the talk-questions-tactile-consolidation methodology as effective, evidenced by participants' positive responses at the end of each workshop](../claims/astrobvi-workshop-methodology-reported-effective.md) [+W]
 
 ## Related Strategies

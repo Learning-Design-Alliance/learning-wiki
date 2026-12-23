@@ -50,3 +50,4 @@ Independent-samples t-test comparing phasic activation frequency over the two pe
 - Maths ability mindset was not related to average feedback-related skin conductance responses during the arithmetic task at either grade level — related
 - Learners show differential skin conductance responses to dangerous versus safe zones while non-learners do not discriminate — related
 - [During relaxation training, DeLight biofeedback lowered heart rate and skin conductance responses to baseline levels while graphic biofeedback did not](delight-lower-hr-and-arousal-than-graphic.md) — related
+- [Skin conductance responses increased during the first 30 minutes of VRAPT-ID sessions, indicating rising sympathetic arousal](scr-increases-during-vrapid-id-sessions.md) — related

@@ -52,6 +52,7 @@ Based on the discussion of factors affecting CBL efficacy, the article recommend
 - [Frustration and Stress Prevention/Reduction Techniques](frustration-and-stress-prevention-reduction-techniques.md)
 - [Specialized facilitator training for implementing RCDP-based simulation](rcdp-facilitator-training-strategy.md)
 - [Introduce CBL after foundational lecture-based instruction, with adequate preparation of both students and faculty](cbl-introduction-after-foundational-instruction.md)
+- [Enhance CBL courses with real-time feedback, AI-powered virtual simulation cases, diversified assessment, and instructor training](cbl-enhancement-recommendations-strategy.md)
 
 ## Examples
 -

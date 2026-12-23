@@ -69,3 +69,5 @@ Mixed-model 2 (group) × 2 (time) ANOVA in a quasi-experimental pre–post study
 - [Conventional PE produced significant improvement in only four of six fitness indicators, with no significant change in sit-and-reach or balance beam](conventional-pe-four-of-six-gains.md) — related
 - [Learning to Lead produced no statistically significant effects on Peers' object control motor competence or muscular fitness](l2l-no-effects-peer-motor-and-muscular-fitness.md) — related
 - Physical fitness indicators — height, vital capacity, standing long jump and 50-m sprint time — are significantly correlated with 25-m breaststroke kick time at baseline in university students — related
+- [Campus sports peer model improves health promotion outcomes (BMI compliance, cardiopulmonary and muscular endurance, regular exercise habit rate) versus routine PE](peer-sports-model-improves-health-promotion.md) — related
+- [After 10 weeks the SEM-based PFPM group's mean health-related fitness score was higher than the control group's (59.87 vs 55.76), but the printed t value does not support the reported significance](sem-pfpm-health-fitness-indicators-posttest-gain.md) — related

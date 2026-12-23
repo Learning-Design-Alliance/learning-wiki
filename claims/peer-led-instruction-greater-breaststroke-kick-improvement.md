@@ -62,3 +62,4 @@ Within-group paired comparisons in the same quasi-experiment showed both groups 
 
 ## Related Claims
 - [Descriptive gender-stratified results suggest larger kick-time reductions in the peer-led group for both male and female students, but no formal interaction test was conducted](gender-stratified-improvement-patterns-exploratory.md) — related
+- [200-m freestyle performance improved in both groups over 10 weeks, with no significant group × time interaction attributable to the intervention](swim-performance-both-groups-no-interaction.md) — related

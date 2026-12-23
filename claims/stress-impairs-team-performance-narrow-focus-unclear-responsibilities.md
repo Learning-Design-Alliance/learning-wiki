@@ -52,3 +52,4 @@ The review's synthesis of effects of stress on team performance across the 15 in
 - Inducing a high-stress environment during healthcare simulation is generally associated with impaired performance — related
 - Stressors experienced by teams under pressure fall into three non-mutually exclusive types: performance pressure, role pressure and time pressure — related
 - [Postgraduate nursing students in a PBL course experience external stressors from time pressure and task complexity that exceed current competencies](pbl-postgraduate-nursing-external-stressors.md) — a narrower finding that bears on this claim
+- [Self-regulation techniques can impair performance when misapplied, including paralysis by analysis and under-arousal](self-regulation-pitfalls-misapplied-techniques.md) — related

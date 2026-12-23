@@ -70,3 +70,4 @@ Eight experienced mathematics teachers using the same conceptually-focused volum
 - [Student groups seamlessly interweave science concepts into their design reasoning during ED problem-solving](students-interweave-science-concepts-into-design-reasoning.md) — related
 - [No identified study directly compared concepts-then-procedures instruction with procedures-then-concepts instruction](no-direct-evidence-on-instructional-ordering.md) — related
 - [Focus group participants reported deep rather than rote learning and conceptual clarity after building the models](fgd-deep-learning-clarity-concepts.md) — related
+- [Students reported deeper procedural understanding through contextual problem-solving, connecting nursing procedures to clinical reasoning and patient safety](medifa-contextual-procedural-understanding.md) — a narrower finding that bears on this claim

@@ -51,3 +51,4 @@ Questionnaire motivation domain from the post-experiment survey; the article rep
 - [Students in the flipped project-based class rated their translation competence self-evaluation higher than control-class students](flipped-translation-self-evaluation-higher.md) — related
 - [Mastery learning effects are larger for lower-aptitude students, narrowing the spread of achievement in a class](mastery-learning-effects-larger-for-lower-aptitude-students.md) — related
 - [Cloud-based group shows higher, less variable commitment indicator scores in a density-plot analysis](cloud-group-higher-commitment-density.md) — related
+- [Total scores were more spread out in the AI-supported class (SD = 8.09) than in the conventionally taught class (SD = 5.70), but the difference in variance was not significant](ai-supported-teaching-increased-score-variance.md) — related

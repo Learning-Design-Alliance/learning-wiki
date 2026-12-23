@@ -56,3 +56,5 @@ Anonymous voluntary survey distributed at the conclusion of each of the three ed
 - Participants reported high satisfaction with the micro-feedback workshop, rating all 22 workshop feedback items at 4 or higher on a 5-point scale — related
 - Learner satisfaction was uniformly high across all IPO domains (item means 4.92–4.99 of 5.00), with phantom fidelity the only meaningfully lower endorsement — related
 - [Teachers rated the DilDav program highly on a 13-item satisfaction survey, with an overall mean of 4.33 on a five-point scale](dildav-pilot-satisfaction-survey-4-33.md) — related
+- Learners reported high satisfaction with the course activities, ranging from 92.4% to 95.3% — related
+- Team-based game performance indicated successful application of greenness-assessment criteria, with overall mean team score 24.67 ± 4.51 out of 35 — related

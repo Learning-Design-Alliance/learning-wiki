@@ -52,3 +52,4 @@ In the quasi-experimental pretest-posttest study comparing the AI-integrated pla
 - [Interactive 3D stereoscopic video produced higher post-test scores on anatomical relationships and clinical reasoning than 2D video (Bernard et al.)](bernard-3d-stereoscopy-relationships-reasoning.md) — related
 - [Mobile learning applications improve undergraduate academic achievement compared with traditional lecture-based instruction](mobile-learning-improves-achievement-quasi-experiment.md) — related
 - [Mobile AI-powered ChatGPT post-lesson review significantly enhances academic achievement in an assessment and evaluation course](chatgpt-mobile-review-achievement-gain.md) — related
+- [In a 12-week RCT, students using an AI-powered remote learning platform achieved substantially higher academic performance than peers receiving traditional face-to-face instruction](ai-platform-higher-academic-performance-rct.md) — related

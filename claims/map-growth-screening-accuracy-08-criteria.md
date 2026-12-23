@@ -57,3 +57,4 @@ Classification accuracy results in Tables 2.9 and 2.10 for the primary and secon
 - [A SCAS cut-off score of 92 distinguishes research assistants participating in at least one publication or project, with AUC 0.669](scas-cut-off-92-roc-auc-0669.md) — related
 - [ROC analysis identifies preliminary best cut points distinguishing competent from non-competent clinicians, with the 24-item set showing the highest AUC (0.972)](roc-cut-points-therapist-competence.md) — related
 - [ROC analysis establishes an ALMAS cutoff of 33.50 for better motivation, with 91.3% sensitivity, 76.9% specificity and an AUC of 0.878](almas-roc-cutoff-diagnostic-accuracy.md) — related
+- [Prioritising the highest-risk 20% of students yielded high PPV but identified on average only 27.3% of students who later experienced diagnostic non-success](top-20-percent-prioritisation-high-ppv-limited-recall.md) — related

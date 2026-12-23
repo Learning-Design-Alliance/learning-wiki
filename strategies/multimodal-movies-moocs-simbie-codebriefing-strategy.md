@@ -49,6 +49,7 @@ The article recommends integrating cinemeducation (grounded in vicarious learnin
 - [Use blended learning—combining lectures, digital modules, and limited in-person simulation—as a scalable compromise for communication training](blended-learning-scalable-communication-training.md)
 - [Integrate obesity simulation suits into broader multimodal designs with structured prebriefing, guided reflection, and debriefing rather than using them as standalone interventions](oss-embed-in-multimodal-design.md)
 - [Integrate SBLE into nursing curricula to strengthen emotional resilience and prepare students for clinical psychological demands](integrate-sble-nursing-curricula-burnout-strategy.md)
+- [Use facilitated micro-movie discussions with real older adults as an emotional catalyst for empathy in LTC courses](micro-movie-discussions-ltc-strategy.md)
 
 ## Examples
 -

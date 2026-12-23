@@ -81,3 +81,4 @@ Year 10 program results at School 1. The article reports "the girls performed lo
 - The IAYC's participant gender gap trended towards parity and was closed around 2012, continuing towards increasing female share — related
 - [Female students rated aesthetic pictures higher than male students (d around 0.4), while motivation and interest in physics showed only weak correlations with aesthetic ratings](gender-motivation-interest-predictors-picture-ratings.md) — related
 - [Sociometric responses to CLIL Physical Education show opposing pre-post trends by gender on three of four questions](clil-pe-sociometric-gender-divergence.md) — related
+- [Gender differences in CBL attitudes: females reported greater ability gains; male preference rose from 34.6% before to 88.5% afterwards](cbl-gender-differences-attitudes.md) — a narrower finding that bears on this claim

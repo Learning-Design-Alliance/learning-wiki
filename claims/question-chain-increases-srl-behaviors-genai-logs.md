@@ -70,3 +70,4 @@ Same log analysis: the two chain groups' behavior distributions were statistical
 - [Reflection data tentatively indicate chain groups described more deliberate human-AI collaboration strategies, but reflection prompts differed by condition](question-chain-reflection-collaboration-themes.md) — related
 - [Question-chain groups scored significantly higher than the control group on knowledge of cognition, with no difference between the two chain forms](question-chain-knowledge-of-cognition.md) — related
 - [In both interaction-log and think-aloud records from a GenAI-assisted instructional-design task, regulation was the most frequent operational label and monitoring the least frequent](regulation-most-frequent-monitoring-least-genai-logs-and-think-aloud.md) — related
+- [Concept-map scaffolding produced deeper GenAI interaction: longer question chains, longer questions, and longer sessions after GPA adjustment](concept-map-deeper-genai-interaction.md) — related

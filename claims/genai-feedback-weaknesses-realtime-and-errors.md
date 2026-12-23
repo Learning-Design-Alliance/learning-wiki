@@ -86,3 +86,4 @@ Same qualitative dataset; the discussion also notes ChatGPT's wrong string name 
 - [Students lacking prior technological skills had difficulty using the learning platform, making platform uptake an ongoing challenge](platform-skills-deficit-challenge.md) — related
 - [Student journal feedback on the FCP was mixed but generally positive, with hindrances including lack of immediate help and internet connectivity problems](fcp-journal-feedback-mixed-positive.md) — related
 - [The article argues classical simulators are better suited than real quantum hardware for teaching, citing error rates, incomplete measurement output, and limited hardware access.](classical-simulators-preferred-for-teaching-quantum-computing.md) — related
+- [Students reported difficulties with ChatGPT output accuracy, comprehension of dense content, and technology access when using GPT-mediated mind mapping](chatgpt-mind-mapping-perceived-difficulties.md) — related

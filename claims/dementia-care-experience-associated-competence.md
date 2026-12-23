@@ -51,3 +51,4 @@ Linear mixed-effects regression with LTC institution as random intercept, primar
 - [Care staff with senior middle school education or above report higher dementia care competence than those with primary school education](education-level-associated-dementia-competence.md) — related
 - [Dementia-related knowledge shows a significant indirect association with care competence through caregiving attitudes, with a non-significant direct association](knowledge-indirect-association-competence-through-attitudes.md) — related
 - [Gender, age, workplace setting, years of experience, family history, caring experience, and tertiary education show no significant association with ADKS scores](demographics-null-adks-jeddah.md) — related
+- [Prior caregiving experience, prior contact with people with dementia, and recent dementia training each associated with higher self-perceived competency](prior-experience-contact-training-higher-dementia-competency.md) — related

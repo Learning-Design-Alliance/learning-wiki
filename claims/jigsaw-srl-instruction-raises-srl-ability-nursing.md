@@ -51,3 +51,4 @@ Quasi-experiment with two intact classes (intervention n=40, control n=44) in a 
 - [Jigsaw cooperative learning produced better retention of knowledge after 11 weeks than traditional teaching](jigsaw-better-retention-eleven-weeks.md) — related
 - [The 7E instructional model raised self-regulated learning ability in nursing probation students, with gains in motivation, cooperation and information literacy but no significant difference in independent learning ability](7e-model-self-regulated-learning-nursing.md) — related
 - [Prior reviews report that Jigsaw learning improves academic achievement, communication skills, motivation, self-confidence and clinical skills in nursing and health-professions education](review-reports-jigsaw-broad-outcome-gains.md) — related
+- [GIEB students rated their own metacognitive self-regulation significantly higher after instruction than the traditional-lecture group, adjusting for pretest](gieb-greater-msr-gains.md) — related

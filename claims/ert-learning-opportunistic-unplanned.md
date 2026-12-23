@@ -53,3 +53,4 @@ Observational reflection (SF1 section) on the conditions of teacher support from
 - Five themes characterized K-12 teachers' perspectives of the post-COVID 'new normal', including more online or blended learning and uncertainty about what it would look like — related
 - [The shift to e-learning substantially increased instructors' workload and caused psychological stress for a minority of teachers](e-learning-increased-instructor-workload-stress.md) — related
 - The pandemic sharply increased ICT experts' workload, who had to procure, update, and support e-learning platforms and train instructors — related
+- [MEP teacher training was irrelevant for connectivity-poor scenarios 3 and 4, so teachers self-directed their professional development](training-mismatch-rural-scenarios-teacher-self-development.md) — related

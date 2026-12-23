@@ -93,3 +93,4 @@ Questionnaire with five-point Likert scales and open-text feedback in both user-
 - [Challenges with chatbot-integrated IDLE differed by achievement level, with digital literacy a barrier across both groups](chatbot-idle-challenges-by-achievement-level.md) — related
 - [Chatbot information reliability poses obstacles in subjects with high academic content such as physics](chatbot-reliability-obstacle-high-academic-content.md) — related
 - [AI-chatbot users did not perform significantly better than matched non-users on DOM-COR reasoning quality in open-web assessment tasks](llm-users-no-better-dom-cor-quality.md) — related
+- [AI hallucination scores did not differ between ChatGPT-4o and DeepSeek-R1, and both LLMs exhibited NRP algorithm deviations](llm-hallucination-no-difference-both-deviate.md) — related

@@ -57,9 +57,11 @@ Visual organizers work by making relational structure explicit, reducing the wor
 5. Revisit and revise the organizer as content deepens, using it as a formative check ([Assessment](../elements/assessment.md)) on structural understanding.
 
 ## Related Strategies
+
 - [Advance Organizers](use-advance-organizers.md) — the pre-instructional variant that primes relevant prior knowledge
 - [Chunking](../principles/chunking.md) — organizers group information into coherent units, enacting the same load-reduction logic
 - [Concept Mapping](../elements/concept-mapping.md) — the learner-constructed, node-and-link form of this strategy
+- [Two-stage Ausubelian instructional sequence with advance organizers followed by an Arduino music-building activity](ausubelian-organizers-plus-arduino-acoustics-sequence.md)
 
 ## Examples
 - **Ausubel's advance organizer** — a short expository passage comparing a new topic to familiar concepts before a lesson, the original formulation of the strategy ([Ausubel, 1960](https://doi.org/10.1037/h0046669)).

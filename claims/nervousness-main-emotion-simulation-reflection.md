@@ -53,3 +53,4 @@ Qualitative finding from reflexive thematic analysis of discussion posts in both
 - Emotion was the rarest essay theme, raised ambivalently by a minority of students — reports the opposite
 - [SLT student reflections are mostly similar across telehealth and in-person simulation formats, differing in four subthemes (two in client-centred communication, one in working collaboratively, one in therapeutic approaches)](reflection-similar-telehealth-in-person-four-differing-subthemes.md) — a broader claim this one bears on
 - [Students' conceptualization of spirituality after simulation centers on life, peace, freedom, love, and self-knowledge](student-spirituality-themes-peace-freedom-love.md) — related
+- [In end-of-course reflections, students said the narrative raised the stakes of their projects, describing work to satisfy their client and represent their company](narrative-raised-stakes-motivation-engagement.md) — related

@@ -82,3 +82,4 @@ Classroom experiment with 126 seventh-graders practicing the same graph and slop
 - [Teachers in an interleaving trial largely endorsed interleaved practice, though most reported that problems are easier within blocks](teachers-endorse-interleaved-practice-feasibility.md) — related
 - [Interleaved practice produces much greater retention than massed practice in problem-solving domains, though benefits do not extend to all disciplines](interleaved-practice-improves-retention-mixed-domains.md) — a broader claim this one bears on
 - [Study limitations: small effect, intact classes, no delayed post-test, no individual level transitions tracked](geogebra-study-limitations.md) — related
+- [Students who fully implemented PIPES scored substantially higher than same-school comparison groups who omitted interleaved practice and independent problem-solving](pipes-full-implementation-beats-comparison-groups.md) — a narrower finding that bears on this claim

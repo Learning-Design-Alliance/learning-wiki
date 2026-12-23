@@ -133,3 +133,4 @@ Meta-analysis of questionnaire surveys (yes/no items, pooled as odds ratios) fro
 - [Students in the DMG-STEM PBL group report higher overall learning motivation than students in conventional STEM PBL](dmg-stem-pbl-higher-learning-motivation.md) — related
 - [Teaching satisfaction was significantly higher under the PBL-CBL-RISE model across all seven evaluated aspects](pbl-cbl-rise-higher-teaching-satisfaction.md) — related
 - Undergraduates in the intervention group self-reported prominent improvements in literature retrieval (88.1%) and problem-solving (85.7%), as single-group descriptive outcomes — related
+- [In the CBL group, the percentage of students endorsing CBL for critical thinking rose from 70.7% before to 91.4% after a case-based laboratory course, and endorsement for teamwork rose from 60.3% to 84.5% from pre-test to post-test](cbl-ability-perceptions-critical-thinking-teamwork.md) — related

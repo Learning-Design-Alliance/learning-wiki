@@ -55,6 +55,7 @@ Asked how physics–environment relations can be carried into teaching practice,
 
 - [Incorporate word clouds into online discussions to stimulate critical thinking and engagement](word-clouds-online-discussions-strategy.md)
 - [Run the dam visit as a multidisciplinary activity in which Physics, History and Geography teachers contextualize the same site around operation, economy and impacts](multidisciplinary-dam-visit-activity.md)
+- [Integrate science concepts with environmental activities in contextual early-childhood learning](integrate-science-environmental-contextual-activities-ecd.md)
 
 ## Examples
 -

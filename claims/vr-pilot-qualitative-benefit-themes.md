@@ -134,3 +134,5 @@ Braun and Clarke thematic analysis of two post-course focus groups (five and six
 - [VR-group students qualitatively perceived greater understanding, motivation, immersion, and reduced anticipatory anxiety for LP OSCE preparation](vr-positive-perceived-educational-value-qualitative.md) — related
 - Qualitative focus-group themes on immersion, interaction, and conceptual clarity converged with the quantitative gains — related
 - VR-group participants reported enhanced realism, professional confidence, reflective thinking, and decision-making in qualitative findings — related
+- [Qualitative analysis identified five recurring themes describing learners' experiences: affective engagement, cognitive reinforcement, social learning, implementation barriers, and supplemental role](medimon-lcg-five-qualitative-themes.md) — related
+- [Focus groups identified four qualitative themes: perspective enhancement, enabling self, dialogic reflection, and strengthening axiology](proper-four-qualitative-themes.md) — related

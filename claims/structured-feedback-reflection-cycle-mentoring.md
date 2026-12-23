@@ -9,6 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: weak
 newest_evidence: 2011
+source_checked: 2026-12-23
 sources:
   - id: sempowicz-2011
     resource: "https://doi.org/10.14221/ajte.2011v36n8.4"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The mentor established a structure for reflection and feedback comprising open-ended questions, listening to responses, and providing suggestions and encouragement for future action. [→ Sempowicz 2011](#sempowicz-2011)
@@ -94,3 +95,5 @@ Analysis of the mentee's 15 written reflections showed she internalised a three-
 - [A participant reported that teacher evaluation sessions asking about preferred learning forms increased her motivation to learn](teacher-evaluation-of-strategy-motivation.md) — related
 - [Faculty coaching, mentoring, and feedback practices are positively related to student performance and to students' judgments of faculty instruction](faculty-coaching-feedback-student-outcomes.md) — related
 - [Mentor contributions (additional perspectives, critical analysis, facilitatory style) and mentee contributions (motivation, openness, reflection) enable mentored clinical practice](mentor-mentee-contributions-enable-mcp.md) — related
+- [Developers of a kindergarten STEM project programme report that children stayed more engaged once open-ended project phases were reorganized into clear sequential stages](sequential-stages-improved-engagement-pilot.md) — related
+- [Master's students in teacher education developed mentoring, analytical, and project-based research competencies through observing and supporting the school projects](masters-student-mentoring-competencies.md) — related

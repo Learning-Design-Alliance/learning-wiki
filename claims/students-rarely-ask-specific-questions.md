@@ -50,3 +50,4 @@ Classroom deployment collecting chatbot interaction logs from 44 undergraduates 
 - [HelpCoach increased spontaneous question specificity during chatbot problem-solving compared with pre-task training alone](helpcoach-increased-spontaneous-question-specificity.md) — related
 - [Survey scores show directional consistency with dialogue behavior: students with higher knowledge-based survey scores tended to have above-average question specificity and higher expected grades](survey-dialogue-directional-consistency-chatbot.md) — related
 - Classroom homework materials rarely include worked examples or explanation requests — related
+- Chatbot use in science learning was rare among the surveyed intermediate students, indicating low integration of chatbots in science education — related

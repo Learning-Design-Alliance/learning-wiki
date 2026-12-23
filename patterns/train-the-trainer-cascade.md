@@ -105,7 +105,7 @@ This pattern scopes a delivery structure for a fixed program. It does not design
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Tiered training (diklat berjenjang) for PAUD teachers ran effectively, with independent assignments completed at very good and good ratings and improved teaching competence](../claims/diklat-berjenjang-effective-paud-teacher-competence.md) [+M]
 - [Evaluation of the tiered training indicated that PAUD teachers' understanding and competence increased over the course of the program](../claims/diklat-berjenjang-understanding-competence-increase.md) [+M]
-- [Teachers completing the online self-training modules achieved 90/90 post-test scores significantly higher than their pre-test scores](../claims/teacher-self-training-modules-posttest-gains.md) [+M]
+- [Teachers completing online self-training modules scored significantly higher after than before, meeting the 90/90 criterion as a group](../claims/teacher-self-training-modules-posttest-gains.md) [+M]
 - [Students in the target group obtained statistically significantly higher post-test than pre-test scores after the student development project](../claims/student-teamwork-posttest-gains-300.md) [+M]
 - [Students taught by phonics-trained EFL teachers scored significantly higher in overall English achievement than students taught by untrained teachers](../claims/phonics-trained-teachers-students-higher-overall-achievement.md) [+M]
 - [Birth attendants' resuscitation knowledge test pass rates rose from 74% before to 99% after initial HBB training in a single-group pre-post study](../claims/hbb-initial-training-improves-knowledge.md) [+M]

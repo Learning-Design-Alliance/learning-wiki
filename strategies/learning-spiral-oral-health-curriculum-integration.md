@@ -59,6 +59,7 @@ Based on the study's findings of low knowledge and short-term one-off effects, t
 - [Integrate structured, interdisciplinary dental trauma training into vocational health curricula using modular, problem-based and digital formats](structured-dental-trauma-curriculum-integration-strategy.md)
 - [Reform anatomy education with a spiral curriculum, teaching in context, teaching for transfer and assessment for learning](spiral-contextualised-anatomy-education-strategy.md)
 - [Integrate digital health and informatics longitudinally into a compulsory course throughout nursing education, tailored by year and competency framework](longitudinal-digital-health-integration-nursing-curriculum.md)
+- [Embed ultrasound content longitudinally with spaced retrieval practice, spiral-curriculum revisiting, and interprofessional training](spiral-ultrasound-curriculum-longitudinal-integration-strategy.md)
 
 ## Examples
 -

@@ -70,3 +70,4 @@ Critical thinking was measured with the researcher-built [CTTBE: Critical Thinki
 - [A 25-week competency-development module enhances educators' critical thinking scores relative to a control group](module-enhances-educator-critical-thinking.md) — related
 - [ACBL participants increased critical thinking test scores significantly more than controls over five-year follow-up](acbl-critical-thinking-gains.md) — related
 - [In the experimental group, critical thinking scores did not significantly change from posttest to follow-up](ctss-gains-sustained-at-follow-up.md) — related
+- [A fifth-grade class taught scientific thinking skills explicitly gained more than a class taught as usual mainly in questioning, with very small extra gains in hypothesis, experimentation and conclusions and none in observation](sct-gains-largest-questioning-hypothesis-conclusions.md) — related

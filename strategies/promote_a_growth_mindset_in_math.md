@@ -70,6 +70,7 @@ Growth mindset interventions have small but reliable average effects on achievem
 - [Boost learner confidence with growth mindset framing, early wins, and partially completed code](confidence-growth-mindset-madlibs-code.md)
 - [Communicate growth mindset norms and use open-ended, challenging mathematics tasks](growth-mindset-classroom-norms-open-ended-tasks.md)
 - [Infuse mindset messages into mathematics content rather than delivering mindset interventions separately from subject teaching](infuse-mindset-messages-into-math-content.md)
+- [Design dimension-specific mindset interventions rather than generic growth-mindset messaging](dimension-specific-mindset-intervention-strategy.md)
 
 ## Related Elements
 - [Coaching](../elements/coaching.md) — ongoing process feedback during practice is where mindset messaging becomes credible

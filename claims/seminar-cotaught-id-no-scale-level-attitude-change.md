@@ -57,3 +57,5 @@ Pre–post questionnaire study of 35 pre-service teachers in a semester-long sem
 - [The individualized learning design intervention positively affected teacher students' self-efficacy towards inclusive education (d = .356)](individualized-design-improves-self-efficacy-inclusive-education.md) — related
 - [The intervention did not significantly change the affective dimension of attitudes toward disability](awareness-intervention-no-affective-change.md) — related
 - [Self-perceived competitiveness showed no significant between-group effect on inclusive attitudes, though every competitiveness group improved significantly from pre-test to post-test](competitiveness-no-significant-effect-descriptive-pattern.md) — related
+- [Participants in the Conociéndonos service-learning project showed significant intragroup pre-to-post attitude gains across all scale factors (d = 0.34–0.57)](conociendonos-intragroup-attitude-gains.md) — related
+- [No statistically significant pre-test/post-test changes in quality of life were found in the Spanish sample](spanish-sample-no-significant-qol-prepost-change.md) — related

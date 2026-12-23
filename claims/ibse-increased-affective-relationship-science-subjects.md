@@ -49,3 +49,4 @@ One-group pre-test–post-test quasi-experiment with 151 first-year grammar-scho
 - [Inquiry-based teaching increased students' perceived societal contribution of science and technology (strong effect)](ibse-increased-societal-contribution-attitudes.md) — related
 - [Inquiry-based teaching strengthened students' professional ambitions in science and technology (medium-to-strong effect)](ibse-increased-professional-ambitions-stem.md) — related
 - [IBSE has a demonstrably positive impact on the affective dimensions of learning (systematic review of studies published 2015–2025)](review-ibse-positive-impact-affective-dimensions.md) — a broader claim this one bears on
+- The largest within-cohort gains occurred in educational technologies and interactive methods, described as consistent with a practice-oriented module design — related

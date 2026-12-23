@@ -52,3 +52,4 @@ Null findings from the linear mixed model analysis of the three-wave Lebanese ad
 - Prior comparative evidence shows small intention–norm and intention–control associations and a TPB model significant in Thailand but not South Africa — related
 - [Increases in academic self-efficacy are associated with higher academic achievement at 12 months but not at 6 months in Lebanese adolescents](self-efficacy-increase-achievement-12-months-only.md) — related
 - [Among the extended TPB's additional measures, only past behaviour correlated significantly with intention; social pressure and modelling did not](social-pressure-modelling-no-intention-correlation.md) — related
+- [Attitudes and subjective norms were positively associated with academic integration among Peruvian scholarship students with low academic performance](psychological-factors-significant-academic-integration-peruvian-scholarship.md) — reports the opposite

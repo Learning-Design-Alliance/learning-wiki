@@ -13,7 +13,7 @@ generated:
 # Bloom's Taxonomy
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 16 claims (8 for, 6 mixed, 2 against) · 15 studies (5 causal, 4 review, 3 associational, 3 design), `q1`–`q3` · 1 of 15 report an effect size · 15 claims rest on one study
+> **Evidence** · 17 claims (9 for, 6 mixed, 2 against) · 16 studies (6 causal, 4 review, 3 associational, 3 design), `q1`–`q3` · 1 of 16 report an effect size · 16 claims rest on one study
 
 ## Description
 Benjamin Bloom (1913-1999), working with his mentor Ralph W. Tyler at the University of Chicago and with collaborators Engelhart, Furst, Hill, and Krathwohl, published *Taxonomy of Educational Objectives: Handbook I, The Cognitive Domain* in 1956, followed by a second handbook on the affective domain in 1964 (Krathwohl, Bloom, & Masia, 1973). Bloom et al. (1956) identified three domains of educational goals — often summarized as **KSA**:
@@ -97,6 +97,7 @@ As Morshead (1965) pointed out on publication of the affective-domain handbook, 
 - [Introductory biology assessment items overwhelmingly target low-level cognitive skills, with 93% of 9713 items rated at Bloom's levels 1 or 2](../claims/intro-biology-assessments-93-percent-low-bloom.md) [+W] — attached 2026-12-14 from Momsen et al. (2010), which proposed "Bloom's taxonomy as a six-level classification tool for the cognitive skills targeted by objectives and assessments".
 - [Seventh-graders' advantage after an inquiry-based tea-heritage package was uneven across seven cognitive levels, smaller but significant at analysis (r = 0.403) and evaluation (r = 0.387)](../claims/ibl-gains-uneven-hierarchical-distribution.md) [~W] — attached 2026-12-23 from Long Y et al. (2026), which proposed "Seven-level hierarchical framework for assessing TCH cognition adapted from Bloom's taxonomy".
 - [IBL's between-group contrasts are largest at passive application, active application and synthesis (r = 0.816–0.831) where both groups had near-zero baselines](../claims/ibl-largest-effects-application-synthesis.md) [~W] — attached 2026-12-23 from Long Y et al. (2026), which proposed "Seven-level hierarchical framework for assessing TCH cognition adapted from Bloom's taxonomy".
+- [Students given two nanoscience lessons and a nano-integrated redox text asked questions at higher cognitive levels than students given a redox-only text](../claims/nano-integrated-text-higher-cognitive-level-questions.md) [+W] — attached 2026-12-23 from Riam Abu Much et al. (2026), which proposed "Four-level question hierarchy from factual to integrative knowledge as a measure of higher-order thinking".
 
 ## The evidence by question
 - *Are questions at higher Bloom levels harder for learners, as the taxonomy's hierarchy assumes?* [Students perform better overall on LOCS exam questions than on HOCS exam questions](../claims/locs-exam-questions-outperform-hocs.md) [+M]
@@ -142,6 +143,7 @@ As Morshead (1965) pointed out on publication of the affective-domain handbook, 
 - [Use the knowledge matrix to classify and select assessment techniques by type and quality of knowledge measured](../strategies/matrix-classify-assessment-techniques.md)
 - [Four-week, competency-sequenced pedagogy module with identical content across delivery modes](../designs/four-week-identical-content-pedagogy-modules.md)
 - [Have students write, rank, and peer-evaluate questions at specified Bloom's levels to build study skills and metacognition](../strategies/student-question-writing-and-ranking-strategy.md)
+- [Run a Knowledge Marketplace with a tiered digital currency aligned to Bloom's Taxonomy so students co-create, trade, and reuse learning artifacts](../strategies/knowledge-marketplace-tiered-currency-strategy.md)
 
 ## Key Sources
 - Bloom, B. S. (Ed.), Engelhart, M. D., Furst, E. J., Hill, W. H., & Krathwohl, D. R. (1956). *Taxonomy of educational objectives, Handbook I: The cognitive domain*. David McKay Co.

@@ -60,3 +60,4 @@ One-way ANOVA on survey data from 438 nursing professionals. The article reports
 - [Knowledge of hepatitis B among trainee nurses was significantly associated with age group and year of study, with third-year students showing the best knowledge](hepatitis-b-knowledge-age-level-study-association.md) — reports the opposite
 - Junior professionals score higher on professional knowledge while seniors score higher on professional experience and family-involvement skills — related
 - Change patterns were associated with age and years of experience among ASHAs — related
+- [Teacher age was associated with PBL adoption: teachers under 40 had the highest adoption rate and no teacher over 50 used PBL](teacher-age-pbl-adoption-inverted-u.md) — related

@@ -55,3 +55,4 @@ Multivariate repeated-measures MANOVA (condition x gender x age group x time) on
 - [The intervention produces a significant multivariate group x time interaction effect on classroom engagement overall](srl-intervention-multivariate-engagement-interaction.md) — related
 - [A short mediation phase within dynamic assessment produced a significant Treatment X Time interaction on the STI-R self-regulation, planning and efficiency measures](sti-r-treatment-time-interaction.md) — related
 - [A significant multivariate time × group interaction across all outcome variables confirmed differential change between the three groups](multivariate-time-group-interaction-outcomes.md) — related
+- [A mnemonic class and two conventional first-grade classes differed in letter recognition accuracy and speed taken together, and the differences did not change significantly between Weeks 10 and 18](rm-manova-omnibus-group-effect-letter-recognition.md) — related

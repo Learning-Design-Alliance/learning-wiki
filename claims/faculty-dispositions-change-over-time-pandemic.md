@@ -55,3 +55,4 @@ The preface summarizes two worldwide surveys of higher education faculty adminis
 - The factors underpinning faculty online-teaching profiles shifted over the pandemic: internal dispositions dominated at Snapshot 1, while perceived institutional support and enthusiasm dominated at Snapshot 2 — a narrower finding that bears on this claim
 - [Student and teacher perceptions of pandemic online learning shifted toward student-centered learning, and a two-week reorganization period supported the remote transition at São Paulo University](perceptions-shift-student-centered-transition-period.md) — related
 - The Covid-19 pandemic acted as a catalyst for a paradigm shift in curriculum development toward online learning in higher education — related
+- Teachers' emotions evolved across pandemic phases and transformed into challenges by the 2022 return to in-person education — related

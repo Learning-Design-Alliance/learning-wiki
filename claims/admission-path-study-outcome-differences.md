@@ -51,3 +51,4 @@ Comparison of outcome across admission paths for all enrolled students (Table 4,
 - [Membership in outcome groups (failed, lagged, resat, no resitting) was not related to HAM-Nat scores or PEA among entrance-test students](outcome-groups-unrelated-to-ham-nat.md) — related
 - ASP2018 selected 85 students from 523 applicants, with most participants at MSc level and a peak age around 26–27 — related
 - UNESP's admissions process shifts high-performing quota applicants into the universal-system category, so entry-route groups differ systematically in pre-university conditions — related
+- [UASP participants had higher grades and pass rates than non-participants in every admission-test category, including students admitted without a selection test, with small differences](uasp-benefits-across-admission-categories.md) — related

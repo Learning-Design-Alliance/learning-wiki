@@ -70,6 +70,7 @@ Genre scaffolding reduces the cognitive burden of composing by giving learners a
 - [Teach reading passages by explicitly discussing genre features alongside the standard pre-, while- and post-reading phases](genre-feature-discussion-within-three-phase-reading.md)
 - [Implement Hyland's (2007) four-stage genre-based writing cycle: modeling, joint construction, independent construction, and comparing.](hyland-four-stage-genre-writing-cycle.md)
 - [Implement macro-scaffolding through teacher-planned support materials within scenario-based reading and writing lessons](macro-scaffolding-scenario-reading-writing.md)
+- [Use FTAAP rhetorical analysis (Form, Topic, Audience, Author, Purpose) to support critical reading, note-taking, and genre identification](ftaap-rhetorical-analysis-reading-writing-strategy.md)
 
 ## Examples
 - **The teaching–learning cycle (Reading to Learn, Australia):** a whole-school genre pedagogy in which teachers deconstruct curriculum genres with students before joint and independent construction (https://www.readingtolearn.com.au).

@@ -86,6 +86,7 @@ Well-designed hints keep learners in productive struggle rather than either flou
 - [Deliver interventionist dynamic assessment mediation as written hint forms graduated from the most implicit to the most explicit hint](interventionist-da-graduated-written-hint-forms.md)
 - [Author hint messages that tell the same information the scaffolding questions ask](tell-hints-matched-to-scaffold-questions.md)
 - [When learners reach Frustration, pair explicit step-by-step guidance with encouraging feedback to keep attention on the task](frustration-encouraging-feedback-strategy.md)
+- [Design guidance from the IBT: deliver value hints early, treat policy hints as robust to delay, and expect structure hints whose value depends on the task](hint-design-timing-and-task-fit-strategy.md)
 
 ## Examples
 - **[ASSISTments](https://www.assistments.org)** — online math homework system with structured hint ladders; research using its logged hint data showed that bottom-out hint usage predicts lower learning gains [+M]

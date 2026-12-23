@@ -57,3 +57,4 @@ Online Delphi survey with 13 experts (anesthesiology, intensive medicine, nephro
 - [A three-round Delphi panel of 47 SMHPs reached consensus on 151 competencies for interdisciplinary collaboration](delphi-consensus-151-competencies.md) — related
 - Applicants from the authors' institution performed similarly overall to other applicants, with better results on some checklist items — related
 - [A modified Delphi panel of 23 health professions education experts reached consensus on 62 of 64 health literacy educational competencies and 32 of 33 health literacy practices after four rating rounds](delphi-consensus-62-competencies-32-practices.md) — related
+- [Expert panel reached consensus on nine dementia care core competencies and 46 indicators after two Delphi rounds](delphi-consensus-nine-dementia-competencies-46-indicators.md) — related

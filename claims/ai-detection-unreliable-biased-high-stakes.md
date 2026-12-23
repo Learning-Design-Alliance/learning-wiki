@@ -86,3 +86,5 @@ The synthesis reports, citing Liang et al. (2023), that "GPT detectors can be bi
 - [The author argues false negatives are potentially more damaging than false positives in promotion decisions](false-negatives-more-damaging-promotion.md) — related
 - [Detection tools show a main bias towards classifying output as human-written rather than detecting AI-generated content](ai-detectors-bias-toward-human-classification.md) — related
 - [Traditional testing limitations and emerging process-oriented assessment models in AI-native classrooms](assessment-reimagining-ai-native-classrooms.md) — related
+- [AI text detectors frequently misclassify human writing and disproportionately target non-native English speakers](ai-text-detectors-bias-against-non-native-english-writers.md) — related
+- [AI-detection tools produce false positives, particularly for non-native English speakers, and detection-only governance erodes student-teacher trust](ai-detection-tools-false-positives-erode-trust.md) — related

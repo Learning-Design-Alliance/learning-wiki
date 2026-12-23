@@ -54,7 +54,8 @@ The article recommends integrating AI literacy into teacher preparation through 
 - [Equal instructional time with traditional methods (Hawthorne control) yielded only modest control-group gains, from 7.2% to 10.0% at high level](../claims/hawthorne-control-modest-control-gains.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Blend AI-supported activities with predominantly instructor-led, face-to-face instruction at roughly a 30–40% AI share](blended-ai-time-allocation-strategy.md)
 
 ## Examples
 -

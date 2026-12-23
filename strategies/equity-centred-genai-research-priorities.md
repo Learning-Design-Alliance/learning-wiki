@@ -54,6 +54,7 @@ The review's forward-looking recommendation for future research on GenAI in Glob
 - [Draw on systematic review of international PE establishments to adapt future PE improvements to globalization](international-pe-review-globalization-adaptation.md)
 - [Prioritize longitudinal, equity-focused, and comparative research on AI-driven micro-credentialing](ai-microcredential-research-agenda.md)
 - [Prioritise experimental and longitudinal research on GAI's impact in Ecuadorian higher education](experimental-longitudinal-gai-ecuador-research-gap.md)
+- [Transition ESD higher-education research toward longitudinal and experimental designs, Global South visibility, simulation-pedagogy theorization, and cross-institutional consortia](esd-he-research-agenda-strategy.md)
 
 ## Examples
 -

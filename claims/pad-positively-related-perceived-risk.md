@@ -52,3 +52,4 @@ Spearman correlation in the 468-student survey (Table 1); the mediation model's 
 - Information risk perception is negatively associated with psychological and emotional support, daily life, and leisure and entertainment benefits — related
 - Academic dishonesty in credentialed professions risks the unfounded illusion of professional competence and undermines expected expertise and trust — related
 - [Perceived risk and boredom negatively predict students' intention to use ChatGPT frequently](risk-boredom-negatively-predict-chatgpt-intention.md) — related
+- [Higher AI-literacy is associated with lower propensity for academic dishonesty among undergraduates](ai-literacy-negatively-correlated-with-academic-dishonesty.md) — related

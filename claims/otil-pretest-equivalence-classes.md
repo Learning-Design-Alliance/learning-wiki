@@ -59,3 +59,4 @@ Independent-Samples T-test on pre-test means of the two intact classes (46 stude
 - [The experimental and control groups did not differ significantly in paragraph writing before the intervention](no-pretest-difference-between-groups.md) — related
 - [The two comparison groups did not differ in initial chemistry ability before the intervention](no-initial-ability-difference-groups.md) — related
 - [The two universities' participants showed no statistically significant difference in reading ability before the flipped-class treatment](pretest-reading-equivalence-two-universities.md) — related
+- Baseline equivalence held across the two intact classes on all pretest measures — related

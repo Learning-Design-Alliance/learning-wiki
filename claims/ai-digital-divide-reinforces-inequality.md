@@ -127,3 +127,5 @@ This is a conceptual policy paper drawing on the literature and international po
 - [Uneven access to electricity, internet connectivity, and affordable devices constrains generative AI adoption in LMIC education, as illustrated by reported Honduran school infrastructure deficits](lmic-infrastructure-deficits-constrain-ai-adoption.md) — a narrower finding that bears on this claim
 - [Digital inequity during online-only teaching risks widening gaps of inequality for less affluent students](digital-divide-widens-inequality-online-crisis.md) — related
 - Immersive technologies are positioned as a means of addressing STEM disparities caused by lack of laboratories and exposure in low-density schools — related
+- [Teachers adopted WhatsApp as a low-tech communication ally after Microsoft Teams proved unworkable in scenarios 3 and 4](whatsapp-ally-after-teams-unworkable.md) — a narrower finding that bears on this claim
+- [Access to quantum technologies confers power, so quantum computational participation raises social justice concerns about concentration among privileged groups](quantum-access-power-social-justice.md) — related

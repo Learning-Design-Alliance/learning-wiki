@@ -73,3 +73,4 @@ Post-survey policy-restrictiveness item (Figure 9, N = 51); the article reports 
 - [Academic publishers permit declared GenAI use and AI-text detection tools show significant limitations, undermining prohibition-and-detection approaches](genai-publishers-permit-declared-use.md) — related
 - Expert panelists overwhelmingly favor a hybrid governance model combining formal policies and flexible guidelines for GenAI in higher education — related
 - [In two undergraduate engineering courses at Qatar University, group work combined with AI was the most preferred learning method overall (50%) over individual AI use (29%), with preferences differing by course](gci-group-work-ai-most-preferred.md) — related
+- [Mixed-mode assessment designs combining AI-permitted and AI-restricted components were associated with a reported 30% drop in academic integrity breaches in 2025 case studies](mixed-mode-assessment-integrity-breach-drop.md) — related

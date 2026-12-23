@@ -57,3 +57,4 @@ Quasi-experimental pretest–posttest design with non-equivalent control groups 
 - [The graphic-organizer treatment group improved significantly from pretest to posttest while the traditional-method control group did not](go-treatment-significant-prepost-gain-fractions.md) — related
 - [In the experimental group, the share of students at a high graphic digital competence level rose to 40.9% while the low-level share declined to 9.1% after the intervention](cl-eg-level-redistribution.md) — related
 - [A modular three-component instructional framework produced a statistically significant pre–post gain in graphic digital competence in the experimental group, while the control group showed no significant change](cl-eg-prepost-gdc-gain.md) — related
+- An innovative teacher-training model was more effective than a traditional model in developing pre-service teachers' professional competencies — related

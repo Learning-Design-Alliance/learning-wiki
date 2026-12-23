@@ -9,7 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: asha-2016
     resource: "https://eric.ed.gov/?id=EJ1099599"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2016 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Sixth-grade students taught geometry via cooperative learning scored significantly higher on a decision-making skill scale than students taught traditionally, with adjusted means of 69.12 vs 60.05. [→ Asha 2016](#asha-2016)
@@ -38,7 +38,7 @@ Asha, I. K., & AL Hawi, A. M. (2016). The Impact of Cooperative Learning on Deve
 
 `q3 · i?` · `causal · r2`
 
-Quasi-experiment with 48 sixth-grade female students in an UNRWA school, randomly distributed into experimental and control groups, analyzed by ANCOVA on Abu Latifa's 30-item decision-making scale (total score 120). The article reports statistically significant group differences favoring the experimental group, whose adjusted mean was 69.12 versus 60.05 for the control group.
+Experiment with 48 sixth-grade female students in an UNRWA school, randomly distributed into experimental and control groups, analyzed by ANCOVA on Abu Latifa's 30-item decision-making scale (total score 120). The article reports statistically significant group differences favoring the experimental group, whose adjusted mean was 69.12 versus 60.05 for the control group.
 
 > "Hence, table (2) displays that there were statistic ally significant differences at the p-value (α = 0. 05) between the experimental and control groups regardi ng the decision making skill."
 

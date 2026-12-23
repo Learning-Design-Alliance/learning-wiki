@@ -53,3 +53,4 @@ Bootstrapped moderation analysis (2,000 resamples, 95% CIs) within the SEM of 35
 - [Study resources buffer the negative impact of study demands on student psychological well-being](study-resources-buffer-demand-impact.md) — related
 - [Students perceive peer interaction—companionship, support as a social buffer, and cooperation toward shared goals—as a key element of fun in learning](peer-interaction-fun-element.md) — related
 - [Perceived usefulness negatively moderates the relationship between academic self-efficacy and academic stress](perceived-usefulness-moderates-efficacy-stress.md) — related
+- Malaysian undergraduates report moderate-to-high well-being and motivation, moderate coping, and comparatively higher student-life stress — related

@@ -46,5 +46,5 @@ Correlational validation analysis of the segmental error rate against an online 
 
 
 ## Related Claims
-- [ASR transcription serves as a diagnostic tool identifying individual learners' pronunciation errors, with function words most commonly mispronounced](asr-diagnostic-identification-pronunciation-errors.md) — related
+- [ASR transcription picked out individual learners' pronunciation errors, most often in function words, which the authors suggest could make it useful as a diagnostic tool](asr-diagnostic-identification-pronunciation-errors.md) — related
 - [Guided ASR practice improves overall pronunciation accuracy of Korean EFL learners more than ordinary classroom pronunciation practice alone](asr-guided-practice-improves-overall-pronunciation-accuracy.md) — related

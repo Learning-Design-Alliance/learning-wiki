@@ -9,7 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: pd-finding
     title: pd-finding
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -60,3 +60,4 @@ The paper reports this as a cross-institutional pattern, citing Getman-Eraso & C
 - [Extended professional development of 50 or more hours is needed before teachers substantially change their practice](fifty-hour-professional-development-practice-change.md) — related
 - [Teachers' sense of readiness to teach quantum differed by professional development format: 83% of extended in-person workshop participants expressed confidence versus 54% of online workshop participants](pd-format-readiness-quantum.md) — a narrower finding that bears on this claim
 - [Individual or small quantum education programs likely cannot deploy educator professional development at scale or over multiple years without sustained center scaffolding](small-programs-cannot-scale-quantum-pd-without-center.md) — a narrower finding that bears on this claim
+- [Sustained pre-implementation faculty development correlates with higher integration quality in teaching-focused institutions](faculty-development-hours-integration-quality.md) — a narrower finding that bears on this claim

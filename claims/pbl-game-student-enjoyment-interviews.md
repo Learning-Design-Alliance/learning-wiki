@@ -105,3 +105,5 @@ Qualitative interviews with experimental-group participants. Student C said "The
 - [Students and teachers perceived number talks as distinctive, engaging, instructive, stimulating, and enjoyable](students-view-number-talks-enjoyable.md) — related
 - [Most surveyed Grade 11 students preferred collaborative project-based learning and engineering-oriented activities](grade-11-students-prefer-collaborative-pbl.md) — related
 - Preschool children reported high interest in learning through the computer games (mean 4.18 on a 5-point scale) — related
+- Most students reported that collaborative work and role-play supported their understanding and wanted similar approaches on other topics — related
+- [Students in history-integrated lessons report increased interest, enjoyment, engagement and confidence](history-lessons-motivational-dispositions.md) — related

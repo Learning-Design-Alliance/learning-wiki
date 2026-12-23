@@ -69,3 +69,4 @@ In its drawbacks and challenges section, the review states that web-based simula
 - [Simulated encounters with older adults of different ages raise students' awareness of individualized needs, including the digital divide](sp-awareness-real-world-geriatric-challenges.md) — related
 - [Metaverse adoption in education and finance faces challenges including cybersecurity, legislation needs, and digital divide issues](metaverse-challenges-cybersecurity-digital-divide.md) — related
 - [Students and teachers using online platforms encounter challenges including unstable internet connections and the need to self-organise the learning process](online-learning-challenges-connectivity-self-organisation.md) — related
+- [TSCL implementation faced connectivity barriers, data access problems and uneven online participation, though most learners wanted continued exposure](tscl-connectivity-barriers.md) — a narrower finding that bears on this claim

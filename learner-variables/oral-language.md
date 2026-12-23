@@ -13,7 +13,7 @@ generated:
 # Oral Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 259 claims (168 show a difference, 47 mixed, 44 no difference) · 182 studies (91 causal, 32 associational, 30 review, 24 quant-synthesis, 3 theoretical, 2 design), `q1`–`q4` · 60 of 182 report an effect size · 253 claims rest on one study
+> **Evidence** · 267 claims (175 show a difference, 48 mixed, 44 no difference) · 187 studies (96 causal, 32 associational, 30 review, 24 quant-synthesis, 3 theoretical, 2 design), `q1`–`q4` · 62 of 187 report an effect size · 261 claims rest on one study
 
 ## Description
 Oral language covers the spoken side of language: understanding what is said, using vocabulary and grammar to express ideas, and organising sentences into a coherent account or story. The Learner Variability Navigator includes two factors here: narrative skills, the ability to tell and understand stories, and the broader language skills that support early mathematics as well as reading. Narrative skill is often assessed by asking a child to tell a story from a wordless picture book or sequencing cards and scoring its overall structure and its sentence-level detail; early literacy batteries assess related skills such as vocabulary and phonological awareness.
@@ -339,6 +339,14 @@ It matters most in preschool and the early grades. Telling stories helps childre
 - [Global oral language scores increased significantly from 41.50 to 46.01 after a systematic rhymes, chants, and tongue twisters intervention in children aged 3–5](../claims/oral-language-global-gain-rhymes-chants-tongue-twisters.md) [+M] — measured as an outcome of the instruction studied
 - [Students with higher initial oral language abilities benefited more from Sentences on WIAT-4 Sentence Building](../claims/sentences-oral-language-moderation.md) [+M] — learners who differ on it differ in outcomes
 - [The same blending routine produced a smaller adjusted oral-blending effect in Lusoga-medium classrooms (g = 0.31), with a language-by-condition contrast of 1.4 points.](../claims/blending-routine-lusoga-smaller-oral-blending-effect.md) [+W] — measured as an outcome of the instruction studied
+- [ADMIN produced greater gains than business-as-usual in Spoken Arabic metalinguistic and lexical skills among Palestinian-Arabic-speaking kindergarteners](../claims/admin-improves-spa-language-metalinguistic-skills.md) [+M] — measured as an outcome of the instruction studied
+- [Among kindergarteners, girls tended to perform better than boys on Arabic receptive and expressive vocabulary in both varieties](../claims/girls-outperform-boys-arabic-vocabulary.md) [+M] — learners who differ on it differ in outcomes
+- [Experimental-group students showed large pre-to-post gains in clarity, accuracy, and appropriateness of expression and a moderate gain in disciplinary language, while controls showed no significant change](../claims/frequency-tracking-large-gains-clarity-accuracy-appropriateness.md) [+M] — measured as an outcome of the instruction studied
+- [Expressive vocabulary showed no overall intervention effect, but the effect differed by language background, with bilingual students in the dictionary-based condition showing the largest gains](../claims/expressive-bilingual-dictionary-interaction.md) [~M] — measured as an outcome of the instruction studied
+- [Intervention students developed more complex oral narrative episodes, including more settings, problems, sequences, plans/attempts, and consequences](../claims/visual-narrative-intervention-episode-complexity.md) [+M] — measured as an outcome of the instruction studied
+- [Preschoolers receiving picture-book read-alouds with visual design and story grammar instruction scored significantly higher on the Story Grammar Composite than BAU peers](../claims/visual-narrative-intervention-sgc-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Qualitative analysis of students' oral and written products indicated a shift from reproductive speech to constructive modelling of original, logically organized speech](../claims/qualitative-shift-reproductive-to-constructive-speech.md) [+W] — measured as an outcome of the instruction studied
+- [Receptive vocabulary gains were not moderated by linguistic background or gender](../claims/receptive-gains-not-moderated-by-bilingualism-or-gender.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Story Generation Tasks**: Macrostructure and microstructure of narrative elements can be assessed by having students tell a story using a wordless picture book or sequencing cards.

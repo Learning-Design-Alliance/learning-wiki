@@ -80,3 +80,5 @@ Same survey's engagement category: the prize-focus item was the lowest-rated, at
 - [Most students in the game-based groups reported the digital game approach was fun, effective, interesting, and confidence-building, with EG2 students citing peer interaction and competition](student-perceptions-dgbl-interviews.md) — related
 - [Most surveyed students in one elective evidence-based-medicine course rejected competition in the gamified e-learning programme (31 of 42)](students-rejected-competition-mc-duell.md) — reports the opposite
 - [Students invested minimal weekly time in the competitive quiz game](mc-duell-minimal-time-investment.md) — reports the opposite
+- [Learners who used Kahoot rated it as more engaging than worksheets, and as enjoyable and motivating](kahoot-high-engagement-enjoyment-attitudes.md) — related
+- Students strongly preferred game-based learning over traditional methods, with 94.4% strongly agreeing the activities were more interactive and 61.1% finding all games equally engaging — related

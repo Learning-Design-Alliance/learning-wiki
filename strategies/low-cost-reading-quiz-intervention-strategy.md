@@ -51,6 +51,7 @@ The article recommends preclass online, open-book reading quizzes as an inexpens
 - [Keep pre-class teaching videos short (10–20 minutes), goal-targeted, and followed by checking homework](short-goal-targeted-pre-class-videos.md)
 - [Implementation strategies for flipped clinical reasoning courses: manage pre-learning load, simplify quizzes, orient thoroughly, and use reflective journals for assessment](flipped-reasoning-implementation-strategies.md)
 - [Use start-of-class quizzes on pre-class video content as a regular part of flipped in-class sessions](start-of-class-quiz-strategy-flipped-classroom.md)
+- [Adopt an online quiz-based flipped classroom model to improve students' engagement and learning experiences](adopt-oqfc-model-strategy.md)
 
 ## Examples
 -

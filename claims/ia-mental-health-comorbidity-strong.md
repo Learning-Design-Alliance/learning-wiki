@@ -63,3 +63,4 @@ The review's narrative synthesis reports, citing Sayed (2022), that Egyptian pha
 - [Burnout generates adverse psychological, health, behavioral and organizational consequences](burnout-adverse-consequences-review.md) — related
 - Cell phone addiction risk, anxiety, suicidal ideation, physical activity and peer substance use were associated with life skills in univariate analysis — related
 - [Burnout and depression show a significant positive association (r = 0.520) that is not strong enough to indicate they are the same construct](burnout-depression-association-r0520.md) — related
+- [Self-reported internet addiction scores fell in a class of at-risk Chinese university EFL learners that swapped homework for English gameplay tasks, and stayed level in a class doing conventional homework](game-based-intervention-reduces-internet-addiction-efl.md) — a narrower finding that bears on this claim

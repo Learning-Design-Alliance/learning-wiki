@@ -51,3 +51,4 @@ Micro-to-micro mechanism finding from the La Virgen case study. The committed gr
 - [Self-directed learning in postgraduate PBL develops along a trajectory from initially triggered motivation to sustained reinforcement through reflection](pbl-self-directed-learning-trajectory.md) — related
 - [Individual motivation strongly conditioned whether regional IPV interventions triggered learning mechanisms among providers](motivation-conditions-policy-mechanisms.md) — related
 - La Virgen's model extended to regional policy through committed experts participating in inclusive design processes — related
+- [Targeted professional development enhances teachers' theoretical knowledge and self-efficacy for inclusive practices, but effects on attitudes are mixed with small effect sizes for strongly held concerns](teacher-pd-boosts-inclusion-knowledge-self-efficacy.md) — related

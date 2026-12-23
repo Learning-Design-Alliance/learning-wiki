@@ -67,3 +67,4 @@ Document analysis of 98 computer science syllabi from 54 R1 universities, coded 
 - [Scores were significantly higher on course components where CodeTutor was allowed than where it was prohibited](codetutor-allowed-higher-scores.md) — related
 - [Students viewed AI as an ethical academic aid and favored flexible rather than restrictive course policies, with none supporting an outright ban](student-ai-policy-preferences-flexibility.md) — related
 - [Only a minority of ChatGPT-permitted students reported using it for all assignments, suggesting course measures curbed frequent use](chatgpt-infrequent-use-under-measures.md) — related
+- [Profile-driven clarification and comparison against authoritative sources detected gaps and contradictions in real course documents, including 7 of 24 characteristics needing action in one syllabus and 48 discrepancies in one course kit](profile-driven-discrepancy-detection.md) — related

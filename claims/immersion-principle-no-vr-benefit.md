@@ -207,3 +207,4 @@ Table 6 summary of the author's lab's experimental tests reports the immersion p
 - [Declarative (conceptual) knowledge gains did not differ significantly between VR and lecture modalities](vr-lecture-declarative-no-difference.md) — a narrower finding that bears on this claim
 - [VR instruction yielded more consistent (lower-variance) overall performance than lecture, though total scores did not differ significantly](vr-more-consistent-total-scores.md) — related
 - VR-based immersive training produced higher post-test practical teaching skill scores than pre-test in higher vocational ECE students — related
+- [Student teachers' visualization scores rose overall over seven weeks with an AI-based digital textbook (r = 0.74, no comparison group), but 3D object visualization did not change significantly (r = 0.26, p = 0.077)](ai-textbook-visualization-mixed-gains.md) — related

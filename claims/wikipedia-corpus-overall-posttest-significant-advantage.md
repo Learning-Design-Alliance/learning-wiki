@@ -57,3 +57,5 @@ Analysis of pretest and posttest scores from the 48-participant quasi-experiment
 - Overall grammar achievement gains were significantly higher for the instructional media group than the conventional group across all four grammar items — related
 - [The experimental group's N-gain average (0.5904) was higher than the control group's (0.3065), with both in the moderate category](n-gain-experimental-higher-control.md) — related
 - [Multivariate testing showed overall differences in CTA, CT, and SA between nurses practicing with PjBFL media and conventional online media](pjbf-vs-conventional-multivariate-difference.md) — related
+- [Grade 11 EFL learners scored higher on a past-habitual-forms test after two weeks of corpus-based grammar instruction than before it (d = 0.72), while a textbook-taught class did not change](cbi-experimental-paired-gain-d072.md) — reports the opposite
+- [Grade 11 EFL learners taught past habitual forms from the conventional textbook showed no significant gain from pretest to posttest](control-group-no-significant-improvement.md) — reports the opposite

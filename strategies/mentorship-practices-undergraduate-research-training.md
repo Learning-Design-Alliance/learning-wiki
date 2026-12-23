@@ -60,6 +60,7 @@ To increase the effectiveness of mentorship, the article recommends that mentors
 - [Separate faculty and student mentorship training workshops emphasizing five core attributes of effective mentorship](split-mentorship-training-five-attributes.md)
 - [Invest in learning communities, mentorship programs, and active learning classrooms to boost belonging and engagement among engineering students](invest-learning-communities-mentorship-active-classrooms.md)
 - [Implement structured professional development that pairs technical skills with pedagogical strategies, hands-on workshops, peer collaboration, and ongoing mentorship](strategy-pedagogy-focused-digital-pd-programs.md)
+- [Implementation recommendations for video feedback in clinical skills training: personalization, structured rubrics, peer discussion, deliberate practice, and a supportive environment](video-feedback-implementation-recommendations-strategy.md)
 
 ## Examples
 -

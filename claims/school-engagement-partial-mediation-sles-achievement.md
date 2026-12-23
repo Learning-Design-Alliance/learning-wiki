@@ -57,3 +57,4 @@ Same cross-sectional path analysis (N = 293). Both the direct path from stressfu
 - [Stress mediates the negative paths from psychological distress and workload to academic performance, with motivation buffering the workload path](stress-mediation-motivation-moderation-blended.md) — related
 - [Student engagement partially mediates the association between negative affective teacher–student relationships and achievement](engagement-partially-mediates-negative-tsr-achievement.md) — related
 - [Partial mediation by engagement is also found in a longitudinal subsample of studies](partial-mediation-longitudinal-subsample.md) — related
+- [SRL gains partially mediated intervention effects on academic and engagement-related outcomes, with a compensatory equity pattern favoring lower-resource students](srl-mediation-compensatory-moderation.md) — related

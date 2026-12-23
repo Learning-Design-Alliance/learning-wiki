@@ -55,3 +55,4 @@ Adjusted regression in the results of the 372-child cohort; digit span forward a
 - Difficult behaviour was negatively associated with reading only, and anthropometry was largely null in adjusted models, with WAZ the sole remaining anthropometric predictor — related
 - Mothers' education predicts spelling and fathers' education predicts reading, but not math, in the fully adjusted model — related
 - [Intelligence and working memory predicted seventh-grade mathematics before prior achievement was controlled, but their direct effects were masked by sixth-grade competence](intelligence-working-memory-masked-by-prior-knowledge.md) — related
+- [Students taught English without AI tools did best on short-term memory (83% above average) but trailed the AI-tool group on long-term memory (56% vs 95%) and speaking scores](ai-tools-short-term-memory-limited-communication.md) — related

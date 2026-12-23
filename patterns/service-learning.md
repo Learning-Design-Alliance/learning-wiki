@@ -14,7 +14,7 @@ grain_size: course
 # Service-Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 33 claims (23 for, 8 mixed, 2 against) · 24 studies (16 causal, 3 design, 2 review, 2 qualitative, 1 associational), `q1`–`q3` · 3 of 24 report an effect size · 29 claims rest on one study
+> **Evidence** · 35 claims (25 for, 8 mixed, 2 against) · 25 studies (17 causal, 3 design, 2 review, 2 qualitative, 1 associational), `q1`–`q3` · 3 of 25 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -122,6 +122,8 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [The impact of service-learning on civic competencies differs across institutional contexts: significant institution × group interactions](../claims/sl-effects-context-dependent-institution-interaction.md) [~M] — attached 2026-12-23 from Díaz K et al. (2026), which proposed "Service-learning should be designed with high-quality reflection and curriculum integration rather than relying on service intensity alone".
 - [Descriptive outcomes of service-learning diverge by country: Chilean experimental group higher than controls on all six dimensions, Ecuadorian results mixed](../claims/sl-descriptive-outcomes-diverge-by-country.md) [~W] — attached 2026-12-23 from Díaz K et al. (2026), which proposed "Service-learning should be designed with high-quality reflection and curriculum integration rather than relying on service intensity alone".
 - [Service-Learning significantly increases intrinsic motivation toward Physical Education but only in the intention-to-treat analysis](../claims/service-learning-increases-intrinsic-motivation-pe.md) [+W] — attached 2026-12-23 from Sánchez-Polán et al. (2027), which proposed "Service-Learning design must attend to discipline-specific integration so that each subject domain yields motivational and attitudinal gains".
+- [Twenty-three volunteer medical students reported higher teaching self-efficacy after training for and teaching supervised school cancer lessons than before, with no comparison group](../claims/medical-student-cancer-education-teaching-self-efficacy-gains.md) [+W] — attached 2026-12-23 from Minamitani Masanari et al. (2026), which proposed "Integrate medical-student service-learning into the medical curriculum to sustain health education programs, weighing the student time burden".
+- [Twenty-three medical students scored higher on a cancer knowledge test, and rated their cancer literacy higher, after training for and teaching school cancer lessons than before, with no comparison group](../claims/medical-student-cancer-knowledge-literacy-gains.md) [+W] — attached 2026-12-23 from Minamitani Masanari et al. (2026), which proposed "Integrate medical-student service-learning into the medical curriculum to sustain health education programs, weighing the student time burden".
 
 ## Related Patterns
 - [Learning by Producing](../patterns/learning-by-producing-pattern.md): the learner makes an artefact as the route to learning, but it need not answer a community partner's need or involve diagnosis, partner planning and reflection on civic values.

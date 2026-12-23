@@ -64,3 +64,4 @@ The paper's key finding on regression discontinuity designs: robust methods guar
 - The Calonico et al. (2014) method is assessed for computing accurate p-values in RDDs powered for small impacts — a narrower finding that bears on this claim
 - [State pre-K math impacts were positive in all five states but reliable only in Michigan and New Jersey](state-prek-math-impacts-michigan-new-jersey.md) — related
 - [State pre-K participation yielded significant standardized receptive vocabulary impacts only in New Jersey and Oklahoma, with two of the three other state coefficients positive](state-prek-receptive-vocabulary-impacts-nj-ok.md) — related
+- Estimated intervention effect was robust across bandwidths and functional forms in the regression discontinuity analysis — a narrower finding that bears on this claim

@@ -49,3 +49,4 @@ Confirmatory factor analysis of survey responses from 295 fourth-year Japanese m
 
 ## Related Claims
 - [Communication skills training did not shift the relative role of compassionate care versus perspective taking in willingness to show empathic behaviour, contrary to expectation](training-did-not-reduce-compassionate-care-correlation.md) — related
+- [Among adults who had only read about a VR learning activity, expected comfort correlated strongly with stated willingness to take part, with social and physical comfort carrying the unique associations](expected-comfort-predicts-willingness.md) — related

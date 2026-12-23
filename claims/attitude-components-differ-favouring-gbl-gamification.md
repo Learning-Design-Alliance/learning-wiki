@@ -52,3 +52,4 @@ Kruskal-Wallis test on ordinal MAKE survey data for affective and cognitive atti
 - [Focus group interviews indicated higher engagement in GBL and gamification conditions than in traditional teaching](fgi-higher-engagement-gbl-gamification.md) — related
 - [Flipped learning increases all three components of learning attitude (cognition, affection, behavioral tendency) compared with traditional teaching](flipped-learning-increases-learning-attitude-components.md) — related
 - [Students in the games group reported positive attitudes toward gamification's benefit, motivation, and engagement](positive-student-attitudes-gamification-ppe.md) — related
+- [Statistically significant differences favoured students taught with non-digital games over a non-randomised control group on both a knowledge test and self-reported attitudes and motivation](gbl-multidimensional-outcomes-significant.md) — related

@@ -58,3 +58,4 @@ Independent-samples t-tests comparing males (n = 37) and females (n = 47) at pos
 - [No gender, ethnicity, or major differences emerged in pre-post self-efficacy scores in the MI courses](no-gender-ethnicity-major-self-efficacy-differences.md) — related
 - [Significant gender gaps in physics self-efficacy favoring male students persist at the end of both physics 1 and physics 2, with moderate effect sizes](gender-gap-physics-self-efficacy-intro-sequence.md) — reports the opposite
 - [Female students present more favorable empathy and actual behaviors than male students in environmental education across both teaching methods](female-students-more-favorable-empathy-behaviors.md) — related
+- [No significant gender × major interaction effects on any mindset outcome, and adjusted gender contrasts on mindset and achievement were small and statistically non-significant](null-gender-effects-mindset-achievement.md) — related

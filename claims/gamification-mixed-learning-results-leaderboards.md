@@ -69,3 +69,4 @@ The chapter reports, citing Seaborn & Fels (2015) and Toda, Valle, & Isotani (20
 - [Experimental-group students perceived Duolingo's gamified elements as significant contributors to their motivation and engagement in reading](duolingo-gamified-elements-motivation-engagement-perceived.md) — related
 - [Leaderboard gains in completion taper over time, and repeated identical quiz formats produce wear-out and speeded guessing](leaderboard-gains-taper-repeated-use-wear-out.md) — a narrower finding that bears on this claim
 - [Gamification effects differ across demographic groups: reported null effects for female students and leaderboard stereotype threat](gamification-demographic-group-differences.md) — related
+- [In a role-playing pedagogy for environmental engineering, gamification is meant to work through narrative framing and structured progression rather than points or badges alone (author's argument)](narrative-gamification-beyond-points-badges.md) — related

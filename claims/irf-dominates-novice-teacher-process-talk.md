@@ -48,3 +48,4 @@ Discourse analysis of Talk Sample 6 (T4, time management, 3rd group meeting). Th
 - [Explicit group regulation in online PBL was infrequent, emerged in response to challenges, and often involved teacher support](explicit-regulation-infrequent-challenge-responsive.md) — related
 - [Inexperienced participants hesitate to contribute in mixed-seniority group supervision, a social-positioning challenge unique to the group format](social-positioning-junior-hesitance-group-supervision.md) — related
 - [Most groups maintain stable deliberation patterns across triggering events and fail to adapt to emerging regulatory needs](groups-stable-deliberation-patterns-fail-adapt.md) — related
+- [IRF-like dialogue patterns with GPT-5 emerged only when students initiated episodes with their own ideas or assumptions rather than closed-ended answer requests.](irf-dialogue-emerges-when-students-initiate-ideas.md) — related

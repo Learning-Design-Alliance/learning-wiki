@@ -13,7 +13,7 @@ generated:
 # Working Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 223 claims (128 show a difference, 60 mixed, 35 no difference) · 184 studies (81 causal, 38 associational, 30 review, 18 quant-synthesis, 9 theoretical, 4 qualitative, 3 design), `q1`–`q4` · 41 of 184 report an effect size · 214 claims rest on one study
+> **Evidence** · 226 claims (130 show a difference, 60 mixed, 36 no difference) · 188 studies (83 causal, 40 associational, 30 review, 18 quant-synthesis, 9 theoretical, 4 qualitative, 3 design), `q1`–`q4` · 42 of 188 report an effect size · 215 claims rest on one study
 
 ## Description
 How much a learner can hold and manipulate at once. It is the best-evidenced dimension here and the most directly actionable: it converts into element counts per screen, whether two sources must be read together, and whether a problem is given whole or as a worked example. Capacity is near-fixed, but *effective* capacity is not — prior knowledge supplies the schemas that let several items be held as one, which is why the same screen overloads a novice and not an expert [~S].
@@ -269,6 +269,9 @@ How much a learner can hold and manipulate at once. It is the best-evidenced dim
 - [VR induces higher extraneous cognitive load than video, and extraneous load is negatively associated with self-efficacy](../claims/vr-higher-extraneous-cognitive-load-than-video.md) [+M] — measured as an outcome of the instruction studied
 - [Worked examples impose lower extraneous cognitive load than question prompts, with equal intrinsic load](../claims/worked-examples-lower-extraneous-cognitive-load.md) [+M] — measured as an outcome of the instruction studied
 - [Gesture-based Leap Motion instruction improved Grade 12 EFL learners' working memory capacity more than traditional instruction over six weeks.](../claims/gesture-based-efl-working-memory-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Higher spatial working memory capacity is associated with longer reaction times in tennis players' offensive tactical decision-making](../claims/high-swm-slower-tactical-reaction-time.md) [+S] — learners who differ on it differ in outcomes
+- [Phonological and central executive working memory predicted elementary students' control-of-variables performance after pre-test scores were controlled; visuospatial working memory did not significantly predict it](../claims/working-memory-components-predict-cvs-performance.md) [+S] — learners who differ on it differ in outcomes
+- [Spatial working memory capacity has a negligible influence on tennis players' offensive tactical decision-making accuracy](../claims/swm-capacity-no-accuracy-effect-tennis.md) [-M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

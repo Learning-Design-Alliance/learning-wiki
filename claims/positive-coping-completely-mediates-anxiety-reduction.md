@@ -53,3 +53,4 @@ Bootstrap mediation analysis (5,000 resamples, Baron and Kenny approach) in the 
 - [Interactive multimedia legal publicity reduces anxiety more than traditional legal publicity among Chinese vocational students](multimedia-legal-publicity-reduces-anxiety-vocational-students.md) — related
 - [Interactive multimedia legal publicity reduces negative coping strategies more than traditional legal publicity](multimedia-legal-publicity-reduces-negative-coping.md) — related
 - [Students' autonomy need satisfaction fully mediates the effect of teacher autonomy support on autonomous motivation and positive academic emotions, but does not mediate the effect on negative emotions](autonomy-need-satisfaction-full-mediation.md) — related
+- Task completion rate mediated a small portion of the AI intervention's effect on anxiety, with the direct pathway carrying most of the reduction — related

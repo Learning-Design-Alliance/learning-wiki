@@ -69,6 +69,7 @@ Pair talk is a form of [Active Learning](../principles/active-learning.md), but 
 - [Peer Instruction](peer-instruction.md) — structured pair talk embedded in a vote–discuss–revote cycle around a conceptually targeted question
 - [Reciprocal Questioning](reciprocal-questioning.md) — extends structure by having learners generate the questions themselves
 - [Edit ambiguous student questions into clear, directive prompts before posing them to ChatGPT](edit-ambiguous-student-questions-into-directive-prompts.md)
+- [Facilitate active-learning episodes with reference material kept visible, clear questions, brief episodes at ten-minute intervals, enough circulating helpers, and a supportive tone when receiving answers](episode-facilitation-supportive-practical-tips.md)
 
 ## Examples
 - **Peer Instruction (Eric Mazur, Harvard University)** — students answer a conceptually targeted clicker question individually, then convince a neighbor before revoting; the question design is the structure that makes the pair talk productive. [https://www.per-central.org](https://www.per-central.org)

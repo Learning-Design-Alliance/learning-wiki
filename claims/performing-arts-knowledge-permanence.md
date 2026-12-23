@@ -93,3 +93,4 @@ Between-group comparison of permanence-test means (experimental 74.74, control 6
 - [Students who used the iLearnTech AI chatbot retained Basic Technology content better four weeks after the intervention](chatbot-improves-retention-jss.md) — related
 - [Gains from the AI-literacy intervention were 86% retained at a three-month delayed post-test, with the between-group difference remaining significant (t = 6.82, p < 0.01)](delayed-post-test-86-percent-retention.md) — related
 - [Video-prepared students showed no statistically significant performance decline one week later](instructional-video-skills-retained-one-week.md) — related
+- [Intervention students showed significantly larger improvements in academic performance, learning engagement, and persistence than controls at post-intervention](secondary-academic-engagement-persistence-gains.md) — related

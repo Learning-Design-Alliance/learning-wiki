@@ -62,3 +62,4 @@ Qualitative thematic analysis of teacher interviews in the mixed-methods study. 
 - [Unreliable internet connectivity, power outages, and outdated hardware disrupted AI-assisted ESL instruction in under-resourced schools](infrastructure-barriers-ai-esl-pakistan.md) — a narrower finding that bears on this claim
 - [Hardware and software problems including small screens and system crashes hinder mLearning](hardware-software-problems-hinder-mlearning.md) — related
 - Within academia, hardware constraints have hindered the ability to provide positive empirical evidence of flight simulator XR effectiveness — a narrower finding that bears on this claim
+- [Technical constraints and connectivity problems disrupted the Kahoot! session for some students and groups](kahoot-connectivity-technical-constraints-limited-implementation.md) — a narrower finding that bears on this claim

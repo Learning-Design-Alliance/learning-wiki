@@ -74,3 +74,4 @@ Qualitative thematic finding from focus group discussions with 40 undergraduate 
 - [Experimental-group students' reflective journals associate case-based discussions and situational simulations with understanding humanistic care and professional ethics](7e-ipe-ent-reflective-feedback-values.md) — related
 - [AR/VR hand hygiene training triggers the learning mechanisms of repeated practice, task realism, feedback and reminding, and interactivity](ar-vr-learning-mechanisms-hand-hygiene.md) — related
 - [Patients reported that playing the VR game gave them insight into their own behavior, their triggers, and the behavior of others](vr-game-fostered-self-reflection-insight.md) — related
+- [Students reported deeper procedural understanding through contextual problem-solving, connecting nursing procedures to clinical reasoning and patient safety](medifa-contextual-procedural-understanding.md) — related

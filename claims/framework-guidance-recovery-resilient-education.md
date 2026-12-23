@@ -77,3 +77,4 @@ Authors' interpretive commentary (type e) in a response paper asserting that the
 - [The Philipsen et al. framework of TPD components for online and blended learning is biased toward higher education settings](philipsen-framework-higher-education-bias.md) — related
 - The meta-aggregative review lacks an explicitly critical framework and under-addresses equity — related
 - International organisations UNESCO and ILO identify teacher professional development for online and blended learning as a priority, per this response — related
+- [Teacher Stability Index scores show a gradient across crisis-affected contexts, with no setting reaching the resilient band and Yemen lowest at 0.02](teacher-stability-index-gradient-no-resilient-setting.md) — related

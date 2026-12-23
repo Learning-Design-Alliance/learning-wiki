@@ -50,3 +50,4 @@ Quasi-experimental non-equivalent control group design over 10 working weeks wit
 - [The TEFA-T model and its supporting products are rated Very Practical by instructors and students](tefa-t-very-practical-rating.md) — related
 - [The TEFA-T model syntax meets goodness-of-fit criteria in confirmatory factor analysis, supporting its construct validity](tefa-t-syntax-construct-validity-cfa.md) — related
 - [The TEFA-T model improves students' critical thinking skills on all measured indicators compared with conventional instruction](tefa-t-improves-critical-thinking-skills.md) — related
+- [Vocational students in AI-supported classes scored higher on a knowledge examination and a practical-skills assessment after 10 weeks than students in conventional classes, with the larger difference in practical skills](ai-teaching-knowledge-skills-supplementary-gains.md) — related

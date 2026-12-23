@@ -67,3 +67,4 @@ Descriptive repeated-measurement results from the same cohort: the mean score 'g
 ## Related Claims
 - [After S-PBL, all post-test clinical reasoning scores were in the higher range of the achieving level (25 to < 35 points)](spbl-posttests-achieving-level.md) — related
 - [Scores rose from first to second session and from second to third session in one uncontrolled pre-post study; first-to-second d = 0.89 and second-to-third d = 1.07](5cardsgame-score-effect-sizes.md) — related
+- [Implementing the MEDIFA VS-PBL model was followed by a statistically significant increase in clinical competency scores among 30 undergraduate nursing students](medifa-vspbl-competency-increase-one-group.md) — related

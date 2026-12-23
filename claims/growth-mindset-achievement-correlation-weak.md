@@ -110,3 +110,4 @@ Random-effects meta-analysis of 273 effect sizes from 162 independent samples (N
 - [The growth mindset intervention did not significantly increase non-low achievers' GPA across schools](no-gpa-effect-non-low-achievers.md) — related
 - [Growth mindset is positively associated with SRL strategies overall (pooled r = 0.40), with substantial heterogeneity across studies](growth-mindset-positively-associated-with-srl-overall.md) — related
 - [Growth mindset is positively correlated with academic achievement in large generalizable samples, with stronger associations among struggling students](mindset-achievement-correlation-large-samples.md) — related
+- [The link between mathematical mindset and achievement was weak and gender-dependent, more evident among male students](weak-gender-dependent-mindset-achievement-link.md) — a narrower finding that bears on this claim

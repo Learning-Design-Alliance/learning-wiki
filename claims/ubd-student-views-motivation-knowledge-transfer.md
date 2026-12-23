@@ -58,3 +58,4 @@ Content analysis of two focus group interviews with 10 students, coded by three 
 - [Grade 12 students who experienced SLI reported that the approach increased their motivation for learning chemistry.](sli-increases-student-motivation-chemistry.md) — related
 - [Focus group participants reported deep rather than rote learning and conceptual clarity after building the models](fgd-deep-learning-clarity-concepts.md) — related
 - [Focus group participants reported the virtual tour felt game-like and immersive and helped them understand the manufacturing process](vt-focus-group-motivation-immersion-comprehension.md) — related
+- [Students in history-integrated lessons report increased interest, enjoyment, engagement and confidence](history-lessons-motivational-dispositions.md) — related

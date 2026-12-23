@@ -52,3 +52,4 @@ Paired t-test on the 100-point computer-based theoretical examination (A1–A4 a
 - [Only the SGRQ total score improved significantly after the home programme (mean change −6.53, p = 0.04), indicating a probable clinically significant effect](sgrq-total-improvement-home-rehab.md) — related
 - [VR-related knowledge improved substantially, with 81.1% of students reaching satisfactory knowledge two months after a program in which 100% started unsatisfactory (Cohen's d = 1.15)](vr-knowledge-improvement-large-effect.md) — related
 - [Across the full cohort, mean scores rose from 62.4% pre-test to 81.7% post-test, a 19.3-point knowledge gain](cohort-knowledge-gain-19-3-points.md) — related
+- [Mean knowledge scores for medical students in the SEMc group rose from baseline to post-course; the within-group change was large and statistically significant (d = 2.23).](semc-within-group-knowledge-gain.md) — related

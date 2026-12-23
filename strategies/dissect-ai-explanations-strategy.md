@@ -56,6 +56,7 @@ Teachers integrate AI into assignments in a structured way: "a high school biolo
 - [Structured ChatGPT-integrated writing lessons with collaborative analysis of AI output](chatgpt-collaborative-lesson-strategy.md)
 - [Implement guided-use AI policies that specify when and how AI may be used, with documented assistance and reflection](guided-use-ai-policy-disclosure.md)
 - [Scaffolded AI integration with teacher training and reflective tasks to reduce over-reliance](scaffolded-ai-integration-teacher-training-reflective-tasks.md)
+- [Structured ChatGPT use sequence: generate ideas with AI, develop ideas without AI, then compare own writing with ChatGPT output](generate-develop-compare-chatgpt-sequence-strategy.md)
 
 ## Examples
 -

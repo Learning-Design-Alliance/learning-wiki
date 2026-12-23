@@ -83,3 +83,4 @@ Analytical argument in the article's section on inadequate selection criteria. F
 - [Alpha is affected by test length, so a high alpha does not always mean high internal consistency](alpha-affected-by-test-length.md) — related
 - [A very high value of alpha may be undesirable when developing a test, as it can indicate inefficient redundancy of items](very-high-alpha-may-indicate-redundancy.md) — related
 - [The researcher-developed reading tests showed acceptable reliability across pre-, post-, and delayed post-test administrations](reading-tests-cronbach-reliability.md) — related
+- Baseline observation records showed serious quality problems (overall Cronbach's alpha = 0.10 versus 0.92 at post-test) and were excluded from inferential analysis, so no within-group change could be demonstrated — related

@@ -51,3 +51,4 @@ Quade's non-parametric ANCOVA on experimental-group posttest scores with pretest
 - [Male and female students taught algebra with problem-based learning show no statistically significant difference in achievement scores](pbl-no-gender-achievement-difference.md) — related
 - [Male and female experimental groups did not differ significantly in reading comprehension at post-test after Telegram instruction](no-gender-difference-telegram-reading-posttest.md) — related
 - [Within the experimental group, students' Algebra scores rose slightly from posttest to post-posttest over a two-week retention interval, with only a trivial change](gagne-strategy-retained-algebra-two-weeks.md) — related
+- [ANCOVA shows a significant posttest advantage in algebra problem-solving for the visualization-based worked example group after controlling for pretest scores (η² = 0.147)](visualization-worked-examples-ancova-algebra-effect.md) — related

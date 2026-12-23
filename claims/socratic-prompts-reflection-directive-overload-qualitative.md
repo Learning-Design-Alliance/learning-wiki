@@ -9,7 +9,7 @@ generated:
   at: 2026-10-12
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-05
+source_checked: 2026-12-23
 sources:
   - id: han-xue-2026
     resource: "https://doi.org/10.3390/bs16071069"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Han Xue 2026: the intervention came bundled with another change · Han Xue 2026 (2): the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
@@ -90,3 +90,4 @@ Thematic analysis found overload and resistance codes more prevalent in directiv
 - [Socratic questioning is the most frequently used ED teaching method, with broadening, targeting, and up-the-ladder question types most effective for learning](socratic-questioning-types-effective.md) — related
 - [A proactive Proberbot (VoiceViz) that intervenes with open-ended questions when teams appear stuck engendered more collaborative interactions, deeper discussions and more hypotheses](proberbot-probing-engenders-deeper-discussion.md) — related
 - [Student perceptions of self-assessment are more positive when it is formative, with higher-education students finding it useful for revision, responsibility, and self-regulation](student-perceptions-formative-self-assessment.md) — related
+- 90.9% of experimental students demonstrated medium or high reflective-evaluative competencies in self-assessment — related

@@ -72,6 +72,7 @@ Authentic tasks support transfer because knowledge encoded in the context of use
 - [Design case-based learning cases to be relevant, realistic, engaging, and grounded in real-world professional contexts, delivered participatory](ideal-cbl-case-design-characteristics.md)
 - [Design group tasks that are complex and ill-structured, engage interest through relevant issues and authentic audiences, and align explicitly with shared learning goals.](complex-ill-structured-relevant-group-tasks.md)
 - [Use project-based learning with authentic real-world problems in STEM](stem-project-based-learning-strategy.md)
+- [Integrate sustained authentic PBL with real-world problem contexts, collaborative inquiry and iterative design across STEM curricula](sustained-authentic-pbl-stem-curriculum-strategy.md)
 
 ## Patterns That Use This Strategy
 - [Anchored Instruction](../patterns/anchored-instruction.md) — realistic narrative scenarios anchor problem solving

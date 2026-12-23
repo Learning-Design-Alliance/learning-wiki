@@ -59,3 +59,4 @@ In the conditional growth model, initial FABs were highest in mathematics‐inte
 - [Semantic matching reveals high cross-subject overlap, including 76% between Visual Arts and Computing and 34% between Health Science and Biology.](cross-subject-overlap-percentages.md) — related
 - [Peer-teacher agreement is significantly lower in medical/clinical subject areas than in social science/arts or science/engineering](medical-clinical-peer-assessment-lower-agreement.md) — related
 - IBL research and practice are heavily concentrated in STEM fields (90% relevance), rarely extending to language arts, social studies, or civic education — related
+- [Engineering students scored highest and Art students lowest on most mathematical mindset dimensions, both before and after the intervention](engineering-highest-art-lowest-mindset-dimensions.md) — related

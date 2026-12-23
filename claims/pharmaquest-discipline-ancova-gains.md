@@ -49,3 +49,4 @@ One-way ANCOVA adjusting for baseline scores compared gamified versus traditiona
 - [Nursing students showed the largest knowledge gains from the gamified intervention (d = 1.2)](nursing-students-largest-gains-pharmaquest.md) — related
 - [The gamified intervention yielded a 23.7% increase in pharmacology exam scores (Cohen's d = 1.2, 95% CI (1.0–1.5))](pharmaquest-237-percent-exam-increase.md) — related
 - [PharmaQuest plus lectures improved immediate cardiovascular pharmacology recall among Iranian health professions students versus lecture-only controls (d = 1.02)](pharmaquest-mcq-recall-gain.md) — related
+- [The gamified online group significantly outperformed the traditional control group on the end-of-semester second midterm with a large effect](gamified-group-outperformed-second-midterm-number-theory.md) — a narrower finding that bears on this claim

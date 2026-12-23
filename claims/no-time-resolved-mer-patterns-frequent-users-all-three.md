@@ -65,3 +65,4 @@ Distribution of feedback combinations across feedback-use clusters (Fig. 6, Tabl
 
 ## Related Claims
 - [High-school physics learners fall into four time-aggregated representation-selection strategies: no elaborated feedback, all three representations, verbal-dominant, and moderate mixed use](four-mer-selection-strategy-clusters.md) — related
+- [Aggregate-only representations of the same regulatory processes did not recover the same learner grouping as the segmented temporal representation, though aggregate features predicted profile labels above chance](temporal-versus-aggregate-srl-representation.md) — related

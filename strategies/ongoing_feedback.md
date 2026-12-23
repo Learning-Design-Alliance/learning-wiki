@@ -70,6 +70,7 @@ Ongoing feedback operationalizes [Assessment for Learning](../principles/assessm
 - [Implement an AI-Peer-Teacher hybrid integrated feedback model staged across drafting, revision, and polishing phases](ai-peer-teacher-hybrid-feedback-model.md)
 - [Use AI tools to support assessment, feedback and monitoring of learner progress](ai-supported-assessment-and-feedback-strategies.md)
 - [Provide peer process feedback earlier in the curriculum, when students are still developing their tutorial behavior](peer-feedback-early-in-curriculum.md)
+- [Process-oriented evaluation requiring documented AI-work trails (prompts, outlines, drafts) to reduce shortcutting](process-oriented-ai-work-trail-strategy.md)
 
 ## Related Elements
 - [Practice](../elements/practice.md) — revision is the practice that converts feedback into learning

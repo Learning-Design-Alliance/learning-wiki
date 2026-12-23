@@ -13,7 +13,7 @@ generated:
 # Morphological Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 41 claims (28 show a difference, 7 mixed, 6 no difference) · 25 studies (13 causal, 8 quant-synthesis, 2 associational, 1 review, 1 qualitative), `q2`–`q4` · 8 of 25 report an effect size · 40 claims rest on one study
+> **Evidence** · 44 claims (30 show a difference, 7 mixed, 7 no difference) · 26 studies (14 causal, 8 quant-synthesis, 2 associational, 1 review, 1 qualitative), `q2`–`q4` · 9 of 26 report an effect size · 43 claims rest on one study
 
 ## Description
 Morphological awareness is recognising and using morphemes, the smallest meaningful parts of words, such as the root and prefix in *replay*. This page also covers morphological knowledge, the LVN's name for the same capacity in older children. Learners who understand morphemes can treat them as building blocks, recognising, understanding and producing longer, more complex words when reading and writing. It also includes knowing how stress and pronunciation change between related words (*sign* and *signature*) and how some morphemes carry grammatical meaning (adding *-ed* for the past tense). It is measured with tasks in which learners choose or complete the right word form, such as picking the suffix that fits a sentence.
@@ -90,6 +90,9 @@ It sits within the wiki's broader [reading and language](reading-and-language.md
 - [L1 orthographic, phonological, and morphological awareness each significantly predict the corresponding L2 skill (construct-level transfer facilitation), with PA showing the largest path coefficient](../claims/construct-level-transfer-metalinguistic-awareness.md) [+M] — learners who differ on it differ in outcomes
 - [Only L1 phonological awareness shows a significant direct cross-over effect on L2 word reading; direct effects of L1 orthographic and morphological awareness are not significant once other variables are controlled](../claims/pa-only-direct-crossover-transfer-l2-word-reading.md) [-M] — learners who differ on it differ in outcomes
 - [Orthographic, phonological, and morphological awareness are each unique, significant predictors of word reading within both L1 and English L2 among school-aged DLLs, with morphological awareness the strongest](../claims/metalinguistic-awareness-unique-predictors-l1-l2-word-reading.md) [+M] — learners who differ on it differ in outcomes
+- [A sixth-grade class given explicit multilingual morphological instruction gained more in morphological awareness in Basque, Spanish, and English than two comparison classes, with large effect sizes](../claims/morphological-instruction-gains-across-three-languages.md) [+M] — measured as an outcome of the instruction studied
+- [Morphological awareness and reading comprehension are strongly correlated in Basque](../claims/ma-reading-comprehension-correlation-basque.md) [+M] — learners who differ on it differ in outcomes
+- [Pre-to-post improvement in Basque reading comprehension and morphological awareness did not differ between high- and low-exposure students when intervention and control classes were pooled](../claims/equal-intervention-gains-regardless-of-exposure.md) [-W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **The Suffix Choice Test** (Nagy et al., 2003): recognising, understanding and using morphemes by choosing the right suffixed form.

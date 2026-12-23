@@ -14,7 +14,7 @@ grain_size: lesson
 # Human-Gated AI Collaboration
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 31 claims (17 for, 14 mixed) · 22 studies (10 causal, 3 qualitative, 3 design, 2 review, 2 associational, 2 theoretical), `q1`–`q4` · 5 of 22 report an effect size · 30 claims rest on one study
+> **Evidence** · 32 claims (18 for, 14 mixed) · 23 studies (10 causal, 3 qualitative, 3 design, 3 theoretical, 2 review, 2 associational), `q1`–`q4` · 5 of 23 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -112,7 +112,8 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [College students envisioned over 100 AI usages in project-based learning serving six purposes, from automating tedious tasks to guiding learning](../claims/envisioned-ai-usage-six-purposes-pbl.md) [~M]
 - [Transitions among higher-order collaborative behaviors were observed from pre-test to post-test after role design in human-GAI collaboration, among 58 students in 16 teams with no comparison group](../claims/role-design-facilitates-higher-order-behavior-transitions.md) [~M]
 - [University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than students who created digital stories with traditional digital tools](../claims/gai-assisted-dst-improves-cps-skills.md) [~M]
-- [All AI-generated case drafts required expert correction, with a mean of 1.65 medical errors and 2.43 logical inconsistencies per case](../claims/genai-cbl-hallucination-audit.md) [+W] — attached 2026-12-17 from Waseem J et al. (2026), which proposed "Human-in-the-loop expert verification is required when GenAI generates clinical teaching cases".
+- [All AI-generated case drafts required expert correction, with a mean of 1.65 medical errors and 2.43 logical inconsistencies per case](../claims/genai-cbl-hallucination-audit.md) [+W] — attached 2026-12-17 from Su P et al. (2026), which proposed "Human-in-the-loop expert verification is required when GenAI generates clinical teaching cases".
+- [Unverified AI-generated text contains significant rates of hallucinated or inaccurate references and confidently declared errors](../claims/unverified-ai-text-hallucinated-references.md) [+W] — attached 2026-12-23 from Chisale PB (2026), which proposed "Use AI to extend inquiry rather than bypass it: a cognitive gym, not a prosthetic".
 
 ## Related Patterns
 - [AI Tutoring](../patterns/ai-tutoring.md): the AI is the main source of instruction in a dialogue; here the AI is a bounded contributor and the human holds criteria and the final decision.
@@ -121,6 +122,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): an expert models, coaches and fades support; here the fading concerns the AI's role and the human gating, and the proposal for it is untested.
 
 ## Examples
+
 - [AI-integrated educational platform for a university 3D modeling course](../designs/astana-ai-integrated-learning-platform.md)
 - [Developmental-Critical Model for AI-Mediated SSH Pedagogy with Six Checkpoints](../designs/developmental-critical-model-ai-ssh.md)
 - [The diagnostic-review mechanism: AI issue-level diagnosis passing through student interpretation, revision, teacher review, and reflection](../designs/diagnostic-review-mechanism-ai-formative-assessment.md)
@@ -135,6 +137,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [AI-EDL: a cyclical, theory-grounded framework modeling learning as an iterative feedback loop with Student, AI Agent, and Teacher roles](../designs/ai-edl-framework.md)
 - [Card-based design-time GenUI paradigm for educational content](../designs/card-based-design-time-genui-paradigm.md)
 - [Two-stage data comic creation pattern separating human-led narrative design from human–AI co-creation of visual elements](../designs/two-stage-human-narrative-genai-comic-creation.md)
+- [Constrain GenAI storytelling with a structured four-block prompt protocol and staged quality screening to keep adaptive narrative support within an approved cultural knowledge boundary](../strategies/bounded-genai-storytelling-prompt-protocol-strategy.md)
 
 ## Key Sources
 - Sora Kang. (2026). Stop Writing for Me: Generative Refusal in AI Tools for Thought. In Proceedings of CHI 2026 Workshop on Tools for Thought. https://arxiv.org/abs/2607.24751 [doi:10.48550/arxiv.2607.24751](https://doi.org/10.48550/arxiv.2607.24751)

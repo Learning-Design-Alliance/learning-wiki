@@ -98,3 +98,4 @@ Pairwise accuracy differences with 95% bootstrap confidence intervals in the bas
 - [All five LLMs show only slight, non-significant accuracy declines under semantic-equivalence and irrelevant-information perturbations, indicating strong robustness](cdle-llm-robustness-adversarial-perturbations.md) — reports the opposite
 - [Prompting ChatGPT to respond as-if from different cohorts yields no differences in FCI response distributions](cohort-prompting-no-response-differences.md) — related
 - [Prompting strategy materially affects gpt-4o accuracy on thermodynamics text items, with elimination-style prompts underperforming and a two-phase format yielding no significant gain](prompting-strategy-effects-thermodynamics-llm.md) — a narrower finding that bears on this claim
+- [Higher LLM knowledge was weakly associated with greater preference for context-rich prompting, and with no other style or prompt count](llm-knowledge-context-rich-prompting-association.md) — related

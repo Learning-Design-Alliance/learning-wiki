@@ -57,3 +57,4 @@ Descriptive item-level comparison of correct responses before (n = 57) and after
 - [Only 17.7% of nurses had good patient safety practice before training, rising to 79.6% after the intervention](low-baseline-practice-rises-after-training.md) — related
 - [Knowledge scores rose from pre-test to post-test in every topic area after the module, in one single-group pre-post study, with the largest rise for hypertension management in CKD (+33.5%)](topic-level-ckd-gains-largest-hypertension.md) — related
 - [The largest 6-month knowledge gains occurred in the items hardest at baseline, all rehearsed during the simulation, while one inverse item declined](hardest-items-largest-gains-rehearsed-domains.md) — a narrower finding that bears on this claim
+- The largest within-cohort gains occurred in educational technologies and interactive methods, described as consistent with a practice-oriented module design — related

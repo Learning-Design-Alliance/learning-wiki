@@ -63,3 +63,4 @@ Wilcoxon signed-rank test on paired pretest–posttest scores in the control cla
 - [Within the VR experimental group, pretest-to-posttest scores improved significantly (Z = –2.564, p = .010)](vr-group-significant-within-group-gain.md) — related
 - [Personalized quiz generation produced significant pretest-to-posttest gains within the experimental group, while the two groups did not differ significantly on the posttest](personalized-quiz-pre-post-gains-not-posttest-group-difference.md) — related
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — related
+- [Rubric scores rose significantly from pretest to posttest in all five competency dimensions under both PBL and conventional instruction](within-group-gains-both-instructional-approaches.md) — related

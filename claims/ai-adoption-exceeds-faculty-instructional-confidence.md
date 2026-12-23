@@ -80,3 +80,4 @@ The synthesis reports, citing the Digital Education Council Global AI Faculty Su
 - [Teachers' self-reported confidence in using digital tools (68%) exceeds their regular classroom integration of digital tools (45%)](teacher-confidence-integration-gap-digital-tools.md) — related
 - [Early-CS instructors widely regulate AI use, cite student over-reliance as their top concern, and rate teaching pedagogical prompting as important for novices](instructors-support-teaching-pedagogical-prompting.md) — related
 - [Teacher readiness and AI training limitations are the most prevalent implementation challenge for AI-constructivist pedagogy in TVET](teacher-readiness-most-prevalent-implementation-challenge.md) — related
+- [Covert AI use is widespread: most students use AI for brainstorming but very few disclose it to teachers, leaving skill growth unobserved](covert-ai-use-disclosure-gap-undergraduates.md) — related

@@ -58,3 +58,4 @@ Descriptive comparison of mean gain scores by group and gender in the same 62-st
 - Scores rose from pre-test to post-test in one group with no comparison group — related
 - Gender did not significantly affect free active vocabulary scores — reports the opposite
 - [Gender moderates quasi-experimental effects, with male-only samples showing larger effects than female-only and mixed samples](gender-moderates-video-game-effects.md) — reports the opposite
+- [In a quasi-experiment, female learners practising with ChatGPT gained slightly more oral proficiency than male learners (2.50 vs. 2.20 points), with a reported gender interaction](gender-moderates-chatgpt-speaking-gains.md) — related

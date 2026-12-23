@@ -54,3 +54,5 @@ Informal feedback from the teachers of the involved classes, reported in the fee
 - [83% of students preferred simulation-driven classroom teaching over non-simulation-driven teaching](students-prefer-simulation-driven-teaching.md) — related
 - [Most students in a Computer Architecture course report that playing Kahoot is fun and supports learning, and a majority consider it necessary or essential](kahoot-survey-fun-learn-necessary.md) — related
 - [Students reported the game as enjoyable and replayable, with boys rating it more favorably than girls](game-affective-response-gender-gap.md) — related
+- Fourth-grade students reported near-universal enjoyment of Kahoot! and perceived it as useful for content revision in a Portuguese primary classroom — related
+- [The class teacher perceived Kahoot! as valuable for real-time formative assessment and reported improved student attention and collaboration](teacher-perceived-kahoot-formative-assessment-benefits.md) — related

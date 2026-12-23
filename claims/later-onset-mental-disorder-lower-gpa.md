@@ -50,3 +50,4 @@ Linear regression with exposure categorized by age at first diagnosis in the nat
 - [Greater mental disorder comorbidity is associated with progressively lower comprehensive school GPA](comorbidity-gradient-lower-gpa.md) — related
 - [The association between mental disorder diagnosis and lower school achievement is more pronounced in female than male students](gender-difference-mental-disorder-gpa-females-stronger.md) — related
 - [Substance use disorders show the largest GPA deficit while eating disorders are associated with slightly higher achievement](substance-use-largest-deficit-eating-disorders-higher-gpa.md) — related
+- Self-reported GPA is high in this sample, with an estimated mean of 3.42 — related

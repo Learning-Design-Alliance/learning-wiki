@@ -40,7 +40,7 @@ The article describes an answer-discuss-answer implementation "similar in nature
 ### Claims
 
 - [Learning Attributed To Process Not Technology](../claims/learning-attributed-to-process-not-technology.md) [+M]
-- [Students perceived clickers' greatest course impact as lesson variation and fun, with learning influence a distant second](../claims/clickers-fun-variation-over-learning.md) [+W]
+- [In one instructor's classes, students perceived clickers' greatest course impact as lesson variation and fun, with learning influence a distant second](../claims/clickers-fun-variation-over-learning.md) [+W]
 - [Most pre-service elementary teachers believed clicker use assisted their learning and understanding of course material](../claims/clickers-perceived-learning-benefit.md) [+W]
 - [Peer Discussion Improves Conceptual Understanding](../claims/peer-discussion-improves-conceptual-understanding.md) [+M]
 

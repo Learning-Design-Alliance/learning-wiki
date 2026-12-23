@@ -54,3 +54,4 @@ Independent-samples t-tests compared the gamified experimental group with the tr
 - [Gamified approaches contribute to enhancements in English language skill proficiency and overall linguistic capability](gamification-enhances-english-skill-proficiency.md) — a broader claim this one bears on
 - [Gamified chatbot-driven sessions improved English language proficiency in reading and language use](smart-sender-chatbot-improved-english-proficiency.md) — related
 - [Educational test simulators and gamified tasks serve as the means of monitoring the results of higher education students in online learning](test-simulators-gamified-tasks-monitor-results.md) — related
+- [Pre-service English teachers taught with gamified tourism scenarios scored higher than a traditionally taught cohort on linguistic competence, communicative effectiveness and interaction skills, but not overall](gamified-immersive-contextual-improved-linguistic-communicative-interaction.md) — related

@@ -113,6 +113,9 @@ The article recommends that effective institutional governance extend beyond pro
 - [Institutional governance: clear academic integrity guidelines, transparent AI disclosure norms and responsible data governance](institutional-ai-governance-guidelines.md)
 - [Integrate generative AI chatbots into ESL/EFL as complementary mediators under teacher-led, instructionally planned, ethically governed practice](teacher-mediated-human-centered-chatbot-integration-strategy.md)
 - [Establish institutional AI governance guidelines and redesign assessments to prioritize critical thinking and oral presentations over the final report](ai-governance-assessment-redesign-strategy.md)
+- [Case-to-governance feedback: integrity cases should trigger documented revision of policy, assessment design, literacy provision, and technology oversight](case-to-governance-feedback-mechanism.md)
+- [Mandatory first-year AI-literacy modules plus universal AI disclosure policy and institutional licences for premium AI models](mandatory-first-year-ai-literacy-and-disclosure-policy.md)
+- [Orchestrate AI tools for initial exposure and motivation while retaining explicit dictionary strategy training for consolidation and productive vocabulary use](complementary-ai-dictionary-orchestration-strategy.md)
 
 ## Examples
 -

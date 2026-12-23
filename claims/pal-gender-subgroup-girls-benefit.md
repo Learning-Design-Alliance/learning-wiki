@@ -77,3 +77,4 @@ Exploratory sub-group analysis of the numeracy outcome using the same Group-by-G
 - [No evidence of a heterogeneous nudge effect on application rates by target student status or gender](no-heterogeneity-text-nudge-gender-target-status.md) — related
 - [Intervention efficacy did not differ by child sex or age, while camp residence showed mixed subgroup patterns](wlr-subgroup-sex-age-null-camp-mixed.md) — related
 - [The SSIBL redesign was more beneficial for girls than boys, while some BAU comparisons favored boys](ssibl-gender-equity-gains.md) — related
+- [No significant gender difference in reading competence after the second schoolyear among Icelandic children](no-gender-gap-icelandic-second-grade-literacy.md) — related

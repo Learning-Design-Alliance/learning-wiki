@@ -44,3 +44,4 @@ Pretest independent-samples t-test on the two intact Grade 11 classes before tra
 
 ## Related Claims
 - CAVI and TVI groups were equivalent in target vocabulary knowledge before the experiment — related
+- Before the intervention, the experimental and control groups did not differ significantly in Blue Calico knowledge (pre-test baseline equivalence) — related

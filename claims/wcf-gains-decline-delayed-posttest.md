@@ -63,3 +63,4 @@ Paired Sample t-test within the experimental group (n=29) comparing post-test an
 - [Final-test accuracy and the overall proportion of errors corrected decline after a 1-week delay compared with a 6-min delay](error-correction-declines-one-week-delay.md) — related
 - [Practical examination performance declines significantly from posttest to two-week follow-up while written performance is retained](practical-skill-declines-two-week-follow-up.md) — related
 - [The indicator 'instructions for medication use' showed reduced performance at delayed follow-up despite overall gains](instructions-for-medication-use-declined-at-followup.md) — related
+- [Four-week retention ordering favors AI Cosmos but is underpowered and inconclusive](ai-cosmos-four-week-retention-inconclusive.md) — related

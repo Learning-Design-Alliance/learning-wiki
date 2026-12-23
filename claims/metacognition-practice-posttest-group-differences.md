@@ -64,3 +64,4 @@ Mann-Whitney U tests of post-test Metacognitive Awareness Scale scores in a pre-
 - [Metacognitive questioning raises eighth-graders' post-intervention metacognition scores relative to regular classroom activities](metacognitive-questioning-metacognition-gains.md) — related
 - [Only cognitive reconstruction, alternative activities, and self-comfort showed significant between-group differences among the strategy sub-dimensions](picture-book-positive-strategy-subdimension-differences.md) — related
 - [A brief digital SRL training raised secondary students’ self-reported metacognitive awareness, including planning and monitoring awareness](srl-training-raises-adolescent-metacognitive-awareness.md) — related
+- [Self-reported metacognitive awareness declined in both the worked-example and control groups, with no significant difference in change between them](metacognitive-awareness-no-significant-gain.md) — related

@@ -78,3 +78,4 @@ The design is a single group of 21 students tested before and after, with no com
 - ChatGPT was leveraged to support effective English language learning among Thai students, as announced in the article's title (article retracted December 18, 2023) — related
 - [Role-play instruction improved dialogue skills from pre-administration to post-administration among advanced-level learners of Arabic as a second language](role-play-improved-dialogue-skills-prepost.md) — related
 - [The experimental group's Business English Writing performance improved significantly from pre-test to post-test under WPP-based instruction](wpp-experimental-group-significant-writing-gain.md) — related
+- [Students agreed least that multimedia lessons encouraged them to learn outside class (M = 3.36 of 5)](multimedia-did-not-produce-independent-learning-habits.md) — related

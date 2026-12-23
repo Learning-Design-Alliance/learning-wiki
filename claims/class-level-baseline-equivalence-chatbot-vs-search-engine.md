@@ -89,3 +89,4 @@ Quasi-experimental baseline check comparing the two intact classes on previous-s
 - The two groups were equivalent in overall prior knowledge before the experiment, but their baseline component scores differed significantly in knowledge and skills — a narrower finding that bears on this claim
 - [Random assignment produced baseline equivalence between Treatment and Control groups across overall mathematics achievement, subdomains, and complexity levels](blended-math-pilot-baseline-equivalence.md) — related
 - [The control and experimental groups did not differ significantly at baseline in AI competence-level distribution](ticii-baseline-comparability.md) — related
+- Baseline equivalence held across the two intact classes on all pretest measures — related

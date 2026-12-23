@@ -54,3 +54,4 @@ Post-training written examination comparison between the two cohorts; equivalenc
 - [PF students outperformed direct-instruction students on conceptual understanding and transfer without compromising procedural fluency](pf-outperformed-di-variance-conceptual-transfer.md) — related
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — a broader claim this one bears on
 - [Training with worked-out and completion problems yields higher transfer-test scores in statistics than training with conventional problems](conventional-lowest-transfer-scores-statistics.md) — related
+- [No statistically significant group differences on multiple-choice and calculation test items, while terminology translation, case analysis and documentation questions showed significant advantages for the experimental group](clil-reform-gains-higher-order-not-foundational-items.md) — related

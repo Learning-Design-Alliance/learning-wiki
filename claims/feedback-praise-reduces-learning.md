@@ -178,3 +178,4 @@ Small randomized experimental studies (Mueller and Dweck 1998) cited under Recom
 - [Children under salient task goals requested help for more unsolved puzzles than children under salient ego goals](task-goal-prompts-more-help-requests-than-ego-goal.md) — a narrower finding that bears on this claim
 - [Task-oriented students value and use deeper processing study strategies more than ego-oriented students](task-orientation-deep-processing-strategies-lepper-1988.md) — related
 - [Nudges can produce negative effects by crowding out motivation, pressurising individuals, or resting on poor mechanism understanding](nudge-negative-effects-conditions.md) — related
+- [Feedback is most effective at the task, process, and self-regulation levels and least effective as general praise](feedback-effective-task-process-self-regulation-levels.md) — related

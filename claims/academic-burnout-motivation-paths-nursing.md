@@ -57,3 +57,4 @@ Direct-path coefficients (Table 4, paths b1–b4) from the path analysis of 261 
 - [Amotivation correlates positively with burnout exhaustion and cynicism and negatively with intrinsic motivation in primary students](amotivation-correlates-burnout-intrinsic-motivation.md) — related
 - [No significant relationship found between extrinsic motivation and academic performance or burnout](extrinsic-motivation-no-relationship-performance-burnout.md) — reports the opposite
 - [Internet abusive use is positively correlated with academic burnout in nursing students](internet-abusive-use-burnout-positive-correlation.md) — related
+- [AI use correlates similarly with intrinsic motivation (r = 0.38) and with extrinsic motivation and self-efficacy (r = 0.39)](ai-use-both-motivation-dimensions-similarly.md) — related

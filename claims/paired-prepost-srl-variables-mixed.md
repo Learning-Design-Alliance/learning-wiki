@@ -50,3 +50,4 @@ Paired-sample t-test on the experimental group's pre- and post-test MSLQ scores 
 - [No statistically significant pre-test–post-test differences in Motivational Beliefs and Self-Regulation Strategies construct means during the 2019–2020 emergency remote teaching semester](pbl-prepost-srl-constructs-no-difference-2020.md) — related
 - [A 10-week intracurricular intervention increased SRL in EFL undergraduates during emergency remote teaching](srl-intervention-increased-srl-efl-undergraduates.md) — related
 - [MP-AILOF-supported AI literacy training was followed by statistically significant within-group increases in learning motivation](ailof-training-gains-motivation.md) — possibly the same claim (merge candidate)
+- [Self-reported motivation and native cultural awareness rose over eight weeks in both the DSTNCA and the conventionally taught classes, with larger pre-post changes in the DSTNCA classes on most scales](dstnca-prepost-significant-gains.md) — related

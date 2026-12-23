@@ -63,3 +63,4 @@ Systematic review of 30 studies (2020–2025) identified via PRISMA screening of
 - In a pilot study of student-centered guest lecturing, most online graduate students reported positive satisfaction and perceived engagement with the approach — related
 - [Learners' divergent learning preferences and cognitive styles shaped their evaluations of adaptive versus structured AI tutor styles](ai-tutor-style-learning-preference-divergence.md) — related
 - [AI tools support learner autonomy and self-directed learning, though nine studies report reduced cognitive engagement](ai-supports-learner-autonomy-review.md) — related
+- [Improved LMS perception without changed engagement suggests behavioral change requires addressing workload, infrastructure, and the learning environment](perception-engagement-discrepancy-requires-external-factors.md) — related

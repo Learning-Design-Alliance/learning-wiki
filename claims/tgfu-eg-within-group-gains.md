@@ -47,3 +47,4 @@ Paired pre-post comparison (Students' t-tests) for the 105-pupil experimental gr
 ## Related Claims
 - [After a six-month TGfU-based PE program, pupils obtain significantly higher post-test scores than pupils in traditional sports PE on all components of physical fitness, with small effect sizes for cardiorespiratory fitness, low-limb power and handgrip strength and medium-to-large effect sizes for flexibility, abdominal endurance and speed](tgfu-ancova-fitness-superiority.md) — related
 - [Within the IFT group, all six fitness components improved significantly from pre to post, with large to very large effect sizes](ift-within-group-all-six-gains.md) — related
+- [All three groups improved significantly from pre-test to post-test, with large within-group effects.](within-group-prepost-gains-all-groups.md) — related

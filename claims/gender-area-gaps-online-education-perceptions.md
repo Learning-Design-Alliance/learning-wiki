@@ -53,3 +53,5 @@ Regression covariates in the 99,559-student survey with institution fixed effect
 - [Female students reported significantly higher satisfaction with the course's online resources than male students](gender-gap-online-resource-satisfaction.md) — a narrower finding that bears on this claim
 - [LSRC integration in rural classrooms faces challenges from student competency gaps, socio-cultural differences, and the limits of live-streaming format](lsrc-rural-integration-challenges.md) — related
 - [HBV knowledge scores were lower among rural, less-educated, and non-physician respondents](hbv-knowledge-demographic-differences.md) — related
+- [Urban CHWs scored significantly higher than rural CHWs after adjustment](urban-location-predicts-chw-knowledge.md) — related
+- [Higher educational attainment is positively associated with CHW knowledge scores after adjustment](education-predicts-chw-knowledge.md) — related

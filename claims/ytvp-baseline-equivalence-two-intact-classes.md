@@ -46,3 +46,4 @@ Pre-intervention comparative analysis of questionnaire scores from the two intac
 ## Related Claims
 - [The experimental and control groups did not differ in motivation or grammar at pretest](groups-equivalent-at-pretest.md) — related
 - Experimental and control groups were equivalent in geometry self-efficacy before the intervention, with no significant pre-test differences on any sub-dimension — related
+- Baseline equivalence held across the two intact classes on all pretest measures — related

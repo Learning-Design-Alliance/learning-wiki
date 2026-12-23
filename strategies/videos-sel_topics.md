@@ -68,6 +68,7 @@ Video combines visual and verbal channels, which can support comprehension of em
 - [Combine video clips with Small Group Activity techniques, using video-support techniques such as slowing playback, pre- and post-viewing comprehension sessions, and repeating or pausing scenes](video-clips-small-group-activity-strategy.md)
 - [Deliver EI workshops through a sequence covering self-awareness, empathy, and emotional detection](ei-workshop-sequence-self-awareness-empathy-detection.md)
 - [Use brief five-minute mini-simulation videos with small-group empathy mapping to reduce large-group simulation anxiety](mini-simulation-small-group-empathy-mapping-strategy.md)
+- [Use facilitated micro-movie discussions with real older adults as an emotional catalyst for empathy in LTC courses](micro-movie-discussions-ltc-strategy.md)
 
 ## Examples
 - **[ClassDojo](https://www.classdojo.com)** — "Big Ideas" video series on growth mindset, empathy, and perseverance, designed as short episodes with built-in discussion questions for elementary classrooms.

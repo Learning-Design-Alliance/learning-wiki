@@ -124,3 +124,5 @@ One student's account in the ethics theme of the same 25-student interview study
 - [Productive genAI use was associated with limiting it to small, well-understood steps and double-checking its output](productive-genai-use-small-steps-verification.md) — related
 - [The authors hypothesize that artifact-level GenAI guidance will increase students' sense of agency and engagement with their own learning](artifact-level-guidance-student-agency-hypothesis.md) — related
 - A majority of students demand involvement in their institutions' AI decision-making, but few believe the university actively seeks their feedback. — related
+- [HDL students showed markedly higher rates of constructive AI critique, double-loop reflection, and negotiated learning agency than control students in interviews](hdl-qualitative-themes-differ-from-control.md) — related
+- [The design carries unresolved tensions including tool fragmentation, accessibility of no-copy code containers, and AI cognitive outsourcing](unresolved-tensions-tool-fragmentation-accessibility-ai.md) — related

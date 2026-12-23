@@ -61,6 +61,7 @@ Based on the error analysis, the authors recommend a risk-stratified oversight f
 - [Use AI in healthcare training through educational applications, personalized learning activities, automated assessment, and decision-support tools](ai-recommendations-healthcare-training.md)
 - [Deployment-anchored continuing professional development for physician AI skills](deployment-anchored-ai-cpd-strategy.md)
 - [Two-indicator threshold protocol with stricter-signal conflict rule for boundary adjustment](two-indicator-threshold-boundary-protocol.md)
+- [Proportional human oversight: human-on-the-loop for routine operations, human-in-the-loop for decisions substantially affecting a student](proportional-human-oversight-ai-agent.md)
 
 ## Examples
 -

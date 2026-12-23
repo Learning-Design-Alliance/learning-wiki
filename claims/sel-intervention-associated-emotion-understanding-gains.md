@@ -69,3 +69,4 @@ Authors' stated limitation of the same quasi-experimental design: with "the abse
 - [Universal school-based SEL programs produce statistically significant positive effects on social-emotional and related outcomes, per two comprehensive meta-analyses](sel-meta-analyses-significant-positive-effects.md) — a broader claim this one bears on
 - [Social and emotional learning programs promote competencies, reduce behavior problems, and improve engagement and achievement, with sustained longer-term benefits](sel-programs-improve-behavior-engagement-achievement.md) — a broader claim this one bears on
 - Pretest differences between the two schools favored the Venezuelan school, limiting direct cross-context comparison — related
+- The magnitude of posttest change differed between stages (large in Primary, moderate in Secondary), but the article declines to read this as stage superiority because instruments were not equivalent. — related

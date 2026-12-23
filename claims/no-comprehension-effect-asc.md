@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Embedded comprehension lessons did not improve story comprehension relative to story exposure alone
-description: Embedded comprehension lessons did not improve story comprehension relative to story exposure alone
+title: "Preschoolers hearing stories with embedded vocabulary and comprehension lessons did not score significantly higher on story comprehension than children hearing the stories alone"
+description: "Preschoolers hearing stories with embedded vocabulary and comprehension lessons did not score significantly higher on story comprehension than children hearing the stories alone"
 id: no-comprehension-effect-asc
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-23
 sources:
   - id: goldstein-et-al-2016
     resource: "https://doi.org/10.1044/2015_JSLHR-L-15-0227"
@@ -28,11 +29,11 @@ sources:
     rigour: 2
 ---
 
-# Embedded comprehension lessons did not improve story comprehension relative to story exposure alone
+# Preschoolers hearing stories with embedded vocabulary and comprehension lessons did not score significantly higher on story comprehension than children hearing the stories alone
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Goldstein et al. 2016: the intervention came bundled with another change (embedded vocabulary lessons in the same Story Friends intervention) · Goldstein et al. 2016 (2): the intervention came bundled with another change (read from the study by two models, 2026-11-04)
 
 ## Subclaims
@@ -47,7 +48,7 @@ Goldstein, H., Kelley, E., Greenwood, C., McCune, L., Carta, J., Atwater, J., Gu
 
 `q3 · i?` · `causal · r2`
 
-Mixed linear modeling of ASC scores (seven time points) in the cluster randomized trial found no significant group or interaction effects; experimental mean was 8.3 (SD = 4.0) versus 7.2 (SD = 3.9) in comparison at the last assessment.
+Mixed linear modeling of ASC scores (seven time points) in the cluster randomized trial, which compared stories with both vocabulary and comprehension lessons against the stories alone, found no significant group or interaction effects (not a test that there is no effect); experimental mean was 8.3 (SD = 4.0) versus 7.2 (SD = 3.9) in comparison at the last assessment.
 
 > "After controlling for initial differences, there were no significant findings for the effects of groups or the Group × Unit interaction on the ASC total score."
 
@@ -57,7 +58,7 @@ Goldstein, H., Kelley, E., Greenwood, C., McCune, L., Carta, J., Atwater, J., Gu
 
 `q3 · i?` · `causal · r2`
 
-Site was the only significant predictor of ASC scores in the trial's comprehension models; the authors note more English language learners in Kansas and the ASC's expressive language demands as a possible explanation.
+Site and children's CELF-P language scores (p < .001) were significant predictors of ASC scores in the trial's comprehension models; the authors note more English language learners in Kansas and the ASC's expressive language demands as a possible explanation.
 
 > "a main effect of site (β =1 . 8 1 8 ,SE =0 . 4 2 8 ,p < .001) was noted, indicating that children in Ohio averaged 1.8 higher on the ASC Total Score compared with children in Kansas."
 

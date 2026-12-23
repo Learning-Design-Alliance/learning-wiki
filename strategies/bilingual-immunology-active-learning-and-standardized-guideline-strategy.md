@@ -51,8 +51,10 @@ The article recommends pairing bilingual immunology teaching with student-center
 - [Bilingual immunology teaching significantly improves professional English proficiency among Chinese undergraduates](../claims/bilingual-immunology-teaching-improves-professional-english-proficiency.md) [+W]
 
 ## Related Strategies
+
 - [Active Learning](../principles/active-learning.md)
 - [Problem Based Learning](problem-based-learning.md)
+- [Start bilingual medical courses at an initial English ratio of 20-30% within students' linguistic comfort zone](initial-english-ratio-20-30-comfort-zone-strategy.md)
 
 ## Examples
 -

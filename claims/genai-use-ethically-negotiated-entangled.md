@@ -62,3 +62,4 @@ Focus-group analysis of one participant (Howard, arts/psychology) within a study
 - [AI guilt among secondary students arises from three dimensions: perceived laziness/inauthenticity, fear of judgment, and identity/self-efficacy concerns](three-dimensions-ai-guilt-secondary-students.md) — related
 - [Students express growing ownership and confidence in their ethical decision-making when invited to write and revisit AI use policies](ai-policy-ownership-agency.md) — related
 - A majority of students demand involvement in their institutions' AI decision-making, but few believe the university actively seeks their feedback. — related
+- [Mixed-mode assessment designs combining AI-permitted and AI-restricted components were associated with a reported 30% drop in academic integrity breaches in 2025 case studies](mixed-mode-assessment-integrity-breach-drop.md) — related

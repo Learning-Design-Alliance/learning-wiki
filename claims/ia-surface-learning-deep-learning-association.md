@@ -55,3 +55,4 @@ The review reports, citing Loredo Silva (2018), a cross-sectional study of 710 B
 - [The review attributes harm to academic achievement via academic procrastination, academic stress, and lower classroom concentration among heavy social network users](academic-procrastination-stress-mechanism-addiction-achievement.md) — related
 - [The study found no evidence of Problematic Internet Use during digital learning material utilization](no-problematic-internet-use-digital-material-study.md) — related
 - [Digital study engagement proportion shows no statistically significant association with GPA among medical students](no-gpa-association-digital-study-proportion.md) — related
+- [Self-reported internet addiction scores fell in a class of at-risk Chinese university EFL learners that swapped homework for English gameplay tasks, and stayed level in a class doing conventional homework](game-based-intervention-reduces-internet-addiction-efl.md) — related

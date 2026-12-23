@@ -13,7 +13,7 @@ generated:
 # Civic Mindedness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 74 claims (53 show a difference, 10 mixed, 11 no difference) · 43 studies (26 causal, 7 associational, 3 review, 3 qualitative, 3 theoretical, 1 quant-synthesis), `q1`–`q4` · 14 of 43 report an effect size · 70 claims rest on one study
+> **Evidence** · 79 claims (57 show a difference, 10 mixed, 12 no difference) · 45 studies (27 causal, 7 associational, 4 review, 3 qualitative, 3 theoretical, 1 quant-synthesis), `q1`–`q4` · 15 of 45 report an effect size · 75 claims rest on one study
 
 ## Description
 Civic mindedness is a learner's orientation toward their community: seeing themselves as someone who can contribute, being informed about and attentive to the needs and goals of others (including needs that differ from their own), and joining with others to pursue shared aims. It includes thinking critically about civic content and social movements and about the democratic systems that govern communities, including the inequities those systems can produce and how they might be addressed. Prosocial behaviour, acting with others in mind, is described as one of its foundations. It is measured with sets of civic-outcome instruments for elementary classrooms (knowledge, thinking, dispositions and participation) and with critical-consciousness scales for older adolescents and adults.
@@ -117,6 +117,11 @@ It is related to [social awareness and relationship skills](social-awareness-and
 - [Item-level analysis shows Civic Action gains reflect intentions for future civic activity rather than current participation, and Social Justice shifts concern structural inequality](../claims/sl-gains-driven-by-future-civic-intentions.md) [~W] — measured as an outcome of the instruction studied
 - [Service-learning students differ from controls in Civic Action, Political Awareness and Social Justice Attitudes, with small effect sizes](../claims/sl-control-differences-civic-action-political-awareness.md) [+M] — measured as an outcome of the instruction studied
 - [Service-Learning significantly increases student teachers' socioeducational commitment, including awareness of social justice and socioeducational action](../claims/service-learning-increases-socioeducational-commitment.md) [+M] — measured as an outcome of the instruction studied
+- [Civic dispositions showed no significant short-term change from pre-test to post-test after the intervention, in one single-group pre-post study](../claims/civic-dispositions-limited-short-term-change.md) [-W] — measured as an outcome of the instruction studied
+- [Self-rated participatory civic skills rose more than self-rated civic knowledge or dispositions after Project Citizen Digital, in one group with no comparison](../claims/participatory-civic-skills-largest-gain.md) [+W] — measured as an outcome of the instruction studied
+- [Service-learning meta-analysis of 62 studies finds significant gains in civic engagement, social skills, academic performance, and attitudes](../claims/service-learning-civic-gains-celio.md) [+M] — measured as an outcome of the instruction studied
+- [Students rated their civic competence higher after a semester of Project Citizen Digital than before it, in one group with no comparison](../claims/project-citizen-digital-overall-civic-competence-gain.md) [+W] — measured as an outcome of the instruction studied
+- [Students' self-rated civic knowledge was higher after Project Citizen Digital than before it, in one group with no comparison](../claims/civic-knowledge-gain-project-citizen-digital.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Civic Outcomes for Elementary School** (Chi et al., 2006): instruments for civic knowledge, thinking, dispositions and participation in elementary classrooms.

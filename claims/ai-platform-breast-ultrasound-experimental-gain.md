@@ -54,3 +54,4 @@ Pre- and post-intervention image-interpretation assessment in a single-center co
 - [Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal](genai-virtual-patient-short-term-gains-mixed.md) — related
 - [Virtual patient simulations show mixed effects: improved diagnostic accuracy in one trial, no advantage over video teaching in another, and short-lived knowledge gains](virtual-patients-mixed-psychiatry.md) — related
 - [PBL-DeepSeek students show higher Mini-CEX clinical competence across all seven domains than traditionally taught students](deepseek-pbl-minicex-clinical-gains.md) — related
+- [Nine students' self-rated originality rose from 5.89 to 11.22 after an AI-based program, with no comparison group](originality-dimension-gain-pilot.md) — related

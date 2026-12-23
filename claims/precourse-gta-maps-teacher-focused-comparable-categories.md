@@ -54,3 +54,4 @@ Analysis of eight precourse group concept maps from inexperienced biology GTAs e
 - [In one uncontrolled pre-post study of GTAs, student-focused ATI mean scores rose from pre-test to post-test after one semester of GTA preparation and teaching, while teacher-focused ATI mean scores did not change](ati-student-focused-increase-teacher-focused-null.md) — related
 - [TPTE response lists capture a subset of hand-drawn concept map content, including slightly more than half of first-level map terms](tpte-lists-subset-of-hdcm-nodes.md) — related
 - Before instruction, the two groups' cognitive structures were nearly identical, dominated by daily-life associations, with about 60% of associations being alternative conceptions — related
+- [Students use different criteria for concept association than physics teachers, per MDS maps](students-vs-teachers-association-criteria.md) — related

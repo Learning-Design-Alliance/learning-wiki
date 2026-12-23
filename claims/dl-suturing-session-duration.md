@@ -49,3 +49,4 @@ Session-duration comparison across the 14 F-F and 17 DL sessions in the randomiz
 - [Distance learners report similar satisfaction to face-to-face learners but nearly half cite visuospatial and connectivity difficulties](dl-suturing-satisfaction-visuospatial-difficulties.md) — related
 - [Distance learning of basic suturing yields performance scores comparable to face-to-face learning in novice learners](dl-suturing-comparable-effectiveness-novices.md) — related
 - [Distance learners completed the suturing assessment task faster than face-to-face learners](dl-suturing-faster-task-completion.md) — related
+- [Total infiltration procedure duration does not differ significantly between distance-learning and face-to-face learners](dl-ffl-procedure-duration-no-difference.md) — related

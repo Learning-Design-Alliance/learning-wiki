@@ -50,3 +50,4 @@ Subgroup meta-analysis of excellence rates by teaching pattern. The PBL vs LBL s
 - [PBL+LBL combination does not produce a significantly higher pass rate than LBL alone](pbl-lbl-combination-no-significant-pass-rate-gain.md) — related
 - [Combining PBL with traditional teaching was associated with significantly higher excellent rates and pass rates on the Immunochemistry final exam than the traditional expository model alone](pbl-combination-higher-excellent-pass-rates-immunochemistry.md) — related
 - [Dictionary-integrated PBL produced a far higher excellence rate than traditional PBL (22.9% vs 2.9%)](mcd-pbl-higher-excellence-rate.md) — related
+- [PBL produced higher student feedback ratings than traditional teaching on 10 of 11 course-evaluation items among Chinese master's students](pbl-higher-student-feedback-graduate-course-china.md) — related

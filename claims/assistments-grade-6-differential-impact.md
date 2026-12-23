@@ -63,3 +63,4 @@ Grade-level subgroup analysis of the quasi-experimental sample (predominantly 7t
 - [No statistically significant differences in anxiety reduction across 7th, 8th, and 9th grade students](peer-tutoring-anxiety-no-grade-differences.md) — related
 - [See Blue See STEM participation linked to higher state test scores and ACT mathematics scores than non-participants](see-blue-see-stem-higher-test-and-act-scores.md) — reports the opposite
 - [PD for teachers of grades 6th–8th is associated with a higher student achievement effect size than PD for grades K–2nd.](grades-6-8-math-pd-higher-effect-than-k-2.md) — related
+- [Reading culture differs significantly by grade level (8th > 7th, d = 0.42), while critical reading self-efficacy does not differ by grade](reading-culture-grade-difference-crse-null.md) — related

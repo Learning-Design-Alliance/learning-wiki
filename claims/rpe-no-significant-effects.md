@@ -50,3 +50,4 @@ Repeated-measures ANOVA of leg RPE (CR-10 scale) in the four-condition pilot fou
 - [Internal load showed a dissociated pattern under constraints-led training: perceived fatigue fell significantly more while average heart rate and session-RPE did not differ](internal-load-dissociation-fatigue.md) — related
 - [The three PA break conditions were successfully differentiated on physical exertion and perceived cognitive engagement, with equal pleasure across groups](pa-break-manipulation-check-validated.md) — related
 - [The mindfulness group showed higher mean HRpeak and RPE across training sessions but markedly lower intra-subject and inter-session variability than controls](mindfulness-lower-internal-load-variability-swimmers.md) — related
+- [Affective valence, perceived recovery, and perceived exertion did not differ between the 3 vs. 3 and 6 vs. 6 formats](no-format-differences-valence-recovery-exertion.md) — related

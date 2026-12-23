@@ -63,3 +63,5 @@ Dependent-sample t-tests for experimental group II (Sd = 15): exam anxiety t = 2
 - [The experimental group's anxiety control changed significantly from pre- to post-treatment while the control group's did not](anxiety-control-change-within-groups.md) — related
 - [The program reduced personality anxiety in the experimental group in both grades, while control-group personality anxiety did not change significantly](pe-program-reduced-personality-anxiety.md) — related
 - [At feature level, goal-oriented motivation was the only feature with significant EGI pre-post improvement, and initiative showed the best pre-post improvement in both groups](sl-sec-feature-level-gains-goal-motivation-initiative.md) — related
+- [Self-efficacy and affect ratings fell when source-based argument and compare-and-contrast writing was introduced, most consistently among eighth graders](self-efficacy-affect-declines-source-based-writing.md) — related
+- One item in the motivation-to-learn-more-science dimension showed a pronounced mean decrease of −0.624 between pretest and posttest — related

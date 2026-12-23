@@ -76,3 +76,5 @@ Synthesis of post-project student focus group feedback in the Student Feedback s
 - [Pupils perceive newspaper story problems as authentic, avoiding merely external contexts](pupils-perceive-nsp-authentic.md) — related
 - [I-PBL implementation improved engagement metrics: attendance rose 7%, milestone completion rose 15%, and experience ratings improved from 3.5 to 4.5](ipbl-engagement-metrics-improvements.md) — related
 - [Engagement with authentic community health issues supported students' perceived growth in community health nursing competencies](authentic-community-issues-competency-growth.md) — related
+- [Active pedagogy supports practical development when students face authentic tasks requiring decision justification, revision, and consequence evaluation](authentic-tasks-practical-transfer-conditions.md) — a broader claim this one bears on
+- [Developers of a kindergarten STEM project programme report that children stayed more engaged once open-ended project phases were reorganized into clear sequential stages](sequential-stages-improved-engagement-pilot.md) — related

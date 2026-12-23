@@ -53,3 +53,4 @@ Program-level Curriculum findings from the interview study. Two educators highli
 - [Administrative and bureaucratic approval hurdles impede both new QISE courses and new QISE programs](qise-course-program-approval-bureaucracy.md) — related
 - [QISE program representatives reported shared concerns about student and industry demand, unknown industry needs, and admitting students from broad majors](qise-program-shared-concerns.md) — related
 - Universities recruit professors whose expertise matches offered IT majors and establish research institutes only for selected IT areas, with Go8 universities showing higher professorship coverage — related
+- [Silo manifestations vary by institutional type, and newly established interdisciplinary programs show markedly higher integration quality than traditional programs](institutional-variation-silo-null-instances.md) — related

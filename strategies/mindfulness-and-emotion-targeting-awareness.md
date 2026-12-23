@@ -41,6 +41,7 @@ The review identifies emotion-focused recommendations (14.9% of articles, n = 34
 ## Related Strategies
 
 - [Future research should explore emotion management strategies and exposure to emotionally evocative scenarios to support clinician performance and well-being](future-research-emotion-management-strategies.md)
+- [Recommendations for educators and curriculum designers to resist disinformation, clickbait culture, and the commodification of truth](cml-resist-disinformation-recommendations.md)
 
 ## Examples
 -

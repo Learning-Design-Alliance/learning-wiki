@@ -97,3 +97,4 @@ The review's synthesis of 15 included studies (two RCTs, one quasi-experimental,
 - [Instructor-led online NCD training increased health professionals' knowledge, as in the Catalonian EMS stroke course](instructor-led-online-ncd-knowledge-gains.md) — related
 - [Self-rated teamwork skills increased far more in the experimental group (2.04 to 3.4) than in the control group (2.0 to 2.14)](cl-pbl-cloud-teamwork-self-assessment-gains.md) — related
 - [High-fidelity simulation improves team collaboration, communication and leadership in pediatric emergency scenarios](hfs-teamwork-communication-narrative-synthesis.md) — related
+- [Self-perceived knowledge of stroke assessment scales and outcome measures rose significantly from pre- to post-in-person training](stroke-assessment-scales-knowledge-gains-myanmar.md) — a narrower finding that bears on this claim

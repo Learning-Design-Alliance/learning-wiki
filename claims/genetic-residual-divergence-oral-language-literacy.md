@@ -47,3 +47,4 @@ IPC-model correlation comparison in the passage reading subset GSEM (N = 6453): 
 ## Related Claims
 - Literacy, phonological awareness, oral language and PWM abilities share a large proportion of underlying genetic variation in unrelated youth — related
 - Reading fluency, spelling, phonemic awareness, listening comprehension and non-word repetition are moderately heritable (SNP-h2 30–50%) in unrelated youth — related
+- Residual analysis shows the response-time regression model leaves large unexplained person-specific variation in phonological awareness — related

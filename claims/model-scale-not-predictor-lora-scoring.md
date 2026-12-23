@@ -67,3 +67,4 @@ Head-to-head comparison of the two LoRA-adapted open-weight models on the 360-es
 - [LoRA fine-tuning improves generated misconception style and raises cosine similarity with expert labels, letting small open-source models rival larger closed-source ones](lora-finetuning-improves-misconception-generation-style.md) — related
 - [EME grading improves with larger underlying LLM parameter counts, and correlation gains from ensemble size plateau after roughly three to four high-parameter models](eme-model-size-and-ensemble-plateau.md) — reports the opposite
 - [Cloud-hosted GPT-5 reproduced expert misconception mappings with higher recall and F1 than local Llama-3.1-8B](cloud-gpt5-higher-expert-alignment-than-local-llama.md) — related
+- [A LoRA fine-tuned Gemma 2 2B model earned 83.4% of the maximum rubric score on a 200-task held-out benchmark versus 43.8% for the base model](lora-gemma2-spec-benchmark-gain.md) — related

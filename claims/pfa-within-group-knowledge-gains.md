@@ -57,3 +57,5 @@ Wilcoxon signed-rank within-group analysis of the intervention group in the quas
 - [OBGYN simulation increased medical students' knowledge immediately, with retention at 4 months but return to baseline by 8 months](obgyn-simulation-knowledge-gain-decay.md) — related
 - [Between-group knowledge differences favoring the intervention group grew from non-significant at pre-test to significant at post-test and retention](between-group-knowledge-difference-grew-over-time.md) — related
 - [Both VR groups reach comparable confidence levels after training, with Group A's gains maintained over follow-up](vr-confidence-gains-maintained-followup.md) — related
+- [Mean self-reported confidence rose from 1.86 to 3.18 (effect size = 2.48) in the intervention group while remaining largely unchanged (2.35 to 2.38, effect size = 0.10) in the control group](jigsaw-workshop-confidence-gains.md) — related
+- [Self-assessed ultrasound competence increased markedly and remained elevated at follow-up, with students rating their sonoanatomy competence higher than physicians](self-assessed-competence-gains-sustained-students.md) — related

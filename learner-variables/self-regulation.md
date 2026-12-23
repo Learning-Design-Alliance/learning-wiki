@@ -13,7 +13,7 @@ generated:
 # Self-Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 323 claims (226 show a difference, 58 mixed, 39 no difference) · 242 studies (98 causal, 52 associational, 45 review, 19 quant-synthesis, 13 theoretical, 12 qualitative, 3 design), `q1`–`q4` · 49 of 242 report an effect size · 311 claims rest on one study
+> **Evidence** · 325 claims (227 show a difference, 59 mixed, 39 no difference) · 244 studies (99 causal, 52 associational, 46 review, 19 quant-synthesis, 13 theoretical, 12 qualitative, 3 design), `q1`–`q4` · 50 of 244 report an effect size · 313 claims rest on one study
 
 ## Description
 Whether a learner can plan, monitor and adjust without the structure being supplied for them. It decides whether a multi-week deliverable survives without scaffolding and pacing support. The finding that matters most for design is that self-monitoring is unreliable by default: learners judge fluency rather than learning, and confident misjudgement is the normal case rather than the exception [-M]. So the design job is supplying the external signal, not exhorting reflection.
@@ -382,6 +382,8 @@ Whether a learner can plan, monitor and adjust without the structure being suppl
 - [Enhancing parental metacognitive talk improves toddlers' early metacognition measured via eye-tracking](../claims/parental-talk-improves-toddler-metacognition.md) [+M] — measured as an outcome of the instruction studied
 - [Joint phonological-awareness and executive-function training improves the executive functions themselves, with persistent one-year effects](../claims/combined-training-improves-executive-functions.md) [+M] — measured as an outcome of the instruction studied
 - [Students reported transferring goal setting and error analysis strategies from the MLP-SRL math program to other school subjects and daily life](../claims/mlp-srl-strategy-transfer-science.md) [+W] — measured as an outcome of the instruction studied
+- [AI self-study rooms raised primary-school students' self-reported self-regulation relative to traditional self-study rooms over 10 weeks](../claims/ai-self-study-rooms-raise-self-regulation.md) [+M] — measured as an outcome of the instruction studied
+- [Flipped classroom environments support self-regulated learning when explicit guidance in planning, monitoring, and evaluation is provided](../claims/flipped-classroom-self-regulated-learning-scaffolds.md) [~W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a learner's self-regulation predict achievement, and how strongly?* [Self Regulated Learning Predicts Achievement](../claims/self-regulated-learning-predicts-achievement.md) [+S]

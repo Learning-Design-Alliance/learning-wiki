@@ -72,3 +72,4 @@ Discussion §6.2, comparing zero-shot vs fine-tuned generations on the held-out 
 - [Under identical LoRA hyperparameters and training data, the 27B Gemma model outperforms the 70B LLaMA model on every computed essay-scoring metric](model-scale-not-predictor-lora-scoring.md) — related
 - [LoRA adaptation significantly increases closed-book accuracy on the PhysicsMate test set at all three Qwen3 scales](lora-adaptation-raises-bengali-physics-qa-accuracy-all-scales.md) — related
 - [Qwen 2.5 7B performs comparably to Claude Sonnet 4.5 for dialogue-based misconception diagnosis despite being much smaller](qwen-7b-comparable-to-claude-misconception-diagnosis.md) — related
+- [LoRA fine-tuning chiefly closed the formal-representation gap: 84.9% versus 17.3% for the base model, against a smaller semantic-correctness gain (82.0% vs. 70.4%)](formal-representation-gap-closed.md) — related

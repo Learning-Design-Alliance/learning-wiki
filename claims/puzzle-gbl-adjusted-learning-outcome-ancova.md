@@ -49,3 +49,4 @@ ANCOVA on post-intervention learning scores with age as covariate and gender as 
 - [In the adjusted model, gender was significantly associated with learning outcomes while age was not](gender-age-covariates-learning-outcomes.md) — related
 - [Gamified mobile-based learning improves puzzle-based integrative diagnostic reasoning scores compared with routine internship training](gamified-mobile-learning-puzzle-based-integrative-reasoning-gain.md) — related
 - [Undergraduate medical students receiving puzzle-based GBL achieved significantly higher learning scores than lecture-based controls (Cohen’s d = 0.29)](puzzle-gbl-higher-learning-scores-unadjusted.md) — possibly the same claim (merge candidate)
+- Endorsement effects on trust remain significant after controlling for gender via ANCOVA — related

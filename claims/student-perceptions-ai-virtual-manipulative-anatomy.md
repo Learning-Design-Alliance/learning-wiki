@@ -67,3 +67,4 @@ Students reported ChatGPT used "terminology not typically associated with anatom
 - [Using the given criteria, students identified deficiencies in ChatGPT’s answers on clarity, correctness, appropriateness, and precision for a grade-7 energy-and-power task](criteria-reveal-chatgpt-didactic-deficiencies.md) — related
 - [Students rated the final VP application purpose-appropriate and user-friendly but expected a higher level of AI-supported application](vp-validation-user-friendly-purpose-appropriate.md) — related
 - [Experimental-group learners reported generally positive perceptions of the chatbot across usability, learning, and pedagogy, with speech recognition identified as the main weakness](arabibot-positive-perceptions-speech-recognition-weakness.md) — related
+- Students using Vantage reported high self-reported critical thinking engagement and usability, but were divided on enjoyment and on the quality of AI teammates — related

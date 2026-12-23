@@ -55,3 +55,5 @@ A 3 (time) × 2 (sex) repeated-measures ANOVA found a significant sex-by-time in
 - [The motivational advantage of design-based lessons is carried by the girls, with no significant differences among the boys](design-motivation-advantage-carried-by-girls.md) — reports the opposite
 - [Within the reconstruction-based intervention boys show significantly higher intrinsic motivation than girls, with a very small effect; no gender differences appear in the other interventions](reconstruction-group-gender-gap-favoring-boys.md) — a narrower finding that bears on this claim
 - [Urban boys reported significantly higher achievement motivation than rural boys, with no significant urban-rural difference among girls](urban-boys-higher-achievement-motivation.md) — related
+- [The pre–post increase in intrinsic motivation did not differ significantly between boys and girls (no significant time × gender interaction)](no-time-gender-interaction-intrinsic-motivation.md) — related
+- [No significant overall gender difference in intrinsic motivation levels across both measurement points](no-significant-gender-main-effect-intrinsic-motivation.md) — reports the opposite

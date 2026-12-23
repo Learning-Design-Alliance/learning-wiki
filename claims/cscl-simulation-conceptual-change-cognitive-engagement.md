@@ -9,7 +9,7 @@ generated:
   at: 2026-10-02
 evidence_strength: moderate
 newest_evidence: 1997
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: tao-1997
     resource: "https://eric.ed.gov/?id=ED406151"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 1997 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 1997 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 4 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -87,3 +87,4 @@ Qualitative case-study analysis of conversational interactions of 7 dyads workin
 - [The authors conclude that exposure to correct information is not always necessary for cognitive growth, since conflicting but equally erroneous beliefs also stimulated change](incorrect-conflicting-information-stimulates-growth.md) — related
 - [A computer-supported collaborative inquiry lesson series improved secondary students' climate-change conceptual knowledge and inquiry skills across design iterations](cscl-lesson-series-improves-climate-knowledge-inquiry-skills.md) — related
 - [In the Reflective Observation stage, digital simulation should stimulate reflection in and on actions, both individually and collaboratively with peers](ds-reflective-observation-reflection-in-on-action.md) — related
+- 90.9% of experimental students demonstrated medium or high reflective-evaluative competencies in self-assessment — related

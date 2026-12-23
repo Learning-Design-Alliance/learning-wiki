@@ -66,3 +66,4 @@ Intention interview response illustrating the Navigate Practices of Experimental
 ## Related Claims
 - [Interviews with experienced AIM-Bio instructors reveal five intention themes for guiding students in scientific practices, with Check Alignment of Model and Data the most common across all three model-cycle tasks.](five-instructor-intention-themes-model-based-inquiry.md) — a broader claim this one bears on
 - [The most widespread difficulty in ill-defined problem solving is proposing experimental designs that do not align with the given hypothesis](experimental-designs-not-aligned-with-hypothesis.md) — related
+- [Following the TLS, students showed more sophisticated understanding of the role of research questions in guiding experimental design and a richer conception of scientific hypotheses.](post-tls-research-questions-hypotheses-understanding.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: mixed
 newest_evidence: 2021
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: epdp-pilot
     title: epdp-pilot
@@ -29,7 +29,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 design `r2` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -77,3 +77,4 @@ Follow-up observation reported by the authors, citing Buyarski (2016): after the
 - [Learning gains from the transformed course persisted when taught four years later by a different instructor using the same materials](deliberate-practice-gains-sustain-second-instructor.md) — related
 - [Courses taught by part-time or non-tenure-track faculty are associated with lower persistence and graduation outcomes (as reported by the chapter, citing Supiano 2018)](part-time-faculty-lower-persistence-graduation.md) — related
 - SBP academic evaluations rely mainly on subsequent course performance, retention or graduation rates, and GPA, mostly short-term — a broader claim this one bears on
+- [Sustained pre-implementation faculty development correlates with higher integration quality in teaching-focused institutions](faculty-development-hours-integration-quality.md) — related

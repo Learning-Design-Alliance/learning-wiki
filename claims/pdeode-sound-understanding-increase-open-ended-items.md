@@ -48,3 +48,4 @@ Analysis of open-ended CCT items categorized as SU, PU, SM, NU, NR with the arti
 - [Conceptual change about condensation after PDEODE teaching was retained at delayed post-test for most alternative conceptions, but not for SAC #4 and #6](pdeode-condensation-retention-delayed-posttest.md) — related
 - [Interviewed students at below-average, average, and above-average levels showed improved understanding of condensation after the intervention](pdeode-interviews-improved-understanding-three-levels.md) — related
 - [A PDEODE teaching activity reduced first-year students' alternative conceptions about condensation from pre-test to post-test](pdeode-teaching-reduces-condensation-alternative-conceptions.md) — related
+- [Experimental-group students shifted more toward sound understanding (SU +31%) than control students (SU +24%), whose partial understanding declined only slightly.](sound-understanding-gain-31-vs-24.md) — related

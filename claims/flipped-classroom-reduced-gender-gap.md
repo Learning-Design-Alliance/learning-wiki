@@ -57,3 +57,4 @@ Chi-squared-minimization fit of a one-parameter gender gap model f−m=a·m(1−
 - [Active learning narrows achievement gaps for disadvantaged and underrepresented students](active-learning-narrows-achievement-gaps.md) — a broader claim this one bears on
 - [Active learning and studio physics show mixed effects on gender gaps, depending on course design and implementation details](active-learning-gender-gap-effects-mixed.md) — a broader claim this one bears on
 - [Interactive engagement alone may not reduce gender gaps in physics performance and can increase them without intentional equity efforts](interactive-engagement-alone-not-reduce-gender-gaps.md) — related
+- [Gender showed no significant effect on students' engagement with the flipped classroom models](gender-no-significant-effect-on-engagement.md) — related

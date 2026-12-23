@@ -52,6 +52,7 @@ Based on the study's findings, the authors recommend that developers and manager
 
 - [Design CPD programs with hands-on skill development, ongoing reinforcement, and integration into workplace protocols](cpd-hands-on-skills-reinforcement-protocol-integration.md)
 - [Bridge the AI intention-practice gap through digital infrastructure, professional development, and supportive institutional policies](infrastructure-pd-policy-bridge-ai-intention-practice-gap.md)
+- [Scale low-bandwidth, flexible hybrid and digital CPD programs for displaced female teachers](hybrid-digital-cpd-displaced-female-teachers-strategy.md)
 
 ## Examples
 -

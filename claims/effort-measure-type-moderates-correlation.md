@@ -60,3 +60,4 @@ Moderator analysis of effort measurement type (k reported in Table 1: objective 
 - [No moderator (education, effort measurement, wording, timing, task type, difficulty) significantly changed the model's paths](no-significant-moderators-of-effort-monitoring-outcome-paths.md)
 - [Subjective learning outcomes correlate moderately with objective clinical reasoning performance at post-test and delayed post-test](subjective-outcomes-correlate-with-knowledge-application.md) — related
 - [Existing imagery assessment tools have validity concerns: subjective and objective tests are unrelated and most subjective tests are not sport-specific](imagery-assessment-tools-validity-concerns.md) — related
+- [Self-reported mental effort did not reliably predict performance in the 4F-type design, and equivalence testing was inconclusive](mental-effort-no-performance-effect.md) — related

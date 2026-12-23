@@ -13,7 +13,7 @@ generated:
 # Achievement Goal Orientation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 228 claims (126 show a difference, 67 mixed, 35 no difference) · 102 studies (42 associational, 31 causal, 15 review, 10 quant-synthesis, 4 theoretical), `q1`–`q4` · 35 of 102 report an effect size · 224 claims rest on one study
+> **Evidence** · 230 claims (127 show a difference, 68 mixed, 35 no difference) · 103 studies (42 associational, 32 causal, 15 review, 10 quant-synthesis, 4 theoretical), `q1`–`q4` · 35 of 103 report an effect size · 226 claims rest on one study
 
 ## Description
 Achievement goal theory distinguishes mastery goals (developing competence and understanding) from performance goals (showing competence relative to others), each with an approach form (seeking success) and an avoidance form (avoiding failure or looking incompetent). Goals are measured by self-report and are shaped by classroom goal structures: how tasks, evaluation and recognition are organised. Mastery-approach goals generally go with persistence and deeper processing, performance-avoidance goals with anxiety and lower achievement. It is one part of [motivation](motivation.md).
@@ -267,6 +267,8 @@ Achievement goal theory distinguishes mastery goals (developing competence and u
 - [Achievement Goal Theory-based interventions increased mastery/task-oriented climate in 6/45 studies and decreased ego orientation in 6/45, with one showing the reverse pattern](../claims/agt-task-climate-increase-ego-decrease.md) [~W] — measured as an outcome of the instruction studied
 - [Classroom goal structure shifts from mastery to performance goals across the transition, which is detrimental to school engagement](../claims/mastery-to-performance-goal-shift-transition.md) [+M] — measured as an outcome of the instruction studied
 - [Item selection depends on mastery goals: learners choose yet-to-be-learned items when mastery is possible but the easiest unlearned items when mastery is impossible](../claims/rpl-selection-depends-on-mastery-goal.md) [+M] — learners who differ on it differ in outcomes
+- [Mastery goal orientation negatively moderates the effect of competence satisfaction on learning performance](../claims/mastery-goal-orientation-moderates-competence-effect.md) [+W] — an instructional effect differs with it
+- [The mediated pathway from feedback style to learning performance via competence satisfaction is significant for students low in mastery goal orientation and non-significant for students high in mastery goal orientation](../claims/moderated-mediation-mastery-goal-orientation.md) [~W] — an instructional effect differs with it
 
 ## Related Learner Variables
 

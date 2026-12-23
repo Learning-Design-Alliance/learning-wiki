@@ -53,3 +53,4 @@ Data-cleaning report in the Conclusions of the emote-aloud study. The article st
 - [Negative affective experience items were dropped due to floor effects and poor discrimination](negative-affect-items-floor-effect-removed.md)
 - [Emote-aloud protocols show learner emotions correlate systematically with AutoTutor dialogue features](emote-aloud-emotions-correlate-with-dialogue-features.md) — related
 - Physiological research on academic emotion constructs is sparse: no studies of normal confusion, one of frustration, and one of curiosity — related
+- [Group differences in character inclusion and story endings did not reach the corrected significance threshold, and emotion was excluded because of a persistent floor effect](visual-narrative-intervention-null-components.md) — related

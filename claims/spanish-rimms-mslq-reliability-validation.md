@@ -67,3 +67,4 @@ Psychometric evaluation of the Spanish-translated self-efficacy-MSLQ subscale: t
 - [PhET simulator-based laboratory practices produced a statistically significant and large pretest–posttest increase in first-year engineering students' motivation (RIMMS)](phet-simulators-increase-motivation-rimms-engineering.md) — related
 - [The study's 50-item learning self-efficacy scale showed high reliability (Cronbach's α > 0.8) and acceptable validity](self-efficacy-scale-reliability-validity.md) — related
 - [The adapted MSLQ subscales showed acceptable internal consistency in the VP context after two items were dropped, with alphas from 0.72 to 0.91](mslq-subscales-reliability-error-vp-context.md) — related
+- Both engagement and self-efficacy instruments showed acceptable internal consistency across both measurement times — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: weak
 newest_evidence: 2017
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: unal-cakiroglu-2017
     resource: "https://eric.ed.gov/?id=EJ1158165"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Clinical interviewees in both groups perceived that the materials facilitated comprehension, increased motivation, and supported permanent learning. [→ Unal Cakiroglu 2017](#unal-cakiroglu-2017)
@@ -62,3 +62,4 @@ Thematic content analysis of clinical interviews with 6 students (3 from each gr
 - [AR-assisted learning produced higher performance in learning complex motor skills than video-and-textbook instruction in physical education](ar-assisted-learning-complex-motor-skills.md) — related
 - [In technical college Motor Vehicle Mechanics Work instruction, 3D computer animation and computer tutorial teaching produced a notable variation in students' interest mean scores, indicating the effectiveness of both teaching methods](3d-animation-and-computer-tutorial-vary-mvmw-interest.md) — related
 - [3D model-based instruction produces no significant overall improvement in total conceptual understanding of the Hershey-Chase lesson content when controlling for pre-test knowledge](ancova-no-overall-cognitive-effect-phage-model.md) — related
+- [Students reported strengthened self-regulated learning, using instructional videos repeatedly for independent preparation before and during laboratory practice](medifa-self-regulated-learning-videos.md) — related

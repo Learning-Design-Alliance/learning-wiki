@@ -52,3 +52,4 @@ Artificial action-log simulation (Figure 3) inserting a wrong response before an
 - [NCA scores of IIU input vectors order action types identically to the main-effects ordering (Spearman's ρ = 1)](nca-scores-align-with-main-effects.md) — related
 - [Successful students showed significantly higher engagement action counts in in-unit assignments, while struggling students requested more hints, answers and explanations.](struggling-students-request-more-hints-answers-explanations.md) — related
 - [Elaborated help predicts achievement in collaborative groups, while unrequested explanations are usually negatively related to achievement](elaborated-help-achievement-collaborative-groups.md) — related
+- [Among students with no prior correctness, LLM-generated hints raise the odds of independently correcting a wrong answer versus correctness feedback alone (OR 1.15)](llm-hints-raise-immediate-correction-odds-struggling-students.md) — related

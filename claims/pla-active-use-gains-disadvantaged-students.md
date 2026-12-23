@@ -49,3 +49,4 @@ The commentary reports, citing Herodotou et al. (2019) and Hlosta et al. (2021),
 
 ## Related Claims
 - [AI-powered predictive analytics improves academic performance by enabling early identification of at-risk students and timely intervention](ai-predictive-analytics-improves-academic-performance.md) — related
+- [Nine of 53 Gulf higher-education experts advocated AI and predictive analytics for early identification of gifted university students beyond traditional nomination](experts-ai-predictive-analytics-early-identification.md) — related

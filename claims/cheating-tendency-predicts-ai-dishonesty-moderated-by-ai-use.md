@@ -52,3 +52,4 @@ Moderation tested with Hayes' PROCESS Model 14 in the survey of 1,045 undergradu
 - Course-module views, assignment submissions, and video-access days are the most stable predictors, all lower in the high-risk group (Cliff's delta values from 0.50 to 0.60) — related
 - [Perceived academic dishonesty is not directly related to ChatGPT use frequency or intention to use](pad-no-direct-effect-chatgpt-usage.md) — related
 - [Most students deem writing complete essays with ChatGPT inappropriate, and academic dishonesty increases with low self-efficacy and remote attendance](ai-integrity-attitudes-complete-essays-inappropriate.md) — related
+- [Higher AI-literacy is associated with lower propensity for academic dishonesty among undergraduates](ai-literacy-negatively-correlated-with-academic-dishonesty.md) — related

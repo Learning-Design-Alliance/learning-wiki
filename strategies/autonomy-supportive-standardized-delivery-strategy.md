@@ -50,6 +50,7 @@ The article recommends a delivery approach in which sessions are run by trained 
 - [Two-phase leader training with weekly tips and motivational-interviewing support calls for afterschool physical literacy delivery](two-phase-leader-training-weekly-support-strategy.md)
 - [Provide comprehensive professional development and ongoing coaching when implementing a structured literacy program](spellread-professional-development-support.md)
 - [Brief initial training with extensive follow-up coaching and on-site facilitation for whole-school program implementation](brief-initial-training-extensive-coaching-facilitation.md)
+- [Run P4C-based Turkish lessons as structured 12-session inquiry cycles with facilitator fidelity monitoring](p4c-lesson-cycle-strategy.md)
 
 ## Examples
 -

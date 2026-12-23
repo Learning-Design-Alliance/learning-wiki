@@ -77,3 +77,4 @@ ONA of retrospective cued-recall affect reports from 9 groups completing a situa
 - [Within problems, students' strongest transitions reflect persistence in ongoing states and immediate replay after successful solutions](within-problem-persistence-and-immediate-replay-transitions.md) — related
 - [Epistemic cognitions are often situation-specific, varying across contexts and even within a single conversation](context-specificity-of-epistemic-cognition.md) — related
 - [State belonging fluctuates frequently while trait belonging is relatively stable, and the two require different measurement](state-versus-trait-belonging-distinction.md) — reports the opposite
+- [Two complementary mechanisms proposed for the questioning effect: novelty-driven epistemic curiosity and interdisciplinary connection](nanoscience-questioning-dual-mechanism.md) — related

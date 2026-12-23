@@ -53,3 +53,4 @@ Quasi-experimental interventional study with 37 intervention and 44 control part
 - [Knowledge and attitude changes persisted up to two years after completing the program, with no significant difference between recent and earlier completers](sti-elearning-lasting-effect-two-years.md) — related
 - [Positive affect subscale scores, including active positive affect, increased descriptively from baseline to follow-up](tpas-subscales-increased-descriptively.md) — related
 - [Mathematics gains largely did not persist six weeks after training; only Hands-On place value improvement remained](math-gains-not-durable-at-follow-up.md) — related
+- [A subset of students in an AI remote learning trial scored higher on academic performance, emotional regulation and learning motivation four weeks after the programme than at its end](four-week-follow-up-sustainability.md) — related

@@ -104,3 +104,4 @@ either alone](pairing-contextual-encounters-with-explicit-instruction-produces-s
 - Digital game-based vocabulary learning increases children's motivation compared with traditional methods — related
 - Game-based vocabulary interventions outperformed control conditions in several reviewed studies — related
 - High game interactivity hinders vocabulary acquisition: players recalled significantly less vocabulary than watchers — related
+- [A strategy-embedded collaborative board game produced larger short-term grammar gains and more favourable motivation and anxiety changes than individual textbook self-study among international L2 English students](strategy-embedded-board-game-beats-textbook-grammar-self-study.md) — related

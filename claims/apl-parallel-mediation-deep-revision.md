@@ -72,3 +72,4 @@ Specific indirect effects assessed with a 10,000-resample bootstrapping procedur
 - [Higher student writing assessment literacy is positively associated with writing achievement motivation among Chinese EFL undergraduates](swal-positively-predicts-achievement-motivation.md) — related
 - [AI assistance significantly affected EFL learners' writing motivation, self-efficacy, engagement, and collaborative writing tendency](chatgpt-affects-motivation-self-efficacy-engagement.md) — related
 - [Basic psychological needs do not significantly mediate the effect of developmental feedback on learning engagement](no-significant-bpn-mediation-feedback-engagement.md) — related
+- [The engagement difference between AI-supported and conventional classes was largest for behavioral engagement, with competence-based indirect associations on all three engagement dimensions](engagement-dimension-exploratory-patterns.md) — related

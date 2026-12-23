@@ -49,3 +49,4 @@ Theoretical argument from conceptual-change research, illustrated with taxonomic
 - [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](misconceptions-interfere-with-new-learning.md) — related
 - [Theoretical understanding is preceded by an awareness of insufficient knowledge](awareness-of-insufficient-knowledge-precedes-understanding.md) — related
 - [Problem difficulty level relates to metacognitive knowledge level: the more difficult the problem, the higher the metacognitive knowledge required](problem-difficulty-metacognitive-level.md) — related
+- [After an Ausubelian text-based stage and an Arduino-based stage, one class's concept maps had changed in ways consistent with the taught content](interventions-reorganized-concept-maps.md) — a narrower finding that bears on this claim

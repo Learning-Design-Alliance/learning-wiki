@@ -52,3 +52,4 @@ Systematic review of 43 peer-reviewed articles published between 2023 and 2025 o
 - [Students using AI-driven EFL tools showed notable improvements in vocabulary, grammar, speaking fluency, and comprehension compared to traditional methods, per the review's synthesis](ai-efl-skill-improvements-vs-traditional.md) — related
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — related
 - [Low-proficiency EFL undergraduates report feeling more competent in English tasks through ChatGPT-assisted writing feedback, conversational practice, and translation support](chatgpt-competence-experience-efl-undergraduates.md) — related
+- A tool combination approach was used: Claude AI for writing proficiency, Write & Improve for English competencies, and Speak AI and Duolingo Max for conversational skills — related

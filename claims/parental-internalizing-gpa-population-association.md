@@ -51,3 +51,4 @@ Regression models on the Norwegian population register sample. Unadjusted standa
 - [Any causal effect of parental internalizing disorders on child school performance is too small to be a main driver of social inequality — about 1/7 of the total association and 15 times smaller than the gender difference.](parental-internalizing-not-main-inequality-driver.md) — related
 - [Exposure to parental depressive or anxiety disorders during compulsory school years was associated with lower ninth-grade school performance](parental-mental-disorders-lower-school-grades.md) — possibly the same claim (merge candidate)
 - [Students diagnosed with a mental disorder during childhood or adolescence have lower comprehensive school achievement than peers without a diagnosis](mental-disorder-lower-comprehensive-school-gpa.md) — related
+- Self-reported GPA is high in this sample, with an estimated mean of 3.42 — related

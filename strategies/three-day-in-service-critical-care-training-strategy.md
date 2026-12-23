@@ -51,6 +51,7 @@ A concrete recipe: run one three-day session per hospital, facilitated by local 
 - [Run digital skills-maintenance programmes as a monthly self-practise model with practise corners, formal hospital leadership involvement and facilitator training in online supervision](monthly-practise-model-practise-corners-leadership-strategy.md)
 - [Localize scenario-based emergency training with local faculty, translated materials, and debriefings in the local language](localized-contextual-scenario-training-strategy.md)
 - [Involve local domain-unit staff for the full workshop day rather than as an end-of-day panel](local-domain-staff-full-day-workshop-involvement.md)
+- [Deliver a structured three-day self-awareness-based NLP intervention combining reframing, anchoring, emotional journaling, and group discussion](three-session-nlp-self-awareness-protocol.md)
 
 ## Examples
 -

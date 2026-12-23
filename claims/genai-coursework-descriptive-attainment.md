@@ -70,3 +70,4 @@ Descriptive summary of official module-result records (275 exported; 263 complet
 - [The X1-X2-X3 structure made GenAI use visible and assessable as part of the assessed performance itself](x123-made-ai-use-visible-assessable.md) — related
 - [Evaluating GenAI-generated solutions produced no significant differences on midterm scores, final exam scores, course percentages, or normalized exam change relative to solving problems directly](genai-evaluation-null-summative-algorithms.md) — related
 - [ChatGPT answered unsupervised web-based MCQ assessments with a mean accuracy of 70% (range 35–100%)](chatgpt-wba-mcq-mean-70-percent.md) — related
+- [Excluding 2026 review-flagged problem parts retained 62.8% of scoring judgments while raising the subtotal fit to slope 1.011 and R2 = 0.980](review-flag-filtering-62-8-coverage.md) — related

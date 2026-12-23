@@ -52,3 +52,4 @@ The article's descriptive account (type d/e) of the Big Bang Collective's Europe
 - [A mobile inflatable planetarium outreach program attracted nearly 1,800 participants across 21 schools in three weeks in two Brazilian cities](mobile-planetarium-outreach-reaches-1796-participants.md) — related
 - [Outreach mediated by teachers engages students more deeply than physicists' single outreach events](teacher-mediated-outreach-deeper-engagement.md) — related
 - Captain Einstein has been viewed by more than 2500 festival visitors with generally very positive response, attracting a wide range of backgrounds — related
+- [Technical posts did well when explained at the right level, and graphical explanations of detector construction reached tens of thousands of people in a single post](cmsatdesy-technical-topics-reach-widely-when-level-tailored.md) — related

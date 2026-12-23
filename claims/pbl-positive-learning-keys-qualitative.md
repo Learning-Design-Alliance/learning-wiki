@@ -9,7 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: efendioglu-2015
     resource: "https://eric.ed.gov/?id=EJ1070779"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Interviews with PBL group participants identified four themes of positive learning keys: challenging, creativity, individual attainments (cognitive and affective), and group aspects. [→ Efendioglu 2015](#efendioglu-2015)
@@ -48,7 +48,7 @@ Inductive content analysis of interviews with six PBL group pre-service teachers
 ## Related Claims
 - [LBCC group pre-service teachers report ease of learning and effective learning as positive keys but superficial learning and adverse affective aspects as negative keys](lbcc-learning-keys-qualitative.md) — related
 - [PBL group pre-service teachers report higher self-confidence, self-efficacy, and intrinsic motivation than LBCC peers](pbl-affective-attainments-motivation.md) — related
-- [PBL in small groups supports creativity through openness to new ideas, handling problems from different angles, and imagining various solutions](pbl-small-group-creativity.md) — a narrower finding that bears on this claim
+- [Interviewed about small-group PBL, six pre-service teachers mentioned being open to new ideas, handling problems from different angles and imagining various solutions](pbl-small-group-creativity.md) — a narrower finding that bears on this claim
 - [PBL supports deep, meaningful, and permanent learning while LBCC is associated with superficial learning](pbl-deep-learning-vs-lbcc-superficial.md) — related
 - [Pre-service teachers in PBL groups achieve significantly higher post-test scores than those in lecture-based computer course groups](pbl-higher-achievement-than-lbcc-pre-service-teachers.md) — related
 - IPA of ten pre-service physics teachers' interviews identifies four themes of their online PBL experience, including self-efficacy and self-reflection — related

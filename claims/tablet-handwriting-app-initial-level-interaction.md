@@ -57,3 +57,4 @@ Between-groups quasi-experiment with 233 kindergarteners in 22 classes (tablet g
 - Change in communication skills over time differed by cohort depending on the specific Interview Rating Scale item (three-way interaction) — related
 - [When an app level became too challenging, kindergarten children abandoned the app or used trial and error to advance, with weaker children doing so more often](overly-challenging-apps-trigger-abandonment-or-trial-and-error.md) — related
 - [The intervention's change over time was significantly moderated by students' baseline knowledge scores, with weaker baseline dependence than in the control group](baseline-score-moderation-knowledge-change.md) — related
+- [Among students reporting low to average prior use of SRL strategies, those who watched a modeling video reported a larger increase in strategy use than controls; students reporting high prior use did not](prior-srl-use-moderates-intervention-benefit.md) — related

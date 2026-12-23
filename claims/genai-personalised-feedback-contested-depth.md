@@ -66,3 +66,5 @@ The review reports a consensus that GenAI tailors responses to students' work an
 - [The article asserts ChatGPT enables personalized medical education by generating materials adapted to each student's needs and feedback](chatgpt-personalized-learning-materials-assertion.md) — related
 - [AI-supported adaptive learning and generative AI can personalize content, explanations, practice, and feedback to individual learning requirements](ai-personalized-learning-pathways-inclusion.md) — related
 - [Educational chatbots offer continuous interaction with instructional support and feedback tailored to individual needs](chatbots-continuous-interaction-tailored-feedback.md) — related
+- The intervention was not fully individualized: in two individual-writing weeks only five randomly selected poems received ChatGPT feedback — related
+- [Learner interviews suggest why learner-facing feedback had little effect: it reported a group-level statistic, some learners preferred to listen, learners disputed the measure, and learner-to-learner interaction was rare](learner-feedback-barriers-group-statistic-preference.md) — related

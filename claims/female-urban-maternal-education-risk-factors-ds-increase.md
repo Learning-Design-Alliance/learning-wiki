@@ -55,3 +55,4 @@ Preliminary t-tests and Pearson correlations between sociodemographic variables 
 - [Overall SCL-90 positive rate was 41.2%, with female students showing higher positive rates for depression and males higher for paranoid ideation and psychoticism](scl90-positive-rate-gender-differences.md) — related
 - [Demographic factors relate to SWB and outcomes: female gender and native residency associate with higher SWB, advancing semester with lower SWB](demographics-swb-gender-semester-residency.md) — related
 - [Intervention effects did not differ significantly by gender or urban–rural residence](legal-publicity-effects-no-demographic-moderation.md) — related
+- [The AI intervention's effects on learning motivation and emotional regulation varied by urban–rural context, while academic, anxiety and depression effects held in both](ai-intervention-contextual-variability-stratified.md) — related

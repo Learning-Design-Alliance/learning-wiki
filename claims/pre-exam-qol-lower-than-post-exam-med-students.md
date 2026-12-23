@@ -53,3 +53,4 @@ Prospective paired assessment of 78 fourth-year medical students using the Sinha
 - Serum ferritin is significantly lower before examinations and roughly doubles afterwards — related
 - [Girls had significantly higher anxiety and lower quality of life than boys across all SF-36 domains at both time points](girls-higher-anxiety-lower-qol.md) — related
 - [Mean anxiety decreased slightly before state exams without a statistically significant change in overall anxiety level between time points](anxiety-unchanged-before-state-exams.md) — related
+- [Overall quality of life increased from pre-test to post-test after the same curriculum-integrated course, in one uncontrolled pre-post study (d = 0.30)](curriculum-integrated-course-increased-overall-quality-of-life.md) — related

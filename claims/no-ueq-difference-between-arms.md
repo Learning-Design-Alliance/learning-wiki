@@ -63,3 +63,4 @@ Between-group comparison of UEQ scale scores in the quasi-randomized study, usin
 - [Students rated the mobile-based assessment significantly higher than the computer-based assessment on UEQ attractiveness](mba-higher-attractiveness-ueq.md) — reports the opposite
 - [mBRAILLE's teaching ability was evaluated positively by five real users in the second evaluation stage](mbraille-teaching-ability-positive.md) — related
 - [No significant differences between computer-based and mobile-based assessment on UEQ perspicuity, efficiency, dependability and stimulation](cba-mba-ueq-pragmatic-scales-no-difference.md) — related
+- [The AI+AR game group rated all five user-experience dimensions (fun, immersion, usability, interactivity, emotional engagement) slightly higher than the control group, but no difference was statistically significant](dyeverse-ueq-dimensions-mixed.md) — related

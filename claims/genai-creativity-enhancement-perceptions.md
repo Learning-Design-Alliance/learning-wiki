@@ -76,3 +76,4 @@ Descriptive results for the creativity dimension: idea generation received " M =
 - [Students report the course improved their creative thinking skills (M = 4.51) and that team discussion improved understanding and generated creative ideas (M = 4.65)](pf-course-creativity-and-team-discussion-ratings.md) — related
 - [Students receiving emotionally enriched AI feedback rate the feedback as more useful than students receiving neutral feedback, in both moderation and creation tasks](enriched-ai-feedback-rated-more-useful.md) — related
 - [Among pre-service teachers in a study of generative-AI-assisted teaching, creative thinking is significantly positively associated with problem-solving ability](gai-creative-thinking-predicts-problem-solving.md) — related
+- [Teacher-education students rated ChatGPT's perceived support for case work above 3 on all five dimensions, with feedback highest](genai-supported-case-work-rated-above-3-all-dimensions.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2014
+source_checked: 2026-12-23
 sources:
   - id: boet-sylvain-2014
     resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4028539/"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A statistically significant and persistent improvement of 37% (P < 0.05) in perinatal morbidity was observed between pre- and post-intervention for the hospital exposed to the simulation program, with no statistically significant differences in the didactic-only or control hospitals. [→ Boet Sylvain 2014](#boet-sylvain-2014)
@@ -37,7 +38,7 @@ Boet Sylvain, Bould M. Dylan, Fung Lillia, Qosa Haytham, Perrier Laure, Tavares 
 
 `q2 · i?` · `review · r3`
 
-Cluster-randomized trial of three hospitals (134 participants: obstetricians, family practitioners, pediatricians, registered nurses, certified RN anesthetists, one physician assistant) randomized to simulation-based, didactic-based, or no intervention. The simulation hospital showed "a statistically significant and persistent improvement of 37% (P < 0.05) in perinatal morbidity"; didactic-only and control hospitals showed no significant change.
+This systematic review describes one included study (Riley et al., 2011), a cluster-randomized trial of three hospitals (134 participants: obstetricians, family practitioners, pediatricians, registered nurses, certified RN anesthetists, one physician assistant); the hospitals, not the participants, were randomized to simulation-based, didactic-based, or no intervention. The simulation hospital showed "a statistically significant and persistent improvement of 37% (P < 0.05) in perinatal morbidity"; didactic-only and control hospitals showed no significant change.
 
 > "A statistically significant and persistent improvement of 37% (P < 0.05) in perinatal morbidity was observed between the pre- and post-intervention for the hospital exposed to the simulation program. There were no statistically significant differences in the didactic-only or the control hospitals (P > 0.05)."
 

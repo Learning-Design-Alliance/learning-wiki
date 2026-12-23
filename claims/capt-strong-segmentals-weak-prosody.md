@@ -90,7 +90,7 @@ Ngo et al. (2024) support this claim for ASR-based training, with a large pooled
 - Retrieved knowledge-graph subgraphs suggest dyslexic learners perceive existing AI tools as useful but still limited — related
 - [No existing corpus simultaneously provides L2 speech, long-form presentation structure, accent labels, and prosodic annotations](no-corpus-satisfies-presentation-coaching-criteria.md) — related
 - [Profy practice shows larger observed pronunciation-intelligibility improvement than elicited imitation, with non-overlapping pre/post confidence intervals](profy-intelligibility-gain-over-elicited-imitation.md) — related
-- [ASR transcription serves as a diagnostic tool identifying individual learners' pronunciation errors, with function words most commonly mispronounced](asr-diagnostic-identification-pronunciation-errors.md) — a narrower finding that bears on this claim
+- [ASR transcription picked out individual learners' pronunciation errors, most often in function words, which the authors suggest could make it useful as a diagnostic tool](asr-diagnostic-identification-pronunciation-errors.md) — a narrower finding that bears on this claim
 - [AI-GFCA students show better pronunciation, fluency and IELTS speaking predictor scores than AI-C students, but no significant difference in intonation was detected](ai-gfca-english-speaking-skills.md) — a narrower finding that bears on this claim
 - Third-grade EFL students taught pronunciation with ASR software significantly outperformed peers taught with regular instruction — a narrower finding that bears on this claim
 - [No group improved in perception of French /y/, so production-focused ASR training did not transfer to perception](asr-production-training-no-perception-gains.md) — related

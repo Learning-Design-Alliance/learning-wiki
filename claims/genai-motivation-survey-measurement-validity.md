@@ -75,3 +75,4 @@ Measurement model evaluation of the 38-item, nine-construct questionnaire in the
 - [The custom cognitive-skill questionnaire showed strong reliability and validity](pbl-cognitive-skill-measurement-model-reliability.md) — related
 - [Cronbach's alpha does not provide evidence of scale unidimensionality, and overall alpha for multi-scale instruments can exceed the alphas of their component scales](alpha-not-unidimensionality-evidence.md) — related
 - [The IA Survey is a nine-item self-report of self-regulation skill use with acceptable internal consistency but unconfirmed factor structure](ia-survey-measure-properties.md) — reports the opposite
+- CIMLQ reliability, convergent and discriminant validity were strong (Cronbach's α 0.835–0.891 by dimension, AVE 0.510–0.624, HTMT all below 0.85) — related

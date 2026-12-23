@@ -67,3 +67,4 @@ In the results for the first research aim, Student A reported losing her "fear o
 - [Collaboration and private speech fostered a supportive classroom climate](sct-tblt-classroom-climate.md) — related
 - [Teaching mathematics in English using CLIL improved pupils' motivation and reduced fear of the subject.](clil-maths-motivation-fear-reduction.md) — related
 - Pair interaction reportedly reduces anxiety and increases confidence and motivation — related
+- [Some Thai first-grade EFL learners reported reduced oral confidence and performance anxiety during multisensory phonics instruction](learner-perceptions-multisensory-phonics-confidence-challenges.md) — related

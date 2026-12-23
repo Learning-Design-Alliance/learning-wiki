@@ -55,3 +55,5 @@ CFA of single-factor models on data from 94 students, with reliability via Cronb
 - [The HLQ shows good factorial validity with a 9-factor CFA model and good internal consistency across its 9 scales](hlq-cfa-fit-and-internal-consistency.md) — related
 - [The HLS19-Q12 shows good factorial validity across 17 countries, with CFI ≥ 0.97 and internal consistency above 0.8](hls19-q12-validated-17-countries.md) — related
 - [PhET simulator-based laboratory practices did not significantly change first-year engineering students' self-efficacy (MSLQ)](phet-simulators-no-significant-self-efficacy-change.md) — related
+- Both engagement and self-efficacy instruments showed acceptable internal consistency across both measurement times — related
+- Student-produced digital artifacts (GeoGebra constructions, Desmos models, PhET reports, Excel analyses) demonstrated consistently high quality, with mean scores from 3.1 to 3.4 on a 4-point scale, evidencing modeling, data analysis and interdisciplinary competencies — related

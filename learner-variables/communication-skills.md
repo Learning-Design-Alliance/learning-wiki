@@ -13,7 +13,7 @@ generated:
 # Communication Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 235 claims (161 show a difference, 44 mixed, 30 no difference) · 187 studies (75 causal, 32 review, 26 associational, 21 quant-synthesis, 15 design, 10 qualitative, 8 theoretical), `q1`–`q4` · 30 of 187 report an effect size · 231 claims rest on one study
+> **Evidence** · 240 claims (165 show a difference, 45 mixed, 30 no difference) · 190 studies (78 causal, 32 review, 26 associational, 21 quant-synthesis, 15 design, 10 qualitative, 8 theoretical), `q1`–`q4` · 32 of 190 report an effect size · 236 claims rest on one study
 
 ## Description
 Communication is expressing one's thoughts, ideas and emotions and understanding those of others. Language is its main medium (spoken and signed language, reading and writing, listening), but it also includes gesture, drawing, numbers and technology, and the use of more than one language. Using several modes, and mixing languages when a learner's vocabularies do not overlap, is described as extending thinking and making ideas easier for others to engage with. It is measured through vocabulary and language tests, self-assessments of oral competence, and, in mathematics, by coding the detail and soundness of students' spoken explanations and their participation in discussion.
@@ -298,6 +298,11 @@ It overlaps with [reading and language](reading-and-language.md) and [English-le
 - [Global oral language scores increased significantly from 41.50 to 46.01 after a systematic rhymes, chants, and tongue twisters intervention in children aged 3–5](../claims/oral-language-global-gain-rhymes-chants-tongue-twisters.md) [+M] — measured as an outcome of the instruction studied
 - [Multimodal AI-supported simulation produced higher baseline-adjusted communication self-efficacy than conventional role-play](../claims/ai-simulation-higher-communication-self-efficacy.md) [+M] — measured as an outcome of the instruction studied
 - [Thematic analysis of student interviews identified five themes covering empathy awareness, emotional immersion, communication confidence, multimodal feedback, and adaptation to AI-mediated interaction](../claims/five-themes-ai-empathy-simulation-interviews.md) [~W] — measured as an outcome of the instruction studied
+- [Experimental-group students showed large pre-to-post gains in clarity, accuracy, and appropriateness of expression and a moderate gain in disciplinary language, while controls showed no significant change](../claims/frequency-tracking-large-gains-clarity-accuracy-appropriateness.md) [+W] — measured as an outcome of the instruction studied
+- [Expressive vocabulary showed no overall intervention effect, but the effect differed by language background, with bilingual students in the dictionary-based condition showing the largest gains](../claims/expressive-bilingual-dictionary-interaction.md) [~M] — measured as an outcome of the instruction studied
+- [Neurodiverse EFL learners in a traditional literacy class also gained from pretest to posttest on engagement, social belonging and oral communication, by less than learners in a multimodal storytelling class](../claims/traditional-literacy-control-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Neurodiverse EFL learners in the multimodal storytelling experimental group showed large, statistically significant pretest-to-posttest gains on all three outcome measures](../claims/multimodal-storytelling-within-group-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Neurodiverse middle school EFL learners in a multimodal storytelling class had higher posttest engagement, social belonging and oral communication ratings than learners in a traditional literacy class](../claims/multimodal-storytelling-posttest-outcomes-neurodiverse.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Expressive One-Word Picture Vocabulary Test, Fourth Edition (EOWPVT-4)** (Martin & Brownell, 2011): expressive vocabulary across all age groups.

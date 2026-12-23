@@ -40,7 +40,7 @@ This strategy assesses whether a redesign improved usability by applying an iden
 
 ## Claims
 
-- [A UCD-driven redesign of a university academic information system's UI/UX produced a statistically significant improvement over the running system as measured by SUS questionnaires](../claims/ucd-redesign-significant-sus-improvement-ais.md) [+W]
+- [Users rated a UCD-driven redesign of a university academic information system's UI/UX significantly better than the running system on usability questionnaires](../claims/ucd-redesign-significant-sus-improvement-ais.md) [+W]
 - [Redesigning an online learning platform significantly increased overall System Usability Scale scores from 42 to 78](../claims/redesign-sus-42-to-78.md) [+W]
 - [Applying User Centered Design to the MTsN 33 Jakarta e-learning website raised the average SUS score from 48.71 (Not Acceptable, Poor) to 82.00 (Acceptable, Excellent)](../claims/ucd-redesign-sus-improvement-mtsn33-elearning.md) [+W]
 - [SUS scores that remain marginal can still accompany a statistically significant difference between two system versions](../claims/marginal-sus-significant-difference-caveat.md) [~W]

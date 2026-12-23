@@ -49,3 +49,4 @@ Heterogeneity analysis of the 30-sample meta-analysis. The article reports a "mo
 - [Effect sizes linking self-handicapping to achievement are highly heterogeneous across studies](self-handicapping-effect-heterogeneity.md) — related
 - [Heterogeneity across studies in the EI-academic performance meta-analysis was significantly high](high-heterogeneity-ei-performance-meta-analysis.md) — related
 - [Effect sizes of technology-delivered literacy instruction are heterogeneous across studies (Q = 165.38, I2 = 68.56)](tech-literacy-effect-heterogeneity.md) — related
+- [Bush School students reported more happiness in nature than waitlist students before the programme began and stayed high at follow-up, while the waitlist group rose to 72%; the group × time interaction does not show a gain from Bush School](nature-happiness-significant-effects-bush-school.md) — a narrower finding that bears on this claim

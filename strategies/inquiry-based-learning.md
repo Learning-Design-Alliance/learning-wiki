@@ -70,6 +70,8 @@ Inquiry can produce strong conceptual learning, but only when it is scaffolded â
 - [Differentiate by guiding higher-ability students to build models that validate their analysis, and support self-directed and collaborative learning goals](osp-differentiation-and-sdl-goals.md)
 - [Investigate the cognitive needs of students in CoSIL and integrate content, CoSIL, and guidance tools to advance personalization](investigate-cognitive-needs-integrate-content-cosil-guidance.md)
 - [Implement four-phase scientific inquiry with conceptual change in physics lessons](four-phase-scientific-inquiry-conceptual-change-strategy.md)
+- [Explicit and reflective inquiry with progressive scaffolding from structured toward open investigative activities](explicit-reflective-scaffolded-inquiry-historical-experiment.md)
+- [Five-stage inquiry sequence around a modeling tool: problem posing, variable setup, data generation, analysis and interpretation, reflection](five-stage-ibl-modeling-sequence.md)
 
 ## Examples
 - **[BSCS 5E Instructional Model](https://bscs.org/bscs-5e-instructional-model/)** â€” Engage, Explore, Explain, Elaborate, Evaluate; a widely adopted structured-inquiry sequence for science classrooms that pairs exploration with explicit explanation.

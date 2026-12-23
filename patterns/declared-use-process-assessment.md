@@ -14,7 +14,7 @@ grain_size: unit
 # Declared-Use Process Assessment
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (11 for, 18 mixed) · 24 studies (7 qualitative, 7 design, 5 causal, 2 review, 2 theoretical, 1 associational), `q1`–`q4` · 0 of 24 report an effect size · 27 claims rest on one study
+> **Evidence** · 30 claims (11 for, 19 mixed) · 25 studies (7 qualitative, 7 design, 5 causal, 3 theoretical, 2 review, 1 associational), `q1`–`q4` · 0 of 25 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -103,6 +103,7 @@ This pattern is scoped to one assessment cycle with a human checkpoint. It adds 
 4. **Verify mastery** (confirm individual understanding): [Performance-Based Assessment](../elements/performance-based-assessment.md). Targeted oral questions or in-class tasks check that the student can do what the documented process claims.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [AI-assisted students uniformly used generative AI, mostly drafting with the provided prompt and then modifying the output](../claims/ai-group-usage-prompt-then-modify-pattern.md) [~M]
 - [Assignment support was the highest-rated Class Companion function (83% Effective/Very Effective, M = 3.38), while assessing knowledge and skills was the lowest (71%)](../claims/assignment-support-highest-rated-ai-companion-function.md) [~M]
@@ -114,6 +115,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Students' AI workflows shifted toward guided, step-by-step use and more sophisticated prompting and critical evaluation over the semester](../claims/ai-workflows-shifted-toward-guided-use.md) [~M]
 - [Random assignment to AI access produces a strong first stage: about 70 percent of treated students use AI, most often to explain concepts](../claims/genai-first-stage-usage-patterns.md) [~M]
 - [AI assessors show emerging reliability: acceptable AI-human rater agreement (Cohen's 0.78) in a 12-educator case study and human-comparable feedback helpfulness ratings with 45 learners](../claims/agentic-assessment-rater-agreement-and-helpfulness.md) [~M]
+- [No assessment format is inherently AI-proof; process-rich methods each introduce new risks](../claims/no-assessment-format-inherently-ai-proof.md) [~W] — attached 2026-12-23 from Bădescu et al. (2026), which proposed "Policy clarity must reach the assessed task, not just institutional policy documents".
 
 ## Related Patterns
 - [Authentic Assessment](../patterns/authentic-assessment.md) designs the task around real-world performance. This pattern is about what to declare, record and verify when AI is part of any task, authentic or not.

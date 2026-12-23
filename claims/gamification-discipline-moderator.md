@@ -47,3 +47,4 @@ Moderator analysis found a significant discipline effect (Qbetween = 19.052, p =
 - [Science-related subject areas (mathematics, science, medical science) show larger effects than programming technology and other fields](subject-area-moderates-cps-critical-thinking-effects.md) — related
 - [Flipped classroom effects differ by subject type, favoring science (SMD = 0.75) and liberal arts (SMD = 0.72) over engineering (SMD = 0.34)](flipped-classroom-effect-varies-by-subject-type.md) — related
 - [CAI effects vary by student discipline, with the largest effects for psychology students](cai-effects-vary-by-discipline-psychology-largest.md) — related
+- [Student-perceived integration is weak overall and varies significantly by discipline, with humanities students reporting higher perceived integration than engineering and business peers](disciplinary-variation-student-perceived-integration.md) — related

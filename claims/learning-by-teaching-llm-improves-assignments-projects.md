@@ -76,3 +76,4 @@ Same quasi-experimental cohort comparison, exam measure. The article reports the
 - [AI-assisted software engineering courses assess primarily through participation, project work, and coding assignments rather than exams](ai-se-assessment-project-based-not-exams.md) — related
 - [Students used GAI in coursework but struggled to correct LLM-generated code during exams](students-struggle-correcting-llm-generated-code-exams.md) — related
 - [LLM-guided self-reflection after an assignment did not significantly improve exam scores two weeks later compared to no reflection (Study 1)](llm-reflection-exam-no-significant-gain-study1.md) — related
+- [Students with access to a structured multiple-choice H5P resource for two months obtained significantly higher summative exam scores than a historical control cohort](h5p-mcq-intervention-higher-summative-scores-motor-control.md) — related

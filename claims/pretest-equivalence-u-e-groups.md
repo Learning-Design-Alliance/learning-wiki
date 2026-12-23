@@ -61,3 +61,4 @@ Baseline comparison in the quasi-experiment with non-equivalent groups (pretest 
 - The experimental and control groups differed significantly on pre-test scores before instruction — reports the opposite
 - [The formative assessment intervention did not improve mathematics learning progress relative to control](fa-intervention-no-achievement-effect.md) — related
 - [Pre-test vocabulary knowledge did not differ significantly between the meaning-first and form-first groups, with a small pooled effect size of 0.26](pretest-equivalence-small-effect-vocabulary-groups.md) — related
+- Experimental and control groups were statistically equivalent before the intervention (Cramér's V 0.049–0.122 across Q-sort blocks) — related

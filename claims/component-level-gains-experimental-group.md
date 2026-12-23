@@ -51,3 +51,4 @@ Table 4 of the forming experiment reports final assessments in percentages for e
 - [Creative action increased in both experimental groups, with learners working creatively only fragmentally rising sharply](creative-action-increased-experimental-groups.md) — related
 - [Skill gains occurred in every experimental group but varied by institution, from 12.5 to 19.0 percentage points, attributed to implementation fidelity](institution-level-gain-variation-fidelity.md) — related
 - [Growth differed by formation criterion: motivational-axiological rose most (+24.3 points) and reflexive-creative least (+20.5 points)](criterion-level-differential-growth.md) — related
+- [By the end of first grade, classes given a package of emotional support, choice and play-based activities averaged a high level of adaptation to school learning (30.62 points) while comparison classes stayed at an average level (25.25)](component-level-gains-emotional-value-largest.md) — reports the opposite

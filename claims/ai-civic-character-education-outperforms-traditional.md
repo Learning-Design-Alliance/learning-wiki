@@ -85,3 +85,4 @@ Figure 4 caption summarizing the multi-dimensional comparison of post-interventi
 - [Digital citizenship competency mediated the relationship between AI engagement and character development, accounting for 47.4% of the total effect](digital-citizenship-mediation-ai-character-development.md) — related
 - [Intervention effects differed by faculty, with significant three-way Intervention × Faculty × Time interactions](faculty-three-way-interaction-ai-character-education.md) — related
 - [Engineering students responded more strongly to structured AI feedback items while language students responded better on reflective items, though the article attributes this partly to measurement bias](faculty-differential-response-structured-reflective-items.md) — related
+- [Students rated their civic competence higher after a semester of Project Citizen Digital than before it, in one group with no comparison](project-citizen-digital-overall-civic-competence-gain.md) — related

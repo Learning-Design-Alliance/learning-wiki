@@ -54,3 +54,4 @@ Analysis of CDE staffing data (Figure 9) shows district-level age distributions;
 - About 75% of surveyed California districts report a shortage of qualified teachers for 2016-17, and over 80% of these say shortages have worsened since 2013-14 — related
 - [California's CalSAAS dashboards exclude teacher turnover and retention data needed for workforce planning](calsaas-excludes-turnover-retention.md) — related
 - Retirements and resignations rose in some districts during the pandemic and leaders expect higher retirement rates next year — related
+- [Teacher age was associated with PBL adoption: teachers under 40 had the highest adoption rate and no teacher over 50 used PBL](teacher-age-pbl-adoption-inverted-u.md) — related

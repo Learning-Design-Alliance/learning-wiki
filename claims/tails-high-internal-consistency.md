@@ -110,3 +110,5 @@ The article's abstract reports the psychometric outcome across the validation sa
 - [The belonging and self-efficacy scales and the four-domain composite dropout risk index showed acceptable reliability and coherence](dropout-risk-index-reliability-properties.md) — related
 - [The five-dimension VR teaching questionnaire shows good overall reliability and construct validity](vr-questionnaire-reliability-validity.md) — related
 - [The study's performance and engagement instruments showed high reliability and content validity](vr-study-instrument-reliability-validity.md) — related
+- The study's environmental knowledge, affect, and behavior instruments showed excellent internal consistency — related
+- All four MUPWAM scales show satisfactory internal consistency (α 0.82–0.94) with adequate convergent validity — related

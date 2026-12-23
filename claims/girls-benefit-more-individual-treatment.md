@@ -55,3 +55,4 @@ Gender interaction analysis in the RCT. For metacognition, the printed standardi
 - [Girls show lower learning gains than boys in polling-based formative assessment, and prior physics achievement negatively predicts gains](gender-gap-learning-gains-polling-physics.md) — related
 - [Students' recognition of the human-computer interaction teaching mode improved after the experiment, and boys showed higher recognition than girls](hci-teaching-recognition-gender-difference.md) — reports the opposite
 - [Girls were more motivated to write than boys overall, with no study showing a clear advantage for boys](girls-more-motivated-to-write-than-boys.md) — related
+- [The pre–post increase in intrinsic motivation did not differ significantly between boys and girls (no significant time × gender interaction)](no-time-gender-interaction-intrinsic-motivation.md) — related

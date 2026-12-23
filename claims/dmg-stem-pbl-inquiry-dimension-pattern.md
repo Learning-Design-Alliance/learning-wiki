@@ -68,3 +68,4 @@ ANCOVA results for the remaining three dimensions of the 15-item perceived scien
 - [Primary students using the DMG-STEM PBL approach report higher overall perceived scientific inquiry competence than students in conventional STEM PBL](dmg-stem-pbl-higher-inquiry-competence.md) — a broader claim this one bears on
 - [Group differences in perceived scientific inquiry competence did not vary by gender in this study](dmg-stem-pbl-no-gender-moderation.md) — related
 - [The greatest posttest improvements under STEM–PBL were in formulating mathematical problems and mathematical reasoning](stem-pbl-greatest-gains-formulating-reasoning.md) — related
+- [Three research-competency dimensions (research background and objectives; development of research activities; evaluation of research results) improved significantly after the Polya-based STEM intervention, while problem identification and formulation did not.](dimension-specific-polya-stem-gains-mixed.md) — related

@@ -52,6 +52,7 @@ The authors recommend that "Future studies should focus on adapting the I-RANT t
 
 - [Teach the I-RANT tool through a 90-minute session of lecture, small-group discussion, and role play](irant-90-minute-training-session-structure.md)
 - [Embed the shared competencies into undergraduate and postgraduate interprofessional education curricula](embed-shared-competencies-ipe-curricula.md)
+- [Pair professionalism education with faculty development and experiential strategies targeting clinical barriers](pair-professionalism-teaching-with-environment-interventions.md)
 
 ## Examples
 -

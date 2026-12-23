@@ -54,3 +54,4 @@ Descriptive report of iterative refinement using SQUIRE-EDU guidelines. The arti
 - [Simulation-based learning consistently improves knowledge, skills, and self-efficacy in diabetes education, especially with structured debriefing and progressive case complexity](simulation-consistent-gains-diabetes-education.md) — related
 - The CRI:SIS intervention was iteratively adapted 22 times over 12 months in response to evolving COVID-19 guidelines — related
 - [Iterative testing with 120 participants across about 10 versions drove major redesigns, especially of onboarding](iterative-testing-120-testers-onboarding.md) — related
+- [In a ten-year longitudinal study of a teacher education program, game elements contributed to participation but did not consistently improve academic outcomes](longitudinal-gamification-participation-not-academic-outcomes.md) — related

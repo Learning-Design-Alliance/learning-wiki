@@ -132,6 +132,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Teaching and Learning Physics course (cross-listed physics/teacher-education course with community fieldwork)](../designs/teaching-and-learning-physics-course.md)
 - [Five-component professional learning session structure](../designs/five-component-pd-session-structure.md)
 - [Physics 180: a ten-week course blending physics content, theories of teaching and learning, and practical teaching experience](../designs/physics180-teaching-and-learning-course.md)
+- [University-School Bridge model of ICT-integrated pre-service chemistry teacher education](../designs/university-school-bridge-model.md)
 
 ## Key Sources
 - Baier, F., Maurer, C., Dignath, C., & Kunter, M. (2021). Fostering pre-service teachers' theoretical knowledge application: studying with and without text-based cases. Instructional Science. https://doi.org/10.1007/s11251-021-09560-7

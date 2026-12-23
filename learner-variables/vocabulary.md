@@ -13,7 +13,7 @@ generated:
 # Vocabulary
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 257 claims (186 show a difference, 37 mixed, 34 no difference) · 179 studies (113 causal, 33 associational, 15 quant-synthesis, 13 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 50 of 179 report an effect size · 249 claims rest on one study
+> **Evidence** · 264 claims (189 show a difference, 39 mixed, 36 no difference) · 181 studies (115 causal, 33 associational, 15 quant-synthesis, 13 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 51 of 181 report an effect size · 256 claims rest on one study
 
 ## Description
 Vocabulary is the store of words a learner understands (receptive vocabulary) and uses (expressive or productive vocabulary), together with the strategies they use to work out unfamiliar words. It is measured with picture-vocabulary tests, in which a learner picks the picture matching a spoken word, with language samples that count the number and variety of words used, and, for older students, with measures of academic language features in writing.
@@ -328,6 +328,13 @@ The page sits within the wiki's broader [reading and language](reading-and-langu
 - [The intervention produces large immediate gains in taught Welsh expressive vocabulary (d = 0.71) that persist at follow-up as a timing advantage (d = 0.44)](../claims/welsh-vocabulary-gains-rill.md) [+M] — measured as an outcome of the instruction studied
 - [All six oral-language dimensions improved significantly, with the largest gains in verbal fluency, phonological development, pragmatic skills, and receptive and expressive vocabulary](../claims/oral-language-dimension-gains-significant.md) [+M] — measured as an outcome of the instruction studied
 - [Prior vocabulary knowledge appears to moderate CD effects: greater vocabulary knowledge tends to benefit from contextually varied input, which may adversely affect lower-proficiency learners](../claims/prior-vocab-knowledge-moderates-cd-benefit.md) [~W] — an instructional effect differs with it
+- [A four-week intervention yielded gains in receptive but not overall expressive vocabulary, consistent with receptive knowledge responding faster to short-term instruction](../claims/receptive-responds-faster-than-expressive-short-interventions.md) [~M] — measured as an outcome of the instruction studied
+- [ADMIN produced greater gains than business-as-usual in Spoken Arabic metalinguistic and lexical skills among Palestinian-Arabic-speaking kindergarteners](../claims/admin-improves-spa-language-metalinguistic-skills.md) [+M] — measured as an outcome of the instruction studied
+- [Among kindergarteners, girls tended to perform better than boys on Arabic receptive and expressive vocabulary in both varieties](../claims/girls-outperform-boys-arabic-vocabulary.md) [+M] — learners who differ on it differ in outcomes
+- [Both GenAI-supported instruction and strategic dictionary use produced significantly greater receptive vocabulary gains than regular instruction in upper elementary students over a four-week intervention](../claims/genai-and-dictionary-instruction-improve-receptive-vocabulary.md) [+M] — measured as an outcome of the instruction studied
+- [Expressive vocabulary showed no overall intervention effect, but the effect differed by language background, with bilingual students in the dictionary-based condition showing the largest gains](../claims/expressive-bilingual-dictionary-interaction.md) [~M] — an instructional effect differs with it
+- [Receptive vocabulary gains did not differ significantly between the AI-supported and dictionary-based intervention conditions](../claims/no-receptive-gain-difference-ai-vs-dictionary.md) [-M] — measured as an outcome of the instruction studied
+- [Receptive vocabulary gains were not moderated by linguistic background or gender](../claims/receptive-gains-not-moderated-by-bilingualism-or-gender.md) [-M] — an instructional effect differs with it
 
 ## Measures
 - **Peabody Picture Vocabulary Test, Fifth Edition (PPVT-5)** (Dunn, 2018): receptive vocabulary for learners of all ages (earlier edition: Dunn & Dunn, 2007).

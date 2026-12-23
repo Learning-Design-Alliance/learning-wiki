@@ -72,3 +72,4 @@ One-way ANOVA of post-treatment attitude scores across the four groups (between-
 - [EFL students' attitudes toward team teaching rose significantly from pre-test to post-test after experiencing it in reading comprehension lessons, measured within the experimental group](team-teaching-improves-student-attitudes.md) — related
 - [MI-based instruction significantly improved students' attitudes toward learning English relative to traditional instruction](mi-instruction-improves-attitude-toward-english.md) — related
 - Analogical instruction had almost no effect on students' attitudes towards physics — related
+- [Prospective mathematics teachers' infographics were rated higher after the eight-week main phase of an infographic design course than before it](infographic-design-process-improves-design-proficiency.md) — related

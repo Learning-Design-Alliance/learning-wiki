@@ -77,3 +77,4 @@ Authors' interpretation (type e) drawn from the product analysis: novice IDC gro
 - [In a single-teacher case study, redesigning a peer-feedback task produced more specific and varied student notes, which the authors read as a more engaged class](iterative-task-redesign-increased-engagement.md) — related
 - The effectiveness of the technologies shifts across school stages: 'I want to learn' decreased at secondary school while 'I can learn' increased — related
 - [Pre-service teachers using a design thinking approach in a makerspace produced educational video games with visual identity of significantly higher product quality than peers using a traditional linear design approach](dt-makerspace-product-quality-games.md) — related
+- [Preservice teachers' lesson plan scores tended to cluster at higher levels than microteaching scores, especially in earlier program stages](planning-enactment-asymmetry-preservice.md) — related

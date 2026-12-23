@@ -69,3 +69,4 @@ Multiple-response competency item completed by the 107 questionnaire respondents
 - [Post-course, NE290 students reported gains toward the ethical-responsibility and new-knowledge ABET outcomes but rated the teamwork outcome lowest](ne290-abet-outcomes-survey-results.md) — related
 - Faculty report external collaboration was important to student learning gains, student attitudes, and their own course satisfaction — related
 - [IBL implementation is associated with improvements in collaboration, communication, and empathy, with the largest gains in Finland and the smallest in the United States](ibl-social-skills-gains-by-country.md) — related
+- [Learners' self-assessed communication competence rose over a youth-elder co-learning course with no comparison group, while self-assessed professional knowledge and empathy did not change significantly](self-assessed-communication-gain-only.md) — related

@@ -88,3 +88,5 @@ Same questionnaire: no significant group difference on self-active study (P = .2
 - [Students rated learning motivation, understanding, interaction, and clinical skills significantly higher in the PBL–CBL group than in the traditional group](pbl-cbl-higher-survey-ratings-than-lecture.md) — related
 - Teachers express support for improved PBL, with over 83.3% reporting improved clinical teaching quality and student autonomous learning — related
 - [PBL-CBL-RISE interns outperformed controls across all five comprehensive competency dimensions, with teamwork improvement the most modest](pbl-cbl-rise-five-competency-dimensions.md) — related
+- [In the CBL group, the percentage of students endorsing CBL for critical thinking rose from 70.7% before to 91.4% after a case-based laboratory course, and endorsement for teamwork rose from 60.3% to 84.5% from pre-test to post-test](cbl-ability-perceptions-critical-thinking-teamwork.md) — related
+- [After taking a case-based laboratory course, the shares of students who thought CBL beneficial and were willing to take it rose from 63.8% and 48.3% to above 85.0%](cbl-boosted-learning-motivation-above-85-percent.md) — related

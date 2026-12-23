@@ -54,3 +54,4 @@ Randomized interventional cadaveric study of 24 Internal Medicine and Family Med
 - [A brief training video increases grant reviewers' correct selection of NIH rating scale values compared to no training](training-video-increases-rating-scale-accuracy.md) — related
 - [Students trained with innovative interactive technologies achieved statistically significant higher results in mastering the four injection techniques than the control group on the post-experiment practical exam](experimental-group-higher-injection-exam-results-than-control.md) — related
 - [In a randomized controlled trial, Perk Tutor AR training produced a significantly higher facet joint injection success rate and lower potential tissue damage than control training](perk-tutor-rct-facet-joint-injection-success.md) — related
+- [Mechanism-guided practice improves badminton skill acquisition more than level-only feedback alone](mechanism-guided-practice-improves-skill-acquisition.md) — related

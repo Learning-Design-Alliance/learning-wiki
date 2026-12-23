@@ -41,7 +41,7 @@ The article's findings support designing high-stress training so that immersive 
 
 - [Combining immersive VR technology with participants' psychological resources fostered more effective cognitive strategies for situation analysis](../claims/vr-plus-psychological-resources-cognitive-strategies.md) [+W]
 - [VR use intensity, psychological resilience, and emotional self-regulation are the strongest predictors of VR training effectiveness](../claims/vr-training-effectiveness-regression-predictors.md) [+W]
-- [VR-based training produces better decision-making outcomes than traditional scenario training in high-stress occupations](../claims/vr-training-outperforms-scenario-training-decision-skills.md) [+M]
+- [People trained in VR for high-stress occupations did better on decision-making measures than those given traditional scenario training](../claims/vr-training-outperforms-scenario-training-decision-skills.md) [+M]
 
 ## Related Strategies
 

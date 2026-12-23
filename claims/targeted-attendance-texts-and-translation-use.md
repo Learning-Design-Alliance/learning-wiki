@@ -70,3 +70,4 @@ Descriptive analysis of message language in the platform data (figure 7). Other 
 - A coordinated communication campaign in Texas was followed by nearly 1 million families logging into the assessment portal — related
 - [Translation features in mobile apps enabled direct communication between educators and parents who speak languages other than English](app-translation-features-direct-communication.md) — related
 - Implementation of assigned communication was incomplete but high for weekly messages — related
+- [Mixed-language reels, automatically translated into the languages of the largest follower groups, are found successful](cmsatdesy-mixed-language-reels-successful.md) — related

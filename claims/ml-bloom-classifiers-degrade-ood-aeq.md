@@ -63,3 +63,4 @@ Numerical evaluation (5-fold cross-validation on IID-Lau, transfer to OOD Scaria
 - [All pretrained transformer models showed a significant performance drop of about 20% between IID and OOD data, and OOD performance correlated linearly with IID performance](pretrained-transformers-twenty-percent-ood-drop.md) — related
 - [Supervised ML is the most frequently used approach for automatic scoring of science assessments due to its high accuracy](supervised-ml-most-used-scoring-approach.md) — related
 - [A logistic-regression classifier predicted the five macro-themes with 0.90 ± 0.02 average accuracy under 10-fold cross-validation](classifier-tenfold-accuracy-ninety-percent.md) — related
+- [Model performance is stable under five-fold cross-validation (mean r = 0.918) but degrades modestly on unseen academic genres (r = 0.891), with L1 generalization untested](cross-validation-stability-cross-domain-degradation.md) — a narrower finding that bears on this claim

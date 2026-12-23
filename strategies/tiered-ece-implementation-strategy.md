@@ -154,6 +154,9 @@ The authors recommend a sequenced implementation model: "It is recommended to ac
 - [Stratify curriculum design by empirically derived skill acquisition half-lives: short half-life skills as early milestones, intermediate as recurring objectives, prolonged as capstone competencies](half-life-informed-staged-curriculum-design.md)
 - [Use active, interactive learning strategies including case-based learning, simulation, scenarios, and AI-assisted activities in sustainability education](active-learning-strategies-sustainability-education.md)
 - [Stage-tailored platform design: instructor modeling and structured scenarios for pre-clinical students; mobile access, case libraries, and adaptive assessment for interns](stage-tailored-platform-design-strategy.md)
+- [A stepwise preclinical learning flow: begin with high-frequency, higher-evidence formulas, progress to specialty-prevalent cases, then teach Sho-based theoretical foundations](kampo-stepwise-learning-flow-strategy.md)
+- [Integrate remote MDT teaching with supervised hands-on procedural training rather than replacing it](remote-mdt-complementary-to-hands-on-training.md)
+- [Adopt interactive multi-guideline knowledge graph platforms with case simulations in CAP curricula, adding progressively complex cases](kg-platform-case-simulation-strategy.md)
 
 ## Examples
 -

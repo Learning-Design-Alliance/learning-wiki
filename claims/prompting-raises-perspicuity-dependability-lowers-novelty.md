@@ -76,3 +76,4 @@ UEQ hedonic dimensions in the same experiment. The article reports Novelty "decl
 - [The simulation model demonstrated high usability across all six UEQ domains, with attractiveness rated highest and excellent internal consistency (Cronbach's alpha = 0.91)](sbml-probing-simulator-ueq-usability.md) — related
 - [User Experience Questionnaire evaluations did not differ significantly between the EyelearnMR and control groups](no-ueq-difference-between-arms.md) — related
 - [Students rated the predefined prompt tool significantly more positive than the ad-hoc prompt tool in five of six UEQ user experience categories](students-prefer-predefined-prompt-tool-ux.md) — related
+- [Generative AI can raise average individual creativity ratings while reducing the diversity (novelty) of outputs across a group](ai-assistance-raises-individual-creativity-reduces-group-diversity.md) — related

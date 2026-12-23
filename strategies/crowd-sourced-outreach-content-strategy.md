@@ -43,6 +43,7 @@ The strategy distributes content creation across many group members rather than 
 - [Learning Communities](learning-communities.md)
 - [Design outreach training as a portfolio-based programme spread across the PhD timeline with a pluralistic product range](portfolio-based-phd-outreach-training-strategy.md)
 - [Use a low-risk social media platform as a safe space where scientists at all career stages practice science communication](low-risk-social-media-communication-training.md)
+- [Four-principle science-communication training for scientists delivered through contributing to a shared Instagram account](four-principle-instagram-scicomm-training-strategy.md)
 
 ## Examples
 -

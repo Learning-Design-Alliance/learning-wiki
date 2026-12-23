@@ -52,3 +52,4 @@ Inductive content analysis of Round 1 focus group interviews (n = 34) produced t
 - [Students most frequently named collaborative teamwork as the best aspect of escape room teaching, and suggested more briefing, smaller groups and more playing time](escape-room-teamwork-best-aspect.md) — related
 - [In the pilot study, most of the ten participating medical students judged the simulator realistic but asked for clearer, less information-dense scenario instructions](pilot-students-realism-feedback.md) — related
 - [Prior escape room research lacks robust effectiveness evidence, with very few controlled or pre-post designs](escape-room-evidence-gap-few-controlled-studies.md) — related
+- [Intervention residents valued the case-based format, peer teaching, and the gamified Escape the OR activity, but described the material as dense and requested more time](qualitative-feedback-jigsaw-workshop.md) — related

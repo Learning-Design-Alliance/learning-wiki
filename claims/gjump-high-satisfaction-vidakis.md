@@ -49,3 +49,4 @@ Satisfaction of the G-Jump group (n = 15) measured with the Vidakis Game Satisfa
 - [Anesthesia students in the gamified Triple Jump (G-Jump) group scored significantly higher on the post-test than the control group, with no significant difference between G-Jump and TJE](gjump-higher-post-test-than-control.md) — related
 - [Participants report high satisfaction with simulation design, with feedback/reflection scoring highest](high-satisfaction-simulation-design-ed.md) — related
 - [Student overall satisfaction was high for both gamification activities, with no statistically significant difference between Nanogames (93.7%) and NanoTechStart (76.2%) participants](gamification-activity-satisfaction-nanogames-nanotechstart.md) — related
+- Learners reported high satisfaction with the course activities, ranging from 92.4% to 95.3% — related

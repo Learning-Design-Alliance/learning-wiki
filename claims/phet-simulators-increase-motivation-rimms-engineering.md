@@ -49,3 +49,4 @@ Within-group pretest–posttest comparison in the quasi-experimental study's exp
 - [Traditional laboratory practices produced no statistically significant pretest–posttest change in motivation or self-efficacy](traditional-labs-no-motivation-self-efficacy-change.md) — related
 - [Spanish-translated RIMMS and MSLQ self-efficacy scales demonstrated high internal consistency in Mexican engineering students](spanish-rimms-mslq-reliability-validation.md) — related
 - [PhET simulation-based learning of oscillations and waves promoted higher motivation and better academic performance than traditional active methods without simulations in Secondary Education](phet-simulations-secondary-physics-motivation-performance.md) — related
+- [First-semester university students taught functions with the PhET simulation scored higher on the post-test than a non-equivalent control group from other degree programmes](phet-simulation-higher-post-test-function-learning.md) — related

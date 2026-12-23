@@ -51,3 +51,4 @@ Quasi-experimental implementation phase with 78 Grade VIII students in two group
 ## Related Claims
 - [Higher-order thinking ability improved significantly in both the experimental and control groups after learning activities](within-group-hots-gains-significant.md) — related
 - [Across all four measured HOTS skills, the experimental group's posttest means exceeded the control group's, and pretest-posttest values were significantly linear](experiment-group-higher-means-all-skills.md) — related
+- [A Bugis culture-based STEAM class with AR and GeoGebra did not score significantly higher on creative thinking than a STEAM-only class (posttest p = .149; normalized gain p = .054)](bugis-steam-posttest-gain-higher-than-control.md) — related

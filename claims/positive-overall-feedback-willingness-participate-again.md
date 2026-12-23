@@ -64,3 +64,4 @@ Descriptive feedback from the 76-answer questionnaire: 66 students (86.8%) would
 - [Most physiotherapy students report that the gamified methodology increased their motivation and satisfaction](gamified-methodology-increases-student-motivation-satisfaction.md) — related
 - [Most students reported increased reading comprehension and motivation after using Lëttëra](lettera-satisfaction-motivation-perceptions.md) — related
 - [Faculty rated the CCD format highly, with all faculty willing to participate again and most reporting knowledge gains above expectations](ccd-oncology-faculty-evaluation-positive.md) — related
+- 95% of surveyed TCM postgraduates were willing to recommend the OBE experimental science course, and 95% liked or very much liked the team competition format — related

@@ -93,3 +93,5 @@ Convergent validity analysis (Table 9). All CR values "exceed 0.7"; AVE values b
 - Several attitude items in the Society and Education dimensions showed effect sizes smaller than the article's average-effect value of d = 0.5 — related
 - [Acceptable alpha values (≥0.7) can be reported even when instruments have recognised problems such as multiple constructs, loosely related items, or poor factor loadings](acceptable-alpha-with-instrument-problems.md) — a broader claim this one bears on
 - [The administered instruments showed high internal consistency within the sample](nln-instrument-internal-consistency-sample.md) — related
+- CIMLQ reliability, convergent and discriminant validity were strong (Cronbach's α 0.835–0.891 by dimension, AVE 0.510–0.624, HTMT all below 0.85) — related
+- The study's environmental knowledge, affect, and behavior instruments showed excellent internal consistency — related

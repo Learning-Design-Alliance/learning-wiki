@@ -72,3 +72,4 @@ Table 4 row for the post-intervention SRSSDL total score: experimental 218.89 ±
 - Before the internship, the experiment and control groups did not differ significantly on SRSSDL self-directed learning dimensions or in gender and educational background composition — related
 - [I3E intervention raises nursing interns' academic self-efficacy, including learning ability and learning behaviour subdomains](i3e-intervention-raises-academic-self-efficacy.md) — related
 - [Blended online-offline teaching is associated with higher self-reported self-directed learning ability in nursing interns (Cohen's d = 0.46)](blended-learning-self-directed-learning-nursing-interns.md) — related
+- [Grade 8 learners rated their self-directed learning higher in mathematics on all four dimensions after a six-week technology-supported cooperative learning intervention (Cycle 1)](tscl-cycle1-significant-sdl-gains.md) — related

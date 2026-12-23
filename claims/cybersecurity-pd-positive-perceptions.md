@@ -60,3 +60,4 @@ Descriptive analysis of post-PD Likert survey responses from the 50 participants
 - [Students perceived the interactive E-learning module positively, with average Likert ratings between 4 and 5 for resource material and 4.09–4.61 for the E-learning activity](positive-student-perceptions-elearning-pharmacology.md) — related
 - Senior nursing students report above-average satisfaction with the online learning method — related
 - [Teachers rated the DilDav program highly on a 13-item satisfaction survey, with an overall mean of 4.33 on a five-point scale](dildav-pilot-satisfaction-survey-4-33.md) — related
+- Students reported positive engagement with the multimedia materials, strongest for attitudes and weakest for motivation — related

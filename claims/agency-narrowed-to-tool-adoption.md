@@ -74,3 +74,4 @@ The review reports, citing Zhang et al. (2025), that "pre-service teachers had a
 - [Teacher professional judgement is represented in AI ethics literature as an ethical and interpretive capacity central to responsible AI use, not a technical skill to be replaced](teacher-judgement-ethical-interpretive-capacity.md) — reports the opposite
 - The authors argue pre-GenAI acceptance frameworks such as TAM cannot account for student agency complexities with GenAI — related
 - [Existing AI literacy frameworks predate public Gen-AI tools, leaving a gap the socio-technical curriculum addresses](ai-literacy-frameworks-predate-genai-gap.md) — a broader claim this one bears on
+- [AI literacy supports judgement but cannot neutralize strategic misconduct](ai-literacy-necessary-not-sufficient-for-integrity.md) — related

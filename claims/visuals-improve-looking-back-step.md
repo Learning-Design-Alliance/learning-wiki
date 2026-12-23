@@ -50,3 +50,4 @@ Mann Whitney U-test comparison of looking-back step scores in the post-test cont
 - [Visuals improved fourth graders' scores on the suggesting-a-problem step](visuals-improve-suggesting-a-problem-step.md) — related
 - [Visuals improved fourth graders' scores on the understanding-the-problem step](visuals-improve-understanding-the-problem-step.md) — related
 - [Visuals improved fourth graders' scores on the devising-a-plan step](visuals-improve-devising-a-plan-step.md) — related
+- Carrying out the plan (d = 0.053) and looking back at the solution (d = 0.006) show near-zero effects of the intervention — reports the opposite

@@ -89,3 +89,4 @@ Null result within the same randomized trial's Mini-CEX assessment: physical exa
 - [Mini-CEX dimensional scores improve across most competencies from first to final encounter, except humanistic qualities and professionalism](mini-cex-dimension-gains-humanistic-null.md) — related
 - [No significant SBL-LBL difference in Mini-CEX pre-procedure preparation or communication and humanistic care](minicex-no-difference-communication-preparation.md) — related
 - [SBL interns scored significantly higher than LBL interns in six Mini-CEX technical and professional domains](sbl-higher-minicex-technical-domains.md) — related
+- [Performance-based sequencing does not significantly improve physical examination, clinical reasoning or overall clinical competency relative to randomized sequencing](performance-based-sequencing-null-for-physical-exam-reasoning-competency.md) — related

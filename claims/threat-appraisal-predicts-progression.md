@@ -48,3 +48,4 @@ Binary logistic regression in the same 186-student survey; the dichotomy model w
 - [First-year students in a challenge state at degree start are more likely to progress at first attempt than students in a threat state](challenge-state-progress-first-attempt.md) — related
 - [Academic threat appraisal shows no significant association with end-of-first-year GPA](threat-appraisal-no-gpa-association.md) — related
 - [Ratio measures of demand/resource appraisals conflate distinct locations in evaluative space and are nonlinearly distributed](challenge-threat-ratio-measure-limitations.md) — related
+- [In a two-student case study, instructional setting, student identity, and their interaction significantly predicted active engagement in advanced mathematics (model explaining ~42% of variance)](setting-and-student-predict-active-engagement-advanced-math.md) — related

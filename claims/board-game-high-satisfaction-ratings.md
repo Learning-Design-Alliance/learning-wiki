@@ -52,3 +52,4 @@ Game-experience questionnaire (10-point scale) administered only to the SG: Tabl
 - [Experimental-group students reported enjoying learning Newton's Laws through game-based projects and wanted the method used in other lessons](pbl-game-student-enjoyment-interviews.md) — related
 - Students reported high satisfaction with SATMAS and would recommend it to peers — related
 - [Students showed high engagement and positive learning experiences during the board game lessons, including students with special needs](board-gbl-high-engagement-positive-experiences.md) — related
+- Bilingual-course students reported high satisfaction, perceived English-proficiency improvement, and willingness to recommend the course — related

@@ -58,6 +58,7 @@ The authors' practice recommendation is for curriculum designers and educators "
 - [Offer an interprofessional simulation-based course as an elective option in undergraduate operating room nursing education](ipse-elective-option-undergraduate-or-nursing.md)
 - [Embed RCF Practice-domain competencies into the terminal IPE module via a multi-staged interprofessional simulation with feedback and re-run cycles](multi-staged-ipe-simulation-terminal-module-strategy.md)
 - [Embed frequent simulation and structured feedback into paramedicine curricula regardless of delivery model](embed-frequent-simulation-feedback-curricula.md)
+- [Embed ultrasound content longitudinally with spaced retrieval practice, spiral-curriculum revisiting, and interprofessional training](spiral-ultrasound-curriculum-longitudinal-integration-strategy.md)
 
 ## Examples
 -

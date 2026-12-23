@@ -51,3 +51,4 @@ Wilcoxon Signed-Rank tests in the between-subjects experiment (N = 87) showed si
 - [Higher post-treatment negative affect predicts lower cued recall of the presented content](negative-affect-predicts-lower-cued-recall.md) — related
 - [360° videos create a stronger positive affect than conventional 2D videos among higher education students](360-video-stronger-positive-affect-than-2d.md) — related
 - [Positive affective user experiences of videos correlate with social media sharing intentions](positive-affect-correlates-social-sharing-intention.md) — related
+- Students are not merely consuming digital content but are being consumed by it, an argument the paper grounds in critical theory — related

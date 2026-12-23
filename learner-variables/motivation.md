@@ -13,7 +13,7 @@ generated:
 # Motivation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 540 claims (343 show a difference, 140 mixed, 57 no difference) · 394 studies (146 associational, 132 causal, 53 review, 18 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 103 of 394 report an effect size · 527 claims rest on one study
+> **Evidence** · 546 claims (348 show a difference, 141 mixed, 57 no difference) · 402 studies (148 associational, 138 causal, 53 review, 18 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 107 of 402 report an effect size · 531 claims rest on one study
 
 ## Description
 Whether a learner will spend effort here, and what makes it feel worth spending. It decides whether a page must earn attention before it can teach, and how much open-endedness is tolerable. The honest state of the evidence is that the mechanisms are well supported and the *interventions* are modest — growth-mindset programmes produce small average effects concentrated in specific subgroups [+W], which is a reason to design for motivation rather than to bolt an intervention on.
@@ -616,6 +616,12 @@ Whether a learner will spend effort here, and what makes it feel worth spending.
 - [The moderating effect of motivation on assessment–transfer validity diminishes at higher motivation levels, losing significance above a motivation level of 5.040](../claims/motivation-moderation-threshold-johnson-neyman.md) [~M] — an instructional effect differs with it
 - [Health professionals' motivation to participate in CPD decreases over time, and high motivation does not always translate into higher CPD participation](../claims/sdt-motivation-declines-not-translate-participation.md) [~M] — learners who differ on it differ in outcomes
 - [VR group reported higher intrinsic motivation than the lecture group](../claims/vr-higher-intrinsic-motivation.md) [+M] — measured as an outcome of the instruction studied
+- [AI use correlates similarly with intrinsic motivation (r = 0.38) and with extrinsic motivation and self-efficacy (r = 0.39)](../claims/ai-use-both-motivation-dimensions-similarly.md) [+M] — learners who differ on it differ in outcomes
+- [Elementary students given tasks set in their own interests reported more interest in the learning content than students given magnetism tasks, a difference accounted for by interest in the task context](../claims/context-personalization-increases-interest-learning-content.md) [+S] — measured as an outcome of the instruction studied
+- [In a cross-sectional survey, perceived GenAI storytelling quality predicted engagement (β = 0.61), engagement predicted students' perceived learning gains (β = 0.47), and engagement mediated the association (β = 0.29)](../claims/sem-engagement-pathway-genai-quality-to-outcomes.md) [+M] — learners who differ on it differ in outcomes
+- [Interest increases in AI-supported learning were concentrated among students in the middle and upper portions of the interest distribution; students with initially low interest showed no reliable change](../claims/ai-math-interest-quantile-differences.md) [~M] — an instructional effect differs with it
+- [Students in a flipped class reported higher engagement than students in a lecture-based class on every engagement subscale, including cognitive engagement (d = 5.04) and engagement with teachers (d = 6.55)](../claims/flipped-classroom-heses-engagement-domains.md) [+M] — measured as an outcome of the instruction studied
+- [The engagement difference between AI-supported and conventional classes was largest for behavioral engagement, with competence-based indirect associations on all three engagement dimensions](../claims/engagement-dimension-exploratory-patterns.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does autonomy-supportive teaching raise motivation and engagement compared with controlling teaching?* [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](../claims/autonomy-supports-intrinsic-motivation.md) [+M]

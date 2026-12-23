@@ -82,3 +82,4 @@ Review synthesis of implementation issues across the 13 included studies. The re
 - [Difficulties in executive and psycho-emotional functions are a main barrier type in online education](psycho-emotional-difficulties-hinder-online-learning.md) — related
 - [Students identified chatbot limitations including lack of voice recognition, internet dependency, limited AI language capacity, and lack of dynamic content](student-identified-chatbot-limitations.md) — a narrower finding that bears on this claim
 - [Students' challenges with dynamic visualization (limited ICT skills, device access, technical problems) were largely transitional and diminished with practice](dynamic-visualization-challenges-transitional-with-practice.md) — related
+- [TSCL implementation faced connectivity barriers, data access problems and uneven online participation, though most learners wanted continued exposure](tscl-connectivity-barriers.md) — a narrower finding that bears on this claim

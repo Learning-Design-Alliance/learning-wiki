@@ -51,6 +51,7 @@ A capstone strategy in which practitioners become creators and assessors of case
 - [Mentoring students to create their own explanatory videos to nurture knowledge creators and peer discourse](student-created-explanation-videos.md)
 - [Authentic Audiences and Purposes](authentic_audiences_and_purposes.md)
 - [Exhibition Of Learning](exhibition-of-learning.md)
+- [Engage students as co-creators of real clinical scenarios within a mobile learning platform](student-co-creation-of-clinical-scenarios.md)
 
 ## Examples
 -

@@ -61,3 +61,4 @@ Qualitative analysis of SME feedback on FN cases from the expert evaluation. SME
 - [Most GPT-4 errors on TCM examination questions stemmed from misunderstanding of TCM concepts (55.3%), not misreading questions](gpt4-tcm-errors-concept-misunderstanding-55-3.md) — related
 - [GPT-4o sometimes selects correct answers with flawed reasoning and answers inaccuracies in an authoritative tone, risking user overconfidence](llm-flawed-reasoning-authoritative-tone.md) — related
 - [Coding chatbot answers by meaning rather than by stated letter raises measured BEMA performance, revealing answer-option-list misinterpretation](meaning-coding-raises-bema-scores.md) — related
+- [Source validation established location, not answer validity: a genuine quote with a wrong key was accepted, and a wrong explanation containing rubric terms received a maximal overlap hint](source-validation-versus-answer-validity.md) — related

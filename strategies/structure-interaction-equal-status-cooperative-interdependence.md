@@ -45,6 +45,7 @@ The article recommends that programs like the DCP should structure interactions,
 - [Use extracurricular activities and inclusion-oriented clubs to build cross-group connections, while removing access barriers](extracurricular-shared-goals-cross-group-connections.md)
 - [Learning Communities](learning-communities.md)
 - [Create structured opportunities in PE that combine meaningful contact, equitable participation, cooperation and reflection with students with disabilities](structured-inclusive-pe-contact-and-reflection-strategy.md)
+- [Structured direct experience with guided discussion to train inclusive attitudes](structured-direct-experience-guided-discussion.md)
 
 ## Examples
 -

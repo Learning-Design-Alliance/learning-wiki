@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The article presents a usability study of Islamic learning mobile applications for children on the Android platform, evaluating children's responsiveness, understanding of core features, and independent use across age groups."
-description: "The article presents a usability study of Islamic learning mobile applications for children on the Android platform, evaluating children's responsiveness, understanding of core features, and independent use across age..."
+title: "In a usability test of fifteen Islamic learning apps for Android, most of 75 children finished the assigned tasks easily"
+description: "In a usability test of fifteen Islamic learning apps for Android, most of 75 children finished the assigned tasks easily"
 id: usability-study-islamic-learning-apps-children-android
 status: review
 generated:
@@ -22,14 +22,14 @@ sources:
     rigour: "?"
 ---
 
-# The article presents a usability study of Islamic learning mobile applications for children on the Android platform, evaluating children's responsiveness, understanding of core features, and independent use across age groups.
+# In a usability test of fifteen Islamic learning apps for Android, most of 75 children finished the assigned tasks easily
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r?` · `q2`
 > **Currency** · newest study 2020 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2023**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` A usability study evaluated Islamic learning mobile applications for children of diverse age groups on the Android platform, focusing on responsiveness, understanding of core features, and independent use. [→ Bibi 2020](#bibi-2020)
+`q2 i?` In a usability test of fifteen Islamic learning applications for Android, most of the 75 children finished the assigned tasks easily and the authors report no critical effectiveness problems. [→ Bibi 2020](#bibi-2020)
 
 ## Evidence
 
@@ -39,7 +39,7 @@ Bibi, S.H., Munaf, R.M., Bawany, N.Z., Shamim, A., Saleem, Z. (2020). Usability 
 
 `q2 · i?` · `design · r?`
 
-The article's stated research contribution is a usability study of Islamic learning mobile applications for children on Android. The abstract states it "presents a usability study of different Islamic learning mobile applications available on the android platform for children." No results are reported in the available text.
+The article's stated research contribution is a usability study of Islamic learning mobile applications for children on Android. The abstract states it "presents a usability study of different Islamic learning mobile applications available on the android platform for children." The full text reports 75 children trying 15 applications, scored on task completion, time, errors, learnability and satisfaction, with most difficulties tied to the interface.
 
 > "This research presents a usability study of different Islamic learning mobile applications available on the android platform for children."
 

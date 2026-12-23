@@ -76,3 +76,5 @@ Satisfaction survey responses from 437 workshop attendances; the 2023–2024 sur
 - Participants rated the Difficult Conversations Workshop very positively, between 5.8 and 6.0 on a 6.0 scale — related
 - Participants reported high satisfaction with the micro-feedback workshop, rating all 22 workshop feedback items at 4 or higher on a 5-point scale — related
 - Students rated the usability of the VRBSG instruction as high, with a mean of 126.78 ± 10.34 out of 150 — related
+- Learner satisfaction with the simulation-based difficult-conversation curriculum is high — related
+- Learners reported high satisfaction with the course activities, ranging from 92.4% to 95.3% — related

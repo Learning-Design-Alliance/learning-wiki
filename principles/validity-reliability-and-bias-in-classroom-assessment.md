@@ -36,7 +36,7 @@ sources:
 # Validity, Reliability, and Bias in Classroom Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 575 claims (323 for, 222 mixed, 30 against) · 432 studies (134 associational, 104 design, 79 causal, 55 review, 37 theoretical, 17 quant-synthesis, 6 qualitative), `q1`–`q4` · 44 of 432 report an effect size · 563 claims rest on one study
+> **Evidence** · 577 claims (325 for, 222 mixed, 30 against) · 434 studies (134 associational, 106 design, 79 causal, 55 review, 37 theoretical, 17 quant-synthesis, 6 qualitative), `q1`–`q4` · 44 of 434 report an effect size · 565 claims rest on one study
 
 ## Conditional relationship
 
@@ -419,6 +419,8 @@ Claims linked to this page that do not bear on its relationship, a step or a sit
 - [VR simulator assessment scores significantly predict real-life training transfer performance in marine engineering (R2 adj = 0.436)](../claims/vr-assessment-predicts-real-life-transfer.md) [+W] — attached 2026-12-22 from Simen Hjellvik (2024), which proposed "Use VR simulator assessment as a concurrent-validity predictor of real-life competency before operating actual equipment"; tests this page's relationship.
 - [HMD VR and 3D desktop VR assessments show no significant difference in concurrent validity for predicting training transfer](../claims/hmd-vs-desktop-vr-transfer-validity-null.md) [~W] — attached 2026-12-22 from Simen Hjellvik (2024), which proposed "Use VR simulator assessment as a concurrent-validity predictor of real-life competency before operating actual equipment".
 - [Teacher ratings of student disruptions are strongly affected by the student group taught, whereas teacher self-ratings of their own instructional behaviors are less affected](../claims/student-group-effects-disruption-versus-self-ratings.md) [+W] — attached 2026-12-23 from Jung et al. (2026), which proposed "Match teaching-quality assessment scales to the intended conceptualization and combine multiple rating perspectives"; tests this page's relationship.
+- [Partial-credit awards rested on numerical cutoffs applied without a specified coordinate convention, leaving the basis of fractional awards unresolved](../claims/unresolved-coordinate-convention-partial-credit.md) [+W] — attached 2026-12-23 from Zammel et al. (2026), which proposed "Grading rubrics should communicate both the intended physical requirement and the coordinate convention that makes numerical cutoffs meaningful".
+- [The Gen-AI detector classifies assisted responses robustly within and across semesters and flags 20.87% of post-Gen-AI responses as potentially assisted](../claims/gen-ai-detector-detection-rates.md) [+W] — attached 2026-12-23 from Shengran Guo et al. (2026), which proposed "Down-weight AI-assisted cognitive evidence with soft reliability weights instead of hard filtering or grade changes".
 
 ## Objective and learner-valued goal
 

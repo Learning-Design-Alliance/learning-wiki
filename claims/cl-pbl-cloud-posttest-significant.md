@@ -53,3 +53,4 @@ Post-test comparison in a semester experiment in which students were randomly di
 - [PBL-DeepSeek students show higher Mini-CEX clinical competence across all seven domains than traditionally taught students](deepseek-pbl-minicex-clinical-gains.md) — related
 - [Self-assessed programming skills rose from 2.76 to 3.73 and project-creation ability reached 4.01 in the experimental group after PBL with cloud tools](cl-pbl-cloud-programming-self-assessment-gains.md) — related
 - [Experimental-group test scores rose 15.3% over the semester versus 5.8% in the control group](cl-pbl-cloud-test-score-gains.md) — related
+- [Senior secondary students who chose school-based STEM projects gained more on a STEM competency rubric (2.11 to 3.41, within-group d = 2.14) than an observational group (2.08 to 2.56)](stem-project-participation-large-competency-gains.md) — related

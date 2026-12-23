@@ -96,3 +96,5 @@ Randomized educational trial (permuted block randomization, CONSORT) with 120 me
 - [OBE-based hybrid online-offline teaching produced higher total course scores than traditional face-to-face instruction in environmental health](obe-hybrid-higher-total-scores-environmental-health.md) — related
 - [SPOC+TBL blended teaching raises IRAT, final exam and total scores versus lecture-based teaching in undergraduate ophthalmology](spoc-tbl-blended-higher-ophthalmology-test-scores.md) — related
 - [Medical students taught with SPOC+TBL blended teaching reported much higher independent learning ability than traditionally taught students (d = 3.50)](spoc-tbl-independent-learning-ability-gains.md) — related
+- [PBL produced higher student feedback ratings than traditional teaching on 10 of 11 course-evaluation items among Chinese master's students](pbl-higher-student-feedback-graduate-course-china.md) — related
+- [A class taught International Trade Practice with an AI-supported blended model (a resilient educational ecosystem) scored higher on the final exam than a conventionally taught class (d = 0.988)](resilient-ecosystem-clil-improves-total-performance.md) — related

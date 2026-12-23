@@ -61,3 +61,4 @@ A single-group pretest-posttest study of 57 nursing students. Paired-samples t-t
 - [Educators' self-rated confidence in simulation, scenario teaching, and peer teaching and support rose from pre-test to post-test after the workshop, in one uncontrolled pre-post study](workshop-increased-confidence-participatory-pedagogies.md) — related
 - [OFC+CBL students' self-reported confidence in conducting a neurotrauma primary survey increased significantly after the intervention](ofc-cbl-confidence-increase-self-reported.md) — related
 - Participants' confidence increased after VR training with a large paired effect size (Cohen's d = −1.220) — related
+- [Enjoyment, self-confidence and resilience also increased from pre-test to post-test after the parkour-based Adventure Education program](ae-program-enjoyment-confidence-resilience-increase.md) — related

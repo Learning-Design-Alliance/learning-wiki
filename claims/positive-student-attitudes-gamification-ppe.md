@@ -72,3 +72,5 @@ Attitude item on the same questionnaire: respondents "agree to strongly agree th
 - [Students reported high satisfaction and increased motivation to learn from the gamified histology course](kahoot-satisfaction-motivation-histology.md) — related
 - [Qualitative interviews indicated the gamified group reported more positive attitudes towards English class after the intervention](amonglish-positive-emotions-qualitative.md) — related
 - [The gamified class achieved a higher average final grade (61% vs 53%), with correlation to gamification unconfirmed](gamification-higher-final-grades-python-course.md) — related
+- [Learners who used Kahoot rated it as more engaging than worksheets, and as enjoyable and motivating](kahoot-high-engagement-enjoyment-attitudes.md) — related
+- Students strongly preferred game-based learning over traditional methods, with 94.4% strongly agreeing the activities were more interactive and 61.1% finding all games equally engaging — related

@@ -77,3 +77,4 @@ ANOVA on 1-7 Likert difficulty self-ratings after the lesson. The elaborative-in
 - [Participants rated the complex three-population scenario as more difficult than the simple one-population scenario](visigarp-scenario2-difficulty.md) — related
 - [Course sections given guided reflection assignments wrote roughly twice as much reflection as sections given free assignments](guided-reflection-produces-longer-reflections.md) — related
 - [Analogical reasoning problems were rated far more difficult than incremental concept learning problems, drawing more questions and time](ana-harder-than-inc.md) — related
+- [Socratic tutoring took nearly twice as long as the other feedback conditions, averaging 13.3 minutes versus 6.8–7.3 minutes](socratic-tutoring-doubles-practice-time.md) — related

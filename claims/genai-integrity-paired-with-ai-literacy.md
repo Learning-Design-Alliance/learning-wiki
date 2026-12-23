@@ -61,3 +61,4 @@ Document analysis of teaching-center, library, and initiative pages across the 5
 - [Existing generative AI guidance in higher education focuses on policy and academic integrity rather than learning mechanisms](existing-ai-guidance-focuses-policy-integrity.md) — related
 - GenAI guidelines at top U.S. universities cluster into four topics: learning and assessment integration, visual/multimodal media, security and ethics, and academic integrity — related
 - Institutional approaches to academic integrity have shifted over two decades from punitive, rules-focused responses to educative, values-based approaches — related
+- [AI literacy supports judgement but cannot neutralize strategic misconduct](ai-literacy-necessary-not-sufficient-for-integrity.md) — related

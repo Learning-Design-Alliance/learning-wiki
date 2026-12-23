@@ -63,6 +63,7 @@ The article recommends using AI chatbots as supplementary tools in dental educat
 - [Use ChatGPT as a teacher-supervised complementary tool for formative assessment of laboratory reports, not as an automated grader](teacher-supervised-chatgpt-formative-assessment-strategy.md)
 - [Use generative AI explanations as a supplementary source of novel insights for medical learners, especially when they answer incorrectly](ai-generated-explanations-for-medical-learners.md)
 - [Use DeepSeek as a supplementary intelligent tutoring tool for text-based medical education dialogues](deepseek-intelligent-tutoring-medical-education-strategy.md)
+- [Integrate chatbots as supplementary science instruction with teacher training and safeguards against overreliance](chatbot-supplementary-science-instruction-strategy.md)
 
 ## Examples
 -

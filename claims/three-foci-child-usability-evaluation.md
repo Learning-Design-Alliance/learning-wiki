@@ -45,5 +45,5 @@ The abstract enumerates the study's three observational foci as a single stated 
 
 
 ## Related Claims
-- [The article presents a usability study of Islamic learning mobile applications for children on the Android platform, evaluating children's responsiveness, understanding of core features, and independent use across age groups.](usability-study-islamic-learning-apps-children-android.md) — possibly the same claim (merge candidate)
+- [In a usability test of fifteen Islamic learning apps for Android, most of 75 children finished the assigned tasks easily](usability-study-islamic-learning-apps-children-android.md) — possibly the same claim (merge candidate)
 - [Effectiveness, efficiency, learnability, and user satisfaction are the top four usability dimensions used in evaluating m-learning apps for children](top-four-usability-dimensions-children-mlearning.md) — related

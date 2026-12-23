@@ -53,3 +53,4 @@ Pilot randomised pretest-posttest control-group experiment with 30 junior second
 - [Concept mapping teaching produced significantly higher biology achievement than lecture method among Nigerian Senior Secondary II students](concept-mapping-beats-lecture-biology-achievement.md) — related
 - [Eighth-standard students taught mathematics through cooperative learning achieved higher gain scores than control-group students taught by lecture method](cooperative-learning-higher-math-gain-scores-eighth-standard.md) — related
 - [Pretest achievement significantly predicted posttest Basic Science achievement](pretest-predicts-posttest-basic-science.md) — related
+- [Pre-service elementary teachers taught magnetism with RADEC-based, virtual laboratory–assisted instruction scored significantly higher on conceptual change than a conventionally taught class](radec-virtual-lab-greater-conceptual-change.md) — related

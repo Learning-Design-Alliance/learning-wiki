@@ -52,3 +52,4 @@ Mann-Whitney U between-group comparisons of RAND-36 domain scores (LAP n = 19 vs
 - [Energy/fatigue and emotional well-being declined significantly between the beginning and end of the school year, with no school-type differences in QOL](qol-decline-energy-emotional-wellbeing.md) — related
 - [Students who passed the examination had significantly higher baseline quality-of-life scores in every WHOQOL-BREF domain than referred students](baseline-qol-higher-in-pass-students.md) — a narrower finding that bears on this claim
 - [Higher-performing students (pass with a class) had significantly higher quality-of-life scores in every domain than simple-pass students](better-performers-higher-qol-domains.md) — related
+- [Overall quality of life increased from pre-test to post-test after the same curriculum-integrated course, in one uncontrolled pre-post study (d = 0.30)](curriculum-integrated-course-increased-overall-quality-of-life.md) — related

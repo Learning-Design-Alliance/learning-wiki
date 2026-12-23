@@ -50,3 +50,4 @@ Descriptive participation statistics reported in the section on prize rules, wit
 - [The authors argue the 'two cultures' divide can be addressed with cultural and social tools such as science popularisation books and school-research collaboration](asimov-prize-two-cultures-addressed.md) — related
 - [Participants are equally divided between boys and girls, but 65% of ASIMOV Prize winners are female](asimov-prize-female-winners-65-percent.md) — related
 - ASIMOV Prize participation grew from several hundred reviews from five regions (2016) to more than 12,000 student writeups from twenty regions (2022 edition), attracting equal numbers of male and female students — related
+- Scientific production on citizenship education in engineering has grown steadily since 2007, concentrated after 2020 — related

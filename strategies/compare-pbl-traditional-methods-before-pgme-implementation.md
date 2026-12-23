@@ -65,6 +65,7 @@ The review's future-directions recommendations call for comparative and better-p
 - [Compare an AR experimental group with a non-AR control group using a non-AR version of BIMxAR](bimxar-non-ar-control-test-case.md)
 - [Adopt project-based learning in teaching and learning situations and verify it against traditional methods in Arab countries](adopt-pbl-and-research-arab-countries-strategy.md)
 - [Future S-PBL research should establish control groups, compare with traditional teaching, and test generalizability across learner variables](spbl-future-controlled-comparison-research.md)
+- [Future research should use mixed-method, quasi-experimental, or experimental designs to evaluate the pedagogy's impact on learning outcomes and professional identity](future-research-designs-role-play-gamification.md)
 
 ## Examples
 -

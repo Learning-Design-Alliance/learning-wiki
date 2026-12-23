@@ -51,3 +51,4 @@ Severity comparison within the TS group using parent-rated severity dichotomized
 - [Children with TS combined with both MEB and learning/language conditions show the highest rates of IEP receipt and school problems](ts-meb-llc-combination-highest-school-impact.md) — related
 - [TS-associated differences in parent school contacts and homework completion are explained by co-occurring conditions](ts-school-problems-homework-explained-by-comorbidity.md) — related
 - [Youth with an IEP experience bullying and suspension at higher rates and are less engaged in school and social activities than peers, though most youth with and without an IEP feel positive about school](iep-youth-bullying-suspension-engagement.md) — related
+- Children with the most severe disabilities may be exempted from third-grade testing, so the study's findings are most relevant for students with mild to moderate disabilities — related

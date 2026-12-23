@@ -53,3 +53,4 @@ Experiment 2: 98 undergraduates practiced under short or long contracting or fix
 - [Longer interstimulus interval significantly increases conditioned response percentage](longer-isi-increases-cr-percentage.md) — related
 - [Short CS-US intervals (150 and 250 ms) produce very few conditioned responses in humans](short-isi-produces-few-crs-humans.md) — related
 - [Dropping initially correct items incurred a cost relative to a long-ISI conventional schedule in Experiment 2, but this was offset by gains on initially incorrect items](dropout-cost-for-initially-correct-items.md) — related
+- [Experts show shorter model-estimated perception-to-control intervals with more focused temporal integration](expertise-shorter-perception-control-interval.md) — related

@@ -54,3 +54,4 @@ Thematic analysis of two focus group discussions (n = 8 each) held two weeks aft
 - [Trainee focus groups identified that simulation training built a stronger, more confident team and created a space for communication and decision-making](ecmo-sim-qualitative-confidence-themes.md) — related
 - [Periodic in-class surveys showed improved self-confidence in all identified skills, with lab and class activities cited far more often than the blog](in-class-surveys-confidence-improved-lab-and-activities-cited.md) — related
 - [Active learning is reported to increase students' self-efficacy (review-attributed)](active-learning-increases-math-self-efficacy-indonesia.md) — related
+- [Students attributed stronger receptive and productive Chinese self-efficacy to AI-supported practice, immediate feedback, and visible progress](ai-feedback-confidence-progress-themes.md) — related

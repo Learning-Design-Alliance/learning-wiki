@@ -53,3 +53,4 @@ Delayed posttest analysis in the Freiburg lab experiment, administered one week 
 - [Successively fading out worked solution steps is effective for facilitating the transition from learning from worked examples to problem solving, compared to example-problem pairs](fading-worked-steps-facilitates-example-to-problem-transition.md) — related
 - [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md) — related
 - [Fading support promotes the transfer of responsibility from instructor to learner.](fading-support-promotes-transfer-of-responsibility.md) — related
+- Lab 16 departs from the lab grammar as a scaffold-fading Pygame Hallmark assignment aligned to the AAC&U Problem Solving VALUE Rubric — related

@@ -49,3 +49,4 @@ A series of ordinal logistic regression models on belief agreement ratings from 
 - EFL teachers agree more on AI's perceived effectiveness and their willingness to integrate it than on perceived drawbacks for pronunciation teaching — related
 - [Chatbot users held more positive attitudes and reported greater perceived knowledge gains than non-users](chatbot-users-more-positive-than-non-users.md) — related
 - Students express willingness to integrate GenAI in learning and future careers, and willingness correlates with knowledge and frequency of use — related
+- [In a preliminary survey (n = 221), visitors' willingness to use AR and VR in museums was associated with their prior experience with such technologies](museum-survey-ar-vr-prior-experience.md) — related

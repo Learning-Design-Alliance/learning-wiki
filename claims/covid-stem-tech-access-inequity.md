@@ -127,3 +127,4 @@ Same national student survey (n = 1,008, weighted sample 23% Hispanic, 15% Black
 - [Digital inequality and student data privacy concerns pose significant barriers to technology adoption in physical education](digital-divide-data-privacy-barriers-pe-technology.md) — related
 - [Digital inequity during online-only teaching risks widening gaps of inequality for less affluent students](digital-divide-widens-inequality-online-crisis.md) — related
 - In Australia and the Caribbean, First Nations communities are the most marginalized in educational internet access due to lasting effects of colonialism — related
+- [In 2021, teachers identified the learning process as unequal among students, with those attending school benefiting more in pronunciation and speaking](unequal-learning-process-attendance-2021.md) — related

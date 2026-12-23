@@ -50,3 +50,4 @@ Questionnaire administered to all 418 students with a 100% response rate, five-p
 - [Self-learning ability improvement did not survive Bonferroni correction; study pressure did not differ between groups](boppps-self-learning-null-study-pressure-equal.md) — related
 - [BOPPPS-CBL students reported significantly higher self-learning enthusiasm, understanding, interaction, satisfaction, self-confidence and interest than LBL students](boppps-cbl-higher-student-attitudes.md) — related
 - [BOPPPS-CBL interns reported significantly higher total teaching satisfaction and higher scores in all five satisfaction subdomains after Bonferroni correction](boppps-cbl-higher-teaching-satisfaction-all-subdomains.md) — related
+- Bilingual-course students reported high satisfaction, perceived English-proficiency improvement, and willingness to recommend the course — related

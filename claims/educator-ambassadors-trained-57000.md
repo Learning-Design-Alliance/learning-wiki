@@ -70,3 +70,4 @@ External evaluation by WestEd compiling more than 1500 responses from 140 worksh
 - [The Astrophysics Educator Ambassador program directly engaged over 63,500 teachers and students in workshops since 2001, with WestEd evaluation data showing presentations improved each year](ea-program-63500-engaged-improving-evaluations.md) — related
 - [Festival outreach reaches tens of thousands of people who would not normally seek out science](festival-outreach-reaches-non-science-seeking-audiences.md) — related
 - The Modeling Workshop program trained master teachers, identifying 22 qualified master teachers from more than 50 first-phase participants — related
+- [Technical posts did well when explained at the right level, and graphical explanations of detector construction reached tens of thousands of people in a single post](cmsatdesy-technical-topics-reach-widely-when-level-tailored.md) — related

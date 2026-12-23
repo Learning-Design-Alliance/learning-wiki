@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-23
 sources:
   - id: crespí-p-and-lópez-j-2023
     resource: "https://doi.org/10.3389/feduc.2023.1231399"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-23 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students improved their level of intrapersonal competences overall, in each dimension and in each of the associated competences, between pre-test and post-test. [→ Crespí P and López J 2023](#crespi-p-and-lopez-j-2023)

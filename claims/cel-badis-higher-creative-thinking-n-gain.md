@@ -70,3 +70,4 @@ N-gain analysis with Hake interpretation in the same quasi-experiment: the exper
 - [University students taught with the CEL-BaDiS Up learning model reported higher SciPreneur skills on food biotechnology materials than a project-based learning class](celbadis-up-improves-scipreneur-skills.md) — related
 - [Normalized gain for the VR class was 0.5 (medium category) versus 0.2 (low category) for the conventional class](vr-medium-n-gain-medium-vs-control-low.md) — related
 - [Biotechnology PBL experimental groups scored significantly higher than the control group on mathematical functions assessment (p < 0.001)](pbl-biotech-math-higher-scores.md) — related
+- [A Bugis culture-based STEAM class with AR and GeoGebra did not score significantly higher on creative thinking than a STEAM-only class (posttest p = .149; normalized gain p = .054)](bugis-steam-posttest-gain-higher-than-control.md) — related

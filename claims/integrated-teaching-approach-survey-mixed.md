@@ -77,3 +77,4 @@ The same survey found no significant group differences on two of its five dimens
 - [RFETM students reported significantly higher questionnaire scores than TETM students for innovation ability, scientific research ideas, and learning interest](rfetm-questionnaire-scores-significantly-higher.md) — related
 - [EIL raises students' active-learning ratings without increasing their perceived academic burden](eil-active-learning-no-added-burden.md) — related
 - [CORE clinical reasoning scores do not differ by platform; CORE correlates with GPA but not with PBL scores](core-scores-platform-equivalent-gpa-correlation.md) — related
+- [Intervention students reported significantly higher satisfaction in knowledge integration (4.5 vs 3.2), decision confidence (4.3 vs 3.1), and guideline comprehension (4.6 vs 2.9) on a 5-point Likert scale](kg-cap-learner-satisfaction.md) — related

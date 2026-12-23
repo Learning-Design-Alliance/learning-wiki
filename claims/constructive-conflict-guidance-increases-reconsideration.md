@@ -73,3 +73,4 @@ Post-hoc pairwise contrasts from the same experiment: both guided groups scored 
 - [Participants valued the AI as a relational buffer that softened interpersonal pressure when disagreement required concession, without expecting it to resolve conflict](ai-relational-buffer-eases-concession.md) — related
 - [The antagonistic agent surfaced a broader set of stakeholder concerns than novice designers reached on their own](antagonistic-agent-broadens-stakeholder-coverage.md) — related
 - [Cognitive conflict from differing group opinions motivates students to revise their ideas in ILSC learning](cognitive-conflict-drives-idea-revision-ilsc.md) — related
+- [The cognitive pause mechanism was observed to encourage reflection: students discussed alternative solutions and reconsidered previous answers rather than responding impulsively](cognitive-pause-encourages-reflection-observation.md) — related

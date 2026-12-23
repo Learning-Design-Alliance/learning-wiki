@@ -67,3 +67,4 @@ Same week-by-week TOT analysis (Table 5): week 3 showed a 4.9% drop in talk time
 - [Checking automated feedback improves instructors’ uptake of student contributions by about 13% (TOT) with a 7% intent-to-treat effect](automated-feedback-improves-teacher-uptake.md) — related
 - [Correct responses to Newton's Third Law questions rose while forces were taught, peaked at the end of that instruction and fell back toward chance by the end of the quarter](instruction-positive-effect-peaks-then-diminishes.md) — related
 - [Feedback-driven uptake gains are driven by increased questioning, not repetition or reduced talk time](uptake-gains-driven-by-questioning-not-repetition.md) — related
+- [Automated post-session feedback on talk moves increased volunteer tutors' eliciting of learner ideas, uptake of learner contributions, and learner reasoning by 8–15% in small-group SAT tutoring](tutor-feedback-raises-eliciting-uptake-reasoning.md) — related

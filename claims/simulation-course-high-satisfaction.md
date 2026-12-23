@@ -68,3 +68,5 @@ Post-test satisfaction survey of the experimental group (n = 58), an 11-item fiv
 - [Participants rated the educational board game extremely positively on satisfaction, enjoyment, usefulness and willingness to recommend it.](board-game-high-satisfaction-ratings.md) — related
 - Participants rated the Difficult Conversations Workshop very positively, between 5.8 and 6.0 on a 6.0 scale — related
 - Senior nursing students report above-average satisfaction with the online learning method — related
+- Bilingual-course students reported high satisfaction, perceived English-proficiency improvement, and willingness to recommend the course — related
+- Learners reported high satisfaction with the course activities, ranging from 92.4% to 95.3% — related

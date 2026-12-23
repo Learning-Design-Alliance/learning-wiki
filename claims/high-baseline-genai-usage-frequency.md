@@ -69,3 +69,4 @@ Course-level comparison in the same usage survey: DCCN-I students with course-lo
 - [Year of study is only weakly positively associated with reported AI usage frequency, indicating tool normalization across cohorts](weak-year-usage-frequency-association.md) — related
 - [High-frequency LLM users show higher minimum course outcomes and reduced score variability, though interaction level is not a dominant outcome predictor](high-usage-lower-variance-higher-minimum.md) — related
 - Students express willingness to integrate GenAI in learning and future careers, and willingness correlates with knowledge and frequency of use — related
+- [In the standard AI condition only, infrequent chatbot users reported lower User Adoption and Learning Management ratings than frequent users, while no significant frequency-related comparison was reported for VCC](rare-chatbot-users-lower-ratings-standard-ai.md) — related

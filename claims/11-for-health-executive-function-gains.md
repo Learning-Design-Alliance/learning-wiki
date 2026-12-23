@@ -51,3 +51,4 @@ ANCOVA models (post-test covariate-adjusted) for executive-function outcomes in 
 - [Structured soccer sessions improved attention, working memory, planning, and inhibition in children relative to sedentary controls](soccer-intervention-cognitive-gains-children.md) — related
 - [A 9-month afterschool physical activity program improved cardiorespiratory fitness and the cognitive control of working memory, with ERP evidence of more effective cognitive control](kamijo-afterschool-fitness-working-memory.md) — related
 - [Training-group gains extended to higher-order planning as measured by the Tower of Hanoi, beyond core EF components typically examined in football-based PA research](tower-of-hanoi-planning-gains-football-program.md) — possibly the same claim (merge candidate)
+- [ADMIN improved executive function skills beyond business-as-usual, with only the experimental group improving significantly on inhibition](admin-improves-executive-functions.md) — related

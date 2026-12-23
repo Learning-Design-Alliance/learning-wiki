@@ -57,3 +57,4 @@ Paired t-test on the human-graded sample (N=50) found no growth in MSP, with a p
 - [Within the Simulation Group only the Importance subscale reached significance, with Interest and Usefulness non-significant, probably due to a ceiling effect](simulation-importance-subscale-significant-ceiling.md) — related
 - [VR dangerous goods training produced no significant pre- to post-training knowledge gain, likely due to a ceiling effect from participants' already high pre-training knowledge](vr-training-no-knowledge-gain-ceiling.md) — related
 - [Students without clinical experience showed more significant improvement than students with clinical experience, attributed to a ceiling effect](clinical-experience-subgroup-improvement-ceiling-effect.md) — related
+- [Posttest knowledge scores do not differ significantly between conditions, likely due to ceiling effects](posttest-ceiling-no-significant-difference.md) — related

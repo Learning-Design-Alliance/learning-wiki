@@ -54,3 +54,4 @@ Authors' interpretation of the comparative exam-score patterns across question t
 - [Rote memorization without cognitive transfer leaves students unable to recognize exam-learned symptoms in real patients](rote-memorization-fails-clinical-transfer.md) — related
 - [Learning factoring from examples and by doing produced understanding rather than rote memorization of rules](example-learning-yields-understanding-not-rote-factoring-rules.md) — related
 - [Focus group participants reported deep rather than rote learning and conceptual clarity after building the models](fgd-deep-learning-clarity-concepts.md) — related
+- [Students reported deeper procedural understanding through contextual problem-solving, connecting nursing procedures to clinical reasoning and patient safety](medifa-contextual-procedural-understanding.md) — related

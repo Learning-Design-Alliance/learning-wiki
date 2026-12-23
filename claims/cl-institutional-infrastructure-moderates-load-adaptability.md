@@ -51,3 +51,4 @@ Contextual comparison reported in the discussion of the same survey study. The a
 - [Technological adaptability is positively associated with innovative teaching behavior](cl-adaptability-predicts-innovation.md) — related
 - [Measurement invariance of the cognitive load, adaptability, and innovation model holds across teacher subgroups](cl-measurement-invariance-teacher-subgroups.md) — related
 - [Equity commitments in technology adoption face ongoing constraints from infrastructure, funding, and organizational capacity](equity-commitments-constrained-infrastructure-capacity.md) — related
+- [Institutional presence functions as a conditional moderator of the relationship between learner presence and engagement outcomes (as reported by Zhang and Zhu, 2023)](institutional-presence-moderates-binding.md) — related

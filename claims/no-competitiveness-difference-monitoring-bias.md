@@ -57,3 +57,4 @@ A 2x8 mixed ANOVA on bias scores from prediction judgments across eight Kahoots 
 - [Greater engagement in repeated quiz-taking predicts more conservative downward shifts in students' metacognitive judgments during learning](repeated-quizzing-shifts-judgments-conservatively.md) — related
 - [In Study 1, GenAI feedback shifted monitoring bias from overestimation toward underestimation without improving absolute monitoring accuracy](genai-feedback-monitoring-bias-underestimation.md) — related
 - [The intervention group did not show greater improvement than controls on the metacognition index](aol-no-mi-differential-improvement.md) — related
+- [Student responses to Kahoot!'s competitive element were not uniformly positive: most appreciated it, but a minority reported discomfort](kahoot-competition-mixed-student-responses.md) — related

@@ -63,6 +63,7 @@ Inhibition is a limited-capacity executive function; instructional design that r
 - [Design cognitive flexibility tasks controlling working memory and inhibition demands and matching accuracy across age cohorts](task-design-controls-wm-inhibition-demands.md)
 - [Target impulsivity through mindfulness training, structured environments, and executive-function interventions as candidate routes to improving college academic outcomes](target-impulsivity-mindfulness-structured-environments-strategy.md)
 - [Use concrete visual memory aids to help young children hold their goal in mind and exercise inhibitory control](visual-memory-aids-young-children-inhibitory-control.md)
+- [Embed executive function strategies in literacy sessions via designated cartoon icons (Pay attention, Focus, Wait and Plan response, Verbalize)](embedded-ef-strategy-icons-in-literacy-sessions.md)
 
 ## Examples
 - Announce the order in which students will be called on, allowing them to plan a response and inhibit interruption until their turn.

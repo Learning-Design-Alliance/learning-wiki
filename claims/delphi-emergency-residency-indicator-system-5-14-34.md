@@ -67,3 +67,4 @@ A two-round modified Delphi study with 19 emergency medicine experts from 11 ter
 - [The SVI's validity for predicting future performance remains debated, and critics warn it may unintentionally diminish diversity in emergency medicine](svi-validity-debated-diversity-concern.md) — related
 - [Competency frameworks for nurse training in the airway, breathing and circulation approach were developed and validated by a three-phase expert consensus process.](abc-competency-frameworks-nurses-validated.md) — related
 - [A two-round Delphi with 22 experts produced competency-based CPD curricula differentiated by professional title (primary, intermediate, senior)](delphi-competency-cpd-curriculum-military-nurses.md) — related
+- [Expert interviews identified patient assessment and prioritization, basic and advanced resuscitation, and injury management as the priority content for a mobile trauma-education tool](trauma-education-needs-three-domains.md) — related
