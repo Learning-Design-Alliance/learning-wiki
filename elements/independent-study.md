@@ -13,7 +13,7 @@ generated:
 # Independent Study
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 13 claims (7 for, 4 mixed, 2 against) · 24 studies (8 review, 6 causal, 5 quant-synthesis, 3 theoretical, 2 qualitative), `q1`–`q4` · 5 of 24 report an effect size · 7 claims rest on one study
+> **Evidence** · 13 claims (7 for, 4 mixed, 2 against) · 25 studies (8 review, 7 causal, 5 quant-synthesis, 3 theoretical, 2 qualitative), `q1`–`q4` · 5 of 25 report an effect size · 7 claims rest on one study
 
 ## Description
 Independent study assigns learners primary responsibility for working through content, tasks, or inquiry without direct instructor mediation during the learning episode. The instructor's role shifts to designing the task, providing materials and structure, and checking progress, while the learner supplies pacing, persistence, and self-monitoring.

@@ -28,7 +28,7 @@ sources:
 # Model Assignment or Skill
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (6 for, 2 mixed) · 17 studies (8 causal, 5 review, 2 quant-synthesis, 2 theoretical), `q1`–`q4` · 3 of 17 report an effect size · 2 claims rest on one study
+> **Evidence** · 8 claims (6 for, 2 mixed) · 19 studies (10 causal, 5 review, 2 quant-synthesis, 2 theoretical), `q1`–`q4` · 3 of 19 report an effect size · 1 claim rests on one study
 
 ## Description
 Modeling a skill or assignment means the instructor (or a recorded expert) works through the task while verbalizing their thought processes — what they are doing, why, and how they monitor their own understanding. This makes normally invisible expert strategies observable and imitable, so learners become aware of the strategies available for mastering the skill and of how to self-monitor during execution.

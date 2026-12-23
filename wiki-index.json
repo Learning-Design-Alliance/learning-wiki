@@ -1,6 +1,6 @@
 {
 "counts":{
-"claim":105316,
+"claim":105317,
 "design":7079,
 "element":1086,
 "learner-variable":75,
@@ -32477,6 +32477,7 @@
 "fading-no-effect-productive-learning-events":"fading-no-effect-productive-learning-events",
 "fading-order-more-idealized-better-transfer":"fading-order-more-idealized-better-transfer",
 "fading-out-prompts-beat-permanent-prompts":"fading-out-prompts-beat-permanent-prompts",
+"fading-pace-effect-depends-on-prior-knowledge":"fading-pace-effect-depends-on-prior-knowledge",
 "fading-progression-beats-single-representation":"fading-progression-beats-single-representation",
 "fading-provides-embodied-grounding":"fading-provides-embodied-grounding",
 "fading-signaling-preserves-second-half-advantage":"fading-signaling-preserves-second-half-advantage",

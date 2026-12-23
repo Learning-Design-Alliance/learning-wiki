@@ -13,7 +13,7 @@ generated:
 # Act It Out
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 35 claims (25 for, 7 mixed, 3 against) · 41 studies (19 causal, 7 quant-synthesis, 7 review, 4 theoretical, 2 design, 1 associational, 1 qualitative), `q1`–`q4` · 9 of 41 report an effect size · 31 claims rest on one study
+> **Evidence** · 35 claims (25 for, 7 mixed, 3 against) · 42 studies (20 causal, 7 quant-synthesis, 7 review, 4 theoretical, 2 design, 1 associational, 1 qualitative), `q1`–`q4` · 9 of 42 report an effect size · 31 claims rest on one study
 
 ## Description
 Act It Out asks learners to physically perform a concept, process, historical event, social interaction, or procedure rather than only describe or discuss it. Learners take on roles, gesture abstract relationships, or simulate a system's behavior with their bodies, producing an enactive representation of the content that complements verbal and visual encoding.

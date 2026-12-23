@@ -18,7 +18,7 @@ sources:
 # Observation/Shadowing
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 32 claims (16 for, 16 mixed) · 30 studies (8 causal, 6 review, 4 theoretical, 3 quant-synthesis, 3 associational, 3 qualitative, 3 design), `q1`–`q4` · 3 of 30 report an effect size · 29 claims rest on one study
+> **Evidence** · 32 claims (16 for, 16 mixed) · 31 studies (9 causal, 6 review, 4 theoretical, 3 quant-synthesis, 3 associational, 3 qualitative, 3 design), `q1`–`q4` · 3 of 31 report an effect size · 29 claims rest on one study
 
 ## Conditional relationship
 

@@ -75,10 +75,7 @@ GENERATED = [
     "claim-index/SCHEMA.json",
 ]
 REGENERATE = [
-    ["scripts/build_indexes.py"],
-    ["scripts/build_evidence_report.py"],
-    ["scripts/build_check_report.py"],
-    ["scripts/build_pooled_estimates.py"],
+    ["scripts/build_indexes.py"],   # which builds evidence.md, checks.md, pooled-estimates.md and the rest
 ]
 # Lines on a content page that a script writes from the rest of the page: the evidence and
 # currency header lines (add_evidence_summary/_profile, add_currency) and the `generated:`

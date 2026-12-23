@@ -66,7 +66,7 @@ sources:
 # Signaling Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 45 claims (25 for, 19 mixed, 1 against) · 38 studies (19 causal, 11 review, 5 quant-synthesis, 2 qualitative, 1 theoretical), `q1`–`q4` · 12 of 38 report an effect size · 41 claims rest on one study
+> **Evidence** · 45 claims (25 for, 19 mixed, 1 against) · 39 studies (20 causal, 11 review, 5 quant-synthesis, 2 qualitative, 1 theoretical), `q1`–`q4` · 12 of 39 report an effect size · 41 claims rest on one study
 
 ## Conditional relationship
 

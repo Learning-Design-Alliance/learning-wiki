@@ -64,7 +64,7 @@ sources:
 # Coherence Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 51 claims (25 for, 22 mixed, 4 against) · 46 studies (23 causal, 8 review, 5 quant-synthesis, 5 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 14 of 46 report an effect size · 44 claims rest on one study
+> **Evidence** · 51 claims (25 for, 22 mixed, 4 against) · 47 studies (24 causal, 8 review, 5 quant-synthesis, 5 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 14 of 47 report an effect size · 44 claims rest on one study
 
 ## Conditional relationship
 
