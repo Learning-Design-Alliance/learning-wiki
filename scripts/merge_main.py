@@ -65,6 +65,7 @@ GENERATED = [
     "index.md",
     "*/index.md",
     "checks.md",
+    "pooled-estimates.md",
     "evidence.md",
     "reverse-index.json",
     "wiki-index.json",
@@ -77,6 +78,7 @@ REGENERATE = [
     ["scripts/build_indexes.py"],
     ["scripts/build_evidence_report.py"],
     ["scripts/build_check_report.py"],
+    ["scripts/build_pooled_estimates.py"],
 ]
 # Lines on a content page that a script writes from the rest of the page: the evidence and
 # currency header lines (add_evidence_summary/_profile, add_currency) and the `generated:`

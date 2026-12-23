@@ -5,6 +5,20 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-23 · Published pooled estimates side by side; the rest of the HCI queue turned away
+
+- **`pooled-estimates.md`** (maintainer: "try the pooled estimates update") replaces the "Toward pooled estimates" note in
+  `evidence.md`. It lists meta-analyses' own main results by teaching approach, as printed, and averages nothing. Two models
+  labelled about 3,950 printed effects from meta-analysis entries (about $3), agreeing on role for some 92%; a row needs both to call
+  the number a main result of the same approach. Read by an agent against the claim pages: 77 rows, 2 wrong (one end of a
+  range; a What Works Clearinghouse single study, a kind now excluded).
+- **Effect reader fixed** (`build_claim_index.parse_effects`, so `claim-index/` too). An effect could take the interval of the
+  next number in its sentence; intervals written "CI of", "CrI" or "confidence interval", and "SMD 0.88" without an equals
+  sign, were missed.
+- **HCI queue closed.** 190 sources left at the end of the queue were turned away at the maintainer's request, 173 of them
+  single-product evaluations or measuring-method studies, which `INCLUSION.md` now excludes; `rank_hci.py --drop` applies the
+  rule to each monthly refresh. The 118 that could not be fetched keep their place.
+
 ## 2026-12-23 · HCI sweep, batch 4
 
 `j-scrhci-4`: 94 ingested, 4 rejected for invalid extractions; 437 claims, 32 designs, 31 products, 6 research methods,

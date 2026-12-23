@@ -103,5 +103,6 @@ nav:
       - Research Methods: research-methods/index.md
   - About:
       - State of the Evidence: evidence.md
+      - Published Pooled Estimates: pooled-estimates.md
       - How Claims Are Checked: checks.md
       - Schema & Guide: CLAUDE.md

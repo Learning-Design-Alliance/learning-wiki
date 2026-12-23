@@ -29,17 +29,15 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-import yaml
 
 WIKI_ROOT = Path(__file__).parent.parent
 sys.path.insert(0, str(Path(__file__).parent))
+import build_pooled_estimates as bpe  # noqa: E402
 import build_reverse_index  # noqa: E402
 import evidence_rollup as er  # noqa: E402
 import okf_lib  # noqa: E402
 
 OUT = WIKI_ROOT / "evidence.md"
-SMD_TYPES = {"cohens_d", "hedges_g", "standardized_mean_difference"}
-CONVERTIBLE = {"correlation", "odds_ratio", "risk_ratio", "partial_eta_squared", "eta_squared"}
 
 
 def _cell(text) -> str:
@@ -291,32 +289,16 @@ def build() -> str:
         w(f"| [{kind}]({kind}/index.md) | {len(pages):,} | {len(citing_p):,} | {med:g} | {none:,} |")
     w("")
 
-    w("## Toward pooled estimates")
+    w("## Published pooled estimates")
     w("")
-    by_type = defaultdict(set)
-    for f in sorted((WIKI_ROOT / "observations").glob("*.yaml")):
-        if f.stem.startswith("example-"):
-            continue      # synthetic fixtures declare themselves; they are not studies
-        try:
-            d = yaml.safe_load(f.read_text(encoding="utf-8")) or {}
-        except yaml.YAMLError:
-            continue
-        for o in d.get("observations") or []:
-            mt = (o.get("result") or {}).get("measure_type")
-            if mt:
-                by_type[mt].add(f.stem)
-    recs = set().union(*by_type.values()) if by_type else set()
-    smd = set().union(*(by_type[t] for t in SMD_TYPES if t in by_type)) if by_type else set()
-    conv = set().union(*(by_type[t] for t in CONVERTIBLE if t in by_type)) if by_type else set()
-    w(f"A pooled effect size needs effect sizes with their uncertainty, on one scale, for comparable "
-      f"contrasts and outcomes. Those are recorded in `observations/`, which holds **{len(recs)} study "
-      f"records**: {len(smd)} report a standardised mean difference directly and {len(conv - smd)} more report "
-      f"a statistic convertible to one (a correlation, an odds ratio, a partial η²). Fewer than three "
-      f"studies are on that scale at all, so **no pooled estimate is reported**. The wiki's `i` codes are not "
-      f"a substitute: they are bins, and averaging them would state a precision nobody measured."
-      if len(smd) < 3 else
-      f"A standardised-mean-difference family can now form; pooling it is a separate analysis step "
-      f"that this page does not run.")
+    rows, _ = bpe.rows(bpe.entries())
+    w(f"[Published Pooled Estimates](pooled-estimates.md) sets **{len(rows):,} pooled effects from "
+      f"{len({r['study'] for r in rows})} meta-analyses** side by side, by teaching approach, as each review prints them. "
+      f"{sum(bool(r['e']['ci']) for r in rows)} carry a confidence interval.")
+    w("")
+    w("The wiki does not pool effects itself. A pool needs studies chosen by a systematic search, and the wiki holds the "
+      "ones it happens to have read; published reviews also overlap, so averaging them would count the same studies twice. "
+      "The `i` codes are not a substitute either: they are bins, and averaging them would state a precision nobody measured.")
     w("")
     return "\n".join(L) + "\n"
 

@@ -28,8 +28,10 @@ researchers is out under E2.
 about the interface a learner uses (layout, navigation, feedback placement, notifications and nudges,
 learner-facing dashboards, the interface of an AI tutor, accessibility, usability) is in when its evidence
 is about learning, about a learner's ability to use a learning tool, or about access to learning. A
-usability study of a learning tool qualifies; a usability study of a banking app, a general UI law such as
-Fitts' law, or a conversion-rate study does not (E2). Such sources go into the existing kinds, principles,
+usability study of a learning tool qualifies when it compares designs or measures learning; one that only evaluates
+a single product (a satisfaction score, a list of problems) or only studies a measuring method does not, because it
+seldom changes a design decision (maintainer, 2026-12-23). Nor does a usability study of a banking app, a general UI
+law such as Fitts' law, or a conversion-rate study (E2). Such sources go into the existing kinds, principles,
 elements, strategies and theories, through the candidate ledger as usual; there is no separate HCI folder.
 Their outcomes are coded `usability` or `accessibility` where that is what was measured, never as learning.
 
