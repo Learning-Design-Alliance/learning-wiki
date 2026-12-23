@@ -12,7 +12,7 @@ generated:
 # Provide Writing Models
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 13 studies (7 causal, 3 review, 2 quant-synthesis, 1 theoretical), `q1`–`q4` · 3 of 13 report an effect size · 1 claim rests on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 14 studies (8 causal, 3 review, 2 quant-synthesis, 1 theoretical), `q1`–`q4` · 3 of 14 report an effect size
 
 ## Description
 Providing writing models means giving learners access to exemplary (and sometimes flawed) texts — mentor texts, annotated exemplars, or teacher-written drafts — so they can observe how skilled writers handle structure, genre conventions, and craft before producing their own work. The strategy is most effective when models are actively analyzed (what makes this work? why did the writer choose this?) rather than merely read, and when analysis feeds directly into the learner's own drafting.

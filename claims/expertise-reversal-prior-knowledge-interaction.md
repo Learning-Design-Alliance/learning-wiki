@@ -62,7 +62,7 @@ Reisslein, J., Atkinson, R. K., Seeling, P., & Reisslein, M. (2006). Encounterin
 
 Ordering had no main effect on near transfer (F(2,179) = .06) or far transfer (F(2,179) = 2.28), both p > .05. Ordering and prior knowledge interacted on near transfer, F(2,179) = 3.24, p < .05, and the interaction held with pretest score as a covariate, F(2,178) = 3.19, p < .05. There was none on far transfer, F(2,179) = .15. Near-transfer means (SD), low then high prior knowledge: example first 11.52 (1.06) and 11.25 (1.60); problem first 10.76 (2.33) and 11.84 (.52); fading 10.93 (2.08) and 11.67 (.82).
 
-The follow-up tests compared high with low prior knowledge inside each ordering. The difference was significant only for problem first, F(1,59) = 6.63, printed as p < .01; for example first, F(1,59) = .60, and for fading, F(1,61) = 3.50, both p > .05.
+The follow-up tests compared high with low prior knowledge inside each ordering. The difference was significant only for problem first, F(1,59) = 6.63, printed as p < .01; for example first, F(1,59) = .60, and for fading, F(1,61) = 3.50, both p > .05. (The paper prints F(1,59) = 6.63 as p < .01, but that F corresponds to about p = .013.)
 
 ## Discussion
 
